@@ -185,7 +185,7 @@ Artículo 32. Política española de cooperación para el desarrollo.
 3. La Administración española planteará un proceso progresivo, a medio plazo, de integración efectiva del principio de igualdad y del enfoque de género en desarrollo (GED), en todos los niveles de su gestión, que haga posible y efectiva la aplicación de la Estrategia Sectorial de Igualdad entre mujeres y hombres, que contemple actuaciones específicas para alcanzar la transversalidad en las actuaciones de la cooperación española, y la promoción de medidas de acción positiva que favorezcan cambios significativos en la implantación del principio de igualdad, tanto dentro de la Administración como en el mandato de desarrollo de la propia cooperación española.
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:4e085e5156a2 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:8467b31b2dbe · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 33. Contratos de las Administraciones públicas.
 Las Administraciones públicas, en el ámbito de sus respectivas competencias, a través de sus órganos de contratación y, en relación con la ejecución de los contratos que celebren, podrán establecer condiciones especiales con el fin de promover la igualdad entre mujeres y hombres en el mercado de trabajo, de acuerdo con lo establecido en la legislación de contratos del sector público.
@@ -209,7 +209,6 @@ b) Utilizar el lenguaje en forma no sexista.
 c) Adoptar, mediante la autorregulación, códigos de conducta tendentes a transmitir el contenido del principio de igualdad.
 d) Colaborar con las campañas institucionales dirigidas a fomentar la igualdad entre mujeres y hombres y a erradicar la violencia contra las mujeres.
 2. La Corporación RTVE promoverá la incorporación de las mujeres a puestos de responsabilidad directiva y profesional. Asimismo, fomentará la relación con asociaciones y grupos de mujeres para identificar sus necesidades e intereses en el ámbito de la comunicación.
-Se modifica la letra d) del apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 10.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 38. Agencia EFE.
 1. En el ejercicio de sus actividades, la Agencia EFE velará por el respeto del principio de igualdad entre mujeres y hombres y, en especial, por la utilización no sexista del lenguaje, y perseguirá en su actuación los siguientes objetivos:
@@ -218,7 +217,6 @@ b) Utilizar el lenguaje en forma no sexista.
 c) Adoptar, mediante la autorregulación, códigos de conducta tendentes a transmitir el contenido del principio de igualdad.
 d) Colaborar con las campañas institucionales dirigidas a fomentar la igualdad entre mujeres y hombres y a erradicar la violencia contra las mujeres.
 2. La Agencia EFE promoverá la incorporación de las mujeres a puestos de responsabilidad directiva y profesional. Asimismo, fomentará la relación con asociaciones y grupos de mujeres para identificar sus necesidades e intereses en el ámbito de la comunicación.
-Se modifica la letra d) del apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 10.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 39. La igualdad en los medios de comunicación social de titularidad privada.
 1. Todos los medios de comunicación respetarán la igualdad entre mujeres y hombres, evitando cualquier forma de discriminación.
@@ -235,7 +233,7 @@ Artículo 42. Programas de mejora de la empleabilidad de las mujeres.
 2. Los Programas de inserción laboral activa comprenderán todos los niveles educativos y edad de las mujeres, incluyendo los de Formación Profesional, Escuelas Taller y Casas de Oficios, dirigidos a personas en desempleo, se podrán destinar prioritariamente a colectivos específicos de mujeres o contemplar una determinada proporción de mujeres.
 
 ## Ficha `sub_div_006` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:fbca8202b9ac · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:d7ec0cbe75a8 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 43. Promoción de la igualdad en la negociación colectiva.
 De acuerdo con lo establecido legalmente, mediante la negociación colectiva se podrán establecer medidas de acción positiva para favorecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres.
@@ -248,11 +246,9 @@ Artículo 44. Los derechos de conciliación de la vida personal, familiar y labo
 Artículo 45. Elaboración y aplicación de los planes de igualdad.
 1. Las empresas están obligadas a respetar la igualdad de trato y de oportunidades en el ámbito laboral y, con esta finalidad, deberán adoptar medidas dirigidas a evitar cualquier tipo de discriminación laboral entre mujeres y hombres, medidas que deberán negociar, y en su caso acordar, con los representantes legales de los trabajadores en la forma que se determine en la legislación laboral.
 2. En el caso de las empresas de cincuenta o más trabajadores, las medidas de igualdad a que se refiere el apartado anterior deberán dirigirse a la elaboración y aplicación de un plan de igualdad, con el alcance y contenido establecidos en este capítulo, que deberá ser asimismo objeto de negociación en la forma que se determine en la legislación laboral.
-Téngase en cuenta que esta modificación del apartado 2, incorporada por el art. 1.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 se aplicará paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida a su vez, por el art. 1.3 del citado Real Decreto-ley 6/2019.
 3. Sin perjuicio de lo dispuesto en el apartado anterior, las empresas deberán elaborar y aplicar un plan de igualdad cuando así se establezca en el convenio colectivo que sea aplicable, en los términos previstos en el mismo.
 4. Las empresas también elaborarán y aplicarán un plan de igualdad, previa negociación o consulta, en su caso, con la representación legal de los trabajadores y trabajadoras, cuando la autoridad laboral hubiera acordado en un procedimiento sancionador la sustitución de las sanciones accesorias por la elaboración y aplicación de dicho plan, en los términos que se fijen en el indicado acuerdo.
 5. La elaboración e implantación de planes de igualdad será voluntaria para las demás empresas, previa consulta a la representación legal de los trabajadores y trabajadoras.
-Se modifica el apartado 2 por el art. 1.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 Téngase en cuenta que esta modificación se aplicará paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida por el art. 1.3 del citado Real Decreto-ley 6/2019.
 
 Artículo 46. Concepto y contenido de los planes de igualdad de las empresas.
 1. Los planes de igualdad de las empresas son un conjunto ordenado de medidas, adoptadas después de realizar un diagnóstico de situación, tendentes a alcanzar en la empresa la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar la discriminación por razón de sexo.
@@ -272,11 +268,9 @@ La elaboración del diagnóstico se realizará en el seno de la Comisión Negoci
 4. Se crea un Registro de Planes de Igualdad de las Empresas, como parte de los Registros de convenios y acuerdos colectivos de trabajo dependientes de la Dirección General de Trabajo del Ministerio de Trabajo, Migraciones y Seguridad Social y de las Autoridades Laborales de las Comunidades Autónomas.
 5. Las empresas están obligadas a inscribir sus planes de igualdad en el citado registro.
 6. Reglamentariamente se desarrollará el diagnóstico, los contenidos, las materias, las auditorías salariales, los sistemas de seguimiento y evaluación de los planes de igualdad; así como el Registro de Planes de Igualdad, en lo relativo a su constitución, características y condiciones para la inscripción y acceso.
-Téngase en cuenta que esta modificación del apartado 2, y los apartados añadidos 4 a 6, incorporados por el art. 1.2 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 se aplicarán paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida a su vez, por el art. 1.3 del citado Real Decreto-ley 6/2019.
-Se modifica el apartado 2 y se añaden del 4 al 6 por el art. 1.2 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 Téngase en cuenta que esta modificación se aplicará paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida por el art. 1.3 del citado Real Decreto-ley 6/2019.
 
 ## Ficha `sub_div_007` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:85f4543a01a6 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:a3c308ad8b6f · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 47. Transparencia en la implantación del plan de igualdad.
 Se garantiza el acceso de la representación legal de los trabajadores y trabajadoras o, en su defecto, de los propios trabajadores y trabajadoras, a la información sobre el contenido de los Planes de igualdad y la consecución de sus objetivos.
@@ -286,7 +280,6 @@ Artículo 48. Medidas específicas para prevenir la comisión de delitos y otras
 1. Las empresas deberán promover condiciones de trabajo que eviten la comisión de delitos y otras conductas contra la libertad sexual y la integridad moral en el trabajo, incidiendo especialmente en el acoso sexual y el acoso por razón de sexo, incluidos los cometidos en el ámbito digital.
 Con esta finalidad se podrán establecer medidas que deberán negociarse con los representantes de los trabajadores, tales como la elaboración y difusión de códigos de buenas prácticas, la realización de campañas informativas o acciones de formación.
 2. Los representantes de los trabajadores deberán contribuir a prevenir la comisión de delitos y otras conductas contra la libertad sexual y la integridad moral en el trabajo, con especial atención al acoso sexual y el acoso por razón de sexo, incluidos los cometidos en el ámbito digital, mediante la sensibilización de los trabajadores y trabajadoras frente al mismo y la información a la dirección de la empresa de las conductas o comportamientos de que tuvieran conocimiento y que pudieran propiciarlo.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 10.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 49. Apoyo para la implantación voluntaria de planes de igualdad.
 Para impulsar la adopción voluntaria de planes de igualdad, el Gobierno establecerá medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas, que incluirán el apoyo técnico necesario.
@@ -323,7 +316,7 @@ Artículo 55. Informe de impacto de género en las pruebas de acceso al empleo p
 La aprobación de convocatorias de pruebas selectivas para el acceso al empleo público deberá acompañarse de un informe de impacto de género, salvo en casos de urgencia y siempre sin perjuicio de la prohibición de discriminación por razón de sexo.
 
 ## Ficha `sub_div_008` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:c04d767ba0ba · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:91e67c41e64a · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 56. Permisos y beneficios de protección a la maternidad y la conciliación de la vida personal, familiar y laboral.
 Sin perjuicio de las mejoras que pudieran derivarse de acuerdos suscritos entre la Administración General del Estado o los organismos públicos vinculados o dependientes de ella con los representantes del personal al servicio de la Administración Pública, la normativa aplicable a los mismos establecerá un régimen de excedencias, reducciones de jornada, permisos u otros beneficios con el fin de proteger la maternidad y facilitar la conciliación de la vida personal, familiar y laboral. Con la misma finalidad se reconocerá un permiso de paternidad, en los términos que disponga dicha normativa.
@@ -365,17 +358,15 @@ Las normas sobre personal de las Fuerzas Armadas procurarán la efectividad del 
 
 Artículo 66. Aplicación en las Fuerzas Armadas de las normas referidas al personal de las administraciones públicas.
 Las normas referidas al personal al servicio de las administraciones públicas en materia de igualdad, protección integral contra la violencia de género y la violencia sexual, y la conciliación de la vida personal, familiar y profesional serán de aplicación en las Fuerzas Armadas, con las adaptaciones que resulten necesarias y en los términos establecidos en su normativa específica.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 10.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 ## Ficha `sub_div_009` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:16ebae36f187 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:4247b08ad85b · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 67. Respeto del principio de igualdad.
 Las normas reguladoras de las Fuerzas y Cuerpos de Seguridad del Estado promoverán la igualdad efectiva entre mujeres y hombres, impidiendo cualquier situación de discriminación profesional, especialmente, en el sistema de acceso, formación, ascensos, destinos y situaciones administrativas.
 
 Artículo 68. Aplicación de las normas referidas al personal de las administraciones públicas en las Fuerzas y Cuerpos de Seguridad.
 Las normas referidas al personal al servicio de las administraciones públicas en materia de igualdad, prevención de la violencia de género y la violencia sexual, y la conciliación de la vida personal, familiar y profesional serán de aplicación en las Fuerzas y Cuerpos de Seguridad, adaptándose, en su caso, a las peculiaridades de las funciones que tienen encomendadas, en los términos establecidos por su normativa específica.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 10.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 69. Igualdad de trato en el acceso a bienes y servicios.
 1. Todas las personas físicas o jurídicas que, en el sector público o en el privado, suministren bienes o servicios disponibles para el público, ofrecidos fuera del ámbito de la vida privada y familiar, estarán obligadas, en sus actividades y en las transacciones consiguientes, al cumplimiento del principio de igualdad de trato entre mujeres y hombres, evitando discriminaciones, directas o indirectas, por razón de sexo.
@@ -388,7 +379,6 @@ En el acceso a bienes y servicios, ningún contratante podrá indagar sobre la s
 Artículo 71. Factores actuariales.
 1. Se prohíbe la celebración de contratos de seguros o de servicios financieros afines en los que, al considerar el sexo como factor de cálculo de primas y prestaciones, se generen diferencias en las primas y prestaciones de las personas aseguradas.
 2. Los costes relacionados con el embarazo y el parto no justificarán diferencias en las primas y prestaciones de las personas consideradas individualmente, sin que puedan autorizarse diferencias al respecto.
-Se suprime el párrafo segundo del apartado 1 por la disposición final 13.1 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.
 
 Artículo 72. Consecuencias del incumplimiento de las prohibiciones.
 1. Sin perjuicio de otras acciones y derechos contemplados en la legislación civil y mercantil, la persona que, en el ámbito de aplicación del artículo 69, sufra una conducta discriminatoria, tendrá derecho a indemnización por los daños y perjuicios sufridos.
@@ -428,14 +418,13 @@ Artículo 78. Consejo de Participación de la Mujer.
 2. Reglamentariamente, se establecerán su régimen de funcionamiento, competencias y composición, garantizándose, en todo caso, la participación del conjunto de las Administraciones públicas y de las asociaciones y organizaciones de mujeres de ámbito estatal.
 
 ## Ficha `sub_div_011` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:e27631bee483 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:f540834a10e7 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 1. Objeto de la Ley.
 1. La presente Ley tiene por objeto actuar contra la violencia que, como manifestación de la discriminación, la situación de desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre éstas por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.
 2. Por esta ley se establecen medidas de protección integral cuya finalidad es prevenir, sancionar y erradicar esta violencia y prestar asistencia a las mujeres, a sus hijos menores y a los menores sujetos a su tutela, o guarda y custodia, víctimas de esta violencia.
 3. La violencia de género a que se refiere la presente Ley comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.
 4. La violencia de género a que se refiere esta Ley también comprende la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad por parte de las personas indicadas en el apartado primero.
-Se añade el apartado 4 por la disposición final 10 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-10 Se modifica el apartado 2 por la disposición final 3.1 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 2. Principios rectores.
 A través de esta Ley se articula un conjunto integral de medidas encaminadas a alcanzar los siguientes fines:
@@ -460,7 +449,6 @@ d) Controlado por una Comisión de amplia participación, que se creará en un p
 La Delegación del Gobierno contra la Violencia de Género, oída la Comisión a la que se refiere el párrafo anterior, elaborará el Informe anual de evaluación del Plan Estatal de Sensibilización y Prevención de la Violencia de Género y lo remitirá a las Cortes Generales.
 2. Los poderes públicos, en el marco de sus competencias, impulsarán además campañas de información y sensibilización específicas con el fin de prevenir la violencia de género.
 3. Las campañas de información y sensibilización contra esta forma de violencia se realizarán de manera que se garantice el acceso a las mismas de las personas con discapacidad.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_012` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
 <!-- hash:170f530c892a · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
@@ -512,7 +500,7 @@ Los medios de comunicación fomentarán la protección y salvaguarda de la igual
 La difusión de informaciones relativas a la violencia sobre la mujer garantizará, con la correspondiente objetividad informativa, la defensa de los derechos humanos, la libertad y dignidad de las mujeres víctimas de violencia y de sus hijos. En particular, se tendrá especial cuidado en el tratamiento gráfico de las informaciones.
 
 ## Ficha `sub_div_013` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:1483e44c0f06 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:1ce7357852b0 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 15. Sensibilización y formación.
 1. Las Administraciones sanitarias, en el seno del Consejo Interterritorial del Sistema Nacional de Salud, promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género y propondrán las medidas que estimen necesarias a fin de optimizar la contribución del sector sanitario en la lucha contra este tipo de violencia.
@@ -532,17 +520,15 @@ Artículo 17. Garantía de los derechos de las víctimas.
 3. Los servicios de información y orientación, atención psicosocial inmediata, telefónica y en línea, asesoramiento jurídico 24 horas, los servicios de acogida y asistencia social integral, consistentes en orientación jurídica, psicológica y social destinadas a las víctimas de violencias contra las mujeres tendrán carácter de servicios esenciales.
 En caso de que concurra cualquier situación que dificulte el acceso o la prestación de tales servicios, las administraciones públicas competentes adoptarán las medidas necesarias para garantizar su normal funcionamiento y su adaptación, si fuera necesario, a las necesidades específicas de las víctimas derivadas de la situación de dicha situación excepcional.
 Igualmente, se garantizará el normal funcionamiento y prestación del sistema de seguimiento por medios telemáticos del cumplimiento de las medidas cautelares y penas de prohibición de aproximación en materia de violencia de género.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 18. Derecho a la información.
 1. Las mujeres víctimas de violencia de género tienen derecho a recibir plena información y asesoramiento adecuado a su situación personal, sin que pueda existir discriminación en el acceso a los mismos, a través de los servicios, organismos u oficinas que puedan disponer las administraciones públicas.
 Dicha información comprenderá las medidas contempladas en esta ley relativas a su protección y seguridad, y los derechos y ayudas previstos en la misma, así como la referente al lugar de prestación de los servicios de atención, emergencia, apoyo y recuperación integral.
 2. Se garantizará, a través de los medios necesarios, que las mujeres con discapacidad víctimas de violencia de género tengan acceso integral a la información sobre sus derechos y sobre los recursos existentes. Esta información deberá ofrecerse en formato accesible y comprensible a las personas con discapacidad, tales como lengua de signos u otras modalidades u opciones de comunicación, incluidos los sistemas alternativos y aumentativos.
 3. Asimismo, se articularán los medios necesarios para que las mujeres víctimas de violencia de género que por sus circunstancias personales y sociales puedan tener una mayor dificultad para el acceso integral a la información, tengan garantizado el ejercicio efectivo de este derecho. La información deberá ser accesible para las mujeres que desconozcan el castellano o, en su caso, la otra lengua oficial de su territorio de residencia.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_014` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:4b1fe92e1c3b · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:221a9d816f2f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 19. Derecho a la atención integral.
 1. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de atención, de emergencia, de apoyo y acogida y de recuperación integral. La organización de estos servicios por parte de las comunidades autónomas y las Corporaciones Locales responderá a los principios de atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional.
@@ -559,16 +545,14 @@ g) Apoyo a la formación e inserción laboral.
 5. También tendrán derecho a la asistencia social integral a través de estos servicios sociales los menores que se encuentren bajo la patria potestad o guarda y custodia de la persona agredida, o convivan en contextos familiares en los que se cometen actos de violencia de género. A estos efectos, los servicios sociales deberán contar con personal específicamente formado para atender a los menores, con el fin de prevenir y evitar de forma eficaz las situaciones que puedan comportar daños psíquicos y físicos a los menores que viven en entornos familiares donde existe violencia de género. En particular, deberán contar con profesionales de la psicología infantil para la atención de las hijas e hijos menores víctimas de violencia de género, incluida la violencia vicaria.
 6. En los instrumentos y procedimientos de cooperación entre la Administración General del Estado y la Administración de las comunidades autónomas en las materias reguladas en este artículo, se incluirán compromisos de aportación, por parte de la Administración General del Estado, de recursos financieros referidos específicamente a la prestación de los servicios.
 7. Los organismos de igualdad orientarán y valorarán los programas y acciones que se lleven a cabo y emitirán recomendaciones para su mejora.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 19 bis. Derecho a la atención sanitaria.
 1. El Sistema Público de Salud garantizará a las mujeres víctimas de violencia de género, así como a sus hijos e hijas, el derecho a la atención sanitaria, con especial atención psicológica y psiquiátrica, y al seguimiento de la evolución de su estado de salud hasta su total recuperación, en lo concerniente a la sintomatología o las secuelas psíquicas y físicas derivadas de la situación de violencia sufrida. Asimismo, los servicios sanitarios deberán contar con psicólogos infantiles para la atención de los hijos e hijas menores que sean víctimas de violencia vicaria.
 2. Estos servicios se prestarán, garantizando la privacidad y la intimidad de las mujeres y el respeto, en todo caso, a las decisiones que ellas tomen en relación a su atención sanitaria.
 3. Asimismo, se establecerán medidas específicas para la detección, intervención y asistencia en situaciones de violencia contra mujeres con discapacidad, mujeres con problemas de salud mental, adicciones u otras problemáticas u otros casos de adicciones derivadas o añadidas a la violencia.
-Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_015` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:8d0f2a6b8225 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:0d87de21df9f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 20. Asistencia jurídica.
 1. Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida. En estos supuestos, una misma dirección letrada deberá asumir la defensa de la víctima, siempre que con ello se garantice debidamente su derecho de defensa. Este derecho asistirá también a los causahabientes en caso de fallecimiento de la víctima, siempre que no fueran partícipes en los hechos. En todo caso, se garantizará la defensa jurídica, gratuita y especializada de forma inmediata a todas las víctimas de violencia de género que lo soliciten.
@@ -578,7 +562,6 @@ Artículo 20. Asistencia jurídica.
 5. Los Colegios de Procuradores adoptarán las medidas necesarias para la designación urgente de procurador o procuradora en los procedimientos que se sigan por violencia de género cuando la víctima desee personarse como acusación particular.
 6. El abogado o abogada designado para la víctima tendrá también habilitación legal para la representación procesal de aquella hasta la designación del procurador o procuradora, en tanto la víctima no se haya personado como acusación conforme a lo dispuesto en el apartado siguiente. Hasta entonces cumplirá el abogado o abogada el deber de señalamiento de domicilio a efectos de notificaciones y traslados de documentos.
 7. Las víctimas de violencia de género podrán personarse como acusación particular en cualquier momento del procedimiento si bien ello no permitirá retrotraer ni reiterar las actuaciones ya practicadas antes de su personación, ni podrá suponer una merma del derecho de defensa del acusado.
-Se modifica el apartado 4 y se añaden los apartados 5 a 7 por el art. único.1 del Real Decreto-ley 9/2018, de 3 de agosto. Ref. BOE-A-2018-11135#au Se modifica el apartado 1 por la disposición final 6 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfsexta. Redactado el apartado 1 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 Artículo 21. Derechos laborales y de Seguridad Social.
 1. La trabajadora víctima de violencia de género tendrá derecho, en los términos previstos en el Estatuto de los Trabajadores, a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica, al cambio de centro de trabajo, a la adaptación de su puesto de trabajo y a los apoyos que precise por razón de su discapacidad para su reincorporación, a la suspensión de la relación laboral con reserva de puesto de trabajo y a la extinción del contrato de trabajo.
@@ -587,21 +570,18 @@ Artículo 21. Derechos laborales y de Seguridad Social.
 4. Las ausencias o faltas de puntualidad al trabajo motivadas por la situación física o psicológica derivada de la violencia de género se considerarán justificadas y serán remuneradas, cuando así lo determinen los servicios sociales de atención o servicios de salud, según proceda, sin perjuicio de que dichas ausencias sean comunicadas por la trabajadora a la empresa a la mayor brevedad.
 5. A las trabajadoras por cuenta propia víctimas de violencia de género que cesen en su actividad para hacer efectiva su protección o su derecho a la asistencia social integral, se les considerará en situación de cese temporal de la actividad en los términos previstos en el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, y se les suspenderá la obligación de cotización durante un período de seis meses, que les serán considerados como de cotización efectiva a efectos de las prestaciones de Seguridad Social. Asimismo, su situación será considerada como asimilada al alta.
 A los efectos de lo previsto en el párrafo anterior, se tomará una base de cotización equivalente al promedio de las bases cotizadas durante los seis meses previos a la suspensión de la obligación de cotizar.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.6 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_016` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:d1ffe609e74f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:19e4fad44d2f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 22. Programa específico de empleo.
 1. En el marco de los planes anuales de empleo a los que se refiere el artículo 11 del texto refundido de la Ley de Empleo, aprobado por Real Decreto Legislativo 3/2015, de 23 de octubre, se desarrollará un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo.
 Este programa incluirá medidas para favorecer el inicio de una nueva actividad por cuenta propia.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.7 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 23. Acreditación de situaciones de violencia de género.
 Las situaciones de violencia de género que dan lugar al reconocimiento de los derechos regulados en esta ley se acreditarán mediante una sentencia condenatoria por cualquiera de las manifestaciones de la violencia contra las mujeres previstas en esta ley, una orden de protección o cualquier otra resolución judicial que acuerde una medida cautelar a favor de la víctima, o bien por el informe del Ministerio Fiscal que indique la existencia de indicios de que la demandante es víctima de violencia de género. También podrán acreditarse las situaciones de violencia contra las mujeres mediante informe de los servicios sociales, de los servicios especializados, o de los servicios de acogida de la Administración Pública competente destinados a las víctimas de violencia de género, o por cualquier otro título, siempre que ello esté previsto en las disposiciones normativas de carácter sectorial que regulen el acceso a cada uno de los derechos y recursos.
 En el caso de víctimas menores de edad, la acreditación podrá realizarse, además, por documentos sanitarios oficiales de comunicación a la Fiscalía o al órgano judicial.
 El Gobierno y las comunidades autónomas, en el marco de la Conferencia Sectorial de Igualdad, diseñarán, de común acuerdo, los procedimientos básicos que permitan poner en marcha los sistemas de acreditación de las situaciones de violencia de género.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.8 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9 Se modifica por el art. único.2 del Real Decreto-ley 9/2018, de 3 de agosto. Ref. BOE-A-2018-11135#au
 
 Artículo 24. Ámbito de los derechos.
 La funcionaria víctima de violencia de género tendrá derecho a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica de centro de trabajo y a la excedencia en los términos que se determinen en su legislación específica.
@@ -619,17 +599,15 @@ Artículo 27. Ayudas sociales.
 La concurrencia de las circunstancias de violencia se acreditará de conformidad con lo establecido en el artículo 23 de esta Ley.
 4. En el caso de que la víctima tenga responsabilidades familiares, su importe podrá alcanzar el de un período equivalente al de 18 meses de subsidio, o de 24 meses si la víctima o alguno de los familiares que conviven con ella tiene reconocida oficialmente una minusvalía en grado igual o superior al 33 por 100, en los términos que establezcan las disposiciones de desarrollo de la presente Ley.
 5. Estas ayudas serán compatibles con cualquiera de las previstas en la Ley 35/1995, de 11 de diciembre, de Ayudas y Asistencia a las Víctimas de Delitos Violentos y contra la Libertad Sexual, así como con cualquier otra ayuda económica de carácter autonómico o local concedida por la situación de violencia de género.
-Se modifican los apartados 2 y 5 por el art. único.3 del Real Decreto-ley 9/2018, de 3 de agosto. Ref. BOE-A-2018-11135#au
 
 Artículo 28. Acceso a la vivienda y residencias públicas para mayores.
 Las mujeres víctimas de violencia de género serán consideradas colectivos prioritarios en el acceso a viviendas protegidas y residencias públicas para mayores, en los términos que determine la legislación aplicable.
 
 Artículo 28 bis. Alcance y garantía del derecho.
 Las víctimas de violencia de género tienen derecho a la reparación, lo que comprende la compensación económica por los daños y perjuicios derivados de la violencia, las medidas necesarias para su completa recuperación física, psíquica y social, las acciones de reparación simbólica y las garantías de no repetición.
-Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.9 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_017` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:5112b30cf662 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:56cc61184e10 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 28 ter. Medidas para garantizar el derecho a la reparación.
 1. Las víctimas de violencia de género tienen derecho a la reparación, lo que comprende la indemnización a la que se refiere el apartado siguiente, las medidas necesarias para su completa recuperación física, psíquica y social, las acciones de reparación simbólica y las garantías de no repetición.
@@ -644,13 +622,11 @@ e) El tratamiento terapéutico, social y de salud sexual y reproductiva.
 Asimismo, las administraciones públicas podrán establecer ayudas complementarias destinadas a las víctimas que, por la especificidad o gravedad de las secuelas derivadas de la violencia, no encuentren una respuesta adecuada o suficiente en la red de recursos de atención y recuperación. En particular, dichas víctimas podrán recibir ayudas adicionales para financiar los tratamientos sanitarios adecuados, incluyendo los tratamientos de reconstrucción genital femenina, si fueran necesarios.
 5. Con el objetivo de cumplir las garantías de no repetición, las administraciones públicas, en el marco de sus respectivas competencias, impulsarán las medidas necesarias para que las víctimas cuenten con protección efectiva ante represalias o amenazas.
 6. Las administraciones públicas promoverán, a través de homenajes y de acciones de difusión pública, el compromiso colectivo frente a la violencia contra las mujeres y el respeto por las víctimas.
-Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.9 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 29. La Delegación del Gobierno contra la Violencia de Género.
 1. La Delegación del Gobierno contra la Violencia de Género, adscrita al Ministerio de Igualdad o al departamento con competencias en la materia, formulará las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno y elaborará la Macroencuesta de Violencia contra las Mujeres. Asimismo, coordinará e impulsará cuantas acciones se realicen en dicha materia, trabajando en colaboración y coordinación con las administraciones con competencia en la materia.
 2. La persona titular de la Delegación del Gobierno contra la Violencia de Género estará legitimada ante los órganos jurisdiccionales para intervenir en defensa de los derechos y de los intereses tutelados en esta ley en colaboración y coordinación con las administraciones con competencias en la materia.
 3. Reglamentariamente se determinará el rango y las funciones concretas de la persona titular de la Delegación del Gobierno contra la Violencia de Género.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.10 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 30. Observatorio Estatal de Violencia sobre la Mujer.
 1. Se constituirá el Observatorio Estatal de Violencia sobre la Mujer, como órgano colegiado adscrito al Ministerio de Trabajo y Asuntos Sociales, al que corresponderá el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género. Estos informes, estudios y propuestas considerarán de forma especial la situación de las mujeres con mayor riesgo de sufrir violencia de género o con mayores dificultades para acceder a los servicios. En cualquier caso, los datos contenidos en dichos informes, estudios y propuestas se consignarán desagregados por sexo.
@@ -658,7 +634,7 @@ Artículo 30. Observatorio Estatal de Violencia sobre la Mujer.
 3. Reglamentariamente se determinarán sus funciones, su régimen de funcionamiento y su composición, en la que se garantizará, en todo caso, la participación de las Comunidades Autónomas, las entidades locales, los agentes sociales, las asociaciones de consumidores y usuarios, y las organizaciones de mujeres con implantación en todo el territorio del Estado así como de las organizaciones empresariales y sindicales más representativas.
 
 ## Ficha `sub_div_018` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:e3bb202f03b4 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:2ed82c64f6d6 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 31. Fuerzas y Cuerpos de Seguridad.
 1. El Gobierno establecerá, en las Fuerzas y Cuerpos de Seguridad del Estado, unidades especializadas en la prevención de la violencia de género y en el control de la ejecución de las medidas judiciales adoptadas.
@@ -673,7 +649,6 @@ Artículo 32. Planes de colaboración.
 Tales protocolos impulsarán las actividades de prevención, detección precoz e intervención continuada con la mujer sometida a violencia de género o en riesgo de padecerla.
 Los protocolos, además de referirse a los procedimientos a seguir, harán referencia expresa a las relaciones con la Administración de Justicia, en aquellos casos en que exista constatación o sospecha fundada de daños físicos o psíquicos ocasionados por estas agresiones o abusos.
 4. En las actuaciones previstas en este artículo se considerará de forma especial la situación de las mujeres que, por sus circunstancias personales y sociales puedan tener mayor riesgo de sufrir la violencia de género o mayores dificultades para acceder a los servicios previstos en esta ley, tales como las pertenecientes a minorías, las inmigrantes, las que se encuentran en situación de exclusión social, las mujeres con discapacidad, las mujeres mayores o aquellas que viven en el ámbito rural.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.11 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9 Redactados los apartados 1 y 3 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 Artículo 33. Suspensión de penas.
 El párrafo segundo del apartado 1, 6.ª, del artículo 83 del Código Penal, en la redacción dada por la Ley Orgánica 15/2003, queda redactado de la forma siguiente:
@@ -752,7 +727,7 @@ Se adiciona un artículo 87 bis en la Ley Orgánica 6/1985, de 1 de julio, del P
 4. En los partidos judiciales en que exista un solo Juzgado de Primera Instancia e Instrucción será éste el que asuma el conocimiento de los asuntos a que se refiere el artículo 87 ter de esta Ley.»
 
 ## Ficha `sub_div_021` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:5b1a8bdac267 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:83e23b2b7fa1 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 44. Competencia.
 Se adiciona un artículo 87 ter en la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, con la siguiente redacción:
@@ -787,7 +762,6 @@ Se adiciona un nuevo párrafo al artículo 82.4 en la Ley Orgánica 6/1985, de 1
 
 Artículo 47. Formación.
 El Gobierno, el Consejo General del Poder Judicial y las comunidades autónomas, en el ámbito de sus respectivas competencias, asegurarán una formación específica relativa a la igualdad y no discriminación por razón de sexo y sobre violencia de género en los cursos de formación de Jueces y Magistrados, Fiscales, Secretarios Judiciales, Fuerzas y Cuerpos de Seguridad y Médicos Forenses. En todo caso, en los cursos de formación anteriores se introducirá el enfoque de la discapacidad de las víctimas y se tendrá en cuenta la violencia vicaria.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.12 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 48. Jurisdicción de los Juzgados.
 Se modifica el apartado 1 del artículo 4 de la Ley 38/1988, de 28 de diciembre, de Demarcación y Planta Judicial, que queda redactado de la siguiente forma:
@@ -858,7 +832,7 @@ En estos supuestos no serán de aplicación las restantes normas de esta secció
 Redactados los apartados 1, 2 y 3 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 ## Ficha `sub_div_024` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:cc43ee5213a5 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:e7846e037bd0 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 58. Competencias en el orden penal.
 Se modifica el artículo 14 de la Ley de Enjuiciamiento Criminal, que queda redactado de la siguiente forma:
@@ -886,13 +860,12 @@ Se adiciona un nuevo artículo 17 bis en la Ley de Enjuiciamiento Criminal, cuya
 Artículo 61. Disposiciones generales.
 1. Las medidas de protección y seguridad previstas en el presente capítulo serán compatibles con cualesquiera de las medidas cautelares y de aseguramiento que se pueden adoptar en los procesos civiles y penales.
 2. En todos los procedimientos relacionados con la violencia de género, el Juez competente deberá pronunciarse en todo caso, de oficio o a instancia de las víctimas, de los hijos, de las personas que convivan con ellas o se hallen sujetas a su guarda o custodia, del Ministerio Fiscal o de la Administración de la que dependan los servicios de atención a las víctimas o su acogida, sobre la pertinencia de la adopción de las medidas cautelares y de aseguramiento contempladas en este capítulo, especialmente sobre las recogidas en los artículos 64, 65 y 66, determinando su plazo y su régimen de cumplimiento y, si procediera, las medidas complementarias a ellas que fueran precisas.
-Se modifica el apartado 2 por la disposición final 3.2 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 62. De la orden de protección.
 Recibida la solicitud de adopción de una orden de protección, el Juez de Violencia sobre la Mujer y, en su caso, el Juez de Guardia, actuarán de conformidad con lo dispuesto en el artículo 544 ter de la Ley de Enjuiciamiento Criminal.
 
 ## Ficha `sub_div_025` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:2c243b3dafa2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:7fd9a88f18c1 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 63. De la protección de datos y las limitaciones a la publicidad.
 1. En las actuaciones y procedimientos relacionados con la violencia de género se protegerá la intimidad de las víctimas; en especial, sus datos personales, los de sus descendientes y los de cualquier otra persona que esté bajo su guarda o custodia.
@@ -912,11 +885,9 @@ Redactado el apartado 2 conforme a la corrección de errores del BOE núm. 87, d
 Artículo 65. De las medidas de suspensión de la patria potestad o la custodia de menores.
 El Juez podrá suspender para el inculpado por violencia de género el ejercicio de la patria potestad, guarda y custodia, acogimiento, tutela, curatela o guarda de hecho, respecto de los menores que dependan de él.
 Si no acordara la suspensión, el Juez deberá pronunciarse en todo caso sobre la forma en la que se ejercerá la patria potestad y, en su caso, la guarda y custodia, el acogimiento, la tutela, la curatela o la guarda de hecho de lo menores. Asimismo, adoptará las medidas necesarias para garantizar la seguridad, integridad y recuperación de los menores y de la mujer, y realizará un seguimiento periódico de su evolución.
-Se modifica por la disposición final 3.3 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 66. De la medida de suspensión del régimen de visitas, estancia, relación o comunicación con los menores.
 El Juez ordenará la suspensión del régimen de visitas, estancia, relación o comunicación del inculpado por violencia de género respecto de los menores que dependan de él. Si, en interés superior del menor, no acordara la suspensión, el Juez deberá pronunciarse en todo caso sobre la forma en que se ejercerá el régimen de estancia, relación o comunicación del inculpado por violencia de género respecto de los menores que dependan del mismo. Asimismo, adoptará las medidas necesarias para garantizar la seguridad, integridad y recuperación de los menores y de la mujer, a través de servicios de atención especializada, y realizará un seguimiento periódico de su evolución, en coordinación con dichos servicios.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.13 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9 Se modifica por la disposición final 3.4 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 67. De la medida de suspensión del derecho a la tenencia, porte y uso de armas.
 El Juez podrá acordar, respecto de los inculpados en delitos relacionados con la violencia a que se refiere esta Ley, la suspensión del derecho a la tenencia, porte y uso de armas, con la obligación de depositarlas en los términos establecidos por la normativa vigente.
@@ -1991,7 +1962,7 @@ o) Transversalidad de las políticas en materia de discapacidad: es el principio
 p) Capacitismo: proceso mental que valora y determina la admisión social de las personas por su capacidad funcional considerando como normalidad humana un determinado estándar de funcionamiento. El capacitismo provoca que las personas que no cumplen el patrón de normalidad sean vistas como personas menos valiosas por la sociedad y genera prejuicios que dan lugar a la discriminación, exclusión y opresión de las personas con discapacidad.
 
 ## Ficha `sub_div_060` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:5c87cc148e26 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:f0e47eeb7a7a · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 q) Desinstitucionalización: proceso de cambio social, político y cultural que prevé el tránsito del cuidado en entornos, identificados genéricamente como instituciones hacia modalidades de prestación de apoyo y cuidado de acuerdo con el enfoque de derechos humanos, centradas en la persona, que respeten sus elecciones, voluntad y preferencias y que promuevan la autonomía, la vida independiente, la emancipación, la participación social y la inclusión plena en la comunidad.
 
@@ -2003,10 +1974,8 @@ t) Sordoceguera: discapacidad específica derivada de la concurrencia simultáne
 
 La sordoceguera requiere intervenciones especializadas, apoyos individualizados y, cuando sea necesario, recursos específicos de atención integral que garanticen la accesibilidad comunicativa, sensorial y cognitiva, así como la participación plena en la vida social.
 
-Se modifican las letras h), j), k) y m), y se añaden las letras p), q), r), s) y t) por el art. 1.1 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap Se modifica la letra k) por el art. único.1 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
-
 ## Ficha `sub_div_061` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:ec8f14481b88 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:955b905551a6 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 3. Principios.
 Los principios de esta ley serán:
@@ -2036,7 +2005,6 @@ La acreditación del grado de discapacidad se realizará en los términos establ
 4. A efectos del reconocimiento del derecho a los servicios de prevención de deficiencias y de intensificación de discapacidades se asimilan a dicha situación los estados previos, entendidos como procesos en evolución que puedan llegar a ocasionar una limitación en la actividad.
 5. Los servicios, prestaciones y demás beneficios previstos en esta ley se otorgarán a los extranjeros de conformidad con lo previsto en la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, en los tratados internacionales y en los convenios que se establezcan con el país de origen. Para los menores extranjeros se estará además a lo dispuesto en las leyes de protección de los derechos de los menores vigentes, tanto en el ámbito estatal como en el autonómico, así como en los tratados internacionales.
 6. El Gobierno extenderá la aplicación de las prestaciones económicas previstas en esta ley a los españoles residentes en el extranjero, siempre que carezcan de protección equiparable en el país de residencia, en la forma y con los requisitos que reglamentariamente se determinen.
-Se modifica el apartado 2 por el art. 1.2 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap Se modifican los apartados 1 y 2 por la disposición final 2.1 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-2
 
 Artículo 5. Ámbito de aplicación en materia de igualdad de oportunidades, no discriminación y accesibilidad universal.
 Las medidas específicas para garantizar la igualdad de oportunidades, la no discriminación y la accesibilidad universal, conforme a lo estipulado en la letra k) del artículo 2, se aplicarán, además de a los derechos regulados en el título I, en los ámbitos siguientes:
@@ -2049,10 +2017,9 @@ f) Administración de justicia.
 g) Participación en la vida pública y en los procesos electorales.
 h) Patrimonio cultural, de conformidad con lo previsto en la legislación de patrimonio histórico, siempre con el propósito de conciliar los valores de protección patrimonial y de acceso, goce y disfrute por parte de las personas con discapacidad.
 i) Empleo.
-Se modifica por el art. único.2 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 ## Ficha `sub_div_062` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:821b9bd9f00e · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:b669242ce567 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 6. Respeto a la autonomía de las personas con discapacidad.
 1. El ejercicio de los derechos de las personas con discapacidad se realizará respetando el principio de libertad en la toma de decisiones, debiendo los poderes públicos proveer de los medios y apoyos, tanto materiales como personales, que aseguren el acceso y la comprensión de la información como presupuesto para un consentimiento informado con todas las garantías para la libertad y preferencias de las personas con discapacidad.
@@ -2062,7 +2029,6 @@ Artículo 6. Respeto a la autonomía de las personas con discapacidad.
 5. Los poderes públicos impulsarán planes de desinstitucionalización que promuevan la vida independiente y la inclusión en la comunidad de las personas con discapacidad y en situación de dependencia.
 6. En todo caso, se deberán tener en cuenta las circunstancias y la voluntad, los deseos y las preferencias de la persona con discapacidad y asegurarle apoyos que garanticen su libertad en la toma de decisiones.
 7. Las distintas Administraciones públicas, dentro de su ámbito de competencia, elaborarán planes en materia de accesibilidad e inclusión que faciliten el acceso de las personas con discapacidad a los servicios comunitarios.
-Se modifica por el art. 1.4 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 7. Derecho a la igualdad.
 1. Las personas con discapacidad tienen los mismos derechos que el resto de la ciudadanía conforme a nuestro ordenamiento jurídico.
@@ -2073,10 +2039,9 @@ Artículo 7. Derecho a la igualdad.
 6. Las personas con discapacidad tienen derecho a utilizar los productos de apoyo y las ayudas técnicas que necesiten para el ejercicio de su autonomía personal y su participación plena en la vida en la comunidad.
 En ningún caso podrán ser obligadas a prescindir de dichos productos o a desactivarlos, especialmente en sus relaciones con las administraciones públicas y en el uso de bienes, productos y servicios puestos a disposición del público.
 Ello se entenderá sin perjuicio de la acreditación de su necesidad para la participación en los procesos selectivos de acceso al empleo público o a la formación especializada.
-Se modifica por el art. 1.5 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 ## Ficha `sub_div_063` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:a32bc832adfa · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:69c4f217fbe7 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 7 bis. Respeto al derecho a la familia, al hogar, a las relaciones interpersonales y a la protección de las familias con personas con discapacidad en su seno.
 1. Las personas con discapacidad gozarán de plenitud de derechos en todas las cuestiones referidas al matrimonio u otras formas análogas de afectividad desde el respeto de su identidad sexual y su orientación del deseo, a la creación de una familia y mantenimiento de un hogar, a la paternidad y la maternidad, a las relaciones interpersonales, sin que sean admisibles tratos desiguales o discriminaciones por este motivo o asociadas al mismo.
@@ -2087,10 +2052,9 @@ Artículo 7 bis. Respeto al derecho a la familia, al hogar, a las relaciones int
 6. Asimismo, los poderes públicos y las Administraciones públicas asegurarán que las niñas y los niños y otras personas que, sin ser personas menores de edad legal, estén bajo la responsabilidad o al cuidado de personas adultas, con medidas de apoyo, disfruten los mismos derechos en la vida familiar que les reconoce y garantiza la legislación civil y procesal vigente.
 7. Las familias que tengan en su seno a personas con discapacidad gozarán de la máxima consideración en todas las políticas de promoción y protección familiares que desplieguen los poderes públicos, introduciendo, en su caso, las oportunas medidas de acción positiva de carácter jurídico, social, económico, de corresponsabilidad y de conciliación para las familias cuidadoras de personas con discapacidad.
 8. Las personas con discapacidad y sus familias estarán protegidas contra la soledad forzosa o no deseada, disponiendo de apoyos y recursos para lograr su completa socialización y participación comunitarias.
-Se añade por el art. 1.6 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 ## Ficha `sub_div_064` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:f7427fd664cd · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:3ce4f5b0678d · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 7 ter. Promoción y protección reforzadas de los derechos de las mujeres y de las niñas y niños con discapacidad.
 1. Las mujeres y las niñas y niños con discapacidad serán titulares, en plenitud, de todos los derechos humanos y libertades fundamentales, sin exclusiones ni discriminaciones por motivos de discapacidad, de sexo, edad, orientación o identidad sexual, expresión de género, origen racial o étnico o cualquiera de las causas previstas en la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación o por su acumulación interseccional, disponiendo de garantías reforzadas para que su ejercicio y goce sean efectivos.
@@ -2103,7 +2067,6 @@ a) El acceso prioritario a la asistencia personal suficiente y necesaria para qu
 b) La plena accesibilidad de los servicios de atención a la violencia de género, asegurando que los recursos de acogida, información, protección y acompañamiento sean accesibles en todas sus fases y modalidades.
 c) La coordinación entre los sistemas de atención a la dependencia y los sistemas de protección de las víctimas de violencia de género, estableciendo mecanismos específicos de derivación y apoyo integral.
 d) Medidas específicas de prevención, detección y actuación en entornos institucionalizados, asegurando el derecho de las mujeres con discapacidad a vivir en la comunidad y en condiciones de igualdad.
-Se añade por el art. 1.7 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 8. Sistema especial de prestaciones sociales y económicas para las personas con discapacidad.
 1. La acción protectora del sistema especial de prestaciones sociales y económicas para las personas con discapacidad que por no desarrollar una actividad laboral, no están incluidos en el campo de aplicación del Sistema de la Seguridad Social, comprenderá:
@@ -2118,21 +2081,19 @@ Artículo 9. Prestación farmacéutica del sistema especial de prestaciones soci
 Los beneficiarios del sistema especial de prestaciones asistenciales y económicas previsto en este capítulo estarán exentos de aportación por el consumo de especialidades farmacéuticas.
 
 ## Ficha `sub_div_065` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:ce0cee00f7b3 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:f73458d2c4c0 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 10. Derecho a la protección de la salud.
 1. Las personas con discapacidad tienen derecho a la protección de la salud, incluyendo la prevención de la enfermedad y la protección, promoción y recuperación de la salud, sin discriminación por motivo o por razón de discapacidad, prestando especial atención a la salud mental y a la salud sexual y reproductiva.
 2. Las actuaciones de las Administraciones públicas y de los sujetos privados prestarán atención específica a las necesidades de las personas con discapacidad, conforme a la legislación sanitaria general y sectorial vigente. En particular se tendrán en cuenta las obligaciones en materia de accesibilidad en el ámbito sanitario. A tal efecto, garantizarán también la eliminación de las barreras lingüísticas o culturales que dificulten el acceso efectivo a la atención sanitaria de las personas con discapacidad en situación de vulnerabilidad, incluyendo a las personas solicitantes y beneficiarias de protección internacional.
 3. Las administraciones públicas desarrollarán las actuaciones necesarias para la coordinación de la atención de carácter social y de carácter sanitario, de forma efectiva y eficiente, dirigida a las personas que por problemas de salud asociados a su discapacidad tienen necesidad simultánea o sucesiva de ambos sistemas de atención, y promoverán las medidas necesarias para favorecer el acceso de las personas con discapacidad a los servicios y prestaciones relacionadas con su salud en condiciones de igualdad con el resto de ciudadanos.
 4. Los poderes públicos adoptarán las medidas precisas para asegurar la accesibilidad universal en el ámbito del Sistema Nacional de Salud.
-Se modifica el apartado 2 y se añade el 4 por el art. 1.8 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 11. Prevención de deficiencias y de intensificación de discapacidades.
 1. La prevención de deficiencias y de intensificación de discapacidades constituye un derecho y un deber de la ciudadanía y de la sociedad en su conjunto y formará parte de las obligaciones prioritarias del Estado en el campo de la salud pública y de los servicios sociales. La prevención de deficiencias y de intensificación de discapacidades atenderá a la diversidad de las personas con discapacidad, dándoles un tratamiento diferenciado según las necesidades específicas de cada persona y con base en la evidencia científica actualizada.
 2. Las Administraciones públicas competentes promoverán planes de prevención de deficiencias y de intensificación de discapacidades, teniendo asimismo en cuenta lo previsto en el artículo 21 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.
 3. En dichos planes se concederá especial importancia a los servicios de atención temprana, orientación y planificación familiar, consejo genético, atención prenatal y perinatal, detección y diagnóstico precoz y asistencia pediátrica, incluida la salud mental infantojuvenil, asistencia geriátrica, así como a la seguridad y salud en el trabajo, a la seguridad en el tráfico vial, al control higiénico y sanitario de los alimentos y a la contaminación ambiental.
 Se contemplarán de modo específico las acciones destinadas a las zonas rurales.
-Se modifica por el art. 1.9 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 12. Equipos multiprofesionales de atención a la discapacidad.
 1. Los equipos multiprofesionales de atención a la discapacidad de cada ámbito sectorial deberán contar con la formación especializada correspondiente y serán competentes, en su ámbito territorial, para prestar una atención interdisciplinaria a cada persona con discapacidad que lo necesite, para garantizar su inclusión y participación plena en la sociedad en igualdad de condiciones con los demás.
@@ -2153,10 +2114,9 @@ c) Educación.
 d) Apoyo para la actividad profesional.
 3. Estos programas deberán comenzar en la etapa más temprana posible y basarse en una evaluación multidisciplinar de las necesidades y capacidades de la persona con discapacidad, así como de las oportunidades del entorno, considerando las adaptaciones o adecuaciones oportunas y los apoyos a la toma de decisiones y a la promoción de la autonomía personal.
 4. Las administraciones públicas velarán por el mantenimiento de unos servicios de atención adecuados, mediante la coordinación de los recursos y servicios de habilitación y rehabilitación en los ámbitos de la salud, el empleo, la educación y los servicios sociales, con el fin de garantizar a las personas con discapacidad una oferta de servicios y programas próxima, en el entorno en el que se desarrolle su vida, suficiente y diversificada, tanto en zonas rurales como urbanas.
-Se modifica el apartado 2 por el art. 1.10 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 ## Ficha `sub_div_066` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:1a6e573642e6 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:a305a7799f92 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 13 bis. Atención integral y comunitaria en materia de salud mental.
 1. La atención integral y comunitaria en materia de salud mental comprende el conjunto de servicios, medidas e intervenciones sanitarias, educativas, familiares y sociales cuyo objetivo es garantizar el desarrollo integral de las personas y el disfrute de todos sus derechos en igualdad de condiciones, eliminando las barreras que impiden su autonomía personal y su inclusión y participación plena en todos los ámbitos de la vida.
@@ -2174,24 +2134,21 @@ c) El mantenimiento no justificado de medidas involuntarias.
 d) Las intervenciones involuntarias con carácter punitivo o disciplinario.
 e) Los procedimientos regimentales aplicados a personas privadas de libertad o no, que padezcan problemas de salud mental.
 4. Con el fin de garantizar lo dispuesto en el apartado anterior, las Administraciones públicas competentes crearán los mecanismos necesarios para el cumplimiento de las medidas previstas en este artículo y, en consecuencia, para velar por el respeto de los derechos humanos de las personas con problemas de salud mental.
-Se añade por el art. 1.11 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 14. Habilitación y rehabilitación.
 1. Los poderes públicos impulsarán medidas efectivas y pertinentes para que las personas con discapacidad puedan lograr y mantener la máxima autonomía, inclusión y participación plena en todos los aspectos de la vida, a través de la habilitación y la rehabilitación.
 2. Las Administraciones competentes promoverán programas de habilitación y rehabilitación con el objetivo de conseguir la máxima funcionalidad de las capacidades físicas, sensoriales, mentales e intelectuales, así como para la detección e identificación de las deficiencias y necesidades psicosociales de cada persona hasta asegurar la consecución y mantenimiento del máximo desarrollo y autonomía personal posible.
-Se modifica por el art. 1.12 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 15. Atención, tratamiento y orientación psicológica.
 1. La atención, el tratamiento y la orientación psicológica estarán presentes durante las distintas fases del proceso interdisciplinar habilitador o rehabilitador e irán encaminadas a lograr de la persona con discapacidad su bienestar, la máxima autonomía y el pleno desarrollo de su personalidad, así como el apoyo a su entorno familiar más inmediato.
 2. La atención, el tratamiento y orientación psicológica se basarán en las características personales de la persona con discapacidad, sus motivaciones e intereses, así como los factores familiares y sociales que puedan condicionarle, y estarán dirigidos a potenciar al máximo su bienestar, el uso de sus capacidades y su autonomía personal, teniendo en cuenta su proyecto singular de vida.
 3. La atención, el tratamiento y la orientación psicológica formarán parte de los apoyos a la autonomía personal, tanto para la persona con discapacidad como sus familiares, y deberán estar coordinados con el resto de los tratamientos funcionales y, en todo caso, se facilitarán desde la detección de la deficiencia, o desde el momento en que se inicie un proceso patológico o concurra una circunstancia sobrevenida que pueda desembocar en una limitación en la actividad.
-Se modifica por el art. 1.13 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 16. Educación.
 La educación inclusiva formará parte del proceso de atención integral de las personas con discapacidad y será impartida mediante los apoyos y ajustes que se reconocen en el capítulo IV de este título y en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
 ## Ficha `sub_div_067` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:4247977fdf88 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:0969305b731c · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 17. Apoyo para la actividad profesional.
 1. Las personas con discapacidad en edad laboral tendrán derecho a beneficiarse de programas de rehabilitación vocacional y profesional, mantenimiento del empleo y reincorporación al trabajo.
@@ -2204,14 +2161,12 @@ c) La formación, readaptación o recualificación profesional.
 5. La formación, readaptación o recualificación profesional que podrá comprender en su caso, una preformación general básica, promoverá la adquisición de experiencia laboral en el mercado de trabajo y se impartirá de acuerdo con el itinerario personal y la orientación profesional prestada con anterioridad, conforme a la decisión tomada por la persona con discapacidad, y siguiendo los criterios establecidos en el artículo 15.
 6. Las actividades formativas podrán impartirse tanto en los centros de formación dedicados a ello, como en las empresas, siendo necesario, en este último supuesto, la formalización de un contrato de formación en alternancia, cuyo contenido básico se ajustará a lo dispuesto en el artículo 11 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y sus normas de desarrollo.
 7. Los procesos de apoyo para la actividad profesional a que se refiere este artículo podrán ser complementados, en su caso, con otras medidas adicionales que faciliten al beneficiario el logro del máximo nivel de desarrollo personal y favorezcan su plena inclusión y participación en la vida social.
-Se modifica el apartado 6 por el art. 1.14 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap Se modifica el apartado 6 por el art. único.7.1 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 Artículo 18. Contenido del derecho.
 1. Las personas con discapacidad tienen derecho a una educación inclusiva y universalmente accesible, de calidad y gratuita, en los mismos espacios y con los apoyos necesarios para garantizar su presencia, participación y progreso en igualdad de condiciones con las demás.
 2. Corresponde a las Administraciones educativas asegurar un sistema educativo inclusivo en todos los niveles educativos, así como la enseñanza a lo largo de la vida y garantizar un puesto escolar, la presencia, progreso y participación del alumnado con discapacidad en la educación y en la educación superior, dando respuesta a la diversidad de necesidades educativas del alumnado con discapacidad y sus familias, mediante la regulación de apoyos y ajustes razonables individualizados que aseguren el derecho a la educación sobre la base de la inclusión y conforme a los principios de diseño para todos y accesibilidad universal, que favorecen a quienes precisen una atención especial de aprendizaje o de inclusión.
 3. La escolarización de este alumnado en centros de educación especial o unidades educativas sustitutorias de los mismos, sólo se llevará a cabo cuando, excepcionalmente, sus necesidades no puedan ser atendidas en el marco de las medidas de atención a la diversidad de los centros ordinarios, teniendo siempre en cuenta la opinión de las madres, padres o representantes legales y escuchando al alumnado con discapacidad, para lo cual dispondrá de los medios y apoyos de accesibilidad que aseguren su participación en este proceso. La excepcionalidad de proporcionar la atención al alumnado con discapacidad en centros de educación especial deberá ser debidamente motivada y acreditada por la Administración educativa, teniendo en cuenta el interés superior del menor y la voluntad de las familias que muestren su preferencia por el régimen más inclusivo.
 Los poderes públicos, en el ámbito de sus respectivas competencias, garantizarán la dotación suficiente de recursos materiales, económicos y de personal necesarios para asegurar una educación inclusiva, de calidad y universalmente accesible para todas las personas con discapacidad.
-Se modifica por el art. 1.15 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 19. Gratuidad de la enseñanza.
 Las personas con discapacidad, en su etapa educativa, tendrán derecho a la gratuidad de la enseñanza, en los centros ordinarios y en los centros especiales, de acuerdo con lo que disponen la Constitución y las leyes que la desarrollan.
@@ -2224,18 +2179,16 @@ c) Las personas que cursen estudios universitarios, cuya discapacidad les dificu
 d) Se realizarán programas de sensibilización, información y formación continua de los equipos directivos, el profesorado y los profesionales de la educación, dirigida a su especialización en la atención a las necesidades educativas especiales del alumnado con discapacidad, de modo que puedan contar con los conocimientos y herramientas necesarias para ello.
 
 ## Ficha `sub_div_068` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:7de7ee598638 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:b5c8d7c511e6 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 21. Valoración de las necesidades educativas.
 1. Son funciones específicas de los servicios de orientación educativa apoyar a los centros docentes en el proceso hacia la inclusión y, especialmente, en las funciones de orientación, evaluación e intervención educativa. Para ello, deben adoptar un enfoque basado en el desarrollo integral de la persona, explorando las posibilidades de inclusión del alumnado en los centros de educación ordinaria. Este enfoque implica identificar las barreras que dificultan su plena participación y proponer medidas para eliminarlas, asegurando que la respuesta educativa se ajuste a las necesidades individuales del alumnado.
 Los servicios de orientación educativa deben contribuir a la dinamización pedagógica, a la calidad y la innovación educativa. Asimismo, es su responsabilidad garantizar que las familias sean escuchadas y tengan un papel activo en el proceso de valoración de las necesidades educativas del alumnado con discapacidad.
 2. A efectos de la participación en el control y gestión de los centros docentes previsto en la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, y en la Ley Orgánica 2/2006, de 3 de mayo, de educación, se tendrá en cuenta la especialidad de esta ley en lo que se refiere a los servicios de orientación educativa.
-Se modifica el apartado 1 por el art. 1.16 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 22. Derecho a la Accesibilidad Universal.
 1. Las personas con discapacidad tienen derecho a vivir de forma independiente y a participar plenamente en todos los aspectos de la vida. La accesibilidad universal se erige como un derecho que asegura igualdad, la vida independiente, la inclusión y participación social plenas de todas las personas. Para ello, los poderes públicos adoptarán las medidas pertinentes para asegurar la accesibilidad universal, en igualdad de condiciones con las demás personas, en los entornos, procesos, bienes, productos y servicios, el transporte, la cultura, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información y las comunicaciones, así como los medios de comunicación social y en otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales.
 2. En el ámbito del empleo, las condiciones básicas de accesibilidad y no discriminación a las que se refiere este capítulo serán de aplicación con carácter supletorio respecto a lo previsto en la legislación laboral.
-Se modifica la rúbrica y el apartado 1 por el art. 1.18 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 23. Condiciones básicas de accesibilidad y no discriminación.
 1. El Gobierno, sin perjuicio de las competencias atribuidas a las comunidades autónomas y a las entidades locales, regulará las condiciones básicas de accesibilidad y no discriminación que garanticen los mismos niveles de igualdad de oportunidades a todas las personas con discapacidad.
@@ -2249,7 +2202,6 @@ d) La adopción de normas internas en las empresas o centros que promuevan y est
 e) Planes y calendario para la implantación de las exigencias de accesibilidad y para el establecimiento de las condiciones más favorables y de no discriminación.
 f) Recursos humanos y materiales para la promoción de la accesibilidad y la no discriminación en el ámbito de que se trate.
 3. Las condiciones básicas de accesibilidad y no discriminación se establecerán teniendo en cuenta los diferentes tipos y grados de discapacidad que deberán orientar tanto el diseño inicial como los ajustes razonables de los entornos, productos y servicios de cada ámbito de aplicación de la ley.
-Se modifican los apartados 1 y 2.c) por el art. único.3 y 4 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 Artículo 24. Condiciones básicas de accesibilidad y no discriminación en el ámbito de los productos y servicios relacionados con la sociedad de la información y medios de comunicación social.
 1. Las condiciones básicas de accesibilidad y no discriminación para el acceso y utilización de las tecnologías, productos y servicios relacionados con la sociedad de la información y de cualquier medio de comunicación social serán exigibles en los plazos y términos establecidos reglamentariamente.
@@ -2257,7 +2209,7 @@ No obstante, las condiciones previstas en el párrafo anterior serán exigibles 
 2. En el plazo de dos años desde la entrada en vigor de esta ley, el Gobierno deberá realizar los estudios integrales sobre la accesibilidad a dichos bienes o servicios que se consideren más relevantes desde el punto de vista de la no discriminación y accesibilidad universal.
 
 ## Ficha `sub_div_069` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:48f2de0ab692 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:8d63939d8319 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 25. Condiciones básicas de accesibilidad y no discriminación en el ámbito de los espacios públicos urbanizados y edificación.
 1. Las condiciones básicas de accesibilidad y no discriminación de las personas con discapacidad para el acceso y utilización de los espacios públicos urbanizados y edificaciones serán exigibles en los plazos y términos establecidos reglamentariamente.
@@ -2274,7 +2226,6 @@ No obstante, las condiciones previstas en el párrafo anterior serán exigibles 
 2. En el plazo de dos años desde la entrada en vigor de esta ley, el Gobierno deberá realizar los estudios integrales sobre la accesibilidad a los diferentes medios de transporte, en lo que se considere más relevante desde el punto de vista de la no discriminación y de la accesibilidad universal.
 3. Las instituciones públicas garantizarán que las infraestructuras de transporte tales como estaciones de autobuses, estaciones ferroviarias, aeropuertos, puertos y demás instalaciones de transporte de uso público, estén equipadas con baños adaptados para personas con ostomía, con los recursos y el espacio necesario para que puedan realizar sus cuidados con privacidad y comodidad.
 Lo dispuesto en el párrafo anterior será de aplicación en las obras de nueva construcción, reforma o rehabilitación de especial entidad, a partir de la entrada en vigor de la presente ley.
-Se modifica la rúbrica y se añade el apartado 3 por el art. 1.19 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 28. Condiciones básicas de accesibilidad y no discriminación en el ámbito de las relaciones con las administraciones públicas.
 1. Las condiciones básicas de accesibilidad y no discriminación que deberán reunir las oficinas públicas, dispositivos y servicios de atención al ciudadano y aquellos de participación en los asuntos públicos, incluidos los relativos a la Administración de Justicia y a la participación en la vida política y los procesos electorales serán exigibles en los plazos y términos establecidos reglamentariamente.
@@ -2294,10 +2245,9 @@ Artículo 29 bis. Condiciones básicas de accesibilidad cognitiva.
 2. Estas condiciones básicas, que serán objeto de desarrollo normativo específico, se extenderán a todos los ámbitos a los que se refiere el artículo 5 de esta ley, por resultar precisas para promover el desarrollo humano y la máxima autonomía individual de todas las personas.
 3. Estas condiciones básicas serán exigibles en los plazos y términos que se establezcan reglamentariamente.
 4. Estas condiciones básicas de accesibilidad cognitiva, quedan encuadradas en el marco de la accesibilidad universal, conforme a lo estipulado en la letra k) del artículo 2 de esta ley.
-Se añade por el art. único.5 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 ## Ficha `sub_div_070` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:4fc4c0b8c7f7 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:1df580cb6cf2 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 30. Medidas para facilitar el estacionamiento de vehículos.
 Los ayuntamientos adoptarán las medidas adecuadas para facilitar el estacionamiento de los vehículos automóviles pertenecientes a personas con problemas graves de movilidad, por razón de su discapacidad.
@@ -2312,7 +2262,6 @@ Las viviendas objeto de la reserva prevista en este artículo destinadas al alqu
 2. La obligación establecida en el apartado anterior alcanzará, igualmente, a los proyectos de viviendas de cualquier otro carácter que se construyan, promuevan o subvencionen por las Administraciones públicas y demás entidades dependientes o vinculadas al sector público. Las Administraciones públicas competentes dictarán las disposiciones reglamentarias para garantizar la accesibilidad universal de las viviendas.
 3. Las administraciones públicas, dictarán las normas técnicas básicas necesarias para dar cumplimiento a lo dispuesto en los dos apartados anteriores.
 4. Cuando el proyecto se refiera a un conjunto de edificios e instalaciones que constituyan un complejo arquitectónico, éste se proyectará y construirá en condiciones que permitan, en todo caso, la accesibilidad de las personas con discapacidad a los diferentes inmuebles e instalaciones complementarias.
-Se modifican los apartados 1 y 2 por el art. 1.20 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 33. Concepto de rehabilitación de la vivienda.
 Se considerará rehabilitación de la vivienda, a efectos de la obtención de subvenciones y préstamos con subvención de intereses, las reformas que las personas con discapacidad o las unidades familiares o de convivencia con algún miembro con discapacidad tengan que realizar en su vivienda habitual y permanente para que ésta resulte accesible.
@@ -2324,7 +2273,7 @@ Artículo 34. Otras medidas públicas de accesibilidad.
 4. Los ayuntamientos deberán prever planes municipales de actuación, al objeto de adaptar las vías públicas, parques y jardines, a las normas aprobadas con carácter general, viniendo obligados a destinar un porcentaje de su presupuesto a dichos fines.
 
 ## Ficha `sub_div_071` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:ae36ddda75c6 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:d2d75ef3ffef · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 35. Garantías del derecho al trabajo.
 1. Las personas con discapacidad tienen derecho al trabajo, en condiciones que garanticen la aplicación de los principios de igualdad de trato y no discriminación.
@@ -2335,11 +2284,9 @@ Sin perjuicio de lo dispuesto en el artículo 4, a los efectos del presente cap�
 5. Se entenderán nulos y sin efecto los preceptos reglamentarios, las cláusulas de los convenios colectivos, los pactos individuales y las decisiones unilaterales del empresario que den lugar a situaciones de discriminación directa o indirecta desfavorables por razón de discapacidad, en los ámbitos del empleo, en materia de retribuciones, jornada y demás condiciones de trabajo.
 6. El acoso por razón de discapacidad, en los términos definidos en la letra f) del artículo 2, se considera en todo caso acto discriminatorio.
 7. Se considerará igualmente discriminación toda orden de discriminar a personas por motivo o por razón de su discapacidad.
-Se modifica el apartado 2 por el art. 1.21 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap Se modifica el apartado 1 por la disposición final 2.2 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-2
 
 Artículo 36. Igualdad de trato.
 Se entiende por igualdad de trato la ausencia de toda discriminación directa, indirecta o por asociación por motivo o por razón de discapacidad, en el empleo, en la formación y la promoción profesionales y en las condiciones de trabajo.
-Se modifica por el art. 1.22 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 37. Tipos de empleo de las personas con discapacidad.
 1. La finalidad primordial de la política de empleo de las personas trabajadoras con discapacidad es eliminar la brecha que sufren en las tasas de actividad y de ocupación e inserción laboral mediante su inclusión en un mercado y en un entorno laborales que sean abiertos, inclusivos y accesibles, así como mejorar la calidad del empleo y dignificar sus condiciones de trabajo, combatiendo activamente su discriminación. Para ello, las Administraciones públicas competentes fomentarán sus oportunidades de empleo y promoción profesional en el mercado laboral, y promoverán los apoyos necesarios para la búsqueda, obtención, mantenimiento del empleo y retorno al mismo.
@@ -2348,16 +2295,14 @@ a) Empleo ordinario, en las empresas y en las Administraciones públicas, inclui
 b) Empleo protegido, en empresas para la inclusión laboral de las personas con discapacidad y en enclaves laborales.
 c) Empleo autónomo.
 3. El acceso al empleo público se regirá por lo dispuesto en la normativa reguladora de la materia.
-Se modifica el apartado 1 y las letras a) y b) del apartado 2 por el art. 1.23 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 38. Orientación, colocación y registro de trabajadores con discapacidad para su inclusión laboral.
 1. Corresponde a los servicios públicos de empleo, bien directamente o bien a través de entidades colaboradoras, y a las agencias de colocación debidamente autorizadas, la orientación y colocación en igualdad de condiciones de las personas con discapacidad que se encuentren en situación de búsqueda de empleo.
 2. A los efectos de aplicación de beneficios que esta ley y sus normas de desarrollo reconozcan tanto a las personas trabajadoras con discapacidad como a las empresas que los empleen, se incluirá en el Sistema Público Integrado de Información de los Servicios de Empleo con el consentimiento previo de dichas personas trabajadoras una referencia a su tipo y grado de discapacidad, de acuerdo con lo establecido en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE.
 3. Para garantizar la eficaz aplicación de lo dispuesto en los dos apartados anteriores y lograr la adecuación entre las condiciones personales de la persona con discapacidad y las características del puesto de trabajo, se establecerá, reglamentariamente, la coordinación entre los servicios públicos de empleo y las agencias de colocación debidamente autorizadas y los equipos multiprofesionales de calificación y reconocimiento del grado de discapacidad previstos en esta ley.
-Se modifica el apartado 2 por la disposición final 2.3 de la Ley 3/2023, de 28 de febrero. Ref. BOE-A-2023-5365#df-2
 
 ## Ficha `sub_div_072` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:f1571537d230 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:4221dde71f40 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 39. Ayudas a la generación de empleo de las personas con discapacidad.
 1. Se fomentará el empleo de las personas con discapacidad mediante el establecimiento de ayudas que faciliten su inclusión laboral.
@@ -2367,20 +2312,17 @@ Artículo 40. Adopción de medidas para prevenir o compensar las desventajas oca
 1. Para garantizar la plena igualdad en el trabajo, el principio de igualdad de trato no impedirá que se mantengan o adopten medidas específicas destinadas a prevenir o compensar las desventajas ocasionadas por motivo de o por razón de discapacidad.
 2. Las empresas están obligadas a adoptar las medidas adecuadas para la adaptación del puesto de trabajo y la accesibilidad de la empresa, en función de las necesidades de cada situación concreta, con el fin de permitir a las personas con discapacidad, a sus cónyuges o sus parejas de hecho y a sus familiares hasta el segundo grado por consanguinidad que realicen labores de cuidado acceder al empleo, desempeñar su trabajo, progresar profesionalmente y acceder a la formación, salvo que esas medidas supongan una carga excesiva para el empresario.
 Para determinar si una carga es excesiva se tendrá en cuenta si es paliada en grado suficiente mediante las medidas, ayudas o subvenciones públicas para personas con discapacidad, así como los costes financieros y de otro tipo que las medidas impliquen y el tamaño y el volumen de negocios total de la organización o empresa.
-Se modifica el apartado 2 por el art. 1.24 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 41. Servicios de empleo con apoyo y empleo personalizado.
 Los servicios de empleo con apoyo son el conjunto de acciones de orientación y acompañamiento individualizado en el puesto de trabajo, que tienen por objeto facilitar la adaptación social y laboral de personas trabajadoras con discapacidad con especiales dificultades de inclusión laboral en empresas del mercado ordinario de trabajo en condiciones similares al resto de las personas trabajadoras que desempeñan puestos equivalentes. En el caso de las personas con discapacidad y mayores dificultades en el acceso al empleo, se valorará la aplicación de la metodología de empleo personalizado. Los servicios de empleo con apoyo y empleo personalizado se regularán por su normativa reglamentaria.
-Se modifica por el art. 1.25 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 42. Cuota de reserva de puestos de trabajo para personas con discapacidad.
 1. Las empresas públicas y privadas que empleen a un número de 50 o más trabajadores vendrán obligadas a que de entre ellos, al menos, el 2 por 100 sean trabajadores con discapacidad. El cómputo mencionado anteriormente se realizará sobre la plantilla total de la empresa correspondiente, cualquiera que sea el número de centros de trabajo de aquélla y cualquiera que sea la forma de contratación laboral que vincule a los trabajadores de la empresa. Igualmente se entenderá que estarán incluidos en dicho cómputo los trabajadores con discapacidad que se encuentren en cada momento prestando servicios en las empresas públicas o privadas, en virtud de los contratos de puesta a disposición que las mismas hayan celebrado con empresas de trabajo temporal.
 De manera excepcional, las empresas públicas y privadas podrán quedar exentas de esta obligación, de forma parcial o total, bien a través de acuerdos recogidos en la negociación colectiva sectorial de ámbito estatal y, en su defecto, de ámbito inferior, a tenor de lo dispuesto en el artículo 83. 2 y 3, del Texto Refundido de la Ley del Estatuto de los Trabajadores, aprobado por Real Decreto Legislativo 2/2015, de 23 de octubre, bien por opción voluntaria del empresario, debidamente comunicada a la autoridad laboral, y siempre que en ambos supuestos se apliquen las medidas alternativas que se determinen reglamentariamente.
 2. En las ofertas de empleo público se reservará un cupo para ser cubierto por personas con discapacidad, en los términos establecidos en la normativa reguladora de la materia.
-Se modifica el apartado 1 por el art. único.7.1 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 ## Ficha `sub_div_073` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:3a67108cd49b · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:f0c30db6d6d0 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 43. Empresas para la inclusión laboral de las personas con discapacidad.
 1. Las empresas para la inclusión laboral de las personas con discapacidad (EIDIS) son aquellas cuyo objetivo principal es el de realizar una actividad productiva de bienes o de servicios, participando regularmente en las operaciones del mercado, y que tienen como finalidad el asegurar un empleo remunerado y digno para las personas con discapacidad, a la vez que son un medio de inclusión del mayor número de estas personas en el régimen de empleo ordinario. Las empresas para la inclusión laboral se regirán en su organización y funcionamiento por los siguientes principios: autonomía e independencia; apoyos en la toma de decisiones; igualdad y no discriminación; accesibilidad universal y ajustes razonables; y calidad en el empleo y en las condiciones de trabajo. Igualmente, deberán prestar, a través de las unidades de apoyo, los servicios de ajuste personal y social que requieran las personas trabajadoras con discapacidad, según sus circunstancias y conforme a lo que se determine reglamentariamente.
@@ -2388,24 +2330,21 @@ Artículo 43. Empresas para la inclusión laboral de las personas con discapacid
 Se entenderán por servicios de ajuste personal y social los que permitan ayudar a superar las barreras, obstáculos o dificultades que las personas trabajadoras con discapacidad de las empresas para la inclusión laboral tengan en el proceso de incorporación a un puesto de trabajo, así como en la permanencia y progresión en el mismo y acompañamiento en el proceso de preparación para la jubilación, para poder compatibilizar el empleo con otras actividades de preparación a la jubilación. Igualmente se encontrarán comprendidos aquellos dirigidos a la inclusión social, cultural y deportiva.
 3. Se garantizará que las personas trabajadoras con discapacidad de las empresas para la inclusión social disfrutan de unas condiciones de trabajo justas y favorables, y en particular de igualdad de oportunidades y de remuneración por trabajo de igual valor. Asimismo, se asegurará el ejercicio efectivo de sus derechos laborales y sindicales en igualdad de condiciones con los apoyos necesarios.
 4. Tendrán la consideración de empresas de iniciativa social para la inclusión laboral de las personas con discapacidad aquellas que, cumpliendo los requisitos que se establecen en los apartados 1 y 2 de este artículo, sean promovidas y participadas en más de un 50 por ciento, directa o indirectamente, por una o varias entidades, ya sean públicas o privadas, que no tengan ánimo de lucro o que tengan reconocido su carácter social en sus Estatutos, ya sean asociaciones, fundaciones, corporaciones de derecho público, cooperativas de iniciativa social u otras entidades de la economía social, así como también aquellos cuya titularidad corresponde a sociedades mercantiles en las que la mayoría de su capital social sea propiedad de alguna de las entidades señaladas anteriormente, ya sea de forma directa o bien indirecta a través del concepto de sociedad dominante regulado en el artículo 42 del Código de Comercio, y siempre que en todos los casos en los Estatutos o en acuerdo social de la empresa de iniciativa social se obliguen a la reinversión íntegra de sus beneficios para creación de oportunidades de empleo para personas con discapacidad y la mejora continua de su competitividad y de su actividad de economía social, teniendo en todo caso la facultad de optar por reinvertirlos en la propia empresa de iniciativa social para la inclusión laboral de las personas con discapacidad, o en otras empresas de iniciativa social para la inclusión laboral de las personas con discapacidad del grupo de sociedades al que pertenece.
-Se modifica por el art. 1.26 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap Se modifica el apartado 3 por el art. único.7.1 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au Se añade el apartado 4, con efectos de 9 de marzo de 2018, por la disposición final 14 de la Ley 9/2017, de 8 de noviembre. Ref. BOE-A-2017-12902#df-14
 
 Artículo 44. Compensación económica para las empresas para la inclusión laboral de las personas con discapacidad.
 1. En atención a las especiales características que concurren en las empresas para la inclusión laboral de las personas con discapacidad y para que éstas puedan cumplir la función social requerida, las Administraciones públicas podrán, en la forma que reglamentariamente se determine, establecer compensaciones económicas destinadas a las mismas, para ayudar a su viabilidad, estableciendo, para ello, mecanismos de control.
 2. Los criterios para establecer dichas compensaciones económicas serán que estas empresas reúnan las condiciones de utilidad pública y de imprescindibilidad y que carezcan de ánimo de lucro.
-Se modifica por el art. 1.27 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 45. Creación de empresas para la inclusión laboral de las personas con discapacidad.
 1. Las empresas para la inclusión laboral de las personas con discapacidad podrán ser creadas tanto por organismos públicos y privados como por las empresas, siempre con sujeción a las normas legales, reglamentarias y convencionales que regulen las condiciones de trabajo.
 2. Las Administraciones públicas, dentro del ámbito de sus competencias y a través del estudio de necesidades sectoriales, promoverán la creación y puesta en marcha de empresas para la inclusión laboral de las personas con discapacidad, sea directamente o en colaboración con otros organismos o entidades, de conformidad con la Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público. A través de estas acciones las Administraciones públicas fomentarán la creación de puestos de trabajo para personas con discapacidad mediante la adopción de las medidas necesarias para la consecución de tales finalidades, y vigilarán, de forma periódica y rigurosa, que las personas con discapacidad sean empleadas en condiciones de trabajo adecuadas y, en todo caso, realizando las adaptaciones que cada caso requiera.
 3. Los requisitos para la constitución de las empresas de inclusión laboral de las personas con discapacidad incluirán la determinación adecuada de los servicios de apoyo personal y social y la adopción de planes personalizados de apoyo con especial atención a la formación y al desarrollo profesional de las personas trabajadoras con discapacidad.
-Se modifica por el art. 1.28 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 46. Enclaves laborales.
 Para facilitar la transición al empleo ordinario de las personas trabajadoras con discapacidad con especiales dificultades para el acceso al mismo, se pueden constituir enclaves laborales, cuyas características y condiciones se establecen reglamentariamente.
 
 ## Ficha `sub_div_074` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:be48395418a0 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:6379bc735df4 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 47. Empleo autónomo.
 Los poderes públicos, en el ámbito de sus respectivas competencias, adoptarán políticas de fomento del trabajo autónomo de personas con discapacidad dirigidas al establecimiento y desarrollo de iniciativas económicas y profesionales por cuenta propia, o a través de entidades de la economía social, de acuerdo con la normativa reguladora de la materia.
@@ -2436,10 +2375,9 @@ La planificación de estos servicios atenderá a la proximidad al entorno en el 
 8. Las actividades deportivas, culturales, de ocio y tiempo libre se desarrollarán, siempre que sea posible, de acuerdo con el principio de accesibilidad universal en las instalaciones y con los medios ordinarios puestos al servicio de la ciudadanía. Sólo cuando la especificidad y la necesidad de apoyos lo requieran, podrá establecerse, de forma subsidiaria o complementaria, servicios y actividades específicas.
 9. Sin perjuicio de la aplicación de las medidas previstas con carácter general en esta ley, cuando la especificidad y la necesidad de apoyos lo hicieran necesario, la persona con discapacidad tendrá derecho a residir o ser atendida en un establecimiento especializado.
 10. Los servicios de apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica, cuya finalidad será permitir el desarrollo pleno de su personalidad y su participación en la vida jurídica en condiciones de igualdad.
-Se añade el apartado 10 por el art. 1.29 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 ## Ficha `sub_div_075` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:bdc9281abfc5 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:572acea21e7b · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 52. Centros ocupacionales.
 1. Los centros ocupacionales tienen como finalidad asegurar los servicios de terapia ocupacional y de ajuste personal y social a las personas con discapacidad con el objeto de lograr su máximo desarrollo personal y, en los casos en los que fuera posible, facilitar su capacitación y preparación para el acceso al empleo. Igualmente prestarán estos servicios a aquellos trabajadores con discapacidad que habiendo desarrollado una actividad laboral específica no hayan conseguido una adaptación satisfactoria o hayan sufrido un empeoramiento en su situación que haga aconsejable su integración en un centro ocupacional.
@@ -2453,7 +2391,6 @@ Artículo 54. Derecho de participación en la vida pública.
 1. Las personas con discapacidad podrán participar plena y efectivamente en la toma de decisiones públicas que les afecten, en igualdad de condiciones con los demás ciudadanos. Para ello, las administraciones públicas pondrán a su disposición los medios y recursos que precisen.
 2. Las personas con discapacidad, incluidos las mujeres, los niños y las niñas, y sus familias, a través de sus organizaciones representativas, participarán en la preparación, elaboración y adopción de las decisiones y, en su caso, de las normas y estrategias que les conciernen, siendo obligación de las Administraciones públicas en la esfera de sus respectivas competencias promover las condiciones para asegurar que esta participación sea real y efectiva. De igual modo, se promoverá su presencia permanente en los órganos de las Administraciones públicas, de carácter participativo y consultivo, cuyas funciones estén directamente relacionadas con materias que tengan incidencia en esferas de interés preferente para personas con discapacidad y sus familias.
 3. Las administraciones públicas promoverán y facilitarán el desarrollo de las asociaciones y demás entidades en que se agrupan las personas con discapacidad y sus familias. Asimismo, ofrecerán apoyo financiero y técnico para el desarrollo de sus actividades y podrán establecer convenios para el desarrollo de programas de interés social.
-Se modifica el apartado 2 por el art. 1.30 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 55. Consejo Nacional de la Discapacidad.
 El Consejo Nacional de la Discapacidad es el órgano colegiado interministerial, de carácter consultivo, en el que se institucionaliza la colaboración del movimiento asociativo de las personas con discapacidad y sus familias y la Administración General del Estado, para la definición y coordinación de las políticas públicas que garanticen los derechos de las personas con discapacidad. Su composición y funciones se establecerán reglamentariamente.
@@ -2473,19 +2410,17 @@ La financiación de las distintas prestaciones, subsidios, atenciones y servicio
 Artículo 59. Toma de conciencia social.
 1. Los poderes públicos desarrollarán y promoverán actividades de información, campañas de toma de conciencia, acciones formativas y cuantas otras sean necesarias para la promoción de la igualdad de oportunidades y la no discriminación, en colaboración con las organizaciones representativas de las personas con discapacidad y sus familias. Se prestará especial atención a la inclusión de modelos positivos de mujeres o niñas con discapacidad en estas actividades.
 2. En concreto, los poderes públicos promoverán una imagen social positiva de las personas con discapacidad, desde un enfoque de derechos humanos y apreciando la contribución de valor que realizan a la sociedad. Con este propósito, desplegarán medidas de toma de conciencia social dirigidas a eliminar sesgos, estereotipos, discursos de odio y prejuicios basados en enfoques capacitistas, que las ofenden, las desconsideran, las someten a trato denigrante o las desprecian, perjudicando su inclusión y participación sociales.
-Se modifica por el art. 1.31 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 60. Personal especializado.
 1. La atención y prestación de los servicios que requieran las personas con discapacidad en su proceso de desarrollo personal e inclusión deberán estar orientadas, dirigidas y realizadas por personal especializado.
 2. Este proceso, por la variedad, amplitud y complejidad de las funciones que abarca exige el concurso de especialistas de distintos ámbitos que deberán actuar conjuntamente como equipo multiprofesional.
 
 ## Ficha `sub_div_076` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:4a930de72775 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:b080977046ad · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 61. Formación del personal.
 1. Las Administraciones públicas podrán promover la formación de los profesionales y el personal que trabajan con personas con discapacidad, incluyendo los ámbitos sanitario, laboral, educativo, social y cualquier otro que implique un contacto habitual con este colectivo, para atender adecuadamente los diversos servicios que las personas con discapacidad requieren, tanto en el nivel de detección, diagnóstico y valoración como en la prestación de apoyo y atención especializada, educativo y de servicios sociales.
 2. Las Administraciones públicas establecerán programas permanentes de especialización y actualización, de carácter general y de aplicación especial para las diferentes discapacidades, incluyendo formación específica sobre trastornos del espectro autista y otras condiciones, así como sobre modos específicos de atención para conseguir el máximo desarrollo personal y la inclusión social, de acuerdo con las distintas competencias profesionales.
-Se modifica por el art. 1.32 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 62. Voluntariado.
 1. Las administraciones públicas promoverán y fomentarán la colaboración del voluntariado en la atención de las personas con discapacidad y de sus familias, promoviendo la constitución y funcionamiento de entidades sin ánimo de lucro, a fin de que puedan colaborar con los profesionales en dicha atención. Asimismo, promoverán y fomentarán el voluntariado entre personas con discapacidad, favoreciendo su plena inclusión y participación en la vida social.
@@ -2514,7 +2449,6 @@ Artículo 67. Medidas de acción positiva.
 2. Las Administraciones públicas adoptarán las medidas adecuadas para evitar o compensar las desventajas derivadas de la discapacidad cuando concurren otras circunstancias, como el género, que colocan a esas personas en una situación de especial vulnerabilidad o discriminación. En especial, se adoptarán medidas destinadas a combatir la brecha digital que sufren las personas con discapacidad.
 3. Asimismo, en el marco de la política oficial de protección a la familia, los poderes públicos adoptarán medidas de acción positiva respecto de las familias cuando alguno de sus miembros sea una persona con discapacidad.
 4. Los poderes públicos promoverán la protección de los colectivos sociales en medios rurales, entendiendo medio rural conforme a lo establecido en la Ley 45/2007, de 13 de diciembre, para el desarrollo sostenible del medio rural, cuando dicha implantación territorial contribuya de manera acreditada a la inclusión laboral de las personas con discapacidad o al mantenimiento de servicios de proximidad.
-Se modifica por el art. 1.33 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 68. Contenido de las medidas de acción positiva y medidas de igualdad de oportunidades.
 1. Las medidas de acción positiva podrán consistir en apoyos complementarios y normas, criterios y prácticas más favorables. Las medidas de igualdad de oportunidades podrán ser ayudas económicas, ayudas técnicas, asistencia personal, servicios especializados y ayudas y servicios auxiliares para la comunicación.
@@ -2522,7 +2456,7 @@ Dichas medidas tendrán naturaleza de mínimos, sin perjuicio de las medidas que
 2. En particular, las administraciones públicas garantizarán que las ayudas y subvenciones públicas promuevan la efectividad del derecho a la igualdad de oportunidades de las personas con discapacidad así como las personas con discapacidad que viven habitualmente en el ámbito rural.
 
 ## Ficha `sub_div_077` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:ce215518da08 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:5b31a5d5a0b5 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 69. Medidas de fomento y defensa.
 Las administraciones públicas, en el ámbito de sus competencias, promoverán y facilitarán el desarrollo de medidas de fomento y de instrumentos y mecanismos de protección jurídica para llevar a cabo una política de igualdad de oportunidades, mediante la adopción de las medidas necesarias para que se supriman las disposiciones normativas y las prácticas contrarias a la igualdad de oportunidades y el establecimiento de medidas para evitar cualquier forma de discriminación por motivo o por razón de discapacidad.
@@ -2544,13 +2478,11 @@ Artículo 73. Observatorio Estatal de la Discapacidad.
 2. Con carácter anual, el Observatorio Estatal de la Discapacidad confeccionará un informe amplio e integral sobre la situación y evolución de la discapacidad en España elaborado de acuerdo con datos estadísticos recopilados, con especial atención al género, que se elevará al Consejo Nacional de la Discapacidad, para conocimiento y debate.
 3. El Observatorio Estatal de la Discapacidad se configura asimismo como instrumento de promoción y orientación de las políticas públicas de conformidad con la Convención Internacional sobre los derechos de las personas con discapacidad.
 4. El cumplimiento de las funciones dirigidas al desarrollo de los objetivos generales del Observatorio Estatal de la Discapacidad no supondrá incremento del gasto público.
-Se modifica el apartado 1 por el art. 1.34 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap Se modifica el apartado 1 por el art. único.8.1 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 Artículo 74. Arbitraje.
 1. Las reclamaciones de las personas consumidoras y usuarias con discapacidad en materia de igualdad de oportunidades y no discriminación en el ámbito de consumo podrán someterse voluntariamente al Sistema Arbitral de Consumo en los términos previstos en el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre.
 2. Se garantizará la accesibilidad universal a sus procedimientos, trámites y oficinas y servicios de información y atención, utilizando medios y soportes que sigan los principios del diseño universal o, en su caso, implementando medios alternativos de adecuación efectiva para el acceso a ellos por parte de personas con discapacidad.
 3. Las organizaciones representativas de las personas con discapacidad y sus familias podrán asesorar a los órganos arbitrales de consumo a petición de estos.
-Se modifica por el art. 1.35 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 75. Tutela judicial y protección contra las represalias.
 1. La tutela judicial del derecho a la igualdad de oportunidades de las personas con discapacidad comprenderá la adopción de todas las medidas que sean necesarias para poner fin a la violación del derecho y prevenir violaciones ulteriores, así como para restablecer al perjudicado en el ejercicio pleno de su derecho.
@@ -2561,7 +2493,7 @@ Artículo 76. Legitimación.
 Sin perjuicio de la legitimación individual de las personas afectadas, las personas jurídicas legalmente habilitadas para la defensa de los derechos e intereses legítimos colectivos podrán actuar en un proceso en nombre e interés de las personas que así lo autoricen, con la finalidad de hacer efectivo el derecho de igualdad de oportunidades, defendiendo sus derechos individuales y recayendo en dichas personas los efectos de aquella actuación.
 
 ## Ficha `sub_div_078` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:0d9a7bdb3190 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:6783c4752651 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 77. Criterios especiales sobre la prueba de hechos relevantes.
 1. En aquellos procesos jurisdiccionales en que de las alegaciones de la parte actora se deduzca la existencia de indicios fundados de discriminación por motivo de o por razón de discapacidad, corresponderá a la parte demandada la aportación de una justificación objetiva y razonable, suficientemente probada, de la conducta y de las medidas adoptadas y de su proporcionalidad.
@@ -2572,7 +2504,6 @@ Artículo 78. Ámbito.
 El régimen de infracciones y sanciones que se establece en este título tiene carácter básico. Las comunidades autónomas desarrollarán y tipificarán, en el ejercicio de sus competencias, las infracciones y sanciones en esta materia, sin perjuicio de aquellas otras que puedan establecer de conformidad con sus Estatutos de Autonomía.
 Las comunidades autónomas establecerán un régimen de infracciones que garantice la plena protección de las personas con discapacidad, ajustándose a lo dispuesto en esta ley.
 En tanto las comunidades autónomas no dispongan de régimen legal propio en esta materia, se aplicará supletoriamente el común del Estado.
-Se modifica por el art. 1.36 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 79. Sujetos.
 1. Esta ley se aplicará a los responsables de la infracción, personas físicas o jurídicas, que incurran en las acciones u omisiones determinadas como infracción en esta ley y en la legislación autonómica correspondiente.
@@ -2595,7 +2526,6 @@ e) La exposición pública de una persona en atención a su discapacidad ya sea 
 a) Toda conducta de acoso relacionada con la discapacidad en los términos del artículo 66 y en sus normas de desarrollo.
 b) El incumplimiento reiterado de los requerimientos administrativos específicos que formulen los órganos competentes para el ejercicio de las competencias necesarias para dar cumplimiento a las previsiones de esta ley, y en sus normas de desarrollo.
 c) Cualquier forma de presión ejercida sobre las autoridades en el ejercicio de las potestades administrativas que se ejerzan para la ejecución de las medidas previstas en esta ley, y en sus normas de desarrollo.
-Se añade la letra e) al apartado 3 por el art. 1.37 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 82. Prescripción de las infracciones.
 Las infracciones a que se refiere este Título calificadas como leves prescribirán al año, las calificadas como graves a los tres años y las calificadas como muy graves a los cuatro años.
@@ -2606,7 +2536,7 @@ Artículo 83. Sanciones.
 3. Para las infracciones graves, la sanción no excederá en ningún caso de los 90.000 euros.
 
 ## Ficha `sub_div_079` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:04e1b19e408f · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:babddfefd463 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 84. Criterios de graduación de las sanciones.
 1. Las sanciones se aplicarán en grado mínimo, medio y máximo con arreglo a los siguientes criterios:
@@ -2641,7 +2571,6 @@ Artículo 89. Legitimación.
 1. Las personas con discapacidad, sus familias y las organizaciones representativas y asociaciones en las que se integran, tendrán la consideración de interesados en estos procedimientos en los términos previstos en el artículo 4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 2. Contra el acuerdo de archivo de las actuaciones o la resolución desestimatoria, expresa o tácita, de la denuncia o puesta en conocimiento de la administración de posibles infracciones previstas en esta ley o en las que establezcan las comunidades autónomas en ejercicio de sus competencias, las organizaciones y asociaciones anteriormente referidas estarán legitimadas para interponer los recursos o, en su caso, las acciones que consideren procedentes como representantes de intereses sociales.
 3. La legitimación activa que se otorga a las citadas organizaciones y asociaciones, en ningún caso supondrá trato preferente cuando sean denunciadas o se las considere presuntas infractoras por la administración competente.
-Se modifica el apartado 1 por el art. único.7.2 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 Artículo 90. Garantía de accesibilidad de los procedimientos.
 Los procedimientos sancionadores que se incoen con arreglo a lo establecido en esta ley, deberán estar documentados en soportes que sean accesibles para las personas con discapacidad, siendo obligación de la autoridad administrativa facilitar a las personas con discapacidad el pleno ejercicio de los derechos previstos en dichos procedimientos.
@@ -2652,10 +2581,9 @@ Artículo 91. Instrucción.
 
 Artículo 92. Publicidad de las resoluciones sancionadoras.
 La resolución firme en vía administrativa de los expedientes sancionadores por faltas graves y muy graves será hecha pública, cuando así lo acuerde la autoridad administrativa que la haya adoptado, una vez notificada a los interesados, tras resolver en su caso sobre los aspectos confidenciales de su contenido y previa disociación de los datos personales a los que se refiere el artículo 4.1 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE, salvo en lo que se refiere al nombre de los infractores. Con este fin, se recabará con carácter previo el oportuno informe de la Agencia Española de Protección de Datos o la autoridad autonómica que corresponda.
-Se modifica por el art. 1.38 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 ## Ficha `sub_div_080` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:7d857c388eaa · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:98f69e5b1edd · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 93. Deber de colaboración.
 Todas las personas físicas y jurídicas tienen el deber de facilitar la labor de los órganos y autoridades para la aplicación de lo dispuesto en este título, aportando en un plazo razonable, y con las condiciones establecidas en la legislación vigente, los datos, documentos, informes o aclaraciones que, siendo necesarias para el esclarecimiento de los hechos, les sean solicitadas, y facilitando, previo aviso, el acceso a sus dependencias, salvo que éstas coincidan con su domicilio, en cuyo caso deberá obtenerse su expreso consentimiento o el mandato judicial correspondiente.
@@ -2688,7 +2616,6 @@ e) Las conductas calificadas como graves cuando sus autores hayan actuado movido
 f) El incumplimiento por parte de las personas obligadas de las normas legales sobre accesibilidad en la planificación, diseño y urbanización de los entornos, productos y servicios a disposición del público que impida el libre acceso y utilización regulares por las personas con discapacidad.
 g) El incumplimiento por parte de las personas obligadas de las normas legales sobre accesibilidad que impida o dificulte gravemente el ejercicio de derechos fundamentales y el disfrute de libertades públicas por parte de las personas con discapacidad.
 h) Tendrá también la consideración de infracción muy grave, la comisión de tres infracciones graves en el plazo de un año; así como las que reciban expresamente dicha calificación en las disposiciones normativas especiales aplicables en cada caso.
-Se modifica el apartado 1 por el art. 1.39 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 96. Sanciones.
 Las infracciones se sancionarán del siguiente modo:
@@ -2701,14 +2628,13 @@ Artículo 97. Cómputo del plazo de prescripción de las infracciones.
 2. El cómputo del plazo de prescripción de las infracciones se interrumpirá en la fecha de notificación de iniciación del procedimiento contra el presunto infractor, reanudándose el cómputo del plazo si el expediente sancionador permanece paralizado durante seis meses por causa no imputable a aquellos contra quienes se dirija.
 
 ## Ficha `sub_div_081` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:1ef4348bef00 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:0e5b2d3baa07 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 98. Cómputo del plazo de prescripción de las sanciones.
 El cómputo del plazo de prescripción de las sanciones comenzará a contarse desde el día siguiente a aquel en que adquiera firmeza la resolución, y se interrumpirá en la fecha de notificación a la persona interesada de la iniciación del procedimiento de ejecución, reanudándose el cómputo del plazo si aquél está paralizado durante seis meses por causa no imputable a la persona infractora.
 
 Artículo 99. Normativa de aplicación.
 Las infracciones y sanciones en el ámbito de las competencias de la Administración General del Estado se regirán por lo dispuesto en el capítulo III, del título preliminar de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público; en el título IV de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en su normativa de desarrollo.
-Se modifica por el art. único.6 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 Artículo 100. Actuaciones previas.
 Con carácter previo a la instrucción y como actuaciones previas a la incoación del correspondiente expediente sancionador, el órgano competente para iniciar el procedimiento deberá recabar informe acerca del contenido de la denuncia, orden o petición, de los siguientes órganos:
@@ -2718,7 +2644,6 @@ b) La Oficina de Atención a la Discapacidad.
 Artículo 101. Iniciación y plazo de resolución.
 1. El procedimiento se iniciará siempre de oficio, bien por propia iniciativa o como consecuencia de orden superior, petición razonada de otros órganos o denuncia.
 2. La resolución del procedimiento sancionador y su notificación deberán realizarse en el plazo máximo de un año desde la fecha en que se dicte el acuerdo de iniciación.
-Se modifica por el art. 1.40 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 102. Medidas cautelares.
 En el supuesto de infracciones muy graves que supongan un grave riesgo para la salud física o psíquica o para la libertad de las personas con discapacidad, el órgano que tenga atribuida la competencia, en la materia que se trate, podrá acordar como medida cautelar, y por razones de urgencia inaplazables, el cierre temporal del centro o establecimiento o la suspensión del servicio, hasta tanto se subsanen por su titular las deficiencias detectadas en el mismo.
@@ -2732,7 +2657,6 @@ La resolución definitiva, en unión de todo el expediente, se remitirá a efect
 a) A los órganos competentes de las comunidades autónomas en cuyo territorio se cometieron las conductas u omisiones susceptibles de constituir infracción administrativa.
 b) A la Oficina de Atención a la Discapacidad.
 Estas actuaciones se realizarán en todo caso de conformidad con lo establecido en la legislación de protección de datos personales, para lo cual los citados órganos únicamente podrán tratar los datos en los términos previstos en el artículo 13.3. del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, y en los artículos 25 y 26, en el apartado 2 de la disposición adicional decimoséptima y en la disposición transitoria sexta de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-Se modifica por el art. 1.41 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap
 
 Artículo 105. Autoridades competentes.
 1. El órgano competente para iniciar el procedimiento será el órgano directivo del Ministerio de Derechos Sociales y Agenda 2030, con rango de Dirección General, que tenga atribuidas las competencias en materia de discapacidad.
@@ -2741,10 +2665,9 @@ Artículo 105. Autoridades competentes.
 a) El órgano con rango de Dirección General a que se hace referencia en el apartado 1, cuando se trate de sanciones por la comisión de infracciones leves.
 b) La Secretaría de Estado de Derechos Sociales cuando se trate de sanciones por la comisión de infracciones graves.
 c) La persona titular del Ministerio de Derechos Sociales y Agenda 2030 cuando se trate de sanciones por la comisión de infracciones muy graves, si bien se requerirá el acuerdo previo del Consejo de Ministros cuando las sanciones sean de cuantía superior a 300.000 euros.
-Se modifica por el art. único.8.2 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au
 
 ## Ficha `sub_div_082` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:6548131f6a5d · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:eb372dd8097b · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 1. Objeto de la Ley.
 1. La presente Ley tiene por objeto regular las condiciones básicas que garanticen la igualdad en el ejercicio del derecho subjetivo de ciudadanía a la promoción de la autonomía personal y atención a las personas en situación de dependencia, en los términos establecidos en las leyes, mediante la creación de un Sistema para la Autonomía y Atención a la Dependencia, con la colaboración y participación de todas las Administraciones Públicas y la garantía por la Administración General del Estado de un contenido mínimo común de derechos para todos los ciudadanos en cualquier parte del territorio del Estado español.
@@ -2771,10 +2694,9 @@ a) Sujeción física o mecánica: la intencionada limitación de la espontánea 
 b) Sujeción farmacológica o química: el uso deliberado e intencional de psicofármacos, con independencia del grupo o familia y de sus dosis, que limiten o restrinjan la expresión espontánea, la libertad de movimientos, la actividad física o el funcionamiento mental de una persona, con el objetivo de controlar una conducta, y siempre que no se deba a un trastorno psiquiátrico o médico diagnosticado.
 16. Vida independiente: derecho fundamentado en la autodeterminación, la igualdad de oportunidades y el control sobre la propia vida, que garantiza que las personas con discapacidad decidan cómo, dónde y con quién vivir, en igualdad de condiciones con las demás personas, contando con los apoyos necesarios, personalizados y flexibles para el ejercicio efectivo de dicha elección y para su plena inclusión en la comunidad.
 17. Prestaciones de base domiciliaria: los servicios, apoyos o recursos que se ofrecen dentro del propio domicilio o de la propia comunidad de la persona dependiente.
-Se modifica y se sustituye la referencia «Actividades básicas de la vida diaria» por «Actividades de la vida diaria» por el art. 2.1 y la disposición adicional 3.a) de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_083` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:1a6cf63a9d17 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:1b3437be1b0c · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 3. Principios de la Ley.
 Esta Ley se inspira en los siguientes principios:
@@ -2799,10 +2721,9 @@ q) La inclusión de la perspectiva de género, teniendo en cuenta las distintas 
 r) Las personas en situación de gran dependencia serán atendidas de manera preferente.
 s) La incorporación transversal de la perspectiva de género en todas las políticas, medidas y actuaciones garantizando la igualdad efectiva entre mujeres y hombres, la prevención de las violencias y el avance en la corresponsabilidad de los hombres en las tareas de cuidado.
 t) La igualdad de trato y no discriminación mediante la aplicación de un enfoque interseccional que aborde de manera integral las situaciones de discriminación múltiple que puedan afectar a las personas, considerando la interacción de factores como el sexo, la edad, la discapacidad, el origen racial o étnico, la orientación sexual, la identidad de género, la situación socioeconómica u otros que resulten relevantes.
-Se modifica por el art. 2.2 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_084` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:84fc274edc44 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:0ff201880652 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 4. Derechos y obligaciones de las personas en situación de dependencia.
 1. Las personas en situación de dependencia tendrán derecho, con independencia del lugar del territorio del Estado español donde residan, a acceder, en condiciones de igualdad, a las prestaciones y servicios previstos en esta Ley, en los términos establecidos en la misma.
@@ -2827,10 +2748,9 @@ p) A que sea respetada la confidencialidad en la recogida y el tratamiento de su
 q) A que se reconozca, a las personas afectadas por los tratamientos de datos derivados de esta ley, el derecho de acceso, rectificación, oposición, supresión, y limitación del tratamiento de sus datos personales, garantizando, a su vez, los principios de protección de datos del artículo 5 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, y la implementación de las medidas de seguridad necesarias en orden al cumplimiento del artículo 32 del Reglamento citado.
 3. Los poderes públicos adoptarán las medidas necesarias para promover y garantizar el respeto de los derechos enumerados en el apartado anterior y establecerán las actuaciones oportunas en los servicios del catálogo, previstos en el artículo 15, para que esa garantía tenga su plasmación en la vida cotidiana de las personas en situación de dependencia.
 4. Las personas en situación de dependencia y, en su caso, sus familiares o quienes les representen, así como los centros de asistencia, estarán obligados a suministrar toda la información y datos que les sean requeridos por las administraciones competentes para la valoración de su grado de dependencia, a comunicar todo tipo de ayudas personalizadas que reciban, a aplicar las prestaciones económicas a las finalidades para las que fueron otorgadas y a cualquier otra obligación prevista en la legislación vigente
-Se modifican los apartados 2 y 3 por el art. 2.3 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifica el apartado 4 por el art. 22.1 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 ## Ficha `sub_div_085` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:c45e18f8e09d · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:f70250604004 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 4 bis. Derechos de las personas cuidadoras no profesionales y de la persona cuidadora principal.
 1. Tendrán la consideración de personas cuidadoras no profesionales y de persona cuidadora principal aquellas identificadas como tales en el Plan Individual de Atención (en adelante, PIA).
@@ -2842,7 +2762,6 @@ a) Ser colectivo de atención prioritaria para la política de empleo, en los t�
 b) Que se adopten las medidas necesarias para facilitar la conciliación de la vida personal, familiar y laboral con las responsabilidades de cuidado de personas en situación de dependencia. Las Administraciones públicas competentes garantizarán la continuidad de la atención y los cuidados de la persona en situación de dependencia cuando la persona cuidadora principal se encuentre en una situación de enfermedad grave o de hospitalización que le impida temporalmente prestar dichos cuidados.
 c) La incorporación en la Seguridad Social en los términos previstos en la disposición adicional cuarta.
 4. Bajo el principio de cooperación en las relaciones interadministrativas, el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia, definirá unos mínimos comunes relativos a las medidas necesarias para cumplir con lo establecido en los apartados 1 y 2, independientemente de las medidas adicionales que las comunidades autónomas, en virtud de sus competencias, quieran implementar.
-Se añade por el art. 2.4 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 5. Titulares de derechos.
 1. Son titulares de los derechos establecidos en la presente ley los españoles que cumplan los siguientes requisitos:
@@ -2855,7 +2774,6 @@ ii) Beneficiarias de protección temporal de acuerdo con lo establecido en el Re
 2. Las personas que, reuniendo los requisitos anteriores, carezcan de la nacionalidad española, se regirán por lo establecido en la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, en los tratados internacionales y en los convenios que se establezcan con el país de origen. Para los menores que carezcan de la nacionalidad española se estará a lo dispuesto en la legislación de protección a la infancia aplicable, tanto en el ámbito estatal como en el autonómico, así como en los tratados internacionales.
 3. El Gobierno podrá establecer medidas de protección a favor de los españoles no residentes en España.
 4. El Gobierno establecerá, previo acuerdo del Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia, las condiciones de acceso al Sistema de Atención a la Dependencia de los emigrantes españoles retornados.
-Se modifican los apartados 1 y 2 por el art. 2.5 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 6. Finalidad del Sistema.
 1. El Sistema para la Autonomía y Atención a la Dependencia garantiza las condiciones básicas y el contenido común a que se refiere la presente Ley; sirve de cauce para la colaboración y participación de las Administraciones Públicas, en el ejercicio de sus respectivas competencias, en materia de promoción de la autonomía personal y la atención y protección a las personas en situación de dependencia; optimiza los recursos públicos y privados disponibles, y contribuye a la mejora de las condiciones de vida de los ciudadanos.
@@ -2863,18 +2781,17 @@ Artículo 6. Finalidad del Sistema.
 3. La integración en el Sistema para la Autonomía y Atención a la Dependencia de los centros y servicios a que se refiere este artículo no supondrá alteración alguna en el régimen jurídico de su titularidad, administración, gestión y dependencia orgánica.
 
 ## Ficha `sub_div_086` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:efe92a8cce02 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:16a141c7ea38 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 7. Niveles de protección del Sistema.
 La protección de la situación de dependencia por parte del Sistema se prestará en los términos establecidos en esta Ley y de acuerdo con los siguientes niveles:
 1.º El nivel de protección mínimo establecido por la Administración General del Estado en aplicación del artícu­lo 9.
 2.º El nivel de protección que se acuerde entre la Administración General del Estado y la Administración de cada una de las Comunidades Autónomas a través de los Convenios previstos en el artículo 10.
-Téngase en cuenta que queda suspendida durante 2018 la aplicacion del apartado 2 según establece la disposición adicional 104 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-105
 3.º El nivel adicional de protección que pueda establecer cada Comunidad Autónoma.
 Se suspende para el año 2018 la aplicación del apartado 2 por la disposición adicional 104 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-105 Se suspende para el año 2017 la aplicación del apartado 2 por la disposición adicional 91 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387#da-92 Se suspende para el año 2016 la aplicación del apartado 2 por la disposición adicional 76 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende para el año 2015 la aplicación del apartado 2 por la disposición adicional 73 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende para el año 2014 la aplicacion del apartado 2 por la disposición adicional 28 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se suspende para el año 2013 la aplicación del apartado 2 por la disposición adicional 84 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651#octogesimacuarta. Se suspende para el año 2012 la aplicación del apartado 2 por la disposición adicional 40 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_div_087` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:3dad6c45456a · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:ee2f2a827a4e · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 8. Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia.
 1. Se crea el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia como instrumento de cooperación para la articulación de los servicios sociales y la promoción de la autonomía y atención a las personas en situación de dependencia, entre la Administración General del Estado y las comunidades autónomas, considerando la autonomía de estas últimas para adaptar y gestionar los servicios según sus características territoriales y socioeconómicas y garantizando la cohesión y la equidad del sistema en todo el Estado.
@@ -2892,15 +2809,13 @@ i) Establecer los mecanismos de coordinación para el caso de las personas despl
 j) Informar la normativa estatal de desarrollo en materia de dependencia y en especial las normas previstas en el artículo 9.1.
 k) Servir de cauce de cooperación, comunicación e información entre las Administraciones Públicas.
 3. Asimismo, corresponde al Consejo Territorial conseguir la máxima coherencia en la determinación y aplicación de las diversas políticas sociales ejercidas por la Administración General del Estado y las Comunidades Autónomas mediante el intercambio de puntos de vista y el examen en común de los problemas que puedan plantearse y de las acciones proyectadas para afrontarlos y resolverlos.
-Se modifica el apartado 1 por el art. 2.6 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se suspende para el año 2018 la aplicación del apartado 2.a) por la disposición adicional 104 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-105 Se suspende para el año 2017 la aplicación del apartado 2.a) por la disposición adicional 91 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387#da-92 Se suspende para el año 2016 la aplicación del apartado 2.a) por la disposición adicional 76 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende para el año 2015 la aplicación del apartado 2.a) por la disposición adicional 73 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende para el año 2014 la aplicacion del apartado 2.a) por la disposición adicional 28 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se suspende para el año 2013 la aplicación del apartado 2.a) por la disposición adicional 84 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651#octogesimacuarta. Se modifica por el art. 22.2 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364. Redactado conforme a la corrección de errores publicada en BOE núm. 19 de julio de 2012. Ref. BOE-A-2012-9654. Se suspende para el año 2012 la aplicación del apartado 2.a) por la disposición adicional 40 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 9. Participación de la Administración General del Estado.
 1. El Gobierno, oído el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia, determinará el nivel mínimo de protección garantizado para cada uno de los beneficiarios del Sistema, según el grado de su dependencia, como condición básica de garantía del derecho a la promoción de la autonomía personal y atención a la situación de dependencia. La asignación del nivel mínimo a las comunidades autónomas se realizará considerando el número de beneficiarios, el grado de dependencia y la prestación reconocida.
 2. La financiación pública de este nivel de protección correrá a cuenta de la Administración General del Estado que fijará anualmente los recursos económicos en la Ley de Presupuestos Generales del Estado de acuerdo con los criterios establecidos en el artículo 32.
-Se modifica el apartado 1 por el art. 22.3 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364. Redactado conforme a la corrección de errores publicada en BOE núm. 19 de julio de 2012. Ref. BOE-A-2012-9654.
 
 ## Ficha `sub_div_088` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:f27be084cd7e · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:eb003530c6b4 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 10. Cooperación entre la Administración General del Estado y las Comunidades Autónomas.
 1. En el seno del Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia, la Administración General del Estado y las Comunidades Autónomas acordarán el marco de cooperación interadministrativa que se desarrollará mediante los correspondientes Convenios entre la Administración General del Estado y cada una de las Comunidades Autónomas.
@@ -2908,7 +2823,6 @@ Artículo 10. Cooperación entre la Administración General del Estado y las Com
 3. En aplicación de lo previsto en el apartado anterior, el Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia establecerá los criterios para determinar la intensidad de protección de cada uno de los servicios previstos en el Catálogo, y la compatibilidad e incompatibilidad entre los mismos, para su aprobación por el Gobierno mediante Real Decreto.
 4. Los convenios establecerán la financiación que corresponda a cada Administración para este nivel de prestación, en los términos establecidos en el artículo 32, así como los términos y condiciones para su revisión. Igualmente, los convenios recogerán las aportaciones del Estado derivadas de la garantía del nivel de protección definido en el artículo 9.
 5. La Administración General del Estado establecerá anualmente en sus presupuestos crédito para la celebración de los convenios con las administraciones de las comunidades autónomas según lo previsto en el presente artículo.
-Se modifica el apartado 4 y se añade el 5 por el art. 2.7 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se suspende la aplicación, para el año 2018, por la disposición adicional 104 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-105 Se suspende la aplicación, para el año 2017, por la disposición adicional 91 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387#da-92 Se suspende la aplicación, para el año 2016, por la disposición adicional 76 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende la aplicación, para el año 2015, por la disposición adicional 73 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende la aplicación, para el año 2014, por la disposición adicional 28 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se suspende la aplicación, para el año 2013, por la disposición adicional 84 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651#octogesimacuarta. Se suspende la aplicación, para el año 2012, por la disposición adicional 40 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 11. Participación de las Comunidades Autónomas en el Sistema.
 1. En el marco del Sistema para la Autonomía y Atención a la Dependencia, corresponden a las Comunidades Autónomas, sin perjuicio de las competencias que les son propias según la Constitución Española, los Estatutos de Autonomía y la legislación vigente, las siguientes funciones:
@@ -2922,7 +2836,6 @@ f) Inspeccionar y, en su caso, sancionar los incumplimientos sobre requisitos y 
 g) Evaluar periódicamente el funcionamiento del Sistema en su territorio respectivo.
 h) Aportar a la Administración General del Estado la información necesaria para la aplicación de los criterios de financiación previstos en el artículo 32.
 2. En todo caso, las Comunidades Autónomas, de conformidad con lo establecido en el artículo 7 podrán definir, con cargo a sus presupuestos, niveles de protección adicionales al fijado por la Administración General del Estado en aplicación del artículo 9 y al acordado, en su caso, conforme al artículo 10, para los cuales podrán adoptar las normas de acceso y disfrute que consideren más adecuadas.
-Se modifica la letra c) del apartado 1 por el art. 2.8 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 12. Participación de las Entidades Locales.
 1. Las Entidades Locales participarán en la gestión de los servicios de atención a las personas en situación de dependencia, de acuerdo con la normativa de sus respectivas Comunidades Autónomas y dentro de las competencias que la legislación vigente les atribuye.
@@ -2932,10 +2845,9 @@ Artículo 13. Objetivos de las prestaciones de promoción de la autonomía perso
 La atención a las personas en situación de dependencia y la promoción de su autonomía personal deberán orientarse a la consecución de la satisfacción de sus derechos y una mejor calidad de vida y autonomía personal, en un marco de efectiva igualdad de oportunidades, de acuerdo con los siguientes objetivos:
 a) Promover la autonomía personal, la vida independiente y la inclusión en la comunidad de las personas en situación de dependencia.
 b) Proteger la dignidad de las personas y garantizar el buen trato y el ejercicio pleno de todos sus derechos, en igualdad de condiciones con las demás.
-Se modifica por el art. 2.9 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_089` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:0fcbab587601 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:b59c1c557983 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 14. Prestaciones de promoción de la autonomía personal y atención a las personas en situación de dependencia.
 1. Las prestaciones de promoción de la autonomía personal y atención a las personas en situación de dependencia podrán tener naturaleza de servicios y de prestaciones económicas e irán destinadas a la prevención de las situaciones de dependencia, a la promoción de la autonomía personal y la vida independiente y a proporcionar cuidados y apoyos a las personas en situación de dependencia.
@@ -2954,10 +2866,9 @@ b) La dignidad e integridad personal asegurando que los cuidados y apoyos presta
 c) La privacidad y protección de datos de carácter personal especialmente cuando se utilicen sistemas de sensores, monitoreo y recolección de datos.
 8. Los servicios de promoción de la autonomía personal; teleasistencia; de ayuda a domicilio; de asistencia personal; de centro de día y de noche; de cuidados y apoyos en viviendas y de atención residencial se prestarán a través de la oferta pública de la Red de Servicios Sociales por las respectivas comunidades autónomas mediante centros y servicios públicos, o concertados, ya sean privados o de iniciativa social, debidamente acreditados.
 9. Las prestaciones económicas establecidas en virtud de esta ley serán inembargables, salvo para el supuesto previsto en el artículo 608 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-Se modifica por el art. 2.10 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se añade el apartado 8 por la disposición final 9 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#dfnovena. Se modifica el apartado 6 por el art. 22.4 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 ## Ficha `sub_div_090` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:3cf3a99889f4 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:f2a530439620 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 15. Catálogo de servicios.
 1. El Catálogo de servicios comprende los siguientes servicios sociales de promoción de la autonomía y atención a la dependencia, en los términos que se especifican en este capítulo:
@@ -2971,7 +2882,6 @@ g) Servicio de cuidados y apoyos en viviendas.
 h) Servicio de atención residencial.
 i) Servicio de provisión de productos de apoyo para la autonomía personal.
 2. Los servicios establecidos en el apartado 1 se regulan sin perjuicio de lo previsto en el artículo 14 de la Ley 16/2003, de 28 de mayo, de Cohesión y Calidad del Sistema Nacional de Salud.
-Se modifica el apartado 1 por el art. 2.11 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 16. Red de servicios del Sistema para la Autonomía y Atención a la Dependencia.
 1. Las prestaciones y servicios establecidos en esta Ley se integran en la Red de Servicios Sociales de las respectivas Comunidades Autónomas en el ámbito de las competencias que las mismas tienen asumidas. La red de centros estará formada por los centros públicos de las Comunidades Autónomas, de las Entidades Locales, los centros de referencia estatal para la promoción de la autonomía personal y para la atención y cuidado de situaciones de dependencia, así como los privados concertados debidamente acreditados.
@@ -2983,27 +2893,23 @@ Artículo 17. Prestación económica vinculada al servicio.
 1. La prestación económica, que tendrá carácter periódico, se reconocerá, en los términos que se establezca, únicamente cuando no sea posible el acceso a un servicio público o concertado de atención y cuidado, en función del grado de dependencia y de la capacidad económica del beneficiario, de acuerdo con lo previsto en el convenio celebrado entre la Administración General del Estado y la correspondiente comunidad autónoma.
 2. Esta prestación económica de carácter personal estará, en todo caso, vinculada a la adquisición de un servicio.
 3. Las Administraciones Públicas competentes supervisarán, en todo caso, el destino y utilización de estas prestaciones al cumplimiento de la finalidad para la que fueron concedidas.
-Se modifica el apartado 1 por el art. 22.5 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 Artículo 18. Prestación económica para cuidados en el entorno familiar.
 1. Cuando la persona en situación de dependencia lo desee, esté siendo atendida por su entorno familiar o relacional y se den las condiciones adecuadas de convivencia y de habitabilidad de la vivienda, se podrá reconocer una prestación económica para cuidados en el entorno familiar. Dicha prestación tendrá la finalidad social de apoyar económicamente la labor que la persona cuidadora desarrolla en el entorno familiar y de conseguir la permanencia de las personas en situación de dependencia en su núcleo convivencial de origen, cuando así lo elija la persona beneficiaria y se considere idónea la atención en el PIA.
 2. El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia acordará las condiciones de acceso a esta prestación, para su posterior aprobación por el Gobierno mediante real decreto. Excepcionalmente, se podrá no exigir la convivencia cuando entre la persona en situación de dependencia y la persona cuidadora no profesional exista un compromiso de cuidados sin contraprestación económica y ambas residan en viviendas próximas.
-Se modifica por el art. 2.12 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifica el apartado 2 por el art. 22.6 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364. Téngase en cuenta, respecto a las prestaciones reconocidas y no percibidas o pendientes, lo dispuesto en las disposiciónes adicionales 7 y 9.
 
 Artículo 19. Servicio de asistencia personal a través de prestación económica.
 1. La prestación económica de asistencia personal está alineada con los principios de vida independiente y autonomía de las personas en situación de dependencia, en cualquiera de sus grados. Su objetivo es contribuir a la mayor autonomía posible de las personas en situación de dependencia, a través de la contratación de una asistencia personal durante un número determinado de horas, de acuerdo con lo establecido en su PIA. Asimismo, las administraciones públicas, en el ámbito de sus respectivas competencias, velarán por las condiciones laborales y de formación de los y las profesionales que presten la asistencia personal.
 2. Las Administraciones competentes supervisarán el destino de esta prestación al cumplimiento de la finalidad para la que fue concedida.
-Se modifica por el art. 2.13 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifica por el art. 22.7 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 Artículo 19 bis. Servicio de cuidados y apoyos en viviendas a través de prestación económica.
 1. La prestación económica de cuidados y apoyos en viviendas tiene como finalidad contribuir a la contratación del servicio de cuidados y apoyos en viviendas previsto en el artículo 24 bis para las personas en situación de dependencia.
 2. En el supuesto previsto en el artículo 24 bis.2.b), aquellas personas en situación de dependencia que así lo soliciten, cuando los cuidados sean coordinados de forma participativa, podrán contratar el servicio de forma conjunta.
 3. Los servicios se prestarán directamente por profesionales con la debida cualificación y habiendo acreditado sus competencias, o a través de centros y servicios concertados, ya sean privados o de iniciativa social, debidamente acreditados.
 4. Las Administraciones competentes supervisarán el destino de esta prestación al cumplimiento de la finalidad para la que fue concedida.
-Se añade por el art. 2.14 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_091` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:2bf5f9ec002f · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:9c28fa0478c8 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 20. Cuantía de las prestaciones económicas.
 La cuantía de las prestaciones económicas reguladas en los artículos de esta Sección se acordará por el Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia, para su aprobación posterior por el Gobierno mediante Real Decreto.
@@ -3011,12 +2917,10 @@ La cuantía de las prestaciones económicas reguladas en los artículos de esta 
 Artículo 21. Servicio de prevención de las situaciones de dependencia.
 El servicio de prevención de las situaciones de dependencia tiene por finalidad, por un lado, prevenir la aparición o el agravamiento de la situación de dependencia, mediante el desarrollo coordinado, entre los servicios sociales y de salud, de actuaciones de detección proactiva de situaciones de riesgo, de promoción de condiciones de vida saludables y de programas específicos de carácter preventivo y de rehabilitación dirigidos a las personas mayores y personas con discapacidad y a quienes se ven afectados por procesos de hospitalización complejos. Y por otro lado, disminuir, evitar o erradicar las limitaciones y restricciones sociales mediante el desarrollo de medidas de accesibilidad universal y de inclusión social.
 Con este fin, el Consejo Territorial de Servicios Sociales del Sistema para la Autonomía y Atención a la Dependencia acordará criterios, recomendaciones y condiciones mínimas que deberían cumplir los Planes de Prevención de las Situaciones de Dependencia que elaboren las comunidades autónomas, con especial consideración de los riesgos y actuaciones para las personas mayores.
-Se modifica por el art. 2.15 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 21 bis. Servicio de promoción de la autonomía personal.
 1. Los servicios de promoción de la autonomía personal tienen por finalidad desarrollar y mantener la capacidad personal de controlar, afrontar y tomar decisiones acerca de cómo vivir de acuerdo con la voluntad, deseos, preferencias y estilo de vida propio, facilitando, en su caso, con los apoyos necesarios, la ejecución de las actividades de la vida diaria, también cuando éstas se desarrollen en entornos digitales.
 2. El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia acordará la definición de los servicios mínimos comunes.
-Se añade por el art. 2.16 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 22. Servicio de teleasistencia.
 1. La teleasistencia es un servicio de atención y apoyo, continuo y personalizado de acuerdo con las circunstancias, voluntad, deseos y preferencias de la persona, que se presta mediante el uso de tecnologías avanzadas y dispositivos, ambos accesibles universalmente y con apoyo de los medios materiales y personales necesarios. Las tecnologías avanzadas incluyen, entre otras, las tecnologías de la información y la comunicación, el Internet de las Cosas, la inteligencia artificial aplicada, la domótica o la robótica.
@@ -3025,7 +2929,6 @@ Artículo 22. Servicio de teleasistencia.
 4. Las personas en situación de dependencia tendrán derecho a recibir el servicio de teleasistencia, con independencia del resto de prestaciones o servicios reconocidos. Este servicio se reconocerá como servicio complementario al resto de prestaciones contenidas en el Programa Individual de Atención, en cualquiera de los grados de dependencia.
 5. Se prestará especial atención a garantizar el servicio de teleasistencia en las zonas rurales, fronterizas o menos pobladas para asegurar una conectividad adecuada las 24 horas del día, todos los días del año.
 6. El servicio de teleasistencia incorporará el diseño para todas las personas y la accesibilidad universal, en concreto el servicio de videointerpretación en lengua de signos y/o la comunicación directa con los agentes en lengua de signos.
-Se modifica por el art. 2.17 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 23. Servicio de ayuda a domicilio.
 1. El servicio de ayuda a domicilio lo constituye el conjunto de actuaciones llevadas a cabo tanto en el domicilio en el que vive la persona en situación de dependencia como en el entorno comunitario próximo al mismo, con la finalidad de facilitar el desarrollo de las actividades de la vida diaria y promover su autonomía de acuerdo con su voluntad, deseos y preferencias. Para la prestación de este servicio será preciso una formación especializada que garantice una respuesta integral a las necesidades de la persona.
@@ -3034,19 +2937,16 @@ a) Cuando las personas residan en la misma vivienda.
 b) Cuando las personas residan en viviendas que formen parte de un equipamiento de carácter colectivo ubicado en un entorno comunitario.
 c) Cuando las personas residan en viviendas próximas.
 3. En el supuesto de prestación económica vinculada al servicio, cuando concurran los supuestos previstos en el apartado anterior, la contratación se podrá realizar de forma conjunta para aquellas personas en situación de dependencia que así lo soliciten.
-Se modifica por el art. 2.18 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se añade el último párrafo por la disposición final 16 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651#decimasexta-2. Se modifica por el art. 22.8 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 Artículo 23 bis. Servicio de asistencia personal.
 El servicio de asistencia personal tiene como finalidad la promoción de la autonomía, la vida independiente y la inclusión en la comunidad de las personas en situación de dependencia en cualquiera de sus grados y con independencia de su edad. Consiste en la prestación de apoyos y cuidados, bajo su dirección, a través de profesionales de referencia prioritariamente con formación especializada o experiencia acreditada conforme a un plan personal, en el que se concreten las actividades de la vida diaria, que permita a la persona desarrollar su proyecto de vida libremente elegido en todas las esferas y de acuerdo con sus necesidades, voluntad, deseos y preferencias.
-Se añade por el art. 2.19 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_092` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:fc78cc9fd214 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:d490187911f9 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 24. Servicio de centro de día y de noche.
 1. El servicio de centro de día o de noche ofrece a las personas en situación de dependencia, durante el periodo diurno o nocturno, cuidados y apoyos integrales, desde un enfoque comunitario, garante de sus derechos y centrado en las personas, con el objetivo de promover su autonomía personal, mejorar su calidad de vida y apoyar a las familias o personas cuidadoras. En particular, el servicio de centro de día facilitará la prevención, la promoción de la autonomía, la estimulación cognitiva y física, acompañamiento en la adquisición o mejora de habilidades digitales y el apoyo psicológico y emocional. Además, fomentará la autodeterminación y la participación inclusiva de las personas en su comunidad mediante actividades significativas y acordes a su voluntad, deseos y preferencias, incluidas aquellas que se desarrollan en entornos digitales.
 2. Desde el centro de día se podrán prestar servicios similares, dirigidos a personas que vivan en domicilios próximos y que necesiten apoyos para el desarrollo de su proyecto de vida. Podrán ser realizados en las propias instalaciones del centro, en otras del entorno comunitario o en los domicilios de las personas. Tendrán entre sus objetivos favorecer el establecimiento de vínculos entre las personas en situación de dependencia y las personas del entorno comunitario.
-Se modifica por el art. 2.20 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 24 bis. Servicio de cuidados y apoyos en viviendas.
 1. El servicio de cuidados y apoyos en viviendas tiene por finalidad que las personas, con independencia de su edad y grado de dependencia, puedan desarrollar su proyecto de vida independiente en un entorno de seguridad, confianza y bienestar y con plena participación en la comunidad. Para ello se contará con los cuidados y apoyos integrales que las personas en situación de dependencia requieran, incluidos los de alta complejidad que, en todo caso, se prestarán de acuerdo con su voluntad, deseos y preferencias.
@@ -3057,12 +2957,10 @@ Los servicios de alojamiento y manutención estarán incluidos en esta modalidad
 b) Servicio de cuidados y apoyos que se presta en viviendas dignas y adecuadas, ubicadas en un entorno comunitario, con un plan que permita articular cuidados comunes. Las viviendas formarán parte de un equipamiento de carácter colectivo o serán viviendas próximas que compartan espacios comunes.
 El servicio de alojamiento no se incluirá en esta modalidad de prestación.
 En cada vivienda podrán convivir con la persona en situación de dependencia, personas allegadas o cuidadoras a propuesta de esta.
-Se añade por el art. 2.21 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 25. Servicio de atención residencial.
 1. El servicio de atención residencial tendrá por finalidad ofrecer un lugar para vivir en un entorno de confianza y bienestar, hogareño, inclusivo, accesible y con plena participación en la comunidad. Se prestará una atención integral, que combine de forma coordinada los apoyos y cuidados que precise la persona para el desarrollo de un proyecto de vida independiente y con significado, poniendo en el centro de la atención sus valores personales, preferencias, derechos e intimidad.
 2. La prestación de este servicio podrá tener carácter permanente cuando se convierta en la residencia habitual de la persona, o temporal, cuando se atiendan estancias temporales de convalecencia o durante vacaciones, fines de semana y enfermedades o periodos de descanso de las personas cuidadoras no profesionales.
-Se modifica por el art. 2.22 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 25 bis. Servicio de provisión de productos de apoyo para la autonomía personal.
 1. El servicio de provisión de productos de apoyo para la autonomía personal tendrá por objeto facilitar a la persona en situación de dependencia, que así lo desee y durante el tiempo que lo requiera, el acceso, mediante un sistema de préstamo o de cesión temporal, a los productos de apoyo necesarios para realizar las actividades de la vida diaria.
@@ -3071,10 +2969,9 @@ Se entiende por producto de apoyo todo dispositivo, instrumento, programa inform
 3. Se excluyen de este servicio aquellos productos de apoyo cuya provisión corresponde a los servicios públicos de salud competentes por estar incorporados en la cartera de servicios del Sistema Nacional de Salud.
 4. Este servicio se prestará como servicio complementario al resto de prestaciones contenidas en el Programa Individual de Atención, en cualquiera de los grados de dependencia.
 5. El servicio de provisión de productos de apoyo para la autonomía personal tendrá carácter complementario respecto del resto de prestaciones y servicios reconocidos en el PIA, sin que su reconocimiento pueda implicar la reducción, suspensión o eliminación de otros apoyos necesarios, salvo duplicidad efectiva y acreditada respecto de un mismo concepto de gasto.
-Se modifica por el art. 2.24 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se añade por el art. 22.9 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364. Redactado conforme a la corrección de errores publicada en BOE núm. 172, de 19 de julio de 2012. Ref. BOE-A-2012-9654.
 
 ## Ficha `sub_div_093` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:5a152a030ba7 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:dae514661f75 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 26. Grados de dependencia.
 1. La situación de dependencia se clasificará en los siguientes grados:
@@ -3082,7 +2979,6 @@ a) Grado I. Dependencia moderada: cuando la persona necesita ayuda para realizar
 b) Grado II. Dependencia severa: cuando la persona necesita ayuda para realizar varias actividades de la vida diaria dos o tres veces al día, pero no requiere el apoyo permanente de una persona cuidadora o tiene necesidades de apoyo extenso para su autonomía personal.
 c) Grado III. Gran dependencia: cuando la persona necesita ayuda para realizar varias actividades de la vida diaria varias veces al día y, por su pérdida total de autonomía física, mental, intelectual o sensorial, necesita el apoyo indispensable y continuo de otra persona o tiene necesidades de apoyo generalizado para su autonomía personal.
 2. Los intervalos para la determinación de los grados se establecerán en el baremo al que se refiere el artículo siguiente.
-Se modifica la letra b) del apartado 1 y se sustituye la referencia «Actividades básicas de la vida diaria» por «Actividades de la vida diaria» por el art. 2.25 y la disposición adicional 3.a) de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifica por el art. 22.10 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364. Téngase en cuenta para su aplicación lo dispuesto en la disposición transitoria 8.
 
 Artículo 27. Valoración de la situación de dependencia.
 1. Las comunidades autónomas determinarán los órganos de valoración de la situación de dependencia, que emitirán un dictamen sobre el grado de dependencia con especificación de los apoyos y cuidados que la persona pueda requerir. En el seno del Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia podrán elaborarse de forma consensuada criterios comunes sobre la composición mínima y la actuación de los órganos de valoración de las comunidades autónomas que, en todo caso, tendrán carácter público.
@@ -3090,7 +2986,6 @@ Artículo 27. Valoración de la situación de dependencia.
 3. El baremo establecerá los criterios objetivos de valoración del grado de autonomía de la persona, de su capacidad para realizar las distintas actividades de la vida diaria, los intervalos de puntuación para cada uno de los grados de dependencia y el protocolo con los procedimientos y técnicas a seguir para la valoración de las aptitudes observadas, en su caso.
 4. El baremo valorará la capacidad de la persona para llevar a cabo por sí misma las actividades de la vida diaria, así como la necesidad de apoyo y supervisión para su realización por personas con discapacidad intelectual o con enfermedad mental.
 5. La valoración se realizará considerando los informes sobre la salud y sobre los cuidados de salud de la persona realizados por el profesional de medicina o enfermería de referencia, la valoración directa de sus capacidades físicas, cognitivas y funcionales, así como las condiciones y características del entorno en el que viva. Además, se considerarán también los productos sanitarios, órtesis, prótesis y ayudas técnicas cuya prescripción se consideren adecuadas para su caso.
-Se modifican los apartados 1, 5 y se sustituye la referencia «Actividades básicas de la vida diaria» por «Actividades de la vida diaria» por el art. 2.26 y la disposición adicional 3.a) de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifican los apartados 1 a 3 por el art. 22.11 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 Artículo 28. Procedimiento para el reconocimiento de la situación de dependencia del derecho a las prestaciones del sistema.
 1. El procedimiento se iniciará a instancia de la persona que pueda estar afectada por algún grado de dependencia o de quien ostente su representación, estableciéndose un plazo máximo de 3 meses para su resolución.
@@ -3100,10 +2995,9 @@ Artículo 28. Procedimiento para el reconocimiento de la situación de dependenc
 5. Los criterios básicos de procedimiento para el reconocimiento de la situación de dependencia y las características comunes del órgano y profesionales que procedan al reconocimiento serán previamente consensuados en el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia.
 6. Los servicios de valoración de la situación de dependencia, la prescripción de servicios y prestaciones y la gestión de las prestaciones económicas previstas en la presente ley, se efectuarán directamente por las Administraciones Públicas, no pudiendo ser objeto de delegación, contratación o concierto con entidades privadas.
 7. La tramitación de los expedientes guardará el orden de incoación en asuntos de homogénea naturaleza, salvo que, de oficio, se acuerde motivadamente lo contrario cuando la intersección de factores económicos, de accesibilidad, habitacionales, de condiciones de salud, aislamiento social, régimen penal penitenciario o violencia de género o sexual sitúen a la persona en una situación de especial vulnerabilidad. En estos casos, el expediente se tramitará de urgencia.
-Se modifica por el art. 2.27 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifica el apartado 3 por el art. 22.12 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 ## Ficha `sub_div_094` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:ba660b9e63f9 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:56fccbf22e1b · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 29. Programa Individual de Atención.
 1. En el marco del procedimiento de reconocimiento de la situación de dependencia y las prestaciones correspondientes, los servicios sociales competentes del sistema público de acuerdo con la persona en situación de dependencia y, a propuesta de esta, establecerán un Programa Individual de Atención en el que se determinarán las modalidades de cuidados y apoyos acordes a la voluntad, deseos y preferencias de la persona en situación de dependencia, entre los previstos para su grado. En el procedimiento participarán, en su caso, las personas que ejerzan medidas de apoyo para el ejercicio de la capacidad jurídica de las personas en situación de dependencia y, con el consentimiento de estas, las personas cuidadoras no profesionales.
@@ -3116,21 +3010,18 @@ b) De oficio, en la forma que determine y con la periodicidad que prevea la norm
 c) Con motivo del cambio de residencia a otra comunidad autónoma o a las Ciudades Autónomas de Ceuta y Melilla.
 4. Las prestaciones podrán ser modificadas o extinguidas, previa audiencia de la persona interesada, cuando se produzca una variación de cualquiera de los requisitos establecidos para su reconocimiento, o por incumplimiento de las obligaciones reguladas en la presente ley.
 En el supuesto de fallecimiento de la persona en situación de dependencia, la prestación económica para cuidados en el entorno familiar se abonará hasta el último día del mes en que se produce el deceso.
-Se modifica por el art. 2.28 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifica el apartado 1 por el art. 22.13 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 Artículo 30. Revisión del grado de dependencia.
 El grado de dependencia será revisable, a instancia de la persona interesada, de sus representantes o de oficio por las Administraciones públicas competentes, por alguna de las siguientes causas:
 a) Mejoría o empeoramiento de la situación de dependencia.
 b) Error de diagnóstico o en la aplicación del correspondiente baremo.
-Se modifica por el art. 2.29 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se modifica la rúbrica y el apartado 1 por el art. 22.14 del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 Artículo 31. Prestaciones de análoga naturaleza y finalidad.
 1. La percepción de una de las prestaciones económicas previstas en esta ley deducirá de su cuantía cualquier otra prestación de análoga naturaleza y finalidad establecida en los regímenes públicos de protección social. En particular, se deducirán el complemento de gran incapacidad regulado en el artículo 196.4 del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto legislativo 8/2015, de 30 de octubre, la asignación económica por hijo a cargo mayor de 18 años con un grado de discapacidad igual o superior al 75%, el de necesidad de otra persona de la pensión de incapacidad no contributiva, y el subsidio de ayuda a tercera persona previsto en la disposición transitoria única del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social.
 2. Lo dispuesto en el apartado anterior no será de aplicación a las personas que tengan reconocida la situación de Grado III+ de dependencia extrema.
-Se modifica por el art. 2.30 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_095` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:1b579dd6a11a · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:8cd6a76d8583 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 32. Financiación del Sistema por las Administraciones públicas.
 1. La financiación del Sistema será la suficiente para garantizar el cumplimiento de las obligaciones que correspondan a las Administraciones públicas competentes y se determinará anualmente en los correspondientes Presupuestos, asegurando en todo caso la financiación necesaria para garantizar el cumplimiento del apartado 2 de este artículo. Asimismo, cualquier cambio en el catálogo de prestaciones y servicios deberá ir acompañado de la correspondiente memoria económica, y su financiación será discutida y aprobada en el marco del Consejo de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia.
@@ -3138,15 +3029,13 @@ Artículo 32. Financiación del Sistema por las Administraciones públicas.
 3. En el marco de cooperación interadministrativa previsto en el artículo 10, los convenios que se suscriban entre la Administración General del Estado y cada una de las administraciones de las comunidades autónomas determinarán las obligaciones asumidas por cada una de las partes para la financiación de los servicios y prestaciones del Sistema. Dichos convenios, que podrán ser anuales o plurianuales, recogerán criterios de reparto teniendo en cuenta la población dependiente, la dispersión geográfica, la insularidad, los emigrantes retornados y otros factores, y podrán ser revisados por las partes.
 La aportación de la comunidad autónoma será, para cada año, al menos igual a la de la Administración General del Estado como consecuencia de lo previsto en este apartado y en el anterior.
 4. Los datos recogidos a través del Sistema de Información del Sistema para la Autonomía y Atención a la Dependencia servirán como base para el seguimiento, la evaluación y la financiación del sistema y tendrán exclusivamente funciones de cooperación técnica y de intercambio de información, sin que en ningún caso puedan interferir en el ejercicio de las competencias exclusivas de las comunidades autónomas.
-Se modifica por el art. 2.31 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as Se suspende para el año 2018 la aplicación del apartado 3, párrafo primero por la disposición adicional 104 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-105 Se suspende para el año 2017 la aplicación del apartado 3, párrafo primero por la disposición adicional 91 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387#da-92 Se suspende para el año 2016 la aplicación del apartado 3, párrafo primero por la disposición adicional 76 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende para el año 2015 la aplicación del apartado 3, párrafo primero por la disposición adicional 73 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende para el año 2014 la aplicación del apartado 3, párrafo primero por la disposición adicional 28 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se suspende para el año 2013 la aplicación del apartado 3, párrafo primero por la disposición adicional 84 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651#octogesimacuarta. Se suspende para el año 2012 la aplicación del apartado 3, párrafo primero por la disposición adicional 40 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 32 bis. Determinación de la capacidad económica.
 1. Las comunidades autónomas, en ejercicio de sus competencias en materia de asistencia o servicios sociales, desarrollarán en su ámbito territorial los criterios de determinación de la capacidad económica de las personas beneficiarias en atención a su renta y patrimonio. En la consideración del patrimonio se tendrán en cuenta la edad de la persona beneficiaria y el tipo de servicio que se presta, no computándose la vivienda habitual y fijando umbrales de renta, patrimonio y mínimos exentos específicos, adaptados a la carestía de la vida y a las circunstancias socioeconómicas de su población.
 2. El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia podrá consensuar criterios generales para la determinación de la capacidad económica.
-Se añade por el art. 2.32 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_096` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:92f62bf9864e · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:15fcfcd211b3 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 33. La participación de las personas beneficiarias en el coste de las prestaciones.
 1. Cuando proceda su participación en la financiación de las prestaciones de dependencia, las personas beneficiarias contribuirán conforme al tipo y coste del servicio y a su capacidad económica, que será exclusivamente personal.
@@ -3159,14 +3048,12 @@ d) Que la cuantía de la participación de la persona beneficiaria no implique u
 4. Para fijar la participación de la persona beneficiaria, se tendrá en cuenta la distinción entre servicios asistenciales y de manutención y hoteleros.
 5. Ninguna persona quedará fuera de la cobertura del Sistema por no disponer de recursos económicos.
 6. En cumplimiento de la obligación de transparencia las Administraciones competentes deberán hacer pública, con carácter anual, información detallada sobre la participación de las personas beneficiarias en el coste de cada uno de los servicios con el máximo nivel de desagregación posible, desde el respeto al secreto estadístico.
-Se modifica por el art. 2.33 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 34. Calidad en el Sistema para la Autonomía y Atención a la Dependencia.
 1. El Sistema para la Autonomía y Atención a la Dependencia garantizará la calidad de la atención de los centros y servicios evaluando los procesos de atención y, especialmente, el impacto que estos tienen en la satisfacción de los derechos, la calidad de vida y el bienestar de las personas en situación de dependencia y de las que prestan los cuidados y apoyos con el fin de garantizar su eficacia.
 2. Sin perjuicio de las competencias de cada una de las comunidades autónomas y de la Administración General del Estado, se establecerán, en el ámbito del Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia, criterios comunes de acreditación de calidad de centros y servicios del Sistema basados en el enfoque de derechos humanos, dentro del marco general de calidad de la Administración General del Estado.
 3. La acción inspectora de las Administraciones públicas estará alineada con el sistema de calidad y con un modelo de atención basado en derechos humanos, centrado en el proyecto de vida de cada persona y de base comunitaria. Se garantizará la publicación de los resultados de la actuación inspectora.
 4. Las comunidades autónomas establecerán sistemas de alerta y respuesta rápida ante posibles casos de mala praxis, falta de buen trato, discriminación, limitación o vulneración de derechos.
-Se modifica por el art. 2.34 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 35. Calidad en la prestación de los servicios.
 1. El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia elaborará un marco de referencia con criterios y estándares que faciliten la evaluación y análisis comparado de la calidad de los cuidados y apoyos en centros y servicios, desde la perspectiva de derechos humanos, atención personalizada y enfoque comunitario. La evaluación prestará especial atención al impacto de los cuidados en la satisfacción de derechos y la calidad de vida tanto de las personas atendidas como de quienes los prestan.
@@ -3174,16 +3061,14 @@ Se atenderá, de manera específica, a la evaluación del impacto de los cuidado
 2. Con objeto de garantizar la transparencia y la rendición de cuentas, las administraciones competentes, difundirán y publicarán información detallada respecto al resultado de las evaluaciones de cada entidad o empresa proveedora de servicios a partir de datos fiables y comparables.
 3. Sin perjuicio de las competencias de las comunidades autónomas y de la Administración General del Estado, el Consejo Territorial debatirá y hará público un plan de elaboración y publicación de buenas prácticas, recomendaciones y directrices.
 4. Los centros residenciales habrán de disponer de una guía de convivencia y funcionamiento que contendrá, entre otras cuestiones, la forma de organización y funcionamiento de la prestación del servicio; los derechos y obligaciones de las personas en situación de dependencia y la forma de participación de estas, siguiendo con lo estipulado en el marco de las competencias de las comunidades autónomas respecto a centros residenciales.
-Se modifica por el art. 2.35 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 ## Ficha `sub_div_097` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:6bc571fbd0c5 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:e178c5d0200f · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 35 bis. Garantía de calidad en el empleo.
 1. Dentro de los criterios y estándares comunes de acreditación de calidad recogidos en el artículo 34, el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia incluirá, de manera específica, los relativos a la calidad en el empleo de quienes prestan los servicios del Sistema, incluyendo lo referente a la suficiencia de profesionales en todos los servicios atendiendo al grado de dependencia, asegurando la atención integral y continuada, así como a la cualificación, competencias y formación y su actualización del personal de atención directa. Las Administraciones públicas promoverán la profesionalidad, potenciarán la formación y facilitarán la acreditación de las competencias profesionales.
 2. En el marco de lo previsto en el artículo 35.1, el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia, oído el Comité Consultivo del Sistema para la Autonomía y Atención a la Dependencia, acordará un conjunto de indicadores que permitan hacer seguimiento y evaluación de la calidad del empleo y de condiciones laborales tales como salario, jornadas, temporalidad u otras, desagregado, al menos, por sexo, edad, origen y titularidad del servicio.
 3. El Comité Consultivo del Sistema para la Autonomía y Atención a la Dependencia deberá ser informado de la evolución de los indicadores de calidad del empleo, sin perjuicio de lo dispuesto en el artículo 35.2.
-Se añade por el art. 2.36 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 36. Formación y cualificación de profesionales y cuidadores.
 1. Se atenderá a la formación básica y permanente de los profesionales y cuidadores que atiendan a las personas en situación de dependencia. Para ello, los poderes públicos determinarán las cualificaciones profesionales idóneas para el ejercicio de las funciones que se correspondan con el Catálogo de servicios regulado en el artícu­lo 15.
@@ -3194,13 +3079,11 @@ Artículo 37. Sistema de información del Sistema para la Autonomía y Atención
 1. El Ministerio de Trabajo y Asuntos Sociales, a través del organismo competente, establecerá un sistema de información del Sistema para la Autonomía y Atención a la Dependencia que garantice la disponibilidad de la información y la comunicación recíproca entre las Administraciones Públicas, así como la compatibilidad y articulación entre los distintos sistemas. Para ello, en el seno del Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia se acordarán los objetivos y contenidos de la información.
 2. El sistema contendrá información sobre el catálogo de servicios e incorporará, como datos esenciales, los relativos a población protegida, recursos humanos, infraestructuras de la red, servicios y prestaciones, titularidad de los servicios, tiempos y listas de espera, costes del sistema desagregados por administraciones y participación de las personas usuarias (incluyendo ratios relativos a su capacidad económica, renta y patrimonio), resultados obtenidos y calidad en la prestación de servicios.
 3. El sistema de información contemplará específicamente la realización de estadísticas, que contendrán datos desagregados, al menos, por sexo, edad, grado de dependencia, así como otras variables, para fines estatales en materia de dependencia, así como las de interés general supracomunitario y las que se deriven de compromisos con organizaciones supranacionales e internacionales. En todo caso deberá cumplirse lo previsto en las directivas europeas y en el ordenamiento jurídico nacional vigente en relación con la protección de datos de carácter personal, los datos abiertos y la reutilización de la información del sector público, y la transparencia, acceso a la información pública y buen gobierno.
-Se modifican los apartados 2 y 3 por el art. 2.37 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#as
 
 Artículo 38. Red de comunicaciones.
 1. El Ministerio de Trabajo y Asuntos Sociales, a través de la utilización preferente de las infraestructuras comunes de comunicaciones y servicios telemáticos de las Administraciones Públicas, pondrá a disposición del Sistema para la Autonomía y Atención a la Dependencia una red de comunicaciones que facilite y dé garantías de protección al intercambio de información entre sus integrantes.
 2. El uso y transmisión de la información en esta red estará sometido al cumplimiento de lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y a los requerimientos de certificación electrónica, firma electrónica y cifrado, de acuerdo con la legislación vigente.
 3. A través de dicha red de comunicaciones se intercambiará información sobre las infraestructuras del sistema, la situación, grado de dependencia y prestación reconocida a los beneficiarios, así como cualquier otra derivada de las necesidades de información en el Sistema para la Autonomía y Atención a la Dependencia.
-Se modifica el apartado 3 y se sustituye la referencia «Ley Orgánica 15/1999, de 13 de diciembre» por «Reglamento (UE) 2016/679 y Ley Orgánica 3/2018, de 5 de diciembre» por el art. 22.15 y la disposición adicional 3.b) del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364.
 
 Artículo 39. Acción administrativa contra el fraude.
 Las Administraciones Públicas velarán por la correcta aplicación de los fondos públicos destinados al Sistema para la Autonomía y Atención a la Dependencia, evitando la obtención o disfrute fraudulento de sus prestaciones y de otros beneficios o ayudas económicas que puedan recibir los sujetos que participen en el Sistema o sean beneficiarios del mismo. Igualmente establecerán medidas de control destinadas a detectar y perseguir tales situaciones.

@@ -1,12 +1,11 @@
-# La Seguridad Social: estructura y financiación. Problemas actuales y líneas de actuación. Régimen general y regímenes especiales. Acción protectora. Prestaciones.
+# La Seguridad Social: estructura y financiación. Problemas actuales y líneas de actuación. El régimen general y los regímenes especiales. La acción protectora de la Seguridad Social. Tipos y características de las prestaciones.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_04`
 - Publicado: sí · fichas: 14
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:ec167896e6df · fuente: - · ingesta: - -->
+<!-- hash:34aed4355274 · fuente: - · ingesta: - -->
 
-§ 22
 Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se 
 aprueba el texto refundido de la Ley General de la Seguridad Social. 
 [Inclusión parcial]
@@ -45,7 +44,6 @@ También estarán comprendidos en el campo de aplicación del sistema de la Segu
 Social, a efectos de las prestaciones no contributivas, los extranjeros que residan legalmente 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 894 –
 en territorio español, en los términos previstos en la Ley Orgánica 4/2000, de 11 de enero, 
 sobre derechos y libertades de los extranjeros en España y su integración social y, en su 
 caso, en los tratados, convenios, acuerdos o instrumentos internacionales aprobados, 
@@ -87,7 +85,7 @@ cualquiera que sea el régimen a que hayan de afectar, y tendrán en cuenta la e
 contenido alcanzado por la acción protectora de cada uno de ellos.
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:809454dd89f3 · fuente: - · ingesta: - -->
+<!-- hash:8051ea8c14a9 · fuente: - · ingesta: - -->
 
 Artículo 10.  Regímenes especiales.
 1. Se establecerán regímenes especiales en aquellas actividades profesionales en las 
@@ -101,9 +99,7 @@ c) Funcionarios públicos, civiles y militares.
 d) Estudiantes.
 e) Los demás grupos que determine el Ministerio de Empleo y Seguridad Social, por 
 considerar necesario el establecimiento para ellos de un régimen especial, de acuerdo con lo 
-previsto en el apartado 1.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 895 –
+previsto en el apartado 1. 
 3. Los regímenes especiales correspondientes a los grupos incluidos en las letras b) y c) 
 del apartado anterior se regirán por las leyes específicas que se dicten al efecto, debiendo 
 tenderse en su regulación a la homogeneidad con el Régimen General, en los términos que 
@@ -157,9 +153,7 @@ b) Personas con discapacidad física o sensorial, con un grado de discapacidad
 reconocido igual o superior al 33 por ciento e inferior al 65 por ciento, siempre que causen 
 alta por primera vez en el sistema de la Seguridad Social.
 c) Personas con discapacidad física o sensorial, con un grado de discapacidad 
-reconocido igual o superior al 65 por ciento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 896 –
+reconocido igual o superior al 65 por ciento. 
 
 Artículo 13.  Trabajadores con discapacidad.
 1. Los trabajadores con discapacidad empleados en los centros especiales de empleo 
@@ -170,7 +164,7 @@ trabajo y de Seguridad Social en atención a las peculiares características de 
 laboral.
 
 ## Ficha `sub_div_003` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:256ab97f4d7d · fuente: - · ingesta: - -->
+<!-- hash:183583699272 · fuente: - · ingesta: - -->
 
 Artículo 14.  Socios trabajadores y socios de trabajo de cooperativas.
 1. Los socios trabajadores de las cooperativas de trabajo asociado disfrutarán de los 
@@ -213,9 +207,7 @@ e) Cualesquiera otros ingresos, sin perjuicio de lo previsto en la disposición 
 décima.
 2. La acción protectora de la Seguridad Social, en su modalidad no contributiva y 
 universal, se financiará mediante aportaciones del Estado al Presupuesto de la Seguridad 
-Social, sin perjuicio de lo establecido en el artículo 10.3, primer inciso, en relación con la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 897 –
+Social, sin perjuicio de lo establecido en el artículo 10.3, primer inciso, en relación con la 
 letra c) del apartado 2 del mismo artículo, con excepción de las prestaciones y servicios de 
 asistencia sanitaria de la Seguridad Social y servicios sociales cuya gestión se halle 
 transferida a las comunidades autónomas, en cuyo caso, la financiación se efectuará de 
@@ -269,7 +261,7 @@ proporcional facultativo o mediante cualquier otro sistema de compensación de r
 a que alude el artículo 5.2.a).
 
 ## Ficha `sub_div_004` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:0edebe761d1d · fuente: - · ingesta: - -->
+<!-- hash:2170b7ee1a9e · fuente: - · ingesta: - -->
 
 Artículo 118.  Dotación del Fondo.
 1. Los excedentes de ingresos que financian las prestaciones de carácter contributivo y 
@@ -299,9 +291,7 @@ líquido recaudado en concepto de cotización finalista, referida en el artícul
 sistema de la Seguridad Social en cada ejercicio económico será el constituido por la 
 diferencia entre los ingresos y gastos derivados de los importes reconocidos netos por 
 operaciones no financieras, correspondientes a las entidades gestoras y servicios comunes 
-de la Seguridad Social, corregida con arreglo a criterios de máxima prudencia, en la forma NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 900 –
+de la Seguridad Social, corregida con arreglo a criterios de máxima prudencia, en la forma 
 que reglamentariamente se establezca, respetando los principios y normas de contabilidad 
 establecidos en el Plan General de Contabilidad Pública.
 3. La cotización finalista es la establecida en el artículo 127 bis.1.
@@ -357,12 +347,10 @@ Los valores en que se materialice el Fondo de Reserva serán títulos emitidos p
 personas jurídicas públicas.
 Reglamentariamente se determinarán los valores que han de constituir la cartera del 
 Fondo de Reserva, grados de liquidez de la misma, supuestos de enajenación de los activos 
-financieros que lo integran y demás actos de gestión financiera del Fondo de Reserva.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 901 –
+financieros que lo integran y demás actos de gestión financiera del Fondo de Reserva.
 
 ## Ficha `sub_div_005` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:59512f8412a9 · fuente: - · ingesta: - -->
+<!-- hash:d919c283b12e · fuente: - · ingesta: - -->
 
 Artículo 123.  Comité de Gestión del Fondo de Reserva de la Seguridad Social.
 1. Al Comité de Gestión del Fondo de Reserva de la Seguridad Social le corresponde el 
@@ -415,9 +403,7 @@ b) Un representante del Ministerio de Economía y Competitividad.
 c) Un representante del Ministerio de Hacienda y Administraciones Públicas.
 d) Cuatro representantes de las distintas organizaciones sindicales de mayor 
 implantación.
-e) Cuatro representantes de las organizaciones empresariales de mayor implantación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 902 –
+e) Cuatro representantes de las organizaciones empresariales de mayor implantación. 
 f) El Subdirector General de Ordenación de Pagos y Gestión del Fondo de Reserva de la 
 Tesorería General de la Seguridad Social actuará como secretario de la comisión, sin voz ni 
 voto.
@@ -435,13 +421,11 @@ General de la Seguridad Social, conforme a la situación patrimonial del Fondo e
 fecha, a cuyo efecto serán objeto de adecuación los créditos presupuestarios.
 
 ## Ficha `sub_div_006` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:5fb336a484de · fuente: - · ingesta: - -->
+<!-- hash:91862d5df7e0 · fuente: - · ingesta: - -->
 
 Artículo 111.  Inversiones.
 Las reservas de estabilización que no hayan de destinarse de modo inmediato al 
-cumplimiento de las obligaciones reglamentarias serán invertidas de forma que se coordinen NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 898 –
+cumplimiento de las obligaciones reglamentarias serán invertidas de forma que se coordinen 
 las finalidades de carácter social con la obtención del grado de liquidez, rentabilidad y 
 seguridad técnicamente preciso.
 Sección 3.ª Presupuesto, intervención y contabilidad de la Seguridad Social
@@ -495,9 +479,7 @@ comprendidas las entidades gestoras, servicios comunes, así como las mutuas
 colaboradoras con la Seguridad Social, de acuerdo con lo previsto en el artículo 98.2.
 Para la ejecución del plan de auditorías de la Seguridad Social se podrá recabar la 
 colaboración de empresas privadas, en caso de insuficiencia de los servicios de la 
-Intervención General de la Seguridad Social, que deberán ajustarse a las normas e NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 899 –
+Intervención General de la Seguridad Social, que deberán ajustarse a las normas e 
 instrucciones que determine el centro directivo mencionado, el cual podrá efectuar las 
 revisiones y controles de calidad que considere oportunos.
 2. Para recabar la colaboración de las empresas privadas, será necesaria la inclusión de 
@@ -525,7 +507,7 @@ prestaciones contributivas del sistema de la Seguridad Social en la forma y cond
 previstos en esta ley.
 
 ## Ficha `sub_div_007` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:82b758b472e7 · fuente: - · ingesta: - -->
+<!-- hash:d510d8fb6530 · fuente: - · ingesta: - -->
 
 Artículo 127.  Informe anual.
 
@@ -595,11 +577,7 @@ de Toledo. En caso de que se observase alguna desviación, dicha evaluación inc
 
 una propuesta de actuación para preservar el mantenimiento del poder adquisitivo de las
 
-pensiones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 903 –
+pensiones. 
 
 Disposición adicional cuadragésima.  Pensión de viudedad de parejas de hecho en
 
@@ -705,16 +683,12 @@ derivadas de dos o más Mecanismos RED de Flexibilidad y Estabilización del Emp
 
 desarrollará reglamentariamente, mediante orden de la persona titular del Ministerio de
 
-Trabajo y Economía Social, de conformidad con las siguientes reglas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 904 –
+Trabajo y Economía Social, de conformidad con las siguientes reglas: 
 
 a) La empresa deberá formular la solicitud, en representación de las personas
 
 ## Ficha `sub_div_008` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:095b22f7d2bd · fuente: - · ingesta: - -->
+<!-- hash:b04efa399839 · fuente: - · ingesta: - -->
 
 A través de dicho procedimiento las empresas deberán poder comunicar esta
 
@@ -748,11 +722,7 @@ la correspondiente Ley de Presupuestos Generales del Estado, siendo la cuota por
 
 contingencias comunes a cargo del empresario y del trabajador, y la cuota por contingencias
 
-profesionales a cargo exclusivo del empresario. Igualmente, ingresará las cuotas únicas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 906 –
+profesionales a cargo exclusivo del empresario. Igualmente, ingresará las cuotas únicas 
 
 correspondientes al Fondo de Garantía Salarial, que serán a su exclusivo cargo, así como
 
@@ -860,11 +830,7 @@ de aplicación el Mecanismo RED de Flexibilidad y Estabilización del Empleo en 
 
 modalidad sectorial, a los que se refiere al artículo 47.bis.1.b) del texto refundido de la Ley
 
-del Estatuto de los Trabajadores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 907 –
+del Estatuto de los Trabajadores. 
 
 Las exenciones previstas en letras a), d) y e) de este apartado resultarán de aplicación
 
@@ -895,7 +861,7 @@ trabajadores reactivados, tras los períodos de suspensión del contrato o de re
 jornada, en el caso de los expedientes de regulación temporal de empleo a los que se refiere
 
 ## Ficha `sub_div_009` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:99351d4c3d57 · fuente: - · ingesta: - -->
+<!-- hash:7b560dc5c8cf · fuente: - · ingesta: - -->
 
 el artículo 47 bis.1.a) de la Ley del Estatuto de los Trabajadores.
 
@@ -981,11 +947,7 @@ ESS/484/2013, de 26 de marzo.
 
 Empleo Estatal la relación de personas trabajadoras por las que las empresas se han
 
-aplicado las exenciones, conforme a lo establecido en las letras a), d) y e) del apartado 1.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 908 –
+aplicado las exenciones, conforme a lo establecido en las letras a), d) y e) del apartado 1. 
 
 El Servicio Público de Empleo Estatal, por su parte, verificará la realización de las
 
@@ -1101,15 +1063,11 @@ personas.
 – 912 –
 
 ## Ficha `sub_div_011` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:d8f39c2c9741 · fuente: - · ingesta: - -->
+<!-- hash:4e08341a354f · fuente: - · ingesta: - -->
 
 2 0,79 1,08 1,36 1,65 1,94 2,23 2,52 2,80 3,09 3,38
 
-1 0,78 1,05 1,33 1,60 1,88 2,16 2,43 2,71 2,98 3,26NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 910 –
+1 0,78 1,05 1,33 1,60 1,88 2,16 2,43 2,71 2,98 3,26 
 
 Período cotizado igual o superior a treinta y ocho años y seis meses e inferior a cuarenta y
 
@@ -1198,7 +1156,7 @@ Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
 12 2,30 2,60 2,90 3,20 3,50 3,80 4,10 4,40 4,70 5,00
 
 ## Ficha `sub_div_012` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:a5d69066979e · fuente: - · ingesta: - -->
+<!-- hash:0880aa1af475 · fuente: - · ingesta: - -->
 
 11 2,27 2,54 2,81 3,08 3,36 3,63 3,90 4,17 4,44 4,71
 
@@ -1232,11 +1190,7 @@ Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
 
 22 4,70 5,40 6,10 6,80 7,50 8,20 8,90 9,60 10,30 11,00
 
-21 4,15 4,80 5,45 6,10 6,75 7,40 8,05 8,70 9,35 10,00NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 911 –
+21 4,15 4,80 5,45 6,10 6,75 7,40 8,05 8,70 9,35 10,00 
 
 Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
 
@@ -1301,7 +1255,7 @@ meses, en alguno de los regímenes del sistema de la Seguridad Social.
 b) Que la extinción se produzca después de esa fecha como consecuencia de decisiones
 
 ## Ficha `sub_div_013` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:a76b4b4d5c4b · fuente: - · ingesta: - -->
+<!-- hash:ca4bb377f2ca · fuente: - · ingesta: - -->
 
 establecidas en relación a las exenciones en las cotizaciones de la Seguridad Social.
 
@@ -1323,11 +1277,7 @@ indebida existencia de actividad laboral durante los períodos comunicados por l
 
 suspensión de la relación laboral o reducción de la jornada de trabajo, en los que se hayan
 
-aplicado exenciones en la cotización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 909 –
+aplicado exenciones en la cotización. 
 
 2. Sin perjuicio de las competencias que tiene atribuidas la Inspección de Trabajo y
 
@@ -1434,7 +1384,7 @@ Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
 3 0,80 1,10 1,41 1,71 2,01 2,31 2,61 2,92 3,22 3,52
 
 ## Ficha `sub_div_014` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:2117ded185ae · fuente: - · ingesta: - -->
+<!-- hash:b07f9ec6b4c1 · fuente: - · ingesta: - -->
 
 ón al Régimen de Clases Pasivas 
 del Estado, en función de los años cotizados a los demás regímenes de la Seguridad Social.
@@ -1483,9 +1433,7 @@ constitucionales de igualdad, mérito y capacidad, en la forma que determinen lo
 Parlamentos autonómicos, debiendo respetarse, en todo caso, lo establecido en la normativa 
 básica del Estado.
 2. Los procedimientos de ingreso a que hace referencia esta disposición sólo serán de 
-aplicación en el plazo de tres años.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1013 –
+aplicación en el plazo de tres años. 
 Disposición transitoria sexta.  Duración del mandato de los órganos de gobierno.
 1. La duración del mandato del director y demás miembros del equipo directivo de los 
 centros públicos nombrados con anterioridad a la entrada en vigor de la presente Ley será la 
@@ -1501,16 +1449,9 @@ Los profesores que estando acreditados para el ejercicio de la dirección de los
 docentes públicos no hubieran ejercido, o la hayan ejercido por un periodo inferior al 
 señalado en el artículo 136.1 de esta Ley, estarán exentos de la parte de la formación inicial 
 que determinen las Comunidades Autónomas.
-Disposición transitoria octava.  Formación pedagógica y didáctica.
-Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación 
-Pedagógica que a la entrada en vigor de esta Ley hubieran organizado las universidades al 
-amparo de lo establecido en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación 
-General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones 
-que el Gobierno pueda establecer serán equivalentes a la formación establecida en el artícu‐
-lo 100.2 de esta Ley, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la 
-exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y 
-quienes estén en posesión de licenciatura o titulación equivalente que incluya formación 
-pedagógica y didáctica.
+Disposición transitoria octava. Formación pedagógica y didáctica.
+Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica que a la entrada en vigor de esta Ley hubieran organizado las universidades al amparo de lo establecido en la Ley Orgá­nica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones que el Gobierno pueda establecer serán equivalentes a la formación establecida en el artícu­lo 100.2 de esta Ley, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y quienes estén en posesión de licenciatura o titulación equivalente que incluya formación pedagógica y didáctica.
+
 Disposición transitoria novena.  Adaptación de los centros.
 Los centros que atiendan a niños menores de tres años y que a la entrada en vigor de 
 esta Ley no estén autorizados como centros de educación infantil, o lo estén como centros 

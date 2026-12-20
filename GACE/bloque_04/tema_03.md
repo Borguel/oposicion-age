@@ -1,10 +1,10 @@
-# El acto administrativo: concepto, clases y elementos. Eficacia y validez. Motivación y notificación.
+# El acto administrativo: concepto, clases y elementos. Eficacia y validez de los actos administrativos. Su motivación y notificación.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_03`
 - Publicado: sí · fichas: 13
 
 ## Ficha `sub_div_001` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:f21c72f5dd2b · fuente: - · ingesta: - -->
+<!-- hash:c2030fcad84c · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de la Ley.
 1. La presente Ley tiene por objeto regular los requisitos de validez y eficacia de los 
@@ -40,9 +40,7 @@ Administración Local, así como los organismos públicos y entidades de derecho
 previstos en la letra a) del apartado 2 anterior.
 4. Las Corporaciones de Derecho Público se regirán por su normativa específica en el 
 ejercicio de las funciones públicas que les hayan sido atribuidas por Ley o delegadas por una 
-Administración Pública, y supletoriamente por la presente Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1585 –
+Administración Pública, y supletoriamente por la presente Ley. 
 TÍTULO I
 De los interesados en el procedimiento
 CAPÍTULO I
@@ -77,7 +75,7 @@ reconozca.
 derecho-habiente sucederá en tal condición cualquiera que sea el estado del procedimiento.
 
 ## Ficha `sub_div_002` — Constitución Española. [Inclusión parcial]
-<!-- hash:7d371d7eb45e · fuente: - · ingesta: - -->
+<!-- hash:84b682d28adf · fuente: - · ingesta: - -->
 
 Artículo 103.  
 1. La Administración Pública sirve con objetividad los intereses generales y actúa de 
@@ -112,21 +110,17 @@ Artículo 106.
 1. Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación 
 administrativa, así como el sometimiento de ésta a los fines que la justifican.
 2. Los particulares, en los términos establecidos por la ley, tendrán derecho a ser 
-indemnizados por toda lesión que sufran en cualquiera de sus bienes y derechos, salvo en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 39  Constitución Española [parcial]
-– 1576 –
+indemnizados por toda lesión que sufran en cualquiera de sus bienes y derechos, salvo en 
 los casos de fuerza mayor, siempre que la lesión sea consecuencia del funcionamiento de 
 los servicios públicos.
 
 Artículo 107.  
 El Consejo de Estado es el supremo órgano consultivo del Gobierno. Una ley orgánica 
 regulará su composición y competencia.
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 39  Constitución Española [parcial]
-– 1577 –
+[ . . . ]
 
 ## Ficha `sub_div_003` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:135f87da0082 · fuente: - · ingesta: - -->
+<!-- hash:adba835b332e · fuente: - · ingesta: - -->
 
 Artículo 27.  Validez y eficacia de las copias realizadas por las Administraciones Públicas.
 1. Cada Administración Pública determinará los órganos que tengan atribuidas las 
@@ -178,9 +172,7 @@ auténticas de los documentos públicos administrativos que hayan sido válidame
 por las Administraciones Públicas. La solicitud se dirigirá al órgano que emitió el documento 
 original, debiendo expedirse, salvo las excepciones derivadas de la aplicación de la 
 Ley 19/2013, de 9 de diciembre, en el plazo de quince días a contar desde la recepción de la 
-solicitud en el registro electrónico de la Administración u Organismo competente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1598 –
+solicitud en el registro electrónico de la Administración u Organismo competente. 
 Asimismo, las Administraciones Públicas estarán obligadas a expedir copias auténticas 
 electrónicas de cualquier documento en papel que presenten los interesados y que se vaya a 
 incorporar a un expediente administrativo.
@@ -190,7 +182,7 @@ quedar expresamente así indicado en el documento de la copia.
 judiciales, así como de los diarios oficiales, se regirá por su legislación específica.
 
 ## Ficha `sub_div_004` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:5465b904320d · fuente: - · ingesta: - -->
+<!-- hash:ffa0bfafe172 · fuente: - · ingesta: - -->
 
 Artículo 41.  Condiciones generales para la práctica de las notificaciones.
 1. Las notificaciones se practicarán preferentemente por medios electrónicos y, en todo 
@@ -235,9 +227,7 @@ la fecha, la identidad y el contenido del acto notificado.
 Administraciones Públicas podrán recabar, mediante consulta a las bases de datos del 
 Instituto Nacional de Estadística, los datos sobre el domicilio del interesado recogidos en el 
 Padrón Municipal, remitidos por las Entidades Locales en aplicación de lo previsto en la 
-Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1604 –
+Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local. 
 5. Cuando el interesado o su representante rechace la notificación de una actuación 
 administrativa, se hará constar en el expediente, especificándose las circunstancias del 
 intento de notificación y el medio, dando por efectuado el trámite y siguiéndose el 
@@ -271,7 +261,7 @@ le ofrecerá la posibilidad de que el resto de notificaciones se puedan realizar
 medios electrónicos.
 
 ## Ficha `sub_div_005` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:e8e77d849e2a · fuente: - · ingesta: - -->
+<!-- hash:bdbdf6af475e · fuente: - · ingesta: - -->
 
 Artículo 43.  Práctica de las notificaciones a través de medios electrónicos.
 1. Las notificaciones por medios electrónicos se practicarán mediante comparecencia en 
@@ -296,9 +286,7 @@ General electrónico de la Administración, que funcionará como un portal de ac
 Artículo 44.  Notificación infructuosa.
 Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la 
 notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por 
-medio de un anuncio publicado en el «Boletín Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1605 –
+medio de un anuncio publicado en el «Boletín Oficial del Estado». 
 Asimismo, previamente y con carácter facultativo, las Administraciones podrán publicar 
 un anuncio en el boletín oficial de la Comunidad Autónoma o de la Provincia, en el tablón de 
 edictos del Ayuntamiento del último domicilio del interesado o del Consulado o Sección 
@@ -351,9 +339,7 @@ Artículo 47.  Nulidad de pleno derecho.
 siguientes:
 a) Los que lesionen los derechos y libertades susceptibles de amparo constitucional.
 b) Los dictados por órgano manifiestamente incompetente por razón de la materia o del 
-territorio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1606 –
+territorio. 
 c) Los que tengan un contenido imposible.
 d) Los que sean constitutivos de infracción penal o se dicten como consecuencia de 
 ésta.
@@ -370,7 +356,7 @@ regulen materias reservadas a la Ley, y las que establezcan la retroactividad de
 disposiciones sancionadoras no favorables o restrictivas de derechos individuales.
 
 ## Ficha `sub_div_006` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:644526314fe9 · fuente: - · ingesta: - -->
+<!-- hash:35b721bd788d · fuente: - · ingesta: - -->
 
 Artículo 39.  Efectos.
 1. Los actos de las Administraciones Públicas sujetos al Derecho Administrativo se 
@@ -406,9 +392,7 @@ procedan, en su caso, en vía administrativa y judicial, el órgano ante el que 
 presentarse y el plazo para interponerlos, sin perjuicio de que los interesados puedan 
 ejercitar, en su caso, cualquier otro que estimen procedente.
 3. Las notificaciones que, conteniendo el texto íntegro del acto, omitiesen alguno de los 
-demás requisitos previstos en el apartado anterior, surtirán efecto a partir de la fecha en que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1603 –
+demás requisitos previstos en el apartado anterior, surtirán efecto a partir de la fecha en que 
 el interesado realice actuaciones que supongan el conocimiento del contenido y alcance de 
 la resolución o acto objeto de la notificación, o interponga cualquier recurso que proceda.
 4. Sin perjuicio de lo establecido en el apartado anterior, y a los solos efectos de 
@@ -420,7 +404,7 @@ para la protección de los datos personales que consten en las resoluciones y ac
 administrativos, cuando éstos tengan por destinatarios a más de un interesado.
 
 ## Ficha `sub_div_007` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:96167099a07a · fuente: - · ingesta: - -->
+<!-- hash:89611f70174d · fuente: - · ingesta: - -->
 
 Artículo 48.  Anulabilidad.
 1. Son anulables los actos de la Administración que incurran en cualquier infracción del 
@@ -457,9 +441,7 @@ artículo 39.3 para la retroactividad de los actos administrativos.
 podrá realizarse por el órgano competente cuando sea superior jerárquico del que dictó el 
 acto viciado.
 4. Si el vicio consistiese en la falta de alguna autorización, podrá ser convalidado el acto 
-mediante el otorgamiento de la misma por el órgano competente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1607 –
+mediante el otorgamiento de la misma por el órgano competente. 
 TÍTULO IV
 De las disposiciones sobre el procedimiento administrativo común
 CAPÍTULO I
@@ -509,9 +491,7 @@ puedan constituir y de las sanciones que, en su caso, se les pudieran imponer, a
 la identidad del instructor, de la autoridad competente para imponer la sanción y de la norma 
 que atribuya tal competencia.
 b) A la presunción de no existencia de responsabilidad administrativa mientras no se 
-demuestre lo contrario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1608 –
+demuestre lo contrario. 
 CAPÍTULO II
 Iniciación del procedimiento
 Sección 1.ª Disposiciones generales
@@ -520,7 +500,7 @@ Artículo 54.  Clases de iniciación.
 Los procedimientos podrán iniciarse de oficio o a solicitud del interesado.
 
 ## Ficha `sub_div_008` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:bc10d312ab08 · fuente: - · ingesta: - -->
+<!-- hash:79b7cda97ff7 · fuente: - · ingesta: - -->
 
 Artículo 20.  Requisitos para constituir órganos colegiados.
 1. Son órganos colegiados aquellos que se creen formalmente y estén integrados por 
@@ -539,9 +519,7 @@ d) Las funciones de decisión, propuesta, informe, seguimiento o control, así c
 cualquier otra que se le atribuya.
 e) La dotación de los créditos necesarios, en su caso, para su funcionamiento.
 3. El régimen jurídico de los órganos colegiados a que se refiere el apartado 1 de este 
-artículo se ajustará a las normas contenidas en el artículo 19, sin perjuicio de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2071 –
+artículo se ajustará a las normas contenidas en el artículo 19, sin perjuicio de las 
 peculiaridades organizativas contenidas en la presente Ley o en su norma o convenio de 
 creación.
 
@@ -594,9 +572,7 @@ en el procedimiento y lo comunicarán a su superior inmediato, quien resolverá 
 2. Son motivos de abstención los siguientes:
 a) Tener interés personal en el asunto de que se trate o en otro en cuya resolución 
 pudiera influir la de aquél; ser administrador de sociedad o entidad interesada, o tener 
-cuestión litigiosa pendiente con algún interesado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2072 –
+cuestión litigiosa pendiente con algún interesado. 
 b) Tener un vínculo matrimonial o situación de hecho asimilable y el parentesco de 
 consanguinidad dentro del cuarto grado o de afinidad dentro del segundo, con cualquiera de 
 los interesados, con los administradores de entidades o sociedades interesadas y también 
@@ -619,13 +595,11 @@ invalidez de los actos en que hayan intervenido.
 lugar a la responsabilidad que proceda.
 
 ## Ficha `sub_div_009` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:6373b2cc0b3c · fuente: - · ingesta: - -->
+<!-- hash:83a81690bfe4 · fuente: - · ingesta: - -->
 
 Artículo 6.  Instrucciones y órdenes de servicio.
 1. Los órganos administrativos podrán dirigir las actividades de sus órganos 
-jerárquicamente dependientes mediante instrucciones y órdenes de servicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2064 –
+jerárquicamente dependientes mediante instrucciones y órdenes de servicio. 
 Cuando una disposición específica así lo establezca, o se estime conveniente por razón 
 de los destinatarios o de los efectos que puedan producirse, las instrucciones y órdenes de 
 servicio se publicarán en el boletín oficial que corresponda, sin perjuicio de su difusión de 
@@ -679,9 +653,7 @@ Asimismo, los órganos de la Administración General del Estado podrán delegar 
 ejercicio de sus competencias propias en sus Organismos públicos y Entidades vinculados o 
 dependientes, cuando resulte conveniente para alcanzar los fines que tengan asignados y 
 mejorar la eficacia de su gestión. La delegación deberá ser previamente aprobada por los 
-órganos de los que dependan el órgano delegante y el órgano delegado, o aceptada por este NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2065 –
+órganos de los que dependan el órgano delegante y el órgano delegado, o aceptada por este 
 último cuando sea el órgano máximo de dirección del Organismo público o Entidad vinculado 
 o dependiente.
 2. En ningún caso podrán ser objeto de delegación las competencias relativas a:
@@ -713,7 +685,7 @@ para cuyo ejercicio se requiera un quórum o mayoría especial, deberá adoptars
 observando, en todo caso, dicho quórum o mayoría.
 
 ## Ficha `sub_div_010` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:7fd5523bf265 · fuente: - · ingesta: - -->
+<!-- hash:4a13b570ad42 · fuente: - · ingesta: - -->
 
 Artículo 17.  Convocatorias y sesiones.
 1. Todos los órganos colegiados se podrán constituir, convocar, celebrar sus sesiones, 
@@ -722,9 +694,7 @@ reglamento interno recoja expresa y excepcionalmente lo contrario.
 En las sesiones que celebren los órganos colegiados a distancia, sus miembros podrán 
 encontrarse en distintos lugares siempre y cuando se asegure por medios electrónicos, 
 considerándose también tales los telefónicos, y audiovisuales, la identidad de los miembros 
-o personas que los suplan, el contenido de sus manifestaciones, el momento en que éstas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2068 –
+o personas que los suplan, el contenido de sus manifestaciones, el momento en que éstas 
 se producen, así como la interactividad e intercomunicación entre ellos en tiempo real y la 
 disponibilidad de los medios durante la sesión. Entre otros, se considerarán incluidos entre 
 los medios electrónicos válidos, el correo electrónico, las audioconferencias y las 
@@ -781,9 +751,7 @@ los puntos principales de las deliberaciones.
 siguiente. El Secretario elaborará el acta con el visto bueno del Presidente y lo remitirá a 
 través de medios electrónicos, a los miembros del órgano colegiado, quienes podrán 
 manifestar por los mismos medios su conformidad o reparos al texto, a efectos de su 
-aprobación, considerándose, en caso afirmativo, aprobada en la misma reunión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2069 –
+aprobación, considerándose, en caso afirmativo, aprobada en la misma reunión. 
 Cuando se hubiese optado por la grabación de las sesiones celebradas o por la 
 utilización de documentos en soporte electrónico, deberán conservarse de forma que se 
 garantice la integridad y autenticidad de los ficheros electrónicos correspondientes y el 
@@ -791,7 +759,7 @@ acceso a los mismos por parte de los miembros del órgano colegiado.
 Subsección 2.ª De los órganos colegiados en la Administración General del Estado
 
 ## Ficha `sub_div_011` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:47a3a27a05e1 · fuente: - · ingesta: - -->
+<!-- hash:3fe24dac2c64 · fuente: - · ingesta: - -->
 
 Artículo 29.  Principio de proporcionalidad.
 1. Las sanciones administrativas, sean o no de naturaleza pecuniaria, en ningún caso 
@@ -800,9 +768,7 @@ podrán implicar, directa o subsidiariamente, privación de libertad.
 infracciones tipificadas no resulte más beneficioso para el infractor que el cumplimiento de 
 las normas infringidas.
 3. En la determinación normativa del régimen sancionador, así como en la imposición de 
-sanciones por las Administraciones Públicas se deberá observar la debida idoneidad y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2074 –
+sanciones por las Administraciones Públicas se deberá observar la debida idoneidad y 
 necesidad de la sanción a imponer y su adecuación a la gravedad del hecho constitutivo de 
 la infracción. La graduación de la sanción considerará especialmente los siguientes criterios:
 a) El grado de culpabilidad o la existencia de intencionalidad.
@@ -850,22 +816,18 @@ los casos en que se aprecie identidad del sujeto, hecho y fundamento.
 2. Cuando un órgano de la Unión Europea hubiera impuesto una sanción por los mismos 
 hechos, y siempre que no concurra la identidad de sujeto y fundamento, el órgano 
 competente para resolver deberá tenerla en cuenta a efectos de graduar la que, en su caso, 
-deba imponer, pudiendo minorarla, sin perjuicio de declarar la comisión de la infracción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2075 –
+deba imponer, pudiendo minorarla, sin perjuicio de declarar la comisión de la infracción. 
 CAPÍTULO IV
 De la responsabilidad patrimonial de las Administraciones Públicas
 Sección 1.ª Responsabilidad patrimonial de las Administraciones Públicas
 
 ## Ficha `sub_div_012` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:6eec61a26b3b · fuente: - · ingesta: - -->
+<!-- hash:971ef5aafe6e · fuente: - · ingesta: - -->
 
 Artículo 59.  Creación, modificación y supresión de órganos y unidades administrativas.
 1. Las Subsecretarías, las Secretarías Generales, las Secretarías Generales Técnicas, 
 las Direcciones Generales, las Subdirecciones Generales, y órganos similares a los 
-anteriores se crean, modifican y suprimen por Real Decreto del Consejo de Ministros, a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2087 –
+anteriores se crean, modifican y suprimen por Real Decreto del Consejo de Ministros, a 
 iniciativa del Ministro interesado y a propuesta del Ministro de Hacienda y Administraciones 
 Públicas.
 2. Los órganos de nivel inferior a Subdirección General se crean, modifican y suprimen 
@@ -921,9 +883,7 @@ l) Administrar los créditos para gastos de los presupuestos del Ministerio, apr
 comprometer los gastos que no sean de la competencia del Consejo de Ministros, aprobar 
 las modificaciones presupuestarias que sean de su competencia, reconocer las obligaciones 
 económicas y proponer su pago en el marco del plan de disposición de fondos del Tesoro 
-Público, así como fijar los límites por debajo de los cuales estas competencias NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2088 –
+Público, así como fijar los límites por debajo de los cuales estas competencias 
 corresponderán, en su ámbito respectivo, a los Secretarios de Estado y Subsecretario del 
 departamento. Corresponderá al Ministro elevar al Consejo de Ministros, para su aprobación, 
 las modificaciones presupuestarias que sean de la competencia de éste.
@@ -949,7 +909,7 @@ t) Ejercer cuantas otras competencias les atribuyan las leyes, las normas de
 organización y funcionamiento del Gobierno y cualesquiera otras disposiciones.
 
 ## Ficha `sub_div_013` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:a9e580ac27cb · fuente: - · ingesta: - -->
+<!-- hash:fefa714d6da7 · fuente: - · ingesta: - -->
 
 Artículo 65.  Los Secretarios generales técnicos.
 1. Los Secretarios generales técnicos, bajo la inmediata dependencia del Subsecretario, 
@@ -965,9 +925,7 @@ Los nombramientos habrán de efectuarse entre funcionarios de carrera del Estado
 las Comunidades Autónomas o de las Entidades locales, pertenecientes al Subgrupo A1, a 
 que se refiere el artículo 76 de la Ley 7/2007, de 12 de abril. En todo caso, habrán de reunir 
 los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del 
-ejercicio de alto cargo de la Administración General del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2091 –
+ejercicio de alto cargo de la Administración General del Estado. 
 
 Artículo 66.  Los Directores generales.
 1. Los Directores generales son los titulares de los órganos directivos encargados de la 
@@ -1022,9 +980,7 @@ jurídica, gestión financiera, gestión de medios materiales y servicios auxili
 control e inspección de servicios, estadística para fines estatales y publicaciones.
 2. Los servicios comunes funcionan en cada Departamento de acuerdo con las 
 disposiciones y directrices adoptadas por los Ministerios con competencia sobre dichas 
-funciones comunes en la Administración General del Estado. Todo ello, sin perjuicio de que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2092 –
+funciones comunes en la Administración General del Estado. Todo ello, sin perjuicio de que 
 determinados órganos con competencia sobre algunos servicios comunes sigan 
 dependiendo funcional o jerárquicamente de alguno de los referidos Ministerios.
 3. Mediante Real Decreto podrá preverse la gestión compartida de algunos de los 

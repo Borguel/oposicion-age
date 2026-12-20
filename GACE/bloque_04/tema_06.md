@@ -76,7 +76,7 @@ Subvenciones
 La Ley 38/2003, de 17 de noviembre, General de Subvenciones, regula la disposición dineraria realizada por una Administración pública a favor de personas públicas o privadas, sin contraprestación directa de los beneficiarios, sujeta al cumplimiento de un objetivo, la ejecución de un proyecto, la realización de una actividad, la adopción de un comportamiento singular o la concurrencia de una situación, que debe cumplir con una finalidad de utilidad pública o interés social. Sus principios de gestión son la publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación; la eficacia en el cumplimiento de los objetivos y la eficiencia en la asignación de recursos. En el texto oficial de la ley, incluido en este tema, se detallan los procedimientos de concesión (concurrencia competitiva y concesión directa), la justificación, el reintegro y el régimen de infracciones y sanciones.
 
 ## Ficha `sub_div_005` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:d6c0a3f7b8ab · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:c80ff83a4316 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 1. Objeto.
 Esta ley tiene por objeto la regulación del régimen jurídico general de las subvenciones otorgadas por las Administraciones públicas.
@@ -99,10 +99,9 @@ g) Los beneficios fiscales y beneficios en la cotización a la Seguridad Social.
 h) El crédito oficial, salvo en los supuestos en que la Administración pública subvencione al prestatario la totalidad o parte de los intereses u otras contraprestaciones de la operación de crédito.
 i) Las ayudas económicas a las víctimas de violencia de género concedidas según lo establecido en el artículo 27 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, a las víctimas de violencias sexuales concedidas según lo establecido en el artículo 41 de la Ley Orgánica de garantía integral de la libertad sexual y en la Ley 35/1995, de 11 de diciembre, de ayudas y asistencia a las víctimas de delitos violentos y contra la libertad sexual.
 j) Las ayudas económicas de emergencia o urgencia social gestionadas por las administraciones competentes a través de los servicios sociales, destinadas a cubrir necesidades básicas de la ciudadanía.
-Se añade la letra j) al apartado 4 por la disposición final 7 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#df-7 Se modifica el apartado 4.i) por la disposición final 8 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-8 Se añade la letra i) al apartado 4, con efectos de 7 de octubre de 2022, por la disposición final 8 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-8 Se modifica el apartado 2, con efectos de 1 de enero de 2007, por la disposición final 8 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865.
 
 ## Ficha `sub_div_006` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:ec2a227bb342 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:ef21989e1fb7 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 3. Ámbito de aplicación subjetivo.
 Las subvenciones otorgadas por las Administraciones públicas se ajustarán a las prescripciones de esta ley.
@@ -116,7 +115,6 @@ Serán de aplicación los principios de gestión contenidos en esta ley y los de
 4. Será igualmente aplicable esta ley a las siguientes subvenciones:
 a) Las establecidas en materias cuya regulación plena o básica corresponda al Estado y cuya gestión sea competencia total o parcial de otras Administraciones públicas.
 b) Aquellas en cuya tramitación intervengan órganos de la Administración General del Estado o de las entidades de derecho público vinculadas o dependientes de aquélla, conjuntamente con otras Administraciones, en cuanto a las fases del procedimiento que corresponda gestionar a dichos órganos.
-Se declara la constitucionalidad del apartado 4.a), siempre que se interprete en los términos establecidos en el fundamento jurídico 9 A), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206 y en los términos del fundamento jurídico 4.a), por Sentencia del TC 135/2013, de 6 de junio. Ref. BOE-A-2013-7211
 
 Artículo 4. Exclusiones del ámbito de aplicación de la ley.
 Quedan excluidos del ámbito de aplicación de esta ley:
@@ -134,7 +132,7 @@ Artículo 6. Régimen jurídico de las subvenciones financiadas con cargo a fond
 2. Los procedimientos de concesión y de control de las subvenciones regulados en esta ley tendrán carácter supletorio respecto de las normas de aplicación directa a las subvenciones financiadas con cargo a fondos de la Unión Europea.
 
 ## Ficha `sub_div_007` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:a7531aa78b3e · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:b3bd642e8b06 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 7. Responsabilidad financiera derivada de la gestión de fondos procedentes de la Unión Europea.
 1. Las Administraciones públicas o sus órganos o entidades gestoras que, de acuerdo con sus respectivas competencias, realicen actuaciones de gestión y control de las ayudas financiadas por cuenta de Fondos procedentes de la Unión Europea, asumirán las responsabilidades que se deriven de dichas actuaciones, incluidas las que sobrevengan por decisiones de los órganos de la Unión Europea, y especialmente en lo relativo al proceso de liquidación de cuentas y a la aplicación de la disciplina presupuestaria por parte de la Comisión Europea, de acuerdo con los siguientes regímenes:
@@ -143,7 +141,6 @@ b) En los casos distintos de los previstos en la letra a) anterior, la determina
 Los órganos de la Administración General del Estado y las entidades dependientes o vinculadas a la misma que sean competentes para la coordinación de cada uno de los fondos o instrumentos europeos, o en su defecto, para proponer o coordinar los pagos de las ayudas de cada fondo o instrumento, previa audiencia de las entidades afectadas mencionadas en el apartado anterior, resolverán acerca de la determinación de las referidas responsabilidades financieras. De dichas resoluciones se dará traslado al órgano o entidad competente para la gestión del fondo en cada caso para hacerlas efectivas.
 En defecto de pago voluntario, las compensaciones o retenciones que deban realizarse como consecuencia de las actuaciones señaladas en el apartado anterior se llevarán a cabo mediante la deducción de sus importes en los futuros libramientos que se realicen por cuenta de los citados fondos e instrumentos financieros de la Unión Europea, de acuerdo con la respectiva naturaleza de cada uno de ellos y, en su defecto, con las cantidades que deba satisfacer el Estado a la Administración o entidad responsable por cualquier concepto, presupuestario o no presupuestario, siempre que no se trate de recursos del sistema de financiación, de acuerdo con lo previsto en la normativa aplicable.
 2. La derivación de responsabilidad a sujetos distintos de los previstos en el apartado anterior se hará conforme a lo establecido en la letra b) del apartado anterior.
-Se declara la insconstitucionalidad y nulidad del apartado 1.a), en la redacción dada por la disposición final 2 del Real Decreto-ley 7/2013, de 28 de junio, por Sentencia del TC 70/2016, de 14 de abril de 2016. Ref. BOE-A-2016-4854. Se declara la constitucionalidad del apartado 2, según lo indicado en el fundamento jurídico 9 D), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206. Se modifica por la disposición final 2 del Real Decreto-ley 7/2013, de 28 de junio. Ref. BOE-A-2013-7062.
 
 Artículo 8. Principios generales.
 1. Los órganos de las Administraciones públicas o cualesquiera entes que propongan el establecimiento de subvenciones, con carácter previo, deberán concretar en un plan estratégico de subvenciones los objetivos y efectos que se pretenden con su aplicación, el plazo necesario para su consecución, los costes previsibles y sus fuentes de financiación, supeditándose en todo caso al cumplimiento de los objetivos de estabilidad presupuestaria.
@@ -153,7 +150,6 @@ Las bases reguladoras de cada subvención harán referencia al Plan estratégico
 a) Publicidad, transparencia, concurrencia, objetividad, igualdad y no discriminación.
 b) Eficacia en el cumplimiento de los objetivos fijados por la Administración otorgante.
 c) Eficiencia en la asignación y utilización de los recursos públicos.
-Se modifica el apartado 1 por la disposición final 13.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-13
 
 Artículo 9. Requisitos para el otorgamiento de las subvenciones.
 1. En aquellos casos en los que, de acuerdo con los artículos 87 a 89 del Tratado Constitutivo de la Unión Europea, deban comunicarse los proyectos para el establecimiento, la concesión o la modificación de una subvención, las Administraciones públicas o cualesquiera entes deberán comunicar a la Comisión de la Unión Europea los oportunos proyectos de acuerdo con el artículo 10 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y en los términos que se establezcan reglamentariamente, al objeto que se declare la compatibilidad de las mismas. En estos casos, no se podrá hacer efectiva una subvención en tanto no sea considerada compatible con el mercado común.
@@ -167,7 +163,7 @@ d) La fiscalización previa de los actos administrativos de contenido económico
 e) La aprobación del gasto por el órgano competente para ello.
 
 ## Ficha `sub_div_008` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:113d8b29e85f · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:d90cb219d0db · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 10. Órganos competentes para la concesión de subvenciones.
 1. Los Ministros y los Secretarios de Estado en la Administración General del Estado y los presidentes o directores de los organismos y las entidades públicas vinculados o dependientes de la Administración General del Estado, cualquiera que sea el régimen jurídico a que hayan de sujetar su actuación, son los órganos competentes para conceder subvenciones, en sus respectivos ámbitos, previa consignación presupuestaria para este fin.
@@ -177,7 +173,6 @@ En el caso de convocatorias que, en aplicación de lo dispuesto en el artículo 
 La referida autorización no implicará la aprobación del gasto, que, en todo caso, corresponderá al órgano competente.
 3. Las facultades para conceder subvenciones, a que se refiere este artículo, podrán ser objeto de desconcentración mediante real decreto acordado en Consejo de Ministros.
 4. La competencia para conceder subvenciones en las corporaciones locales corresponde a los órganos que tengan atribuidas tales funciones en la legislación de régimen local.
-Se modifica el apartado 2 por la disposición final 16.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-17 Se modifica por la disposición final 7.1 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dfseptima.
 
 Artículo 11. Beneficiarios.
 1. Tendrá la consideración de beneficiario de subvenciones la persona que haya de realizar la actividad que fundamentó su otorgamiento o que se encuentre en la situación que legitima su concesión.
@@ -190,7 +185,6 @@ Artículo 12. Entidades colaboradoras.
 Igualmente tendrán esta condición los que habiendo sido denominados beneficiarios conforme a la normativa comunitaria tengan encomendadas, exclusivamente, las funciones enumeradas en el párrafo anterior.
 2. Podrán ser consideradas entidades colaboradoras los organismos y demás entes públicos, las sociedades mercantiles participadas íntegra o mayoritariamente por las Administraciones públicas, organismos o entes de derecho público y las asociaciones a que se refiere la disposición adicional quinta de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, así como las demás personas jurídicas públicas o privadas que reúnan las condiciones de solvencia y eficacia que se establezcan.
 3. Las comunidades autónomas y las corporaciones locales podrán actuar como entidades colaboradoras de las subvenciones concedidas por la Administración General del Estado, sus organismos públicos y demás entes que tengan que ajustar su actividad al derecho público. De igual forma, y en los mismos términos, la Administración General del Estado y sus organismos públicos podrán actuar como entidades colaboradoras respecto de las subvenciones concedidas por las comunidades autónomas y corporaciones locales.
-Se declara la constitucionalidad del apartado 1, según lo indicado en el fundamento jurídico 9 F) a), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206.
 
 ## Ficha `sub_div_009` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
 <!-- hash:c99d0c0e7765 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
@@ -240,7 +234,7 @@ a) Las personas físicas y jurídicas que, de acuerdo con la normativa contable 
 b) Las personas jurídicas que, de acuerdo con la normativa contable no pueden presentar cuenta de pérdidas y ganancias abreviada, mediante:
 
 ## Ficha `sub_div_010` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:880eb1e4c7ec · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:66364c7fc02c · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 1.º Certificación emitida por auditor inscrito en el Registro Oficial de Auditores de Cuentas que contenga una trascripción desglosada de la información en materia de pagos descrita en la memoria de las últimas cuentas anuales auditadas, cuando de ellas se desprenda que se alcanza el nivel de cumplimiento de los plazos de pago establecidos en la Ley 3/2004, de 29 de diciembre, determinado en este apartado, en base a la información requerida por la disposición adicional tercera de la Ley 15/2010, de 5 de julio, de modificación de la Ley 3/2004, de 29 de diciembre.
 
@@ -258,10 +252,8 @@ A los efectos de esta Ley, se entenderá cumplido el requisito exigido en este a
 
 7. La justificación por parte de las personas o entidades de no estar incursos en las prohibiciones para obtener la condición de beneficiario o entidad colaboradora, señaladas en los apartados 2 y 3 de este artículo, podrá realizarse mediante testimonio judicial, certificados telemáticos o transmisiones de datos, de acuerdo con lo establecido en la normativa reglamentaria que regule la utilización de técnicas electrónicas, informáticas y telemáticas por la Administración General del Estado o de las comunidades autónomas, o certificación administrativa, según los casos, y cuando dicho documento no pueda ser expedido por la autoridad competente, podrá ser sustituido por una declaración responsable otorgada ante una autoridad administrativa o notario público.
 
-Se modifica el apartado 3 bis por el art. 214 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-26 Téngase en cuenta la disposición transitoria séptima del citado Real Decreto-ley en cuanto al régimen de aplicación de esta modificación. Se añade el apartado 3 bis y se modifica el 4 por el art. 11.1 y 2 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a1-3 Se modifica el apartado 2 por la disposición final 5 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441. Se declara la inconstitucionalidad y nulidad de la redacción dada a los apartados 2 y 4 por la disposición final 8 de la Ley 39/2010, de 22 de diciembre, por la Sentencia del TC 152/2014, de 25 de septiembre, con el alcance señalado en el fundamento jurídico 6, letra e). Ref. BOE-A-2014-11021. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2011, por la disposición final 8.1 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703. Se modifica el apartado 2.b) por el art. 5.1 del Real Decreto-Ley 6/2010, de 9 de abril. Ref. BOE-A-2010-5879.
-
 ## Ficha `sub_div_011` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:235f2750fed4 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:95211ccea8f7 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 14. Obligaciones de los beneficiarios.
 1. Son obligaciones del beneficiario:
@@ -284,10 +276,9 @@ b) Comprobar, en su caso, el cumplimiento y efectividad de las condiciones o req
 c) Justificar la entrega de los fondos percibidos ante el órgano concedente de la subvención y, en su caso, entregar la justificación presentada por los beneficiarios.
 d) Someterse a las actuaciones de comprobación que respecto de la gestión de dichos fondos pueda efectuar el órgano concedente, así como cualesquiera otras de comprobación y control financiero que puedan realizar los órganos de control competentes, tanto nacionales como comunitarios, aportando cuanta información le sea requerida en el ejercicio de las actuaciones anteriores.
 2. Cuando la Administración General del Estado, sus organismos públicos o las comunidades autónomas actúen como entidades colaboradoras, las actuaciones de comprobación y control a que se hace referencia en el párrafo d) del apartado anterior se llevarán a cabo por los correspondientes órganos dependientes de las mismas, sin perjuicio de las competencias de los órganos de control comunitarios y de las del Tribunal de Cuentas.
-Se declara la constitucionalidad de las letras a) y b) del apartado 1, según lo indicado en el fundamento jurídico 9 F) b), por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206.
 
 ## Ficha `sub_div_012` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:d12ee85904f4 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:4d4351141494 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 16. Convenios y contratos con Entidades Colaboradoras.
 1. Se formalizará un convenio de colaboración entre el órgano administrativo concedente y la entidad colaboradora en el que se regularán las condiciones y obligaciones asumidas por ésta.
@@ -311,8 +302,6 @@ m) Compensación económica que en su caso se fije a favor de la entidad colabor
 De igual forma, y en los mismos términos, se procederá cuando la Administración General del Estado o los organismos públicos vinculados o dependientes de la misma actúen como entidades colaboradoras respecto de las subvenciones concedidas por las comunidades autónomas o las corporaciones locales.
 5. En el supuesto de que las entidades colaboradoras sean personas sujetas a derecho privado se seleccionarán previamente mediante un procedimiento sometido a los principios de publicidad, concurrencia, igualdad y no discriminación y la colaboración se formalizará mediante convenio.
 6. Cuando en virtud del objeto de la colaboración sea de aplicación plena la Ley 30/2007, de 30 de octubre, de Contratos del Sector Público la selección de las entidades colaboradoras se realizará conforme a los preceptos establecidos en dicha Ley. En este supuesto, el contrato, que incluirá necesariamente el contenido mínimo previsto en el apartado 3 ó 4 de este artículo así como el que resulte preceptivo de acuerdo con la normativa reguladora de los contratos públicos, deberá hacer mención expresa al sometimiento del contratista al resto de las obligaciones impuestas a las entidades colaboradoras por esta Ley.
-Téngase en cuenta que se declara inconstitucional la disposición final 11 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744. que da redacción al título y a los apartados 5 y 6 de este artículo, con los efectos establecidos en el fundamento jurídico 3.j), por Sentencia del TC 206/2013, de 5 de diciembre. Ref. BOE-A-2014-223.
-Se declara la inconstitucionalidad de la disposición final 11 de la Ley 2/2008, de 23 de diciembre, que da redacción al título y a los apartados 5 y 6 de este artículo, con los efectos establecidos en el fundamento jurídico 3.j), por Sentencia TC 206/2013, de 5 de diciembre. Ref. BOE-A-2014-223. Se modifica el título y el apartado 5 y se añade el apartado 6, con efectos de 1 de enero de 2009, por la disposición final 11 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744.
 
 ## Ficha `sub_div_013` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
 <!-- hash:67efa52c613c · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
@@ -438,7 +427,7 @@ Los responsables de suministrar la información conforme al apartado 4 de este a
 Se modifican los apartados 5 y 8 por la disposición final 13.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-13 Se declara la inconstitucionalidad del inciso destacado en negrita del apartado 8.a) por Sentencia del TC 33/2018, de 12 de abril, que no será de aplicación a las Comunidades Autónomas, sin perjuicio de su aplicación a las demás Administraciones sujetas a la Ley General de Subvenciones, según establece su fundamento jurídico 11. Ref. BOE-A-2018-6825 Se modifica por el art. 30.3 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Téngase en cuenta que la modificación del apartado 8 será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la citada Ley.
 
 ## Ficha `sub_div_017` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:145230ca010a · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:c6b7fb1440fe · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 21. Régimen de garantías.
 El régimen de las garantías, medios de constitución, depósito y cancelación que tengan que constituir los beneficiarios o las entidades colaboradoras se establecerá reglamentariamente.
@@ -453,15 +442,13 @@ A efectos de lo establecido en el párrafo anterior, se entiende por subvención
 b) Aquellas cuyo otorgamiento o cuantía venga impuesto a la Administración por una norma de rango legal, que seguirán el procedimiento de concesión que les resulte de aplicación de acuerdo con su propia normativa.
 c) Con carácter excepcional, aquellas otras subvenciones en que se acrediten razones de interés público, social, económico o humanitario, u otras debidamente justificadas que dificulten su convocatoria pública.
 3. No podrán otorgarse subvenciones por cuantía superior a la que se determine en la convocatoria.
-Se modifica el apartado 2.a) por la disposición final 12 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651.
 
 ## Ficha `sub_div_018` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:d118362ed507 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:3f40f277a042 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 23. Iniciación.
 1. El procedimiento para la concesión de subvenciones se inicia siempre de oficio.
 2. La iniciación de oficio se realizará siempre mediante convocatoria aprobada por el órgano competente, que desarrollará el procedimiento para la concesión de las subvenciones convocadas según lo establecido en este capítulo y de acuerdo con los principios de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común. La convocatoria deberá publicarse en la BDNS y un extracto de la misma, en el "Boletín Oficial del Estado" de acuerdo con el procedimiento establecido en el artículo 20.8. La convocatoria tendrá necesariamente el siguiente contenido:
-Téngase en cuenta que esta redacción del primer párrafo del apartado 2 será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Redacción anterior: "La iniciación de oficio se realizará siempre mediante convocatoria aprobada por el órgano competente, que desarrollará el procedimiento para la concesión de las subvenciones convocadas según lo establecido en este capítulo y de acuerdo con los principios de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y tendrá necesariamente el siguiente contenido:"
 a) Indicación de la disposición que establezca, en su caso, las bases reguladoras y del diario oficial en que está publicada, salvo que en atención a su especificidad éstas se incluyan en la propia convocatoria.
 b) Créditos presupuestarios a los que se imputa la subvención y cuantía total máxima de las subvenciones convocadas dentro de los créditos disponibles o, en su defecto, cuantía estimada de las subvenciones.
 c) Objeto, condiciones y finalidad de la concesión de la subvención.
@@ -481,7 +468,6 @@ La presentación telemática de solicitudes y documentación complementaria se r
 A efectos de lo previsto en el apartado 3 de la citada disposición adicional decimoctava, la presentación de la solicitud por parte del beneficiario conllevará la autorización al órgano gestor para recabar los certificados a emitir por la Agencia Estatal de Administración Tributaria y por la Tesorería General de la Seguridad Social.
 4. A efectos de lo dispuesto en los apartados anteriores, la normativa reguladora de la subvención podrá admitir la sustitución de la presentación de determinados documentos por una declaración responsable del solicitante. En este caso, con anterioridad a la propuesta de resolución de concesión de la subvención se deberá requerir la presentación de la documentación que acredite la realidad de los datos contenidos en la citada declaración, en un plazo no superior a 15 días.
 5. Si la solicitud no reúne los requisitos establecidos en la norma de convocatoria, el órgano competente requerirá al interesado para que la subsane en el plazo máximo e improrrogable de 10 días, indicándole que si no lo hiciese se le tendrá por desistido de su solicitud, previa resolución que deberá ser dictada en los términos previstos en el artículo 71 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
-Se modifica el primer párrafo del apartado 2 por el art. 30.4 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467. Téngase en cuenta que esta modificación será de aplicación a las subvenciones convocadas o concedidas a partir del 1 de enero de 2016, según establece la disposición transitoria 10 de la citada Ley.
 
 ## Ficha `sub_div_019` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
 <!-- hash:90935abe1fd2 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
@@ -519,7 +505,7 @@ Artículo 27. Reformulación de las solicitudes.
 3. En cualquier caso, la reformulación de solicitudes deberá respetar el objeto, condiciones y finalidad de la subvención, así como los criterios de valoración establecidos respecto de las solicitudes o peticiones.
 
 ## Ficha `sub_div_020` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:892032f746c1 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:bb03060d508c · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 28. Concesión directa.
 1. La resolución de concesión y, en su caso, los convenios a través de los cuales se canalicen estas subvenciones establecerán las condiciones y compromisos aplicables de conformidad con lo dispuesto en esta ley.
@@ -549,7 +535,6 @@ d) Personas o entidades vinculadas con el beneficiario, salvo que concurran las 
 1.ª Que se obtenga la previa autorización expresa del órgano concedente.
 2.ª Que el importe subvencionable no exceda del coste incurrido por la entidad vinculada. La acreditación del coste se realizará en la justificación en los mismos términos establecidos para la acreditación de los gastos del beneficiario.
 e) Personas o entidades solicitantes de ayuda o subvención en la misma convocatoria y programa, que no hayan obtenido subvención por no reunir los requisitos o no alcanzar la valoración suficiente.
-Se modifica la letra d) del apartado 7 por la disposición final 11.1 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
 
 ## Ficha `sub_div_021` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
 <!-- hash:4d4c8c39af69 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
@@ -568,7 +553,7 @@ Reglamentariamente, se establecerá un sistema de validación y estampillado de 
 8. El incumplimiento de la obligación de justificación de la subvención en los términos establecidos en este capítulo o la justificación insuficiente de la misma llevará aparejado el reintegro en las condiciones previstas en el artículo 37 de esta ley.
 
 ## Ficha `sub_div_022` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:91864adc9c25 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:fa8e6adfc542 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 31. Gastos subvencionables.
 1. Se consideran gastos subvencionables, a los efectos previstos en esta ley, aquellos que de manera indubitada respondan a la naturaleza de la actividad subvencionada, resulten estrictamente necesarios y se realicen en el plazo establecido por las diferentes bases reguladoras de las subvenciones. Cuando no se haya establecido un plazo concreto, los gastos deberán realizarse antes de que finalice el año natural en que se haya concedido la subvención.
@@ -595,10 +580,9 @@ b) Intereses, recargos y sanciones administrativas y penales.
 c) Los gastos de procedimientos judiciales.
 8. Los tributos son gasto subvencionable cuando el beneficiario de la subvención los abona efectivamente. En ningún caso se consideran gastos subvencionables los impuestos indirectos cuando sean susceptibles de recuperación o compensación ni los impuestos personales sobre la renta.
 9. Los costes indirectos habrán de imputarse por el beneficiario a la actividad subvencionada en la parte que razonablemente corresponda de acuerdo con principios y normas de contabilidad generalmente admitidas y, en todo caso, en la medida en que tales costes correspondan al período en que efectivamente se realiza la actividad.
-Se modifica el apartado 2 por el art. 11.3 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a1-3 Se modifica el apartado 1 por la disposición final 11.2 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 3 por la disposición final 5 de la Ley 14/2011, de 1 de junio. Ref. BOE-A-2011-9617. Se modifica el apartado 1, con efectos de 1 de enero de 2011, por la disposición final 8.2 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 ## Ficha `sub_div_023` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:68ad6f38c220 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:68c72d2db082 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 32. Comprobación de subvenciones.
 1. El órgano concedente comprobará la adecuada justificación de la subvención, así como la realización de la actividad y el cumplimiento de la finalidad que determinen la concesión o disfrute de la subvención.
@@ -629,7 +613,6 @@ También se podrán realizar pagos anticipados que supondrán entregas de fondos
 En ningún caso podrán realizarse pagos anticipados a beneficiarios cuando se haya solicitado la declaración de concurso voluntario, haber sido declarados insolventes en cualquier procedimiento, hallarse declarado en concurso, salvo que en éste haya adquirido la eficacia un convenio, estar sujetos a intervención judicial o haber sido inhabilitados conforme a la Ley 22/2003, de 9 de julio, Concursal, sin que haya concluido el período de inhabilitación fijado en la sentencia de calificación del concurso.
 La realización de pagos a cuenta o pagos anticipados, así como el régimen de garantías, deberán preverse expresamente en la normativa reguladora de la subvención.
 5. No podrá realizarse el pago de la subvención en tanto el beneficiario no se halle al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social o sea deudor por resolución de procedencia de reintegro.
-Se modifica el párrafo tercero del apartado 4 por el art. 5.2 del Real Decreto-Ley 6/2010, de 9 de abril. Ref. BOE-A-2010-5879.
 
 ## Ficha `sub_div_024` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
 <!-- hash:9a1cf54e8cda · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
@@ -653,7 +636,7 @@ b) La carencia o insuficiencia de crédito, de conformidad con lo establecido en
 5. No procederá la revisión de oficio del acto de concesión cuando concurra alguna de las causas de reintegro contempladas en el artículo siguiente.
 
 ## Ficha `sub_div_025` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:f03bb19f6033 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:c59073988087 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 37. Causas de reintegro.
 1. También procederá el reintegro de las cantidades percibidas y la exigencia del interés de demora correspondiente desde el momento del pago de la subvención hasta la fecha en que se acuerde la procedencia del reintegro, o la fecha en que el deudor ingrese el reintegro si es anterior a ésta, en los siguientes casos:
@@ -668,12 +651,10 @@ h) La adopción, en virtud de lo establecido en los artículos 87 a 89 del Trata
 i) En los demás supuestos previstos en la normativa reguladora de la subvención.
 2. Cuando el cumplimiento por el beneficiario o, en su caso, entidad colaboradora se aproxime de modo significativo al cumplimiento total y se acredite por éstos una actuación inequívocamente tendente a la satisfacción de sus compromisos, la cantidad a reintegrar vendrá determinada por la aplicación de los criterios enunciados en el párrafo n) del apartado 3 del artículo 17 de esta ley o, en su caso, las establecidas en la normativa autonómica reguladora de la subvención.
 3. Igualmente, en el supuesto contemplado en el apartado 3 del artículo 19 de esta ley procederá el reintegro del exceso obtenido sobre el coste de la actividad subvencionada, así como la exigencia del interés de demora correspondiente.
-Se modifica el primer párrafo del apartado 1 por la disposición final 11.3 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
 
 Artículo 38. Naturaleza de los créditos a reintegrar y de los procedimientos para su exigencia.
 1. Las cantidades a reintegrar tendrán la consideración de ingresos de derecho público, resultando de aplicación para su cobranza lo previsto en la Ley General Presupuestaria.
 2. El interés de demora aplicable en materia de subvenciones será el interés legal del dinero incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.
-Téngase en cuenta que el interés de demora a que se refiere el apartado 2 será el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.3 de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023. Ref. BOE-A-2022-22128#da-42
 3. El destino de los reintegros de los fondos de la Unión Europea tendrá el tratamiento que en su caso determine la normativa comunitaria.
 4. Los procedimientos para la exigencia del reintegro de las subvenciones, tendrán siempre carácter administrativo.
 El interés de demora a que se refiere el apartado 2 será el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.3 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-42 El interés de demora a que se refiere el apartado 2 será el 3,75 por ciento hasta el 31 de diciembre de 2022, según establece la disposición adicional 46 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#da-46 El interés de demora a que se refiere el apartado 2 será el 3,75 por ciento hasta el 31 de diciembre de 2021, según establece la disposición adicional 49 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#da-50
@@ -742,7 +723,7 @@ f) Cualesquiera otras comprobaciones que resulten necesarias en atención a las 
 5. El control financiero podrá extenderse a las personas físicas o jurídicas a las que se encuentren asociados los beneficiarios, así como a cualquier otra persona susceptible de presentar un interés en la consecución de los objetivos, en la realización de las actividades, en la ejecución de los proyectos o en la adopción de los comportamientos.
 
 ## Ficha `sub_div_028` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:32aeaf80e394 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:8b8a4ad432f7 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 45. Control de ayudas y subvenciones financiadas total o parcialmente con cargo a fondos europeos.
 1. En las ayudas y subvenciones financiadas total o parcialmente con cargo a fondos europeos, la Intervención General de la Administración del Estado será el órgano competente para establecer, de acuerdo con la normativa europea y nacional vigente, la necesaria coordinación de controles, manteniendo a estos solos efectos las necesarias relaciones con los órganos correspondientes de la Comisión Europea, de los entes territoriales y de la Administración General del Estado.
@@ -758,7 +739,6 @@ c) Efectuará los controles previstos en el plan anual cuando razones de orden t
 3. En las ayudas financiadas por las intervenciones del Fondo Europeo Agrícola de Garantía distintas de las mencionadas en el apartado anterior y por las intervenciones del Fondo Europeo de Desarrollo Rural, la Intervención General de la Administración del Estado será el organismo de certificación público en el ámbito nacional responsable de la coordinación de los organismos de certificación de ámbito autonómico a que se refiere el artículo 12.1 del Reglamento (UE) 2021/2116, y realizará las funciones y cometidos que se le asignen por la correspondiente normativa nacional a estos efectos.
 4. Los órganos de control de las Administraciones públicas, en aplicación de la normativa europea, podrán llevar a cabo, además, controles y verificaciones de los procedimientos de gestión de los distintos órganos gestores que intervengan en la concesión y gestión y pago de las ayudas cofinanciadas con fondos europeos que permitan garantizar la correcta gestión financiera de los fondos europeos.
 5. La Intervención General de la Administración del Estado y los órganos de control del resto de las Administraciones públicas deberán acreditar ante el órgano competente los gastos en que hubieran incurrido como consecuencia de la realización de controles de fondos europeos, a efectos de su financiación de acuerdo con lo establecido en la normativa europea reguladora de gastos subvencionables con cargo a dichos fondos.
-Se modifica por la disposición final 5.1 de la Ley 30/2022, de 23 de diciembre. Ref. BOE-A-2022-22127#df-5 Se declara la constitucionalidad del apartado 2.c), párrafo tercero, según lo indicado en el fundamento jurídico 12, por Sentencia del TC 130/2013, de 4 de junio, Ref. BOE-A-2013-7206 y según lo indicado en el fundamento jurídico 4.f), por Sentencia del TC 135/2013, de 6 de junio. Ref. BOE-A-2013-7211
 
 Artículo 46. Obligación de colaboración.
 1. Los beneficiarios, las entidades colaboradoras y los terceros relacionados con el objeto de la subvención o su justificación estarán obligados a prestar colaboración y facilitar cuanta documentación sea requerida en el ejercicio de las funciones de control que corresponden, dentro del ámbito de la Administración concedente, a la Intervención General de la Administración del Estado, de las comunidades autónomas o de las corporaciones locales, así como a los órganos que, de acuerdo con la normativa comunitaria, tengan atribuidas funciones de control financiero, a cuyo fin tendrán las siguientes facultades:
@@ -769,7 +749,7 @@ d) El libre acceso a información de las cuentas bancarias en las entidades fina
 2. La negativa al cumplimiento de esta obligación se considerará resistencia, excusa, obstrucción o negativa a los efectos previstos en el artículo 37 de esta ley, sin perjuicio de las sanciones que, en su caso, pudieran corresponder.
 
 ## Ficha `sub_div_029` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:41e12344e7cf · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:7cb9368dfd9e · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 47. Facultades del personal controlador.
 1. Los funcionarios de la Intervención General de la Administración del Estado, en el ejercicio de las funciones de control financiero de subvenciones, serán considerados agentes de la autoridad.
@@ -778,8 +758,6 @@ Tendrán esta misma consideración los funcionarios de los órganos que tengan a
 3. Los juzgados y tribunales deberán facilitar a la Administración, de oficio o a requerimiento de ésta, cuantos datos con trascendencia en la aplicación de subvenciones se desprendan de las actuaciones judiciales de las que conozcan, respetando, en su caso, el secreto de las diligencias sumariales.
 4. El Servicio Jurídico del Estado deberá prestar la asistencia jurídica que, en su caso, corresponda a los funcionarios que, como consecuencia de su participación en actuaciones de control financiero de subvenciones, sean objeto de citaciones por órgano jurisdiccional.
 5. La cesión de datos de carácter personal que se deba efectuar a la Intervención General de la Administración del Estado para el ejercicio de sus funciones de control financiero conforme a lo dispuesto en el artículo anterior, en los apartados anteriores de este artículo o en otra norma de rango legal, no requerirá el consentimiento del afectado. En este ámbito no será de aplicación lo dispuesto en el apartado 1 del artículo 21 de la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal.
-Téngase en cuenta que el apartado 5 entra en vigor el 17 de diciembre de 2014, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
-Se añade el apartado 5 por el art. 30.5 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
 
 Artículo 48. Deberes del personal controlador.
 1. El personal controlador que realice el control financiero de subvenciones deberá guardar la confidencialidad y el secreto respecto de los asuntos que conozcan por razón de su trabajo.
@@ -787,7 +765,7 @@ Los datos, informes o antecedentes obtenidos en el ejercicio de dicho control s�
 2. Cuando en la práctica de un control financiero el funcionario actuante aprecie que los hechos acreditados en el expediente pudieran ser susceptibles de constituir una infracción administrativa o de responsabilidades contables o penales, lo deberá poner en conocimiento de la Intervención General de la Administración del Estado a efectos de que, si procede, remita lo actuado al órgano competente para la iniciación de los oportunos procedimientos.
 
 ## Ficha `sub_div_030` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:5215e43edcb8 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:4e7f637e47af · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 49. Del procedimiento de control financiero.
 1. El ejercicio del control financiero de subvenciones se adecuará al plan anual de auditorías y sus modificaciones que apruebe anualmente la Intervención General de la Administración del Estado. Reglamentariamente se determinarán los supuestos en que, como consecuencia de la realización de un control, se pueda extender el ámbito más allá de lo previsto inicialmente en el plan.
@@ -808,7 +786,6 @@ a) Que se trate de actuaciones que revistan especial complejidad.
 b) Cuando en el transcurso de las actuaciones se descubra que el beneficiario o entidad colaboradora han ocultado información o documentación esencial para un adecuado desarrollo del control.
 8. A los efectos del plazo previsto en el apartado anterior, no se computarán las dilaciones imputables al beneficiario o entidad colaboradora, en su caso, ni los períodos de interrupción justificada que se especifiquen reglamentariamente.
 9. Con el fin de impulsar adecuadamente las actuaciones de control financiero de subvenciones, los órganos de control podrán exigir la comparecencia del beneficiario, de la entidad colaboradora o de cuantos estén sometidos al deber de colaboración, en su domicilio o en las oficinas públicas que se designen al efecto.
-Se modifica el apartado 7 por la disposición final 12.1 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se modifica el apartado 2 y se añade el apartado 9, con efectos de 1 de enero de 2011, por la disposición final 8.3 y 4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 Artículo 50. Documentación de las actuaciones de control financiero.
 1. Las actuaciones de control financiero se documentarán en diligencias, para reflejar hechos relevantes que se pongan de manifiesto en el ejercicio del mismo, y en informes, que tendrán el contenido y estructura y cumplirán los requisitos que se determinen reglamentariamente.
@@ -816,7 +793,7 @@ Artículo 50. Documentación de las actuaciones de control financiero.
 3. Tanto las diligencias como los informes tendrán naturaleza de documentos públicos y harán prueba de los hechos que motiven su formalización, salvo que se acredite lo contrario.
 
 ## Ficha `sub_div_031` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:1255a3315801 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:ccae353dbf31 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 51. Efectos de los informes de control financiero.
 1. Cuando en el informe emitido por la Intervención General de la Administración del Estado se recoja la procedencia de reintegrar la totalidad o parte de la subvención, el órgano gestor deberá acordar, con base en el referido informe y en el plazo de dos meses, el inicio del expediente de reintegro, notificándolo así al beneficiario o entidad colaboradora, que dispondrá de 15 días para alegar cuanto considere conveniente en su defensa.
@@ -831,7 +808,6 @@ La resolución del procedimiento de reintegro no podrá separarse del criterio r
 4. Una vez recaída resolución, y simultáneamente a su notificación, el órgano gestor dará traslado de la misma a la Intervención General de la Administración del Estado.
 5. La formulación de la resolución del procedimiento de reintegro con omisión del trámite previsto en el apartado 3 dará lugar a la anulabilidad de dicha resolución, que podrá ser convalidada mediante acuerdo del Consejo de Ministros, que será también competente para su revisión de oficio.
 A los referidos efectos, la Intervención General de la Administración del Estado elevará al Consejo de Ministros, a través del Ministro de Hacienda, informe relativo a las resoluciones de reintegro incursas en la citada causa de anulabilidad de que tuviera conocimiento.
-Se modifica el apartado 1 por la disposición final 12.2 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se modifica el párrafo primero del apartado 2 por la disposición final 16.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-17 Redactado conforme a la corrección de errores publicada en BOE núm. 94, de 20 de abril de 2021. Ref. BOE-A-2021-6240
 
 Artículo 52. Concepto de infracción.
 Constituyen infracciones administrativas en materia de subvenciones las acciones y omisiones tipificadas en esta ley y serán sancionables incluso a título de simple negligencia.
@@ -855,7 +831,7 @@ Artículo 55. Concurrencia de actuaciones con el orden jurisdiccional penal.
 3. De no haberse estimado la existencia de delito, la Administración iniciará o continuará el expediente sancionador con base en los hechos que los tribunales hayan considerado probados.
 
 ## Ficha `sub_div_032` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:7bbedc8c805a · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:bf29e03c2b68 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 56. Infracciones leves.
 Constituyen infracciones leves los incumplimientos de las obligaciones recogidas en esta ley y en las bases reguladoras de subvenciones cuando no constituyan infracciones graves o muy graves y no operen como elemento de graduación de la sanción. En particular, constituyen infracciones leves las siguientes conductas:
@@ -889,7 +865,6 @@ d) La obtención de la condición de entidad colaboradora falseando los requisit
 e) El incumplimiento por parte de la entidad colaboradora de la obligación de verificar, en su caso, el cumplimiento y efectividad de las condiciones o requisitos determinantes para el otorgamiento de las subvenciones, cuando de ello se derive la obligación de reintegro.
 f) La falta de suministro de información por parte de las administraciones, organismos y demás entidades obligados a suministrar información a la Base de Datos Nacional de Subvenciones.
 g) Las demás conductas tipificadas como infracciones graves en la normativa de la Unión Europea en materia de subvenciones.
-Téngase en cuenta que el contenido de la letra f) entra en vigor el 17 de diciembre de 2014, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
 Se reordena la letra f) como g) y se añade una nueva f) por el art. 30.6 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
 
 Artículo 58. Infracciones muy graves.
@@ -944,7 +919,7 @@ f) El incumplimiento por parte de las entidades colaboradoras de las obligacione
 g) El incumplimiento por parte de las personas o entidades sujetas a la obligación de colaboración y de facilitar la documentación a que se refiere el artículo 46 de esta ley, cuando de ello se derive la imposibilidad de contrastar la información facilitada por el beneficiario o la entidad colaboradora.
 
 ## Ficha `sub_div_034` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:c2df76809caa · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:b5babc7a7663 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 62. Sanciones por infracciones graves.
 1. Las infracciones graves serán sancionadas con multa pecuniaria proporcional del tanto al doble de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
@@ -955,8 +930,6 @@ c) Pérdida, durante un plazo de hasta tres años, de la posibilidad de actuar c
 3. Cuando las administraciones, organismos o entidades contemplados en el apartado 20.3(*) no cumplan con la obligación de suministro de información, se impondrá una multa, previo apercibimiento, de 3000 euros, que podrá reiterarse mensualmente hasta que se cumpla con la obligación.
 En caso de que el incumplimiento se produzca en un órgano de la Administración General del Estado, será de aplicación el régimen sancionador para infracciones graves previsto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, correspondiendo la instrucción del procedimiento sancionador al órgano competente del Ministerio de Hacienda y Administraciones Públicas.
 (*) La referencia debe entenderse hecha al apartado 4 del art. 20.
-Téngase en cuenta que se declara que no es inconstitucional el apartado 3, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825
-Se declara que no es inconstitucional el apartado 3, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825 Se añade el apartado 3 por el art. 30.7 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
 
 Artículo 63. Sanciones por infracciones muy graves.
 1. Las infracciones muy graves serán sancionadas con multa pecuniaria proporcional del doble al triple de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
@@ -966,8 +939,6 @@ a) Pérdida, durante un plazo de hasta cinco años, de la posibilidad de obtener
 b) Prohibición, durante un plazo de hasta cinco años, para celebrar contratos con la Administración u otros entes públicos.
 c) Pérdida, durante un plazo de hasta cinco años, de la posibilidad de actuar como entidad colaboradora en relación con las subvenciones reguladas en esta ley.
 3. El órgano competente para imponer estas sanciones podrá acordar su publicidad en la Base de Datos Nacional de Subvenciones.
-Téngase en cuenta que el apartado 3 entra en vigor el 17 de diciembre de 2014, según establece la disposición transitoria 10 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
-Se añade el apartado 3 por el art. 30.8 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
 
 Artículo 64. Desarrollo reglamentario del régimen de infracciones y sanciones.
 Las disposiciones reglamentarias de desarrollo podrán introducir especificaciones o graduaciones al cuadro de las infracciones o sanciones establecidas legalmente que, sin constituir nuevas infracciones o sanciones, ni alterar la naturaleza o límites de las que la ley contempla, contribuyan a la más correcta identificación de las conductas o a la más precisa determinación de las sanciones correspondientes.
@@ -979,7 +950,7 @@ Artículo 65. Prescripción de infracciones y sanciones.
 4. La prescripción se aplicará de oficio, sin perjuicio de que pueda ser solicitada su declaración por el interesado.
 
 ## Ficha `sub_div_035` — Ley 38/2003, de 17 de noviembre, General de Subvenciones.
-<!-- hash:527e82382269 · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:29f9f7aabbab · fuente: BOE legislación consolidada BOE-A-2003-20977 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 66. Competencia para la imposición de sanciones.
 1. Las sanciones en materia de subvenciones serán acordadas e impuestas por los ministros o los secretarios de Estado de los departamentos ministeriales concedentes. En el caso de subvenciones concedidas por las demás entidades concedentes, las sanciones serán acordadas e impuestas por los titulares de los ministerios a los que estuvieran adscritas.
@@ -987,8 +958,6 @@ No obstante, cuando la sanción consista en la pérdida de la posibilidad de obt
 2. El ministro designará al instructor del procedimiento sancionador cuando dicha función no esté previamente atribuida a ningún órgano administrativo.
 3. La competencia para imponer sanciones en las corporaciones locales corresponde a los órganos de gobierno que tengan atribuidas tales funciones en la legislación de régimen local.
 4. El expediente sancionador por incumplimiento de la obligación de suministro de información a la Base de Datos Nacional de Subvenciones contemplado en el apartado 3 del artículo 62 será iniciado por acuerdo del Interventor General de la Administración del Estado y la resolución será competencia del Ministro de Hacienda y Administraciones Públicas. No obstante, cuando el responsable de la infracción sea un órgano de la Administración General del Estado, los órganos competentes serán los establecidos en el artículo 31 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, correspondiendo la instrucción al órgano competente del Ministerio de Hacienda y Administraciones Públicas.
-Téngase en cuenta que se declara que no es inconstitucional el apartado 4, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825
-Se declara que no es inconstitucional el apartado 4, interpretado en los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 12 de abril. Ref. BOE-A-2018-6825 Se añade el apartado 4 por el art. 30.9 de la Ley 15/2014, de 16 de septiembre. Ref. BOE-A-2014-9467.
 
 Artículo 67. Procedimiento sancionador.
 1. La imposición de las sanciones en materia de subvenciones se efectuará mediante expediente administrativo en el que, en todo caso, se dará audiencia al interesado antes de dictarse el acuerdo correspondiente y que será tramitado conforme a lo dispuesto en el capítulo II del título IX de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
@@ -1005,7 +974,7 @@ Artículo 69. Responsabilidades.
 4. En el caso de sociedades o entidades disueltas y liquidadas en las que la ley no limita la responsabilidad patrimonial de los socios, partícipes o cotitulares, las sanciones pendientes se transmitirán a éstos, que quedarán obligados solidariamente a su cumplimiento.
 
 ## Ficha `sub_div_036` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:9f005ede3b54 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:8caaacd06560 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 84.
 1. Las Entidades locales podrán intervenir la actividad de los ciudadanos a través de los siguientes medios:
@@ -1016,7 +985,6 @@ d) Sometimiento a control posterior al inicio de la actividad, a efectos de veri
 e) Órdenes individuales constitutivas de mandato para la ejecución de un acto o la prohibición del mismo.
 2. La actividad de intervención de las Entidades locales se ajustará, en todo caso, a los principios de igualdad de trato, necesidad y proporcionalidad con el objetivo que se persigue.
 3. Las licencias o autorizaciones otorgadas por otras Administraciones Públicas no eximen a sus titulares de obtener las correspondientes licencias de las Entidades locales, respetándose en todo caso lo dispuesto en las correspondientes leyes sectoriales.
-Se modifica por el art. 1.2 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se añade el apartado 3 por el art. 1.25 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932
 
 Artículo 84 bis.
 1. Sin perjuicio de lo dispuesto en el artículo anterior, con carácter general, el ejercicio de actividades no se someterá a la obtención de licencia u otro medio de control preventivo.
@@ -1031,11 +999,9 @@ d) La composición de las aguas residuales que emita la instalación y su capaci
 e) La existencia de materiales inflamables o contaminantes.
 f) Las instalaciones que afecten a bienes declarados integrantes del patrimonio histórico.
 3. En caso de existencia de licencias o autorizaciones concurrentes entre una Entidad Local y otra Administración, la Entidad Local deberá motivar expresamente en la justificación de la necesidad de la autorización o licencia el interés general concreto que se pretende proteger y que éste no se encuentra ya cubierto mediante otra autorización ya existente.
-Se modifica por el art. 1.20 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se añade por el art. 41.1 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117.
 
 Artículo 84 ter.
 Cuando el ejercicio de actividades no precise autorización habilitante y previa, las Entidades locales deberán establecer y planificar los procedimientos de comunicación necesarios, así como los de verificación posterior del cumplimiento de los requisitos precisos para el ejercicio de la misma por los interesados previstos en la legislación sectorial.
-Se añade por el art. 41.2 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117.
 
 Artículo 85.
 1. Son servicios públicos locales los que prestan las entidades locales en el ámbito de sus competencias.
@@ -1048,10 +1014,9 @@ d) Sociedad mercantil local, cuyo capital social sea de titularidad pública.
 Solo podrá hacerse uso de las formas previstas en las letras c) y d) cuando quede acreditado mediante memoria justificativa elaborada al efecto que resultan más sostenibles y eficientes que las formas dispuestas en las letras a) y b), para lo que se deberán tener en cuenta los criterios de rentabilidad económica y recuperación de la inversión. Además, deberá constar en el expediente la memoria justificativa del asesoramiento recibido que se elevará al Pleno para su aprobación en donde se incluirán los informes sobre el coste del servicio, así como, el apoyo técnico recibido, que deberán ser publicitados. A estos efectos, se recabará informe del interventor local quien valorará la sostenibilidad financiera de las propuestas planteadas, de conformidad con lo previsto en el artículo 4 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
 B) Gestión indirecta, mediante las distintas formas previstas para el contrato de gestión de servicios públicos en el texto refundido de la Ley de Contratos del Sector Público, aprobado por Real Decreto Legislativo 3/2011, de 14 de noviembre.
 La forma de gestión por la que se opte deberá tener en cuenta lo dispuesto en el artículo 9 del Estatuto Básico del Empleado Público, aprobado por Ley 7/2007, de 12 de abril, en lo que respecta al ejercicio de funciones que corresponden en exclusiva a funcionarios públicos.
-Se modifica el apartado 2 y se suprime el 3 por el art. 1.21 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se modifica el apartado 2 por la disposición final 1 de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874 Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 ## Ficha `sub_div_037` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:1207dedf6e29 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:681e3075ce75 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 85 bis.
 1. La gestión directa de los servicios de la competencia local mediante las formas de organismos autónomos locales y de entidades públicas empresariales locales se regirán, respectivamente, por lo dispuesto en los artículos 45 a 52 y 53 a 60 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, en cuanto les resultase de aplicación, con las siguientes especialidades:
@@ -1074,16 +1039,14 @@ d) El patrimonio que se les asigne para el cumplimiento de sus fines y los recur
 e) El régimen relativo a recursos humanos, patrimonio y contratación.
 f) El régimen presupuestario, económico-financiero, de contabilidad, de intervención, control financiero y control de eficacia, que serán, en todo caso, conformes con la legislación sobre las Haciendas Locales y con lo dispuesto en el capítulo III del título X de esta ley.
 3. Los estatutos deberán ser aprobados y publicados con carácter previo a la entrada en funcionamiento efectivo del organismo público correspondiente.
-Se añade por el art. 1.3 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 Artículo 85 ter.
 1. Las sociedades mercantiles locales se regirán íntegramente, cualquiera que sea su forma jurídica, por el ordenamiento jurídico privado, salvo las materias en que les sea de aplicación la normativa presupuestaria, contable, de control financiero, de control de eficacia y contratación, y sin perjuicio de lo señalado en el apartado siguiente de este artículo.
 2. La sociedad deberá adoptar una de las formas previstas en el texto refundido de la Ley de Sociedades de Capital aprobado por el Real Decreto Legislativo 1/2010, de 2 de julio, y en la escritura de constitución constará el capital que deberá ser aportado por las Administraciones Públicas o por las entidades del sector público dependientes de las mismas a las que corresponda su titularidad.
 3. Los estatutos determinarán la forma de designación y el funcionamiento de la Junta General y del Consejo de Administración, así como los máximos órganos de dirección de las mismas.
-Se modifica el apartado 2 por el art. 1.22 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se añade por el art. 1.3 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 ## Ficha `sub_div_038` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:dcf2e03d3aa3 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
+<!-- hash:a97df56dbac3 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:30:36.882754 -->
 
 Artículo 86.
 1. Las Entidades Locales podrán ejercer la iniciativa pública para el desarrollo de actividades económicas, siempre que esté garantizado el cumplimiento del objetivo de estabilidad presupuestaria y de la sostenibilidad financiera del ejercicio de sus competencias. En el expediente acreditativo de la conveniencia y oportunidad de la medida habrá de justificarse que la iniciativa no genera riesgo para la sostenibilidad financiera del conjunto de la Hacienda municipal debiendo contener un análisis del mercado, relativo a la oferta y a la demanda existente, a la rentabilidad y a los posibles efectos de la actividad local sobre la concurrencia empresarial.
@@ -1091,7 +1054,6 @@ Corresponde al pleno de la respectiva Corporación local la aprobación del expe
 2. Se declara la reserva en favor de las Entidades Locales de las siguientes actividades o servicios esenciales: abastecimiento domiciliario y depuración de aguas; recogida, tratamiento y aprovechamiento de residuos, y transporte público de viajeros, de conformidad con lo previsto en la legislación sectorial aplicable. El Estado y las Comunidades Autónomas, en el ámbito de sus respectivas competencias, podrán establecer, mediante Ley, idéntica reserva para otras actividades y servicios.
 La efectiva ejecución de estas actividades en régimen de monopolio requiere, además del acuerdo de aprobación del pleno de la correspondiente Corporación local, la aprobación por el órgano competente de la Comunidad Autónoma.
 3. En todo caso, la Administración del Estado podrá impugnar los actos y acuerdos previstos en este artículo, con arreglo a lo dispuesto en el Capítulo III del Título V de esta Ley, cuando incumplan la legislación de estabilidad presupuestaria y sostenibilidad financiera.
-Se modifica por el art. 1.23 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se deroga el apartado 3 y disposiciones concordantes, en lo que se refieren al suministro de gas, por la disposición derogatoria única.e) de la Ley 34/1998 de 7 de octubre. Ref. BOE-A-1998-23284 Se modifica el apartado 3 por el art. 23 del Real Decreto-Ley 7/1996, de 7 de junio. Ref. BOE-A-1996-13002
 
 ## Ficha `sub_div_039` — Constitución Española.
 <!-- hash:024a72b786f5 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T19:30:36.882754 -->

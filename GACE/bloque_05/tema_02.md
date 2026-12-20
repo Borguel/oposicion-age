@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 8
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:9c975c957f4f · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:35:04.055365 -->
+<!-- hash:6ac84934e6e3 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:35:04.055365 -->
 
 Artículo 14. Derechos individuales.
 Los empleados públicos tienen los siguientes derechos de carácter individual en correspondencia con la naturaleza jurídica de su relación de servicio:
@@ -26,7 +26,6 @@ n) A la jubilación según los términos y condiciones establecidas en las norma
 o) A las prestaciones de la Seguridad Social correspondientes al régimen que les sea de aplicación.
 p) A la libre asociación profesional.
 q) A los demás derechos reconocidos por el ordenamiento jurídico.
-Se modifican las letras h) e i) por la disposición final 16.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se añade la letra j bis) por la disposición final 14 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-14
 
 Artículo 15. Derechos individuales ejercidos colectivamente.
 Los empleados públicos tienen los siguientes derechos individuales que se ejercen de forma colectiva:
@@ -41,7 +40,7 @@ Los empleados públicos deberán desempeñar con diligencia las tareas que tenga
 Los principios y reglas establecidos en este capítulo informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos.
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:597e2c2bd918 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:35:04.055365 -->
+<!-- hash:ced90661dadd · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:35:04.055365 -->
 
 Artículo 53. Principios éticos.
 1. Los empleados públicos respetarán la Constitución y el resto de normas que integran el ordenamiento jurídico.
@@ -56,7 +55,6 @@ Artículo 53. Principios éticos.
 10. Cumplirán con diligencia las tareas que les correspondan o se les encomienden y, en su caso, resolverán dentro de plazo los procedimientos o expedientes de su competencia.
 11. Ejercerán sus atribuciones según el principio de dedicación al servicio público absteniéndose no solo de conductas contrarias al mismo, sino también de cualesquiera otras que comprometan la neutralidad en el ejercicio de los servicios públicos.
 12. Guardarán secreto de las materias clasificadas u otras cuya difusión esté prohibida legalmente, y mantendrán la debida discreción sobre aquellos asuntos que conozcan por razón de su cargo, sin que puedan hacer uso de la información obtenida para beneficio propio o de terceros, o en perjuicio del interés público.
-Se modifica el apartado 4 por la disposición final 16.6 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16
 
 Artículo 54. Principios de conducta.
 1. Tratarán con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos.
@@ -89,7 +87,7 @@ e) Principio de presunción de inocencia.
 Los hechos declarados probados por resoluciones judiciales firmes vinculan a la Administración.
 
 ## Ficha `sub_div_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:f651b57de2f5 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:35:04.055365 -->
+<!-- hash:ea8453dd1fd4 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:35:04.055365 -->
 
 Artículo 95. Faltas disciplinarias.
 1. Las faltas disciplinarias pueden ser muy graves, graves y leves.
@@ -116,7 +114,6 @@ a) El grado en que se haya vulnerado la legalidad.
 b) La gravedad de los daños causados al interés público, patrimonio o bienes de la Administración o de los ciudadanos.
 c) El descrédito para la imagen pública de la Administración.
 4. Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto determinarán el régimen aplicable a las faltas leves, atendiendo a las anteriores circunstancias.
-Se modifica la letra b) del apartado 2 por la disposición final 16.9 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16
 
 Artículo 96. Sanciones.
 1. Por razón de las faltas cometidas podrán imponerse las siguientes sanciones:
@@ -234,7 +231,7 @@ Artículo 13.
 Igualmente incurrirán en responsabilidad los funcionarios que encubrieren las faltas consumadas muy graves y graves cuando de dicho acto se deriven graves daños para la Administración o los ciudadanos y serán sancionados de acuerdo con los criterios previstos en el artículo anterior.
 
 ## Ficha `sub_div_006` — Real Decreto 33/1986, de 10 de enero, por el que se aprueba el Reglamento de Régimen Disciplinario de los Funcionarios d
-<!-- hash:1398fca29748 · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T19:35:04.055365 -->
+<!-- hash:d1e6090556d1 · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T19:35:04.055365 -->
 
 Artículo 14.
 Por razón de las faltas a que se refiere este Reglamento, podrán imponerse las siguientes sanciones:
@@ -243,7 +240,6 @@ b) Suspensión de funciones.
 c) Traslado con cambio de residencia.
 d) (Derogada)
 e) Apercibimiento.
-Se deroga la letra d) por el art. 36 de la Ley 31/1991, de 30 de diciembre. Ref. BOE-A-1991-30903
 
 Artículo 15.
 La sanción de separación de servicio, únicamente podrá imponerse por faltas muy graves.
@@ -256,7 +252,6 @@ Los funcionarios sancionados con traslado con cambio de residencia, no podrán o
 
 Artículo 17.
 Las faltas leves solamente podrán ser corregidas con las sanciones que se señalan en los apartados d) o e) del artículo 14.
-Se deroga el párrafo segundo por el art. 36 de la Ley 31/1991, de 30 de diciembre. Ref. BOE-A-1991-30903
 
 Artículo 18.
 1. No se podrán imponer sanciones por faltas graves o muy graves, sino en virtud de expediente instruido al efecto, con arreglo al procedimiento regulado en el título II del presente Reglamento.
@@ -361,7 +356,7 @@ Artículo 44.
 Oído el inculpado o transcurrido el plazo sin alegación alguna, se remitirá con carácter inmediato el expediente completo al órgano que haya acordado la incoación del procedimiento, el cual lo remitirá al órgano competente para que proceda a dictar la decisión que corresponda o, en su caso, ordenará al Instructor la práctica de las diligencias que considere necesarias.
 
 ## Ficha `sub_div_008` — Real Decreto 33/1986, de 10 de enero, por el que se aprueba el Reglamento de Régimen Disciplinario de los Funcionarios d
-<!-- hash:81af31237b80 · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T19:35:04.055365 -->
+<!-- hash:23f7b8e9ca3f · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T19:35:04.055365 -->
 
 Artículo 45.
 1. La resolución, que pone fin al procedimiento disciplinario, deberá adoptarse en el plazo de diez días, salvo en caso de separación del servicio, y resolverá todas las cuestiones planteadas en el expediente.
@@ -390,7 +385,6 @@ Artículo 50.
 El Ministro de la Presidencia podrá acordar la inejecución de la sanción, y el órgano competente para resolver podrá acordar su suspensión temporal por tiempo inferior al de su prescripción.
 Si la sanción fuera de separación del servicio, el acuerdo de su inejecución o suspensión corresponderá al Consejo de Ministros.
 Ambos acuerdos deberán adoptarse de oficio, o a instancia del interesado, siempre que mediare causa fundada para ello.
-Se deroga el párrafo cuarto por la disposición derogatoria.2 del Real Decreto 1085/1990, de 31 de agosto. Ref. BOE-A-1990-22199
 
 Artículo 51.
 Las sanciones disciplinarías que se impongan a los funcionarios se anotarán en el Registro Central de Personal, con indicación de las faltas que los motivaron.

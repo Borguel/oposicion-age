@@ -1,4 +1,4 @@
-# Hojas de cálculo.
+# Hojas de cálculo: Excel 365. Principales funciones y utilidades. Libros, hojas y celdas. Configuración. Introducción y edición de datos. Fórmulas y funciones. Gráficos. Gestión de datos. Personalización del entorno de trabajo.
 
 - Oposición: **AGE** · bloque: `bloque_06` (Informática básica y ofimática) · tema: `tema_05`
 - Publicado: sí · fichas: 6
@@ -39,7 +39,7 @@ Inmovilizar paneles
 La función Inmovilizar paneles (ficha Vista) permite mantener visibles filas o columnas al desplazarse por la hoja. Las opciones son: 1) Inmovilizar paneles: inmoviliza las filas superiores y columnas izquierdas hasta la celda activa. 2) Inmovilizar fila superior: inmoviliza solo la primera fila. 3) Inmovilizar primera columna: inmoviliza solo la columna A. Para desactivarlo, se usa la misma opción (Movilizar paneles). Matiz: Inmovilizar paneles no afecta a la impresión; solo a la visualización en pantalla.
 
 ## Ficha `sub_div_002` — Epígrafe 2-3
-<!-- hash:674c3039d7b2 · fuente: - · ingesta: - -->
+<!-- hash:eef0627ea1a6 · fuente: - · ingesta: - -->
 
 Epígrafe 2 — Configuración. Personalización del entorno de trabajo
 
@@ -53,12 +53,12 @@ Archivo → Opciones: las categorías de configuración
 El menú Archivo > Opciones abre un cuadro de diálogo con varias categorías de configuración global de Excel. Las principales son: 1) Generales: opciones de interfaz (tema, fuente predeterminada, número de hojas en nuevo libro). 2) Fórmulas: configuración de cálculo (automático/manual), estilo de referencia (A1 o F1C1), y control de errores. 3) Datos: opciones de carga y edición de datos externos. 4) Revisión: configuración de ortografía y autocorrección. 5) Guardar: formato de archivo predeterminado (xlsx), intervalo de guardado automático, ubicación de archivos. 6) Idioma: idioma de edición y ayuda. 7) Avanzadas: opciones de edición (habilitar controlador de relleno, mostrar fórmulas en celdas), opciones de visualización, y configuración de impresión. 8) Personalizar cinta de opciones y Barra de herramientas de acceso rápido. 9) Complementos: gestión de complementos (COM, Power Query, etc.). 10) Centro de confianza: configuración de seguridad (macros, conexiones externas). Recuerda: La opción de cálculo manual (en Fórmulas) es crucial para libros grandes; evita ralentizaciones.
 
 Atajos de teclado de Excel 365
-Excel 365 dispone de numerosos atajos de teclado. Los más importantes para la oposición son: Ctrl+C (copiar), Ctrl+X (cortar), Ctrl+V (pegar), Ctrl+Z (deshacer), Ctrl+Y (rehacer), Ctrl+E (seleccionar todo), Ctrl+B (negrita), Ctrl+I (cursiva), Ctrl+S (guardar), Ctrl+A (abrir), Ctrl+P (imprimir), F2 (editar celda), F4 (repetir última acción o alternar referencias relativas/absolutas), F7 (ortografía), F11 (crear gráfico en nueva hoja), Ctrl+Inicio (ir a A1), Ctrl+Fin (ir a última celda usada), Ctrl+Mayús+Fin (seleccionar hasta última celda usada), Ctrl+Mayús+L (activar/desactivar filtros), Ctrl+T (crear tabla), Ctrl+` (mostrar fórmulas en celdas). Matiz: En Excel 365, algunos atajos pueden variar según el idioma del teclado; los listados son para teclado español.
+Excel 365 dispone de numerosos atajos de teclado. Los más importantes para la oposición son: Ctrl+C (copiar), Ctrl+X (cortar), Ctrl+V (pegar), Ctrl+Z (deshacer), Ctrl+Y (rehacer), Ctrl+E (seleccionar todo), Ctrl+N (negrita), Ctrl+K (cursiva), Ctrl+S (subrayado), Ctrl+G (guardar), Ctrl+A (abrir), Ctrl+U (libro nuevo), Ctrl+B (buscar), Ctrl+P (imprimir), F2 (editar celda), F4 (repetir última acción o alternar referencias relativas/absolutas), F7 (ortografía), F11 (crear gráfico en nueva hoja), Ctrl+Inicio (ir a A1), Ctrl+Fin (ir a última celda usada), Ctrl+Mayús+Fin (seleccionar hasta última celda usada), Ctrl+Mayús+L (activar/desactivar filtros), Ctrl+T (crear tabla), Ctrl+` (mostrar fórmulas en celdas). Matiz: En Excel 365, algunos atajos pueden variar según el idioma del teclado; los listados son para teclado español.
 
 Epígrafe 3 — Introducción y edición de datos
 
 Tipos de datos en Excel
-Excel reconoce varios tipos de datos básicos: 1) Número: valores numéricos (enteros, decimales, fechas como números de serie). 2) Texto: cadenas alfanuméricas (se alinean a la izquierda por defecto). 3) Fecha/Hora: almacenados como números de serie (1 = 1/1/1900). 4) Lógico: VERDADERO o FALSO (resultado de funciones lógicas). 5) Error: valores como #DIV/0!, #N/A, etc. 6) Fórmula: comienza con = y devuelve un resultado. Además, Excel 365 introduce tipos de datos enriquecidos (geográficos, acciones) que se conectan a fuentes externas. Recuerda: Una celda puede contener hasta 32.767 caracteres; las fechas se escriben con barras (01/01/2025) y se almacenan como números.
+Excel reconoce varios tipos de datos básicos: 1) Número: valores numéricos (enteros, decimales, fechas como números de serie). 2) Texto: cadenas alfanuméricas (se alinean a la izquierda por defecto). 3) Fecha/Hora: almacenados como números de serie (1 = 1/1/1900). 4) Lógico: VERDADERO o FALSO (resultado de funciones lógicas). 5) Error: valores como #¡DIV/0!, #N/A, etc. 6) Fórmula: comienza con = y devuelve un resultado. Además, Excel 365 introduce tipos de datos enriquecidos (geográficos, acciones) que se conectan a fuentes externas. Recuerda: Una celda puede contener hasta 32.767 caracteres; las fechas se escriben con barras (01/01/2025) y se almacenan como números.
 
 Copiar, cortar y pegado especial
 Las operaciones de copiar (Ctrl+C) y cortar (Ctrl+X) colocan el contenido en el portapapeles. Pegar (Ctrl+V) inserta el contenido en la celda destino. El Pegado especial (clic derecho > Pegado especial, o Ctrl+Alt+V) ofrece opciones avanzadas: pegar solo valores, solo formatos, solo fórmulas, transponer (intercambiar filas y columnas), pegar con operación (sumar, restar, etc.), o pegar vínculos. También se puede pegar una imagen del rango copiado. Matiz: Al cortar y pegar, se elimina el contenido original; al copiar, no.
@@ -79,7 +79,7 @@ Validación de datos
 La validación de datos (Datos > Herramientas de datos > Validación de datos) restringe el tipo de datos que se pueden introducirpueden introducir en una celda. Las opciones de validación incluyen: cualquier valor, número entero, decimal, lista (desplegable), fecha, hora, longitud de texto, o personalizada (mediante fórmula). Se puede configurar un mensaje de entrada (que aparece al seleccionar la celda) y un mensaje de error (que aparece al introducir un dato no válido). También se puede rodear con un círculo los datos no válidos ya existentes (Datos > Validación de datos > Rodear con círculo datos no válidos). Matiz: La validación de datos no impide copiar y pegar datos no válidos; solo actúa sobre la escritura directa.
 
 ## Ficha `sub_div_003` — Epígrafe 4
-<!-- hash:5ecd106577fe · fuente: - · ingesta: - -->
+<!-- hash:331e12d658f7 · fuente: - · ingesta: - -->
 
 Epígrafe 4 — Fórmulas y funciones
 
@@ -90,7 +90,7 @@ Referencias: relativas, absolutas y mixtas
 Las referencias a celdas en fórmulas pueden ser: 1) Relativas (ej. A1): se ajustan al copiar la fórmula a otra celda (cambian la fila y columna relativamente). 2) Absolutas (ej. $A$1): no cambian al copiar la fórmula; se fijan la fila y la columna. 3) Mixtas (ej. $A1 o A$1): solo se fija la columna o la fila, respectivamente. Se puede alternar entre tipos presionando F4 mientras se edita la referencia. Matiz: Las referencias a otras hojas se escriben como NombreHoja!Referencia (ej. Hoja2!A1).
 
 Errores más frecuentes en fórmulas
-Los errores más comunes en Excel son: #DIV/0! (división por cero), #N/A (valor no disponible), #NAME? (nombre no reconocido), #NULL! (intersección de rangos no válida), #NUM! (número no válido), #REF! (referencia a celda eliminada), #VALUE! (tipo de argumento incorrecto), #SPILL! (error de matriz dinámica, rango de desbordamiento ocupado), #CALC! (error de cálculo en funciones de matriz dinámica). Además, Excel muestra indicadores de error (triángulo verde) para posibles errores, como fórmulas inconsistentes o celdas omitidas. Recuerda: El error #REF! suele aparecer al eliminar filas o columnas referenciadas en una fórmula.
+Los errores más comunes en Excel son: #¡DIV/0! (división por cero), #N/A (valor no disponible), #¿NOMBRE? (nombre no reconocido), #¡NULO! (intersección de rangos no válida), #¡NUM! (número no válido), #¡REF! (referencia a celda eliminada), #¡VALOR! (tipo de argumento incorrecto), #¡DESBORDAMIENTO! (error de matriz dinámica, rango de desbordamiento ocupado), #¡CALC! (error de cálculo en funciones de matriz dinámica). En la versión inglesa de Excel se muestran como #DIV/0!, #NAME?, #NULL!, #NUM!, #REF!, #VALUE!, #SPILL! y #CALC!. Además, Excel muestra indicadores de error (triángulo verde) para posibles errores, como fórmulas inconsistentes o celdas omitidas. Recuerda: El error #¡REF! suele aparecer al eliminar filas o columnas referenciadas en una fórmula.
 
 Rangos con nombre y administrador de nombres
 Un rango con nombre asigna un nombre descriptivo a una celda o rango de celdas (ej. "Ventas" para B2:B100). Se crea desde Fórmulas > Nombres definidos > Definir nombre, o escribiendo el nombre en el cuadro de nombres (junto a la barra de fórmulas). El Administrador de nombres (Fórmulas > Administrador de nombres) permite crear, modificar, eliminar y filtrar nombres. Los nombres pueden ser globales (para todo el libro) o locales (para una hoja específica, con prefijo Hoja1!). Matiz: Los nombres no pueden contener espacios ni empezar con un número; se usa el guion bajo (_) como separador.

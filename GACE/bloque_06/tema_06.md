@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 27
 
 ## Ficha `sub_div_004` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:74c90d348407 · fuente: - · ingesta: - -->
+<!-- hash:f7f033fe513a · fuente: - · ingesta: - -->
 
 tilizar, a menos que se encuentre amortizado por completo 
 o haya sido clasificado como activo en estado de venta.
@@ -32,9 +32,7 @@ completar el desarrollo y para utilizar o vender el inmovilizado intangible.
 c) Que estén específicamente individualizados por proyectos y se dé una asignación, 
 imputación y distribución temporal de los costes claramente establecida.
 Los gastos de investigación que figuren en el activo deberán amortizarse durante su vida 
-útil, y siempre dentro del plazo de cinco años. En el caso de que las condiciones del párrafo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2904 –
+útil, y siempre dentro del plazo de cinco años. En el caso de que las condiciones del párrafo 
 anterior que justifican la capitalización dejen de cumplirse, el saldo que permanezca sin 
 amortizar deberá llevarse a resultados del ejercicio.
 Los gastos de desarrollo, cuando cumplan las condiciones indicadas para la activación 
@@ -84,9 +82,7 @@ independencia de su instrumentación jurídica, por el que el arrendador cede al
 a cambio de percibir una suma única de dinero o una serie de pagos o cuotas, el derecho a 
 utilizar un activo durante un periodo de tiempo determinado.
 1. Arrendamientos financieros.
-1.1 Concepto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2905 –
+1.1 Concepto. 
 a) Cuando de las condiciones económicas de un acuerdo de arrendamiento se deduzca 
 que se transfieren sustancialmente todos los riesgos y ventajas inherentes a la propiedad del 
 activo objeto del contrato, el arrendamiento deberá calificarse como financiero.
@@ -105,7 +101,7 @@ económica del activo o, cuando no cumpliendo lo anterior, exista evidencia de q
 periodos van a coincidir, no siendo significativo su valor residual al fina
 
 ## Ficha `sub_div_005` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:1b6e46d46608 · fuente: - · ingesta: - -->
+<!-- hash:35fc53ce07dd · fuente: - · ingesta: - -->
 
 a de estos 
 activos, y su venta debe ser altamente probable. Se considera que su venta será altamente 
@@ -157,9 +153,7 @@ total acumulado de la revalorización, con abono, además de a las cuentas que c
 de amortización acumulada o deterioro, en su caso, a la cuenta específica del patrimonio 
 neto que se correspondería con dicha revalorización si el activo nunca se hubiera 
 reclasificado como activo en estado de venta. Asimismo se darán de baja todas las cuentas 
-representativas del activo en estado de venta, imputándose, en su caso a la cuenta del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2908 –
+representativas del activo en estado de venta, imputándose, en su caso a la cuenta del 
 resultado económico patrimonial del ejercicio en el que produzca la reclasificación, la 
 diferencia entre los valores contables indicados.
 8.  Activos financieros.
@@ -210,14 +204,12 @@ obligada según las cláusulas del contrato o acuerdo mediante el que se formali
 inversión
 
 ## Ficha `sub_div_006` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:c442f4cc68e0 · fuente: - · ingesta: - -->
+<!-- hash:350b85c36cad · fuente: - · ingesta: - -->
 
 e informará en memoria, salvo en el caso de que la posibilidad de 
 tener una salida de recursos que incorporen rendimientos económicos o prestación de 
 servicios, se considere remota.
-Los pasivos contingentes han de ser objeto de evaluación continuada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2931 –
+Los pasivos contingentes han de ser objeto de evaluación continuada. 
 18.  Transferencias y subvenciones.
 1. Concepto.
 A los únicos efectos de este Plan:
@@ -270,9 +262,7 @@ cumplimiento de las condiciones que afecten a los ejercicios posteriores.
 – En el caso de subvenciones para la construcción de activos, cuando las condiciones 
 asociadas al disfrute exijan su finalización y puesta en condiciones de funcionamiento y su 
 ejecución se realice en varios ejercicios, se entenderán cumplidas las condiciones siempre 
-que en el momento de elaboración de las cuentas anuales no existan dudas razonables de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2932 –
+que en el momento de elaboración de las cuentas anuales no existan dudas razonables de 
 que se vayan a cumplir. En este caso la subvención se considerará no reintegrable en 
 proporción a la obra ejecutada.
 Este mismo tratamiento se aplicará a las subvenciones para gastos corrientes de 
@@ -311,7 +301,7 @@ valorativa por deterioro o baja en balance.
 • Activos financieros:
 
 ## Ficha `sub_div_007` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7ca355ed4e11 · fuente: - · ingesta: - -->
+<!-- hash:3a3da7265476 · fuente: - · ingesta: - -->
 
 y utillaje en montaje.
 235. Instalaciones técnicas y otras instalaciones en montaje.
@@ -345,9 +335,7 @@ a) Se cargará por las entregas en efectivo a los proveedores, con abono, genera
 la cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de gastos corriente».
 b) Se abonará por las correspondientes entregas a conformidad, con cargo, 
 generalmente, a las cuentas de este subgrupo y del subgrupo 21, «Inmovilizaciones 
-materiales» o, en su caso, al subgrupo 22, «Inversiones inmobiliarias».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3018 –
+materiales» o, en su caso, al subgrupo 22, «Inversiones inmobiliarias». 
 24.  INVERSIONES FINANCIERAS A LARGO PLAZO EN ENTIDADES DEL GRUPO, 
 MULTIGRUPO Y ASOCIADAS.
 240. Participaciones a largo plazo en entidades del grupo, multigrupo y asociadas.
@@ -401,9 +389,7 @@ registrará el resultado que se produzca por la diferencia, en su caso, entre el
 del bien adscrito y su valor contable en la cuenta del subgrupo 67, «Pérdidas procedentes de 
 activos no corrientes, otros gastos de gestión ordinaria y gastos excepcionales», o 77, 
 «Beneficios procedentes de activos no corrientes, otros ingresos de gestión ordinaria e 
-ingresos excepcionales», que corresponda según la naturaleza del bien adscrito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3019 –
+ingresos excepcionales», que corresponda según la naturaleza del bien adscrito. 
 a.3) En caso de aportación no dineraria, por el valor razonable del bien aportado, con 
 abono a la cuenta del correspondiente bien. Al mismo tiempo, se registrará el resultado que 
 se produzca, en su caso, por la diferencia entre el valor razonable del bien aportado y su 
@@ -420,7 +406,7 @@ entidades del grupo, multigrupo y asociadas» por los posibles resultados negati
 positivos, respectivamente, derivados de la opera
 
 ## Ficha `sub_div_008` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:66a6512e2cd1 · fuente: - · ingesta: - -->
+<!-- hash:291bc92a9990 · fuente: - · ingesta: - -->
 
 ipos de caja fija.
 5580. Provisiones de fondos para pagos a justificar pendientes de aprobación.
@@ -452,9 +438,7 @@ a) Se abonará con cargo a:
 a.1) Cuentas del subgrupo 57, «Efectivo y activos líquidos equivalentes», por la 
 realización de los cobros.
 a.2) La cuenta 442, «Deudores por servicio de recaudación», por los cobros que se 
-realicen en las entidades encargadas de la gestión de cobro, cuando se efectúe la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3078 –
+realicen en las entidades encargadas de la gestión de cobro, cuando se efectúe la 
 contabilización de forma previa a la recepción de los fondos, de acuerdo con los 
 procedimientos de gestión establecidos.
 a.3) La cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de gastos 
@@ -504,9 +488,7 @@ cobrar", excepto la subcuenta 5586 que figurará en el epígrafe IV, "Acreedores
 cuentas a pagar", del pasivo corriente.
 Funcionará a través de sus divisionarias.
 El contenido y movimiento de las subcuentas que comprende es el siguiente:
-5580. Provisiones de fondos para pagos a justificar pendientes de aprobación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3079 –
+5580. Provisiones de fondos para pagos a justificar pendientes de aprobación. 
 Recoge los fondos para pagos a justificar que hayan sido utilizados y de los que se 
 encuentre pendiente de aprobar la correspondiente cuenta justificativa.
 Su movimiento es el siguiente en función de la alternativa adoptada por la entidad:
@@ -534,7 +516,7 @@ Se cargará o abonará con abono o cargo respectivamente a la subcuenta 5708, «
 Pagos a justificar», al final de cada perio
 
 ## Ficha `sub_div_009` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:cc1006588017 · fuente: - · ingesta: - -->
+<!-- hash:21055e4cca85 · fuente: - · ingesta: - -->
 
 do de regularización, por la diferencia entre el saldo 
 contable de la subcuenta 5708 a dicha fecha y las existencias reales de efectivo para pagos 
@@ -562,9 +544,7 @@ b) Se abonará, a la reposición del anticipo de caja fija, con cargo a la cuent
 representativa del gasto realizado o a la cuenta 413, “Acreedores por operaciones 
 devengadas”, en caso de gastos que ya se hubieran reconocido.
 Su saldo deudor, recoge el importe de los pagos realizados con cargo al anticipo de caja 
-fija que se encuentren pendientes de justificar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3080 –
+fija que se encuentren pendientes de justificar. 
 2. Cuando la entidad opte por regularizar periódicamente y, al menos a fin de ejercicio, el 
 saldo de la tesorería relativa al anticipo de caja fija, esta cuenta se moverá solo en las fechas 
 de regularización de dicho saldo:
@@ -615,9 +595,7 @@ ingreso de los mismos en la cuenta corriente restringida de pagos.
 aprobación.
 Recoge los gastos y otras adquisiciones realizadas por los perceptores de fondos 
 librados a justificar que a fin de ejercicio se encuentren pendientes de aprobación.
-Su movimiento es el siguiente según la alternativa adoptada por la entidad:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3081 –
+Su movimiento es el siguiente según la alternativa adoptada por la entidad: 
 1. Cuando la entidad registre de forma individualizada los pagos a terceros con cargo a 
 los libramientos a justificar:
 a) Se abonará, por los gastos realizados pendientes de aprobar a fin de ejercicio, con 
@@ -636,7 +614,7 @@ b) Se cargará con abono a las cuentas de imputación que correspondas por los g
 otras adquisiciones realizadas que estaban
 
 ## Ficha `sub_div_010` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:26eae31c1097 · fuente: - · ingesta: - -->
+<!-- hash:5153c0d6e234 · fuente: - · ingesta: - -->
 
 nte», por los reintegros de pagos a justificar que, de acuerdo con la normativa aplicable 
 a la entidad, se deban aplicar a Presupuesto de gastos. Este asiento tiene signo negativo.
@@ -653,9 +631,7 @@ ficha y el saldo real para pagos a justificar de la cuenta corriente de provisio
 que representa. Esta operación tiene por objeto que el saldo contable de la subcuenta 5750, 
 «Banco e instituciones de crédito. Pagos a justificar», después de la regularización 
 represente los saldos para pagos a justificar a favor de la entidad en cuentas restringidas de 
-provisiones de fondos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3086 –
+provisiones de fondos. 
 5751. Banco e instituciones de crédito. Anticipos de caja fija.
 Saldos a favor de la entidad en cuentas restringidas de pagos de anticipos de caja fija.
 Su movimiento es el siguiente según la alternativa adoptada por la entidad:
@@ -705,9 +681,7 @@ Funcionará a través de sus divisionarias.
 El contenido y movimiento de las subcuentas que comprende es el siguiente:
 5760. Bancos e instituciones de crédito. Pago de nóminas.
 Cuenta que recoge los saldos a favor de la entidad en cuentas restringidas para pagos 
-de nóminas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3087 –
+de nóminas. 
 El saldo de esta cuenta se regulariza con la periodicidad que determine la entidad 
 contable y al menos a fin de ejercicio, mediante los siguientes asientos contables:
 a) Se cargará, con abono a la subcuenta 4190, «Acreedores por pagos en firme 
@@ -742,7 +716,7 @@ a) Se cargará, por su precio de adquisición, con abono, generalmente, a la cue
 «Bancos e instituciones de crédito. C
 
 ## Ficha `sub_div_011` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:2242382f9467 · fuente: - · ingesta: - -->
+<!-- hash:b9d6b572854d · fuente: - · ingesta: - -->
 
 valentes al efectivo.
 Las cuentas de este subgrupo figurarán en el activo corriente del balance en el epígrafe 
@@ -764,9 +738,7 @@ los libramientos a justificar:
 a) Se cargará, generalmente, con abono a la subcuenta 5750, «Banco e instituciones de 
 crédito. Pagos a justificar», por los fondos recibidos para pagos a justificar en efectivo.
 b) Se abonará con cargo a la subcuenta 5580, «Provisiones de fondos para pagos a 
-justificar pendientes de aprobación», por los pagos realizados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3084 –
+justificar pendientes de aprobación», por los pagos realizados. 
 Su saldo deudor recoge los fondos líquidos para pagos a justificar existentes en cajas de 
 efectivo de dicha naturaleza.
 2. Cuando la entidad opte por regularizar periódicamente y al menos a fin de ejercicio el 
@@ -816,9 +788,7 @@ al pago.
 Saldos a favor de la entidad en cuentas restringidas de recaudación.
 Su movimiento, con carácter general, es el siguiente:
 a) Se cargará, por las entradas de efectivo, con abono a las cuentas que hayan de servir 
-de contrapartida según la naturaleza de la operación que da lugar al cobro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3085 –
+de contrapartida según la naturaleza de la operación que da lugar al cobro. 
 b) Se abonará, por los traspasos realizados, con cargo a la cuenta que corresponda de 
 este mismo subgrupo.
 575. Bancos e instituciones de crédito. Cuentas restringidas de pagos.
@@ -855,7 +825,7 @@ a.2) La cuenta 400, «Acreedores obligaciones reconocidas. Presupuesto de gastos
 corrie
 
 ## Ficha `sub_div_012` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:b7e2d6714312 · fuente: - · ingesta: - -->
+<!-- hash:0222f9061fac · fuente: - · ingesta: - -->
 
 ntrapartida de los gastos realizados por la entidad para la construcción o ampliación 
 de los bienes y elementos comprendidos en el subgrupo 21, «Inmovilizaciones materiales».
@@ -901,9 +871,7 @@ arrendamiento o cedidos.
 7912. Reversión del deterioro de infraestructuras.
 7913. Reversión del deterioro de bienes del patrimonio histórico.
 7914. Reversión del deterioro de maquinaria y utillaje.
-7915. Reversión del deterioro de instalaciones técnicas y otras instalaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3115 –
+7915. Reversión del deterioro de instalaciones técnicas y otras instalaciones. 
 7916. Reversión del deterioro de mobiliario.
 7917. Reversión del deterioro de equipos para procesos de información.
 7918. Reversión del deterioro de elementos de transporte.
@@ -952,9 +920,7 @@ deterioro de activos en estado de venta», son los siguientes:
 Importe de la corrección por deterioro existente al cierre del ejercicio anterior.
 Se abonará, al cierre del ejercicio, por el deterioro contabilizado en el ejercicio 
 precedente, con cargo a las cuentas del subgrupo 39, «Deterioro de valor de las existencias 
-y otros activos en estado de venta».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3116 –
+y otros activos en estado de venta». 
 La definición y el movimiento de la subcuenta 7938, «Reversión del deterioro de activos 
 en estado de venta» son los siguientes:
 Recoge el importe de la corrección valorativa por la recuperación del valor de los bienes 
@@ -972,7 +938,7 @@ correspondientes del subgrupo 14, «Provisiones a largo plazo», o del subgrupo 
 7
 
 ## Ficha `sub_div_013` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:04df015216c3 · fuente: - · ingesta: - -->
+<!-- hash:d5463776eae5 · fuente: - · ingesta: - -->
 
 6. INVERSIONES REALES
 
@@ -1000,11 +966,7 @@ correspondientes del subgrupo 14, «Provisiones a largo plazo», o del subgrupo 
 
 640. Gastos en inversiones de carácter inmaterial
 
-65. Inversiones militares en infraestructura y otros bienesNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3301 –
+65. Inversiones militares en infraestructura y otros bienes 
 
 650. Inversiones militares en infraestructura y otros bienes
 
@@ -1094,11 +1056,7 @@ Sector Público
 
 870. Aportaciones patrimoniales
 
-89. Suscripción de acciones y aportaciones a Instituciones Financieras InternacionalesNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3302 –
+89. Suscripción de acciones y aportaciones a Instituciones Financieras Internacionales 
 
 890. Suscripción de acciones y aportaciones a Instituciones Financieras Internacionales
 
@@ -1186,11 +1144,7 @@ un patrimonio o la obtención de renta.
 
 – Cotizaciones obligatorias de empleadores y trabajadores a los sistemas de previsión
 
-social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3303 –
+social. 
 
 – Impuesto sobre el valor de la producción de la energía eléctrica, impuesto sobre la
 
@@ -1203,15 +1157,13 @@ de combustible nuclear gastado y residuos radiactivos, de conformidad con lo dis
 la Ley 15/2012, de 27 de diciembre, de medidas fiscales para la sostenibilidad energética.
 
 ## Ficha `sub_div_014` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:5d9c2a91b7b7 · fuente: - · ingesta: - -->
+<!-- hash:7db3d9eb2275 · fuente: - · ingesta: - -->
 
 Artículo 20.  Arrendamientos y cánones.
 Incluye, entre otros, el arrendamiento de terrenos, edificios y locales, el alquiler de 
 equipos informáticos y de transmisión de datos, el alquiler de maquinaria y material de 
 transporte, así como también, en su caso, los gastos concertados bajo la modalidad de 
-«leasing», siempre que no se vaya a ejercitar la opción de compra. Los pagos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3330 –
+«leasing», siempre que no se vaya a ejercitar la opción de compra. Los pagos 
 correspondientes a estos gastos deben ser satisfechos directamente al tercero por parte de 
 la Administración.
 Gastos derivados de cánones.
@@ -1259,9 +1211,7 @@ carreteras, puertos, aeropuertos, instalaciones complejas especializadas, línea
 comunicaciones, etc.
 Como norma general las grandes reparaciones que supongan un incremento de la 
 productividad, capacidad, rendimiento, eficiencia o alargamiento de la vida útil del bien se 
-imputarán al capítulo 6.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3331 –
+imputarán al capítulo 6. 
 Por conceptos se efectuará el siguiente desglose:
 Concepto 210. Infraestructura y bienes naturales.
 Concepto 212. Edificios y otras construcciones.
@@ -1278,7 +1228,7 @@ aquellos otros equipos que no tengan cabida en los conceptos anteriores tales co
 equipos utilizados en emergencias: camillas, tornos, etc.
 
 ## Ficha `sub_div_015` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:2025b2200919 · fuente: - · ingesta: - -->
+<!-- hash:0c08b0c610e3 · fuente: - · ingesta: - -->
 
 Artículo 22.  Material, suministros y otros.
 
@@ -1344,11 +1294,7 @@ Se imputan a estos subconceptos los gastos de este tipo, salvo en el caso de que
 
 tratándose de alquileres de edificios estén comprendidos en el precio de los mismos.
 
-• Subconcepto 04. Vestuario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3332 –
+• Subconcepto 04. Vestuario. 
 
 – Vestuario y otras prendas de dotación obligada por imposición legal, reglamentaria, por
 
@@ -1448,11 +1394,7 @@ bobinas, grabadores, material fungible para el mantenimiento de las redes de tel
 
 – Repuestos de equipos de iluminación.
 
-– Repuestos optrónicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3333 –
+– Repuestos optrónicos. 
 
 – Herramientas y repuestos para reparación de teléfonos, radioteléfono, télex y telefax.
 
@@ -1493,7 +1435,7 @@ autobuses y demás vehículos y medios de transporte.
 – Adquisición de material diverso de consumo y reposición de carácter periódico, no
 
 ## Ficha `sub_div_016` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:ac1ccfbf7371 · fuente: - · ingesta: - -->
+<!-- hash:6b0e71093c58 · fuente: - · ingesta: - -->
 
 – Se imputarán también aquellos gastos que tienen por objeto aportaciones del Estado a
 
@@ -1559,11 +1501,7 @@ externas o profesionales independientes.
 
 Gastos de esta naturaleza, incluidos los gastos de recogida de basuras.
 
-• Subconcepto 01. Seguridad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3336 –
+• Subconcepto 01. Seguridad. 
 
 • Subconcepto 02. Valoraciones y peritajes.
 
@@ -1646,7 +1584,7 @@ y declaración de operaciones intracomunitarias.
 – Aquellos otros que no tienen cabida en los subconceptos anteriores.
 
 ## Ficha `sub_div_017` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:a3d522b957cb · fuente: - · ingesta: - -->
+<!-- hash:758c86109c1e · fuente: - · ingesta: - -->
 
 incluido en los subconceptos anteriores.
 
@@ -1708,11 +1646,7 @@ Recoge también los servicios de remolcadores y demás gastos por entrada y sali
 
 buques a puertos.
 
-Concepto 224. Primas de seguros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3334 –
+Concepto 224. Primas de seguros. 
 
 Gastos por seguros de vehículos, edificios y locales, otro inmovilizado y otros riesgos,
 
@@ -1814,11 +1748,7 @@ auxiliar y comidas de asistentes.
 
 – Gastos derivados de visitas institucionales o de reuniones o grupos de trabajo en que
 
-participen funcionarios de un Organismo para tratar o coordinar aspectos relacionados con el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3335 –
+participen funcionarios de un Organismo para tratar o coordinar aspectos relacionados con el 
 
 desempeño de las funciones propias o necesarias para el normal funcionamiento de los
 
@@ -1855,7 +1785,7 @@ exclusivamente ocasionados por la celebración de reuniones y conferencias.
 material y unidades didácticas.
 
 ## Ficha `sub_div_018` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:f637b83d2fcd · fuente: - · ingesta: - -->
+<!-- hash:d778b760953f · fuente: - · ingesta: - -->
 
 Artículo 63.  Inversión de reposición asociada al funcionamiento operativo de los servicios.
 Recoge proyectos de inversión destinados al funcionamiento interno de la 
@@ -1901,9 +1831,7 @@ Artículo 66.  Inversiones militares asociadas al funcionamiento de los servicio
 Se imputan a estos artículos los mismos tipos de gasto mencionados en los artículos 62 
 «Inversión nueva asociada al funcionamiento operativos de los servicios» y 63 «Inversión de 
 reposición asociada al funcionamiento operativo de los servicios» cuando se trate de 
-inversiones afectadas al uso militar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3345 –
+inversiones afectadas al uso militar. 
 Se incluyen las adquisiciones de combustibles específicos de buques de guerra y 
 aeronaves militares, necesarias para mantener las reservas estratégicas que aseguren la 
 operatividad de las Fuerzas Armadas.
@@ -1953,15 +1881,13 @@ mercantiles, entidades públicas empresariales, fundaciones y resto de entes del
 público estatal.
 Se incluirán las transferencias que se realicen a organizaciones temporales integradas 
 tanto por entidades de ámbito público como privado siempre que exista una participación 
-mayoritaria del sector público estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3346 –
+mayoritaria del sector público estatal. 
 También se incluirán las transferencias que se realicen a entidades del sector público en 
 las que la participación estatal, sin ser mayoritaria, fuera igual o superior a la de las otras 
 administraciones.
 
 ## Ficha `sub_div_019` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:8e4d9ed5aea2 · fuente: - · ingesta: - -->
+<!-- hash:36f706b2e18e · fuente: - · ingesta: - -->
 
 Artículo 49.  Al exterior.
 Pagos sin contrapartida directa a agentes situados fuera del territorio nacional o con 
@@ -1993,9 +1919,7 @@ riesgos y ventajas inherentes a la propiedad del activo objeto del contrato y, e
 cuando se vaya a ejercitar la opción de compra, imputando a este capítulo sólo la parte de 
 cuota de arrendamiento financiero que corresponda a la recuperación del coste del bien, 
 aplicándole el resto, es decir, la carga financiera, al concepto 359 «Otros gastos 
-financieros».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3343 –
+financieros». 
 Un gasto se considerará amortizable cuando contribuya al mantenimiento de la actividad 
 del sujeto que lo realiza en ejercicios futuros.
 En general serán imputables a este capítulo los gastos que tengan cabida en los 
@@ -2045,9 +1969,7 @@ interno.
 – Elementos de transporte. Incluye los equipos de transporte externo.
 – Mobiliario y enseres. Adquisición de muebles y equipos de oficina.
 – Equipamiento para proceso de información. Adquisición de equipos de proceso de 
-datos, unidades centrales, dispositivos auxiliares de memoria, monitores, impresoras, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3344 –
+datos, unidades centrales, dispositivos auxiliares de memoria, monitores, impresoras, 
 unidades para la tramitación y recepción de información, así como la adquisición o el 
 desarrollo de utilidades o aportaciones para la explotación de dichos equipos, sistemas 
 operativos, aportaciones de gestión de bases de datos y cualesquiera otra clase de equipos 
@@ -2056,7 +1978,7 @@ informáticos y software.
 definido en los apartados anteriores, fondos de bibliotecas, etc.
 
 ## Ficha `sub_n_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:b459a9545b97 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:ac6789245049 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 73. Fases del procedimiento de la gestión de los gastos.
 1. La gestión del Presupuesto de gastos del Estado, de sus organismos autónomos y de las entidades integrantes del sector público estatal con presupuesto limitativo, así como, de las Entidades gestoras y Servicios comunes de la Seguridad Social se realizará a través de las siguientes fases:
@@ -2074,10 +1996,9 @@ El reconocimiento de obligaciones con cargo a la Hacienda Pública estatal se pr
 5. La persona titular del Ministerio de Hacienda y Función Pública, a propuesta de la Intervención General de la Administración del Estado, con el fin de garantizar el avance en la transformación digital del ciclo de ejecución y control del gasto público, determinará los documentos y requisitos que conforme a cada tipo de gastos correspondan a las diferentes fases del procedimiento de gasto descrito en los párrafos 2, 3 y 4.
 6. De acuerdo con lo establecido en el apartado 1 del artículo 22 de esta ley, las obligaciones de la Administración General del Estado, de sus organismos autónomos y de la Seguridad Social se extinguen por el pago, la compensación, la prescripción o cualquier otro medio en los términos establecidos en esta ley y en las disposiciones especiales que resulten de aplicación.
 7. Cuando la naturaleza de la operación o gasto así lo determinen, se acumularán en un solo acto las fases de ejecución precisas.
-Se modifica por la disposición final 14.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica el apartado 1 por la disposición final 19.2 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 ## Ficha `sub_n_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:ccc6fad463db · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:0abb892058cc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 74. Competencias en materia de gestión de gastos.
 1. Corresponde a los Ministros y a los titulares de los demás órganos del Estado con dotaciones diferenciadas en los Presupuestos Generales del Estado aprobar y comprometer los gastos propios de sus presupuestos, salvo los casos reservados por la Ley a la competencia del Consejo de Ministros, así como reconocer las obligaciones económicas correspondientes, e interesar del Ordenador general de pagos del Estado la realización de los correspondientes pagos.
@@ -2091,7 +2012,6 @@ Asimismo, las modificaciones de convenios o contratos-programa autorizados por e
 También requerirán la previa autorización del Consejo de Ministros a que hace referencia el presente artículo aquellos acuerdos que tengan por objeto la resolución de convenios o contratos-programa cuya suscripción o modificación hubiera sido autorizada por dicho órgano conforme a lo dispuesto en los párrafos anteriores, con independencia del momento en que dichos negocios jurídicos hubieran sido suscritos.
 La autorización del Consejo de Ministros implicará la aprobación del gasto que se derive del convenio o contrato-programa.
 Con carácter previo a la suscripción de cualquier convenio o contrato-programa se tramitará el oportuno expediente de gasto, en el cual figurará el importe máximo de las obligaciones a adquirir, y en el caso de que se trate de gastos de carácter plurianual, la correspondiente distribución por anualidades. En los supuestos en que, conforme a los párrafos anteriores, resulte preceptiva la autorización del Consejo de Ministros, la tramitación del expediente de gasto se llevará a cabo antes de la elevación del asunto a dicho órgano.
-Se modifica el apartado 5 por la disposición final 17.5 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.5 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 5 por la disposición final 15.8 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 5, con efectos de 1 de enero de 2007, por la disposición final 9.5 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 75. Ordenación de pagos.
 1. Bajo la superior autoridad del Ministro de Economía, competen al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado.
@@ -2100,12 +2020,11 @@ Artículo 75. Ordenación de pagos.
 4. Los Ministros de Economía y de Trabajo y Asuntos Sociales, en los ámbitos de sus respectivas competencias, podrán disponer la modificación o eliminación de cualquiera de los procedimientos de pago a través de intermediario señalados en el apartado anterior.
 
 ## Ficha `sub_n_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:bb46d3159bb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:2b8f1ed538ab · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 76. Embargo de derechos de cobro.
 Las providencias y diligencias de embargo, mandamientos de ejecución, acuerdos de inicio de procedimiento administrativo de compensación y actos de contenido análogo, dictados por órganos judiciales o administrativos, en relación con derechos de cobro que los particulares ostenten frente a la Administración General del Estado o frente a la Administración de la Seguridad Social y que sean pagaderos a través de la Ordenación de Pagos del Estado o a través de la Ordenación de pagos de las entidades gestoras y servicios comunes de la Seguridad Social, se comunicarán necesariamente a la Dirección General del Tesoro y Política Financiera o a la Tesorería General de la Seguridad Social para su debida práctica mediante consulta al sistema de información contable y contendrán al menos la identificación del afectado con expresión del nombre o denominación social y su número de identificación fiscal, el importe del embargo, ejecución o retención y la especificación del derecho de cobro afectado con expresión del importe, órgano a quien corresponde la propuesta de pago y obligación a pagar.
 Los órganos de la Administración General del Estado, distintos de la Dirección General del Tesoro y Política Financiera, a los que se comuniquen los actos referidos en el párrafo anterior que recaigan sobre derechos de cobro pagaderos por la Ordenación de Pagos del Estado únicamente deberán remitirlos a la citada Dirección General cuando los mismos reúnan los requisitos especificados en el párrafo anterior. En caso contrario, aquéllos deberán proceder a la devolución motivada de los documentos recibidos al órgano judicial o administrativo que haya dictado el acuerdo.
-Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.4 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
 Artículo 77. Pagos indebidos y demás reintegros.
 1. A los efectos de esta Ley se entiende por pago indebido el que se realiza por error material, aritmético o de hecho, en favor de persona en quien no concurra derecho alguno de cobro frente a la Administración con respecto a dicho pago o en cuantía que excede de la consignada en el acto o documento que reconoció el derecho del acreedor.
@@ -2113,10 +2032,9 @@ Artículo 77. Pagos indebidos y demás reintegros.
 3. La revisión de los actos de los que se deriven reintegros distintos a los correspondientes a los pagos indebidos a que se refiere el apartado 1 anterior se realizará de acuerdo con los procedimientos de revisión de oficio de actos nulos o anulables, previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, o de conformidad con los procedimientos específicos de reintegro establecidos en las normas reguladoras de los distintos ingresos, según la causa que determine su invalidez. La efectividad de los ingresos por reintegro se someterá a lo establecido en el Capítulo II del Título I de esta Ley.
 4. A salvo de lo establecido por la normativa reguladora de los distintos reintegros, el reintegro de pagos indebidos o declarados inválidos con arreglo a lo establecido en el apartado anterior devengará el interés previsto en el artículo 17 de esta Ley, desde el momento en que se produjo el pago hasta la fecha en que se acuerde la procedencia del reintegro, o, en su caso, hasta la fecha en que el perceptor proceda a la devolución voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.
 Lo dispuesto en el párrafo anterior resultará también de aplicación en los casos en los que proceda el reintegro de las cantidades percibidas de la Hacienda Pública estatal por haber incumplido el perceptor de los fondos las condiciones establecidas para su entrega o por no haberse justificado correctamente su cumplimiento.
-Se modifica por la disposición final 14.6 de la ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2006, por la disposición adicional 42.2 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
 ## Ficha `sub_n_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:419bd387c04b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:87392a9d23a4 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 78. Anticipos de caja fija y fondos de maniobra.
 1. De acuerdo con lo preceptuado en esta Ley y en su desarrollo reglamentario, los ministros y los presidentes o directores de los organismos autónomos, previo informe de su Intervención Delegada en ambos casos, establecerán, en el ámbito de sus respectivas competencias, las normas que regulan los pagos satisfechos mediante anticipos de caja fija, determinando los criterios generales de los gastos que puedan ser satisfechos por tal sistema, los conceptos presupuestarios a los que serán aplicables los límites cuantitativos establecidos para cada uno de ellos, su aplicación al presupuesto y cuantas estimaciones se consideren oportunas.
@@ -2128,10 +2046,9 @@ El porcentaje indicado en el párrafo primero de este apartado podrá incrementa
 4. Igualmente, la cuantía global de los fondos de maniobra asignados a todos los centros de gestión pertenecientes a una misma entidad de la Seguridad Social no podrá exceder del tres por ciento de los créditos del capítulo destinado a gastos corrientes de bienes y servicios del presupuesto vigente en cada momento.
 Porcentaje que podrá ser elevado hasta un siete por ciento por el Ministro de Trabajo y Asuntos Sociales.
 5. Las unidades administrativas responsables de estos fondos, que formarán parte del Tesoro Público o del patrimonio de la Seguridad Social, según corresponda, justificarán su aplicación y situación conforme se establezca reglamentariamente.
-Se modifica el apartado 1, con efectos de 1 de enero de 2009, por la disposición final 10.4 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 ## Ficha `sub_n_005` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:67fd770a19dc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:155ea9296d10 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 79. Pagos a justificar.
 1. Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las obligaciones en el momento previsto en el apartado 4 del artículo 73, podrán tramitarse propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar.
@@ -2144,7 +2061,6 @@ En todo caso, la cantidad no invertida de los libramientos en el ejercicio en qu
 4. Los perceptores de estas órdenes de pago a justificar quedan obligados a rendir cuenta justificativa de la aplicación de las cantidades recibidas. El plazo de rendición de las cuentas será de tres meses, excepto las correspondientes a pagos de expropiaciones y pagos en el extranjero que podrán ser rendidas en el plazo de seis meses. El Ministro, o en quien éste delegue, y, en su caso, los presidentes o directores de los organismos autónomos del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social podrán, excepcionalmente, ampliar estos plazos a seis y doce meses respectivamente, a propuesta del órgano gestor del crédito y con informe de sus respectivas Intervenciones.
 5. Los perceptores de las órdenes de pago a justificar son responsables, en los términos previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta.
 6. En el curso de los dos meses siguientes a la fecha de aportación de los documentos justificativos a que se refieren los apartados anteriores de este artículo, se llevará a cabo la aprobación o reparo de la cuenta por la autoridad competente.
-Se modifica el apartado 3 por la disposición final 17.6 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica el apartado 4, con efectos de 1 de enero de 2009, por la disposición final 10.5 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 80. Gestión de Presupuestos de ingresos.
 1. La gestión del Presupuesto de ingresos se realizará en las siguientes fases sucesivas o simultáneas:
@@ -2156,10 +2072,9 @@ b) Extinción del derecho.
 Artículo 81. Devoluciones de ingresos.
 En la gestión de devoluciones de ingresos se distinguirá el reconocimiento del derecho a la devolución, cuyo origen será la realización de un ingreso indebido u otra causa legalmente establecida, y el pago de la devolución.
 Sin perjuicio de las especialidades en materia tributaria, en las devoluciones de ingresos indebidos derivadas de la revisión administrativa o judicial del acto del que dimane la obligación de ingreso, el derecho a la devolución integrará, además del importe ingresado, el resultante de aplicar sobre éste el interés legal del dinero fijado en la Ley de Presupuestos vigente en cada período desde la fecha en que se hubiese realizado el ingreso indebido en el Tesoro Público hasta la fecha en que se proponga el pago de la devolución.
-Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 ## Ficha `sub_n_006` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija.
-<!-- hash:6355ea665f39 · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:14765e5192b1 · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 1. Concepto.
 Se entienden por anticipos de Caja fija las provisiones de fondos de carácter extrapresupuestario y permanente que se realicen a Pagadurías, Cajas y Habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos, como los referentes a dietas, gastos de locomoción, material no inventariable, conservación, tracto sucesivo y otros de similares características. Estos anticipos de Caja fija no tendrán la consideración de pagos a justiciar.
@@ -2170,7 +2085,6 @@ Artículo 2. Ámbito de aplicación y Iímites.
 3. Cuando el sistema de anticipos de caja fija se haya establecido en un Ministerio u Organismo autónomo, no podrán tramitarse libramientos aplicados al presupuesto a favor de perceptores directos, excepto los destinados a reposición del anticipo, por importe inferior a 600 euros (99.832 pesetas), con imputación a los conceptos a que se refiere el artículo anterior.
 Por otra parte, no podrán realizarse con cargo al anticipo de caja fija pagos individualizados superiores a 5.000 euros (831.930 pesetas), excepto los destinados a gastos de teléfono, energía eléctrica, combustibles o indemnizaciones por razón del servicio.
 A efectos de aplicación de estos límites, no podrán acumularse en un solo justificante pagos que se deriven de diversos gastos, ni fraccionarse un único gasto en varios pagos.
-Se modifica el apartado 3 por art. único del Real Decreto 1469/2001, de 27 de diciembre. Ref. BOE-A-2002-802. Redactados los apartados 1 y 3 conforme a la corrección de errores publicada en BOE núm. 164, de 11 de julio de 1989. Ref. BOE-A-1989-16278
 
 Artículo 3. Concesión de los ancitipos de Caja fija.
 1. Corresponde a las mismas autoridades que pueden establecer el sistema de anticipos de Caja fija, acordar la distribución territorial y por Cajas pagadoras de los anticipos de Caja fija regulados por este Real Decreto, así como las modificaciones que puedan producirse en sus importes, siempre dentro del límite total del 7 por 100 establecido en el artículo anterior.
@@ -2192,7 +2106,7 @@ Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas
 Cuando se den las circunstancias previstas en el número dos de este artículo, los intereses que produzcan los referidos fondos se ingresarán por los Cajeros pagadores en el Tesoro o en la Tesorería de los respectivos Organismos autónomos según proceda, con aplicación al concepto oportuno del presupuesto de ingresos.
 
 ## Ficha `sub_n_007` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija.
-<!-- hash:c9c0679d05ad · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:7c07d04faecc · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 5. Procedimiento de gestión.
 Los gastos que hayan de atenderse con anticipos de Caja fija, deberá seguir la tramitación establecida en cada caso, y de la que quedará constancia documental. El «Páguese» del Órgano de gestión correspondiente, dirigido al cajero, deberá figurar, como mínimo, en las facturas, recibos o cualquier otro justificante que refleje la reclamación o derecho del acreedor.
@@ -2203,7 +2117,6 @@ Artículo 6. Disposición de fondos.
 Asimismo, podrán autorizar, si la estructura organizativa lo hace aconsejable, la existencia de Subcajas dependientes de una Caja pagadora central.
 3. Las disposiciones de fondos también podrán ser realizadas, de manera excepcional y cuando su necesidad esté debidamente justificada por no ser aplicables los medios ordinarios de disposición de fondos, mediante tarjeta bancaria, en los términos que reglamentariamente se establezca por Orden ministerial conjunta de los Ministerios con competencia en materia de Hacienda y de Economía.
 En aquellos organismos públicos que utilicen sistemas de pago similares a los de anticipos de caja fija, se podrá utilizar también como medio de pago la tarjeta de crédito, ajustándose su uso a los mismos requisitos establecidos por la normativa vigente.
-Se añade el apartado 3 por el art. 2 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915
 
 Artículo 7. Reposición de fondos e imputación del gasto al presupuesto.
 1. Los Cajeros pagadores rendirán cuentas por los gastos atendidos con anticipos de Caja fija a medida que sus necesidades de tesorería aconsejen la reposición de los fondos utilizados y, necesariamente, en el mes de diciembre de cada año. La estructura de las citadas cuentas se determinará por la Intervención General de la Administración del Estado.
@@ -2265,12 +2178,11 @@ Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas
 4. Los intereses que, en su caso, produzcan los referidos fondos se ingresarán por los pagadores en el Tesoro o en la Tesorería de los respectivos Organismos autónomos con aplicación a los conceptos correspondientes de sus presupuestos de ingresos.
 
 ## Ficha `sub_n_010` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar».
-<!-- hash:b46ec08f746f · fuente: BOE legislación consolidada BOE-A-1987-12158 · ingesta: 2026-12-12T19:39:59.247316 -->
+<!-- hash:b4dcc0a30193 · fuente: BOE legislación consolidada BOE-A-1987-12158 · ingesta: 2026-12-12T19:39:59.247316 -->
 
 Artículo 6. Disposición de fondos.
 Las disposiciones de fondos de las cuentas a que se refiere el artículo 5.º de este real decreto se efectuará mediante cheques nominativos o transferencias bancarias, autorizados con las firmas mancomunadas del cajero pagador y del funcionario que designe el Jefe de la Unidad administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los mismos. Estas disposiciones de fondos también podrán ser realizadas, de manera excepcional y cuando su necesidad esté debidamente justificada por no ser aplicables los medios ordinarios de disposición de fondos, mediante tarjeta bancaria, en los términos que reglamentariamente se establezca por Orden ministerial conjunta de los Ministerios con competencia en materia de Hacienda y de Economía.
 En aquellos organismos públicos que utilicen sistemas de pago similares a los de pagos librados “a justificar”, se podrá utilizar también como medio de pago la tarjeta de crédito, ajustándose su uso a los mismos requisitos establecidos por la normativa vigente.
-Se modifica por el art. 1 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915
 
 Art. 7. Pagos.
 1. Los gastos cuyos pagos hayan de realizarse con fondos a justificar serán acordados por los gestores competentes en cada caso, quienes ordenarte al Cajero pagador la procedencia de efectuar los pagos materiales, consecuencia de las indicadas operaciones, haciéndolo constar expresamente en los justificantes de las obligaciones de que se trate. El Cajero pagador extenderá cheques nominativos u órdenes de transferencia contra los fondos situados en las cuentas de «Anticipos de fondos a justificar».

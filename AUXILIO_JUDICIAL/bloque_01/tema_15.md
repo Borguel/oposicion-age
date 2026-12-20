@@ -136,7 +136,7 @@ Artículo quince.
 Si el órgano judicial entendiese probada la violación del derecho de libertad sindical decretará el cese inmediato del comportamiento antisindical, así como la reparación consiguiente de sus consecuencias ilícitas, remitiendo las actuaciones al Ministerio Fiscal, a los efectos de depuración de eventuales conductas delictivas.
 
 ## Ficha `sub_div_005` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:480fe5e4a5fd · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:e8124aad3808 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 1.
 1. La presente Ley regula los órganos de representación y la participación, así como los procedimientos de determinación de las condiciones de trabajo, del personal que preste sus servicios en las distintas Administraciones Públicas, siempre que esté vinculado a las mismas a través de una relación de carácter administrativo o estatutario.
@@ -152,7 +152,6 @@ b) Los Jueces, Magistrados y Fiscales, sin perjuicio del ejercicio de sus derech
 c) Los miembros de los Cuerpos y Fuerzas de Seguridad, que se regirán por la Ley Orgánica 2/1986, de 13 de marzo, salvo los Cuerpos de Policía Local, a los que será de aplicación la presente Ley de acuerdo con lo dispuesto en el artículo 52.2 de dicha Ley orgánica.
 d) El personal laboral al servicio de las distintas Administraciones Públicas, que se regirá por la legislación laboral común, sin perjuicio de lo previsto en los artículos 39 y 40 y en las Disposiciones adicionales quinta y sexta.
 2. Las normas de la presente Ley tienen carácter supletorio para el personal no laboral al servicio del Estado y de la Administración Pública no incluido en su ámbito de aplicación en todo aquello que no sea incompatible con su legislación específica.
-Se modifica el apartado 1.d) por el art. único.1 de la Ley 21/2006, de 20 de junio. Ref. BOE-A-2006-11049.
 
 Artículo 3.
 Sin perjuicio de las formas de representación establecidas en la Ley 11/1985, de 2 de agosto, de Libertad Sindical, los funcionarios públicos tendrán derecho a constituir, de acuerdo con lo establecido en este capítulo, los órganos de representación de sus intereses ante las Administraciones Públicas y otros Entes públicos.
@@ -165,14 +164,13 @@ La representación de los funcionarios en aquellas Entidades Locales que cuenten
 Los funcionarios elegirán Delegados de Personal de acuerdo con la siguiente proporción:
 Hasta 30 funcionarios, uno.
 De 31 a 49 funcionarios, tres, que ejercerán su representación mancomunadamente.
-Se modifica por la disposición adicional 4 de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#cuaa.
 
 Artículo 6.
 1. Las Juntas de Personal se constituirán en Unidades Electorales, siempre que las mismas cuenten con un censo mínimo de 50 funcionarios.
 2. Sin perjuicio de lo previsto en el artículo 5 de esta Ley, en caso de que el número de funcionarios fuere inferior a 50, estos se agregarán al Censo de la unidad electoral correspondiente al Organismo del que dependan o al que estén adscritos.
 
 ## Ficha `sub_div_006` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:4ff5ebe279ec · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:3ef1d1723aa3 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 7.
 Se constituirá una Junta de Personal en cada una de las siguientes Unidades Electorales:
@@ -195,7 +193,6 @@ De no alcanzarse dicho mínimo los funcionarios ejercerán su representación a 
 4. En la Administración Local
 Una en cada uno de los Ayuntamientos, Diputaciones provinciales, Cabildos, Consejos insulares y demás Entidades Locales.
 5. Previa negociación y acuerdo con las Organizaciones Sindicales legitimadas según lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, los órganos de gobierno de las Administraciones Públicas podrán modificar o establecer Juntas de Personal en razón al número o peculiarida­des de sus colectivos, adecuando las mismas a las estructuras administrativas y/o a los ámbitos de negociación constituidos o que se constituyan.
-Se derogan los apartados 1 y 2 por la disposición derogatoria única.4.b) del Real Decreto-ley 20/2012, de 13 de julio. Ref. BOE-A-2012-9364#ddunica. Se modifica el apartado 5 por el art. único.2 de la Ley 21/2006, de 20 de junio. Ref. BOE-A-2006-11049. Véase la disposición adicional única.2 y 3 del Real Decreto 1846/1994, de 9 de septiembre. Ref. BOE-A-1994-20237#daunica. en cuanto a la incorporación de ciertos colectivos de personal. Se modifica el apartado 1.1 y 2 y se deroga el 1.3.3. por el art. único.2 al 5 y por la disposición derogatoria única de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
 
 Artículo 8.
 La Junta de Personal se compone de un número de representantes de acuerdo con la siguiente escala:
@@ -231,7 +228,7 @@ Se reconoce a las Juntas de Personal, colegiadamente, por decisión mayoritaria 
 Los miembros de las Juntas de Personal y estas en su conjunto, así como los Delegados de personal, en su caso, observaran sigilo profesional en todo lo referente a los temas en que la Administración señale expresamente el carácter reservado, aun después de expirar su mandato. En todo caso, ningún documento reservado entregado por la Administración podrá ser utilizado fuera del estricto ámbito de la Administración o para fines distintos a los que motivaron su entrega.
 
 ## Ficha `sub_div_007` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:a0cc6a09f0c1 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:52c6f0e5fbe9 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 11.
 Los miembros de la Junta de Personal y los Delegados de personal, en su caso, como representantes legales de los funcionarios, dispondrán en el ejercicio de su función representativa de las siguientes garantías y derechos:
@@ -250,10 +247,9 @@ Asimismo, no podrán ser discriminados en su promoción económica o profesional
 
 Artículo 12.
 El mandato de los miembros de las Juntas de Personal y de los delegados de personal, en su caso, será de cuatro años, pudiendo ser reelegidos. El mandato se entenderá prorrogado si, a su término, no se hubiesen promovido nuevas elecciones, sin que los representantes con mandato prorrogado se contabilicen a efectos de determinar la capacidad representativa de los sindicatos.
-Se deroga el párrafo 2 por la disposición derogatoria única de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Se modifica por la disposición final 2 de la Ley 11/1994, de 19 de mayo. Ref. BOE-A-1994-11610.
 
 ## Ficha `sub_div_008` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:7eb87ac2f44d · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:3c2099b74b12 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 13.
 1. Podrán promover la celebración de elecciones a Delegados y Juntas de Personal:
@@ -272,7 +268,6 @@ La acomodación de la representación de los funcionarios a las disminuciones si
 6. El incumplimiento de cualquiera de los requisitos establecidos en este artículo para la promoción de elecciones determinará la nulidad del proceso electoral, aunque la omisión de la comunicación al órgano competente en materia de personal podrá suplirse por medio del traslado al mismo de una copia de la comunicación presentada a la oficina pública, siempre que ésta se produzca con una anterioridad mínima de veinte días respecto de la fecha de iniciación del proceso electoral fijado en el escrito de promoción.
 La renuncia a la promoción con posterioridad a la comunicación a la oficina pública no impedirá el desarrollo del proceso electoral, siempre que se cumplan todos los requisitos que permitan la validez del mismo.
 En caso de concurrencia de promotores para la realización de elecciones en una unidad electoral determinada se considerará válida, a efectos de iniciación del proceso electoral, la primera convocatoria registrada, excepto en los supuestos en que la mayoría sindical de una unidad electoral determinada con Junta de Personal haya presentado otra fecha distinta, en cuyo caso prevalecerá esta última, siempre y cuando dichas convocatorias cumplan con los requisitos establecidos. En este último supuesto la promoción deberá acompañarse de una comunicación fehaciente de dicha promoción de elecciones a los que hubieran realizado otra u otras con anterioridad.
-Se modifica por el art. único.6 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Se derogan los párrafos 2 y 3 por la disposición derogatoria de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#dd.
 
 Artículo 15.
 Los funcionarios públicos ejercerán su derecho al voto en las Mesas Electorales establecidas de acuerdo con lo previsto en el artículo 26 y que correspondan al puesto de trabajo desempeñado.
@@ -288,10 +283,9 @@ c) El personal eventual. No obstante, los funcionarios públicos que desempeñen
 Artículo 17.
 1. Podrán presentar candidatos a las Juntas de Personal y a Delegados de personal las Organizaciones sindicales legalmente constituidas o las coaliciones de éstas.
 2. También podrán presentarse candidaturas avaladas por un número de firmas de electores de su misma unidad electoral, equivalente, al menos, al triple de los miembros a elegir.
-Se modifica por el art. único.7 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
 
 ## Ficha `sub_div_009` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:61700948c181 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:2e7c1917ab5f · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 18.
 1. Las elecciones a representantes de los funcionarios en las Juntas de Personal se ajustarán a las siguientes reglas:
@@ -302,7 +296,6 @@ d) Dentro de cada lista se elegirá a los candidatos por el orden en que figuren
 e) Los representantes elegidos en cada candidatura se atribuirán al presentador, sindicato o grupo de funcionarios.
 Los representantes elegidos en candidaturas presentadas por coaliciones electorales se atribuirán a éstas.
 2. La inobservancia de cualquiera de las reglas anteriores determinará la nulidad de la elección del candidato o candidatos afectados.
-Se modifica el apartado 1.a) por el art. único.8 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
 
 Artículo 19.
 En la elección para Delegados de Personal, cada elector podrá dar su voto a un número máximo de aspirantes equivalente al de puestos a cubrir entre los candidatos proclamados. Resultarán elegidos los que obtengan el mayor número de votos.
@@ -315,14 +308,12 @@ Artículo 20.
 No podrán efectuarse propuestas de revocación hasta transcurridos seis meses de la anterior.
 3. En el caso de producirse vacante por dimisión o por cualquier otra causa en las Juntas de Personal, aquélla se cubrirá automáticamente por el candidato siguiente de la misma lista a la que pertenezca el sustituto. El sustituto lo será por el tiempo que reste de mandato.
 4. Las sustituciones, revocaciones, dimisiones y extinciones de los mandatos, se comunicarán a la oficina pública de registro y al órgano competente ante quien se ostente la representación, publicándose, asimismo, en el tablón de anuncios.
-Se modifica el apartado 4 por el art. único.9 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Se modifica el apartado 4 por la disposición adicional 3 de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#tercera.
 
 Artículo 21.
 La Administración pública correspondiente facilitará el censo de funcionarios y los medios personales y materiales para la celebración de las elecciones.
-Se modifica por el art. único.10 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
 
 ## Ficha `sub_div_010` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:83641077187d · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:558242e48925 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 25.
 1. Los sindicatos con capacidad para promover elecciones en cada unidad electoral podrán acordar en la misma, por mayoría, el número y la distribución de las distintas Mesas electorales. En caso de no existir acuerdo, se constituirá una Mesa electoral por cada 250 funcionarios o fracción, otorgándose la facultad de distribuir las Mesas existentes, si éstas fueran varias, a la Mesa electoral Coordinadora.
@@ -337,7 +328,6 @@ c) Distribuir el número de mesas electorales en función de los centros de trab
 d) Determinar la lista de electores.
 e) Fijar el número de representantes a elegir.
 f) Recibir la presentación de candidatos.
-Se modifica por el art. único.11 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Redactado conforme a la corrección de errores publicada en BOE núm. 169, de 16 de julio de 1994. Ref. BOE-A-1994-16661. Se derogan los apartados 1 y 2 en lo que respecta a las referencias indicadas por la disposición derogatoria de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#dd.
 
 Artículo 26.
 1. Comunicado al órgano competente en materia de personal de la unidad electoral afectada, conforme a lo dispuesto en el artículo 13, apartado 2 de la presente Ley, el propósito de celebrar elecciones por sus promotores, dicho órgano gestor de personal expondrá en el tablón de anuncios el escrito de promoción durante doce días hábiles. Transcurrido este período dará traslado del escrito de promoción a los funcionarios que, de conformidad con el artículo anterior deberán constituir la Mesa o, en su caso, las Mesas electorales, poniéndolo simultáneamente en conocimiento de los promotores.
@@ -356,10 +346,9 @@ La Mesa resolverá cualquier incidencia o reclamación relativa a inclusiones, e
 4. Las candidaturas se presentarán ante las Mesas electorales durante los nueve días hábiles siguientes a la publicación de la lista definitiva de electores. La proclamación se hará en los dos días laborables inmediatamente posteriores a la fecha de conclusión de dicho plazo, publicándose en los tablones de anuncios citados. Contra el acuerdo de proclamación se podrá reclamar dentro del día hábil siguiente ante las propias Mesas, resolviendo éstas en el primer día laborable posterior a tal fecha. Entre la proclamación de candidatos y la votación mediará un plazo de, al menos, cinco días hábiles.
 Cuando cualquiera de los componentes de una Mesa sea candidato cesará en la misma y le sustituirá en ella su suplente.
 Cada candidatura para las elecciones a Juntas de Personal o, en su caso, cada candidato para la elección de Delegados de personal, podrá nombrar un Interventor de Mesa. Asimismo, la Administración correspondiente podrá designar un representante que asista a la votación y al escrutinio, con voz pero sin voto.
-Se modifica por el art. único.12 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
 
 ## Ficha `sub_div_011` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:96105582b338 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:f93490cb2949 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 27.
 1. El acto de votación se efectuará en los centros o lugares de trabajo, en la Mesa que corresponda a cada elector y durante la jornada laboral, teniéndose en cuenta, en su caso, las normas que regulen el voto por correo.
@@ -374,10 +363,9 @@ A los efectos de expedición de las certificaciones acreditativas de la capacida
 En estos supuestos, la oficina pública requerirá, dentro del día siguiente hábil, al Presidente de la Mesa electoral para que en el plazo de diez días hábiles proceda a la subsanación correspondiente. Dicho requerimiento será comunicado a los sindicatos que hayan obtenido representación y al resto de las candidaturas. Una vez efectuada la subsanación, la oficina pública procederá al registro del acta electoral correspondiente. Transcurrido dicho plazo sin que se haya efectuado la subsanación, o no realizada ésta en forma, la oficina pública procederá en el plazo de diez días hábiles a denegar el registro, comunicándolo a los sindicatos que hayan obtenido representación y al Presidente de la Mesa.
 En el caso de que la denegación del registro se deba a ausencia de comunicación de la promoción electoral a la oficina pública de registro, no cabrá requerimiento de subsanación, por lo que, comprobada la falta por la oficina pública, ésta procederá sin más trámite a la denegación del registro, comunicándolo al Presidente de la Mesa electoral a los sindicatos que hayan obtenido representación y al resto de las candidaturas.
 La resolución denegatoria del registro podrá ser impugnada ante el orden Jurisdiccional Social, a través de la modalidad procesal establecida en el Libro II, Título II, capítulo V, sección segunda, subsección segunda del texto articulado de la Ley de Procedimiento Laboral.
-Se modifica por el art. único.13 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242. Redactado conforme a la corrección de errores publicada en BOE núm. 169, de 16 de julio de 1994. Ref. BOE-A-1994-16661. Se modifica el apartado 6 por la disposición final 2 de la Ley 11/1994, de 19 de mayo. Ref. BOE-A-1994-11610. Se modifica el apartado 5 por la disposición adicional 3 de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363.
 
 ## Ficha `sub_div_012` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:2c8e72da7200 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:2c41ce8a8616 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 28.
 1. Las impugnaciones en materia electoral se tramitarán conforme al procedimiento arbitral regulado en este artículo, con excepción de las reclamaciones contra las denegaciones de inscripción, en las cuales podrá optarse entre la promoción de dicho arbitraje o el planteamiento directo de la impugnación ante la Jurisdicción Social.
@@ -392,7 +380,6 @@ b) Ser funcionario adscrito a la unidad electoral afectada por el arbitraje.
 c) Tener parentesco de consanguinidad dentro del cuarto grado o afinidad dentro del segundo con cualquiera de los interesados, o con los asesores, representantes legales o mandatarios que intervengan en el procedimiento.
 d) Compartir despacho profesional, estar asociado, tener amistad íntima o enemistad manifiesta con alguna de las personas mencionadas en el apartado anterior.
 e) Tener relación de servicio con persona natural o jurídica interesada directamente en el asunto o haberle prestado en los últimos dos años servicios profesionales de cualquier tipo y en cualquier circunstancia o lugar.
-Se modifica por el art. único.14 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
 
 Artículo 29.
 1. El procedimiento arbitral se iniciará mediante escrito dirigido a la oficina pública provincial correspondiente, del cual los propios solicitantes del arbitraje trasladarán copias a los promotores del proceso electoral y a los sindicatos, coaliciones o grupos de funcionarios que hayan presentado candidatos a las elecciones objeto de impugnación. Este escrito, en el que figurarán los hechos que se tratan de impugnar, deberá presentarse en un plazo de tres días hábiles, contados desde el día siguiente a aquél en que se hubieran producido los hechos o resuelto la reclamación por la Mesa; en el caso de impugnaciones promovidas por sindicatos que no hubieran presentado candidaturas en el centro de trabajo en el que se hubiera celebrado la elección, los tres días se computarán desde el día en que se conozca el hecho impugnable. Si se impugnasen actos del día de la votación o posteriores al mismo, el plazo será de diez días hábiles, contados a partir de la entrada de las actas en la oficina pública.
@@ -402,15 +389,13 @@ En las veinticuatro horas siguientes el árbitro convocará a las partes interes
 3. El árbitro, previa práctica de las pruebas procedentes o conformes a Derecho, que podrán incluir la personación en el centro de trabajo y la solicitud de la colaboración necesaria de la Administración pública afectada y de otras instancias administrativas, dictará laudo escrito y razonado dentro de los tres días hábiles siguientes a la comparecencia de las partes, resolviendo en derecho sobre la impugnación electoral y, en su caso, sobre el registro de las actas.
 El laudo será notificado por el árbitro a los interesados y a la oficina pública provincial competente, la cual, si se hubiese impugnado la votación, o la denegación del registro, procederá a la inscripción del acta o a su rechazo, según el contenido del laudo.
 Dicho laudo arbitral podrá ser impugnado ante el orden Jurisdiccional Social, a través de la modalidad procesal establecida en el Libro II, Título II, capítulo V, sección segunda, subsección primera del texto articulado de la Ley de Procedimiento Laboral.
-Se modifica por el art. único.15 de la Ley 18/1994, de 30 de junio. Ref. BOE-A-1994-15242.
 
 ## Ficha `sub_div_013` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:0ace605c2068 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:acf3a004a6aa · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 30.
 La negociación colectiva y la participación en la determinación de las condiciones de trabajo de los funcionarios públicos se efectuará mediante la capacidad representativa reconocida a las Organizaciones Sindicales en los artículos 6.3, c); 7.1 y 7.2 de la Ley Orgánica de Libertad Sindical y lo previsto en este Capítulo.
 A este efecto, se constituirán Mesas de negociación en las que estarán presentes los representantes de la Administración Pública correspondiente y las Organizaciones Sindicales más representativas a nivel estatal y de Comunidad Autónoma, así como los Sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 31.
 1. A los efectos del artículo anterior se constituirá una Mesa General de Negociación en el ámbito de la Administración del Estado, así como en cada una de las Comunidades Autónomas y Entidades Locales, que será competente para la determinación de las condiciones de trabajo de los funcionarios públicos del ámbito correspondiente.
@@ -427,7 +412,6 @@ La competencia de las Mesas sectoriales se extenderá a los temas que no hayan s
 En las Mesas sectoriales, además de las Organizaciones Sindicales más representativas a nivel estatal y las de Comunidad Autónoma, estarán presentes los sindicatos que hayan obtenido en el correspondiente sector el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal.
 3. La Mesa General y las Mesas sectoriales de negociación se reunirán, al menos, una vez al año.
 Igualmente tendrán lugar reuniones por decisión de la Administración Pública correspondiente; por acuerdo entre ésta y las Organizaciones Sindicales presentes en la correspondiente Mesa, y por solicitud de todas las Organizaciones Sindicales presentes en la respectiva Mesa.
-Se modifica el apartado 2 párrafo 2 por el art. único.3 de la Ley 21/2006, de 20 de junio. Ref. BOE-A-2006-11049. Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 32.
 Serán objeto de negociación en su ámbito respectivo y en relación con las competencias de cada Administración Pública las materias siguientes:
@@ -442,19 +426,16 @@ h) Las propuestas sobre derechos sindicales y de participación.
 i) Medidas sobre salud laboral.
 j) Todas aquellas materias que afecten, de algún modo, al acceso a la Función Pública, Carrera administrativa, retribuciones y Seguridad Social, o a las condiciones de trabajo de los funcionarios públicos y cuya regulación exija norma con rango de Ley.
 k) Las materias de índole económica, de prestación de servicio sindical, asistencial, y en general cuantas otras afecten a las condiciones de trabajo y al ámbito de relaciones de los funcionarios públicos y sus Organizaciones Sindicales con la Administración.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 33.
 El proceso de negociación se abrirá, con carácter anual, en la fecha que en común acuerdo fijen el Gobierno u órganos de gobierno de las restantes Administraciones Públicas y los Sindicatos más representativos a nivel estatal y de Comunidad Autónoma, según lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y comprenderá, de entre las materias relacionadas en el artículo anterior, las que ambas partes estimen oportuno.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 34.
 1. Quedan excluidas de la obligatoriedad de la negociación, en su caso, las decisiones de las Administraciones Públicas que afecten a sus potestades de organización, al ejercicio del derecho de los ciudadanos ante los funcionarios públicos y al procedimiento de formación de los actos y disposiciones administrativos.
 2. Cuando las consecuencias de las decisiones de las Administracio­nes Públicas que afecten a sus potestades de organización puedan tener repercusión sobre las condiciones de trabajo de los funcionarios públicos, procederá la consulta a las Organizaciones Sindicales y Sindicatos a que hacen referencia los artículos 30 y 31.2 de la presente Ley.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 ## Ficha `sub_div_014` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:742cebb586d2 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:a2ac24c6de0c · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 35.
 Los representantes de la Administración del Estado, de las Comunidades Autónomas o de las Entidades Locales y de las Organizaciones Sindicales o Sindicatos a que hacen referencia los artículos 30 y 31.2 de la presente Ley podrán llegar a Acuerdos y Pactos para la determinación de las condiciones de trabajo de los funcionarios públicos.
@@ -462,22 +443,18 @@ Los Pactos se celebrarán sobre materias que se correspondan estrictamente con e
 Los Acuerdos versarán sobre materias competencia del Consejo de Ministros, Consejos de Gobierno de Comunidades Autónomas u órganos correspondientes de las Entidades Locales. Para su validez y eficacia será necesaria la aprobación expresa y formal de estos órganos en su ámbito respectivo.
 Los Pactos y Acuerdos deberán establecer las partes intervinientes y el plazo de vigencia, así como su ámbito personal, funcional y territorial.
 Por acuerdo de las partes, podrán establecerse comisiones de seguimiento de los Pactos y Acuerdos.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 36.
 Los Acuerdos aprobados y los Pactos celebrados se remitirán a la oficina pública a que hace referencia la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y serán de inmediato publicados en el "Boletín Oficial del Estado" o diarios oficiales correspondientes.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 37.
 1. El Gobierno, los Consejos de Gobierno de las Comunidades Autónomas o el órgano correspondiente de las Entidades Locales podrán determinar, respectivamente, las instrucciones a que deberán atenerse sus representantes cuando proceda la negociación con la representación sindical establecida en este Capítulo.
 2. Corresponderá al Gobierno, en los términos del artículo 3.2, b), de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, y a los órganos de gobierno de las demás Administra­ciones Públicas en sus respectivos ámbitos, establecer las condiciones de trabajo de los funcionarios públicos en los casos en que no se produzca acuerdo en su negociación o no se alcance la aprobación expresa y formal a que alude el artículo 35.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 38.
 1. Las Administraciones Públicas y los Sindicatos a que se refieren los artículos 30 y 31.2 podrán nombrar de mutuo acuerdo un mediador o mediadores cuando no resulte posible llegar a acuerdo en la negociación o surjan conflictos en el cumplimiento de los Acuerdos o Pactos.
 2. La mediación se efectuará conforme al procedimiento que reglamentariamente se determine.
 3. Las propuestas del mediador y la oposición de las partes, en su caso, deberán hacerse públicas de inmediato.
-Se modifica por el art. único de la Ley 7/1990, de 19 de julio. Ref. BOE-A-1990-17363#aunico.
 
 Artículo 39.
 De acuerdo con lo establecido en los artículos 6 y 7 de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, en el Consejo Superior de la Función Pública como Órgano Superior Colegiado de participación del personal al servicio de las Administraciones Públicas, existirán 17 representantes designados por las Organizaciones Sindicales de acuerdo con las siguientes normas:
@@ -496,17 +473,15 @@ c) Las Juntas de Personal.
 d) Cualesquiera funcionarios de las Administraciones respectivas, siempre que su número no sea inferior al 40 por 100 del colectivo convocado.
 
 ## Ficha `sub_div_015` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:b92e64c1f40d · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:184a96f4ff28 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 42.
 1. Las reuniones en el centro de trabajo se autorizarán fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocar las reuniones a que se refiere el artículo anterior. En este ultimo caso, sólo podrán concederse autorizaciones hasta un máximo de treinta y seis horas anuales. De éstas, dieciocho corresponderán a las secciones sindicales y el resto a los Delegados o Juntas de Personal.
-Téngase en cuenta que se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
 2. Cuando las reuniones hayan de tener lugar dentro de la jornada de trabajo, la convocatoria deberá referirse a la totalidad del colectivo de que se trate, salvo en las reuniones de las Secciones Sindicales.
 3. En cualquier caso, la celebración de la reunión no perjudicará la prestación de los servicios.
 4. En aquellos centros de trabajo en que presten servicios más de 250 funcionarios, se habilitará un local con dotación de material adecuado para uso de las Organizaciones Sindicales, Delegados de Personal o miembros de las Juntas de Personal, cuya utilización se instrumentará mediante acuerdo entre ellas.
 5. En todos los centros de trabajo habrán de existir lugares adecuados para la exposición, con carácter exclusivo, de cualquier anuncio sindical.
 El número y distribución de los tablones de anuncios será el adecuado al tamaño y estructura del centro, de forma que se garantice la publicidad más amplia de los anuncios que se expongan. En todo caso, las unidades administrativas con ubicación independiente, cualquiera que sea su rango, deberán disponer de, al menos, un tablón de anuncios.
-Se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
 
 Artículo 43.
 1. Serán requisitos para convocar una reunión los siguientes:
@@ -515,13 +490,11 @@ b) En este escrito se indicará:
 La hora y el lugar de la celebración.
 El orden del día.
 Los datos de los firmantes que acrediten estar legitimados para convocar la reunión, de conformidad con lo dispuesto en el artículo anterior.
-Téngase en cuenta que se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
 2. Si antes de las veinticuatro horas anteriores a la fecha de la celebración de la reunión, la Autoridad administrativa competente no formulase objeciones a la misma mediante resolución motivada podrá celebrarse sin otro requisito posterior.
 3. Los convocantes de la reunión serán responsables del normal desarrollo de la misma.
-Se declara inconstitucional el inciso destacado en el apartado 1 por Sentencia del TC 43/1996, de 14 de marzo. Ref. BOE-T-1996-8584.
 
 ## Ficha `sub_div_016` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:63a6e4a06f8e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:88336451b3c8 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 31. Principios generales.
 1. Los empleados públicos tienen derecho a la negociación colectiva, representación y participación institucional para la determinación de sus condiciones de trabajo.
@@ -537,7 +510,6 @@ Artículo 32. Negociación colectiva, representación y participación del perso
 1. La negociación colectiva, representación y participación de los empleados públicos con contrato laboral se regirá por la legislación laboral, sin perjuicio de los preceptos de este capítulo que expresamente les son de aplicación.
 2. Se garantiza el cumplimiento de los convenios colectivos y acuerdos que afecten al personal laboral, salvo cuando excepcionalmente y por causa grave de interés público derivada de una alteración sustancial de las circunstancias económicas, los órganos de gobierno de las Administraciones Públicas suspendan o modifiquen el cumplimiento de convenios colectivos o acuerdos ya firmados en la medida estrictamente necesaria para salvaguardar el interés público.
 En este supuesto, las Administraciones Públicas deberán informar a las organizaciones sindicales de las causas de la suspensión o modificación.
-Se suprime el último párrafo del apartado 2 por la disposición final 24.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
 Artículo 33. Negociación colectiva.
 1. La negociación colectiva de condiciones de trabajo de los funcionarios públicos que estará sujeta a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia, se efectuará mediante el ejercicio de la capacidad representativa reconocida a las organizaciones sindicales en los artículos 6.3.c); 7.1 y 7.2 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y lo previsto en este capítulo.
@@ -596,7 +568,7 @@ d) Los poderes de dirección y control propios de la relación jerárquica.
 e) La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional.
 
 ## Ficha `sub_div_018` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:0fa3bdc24027 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:4bc6ff48c4ac · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 38. Pactos y Acuerdos.
 1. En el seno de las Mesas de Negociación correspondientes, los representantes de las Administraciones Públicas podrán concertar Pactos y Acuerdos con la representación de las organizaciones sindicales legitimadas a tales efectos, para la determinación de condiciones de trabajo de los funcionarios de dichas Administraciones.
@@ -615,7 +587,6 @@ En este supuesto, las Administraciones Públicas deberán informar a las organiz
 11. Salvo acuerdo en contrario, los Pactos y Acuerdos se prorrogarán de año en año si no mediara denuncia expresa de una de las partes.
 12. La vigencia del contenido de los Pactos y Acuerdos una vez concluida su duración, se producirá en los términos que los mismos hubieren establecido.
 13. Los Pactos y Acuerdos que sucedan a otros anteriores los derogan en su integridad, salvo los aspectos que expresamente se acuerde mantener.
-Se suprime el último párrafo del apartado 10 por la disposición final 24.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
 ## Ficha `sub_div_019` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:190f5490b0d9 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-13T23:09:18.641750 -->
@@ -703,7 +674,7 @@ d) Los empleados públicos de las Administraciones respectivas en número no inf
 La celebración de la reunión no perjudicará la prestación de los servicios y los convocantes de la misma serán responsables de su normal desarrollo.
 
 ## Ficha `sub_div_021` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:fd86c4ef54dc · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:87d16ae33a11 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 1. Normativa sobre prevención de riesgos laborales.
 La normativa sobre prevención de riesgos laborales está constituida por la presente Ley, sus disposiciones de desarrollo o complementarias y cuantas otras normas, legales o convencionales, contengan prescripciones relativas a la adopción de medidas preventivas en el ámbito laboral o susceptibles de producirlas en dicho ámbito.
@@ -725,7 +696,6 @@ No obstante, esta Ley inspirará la normativa específica que se dicte para regu
 3. En los centros y establecimientos militares será de aplicación lo dispuesto en la presente Ley, con las particularidades previstas en su normativa específica.
 En los establecimientos penitenciarios, se adaptarán a la presente Ley aquellas actividades cuyas características justifiquen una regulación especial, lo que se llevará a efecto en los términos señalados en la Ley 7/1990, de 19 de julio, sobre negociación colectiva y participación en la determinación de las condiciones de trabajo de los empleados públicos.
 4. (Suprimido).
-Se suprime el apartado 4 por el art. 1.1 del Real Decreto-ley 16/2022, de 6 de septiembre. Ref. BOE-A-2022-14680#ap Se modifican los apartados 1 y 2 por la disposición final 2.1 de la Ley 31/2006, de 18 de octubre. Ref. BOE-A-2006-18204
 
 Artículo 4. Definiciones.
 A efectos de la presente Ley y de las normas que la desarrollen:
@@ -744,7 +714,7 @@ d) Todas aquellas otras características del trabajo, incluidas las relativas a 
 8.º Se entenderá por «equipo de protección individual» cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, así como cualquier complemento o accesorio destinado a tal fin.
 
 ## Ficha `sub_div_022` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:4fca09b8e7ae · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:c3ed531e5edc · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 5. Objetivos de la política.
 1. La política en materia de prevención tendrá por objeto la promoción de la mejora de las condiciones de trabajo dirigida a elevar el nivel de protección de la seguridad y la salud de los trabajadores en el trabajo.
@@ -758,7 +728,6 @@ Para ello podrán adoptar programas específicos dirigidos a promover la mejora 
 4. Las Administraciones públicas promoverán la efectividad del principio de igualdad entre mujeres y hombres, considerando las variables relacionadas con el sexo tanto en los sistemas de recogida y tratamiento de datos como en el estudio e investigación generales en materia de prevención de riesgos laborales, con el objetivo de detectar y prevenir posibles situaciones en las que los daños derivados del trabajo puedan aparecer vinculados con el sexo de los trabajadores.
 5. La política en materia de prevención de riesgos laborales deberá promover la integración eficaz de la prevención de riesgos laborales en el sistema de gestión de la empresa.
 Igualmente, la política en materia de seguridad y salud en el trabajo tendrá en cuenta las necesidades y dificultades específicas de las pequeñas y medianas empresas. A tal efecto, en el procedimiento de elaboración de las disposiciones de carácter general en materia de prevención de riesgos laborales deberá incorporarse un informe sobre su aplicación en las pequeñas y medianas empresas que incluirá, en su caso, las medidas particulares que para éstas se contemplen.
-Se añade el apartado 5 por el art. 8.1 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se añade el apartado 4 por la disposición adicional 12.1 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115
 
 Artículo 6. Normas reglamentarias.
 1. El Gobierno, a través de las correspondientes normas reglamentarias y previa consulta a las organizaciones sindicales y empresariales más representativas, regulará las materias que a continuación se relacionan:
@@ -772,7 +741,7 @@ g) Procedimiento de calificación de las enfermedades profesionales, así como r
 2. Las normas reglamentarias indicadas en el apartado anterior se ajustarán, en todo caso, a los principios de política preventiva establecidos en esta Ley, mantendrán la debida coordinación con la normativa sanitaria y de seguridad industrial y serán objeto de evaluación y, en su caso, de revisión periódica, de acuerdo con la experiencia en su aplicación y el progreso de la técnica.
 
 ## Ficha `sub_div_023` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:b1319c263fbe · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:a8f22e615c10 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 7. Actuaciones de las Administraciones públicas competentes en materia laboral.
 1. En cumplimiento de lo dispuesto en la presente Ley, las Administraciones públicas competentes en materia laboral desarrollarán funciones de promoción de la prevención, asesoramiento técnico, vigilancia y control del cumplimiento por los sujetos comprendidos en su ámbito de aplicación de la normativa de prevención de riesgos laborales, y sancionarán las infracciones a dicha normativa, en los siguientes términos:
@@ -781,7 +750,6 @@ b) Velando por el cumplimiento de la normativa sobre prevención de riesgos labo
 c) Sancionando el incumplimiento de la normativa de prevención de riesgos laborales por los sujetos comprendidos en el ámbito de aplicación de la presente Ley, con arreglo a lo previsto en el capítulo VII de la misma.
 2. Las funciones de las Administraciones públicas competentes en materia laboral que se señalan en el apartado 1 continuarán siendo desarrolladas, en lo referente a los trabajos en minas, canteras y túneles que exijan la aplicación de técnica minera, a los que impliquen fabricación, transporte, almacenamiento, manipulación y utilización de explosivos o el empleo de energía nuclear, por los órganos específicos contemplados en su normativa reguladora.
 Las competencias previstas en el apartado anterior se entienden sin perjuicio de lo establecido en la legislación específica sobre productos e instalaciones industriales.
-Se modifica el apartado 1.a) por la disposición final 1.1 de la Ley 1/2026, de 8 de abril. Ref. BOE-A-2026-7967#df
 
 Artículo 8. Instituto Nacional de Seguridad e Higiene en el Trabajo.
 1. El Instituto Nacional de Seguridad e Higiene en el Trabajo es el órgano científico técnico especializado de la Administración General del Estado que tiene como misión el análisis y estudio de las condiciones de seguridad y salud en el trabajo, así como la promoción y apoyo a la mejora de las mismas. Para ello establecerá la cooperación necesaria con los órganos de las Comunidades Autónomas con competencias en esta materia.
@@ -797,7 +765,7 @@ Asimismo, prestará, de acuerdo con las Administraciones competentes, apoyo téc
 4. El Instituto Nacional de Seguridad e Higiene en el Trabajo ejercerá la Secretaría General de la Comisión Nacional de Seguridad y Salud en el Trabajo, prestándole la asistencia técnica y científica necesaria para el desarrollo de sus competencias.
 
 ## Ficha `sub_div_024` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:76a6a3c355bd · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:b1d5ad475bad · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 9. Inspección de Trabajo y Seguridad Social.
 1. Corresponde a la Inspección de Trabajo y Seguridad Social la función de la vigilancia y control de la normativa sobre prevención de riesgos laborales.
@@ -815,7 +783,6 @@ Las referidas actuaciones comprobatorias se programarán por la respectiva Comis
 3. Cuando de las actuaciones de comprobación a que se refiere el apartado anterior, se deduzca la existencia de infracción, y siempre que haya mediado incumplimiento de previo requerimiento, el funcionario actuante remitirá informe a la Inspección de Trabajo y Seguridad Social, en el que se recogerán los hechos comprobados, a efectos de que se levante la correspondiente acta de infracción, si así procediera.
 A estos efectos, los hechos relativos a las actuaciones de comprobación de las condiciones materiales o técnicas de seguridad y salud recogidos en tales informes gozarán de la presunción de certeza a que se refiere la disposición adicional cuarta, apartado 2, de la Ley 42/1997, de 14 de noviembre, Ordenadora de la Inspección de Trabajo y Seguridad Social.
 4. Las actuaciones previstas en los dos apartados anteriores, estarán sujetas a los plazos establecidos en el artículo 14, apartado 2, de la Ley 42/1997, de 14 de noviembre, Ordenadora de la Inspección de Trabajo y Seguridad Social.
-Se modifica el apartado 2 y se añaden los apartados 3 y 4 por el art. 1.1 a 3 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 Artículo 10. Actuaciones de las Administraciones públicas competentes en materia sanitaria.
 Las actuaciones de las Administraciones públicas competentes en materia sanitaria referentes a la salud laboral se llevarán a cabo a través de las acciones y en relación con los aspectos señalados en el capítulo IV del Título I de la Ley 14/1986, de 25 de abril, General de Sanidad, y disposiciones dictadas para su desarrollo.
@@ -826,7 +793,7 @@ c) La supervisión de la formación que, en materia de prevención y promoción 
 d) La elaboración y divulgación de estudios, investigaciones y estadísticas relacionados con la salud de los trabajadores.
 
 ## Ficha `sub_div_025` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:5582f588c541 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:fbe6d6911621 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 11. Coordinación administrativa.
 La elaboración de normas preventivas y el control de su cumplimiento, la promoción de la prevención, la investigación y la vigilancia epidemiológica sobre riesgos laborales, accidentes de trabajo y enfermedades profesionales determinan la necesidad de coordinar las actuaciones de las Administraciones competentes en materia laboral, sanitaria y de industria para una más eficaz protección de la seguridad y la salud de los trabajadores.
@@ -859,10 +826,9 @@ El empresario desarrollará una acción permanente de seguimiento de la activida
 3. El empresario deberá cumplir las obligaciones establecidas en la normativa sobre prevención de riesgos laborales.
 4. Las obligaciones de los trabajadores establecidas en esta Ley, la atribución de funciones en materia de protección y prevención a trabajadores o servicios de la empresa y el recurso al concierto con entidades especializadas para el desarrollo de actividades de prevención complementarán las acciones del empresario, sin que por ello le eximan del cumplimiento de su deber en esta materia, sin perjuicio de las acciones que pueda ejercitar, en su caso, contra cualquier otra persona.
 5. El coste de las medidas relativas a la seguridad y la salud en el trabajo no deberá recaer en modo alguno sobre los trabajadores.
-Se modifica el apartado 2 por el art. 2.1 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 ## Ficha `sub_div_026` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:e3db9caec895 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:5b8e42514dc3 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 15. Principios de la acción preventiva.
 1. El empresario aplicará las medidas que integran el deber general de prevención previsto en el artículo anterior, con arreglo a los siguientes principios generales:
@@ -891,7 +857,6 @@ El empresario deberá asegurarse de la efectiva ejecución de las actividades pr
 Las actividades de prevención deberán ser modificadas cuando se aprecie por el empresario, como consecuencia de los controles periódicos previstos en el párrafo a) anterior, su inadecuación a los fines de protección requeridos.
 2 bis. Las empresas, en atención al número de trabajadores y a la naturaleza y peligrosidad de las actividades realizadas, podrán realizar el plan de prevención de riesgos laborales, la evaluación de riesgos y la planificación de la actividad preventiva de forma simplificada, siempre que ello no suponga una reducción del nivel de protección de la seguridad y salud de los trabajadores y en los términos que reglamentariamente se determinen.
 3. Cuando se haya producido un daño para la salud de los trabajadores o cuando, con ocasión de la vigilancia de la salud prevista en el artículo 22, aparezcan indicios de que las medidas de prevención resultan insuficientes, el empresario llevará a cabo una investigación al respecto, a fin de detectar las causas de estos hechos.
-Se añade el apartado 2 bis por el art. 8.2 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se modifica el título y los apartados 1 y 2 por el art. 2.2 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 ## Ficha `sub_div_027` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
 <!-- hash:c17855b66490 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
@@ -948,7 +913,7 @@ No obstante lo anterior, el empresario y las personas u órganos con responsabil
 6. Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada.
 
 ## Ficha `sub_div_029` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:752dfdc71e44 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:232883a4a5c2 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 23. Documentación.
 1. El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a las obligaciones establecidas en los artículos anteriores:
@@ -960,7 +925,6 @@ e) Relación de accidentes de trabajo y enfermedades profesionales que hayan cau
 2. En el momento de cesación de su actividad, las empresas deberán remitir a la autoridad laboral la documentación señalada en el apartado anterior.
 3. El empresario estará obligado a notificar por escrito a la autoridad laboral los daños para la salud de los trabajadores a su servicio que se hubieran producido con motivo del desarrollo de su trabajo, conforme al procedimiento que se determine reglamentariamente.
 4. La documentación a que se hace referencia en el presente artículo deberá también ser puesta a disposición de las autoridades sanitarias al objeto de que éstas puedan cumplir con lo dispuesto en el artículo 10 de la presente Ley y en el artículo 21 de la Ley 14/1986, de 25 de abril, General de Sanidad.
-Se modifican las letras a), b) y c) del apartado 1 por el art. 2.3 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 Artículo 24. Coordinación de actividades empresariales.
 1. Cuando en un mismo centro de trabajo desarrollen actividades trabajadores de dos o más empresas, éstas deberán cooperar en la aplicación de la normativa sobre prevención de riesgos laborales. A tal fin, establecerán los medios de coordinación que sean necesarios en cuanto a la protección y prevención de riesgos laborales y la información sobre los mismos a sus respectivos trabajadores, en los términos previstos en el apartado 1 del artículo 18 de esta Ley.
@@ -969,7 +933,6 @@ Artículo 24. Coordinación de actividades empresariales.
 4. Las obligaciones consignadas en el último párrafo del apartado 1 del artículo 41 de esta Ley serán también de aplicación, respecto de las operaciones contratadas, en los supuestos en que los trabajadores de la empresa contratista o subcontratista no presten servicios en los centros de trabajo de la empresa principal, siempre que tales trabajadores deban operar con maquinaria, equipos, productos, materias primas o útiles proporcionados por la empresa principal.
 5. Los deberes de cooperación y de información e instrucción recogidos en los apartados 1 y 2 serán de aplicación respecto de los trabajadores autónomos que desarrollen actividades en dichos centros de trabajo.
 6. Las obligaciones previstas en este artículo serán desarrolladas reglamentariamente.
-Se añade el apartado 6 por el art. 3 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 Artículo 25. Protección de trabajadores especialmente sensibles a determinados riesgos.
 1. El empresario garantizará de manera específica la protección de los trabajadores que, por sus propias características personales o estado biológico conocido, incluidos aquellos que tengan reconocida la situación de discapacidad física, psíquica o sensorial, sean especialmente sensibles a los riesgos derivados del trabajo. A tal fin, deberá tener en cuenta dichos aspectos en las evaluaciones de los riesgos y, en función de éstas, adoptará las medidas preventivas y de protección necesarias.
@@ -977,7 +940,7 @@ Los trabajadores no serán empleados en aquellos puestos de trabajo en los que, 
 2. Igualmente, el empresario deberá tener en cuenta en las evaluaciones los factores de riesgo que puedan incidir en la función de procreación de los trabajadores y trabajadoras, en particular por la exposición a agentes físicos, químicos y biológicos que puedan ejercer efectos mutagénicos o de toxicidad para la procreación, tanto en los aspectos de la fertilidad, como del desarrollo de la descendencia, con objeto de adoptar las medidas preventivas necesarias.
 
 ## Ficha `sub_div_030` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:f663b0fc88ea · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:f1d998517798 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 26. Protección de la maternidad.
 1. La evaluación de los riesgos a que se refiere el artículo 16 de la presente Ley deberá comprender la determinación de la naturaleza, el grado y la duración de la exposición de las trabajadoras en situación de embarazo o parto reciente a agentes, procedimientos o condiciones de trabajo que puedan influir negativamente en la salud de las trabajadoras o del feto, en cualquier actividad susceptible de presentar un riesgo específico. Si los resultados de la evaluación revelasen un riesgo para la seguridad y la salud o una posible repercusión sobre el embarazo o la lactancia de las citadas trabajadoras, el empresario adoptará las medidas necesarias para evitar la exposición a dicho riesgo, a través de una adaptación de las condiciones o del tiempo de trabajo de la trabajadora afectada. Dichas medidas incluirán, cuando resulte necesario, la no realización de trabajo nocturno o de trabajo a turnos.
@@ -987,7 +950,6 @@ En el supuesto de que, aun aplicando las reglas señaladas en el párrafo anteri
 3. Si dicho cambio de puesto no resultara técnica u objetivamente posible, o no pueda razonablemente exigirse por motivos justificados, podrá declararse el paso de la trabajadora afectada a la situación de suspensión del contrato por riesgo durante el embarazo, contemplada en el artículo 45.1.d) del Estatuto de los Trabajadores, durante el período necesario para la protección de su seguridad o de su salud y mientras persista la imposibilidad de reincorporarse a su puesto anterior o a otro puesto compatible con su estado.
 4. Lo dispuesto en los números 1 y 2 de este artículo será también de aplicación durante el período de lactancia natural, si las condiciones de trabajo pudieran influir negativamente en la salud de la mujer o del hijo y así lo certifiquen los Servicios Médicos del Instituto Nacional de la Seguridad Social o de las Mutuas, en función de la Entidad con la que la empresa tenga concertada la cobertura de los riesgos profesionales, con el informe del médico del Servicio Nacional de Salud que asista facultativamente a la trabajadora o a su hijo. Podrá, asimismo, declararse el pase de la trabajadora afectada a la situación de suspensión del contrato por riesgo durante la lactancia natural de hijos menores de nueve meses contemplada en el artículo 45.1.d) del Estatuto de los Trabajadores, si se dan las circunstancias previstas en el número 3 de este artículo.
 5. Las trabajadoras embarazadas tendrán derecho a ausentarse del trabajo, con derecho a remuneración, para la realización de exámenes prenatales y técnicas de preparación al parto, previo aviso al empresario y justificación de la necesidad de su realización dentro de la jornada de trabajo.
-Se modifica el párrafo primero del apartado 2 y el apartado 4 por la disposición adicional 12.2 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115 Se modifca por el art. 10 de la Ley 39/1999, de 5 de noviembre. Ref. BOE-A-1999-21568
 
 Artículo 27. Protección de los menores.
 1. Antes de la incorporación al trabajo de jóvenes menores de dieciocho años, y previamente a cualquier modificación importante de sus condiciones de trabajo, el empresario deberá efectuar una evaluación de los puestos de trabajo a desempeñar por los mismos, a fin de determinar la naturaleza, el grado y la duración de su exposición, en cualquier actividad susceptible de presentar un riesgo específico al respecto, a agentes, procesos o condiciones de trabajo que puedan poner en peligro la seguridad o la salud de estos trabajadores.
@@ -1022,7 +984,7 @@ Artículo 29. Obligaciones de los trabajadores en materia de prevención de ries
 3. El incumplimiento por los trabajadores de las obligaciones en materia de prevención de riesgos a que se refieren los apartados anteriores tendrá la consideración de incumplimiento laboral a los efectos previstos en el artículo 58.1 del Estatuto de los Trabajadores o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario al servicio de las Administraciones públicas. Lo dispuesto en este apartado será igualmente aplicable a los socios de las cooperativas cuya actividad consista en la prestación de su trabajo, con las precisiones que se establezcan en sus Reglamentos de Régimen Interno.
 
 ## Ficha `sub_div_032` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:54d38fc4fa72 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:8c61ec05323f · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 30. Protección y prevención de riesgos profesionales.
 1. En cumplimiento del deber de prevención de riesgos profesionales, el empresario designará uno o varios trabajadores para ocuparse de dicha actividad, constituirá un servicio de prevención o concertará dicho servicio con una entidad especializada ajena a la empresa.
@@ -1035,10 +997,9 @@ Los trabajadores a que se refieren los párrafos anteriores deberán guardar sig
 5. En las empresas de hasta diez trabajadores, el empresario podrá asumir personalmente las funciones señaladas en el apartado 1, siempre que desarrolle de forma habitual su actividad en el centro de trabajo y tenga la capacidad necesaria, en función de los riesgos a que estén expuestos los trabajadores y la peligrosidad de las actividades, con el alcance que se determine en las disposiciones a que se refiere el artículo 6.1.e) de esta Ley. La misma posibilidad se reconoce al empresario que, cumpliendo tales requisitos, ocupe hasta 25 trabajadores, siempre y cuando la empresa disponga de un único centro de trabajo.
 6. El empresario que no hubiere concertado el Servicio de prevención con una entidad especializada ajena a la empresa deberá someter su sistema de prevención al control de una auditoría o evaluación externa, en los términos que reglamentariamente se determinen.
 7. Las personas o entidades especializadas que pretendan desarrollar la actividad de auditoría del sistema de prevención habrán de contar con una única autorización de la autoridad laboral, que tendrá validez en todo el territorio español. El vencimiento del plazo máximo del procedimiento de autorización sin haberse notificado resolución expresa al interesado permitirá entender desestimada la solicitud por silencio administrativo, con el objeto de garantizar una adecuada protección de los trabajadores.
-Se modifica el apartado 5 por el art. 39.1 de la Ley 14/2013, de 27 de septiembre. Ref. BOE-A-2013-10074. Se modifica el apartado 5 y se añade el apartado 7 por el art. 8.3 y 4 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725
 
 ## Ficha `sub_div_033` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:ad2831e4fb9c · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:d18b6d344b8c · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 31. Servicios de prevención.
 1. Si la designación de uno o varios trabajadores fuera insuficiente para la realización de las actividades de prevención, en función del tamaño de la empresa, de los riesgos a que están expuestos los trabajadores o de la peligrosidad de las actividades desarrolladas, con el alcance que se establezca en las disposiciones a que se refiere la letra e) del apartado 1 del artículo 6 de la presente Ley, el empresario deberá recurrir a uno o varios servicios de prevención propios o ajenos a la empresa, que colaborarán cuando sea necesario.
@@ -1059,11 +1020,9 @@ c) Distribución de riesgos en la empresa.
 5. Para poder actuar como servicios de prevención, las entidades especializadas deberán ser objeto de una acreditación por la autoridad laboral, que será única y con validez en todo el territorio español, mediante la comprobación de que reúnen los requisitos que se establezcan reglamentariamente y previa aprobación de la autoridad sanitaria en cuanto a los aspectos de carácter sanitario.
 Entre estos requisitos, las entidades especializadas deberán suscribir una póliza de seguro que cubra su responsabilidad en la cuantía que se determine reglamentariamente y sin que aquella constituya el límite de la responsabilidad del servicio.
 6. El vencimiento del plazo máximo del procedimiento de acreditación sin haberse notificado resolución expresa al interesado permitirá entender desestimada la solicitud por silencio administrativo, con el objeto de garantizar una adecuada protección de los trabajadores.
-Se modifican los apartados 3 y 5 y se añade el apartado 6 por el art. 8.5 a 7 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se modifican las letras a) y c) del apartado 3 por el art. 4.1 y 2 de la ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 Artículo 32. Prohibición de participación en actividades mercantiles de prevención.
 Las Mutuas Colaboradoras con la Seguridad Social no podrán desarrollar las funciones correspondientes a los servicios de prevención ajenos, ni participar con cargo a su patrimonio histórico en el capital social de una sociedad mercantil en cuyo objeto figure la actividad de prevención.
-Se modifica por la disposición final 1 de la Ley 35/2014, de 26 de diciembre. Ref. BOE-A-2014-13568. Se modifica por la disposición final 6 de la Ley 32/2010, de 5 de agosto. Ref. BOE-A-2010-12616.
 
 Artículo 32 bis. Presencia de los recursos preventivos.
 1. La presencia en el centro de trabajo de los recursos preventivos, cualquiera que sea la modalidad de organización de dichos recursos, será necesaria en los siguientes casos:
@@ -1078,7 +1037,6 @@ Cuando la presencia sea realizada por diferentes recursos preventivos éstos deb
 3. Los recursos preventivos a que se refiere el apartado anterior deberán tener la capacidad suficiente, disponer de los medios necesarios y ser suficientes en número para vigilar el cumplimiento de las actividades preventivas, debiendo permanecer en el centro de trabajo durante el tiempo en que se mantenga la situación que determine su presencia.
 4. No obstante lo señalado en los apartados anteriores, el empresario podrá asignar la presencia de forma expresa a uno o varios trabajadores de la empresa que, sin formar parte del servicio de prevención propio ni ser trabajadores designados, reúnan los conocimientos, la cualificación y la experiencia necesarios en las actividades o procesos a que se refiere el apartado 1 y cuenten con la formación preventiva correspondiente, como mínimo, a las funciones del nivel básico.
 En este supuesto, tales trabajadores deberán mantener la necesaria colaboración con los recursos preventivos del empresario.
-Se añade por el art. 4.3 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 ## Ficha `sub_div_034` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
 <!-- hash:ace116e994d4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
@@ -1144,7 +1102,7 @@ g) Proponer al órgano de representación de los trabajadores la adopción del a
 4. La decisión negativa del empresario a la adopción de las medidas propuestas por el Delegado de Prevención a tenor de lo dispuesto en la letra f) del apartado 2 de este artículo deberá ser motivada.
 
 ## Ficha `sub_div_036` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:b80a588b4ebf · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:1b3f79954c39 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 37. Garantías y sigilo profesional de los Delegados de Prevención.
 1. Lo previsto en el artículo 68 del Estatuto de los Trabajadores en materia de garantías será de aplicación a los Delegados de Prevención en su condición de representantes de los trabajadores.
@@ -1174,10 +1132,9 @@ b) Conocer cuantos documentos e informes relativos a las condiciones de trabajo 
 c) Conocer y analizar los daños producidos en la salud o en la integridad física de los trabajadores, al objeto de valorar sus causas y proponer las medidas preventivas oportunas.
 d) Conocer e informar la memoria y programación anual de servicios de prevención.
 3. A fin de dar cumplimiento a lo dispuesto en esta Ley respecto de la colaboración entre empresas en los supuestos de desarrollo simultáneo de actividades en un mismo centro de trabajo, se podrá acordar la realización de reuniones conjuntas de los Comités de Seguridad y Salud o, en su defecto, de los Delegados de Prevención y empresarios de las empresas que carezcan de dichos Comités, u otras medidas de actuación coordinada.
-Se modifica la letra a) del apartado 1 por el art. 8.8 de la Ley 25/2009, de 22 de diciembre. Ref. BOE-A-2009-20725 Se modifica la letra a) del apartado 1 por el art. 5 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 ## Ficha `sub_div_037` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:edcfff53f964 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:1c8d9b1de6cf · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 40. Colaboración con la Inspección de Trabajo y Seguridad Social.
 1. Los trabajadores y sus representantes podrán recurrir a la Inspección de Trabajo y Seguridad Social si consideran que las medidas adoptadas y los medios utilizados por el empresario no son suficientes para garantizar la seguridad y la salud en el trabajo.
@@ -1197,17 +1154,15 @@ Artículo 42. Responsabilidades y su compatibilidad.
 1. El incumplimiento por los empresarios de sus obligaciones en materia de prevención de riesgos laborales dará lugar a responsabilidades administrativas, así como, en su caso, a responsabilidades penales y a las civiles por los daños y perjuicios que puedan derivarse de dicho incumplimiento.
 2. (Derogado)
 3. Las responsabilidades administrativas que se deriven del procedimiento sancionador serán compatibles con las indemnizaciones por los daños y perjuicios causados y de recargo de prestaciones económicas del sistema de la Seguridad Social que puedan ser fijadas por el órgano competente de conformidad con lo previsto en la normativa reguladora de dicho sistema.
-Se derogan los apartados 2, 4 y 5 por la disposición derogatoria única.2.c) del Real Decreto Legislativo 5/2000, de 4 de agosto. Ref. BOE-A-2000-15060
 
 Artículo 43. Requerimientos de la Inspección de Trabajo y Seguridad Social.
 1. Cuando el Inspector de Trabajo y Seguridad Social comprobase la existencia de una infracción a la normativa sobre prevención de riesgos laborales, requerirá al empresario para la subsanación de las deficiencias observadas, salvo que por la gravedad e inminencia de los riesgos procediese acordar la paralización prevista en el artículo 44. Todo ello sin perjuicio de la propuesta de sanción correspondiente, en su caso.
 2. El requerimiento formulado por el Inspector de Trabajo y Seguridad Social se hará saber por escrito al empresario presuntamente responsable señalando las anomalías o deficiencias apreciadas con indicación del plazo para su subsanación. Dicho requerimiento se pondrá, asimismo, en conocimiento de los Delegados de Prevención.
 Si se incumpliera el requerimiento formulado, persistiendo los hechos infractores, el Inspector de Trabajo y Seguridad Social, de no haberlo efectuado inicialmente, levantará la correspondiente acta de infracción por tales hechos.
 3. Los requerimientos efectuados por los funcionarios públicos a que se refiere el artículo 9.2 de esta ley, en ejercicio de sus funciones de apoyo y colaboración con la Inspección de Trabajo y Seguridad Social, se practicarán con los requisitos y efectos establecidos en el apartado anterior, pudiendo reflejarse en el Libro de Visitas de la Inspección de Trabajo y Seguridad Social, en la forma que se determine reglamentariamente.
-Se añade el apartado 3 por el art. 6 de la Ley 54/2003, de 12 de diciembre. Ref. BOE-A-2003-22861
 
 ## Ficha `sub_div_038` — Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
-<!-- hash:8b01b95423d4 · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:42d0f735ec3d · fuente: BOE legislación consolidada BOE-A-1995-24292 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo 44. Paralización de trabajos.
 1. Cuando el Inspector de Trabajo y Seguridad Social compruebe que la inobservancia de la normativa sobre prevención de riesgos laborales implica, a su juicio, un riesgo grave e inminente para la seguridad y la salud de los trabajadores podrá ordenar la paralización inmediata de tales trabajos o tareas. Dicha medida será comunicada a la empresa responsable, que la pondrá en conocimiento inmediato de los trabajadores afectados, del Comité de Seguridad y Salud, del Delegado de Prevención o, en su ausencia, de los representantes del personal. La empresa responsable dará cuenta al Inspector de Trabajo y Seguridad Social del cumplimiento de esta notificación.
@@ -1223,7 +1178,6 @@ a) El procedimiento se iniciará por el órgano competente de la Inspección de 
 b) Tras su actuación, la Inspección efectuará un requerimiento sobre las medidas a adoptar y plazo de ejecución de las mismas, del que se dará traslado a la unidad administrativa inspeccionada a efectos de formular alegaciones.
 c) En caso de discrepancia entre los Ministros competentes como consecuencia de la aplicación de este procedimiento, se elevarán las actuaciones al Consejo de Ministros para su decisión final.
 2. (Derogado)
-Se derogan el párrafo primero y segundo del apartado 1 y el apartado 2 por la disposición derogatoria única.2.c) del Real Decreto Legislativo 5/2000, de 4 de agosto. Ref. BOE-A-2000-15060 Redactado conforme a la corrección de errores publicada en BOE núm. 228, de 22 de septiembre de 2000. Ref. BOE-A-2000-17128 Se modifica el párrafo primero del apartado 1 por el art. 36.1 de la Ley 50/1998, de 30 de diciembre. Ref. BOE-A-1998-30155
 
 Artículo 53. Suspensión o cierre del centro de trabajo.
 El Gobierno o, en su caso, los órganos de gobierno de las Comunidades Autónomas con competencias en la materia, cuando concurran circunstancias de excepcional gravedad en las infracciones en materia de seguridad y salud en el trabajo, podrán acordar la suspensión de las actividades laborales por un tiempo determinado o, en caso extremo, el cierre del centro de trabajo correspondiente, sin perjuicio, en todo caso, del pago del salario o de las indemnizaciones que procedan y de las medidas que puedan arbitrarse para su garantía.
@@ -1232,7 +1186,7 @@ Artículo 54. Limitaciones a la facultad de contratar con la Administración.
 Las limitaciones a la facultad de contratar con la Administración por la comisión de delitos o por infracciones administrativas muy graves en materia de seguridad y salud en el trabajo, se regirán por lo establecido en la Ley 13/1995, de 18 de mayo, de Contratos de las Administraciones Públicas.
 
 ## Ficha `sub_div_039` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo.
-<!-- hash:c7f225cde920 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:1f46657411c7 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo uno.
 El derecho de huelga, en el ámbito de las relaciones laborales, podrá ejercerse en los términos previstos en este Real Decreto-ley.
@@ -1247,8 +1201,6 @@ a) Los trabajadores, a través de sus representantes. El acuerdo será adoptado,
 b) Directamente los propios trabajadores del centro de trabajo, afectados por el conflicto, cuando el veinticinco por ciento de la plantilla decida se someta a votación dicho acuerdo. La votación habrá de ser secreta y se decidirá por mayoría simple. El resultado de ésta se hará constar en acta.
 Tres. El acuerdo de declaración de huelga habrá de ser comunicado al empresario o empresarios afectados y a la autoridad laboral por los representantes de los trabajadores.
 La comunicación de huelga deberá hacerse por escrito y notificada con cinco días naturales de antelación, al menos, a su fecha de iniciación. Cuando el acuerdo de declaración de huelga lo adopten directamente los trabajadores mediante votación, el plazo de preaviso comenzará a contarse desde que los representantes de los trabajadores comuniquen al empresario la celebración de la misma. La comunicación de huelga habrá de contener los objetivos de ésta, gestiones realizadas para resolver las diferencias, fecha de su inicio y composición del comité de huelga.
-Se declara la inconstitucionalidad de las exigencias establecidas en los incisos destacados por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
-Se declara la inconstitucionalidad de las exigencias establecidas en los incisos destacados de los apartados 1 y 2 por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
 
 Artículo cuatro.
 Cuando la huelga afecte a empresas encargadas de cualquier clase de servicios públicos, el preaviso del comienzo de huelga al empresario y a la autoridad laboral habrá de ser, al menos, de diez días naturales. Los representantes de los trabajadores deberán dar a la huelga, antes de su iniciación, la publicidad necesaria para que sea conocida por los usuarios del servicio.
@@ -1258,7 +1210,6 @@ Sólo podrán ser elegidos miembros del comité de huelga trabajadores del propi
 La composición del comité de huelga no podrá exceder de doce personas.
 Corresponde al comité de huelga participar en cuantas actuaciones sindicales, administrativas o judiciales se realicen para la solución del conflicto.
 El fallo de la Sentencia del TC 11/1981 Ref. BOE-T-1981-9433 establece: "Que el apartado 1.º del artículo 5.º no es inconstitucional referido a huelgas cuyo ámbito no exceda de un solo Centro de trabajo, pero que lo es, en cambio, cuando las huelgas comprendan varios Centros de trabajo."
-Se declara la inconstitucionalidad del párrafo 1, cuando las huelgas comprendan varios centros de trabajo, por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
 
 Artículo seis.
 Uno. El ejercicio del derecho de huelga no extingue la relación de trabajo, ni puede dar lugar a sanción alguna, salvo que el trabajador, durante la misma, incurriera en falta laboral.
@@ -1269,14 +1220,13 @@ Cinco. En tanto dure la huelga, el empresario no podrá sustituir a los huelguis
 Seis. Los trabajadores en huelga podrán efectuar publicidad de la misma, en forma pacífica, y llevar a efecto recogida de fondos sin coacción alguna.
 Siete. El Comité de huelga habrá de garantizar durante la misma la prestación de los servicios necesarios para la seguridad de las personas y de las cosas, mantenimiento de los locales, maquinaria, instalaciones, materias primas y cualquier otra atención que fuese precisa para la ulterior reanudación de las tareas de la empresa. Corresponde al empresario la designación de los trabajadores que deban efectuar dichos servicios.
 El fallo de la Sentencia del TC 11/1981, de 8 de abril, Ref. BOE-T-1981-9433. establece: "Que es inconstitucional el apartado 7.º del artículo 6.º en cuanto atribuye de manera exclusiva al empresario la facultad de designar los trabajadores que durante la huelga deban velar por el mantenimiento de los locales, maquinaria e instalaciones."
-Se declara la inconstitucionalidad del apartado 7, en cuanto atribuye de manera exclusiva al empresario la facultad de designar los trabajadores que deban efectuar dichos servicios, por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
 
 Artículo siete.
 Uno. El ejercicio del derecho de huelga habrá de realizarse, precisamente, mediante la cesación de la prestación de servicios por los trabajadores afectados y sin ocupación por los mismos del centro de trabajo o de cualquiera de sus dependencias.
 Dos. Las huelgas rotatorias, las efectuadas por los trabajadores que presten servicios en sectores estratégicos con la finalidad de interrumpir el proceso productivo, las de celo o reglamento y, en general, cualquier forma de alteración colectiva en el régimen de trabajo distinta a la huelga, se considerarán actos ilícitos o abusivos.
 
 ## Ficha `sub_div_040` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo.
-<!-- hash:157abe667752 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:43e0ca7e1ebe · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo ocho.
 Uno. Los Convenios Colectivos podrán establecer normas complementarias relacionadas con los procedimientos de solución de los conflictos que den origen a la huelga, así como la renuncia, durante su vigencia, al ejercicio de tal derecho.
@@ -1289,7 +1239,6 @@ Artículo diez.
 El Gobierno, a propuesta del Ministerio de Trabajo, teniendo en cuenta la duración o las consecuencias de la huelga, las posiciones de las partes y el perjuicio grave de la economía nacional, podrá acordar la reanudación de la actividad laboral en el plazo que determine, por un período máximo de dos meses o, de modo definitivo, mediante el establecimiento de un arbitraje obligatorio. El incumplimiento de este acuerdo podrá dar lugar a la aplicación de lo dispuesto en los artículos 15 y 16.
 Cuando la huelga se declare en empresas encargadas de la prestación de cualquier género de servicios públicos o de reconocida e inaplazable necesidad y concurran circunstancias de especial gravedad, la Autoridad gubernativa podrá acordar las medidas necesarias para asegurar el funcionamiento de los servicios. El Gobierno, asimismo, podrá adoptar a tales fines las medidas de intervención adecuadas.
 El fallo de la Sentencia del TC 11/1981, de 8 de abril, Ref. BOE-T-1981-9433. establece: "Que es inconstitucional el párrafo 1.º del artículo 10 en cuanto faculta al Gobierno para imponer la reanudación del trabajo, pero no en cuanto le faculta para instituir un arbitraje obligatorio, siempre que en él se respete el requisito de imparcialidad de los árbitros." "Que no es inconstitucional el párrafo 2.º del artículo 10 que atribuye a la autoridad gubernativa la potestad de dictar las medidas necesarias para determinar el mantenimiento de los servicios esenciales a la comunidad, en cuanto que el ejercicio de esta potestad está sometido a la jurisdicción de los Tribunales de justicia y al recurso de amparo ante este Tribunal."
-Se declara la inconstitucionalidad del párrafo 1, en cuanto faculta al Gobierno para imponer la reanudación del trabajo, pero no en cuanto le faculta para instituir un arbitraje obligatorio, siempre que en él se respete el requisito de imparcialidad de los árbitros por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
 
 Artículo once.
 La huelga es ilegal:
@@ -1297,8 +1246,6 @@ a) Cuando se inicie o se sostenga por motivos políticos o con cualquier otra fi
 b) Cuando sea de solidaridad o apoyo, salvo que afecte directamente al interés profesional de quienes la promuevan o sostengan.
 c) Cuando tenga por objeto alterar, dentro de su período de vigencia, lo pactado en un Convenio Colectivo o lo establecido por laudo.
 d) Cuando se produzca contraviniendo lo dispuesto en el presente Real Decreto-ley, o lo expresamente pactado en Convenio Colectivo para la solución de conflictos.
-Se declara inconstitucional el inciso destacado del apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
-Se declara la inconstitucionalidad del inciso destacado del apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
 
 Artículo doce.
 Uno. Los empresarios sólo podrán proceder al cierre del centro de trabajo en caso de huelga o cualesquiera otra modalidad de irregularidad colectiva en el régimen de trabajo, cuando concurra alguna de las circunstancias que siguen:
@@ -1323,7 +1270,7 @@ Uno. Los trabajadores que participaren en huelga ilegal o cualquier otra forma d
 Dos. Los trabajadores que, de acuerdo con el artículo seis, párrafo siete, fuesen designados para el mantenimiento de los servicios previstos y se negasen a ello, incurrirán en la causa justa de despido establecida en el apartado k) del artículo treinta y tres del presente Real Decreto-ley, sin perjuicio de las demás responsabilidades que procedieran.
 
 ## Ficha `sub_div_041` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo.
-<!-- hash:fbdccde4a3e8 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
+<!-- hash:5a639f5bf0e2 · fuente: BOE legislación consolidada BOE-A-1977-6061 · ingesta: 2026-12-13T23:09:18.641750 -->
 
 Artículo diecisiete.
 Uno. La solución de situaciones conflictivas que afecten a intereses generales de los trabajadores podrá tener lugar por el procedimiento de Conflicto Colectivo de Trabajo que se regula en este título.
@@ -1361,10 +1308,6 @@ Artículo veinticinco.
 Si las partes no llegaran a un acuerdo, ni designaren uno o varios Arbitros, la Autoridad laboral procederá del siguiente modo:
 a) Si el conflicto derivara de discrepancias relativas a la interpretación de una norma preexistente, estatal o convenida colectivamente, remitirá las actuaciones practicadas, con su informe, a la Magistratura de Trabajo, que procederá conforme a lo dispuesto en la Ley de Procedimiento Laboral.
 b) Si el conflicto se planteara para modificar las condiciones de trabajo, la Autoridad laboral dictará laudo de obligado cumplimiento resolviendo sobre todas las cuestiones planteadas.
-Se declara inconstitucional el apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
-Se declara la inconstitucionalidad del apartado b) por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
 
 Artículo veintiséis.
 Los laudos de obligado cumplimiento, que habrán de ser dictados en el término de los cinco días siguientes a la fecha de comparecencia adoptarán la forma de resolución fundada y decidirán de modo claro y preciso, tanto respecto de las cuestiones que se hubiesen planteado en el escrito inicial como de las suscitadas en la comparecencia de las partes relacionadas con el conflicto. Estos laudos tendrán fuerza ejecutiva inmediata. Podrán ser recurridos en alzada ante la Autoridad laboral de grado superior, de conformidad con el artículo ciento veintidós, de la Ley de Procedimiento Administrativo. Una vez agotada la vía gubernativa podrán ser impugnados ante la jurisdicción competente.
-Se declara inconstitucional por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.
-Se declara la inconstitucionalidad por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-T-1981-9433.

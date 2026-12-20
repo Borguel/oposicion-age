@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 15
 
 ## Ficha `sub_div_001` — Constitución Española
-<!-- hash:dabb872c04c5 · fuente: - · ingesta: - -->
+<!-- hash:cfc7f0bf110b · fuente: - · ingesta: - -->
 
 Artículo 162.  
 1. Están legitimados:
@@ -48,9 +48,7 @@ obtenerlo mediante la creación de una Comisión de composición paritaria de Di
 Senadores, que presentará un texto que será votado por el Congreso y el Senado.
 2. De no lograrse la aprobación mediante el procedimiento del apartado anterior, y 
 siempre que el texto hubiere obtenido el voto favorable de la mayoría absoluta del Senado, 
-el Congreso, por mayoría de dos tercios, podrá aprobar la reforma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 43 –
+el Congreso, por mayoría de dos tercios, podrá aprobar la reforma. 
 3. Aprobada la reforma por las Cortes Generales, será sometida a referéndum para su 
 ratificación cuando así lo soliciten, dentro de los quince días siguientes a su aprobación, una 
 décima parte de los miembros de cualquiera de las Cámaras.
@@ -67,9 +65,7 @@ Cámaras.
 ratificación.
 
 ## Ficha `sub_div_002` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:0d721a118de5 · fuente: - · ingesta: - -->
-
-§ 4
+<!-- hash:530c1687a5cb · fuente: - · ingesta: - -->
 
 Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
 
@@ -138,8 +134,6 @@ setenta y nueve de la presente Ley.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 57 –
 
 f) De las impugnaciones previstas en el número dos del artículo ciento sesenta y uno de
 
@@ -235,11 +229,7 @@ Secciones compuestas por el respectivo Presidente o quien le sustituya y dos Mag
 
 competencia. En el caso de admisión, el Pleno podrá deferir a la Sala que corresponda el
 
-conocimiento del asunto de que se trate, en los términos previstos en esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 58 –
+conocimiento del asunto de que se trate, en los términos previstos en esta ley. 
 
 3. Podrá corresponder también a las Secciones el conocimiento y resolución de aquellos
 
@@ -282,7 +272,7 @@ a) De la constitucionalidad o inconstitucionalidad de los tratados internacional
 b) De los recursos de inconstitucionalidad contra las leyes y demás disposiciones con
 
 ## Ficha `sub_div_003` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:8e3092f6530c · fuente: - · ingesta: - -->
+<!-- hash:f798cff282c7 · fuente: - · ingesta: - -->
 
 Artículo veintinueve.
 
@@ -338,11 +328,7 @@ a) El Presidente del Gobierno.
 
 b) El Defensor del Pueblo.
 
-c) Cincuenta Diputados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 63 –
+c) Cincuenta Diputados. 
 
 d) Cincuenta Senadores.
 
@@ -442,11 +428,7 @@ norma con rango de Ley aplicable al caso y de cuya validez dependa el fallo pued
 
 contraria a la Constitución, planteará la cuestión al Tribunal Constitucional con sujeción a lo
 
-dispuesto en esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 64 –
+dispuesto en esta Ley. 
 
 Dos. El órgano judicial sólo podrá plantear la cuestión una vez concluso el procedimiento
 
@@ -473,7 +455,7 @@ inconstitucionalidad podrá ser intentada de nuevo en las sucesivas instancias o
 tanto no se llegue a sentencia firme.
 
 ## Ficha `sub_div_004` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:d9f57e7c047b · fuente: - · ingesta: - -->
+<!-- hash:4cb4b231d28b · fuente: - · ingesta: - -->
 
 c) Al Gobierno con el Congreso de los Diputados, el Senado o el Consejo General del
 
@@ -569,11 +551,7 @@ Tres. En el requerimiento se especificarán con claridad los preceptos de la dis
 
 los puntos concretos de la resolución o acto viciados de incompetencia, así como las
 
-disposiciones legales o constitucionales de las que el vicio resulte.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 71 –
+disposiciones legales o constitucionales de las que el vicio resulte. 
 
 Cuatro. El órgano requerido, si estima fundado el requerimiento, deberá atenderlo en el
 
@@ -665,10 +643,10 @@ Ley, el conflicto de competencias se tramitará desde su inicio o, en su caso, d
 
 defensa de la competencia ejercida se invocare la existencia de la norma legal habilitante, en
 
-la forma prevista para el recurso de inconstitucionalidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+la forma prevista para el recurso de inconstitucionalidad.
 
 ## Ficha `sub_div_005` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:9c62e1d3551c · fuente: - · ingesta: - -->
+<!-- hash:2d0ddf889a11 · fuente: - · ingesta: - -->
 
 valor de ley, excepto los de mera aplicación de doctrina, cuyo conocimiento podrá atribuirse
 
@@ -728,11 +706,7 @@ objetivo, lo que se comunicará a las partes.
 
 elabora su presupuesto, que se integra como una sección independiente dentro de los
 
-Presupuestos Generales del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 59 –
+Presupuestos Generales del Estado. 
 
 Artículo once.
 
@@ -828,11 +802,7 @@ Vicepresidente no coincidiera con la renovación del Tribunal Constitucional, ta
 
 quedará prorrogado para que finalice en el momento en que dicha renovación se produzca y
 
-tomen posesión los nuevos Magistrados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 60 –
+tomen posesión los nuevos Magistrados. 
 
 Cuatro. Ningún Magistrado podrá ser propuesto al Rey para otro período inmediato,
 
@@ -871,7 +841,7 @@ Los miembros del Tribunal Constitucional deberán ser nombrados entre ciudadanos
 españoles que sean Magistrados, Fiscales, Profesores de Universidad, funcionarios públicos
 
 ## Ficha `sub_div_006` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:6b98077e5e95 · fuente: - · ingesta: - -->
+<!-- hash:bc21aa7b11eb · fuente: - · ingesta: - -->
 
 o Abogados, todos ellos juristas de reconocida competencia con más de quince años de
 
@@ -931,11 +901,7 @@ Artículo veintidós.
 
 Los Magistrados del Tribunal Constitucional ejercerán su función de acuerdo con los
 
-principios de imparcialidad y dignidad inherentes a la misma; no podrán ser perseguidos por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 61 –
+principios de imparcialidad y dignidad inherentes a la misma; no podrán ser perseguidos por 
 
 las opiniones expresadas en el ejercicio de sus funciones; serán inamovibles y no podrán ser
 
@@ -1027,11 +993,7 @@ b) Las demás Leyes, disposiciones normativas y actos del Estado con fuerza de L
 
 el caso de los Decretos legislativos, la competencia del Tribunal se entiende sin perjuicio de
 
-lo previsto en el número seis del artículo ochenta y dos de la Constitución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 62 –
+lo previsto en el número seis del artículo ochenta y dos de la Constitución. 
 
 c) Los Tratados Internacionales.
 
@@ -1072,7 +1034,7 @@ reservadas a Ley Orgánica o impliquen modificación o derogación de una Ley ap
 tal carácter, cualquiera que sea su contenido.
 
 ## Ficha `sub_div_007` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:b7a4ab46ed94 · fuente: - · ingesta: - -->
+<!-- hash:e350574c797b · fuente: - · ingesta: - -->
 
 cumplimentará el envío dentro del plazo señalado y emplazará a quienes fueron parte en el
 
@@ -1164,11 +1126,7 @@ impugnados.
 
 2. Ello no obstante, cuando la ejecución del acto o sentencia impugnados produzca un
 
-perjuicio al recurrente que pudiera hacer perder al amparo su finalidad, la Sala, o la Sección NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 69 –
+perjuicio al recurrente que pudiera hacer perder al amparo su finalidad, la Sala, o la Sección 
 
 en el supuesto del artículo 52.2, de oficio o a instancia del recurrente, podrá disponer la
 
@@ -1262,14 +1220,10 @@ Estado y las Comunidades Autónomas y que opongan:
 
 a) Al Estado con una o más Comunidades Autónomas.
 
-b) A dos o más Comunidades Autónomas entre sí.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 70 –
+b) A dos o más Comunidades Autónomas entre sí.
 
 ## Ficha `sub_div_008` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:eb2decf12b8c · fuente: - · ingesta: - -->
+<!-- hash:a86f71457251 · fuente: - · ingesta: - -->
 
 Tres. El planteamiento de la cuestión de constitucionalidad originará la suspensión
 
@@ -1345,11 +1299,7 @@ conflictos en defensa de la autonomía local impedirán cualquier planteamiento 
 
 cuestión por cualquiera de las dos vías, fundado en la misma infracción de idéntico precepto
 
-constitucional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 65 –
+constitucional. 
 
 Tres. Si se tratare de sentencias recaídas en cuestiones de inconstitucionalidad, el
 
@@ -1443,30 +1393,19 @@ Las decisiones o actos sin valor de Ley, emanados de las Cortes o de cualquiera 
 
 órganos, o de las Asambleas legislativas de las Comunidades Autónomas, o de sus órganos,
 
-que violen los derechos y libertades susceptibles de amparo constitucional, podrán ser NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 66 –
+que violen los derechos y libertades susceptibles de amparo constitucional, podrán ser 
 
 recurridos dentro del plazo de tres meses desde que, con arreglo a las normas internas de
 
 las Cámaras o Asambleas, sean firmes.
 
-Artículo cuarenta y tres.
-
-Uno. Las violaciones de los derechos y libertades antes referidos originadas por
-
-disposiciones, actos jurídicos, omisiones o simple vía de hecho del Gobierno o de sus
-
-autoridades o funcionarios, o de los órganos ejecutivos colegiados de las comunidades
+Artículo cuarenta y tres
+Uno. Las violaciones de los derechos y libertades antes referidos originadas por disposiciones, actos jurídicos, omisiones o simple vía de hecho del Gobierno o de sus autoridades o funcionarios, o de los órganos ejecutivos colegiados de las comunidades autónomas o de sus autoridades o funcionarios o agentes, podrán dar lugar al recurso de amparo una vez que se haya agotado la vía judicial procedente.
+Dos. El plazo para interponer el recurso de amparo constitucional será el de los veinte días siguientes a la notificación de la resolución recaída en el previo proceso judicial.
+Tres. El recurso sólo podrá fundarse en la infracción por una resolución firme de los preceptos constitucionales que reconocen los derechos o libertades susceptibles de amparo.
 
 ## Ficha `sub_div_009` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:8dfa96b0914b · fuente: - · ingesta: - -->
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 72 –
+<!-- hash:9645ff89e18e · fuente: - · ingesta: - -->
 
 Sección segunda. Conflictos negativos
 
@@ -1566,11 +1505,7 @@ Dos. La declaración de incompetencia se entenderá implícita por la simple ina
 
 órgano ejecutivo requerido dentro del plazo que el Gobierno le hubiere fijado para el ejercicio
 
-de sus atribuciones, que en ningún caso será inferior a un mes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 73 –
+de sus atribuciones, que en ningún caso será inferior a un mes. 
 
 Artículo setenta y dos.
 
@@ -1610,41 +1545,10 @@ CAPÍTULO III
 
 De los conflictos entre órganos constitucionales del Estado
 
-Artículo setenta y tres.
-
-Uno. En el caso en que alguno de los órganos constitucionales a los que se refiere el
-
-artículo 59.3(*) de esta Ley, por acuerdo de sus respectivos Plenos, estime que otro de dichos
-
-órganos adopta decisiones asumiendo atribuciones que la Constitución o las Leyes
-
-orgánicas confieren al primero, éste se lo hará saber así dentro del mes siguiente a la fecha
-
-en que llegue a su conocimiento la decisión de la que se infiera la indebida asunción de
-
-atribuciones y solicitará de él que la revoque.
-
-(*) En la actualidad, artículo 59.1.c), conforme a la redacción dada por la Ley Orgánica 7/1999, de 21 de abril
-
-(Ref. BOE-A-1999-8927 ).
-
-Dos. Si el órgano al que se dirige la notificación afirmara que actúa en el ejercicio
-
-constitucional y legal de sus atribuciones o, dentro del plazo de un mes a partir de la
-
-recepción de aquella no rectificase en el sentido que le hubiera sido solicitado, el órgano que
-
-estime indebidamente asumidas sus atribuciones planteará el conflicto ante el Tribunal
-
-Constitucional dentro del mes siguiente. A tal efecto, presentará un escrito en el que se
-
-especificarán los preceptos que considera vulnerados y formulará las alegaciones que
-
-estime oportunas. A este escrito acompañará una certificación de los antecedentes que
-
-repute necesarios y de la comunicación cursada en cumplimiento de lo prevenido en el
-
-apartado anterior de este artículo.
+Artículo setenta y tres
+Uno. En el caso en que alguno de los órganos constitucionales a los que se refiere el artículo 59.3(*) de esta Ley, por acuerdo de sus respectivos Plenos, estime que otro de dichos órganos adopta decisiones asumiendo atribuciones que la Constitución o las Leyes orgánicas confieren al primero, éste se lo hará saber así dentro del mes siguiente a la fecha en que llegue a su conocimiento la decisión de la que se infiera la indebida asunción de atribuciones y solicitará de él que la revoque.
+(*) En la actualidad, artículo 59.1.c), conforme a la redacción dada por la Ley Orgánica 7/1999, de 21 de abril (Ref. BOE-A-1999-8927).
+Dos. Si el órgano al que se dirige la notificación afirmara que actúa en el ejercicio constitucional y legal de sus atribuciones o, dentro del plazo de un mes a partir de la recepción de aquella no rectificase en el sentido que le hubiera sido solicitado, el órgano que estime indebidamente asumidas sus atribuciones planteará el conflicto ante el Tribunal Constitucional dentro del mes siguiente. A tal efecto, presentará un escrito en el que se especificarán los preceptos que considera vulnerados y formulará las alegaciones que estime oportunas. A este escrito acompañará una certificación de los antecedentes que repute necesarios y de la comunicación cursada en cumplimiento de lo prevenido en el apartado anterior de este artículo.
 
 Artículo setenta y cuatro.
 
@@ -1655,7 +1559,7 @@ mismo al órgano requerido y le fijará el plazo de un mes para formular las ale
 estime procedentes. Idénticos traslados y emplazamientos se harán a todos los demás
 
 ## Ficha `sub_div_010` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:1524507b2d43 · fuente: - · ingesta: - -->
+<!-- hash:c9192edaeb46 · fuente: - · ingesta: - -->
 
 órganos legitimados para plantear este género de conflictos, los cuales podrán comparecer
 
@@ -1669,11 +1573,7 @@ Uno. El Tribunal podrá solicitar de las partes cuantas informaciones, aclaracio
 
 precisiones juzgue necesarias para su decisión y resolverá dentro del mes siguiente a la
 
-expiración del plazo de alegaciones a que se refiere el artículo anterior o del que, en su NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 74 –
+expiración del plazo de alegaciones a que se refiere el artículo anterior o del que, en su 
 
 caso, se fijare para las informaciones, aclaraciones o precisiones complementarias, que no
 
@@ -1769,11 +1669,7 @@ Artículo setenta y cinco quinquies.
 
 inadmisión del mismo por falta de legitimación u otros requisitos exigibles y no subsanables
 
-o cuando estuviere notoriamente infundada la controversia suscitada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 75 –
+o cuando estuviere notoriamente infundada la controversia suscitada. 
 
 2. Admitido a trámite el conflicto, en el término de diez días, el Tribunal dará traslado del
 
@@ -1852,7 +1748,7 @@ Artículo setenta y ocho.
 Uno. El Gobierno o cualquiera de ambas Cámaras podrán requerir al Tribunal
 
 ## Ficha `sub_div_011` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:a9798a1516c7 · fuente: - · ingesta: - -->
+<!-- hash:850ff0546ab6 · fuente: - · ingesta: - -->
 
 comparecidos en el proceso constitucional la eventual existencia de otros motivos distintos
 
@@ -1886,11 +1782,7 @@ El Tribunal determinará reglamentariamente las condiciones de empleo, a los efe
 
 anteriores, de cualesquiera medios técnicos, electrónicos, informáticos o telemáticos.
 
-Tres. El Pleno o las Salas podrán acordar la celebración de vista oral.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 78 –
+Tres. El Pleno o las Salas podrán acordar la celebración de vista oral. 
 
 Artículo ochenta y seis.
 
@@ -1988,11 +1880,7 @@ refiere a la decisión como a la fundamentación. Los votos particulares se inco
 
 resolución y cuando se trate de sentencias, autos o declaraciones se publicarán con éstas
 
-en el ''Boletín Oficial del Estado''.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 79 –
+en el ''Boletín Oficial del Estado''. 
 
 Artículo noventa y uno.
 
@@ -2047,7 +1935,7 @@ siguientes:
 a) Imponer multa coercitiva de tres mil a treinta mil euros a las autoridades, empleados
 
 ## Ficha `sub_div_012` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:6efbc584f3b2 · fuente: - · ingesta: - -->
+<!-- hash:6ae389c80fa9 · fuente: - · ingesta: - -->
 
 públicos o particulares que incumplieren las resoluciones del Tribunal, pudiendo reiterar la
 
@@ -2099,11 +1987,7 @@ procederá, en su caso, el recurso de súplica, que no tendrá efecto suspensivo
 
 podrá interponerse en el plazo de tres días y se resolverá, previa audiencia común de las
 
-partes por igual tiempo, en los dos siguientes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 80 –
+partes por igual tiempo, en los dos siguientes. 
 
 Artículo noventa y cuatro.
 
@@ -2195,11 +2079,7 @@ El Tribunal Constitucional tendrá un Secretario General elegido por el Pleno y 
 
 por el Presidente entre los letrados, cuya jefatura ejercerá sin perjuicio de las facultades que
 
-corresponden al Presidente, al Tribunal y a las Salas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 81 –
+corresponden al Presidente, al Tribunal y a las Salas. 
 
 Artículo noventa y nueve.
 
@@ -2254,7 +2134,7 @@ El Tribunal Constitucional adscribirá a su servicio el personal de la Administr
 Justicia y demás funcionarios en las condiciones que fije su reglamento. Podrá, asimismo,
 
 ## Ficha `sub_div_013` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:855e9b91ef00 · fuente: - · ingesta: - -->
+<!-- hash:8f0abe385c97 · fuente: - · ingesta: - -->
 
 Constitucional para que se pronuncie sobre la existencia o inexistencia de contradicción
 
@@ -2272,11 +2152,7 @@ al transcurso de este plazo y salvo lo dispuesto en el apartado siguiente, el Tr
 
 Constitucional emitirá su declaración, que, de acuerdo con lo establecido en el artículo
 
-noventa y cinco de la Constitución, tendrá carácter vinculante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 76 –
+noventa y cinco de la Constitución, tendrá carácter vinculante. 
 
 Tres. En cualquier momento podrá el Tribunal Constitucional solicitar de los órganos
 
@@ -2376,11 +2252,7 @@ Se aplicarán, con carácter supletorio de la presente Ley, los preceptos de la 
 
 Orgánica del Poder Judicial y de la Ley de Enjuiciamiento Civil, en materia de
 
-comparecencia en juicio, recusación y abstención, publicidad y forma de los actos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 77 –
+comparecencia en juicio, recusación y abstención, publicidad y forma de los actos, 
 
 comunicaciones y actos de auxilio jurisdiccional, día y horas hábiles, cómputo de plazos,
 
@@ -2445,7 +2317,7 @@ Artículo ochenta y cuatro.
 El Tribunal, en cualquier tiempo anterior a la decisión, podrá comunicar a los
 
 ## Ficha `sub_div_014` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:3a1d2a7a3ad2 · fuente: - · ingesta: - -->
+<!-- hash:1af6b61856f6 · fuente: - · ingesta: - -->
 
 El parámetro de validez de las Normas Forales enjuiciadas se ajustará a lo dispuesto en
 
@@ -2481,14 +2353,10 @@ adoptado al efecto.
 
 Los referidos conflictos se tramitarán y resolverán con arreglo al procedimiento
 
-establecido en los artículos 63 y siguientes de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 84 –
+establecido en los artículos 63 y siguientes de esta Ley.
 
 ## Ficha `sub_div_015` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:4c2255bff11f · fuente: - · ingesta: - -->
+<!-- hash:4d8b3bbbdec7 · fuente: - · ingesta: - -->
 
 contratar personal en régimen laboral para el desempeño de puestos que no impliquen
 
@@ -2530,11 +2398,7 @@ Tres. En el primer concurso-oposición la selección de los Letrados del Tribuna
 
 Constitucional se realizará por una Comisión del propio Tribunal designada por el Pleno de
 
-éste y presidida por el Presidente del Tribunal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 82 –
+éste y presidida por el Presidente del Tribunal. 
 
 Disposición transitoria segunda.
 
@@ -2630,11 +2494,7 @@ islas en las Comunidades Autónomas de las Illes Balears y Canarias.
 
 también, frente a leyes y disposiciones normativas con rango de Ley de la Comunidad
 
-Autónoma de Canarias, tres Cabildos, y de la Comunidad Autónoma de las Illes Balears, dos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 83 –
+Autónoma de Canarias, tres Cabildos, y de la Comunidad Autónoma de las Illes Balears, dos 
 
 Consejos Insulares, aun cuando en ambos casos no se alcance el porcentaje de población
 

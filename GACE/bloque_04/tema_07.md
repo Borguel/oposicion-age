@@ -1,12 +1,11 @@
-# La expropiación forzosa: concepto, naturaleza y elementos. Procedimientos y garantías jurisdiccionales.
+# La expropiación forzosa: concepto, naturaleza y elementos. Procedimientos de expropiación. Garantías jurisdiccionales.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_07`
 - Publicado: sí · fichas: 38
 
 ## Ficha `sub_div_001` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:40cfa6345c24 · fuente: - · ingesta: - -->
+<!-- hash:f3527cc40a4f · fuente: - · ingesta: - -->
 
-§ 42
 Ley de 16 de diciembre de 1954 sobre expropiación forzosa
 Jefatura del Estado
 «BOE» núm. 351, de 17 de diciembre de 1954
@@ -48,7 +47,6 @@ nacional. Pero la Ley de mil novecientos treinta y nueve, que de cualquier modo 
 acierto innegable de política legislativa que aún puede dar buenos frutos, eludió 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 1906 –
 conscientemente los problemas capitales que la expropiación plantea, no sólo cuando se 
 pretende la actualización del interés político, sin otras demoras que las inevitables, sino, 
 sobre todo, cuando una concepción más justa desde el punto de vista social de la estructura 
@@ -95,7 +93,7 @@ los principios que hoy conforman nuestra legislación, de plantear sus problemas
 ángulo visual angosto que da perspectiva a la de mil ochocientos setenta y nu
 
 ## Ficha `sub_div_002` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:9dabd8a0d82f · fuente: - · ingesta: - -->
+<!-- hash:3af92ac8dcec · fuente: - · ingesta: - -->
 
 toma de posesión. Estos cuatro períodos 
 corresponden a los cuatro momentos lógicos que cabe descubrir en la operación jurídico-
@@ -141,9 +139,7 @@ ley la posibilidad en abstracto de su expropiación por razones de utilidad púb
 en el que para la expropiación en concreto, el requisito se entiende producido por el acuerdo 
 del Consejo de Ministros. Asimismo, el principio y la salvedad se hacen extensivos a los 
 supuestos de expropiación por interés social a que la ley se abre paso.
-B) Necesidad de ocupación de bienes o de adquisición de derechos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1909 –
+B) Necesidad de ocupación de bienes o de adquisición de derechos. 
 En este punto, la experiencia de la Ley de mil ochocientos setenta y nueve tenía que 
 valorarse desde los resultados de la Ley de siete de octubre de mil novecientos treinta y 
 nueve. En síntesis, esta Ley integra, en la declaración de urgencia, expedida por Decreto 
@@ -183,7 +179,7 @@ de la legislación en esta materia, la utilización del procedimiento de urgenci
 atemperarse a su cará
 
 ## Ficha `sub_div_003` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:4142fc8296c5 · fuente: - · ingesta: - -->
+<!-- hash:4673ec3c1d15 · fuente: - · ingesta: - -->
 
 eve. 
 Consecuentemente, se ha desarrollado, con la precisión posible, aquella fundamental 
@@ -198,9 +194,7 @@ a la índole de los intereses afectados por el sacrificio, y llamados, por ende,
 cuenta en la indemnización. Baste aludir a la expropiación de participaciones en el capital 
 social, expropiación de explotaciones afectadas por la acción del Estado sobre la economía, 
 por exigencias de la gestión de los servicios públicos, al preferirse establecerlos bajo el 
-patrón de la nacionalización, municipalización o provincialización. Por otra parte, junto a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1907 –
+patrón de la nacionalización, municipalización o provincialización. Por otra parte, junto a la 
 expropiación típica han surgido figuras como el consorcio o el arrendamiento forzoso, en las 
 que se aprecia la nota común de la satisfacción del interés público por una acción imperativa 
 sobre el aprovechamiento del bien objeto de la misma, que no llega a ser tan radical y 
@@ -256,9 +250,7 @@ medios procesales proporcionados. Una solución simplista, que sacrifique este �
 aspecto, viene a ignorar el hecho de que aquí no lucha el interés público, que impulsa a 
 consumar la expropiación, y el interés privado, que tiende a demorarla. Planteada de esta 
 forma la oposición de intereses, no se ofrecería duda acerca del criterio llamado a 
-prevalecer. Mas, en realidad, el legislador ha de arbitrar aquí entre las exigencias del ritmo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1908 –
+prevalecer. Mas, en realidad, el legislador ha de arbitrar aquí entre las exigencias del ritmo 
 de la ejecución de la obra o servicio y las de no menor interés público, ni inferior rango, de 
 conseguir la justa indemnización que por principio se reconoce al particular afectado.
 La Ley procura eliminar todos los obstáculos procesales que pudieran alzarse, siquiera 
@@ -271,7 +263,7 @@ La Ley de 1879 adopta la estructura de cuatro períodos: declaración de utilida
 necesidad de ocupación, justiprecio, pago y
 
 ## Ficha `sub_div_004` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:caa58aa0632c · fuente: - · ingesta: - -->
+<!-- hash:84c9c95b0012 · fuente: - · ingesta: - -->
 
 cter estrictamente excepcional, lo que no ocurre en la actualidad, ya 
 que, por las razones que han quedado expuestas de desajuste de la legislación a los 
@@ -293,9 +285,7 @@ suspensión no podrá ser superior a un mes.
 Salta a la vista la economía procesal conseguida sin más que indicar que la Ley hasta 
 ahora vigente fija los siguientes plazos: tres días para el trámite de comunicación por el 
 Gobernador a los Alcaldes de la relación nominal de interesados en la expropiación (artículo 
-dieciséis), quince o treinta días para la información (artículo diecisiete), quince días para la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1910 –
+dieciséis), quince o treinta días para la información (artículo diecisiete), quince días para la 
 resolución por el Gobernador (artículo dieciocho), ocho días para la interposición del recurso 
 de alzada, y treinta días para su resolución (artículo diecinueve), por lo que el procedimiento 
 puede prolongarse hasta ochenta y seis días.
@@ -351,9 +341,7 @@ consideración a los supuestos mismos del fallo. En efecto, en cuanto éste debe
 apreciación de bases tasadas de diferente índole y, excepcionalmente, de circunstancias 
 muy singulares que justifiquen en un caso dado el separarse de aquéllas, no es posible dejar 
 todos estos elementos a juicio de una persona calificada por la sola condición de su pericia 
-en tasaciones de cierta índole. Por otra parte, sólo una permanencia en esa función, una NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1911 –
+en tasaciones de cierta índole. Por otra parte, sólo una permanencia en esa función, una 
 reiteración en los criterios, un conocimiento de la economía local puede abrir el paso a lo que 
 constituye, sin duda, el ideal en esta materia: objetivar las tasaciones en forma que sean el 
 resultado de la aplicación de criterios generalizados.
@@ -361,7 +349,7 @@ Así se justifica una de las innovaciones más importantes de la Ley: la constit
 Jurados Provinciales de Expropiación, que vienen a se
 
 ## Ficha `sub_div_005` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:302f70d22bfd · fuente: - · ingesta: - -->
+<!-- hash:1ae4d93ce95a · fuente: - · ingesta: - -->
 
 r órganos en los que se componen las 
 dos funciones, pericial y judicial, escindidas en el sistema actual, pero que reúnen, además, 
@@ -415,9 +403,7 @@ del solar al adoptarse como estimación la que tuvieren asignada a efectos del a
 municipal sobre incremento del valor, corregida en un diez por ciento a favor del propietario. 
 En cuanto a los edificios, se ponderan como factores el valor en venta debidamente 
 justificado con arreglo a la situación, destino y estado de la edificación, y la capitalización al 
-interés legal del líquido imponible señalado a efectos de la contribución territorial urbana. En NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1912 –
+interés legal del líquido imponible señalado a efectos de la contribución territorial urbana. En 
 cuanto a las fincas rústicas, respecto a las cuales, como es notorio, las valoraciones fiscales 
 no están en general al día, a fin de no prescindir de todo factor automático, se toman en 
 consideración los líquidos imponibles, según catastro o amillaramiento, incrementados en un 
@@ -449,7 +435,7 @@ concreta del momento a partir del cual puede estimarse que de hecho concurre el 
 de la reversión. El criterio de la legis
 
 ## Ficha `sub_div_006` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:247535f71b0e · fuente: - · ingesta: - -->
+<!-- hash:0fb09ff69319 · fuente: - · ingesta: - -->
 
 lación hasta ahora vigente supedita el ejercicio del 
 derecho a la notificación por la Administración de la no ejecución de la obra, lo que tiene el 
@@ -476,9 +462,7 @@ Esta Ley, al ser concebida desde un principio con la pretensión de abarcar en l
 el campo a que pueda alcanzar la expropiación, consta de preceptos que han sido 
 redactados teniendo en cuenta los supuestos peculiares, e incluso, a veces, generalizando 
 las fórmulas que han ido surgiendo en estos procedimientos por estimarlas más valiosas, 
-desde el punto de vista técnico, que las hasta ahora admitidas con carácter general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1913 –
+desde el punto de vista técnico, que las hasta ahora admitidas con carácter general. 
 En cuanto no ha sido posible la reducción a preceptos únicos, ha parecido en todo caso 
 preferible arbitrar, dentro de la ley, procedimientos especiales en los que en general se ha 
 dejado intacta la legislación vigente, salvo en materias que ningún inconveniente hay en 
@@ -537,12 +521,10 @@ del bien de que se trata en el caso de que el titular, por dejación o por cualq
 desoiga el mandato de la ley. No
 
 ## Ficha `sub_div_007` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:12f4ad20629d · fuente: - · ingesta: - -->
+<!-- hash:09885dc84e98 · fuente: - · ingesta: - -->
 
 rmalmente, sólo la Administración impone a su costa la 
-utilización de un patrimonio, incluso con sacrificio económico, para cumplir una función de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1914 –
+utilización de un patrimonio, incluso con sacrificio económico, para cumplir una función de 
 interés social. Esto sentado, se ha estimado que el procedimiento de subastas progresivas 
 con tipos de licitación decreciente es el único, aun cuando en sí mismo no sea ideal, para 
 conseguir actualizar la finalidad social siempre que, siquiera sea en grado mínimo, pueda ser 
@@ -598,9 +580,7 @@ En el Capítulo segundo del Título IV es donde se ha intentado formular bases l
 la teoría, razonada al principio, de la indemnización por daños. A lo dicho en aquel lugar 
 conviene añadir ahora que los criterios adoptados se inspiran en normas aisladas de nuestra 
 legislación, a la que le falta una formulación explícita del principio de responsabilidad, bien 
-que por lo demás no sean numerosas tales normas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1915 –
+que por lo demás no sean numerosas tales normas. 
 Prescindiendo del artículo ciento veinte, en que se regula la indemnización por daños 
 producidos a consecuencia de las medidas que las autoridades civiles consideren 
 imprescindibles por graves razones de orden o seguridad públicos, epidemias, inundaciones, 
@@ -629,7 +609,7 @@ defiende a la Administración, frente a los interdictos, es a su vez objeto de e
 dentro d
 
 ## Ficha `sub_div_008` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:38547110d55b · fuente: - · ingesta: - -->
+<!-- hash:40954b4901c1 · fuente: - · ingesta: - -->
 
 de reversión, sin embargo, en los casos siguientes:
 a) Cuando simultáneamente a la desafectación del fin que justificó la expropiación se 
@@ -644,9 +624,7 @@ pública o interés social se prolongue durante diez años desde la terminación
 establecimiento del servicio.
 3. Cuando de acuerdo con lo establecido en los apartados anteriores de este artículo 
 proceda la reversión, el plazo para que el dueño primitivo o sus causahabientes puedan 
-solicitarla será el de tres meses, a contar desde la fecha en que la Administración hubiera NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1926 –
+solicitarla será el de tres meses, a contar desde la fecha en que la Administración hubiera 
 notificado el exceso de expropiación, la desafectación del bien o derecho expropiados o su 
 propósito de no ejecutar la obra o de no implantar el servicio.
 En defecto de esta notificación, el derecho de reversión podrá ejercitarse por el 
@@ -698,9 +676,7 @@ Responsabilidad por demora
 Artículo cincuenta y seis.  
 Cuando hayan transcurrido seis meses desde la iniciación legal del expediente 
 expropiatorio sin haberse determinado por resolución definitiva el justo precio de las cosas o 
-derechos, la Administración expropiante culpable de la demora estará obligada a abonar al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1927 –
+derechos, la Administración expropiante culpable de la demora estará obligada a abonar al 
 expropiado una indemnización que consistirá en el interés legal del justo precio hasta el 
 momento en que se haya determinado, que se liquidará con efectos retroactivos, una vez 
 que el justiprecio haya sido efectuado.
@@ -735,13 +711,11 @@ zonas o clases de bienes a expropiar en polígonos o grupos determinados, según
 diferente naturaleza económica de los mismos
 
 ## Ficha `sub_div_009` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:8eb7b841dfb2 · fuente: - · ingesta: - -->
+<!-- hash:b4259ce5e7dc · fuente: - · ingesta: - -->
 
 El expediente será único en los casos en que el objeto de la expropiación 
 pertenezca en comunidad a varias personas, o cuando varios bienes constituyan una unidad 
-económica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1920 –
+económica. 
 Artículo veintisiete.  
 Se entenderá que existe unidad económica, a los efectos del artículo anterior:
 1. Si se trata de fincas rústicas o urbanas, cuando se hallen inscritas o fueren 
@@ -789,9 +763,7 @@ Propiedad Urbana; Cámara de Comercio, Industria y Navegación, Colegio profesio
 Organización empresarial, según la índole de los bienes o derechos objeto de la 
 expropiación.
 d) Un Notario de libre designación por el Decano del Colegio Notarial correspondiente.
-e) El Interventor territorial de la provincia o persona que legalmente le sustituya.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1921 –
+e) El Interventor territorial de la provincia o persona que legalmente le sustituya. 
 2. Se constituirán Jurados de expropiación en las ciudades de Ceuta y Melilla, de 
 composición análoga a la expresada en los párrafos anteriores, y presididos por el Juez de 
 Primera Instancia de cada una de dichas plazas.
@@ -838,15 +810,13 @@ tres de esta Ley, a las normas de valoración que se establecen en los artículo
 Artículo treinta y ocho.  
 (Derogado)
 Artículo treinta y nueve.  
-(Derogado)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1922 –
+(Derogado) 
 Artículo cuarenta.  
 Las obligaciones, acciones, cuotas y demás modalidades de participación en el capital o 
 en los beneficios de empresas mercantiles se estimarán en la med
 
 ## Ficha `sub_div_010` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:b7708848433e · fuente: - · ingesta: - -->
+<!-- hash:e8aef15de753 · fuente: - · ingesta: - -->
 
 ia aritmética que resulte 
 de aplicar los siguientes criterios valorativos:
@@ -896,9 +866,7 @@ adecuados.
 2. El régimen estimativo a que se refiere el párrafo anterior:
 a) No será en ningún caso de aplicación a las expropiaciones de bienes inmuebles, para 
 la fijación de cuyo justiprecio se estará exclusivamente al sistema de valoración previsto en 
-la ley que regule la valoración del suelo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1923 –
+la ley que regule la valoración del suelo. 
 b) Solo será de aplicación a las expropiaciones de bienes muebles cuando éstos no 
 tengan criterio particular de valoración señalado por leyes especiales.
 3. En los supuestos previstos en el párrafo primero de este artículo comenzarán, desde 
@@ -942,9 +910,7 @@ Tribunal competente.
 2. El expropiado tendrá derecho a que se le entregue, aunque exista litigio o recurso 
 pendiente, la indemnización hasta el límite en que exista conformidad entre aquél y la 
 Administración, quedando en todo caso subordinada dicha entrega provisional al resultado 
-del litigio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1924 –
+del litigio. 
 Artículo cincuenta y uno.  
 Hecho efectivo el justo precio, o consignado en la forma prevista en el artículo anterior, 
 podrá ocuparse la finca por vía administrativa o hacer ejercicio del derecho expropiado, 
@@ -955,7 +921,7 @@ del Poder Judicial, y 8.5 de la Ley 29/1998, de 13 de julio, de la Jurisdicción
 Administrativa, únicamente tendrán la consideración de lugares cuyo
 
 ## Ficha `sub_div_011` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:7fd1524e5b8c · fuente: - · ingesta: - -->
+<!-- hash:7b0f412cd9c5 · fuente: - · ingesta: - -->
 
 el supuesto de expropiación no regular se ha incluido como caso concreto el de vicio 
 en el procedimiento expropiatorio declarado por sentencia firme, siendo aquél de tal entidad 
@@ -981,9 +947,7 @@ posible intentar dar un paso sobre las normas clásicas que rigen esta jurisdicc
 pues, se remite la Ley sin más que precisar que de la sentencia firme se remitirán copias al 
 Departamento interesado y a los de la Presidencia del Gobierno y de Hacienda a los efectos 
 de su ejecución.
-En su virtud, y de conformidad con la propuesta elaborada por las Cortes Española.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1916 –
+En su virtud, y de conformidad con la propuesta elaborada por las Cortes Española. 
 DISPONGO:
 TÍTULO I
 Principios generales
@@ -1027,9 +991,7 @@ a que se refiere el artículo dieciocho, no comparecieren en el expediente los p
 titulares, o estuvieren incapacitados y sin tutor o persona que les represente, o fuere la 
 propiedad litigiosa.
 2. También serán parte en el expediente quienes presenten títulos contradictorios sobre 
-el objeto que se trata de expropiar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1917 –
+el objeto que se trata de expropiar. 
 Artículo sexto.  
 Los que no puedan enajenar sin permiso o resolución judicial los bienes que administren 
 o disfruten se considerarán, sin embargo, autorizados para verificarlo en los supuestos de la 
@@ -1063,7 +1025,7 @@ siempre que no se trate de los que con arreglo a esta Ley se regulan por disposi
 especial, la declaración de utilidad
 
 ## Ficha `sub_div_012` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:7ccce71c66a0 · fuente: - · ingesta: - -->
+<!-- hash:2fc89e9da9a8 · fuente: - · ingesta: - -->
 
 pública deberá hacerse mediante Ley aprobada en 
 Cortes.
@@ -1075,9 +1037,7 @@ del Consejo de Ministros.
 Artículo trece.  
 El interés social determinante de transmisiones forzosas de cosas o derechos, a los fines 
 específicos de los artículos treinta y treinta y uno del Fuero de los Españoles, se sujetará, en 
-cuanto a su declaración, al mismo procedimiento previsto en el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1918 –
+cuanto a su declaración, al mismo procedimiento previsto en el artículo anterior. 
 Artículo catorce.  
 La concesión del título de Empresa de interés nacional llevará aneja, sin más, la 
 declaración de utilidad pública a efectos expropiatorios respecto a las obras y servicios que 
@@ -1123,9 +1083,7 @@ A la vista de las alegaciones formuladas por quienes comparezcan en la informaci
 pública, el Gobernador civil, previas las comprobaciones que estime oportunas, resolverá, en 
 el plazo máximo de veinte días, sobre la necesidad de la ocupación, describiendo en la 
 resolución detalladamente los bienes y derechos a que afecta la expropiación, y designando 
-nominalmente a los interesados con los que hayan de entenderse los sucesivos trámites. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1919 –
+nominalmente a los interesados con los que hayan de entenderse los sucesivos trámites. 
 Sólo tendrán la condición de interesados a estos efectos las personas definidas en los 
 artículos tercero y cuarto.
 Artículo veintiuno.  
@@ -1173,7 +1131,7 @@ exacta descripción del bien concreto que haya de expropiarse.
 expropiables.
 
 ## Ficha `sub_div_013` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:f58d6491b7e3 · fuente: - · ingesta: - -->
+<!-- hash:ef7eee35ef3e · fuente: - · ingesta: - -->
 
 acceso depende del 
 consentimiento del titular, en relación con la ocupación de los bienes inmuebles expropiados, 
@@ -1222,9 +1180,7 @@ de depósito previo a la ocupación. El depósito equivaldrá a la capitalizaci�
 del líquido imponible, declarado con dos años de antelación, aumentado en un veinte por 
 ciento en el caso de propiedades amillaradas. En la riqueza catastrada el importe del 
 depósito habrá de ser equivalente a la cantidad obtenida capitalizando al interés legal o 
-líquido imponible o la renta líquida, según se trate de fincas urbanas o rústicas, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1925 –
+líquido imponible o la renta líquida, según se trate de fincas urbanas o rústicas, 
 respectivamente. En los casos de que la finca en cuestión no se expropie más que 
 parcialmente, se prorrateará el valor señalado por esta misma Regla. Si el bien no tuviera 
 asignada riqueza imponible, servirá de módulo la fijada a los bienes análogos del mismo 
@@ -1267,7 +1223,7 @@ la indemnización que se determina en el artículo siguiente.
 2. No habrá derecho
 
 ## Ficha `sub_div_014` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:8a8443c5a812 · fuente: - · ingesta: - -->
+<!-- hash:ccb45b75b06f · fuente: - · ingesta: - -->
 
 , asignando precios máximos y mínimos de 
 valoración para cada uno de estos polígonos o grupos así distinguidos, con módulos de 
@@ -1278,9 +1234,7 @@ razonados, se abrirá información pública por el plazo de un mes, a cuyo efect
 Administración publicará edictos en el «Boletín Oficial» de la provincia, donde radican los 
 bienes, y, el extracto, en el «Boletín Oficial del Estado» y en dos diarios de la capital de la 
 misma provincia, si los hubiere, notificando igualmente este proyecto a los Ayuntamientos y 
-Entidades corporativas y sindicales con jurisdicción sobre las zonas e intereses afectados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1928 –
+Entidades corporativas y sindicales con jurisdicción sobre las zonas e intereses afectados. 
 Artículo sesenta y tres.  
 Las entidades notificadas según el artículo anterior y cualquiera otra que justificara un 
 interés directo, podrán presentar reclamaciones en la información pública únicamente por lo 
@@ -1320,9 +1274,7 @@ Los precios máximos y mínimos conservarán su vigencia durante los cinco años
 siguientes a la fecha de su acuerdo. En casos de extraordinaria alteración del valor de la 
 moneda, el Consejo de Ministros, con audiencia del Consejo de Estado, podrá acordar la 
 revisión global o pormenorizada de los precios máximos y mínimos antes del vencimiento de 
-la fecha de caducidad establecida en el párrafo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1929 –
+la fecha de caducidad establecida en el párrafo anterior. 
 CAPÍTULO II
 De la expropiación por incumplimiento de la función social de la propiedad
 Artículo setenta y uno.  
@@ -1374,11 +1326,9 @@ el tipo de la primera en un veinticinco por ciento, y procediendo a la apertura 
 período de admisión de licitadores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACI
 
 ## Ficha `sub_div_015` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:da91911cdd32 · fuente: - · ingesta: - -->
+<!-- hash:31a1ea59da5b · fuente: - · ingesta: - -->
 
 ÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1930 –
 d) De quedar desierta la segunda subasta, la Administración podrá optar por adquirir la 
 cosa en el tipo que en la misma hubiera servido de base de licitación, asumiendo la carga 
 correspondiente, o dejarla en estado público de venta. El derecho a la adquisición de la cosa 
@@ -1424,9 +1374,7 @@ retracto en un plazo de seis meses, a partir de la fecha en que tenga conocimien
 fehaciente de la transmisión, en las condiciones de pago señaladas en el párrafo anterior.
 Artículo ochenta y dos.  
 Se aplicará el procedimiento general establecido en esta Ley a las expropiaciones de 
-edificios y terrenos que impidan la contemplación de monumentos histórico-artísticos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1931 –
+edificios y terrenos que impidan la contemplación de monumentos histórico-artísticos, 
 constituyan causa de riesgo o de cualquier perjuicio para el mismo, y cuantos puedan 
 destruir o aminorar la belleza o seguridad de los conjuntos de interés histórico-artístico.
 Artículo ochenta y tres.  
@@ -1469,9 +1417,7 @@ soliciten que la expropiación se limite a aquéllas.
 Artículo ochenta y ocho.  
 Los vecinos de la Entidad local tendrán derecho a una indemnización por los perjuicios 
 que les ocasione el traslado y a ser instalados en una porción de terreno de características 
-similares al territorio de la Entidad afectada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1932 –
+similares al territorio de la Entidad afectada. 
 Artículo ochenta y nueve.  
 A los efectos del artículo anterior, se estimarán como perjuicios indemnizables los 
 definidos en los conceptos siguientes:
@@ -1485,7 +1431,7 @@ arrendamiento y derecho de disfrute de terrenos comunales por razón de vecindad
 C) Quebrantos por interr
 
 ## Ficha `sub_div_016` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:852da2fb6ae2 · fuente: - · ingesta: - -->
+<!-- hash:c173c791789b · fuente: - · ingesta: - -->
 
 upción de actividades profesionales, comerciales y manuales 
 ejercidas personalmente por el interesado en el lugar de su residencia.
@@ -1522,9 +1468,7 @@ su caso hubiere lugar, se elevará la relación al Consejo de Ministros, para qu
 Instituto Nacional de Colonización, se proceda a la adquisición de fincas adecuadas para el 
 establecimiento de los vecinos que así lo hayan solicitado y para la erección de la nueva 
 Entidad local que venga a sustituir a la desaparecida como consecuencia de las obras 
-determinantes del traslado de la población.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1933 –
+determinantes del traslado de la población. 
 Artículo noventa y seis.  
 1. Por el Instituto Nacional de Colonización se procederá a instalar a los vecinos en el 
 nuevo territorio de la Entidad, proporcionándose a cada uno de ellos, en arrendamiento o en 
@@ -1567,9 +1511,7 @@ tramitado por la Administración militar que corresponda en razón al ejército 
 queden afectos los bienes ocupados y con sujeción al reglamento que se dicte en aplicación 
 de esta Ley.
 En estas expropiaciones, el funcionario técnico comprendido en el apartado b) del 
-artículo treinta y dos será sustituido en el Jurado Provincial de Expropiación por un técnico NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1934 –
+artículo treinta y dos será sustituido en el Jurado Provincial de Expropiación por un técnico 
 militar del Departamento respectivo, que formará parte de aquél como Vocal siempre que al 
 ser remitido el expediente, en cumplimiento del artículo treinta y uno, se comunique al mismo 
 tiempo por el Gobierno Militar de la provincia el nombramiento correspondiente.
@@ -1592,7 +1534,7 @@ medios auxiliares para las maniobras, con las limitaciones y formas señaladas e
 reglamentos especiales. Las requisas a que se refiere este
 
 ## Ficha `sub_div_017` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:5ef16e8a4398 · fuente: - · ingesta: - -->
+<!-- hash:12737b4f8ec7 · fuente: - · ingesta: - -->
 
 uere posible 
 evaluar de antemano la indemnización, se intentará por la Administración, antes de la 
@@ -1622,9 +1564,7 @@ apreciación de los rendimientos que el propietario hubiere dejado de percibir p
 vencidas durante la ocupación, agregando, además, los perjuicios causados en la finca, o los 
 gastos que suponga restituirla a su primitivo estado. Nunca deberá alcanzar la tasación de 
 una ocupación el valor de la finca, y la Administración, en los casos en que le parezca 
-excesiva, podrá pedir la valoración de la expropiación pura y simple por los procedimientos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1937 –
+excesiva, podrá pedir la valoración de la expropiación pura y simple por los procedimientos 
 que esta Ley determina, y optar por ella siempre que su importe no exceda de una mitad de 
 la de los daños y perjuicios causados.
 Artículo ciento dieciséis.  
@@ -1670,9 +1610,7 @@ precisamente a causa de la intervención.
 2. Desaparecida la causa de la intervención, los titulares de la Empresa podrán solicitar 
 que cese la ocupación de la misma, pero si no encontrasen conveniente la continuación del 
 negocio, lo manifestarán así a la Administración, que podrá decretar, si ello fuese oportuno, 
-su expropiación, de acuerdo con los preceptos de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1938 –
+su expropiación, de acuerdo con los preceptos de esta Ley. 
 CAPÍTULO II
 De la indemnización por otros daños
 Artículo ciento veinte.  
@@ -1695,7 +1633,7 @@ tal motivo.
 conces
 
 ## Ficha `sub_div_018` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:37c259cf6ede · fuente: - · ingesta: - -->
+<!-- hash:49c2bfa33204 · fuente: - · ingesta: - -->
 
 párrafo sólo se podrán exigir en 
 el territorio y en el período de tiempo que previamente se señale.
@@ -1725,9 +1663,7 @@ requisas y por las provinciales.
 Decreto, estará compuesta por representantes de los Ministerios militares y de los civiles y 
 demás organismos más directamente relacionados con las requisas, formando parte de ella 
 un General y un Jefe de los Cuerpos de Intendencia e Intervención y un Auditor. Será misión 
-de esta Comisión el establecer tarifas uniformes para las prestaciones que lo requieran, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1935 –
+de esta Comisión el establecer tarifas uniformes para las prestaciones que lo requieran, 
 redactar las bases de valoración para que sirvan de norma a las Comisiones provinciales, 
 examinar y aprovechar sic las tarifas que éstas les señalen, así como fijar a las mismas los 
 precios que son objeto de consultas.
@@ -1774,9 +1710,7 @@ Artículo ciento diez.
 a cabo los estudios, o el particular debidamente autorizado al efecto, deberán ir provistos de 
 los documentos que acrediten la misión confiada, expedidos por la autoridad delegada del 
 Gobierno en el lugar, a fin de que se les preste toda clase de auxilio, y muy especialmente el 
-de procurar el permiso de los respectivos propietarios para que la Comisión de estudios pase NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1936 –
+de procurar el permiso de los respectivos propietarios para que la Comisión de estudios pase 
 por sus fincas. Los perjuicios que con las operaciones pudieran causarse en ellas serán 
 abonados en el acto, previa tasación por peritos designados por el propietario y el facultativo 
 encargado de las operaciones, y, caso de no llegar a un avenencia, por el Alcalde o persona 
@@ -1801,7 +1735,7 @@ Artículo ciento doce.
 1. Para las ocupaciones a que se refiere el artículo anterior, y siempre que f
 
 ## Ficha `sub_div_019` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:abb04b80b90a · fuente: - · ingesta: - -->
+<!-- hash:f5938b46c1d6 · fuente: - · ingesta: - -->
 
 ionario, salvo en el caso en que el daño tenga su origen en alguna cláusula impuesta 
 por la Administración al concesionario y que sea de ineludible cumplimiento para éste.
@@ -1829,9 +1763,7 @@ previa la correspondiente indemnización y de conformidad con lo dispuesto en la
 Artículo ciento veinticinco.  
 Siempre que sin haberse cumplido los requisitos sustanciales de declaración de utilidad 
 pública o interés social, necesidad de ocupación y previo pago o depósito, según proceda, 
-en los términos establecidos en esta Ley, la Administración ocupare o intentase ocupar la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 42  Ley sobre expropiación forzosa
-– 1939 –
+en los términos establecidos en esta Ley, la Administración ocupare o intentase ocupar la 
 cosa objeto de la expropiación, el interesado podrá utilizar, aparte de los demás medios 
 legales procedentes, los interdictos de retener y recobrar, para que los Jueces le amparen y, 
 en su caso, le reintegren en su posesión amenazada o perdida.
@@ -1865,7 +1797,7 @@ noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedi
 Administrativo Común.
 
 ## Ficha `sub_div_020` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:b6ae99083c96 · fuente: - · ingesta: - -->
+<!-- hash:33eadb49d1bd · fuente: - · ingesta: - -->
 
 Artículo 25.  
 Una vez reconocida formalmente la necesidad de ocupación, la adquisición por mutuo 
@@ -1913,9 +1845,7 @@ de las actuaciones practicadas para la fijación por mutuo acuerdo del precio de
 así como del resultado del mismo.
 2. A continuación figurará la descripción exacta del bien concreto que haya de 
 expropiarse, a tenor de lo dispuesto en el artículo 26 de la Ley. Esta descripción deberá ser 
-idéntica a la contenida en el acuerdo de necesidad de ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1949 –
+idéntica a la contenida en el acuerdo de necesidad de ocupación. 
 
 Artículo 30.  
 A los efectos del artículo 29 de la Ley, y al requerir la Administración a los propietarios 
@@ -1952,9 +1882,8 @@ de expropiación.
 oficio o a instancia de parte, con arreglo a lo dispuesto en el artículo siguiente.
 
 ## Ficha `sub_div_021` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:ac5ec90203b3 · fuente: - · ingesta: - -->
+<!-- hash:d50f664626eb · fuente: - · ingesta: - -->
 
-§ 43
 Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento 
 de la Ley de Expropiación Forzosa
 Ministerio de Justicia
@@ -1988,7 +1917,6 @@ enunciativo y no excluye la posibilidad de otros distintos, a los fines de la ca
 párrafo anterior.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 1942 –
 3. En las excepciones del párrafo segundo del artículo primero de la Ley, se comprenden 
 las relativas a ventas forzosas de cualquier artículo objeto de intervención económica.
 
@@ -2059,7 +1987,7 @@ normas que en la misma se establecen.NORMATIVA PARA INGRESO EN EL CUERPO DE GEST
 – 1941 –
 
 ## Ficha `sub_div_023` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:505d978948e9 · fuente: - · ingesta: - -->
+<!-- hash:32d4d73a421a · fuente: - · ingesta: - -->
 
 Artículo 13.  
 Si la expropiación afectare a bienes muebles, la utilidad pública o interés social deberá 
@@ -2071,9 +1999,7 @@ Artículo 14.
 La declaración de industria de interés nacional llevará aneja, sin otro requisito, la de 
 utilidad pública de las obras o servicios necesarios para el emplazamiento, instalación o 
 ampliación de la misma, en los términos y con las condiciones que establece la Ley de 24 de 
-octubre de 1939.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1945 –
+octubre de 1939. 
 CAPÍTULO II
 La necesidad de ocupación de los bienes o de adquisición de derechos
 
@@ -2127,9 +2053,7 @@ posibles errores que se estimen cometidos en la relación que se hubiere hecho p
 2. En los casos de oposición a la ocupación o a la disposición de los bienes o derechos, 
 por motivos de forma o de fondo, deberán señalarse los fundamentos de la misma y los 
 razonamientos que puedan aconsejar la estimación como preferentes y convenientes al fin 
-de la expropiación de otros bienes y derechos no figurados en la relación publicada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1946 –
+de la expropiación de otros bienes y derechos no figurados en la relación publicada. 
 3. A los solos efectos de la subsanación de errores en la descripción material y legal de 
 los bienes, cualquier persona natural o jurídica, podrá comparecer ante la Alcaldía, Gobierno 
 civil u organismo competente para alegar y ofrecer cuantos antecedentes o referencias 
@@ -2155,7 +2079,7 @@ sucesivos trámites del expediente.
 artículos 3 y 4 de la Ley y 6 y 7 de este Reglamento.
 
 ## Ficha `sub_div_024` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:facc544706f4 · fuente: - · ingesta: - -->
+<!-- hash:b78c8e233c53 · fuente: - · ingesta: - -->
 
 Artículo 20.  
 1. El acuerdo de necesidad de ocupación, que será publicado y notificado a los 
@@ -2184,9 +2108,7 @@ producirá su nulidad, salvo que el particular interesado hubiera utilizado en t
 los recursos procedentes.
 7. Los particulares afectados por la resolución administrativa que acuerde la necesidad 
 de la ocupación de bienes o derechos, podrán deducir los recursos que estimen 
-procedentes, aunque no fuera de los expresados en la notificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1947 –
+procedentes, aunque no fuera de los expresados en la notificación. 
 
 Artículo 21.  
 1. El acuerdo de necesidad de ocupación podrá impugnarse mediante recurso alzada 
@@ -2239,15 +2161,13 @@ recursos, serán observadas y aplicadas en distintas actuaciones a que se refier
 Reglamento, salvo que expresamente se disponga lo contrario.
 2. Los periódicos diarios en que se inserten los edictos o anuncios a que se refiere la Ley 
 y este Reglamento, percibirán solamente el 50 por 100 del importe de las tarifas oficiales 
-aprobadas por la Dirección General de Prensa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1948 –
+aprobadas por la Dirección General de Prensa. 
 CAPÍTULO III
 De la determinación del justo precio
 Sección 1.ª De la determinación por mutuo acuerdo
 
 ## Ficha `sub_div_025` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:01505d7d63b3 · fuente: - · ingesta: - -->
+<!-- hash:93848f891151 · fuente: - · ingesta: - -->
 
 Artículo 5.  
 1. Corresponderá a las personas o entidades que ostenten la condición de beneficiarios 
@@ -2257,9 +2177,7 @@ procedencia legal de la expropiación y su cualidad de beneficiarios, pudiendo l
 Administración expropiante pedirles cuantas justificaciones estime pertinentes y efectuar por 
 sus propios medios las comprobaciones necesarias.
 2. En el curso del expediente tendrán atribuidas los beneficiarios las siguientes 
-facultades y obligaciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1943 –
+facultades y obligaciones: 
 1.° Como parte en el expediente expropiatorio, impulsar el procedimiento e informar a su 
 arbitrio sobre las incidencias y pronunciamientos del mismo.
 2.° Formular la relación a que se refiere el artículo 17 de la Ley.
@@ -2307,9 +2225,7 @@ debiendo oír previamente al titular expropiado principal y al del derecho cuya 
 propone. Su valoración es de la competencia del Jurado con arreglo a las normas generales.
 3. Las reglas de este artículo no serán de aplicación en los casos en que directamente 
 se promueva una expropiación parcial de facultades limitadas del dominio o de derechos, en 
-cuyo caso se estará a lo dispuesto en el artículo 2 de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1944 –
+cuyo caso se estará a lo dispuesto en el artículo 2 de este Reglamento. 
 TÍTULO II
 Procedimiento general
 CAPÍTULO I
@@ -2349,7 +2265,7 @@ y, por tanto, no será necesario el requisito de su previa declaración formal e
 previstos en los artículos 71 y 72 de la Ley.
 
 ## Ficha `sub_div_026` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:6ac2e6dee0d4 · fuente: - · ingesta: - -->
+<!-- hash:aed5aded53dd · fuente: - · ingesta: - -->
 
 Artículo 33.  
 1. Las causas de abstención señaladas en el párrafo 3 del artículo anterior, lo serán de 
@@ -2371,9 +2287,7 @@ en el plazo de veinte días.
 5. Cuando se dé lugar a la recusación, se tendrá por definitivamente separado del 
 expediente principal al miembro a que afecte, no pudiéndose interponer recurso alguno.
 6. Cuando se declare no haber lugar a la misma, continuará conociendo del expediente 
-principal. Tal acuerdo será impugnable conjuntamente con el que fije el justiprecio en vía NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1950 –
+principal. Tal acuerdo será impugnable conjuntamente con el que fije el justiprecio en vía 
 contencioso-administrativa, y será resuelto por esta jurisdicción con carácter previo, 
 debiendo anularse el acuerdo de justiprecio cuando se dé la causa de recusación y no se 
 obtenga el quórum exigido para la constitución del Jurado y la adopción del mismo sin el 
@@ -2425,15 +2339,13 @@ en cuanto a su participación en el Jurado.
 refieren los párrafos anteriores corresponderán al de la Audiencia respectiva.
 
 ## Ficha `sub_div_027` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:55647a5b720c · fuente: - · ingesta: - -->
+<!-- hash:e70a140ffd72 · fuente: - · ingesta: - -->
 
 Artículo 38.  
 1. El Presidente y los Vocales de los Jurados de Expropiación tendrán derecho al percibo 
 de las asistencias por las sesiones del Jurado en que participen, así como, en su caso, a las 
 dietas y gastos de viaje en las comisiones que desempeñen en cumplimento de los fines del 
-Jurado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1951 –
+Jurado. 
 2. La cuantía de las asistencias será para el Presidente y todos los Vocales, 
 respectivamente, la máxima autorizada en el vigente Reglamento de Dietas.
 3. En cuanto a las dietas y gastos de viaje, se devengarán por el Presidente y los 
@@ -2488,9 +2400,7 @@ el mismo orden en que aparecen relacionados en los artículos citados de la Ley.
 Artículo 42.  
 1. Cuando se trate de expropiación de fincas rústicas, el valor de venta de las mismas 
 será el que tengan otras fincas análogas por su clase y situación en el mismo término 
-municipal o en la comarca.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1952 –
+municipal o en la comarca. 
 2. Se entenderá por comarca la zona de características geográficas y económicas 
 similares en que se encuentren situados los bienes.
 
@@ -2527,7 +2437,7 @@ superior al que la Administración habría debido satisfacer de haber expropiado
 de la finca de que se trate.
 
 ## Ficha `sub_div_028` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:7828c8f21d29 · fuente: - · ingesta: - -->
+<!-- hash:09c70560bfcc · fuente: - · ingesta: - -->
 
 Artículo 47.  
 El cinco por ciento del premio de afección se incluirá siempre como última partida de las 
@@ -2541,9 +2451,7 @@ bienes o derechos arrendados, en cuya hipótesis sus indemnizaciones se incremen
 el premio de afección.
 Los propietarios carecerán, en cambio, de derecho al premio de afección cuando por la 
 naturaleza de la expropiación conservan el uso y disfrute de los bienes o derechos 
-expropiados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1953 –
+expropiados. 
 CAPÍTULO IV
 Del pago y toma de posesión
 Sección 1.ª Del pago
@@ -2597,12 +2505,10 @@ respectiva. En caso de que alguno de ellos tuviese algo que objetar, se suspende
 de la expropiación de su parte, advirtiéndosele del derecho a elevar la reclamación que 
 proceda.
 2. Las incidencias del pago se reflejarán en el acta que oportunamente habrá de 
-levantarse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1954 –
+levantarse.
 
 ## Ficha `sub_div_029` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:ff0ad9f79d29 · fuente: - · ingesta: - -->
+<!-- hash:68c78372ad59 · fuente: - · ingesta: - -->
 
 Artículo 51.  
 1. Se consignará la cantidad a que asciende el justo precio en los casos siguientes:
@@ -2655,9 +2561,7 @@ el acta de ocupación deberá contener las prevenciones siguientes:
 a) Nombres, apellidos y estado civil del beneficiario, si es persona natural, y si es 
 persona jurídica, la denominación con que fuese conocida, domicilio y nombre y 
 circunstancias de las personas que en su representación intervinieren en el acta de 
-ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1955 –
+ocupación. 
 b) Las mismas circunstancias de la persona o personas que, según el acta de pago, 
 reciben el justo precio, y si tuvo lugar la consignación, la razón por la que se llevó a cabo 
 ésta, según el artículo 51 de este Reglamento.
@@ -2696,7 +2600,7 @@ artículo 52 de la Ley. En los casos no previstos en dicha regla, la tasación s
 criterios contenidos en el capítulo III del título II de la Ley.
 
 ## Ficha `sub_div_030` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:0599051105a5 · fuente: - · ingesta: - -->
+<!-- hash:41ef7216d803 · fuente: - · ingesta: - -->
 
 Artículo 58.  
 1. La cantidad determinada deberá consignarse inmediatamente en la Caja de 
@@ -2716,9 +2620,7 @@ del expediente.
 
 Artículo 59.  
 Caso de que alguien opusiere resistencia a la ocupación acordada, el beneficiario se 
-dirigirá al Gobernador civil de la provincia, quien, después de cerciorarse de que han sido NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1956 –
+dirigirá al Gobernador civil de la provincia, quien, después de cerciorarse de que han sido 
 cumplidos los trámites de la Ley, le prestará el auxilio de la fuerza pública para efectuar el 
 lanzamiento y ocupación, sin perjuicio de las responsabilidades penales exigibles.
 Sección 3.ª De la inscripción en los Registros públicos
@@ -2770,9 +2672,7 @@ b) En los demás casos se inscribirá el derecho expropiado a nombre del benefic
 Sección 4.ª Reversión de bienes y derechos expropiados
 
 Artículo 63.  
-Procederá la reversión de los bienes o derechos expropiados en los siguientes casos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1957 –
+Procederá la reversión de los bienes o derechos expropiados en los siguientes casos: 
 a) Cuando no se ejecute la obra o no se establezca el servicio que motivó la 
 expropiación.
 b) Cuando realizada la obra o establecido el servicio quede alguna parte sobrante de los 
@@ -2781,7 +2681,7 @@ c) Cuando desaparezca la afectación de los bienes o derechos a las obras o serv
 que motivaron la expropiación.
 
 ## Ficha `sub_div_031` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:3d60c7ce5db5 · fuente: - · ingesta: - -->
+<!-- hash:181c2bf23412 · fuente: - · ingesta: - -->
 
 Artículo 64.  
 1. Se entenderá no ejecutada la obra o establecido el servicio cuando no habiéndolo sido 
@@ -2796,7 +2696,6 @@ efecto, los titulares de aquellos bienes o derechos o sus causahabientes, podrá
 Administración expropiante de su propósito de ejercitar la reversión, pudiendo efectivamente 
 ejercitarla si transcurren otros dos años desde la fecha de aviso sin que se hubiere iniciado 
 la ejecución de la obra o establecido el servicio.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
 resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
 por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
 según establece su disposición derogatoria 2.
@@ -2808,7 +2707,6 @@ los bienes o derechos expropiados o a sus causahabientes para solicitar la rever
 Asimismo, procederá ésta, en defecto de aquella notificación, cuando quedaren de hecho 
 bienes o terrenos sobrantes y hubieran transcurrido cinco años desde la terminación de la 
 obra o establecimiento de servicio.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
 resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
 por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
 según establece su disposición derogatoria 2.
@@ -2819,10 +2717,7 @@ relación con los terrenos o bienes expropiados a aquellos que motivaron la expr
 2. En los casos en que como consecuencia de una alteración indebida no fuere 
 legalmente posible la reversión, se estará a lo previsto en el artículo 121 de la Ley, apartado 
 1, sin perjuicio de que se deduzcan las responsabilidades previstas en el mismo precepto.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
-resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1958 –
+resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
 por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
 según establece su disposición derogatoria 2.
 
@@ -2845,7 +2740,6 @@ recurso contencioso-administrativo.
 que se refieren los párrafos anteriores, en el plazo de tres meses, podrán entenderse 
 denegados en la forma y con los requisitos previstos en el artículo 38 de la Ley de la 
 jurisdicción contencioso-administrativa.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
 resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
 por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
 según establece su disposición derogatoria 2.
@@ -2858,25 +2752,21 @@ En el caso previsto en el párrafo 2) del artículo 54 de la Ley, tan sólo inte
 de Expropiación si no hubiera acuerdo entre el beneficiario de la expropiación y los que 
 hubieren promovido la reversión acerca de las mejoras realizadas o de los daños 
 producidos.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
 resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
 por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
 según establece su disposición derogatoria 2.
 
 ## Ficha `sub_div_032` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:e948a31563fe · fuente: - · ingesta: - -->
+<!-- hash:0bb5ac01699a · fuente: - · ingesta: - -->
 
 Artículo 69.  
 1. Cuando se dé alguna de las causas legitimadoras de la reversión, procederá ésta, aún 
 cuando los bienes o derechos hayan pasado a poder de terceros adquirentes por la 
 presunción del artículo 34 de la Ley Hipotecaria, sin perjuicio del derecho de repetición de 
-los mismos contra quien proceda por los daños y perjuicios ocasionados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1959 –
+los mismos contra quien proceda por los daños y perjuicios ocasionados. 
 2. En todo caso, los terceros adquirentes tendrán derecho a ser oídos en el expediente 
 de reversión, para aportar los datos y alegaciones que consideren oportunos en contra de la 
 misma.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
 resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
 por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
 según establece su disposición derogatoria 2.
@@ -2892,7 +2782,6 @@ de intervenir el Jurado de Expropiación se consignará el valor percibido por l
 salvo que el expropiante prefiera recibirlo sin perjuicio de lo que se resuelva, levantándose 
 acta en la forma dispuesta en el párrafo anterior, siendo título inscribible dicha acta en unión 
 de la resolución prevista en el citado párrafo.
-Téngase en cuenta que se declara la vigencia de este artículo en cuanto no se oponga o 
 resulte compatible con la redacción dada a los arts. 54 y 55 de la Ley de Expropiación Forzosa 
 por la disposición adicional 5 de la Ley 38/1999, de 5 de noviembre. Ref. BOE-A-1999-21567 ., 
 según establece su disposición derogatoria 2.
@@ -2916,9 +2805,7 @@ expropiación, la responsabilidad exigible quedará comprendida en el párrafo p
 artículo 121 de la Ley y se hará efectiva con arreglo al procedimiento previsto en este 
 Reglamento para tal supuesto.
 3. En ningún caso habrá lugar al pago de intereses de demora si ésta fuere imputable al 
-expropiado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1960 –
+expropiado. 
 
 Artículo 73.  
 1. A los efectos del artículo 57 de la Ley, se entenderá definitivamente fijado el justo 
@@ -2965,7 +2852,7 @@ el beneficiario, tomando por base lo dispuesto en el artículo anterior y lo que
 artículos 37 y siguientes de la Ley y concordantes de este Reglamento.
 
 ## Ficha `sub_div_033` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:cb46f6b9e1d2 · fuente: - · ingesta: - -->
+<!-- hash:cdc0b62690f6 · fuente: - · ingesta: - -->
 
 Artículo 141.  
 De conformidad con lo dispuesto en el artículo 128 de la Ley, corresponderá a la 
@@ -2980,12 +2867,10 @@ El orden de prelación de fuentes establecido en el artículo segundo de este Re
 para los supuestos a que se refiere, se aplicarán igualmente a las expropiaciones reguladas 
 por las disposiciones relacionadas en el artículo 2 del Decreto de 23 de diciembre de 1955, 
 que se entenderán en vigor a los solos efectos previstos en el apartado primero del 
-expresado artículo de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1971 –
+expresado artículo de este Reglamento.
 
 ## Ficha `sub_div_034` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:3a1cd4f898e5 · fuente: - · ingesta: - -->
+<!-- hash:97900506645d · fuente: - · ingesta: - -->
 
 Artículo 78.  
 1. Los edictos que han de publicarse en el «Boletín Oficial» de la provincia, según el 
@@ -2993,9 +2878,7 @@ artículo 62 de la Ley, se referirán a la apertura del trámite de información
 mismos se expresará el lugar, días y horas en que podrá ser examinado el proyecto por los 
 interesados.
 2. En el «Boletín Oficial del Estado» se publicará un extracto de los edictos a que se 
-refiere el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1961 –
+refiere el artículo anterior. 
 3. La notificación del proyecto a los Ayuntamientos y entidades corporativas y sindicales, 
 a que se refiere el artículo 62 de la Ley, se les hará remitiendo una copia del mismo a los 
 organismos referidos, para que éstos le den la publicidad necesaria para que llegue a 
@@ -3047,9 +2930,7 @@ Artículo 84.
 Transcurridos cinco años desde que se fijaron los cuadros de precios máximos y 
 mínimos, los interesados en la expropiación podrán solicitar de la Administración expropiante 
 la revisión y actualización de dichos precios, que se llevará a efecto por el mismo 
-procedimiento y con las garantías señaladas en los artículos anteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1962 –
+procedimiento y con las garantías señaladas en los artículos anteriores. 
 
 Artículo 85.  
 La Administración resolverá dichas peticiones en el plazo de un mes, y contra el acuerdo 
@@ -3092,15 +2973,13 @@ lo dispuesto en el apartado e) del mismo artículo. Estos edictos se ajustarán 
 en el artículo anterior.
 
 ## Ficha `sub_div_035` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:c9cc8026c0da · fuente: - · ingesta: - -->
+<!-- hash:b63abde3246f · fuente: - · ingesta: - -->
 
 Artículo 91.  
 Cuando las leyes especiales de calificación de una determinada función social de la 
 propiedad con intimación de expropiación forzosa, establezcan normas especiales de 
 procedimiento para la misma, las normas de la Ley general de Expropiación Forzosa y las de 
-este Reglamento serán de aplicación subsidiaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1963 –
+este Reglamento serán de aplicación subsidiaria. 
 CAPÍTULO III
 De la expropiación de bienes de valor artístico, histórico y arqueológico
 Sección 1.ª De la expropiación en general
@@ -3154,9 +3033,7 @@ las disposiciones del título segundo de la Ley.
 3. En los casos en que no exista acuerdo unánime la propuesta particular del académico 
 disidente será unida a la pieza del justo precio.
 4. El acuerdo de la Comisión podrá ser impugnado ante la jurisdicción contencioso-
-administrativa, conforme a lo dispuesto en el artículo 126 de la Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1964 –
+administrativa, conforme a lo dispuesto en el artículo 126 de la Ley. 
 Sección 2.ª De los derechos de tanteo y retracto
 
 Artículo 97.  
@@ -3201,7 +3078,7 @@ CAPÍTULO IV
 De la expropiación por Entidades locales o por razón de urbanismo
 
 ## Ficha `sub_div_036` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:e6a886bfe7a0 · fuente: - · ingesta: - -->
+<!-- hash:026aaeb56338 · fuente: - · ingesta: - -->
 
 Artículo 127.  
 Las ocupaciones temporales que traigan su causa de una declaración de utilidad pública 
@@ -3215,9 +3092,7 @@ información pública durante un plazo de diez días.
 3.ª Cuando se trate de expropiaciones realizadas por el Estado, dicha relación habrá de 
 publicarse en el «Boletín Oficial del Estado» y en el de la provincia respectiva, y en uno de 
 los diarios de mayor circulación de la provincia, si lo hubiere, comunicándose, además, a los 
-Ayuntamientos en cuyo término radique, el terreno a ocupar para que la fije en el tablón de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1969 –
+Ayuntamientos en cuyo término radique, el terreno a ocupar para que la fije en el tablón de 
 anuncios. A la inserción en el periódico de mayor circulación se aplicará la tarifa a que se 
 refiere el artículo 24.
 4.ª Cualquier persona podrá aportar por escrito los datos oportunos para rectificar 
@@ -3271,9 +3146,7 @@ con las ocupaciones a que se refiere el artículo 118 de la Ley y con el aumento
 rendimientos económicos obtenidos como consecuencia de las obras realizadas por el 
 beneficiario, serán resueltas por el Gobernador civil de la provincia, cuya resolución será 
 recurrible ante el Jurado Provincial de Expropiación, en el plazo de quince días, a contar 
-desde la notificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1970 –
+desde la notificación. 
 
 Artículo 132.  
 La indemnización prevista en el artículo 119 de la Ley será evaluada mediante Peritos 
@@ -3304,16 +3177,14 @@ b) Vicio sustancial de forma o violación u omisión de los preceptos establecid
 Ley.
 
 ## Ficha `sub_div_037` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:77ec4bac3173 · fuente: - · ingesta: - -->
+<!-- hash:b0769015cd5a · fuente: - · ingesta: - -->
 
 Artículo 101.  
 1. Lo dispuesto en el artículo 85 de la Ley será de aplicación a las expropiaciones 
 llevadas a cabo por las Entidades locales referentes a obras o servicios incluidos en planes o 
 proyectos municipales o provinciales.
 2. Cuando sean beneficiarias se aplicarán las disposiciones generales de la Ley de 
-Expropiación Forzosa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1965 –
+Expropiación Forzosa. 
 
 Artículo 102.  
 Las expropiaciones que se realicen por razón de urbanismo se ajustarán a lo dispuesto 
@@ -3366,9 +3237,7 @@ crean tener derecho, expresando las circunstancias en que fundan su petición.
 
 Artículo 109.  
 Dentro de los treinta días siguientes a la terminación del plazo para la presentación de 
-instancias la Comisión a que se refiere el artículo 107 fijará la indemnización abonable a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1966 –
+instancias la Comisión a que se refiere el artículo 107 fijará la indemnización abonable a 
 cada interesado, los que podrán recurrir dentro de los quince días siguientes a la notificación 
 ante el Jurado Provincial de Expropiación cuando se hayan aplicado indebidamente los tipos 
 aprobados por el Consejo de Ministros. El pago de las indemnizaciones se efectuará en la 
@@ -3405,7 +3274,7 @@ parcelas de terrenos de independencia económica que puedan servir de base a la
 constitución de patrimonios familiares.
 
 ## Ficha `sub_div_038` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:a9add3790a46 · fuente: - · ingesta: - -->
+<!-- hash:c1768044c46b · fuente: - · ingesta: - -->
 
 Artículo 114.  
 Para la amortización del valor de los bienes que se adjudiquen a cada una de las familias 
@@ -3425,9 +3294,7 @@ abonen a los particulares como indemnización por cambio forzoso de residencia, 
 viaje por traslado familiar, transporte de ajuar y elementos de trabajo y jornales perdidos 
 durante el tiempo invertido en los referidos traslados, de las que podrán disponer libremente 
 los interesadas, reintegrándose a los mismos el sobrante, si lo hubiere, de la cantidad 
-retenida para amortización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1967 –
+retenida para amortización. 
 
 Artículo 116.  
 Las familias que deseen ser trasladadas a fincas del Instituto podrán colocarse con el 
@@ -3473,9 +3340,7 @@ Industria, previo informe de sus Organismos técnicos, podrá incoar el oportuno
 de expropiación forzosa en la forma y con los requisitos que se previenen en la Ley y en este 
 Reglamento.
 2. El acuerdo recaído se comunicará al Registro de la Propiedad Industrial, donde se 
-efectuarán las inscripciones oportunas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 43  Reglamento de la Ley de Expropiación Forzosa
-– 1968 –
+efectuarán las inscripciones oportunas. 
 CAPÍTULO VIII
 De la expropiación por razones de defensa nacional y seguridad del Estado
 

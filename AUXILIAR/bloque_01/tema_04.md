@@ -54,7 +54,7 @@ Artículo 127
 2. La ley establecerá el régimen de incompatibilidades de los miembros del poder judicial, que deberá asegurar la total independencia de los mismos.
 
 ## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:46e1b935b9d2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:02d529f1df65 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 1.
 La justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magistrados integrantes del Poder Judicial, independientes, inamovibles, responsables y sometidos únicamente a la Constitución y al imperio de la ley.
@@ -62,12 +62,10 @@ La justicia emana del pueblo y se administra en nombre del Rey por Jueces y Magi
 Artículo 2.
 1. El ejercicio de la potestad jurisdiccional, juzgando y haciendo ejecutar lo juzgado, corresponde exclusivamente a los jueces, a las juezas y a los Tribunales determinados en las leyes y en los tratados internacionales.
 2. Los jueces, las juezas y los Tribunales no ejercerán más funciones que las señaladas en el apartado anterior, y las demás que expresamente les sean atribuidas por ley en garantía de cualquier derecho.
-Se modifica por el art. 1.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 por el art. único.1 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627. Redactado el apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 Artículo 3.
 1. La jurisdicción es única y se ejerce por los jueces, las juezas y los Tribunales previstos en esta ley orgánica, sin perjuicio de las potestades jurisdiccionales reconocidas por la Constitución a otros órganos.
 2. Los órganos de la jurisdicción militar, integrante del Poder Judicial del Estado, basan su organización y funcionamiento en el principio de unidad jurisdiccional y administran Justicia en el ámbito estrictamente castrense y, en su caso, en las materias que establezca la declaración del estado de sitio, de acuerdo con la Constitución y lo dispuesto en las leyes penales, procesales y disciplinarias militares.
-Se modifica el apartado 1 por el art. 1.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 por el art. único.1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 4.
 La jurisdicción se extiende a todas las personas, a todas las materias y a todo el territorio español, en la forma establecida en la Constitución y en las leyes.
@@ -75,7 +73,6 @@ La jurisdicción se extiende a todas las personas, a todas las materias y a todo
 Artículo 4 bis.
 1. Los Jueces y Tribunales aplicarán el Derecho de la Unión Europea de conformidad con la jurisprudencia del Tribunal de Justicia de la Unión Europea.
 2. Cuando los Tribunales decidan plantear una cuestión prejudicial europea lo harán de conformidad con la jurisprudencia del Tribunal de Justicia de la Unión Europea y, en todo caso, mediante auto, previa audiencia de las partes.
-Se añade por el art. único.2 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 5.
 1. La Constitución es la norma suprema del ordenamiento jurídico, y vincula a todos los Jueces y Tribunales, quienes interpretarán y aplicarán las leyes y los reglamentos según los preceptos y principios constitucionales, conforme a la interpretación de los mismos que resulte de las resoluciones dictadas por el Tribunal Constitucional en todo tipo de procesos.
@@ -86,7 +83,6 @@ Redactado el apartado 1 conforme a la corrección de errores publicada en BOE n�
 
 Artículo 5 bis.
 Se podrá interponer recurso de revisión ante el Tribunal Supremo contra una resolución judicial firme, con arreglo a las normas procesales de cada orden jurisdiccional, cuando el Tribunal Europeo de Derechos Humanos haya declarado que dicha resolución ha sido dictada en violación de alguno de los derechos reconocidos en el Convenio Europeo para la Protección de los Derechos Humanos y Libertades Fundamentales y sus Protocolos, siempre que la violación, por su naturaleza y gravedad, entrañe efectos que persistan y no puedan cesar de ningún otro modo que no sea mediante esta revisión.
-Se añade por el art. único.3 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 6.
 Los Jueces y Tribunales no aplicarán los reglamentos o cualquier otra disposición contrarios a la Constitución, a la ley o al principio de jerarquía normativa.
@@ -96,13 +92,12 @@ Artículo 7.
 1. Los derechos y libertades reconocidos en el Capítulo Segundo del Título I de la Constitución vinculan, en su integridad, a todos los Jueces y Tribunales y están garantizados bajo la tutela efectiva de los mismos.
 2. En especial, los derechos enunciados en el artículo 53.2 de la Constitución se reconocerán, en todo caso, de conformidad con su contenido constitucionalmente declarado, sin que las resoluciones judiciales puedan restringir, menoscabar o inaplicar dicho contenido.
 3. Los jueces y las juezas protegerán los derechos e intereses legítimos, tanto individuales como colectivos, sin que en ningún caso pueda producirse indefensión. Para la defensa de estos últimos se reconocerá la legitimación de las corporaciones, asociaciones, organizaciones sindicales y grupos que resulten afectados o que estén legalmente habilitados para su defensa y promoción.
-Se modifica el apartado 3 por el art. 1.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 8.
 Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de ésta a los fines que la justifican.
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1b1afaedce72 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:114b80a57dec · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 9.
 1. Los jueces y juezas, así como los Tribunales ejercerán su jurisdicción exclusivamente en aquellos casos en que les venga atribuida por esta u otra ley.
@@ -114,7 +109,6 @@ Conocerán, asimismo, de las pretensiones que se deduzcan en relación con la re
 También será competente este orden jurisdiccional si las demandas de responsabilidad patrimonial se dirigen, además, contra las personas o entidades públicas o privadas indirectamente responsables de aquéllas.
 5. Los del orden jurisdiccional social conocerán de las pretensiones que se promuevan dentro de la rama social del derecho, tanto en conflictos individuales como colectivos, así como las reclamaciones en materia de Seguridad Social o contra el Estado cuando le atribuya responsabilidad la legislación laboral.
 6. La jurisdicción es improrrogable. Los órganos judiciales apreciarán de oficio la falta de jurisdicción y resolverán sobre la misma con audiencia de las partes y del Ministerio Fiscal. En todo caso, esta resolución será fundada y se efectuará indicando siempre el orden jurisdiccional que se estime competente.
-Se modifican los apartados 1 y 2 por el art. 1.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Véase sobre la constitucionalidad del apartado 4, en la redacción dada por el art. 2 de la Ley Orgánica 1/2010, de 19 de febrero, la Sentencia del TC 118/2016, de 23 de junio, Ref. BOE-A-2016-7295 que declara que no es inconstitucional interpretado en los términos del fundamento jurídico 3 d). Se modifica el apartado 4 por el art. 2 de la Ley Orgánica 1/2010, de 19 de febrero, en la redacción dada por la disposición final primera de la Ley Orgánica 4/2011, de 11 de marzo. Ref. BOE-A-2011-4551. Se modifica el apartado 4 por el art. 2 de la Ley Orgánica 1/2010, de 19 de febrero. Ref. BOE-A-2010-2739. Se modifica el apartado 4 por el art. único.1 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 4 por el art. único.1 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 10.
 1. A los solos efectos prejudiciales, cada orden jurisdiccional podrá conocer de asuntos que no le estén atribuidos privativamente.
@@ -125,10 +119,9 @@ Artículo 11.
 1. En todo tipo de procedimiento se respetarán las reglas de la buena fe. No surtirán efecto las pruebas obtenidas, directa o indirectamente, violentando los derechos o libertades fundamentales.
 2. Los jueces y juezas, así como los Tribunales rechazarán fundadamente las peticiones, incidentes y excepciones que se formulen con manifiesto abuso de derecho o entrañen fraude de ley o procesal.
 3. Los jueces y juezas, así como los Tribunales, de conformidad con el principio de tutela efectiva consagrado en el artículo 24 de la Constitución, deberán resolver siempre sobre las pretensiones que se les formulen, y solo podrán desestimarlas por motivos formales cuando el defecto fuese insubsanable o no se subsanare por el procedimiento establecido en las leyes.
-Se modifican los apartados 2 y 3 por el art. 1.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:4fd808206caf · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:a22e3c42345f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 12.
 1. En el ejercicio de la potestad jurisdiccional, los Jueces y Magistrados son independientes respecto a todos los órganos judiciales y de gobierno del Poder Judicial.
@@ -167,7 +160,6 @@ Artículo 19.
 4. Se reconoce el carácter de Tribunal consuetudinario y tradicional al denominado Consejo de Hombres Buenos de Murcia.
 5. Se reconoce el carácter de tribunal consuetudinario y tradicional al denominado Juzgado Privativo de Aguas de Orihuela y Pueblos de su Marco.
 6. Se reconoce el carácter de tribunal consuetudinario y tradicional al denominado Tribunal del Comuner del Rollet de Gràcia de l’Horta d’Aldaia.
-Se añaden los apartados 5 y 6 por el art. único de la Ley Orgánica 10/2021, de 14 de diciembre. Ref. BOE-A-2021-20629#au Se añade el apartado 4 por el art. 1 de la Ley Orgánica 13/1999, de 14 de mayo. Ref. BOE-A-1999-10902
 
 Artículo 20.
 1. La justicia será gratuita en los supuestos que establezca la ley.
@@ -177,10 +169,9 @@ Artículo 20.
 Artículo 21.
 1. Los Tribunales civiles españoles conocerán de las pretensiones que se susciten en territorio español con arreglo a lo establecido en los tratados y convenios internacionales en los que España sea parte, en las normas de la Unión Europea y en las leyes españolas.
 2. No obstante, no conocerán de las pretensiones formuladas respecto de sujetos o bienes que gocen de inmunidad de jurisdicción y de ejecución de conformidad con la legislación española y las normas de Derecho Internacional Público.
-Se modifica el apartado 2 por la disposición final 3 de la Ley Orgánica 16/2015, de 27 de octubre. Ref. BOE-A-2015-11545#dftercera. Se modifica por el art. único.4 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:fbacb17f5bcd · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:dcee0a23afe3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 22.
 Con carácter exclusivo, los Tribunales españoles serán competentes en todo caso y con preferencia de cualquier otro, para conocer de las pretensiones relativas a las siguientes materias:
@@ -189,7 +180,6 @@ b) Constitución, validez, nulidad o disolución de sociedades o personas juríd
 c) Validez o nulidad de las inscripciones practicadas en un registro español.
 d) Inscripciones o validez de patentes, marcas, diseños o dibujos y modelos y otros derechos sometidos a depósito o registro, cuando se hubiera solicitado o efectuado en España el depósito o el registro.
 e) Reconocimiento y ejecución en territorio español de sentencias y demás resoluciones judiciales, decisiones arbitrales y acuerdos de mediación dictados en el extranjero.
-Se modifica por el art. único.5 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Redactados los apartados 2 y 4 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 Artículo 22 bis.
 1. En aquellas materias en que una norma expresamente lo permita, los Tribunales españoles serán competentes cuando las partes, con independencia de su domicilio, se hayan sometido expresa o tácitamente a ellos. No surtirán efectos los acuerdos que atribuyan la competencia a los Tribunales españoles ni las estipulaciones similares incluidas en un contrato si son contrarios a lo establecido en los artículos 22 quáter, 22 quinquies, 22 sexies y 22 septies, o si excluyen la competencia de los órganos judiciales españoles exclusivamente competentes conforme lo establecido en el artículo 22, en cuyo caso se estará a lo establecido en dichos preceptos.
@@ -198,10 +188,9 @@ La sumisión a los Tribunales españoles en las materias contempladas en las let
 El acuerdo de sumisión expresa deberá constar por escrito, en una cláusula incluida en un contrato o en un acuerdo independiente, o verbalmente con confirmación escrita, así como en alguna forma que se ajuste a los hábitos que las partes tengan establecidos entre ellas, o en el comercio internacional sea conforme a los usos que las partes conozcan o deban conocer y que, en dicho comercio, sean ampliamente conocidos y regularmente observados por las partes en los contratos del mismo tipo en el sector comercial considerado. Se entenderá que media acuerdo escrito cuando resulte de una transmisión efectuada por medios electrónicos que proporcione un registro duradero.
 Se considerará igualmente que hay acuerdo escrito cuando esté consignado en un intercambio de escritos de demanda y contestación dentro del proceso iniciado en España, en los cuales la existencia del acuerdo sea afirmada por una parte y no negada por la otra.
 3. Con independencia de los casos en los que su competencia resulte de otras disposiciones, serán competentes los Tribunales españoles cuando comparezca ante ellos el demandado. Esta regla no será de aplicación si la comparecencia tiene por objeto impugnar la competencia.
-Se añade por el art. único.6 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 ## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:9066e10b7b5c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:ec1665674eff · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 22 ter.
 1. En materias distintas a las contempladas en los artículos 22, 22 sexies y 22 septies y si no mediare sumisión a los Tribunales españoles de conformidad con el artículo 22 bis, éstos resultarán competentes cuando el demandado tenga su domicilio en España o cuando así venga determinado por cualquiera de los foros establecidos en los artículos 22 quáter y 22 quinquies.
@@ -210,7 +199,6 @@ Se entenderá que una persona jurídica está domiciliada en España cuando radi
 3. En caso de pluralidad de demandados, serán competentes los Tribunales españoles cuando al menos uno de ellos tenga su domicilio en España, siempre que se ejercite una sola acción o varias entre las que exista un nexo por razón del título o causa de pedir que aconsejen su acumulación.
 4. No obstante, la competencia establecida conforme a lo dispuesto en el apartado 1 de este artículo podrá ser excluida mediante un acuerdo de elección de foro a favor de un Tribunal extranjero. En tal caso, los Tribunales suspenderán el procedimiento y sólo podrán conocer de la pretensión deducida en el supuesto de que los Tribunales extranjeros designados hubieren declinado su competencia.
 5. No tendrá efecto la exclusión de la competencia de los Tribunales españoles en aquellas materias en que no cabe sumisión a ellos.
-Se añade por el art. único.7 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 22 quáter.
 En defecto de los criterios anteriores, los Tribunales españoles serán competentes:
@@ -221,7 +209,6 @@ d) En materia de filiación y de relaciones paterno-filiales, protección de men
 e) En materia de adopción, en los supuestos regulados en la Ley 54/2007, de 28 de diciembre, de adopción internacional.
 f) En materia de alimentos, cuando el acreedor o el demandado de los mismos tenga su residencia habitual en España o, si la pretensión de alimentos se formula como accesoria a una cuestión sobre el estado civil o de una acción de responsabilidad parental, cuando los Tribunales españoles fuesen competentes para conocer de esta última acción.
 g) En materia de sucesiones, cuando el causante hubiera tenido su última residencia habitual en España o cuando los bienes se encuentren en España y el causante fuera español en el momento del fallecimiento. También serán competentes cuando las partes se hubieran sometido a los Tribunales españoles, siempre que fuera aplicable la ley española a la sucesión. Cuando ninguna jurisdicción extranjera sea competente, los Tribunales españoles lo serán respecto de los bienes de la sucesión que se encuentren en España.
-Se añade por el art. único.8 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 22 quinquies.
 Asimismo, en defecto de sumisión expresa o tácita y aunque el demandado no tuviera su domicilio en España, los Tribunales españoles serán competentes:
@@ -232,29 +219,24 @@ d) En materia de contratos celebrados por consumidores, estos podrán litigar en
 e) En materia de seguros, cuando el asegurado, tomador o beneficiario del seguro tuviera su domicilio en España; también podrá el asegurador ser demandado ante los Tribunales españoles si el hecho dañoso se produjere en territorio español y se tratara de un contrato de seguro de responsabilidad o de seguro relativo a inmuebles, o, tratándose de un seguro de responsabilidad civil, si los Tribunales españoles fueran competentes para conocer de la acción entablada por el perjudicado contra el asegurado en virtud de lo dispuesto en la letra b) de este artículo.
 f) En las acciones relativas a derechos reales sobre bienes muebles, si estos se encontraren en territorio español al tiempo de la interposición de la demanda.
 Respecto a los supuestos previstos en las letras d) y e) también serán competentes los Tribunales españoles cuando el consumidor, asegurado o tomador del seguro sea demandante y las partes hayan acordado la sumisión a los Tribunales españoles después de surgir la controversia, o ambos contratantes tuvieran ya su domicilio en España en el momento de celebración del contrato o el demandante fuera el consumidor, asegurado o tomador del seguro.
-Se añade por el art. único.9 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 22 sexies.
 Los Tribunales españoles serán competentes cuando se trate de adoptar medidas provisionales o de aseguramiento respecto de personas o bienes que se hallen en territorio español y deban cumplirse en España. Serán también competentes para adoptar estas medidas si lo son para conocer del asunto principal.
-Se añade por el art. único.10 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 ## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:4dd913d3432a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:08bbcb5d7936 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 22 septies.
 En materia concursal y demás procedimientos de insolvencia se estará a lo que disponga su legislación reguladora.
-Se añade por el art. único.11 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 22 octies.
 1. No serán competentes los Tribunales españoles en aquellos casos en que los fueros de competencia previstos en las leyes españolas no contemplen dicha competencia.
 2. Los Tribunales españoles apreciarán, de oficio o a instancia de parte, su competencia de conformidad con las normas vigentes y las circunstancias concurrentes en el momento de presentación de la demanda, y el proceso se sustanciará hasta su conclusión aunque dichas normas o circunstancias hayan sido modificadas con posterioridad, salvo que expresamente se determine lo contrario.
 3. Los Tribunales españoles se declararán incompetentes si su competencia no estuviera fundada en las disposiciones de las leyes españolas, de conformidad con lo previsto en las leyes procesales.
 Los Tribunales españoles no podrán abstenerse o declinar su competencia cuando el supuesto litigioso presente vinculación con España y los Tribunales de los distintos Estados conectados con el supuesto hayan declinado su competencia. Tampoco lo podrán hacer cuando se trate del reconocimiento y la ejecución de resoluciones judiciales, decisiones arbitrales y acuerdos de mediación dictados por los Tribunales extranjeros.
-Se añade por el art. único.12 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 22 nonies.
 Las excepciones de litispendencia y de conexidad internacionales se alegarán y tramitarán con arreglo a las normas generales que regulen las leyes procesales.
-Se añade por el art. único.13 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 ## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:e130175f57cc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -434,7 +416,7 @@ A fin de determinar la incapacidad para investigar o enjuiciar en un asunto dete
 Se modifica la letra b) del apartado 2 por la disposición final 2.1 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se modifica el apartado 4.e) por la disposición final 1 de la Ley Orgánica 2/2015, de 30 de marzo. Ref. BOE-A-2015-3440. Se modifican los apartados 2, 4 y 5, y se añade el 6 por el art. único.1 de la Ley Orgánica 1/2014, de 13 de marzo. Ref. BOE-A-2014-2709. Se modifican los apartados 4 y 5 por el art. 1.1 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se modifica el apartado 4 por el art. 1.1 de la Ley Orgánica 13/2007, de 19 de noviembre. Ref. BOE-A-2007-19879. Se reordena la letra g) como h) y se añade la letra g) del apartado 4 por el art. único de la Ley Orgánica 3/2005, de 8 de julio. Ref. BOE-A-2005-11863. Se modifican los apartados 2.a) y 4.e) por la disposición final única de la Ley Orgánica 11/1999, de 30 de abril. Ref. BOE-A-1999-9744 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:50e86283c4e9 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:9b8d82d13a25 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 24.
 En el orden contencioso-administrativo será competente, en todo caso, la jurisdicción española cuando la pretensión que se deduzca se refiera a disposiciones de carácter general o a actos de las Administraciones Públicas españolas. Asimismo conocerá de las que se deduzcan en relación con actos de los poderes públicos españoles, de acuerdo con lo que dispongan las leyes.
@@ -444,7 +426,6 @@ En el orden social, los jueces y juezas, así como los Tribunales españoles ser
 1.º En materia de derechos y obligaciones derivados de contrato de trabajo, cuando los servicios se hayan prestado en España o el contrato se haya celebrado en territorio español; cuando el demandado tenga su domicilio en territorio español o una agencia, sucursal, delegación o cualquier otra representación en España; cuando el trabajador o la trabajadora y el empresario o la empresaria tengan nacionalidad española, cualquiera que sea el lugar de prestación de los servicios o de celebración del contrato; y, además, en el caso de contrato de embarque, si el contrato fue precedido de oferta recibida en España por trabajador español.
 2.º En materia de control de legalidad de los convenios colectivos de trabajo celebrados en España y de pretensiones derivadas de conflictos colectivos de trabajo promovidos en territorio español.
 3.º En materia de pretensiones de Seguridad Social frente a entidades españolas o que tengan domicilio, agencia, delegación o cualquier otra representación en España.
-Se modifica por el art. 1.7 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 26.
 Los Tribunales a los que se atribuye el ejercicio de la potestad jurisdiccional son los siguientes:
@@ -455,17 +436,14 @@ d) Tribunales Superiores de Justicia.
 e) Tribunal Central de Instancia.
 f) Audiencia Nacional.
 g) Tribunal Supremo.
-Se modifica por el art. 1.9 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el párrafo segundo por la disposición adicional 10.1 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica por el art. 2.1 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el inciso segundo por el art. 1.1 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 Artículo 27.
 1. Cuando las Salas de los Tribunales se dividan en Secciones y hubiere dos o más, se designarán por numeración ordinal.
 2. Las plazas judiciales que integran los Tribunales de Instancia y el Tribunal Central de Instancia se designarán por numeración cardinal dentro de la misma Sección.
-Se modifica por el art. 1.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 29.
 1. La planta de los tribunales se establecerá por ley. Será revisada con base en la evolución de las cargas de trabajo, población y otros parámetros que se consideren relevantes, al menos, cada cinco años, previo informe del Consejo General del Poder Judicial, para adaptarla a las nuevas necesidades.
 2. La revisión de la planta de los tribunales podrá ser instada por las comunidades autónomas con competencia en materia de Justicia para adaptarla a las necesidades de su ámbito territorial.
-Se modifica por el art. 1.11 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.2 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 30.
 El Estado se organiza territorialmente, a efectos judiciales, en Municipios, Partidos, Provincias y Comunidades Autónomas.
@@ -491,19 +469,16 @@ Artículo 35.
 4. Emitidos los precitados informes, el Gobierno procederá a la tramitación del oportuno proyecto normativo.
 5. La demarcación judicial será revisada cada cinco años o antes si las circunstancias lo aconsejan, mediante ley elaborada conforme al procedimiento anteriormente establecido.
 6. Las Comunidades Autónomas, previo informe del Consejo General del Poder Judicial, determinarán, por ley, la capitalidad de los partidos judiciales.
-Se modifica por el art. único.14 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica el apartado 6 por el art. 9.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 Artículo 36.
 La creación de las Secciones de las Audiencias y Tribunales y de plazas judiciales, siempre que no suponga alteración de la demarcación judicial, corresponderá al Gobierno, oídos preceptivamente la comunidad autónoma afectada y el Consejo General del Poder Judicial.
-Se modifica por el art. 1.12 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2b2bdabc5d16 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:a24d42824e67 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 37.
 1. Corresponde al Ministerio de Justicia o al órgano competente de la comunidad autónoma con competencias en materia de justicia proveer a los juzgados y tribunales de los medios precisos para el desarrollo de su función con independencia y eficacia.
 2. A tal efecto, el Consejo General del Poder Judicial remitirá anualmente al Ministerio de Justicia o al órgano competente de la comunidad autónoma con competencias en materia de justicia una relación circunstanciada de las necesidades que estime existentes.
-Se modifica por el art. único.3 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se declara la inconstitucionalidad y nulidad del apartado 4 por Sentencia del TC 56/1990, de 29 de marzo. Ref. BOE-T-1990-10080
 
 Artículo 53.
 El Tribunal Supremo, con sede en la villa de Madrid, es el órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías Constitucionales. Tendrá jurisdicción en toda España y ningún otro podrá tener el título de Supremo.
@@ -518,18 +493,15 @@ Segunda: De lo Penal.
 Tercera: De lo Contencioso-Administrativo.
 Cuarta: De lo Social.
 Quinta: De lo Militar, que se regirá por su legislación específica y supletoriamente por la presente Ley y por el ordenamiento común a las demás Salas del Tribunal Supremo.
-Se modifica por la disposición adicional 6 de la Ley Orgánica 4/1987, de 15 de julio. Ref. BOE-A-1987-16791
 
 Artículo 55 bis.
 Además de las competencias atribuidas a las Salas de lo Civil y de lo Penal del Tribunal Supremo en los artículos 56 y 57, dichas Salas conocerán de la tramitación y enjuiciamiento de las acciones civiles y penales, respectivamente, dirigidas contra la Reina consorte o el consorte de la Reina, la Princesa o Príncipe de Asturias y su consorte, así como contra el Rey o Reina que hubiere abdicado y su consorte.
-Se añade por el art. único.1 de la Ley Orgánica 4/2014, de 11 de julio. Ref. BOE-A-2014-7368.
 
 Artículo 56.
 La Sala de lo Civil del Tribunal Supremo conocerá:
 1.º De los recursos de casación, revisión y otros extraordinarios en materia civil que establezca la ley.
 2.º De las demandas de responsabilidad civil por hechos realizados en el ejercicio de su cargo, dirigidas contra el Presidente del Gobierno, Presidentes del Congreso y del Senado, Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, Presidente del Tribunal Constitucional, miembros del Gobierno, Diputados y Senadores, Vocales del Consejo General del Poder Judicial, Magistrados del Tribunal Constitucional y del Tribunal Supremo, Presidentes de la Audiencia Nacional y de cualquiera de sus Salas y de los Tribunales Superiores de Justicia, Fiscal General del Estado, Fiscales de Sala del Tribunal Supremo, Presidente y Consejeros del Tribunal de Cuentas, Presidente y Consejeros del Consejo de Estado, Defensor del Pueblo y Presidente y Consejeros de una Comunidad Autónoma, cuando así lo determinen su Estatuto de Autonomía.
 3.º De las demandas de responsabilidad civil dirigidas contra Magistrados de la Audiencia Nacional o de los Tribunales Superiores de Justicia por hechos realizados en el ejercicio de sus cargos.
-Se suprime el apartado 4º por el art. único.4 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 57.
 1. La Sala de lo Penal del Tribunal Supremo conocerá:
@@ -540,10 +512,9 @@ Artículo 57.
 5.º De los procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean competentes.
 2. En las causas a que se refieren los números segundo y tercero del párrafo anterior se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un instructor, que no formará parte de la misma para enjuiciarlas.
 3. En las causas por delitos atribuidos a la Fiscalía Europea, contra las personas a las que se refieren los números 2.º y 3.º del apartado 1, se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un Juez de garantías, que no formará parte de la misma para enjuiciarlas.
-Se modifican los números 2 y 3 del apartado 1 y se añade un apartado 3 por la disposición final 2.2 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade el número 5 al apartado 1 por la disposición final 1.1. de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se añade el número 4 al apartado 1 por el artículo único.2 la Ley Orgánica 1/2014, de 13 de marzo. Ref. BOE-A-2014-2709. Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 1.2 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0d3528f6fe9f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:4b3ce7a1bda5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 58.
 La Sala de lo Contencioso-administrativo del Tribunal Supremo conocerá:
@@ -551,7 +522,6 @@ Primero. En única instancia, de los recursos contencioso-administrativos contra
 Segundo. De los recursos de casación y revisión en los términos que establezca la ley.
 Tercero. De la solicitud de autorización para la declaración prevista en la disposición adicional quinta de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, cuando tal solicitud sea formulada por el Consejo General del Poder Judicial.
 Cuarto. De la solicitud del Gobierno prevista en el artículo cuarto de la Ley 11/2022, de 28 de junio, General de Telecomunicaciones, para la convalidación o revocación de los acuerdos de asunción o intervención de la gestión directa del servicio o los de intervención o explotación de redes.
-Se añade el apartado cuarto por el art. único de la Ley Orgánica 5/2022, de 28 de junio. Ref. BOE-A-2022-10756#au Se añade el apartado tercero por la disposición final 4.1 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se modifica por el art. único.2 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 59.
 La Sala de lo Social del Tribunal Supremo conocerá de los recursos de casación y revisión y otros extraordinarios que establezca la ley en materias propias de este orden jurisdiccional.
@@ -571,10 +541,9 @@ Artículo 61.
 2. En las causas a que se refiere el número 4 del apartado anterior se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un instructor que no formará parte de la misma para enjuiciarlos.
 En las causas por delitos atribuidos a la Fiscalía Europea, se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un Juez de garantías que no formará parte de la misma para enjuiciarlas.
 3. Una Sección, formada por el Presidente del Tribunal Supremo, el de la Sala de lo Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los dos más antiguos y los tres más modernos, conocerá del recurso de casación para la unificación de doctrina cuando la contradicción se produzca entre sentencias dictadas en única instancia por Secciones distintas de dicha Sala.
-Se añade un párrafo segundo al apartado 2 por la disposición final 2.3 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade el número 6º al apartado 1 por la disposición adicional 1 de la Ley Orgánica 6/2002, de 27 de junio. Ref. BOE-A-2002-12756 Se añade el apartado 3 por el art. único.3 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 1.3 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:315e618c1d75 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:a647b123b803 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 61 bis.
 1. Al servicio del Tribunal Supremo existirá un Gabinete Técnico, que asistirá a la Presidencia y a sus diferentes Salas en los procesos de admisión de los asuntos de que conozcan y mediante la elaboración de estudios e informes que se le soliciten. También prestará apoyo a las Salas especiales en el despacho de asuntos que les estén atribuidos.
@@ -584,11 +553,9 @@ Los Letrados prestarán sus servicios en las diferentes áreas atendiendo a su e
 4. En cada una de las áreas habrá uno o varios Letrados del Gabinete Técnico que asuman funciones de coordinación de los miembros del Gabinete que formen parte de la misma. Serán designados por el Presidente del Tribunal Supremo, preferentemente de entre los Letrados que pertenezcan a la Carrera Judicial, y deberán tener una antigüedad mínima de diez años en el ejercicio de su respectiva profesión.
 5. El Ministerio de Justicia, oída la Sala de Gobierno del Tribunal Supremo y previo informe del Consejo General del Poder Judicial e informe favorable del Ministerio de Hacienda y Administraciones Públicas, determinará la composición y plantilla del Gabinete Técnico.
 Excepcionalmente, por razones coyunturales y debidamente justificadas, a propuesta del Consejo General del Poder Judicial y oída la Sala de Gobierno del Tribunal Supremo, podrá el Ministerio de Justicia adscribir temporalmente, con el límite máximo de un año, un número adicional de miembros al servicio del Gabinete Técnico.
-Se añade por el art. único.15 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 ter.
 La superior dirección del Gabinete Técnico será ejercida por el Presidente del Tribunal Supremo o, en caso de delegación de éste, por el Vicepresidente del Tribunal Supremo.
-Se añade por el art. único.16 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 quáter.
 1. El Pleno del Consejo General del Poder Judicial nombrará al Director del Gabinete Técnico, a propuesta vinculante del Presidente del Tribunal Supremo, debiendo acreditar los requisitos legalmente exigidos para poder acceder a la categoría de Magistrado del Tribunal Supremo, teniendo dicha consideración, a efectos representativos, mientras desempeñe el cargo.
@@ -597,18 +564,15 @@ Los Letrados que no pertenezcan a la Carrera Judicial o Fiscal deberán ser func
 La Comisión Permanente del Consejo General del Poder Judicial realizará la convocatoria a propuesta del Presidente del Tribunal Supremo, quien oirá previamente, a los efectos de fijar los criterios de selección, a la Sala de Gobierno de dicho Tribunal.
 3. El Presidente del Tribunal Supremo, oídos los Presidentes de Sala y el Director del Gabinete Técnico, someterá a la Sala de Gobierno, para su aprobación, la propuesta de candidatos a cubrir las plazas de Letrado del Gabinete Técnico.
 4. El Presidente del Tribunal Supremo elevará al Pleno del Consejo General del Poder Judicial la propuesta de la Sala de Gobierno del Tribunal Supremo, para que proceda al nombramiento de quienes vayan a ocupar las plazas de Letrado del Gabinete Técnico.
-Se añade por el art. único.17 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 quinquies.
 1. Los Letrados que fueren seleccionados serán nombrados por un año. Una vez cumplido ese plazo, el Presidente del Tribunal Supremo, oídos el Presidente de Sala respectivo y el Director del Gabinete Técnico, propondrá, en su caso, la prórroga en la plaza, de conformidad con el procedimiento establecido para el nombramiento inicial. Los Letrados podrán ser prorrogados por sucesivos periodos de tres años. Sin perjuicio de lo anterior, los Letrados podrán ser cesados por el Presidente del Tribunal Supremo por incumplimiento grave de los deberes de su función.
 2. El Director del Gabinete Técnico y los Letrados serán declarados en situación administrativa de servicios especiales en la Carrera o Cuerpo de procedencia.
 3. A los efectos del cómputo de la antigüedad en la Carrera Judicial, a los Jueces o Magistrados que ocupen plaza de Letrado en el Gabinete Técnico se les tendrán en cuenta los servicios prestados en el orden jurisdiccional correspondiente al área del Gabinete Técnico en que estuvieran adscritos.
 Esta previsión será también de aplicación a los efectos del cómputo de la antigüedad en el Cuerpo a los Letrados de la Administración de Justicia que ocupen plaza de Letrado en el Gabinete Técnico.
-Se añade por el art. único.18 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 sexies.
 La Sala de Gobierno, a propuesta del Presidente del Tribunal Supremo, aprobará las normas de funcionamiento del Gabinete Técnico.
-Se añade por el art. único.19 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 62.
 La Audiencia Nacional, con sede en la villa de Madrid, tiene jurisdicción en toda España.
@@ -616,10 +580,9 @@ La Audiencia Nacional, con sede en la villa de Madrid, tiene jurisdicción en to
 Artículo 63.
 1. La Audiencia Nacional se compondrá de su Presidente, los Presidentes de Sala y los magistrados que determine la ley para cada una de sus Salas y Secciones.
 2. El Presidente de la Audiencia Nacional, que tendrá la consideración de Presidente de Sala del Tribunal Supremo, es el Presidente nato de todas sus Salas.
-Se modifica por el art. único.5 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:fc6646b1e215 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:d61975e83cc6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 64.
 1. La Audiencia Nacional estará integrada por las siguientes Salas:
@@ -628,16 +591,14 @@ De lo Penal.
 De lo Contencioso-Administrativo.
 De lo Social.
 2. En el caso de que el número de asuntos lo aconseje, podrán crearse dos o más Secciones dentro de una Sala.
-Se modifica por el art. único.6 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 64 bis.
 1. La Sala de Apelación de la Audiencia Nacional conocerá de los recursos de esta clase que establezca la ley contra las resoluciones de la Sala de lo Penal.
 2. Cuando la sensible y continuada diferencia en el volumen de trabajo lo aconseje, los magistrados de esta Sala, con el acuerdo favorable de la Sala de Gobierno, previa propuesta del Presidente del Tribunal, podrán ser adscritos por el Consejo General del Poder Judicial, total o parcialmente, y sin que ello signifique incremento retributivo alguno, a otra Sala de diferente orden.
 Para la adscripción se valorarán la antigüedad en el escalafón y la especialidad o experiencia de los magistrados afectados y, a ser posible, sus preferencias.
-Se añade por el art. único.7 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5725a79de015 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:4f15b9a533a7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 65.
 La Sala de lo Penal de la Audiencia Nacional conocerá:
@@ -657,10 +618,9 @@ En todo caso, la Sala de lo penal de la Audiencia Nacional extenderá su compete
 6.º De los recursos contra las resoluciones dictadas por la Sección de Vigilancia Penitenciaria del Tribunal Central de Instancia de conformidad con lo previsto en la disposición adicional quinta.
 7.º De los procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean competentes.
 8.º De cualquier otro asunto que le atribuyan las leyes.
-Se modifican los puntos 1º, 5º y 6º por el art. 1.13 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra b) y se añade la g) por la disposición final 1.1 de la Ley Orgánica 14/2022, de 22 de diciembre. Ref. BOE-A-2022-21800#df Téngase en cuenta que esta modificación entra en vigor el día de su publicación, según establece la disposición final sexta de la citada Ley Orgánica. Se añade la letra f) al número 1 y se modifica el 5 por la disposición final 2.4 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se renumera el número 7 como 8 y se añade el 7 por la disposición final 1.2 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el número 4º por el art. único.1 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica la letra b) del número 1º por la disposición final 3 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953. Se modifica el número 2º por el art. único.1 de la Ley Orgánica 2/2008, de 4 de diciembre. Ref. BOE-A-2008-19660. Se renumera el número 6º como 7º y se añade un nuevo número 6º por el art. 1.1 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica el número 4º por el art. único.1 de la Ley Orgánica 2/2003, de 14 de marzo. Ref. BOE-A-2003-5450 Se modifica el número 5º por el art. 3.1 de la Ley Orgánica 7/2000, de 22 de diciembre. Ref. BOE-A-2000-23659 Se modifica el inciso inicial del número 1º y el número 5º por el art. 1.4 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e33201382d4d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:ce3deae6d862 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 66.
 La Sala de lo Contencioso-Administrativo de la Audiencia Nacional conocerá:
@@ -670,7 +630,6 @@ c) De los recursos devolutivos que la ley establezca contra las resoluciones de 
 d) De los recursos no atribuidos a los Tribunales Superiores de Justicia en relación a los convenios entre las Administraciones públicas y a las resoluciones del Tribunal Económico-Administrativo Central.
 e) De las cuestiones de competencia que se puedan plantear entre los magistrados y magistradas de la Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia y de aquellos otros recursos que excepcionalmente le atribuya la ley.
 f) De la solicitud de autorización para la declaración prevista en la disposición adicional quinta de la Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, cuando tal solicitud sea formulada por la Agencia Española de Protección de Datos.
-Se modifican las letras a), c) y e) por el art. 1.14 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade la letra f) por la disposición final 4.2 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se modifica por el art. 1 de la Ley Orgánica 4/2003, de 21 de mayo. Ref. BOE-A-2003-10287 Se modifica por el art. único.4 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se modifica por el art. 13 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 Artículo 67.
 La Sala de lo Social de la Audiencia Nacional conocerá en única instancia:
@@ -695,7 +654,7 @@ Artículo 72.
 2. Se compondrá de un Presidente, que lo será también de su Sala de lo Civil y Penal, y tendrá la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo; de los Presidentes de Sala y de los Magistrados que determine la ley para cada una de las Salas y, en su caso, de las Secciones que puedan dentro de ellas crearse.
 
 ## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f7ac0814255d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:8516a6b6ce72 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 73.
 1. La Sala de lo Civil y Penal del Tribunal Superior de Justicia conocerá, como Sala de lo Civil:
@@ -717,10 +676,9 @@ En las causas por delitos atribuidos a la Fiscalía Europea, se designará de en
 5. Le corresponde, igualmente, la decisión de las cuestiones de competencia entre Secciones de Menores de Tribunales de Instancia radicados en distintas provincias de la comunidad autónoma.
 6. En el caso de que el número de asuntos lo aconseje, podrán crearse una o más Secciones e incluso Sala de lo Penal con su propia circunscripción territorial en aquellas capitales que ya sean sedes de otras Salas del Tribunal Superior, a los solos efectos de conocer los recursos de apelación a los que se refiere la letra c) del apartado 3 de este artículo y aquellas otras apelaciones atribuidas por las leyes al Tribunal Superior de Justicia.
 Los nombramientos para Magistrados de estas Secciones o Salas, a propuesta del Consejo General del Poder Judicial, recaerán en aquellos Magistrados que, ostentando la condición de especialista en el orden penal obtenida mediante la superación de las pruebas selectivas que reglamentariamente determine el Consejo General del Poder Judicial, tengan mejor puesto en su escalafón. A falta de éstos, recaerá en aquellos Magistrados que habiendo prestado sus servicios en el orden jurisdiccional penal durante diez años dentro de los quince años inmediatamente anteriores a la fecha de la convocatoria, tengan mejor puesto en el escalafón. La antigüedad en órganos mixtos se computará de igual manera a estos efectos. En su defecto, se nombrará a quien ostente mejor puesto en el escalafón.
-Se modifica el apartado 5 por el art. 1.15 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade un párrafo segundo al apartado 4 por la disposición final 2.5 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade la letra e) al apartado 3 por la disposición final 1.3 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el apartado 6 por el art. único.20 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra c) al apartado 1 por el art. único.1 de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica por el art. único.8 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade la letra c) del apartado 3 y se reordena la anterior letra c) como d) por la disposición final 1.1 de la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095 Se renumera el apartado 4 como 5 y se añade un nuevo apartado 4 por el art. 1.5 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:d6b29082a326 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:0725457f9b9b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 74.
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia conocerán, en única instancia, de los recursos que se deduzcan en relación con:
@@ -746,7 +704,6 @@ La Sala de lo Social del Tribunal Superior de Justicia conocerá:
 1.º En única instancia, de los procesos que la ley establezca sobre controversias que afecten a intereses de los trabajadores y trabajadoras y empresarios y empresarias en ámbito superior al de una Sección de lo Social del Tribunal de Instancia y no superior al de la comunidad autónoma.
 2.º De los recursos que establezca la ley contra las resoluciones dictadas por las Secciones de lo Social de los Tribunales de Instancia de la comunidad autónoma, así como de los recursos de suplicación y los demás que prevé la ley contra las resoluciones de las Secciones de lo Mercantil de los Tribunales de Instancia de la comunidad autónoma en materia laboral, y las que resuelvan los incidentes concursales que versen sobre la misma materia.
 3.º De las cuestiones de competencia que se susciten entre las Secciones de lo Social de los Tribunales de Instancia de la comunidad autónoma.
-Se modifica por el art. 1.17 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2º por el art. 2.2 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812
 
 Artículo 76.
 Cada una de las Salas del Tribunal Superior de Justicia conocerá de las recusaciones que se formulen contra sus Magistrados cuando la competencia no corresponda a la Sala a que se refiere el artículo siguiente.
@@ -756,7 +713,7 @@ Artículo 77.
 2. El recusado no podrá formar parte de la Sala, produciéndose, en su caso, su sustitución con arreglo a lo previsto en esta ley.
 
 ## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:92c7fe893c02 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:4ba766832dd3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 78.
 Cuando el número de asuntos procedentes de determinadas provincias u otras circunstancias lo requieran podrán crearse, con carácter excepcional, Salas de lo Contencioso-Administrativo o de lo Social con jurisdicción limitada a una o varias provincias de la misma Comunidad Autónoma, en cuya capital tendrán su sede. Dichas Salas estarán formadas, como mínimo, por su Presidente, y se completarán, en su caso, con Magistrados de la Audiencia Provincial de su sede.
@@ -768,14 +725,12 @@ Artículo 80.
 1. Las Audiencias Provinciales, que tendrán su sede en la capital de la provincia, de la que tomarán su nombre, extenderán su jurisdicción a toda ella, sin perjuicio de lo dispuesto en el apartado 4 del artículo 82.
 2. Podrán crearse Secciones de la Audiencia Provincial fuera de la capital de la provincia, a las que quedarán adscritos uno o varios partidos judiciales.
 3. En todo caso, y previo informe de la correspondiente Sala de Gobierno, el Consejo General del Poder Judicial podrá acordar que el conocimiento de determinadas clases de asuntos se atribuya en exclusiva a una sección de la Audiencia Provincial, que extenderá siempre su competencia a todo su ámbito territorial aun cuando existieren secciones desplazadas. Este acuerdo se publicará en el "Boletín Oficial del Estado".
-Se modifica por el art. único.9 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.3 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812
 
 Artículo 81.
 1. Las Audiencias Provinciales se compondrán de un Presidente y dos o más magistrados. También podrán estar integradas por dos o más Secciones de la misma composición, en cuyo caso el Presidente de la Audiencia presidirá una de las Secciones que determinará al principio de su mandato.
 2. Cuando el escaso número de asuntos de que conozca una Audiencia Provincial lo aconseje, podrá constar su plantilla de uno a dos magistrados, incluido el Presidente. En este caso, la Audiencia Provincial se completará para el enjuiciamiento y fallo, y cuando la naturaleza de la resolución a dictar lo exija, con el número de magistrados que se precisen del Tribunal Superior de Justicia. A estos efectos, la Sala de Gobierno establecerá un turno para cada año judicial.
 3. Del mismo modo, cuando así lo aconseje la mejor Administración de Justicia, las Secciones de la Audiencia podrán estar formadas por cuatro o más magistrados.
 4. La adscripción de los magistrados a las distintas secciones tendrá carácter funcional cuando no estuvieren separadas por orden jurisdiccional o por especialidad. Si lo estuvieren, la adscripción será funcional exclusivamente dentro de las del mismo orden o especialidad.
-Se modifica el apartado 3 por el art. único.1 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica por el art. único.10 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 3 por el art. 3.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 ## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:040a48cd875b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -822,7 +777,7 @@ Para el conocimiento de los recursos contra resoluciones de las Secciones Civile
 Se modifica por el art. 1.18 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 a 4 por el art. único.2 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Téngase en cuenta que la modificación del apartado 2.3º, en relación con los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas que pongan fin a la vía administrativa, entrará en vigor el día 14 de enero de 2023, según se establece en la disposición final 5 de la citada Ley Orgánica. Se modifica el párrafo 2 del número 2 y se añade el número 6 al apartado 1 por la disposición final 1.4 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 2.2 por el art. único.21 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. 1.2 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade el párrafo 4º del apartado 1 y el último párrafo del apartado 4 por el art. 45 y 46 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 4 por el art. 2.4 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el párrafo 3º del apartado 1 por el art. 1.2 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica por el art. 1.6 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 5.b) conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_023` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:6db31a041eb4 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:596a46337179 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 82 bis.
 1. El Consejo General del Poder Judicial, oída la Sala de Gobierno del Tribunal Superior de Justicia, podrá acordar que una o varias secciones de la misma Audiencia Provincial asuman el conocimiento de los recursos que se interpongan contra las resoluciones dictadas por los jueces, las juezas, los magistrados y las magistradas de las Secciones Civiles de los Tribunales de Instancia de la provincia sobre determinadas materias.
@@ -830,12 +785,10 @@ Artículo 82 bis.
 3. El Consejo General del Poder Judicial, oída la Sala de Gobierno del Tribunal Superior de Justicia, podrá acordar que una o varias secciones de la misma Audiencia Provincial asuman el conocimiento de los recursos que se interpongan contra las resoluciones dictadas en primera instancia por los jueces, las juezas, los magistrados y las magistradas de las Secciones de lo Mercantil y de los recursos contra aquellas resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas. El acuerdo de especialización deberá adoptarse necesariamente cuando el número de plazas de magistrados y magistradas de las Secciones de lo Mercantil existentes en la provincia fuera superior a cinco y podrá tener carácter excluyente del conocimiento de otros recursos atribuidos a la competencia de las secciones de la misma Audiencia Provincial.
 Si las secciones especializadas fueran más de una, el Consejo General del Poder Judicial deberá distribuir el conocimiento de los recursos entre ellas, en atención a las materias atribuidas a la competencia de las Secciones de lo Mercantil de los Tribunales de Instancia.
 4. Los acuerdos a que se refiere el presente artículo serán objeto de publicación en el "Boletín Oficial del Estado" y producirán efectos desde el inicio del año siguiente a aquel en que se adopten, salvo que, por razones de urgencia, razonadamente se establezca otro momento anterior.
-Se modifica por el art. 1.19 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade por el art. único.3 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au
 
 Artículo 83.
 1. El juicio del Jurado se celebrará en el ámbito de la Audiencia Provincial u otros Tribunales y en la forma que establezca la ley.
 2. La composición y competencia del Jurado es la regulada en la Ley Orgánica del Tribunal del Jurado.
-Se modifica el apartado 2 por la disposición final 1.2 de la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095
 
 Artículo 84.
 1. Habrá un Tribunal de Instancia en cada partido judicial, con sede en su capital, de la que tomará su nombre.
@@ -857,10 +810,9 @@ c) Que el número total de plazas judiciales del Tribunal de Instancia sea igual
 4. El ejercicio de la función jurisdiccional corresponde a los jueces, las juezas, los magistrados y las magistradas destinados o destinadas en las diferentes Secciones que integren los Tribunales de Instancia. Su adscripción a las referidas Secciones será funcional. Conforme a criterios de racionalización del trabajo, los jueces, las juezas, los magistrados y las magistradas destinados o destinadas en una Sección del Tribunal de Instancia podrán conocer de los asuntos de nuevo ingreso de otras Secciones que lo integren, siempre que se trate de asuntos del mismo orden jurisdiccional. Esta asignación se realizará mediante acuerdo del Consejo General del Poder Judicial, a propuesta de la Presidencia del Tribunal y oída la Junta de Jueces y Juezas del orden jurisdiccional al que se refiera. Cuando la asignación se acuerde para cubrir ausencias provocadas por la concesión de comisiones de servicio o licencias de larga duración, podrá afectar a los asuntos de nuevo ingreso o a aquellos de los que esté conociendo el juez, la jueza, el magistrado o la magistrada que se encuentre en alguna de tales situaciones. Dichos acuerdos deberán publicarse en el "Boletín Oficial del Estado".
 5. Se podrá establecer que algunas de las Secciones que integren los Tribunales de Instancia extiendan su jurisdicción a uno o varios partidos judiciales de la misma provincia, o de varias provincias limítrofes dentro del ámbito de un mismo Tribunal Superior de Justicia.
 6. En el Tribunal de Instancia se podrá nombrar a dos de sus jueces, juezas, magistrados o magistradas, conforme a un turno anual preestablecido y público, para que, junto con aquel o aquella a quien le hubiere sido turnado el asunto inicialmente, se encarguen de la instrucción de un determinado proceso penal o conozcan en primera instancia de un procedimiento de cualquier orden jurisdiccional cuando, en atención al volumen, la especial complejidad o el número de intervinientes de un procedimiento, tal nombramiento favorezca el ejercicio de la función jurisdiccional. En estos casos, para la adopción de cuantas resoluciones se dictaren en el curso del proceso, actuará como ponente aquel o aquella a quien le hubiere sido turnado el asunto inicialmente. Estos jueces, juezas, magistrados o magistradas conocerán de dicho procedimiento hasta su completa terminación, sin perjuicio de que se les puedan seguir repartiendo otros asuntos.
-Se modifica por el art. 1.21 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_024` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0cd8c0d8dc4f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:e2dbf0dc25e1 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 85.
 Con carácter general, en los Tribunales de Instancia, las Secciones Civiles o las Civiles y de Instrucción que constituyan una Sección Única extenderán su jurisdicción a un partido judicial.
@@ -870,7 +822,6 @@ Estas Secciones conocerán, en el orden civil:
 3.º De los recursos que establezca la ley contra las resoluciones de los jueces y las juezas de paz del partido.
 4.º De las cuestiones de competencia en materia civil entre los jueces y las juezas de paz del partido.
 5.º De las solicitudes de reconocimiento y ejecución de sentencias y demás resoluciones judiciales extranjeras y de la ejecución de laudos o resoluciones arbitrales extranjeros, a no ser que, con arreglo a lo acordado en los tratados y otras normas internacionales, corresponda su conocimiento a otra Sección o Tribunal.
-Se modifica por el art. 1.22 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se suprime el apartado 6 por el art. único.4 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se añade el apartado 6 por el art. único.22 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica el apartado 5 por el art. único.2 de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica por el art. único.11 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 86.
 1. Cuando se estime conveniente, en función de la carga de trabajo, se creará en el Tribunal de Instancia una Sección de Familia, Infancia y Capacidad, que extenderá su jurisdicción a todo el partido judicial.
@@ -892,7 +843,6 @@ k) Las que versen sobre el reconocimiento de eficacia civil de resoluciones o de
 l) El reconocimiento y la ejecución de sentencias y resoluciones judiciales extranjeras civiles sobre menores, familia y medidas de apoyo.
 m) Los procesos para la efectividad de los derechos reconocidos en el artículo 160 del Código Civil.
 n) Cualesquiera otras materias civiles relativas a la familia o la protección de la infancia o las personas con discapacidad.
-Se modifica por el art. 1.23 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.5 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se deroga por el art. único.2 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627.
 
 ## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:34ab9d5cdf78 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -986,7 +936,7 @@ Artículo 87 ter.
 Se suprime por el art. 1.26 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade la letra h) al apartado 2 por el art. 1 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#ap Se añade el apartado 6 por el art. único.2 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifican las letras a) y d) y se añade la g) al apartado 1 por el art. único.25 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra f) al apartado 1 por el art. único.3 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade la letra e) del apartado 1 por la disposición final 1 de la Ley Orgánica 3/2005, de 8 de julio. Ref. BOE-A-2005-11863. Se añade por el art. 44 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760.
 
 ## Ficha `sub_div_030` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:956c2efbc917 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:f6f923f0e321 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 88.
 1. Con carácter general, en los Tribunales de Instancia, las Secciones de Instrucción o las Secciones Únicas extenderán su jurisdicción a un partido judicial.
@@ -1007,7 +957,6 @@ Para acordar dicha agrupación será necesario contar con la propuesta o informe
 El Consejo General del Poder Judicial, antes de adoptar decisión alguna sobre la propuesta de que se trate, recabará el parecer del Ministerio de Justicia y el de la Comunidad Autónoma con competencias en materia de Justicia. En todo caso, la efectividad de dicha decisión no implicará el aumento de dotaciones presupuestarias.
 5. La agrupación de Secciones a que se refiere el apartado anterior estará presidida por el Presidente o la Presidenta del Tribunal de Instancia del partido judicial con mayor número de habitantes quien, junto con los Presidentes o Presidentas de Sección que la integren, o, en su defecto, con los Presidentes o Presidentas de los Tribunales de Instancia afectados, elaborará las normas para el reparto de asuntos concretos materia de la agrupación, que posteriormente se aprobarán por la Sala de Gobierno del Tribunal Superior de Justicia respectivo. Tales normas de reparto no podrán afectar a los procedimientos ya en trámite en cada una de las Secciones.
 6. El reparto de asuntos entre las diferentes Secciones se realizará por el letrado o la letrada directores del Servicio Común General del Tribunal de Instancia con mayor número de habitantes de entre los que componen la agrupación. El Presidente o la Presidenta del Tribunal de Instancia de ese partido judicial con mayor número de habitantes resolverá, con carácter gubernativo, las cuestiones que se planteen y corregirá las irregularidades que puedan producirse, adoptando las medidas necesarias y promoviendo, en su caso, la exigencia de las responsabilidades que procedan.
-Se modifica por el art. 1.27 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añaden los párrafos segundo y tercero por la disposición final 2.6 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se modifica por el art. único.4 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica por el art. único de la Ley Orgánica 6/2010, de 27 de julio. Ref. BOE-A-2010-12133. Se modifica por el art. único.2 de la Ley Orgánica 2/2003, de 14 de marzo. Ref. BOE-A-2003-5450 Se modifica por el art. 2.3 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_031` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:353a8289918c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -1096,7 +1045,7 @@ Igualmente, permitirá establecer un registro estadístico de las menores vícti
 Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer prevista en este artículo, actualizado por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#a1, entrará en vigor el 3 de octubre de 2025, según establece su disposición final 38.3. Redacción anterior: "
 
 ## Ficha `sub_div_033` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:bd5b0a185fe3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:3fb46c4851be · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 89. La Ley de planta y demarcación puede establecer, como órganos distintos, en aquellos partidos en que fuere conveniente, los Juzgados de Primera Instancia y los Juzgados de Instrucción."
 Se modifica por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer, prevista en este artículo, entrará en vigor el 3 de octubre de 2025, según establece la disposición final 38.3 de la citada Ley Orgánica.
@@ -1118,10 +1067,9 @@ c) Dictar sentencia de conformidad con la acusación en los casos establecidos p
 d) La emisión y la ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley.
 6. El Consejo General del Poder Judicial deberá estudiar, en el ámbito de sus competencias, la necesidad o carencia de dependencias que impidan la confrontación de la víctima y el agresor durante el proceso, así como impulsar, en su caso, la creación de las mismas, en colaboración con el Ministerio de Justicia y las comunidades autónomas competentes. En todo caso, estas dependencias deberán ser plenamente accesibles, condición de obligado cumplimiento de los entornos, productos y servicios con el fin de que sean comprensibles, utilizables y practicables por todas las víctimas sin excepción.
 7. En caso de que los hechos objeto de instrucción por la Sección de Violencia contra la Infancia y Adolescencia también pudieran ser conocidos por la Sección de Violencia sobre la Mujer, la competencia le corresponderá en todo caso a la última.
-Se modifica por el art. 1.29 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 y 3 por la disposición final 1.6 y 7 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el apartado 4 por el art. único.5 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade el apartado 4 por el art. único de la Ley Orgánica 3/2010, de 10 de marzo. Ref. BOE-A-2010-4046. Se añade el último párrafo de los apartados 2 y 3 por el art. único.2 y 3 de la Ley Orgánica 2/2008, de 4 de diciembre. Ref. BOE-A-2008-19660. Se añade el párrafo segundo del apartado 2 por la disposición adicional 10.3 bis de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se añade por el art. 2.4 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_034` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1edd67b8e7ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:29a51137f252 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 90.
 1. Con carácter general, en el Tribunal de Instancia, con sede en la capital de cada provincia y con jurisdicción en toda ella, existirá una Sección de lo Penal.
@@ -1130,12 +1078,10 @@ Artículo 90.
 A fin de facilitar el conocimiento de los asuntos instruidos por las Secciones de Violencia sobre la Mujer y las Secciones de Violencia contra la Infancia y la Adolescencia, y atendiendo al número de asuntos existentes, deberán especializarse una o varias plazas judiciales de la Sección de lo Penal, de conformidad con lo previsto en el artículo 96 de la presente ley.
 4. Corresponde asimismo a las Secciones de lo Penal la ejecución de las sentencias dictadas en causas por delito grave o menos grave por las Secciones de Instrucción, Secciones de Violencia sobre la Mujer y Secciones de Violencia contra la Infancia y la Adolescencia; el reconocimiento y ejecución de las resoluciones que impongan sanciones pecuniarias transmitidas por las autoridades competentes de otros Estados miembros de la Unión Europea, cuando las mismas deban cumplirse en territorio español, y los procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean competentes.
 5. Corresponde a las Secciones de lo Penal la emisión y la ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley.
-Se modifica por el art. 1.30 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade el apartado 7 por la disposición final 4.4 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se añade el apartado 6 por la disposición final 1 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441. Se añade el apartado 5 por el art. 3 de la Ley Orgánica 4/2011, de 11 de marzo. Ref. BOE-A-2011-4551. Se añade el apartado 4 por el art. único.7 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 91.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia, y con jurisdicción en toda ella, existirá una Sección de Menores. No obstante, cuando el volumen de trabajo lo aconseje, podrán establecerse Secciones de Menores cuya jurisdicción se extienda o bien a un partido determinado o agrupación de partidos, o bien a dos o más provincias de la misma comunidad autónoma. Tomarán su nombre de la población donde radique su sede.
 2. Corresponde a las Secciones de Menores de los Tribunales de Instancia el ejercicio de las funciones que establezcan las leyes para con los menores que hubieren incurrido en conductas tipificadas por la ley como delito o delito leve y aquellas otras que, en relación con los menores de edad, les atribuyan las leyes, así como de la emisión y la ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley.
-Se modifica por el art. 1.31 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 por la disposición final 1 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dfprimera. Se modifica por el art. único.8 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 92.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia, dentro del orden jurisdiccional penal, existirá una Sección de Vigilancia Penitenciaria, que tendrá las funciones jurisdiccionales previstas en la ley en materia de ejecución de penas privativas de libertad y medidas de seguridad, emisión y ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley, control jurisdiccional de la potestad disciplinaria de las autoridades penitenciarias, amparo de los derechos y beneficios de los internos en los establecimientos penitenciarios y demás que señale la ley.
@@ -1143,10 +1089,9 @@ Artículo 92.
 3. El número de Tribunales de Instancia con Secciones de Vigilancia Penitenciaria, su ámbito territorial y número de magistrados y magistradas integrantes de cada una de ellas, se determinará en la Ley de Demarcación y Planta Judicial, atendiendo principalmente a los establecimientos penitenciarios existentes y a la clase de éstos.
 4. Podrá establecerse que la Sección de Vigilancia Penitenciaria extienda su jurisdicción a dos o más provincias de la misma comunidad autónoma, o uno o más partidos dentro de la misma provincia.
 5. El juez, jueza, magistrado o magistrada destinado o destinada en una Sección de Vigilancia Penitenciaria podrá compatibilizar las funciones propias de esta Sección con las de otras Secciones del orden jurisdiccional penal del mismo Tribunal de Instancia.
-Se modifica por el art. 1.32 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_035` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3bdd0a09cc2d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:5363fbf589c7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 93.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia, y con jurisdicción en toda ella, existirá una Sección de lo Contencioso-Administrativo.
@@ -1155,17 +1100,15 @@ Artículo 93.
 4. Las Secciones de lo Contencioso-Administrativo conocerán, en primera o única instancia, de los recursos contencioso-administrativos contra actos que expresamente les atribuya la ley.
 5. También les corresponde autorizar, mediante auto, la entrada en los domicilios y en los restantes edificios o lugares cuyo acceso requiera el consentimiento de su titular, cuando ello proceda para la ejecución forzosa de actos de la Administración, salvo que se trate de la ejecución de medidas de protección de menores acordadas por la entidad pública competente en la materia.
 6. A dichas Secciones les compete igualmente la autorización para la entrada en domicilios y otros lugares constitucionalmente protegidos, que haya sido acordada por la Administración Tributaria en el marco de una actuación o procedimiento de aplicación de los tributos aún con carácter previo a su inicio formal cuando, requiriendo dicho acceso el consentimiento de su titular, este se oponga a ello o exista riesgo de tal oposición.
-Se modifica por el art. 1.33 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 94.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia y con jurisdicción en toda ella existirá una Sección de lo Social.
 2. Podrán establecerse Secciones de lo Social en Tribunales de Instancia que tengan su sede en poblaciones distintas de la capital de provincia, delimitándose en cada caso el ámbito territorial de su jurisdicción.
 Asimismo, las Secciones de lo Social podrán excepcionalmente extender su jurisdicción a dos o más provincias dentro de la misma comunidad autónoma.
 3. Las Secciones de lo Social conocerán, en primera o única instancia, de los procesos sobre materias propias de este orden jurisdiccional que no estén atribuidos a otros órganos del mismo.
-Se modifica por el art. 1.34 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 1 y 4 por el art. único.6 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se renumera el apartado 4 como 5 y se añade un nuevo apartado 4 por el art. 1.3 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614
 
 ## Ficha `sub_div_036` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5d3ba0576855 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:58b3e8a52351 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 95.
 En la Villa de Madrid y con jurisdicción en todo el territorio nacional existirá un Tribunal Central de Instancia, que contará con las siguientes Secciones:
@@ -1178,10 +1121,9 @@ d) Sección de Vigilancia Penitenciaria, que tendrá las funciones jurisdicciona
 e) Sección de lo Contencioso-Administrativo, que conocerá, en primera o única instancia, de los recursos contencioso-administrativos contra disposiciones y actos emanados de autoridades, organismos, órganos y entidades públicas con competencia en todo el territorio nacional, en los términos que la ley establezca.
 Corresponde también a la Sección de lo Contencioso-Administrativo autorizar, mediante auto, la cesión de los datos que permitan la identificación a que se refiere el artículo 8.2 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico, la ejecución material de las resoluciones adoptadas por el órgano competente para que se interrumpa la prestación de servicios de la sociedad de la información o para que se retiren contenidos que vulneran la propiedad intelectual, en aplicación de la citada Ley 34/2002, de 11 de julio, así como la limitación al acceso de los destinatarios al servicio intermediario prevista en el artículo 51.2 b) del Reglamento (UE) 2022/2065 del Parlamento Europeo y del Consejo de 19 de octubre de 2022, relativo a un mercado único de servicios digitales y por el que se modifica la Directiva 2000/31/CE. Igualmente conocerá la Sección de lo Contencioso-Administrativo del procedimiento previsto en el artículo 12 bis de la Ley Orgánica 6/2002, de 27 de junio, de Partidos Políticos.
 Corresponde a la Sección de lo Contencioso-Administrativo autorizar, mediante auto, el requerimiento de información por parte de la Agencia Española de Protección de Datos y otras autoridades administrativas independientes de ámbito estatal a los operadores que presten servicios de comunicaciones electrónicas disponibles al público y de los prestadores de servicios de la sociedad de la información, cuando ello sea necesario de acuerdo con la legislación específica.
-Se modifica por el art. 1.35 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_037` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:65036362da69 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:58ebec01fc3a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 96.
 1. El Consejo General del Poder Judicial podrá acordar, previo informe de las Salas de Gobierno y de las Administraciones con competencias en materia de Justicia, que en aquellas circunscripciones donde exista más de una plaza judicial de la misma Sección, una o varias de las personas destinadas en ellas asuman con carácter exclusivo el conocimiento de determinadas clases de asuntos o de las ejecuciones propias del orden jurisdiccional de que se trate, sin perjuicio de las labores de apoyo que puedan prestar los servicios comunes que al efecto se constituyan.
@@ -1190,7 +1132,6 @@ Artículo 96.
 En estos casos, los jueces, las juezas, los magistrados y las magistradas que ocupen la plaza o plazas objeto del acuerdo de especialización asumirán la competencia para conocer de todos aquellos asuntos asignados, aun cuando su conocimiento inicial estuviese atribuido a Secciones radicadas en distinto partido judicial. No podrá adoptarse este acuerdo para atribuir a los jueces, las juezas, los magistrados y las magistradas así especializados asuntos que por disposición legal estuviesen atribuidos a otros u otras de diferente clase. Tampoco podrán ser objeto de especialización por esta vía las plazas judiciales de las Secciones de Instrucción, sin perjuicio de cualesquiera otras medidas de exención de reparto o de refuerzo que fuese necesario adoptar por necesidades del servicio.
 4. Los acuerdos del Consejo General del Poder Judicial a que se refieren los apartados anteriores se publicarán en el "Boletín Oficial del Estado" y producirán efectos desde el inicio del año siguiente a aquel en que se adopte, salvo que, por razones de urgencia, razonadamente se establezca otro momento anterior.
 5. Los jueces, las juezas, los magistrados y las magistradas afectados continuarán conociendo hasta su conclusión de todos los procesos que estuvieran pendientes ante los mismos.
-Se modifica por el art. 1.36 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 por el art. único.7 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 3.2 de la Ley Orgánica 7/2000, de 22 de diciembre. Ref. BOE-A-2000-23659
 
 Artículo 98.
 (Sin contenido)
@@ -1198,15 +1139,13 @@ Se deja sin contenido por el art. 1.37 de la Ley Orgánica 1/2025, de 2 de enero
 
 Artículo 99.
 En cada municipio donde no exista Tribunal de Instancia, y con jurisdicción en el término correspondiente, habrá un juez o una jueza de paz.
-Se modifica por el art. 1.39 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.13 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 100.
 1. Los Juzgados de Paz conocerán, en el orden civil, de la sustanciación en primera instancia, fallo y ejecución de los procesos que la ley determine y cumplirán también las demás funciones que la ley les atribuya.
 2. En el orden penal, conocerán en primera instancia de los procesos por delito leve que les atribuya la ley. Podrán intervenir, igualmente, en actuaciones penales de prevención, o por delegación, y en aquellas otras que señalen las leyes.
-Se modifica el apartado 2 por el art. 1.40 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.3 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627. Se modifica el apartado 2 por el art. 2.5 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_038` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:cc10d1fd8ebe · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:4eb5a19ea7d2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 101.
 1. Los Jueces de Paz y sus sustitutos serán nombrados para un periodo de cuatro años por la Sala de Gobierno del Tribunal Superior de Justicia correspondiente. El nombramiento recaerá en las personas elegidas por el respectivo Ayuntamiento.
@@ -1225,11 +1164,9 @@ Artículo 103.
 Artículo 558.
 1. El gobierno del Poder Judicial corresponde al Consejo General del Poder Judicial, que ejerce sus competencias en todo el territorio nacional de acuerdo con la Constitución y la presente Ley Orgánica.
 2. El Consejo General del Poder Judicial tiene su sede en la villa de Madrid.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 559.
 Los Presidentes y demás órganos de gobierno de Juzgados y Tribunales, en el ejercicio de sus funciones gubernativas, están subordinados al Consejo General del Poder Judicial.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_039` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:feb0e603e9f6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -1340,7 +1277,7 @@ El Ministerio Fiscal será oído cuando le afecte la materia sobre la que verse 
 Se modifica el apartado 1.19ª por la disposición final 3.14 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-3 Se modifica el apartado 1 y se suprime el 3 por el art. único.44 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_041` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:cd3846ce61ea · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:52dee241bd73 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 561.
 1. Se someterán a informe del Consejo General del Poder Judicial los anteproyectos de ley y disposiciones generales que versen sobre las siguientes materias:
@@ -1356,11 +1293,9 @@ Artículo 561.
 2. El Consejo General del Poder Judicial emitirá su informe en el plazo improrrogable de treinta días. Si en la orden de remisión se hiciere constar la urgencia del informe, el plazo será de quince días. Excepcionalmente el órgano remitente podrá conceder la prórroga del plazo atendiendo a las circunstancias del caso. La duración de la prórroga será de quince días, salvo en los casos en los que en la orden de remisión se hubiere hecho constar la urgencia del informe, en cuyo caso será de diez días.
 3. Cuando no hubiera sido emitido informe en los plazos previstos en el apartado anterior, se tendrá por cumplido dicho trámite.
 4. El Gobierno remitirá dicho informe a las Cortes Generales en el caso de tratarse de anteproyectos de ley.
-Se modifica el apartado 1.3ª por el art. único.45 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifican los apartados 2 y 3 y la referencia a los "Secretarios judiciales" y se añade el 4 por el art. único.109 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 562.
 Todas las actividades internacionales del Consejo General del Poder Judicial se llevarán a cabo en coordinación con el Ministerio de Asuntos Exteriores y de acuerdo con las directrices en materia de política exterior que, en el ejercicio de sus competencias, sean fijadas por éste, sin perjuicio de las competencias que en materia de cooperación jurisdiccional internacional ostenta el Consejo General del Poder Judicial de acuerdo con lo dispuesto en la presente Ley Orgánica.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 563.
 1. El Consejo General del Poder Judicial remitirá a las Cortes Generales anualmente una Memoria sobre el estado, funcionamiento y actividades del propio Consejo General del Poder Judicial y de los Juzgados y Tribunales, donde se incluirán las necesidades que, a su juicio, existan en materia de personal, instalaciones y recursos para el correcto desempeño de las funciones que la Constitución y las leyes asignan al poder judicial.
@@ -1375,21 +1310,18 @@ Se modifica el apartado 2 y se añaden los apartados 4 y 5 por el art. único.46
 
 Artículo 564.
 Fuera de los supuestos previstos en el artículo anterior, sobre el Presidente del Tribunal Supremo y los Vocales del Consejo General del Poder Judicial no recaerá deber alguno de comparecer ante las Cámaras por razón de sus funciones.
-Se modifica por el art. único.47 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Véase la Sentencia del TC 191/2016, de 15 de noviembre, según la cual hay que entender que el artículo 564 es constitucional interpretado de conformidad con lo razonado en su fundamento jurídico 6. Ref. BOE-A-2016-12361. Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_042` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3eebb6eebefd · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:cfa76b4b323f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 565.
 1. Para el ejercicio de las atribuciones que tiene encomendadas, el Consejo General del Poder Judicial, en ejercicio de su autonomía como órgano constitucional, elaborará su presupuesto.
 2. La elaboración y ejecución del presupuesto del Consejo General del Poder Judicial se sujetará, en todo caso, a la legislación presupuestaria general.
 3. El control interno del gasto del Consejo General del Poder Judicial se llevará a cabo por un funcionario perteneciente al Cuerpo Superior de Interventores y Auditores del Estado, que dependerá funcionalmente del Consejo General del Poder Judicial, y el control externo por el Tribunal de Cuentas.
 4. El Consejo General del Poder Judicial, máximo órgano de gobierno del Poder Judicial, está vinculado por los principios de estabilidad y sostenibilidad presupuestaria.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 566.
 El Consejo General del Poder Judicial estará integrado por el Presidente del Tribunal Supremo, que lo presidirá, y por veinte Vocales, de los cuales doce serán Jueces o Magistrados en servicio activo en la carrera judicial y ocho juristas de reconocida competencia.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 567.
 1. Las veinte personas Vocales del Consejo General del Poder Judicial serán designadas por las Cortes Generales del modo establecido en la Constitución y en la presente Ley Orgánica, atendiendo al principio de presencia equilibrada de mujeres y hombres.
@@ -1401,7 +1333,6 @@ b) hayan tenido la condición de diputado, senador, o miembro del Parlamento Eur
 4. Las Cámaras designarán un suplente por cada uno de los vocales titulares.
 5. En ningún caso podrá recaer la designación de Vocales del Consejo General del Poder Judicial en Vocales del Consejo saliente.
 6. El cómputo de los plazos en los procedimientos de designación de Vocales del Consejo General del Poder Judicial y de elección del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, así como del Vicepresidente del Tribunal Supremo, se realizará por días hábiles cuando el plazo se señale por días, empezando a computarse desde el día siguiente, y de fecha a fecha cuando se fije en meses o años. Cuando en el mes del vencimiento no hubiera día equivalente al inicial del cómputo se entenderá que el plazo expira el último del mes.
-Se añade el segundo párrafo al apartado 2 y se modifican los apartados 3 y 4 por el art. 1.7 a 9 de la Ley Orgánica 3/2024, de 2 de agosto. Ref. BOE-A-2024-16127 Se modifican los apartados 1 y 2 por el art. 6.1 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#as-2 Esta modificación será de aplicación a la designación de vocales del Consejo General del Poder Judicial que tenga lugar tras la entrada en vigor de la citada Ley Orgánica, según establece su disposición transitoria 2.5. Se modifica el apartado 1 por el art. único.48 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Esta modificación no será de aplicación hasta la constitución del primer Consejo General del Poder Judicial que lo haga tras la entrada en vigor de la citada Ley Orgánica, según establece su disposición transitoria tercera. Se añade el apartado 6 por el art. único.110 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 568.
 1. El Consejo General del Poder Judicial se renovará en su totalidad cada cinco años, contados desde la fecha de su constitución. Los Presidentes del Congreso de los Diputados y del Senado deberán adoptar las medidas necesarias para que la renovación del Consejo se produzca en plazo.
@@ -1409,15 +1340,13 @@ Artículo 568.
 a) la remisión a los Presidentes del Congreso de los Diputados y del Senado de los datos del escalafón y del Registro de Asociaciones judiciales obrantes en dicha fecha en el Consejo.
 b) la apertura del plazo de presentación de candidaturas para la designación de los Vocales correspondientes al turno judicial.
 El Presidente del Tribunal Supremo dará cuenta al Pleno del Consejo General del Poder Judicial de los referidos actos en la primera sesión ordinaria que se celebre tras su realización.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_043` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:6a8bb3d2986f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:58fccb1a82e1 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 569.
 1. Los Vocales del Consejo General del Poder Judicial serán nombrados por el Rey mediante Real Decreto, tomarán posesión de su cargo prestando juramento o promesa ante el Rey y celebrarán a continuación su sesión constitutiva.
 2. La toma de posesión y la sesión constitutiva tendrán lugar dentro de los cinco días posteriores a la expiración del anterior Consejo, salvo en el supuesto previsto en el artículo 570.2 de esta Ley Orgánica.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 570.
 1. Si el día de la sesión constitutiva del nuevo Consejo General del Poder Judicial no hubiere alguna de las Cámaras procedido aún a la elección de los Vocales cuya designación le corresponda, se constituirá el Consejo General del Poder Judicial con los diez Vocales designados por la otra Cámara y con los Vocales del Consejo saliente que hubieren sido designados en su momento por la Cámara que haya incumplido el plazo de designación, pudiendo desde entonces ejercer todas sus atribuciones.
@@ -1425,7 +1354,6 @@ Artículo 570.
 3. El nombramiento de Vocales con posterioridad a la expiración del plazo concedido legalmente para su designación no supondrá, en ningún caso, la ampliación de la duración de su cargo más allá de los cinco años de mandato del Consejo General del Poder Judicial para el que hubieren sido designados, salvo lo previsto en el apartado anterior.
 4. Una vez que se produzca la designación de los Vocales por la Cámara que haya incumplido el plazo de designación, deberá procederse a la sustitución de los Vocales salientes que formasen parte de alguna de las Comisiones legalmente previstas. Los nuevos Vocales deberán ser elegidos por el Pleno teniendo en cuenta el turno por el que hayan sido designados los Vocales salientes, y formarán parte de la Comisión respectiva por el tiempo que resta hasta la renovación de la misma.
 5. La mera circunstancia de que la designación de Vocales se produzca una vez constituido el nuevo Consejo no servirá de justificación para revisar los acuerdos que se hubieren adoptado hasta ese momento.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 570 bis.
 1. Cuando, por no haberse producido su renovación en el plazo legalmente previsto, el Consejo General del Poder Judicial entre en funciones según lo previsto en el apartado 2 del artículo 570, la actividad del mismo se limitará a la realización de las siguientes atribuciones:
@@ -1453,34 +1381,28 @@ g) Condiciones accesorias para el ejercicio de los derechos y deberes que confor
 15.ª Recopilar y actualizar los Principios de Ética Judicial y proceder a su divulgación, así como a su promoción con otras entidades y organizaciones judiciales, nacionales o internacionales.
 16.ª Elaborar los informes sobre los anteproyectos de ley y disposiciones generales que en virtud de lo dispuesto en el artículo 561 le correspondan.
 2. Sin perjuicio de lo dispuesto en el apartado anterior, el Consejo en funciones podrá realizar aquellas otras actuaciones que sean indispensables para garantizar el funcionamiento ordinario del órgano.
-Se modifica el apartado 1 por el art. único.1 de la Ley Orgánica 8/2022, de 27 de julio. Ref. BOE-A-2022-12579#au Se añade por el art. único.1 de la Ley Orgánica 4/2021, de 29 de marzo. Ref. BOE-A-2021-4907#au
 
 ## Ficha `sub_div_044` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0b5c1ac7aa4a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:07738f1d03e7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 571.
 1. El cese anticipado de los Vocales del Consejo General del Poder Judicial dará lugar a su sustitución, procediendo el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial a ponerlo en conocimiento de la Cámara competente para que proceda a la propuesta de nombramiento de un nuevo Vocal conforme a lo establecido en el artículo 567.4 de la presente Ley Orgánica.
 2. El nuevo Vocal ejercerá su cargo por el tiempo que reste hasta la finalización del mandato del Consejo General del Poder Judicial.
-Se modifica el apartado 1 por el art. 1.10 de la Ley Orgánica 3/2024, de 2 de agosto. Ref. BOE-A-2024-16127 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 572.
 La designación de los Vocales del Consejo General del Poder Judicial correspondientes al turno judicial se regirá por lo dispuesto en la presente Ley Orgánica.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 573.
 1. Cualquier Juez o Magistrado en servicio activo en la carrera judicial podrá presentar su candidatura para ser elegido Vocal por el turno judicial, salvo que se halle en alguna de las situaciones que, conforme a lo establecido en esta Ley, se lo impidan.
 2. El Juez o Magistrado que, deseando presentar su candidatura para ser designado Vocal, ocupare cargo incompatible se comprometerá a formalizar su renuncia al mencionado cargo si resultare elegido.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 574.
 1. El Juez o Magistrado que desee presentar su candidatura podrá elegir entre aportar el aval de veinticinco miembros de la carrera judicial en servicio activo o el aval de una Asociación judicial legalmente constituida en el momento en que se decrete la apertura del plazo de presentación de candidaturas.
 2. Cada uno de los Jueces o Magistrados o Asociaciones judiciales a los que se refiere el apartado anterior podrá avalar hasta un máximo de doce candidatos.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 575.
 1. El plazo de presentación de candidaturas será de un mes a contar desde el día siguiente a la fecha en que el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial ordene la apertura de dicho plazo.
 2. El Juez o Magistrado que desee presentar su candidatura para ser designado Vocal por el turno de origen judicial, dirigirá escrito al Presidente del Tribunal Supremo y del Consejo General del Poder Judicial en el que ponga de manifiesto su intención de ser designado Vocal. El mencionado escrito deberá ir acompañado de una memoria justificativa de las líneas de actuación que, a su juicio, debería desarrollar el Consejo General del Poder Judicial, así como de los veinticinco avales o el aval de la Asociación judicial exigidos legalmente para su presentación como candidato.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 576.
 1. Corresponde a la Junta Electoral resolver cuantas cuestiones se planteen en el proceso de presentación de candidaturas a Vocales del Consejo General del Poder Judicial por el turno judicial y proceder a la proclamación de candidaturas.
@@ -1492,21 +1414,18 @@ Artículo 576.
 7. Finalizado el plazo de presentación de candidaturas, la Junta Electoral procederá a publicar, dentro de los dos días siguientes, la lista de candidatos que reúnan los requisitos legalmente exigidos.
 8. La lista será expuesta públicamente en la intranet del Consejo General del Poder Judicial, pudiendo ser impugnadas las candidaturas presentadas dentro de los tres días siguientes a su publicación.
 9. Transcurrido dicho plazo, la Junta Electoral resolverá dentro de los tres días siguientes las impugnaciones que se hubieren formulado, procediendo de inmediato a la publicación del acuerdo de proclamación de candidaturas.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 577.
 1. Contra la proclamación definitiva de candidaturas cabrá interponer recurso contencioso-administrativo en el plazo de dos días desde la publicación del acuerdo. En el mismo acto de interposición se deberán presentar las alegaciones que se estimen pertinentes, acompañadas de los elementos de prueba oportunos.
 2. El conocimiento del recurso contencioso-administrativo corresponderá a la Sala de lo Contencioso-Administrativo del Tribunal Supremo, que deberá resolver en el plazo de tres días desde su interposición.
-Se modifica el apartado 1 por el art. único.111 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_045` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e95dabbbfd17 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:93506e6990e2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 578.
 1. Transcurridos, en su caso, los plazos señalados en el artículo anterior, el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial remitirá las candidaturas definitivamente admitidas a los Presidentes del Congreso y del Senado, a fin de que ambas Cámaras procedan a la designación de los Vocales del turno judicial conforme a lo previsto en el artículo 567 de la presente Ley Orgánica.
 2. En la designación de los Vocales del turno judicial, las Cámaras tomarán en consideración el número existente en la carrera judicial, en el momento de proceder a la renovación del Consejo General del Poder Judicial, de Jueces y Magistrados no afiliados y de afiliados a cada una de las distintas Asociaciones judiciales.
 3. La designación de los doce Vocales del Consejo General del Poder Judicial del turno judicial deberá respetar, como mínimo, la siguiente proporción: tres Magistrados del Tribunal Supremo; tres Magistrados con más de veinticinco años de antigüedad en la carrera judicial y seis Jueces o Magistrados sin sujeción a antigüedad. Si no existieren candidatos a Vocales dentro de alguna de las mencionadas categorías, la vacante acrecerá el cupo de la siguiente por el orden establecido en este precepto.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 579.
 1. Los Vocales del Consejo General del Poder Judicial desarrollarán su actividad con dedicación exclusiva, siendo su cargo incompatible con cualquier otro puesto, profesión o actividad, públicos o privados, por cuenta propia o ajena, retribuidos o no, a excepción de la mera administración del patrimonio personal o familiar. Les serán de aplicación, además, las incompatibilidades específicas de los jueces y magistrados enunciadas expresamente en el artículo 389.
@@ -1525,24 +1444,19 @@ Se suprime el apartado 1 por el art. único.50 de la Ley Orgánica 4/2018, de 28
 
 Artículo 581.
 Los Vocales del Consejo General del Poder Judicial no estarán ligados por mandato imperativo.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 582.
 1. Los Vocales sólo cesarán en sus cargos por el transcurso de los cinco años para los que fueron nombrados, así como por renuncia aceptada por el Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, o por incapacidad, incompatibilidad o incumplimiento grave de los deberes del cargo, apreciadas por el Pleno del Consejo General del Poder Judicial mediante mayoría de tres quintos.
 2. Los Vocales de origen judicial también cesarán cuando dejen de estar en servicio activo en la carrera judicial, salvo en el supuesto previsto en el artículo 579.2 de esta Ley Orgánica, así como cuando por jubilación u otra causa prevista en esta Ley Orgánica dejen de pertenecer a la carrera judicial.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 583.
 La responsabilidad civil y penal de los miembros del Consejo General del Poder Judicial se exigirá por los trámites establecidos para los Magistrados del Tribunal Supremo.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_046` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e1688a1781b1 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:4fe02bcefd16 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 584.
 Los Vocales del Consejo General del Poder Judicial no podrán ser promovidos mientras dure su mandato a la categoría de Magistrado del Tribunal Supremo o a Magistrado del Tribunal Constitucional, ni nombrados para cualquier cargo de la carrera judicial de libre designación o en cuya provisión concurra apreciación de méritos.
-Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 Artículo 584 bis.
 Los miembros del Consejo General del Poder Judicial percibirán la retribución que se fije como única y exclusiva en atención a la importancia de su función en la Ley de Presupuestos Generales del Estado.
-Se modifica por el art. único.51 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se añade por el art. único.6 de la Ley Orgánica 4/2014, de 11 de julio. Ref. BOE-A-2014-7368.

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 6
 
 ## Ficha `sub_div_001` — Ley 20/2011, de 21 de julio, del Registro Civil.
-<!-- hash:71cc2532d1ad · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:41.715193 -->
+<!-- hash:26a172206d2b · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:41.715193 -->
 
 Artículo 80. Medios de publicidad del Registro Civil.
 1. La publicidad de los datos que constan en el Registro Civil se realizará de las siguientes formas:
@@ -34,20 +34,16 @@ c) Los cambios de apellido autorizados por ser víctima de violencia de género 
 d) La rectificación del sexo.
 e) Las causas de privación o suspensión de la patria potestad.
 f) El matrimonio secreto.
-Téngase en cuenta que esta última actualización del apartado 1 establecida por el art. 6.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. A los efectos de la presente Ley, se considerarán datos especialmente protegidos: a) La filiación adoptiva y la desconocida. b) Los cambios de apellido autorizados por ser víctima de violencia de género o su descendiente, así como otros cambios de identidad legalmente autorizados. c) La rectificación del sexo. d) Las causas de privación o suspensión de la patria potestad. e) El matrimonio secreto."
 2. Estarán sometidos al mismo régimen de protección los documentos archivados por contener los extremos citados en el apartado anterior o que estén incorporados a expedientes que tengan carácter reservado.
 3. Los asientos que contengan información relativa a los datos relacionados en el apartado anterior serán efectuados del modo que reglamentariamente se determine con el fin de que, salvo el propio inscrito, solo se pueda acceder a ellos con la autorización expresada en el artículo siguiente.
-Se modifica el apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 6.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2
 
 Artículo 84. Acceso a los asientos que contengan datos especialmente protegidos.
 Sólo el inscrito o sus representantes legales, quien ejerza el apoyo y que esté expresamente autorizado, el apoderado preventivo general o el curador en el caso de una persona con discapacidad podrán acceder o autorizar a terceras personas la publicidad de los asientos que contengan datos especialmente protegidos en los términos que reglamentariamente se establezcan. Las Administraciones Públicas y los funcionarios públicos podrán acceder a los datos especialmente protegidos del apartado 1.b) del artículo 83 cuando en el ejercicio de sus funciones deban verificar la existencia o el contenido de medidas de apoyo.
-Téngase en cuenta que esta última actualización del párrafo primero establecida por el art. 6.10 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "Sólo el inscrito o sus representantes legales podrán acceder o autorizar a terceras personas la publicidad de los asientos que contengan datos especialmente protegidos en los términos que reglamentariamente se establezcan."
 Si el inscrito ha fallecido, la autorización para acceder a los datos especialmente protegidos sólo podrá efectuarla el Juez de Primera Instancia del domicilio del solicitante, siempre que justifique interés legítimo y razón fundada para pedirlo.
 En el supuesto del párrafo anterior, se presume que ostenta interés legítimo el cónyuge del fallecido, pareja de hecho, ascendientes y descendientes hasta el segundo grado.
-Se modifica el primer párrafo, con efectos desde el 3 de septiembre de 2021, por el art. 6.10 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2
 
 ## Ficha `sub_div_002` — Ley 20/2011, de 21 de julio, del Registro Civil.
-<!-- hash:192dde663a52 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:41.715193 -->
+<!-- hash:da6235c1ad65 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:41.715193 -->
 
 Artículo 85. Recursos contra las decisiones adoptadas por los Encargados de las Oficinas del Registro Civil.
 1. Contra las decisiones adoptadas por los Encargados de las Oficinas Central, Generales y Consulares del Registro Civil en el ámbito de las competencias atribuidas por esta Ley, los interesados sólo podrán interponer recurso ante la Dirección General de los Registros y del Notariado, en el plazo de un mes.
@@ -58,7 +54,6 @@ Artículo 86. Presentación del recurso y plazo de resolución.
 El interesado podrá presentar el recurso en cualquiera de los lugares previstos para la presentación de escritos y solicitudes haciendo uso de los medios que prevé el ordenamiento jurídico.
 2. La Dirección General resolverá el recurso en el plazo de seis meses siguientes a la recepción del escrito de interposición.
 Transcurrido este plazo sin que la Dirección General de Seguridad Jurídica y Fe Pública haya dictado y notificado resolución expresa, se entenderá desestimada la pretensión, quedando expedita la vía jurisdiccional correspondiente.
-Se modifica por el art. único.15 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 87. Órgano jurisdiccional competente.
 1. Las resoluciones y actos de la Dirección General de los Registros y del Notariado podrán ser impugnados ante el Juzgado de Primera Instancia de la capital de provincia del domicilio del recurrente, de conformidad con lo previsto en el artículo 781 bis de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil. En estos procesos será emplazada la citada Dirección General a través de su representación procesal.
@@ -68,7 +63,6 @@ Artículo 87. Órgano jurisdiccional competente.
 Artículo 88. Tramitación de los procedimientos registrales.
 1. Los procedimientos registrales serán tramitados y resueltos por el Encargado del Registro Civil de la Oficina donde se pretendiera efectuar el asiento. Los procedimientos de rectificación de asientos se tramitarán por el Encargado de la Oficina que los hubiese practicado.
 2. La tramitación del procedimiento se ajustará a las reglas previstas en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los términos que reglamentariamente se dispongan. El silencio administrativo en los procedimientos registrales será negativo.
-Se modifica el apartado 2 por el art. único.16 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 89. Legitimación para promover los procedimientos registrales.
 Además del Ministerio Fiscal, pueden promover los procedimientos registrales quienes estuvieran obligados a promover la inscripción y cualquier persona que tenga interés en los asientos.
@@ -82,7 +76,6 @@ a) Las menciones erróneas de los datos que deban constar en la inscripción.
 b) Los errores que proceden de documento público o eclesiástico ulteriormente rectificado.
 c) Las divergencias que se aprecien entre la inscripción y los documentos en cuya virtud se haya practicado.
 2. Las menciones registrales relativas al nombre y sexo de las personas cuando se cumplan los requisitos de la Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, se rectificarán mediante el procedimiento registral previsto en dicha norma. En tales casos, la inscripción tendrá eficacia constitutiva.
-Se modifica el apartado 2 por la disposición final 11.6 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-11
 
 Artículo 92. Declaraciones con valor de simple presunción.
 1. Previo procedimiento registral, puede declararse con valor de simple presunción:
@@ -148,12 +141,11 @@ El Encargado del Registro podrá prescindir de dichos medios cuando conociere su
 2. La falta de acreditación del contenido y vigencia del ordenamiento extranjero supondrá la denegación de la inscripción.
 
 ## Ficha `sub_div_004` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:2b99ca449b6e · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
+<!-- hash:94a31084d192 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
 
 Art. 17.
 El Encargado y, por su delegación, el Secretario son los únicos funcionarios que pueden certificar de los asientos del Registro. Están, además, obligados a informar a los interesados para facilitarles la publicidad registral.
 El interés en conocer los asientos se presume en quien solicita la certificación.
-Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 18.
 La manifestación y examen de los libros tendrá lugar a la hora más conveniente para el servicio y bajo la vigilancia del Encargado.
@@ -167,7 +159,6 @@ Art. 20.
 Los Encargados comunicarán a los órganos oficiales, sin necesidad de petición especial, los datos exigidos por Ley, Real Decreto o por la Dirección General.
 Igualmente remitirán al Instituto Nacional de estadística, a través de sus Delegaciones, y a los servicios de Estadística Municipal los boletines sobre nacimientos, abortos, matrimonios, defunciones u otros hechos inscribibles.
 Los órganos competentes suministrarán, antes de que los hechos se hagan constar en el Registro, los impresos de boletines redactados de acuerdo con la Dirección General. Serán extendidas por el promotor o titular del asiento, Médico, Sanitario o Encargado, según prescriba el modelo y el Encargado consignará en ellos con el sello del Registro el tomo, página y fecha de la inscripción, y en los de abortos, los números del legajo correspondiente. No se consignarán en los boletines datos de identidad de los particulares afectados por los hechos, para cuya publicidad se requiere autorización especial.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto.Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm. 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429.
 
 Art. 21.
 No se dará publicidad sin autorización especial:
@@ -178,7 +169,6 @@ No se dará publicidad sin autorización especial:
 5.º Del legajo de abortos.
 6.º De los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artículo 208 de este Reglamento.
 La autorización se concederá por el Juez Encargado y sólo a quienes justifiquen interés legítimo y razón fundada para pedirla. La certificación expresará el nombre del solicitante, los solos efectos para que se libra y la autorización expresa del Encargado. Este, en el registro directamente a su cargo, expedirá por sí mismo la certificación.
-Se modifican los números 1º, 3º y se añade el 6º por el art. único.1 del Real Decreto 170/2007, de 9 de febrero. Ref. BOE-A-2007-4942. Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 22.
 No obstante, no requieren autorización especial para obtener certificación:
@@ -190,10 +180,9 @@ No obstante, no requieren autorización especial para obtener certificación:
 6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artícu­lo 208, únicamente la persona inscrita.
 Tampoco requieren autorización los que tienen bajo su guarda las personas antes referidas y los apoderados especialmente por aquéllos o estas. Aunque el apoderamientos escrito o la guarda no consten fehacientemente, el Encargado discrecionalmente podrá estimarlos acreditados.
 En la certificación se expresará, en todos los supuestos de este articulo, el nombre del solicitante.
-Se modifica el número 3º y se añade el 6º por el art. único.2 del Real Decreto 170/2007, de 9 de febrero. Ref. BOE-A-2007-4942. Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 ## Ficha `sub_div_005` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:95d9a117c927 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
+<!-- hash:972abeca8c77 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
 
 Art. 23.
 Para obtener certificaciones no es necesaria solicitud por escrito, excepto:
@@ -214,7 +203,6 @@ Denegada la certificación, se expedirá nota simple o, si se hubiere solicitado
 Art. 26.
 Las certificaciones se extenderán sin dejar espacio para transcripciones marginales. Los asientos marginales se transcribirán a continuación del texto, antes de la fecha y firma.
 Cabe certificar sobre copias de los asientos, obtenidas por fotografía o procedimientos análogos del modo que autorice la Dirección General.
-Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 27.
 En las certificaciones constarán:
@@ -224,7 +212,6 @@ En las certificaciones constarán:
 4.º Las demás circunstancias exigidas.
 5.º La fecha, el nombre y firma del Encargado o del Secretario que certifique, y sello de la oficina.
 Los defectos o lagunas del asiento se harán constar en caracteres destacados por el subrayado o diverso color o tipo de letra.
-Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 28.
 Las certificaciones pueden ser positivas o negativas, y de asientos o de documentos archivados.
@@ -238,11 +225,9 @@ Esta certificación declarará que sólo da fe del hecho, fecha y lugar del naci
 
 Art. 30.
 En la certificación literal de nacimiento se hará constar que se expide para los asuntos en los que sea necesario probar la filiación, sin que sea admisible a otros efectos.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 31.
 Las certificaciones no requieren legalización para surtir sus efectos ante cualquier órgano, sin perjuicio de las diligencias de comprobación que éste estime oportuno realizar en caso de duda fundada.
-Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 32.
 Las certificaciones referirán, literalmente o en extracto, según su clase, las anotaciones del mismo folio, en cuanto se relacionan con el hecho de que se certifica.
@@ -259,24 +244,21 @@ De lo mismo que puede certificarse se dará, sin garantía, nota simple informat
 Redactado conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 ## Ficha `sub_div_006` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:d46f0bd34493 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
+<!-- hash:abe1b79fcac8 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
 
 Art. 36.
 El Libro de Familia se abre con la certificación del matrimonio no secreto y contiene sucesivas hojas destinadas a certificar las indicaciones registrales sobre el régimen económico de la sociedad conyugal, el nacimiento de los hijos comunes y de los adoptados conjuntamente por ambos contrayentes, el fallecimiento de los cónyuges y la nulidad, divorcio o separación del matrimonio.
 También se entregará Libro de Familia al progenitor o progenitores de un hijo no matrimonial y a la persona o personas que adopten a un menor. Se hará constar, en su caso, el matrimonio que posteriormente contraigan entre sí los titulares del Libro.
 En el Libro se asentará con valor de certificaciones cualquier hecho que afecte a la patria potestad y la defunción de los hijos, si ocurre antes de la emancipación.
 Los asientos-certificaciones son en extracto, sin transcripción de notas y en los de nacimientos no se expresará la clase de filiación. Pueden rectificarse en virtud de ulterior asiento-certificación.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 37.
 El Libro de Familia se entregará a sus titulares, o a personas autorizadas por éstos, inmediatamente después de la inscripción del matrimonio en el Registro ordinario o, salvo que ya lo tuvieren, cuando se inscriba una filiación no matrimonial o una adopción.
 Cuando la entrega del Libro tenga lugar por consecuencia de la inscripción de una adopción, habrá de cancelarse el asiento de nacimiento que figure en el anterior Libro de Familia expedido, en su caso, al progenitor a progenitores por naturaleza. Si en este Libro anterior consta únicamente ese asiento de nacimiento, dicho Libro será anulado.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429.
 
 Art. 38.
 La entrega del Libro, cualquiera que sea el tiempo en que tenga lugar, se hará constar siempre al margen de la correspondiente inscripción de matrimonio o, en defecto de éste, en cada una de las inscripciones de nacimiento.
 Los cónyuges o el titular o titulares de la patria potestad tendrán siempre el Libro correspondiente. En caso de pérdida o deterioro, obtendrán del mismo Registro un duplicado, en el que se extenderán las certificaciones oportunas. En el duplicado se expresará que sustituye al primitivo y de su expedición se tomará nota en las inscripciones correspondientes del Registro.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 39.
 El titular del Libro exigirá que en él se extiendan todas las certificaciones pertinentes inmediatamente de la inscripción. El Encargado del Registro velará, especialmente por el cumplimiento de esta obligación.

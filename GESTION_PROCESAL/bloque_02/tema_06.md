@@ -369,7 +369,7 @@ El/la juez/a o magistrado/a dispondrá de los medios necesarios que le permitan 
 7. Se contemplará la situación específica de jueces/zas o magistrados/as que, por necesidades particulares apreciadas por el Consejo, precisen de una adaptación del puesto de trabajo en relación con los programas de gestión y herramientas informáticas. Madrid, 22 de noviembre de 2018.–El Presidente del Consejo General del Poder Judicial, Carlos Lesmes Serrano.
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:92f40e78ea97 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:84e5610cf451 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 435.
 1. La Oficina judicial es la organización de carácter instrumental que sirve de soporte y apoyo a la actividad jurisdiccional de jueces y tribunales.
@@ -378,7 +378,6 @@ Artículo 435.
 4. Los puestos de trabajo de la Oficina judicial solo podrán ser cubiertos por personal de los cuerpos de funcionarios al servicio de la Administración de Justicia, y se ordenarán de acuerdo con lo establecido en las relaciones de puestos de trabajo.
 Los funcionarios que prestan sus servicios en las oficinas judiciales, a excepción de los letrados de la Administración de Justicia, sin perjuicio de su dependencia funcional, dependen orgánicamente del Ministerio de Justicia o de las Comunidades Autónomas con competencias asumidas en sus respectivos ámbitos.
 5. En los municipios en que no proceda la constitución de una Oficina de Justicia en el municipio por ser sede de un Tribunal de Instancia, la Oficina judicial podrá prestar los servicios administrativos relacionados con la Administración de Justicia previstos en el artículo 439 quater.
-Se añade el apartado 5 por el art. 1.80 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 4 por el art. único.24 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 436.
 1. La actividad de la Oficina judicial, definida por la aplicación de las leyes procesales, se realizará a través de los servicios comunes, que comprenderán a los servicios comunes de tramitación y en su caso, aquellos otros servicios comunes que se determine, donde se integran los puestos de trabajo vinculados funcionalmente por razón de sus cometidos.
@@ -392,10 +391,9 @@ Cuando así venga previsto en la correspondiente relación de puestos de trabajo
 Quien dirija un servicio común coordinará a las letradas y a los letrados de la Administración de Justicia que lo integren en el ejercicio de las funciones de dirección técnico-procesal y demás previstas en la ley que éstos desempeñan en relación con el personal destinado en el servicio común. Asimismo, el director o la directora que dirija un servicio común deberá hacer cumplir, en el ámbito organizativo y funcional que le es propio, las órdenes y circulares que reciba de sus superiores jerárquicos. En el ámbito jurisdiccional, responderán del estricto cumplimiento de cuantas actuaciones o decisiones adopten jueces, juezas o tribunales en el ejercicio de sus competencias.
 7. Las jefaturas de áreas y equipos corresponderán a los funcionarios y funcionarias del Cuerpo de Letrados de la Administración de Justicia y de los Cuerpos Generales, conforme se establezca en las relaciones de puestos de trabajo.
 8. Los servicios comunes asistirán a jueces y juezas para el ejercicio de las funciones que les son propias, realizando las actuaciones necesarias para el exacto y eficaz cumplimiento de cuantas resoluciones se dicten. Los jueces y las juezas podrán requerir en todo momento a la Oficina judicial cuanta información consideren necesaria sobre los procedimientos cuyo conocimiento tengan atribuido.
-Se modifica por el art. 1.82 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:4ad732641e14 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:2aab0279d78b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 437.
 1. A los efectos de esta ley orgánica se entiende por servicio común de tramitación aquella unidad de la Oficina judicial que realiza todas las funciones requeridas para la ordenación del procedimiento.
@@ -404,12 +402,10 @@ Artículo 437.
 No obstante, cuando en un Tribunal de Instancia el número de plazas judiciales de una misma sección sea igual o superior a doce, deberá existir al menos un área para la ordenación de los procedimientos de que conozcan, que se podrá extender también a los que correspondan a otras secciones del mismo orden jurisdiccional.
 4. Cuando, de conformidad con el artículo 521.3 E), así se determine en las correspondientes relaciones de puestos de trabajo, se podrán compatibilizar la actividad los puestos de dirección del servicio común de tramitación de una Audiencia Provincial y de dirección del servicio común de tramitación del Tribunal de Instancia con sede en la misma localidad.
 5. Quien ocupe la dirección del servicio común de tramitación asumirá las facultades de coordinación con la Presidencia del Tribunal, así como con la dirección del resto de servicios comunes para el eficaz funcionamiento de la Oficina judicial.
-Se modifica por el art. 1.83 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 por el art. único.25 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica la referencia a los "Secretarios judiciales" en el apartado 3 por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 438.
 Sin perjuicio de lo previsto en el artículo anterior, el Ministerio de Justicia y las comunidades autónomas en sus respectivos territorios serán competentes para el diseño, creación y organización de otros servicios comunes que realicen las funciones de registro y reparto, de apoyo, actos de comunicación, auxilio judicial nacional e internacional, de ordenación de procesos de ejecución y jurisdicción voluntaria. Las Salas de Gobierno, las Juntas de Jueces y Juezas y los Secretarios de Gobierno de los Tribunales Superiores de Justicia podrán solicitar al Ministerio y a las comunidades autónomas la creación de servicios comunes, conforme a las específicas necesidades.
 Asimismo, podrán crear servicios comunes procesales que asuman otras funciones distintas a las relacionadas en este número, en cuyo caso será preciso el informe favorable del Consejo General del Poder Judicial.
-Se modifica por el art. 1.84 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 3 y la referencia a los "Secretarios judiciales" por el art. único.55 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se añade el párrafo segundo del apartado 5 por el art. 1.15 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 3 por el art. 19.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 Artículo 439.
 1. A los efectos de esta ley, se entiende por unidad administrativa aquélla que, sin estar integrada en la Oficina judicial, se constituye en el ámbito de la organización de la Administración de Justicia para la prestación de servicios que se consideren necesarios o convenientes para el funcionamiento del servicio público de Justicia. Estos servicios no comprenderán la realización de funciones de carácter procesal que correspondan al personal funcionario de los Cuerpos de la Administración de Justicia.
@@ -418,27 +414,24 @@ Artículo 439.
 4. Los puestos de trabajo de estas unidades administrativas, cuya determinación corresponderá al Ministerio de Justicia y a las comunidades autónomas con competencias asumidas, en sus respectivos ámbitos, podrán ser cubiertos con personal de los Cuerpos de funcionarios al servicio de la Administración de Justicia de la Administración del Estado y de las comunidades autónomas que reúnan los requisitos y condiciones establecidas en la respectiva relación de puestos de trabajo.
 5. Corresponde a cada Administración en su propio ámbito territorial, el diseño, la creación y organización de las unidades administrativas necesarias, la determinación de su forma de integración en la Administración pública de que se trate, su ámbito de actuación, dependencia jerárquica, establecimiento de los puestos de trabajo, así como la dotación de los créditos necesarios para su puesta en marcha y funcionamiento.
 6. Estas unidades administrativas tendrán la consideración de centro de destino cuando así se establezca en su norma de creación.
-Se modifica por el art. 1.86 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se suprime el apartado 4 por el art. único.26 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica la referencia a los "Secretarios judiciales" en el apartado 4 por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:28de0bc6c1e5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:553f48ac793f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 439 bis.
 1. A los efectos de esta Ley, se entiende por oficina del Registro Civil aquella unidad que, sin estar integrada en la Oficina judicial, se constituye en el ámbito de la organización de la Administración de Justicia para encargarse de la llevanza del referido servicio público según lo establecido por la Ley y el Reglamento del Registro Civil, vinculándose funcionalmente para el desarrollo de dicho cometido al Ministerio de Justicia a través de la Dirección General de Seguridad Jurídica y Fe Pública.
 Los puestos de trabajo de estas oficinas del Registro Civil, cuya determinación corresponderá al Ministerio de Justicia y a las comunidades autónomas con competencias asumidas, en sus respectivos ámbitos, serán cubiertos con personal de la Administración de Justicia, que reúna los requisitos y condiciones establecidas en la respectiva relación de puestos de trabajo.
 2. El personal funcionario al servicio de la Administración de Justicia destinado en puestos de trabajo cuya actividad sea declarada compatible de conformidad con el artículo 521.3 E) realizará las tareas propias de la Oficina del Registro Civil y de la Oficina judicial de conformidad con lo previsto en los protocolos de actuación.
 Las Oficinas de Justicia en los municipios prestarán la colaboración que, en materia de Registro Civil, se determine en la Ley del Registro Civil y su Reglamento de desarrollo.
-Se modifica por el art. 1.87 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade por el art. 1 de la Ley Orgánica 6/2021, de 28 de abril. Ref. BOE-A-2021-6944#ap
 
 ## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:ce2cb19a888a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:49e2a62b89a0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 439 ter.
 1. Las Oficinas de Justicia en los municipios son aquellas unidades que, sin estar integradas en la estructura de la Oficina judicial, se constituyen en el ámbito de la organización de la Administración de Justicia para la prestación de servicios a la ciudadanía de los respectivos municipios.
 2. En cada municipio donde no tenga su sede un Tribunal de Instancia existirá una Oficina de Justicia, que prestará servicios en la localidad donde se encuentre ubicada. En ella el juez o jueza de paz dispondrá de recursos y espacios suficientes y adecuadamente señalizados.
 3. Las instalaciones y medios instrumentales de estas Oficinas estarán a cargo del Ayuntamiento respectivo, salvo cuando fuere conveniente su gestión total o parcial por el Ministerio de Justicia o la comunidad autónoma con competencias asumidas en materia de Justicia. Los sistemas y equipos informáticos de las Oficinas serán facilitados por el Ministerio de Justicia o la comunidad autónoma respectiva en los casos que tengan asumidas las competencias en materia de Justicia.
 4. Los Presupuestos Generales del Estado establecerán un crédito para subvencionar a los ayuntamientos por la atención de los conceptos regulados en el apartado anterior y, en su caso, del personal dependiente de este que preste servicio en estas Oficinas de Justicia. La subvención se modulará en función del número de habitantes de derecho del municipio. En las comunidades autónomas en las que se haya efectuado el traspaso de funciones de la Administración del Estado en materia de provisión de medios materiales y económicos para el funcionamiento de la Administración de Justicia, dicha subvención se dotará y librará por la correspondiente comunidad autónoma a los ayuntamientos de su respectivo territorio.
-Se añade por el art. 1.88 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 439 quater.
 1. En las Oficinas de Justicia en los municipios se prestarán los siguientes servicios:
@@ -452,10 +445,9 @@ c) Las solicitudes o gestión de peticiones de la ciudadanía, dirigidas a las G
 d) La colaboración con las unidades de medios adecuados de solución de controversias existentes en su ámbito territorial, en coordinación con la Administración prestacional competente.
 e) La colaboración con las Administraciones públicas competentes para que, en cuanto el desarrollo de las herramientas informáticas lo permita, se facilite a jueces, juezas, magistrados y magistradas, fiscales, letrados y letradas de la Administración de Justicia y al personal al servicio de la Administración de Justicia que no esté integrado en las relaciones de puestos de trabajo de dichas Oficinas, el desempeño ocasional de su actividad laboral en estas instalaciones, comunicando telemáticamente con sus respectivos puestos.
 f) Aquellos otros servicios que figuren en convenios de colaboración entre diferentes Administraciones Públicas.
-Se añade por el art. 1.88 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:30251fd50706 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:d6c7512d41c9 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 439 quinquies.
 1. Las Oficinas de Justicia de municipios de más de 7.000 habitantes y aquellas otras en las que la carga de trabajo lo justifique estarán servidas por funcionarios de los Cuerpos al servicio de la Administración de Justicia, y su determinación corresponderá al Ministerio de Justicia y a las comunidades autónomas con competencias asumidas, en sus respectivos ámbitos. En las respectivas relaciones de puestos de trabajo se podrán incluir determinados puestos a cubrir con personal de otras Administraciones Públicas, siempre que reúnan los requisitos y condiciones establecidas en aquéllas.
@@ -464,7 +456,6 @@ En todo caso, la Secretaría de estas Oficinas de Justicia será desempeñada po
 3. El Ministerio de Justicia o las comunidades autónomas con competencias en materia de Justicia, en sus respectivos ámbitos, podrán establecer agrupaciones de Oficinas de Justicia de municipios limítrofes de un mismo partido judicial para la prestación a la ciudadanía de los servicios a que se refiere el artículo anterior. En tales casos se determinará el municipio cabecera de la agrupación.
 La Oficina de Justicia del municipio cabecera de agrupación deberá estar dotada con personal de la Administración de Justicia, quien prestará sus servicios en todas las Oficinas de Justicia de municipios integrados en la referida agrupación, conforme al régimen de atención que determinarán, en cada caso, el Ministerio de Justicia o las comunidades autónomas con competencias en materia de Justicia.
 Para la atención en las Oficinas de Justicia de los municipios integradas en las referidas agrupaciones que no estén dotadas con personal de la Administración de Justicia, los ayuntamientos nombrarán personal funcionario, laboral o, en defecto de ambos, persona idónea para auxiliar al personal de los Cuerpos al servicio de la Administración de Justicia en la prestación de los servicios en ese municipio. Los requisitos de idoneidad que deberá reunir la persona que no tenga la condición de funcionario público vendrán establecidos en la propia norma en que se constituyan las referidas agrupaciones. En todo caso, la designación deberá recaer en personas mayores de edad que no estén incursas en causas que impidan el ejercicio de un cargo público. El auxilio que preste este personal no comprenderá aquellas actuaciones cuya ejecución esté reservada al personal de la Administración de Justicia.
-Se añade por el art. 1.88 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 439 sexies.
 1. La Oficina fiscal es la organización de carácter instrumental que sirve de soporte y apoyo a la actividad del Ministerio Fiscal.
@@ -472,14 +463,12 @@ Artículo 439 sexies.
 3. La Oficina fiscal funcionará con criterios de agilidad, eficacia, eficiencia, racionalización del trabajo, responsabilidad por la gestión, coordinación y cooperación entre Administraciones, de manera que los ciudadanos obtengan un servicio próximo y de calidad, con respeto a los principios recogidos en la Carta de Derechos de los ciudadanos ante la Justicia.
 4. Los puestos de trabajo de la Oficina fiscal solo podrán ser cubiertos por personal de los cuerpos de funcionarios al servicio de la Administración de Justicia, y se ordenarán de acuerdo con lo establecido en las relaciones de puestos de trabajo.
 El personal que presta sus servicios en las oficinas fiscales, sin perjuicio de su dependencia funcional, depende orgánicamente del Ministerio de Justicia o de las Comunidades Autónomas con competencias asumidas en sus respectivos ámbitos.
-Se añade por el art. 1.89 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:a7c71725a30d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:ce6d3aaacbd5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 440.
 Los Letrados de la Administración de Justicia son funcionarios públicos que constituyen un Cuerpo Superior Jurídico, único, de carácter nacional, al servicio de la Administración de Justicia, dependiente del Ministerio de Justicia, y que ejercen sus funciones con el carácter de autoridad, ostentando la dirección de la Oficina judicial.
-Se modifica por el art. único.56 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 3 por el art. 19.2 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 Artículo 441.
 1. Los puestos de trabajo cuyo desempeño esté reservado al Cuerpo de Letrados de la Administración de Justicia, se clasifican en tres categorías, teniendo lugar el ingreso en el mismo por la tercera categoría.
@@ -490,7 +479,6 @@ La consolidación de la categoría personal exige el desempeño de puestos de tr
 5. En ningún caso un Letrado de la Administración de Justicia de la tercera categoría podrá optar a una plaza de la primera.
 6. La categoría consolidada solo opera como garantía de la percepción del sueldo correspondiente a la misma, cuando se ocupe un puesto de inferior categoría.
 7. El Ministerio de Justicia establecerá los tres grupos en los que se clasificarán los puestos de trabajo a desempeñar por los Letrados de la Administración de Justicia.
-Se modifica por el art. único.57 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 442.
 1. Los funcionarios del Cuerpo de Letrados de la Administración de Justicia serán seleccionados mediante convocatoria del Ministerio de Justicia, a través de los sistemas de oposición, que será el sistema ordinario de ingreso, o de concurso-oposición libre, que tendrá carácter excepcional y en el que las pruebas de conocimiento tendrán un contenido análogo a las de la oposición libre. Ambos procedimientos deberán garantizar, en todo caso, los principios de igualdad, mérito, capacidad y también de publicidad, en la forma en que dispone esta ley orgánica y las disposiciones reglamentarias que la desarrollen.
@@ -498,10 +486,9 @@ Artículo 442.
 Las restantes vacantes, acrecentadas por las que no se cubran por promoción interna, si las hubiere, se cubrirán en turno libre mediante oposición o, en su caso, concurso-oposición, siempre con sujeción a las previsiones presupuestarias vigentes en materia de oferta de empleo público.
 De no existir oferta de empleo público, el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, con carácter extraordinario y previa autorización del Ministerio para la Transformación Digital y de la Función Pública, podrá convocar un proceso de promoción interna específico cuando las circunstancias en la Administración de Justicia lo aconsejen. El número de plazas convocadas por este sistema no podrá ser superior al quince por ciento de las plazas vacantes. En este caso, las plazas que no se cubran no podrán ofertarse para que lo sean por turno libre.
 3. Para el ingreso en el Cuerpo de Letrados de la Administración de Justicia, cualquiera que sea su forma de acceso, se requiere ser español, licenciado en Derecho, no estar incurso en causa de incapacidad o incompatibilidad, así como superar las pruebas selectivas que se establezcan y el correspondiente curso teórico-práctico que podrá tener carácter selectivo.
-Se modifica el apartado 2 por el art. 1.90 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 y la referencia a los "Secretarios judiciales" en los apartados 1 y 3 por el art. único.58 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2c67ad2b03b8 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:bb945d9e1e7f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 443.
 1. El ingreso en el Cuerpo de Letrados de la Administración de Justicia se produce por el cumplimiento de las siguientes condiciones:
@@ -517,11 +504,9 @@ c) Por sanción disciplinaria de separación del servicio.
 d) Por inhabilitación absoluta o especial impuesta como pena principal o accesoria por los tribunales cuando la misma sea firme.
 e) Por jubilación, sea voluntaria o forzosa, o por incapacidad permanente para el servicio.
 f) Por condena a pena de privativa de libertad superior a tres años por razón de delito doloso.
-Se modifica el apartado 1 y la referencia a los "Secretarios judiciales" del apartado 2 por el art. único.59 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 443 bis.
 El Ministerio de Justicia aprobará cada año el escalafón del Cuerpo de Letrados de la Administración de Justicia, que se publicará en el “Boletín Oficial del Estado” y comprenderá los datos personales y profesionales que se establezcan reglamentariamente.
-Se añade por el art. único.60 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 444.
 1. Los funcionarios del Cuerpo de Letrados de la Administración de Justicia tendrán iguales derechos individuales, colectivos y deberes, que los establecidos en el Libro VI de esta Ley, rigiendo con carácter supletorio lo dispuesto en el Estatuto Básico del Empleado Público y el resto de la normativa estatal sobre función pública.
@@ -531,16 +516,14 @@ b) Especialización profesional en aquellos ámbitos, órdenes y materias que re
 c) Libre asociación profesional.
 d) A que sus asociaciones profesionales sean oídas en todas aquellas materias que afecten a su estatuto orgánico.
 3. El régimen establecido en los apartados anteriores será aplicable a los Letrados de la Administración de Justicia sustitutos, en la medida en que la naturaleza del derecho lo permita.
-Se modifica por el art. único.61 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 445.
 1. Las situaciones administrativas en que se puedan hallar los letrados de la Administración de Justicia, así como su jubilación, serán iguales y procederá su declaración en los supuestos y con los efectos establecidos en esta Ley Orgánica para Jueces y Magistrados.
 No obstante, los letrados de la Administración de Justicia que se presenten como candidatos para acceder a cargos públicos representativos en el Parlamento Europeo, Congreso de los Diputados, Senado, Asambleas Legislativas de las Comunidades Autónomas o Corporaciones locales, podrán ser dispensados, previa solicitud, de la prestación del servicio en sus respectivas oficinas judiciales, durante el tiempo de duración de la campaña electoral. Este permiso podrá ser concedido por el Secretario General de la Administración de Justicia.
 2. Estarán sujetos a las mismas incapacidades, incompatibilidades y prohibiciones con excepción de las previstas en el artículo 395.
-Se modifica por el art. 1 de la Ley Orgánica 6/2021, de 28 de abril. Ref. BOE-A-2021-6944#ap Se modifica el apartado 1 por el art. único.62 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade un párrafo al apartado 1 por el art. único.4 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactada la letra a) del apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:9f3cfcb632d6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:0f3fff0f613e · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 446.
 1. Los Letrados de la Administración de Justicia deberán abstenerse en los casos establecidos para los Jueces y Magistrados y, si no lo hicieran, podrán ser recusados.
@@ -553,7 +536,6 @@ c) Presentado el escrito de recusación, el Letrado de la Administración de Jus
 d) Cuando el recusado reconozca como cierta la causa de la recusación, el Secretario de Gobierno le tendrá por recusado mediante decreto, si estima que la causa es legal. Si estima que la causa no es de las tipificadas en la ley, declarará no haber lugar a la recusación. Contra el decreto sobre recusación no se dará recurso alguno.
 e) Cuando el recusado niegue la certeza de la causa alegada como fundamento de la recusación, el instructor, si admitiere a trámite la recusación propuesta, ordenará la práctica, en el plazo de diez días, de la prueba solicitada que sea pertinente y la que estime necesaria, dándose traslado de las mismas al Ministerio Fiscal para informe por plazo de tres días. Transcurrido ese plazo, con o sin informe del Ministerio Fiscal, se decidirá la recusación dentro de los cinco días siguientes. Contra dicha resolución no cabrá recurso alguno.
 f) El Letrado de la Administración de Justicia recusado, desde el momento en que sea presentado el escrito de recusación, será reemplazado por su sustituto legal.
-Se modifica por el art. único.63 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica el apartado 2 por el art. 1.16 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 447.
 1. Las retribuciones serán básicas y complementarias.
@@ -572,10 +554,9 @@ b) Las correspondientes a sustituciones que impliquen el desempeño conjunto de 
 Estas retribuciones serán compatibles con todos los conceptos retributivos previstos anteriormente.
 5. Los Letrados de la Administración de Justicia sustitutos percibirán las retribuciones correspondientes al puesto de trabajo desempeñado.
 Se reconocerán los trienios correspondientes a los servicios prestados que tendrán efectos retributivos conforme a lo establecido en la normativa vigente para los funcionarios de la Administración General del Estado. Este reconocimiento se efectuará previa solicitud del interesado.
-Se añade la letra e) al apartado 3 por el art. único.27 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se modifica el primer párrafo del apartado 5 y la referencia a los "Secretarios judiciales" de los apartados 3 y 4 por el art. único.64 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica el apartado 5 por la disposición final 1.3 de la Ley Orgánica 13/2007, de 19 de noviembre. Ref. BOE-A-2007-19879. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 17 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8af1fc2db8af · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:978409ea1625 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 448.
 1. La cuantía del sueldo se establecerá para cada una de las categorías en que se estructura el Cuerpo de Letrados de la Administración de Justicia y la antigüedad se remunerará mediante un incremento sucesivo del cinco por ciento del sueldo inicial correspondiente a la categoría de ingreso por cada tres años de servicio. En todo caso se respetará la cuantía de los trienios reconocida a los letrados de la Administración de Justicia pertenecientes al extinguido Cuerpo de los Secretarios de Magistratura de Trabajo. Los letrados de la Administración de Justicia tendrán derecho a percibir dos pagas extraordinarias al año por importe, cada una de ellas, de una mensualidad de sueldo y antigüedad y, en su caso, una cantidad proporcional del complemento general de puesto, en los términos que se fijen por ley para la Administración de Justicia, que se harán efectivas en los meses de junio y diciembre, siempre que los perceptores estuvieran en servicio activo o con derecho a devengo del sueldo el día primero de los meses indicados.
@@ -584,13 +565,11 @@ Artículo 448.
 4. La concreción de la cuantía individual del complemento de productividad y la determinación del número de funcionarios con derecho a su percepción, se llevarán a cabo mediante resolución del Ministerio de Justicia, previa negociación con las organizaciones sindicales más representativas.
 5. Mediante orden ministerial, a propuesta conjunta de los Ministros de Justicia y de Hacienda, previa negociación con las organizaciones sindicales, se procederá a la determinación de la remuneración por servicio de guardia.
 6. La asignación individual de la cuantía de las gratificaciones y la fijación de los criterios para su percepción se determinarán por resolución del Ministerio de Justicia.
-Se modifica la referencia a los "Secretarios judiciales" en los apartados 1 y 3 por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 449.
 1. Los funcionarios que se encuentren en periodo de prácticas o desarrollando cursos selectivos a los que se refiere el artículo 485 serán nombrados funcionarios en prácticas y percibirán una retribución equivalente al sueldo y las pagas extraordinarias correspondientes al Cuerpo de Letrados de la Administración de Justicia de la tercera categoría.
 2. Los funcionarios en prácticas que ya estuviesen prestando servicios remunerados en la Administración de Justicia, durante el periodo de prácticas no podrán percibir remuneración alguna por el puesto de trabajo de origen y podrán optar por una remuneración de igual importe a la que les correspondía en el puesto de trabajo de origen o por la que les corresponda como funcionario en prácticas, de acuerdo con lo dispuesto en el apartado anterior.
 3. Si las prácticas se realizasen desempeñando un puesto de trabajo, el importe señalado en el apartado primero se incrementará en las retribuciones complementarias de dicho puesto.
-Se modifica la referencia a los "Secretarios judiciales" en el apartado 1 por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 450.
 1. La provisión de puestos de trabajo se llevará a cabo por el procedimiento de concurso, que será el sistema ordinario de provisión.
@@ -601,10 +580,9 @@ El nombramiento de Letrados de la Administración de Justicia para puestos de tr
 3. Reglamentariamente se establecerán las normas y requisitos a los que habrán de ajustarse los procedimientos de provisión de puestos de trabajo.
 En todo caso, para poder concursar deberá haber transcurrido un período mínimo de dos años, a contar desde la fecha de la resolución por la que se convocó el concurso de traslados en el que el funcionario obtuvo su último destino definitivo, desde el que participa, o desde la fecha de la resolución en la que se le adjudicó destino definitivo, si se trata de funcionarios de nuevo ingreso. Los letrados de la Administración de Justicia que no tenga destino definitivo, obligados a participar en los concursos de acuerdo con la normativa vigente, están excluidos de esta limitación temporal.
 4. En aquellas comunidades autónomas que gocen de derecho civil, foral o especial, y de idioma oficial propios, el conocimiento de los mismos se valorará como mérito.
-Se modifica el apartado 1 y la referencia a los "Secretarios judiciales" del apartado 3 por el art. único.65 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0731ba19bae7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:e72a76d7f230 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 451.
 1. Las suplencias por ausencia, enfermedad, suspensión o vacante de Letrados de la Administración de Justicia serán cubiertas por quien designe su inmediato superior jerárquico.
@@ -613,13 +591,11 @@ Artículo 451.
 4. Cuando no fuera posible proceder a la suplencia conforme a lo previsto en los apartados 1 y 2, y exista disponibilidad presupuestaria, podrá procederse al nombramiento de un Letrado de la Administración de Justicia sustituto, siempre que cumpla los requisitos de titulación exigidos para el ingreso en el Cuerpo de Letrados de la Administración de Justicia.
 5. A los Letrados de la Administración de Justicia sustitutos se les aplicará el mismo régimen jurídico que a los titulares, en la medida en que su naturaleza lo permita, quedando integrados en el Régimen General de la Seguridad Social.
 6. De existir funcionarios pertenecientes al Cuerpo de Gestión Procesal y Administrativa incluidos en la correspondiente bolsa, serán llamados como Letrados de la Administración de Justicia sustitutos con preferencia sobre el resto de sustitutos, manteniendo su inclusión obligatoria tanto en el régimen de la Seguridad Social que resulte aplicable como en el Mutualismo Judicial.
-Se modifica por el art. único.66 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 452.
 1. Los letrados de la Administración de Justicia desempeñarán sus funciones con sujeción al principio de legalidad e imparcialidad en todo caso, al de autonomía e independencia en el ejercicio de la fe pública judicial, así como al de unidad de actuación y dependencia jerárquica en todas las demás que les encomienden esta ley y las normas de procedimiento respectivo, así como su reglamento orgánico. Las funciones de los letrados de la Administración de Justicia no serán objeto de delegación ni de habilitación, sin perjuicio de lo establecido en el artículo 451.3.
 2. En el ejercicio de sus funciones, los letrados de la Administración de Justicia cumplirán y velarán por el cumplimiento de todas las decisiones que adopten los jueces o tribunales en el ámbito de sus competencias.
 3. Los letrados de la Administración de Justicia colaborarán con las comunidades autónomas con competencias asumidas para la efectividad de las funciones que estas ostentan en materia de medios personales y materiales, dando cumplimiento a las instrucciones que a tal efecto reciban de sus superiores jerárquicos. Para una mejor coordinación podrán constituirse Comisiones Mixtas de Letrados de la Administración de Justicia y representantes de las comunidades autónomas con competencias asumidas, en sus respectivos ámbitos territoriales.
-Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 453.
 1. Corresponde a los Letrados de la Administración de Justicia, con exclusividad y plenitud, el ejercicio de la fe pública judicial. En el ejercicio de esta función, dejarán constancia fehaciente de la realización de actos procesales en el Tribunal o ante éste y de la producción de hechos con trascendencia procesal mediante las oportunas actas y diligencias.
@@ -627,7 +603,6 @@ Cuando se utilicen medios técnicos de grabación o reproducción, las vistas se
 2. Los letrados de la Administración de Justicia expedirán certificaciones o testimonios de las actuaciones judiciales no declaradas secretas ni reservadas a las partes, con expresión de su destinatario y el fin para el cual se solicitan.
 3. Autorizarán y documentarán el otorgamiento de poderes para pleitos, en los términos establecidos en las leyes procesales.
 4. En el ejercicio de esta función no precisarán de la intervención adicional de testigos.
-Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 1.17 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se modifica por el art. único.123 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_022` — Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.
 <!-- hash:e6ffe83878fd · fuente: BOE legislación consolidada BOE-A-2025-76 · ingesta: 2026-12-13T23:51:17.124505 -->
@@ -1341,7 +1316,7 @@ Diecinueve. Se modifica el artículo 264, que queda redactado como sigue:
 Artículo 264. Realización de los bienes. La realización de los bienes embargados se ajustará a lo dispuesto en la legislación procesal civil».
 
 ## Ficha `sub_div_077` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
-<!-- hash:3cb6cfaf7158 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:b133b0c5a7fe · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 1. Objeto.
 1. La presente Ley regula la utilización de las tecnologías de la información por parte de los ciudadanos y profesionales en sus relaciones con la Administración de Justicia y en las relaciones de la Administración de Justicia con el resto de Administraciones y organismos públicos, en los términos recogidos en la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
@@ -1365,7 +1340,6 @@ f) A utilizar los sistemas de identificación y firma establecidos en los artíc
 g) A la garantía de la seguridad y confidencialidad de los datos que figuren en los ficheros, sistemas y aplicaciones de la Administración de Justicia en los términos establecidos en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de carácter personal, en la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, y en las leyes procesales.
 h) A la calidad de los servicios públicos prestados por medios electrónicos.
 i) A elegir las aplicaciones o sistemas para relacionarse con la Administración de Justicia siempre y cuando utilicen estándares abiertos o, en su caso, aquellos otros que sean de uso generalizado por los ciudadanos y, en todo caso, siempre que sean compatibles con los que dispongan los juzgados y tribunales y se respeten las garantías y requisitos previstos en el procedimiento que se trate.
-Se modifica la letra f) del apartado 2 por la disposición final 4.1 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-4 Se modifica la letra f) del apartado 2 por la disposición final 1.1 del Real Decreto-ley 16/2020, de 28 de abril. Ref. BOE-A-2020-4705#df
 
 Artículo 5. Prestación de servicios y disposición de medios e instrumentos electrónicos.
 1. Las Administraciones con competencia en materia de justicia habilitarán diferentes canales o medios para la prestación de los servicios electrónicos, asegurando en todo caso el acceso a los mismos a todos los ciudadanos, con independencia de sus circunstancias personales, medios o conocimientos, en la forma que estimen adecuada.
@@ -1377,7 +1351,7 @@ d) Servicios de atención telefónica con los criterios de seguridad y las posib
 e) Puntos de información electrónicos, ubicados en los edificios judiciales.
 
 ## Ficha `sub_div_078` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
-<!-- hash:fb26a7323be1 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:f178383c145b · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 6. Derechos y deberes de los profesionales del ámbito de la justicia.
 1. Los profesionales de la justicia tienen el derecho a relacionarse con la misma a través de medios electrónicos.
@@ -1389,7 +1363,6 @@ d) A utilizar los sistemas de identificación y firma establecidos en los artíc
 A tal efecto, el Consejo General o el superior correspondiente deberá poner a disposición de las oficinas judiciales los protocolos y sistemas de interconexión que permitan el acceso necesario por medios electrónicos al registro de profesionales colegiados ejercientes previsto en el artículo 10 de la Ley 2/1974, de 13 de febrero, sobre Colegios Profesionales, garantizando que en él consten sus datos profesionales, tales como número de colegiado, domicilio profesional, número de teléfono y dirección de correo electrónico.
 e) A la garantía de la seguridad y confidencialidad de los datos que figuren en los ficheros, sistemas y aplicaciones de la Administración de Justicia en los términos establecidos en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de carácter personal, en la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, y en las leyes procesales.
 3. Los profesionales de la justicia, en los términos previstos en la presente Ley, tienen el deber de utilizar los medios electrónicos, las aplicaciones o los sistemas establecidos por las Administraciones competentes en materia de justicia, respetando en todo caso las garantías y requisitos previstos en el procedimiento que se trate.
-Se modifica la letra d) del apartado 2 por la disposición final 4.2 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-4 Se modifica la letra d) del apartado 2 por la disposición final 1.2 del Real Decreto-ley 16/2020, de 28 de abril. Ref. BOE-A-2020-4705#df
 
 Artículo 7. Prestación de servicios y disposición de medios e instrumentos electrónicos.
 Las Administraciones competentes en materia de justicia asegurarán el acceso de los profesionales a los servicios electrónicos proporcionados en su ámbito a través de puntos de acceso electrónico, consistentes en sedes judiciales electrónicas creadas y gestionadas por aquéllas y disponibles para los profesionales a través de redes de comunicación, para sus relaciones con la Administración de Justicia, en los términos previstos en la presente Ley.
@@ -1397,7 +1370,6 @@ Las Administraciones competentes en materia de justicia asegurarán el acceso de
 Artículo 8. Uso obligatorio de medios e instrumentos electrónicos.
 Los sistemas informáticos puestos al servicio de la Administración de Justicia serán de uso obligatorio en el desarrollo de la actividad de los órganos y oficinas judiciales y de las fiscalías por parte de todos los integrantes de las mismas, conforme a los criterios e instrucciones de uso que dicten, en el ámbito de sus competencias, el Consejo General del Poder Judicial, la Fiscalía General del Estado y las Administraciones competentes, así como a los protocolos de actuación aprobados por los Secretarios de Gobierno.
 Las Administraciones competentes proporcionarán los medios seguros para que estos sistemas sean plenamente accesibles y operativos sin necesidad de que los usuarios se encuentren físicamente en las sedes de sus respectivos órganos, oficinas o fiscalías.
-Se modifica el segundo párrafo por la disposición final 4.3 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-4 Se añade el segundo párrafo por la disposición final 1.3 del Real Decreto-ley 16/2020, de 28 de abril. Ref. BOE-A-2020-4705#df
 
 Artículo 9. Sede judicial electrónica.
 1. La sede judicial electrónica es aquella dirección electrónica disponible para los ciudadanos a través de redes de telecomunicaciones cuya titularidad, gestión y administración corresponde a cada una de las Administraciones competentes en materia de justicia.
@@ -1411,7 +1383,7 @@ d) Cauces disponibles para la formulación de sugerencias y quejas con respecto 
 5. La publicación en las sedes judiciales electrónicas de informaciones, servicios y transacciones respetará los estándares abiertos y, en su caso, aquellos otros que sean de uso generalizado por los ciudadanos.
 
 ## Ficha `sub_div_079` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
-<!-- hash:0b07bad369b4 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:c8ce8830d065 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 10. Características de las sedes judiciales electrónicas y sus clases.
 1. Se realizarán a través de sedes judiciales electrónicas todas las actuaciones, procedimientos y servicios que requieran la autenticación de la Administración de Justicia o de los ciudadanos y profesionales por medios electrónicos.
@@ -1442,7 +1414,6 @@ i) Servicios de asesoramiento electrónico al usuario para la correcta utilizaci
 j) La Carta de Derechos de los Ciudadanos ante la Justicia.
 3. No será necesario recoger en las subsedes la información y los servicios a que se refieren los apartados anteriores cuando ya figuren en la sede de la que aquéllas derivan.
 4. La sede judicial electrónica garantizará el régimen de cooficialidad lingüística vigente en su territorio.
-Se modifica la letra f) del apartado 2 por la disposición final 4.4 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-4
 
 Artículo 12. Reglas especiales de responsabilidad.
 1. El órgano que origine la información que se deba incluir en la sede judicial electrónica, será el responsable de la veracidad e integridad de su contenido.
@@ -1503,7 +1474,7 @@ c) Número de identificación judicial.
 3. El modo de emitir los certificados electrónicos de sello electrónico y sus contenidos se definirán en el Esquema judicial de interoperabilidad y seguridad.
 
 ## Ficha `sub_div_081` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
-<!-- hash:24673b67dd94 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:ab14d8e4cbc5 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 21. Firma electrónica de magistrados, jueces, secretarios judiciales, fiscales, abogados del estado y funcionarios al servicio de la Administración de Justicia y otros entes públicos.
 1. Sin perjuicio de lo previsto en los artículos 9 y 10 sobre la sede judicial electrónica, la identificación y autenticación del ejercicio de la competencia de la oficina judicial actuante, cuando utilice medios electrónicos, se realizará mediante firma electrónica del personal a su servicio, de acuerdo con lo dispuesto en los siguientes apartados.
@@ -1538,7 +1509,6 @@ Artículo 26. Expediente judicial electrónico.
 2. Se asignará un número de identificación general a aquellos documentos que puedan generar un nuevo procedimiento, que será único e inalterable a lo largo de todo el proceso, permitiendo su identificación unívoca por cualquier órgano del ámbito judicial en un entorno de intercambio de datos.
 3. El foliado de los expedientes judiciales electrónicos se llevará a cabo mediante un índice electrónico, firmado por la oficina judicial actuante, según proceda. Este índice garantizará la integridad del expediente judicial electrónico y permitirá su recuperación siempre que sea preciso, siendo admisible que un mismo documento forme parte de distintos expedientes judiciales electrónicos.
 4. La remisión de expedientes se sustituirá a todos los efectos legales por la puesta a disposición del expediente judicial electrónico, teniendo derecho a obtener copia electrónica del mismo todos aquellos que lo tengan conforme a lo dispuesto en las normas procesales.
-Se modifica el apartado 1 por la disposición final 7.1 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfseptima.
 
 ## Ficha `sub_div_082` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
 <!-- hash:d1f1ccb1bf49 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
@@ -1575,7 +1545,7 @@ Artículo 31. Funcionamiento.
 2. Los documentos que se acompañen al correspondiente escrito o comunicación, deberán cumplir los estándares de formato y requisitos de seguridad que se determinen en el marco institucional de cooperación en materia de administración electrónica. Los registros electrónicos generarán recibos acreditativos de la entrega de estos documentos que garanticen la integridad y el no repudio de los documentos aportados, así como la fecha y hora de presentación y el número de registro de entrada en la correspondiente sede judicial electrónica.
 
 ## Ficha `sub_div_083` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
-<!-- hash:c4debb67d52e · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:970776b2e018 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 32. Cómputo de plazos.
 1. Los registros electrónicos se regirán a efectos de cómputo de los plazos imputables tanto a los interesados como a las oficinas judiciales por la fecha y hora oficial de la sede judicial electrónica de acceso, que deberá contar con las medidas de seguridad necesarias para garantizar su integridad y figurar visible.
@@ -1602,8 +1572,6 @@ c) Un poder especial para que el apoderado pueda actuar en nombre del poderdante
 El apoderamiento apud acta se otorgará mediante comparecencia electrónica en la correspondiente sede electrónica judicial haciendo uso de los sistemas de firma electrónica previstos en esta Ley, o bien mediante comparecencia personal ante el secretario judicial de cualquier oficina judicial.
 6. Los apoderamientos inscritos en el archivo tendrán una validez determinada máxima de cinco años a contar desde la fecha de inscripción. En todo caso, en cualquier momento antes de la finalización de dicho plazo el poderdante podrá revocar o prorrogar el poder. Las prórrogas otorgadas por el poderdante al apoderamiento tendrán una validez determinada máxima de cinco años a contar desde la fecha de inscripción.
 7. Las solicitudes de revocación, de prórroga o de denuncia del mismo podrán dirigirse a cualquier archivo, debiendo quedar inscrita esta circunstancia en el archivo ante el que tenga efectos el poder y surtiendo efectos desde la fecha en la que se produzca dicha inscripción.
-Téngase en cuenta que este artículo, añadido por la disposición final 7.2 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfseptima., entra en vigor el 1 de enero de 2017, según establece la disposición final 12.2, segundo párrafo de la indicada norma.
-Se añade por la disposición final 7.2 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfseptima.
 
 Artículo 33. Comunicaciones electrónicas.
 1. Los ciudadanos podrán elegir en todo momento la manera de comunicarse con la Administración de Justicia, sea o no por medios electrónicos.
@@ -1613,10 +1581,9 @@ Asimismo, se podrá establecer legal o reglamentariamente la obligatoriedad de c
 4. Los requisitos de seguridad e integridad de las comunicaciones se establecerán en cada caso de forma apropiada al carácter de los datos objeto de aquellas, de acuerdo con criterios de proporcionalidad, conforme a lo dispuesto en la legislación vigente en materia de protección de datos de carácter personal y en las leyes procesales.
 5. Los profesionales de la justicia deberán realizar sus comunicaciones por medios electrónicos cuando técnicamente estén disponibles.
 6. Las oficinas judiciales utilizarán en todo caso medios electrónicos en sus comunicaciones con otras Administraciones y organismos públicos, salvo imposibilidad legal o material.
-Se modifica el apartado 1 por la disposición final 7.3 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfseptima.
 
 ## Ficha `sub_div_084` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
-<!-- hash:ad624134bb94 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:953121009630 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 34. Práctica de actos de comunicación por medios electrónicos.
 1. El sistema de notificación permitirá acreditar la fecha y hora en que se produzca la salida y las de la puesta a disposición del interesado del acto objeto de notificación, así como de acceso a su contenido.
@@ -1625,7 +1592,6 @@ Artículo 34. Práctica de actos de comunicación por medios electrónicos.
 Artículo 35. Comunicación edictal electrónica.
 La publicación de resoluciones y comunicaciones que por disposición legal deban fijarse en tablón de anuncios, así como la publicación de los actos de comunicación procesal que deban ser objeto de inserción en el «Boletín Oficial del Estado», en el de la Comunidad Autónoma o en el de la provincia respectiva, serán sustituidas en todos los órdenes jurisdiccionales por su publicación en el Tablón Edictal Judicial único previsto en el artículo 236 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 El Tablón Edictal Judicial Único será publicado electrónicamente por la Agencia Estatal Boletín Oficial del Estado, en la forma en que se disponga reglamentariamente. A tal efecto, la Agencia Estatal Boletín Oficial del Estado pondrá a disposición de los juzgados y tribunales un sistema automatizado de remisión y gestión telemática que garantizará la celeridad en la publicación de los edictos, su correcta y fiel inserción, así como la identificación del órgano remitente.
-Se modifica por la disposición final 4.5 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-4
 
 Artículo 36. Iniciación del procedimiento por medios electrónicos.
 1. La iniciación de un procedimiento judicial por medios electrónicos por los ciudadanos, en aquellos juicios en los que pueden comparecer de forma personal y directa por no ser preceptiva la asistencia letrada ni la representación por procurador conforme a lo establecido en las normas de procedimiento, requerirá la puesta a disposición de los interesados de los correspondientes modelos o impresos normalizados en la sede judicial electrónica, que deberán ser accesibles sin otras restricciones tecnológicas que las estrictamente derivadas de la utilización de estándares y criterios de comunicación y seguridad aplicables de acuerdo con las normas y protocolos nacionales e internacionales.
@@ -1640,7 +1606,7 @@ Artículo 37. Tramitación del procedimiento utilizando medios electrónicos.
 4. Los expedientes y demás actuaciones que deban ser remitidos por otras Administraciones y organismos públicos deberán realizarse en todo caso por vía telemática a través de la correspondiente sede judicial electrónica. El expediente administrativo electrónico habrá de cumplir los requisitos previstos en la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los servicios públicos, y deberá remitirse debidamente foliado mediante un índice electrónico que permita la debida localización y consulta de los documentos incorporados.
 
 ## Ficha `sub_div_085` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
-<!-- hash:ce50b7941606 · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:0d55a0679b9a · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 38. Presentación de escritos, documentos u otros medios o instrumentos.
 1. La presentación de toda clase de escritos, documentos, dictámenes, informes u otros medios o instrumentos se ajustará a lo dispuesto en las leyes procesales, debiendo ir acompañados en todo caso del formulario normalizado a que se refiere el apartado 4 del artículo 36, en el que además se consignará el tipo y número de expediente y año al que se refiera el escrito.
@@ -1659,8 +1625,6 @@ Artículo 40. Acreditación de la representación procesal.
 1. Se aportará copia electrónica del poder notarial de representación conferido al procurador. En caso de impugnación, el secretario judicial procederá a comprobar el apoderamiento a través de la Agencia Notarial de Certificación.
 2. La representación otorgada por comparecencia apud-acta ante secretario judicial se acreditará adjuntando copia electrónica de la misma o mediante indicación del número, fecha y secretario judicial ante quien se otorgó.
 3. El apoderamiento podrá igualmente acreditarse mediante la certificación de su inscripción en el archivo electrónico de apoderamientos apud acta de las oficinas judiciales.
-Téngase en cuenta que este último apartado 3, añadido por la disposición final 7.4 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfseptima. entra en vigor el 1 de enero de 2017, según establece la disposición final 12.2, segundo párrafo de la indicada norma.
-Se añade el apartado 3 por la disposición final 7.4 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfseptima.
 
 Artículo 41. Acceso de las partes a la información sobre el estado de tramitación.
 Se pondrá a disposición de las partes un servicio electrónico de acceso restringido donde éstas puedan consultar, previa identificación y autenticación, al menos la información sobre el estado de tramitación del procedimiento, salvo que la normativa aplicable establezca restricciones a dicha información y con pleno respeto a lo dispuesto en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de carácter personal, y legislación que la desarrolla. La información sobre el estado de tramitación del procedimiento comprenderá la relación de los actos de trámite realizados, con indicación sobre su contenido, así como la fecha en la que fueron dictados.
@@ -1673,7 +1637,6 @@ Artículo 43. Subsanación de actos procesales.
 1. El incumplimiento del deber de uso de las tecnologías, en los términos establecidos en esta Ley, por un profesional de la justicia en su primera comunicación con un órgano judicial podrá ser subsanado. A estos efectos, el órgano judicial concederá un plazo máximo de cinco días con apercibimiento de que todas sus actuaciones ante ese órgano, en ese o en cualquier otro proceso, así como ante cualquier otro órgano del mismo partido judicial, deberán realizarse empleando medios electrónicos y de conformidad con esta Ley.
 2. Si la subsanación no se efectuase en el plazo señalado en el anterior apartado, no se admitirá la actuación que se tratara de realizar.
 3. No será preciso practicar el requerimiento a que se refiere el apartado 1 del presente artículo cuando el profesional hubiera sido requerido en tal sentido por cualquier otro órgano judicial del mismo partido judicial, rechazándose de plano cualquier actuación que se tratara de efectuar por medios distintos a los previstos en la presente Ley.
-Se modifica el apartado 1 por la disposición final 7.5 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfseptima.
 
 ## Ficha `sub_div_086` — Ley 18/2011, de 5 de julio, reguladora del uso de las tecnologías de la información y la comunicación en la Administraci
 <!-- hash:e762c3c8e1cc · fuente: BOE legislación consolidada BOE-A-2011-11605 · ingesta: 2026-12-13T23:51:17.124505 -->
@@ -2112,20 +2075,18 @@ h) Las acciones realizadas por el prestador encaminadas a paliar los efectos o c
 3. Las resoluciones sancionadoras por la comisión de infracciones muy graves serán publicadas en el sitio de Internet del Ministerio de Asuntos Económicos y Transformación Digital, con indicación, en su caso, de los recursos interpuestos contra ellas.
 
 ## Ficha `sub_div_099` — Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza.
-<!-- hash:73232c2f8d7d · fuente: BOE legislación consolidada BOE-A-2020-14046 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:d7cbdeb5f74f · fuente: BOE legislación consolidada BOE-A-2020-14046 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 19 bis. Apercibimiento.
 1. Los órganos con competencia sancionadora, atendida la naturaleza de los hechos y la concurrencia significativa de los criterios establecidos en el artículo anterior, podrán acordar no iniciar la apertura del procedimiento sancionador y, en su lugar, apercibir al sujeto responsable, a fin de que en el plazo que el órgano sancionador determine, acredite la adopción de las medidas correctoras que, en cada caso, resulten pertinentes, siempre que los hechos fuesen constitutivos de infracción leve o grave conforme a lo dispuesto en esta ley.
 2. Si el apercibimiento no fuera atendido en el plazo que el órgano sancionador hubiera determinado, procederá la apertura del correspondiente procedimiento sancionador por dicho incumplimiento.
-Se añade por la disposición final 10.1 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-10
 
 Artículo 20. Potestad sancionadora.
 1. La imposición de sanciones por el incumplimiento de lo previsto en esta ley corresponderá, en el caso de infracciones muy graves, a la persona titular del Ministerio de Asuntos Económicos y Transformación Digital, y en el de infracciones graves y leves, a la persona titular de la Secretaría de Estado de Digitalización e Inteligencia Artificial.
 2. La potestad sancionadora regulada en esta ley se ejercerá de conformidad con lo establecido al respecto en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en sus normas de desarrollo. El procedimiento tendrá una duración máxima de nueve meses a contar desde la fecha del acuerdo de iniciación. El plazo máximo de duración del procedimiento simplificado será de tres meses.
-Se modifica por la disposición final 10.2 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-10
 
 ## Ficha `sub_div_100` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:b0a4c0aedbbd · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:8a8290ced909 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 1. Objeto de la ley.
 La presente ley orgánica tiene por objeto:
@@ -2142,7 +2103,6 @@ c) A los tratamientos sometidos a la normativa sobre protección de materias cla
 3. Los tratamientos a los que no sea directamente aplicable el Reglamento (UE) 2016/679 por afectar a actividades no comprendidas en el ámbito de aplicación del Derecho de la Unión Europea, se regirán por lo dispuesto en su legislación específica si la hubiere y supletoriamente por lo establecido en el citado reglamento y en la presente ley orgánica. Se encuentran en esta situación, entre otros, los tratamientos realizados al amparo de la legislación orgánica del régimen electoral general, los tratamientos realizados en el ámbito de instituciones penitenciarias y los tratamientos derivados del Registro Civil, los Registros de la Propiedad y Mercantiles.
 4. El tratamiento de datos llevado a cabo con ocasión de la tramitación por los órganos judiciales de los procesos de los que sean competentes, así como el realizado dentro de la gestión de la Oficina Judicial, se regirán por lo dispuesto en el Reglamento (UE) 2016/679 y la presente ley orgánica, sin perjuicio de las disposiciones de la Ley Orgánica 6/1985, de 1 julio, del Poder Judicial, que le sean aplicables.
 5. El tratamiento de datos llevado a cabo con ocasión de la tramitación por el Ministerio Fiscal de los procesos de los que sea competente, así como el realizado con esos fines dentro de la gestión de la Oficina Fiscal, se regirán por lo dispuesto en el Reglamento (UE) 2016/679 y la presente Ley Orgánica, sin perjuicio de las disposiciones de la Ley 50/1981, de 30 de diciembre, reguladora del Estatuto Orgánico del Ministerio Fiscal, la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial y de las normas procesales que le sean aplicables.
-Se añade el apartado 5 por la disposición final 4.1 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-4
 
 Artículo 3. Datos de las personas fallecidas.
 1. Las personas vinculadas al fallecido por razones familiares o de hecho así como sus herederos podrán dirigirse al responsable o encargado del tratamiento al objeto de solicitar el acceso a los datos personales de aquella y, en su caso, su rectificación o supresión.
@@ -2271,7 +2231,7 @@ Artículo 21. Tratamientos relacionados con la realización de determinadas oper
 2. En el caso de que la operación no llegara a concluirse, la entidad cesionaria deberá proceder con carácter inmediato a la supresión de los datos, sin que sea de aplicación la obligación de bloqueo prevista en esta ley orgánica.
 
 ## Ficha `sub_div_104` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:a93ddb1511b7 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-13T23:51:17.124505 -->
+<!-- hash:43e4701cb051 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-13T23:51:17.124505 -->
 
 Artículo 22. Tratamientos con fines de videovigilancia.
 1. Las personas físicas o jurídicas, públicas o privadas, podrán llevar a cabo el tratamiento de imágenes a través de sistemas de cámaras o videocámaras con la finalidad de preservar la seguridad de las personas y bienes, así como de sus instalaciones.
@@ -2295,12 +2255,10 @@ La autoridad de control competente hará pública en su sede electrónica una re
 3. Cuando un afectado manifieste a un responsable su deseo de que sus datos no sean tratados para la remisión de comunicaciones comerciales, este deberá informarle de los sistemas de exclusión publicitaria existentes, pudiendo remitirse a la información publicada por la autoridad de control competente.
 4. Quienes pretendan realizar comunicaciones de mercadotecnia directa, deberán previamente consultar los sistemas de exclusión publicitaria que pudieran afectar a su actuación, excluyendo del tratamiento los datos de los afectados que hubieran manifestado su oposición o negativa al mismo. A estos efectos, para considerar cumplida la obligación anterior será suficiente la consulta de los sistemas de exclusión incluidos en la relación publicada por la autoridad de control competente.
 No será necesario realizar la consulta a la que se refiere el párrafo anterior cuando el afectado hubiera prestado, conforme a lo dispuesto en esta ley orgánica, su consentimiento para recibir la comunicación a quien pretenda realizarla.
-Se modifica el apartado 1 por la disposición final 4 de la Ley 10/2025, de 26 de diciembre. Ref. BOE-A-2025-26698#df-4
 
 Artículo 24. Tratamiento de datos para la protección de las personas que informen sobre infracciones normativas.
 Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que informen sobre infracciones normativas.
 Dichos tratamientos se regirán por lo dispuesto en el Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016, en esta ley orgánica y en la Ley reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción.
-Se modifica por la disposición final 7 de la Ley 2/2023, de 20 de febrero. Ref. BOE-A-2023-4513#df-7
 
 ## Ficha `sub_div_105` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
 <!-- hash:adae08488458 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-13T23:51:17.124505 -->

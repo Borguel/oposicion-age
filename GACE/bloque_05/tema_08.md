@@ -4,9 +4,7 @@
 - Publicado: sí · fichas: 32
 
 ## Ficha `sub_div_012` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
-<!-- hash:10959d4e9b50 · fuente: - · ingesta: - -->
-
-§ 59
+<!-- hash:128b740b3ded · fuente: - · ingesta: - -->
 
 Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
 
@@ -87,8 +85,6 @@ En el aspecto sustantivo se resaltan como modificaciones más trascendentes:
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2603 –
 
 – El reconocimiento de la posibilidad de huelga de Empresas encargadas de servicios
 
@@ -193,7 +189,7 @@ La necesidad de llevar a efecto una acomodación conjunta y correlativa del cont
 las normas sobre relaciones colectivas de trabajo que establece el presente Real Decreto-
 
 ## Ficha `sub_div_013` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
-<!-- hash:b7e5bcf200e5 · fuente: - · ingesta: - -->
+<!-- hash:b233fb95f2ad · fuente: - · ingesta: - -->
 
 Seis. Los trabajadores en huelga podrán efectuar publicidad de la misma, en forma
 
@@ -279,11 +275,7 @@ circunstancias de especial gravedad, la Autoridad gubernativa podrá acordar las
 
 necesarias para asegurar el funcionamiento de los servicios. El Gobierno, asimismo, podrá
 
-adoptar a tales fines las medidas de intervención adecuadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 59  Real Decreto-ley sobre relaciones de trabajo
-
-– 2607 –
+adoptar a tales fines las medidas de intervención adecuadas. 
 
 El fallo de la Sentencia del TC 11/1981, de 8 de abril, Ref. BOE-T-1981-9433 . establece:
 
@@ -367,11 +359,7 @@ Dos. El cierre de los centros de trabajo se limitará al tiempo indispensable pa
 
 la reanudación de la actividad de la empresa, o para la remoción de las causas que lo
 
-motivaron.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 59  Real Decreto-ley sobre relaciones de trabajo
-
-– 2608 –
+motivaron. 
 
 Artículo catorce.
 
@@ -384,7 +372,7 @@ los trabajadores, deberá hacerlo, dando opción a su personal a reintegrarse a 
 laboral, cuando fuera requerido a tales fines por la Autoridad laboral, en el plazo que
 
 ## Ficha `sub_div_014` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
-<!-- hash:2bf7c0654ae1 · fuente: - · ingesta: - -->
+<!-- hash:aa1d2d1326b7 · fuente: - · ingesta: - -->
 
 establezca el propio requerimiento, incurriendo en caso contrario en las sanciones previstas
 
@@ -458,11 +446,7 @@ a) Los representantes de los trabajadores en el ámbito correspondiente al confl
 
 iniciativa propia o a instancia de sus representados.
 
-b) Los empresarios o sus representantes legales, según el ámbito del conflicto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 59  Real Decreto-ley sobre relaciones de trabajo
-
-– 2609 –
+b) Los empresarios o sus representantes legales, según el ámbito del conflicto. 
 
 Dos. Cuando el procedimiento de conflicto colectivo se inicie a instancia de los
 
@@ -552,11 +536,7 @@ laboral procederá del siguiente modo:
 
 a) Si el conflicto derivara de discrepancias relativas a la interpretación de una norma
 
-preexistente, estatal o convenida colectivamente, remitirá las actuaciones practicadas, con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 59  Real Decreto-ley sobre relaciones de trabajo
-
-– 2610 –
+preexistente, estatal o convenida colectivamente, remitirá las actuaciones practicadas, con 
 
 su informe, a la Magistratura de Trabajo, que procederá conforme a lo dispuesto en la Ley de
 
@@ -590,8 +570,6 @@ artículo ciento veintidós, de la Ley de Procedimiento Administrativo. Una vez 
 
 gubernativa podrán ser impugnados ante la jurisdicción competente.
 
-Se declara inconstitucional por Sentencia del TC 11/1981, de 8 de abril. Ref. BOE-
-
 T-1981-9433 .
 
 TÍTULO III
@@ -609,7 +587,7 @@ Limitación de la Regulación Estatal, por ramas de actividad, de las condicione
 mínimas de trabajo
 
 ## Ficha `sub_div_015` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
-<!-- hash:922a39919bb0 · fuente: - · ingesta: - -->
+<!-- hash:4a3d70b40dcc · fuente: - · ingesta: - -->
 
 Artículo veintiocho.
 
@@ -625,11 +603,7 @@ El despido
 
 Artículos treinta a cuarenta y cuatro.
 
-(Derogados)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 59  Real Decreto-ley sobre relaciones de trabajo
-
-– 2611 –
+(Derogados) 
 
 TÍTULO VI
 
@@ -679,14 +653,10 @@ dictadas en procesos por despido de trabajadores que ostenten cargos electivos d
 
 representación sindical.
 
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 59  Real Decreto-ley sobre relaciones de trabajo
-
-– 2612 –
+[ . . . ]
 
 ## Ficha `sub_div_016` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:608ffe3c582b · fuente: - · ingesta: - -->
+<!-- hash:7d888f2343e1 · fuente: - · ingesta: - -->
 
 Artículo 64.  Derechos de información y consulta y competencias.
 
@@ -702,11 +672,7 @@ Se entiende por información la transmisión de datos por el empresario al comit
 
 empresa, a fin de que este tenga conocimiento de una cuestión determinada y pueda
 
-proceder a su examen. Por consulta se entiende el intercambio de opiniones y la apertura de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2643 –
+proceder a su examen. Por consulta se entiende el intercambio de opiniones y la apertura de 
 
 un diálogo entre el empresario y el comité de empresa sobre una cuestión determinada,
 
@@ -814,11 +780,7 @@ Asimismo, tendrá derecho a ser informado y consultado sobre todas las decisione
 
 empresa que pudieran provocar cambios relevantes en cuanto a la organización del trabajo y
 
-a los contratos de trabajo en la empresa. Igualmente tendrá derecho a ser informado y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2644 –
+a los contratos de trabajo en la empresa. Igualmente tendrá derecho a ser informado y 
 
 consultado sobre la adopción de eventuales medidas preventivas, especialmente en caso de
 
@@ -929,7 +891,7 @@ Los comités deberán reunirse cada dos meses o siempre que lo solicite un terci
 miembros o un tercio de los trabajadores representados.
 
 ## Ficha `sub_div_018` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:ac3346dc06e6 · fuente: - · ingesta: - -->
+<!-- hash:01733d402ee5 · fuente: - · ingesta: - -->
 
 Los informes que deba emitir el comité de empresa tendrán que elaborarse en el plazo
 
@@ -981,11 +943,7 @@ relaciones laborales.
 
 específicas previstas en otros artículos de esta ley o en otras normas legales o
 
-reglamentarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2645 –
+reglamentarias. 
 
 9. Respetando lo establecido legal o reglamentariamente, en los convenios colectivos se
 
@@ -996,13 +954,11 @@ ejercicio de los derechos de información y consulta previstos en este artículo
 nivel de representación más adecuado para ejercerlos.
 
 ## Ficha `sub_div_019` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:68f3c28dc86a · fuente: - · ingesta: - -->
+<!-- hash:637a227bc192 · fuente: - · ingesta: - -->
 
 Artículo 67.  Promoción de elecciones y mandato electoral.
 1. Podrán promover elecciones a delegados de personal y miembros de comités de 
-empresa las organizaciones sindicales más representativas, las que cuenten con un mínimo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2646 –
+empresa las organizaciones sindicales más representativas, las que cuenten con un mínimo 
 de un diez por ciento de representantes en la empresa o los trabajadores del centro de 
 trabajo por acuerdo mayoritario. Los sindicatos con capacidad de promoción de elecciones 
 tendrán derecho a acceder a los registros de las Administraciones Públicas que contengan 
@@ -1059,9 +1015,7 @@ durante su mandato, por decisión de los trabajadores que los hayan elegido, med
 asamblea convocada al efecto a instancia de un tercio, como mínimo, de los electores y por 
 mayoría absoluta de estos, mediante sufragio personal, libre, directo y secreto. No obstante, 
 esta revocación no podrá efectuarse durante la tramitación de un convenio colectivo, ni 
-replantearse hasta transcurridos, por lo menos, seis meses.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2647 –
+replantearse hasta transcurridos, por lo menos, seis meses. 
 4. En el caso de producirse vacante por cualquier causa en los comités de empresa o de 
 centros de trabajo, aquella se cubrirá automáticamente por el trabajador siguiente en la lista 
 a la que pertenezca el sustituido. Cuando la vacante se refiera a los delegados de personal, 
@@ -1073,7 +1027,7 @@ a la oficina pública dependiente de la autoridad laboral y al empresario, publi
 asimismo en el tablón de anuncios.
 
 ## Ficha `sub_div_020` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:27873965cff4 · fuente: - · ingesta: - -->
+<!-- hash:1c0ee6f70cc9 · fuente: - · ingesta: - -->
 
 Artículo 75.  Votación para delegados y comités de empresa.
 1. El acto de la votación se efectuará en el centro o lugar de trabajo y durante la jornada 
@@ -1115,9 +1069,7 @@ representativo o representativo, salvo que el ejercicio de las funciones o facul
 correspondientes requiera la precisión de la concreta representatividad ostentada. Asimismo, 
 y a los efectos que procedan, la oficina pública dependiente de la autoridad laboral podrá 
 extender certificaciones de los resultados electorales a las organizaciones sindicales que las 
-soliciten.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2651 –
+soliciten. 
 La denegación del registro de un acta por la oficina pública dependiente de la autoridad 
 laboral solo podrá hacerse cuando se trate de actas que no vayan extendidas en el modelo 
 oficial normalizado, falta de comunicación de la promoción electoral a la oficina pública, falta 
@@ -1141,7 +1093,7 @@ La resolución denegatoria del registro podrá ser impugnada ante el orden juris
 social.
 
 ## Ficha `sub_div_021` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:50c204a9187e · fuente: - · ingesta: - -->
+<!-- hash:927b21bf3dca · fuente: - · ingesta: - -->
 
 Artículo 74.  Funciones de la mesa.
 1. Comunicado a la empresa el propósito de celebrar elecciones, esta, en el término de 
@@ -1172,9 +1124,7 @@ debiendo en todo caso la mesa hacer pública con la suficiente antelación la ho
 celebración de la votación. Si se hubiera presentado alguna reclamación se hará constar en 
 el acta, así como la resolución que haya tomado la mesa.
 3. Cuando se trate de elecciones a miembros del comité de empresa, constituida la mesa 
-electoral solicitará al empresario el censo laboral y confeccionará, con los medios que le NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2650 –
+electoral solicitará al empresario el censo laboral y confeccionará, con los medios que le 
 habrá de facilitar este, la lista de electores. Esta se hará pública en los tablones de anuncios 
 mediante su exposición durante un tiempo no inferior a setenta y dos horas.
 La mesa resolverá cualquier incidencia o reclamación relativa a inclusiones, exclusiones 
@@ -1191,7 +1141,7 @@ posterior día hábil.
 Entre la proclamación de candidatos y la votación mediarán al menos cinco días.
 
 ## Ficha `sub_div_022` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:74faacbcf4ef · fuente: - · ingesta: - -->
+<!-- hash:2756584f4562 · fuente: - · ingesta: - -->
 
 Artículo 68.  Garantías.
 Los miembros del comité de empresa y los delegados de personal, como representantes 
@@ -1236,9 +1186,7 @@ dieciséis años y con una antigüedad en la empresa de, al menos, un mes, y ele
 trabajadores que tengan dieciocho años cumplidos y una antigüedad en la empresa de, al 
 menos, seis meses, salvo en aquellas actividades en que, por movilidad de personal, se 
 pacte en convenio colectivo un plazo inferior, con el límite mínimo de tres meses de 
-antigüedad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2648 –
+antigüedad. 
 Los trabajadores extranjeros podrán ser electores y elegibles cuando reúnan las 
 condiciones a que se refiere el párrafo anterior
 3. Se podrán presentar candidatos para las elecciones de delegados de personal y 
@@ -1256,7 +1204,7 @@ Resultarán elegidos los que obtengan el mayor número de votos. En caso de empa
 resultará elegido el trabajador de mayor antigüedad en la empresa.
 
 ## Ficha `sub_div_023` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:dd3bd1a9283a · fuente: - · ingesta: - -->
+<!-- hash:37c134880ab8 · fuente: - · ingesta: - -->
 
 Artículo 82.  Concepto y eficacia.
 1. Los convenios colectivos, como resultado de la negociación desarrollada por los 
@@ -1303,9 +1251,7 @@ causas justificativas a que alude el párrafo segundo, y solo podrá ser impugna
 jurisdicción social por la existencia de fraude, dolo, coacción o abuso de derecho en su 
 conclusión. El acuerdo deberá determinar con exactitud las nuevas condiciones de trabajo 
 aplicables en la empresa y su duración, que no podrá prolongarse más allá del momento en 
-que resulte aplicable un nuevo convenio en dicha empresa. El acuerdo de inaplicación no NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2654 –
+que resulte aplicable un nuevo convenio en dicha empresa. El acuerdo de inaplicación no 
 podrá dar lugar al incumplimiento de las obligaciones establecidas en convenio relativas a la 
 eliminación de las discriminaciones por razones de género o de las que estuvieran previstas, 
 en su caso, en el plan de igualdad aplicable en la empresa. Asimismo, el acuerdo deberá ser 
@@ -1341,7 +1287,7 @@ reconocidos en aquel. En dicho supuesto se aplicará, íntegramente, lo regulado
 convenio.
 
 ## Ficha `sub_div_024` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:6157edbdcc82 · fuente: - · ingesta: - -->
+<!-- hash:d362c5c7f3b5 · fuente: - · ingesta: - -->
 
 Artículo 71.  Elección para el comité de empresa.
 1. En las empresas de más de cincuenta trabajadores, el censo de electores y elegibles 
@@ -1380,9 +1326,7 @@ Artículo 72.  Representantes de quienes presten servicios en trabajos fijos-dis
 trabajadores no fijos.
 1. Quienes presten servicios en trabajos fijos-discontinuos y los trabajadores vinculados 
 por contrato de duración determinada estarán representados por los órganos que se 
-establecen en este título conjuntamente con los trabajadores fijos de plantilla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2649 –
+establecen en este título conjuntamente con los trabajadores fijos de plantilla. 
 2. Por tanto, a efectos de determinar el número de representantes, se estará a lo 
 siguiente:
 a) Quienes presten servicios en trabajos fijos-discontinuos y los trabajadores vinculados 
@@ -1409,7 +1353,7 @@ Asimismo, el empresario podrá designar un representante suyo que asista a la vo
 escrutinio.
 
 ## Ficha `sub_div_025` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:574315761562 · fuente: - · ingesta: - -->
+<!-- hash:509bcc4812b8 · fuente: - · ingesta: - -->
 
 Artículo 83.  Unidades de negociación.
 1. Los convenios colectivos tendrán el ámbito de aplicación que las partes acuerden.
@@ -1432,9 +1376,7 @@ Artículo 84.  Concurrencia.
 convenios de ámbito distinto salvo pacto en contrario, negociado conforme a lo dispuesto en 
 el artículo 83.2, y salvo lo previsto en el apartado siguiente.
 2. La regulación de las condiciones establecidas en un convenio de empresa, que podrá 
-negociarse en cualquier momento de la vigencia de convenios colectivos de ámbito superior, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2655 –
+negociarse en cualquier momento de la vigencia de convenios colectivos de ámbito superior, 
 tendrá prioridad aplicativa respecto del convenio sectorial estatal, autonómico o de ámbito 
 inferior en las siguientes materias:
 a) El abono o la compensación de las horas extraordinarias y la retribución específica del 
@@ -1473,7 +1415,7 @@ profesional, la jornada máxima anual de trabajo, el régimen disciplinario, las
 en materia de prevención de riesgos laborales y la movilidad geográfica.
 
 ## Ficha `sub_div_026` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:f556d27ee88b · fuente: - · ingesta: - -->
+<!-- hash:81fc54bdfb68 · fuente: - · ingesta: - -->
 
 Artículo 76.  Reclamaciones en materia electoral.
 
@@ -1539,11 +1481,7 @@ por los árbitros en la medida necesaria para que estos desarrollen sus funcione
 
 siguientes:
 
-a) Tener interés personal en el asunto de que se trate.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2652 –
+a) Tener interés personal en el asunto de que se trate. 
 
 b) Ser administrador de sociedad o entidad interesada, o tener cuestión litigiosa con
 
@@ -1637,11 +1575,7 @@ El laudo arbitral podrá impugnarse ante el orden jurisdiccional social a travé
 
 modalidad procesal correspondiente.
 
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2653 –
+[ . . . ] 
 
 TÍTULO III
 
@@ -1654,7 +1588,7 @@ Disposiciones generales
 Sección 1.ª Naturaleza y efectos de los convenios
 
 ## Ficha `sub_div_027` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:2a1c6b69330b · fuente: - · ingesta: - -->
+<!-- hash:31752edd47c5 · fuente: - · ingesta: - -->
 
 Artículo 87.  Legitimación.
 1. En representación de los trabajadores estarán legitimados para negociar en los 
@@ -1694,9 +1628,7 @@ c) En los convenios colectivos sectoriales, las asociaciones empresariales que e
 ámbito geográfico y funcional del convenio cuenten con el diez por ciento de los 
 empresarios, en el sentido del artículo 1.2, y siempre que estas den ocupación a igual 
 porcentaje de los trabajadores afectados, así como aquellas asociaciones empresariales que 
-en dicho ámbito den ocupación al quince por ciento de los trabajadores afectados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2658 –
+en dicho ámbito den ocupación al quince por ciento de los trabajadores afectados. 
 En aquellos sectores en los que no existan asociaciones empresariales que cuenten con 
 la suficiente representatividad, según lo previsto en el párrafo anterior, estarán legitimadas 
 para negociar los correspondientes convenios colectivos de sector las asociaciones 
@@ -1748,7 +1680,7 @@ Procedimiento
 Sección 1.ª Tramitación, aplicación e interpretación
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:ceb670514a78 · fuente: - · ingesta: - -->
+<!-- hash:c517d3c0032e · fuente: - · ingesta: - -->
 
 Artículo 85.  Contenido.
 1. Dentro del respeto a las leyes, los convenios colectivos podrán regular materias de 
@@ -1768,9 +1700,7 @@ previsto en el capítulo III del título IV de la Ley Orgánica 3/2007, de 22 de
 igualdad efectiva de mujeres y hombres.
 Igualmente, a través de la negociación colectiva se negociarán protocolos de actuación 
 que recojan medidas de prevención de riesgos específicamente referidas a la actuación 
-frente a catástrofes y otros fenómenos meteorológicos adversos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2656 –
+frente a catástrofes y otros fenómenos meteorológicos adversos. 
 Asimismo, existirá el deber de negociar medidas para promover la elaboración de planes 
 de movilidad sostenible al trabajo con el alcance y contenido previstos en la Ley 9/2025, de 
 Movilidad Sostenible, orientados a buscar soluciones de movilidad que contemplen el 
@@ -1809,7 +1739,7 @@ sistemas no judiciales de solución de conflictos establecidos mediante los acue
 interprofesionales de ámbito estatal o autonómico previstos en el artículo 83.
 
 ## Ficha `sub_div_029` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:8837a8d91208 · fuente: - · ingesta: - -->
+<!-- hash:8cd9f17069da · fuente: - · ingesta: - -->
 
 Artículo 86.  Vigencia.
 1. Corresponde a las partes negociadoras establecer la duración de los convenios, 
@@ -1829,9 +1759,7 @@ sus contenidos prorrogados con el fin de adaptarlos a las condiciones en las que
 terminación de la vigencia pactada, se desarrolle la actividad en el sector o en la empresa. 
 Estos acuerdos tendrán la vigencia que las partes determinen.
 4. Transcurrido un año desde la denuncia del convenio colectivo sin que se haya 
-acordado un nuevo convenio, las partes deberán someterse a los procedimientos de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2657 –
+acordado un nuevo convenio, las partes deberán someterse a los procedimientos de 
 mediación regulados en los acuerdos interprofesionales de ámbito estatal o autonómico 
 previstos en el artículo 83, para solventar de manera efectiva las discrepancias existentes.
 Asimismo, siempre que exista pacto expreso, previo o coetáneo, las partes se someterán 
@@ -1847,14 +1775,12 @@ aspectos que expresamente se mantengan.
 Sección 2.ª Legitimación
 
 ## Ficha `sub_div_030` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:a5c2c4ec1307 · fuente: - · ingesta: - -->
+<!-- hash:6d460e5d10e8 · fuente: - · ingesta: - -->
 
 Artículo 89.  Tramitación.
 1. La representación de los trabajadores, o de los empresarios, que promueva la 
 negociación, lo comunicará a la otra parte, expresando detalladamente en la comunicación, 
-que deberá hacerse por escrito, la legitimación que ostenta de conformidad con los artículos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2659 –
+que deberá hacerse por escrito, la legitimación que ostenta de conformidad con los artículos 
 anteriores, los ámbitos del convenio y las materias objeto de negociación. En el supuesto de 
 que la promoción sea el resultado de la denuncia de un convenio colectivo vigente, la 
 comunicación deberá efectuarse simultáneamente con el acto de la denuncia. De esta 
@@ -1911,9 +1837,7 @@ conocimiento y resolución de las cuestiones derivadas de la aplicación e inter
 los convenios colectivos corresponderá a la comisión paritaria de los mismos.
 2. No obstante lo establecido en el apartado anterior, en los convenios colectivos y en los 
 acuerdos a que se refiere el artículo 83.2 y 3, se podrán establecer procedimientos, como la 
-mediación y el arbitraje, para la solución de las controversias colectivas derivadas de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2660 –
+mediación y el arbitraje, para la solución de las controversias colectivas derivadas de la 
 aplicación e interpretación de los convenios colectivos. El acuerdo logrado a través de la 
 mediación y el laudo arbitral tendrán la misma eficacia jurídica y tramitación que los 
 convenios colectivos regulados en esta ley, siempre que quienes hubiesen adoptado el 
@@ -1938,7 +1862,7 @@ expresamente se sometan a ellos.
 Sección 2.ª Adhesión y extensión
 
 ## Ficha `sub_div_031` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:271b2b94e06f · fuente: - · ingesta: - -->
+<!-- hash:1ecee35e12c2 · fuente: - · ingesta: - -->
 
 supuesto de extensión de un convenio colectivo regulado en el artículo 92.
 
@@ -2028,11 +1952,7 @@ apartado anterior podrá rebajarse hasta la edad ordinaria de jubilación fijada
 
 de Seguridad Social cuando la tasa de ocupación de las mujeres trabajadoras por cuenta
 
-ajena afiliadas a la Seguridad Social en alguna de las actividades económicas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2663 –
+ajena afiliadas a la Seguridad Social en alguna de las actividades económicas 
 
 correspondientes al ámbito funcional del convenio sea inferior al 20 por ciento de las
 
@@ -2116,14 +2036,11 @@ empresariales que cuenten con el diez por ciento de los empresarios y de los tra
 
 afectados por el mismo ámbito funcional.
 
-Disposición adicional decimotercera.  Solución no judicial de conflictos.
-
-En el supuesto de que, aun no habiéndose pactado en el convenio colectivo aplicable un
-
-procedimiento para resolver las discrepancias en los periodos de consultas, se hubieran
+Disposición adicional decimotercera. Solución no judicial de conflictos.
+En el supuesto de que, aun no habiéndose pactado en el convenio colectivo aplicable un procedimiento para resolver las discrepancias en los periodos de consultas, se hubieran establecido, conforme al artículo 83, órganos o procedimientos no judiciales de solución de conflictos en el ámbito territorial correspondiente, quienes sean parte en dichos periodos de consultas podrán someter de común acuerdo su controversia a dichos órganos.
 
 ## Ficha `sub_div_032` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:61b26233b330 · fuente: - · ingesta: - -->
+<!-- hash:37d3b85f0ca6 · fuente: - · ingesta: - -->
 
 el último año, proporciona un punto de partida para la creación de un mecanismo
 
@@ -2233,11 +2150,7 @@ reducción de costes, así como avanzar hacia la equiparación de condiciones de
 
 trabajadoras subcontratadas y reforzar la responsabilidad de las empresas contratistas o
 
-subcontratistas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2691 –
+subcontratistas. 
 
 El objetivo es una regulación precisa que garantice el equilibrio entre agilidad y
 
@@ -2310,7 +2223,7 @@ potencial y del bienestar del conjunto de la sociedad. La finalidad del nuevo me
 flexibilidad y estabilización –que también cuenta con importantes beneficios en la cotización
 
 ## Ficha `sub_div_033` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:5677dc22832c · fuente: - · ingesta: - -->
+<!-- hash:06b1cbf6dcc7 · fuente: - · ingesta: - -->
 
 desajustes coyunturales de cada momento. La reducción de la tasa de temporalidad es un
 
@@ -2374,11 +2287,7 @@ laboral español, distorsiones relativas a un posible debilitamiento de las cond
 
 laborales de las personas trabajadoras a través de la externalización y una insuficiente
 
-utilización de los mecanismos de flexibilidad interna como medidas de adaptación, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2689 –
+utilización de los mecanismos de flexibilidad interna como medidas de adaptación, 
 
 alternativas más eficientes y de menor coste social que las reducciones de plantilla o el
 
@@ -2488,14 +2397,10 @@ situaciones de crisis, cambios cíclicos de la demanda o transformaciones de mod
 
 productivo a nivel sectorial, alternativos a la alta temporalidad y a las fuertes fluctuaciones
 
-del empleo. La experiencia del uso de los expedientes de regulación temporal de empleo, en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2690 –
+del empleo. La experiencia del uso de los expedientes de regulación temporal de empleo, en
 
 ## Ficha `sub_div_034` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:04bba82a3663 · fuente: - · ingesta: - -->
+<!-- hash:13aeb2be9791 · fuente: - · ingesta: - -->
 
 a la Seguridad Social– consiste en proteger el empleo, primar el ajuste temporal de las horas
 
@@ -2531,11 +2436,7 @@ los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octu
 
 artículo incluye distintas modificaciones y adiciones al Estatuto de los Trabajadores, que
 
-pueden agruparse como sigue:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2692 –
+pueden agruparse como sigue: 
 
 a) Modificaciones relativas a la modernización y simplificación de las modalidades de
 
@@ -2647,11 +2548,7 @@ De esta manera, la presente normativa afina su definición de forma que lo decis
 
 objeto o la naturaleza de los trabajos realizados, de carácter estacional o vinculados a
 
-actividades productivas de temporada, o para el desarrollo de aquellos que no tengan dicha NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2693 –
+actividades productivas de temporada, o para el desarrollo de aquellos que no tengan dicha 
 
 naturaleza pero que, siendo de prestación intermitente, tengan periodos de ejecución ciertos,
 
@@ -2674,7 +2571,7 @@ contractual, garantiza el principio de no discriminación e igualdad de trato.
 Esta nueva regulación asegura, además, la estabilidad, la transparencia y la
 
 ## Ficha `sub_div_035` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:c5a2aee3d582 · fuente: - · ingesta: - -->
+<!-- hash:92c8c819d291 · fuente: - · ingesta: - -->
 
 podrán tener como consecuencia la compensación, absorción o desaparición de
 
@@ -2740,11 +2637,7 @@ Disposición derogatoria única.  Alcance de la derogación normativa.
 
 1. Quedan derogadas cuantas normas de igual o inferior rango contradigan o se
 
-opongan a lo dispuesto en este real decreto-ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2703 –
+opongan a lo dispuesto en este real decreto-ley. 
 
 2. Quedan derogados expresamente el artículo 12.3, los apartados 1 y 2 de la
 
@@ -2818,48 +2711,18 @@ Se habilita al Gobierno para dictar cuantas disposiciones sean necesarias para e
 
 desarrollo y ejecución de este real decreto-ley.
 
-Disposición final octava.  Entrada en vigor.
-
-1. Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el
-
-«Boletín Oficial del Estado», a excepción de los preceptos a los que se refiere el apartado 2.
-
-2. Entrarán en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado»
-
-los siguientes preceptos:
-
-a) El apartado uno del artículo primero, de modificación del artículo 11 del texto refundido
-
-de la Ley del Estatuto de los Trabajadores.
-
-b) El apartado tres del artículo primero, de modificación del artículo 15 del texto refundido
-
-de la Ley del Estatuto de los Trabajadores, sin perjuicio de lo establecido en la disposición
-
-transitoria tercera.
-
-c) El apartado cuatro del artículo primero, de modificación del artículo 16 del texto
-
-refundido de la Ley del Estatuto de los Trabajadores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2704 –
-
-d) El apartado siete del artículo tercero, por el que se introduce, en el texto refundido de
-
-la Ley General de la Seguridad Social, una nueva disposición adicional cuadragésima
-
-primera, de medidas de protección de las personas trabajadoras afectadas por la aplicación
-
-del Mecanismo RED regulado en el artículo 47 bis del texto refundido de la Ley del Estatuto
-
-de los Trabajadores.
-
-e) El apartado nueve del artículo tercero, por el que se introduce, en el texto refundido de
+Disposición final octava. Entrada en vigor.
+1. Este real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», a excepción de los preceptos a los que se refiere el apartado 2.
+2. Entrarán en vigor a los tres meses de su publicación en el «Boletín Oficial del Estado» los siguientes preceptos:
+a) El apartado uno del artículo primero, de modificación del artículo 11 del texto refundido de la Ley del Estatuto de los Trabajadores.
+b) El apartado tres del artículo primero, de modificación del artículo 15 del texto refundido de la Ley del Estatuto de los Trabajadores, sin perjuicio de lo establecido en la disposición transitoria tercera.
+c) El apartado cuatro del artículo primero, de modificación del artículo 16 del texto refundido de la Ley del Estatuto de los Trabajadores.
+d) El apartado siete del artículo tercero, por el que se introduce, en el texto refundido de la Ley General de la Seguridad Social, una nueva disposición adicional cuadragésima primera, de medidas de protección de las personas trabajadoras afectadas por la aplicación del Mecanismo RED regulado en el artículo 47 bis del texto refundido de la Ley del Estatuto de los Trabajadores.
+e) El apartado nueve del artículo tercero, por el que se introduce, en el texto refundido de la Ley General de la Seguridad Social, una nueva disposición adicional cuadragésima tercera, sobre cotización a la Seguridad Social de los contratos formativos en alternancia.
+f) Los apartados 2 y 3 de la disposición derogatoria única.
 
 ## Ficha `sub_n_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:63a6e4a06f8e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
+<!-- hash:88336451b3c8 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
 
 Artículo 31. Principios generales.
 1. Los empleados públicos tienen derecho a la negociación colectiva, representación y participación institucional para la determinación de sus condiciones de trabajo.
@@ -2875,7 +2738,6 @@ Artículo 32. Negociación colectiva, representación y participación del perso
 1. La negociación colectiva, representación y participación de los empleados públicos con contrato laboral se regirá por la legislación laboral, sin perjuicio de los preceptos de este capítulo que expresamente les son de aplicación.
 2. Se garantiza el cumplimiento de los convenios colectivos y acuerdos que afecten al personal laboral, salvo cuando excepcionalmente y por causa grave de interés público derivada de una alteración sustancial de las circunstancias económicas, los órganos de gobierno de las Administraciones Públicas suspendan o modifiquen el cumplimiento de convenios colectivos o acuerdos ya firmados en la medida estrictamente necesaria para salvaguardar el interés público.
 En este supuesto, las Administraciones Públicas deberán informar a las organizaciones sindicales de las causas de la suspensión o modificación.
-Se suprime el último párrafo del apartado 2 por la disposición final 24.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
 Artículo 33. Negociación colectiva.
 1. La negociación colectiva de condiciones de trabajo de los funcionarios públicos que estará sujeta a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia, se efectuará mediante el ejercicio de la capacidad representativa reconocida a las organizaciones sindicales en los artículos 6.3.c); 7.1 y 7.2 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y lo previsto en este capítulo.
@@ -2934,7 +2796,7 @@ d) Los poderes de dirección y control propios de la relación jerárquica.
 e) La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional.
 
 ## Ficha `sub_n_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:0fa3bdc24027 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
+<!-- hash:4bc6ff48c4ac · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->
 
 Artículo 38. Pactos y Acuerdos.
 1. En el seno de las Mesas de Negociación correspondientes, los representantes de las Administraciones Públicas podrán concertar Pactos y Acuerdos con la representación de las organizaciones sindicales legitimadas a tales efectos, para la determinación de condiciones de trabajo de los funcionarios de dichas Administraciones.
@@ -2953,7 +2815,6 @@ En este supuesto, las Administraciones Públicas deberán informar a las organiz
 11. Salvo acuerdo en contrario, los Pactos y Acuerdos se prorrogarán de año en año si no mediara denuncia expresa de una de las partes.
 12. La vigencia del contenido de los Pactos y Acuerdos una vez concluida su duración, se producirá en los términos que los mismos hubieren establecido.
 13. Los Pactos y Acuerdos que sucedan a otros anteriores los derogan en su integridad, salvo los aspectos que expresamente se acuerde mantener.
-Se suprime el último párrafo del apartado 10 por la disposición final 24.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
 ## Ficha `sub_n_004` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:190f5490b0d9 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:51.870508 -->

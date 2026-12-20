@@ -110,7 +110,7 @@ Artículo 70. Expediente Administrativo.
 4. No formará parte del expediente administrativo la información que tenga carácter auxiliar o de apoyo, como la contenida en aplicaciones, ficheros y bases de datos informáticas, notas, borradores, opiniones, resúmenes, comunicaciones e informes internos o entre órganos o entidades administrativas, así como los juicios de valor emitidos por las Administraciones Públicas, salvo que se trate de informes, preceptivos y facultativos, solicitados antes de la resolución administrativa que ponga fin al procedimiento.
 
 ## Ficha `sub_div_006` — Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español.
-<!-- hash:73669ae03e0d · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-12T19:04:54.182377 -->
+<!-- hash:ef2cf75fa4fe · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-12T19:04:54.182377 -->
 
 Artículo cuarenta y ocho
 1. A los efectos de la presente Ley forma parte del Patrimonio Histórico Español el Patrimonio Documental y Bibliográfico, constituido por cuantos bienes, reunidos o no en Archivos y Bibliotecas, se declaren integrantes del mismo en este capítulo.
@@ -122,7 +122,6 @@ Artículo cuarenta y nueve
 3. Forman igualmente parte del Patrimonio Documental los documentos con una antigüedad superior a los cuarenta años generados, conservados o reunidos en el ejercicio de sus actividades por las entidades y asociaciones de carácter político, sindical o religioso y por las entidades, fundaciones y asociaciones culturales y educativas de carácter privado.
 4. Integran asimismo el Patrimonio Documental los documentos con una antigüedad superior a los cien años generados, conservados o reunidos por cualesquiera otras entidades particulares o personas físicas.
 5. La Administración del Estado podrá declarar constitutivos del Patrimonio Documental aquellos documentos que, sin alcanzar la antigüedad indicada en los apartados anteriores, merezcan dicha consideración.
-Se declara que el apartado 5, no es inconstitucional, interpretado en los términos de fundamento jurídico 11, por Sentencia del TC 17/1991, de 31 de enero, Ref. BOE-T-1991-5257, con corrección de errores publicada en BOE núm. 98, de 24 de abril de 1991. Ref. BOE-T-1991-10096
 
 Artículo cincuenta
 1. Forman parte del Patrimonio Bibliográfico las bibliotecas y colecciones bibliográficas de titularidad pública y las obras literarias, históricas, científicas o artísticas de carácter unitario o seriado, en escritura manuscrita o impresa, de las que no conste la existencia de al menos tres ejemplares en las bibliotecas o servicios públicos. Se presumirá que existe este número de ejemplares en el caso de obras editadas a partir de 1958.
@@ -229,7 +228,7 @@ i) Eliminación de documentos: Consiste en la destrucción física de unidades o
 j) Metadato: Se entiende por metadato cualquier descripción estandarizada de las características de un conjunto de datos. En el contexto del documento electrónico cualquier tipo de información en forma electrónica asociada a los documentos electrónicos, de carácter instrumental e independiente de su contenido, destinada al conocimiento inmediato y automatizable de alguna de sus características, con la finalidad de garantizar la disponibilidad, el acceso, la conservación y la interoperabilidad del propio documento.
 
 ## Ficha `sub_div_010` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:12e0ccb066e3 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-12T19:04:54.182377 -->
+<!-- hash:5ca314e80249 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-12T19:04:54.182377 -->
 
 Artículo 3. El Sistema Español de Archivos.
 1. El Sistema Español de Archivos previsto en el artículo 66 de la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español, comprende el conjunto de órganos, centros, sistemas y medios que, mediante relaciones de cooperación y coordinación, actúan conjuntamente con la finalidad de desarrollar los servicios archivísticos para facilitar el acceso de los ciudadanos a los archivos públicos en los términos establecidos en la normativa general.
@@ -267,7 +266,6 @@ f) El impulso de la cooperación internacional.
 3. Presidirá el Consejo de Cooperación Archivística la persona titular de la Secretaría de Estado de Cultura.
 4. Componen el Consejo de Cooperación Archivística, junto con su Presidente, seis representantes de la Administración General del Estado, con rango de director general o equivalente, designados por los Ministerios de Asuntos Exteriores y de Cooperación, Defensa, Economía y Hacienda, Presidencia, Política Territorial y Administraciones Públicas y Cultura, un representante de cada Comunidad Autónoma, tres representantes de las administraciones locales, designados por la asociación de entidades locales de ámbito estatal con mayor implantación y un representante del Consejo de Universidades.
 5. La Secretaría del Consejo corresponderá a un funcionario del Ministerio de Cultura, que actuará en el Pleno con voz pero sin voto.
-Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 323/2024, de 26 de marzo. Ref. BOE-A-2024-6087#df-2 Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 509/2020, de 5 de mayo, en la redacción dada por el art. 2.10 del Real Decreto 124/2022, de 15 de febrero. Ref. BOE-A-2022-2460 Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 509/2020, de 5 de mayo. Ref. BOE-A-2020-4860#df-2
 
 ## Ficha `sub_div_011` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
 <!-- hash:2221a312c91f · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-12T19:04:54.182377 -->

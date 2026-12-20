@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 28
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:02cfd9533e6c · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:f93c3ea9a65e · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 486.
 La persona a quien se le impute un acto punible deberá ser citada sólo para ser oída, a no ser que la ley disponga lo contrario, o que desde luego proceda su detención.
@@ -48,7 +48,6 @@ Dicho Juez o Tribunal acordará también la detención de los comprendidos en el
 
 Artículo 495.
 No se podrá detener por la presunta comisión de delitos leves, a no ser que el presunto reo no tuviese domicilio conocido ni diese fianza bastante, a juicio de la autoridad o agente que intente detenerle.
-Se modifica por la disposición final 1 de la Ley Orgánica 5/2024, de 11 de noviembre. Ref. BOE-A-2024-23630#df
 
 Artículo 496.
 El particular, Autoridad o agente de Policía judicial que detuviere a una persona en virtud de lo dispuesto en los precedentes artículos, deberá ponerla en libertad o entregarla al Juez más próximo al lugar en que hubiere hecho la detención dentro de las veinticuatro horas siguientes al acto de la misma.
@@ -142,7 +141,7 @@ Artículo 507.
 Se sustituye el sustantivo "imputado" por "investigado o encausado" por el art. único.21.2 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica por el art. 1 de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:cf86998d07d1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:22df80ff488f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 508.
 1. El juez o tribunal podrá acordar que la medida de prisión provisional del investigado o encausado se verifique en su domicilio, con las medidas de vigilancia que resulten necesarias, cuando por razón de enfermedad el internamiento entrañe grave peligro para su salud. El juez o tribunal podrá autorizar que el investigado o encausado salga de su domicilio durante las horas necesarias para el tratamiento de su enfermedad, siempre con la vigilancia precisa.
@@ -156,14 +155,12 @@ b) necesidad urgente de una actuación inmediata de los jueces de instrucción p
 2. La incomunicación durará el tiempo estrictamente necesario para practicar con urgencia diligencias tendentes a evitar los peligros a que se refiere el apartado anterior. La incomunicación no podrá extenderse más allá de cinco días. En los casos en que la prisión se acuerde en causa por alguno de los delitos a que se refiere el artículo 384 bis u otros delitos cometidos concertadamente y de forma organizada por dos o más personas, la incomunicación podrá prorrogarse por otro plazo no superior a cinco días.
 3. El auto en el que sea acordada la incomunicación o, en su caso, su prórroga deberá expresar los motivos por los que haya sido adoptada la medida.
 4. En ningún caso podrán ser objeto de detención incomunicada los menores de dieciséis años.
-Se modifican los apartados 1 y 2 y se añade el apartado 4 por el art. único.3 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica por la disposición final 1.1.h) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica por el art. 1 de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 Artículo 510.
 1. El incomunicado podrá asistir con las precauciones debidas a las diligencias en que le dé intervención esta ley cuando su presencia no pueda desvirtuar el objeto de la incomunicación.
 2. Se permitirá al preso contar con los efectos que él se proporcione siempre y cuando a juicio de juez o tribunal no frustren los fines de la incomunicación.
 3. El preso no podrá realizar ni recibir comunicación alguna. No obstante, el juez o tribunal podrá autorizar comunicaciones que no frustren la finalidad de la prisión incomunicada y adoptará, en su caso, las medidas oportunas.
 4. El preso sometido a incomunicación que así lo solicite tendrá derecho a ser reconocido por un segundo médico forense designado por el juez o tribunal competente para conocer de los hechos.
-Se añade el apartado 4 por la disposición final 1.1.i) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica por el art. 1 de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 Artículo 511.
 1. Para llevar a efecto el auto de prisión se expedirán dos mandamientos: uno a la Policía Judicial o agente judicial, en su caso, que haya de ejecutarlo, y otro al director del establecimiento que deba recibir al preso.
@@ -173,35 +170,28 @@ En el mandamiento se consignarán los datos personales que consten del investiga
 Se sustituye el sustantivo "imputado" por "investigado o encausado" por el art. único.21.2 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica por el art. 1 de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e02d60062e87 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:658e98fda64f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 512.
 Si el presunto reo no fuere habido en su domicilio y se ignorase su paradero, el juez o jueza acordará que sea buscado por requisitorias que se enviarán al Sistema de Registros Administrativos de Apoyo a la Administración de Justicia (SIRAJ) y se publicarán en el Tablón Edictal Judicial Único, dando las órdenes oportunas a las Fuerzas y Cuerpos de Seguridad del Estado y a los Cuerpos de Policía Autonómica de aquellas comunidades autónomas con competencias en materia de seguridad pública; y, en todo caso, el Sistema de Registros Administrativos de Apoyo a la Administración de Justicia compartirá la información para su publicación en el Tablón Edictal Judicial Único, garantizándose la interoperabilidad entre ambas plataformas.
-Téngase en cuenta que esta actualización, establecida por el art. 20.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "Si el presunto reo no fuere habido en su domicilio y se ignorase su paradero, el juez o jueza acordará que sea buscado por requisitorias que se enviarán al Sistema de Registros Administrativos de Apoyo a la Administración de Justicia (SIRAJ), dando las órdenes oportunas a las Fuerzas y Cuerpos de Seguridad del Estado y a los Cuerpos de Policía Autonómica de aquellas Comunidades Autónomas con competencias en materia de seguridad pública; y, en todo caso, el Sistema de Registros Administrativos de Apoyo a la Administración de Justicia remitirá la información para su publicación en el Tablón Edictal Judicial Único, garantizándose la interoperabilidad entre ambas plataformas."
-Se modifica, con efectos de 3 de abril de 2025, por el art. 20.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica por el art. 101.6 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-13 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 2.55 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 513.
 En la requisitoria se expresarán el nombre y apellidos, cargo, profesión u oficio, si constaren, del procesado rebelde, y las señas en virtud de las que pueda ser identificado, el delito por que se le procesa, el territorio donde sea de presumir que se encuentra y la cárcel adonde deba ser conducido.
 
 Artículo 514.
 La requisitoria original y el justificante del envío realizado al Sistema de Registros Administrativos de Apoyo a la Administración de Justicia y de la remisión al Tablón Edictal Judicial único se unirán a la causa.
-Téngase en cuenta que esta actualización, establecida por el art. 101.7 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-13, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "La requisitoria original y un ejemplar de cada periódico en que se hubiese publicado se unirán a la causa."
-Se modifica por el art. 101.7 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-13 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 515.
 El Juez o Tribunal que hubiese acordado la prisión del procesado rebelde, y los Jueces de instrucción a quienes se enviaren las requisitorias pondrán en conocimiento de las Autoridades y agentes de Policía judicial de sus respectivos territorios las circunstancias mencionadas en el artículo 513.
 
 Artículo 516.
 En la resolución por la que se acuerde buscar por requisitorias, el Juez designará los particulares de la causa que fueren precisos para poder resolver acerca de la situación personal del requisitoriado una vez sea habido. Testimoniados la resolución judicial y los particulares por el Secretario judicial, se remitirán al Juzgado de Guardia o se incluirán en el sistema informático que al efecto exista, donde quedarán registrados.
-Se modifica por el art. 2.56 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se deja sin contenido por la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095.
 
 Artículo 517.
 Sin perjuicio de lo dispuesto en el artículo 505.6, presentado el requisitoriado ante un Juzgado de Guardia, el Juez, si fuera necesario para resolver, podrá solicitar el auxilio del órgano judicial que hubiera dictado la requisitoria o, en su defecto, del que se hallare de guardia en este último partido judicial, a fin de que le facilite la documentación e información a que se refiere el artículo anterior.
-Se modifica por el art. 2.57 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se deroga por la disposición derogatoria única de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 Artículo 518.
 Los autos en que se decrete o deniegue la prisión o excarcelación serán apelables sólo en el efecto devolutivo.
-Se deroga el párrafo segundo por la disposición derogatoria única de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 Artículo 519.
 Todas las diligencias de prisión provisional se sustanciarán en pieza separada.
@@ -268,7 +258,7 @@ El abogado designado acudirá al centro de detención con la máxima premura, si
 6. La asistencia del abogado consistirá en:
 
 ## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:89c3b9aa0a0d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:8296e76b7b82 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 a) Solicitar, en su caso, que se informe al detenido o preso de los derechos establecidos en el apartado 2 y que se proceda, si fuera necesario, al reconocimiento médico señalado en su letra i).
 
@@ -284,10 +274,8 @@ d) Entrevistarse reservadamente con el detenido, incluso antes de que se le reci
 
 8. No obstante, el detenido o preso podrá renunciar a la preceptiva asistencia de abogado si su detención lo fuere por hechos susceptibles de ser tipificados exclusivamente como delitos contra la seguridad del tráfico, siempre que se le haya facilitado información clara y suficiente en un lenguaje sencillo y comprensible sobre el contenido de dicho derecho y las consecuencias de la renuncia. El detenido podrá revocar su renuncia en cualquier momento.
 
-Se modifica por el art. único.4 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifican los apartados 2, 3 y 5 y se añade el 2 bis por el art. 2.4 de la Ley Orgánica 5/2015, de 27 de abril. Ref. BOE-A-2015-4605.
-
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:50869f7edbd4 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:631d57df4e5f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 520 bis.
 1. Toda persona detenida como presunto partícipe de alguno de los delitos a que se refiere el artículo 384 bis será puesta a disposición del Juez competente dentro de las setenta y dos horas siguientes a la detención. No obstante, podrá prolongarse la detención el tiempo necesario para los fines investigadores, hasta un límite máximo de otras cuarenta y ocho horas, siempre que, solicitada tal prórroga mediante comunicación motivada dentro de las primeras cuarenta y ocho horas desde la detención, sea autorizada por el Juez en las veinticuatro horas siguientes. Tanto la autorización cuanto la denegación de la prórroga se adoptarán en resolución motivada.
@@ -296,7 +284,6 @@ Artículo 520 bis.
 
 Artículo 520 ter.
 A los detenidos en espacios marinos por la presunta comisión de los delitos contemplados en el artículo 23.4.d) de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, les serán aplicados los derechos reconocidos en el presente capítulo en la medida que resulten compatibles con los medios personales y materiales existentes a bordo del buque o aeronave que practique la detención, debiendo ser puestos en libertad o a disposición de la autoridad judicial competente tan pronto como sea posible, sin que pueda exceder del plazo máximo de setenta y dos horas. La puesta a disposición judicial podrá realizarse por los medios telemáticos de los que disponga el buque o aeronave, cuando por razón de la distancia o su situación de aislamiento no sea posible llevar a los detenidos a presencia física de la autoridad judicial dentro del indicado plazo.
-Se añade por el art. único.5 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 521.
 Los detenidos estarán, a ser posible, separados los unos de los otros.
@@ -330,10 +317,9 @@ d) Acceder él o su abogado a las actuaciones, salvo a los elementos esenciales 
 2. La incomunicación o restricción de otro derecho del apartado anterior será acordada por auto. Cuando la restricción de derechos sea solicitada por la Policía Judicial o por el Ministerio Fiscal se entenderán acordadas las medidas previstas por el apartado 1 que hayan sido instadas por un plazo máximo de veinticuatro horas, dentro del cual el juez habrá de pronunciarse sobre la solicitud, así como sobre la pertinencia de acordar el secreto de las actuaciones. La incomunicación y la aplicación al detenido o preso de alguna de las excepciones referidas en el apartado anterior será acordada por auto debiéndose motivar las razones que justifican la adopción de cada una de las excepciones al régimen general de conformidad con lo dispuesto en el artículo 509.
 El juez controlará efectivamente las condiciones en que se desarrolle la incomunicación, a cuyo efecto podrá requerir información a fin de constatar el estado del detenido o preso y el respeto a sus derechos.
 3. Los reconocimientos médicos al detenido a quien se le restrinja el derecho a comunicarse con todas o alguna de las personas con las que tenga derecho a hacerlo se realizarán con una frecuencia de al menos dos reconocimientos cada veinticuatro horas, según criterio facultativo.
-Se modifica por el art. único.6 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:df79d3a8d366 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:b13aadae39fd · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 528.
 La prisión provisional sólo durará lo que subsistan los motivos que la hayan ocasionado.
@@ -348,7 +334,6 @@ Se sustituye el sustantivo "imputado" por "investigado o encausado" por el art. 
 
 Artículo 529 bis.
 Cuando se decrete el procesamiento de persona autorizada para conducir vehículos de motor por delito cometido con motivo de su conducción, si el procesado ha de estar en libertad, el Juez, discrecionalmente, podrá privarle provisionalmente de usar el permiso, mandando que se recoja e incorpore al proceso el documento en el que conste. El Secretario judicial lo comunicará al organismo administrativo que lo haya expedido.
-Se modifica por el art. 2.58 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 530.
 El investigado o encausado que hubiere de estar en libertad provisional, con o sin fianza, constituirá apud acta obligación de comparecer en los días que le fueren señalados en el auto respectivo, y además cuantas veces fuere llamado ante el juez o tribunal que conozca de la causa. Para garantizar el cumplimiento de esta obligación, el juez o tribunal podrá acordar motivadamente la retención de su pasaporte.
@@ -365,7 +350,6 @@ Es aplicable a las fianzas que se ofrezcan para obtener la libertad provisional 
 
 Artículo 534.
 Si al primer llamamiento judicial no compareciere el acusado o no justificare la imposibilidad de hacerlo, el Secretario judicial señalará al fiador personal o al dueño de los bienes de cualquier clase dados en fianza el término de diez días para que presente al rebelde.
-Se modifica por el art. 2.59 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 535.
 Si el fiador personal o dueño de los bienes de la fianza no presentare al rebelde en el término fijado se procederá a hacer ésta efectiva, declarándose adjudicada al Estado y haciendo entrega de ella a la Administración más próxima de Rentas, con deducción de las costas indicadas al final del artículo 532.
@@ -373,7 +357,6 @@ Si el fiador personal o dueño de los bienes de la fianza no presentare al rebel
 Artículo 536.
 Para realizar toda fianza el Secretario judicial procederá por la vía de apremio de conformidad con lo dispuesto en el Capítulo IV, Título IV, del Libro III de la Ley de Enjuiciamiento Civil.
 Si se tratare de una fianza personal, se procederá también por la vía de apremio contra los bienes del fiador hasta hacer efectiva la cantidad que se haya fijado al admitir la referida fianza.
-Se modifica por el art. 2.60 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 537.
 Cuando los bienes de la fianza fueren del dominio del procesado, se realizará y adjudicará ésta al Estado inmediatamente que aquél dejare de comparecer al llamamiento judicial o de justificar la imposibilidad de hacerlo.
@@ -383,7 +366,7 @@ En todas las diligencias de enajenación de bienes de las fianzas y de la entreg
 El Fiscal de la Audiencia podrá delegar su intervención en el Fiscal municipal donde se encuentre el Juez de instrucción, o bien reclamar que se le remita el expediente cuando tenga estado, procurando, a ser posible, deducir sus pretensiones en un solo dictamen.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e9fb90fd56f1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:54780726d477 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 539.
 Los autos de prisión y libertad provisionales y de fianza serán reformables durante todo el curso de la causa.
@@ -418,7 +401,6 @@ En las mismas condiciones podrá imponerle cautelarmente la prohibición de acud
 Para la adopción de estas medidas se tendrán en cuenta la situación económica del inculpado y los requerimientos de su salud, situación familiar y actividad laboral. Se atenderá especialmente a la posibilidad de continuidad de esta última, tanto durante la vigencia de la medida como tras su finalización.
 En caso de incumplimiento por parte del inculpado de la medida acordada por el juez o tribunal, este convocará la comparecencia regulada en el artículo 505 para la adopción de la prisión provisional en los términos del artículo 503, de la orden de protección prevista en el artículo 544 ter o de otra medida cautelar que implique una mayor limitación de su libertad personal, para lo cual se tendrán en cuenta la incidencia del incumplimiento, sus motivos, gravedad y circunstancias, sin perjuicio de las responsabilidades que del incumplimiento pudieran resultar.
 En el caso de que se investigue alguno de los delitos mencionados en el artículo 3 de la Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual, de acordarse alguna de las medidas de protección de la víctima previstas en este precepto, podrá acordarse mediante resolución motivada la utilización de dispositivos telemáticos para el control de su cumplimiento.
-Se modifica por el art. 1.3 de la Ley Orgánica 1/2026, de 8 de abril. Ref. BOE-A-2026-7966#ap Se añade un párrafo final, con efectos desde el 7 de octubre de 2022, por la disposición final 1.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df Se modifica el párrafo último por la disposición final 1.1.j) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se modifica el párrafo último por el art. 3 de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748. Se añade por el art. 3.8 de la Ley Orgánica 14/1999, de 9 de junio. Ref. BOE-A-1999-12907.
 
 ## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
 <!-- hash:296c4c62d053 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
@@ -443,21 +425,19 @@ Las medidas de carácter civil contenidas en la orden de protección tendrán un
 8. La orden de protección será notificada a las partes, y comunicada
 
 ## Ficha `sub_div_013` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5cc73d5aa03f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:7d7993349609 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 por el Secretario judicial inmediatamente, mediante testimonio íntegro, a la víctima y a las Administraciones públicas competentes para la adopción de medidas de protección, sean éstas de seguridad o de asistencia social, jurídica, sanitaria, psicológica o de cualquier otra índole. A estos efectos se establecerá reglamentariamente un sistema integrado de coordinación administrativa que garantice la agilidad de estas comunicaciones.
 9. La orden de protección implicará el deber de informar permanentemente a la víctima sobre la situación procesal del investigado o encausado así como sobre el alcance y vigencia de las medidas cautelares adoptadas. En particular, la víctima será informada en todo momento de la situación penitenciaria del presunto agresor. A estos efectos se dará cuenta de la orden de protección a la Administración penitenciaria.
 10. La orden de protección será inscrita en el Registro Central para la Protección de las Víctimas de la Violencia Doméstica y de Género.
 11. En aquellos casos en que durante la tramitación de un procedimiento penal en curso surja una situación de riesgo para alguna de las personas vinculadas con el investigado o encausado por alguna de las relaciones indicadas en el apartado 1 de este artículo, el Juez o Tribunal que conozca de la causa podrá acordar la orden de protección de la víctima con arreglo a lo establecido en los apartados anteriores.
-Se modifican los apartados 6 y 7 por la disposición final 1.9 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df Se sustituye el sustantivo "imputado" por "investigado o encausado" por el art. único.21.2 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 7 por la disposición final 1.13 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera. Se modifican los apartados 4, 8, 9 y 10 por el art. 2.61 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica el apartado 1 por la disposición final 1.2.f) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se añade por el art. 2 de la Ley 27/2003, de 31 de julio. Ref. BOE-A-2003-15411. Redactado el apartado 7 conforme a la corrección de errores publicada en BOE núm. 126, de 25 de mayo de 2004. Ref. BOE-A-2004-9703.
 
 ## Ficha `sub_div_014` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:60d7ed872c21 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:78c264ef0ae2 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 544 quáter.
 1. Cuando se haya procedido a la imputación de una persona jurídica, las medidas cautelares que podrán imponérsele son las expresamente previstas en la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.
 2. La medida se acordará previa petición de parte y celebración de vista, a la que se citará a todas las partes personadas. El auto que decida sobre la medida cautelar será recurrible en apelación, cuya tramitación tendrá carácter preferente.
-Se añade por el art. 1.5 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
 Artículo 544 quinquies.
 1. En los casos en los que se investigue un delito de los mencionados en el artículo 57 del Código Penal, el Juez o Tribunal, cuando resulte necesario al fin de protección de la víctima menor de edad o con la capacidad judicialmente modificada, en su caso, adoptará motivadamente alguna de las siguientes medidas:
@@ -467,10 +447,9 @@ c) Establecer un régimen de supervisión del ejercicio de la patria potestad, t
 d) Suspender o modificar el régimen de visitas o comunicación con el no conviviente o con otro familiar que se encontrara en vigor, cuando resulte necesario para garantizar la protección del menor o de la persona con capacidad judicialmente modificada.
 2. Cuando en el desarrollo del proceso se ponga de manifiesto la existencia de una situación de riesgo o posible desamparo de un menor y, en todo caso, cuando fueran adoptadas algunas de las medidas de las letras a) o b) del apartado anterior, el Secretario judicial lo comunicará inmediatamente a la entidad pública competente que tenga legalmente encomendada la protección de los menores, así como al Ministerio Fiscal, a fin de que puedan adoptar las medidas de protección que resulten necesarias. A los mismos efectos se les notificará su alzamiento o cualquier otra modificación, así como la resolución a la que se refiere el apartado 3.
 3. Una vez concluido el procedimiento, el Juez o Tribunal, valorando exclusivamente el interés de la persona afectada, ratificará o alzará las medidas de protección que hubieran sido adoptadas. El Ministerio Fiscal y las partes afectadas por la medida podrán solicitar al Juez su modificación o alzamiento conforme al procedimiento previsto en el artículo 770 Ley de Enjuiciamiento Civil.
-Se añade por la disposición final 1.14 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera.
 
 ## Ficha `sub_div_015` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e0fe319224b7 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:dacf65076818 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 545.
 Nadie podrá entrar en el domicilio de un español o extranjero residente en España sin su consentimiento, excepto en los casos y en la forma expresamente previstos en las leyes.
@@ -510,7 +489,6 @@ Se reputan domicilio, para los efectos de los artículos anteriores:
 2.º El edificio o lugar cerrado, o la parte de él destinada principalmente a la habitación de cualquier español o extranjero residente en España y de su familia.
 3.º Los buques nacionales mercantes.
 4.º Tratándose de personas jurídicas imputadas, el espacio físico que constituya el centro de dirección de las mismas, ya se trate de su domicilio social o de un establecimiento dependiente, o aquellos otros lugares en que se custodien documentos u otros soportes de su vida diaria que quedan reservados al conocimiento de terceros.
-Se añade el apartado 4 por el art. 1.6 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
 Artículo 555.
 Para registrar en el Palacio en que se halle residiendo el Monarca, solicitará el Juez real licencia por conducto del Mayordomo Mayor de Su Majestad.
@@ -528,12 +506,10 @@ Artículo 560.
 Si transcurriese este término sin haberlo hecho, o si el representante extranjero denegare la venia, el Juez lo comunicará inmediatamente al Ministerio de Gracia y Justicia, empleando para ello el telégrafo, si lo hubiere. Entre tanto que el Ministro no le comunique su resolución, se abstendrá de entrar y registrar en el edificio; pero adoptará las medidas de vigilancia a que se refiere el artículo 567.
 
 ## Ficha `sub_div_016` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:588a6dd02667 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:06b0be575f5b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 561.
 En los buques extranjeros de guerra, la falta de autorización del Comandante se suplirá por la del Embajador o Ministro de la nación a que pertenezcan.
-Téngase en cuenta que el primer párrafo de este artículo ha sido derogado por la disposición derogatoria única.b) de la Ley 14/2014, de 24 de julio. Ref. BOE-A-2014-7877, y que dicha derogación entra en vigor el 25 de septiembre de 2014. Redacción anterior: "Tampoco podrá entrar y registrar en los buques mercantes extranjeros sin la autorización del Capitán, o, si éste la denegare, sin la del Cónsul de su nación. En los buques extranjeros de guerra, la falta de autorización del Comandante se suplirá por la del Embajador o Ministro de la nación a que pertenezcan."
-Se deroga el párrafo primero por la disposición derogatoria única.b) de la Ley 14/2014, de 24 de julio. Ref. BOE-A-2014-7877.
 
 Artículo 562.
 Se podrá entrar en las habitaciones de los Cónsules extranjeros y en sus oficinas pasándoles previamente recado de atención y observando las formalidades prescritas en la Constitución del Estado y en las leyes.
@@ -583,12 +559,11 @@ Artículo 573.
 No se ordenará el registro de los libros y papeles de contabilidad del procesado o de otra persona sino cuando hubiere indicios graves de que de esta diligencia resultará el descubrimiento o la comprobación de algún hecho o circunstancia importante de la causa.
 
 ## Ficha `sub_div_017` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:bedd7ba0652c · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:19f978511c00 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 574.
 El Juez ordenará recoger los instrumentos y efectos del delito y también los libros, papeles o cualesquiera otras cosas que se hubiesen encontrado, si esto fuere necesario para el resultado del sumario.
 Los libros y papeles que se recojan serán foliados, sellados y rubricados en todas sus hojas por el Secretario judicial, bajo su responsabilidad.
-Se modifica por el art. 2.62 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 575.
 Todos están obligados a exhibir los objetos y papeles que se sospeche puedan tener relación con la causa.
@@ -617,18 +592,14 @@ a) Envíos postales que, por sus propias características externas, no sean usua
 b) Aquellas otras formas de envío de la correspondencia bajo el formato legal de comunicación abierta, en las que resulte obligatoria una declaración externa de contenido o que incorporen la indicación expresa de que se autoriza su inspección.
 c) Cuando la inspección se lleve a cabo de acuerdo con la normativa aduanera o proceda con arreglo a las normas postales que regulan una determinada clase de envío.
 5. La solicitud y las actuaciones posteriores relativas a la medida solicitada se sustanciarán en una pieza separada y secreta, sin necesidad de que se acuerde expresamente el secreto de la causa.
-Téngase en cuenta que esta última actualización, establecida por el art. único.11 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725., entra en vigor el 6 de diciembre de 2015, según determina la disposición final 4 de la citada ley orgánica. Redacción anterior: "1. Podrá el Juez acordar la detención de la correspondencia privada, postal y telegráfica que el procesado remitiere o recibiere y su apertura y examen, si hubiere indicios de obtener por estos medios el descubrimiento o la comprobación de algún hecho o circunstancia importante de la causa. 2. Asimismo, el Juez podrá acordar, en resolución motivada, la intervención de las comunicaciones telefónicas del procesado, si hubiere indicios de obtener por estos medios el descubrimiento o la comprobación de algún hecho o circunstancia importante de la causa. 3. De igual forma, el Juez podrá acordar, en resolución motivada, por un plazo de hasta tres meses, prorrogable por iguales períodos, la observación de las comunicaciones postales, telegráficas o telefónicas de las personas sobre las que existan indicios de responsabilidad criminal, así como de las comunicaciones de las que se sirvan para la realización de sus fines delictivos. 4. En caso de urgencia, cuando las investigaciones se realicen para la averiguación de delitos relacionados con la actuación de bandas armadas o elementos terroristas o rebeldes, la medida prevista en el número 3 de este artículo podrá ordenarla el Ministro del Interior o, en su defecto, el Director de la Seguridad del Estado, comunicándolo inmediatamente por escrito motivado al Juez competente, quien, también de forma motivada, revocará o confirmará tal resolución en un plazo máximo de setenta y dos horas desde que fue ordenada la observación."
-Se modifica por el art. único.11 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_018` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:77718d6db5b1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:f8812a05383b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 579 bis. Utilización de la información obtenida en un procedimiento distinto y descubrimientos casuales.
 1. El resultado de la detención y apertura de la correspondencia escrita y telegráfica podrá ser utilizado como medio de investigación o prueba en otro proceso penal.
 2. A tal efecto, se procederá a la deducción de testimonio de los particulares necesarios para acreditar la legitimidad de la injerencia. Se incluirán entre los antecedentes indispensables, en todo caso, la solicitud inicial para la adopción, la resolución judicial que la acuerda y todas las peticiones y resoluciones judiciales de prórroga recaídas en el procedimiento de origen.
 3. La continuación de esta medida para la investigación del delito casualmente descubierto requiere autorización del juez competente, para la cual, éste comprobará la diligencia de la actuación, evaluando el marco en el que se produjo el hallazgo casual y la imposibilidad de haber solicitado la medida que lo incluyera en su momento. Asimismo se informará si las diligencias continúan declaradas secretas, a los efectos de que tal declaración sea respetada en el otro proceso penal, comunicando el momento en el que dicho secreto se alce.
-Téngase en cuenta que este artículo, añadido por el art. único.12 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725., entra en vigor el 6 de diciembre de 2015, según establece la disposición final 4 de la citada ley orgánica.
-Se añade por el art. único.12 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 580.
 Es aplicable a la detención de la correspondencia lo dispuesto en los artículos 563 y 564.
@@ -654,16 +625,14 @@ Artículo 586.
 La operación se practicará abriendo el Juez por sí mismo la correspondencia, y después de leerla para sí apartará la que haga referencia a los hechos de la causa y cuya conservación considere necesaria.
 Los sobres y hojas de esta correspondencia, después de haber tomado el mismo Juez las notas necesarias para la práctica de otras diligencias de investigación a que la correspondencia diere motivo, se rubricarán por el Secretario judicial y se sellarán con el sello del Juzgado, encerrándolo todo después en otro sobre, al que se pondrá el rótulo necesario, conservándose durante el sumario, también bajo responsabilidad del Secretario judicial.
 Este pliego podrá abrirse cuantas veces el Juez lo considere preciso, citando previamente al interesado.
-Se modifica el párrafo segundo por el art. 2.63 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 587.
 La correspondencia que no se relacione con la causa será entregada en el acto al procesado o a su representante.
 Si aquél estuviere en rebeldía, se entregará cerrada a un individuo de su familia mayor de edad.
 Si no fuere conocido ningún pariente del procesado, se conservará dicho pliego cerrado bajo la responsabilidad del Secretario judicial hasta que haya persona a quien entregarlo, según lo dispuesto en este artículo.
-Se modifica el párrafo tercero por el art. 2.64 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_019` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:6161752e8802 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:3a4fe9892aed · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 588.
 La apertura de la correspondencia se hará constar por diligencia, en la que se referirá cuanto en aquélla hubiese ocurrido.
@@ -677,7 +646,6 @@ Artículo 588 bis a. Principios rectores.
 a) cuando no estén a disposición de la investigación, en atención a sus características, otras medidas menos gravosas para los derechos fundamentales del investigado o encausado e igualmente útiles para el esclarecimiento del hecho, o
 b) cuando el descubrimiento o la comprobación del hecho investigado, la determinación de su autor o autores, la averiguación de su paradero, o la localización de los efectos del delito se vea gravemente dificultada sin el recurso a esta medida.
 5. Las medidas de investigación reguladas en este capítulo solo se reputarán proporcionadas cuando, tomadas en consideración todas las circunstancias del caso, el sacrificio de los derechos e intereses afectados no sea superior al beneficio que de su adopción resulte para el interés público y de terceros. Para la ponderación de los intereses en conflicto, la valoración del interés público se basará en la gravedad del hecho, su trascendencia social o el ámbito tecnológico de producción, la intensidad de los indicios existentes y la relevancia del resultado perseguido con la restricción del derecho.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis b. Solicitud de autorización judicial.
 1. El juez podrá acordar las medidas reguladas en este capítulo de oficio o a instancia del Ministerio Fiscal o de la Policía Judicial.
@@ -690,7 +658,6 @@ Artículo 588 bis b. Solicitud de autorización judicial.
 6.º La forma de ejecución de la medida.
 7.º La duración de la medida que se solicita.
 8.º El sujeto obligado que llevará a cabo la medida, en caso de conocerse.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis c. Resolución judicial.
 1. El juez de instrucción autorizará o denegará la medida solicitada mediante auto motivado, oído el Ministerio Fiscal. Esta resolución se dictará en el plazo máximo de veinticuatro horas desde que se presente la solicitud.
@@ -704,20 +671,17 @@ e) La duración de la medida.
 f) La forma y la periodicidad con la que el solicitante informará al juez sobre los resultados de la medida.
 g) La finalidad perseguida con la medida.
 h) El sujeto obligado que llevará a cabo la medida, en caso de conocerse, con expresa mención del deber de colaboración y de guardar secreto, cuando proceda, bajo apercibimiento de incurrir en un delito de desobediencia.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis d. Secreto.
 La solicitud y las actuaciones posteriores relativas a la medida solicitada se sustanciarán en una pieza separada y secreta, sin necesidad de que se acuerde expresamente el secreto de la causa.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis e. Duración.
 1. Las medidas reguladas en el presente capítulo tendrán la duración que se especifique para cada una de ellas y no podrán exceder del tiempo imprescindible para el esclarecimiento de los hechos.
 2. La medida podrá ser prorrogada, mediante auto motivado, por el juez competente, de oficio o previa petición razonada del solicitante, siempre que subsistan las causas que la motivaron.
 3. Transcurrido el plazo por el que resultó concedida la medida, sin haberse acordado su prórroga, o, en su caso, finalizada ésta, cesará a todos los efectos.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_020` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:61752f54610a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:d1ece9d6a4f4 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 588 bis f. Solicitud de prórroga.
 1. La solicitud de prórroga se dirigirá por el Ministerio Fiscal o la Policía Judicial al juez competente con la antelación suficiente a la expiración del plazo concedido. Deberá incluir en todo caso:
@@ -725,50 +689,41 @@ a) Un informe detallado del resultado de la medida.
 b) Las razones que justifiquen la continuación de la misma.
 2. En el plazo de los dos días siguientes a la presentación de la solicitud, el juez resolverá sobre el fin de la medida o su prórroga mediante auto motivado. Antes de dictar la resolución podrá solicitar aclaraciones o mayor información.
 3. Concedida la prórroga, su cómputo se iniciará desde la fecha de expiración del plazo de la medida acordada.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis g. Control de la medida.
 La Policía Judicial informará al juez de instrucción del desarrollo y los resultados de la medida, en la forma y con la periodicidad que este determine y, en todo caso, cuando por cualquier causa se ponga fin a la misma.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis h. Afectación de terceras personas.
 Podrán acordarse las medidas de investigación reguladas en los siguientes capítulos aun cuando afecten a terceras personas en los casos y con las condiciones que se regulan en las disposiciones específicas de cada una de ellas.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis i. Utilización de la información obtenida en un procedimiento distinto y descubrimientos casuales.
 El uso de las informaciones obtenidas en un procedimiento distinto y los descubrimientos casuales se regularan con arreglo a lo dispuesto en el artículo 579 bis.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis j. Cese de la medida.
 El juez acordará el cese de la medida cuando desaparezcan las circunstancias que justificaron su adopción o resulte evidente que a través de la misma no se están obteniendo los resultados pretendidos, y, en todo caso, cuando haya transcurrido el plazo para el que hubiera sido autorizada.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 bis k. Destrucción de registros.
 1. Una vez que se ponga término al procedimiento mediante resolución firme, se ordenará el borrado y eliminación de los registros originales que puedan constar en los sistemas electrónicos e informáticos utilizados en la ejecución de la medida. Se conservará una copia bajo custodia del secretario judicial.
 2. Se acordará la destrucción de las copias conservadas cuando hayan transcurrido cinco años desde que la pena se haya ejecutado o cuando el delito o la pena hayan prescrito o se haya decretado el sobreseimiento libre o haya recaído sentencia absolutoria firme respecto del investigado, siempre que no fuera precisa su conservación a juicio del Tribunal.
 3. Los tribunales dictarán las órdenes oportunas a la Policía Judicial para que lleve a efecto la destrucción contemplada en los anteriores apartados.
-Se añade por el art. único.13 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter a. Presupuestos.
 La autorización para la interceptación de las comunicaciones telefónicas y telemáticas solo podrá ser concedida cuando la investigación tenga por objeto alguno de los delitos a que se refiere el artículo 579.1 de esta ley o delitos cometidos a través de instrumentos informáticos o de cualquier otra tecnología de la información o la comunicación o servicio de comunicación.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter b. Ámbito.
 1. Los terminales o medios de comunicación objeto de intervención han de ser aquellos habitual u ocasionalmente utilizados por el investigado.
 2. La intervención judicialmente acordada podrá autorizar el acceso al contenido de las comunicaciones y a los datos electrónicos de tráfico o asociados al proceso de comunicación, así como a los que se produzcan con independencia del establecimiento o no de una concreta comunicación, en los que participe el sujeto investigado, ya sea como emisor o como receptor, y podrá afectar a los terminales o los medios de comunicación de los que el investigado sea titular o usuario.
 También podrán intervenirse los terminales o medios de comunicación de la víctima cuando sea previsible un grave riesgo para su vida o integridad.
 A los efectos previstos en este artículo, se entenderá por datos electrónicos de tráfico o asociados todos aquellos que se generan como consecuencia de la conducción de la comunicación a través de una red de comunicaciones electrónicas, de su puesta a disposición del usuario, así como de la prestación de un servicio de la sociedad de la información o comunicación telemática de naturaleza análoga.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter c. Afectación a tercero.
 Podrá acordarse la intervención judicial de las comunicaciones emitidas desde terminales o medios de comunicación telemática pertenecientes a una tercera persona siempre que:
 1.º exista constancia de que el sujeto investigado se sirve de aquella para transmitir o recibir información, o
 2.º el titular colabore con la persona investigada en sus fines ilícitos o se beneficie de su actividad.
 También podrá autorizarse dicha intervención cuando el dispositivo objeto de investigación sea utilizado maliciosamente por terceros por vía telemática, sin conocimiento de su titular.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_021` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:071b19c1ef35 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:3d204217d9ac · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 588 ter d. Solicitud de autorización judicial.
 1. La solicitud de autorización judicial deberá contener, además de los requisitos mencionados en el artículo 588 bis b, los siguientes:
@@ -781,61 +736,50 @@ b) El conocimiento de su origen o destino, en el momento en el que la comunicaci
 c) La localización geográfica del origen o destino de la comunicación.
 d) El conocimiento de otros datos de tráfico asociados o no asociados pero de valor añadido a la comunicación. En este caso, la solicitud especificará los datos concretos que han de ser obtenidos.
 3. En caso de urgencia, cuando las investigaciones se realicen para la averiguación de delitos relacionados con la actuación de bandas armadas o elementos terroristas y existan razones fundadas que hagan imprescindible la medida prevista en los apartados anteriores de este artículo, podrá ordenarla el Ministro del Interior o, en su defecto, el Secretario de Estado de Seguridad. Esta medida se comunicará inmediatamente al juez competente y, en todo caso, dentro del plazo máximo de veinticuatro horas, haciendo constar las razones que justificaron la adopción de la medida, la actuación realizada, la forma en que se ha efectuado y su resultado. El juez competente, también de forma motivada, revocará o confirmará tal actuación en un plazo máximo de setenta y dos horas desde que fue ordenada la medida.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter e. Deber de colaboración.
 1. Todos los prestadores de servicios de telecomunicaciones, de acceso a una red de telecomunicaciones o de servicios de la sociedad de la información, así como toda persona que de cualquier modo contribuya a facilitar las comunicaciones a través del teléfono o de cualquier otro medio o sistema de comunicación telemática, lógica o virtual, están obligados a prestar al juez, al Ministerio Fiscal y a los agentes de la Policía Judicial designados para la práctica de la medida la asistencia y colaboración precisas para facilitar el cumplimiento de los autos de intervención de las telecomunicaciones.
 2. Los sujetos requeridos para prestar colaboración tendrán la obligación de guardar secreto acerca de las actividades requeridas por las autoridades.
 3. Los sujetos obligados que incumplieren los anteriores deberes podrán incurrir en delito de desobediencia.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter f. Control de la medida.
 En cumplimiento de lo dispuesto en el artículo 588 bis g, la Policía Judicial pondrá a disposición del juez, con la periodicidad que este determine y en soportes digitales distintos, la transcripción de los pasajes que considere de interés y las grabaciones íntegras realizadas. Se indicará el origen y destino de cada una de ellas y se asegurará, mediante un sistema de sellado o firma electrónica avanzado o sistema de adveración suficientemente fiable, la autenticidad e integridad de la información volcada desde el ordenador central a los soportes digitales en que las comunicaciones hubieran sido grabadas.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter g. Duración.
 La duración máxima inicial de la intervención, que se computará desde la fecha de autorización judicial, será de tres meses, prorrogables por períodos sucesivos de igual duración hasta el plazo máximo de dieciocho meses.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter h. Solicitud de prórroga.
 Para la fundamentación de la solicitud de la prórroga, la Policía Judicial aportará, en su caso, la transcripción de aquellos pasajes de las conversaciones de las que se deduzcan informaciones relevantes para decidir sobre el mantenimiento de la medida.
 Antes de dictar la resolución, el juez podrá solicitar aclaraciones o mayor información, incluido el contenido íntegro de las conversaciones intervenidas.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter i. Acceso de las partes a las grabaciones.
 1. Alzado el secreto y expirada la vigencia de la medida de intervención, se entregará a las partes copia de las grabaciones y de las transcripciones realizadas. Si en la grabación hubiera datos referidos a aspectos de la vida íntima de las personas, solo se entregará la grabación y transcripción de aquellas partes que no se refieran a ellos. La no inclusión de la totalidad de la grabación en la transcripción entregada se hará constar de modo expreso.
 2. Una vez examinadas las grabaciones y en el plazo fijado por el juez, en atención al volumen de la información contenida en los soportes, cualquiera de las partes podrá solicitar la inclusión en las copias de aquellas comunicaciones que entienda relevantes y hayan sido excluidas. El juez de instrucción, oídas o examinadas por sí esas comunicaciones, decidirá sobre su exclusión o incorporación a la causa.
 3. Se notificará por el juez de instrucción a las personas intervinientes en las comunicaciones interceptadas el hecho de la práctica de la injerencia y se les informará de las concretas comunicaciones en las que haya participado que resulten afectadas, salvo que sea imposible, exija un esfuerzo desproporcionado o puedan perjudicar futuras investigaciones. Si la persona notificada lo solicita se le entregará copia de la grabación o transcripción de tales comunicaciones, en la medida que esto no afecte al derecho a la intimidad de otras personas o resulte contrario a los fines del proceso en cuyo marco se hubiere adoptado la medida de injerencia.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_022` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:d35510ca2c93 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:7d1286432e4b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 588 ter j. Datos obrantes en archivos automatizados de los prestadores de servicios.
 1. Los datos electrónicos conservados por los prestadores de servicios o personas que faciliten la comunicación en cumplimiento de la legislación sobre retención de datos relativos a las comunicaciones electrónicas o por propia iniciativa por motivos comerciales o de otra índole y que se encuentren vinculados a procesos de comunicación, solo podrán ser cedidos para su incorporación al proceso con autorización judicial.
 2. Cuando el conocimiento de esos datos resulte indispensable para la investigación, se solicitará del juez competente autorización para recabar la información que conste en los archivos automatizados de los prestadores de servicios, incluida la búsqueda entrecruzada o inteligente de datos, siempre que se precisen la naturaleza de los datos que hayan de ser conocidos y las razones que justifican la cesión.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter k. Identificación mediante número IP.
 Cuando en el ejercicio de las funciones de prevención y descubrimiento de los delitos cometidos en internet, los agentes de la Policía Judicial tuvieran acceso a una dirección IP que estuviera siendo utilizada para la comisión algún delito y no constara la identificación y localización del equipo o del dispositivo de conectividad correspondiente ni los datos de identificación personal del usuario, solicitarán del juez de instrucción que requiera de los agentes sujetos al deber de colaboración según el artículo 588 ter e, la cesión de los datos que permitan la identificación y localización del terminal o del dispositivo de conectividad y la identificación del sospechoso.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter l. Identificación de los terminales mediante captación de códigos de identificación del aparato o de sus componentes.
 1. Siempre que en el marco de una investigación no hubiera sido posible obtener un determinado número de abonado y este resulte indispensable a los fines de la investigación, los agentes de Policía Judicial podrán valerse de artificios técnicos que permitan acceder al conocimiento de los códigos de identificación o etiquetas técnicas del aparato de telecomunicación o de alguno de sus componentes, tales como la numeración IMSI o IMEI y, en general, de cualquier medio técnico que, de acuerdo con el estado de la tecnología, sea apto para identificar el equipo de comunicación utilizado o la tarjeta utilizada para acceder a la red de telecomunicaciones.
 2. Una vez obtenidos los códigos que permiten la identificación del aparato o de alguno de sus componentes, los agentes de la Policía Judicial podrán solicitar del juez competente la intervención de las comunicaciones en los términos establecidos en el artículo 588 ter d. La solicitud habrá de poner en conocimiento del órgano jurisdiccional la utilización de los artificios a que se refiere el apartado anterior.
 El tribunal dictará resolución motivada concediendo o denegando la solicitud de intervención en el plazo establecido en el artículo 588 bis c.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 ter m. Identificación de titulares o terminales o dispositivos de conectividad.
 Cuando, en el ejercicio de sus funciones, el Ministerio Fiscal o la Policía Judicial necesiten conocer la titularidad de un número de teléfono o de cualquier otro medio de comunicación, o, en sentido inverso, precisen el número de teléfono o los datos identificativos de cualquier medio de comunicación, podrán dirigirse directamente a los prestadores de servicios de telecomunicaciones, de acceso a una red de telecomunicaciones o de servicios de la sociedad de la información, quienes estarán obligados a cumplir el requerimiento, bajo apercibimiento de incurrir en el delito de desobediencia.
-Se añade por el art. único.14 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 quater a. Grabación de las comunicaciones orales directas.
 1. Podrá autorizarse la colocación y utilización de dispositivos electrónicos que permitan la captación y grabación de las comunicaciones orales directas que se mantengan por el investigado, en la vía pública o en otro espacio abierto, en su domicilio o en cualesquiera otros lugares cerrados.
 Los dispositivos de escucha y grabación podrán ser colocados tanto en el exterior como en el interior del domicilio o lugar cerrado.
 2. En el supuesto en que fuera necesaria la entrada en el domicilio o en alguno de los espacios destinados al ejercicio de la privacidad, la resolución habilitante habrá de extender su motivación a la procedencia del acceso a dichos lugares.
 3. La escucha y grabación de las conversaciones privadas se podrá complementar con la obtención de imágenes cuando expresamente lo autorice la resolución judicial que la acuerde.
-Se añade por el art. único.15 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 quater b. Presupuestos.
 1. La utilización de los dispositivos a que se refiere el artículo anterior ha de estar vinculada a comunicaciones que puedan tener lugar en uno o varios encuentros concretos del investigado con otras personas y sobre cuya previsibilidad haya indicios puestos de manifiesto por la investigación.
@@ -845,53 +789,44 @@ a) Que los hechos que estén siendo investigados sean constitutivos de alguno de
 2.º Delitos cometidos en el seno de un grupo u organización criminal.
 3.º Delitos de terrorismo.
 b) Que pueda racionalmente preverse que la utilización de los dispositivos aportará datos esenciales y de relevancia probatoria para el esclarecimiento de los hechos y la identificación de su autor.
-Se añade por el art. único.15 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 quater c. Contenido de la resolución judicial.
 La resolución judicial que autorice la medida, deberá contener, además de las exigencias reguladas en el artículo 588 bis c, una mención concreta al lugar o dependencias, así como a los encuentros del investigado que van a ser sometidos a vigilancia.
-Se añade por el art. único.15 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_023` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:67dda029e467 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:241f50879199 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 588 quater d. Control de la medida.
 En cumplimiento de lo dispuesto en el artículo 588 bis g, la Policía Judicial pondrá a disposición de la autoridad judicial el soporte original o copia electrónica auténtica de las grabaciones e imágenes, que deberá ir acompañado de una transcripción de las conversaciones que considere de interés.
 El informe identificará a todos los agentes que hayan participado en la ejecución y seguimiento de la medida.
-Se añade por el art. único.15 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 quater e. Cese.
 Cesada la medida por alguna de las causas previstas en el artículo 588 bis j, la grabación de conversaciones que puedan tener lugar en otros encuentros o la captación de imágenes de tales momentos exigirán una nueva autorización judicial.
-Se añade por el art. único.15 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 quinquies a. Captación de imágenes en lugares o espacios públicos.
 1. La Policía Judicial podrá obtener y grabar por cualquier medio técnico imágenes de la persona investigada cuando se encuentre en un lugar o espacio público, si ello fuera necesario para facilitar su identificación, para localizar los instrumentos o efectos del delito u obtener datos relevantes para el esclarecimiento de los hechos.
 2. La medida podrá ser llevada a cabo aun cuando afecte a personas diferentes del investigado, siempre que de otro modo se reduzca de forma relevante la utilidad de la vigilancia o existan indicios fundados de la relación de dichas personas con el investigado y los hechos objeto de la investigación.
-Se añade por el art. único.16 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 quinquies b. Utilización de dispositivos o medios técnicos de seguimiento y localización.
 1. Cuando concurran acreditadas razones de necesidad y la medida resulte proporcionada, el juez competente podrá autorizar la utilización de dispositivos o medios técnicos de seguimiento y localización.
 2. La autorización deberá especificar el medio técnico que va a ser utilizado.
 3. Los prestadores, agentes y personas a que se refiere el artículo 588 ter e están obligados a prestar al juez, al Ministerio Fiscal y a los agentes de la Policía Judicial designados para la práctica de la medida la asistencia y colaboración precisas para facilitar el cumplimiento de los autos por los que se ordene el seguimiento, bajo apercibimiento de incurrir en delito de desobediencia.
 4. Cuando concurran razones de urgencia que hagan razonablemente temer que de no colocarse inmediatamente el dispositivo o medio técnico de seguimiento y localización se frustrará la investigación, la Policía Judicial podrá proceder a su colocación, dando cuenta a la mayor brevedad posible, y en todo caso en el plazo máximo de veinticuatro horas, a la autoridad judicial, quien podrá ratificar la medida adoptada o acordar su inmediato cese en el mismo plazo. En este último supuesto, la información obtenida a partir del dispositivo colocado carecerá de efectos en el proceso.
-Se añade por el art. único.16 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 quinquies c. Duración de la medida.
 1. La medida de utilización de dispositivos técnicos de seguimiento y localización prevista en el artículo anterior tendrá una duración máxima de tres meses a partir de la fecha de su autorización. Excepcionalmente, el juez podrá acordar prórrogas sucesivas por el mismo o inferior plazo hasta un máximo de dieciocho meses, si así estuviera justificado a la vista de los resultados obtenidos con la medida.
 2. La Policía Judicial entregará al juez los soportes originales o copias electrónicas auténticas que contengan la información recogida cuando éste se lo solicite y, en todo caso, cuando terminen las investigaciones.
 3. La información obtenida a través de los dispositivos técnicos de seguimiento y localización a los que se refieren los artículos anteriores deberá ser debidamente custodiada para evitar su utilización indebida.
-Se añade por el art. único.16 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 sexies a. Necesidad de motivación individualizada.
 1. Cuando con ocasión de la práctica de un registro domiciliario sea previsible la aprehensión de ordenadores, instrumentos de comunicación telefónica o telemática o dispositivos de almacenamiento masivo de información digital o el acceso a repositorios telemáticos de datos, la resolución del juez de instrucción habrá de extender su razonamiento a la justificación, en su caso, de las razones que legitiman el acceso de los agentes facultados a la información contenida en tales dispositivos.
 2. La simple incautación de cualquiera de los dispositivos a los que se refiere el apartado anterior, practicada durante el transcurso de la diligencia de registro domiciliario, no legitima el acceso a su contenido, sin perjuicio de que dicho acceso pueda ser autorizado ulteriormente por el juez competente.
-Se añade por el art. único.17 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 sexies b. Acceso a la información de dispositivos electrónicos incautados fuera del domicilio del investigado.
 La exigencia prevista en el apartado 1 del artículo anterior será también aplicable a aquellos casos en los que los ordenadores, instrumentos de comunicación o dispositivos de almacenamiento masivo de datos, o el acceso a repositorios telemáticos de datos, sean aprehendidos con independencia de un registro domiciliario. En tales casos, los agentes pondrán en conocimiento del juez la incautación de tales efectos. Si éste considera indispensable el acceso a la información albergada en su contenido, otorgará la correspondiente autorización.
-Se añade por el art. único.17 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_024` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:95b000121c9d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:b6d294dcd44f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 588 sexies c. Autorización judicial.
 1. La resolución del juez de instrucción mediante la que se autorice el acceso a la información contenida en los dispositivos a que se refiere la presente sección, fijará los términos y el alcance del registro y podrá autorizar la realización de copias de los datos informáticos. Fijará también las condiciones necesarias para asegurar la integridad de los datos y las garantías de su preservación para hacer posible, en su caso, la práctica de un dictamen pericial.
@@ -900,7 +835,6 @@ Artículo 588 sexies c. Autorización judicial.
 4. En los casos de urgencia en que se aprecie un interés constitucional legítimo que haga imprescindible la medida prevista en los apartados anteriores de este artículo, la Policía Judicial podrá llevar a cabo el examen directo de los datos contenidos en el dispositivo incautado, comunicándolo inmediatamente, y en todo caso dentro del plazo máximo de veinticuatro horas, por escrito motivado al juez competente, haciendo constar las razones que justificaron la adopción de la medida, la actuación realizada, la forma en que se ha efectuado y su resultado. El juez competente, también de forma motivada, revocará o confirmará tal actuación en un plazo máximo de 72 horas desde que fue ordenada la medida.
 5. Las autoridades y agentes encargados de la investigación podrán ordenar a cualquier persona que conozca el funcionamiento del sistema informático o las medidas aplicadas para proteger los datos informáticos contenidos en el mismo que facilite la información que resulte necesaria, siempre que de ello no derive una carga desproporcionada para el afectado, bajo apercibimiento de incurrir en delito de desobediencia.
 Esta disposición no será aplicable al investigado o encausado, a las personas que están dispensadas de la obligación de declarar por razón de parentesco y a aquellas que, de conformidad con el artículo 416.2, no pueden declarar en virtud del secreto profesional.
-Se añade por el art. único.17 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 septies a. Presupuestos.
 1. El juez competente podrá autorizar la utilización de datos de identificación y códigos, así como la instalación de un software, que permitan, de forma remota y telemática, el examen a distancia y sin conocimiento de su titular o usuario del contenido de un ordenador, dispositivo electrónico, sistema informático, instrumento de almacenamiento masivo de datos informáticos o base de datos, siempre que persiga la investigación de alguno de los siguientes delitos:
@@ -916,7 +850,6 @@ c) Los agentes autorizados para la ejecución de la medida.
 d) La autorización, en su caso, para la realización y conservación de copias de los datos informáticos.
 e) Las medidas precisas para la preservación de la integridad de los datos almacenados, así como para la inaccesibilidad o supresión de dichos datos del sistema informático al que se ha tenido acceso.
 3. Cuando los agentes que lleven a cabo el registro remoto tengan razones para creer que los datos buscados están almacenados en otro sistema informático o en una parte del mismo, pondrán este hecho en conocimiento del juez, quien podrá autorizar una ampliación de los términos del registro.
-Se añade por el art. único.18 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 septies b. Deber de colaboración.
 1. Los prestadores de servicios y personas señaladas en el artículo 588 ter e y los titulares o responsables del sistema informático o base de datos objeto del registro están obligados a facilitar a los agentes investigadores la colaboración precisa para la práctica de la medida y el acceso al sistema. Asimismo, están obligados a facilitar la asistencia necesaria para que los datos e información recogidos puedan ser objeto de examen y visualización.
@@ -924,23 +857,20 @@ Artículo 588 septies b. Deber de colaboración.
 Esta disposición no será aplicable al investigado o encausado, a las personas que están dispensadas de la obligación de declarar por razón de parentesco, y a aquellas que, de conformidad con el artículo 416.2, no pueden declarar en virtud del secreto profesional.
 3. Los sujetos requeridos para prestar colaboración tendrán la obligación de guardar secreto acerca de las actividades requeridas por las autoridades.
 4. Los sujetos mencionados en los apartados 1 y 2 de este artículo quedarán sujetos a la responsabilidad regulada en el apartado 3 del artículo 588 ter e.
-Se añade por el art. único.18 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_025` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:026e26704ef4 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:91c9402d7007 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 588 septies c. Duración.
 La medida tendrá una duración máxima de un mes, prorrogable por iguales períodos hasta un máximo de tres meses.
-Se añade por el art. único.18 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 Artículo 588 octies. Orden de conservación de datos.
 El Ministerio Fiscal o la Policía Judicial podrán requerir a cualquier persona física o jurídica la conservación y protección de datos o informaciones concretas incluidas en un sistema informático de almacenamiento que se encuentren a su disposición hasta que se obtenga la autorización judicial correspondiente para su cesión con arreglo a lo dispuesto en los artículos precedentes.
 Los datos se conservarán durante un periodo máximo de noventa días, prorrogable una sola vez hasta que se autorice la cesión o se cumplan ciento ochenta días.
 El requerido vendrá obligado a prestar su colaboración y a guardar secreto del desarrollo de esta diligencia, quedando sujeto a la responsabilidad descrita en el apartado·3 del artículo 588 ter e.
-Se añade por el art. único.19 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725.
 
 ## Ficha `sub_div_026` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:6af195350d05 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:16a5cf42a6f6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 589.
 Cuando del sumario resulten indicios de criminalidad contra una persona, se mandará por el Juez que preste fianza bastante para asegurar las responsabilidades pecuniarias que en definitiva puedan declararse procedentes, decretándose en el mismo auto el embargo de bienes suficientes para cubrir dichas responsabilidades si no prestare la fianza.
@@ -951,7 +881,6 @@ Todas las diligencias sobre fianzas y embargos se instruirán en pieza separada.
 
 Artículo 591.
 La fianza podrá ser personal, pignoraticia o hipotecaria, o mediante caución que podrá constituirse en dinero efectivo, mediante aval solidario de duración indefinida y pagadero a primer requerimiento emitido por entidad de crédito o sociedad de garantía recíproca o por cualquier medio que, a juicio del Juez o Tribunal, garantice la inmediata disponibilidad, en su caso, de la cantidad de que se trate.
-Se modifica por el art. 2.65 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 592.
 Podrá ser fiador personal todo español de buena conducta y avecindado dentro del territorio del Tribunal que esté en el pleno goce de los derechos civiles y políticos y venga pagando con tres años de anticipación una contribución que, a juicio del instructor, corresponda a la propiedad de bienes o al ejercicio de industria, suficientes para acreditar su arraigo y su solvencia para el pago de las responsabilidades que eventualmente puedan exigirse.
@@ -978,14 +907,12 @@ Si en el día siguiente al de la notificación del auto dictado con arreglo a lo
 Artículo 598.
 Cuando el procesado no fuere habido, se hará el requerimiento a su mujer, hijos, apoderado, criados o personas que se encuentren en su domicilio.
 Si no se encontrare ninguna, o si las que se encontraren, o el procesado o apoderado en su caso no quisieren señalar bienes, se procederá a embargar los que se reputen de la pertenencia del procesado, guardándose el orden establecido en el artículo 592 de la Ley de Enjuiciamiento Civil, bajo la prohibición contenida en los artículos 605 y 606 de la misma, y de conformidad con lo dispuesto en el artículo 584 de la citada Ley.
-Se modifica el párrafo segundo por el art. 2.66 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 599.
 Cuando señalaren bienes y el alguacil encargado de hacer el embargo creyese que los señalados no son suficientes, embargará además los que considere necesarios, sujetándose a lo prescrito en el artículo anterior.
 
 Artículo 600.
 Las demás actuaciones que se practiquen en ejecución del auto a que se refiere el artículo 589 se regirán por los artículos 738.2 y 738.3 de la Ley de Enjuiciamiento Civil, con la especialidad establecida en el artículo 597 de la presente Ley respecto al requerimiento al procesado para que señale bienes.
-Se modifica el párrafo segundo por el art. 2.66 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 611.
 Si durante el curso del juicio sobrevinieren motivos bastantes para creer que las responsabilidades pecuniarias que en definitiva puedan exigirse excederán de la cantidad prefijada para asegurarlas, se mandará por auto ampliar la fianza o embargo.
@@ -1001,21 +928,18 @@ En todo lo que no esté previsto en este título, los Jueces y Tribunales aplica
 
 Artículo 614 bis.
 Una vez iniciado el proceso penal por delito contra la Hacienda Pública, el juez de lo penal decidirá acerca de las pretensiones referidas a las medidas cautelares adoptadas al amparo del artículo 81 de la Ley General Tributaria.
-Se añade por la disposición final 1.1 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#dfprimera.
 
 ## Ficha `sub_div_027` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:2d9d8da3faa1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:9548ffe24139 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 615.
 Cuando en la instrucción del sumario aparezca indicada la existencia de la responsabilidad civil de un tercero con arreglo a los artículos respectivos del Código Penal, o por haber participado alguno por título lucrativo de los efectos del delito, el Juez, a instancia del actor civil, exigirá fianza a la persona contra quien resulte la responsabilidad. Si no se prestase, el Secretario judicial embargará con arreglo a lo dispuesto en el Título IX de este libro los bienes que sean necesarios.
-Se modifica por el art. 2.69 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 616.
 La persona a quien se exigiere la fianza o cuyos bienes fueren embargados podrá, durante el sumario, manifestar por escrito las razones que tenga para que no se la considere civilmente responsable y las pruebas que pueda ofrecer para el mismo objeto.
 
 Artículo 617.
 El Secretario judicial dará vista del escrito a la parte a quien interese, y ésta lo evacuará en el término de tres días, proponiendo también las pruebas que deban practicarse en apoyo de su pretensión.
-Se modifica por el art. 2.70 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 618.
 Seguidamente, el Juez decretará la práctica de las pruebas propuestas, y resolverá sobre las pretensiones formuladas siempre que pudiere hacerlo sin retraso ni perjuicio del objeto principal de la instrucción.
@@ -1038,10 +962,9 @@ Artículo 621 bis.
 5. La suspensión sólo afectará al procedimiento seguido frente al encausado respecto del que se haya acordado y las actuaciones de cobro dirigidas frente al resto de encausados no se paralizarán hasta que la deuda resulte pagada o garantizada en su totalidad por el obligado tributario.
 6. Si no se pudiese prestar garantía en todo o en parte, excepcionalmente el Juez podrá acordar la suspensión con dispensa total o parcial de garantías si apreciare que la ejecución pudiese ocasionar daños irreparables o de muy difícil reparación.
 7. Contra los autos que resuelvan la solicitud de suspensión del acto de liquidación cabrá recurso de apelación, en un solo efecto.
-Se añade por la disposición final 1.2 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#dfprimera.
 
 ## Ficha `sub_div_028` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:8e58ab217505 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:c357560e3a62 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 621 ter.
 1. La suspensión producirá efectos desde que, dictado el auto a que se refiere el artículo anterior, resulte constituida debidamente la garantía correspondiente conforme a lo dispuesto en el artículo anterior, en cuyo caso se entenderán retrotraídos sus efectos al momento de su solicitud, sin perjuicio de lo dispuesto en los apartados siguientes de éste artículo.
@@ -1056,4 +979,3 @@ d) Cuando su conservación pueda resultar peligrosa para la salud o seguridad p�
 e) Si se depreciaren por el transcurso del tiempo, aun cuando no sufran deterioro.
 No serán susceptibles de enajenación los efectos que tengan el carácter de piezas de convicción y los que deban quedar a expensas del procedimiento, salvo que encuentren comprendidos en los supuestos a) y c) anteriores.
 4. Una vez acordada la suspensión, con o sin garantía, podrá ser modificada o revocada durante el curso del proceso si cambiaran las circunstancias en virtud de las cuales se hubiera adoptado.
-Se añade por la disposición final 1.2 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#dfprimera.

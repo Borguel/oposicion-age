@@ -1,10 +1,10 @@
-# Organización territorial (II): la Administración local. Autonomía local. El municipio y la provincia: organización y competencias.
+# Organización territorial (II): la Administración local: entidades que la integran. La autonomía local. El municipio: organización y competencias. La provincia: organización y competencias.
 
 - Oposición: **GACE** · bloque: `bloque_01` (Organización del Estado y de la Administración Pública) · tema: `tema_11`
 - Publicado: sí · fichas: 62
 
 ## Ficha `sub_div_001` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:c23ee84aa87f · fuente: - · ingesta: - -->
+<!-- hash:a1682e747f35 · fuente: - · ingesta: - -->
 
 principios uniformistas y centralizadores característicos de la ilustración. Por más que
 
@@ -92,11 +92,7 @@ sus últimas consecuencias en las leyes municipal y provincial de 1845. Los prog
 
 propugnarán, por el contrario, la ampliación del censo y consiguiente extensión del sufragio,
 
-la suavización de los mecanismos centralizadores, el incremento de las facultades de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 430 –
+la suavización de los mecanismos centralizadores, el incremento de las facultades de los 
 
 Ayuntamientos, la plena electividad de los alcaldes. En la mayoría de las ocasiones, tales
 
@@ -165,17 +161,13 @@ imposibilidad de frenar la degradación de la vida local sin extirpar el caciqui
 la orientación centralizadora que inspiraba las leyes de 1877 y 1882 a la sazón vigentes. El
 
 ## Ficha `sub_div_002` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:a28fb63e12f1 · fuente: - · ingesta: - -->
+<!-- hash:a4fa916898ec · fuente: - · ingesta: - -->
 
 debilitar la hegemonía y contrarrestar la influencia de las fuerzas señoriales, que se erige en
 
 protectora y aliada de las ciudades. De ahí que sea la monarquía la que otorga las normas
 
-singulares que cimentan el edificio municipal: innumerables y sucesivos fueros, privilegios, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 428 –
+singulares que cimentan el edificio municipal: innumerables y sucesivos fueros, privilegios, 
 
 franquicias, exenciones, jalonan el régimen jurídico de las poblaciones que, tras recibirlas, se
 
@@ -289,11 +281,7 @@ sus perentorias exigencias. De esta suerte, a la desafortunada e inescrupulosa g
 
 económica de las oligarquías que gobiernan las ciudades, a la fortísima carga fiscal que
 
-gravita sobre la población pechera, se sumaron los trastornos ocasionados a los municipios NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 429 –
+gravita sobre la población pechera, se sumaron los trastornos ocasionados a los municipios 
 
 por el innecesario acrecentamiento de oficios, por la proliferación de las exenciones de villas
 
@@ -322,9 +310,7 @@ En el tramo postrero del Antiguo Régimen, la organización municipal que los Au
 habían recibido, conservado y exportado a América, fue objeto de reformas inspiradas en los
 
 ## Ficha `sub_div_003` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f04f09ac443d · fuente: - · ingesta: - -->
-
-§ 11
+<!-- hash:3729701018c1 · fuente: - · ingesta: - -->
 
 Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen
 
@@ -395,8 +381,6 @@ una abusiva limitación de su capacidad de actuación en los asuntos que son del
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 427 –
 
 de las villas, pueblos, parroquias, alfoces, comunidades y otros lugares que con distintos
 
@@ -507,7 +491,7 @@ No fue, naturalmente, el altruismo de los señores lo que motivó la concesión 
 libertades concretas. La iniciativa y el estímulo provienen de la Corona, interesada en
 
 ## Ficha `sub_div_004` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:ed7ac2a4e596 · fuente: - · ingesta: - -->
+<!-- hash:8d2b38bd449b · fuente: - · ingesta: - -->
 
 del Estado constitucional, esa caracterización pudo completarse identificándola con un
 
@@ -621,11 +605,7 @@ general y la Ley territorial.
 
 La peculiar estructura de dicho marco -decisión básica constitucional en términos de
 
-garantía institucional y remisión al legislador ordinario de los entes locales-, no significa, sin NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 433 –
+garantía institucional y remisión al legislador ordinario de los entes locales-, no significa, sin 
 
 embargo, que ese Estatuto deba quedar regulado agotadoramente por la Ley. Resurge aquí
 
@@ -684,7 +664,7 @@ En efecto, salvo algunas excepciones son raras las materias que en su integridad
 puedan atribuirse al exclusivo interés de las corporaciones locales; lógicamente también son
 
 ## Ficha `sub_div_005` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f56e93d7d3c6 · fuente: - · ingesta: - -->
+<!-- hash:da6022d17365 · fuente: - · ingesta: - -->
 
 suyo fue el intento más serio y meditado de reconsideración del régimen local en su
 
@@ -732,11 +712,7 @@ soluciones técnicas que se habían ido gestando en las décadas precedentes y d
 
 doctrinas políticas de signo autoritario, cuyo influjo se traduce, por ejemplo, en la
 
-introducción de la representación corporativa. Con independencia de las declaraciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 431 –
+introducción de la representación corporativa. Con independencia de las declaraciones 
 
 formales en sentido contrario, régimen dictatorial, descentralización y vigorización del
 
@@ -848,14 +824,10 @@ administrativos que en él se integran.
 
 Si en sus orígenes medievales autonomía local es el municipio urbano, la ciudad que
 
-nace libre por exención del mundo señorial en declive y si, en el momento del surgimiento NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 432 –
+nace libre por exención del mundo señorial en declive y si, en el momento del surgimiento
 
 ## Ficha `sub_div_006` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:2c0818d03f8c · fuente: - · ingesta: - -->
+<!-- hash:67eeca50c29e · fuente: - · ingesta: - -->
 
 raras aquellas en las que no exista interés local en juego; de ahí que la cuestión de los
 
@@ -913,11 +885,7 @@ del régimen local es propia según ya se ha hecho notar- de la ponderación del
 
 criterio, y de otro, la articulación de las competencias administrativas en la materia de que se
 
-trate de forma consecuente con la misma, así como la atribución a la legislación básica NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 434 –
+trate de forma consecuente con la misma, así como la atribución a la legislación básica 
 
 estatal de una función de aseguramiento de un mínimo competencial a la Administración
 
@@ -1025,7 +993,7 @@ Disposiciones generales
 la corporación.
 
 ## Ficha `sub_div_008` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:303912341377 · fuente: - · ingesta: - -->
+<!-- hash:dfd8e41bc77d · fuente: - · ingesta: - -->
 
 Artículo 8.  
 Sin perjuicio de lo dispuesto en el artículo anterior, las Provincias y las islas podrán 
@@ -1044,9 +1012,7 @@ Artículo 10.
 relaciones recíprocas a los deberes de información mutua, colaboración, coordinación y 
 respeto a los ámbitos competenciales respectivos.
 2. Procederá la coordinación de las competencias de las Entidades Locales entre sí y, 
-especialmente, con las de las restantes Administraciones públicas, cuando las actividades o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 437 –
+especialmente, con las de las restantes Administraciones públicas, cuando las actividades o 
 los servicios locales trasciendan el interés propio de las correspondientes Entidades, incidan 
 o condicionen relevantemente los de dichas Administraciones o sean concurrentes o 
 complementarios de los de éstas.
@@ -1069,7 +1035,7 @@ Artículo 12.
 2. Cada municipio pertenecerá a una sola provincia.
 
 ## Ficha `sub_div_009` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:a02654758de4 · fuente: - · ingesta: - -->
+<!-- hash:d793a933d0ad · fuente: - · ingesta: - -->
 
 Artículo 13.
 
@@ -1129,11 +1095,7 @@ b) El esfuerzo fiscal y el inverso de la capacidad tributaria que le corresponda
 
 caso podrá ser inferior al más elevado de los valores previos que tuvieran cada municipio por
 
-separado antes de la fusión de acuerdo con el artículo 124.1 del texto refundido de la Ley NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 438 –
+separado antes de la fusión de acuerdo con el artículo 124.1 del texto refundido de la Ley 
 
 Reguladora de las Haciendas Locales, aprobado mediante Real Decreto Legislativo 2/2004,
 
@@ -1243,19 +1205,17 @@ del proceso de fusión.
 
 6. El convenio de fusión deberá ser aprobado por mayoría simple de cada uno de los
 
-plenos de los municipios fusionados. La adopción de los acuerdos previstos en el artículo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+plenos de los municipios fusionados. La adopción de los acuerdos previstos en el artículo
 
 ## Ficha `sub_div_010` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:6ed2dd5154dd · fuente: - · ingesta: - -->
+<!-- hash:258c28d434ee · fuente: - · ingesta: - -->
 
 Artículo 1.  
 1. Los Municipios son entidades básicas de la organización territorial del Estado y 
 cauces inmediatos de participación ciudadana en los asuntos públicos, que institucionalizan 
 y gestionan con autonomía los intereses propios de las correspondientes colectividades.
 2. La Provincia y, en su caso, la Isla gozan, asimismo, de idéntica autonomía para la 
-gestión de los intereses respectivos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 435 –
+gestión de los intereses respectivos. 
 
 Artículo 2.  
 1. Para la efectividad de la autonomía garantizada constitucionalmente a las entidades 
@@ -1308,9 +1268,7 @@ servicios o la ejecución de las obras de su competencia, las potestades señala
 apartado 1 de este artículo que determinen sus Estatutos. En defecto de previsión 
 estatutaria, les corresponderán todas las potestades enumeradas en dicho apartado, 
 siempre que sean precisas para el cumplimiento de su finalidad, y de acuerdo con la 
-legislación aplicable a cada una de dichas potestades, en ambos casos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 436 –
+legislación aplicable a cada una de dichas potestades, en ambos casos. 
 
 Artículo 5.  
 Para el cumplimiento de sus fines y en el ámbito de sus respectivas competencias, las 
@@ -1350,7 +1308,7 @@ En todo caso, el ejercicio de estas competencias deberá realizarse en los térm
 previstos en la legislación del Estado y de las Comunidades Autónomas.
 
 ## Ficha `sub_div_011` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:5cf0092d0915 · fuente: - · ingesta: - -->
+<!-- hash:b0f36a8109f4 · fuente: - · ingesta: - -->
 
 Artículo 14.  
 1. Los cambios de denominación de los Municipios solo tendrán carácter oficial cuando, 
@@ -1402,9 +1360,7 @@ número del documento acreditativo de la identidad o del pasaporte en vigor expe
 autoridades del país de procedencia, tratándose de ciudadanos nacionales de Estados 
 miembros de la Unión Europea, de otros Estados parte en el Acuerdo sobre el Espacio 
 Económico Europeo o de Estados a los que, en virtud de un convenio internacional se 
-extienda el régimen jurídico previsto para los ciudadanos de los Estados mencionados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 440 –
+extienda el régimen jurídico previsto para los ciudadanos de los Estados mencionados. 
 2.º Número de identidad de extranjero que conste en documento, en vigor, expedido por 
 las autoridades españolas o, en su defecto, por no ser titulares de estos, el número del 
 pasaporte en vigor expedido por las autoridades del país de procedencia, tratándose de 
@@ -1431,7 +1387,7 @@ de estadística de las Comunidades Autónomas con competencia en la materia. Los
 aportación voluntaria no serán susceptibles de cesión en ningún caso.
 
 ## Ficha `sub_div_012` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:c1bd4f573c97 · fuente: - · ingesta: - -->
+<!-- hash:dd0cd9321819 · fuente: - · ingesta: - -->
 
 Artículo 17.  
 1. La formación, mantenimiento, revisión y custodia del Padrón municipal corresponde al 
@@ -1462,9 +1418,7 @@ duplicidades, realizará las comprobaciones oportunas, y comunicará a los Ayunt
 actuaciones y operaciones necesarias para que los datos padronales puedan servir de base 
 para la elaboración de estadísticas de población a nivel nacional, para que las cifras 
 resultantes de las revisiones anuales puedan ser declaradas oficiales, y para que los 
-Ayuntamientos puedan remitir, debidamente actualizados, los datos del Censo Electoral.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 441 –
+Ayuntamientos puedan remitir, debidamente actualizados, los datos del Censo Electoral. 
 Corresponderá a la persona que ejerza la Presidencia del Instituto Nacional de 
 Estadística la resolución de las discrepancias que, en materia de empadronamiento, surjan 
 entre los Ayuntamientos, Diputaciones Provinciales o entidades equivalentes, Cabildos y 
@@ -1507,7 +1461,7 @@ que figura en los datos de su inscripción únicamente a efectos del ejercicio d
 sufragio, no constituyendo, en ningún caso, población del municipio.
 
 ## Ficha `sub_div_013` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:6e0efa6e581f · fuente: - · ingesta: - -->
+<!-- hash:6869ba3b74cb · fuente: - · ingesta: - -->
 
 Artículo 18.  
 1. Son derechos y deberes de los vecinos:
@@ -1522,9 +1476,7 @@ la realización de las competencias municipales.
 e) Ser informado, previa petición razonada, y dirigir solicitudes a la Administración 
 municipal en relación a todos los expedientes y documentación municipal, de acuerdo con lo 
 previsto en el artículo 105 de la Constitución.
-f) Pedir la consulta popular en los términos previstos en la ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 442 –
+f) Pedir la consulta popular en los términos previstos en la ley. 
 g) Exigir la prestación y, en su caso, el establecimiento del correspondiente servicio 
 público, en el supuesto de constituir una competencia municipal propia de carácter 
 obligatorio.
@@ -1575,28 +1527,16 @@ otros órganos complementarios, de conformidad con lo previsto en este artículo
 leyes de las comunidades autónomas a las que se refiere el número anterior.
 
 ## Ficha `sub_div_014` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f4b36f355cec · fuente: - · ingesta: - -->
+<!-- hash:2cf752c68652 · fuente: - · ingesta: - -->
 
-Artículo 25.  
-1. El Municipio, para la gestión de sus intereses y en el ámbito de sus competencias, 
-puede promover actividades y prestar los servicios públicos que contribuyan a satisfacer las 
-necesidades y aspiraciones de la comunidad vecinal en los términos previstos en este 
-artículo.
-2. El Municipio ejercerá en todo caso como competencias propias, en los términos de la 
-legislación del Estado y de las Comunidades Autónomas, en las siguientes materias:
-a) Urbanismo: planeamiento, gestión, ejecución y disciplina urbanística. Protección y 
-gestión del Patrimonio histórico. Promoción y gestión de la vivienda de protección pública 
-con criterios de sostenibilidad financiera. Conservación y rehabilitación de la edificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 446 –
-b) Medio ambiente urbano: en particular, parques y jardines públicos, gestión de los 
-residuos sólidos urbanos y protección contra la contaminación acústica, lumínica y 
-atmosférica en las zonas urbanas.
-c) Abastecimiento de agua potable a domicilio y evacuación y tratamiento de aguas 
-residuales.
+Artículo 25.
+1. El Municipio, para la gestión de sus intereses y en el ámbito de sus competencias, puede promover actividades y prestar los servicios públicos que contribuyan a satisfacer las necesidades y aspiraciones de la comunidad vecinal en los términos previstos en este artículo.
+2. El Municipio ejercerá en todo caso como competencias propias, en los términos de la legislación del Estado y de las Comunidades Autónomas, en las siguientes materias:
+a) Urbanismo: planeamiento, gestión, ejecución y disciplina urbanística. Protección y gestión del Patrimonio histórico. Promoción y gestión de la vivienda de protección pública con criterios de sostenibilidad financiera. Conservación y rehabilitación de la edificación.
+b) Medio ambiente urbano: en particular, parques y jardines públicos, gestión de los residuos sólidos urbanos y protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas.
+c) Abastecimiento de agua potable a domicilio y evacuación y tratamiento de aguas residuales.
 d) Infraestructura viaria y otros equipamientos de su titularidad.
-e) Evaluación e información de situaciones de necesidad social y la atención inmediata a 
-personas en situación o riesgo de exclusión social.
+e) Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social.
 f) Policía local, protección civil, prevención y extinción de incendios.
 g) Tráfico, estacionamiento de vehículos y movilidad. Transporte colectivo urbano.
 h) Información y promoción de la actividad turística de interés y ámbito local.
@@ -1605,49 +1545,23 @@ j) Protección de la salubridad pública.
 k) Cementerios y actividades funerarias.
 l) Promoción del deporte e instalaciones deportivas y de ocupación del tiempo libre.
 m) Promoción de la cultura y equipamientos culturales.
-n) Participar en la vigilancia del cumplimiento de la escolaridad obligatoria y cooperar con 
-las Administraciones educativas correspondientes en la obtención de los solares necesarios 
-para la construcción de nuevos centros docentes. La conservación, mantenimiento y 
-vigilancia de los edificios de titularidad local destinados a centros públicos de educación 
-infantil, de educación primaria o de educación especial.
-ñ) Promoción en su término municipal de la participación de los ciudadanos en el uso 
-eficiente y sostenible de las tecnologías de la información y las comunicaciones.
-o) Actuaciones en la promoción de la igualdad entre hombres y mujeres así como contra 
-la violencia de género.
-p) Promoción y participación en comunidades ciudadanas de energía y comunidades de 
-energías renovables que permitan contribuir a la obtención de beneficios medioambientales, 
-económicos o sociales en los municipios donde operan, así como el impulso de actuaciones 
-de transición energética tales como la eficiencia energética, la electrificación y el fomento del 
-autoconsumo.
-3. Las competencias municipales en las materias enunciadas en este artículo se 
-determinarán por Ley debiendo evaluar la conveniencia de la implantación de servicios 
-locales conforme a los principios de descentralización, eficiencia, estabilidad y sostenibilidad 
-financiera.
-4. La Ley a que se refiere el apartado anterior deberá ir acompañada de una memoria 
-económica que refleje el impacto sobre los recursos financieros de las Administraciones 
-Públicas afectadas y el cumplimiento de los principios de estabilidad, sostenibilidad 
-financiera y eficiencia del servicio o la actividad. La Ley debe prever la dotación de los 
-recursos necesarios para asegurar la suficiencia financiera de las Entidades Locales sin que 
-ello pueda conllevar, en ningún caso, un mayor gasto de las Administraciones Públicas.
-Los proyectos de leyes estatales se acompañarán de un informe del Ministerio de 
-Hacienda y Administraciones Públicas en el que se acrediten los criterios antes señalados.
-5. La Ley determinará la competencia municipal propia de que se trate, garantizando que 
-no se produce una atribución simultánea de la misma competencia a otra Administración 
-Pública.
-6. Con carácter previo a la atribución de competencias a los municipios, de acuerdo con 
-el principio de diferenciación, deberá realizarse una ponderación específica de la capacidad 
-de gestión de la entidad local, dejando constancia de tal ponderación en la motivación del 
-instrumento jurídico que realice la atribución competencial, ya sea en su parte expositiva o 
-en la memoria justificativa correspondiente.
+n) Participar en la vigilancia del cumplimiento de la escolaridad obligatoria y cooperar con las Administraciones educativas correspondientes en la obtención de los solares necesarios para la construcción de nuevos centros docentes. La conservación, mantenimiento y vigilancia de los edificios de titularidad local destinados a centros públicos de educación infantil, de educación primaria o de educación especial.
+ñ) Promoción en su término municipal de la participación de los ciudadanos en el uso eficiente y sostenible de las tecnologías de la información y las comunicaciones.
+o) Actuaciones en la promoción de la igualdad entre hombres y mujeres así como contra la violencia de género.
+p) Promoción y participación en comunidades ciudadanas de energía y comunidades de energías renovables que permitan contribuir a la obtención de beneficios medioambientales, económicos o sociales en los municipios donde operan, así como el impulso de actuaciones de transición energética tales como la eficiencia energética, la electrificación y el fomento del autoconsumo.
+q) Promoción de actuaciones en materia de igualdad de oportunidades, no discriminación y accesibilidad universal de las personas con discapacidad.
+3. Las competencias municipales en las materias enunciadas en este artículo se determinarán por Ley debiendo evaluar la conveniencia de la implantación de servicios locales conforme a los principios de descentralización, eficiencia, estabilidad y sostenibilidad financiera.
+4. La Ley a que se refiere el apartado anterior deberá ir acompañada de una memoria económica que refleje el impacto sobre los recursos financieros de las Administraciones Públicas afectadas y el cumplimiento de los principios de estabilidad, sostenibilidad financiera y eficiencia del servicio o la actividad. La Ley debe prever la dotación de los recursos necesarios para asegurar la suficiencia financiera de las Entidades Locales sin que ello pueda conllevar, en ningún caso, un mayor gasto de las Administraciones Públicas.
+Los proyectos de leyes estatales se acompañarán de un informe del Ministerio de Hacienda y Administraciones Públicas en el que se acrediten los criterios antes señalados.
+5. La Ley determinará la competencia municipal propia de que se trate, garantizando que no se produce una atribución simultánea de la misma competencia a otra Administración Pública.
+6. Con carácter previo a la atribución de competencias a los municipios, de acuerdo con el principio de diferenciación, deberá realizarse una ponderación específica de la capacidad de gestión de la entidad local, dejando constancia de tal ponderación en la motivación del instrumento jurídico que realice la atribución competencial, ya sea en su parte expositiva o en la memoria justificativa correspondiente.
 
 ## Ficha `sub_div_015` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:6d30a0686b6b · fuente: - · ingesta: - -->
+<!-- hash:a0173581f535 · fuente: - · ingesta: - -->
 
 Artículo 21.  
 1. El Alcalde es el Presidente de la Corporación y ostenta las siguientes atribuciones:
-a) Dirigir el gobierno y la administración municipal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 443 –
+a) Dirigir el gobierno y la administración municipal. 
 b) Representar al ayuntamiento.
 c) Convocar y presidir las sesiones del Pleno, salvo los supuestos previstos en esta ley y 
 en la legislación electoral general, de la Junta de Gobierno Local, y de cualesquiera otros 
@@ -1704,22 +1618,18 @@ Estado o de las comunidades autónomas asignen al municipio y no atribuyan a otr
 presidir las sesiones del Pleno y de la Junta de Gobierno Local, decidir los empates con el 
 voto de calidad, la concertación de operaciones de crédito, la jefatura superior de todo el 
 personal, la separación del servicio de los funcionarios y el despido del personal laboral, y 
-las enunciadas en los párrafos a), e), j), k), l) y m) del apartado 1 de este artículo. No NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 444 –
+las enunciadas en los párrafos a), e), j), k), l) y m) del apartado 1 de este artículo. No 
 obstante, podrá delegar en la Junta de Gobierno Local el ejercicio de las atribuciones 
 contempladas en el párrafo j).
 
 ## Ficha `sub_div_016` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:6f003e13fc2e · fuente: - · ingesta: - -->
+<!-- hash:45a4135ad73d · fuente: - · ingesta: - -->
 
 Artículo 26.  
 1. Los Municipios deberán prestar, en todo caso, los servicios siguientes:
 a) En todos los Municipios: alumbrado público, cementerio, recogida de residuos, 
 limpieza viaria, abastecimiento domiciliario de agua potable, alcantarillado, acceso a los 
-núcleos de población y pavimentación de las vías públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 447 –
+núcleos de población y pavimentación de las vías públicas. 
 b) En los Municipios con población superior a 5.000 habitantes, además: parque público, 
 biblioteca pública y tratamiento de residuos.
 c) En los Municipios con población superior a 20.000 habitantes, además: protección 
@@ -1745,7 +1655,6 @@ otras fórmulas. Para reducir los costes efectivos de los servicios el mencionad
 Ministerio decidirá sobre la propuesta formulada que deberá contar con el informe 
 preceptivo de la Comunidad Autónoma si es la Administración que ejerce la tutela 
 financiera.
-Téngase en cuenta que se declaran inconstitucionales y nulos los incisos destacados, en la 
 redacción dada por el art. 1.9 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756 ., 
 por Sentencia del TC 111/2016, de 9 de junio. Ref. BOE-A-2016-6839 .
 Cuando el municipio justifique ante la Diputación que puede prestar estos servicios con 
@@ -1761,7 +1670,7 @@ en el artículo 36, se dirigirá preferentemente al establecimiento y adecuada p
 servicios mínimos.
 
 ## Ficha `sub_div_017` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:957ffa0e43c0 · fuente: - · ingesta: - -->
+<!-- hash:e91cf91f36c1 · fuente: - · ingesta: - -->
 
 Artículo 22.  
 1. El Pleno, integrado por todos los Concejales, es presidido por el Alcalde.
@@ -1814,9 +1723,7 @@ mediante llamamiento nominal en todo caso, y se rigen por lo dispuesto en la leg
 electoral general.
 4. El Pleno puede delegar el ejercicio de sus atribuciones en el Alcalde y en la Junta de 
 Gobierno Local, salvo las enunciadas en el apartado 2, párrafos a), b), c), d), e), f), g), h), i), 
-l) y p), y en el apartado 3 de este artículo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 445 –
+l) y p), y en el apartado 3 de este artículo. 
 
 Artículo 23.  
 1. La Junta de Gobierno Local se integra por el Alcalde y un número de Concejales no 
@@ -1861,7 +1768,7 @@ CAPÍTULO III
 Competencias
 
 ## Ficha `sub_div_018` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:285decee126f · fuente: - · ingesta: - -->
+<!-- hash:b2a09a66f42f · fuente: - · ingesta: - -->
 
 Artículo 27.  
 1. El Estado y las Comunidades Autónomas, en el ejercicio de sus respectivas 
@@ -1874,9 +1781,7 @@ que no podrá ser inferior a cinco años, así como el control de eficiencia que
 Administración delegante y los medios personales, materiales y económicos, que ésta 
 asigne sin que pueda suponer un mayor gasto de las Administraciones Públicas.
 La delegación deberá acompañarse de una memoria económica donde se justifiquen los 
-principios a que se refiere el párrafo segundo de este apartado y se valore el impacto en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 448 –
+principios a que se refiere el párrafo segundo de este apartado y se valore el impacto en el 
 gasto de las Administraciones Públicas afectadas sin que, en ningún caso, pueda conllevar 
 un mayor gasto de las mismas.
 2. Cuando el Estado o las Comunidades Autónomas deleguen en dos o más municipios 
@@ -1931,9 +1836,7 @@ y suficiente en los presupuestos de la Administración delegante para cada ejerc
 económico, siendo nula sin dicha dotación.
 El incumplimiento de las obligaciones financieras por parte de la Administración 
 autonómica delegante facultará a la Entidad Local delegada para compensarlas 
-automáticamente con otras obligaciones financieras que ésta tenga con aquélla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 449 –
+automáticamente con otras obligaciones financieras que ésta tenga con aquélla. 
 7. La disposición o acuerdo de delegación establecerá las causas de revocación o 
 renuncia de la delegación. Entre las causas de renuncia estará el incumplimiento de las 
 obligaciones financieras por parte de la Administración delegante o cuando, por 
@@ -1961,7 +1864,7 @@ CAPÍTULO IV
 Regímenes Especiales
 
 ## Ficha `sub_div_019` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:fdfe3c716e3d · fuente: - · ingesta: - -->
+<!-- hash:279aac1f8672 · fuente: - · ingesta: - -->
 
 Artículo 37.  
 1. Las Comunidades Autónomas podrán delegar competencias en las Diputaciones, así 
@@ -2000,9 +1903,7 @@ funcionamiento de las Diputaciones provinciales, asumiendo las competencias de �
 perjuicio de lo dispuesto en el Estatuto de Autonomía de Canarias.
 2. En el Archipiélago Canario subsisten las mancomunidades provinciales interinsulares 
 exclusivamente como órganos de representación y expresión de los intereses provinciales. 
-Integran dichos órganos los Presidentes de los Cabildos insulares de las provincias NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 455 –
+Integran dichos órganos los Presidentes de los Cabildos insulares de las provincias 
 correspondientes, presidiéndolos el del Cabildo de la Isla en que se halle la capital de la 
 provincia.
 3. Los Consejos Insulares de las Islas Baleares, a los que son de aplicación las normas 
@@ -2049,7 +1950,7 @@ como los servicios y obras de prestación o realización metropolitana y el proc
 su ejecución.
 
 ## Ficha `sub_div_020` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:1aa069a4279c · fuente: - · ingesta: - -->
+<!-- hash:7083de23e1ed · fuente: - · ingesta: - -->
 
 Artículo 29.  
 1. Funcionan en Concejo Abierto:
@@ -2074,9 +1975,7 @@ Los municipios que con anterioridad venían obligados por Ley en función del n�
 residentes a funcionar en Concejo Abierto, podrán continuar con ese régimen especial de 
 gobierno y administración si tras la sesión constitutiva de la Corporación, convocada la 
 Asamblea Vecinal, así lo acordaran por unanimidad los tres miembros electos y la mayoría 
-de los vecinos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 450 –
+de los vecinos. 
 
 Artículo 30.  
 Las Leyes sobre régimen local de las Comunidades Autónomas, en el marco de lo 
@@ -2127,12 +2026,10 @@ Autónomas, de las Entidades Locales o con habilitación de carácter nacional q
 pertenezcan a cuerpos o escalas clasificados en el subgrupo A1, salvo que el 
 correspondiente Reglamento Orgánico permita que, en atención a las características 
 específicas de las funciones de tales órganos directivos, su titular no reúna dicha condición 
-de funcionario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 451 –
+de funcionario.
 
 ## Ficha `sub_div_021` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:d02b130e5ba5 · fuente: - · ingesta: - -->
+<!-- hash:730df4228ae4 · fuente: - · ingesta: - -->
 
 Artículo 33.  
 1. El Pleno de la Diputación está constituido por el Presidente y los Diputados.
@@ -2188,9 +2085,7 @@ f) El desarrollo de la gestión económica de acuerdo con el Presupuesto aprobad
 disponer gastos dentro de los límites de su competencia, concertar operaciones de crédito, 
 con exclusión de las contempladas en el artículo 158.5 de la Ley 39/1988, de 28 de 
 diciembre, Reguladora de las Haciendas Locales, siempre que aquéllas estén previstas en el 
-Presupuesto y su importe acumulado dentro de cada ejercicio económico no supere el 10 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 452 –
+Presupuesto y su importe acumulado dentro de cada ejercicio económico no supere el 10 
 por 100 de sus recursos ordinarios, salvo las de tesorería que le corresponderán cuando el 
 importe acumulado de las operaciones vivas en cada momento no supere el 15 por 100 de 
 los ingresos corrientes liquidados en el ejercicio anterior, ordenar pagos y rendir cuentas ; 
@@ -2226,7 +2121,7 @@ los párrafos a), i) y j) del número anterior.
 3. Corresponde, asimismo, al Presidente el nombramiento de los Vicepresidentes.
 
 ## Ficha `sub_div_022` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:77e79cc8100a · fuente: - · ingesta: - -->
+<!-- hash:e7b75c96ff04 · fuente: - · ingesta: - -->
 
 Artículo 46.  
 1. Los órganos colegiados de las entidades locales funcionan en régimen de sesiones 
@@ -2257,9 +2152,7 @@ antelación, salvo las extraordinarias que lo hayan sido con carácter urgente, 
 convocatoria con este carácter deberá ser ratificada por el Pleno. La documentación íntegra 
 de los asuntos incluidos en el orden del día, que deba servir de base al debate y, en su caso, 
 votación, deberá figurar a disposición de los Concejales o Diputados, desde el mismo día de 
-la convocatoria, en la Secretaría de la Corporación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 457 –
+la convocatoria, en la Secretaría de la Corporación. 
 c) El Pleno se constituye válidamente con la asistencia de un tercio del mínimo legal de 
 miembros del mismo, que nunca podrá ser inferior a tres. En los municipios de hasta 100 
 residentes, que no funcionen en régimen de Concejo Abierto, el Pleno se constituirá 
@@ -2296,7 +2189,7 @@ garanticen adecuadamente la seguridad tecnológica, la efectiva participación p
 miembros, la validez del debate y votación de los acuerdos que se adopten.
 
 ## Ficha `sub_div_023` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:6ead0f1fd575 · fuente: - · ingesta: - -->
+<!-- hash:7c6ba851c927 · fuente: - · ingesta: - -->
 
 Artículo 54.  
 Las entidades locales responderán directamente de los daños y perjuicios causados a 
@@ -2320,9 +2213,7 @@ pudieran provocar en el resto de Administraciones Públicas.
 d) Facilitar a las otras Administraciones la información sobre la propia gestión que sea 
 relevante para el adecuado desarrollo por éstas de sus cometidos.
 e) Prestar, en el ámbito propio, la cooperación y asistencia activas que las otras 
-Administraciones pudieran precisar para el eficaz cumplimiento de sus tareas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 460 –
+Administraciones pudieran precisar para el eficaz cumplimiento de sus tareas. 
 
 Artículo 56.  
 1. Las entidades locales tienen el deber de remitir a las Administraciones del Estado y de 
@@ -2378,9 +2269,7 @@ deliberantes o consultivos, podrán tener ámbito autonómico o provincial y car
 sectorial.
 Para asegurar la colaboración entre la Administración del Estado y la Administración 
 Local en materia de inversiones y de prestación de servicios, el Gobierno podrá crear en 
-cada Comunidad Autónoma una Comisión Territorial de Administración Local. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 461 –
+cada Comunidad Autónoma una Comisión Territorial de Administración Local. 
 Reglamentariamente, se establecerá la composición, organización y funcionamiento de la 
 Comisión.
 2. Tanto la Administración del Estado como las de las Comunidades Autónomas podrán 
@@ -2399,7 +2288,7 @@ Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones P
 del Procedimiento Administrativo Común.
 
 ## Ficha `sub_div_024` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:fa1a7ef36106 · fuente: - · ingesta: - -->
+<!-- hash:dd10b257d854 · fuente: - · ingesta: - -->
 
 Artículo 47.  
 1. Los acuerdos de las corporaciones locales se adoptan, como regla general, por 
@@ -2420,9 +2309,7 @@ estatutos.
 h) Transferencia de funciones o actividades a otras Administraciones públicas, así como 
 la aceptación de las delegaciones o encomiendas de gestión realizadas por otras 
 administraciones, salvo que por ley se impongan obligatoriamente.
-i) Cesión por cualquier título del aprovechamiento de los bienes comunales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 458 –
+i) Cesión por cualquier título del aprovechamiento de los bienes comunales. 
 j) Concesión de bienes o servicios por más de cinco años, siempre que su cuantía 
 exceda del 20 por ciento de los recursos ordinarios del presupuesto.
 k) Municipalización o provincialización de actividades en régimen de monopolio y 
@@ -2474,9 +2361,7 @@ posibilidad de impugnar la resolución dictada ante la Jurisdicción contencioso
 Comunidades Autónomas sobre deslinde de sus términos municipales se resolverán por la 
 Administración del Estado, previo informe del Instituto Geográfico Nacional, audiencia de los 
 municipios afectados y de las respectivas Comunidades Autónomas y dictamen del Consejo 
-de Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 459 –
+de Estado. 
 
 Artículo 51.  
 Los actos de las entidades locales son inmediatamente ejecutivos, salvo en aquellos 
@@ -2507,7 +2392,7 @@ con el alcance que, para la Administración del Estado, se establece en la legis
 Estado reguladora del procedimiento administrativo común.
 
 ## Ficha `sub_div_025` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:dd9a9c3128e0 · fuente: - · ingesta: - -->
+<!-- hash:e6dc42f1b1f7 · fuente: - · ingesta: - -->
 
 Artículo 44.  
 1. Se reconoce a los municipios el derecho a asociarse con otros en mancomunidades 
@@ -2517,9 +2402,7 @@ de sus fines específicos y se rigen por sus Estatutos propios. Los Estatutos ha
 ámbito territorial de la entidad, su objeto y competencia, órganos de gobierno y recursos, 
 plazo de duración y cuantos otros extremos sean necesarios para su funcionamiento.
 En todo caso, los órganos de gobierno serán representativos de los ayuntamientos 
-mancomunados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 456 –
+mancomunados. 
 3. El procedimiento de aprobación de los estatutos de las mancomunidades se 
 determinará por la legislación de las comunidades autónomas y se ajustará, en todo caso, a 
 las siguientes reglas:
@@ -2542,15 +2425,13 @@ CAPÍTULO I
 Régimen de funcionamiento
 
 ## Ficha `sub_div_026` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:ba5ceb3e9398 · fuente: - · ingesta: - -->
+<!-- hash:d416ac63afff · fuente: - · ingesta: - -->
 
 Artículo 65.  
 1. Cuando la Administración del Estado o de las Comunidades Autónomas considere, en 
 el ámbito de las respectivas competencias, que un acto o acuerdo de alguna Entidad local 
 infringe el ordenamiento jurídico, podrá requerirla, invocando expresamente el presente 
-artículo, para que anule dicho acto en el plazo máximo de un mes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 463 –
+artículo, para que anule dicho acto en el plazo máximo de un mes. 
 2. El requerimiento deberá ser motivado y expresar la normativa que se estime 
 vulnerada. Se formulará en el plazo de quince días hábiles a partir de la recepción de la 
 comunicación del acuerdo.
@@ -2605,22 +2486,16 @@ suspenderá el plazo para el ejercicio de las mismas por un término de treinta 
 solicitadas, los vecinos podrán ejercitar dicha acción en nombre e interés de la entidad local.
 4. De prosperar la acción, el actor tendrá derecho a ser reembolsado por la entidad de 
 las costas procesales y a la indemnización de cuantos daños y perjuicios se le hubieran 
-seguido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 464 –
+seguido. 
 CAPÍTULO IV
 Información y participación ciudadanas
 
-Artículo 69.  
-1. Las Corporaciones locales facilitarán la más amplia información sobre su actividad y la 
-participación de todos los ciudadanos en la vida local.
-2. Las formas, medios y procedimientos de participación que las Corporaciones 
-establezcan en ejercicio de su potestad de autoorganización no podrán en ningún caso 
-menoscabar las facultades de decisión que corresponden a los órganos representativos 
-regulados por la Ley.
+Artículo 69.
+1. Las Corporaciones locales facilitarán la más amplia información sobre su actividad y la participación de toda la ciudadanía en la vida local. A tal fin la información se ofrecerá en formatos accesibles, siguiendo las reglas marcadas por el principio del diseño universal, de manera que resulten comprensibles para todas las personas.
+2. Las formas, medios y procedimientos de participación que las Corporaciones establezcan en ejercicio de su potestad de autoorganización no podrán en ningún caso menoscabar las facultades de decisión que corresponden a los órganos representativos regulados por la Ley.
 
 ## Ficha `sub_div_027` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:9f5471d72200 · fuente: - · ingesta: - -->
+<!-- hash:95f139098ee2 · fuente: - · ingesta: - -->
 
 Artículo 35.  
 1. La Junta de Gobierno se integra por el Presidente y un número de Diputados no 
@@ -2635,9 +2510,7 @@ cometidos específicos pueda realizar a favor de cualesquiera Diputados, aunque 
 perteneciera a la Junta de Gobierno.
 4. Los Vicepresidentes sustituyen, por el orden de su nombramiento y en los casos de 
 vacante, ausencia o enfermedad, al Presidente, siendo libremente designados por éste entre 
-los miembros de la Junta de Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 453 –
+los miembros de la Junta de Gobierno. 
 CAPÍTULO II
 Competencias
 
@@ -2692,9 +2565,7 @@ el plan provincial fórmulas de prestación unificada o supramunicipal para redu
 efectivos.
 El Estado y la Comunidad Autónoma, en su caso, pueden sujetar sus subvenciones a 
 determinados criterios y condiciones en su utilización o empleo y tendrán en cuenta el 
-análisis de los costes efectivos de los servicios de los municipios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 454 –
+análisis de los costes efectivos de los servicios de los municipios. 
 b) Asegura el acceso de la población de la Provincia al conjunto de los servicios mínimos 
 de competencia municipal y a la mayor eficacia y economía en la prestación de éstos 
 mediante cualesquiera fórmulas de asistencia y cooperación municipal.
@@ -2711,7 +2582,7 @@ y realización de actividades materiales y de gestión, asumiéndolas cuando aqu
 encomienden.
 
 ## Ficha `sub_div_028` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:3fddb585f3f3 · fuente: - · ingesta: - -->
+<!-- hash:1ce115327a3f · fuente: - · ingesta: - -->
 
 Artículo 59.  
 1. A fin de asegurar la coherencia de la actuación de las Administraciones Públicas, en 
@@ -2750,9 +2621,7 @@ Gobierno de la comunidad autónoma correspondiente o a solicitud de éste y, en 
 previo acuerdo favorable del Senado, podrá proceder, mediante real decreto, a la disolución 
 de los órganos de las corporaciones locales en el supuesto de gestión gravemente dañosa 
 para los intereses generales que suponga incumplimiento de sus obligaciones 
-constitucionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 462 –
+constitucionales. 
 2. Se considerarán, en todo caso, decisiones gravemente dañosas para los intereses 
 generales en los términos previstos en el apartado anterior, los acuerdos o actuaciones de 
 los órganos de las corporaciones locales que den cobertura o apoyo, expreso o tácito, de 
@@ -2800,7 +2669,7 @@ cómputo de los plazos a que se refieren el número 2 del artículo 65 y el 1 de
 se reanudarán a partir de la recepción de la documentación interesada.
 
 ## Ficha `sub_div_029` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:30c59905409c · fuente: - · ingesta: - -->
+<!-- hash:0b6aaef1ff4d · fuente: - · ingesta: - -->
 
 Artículo 70 ter.  
 1. Las Administraciones públicas con competencias de ordenación territorial y urbanística 
@@ -2832,9 +2701,7 @@ determine, que opere como plataforma tecnológica de comunicación entre aquello
 Administración local destinada a promover la digitalización progresiva de los servicios 
 públicos.
 3. En este portal deberán publicar la información que las Administraciones locales 
-consideren adecuada a este efecto y, en su caso, la relación de servicios públicos a los que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 466 –
+consideren adecuada a este efecto y, en su caso, la relación de servicios públicos a los que 
 se pueda acceder por el portal o los vínculos a la información sobre el acceso a los servicios 
 públicos disponibles en el territorio, en los términos en los que disponga la normativa 
 autonómica.
@@ -2862,7 +2729,7 @@ CAPÍTULO V
 Estatuto de los miembros de las Corporaciones locales
 
 ## Ficha `sub_div_030` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:147a9928325c · fuente: - · ingesta: - -->
+<!-- hash:88b14ce8e6f6 · fuente: - · ingesta: - -->
 
 Artículo 70.  
 1. Las sesiones del Pleno de las corporaciones locales son públicas. No obstante, 
@@ -2907,9 +2774,7 @@ del interventor cuando la iniciativa afecte a derechos y obligaciones de conteni
 del ayuntamiento. En los municipios a que se refiere el artículo 121 de esta ley, el informe de 
 legalidad será emitido por el secretario general del Pleno y cuando la iniciativa afecte a 
 derechos y obligaciones de contenido económico, el informe será emitido por el Interventor 
-general municipal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 465 –
+general municipal. 
 Lo dispuesto en este apartado se entiende sin perjuicio de la legislación autonómica en 
 esta materia.
 Tales iniciativas pueden llevar incorporada una propuesta de consulta popular local, que 
@@ -2936,188 +2801,31 @@ sus solicitudes. Las Entidades Locales impulsarán la coordinación para la norm
 los formularios necesarios para el acceso a una actividad y su ejercicio.
 
 ## Ficha `sub_div_031` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:d232faa5bd3e · fuente: - · ingesta: - -->
+<!-- hash:d10120fb9826 · fuente: - · ingesta: - -->
 
 Artículo 75.
-
-1. Los miembros de las Corporaciones locales percibirán retribuciones por el ejercicio de
-
-sus cargos cuando los desempeñen con dedicación exclusiva, en cuyo caso serán dados de
-
-alta en el Régimen general de la Seguridad Social, asumiendo las Corporaciones el pago de
-
-las cuotas empresariales que corresponda, salvo lo dispuesto en el artículo anterior.
-
-En el supuesto de tales retribuciones, su percepción será incompatible con la de otras
-
-retribuciones con cargo a los presupuestos de las Administraciones públicas y de los entes,
-
-organismos o empresas de ellas dependientes, así como para el desarrollo de otras
-
-actividades, todo ello en los términos de la Ley 53/1984, de 26 de diciembre, de
-
-Incompatibilidades del Personal al Servicio de las Administraciones Públicas.
-
-2. Los miembros de las Corporaciones locales que desempeñen sus cargos con
-
-dedicación parcial por realizar funciones de presidencia, vicepresidencia u ostentar
-
-delegaciones, o desarrollar responsabilidades que así lo requieran, percibirán retribuciones
-
-por el tiempo de dedicación efectiva a las mismas, en cuyo caso serán igualmente dados de
-
-alta en el Régimen General de la Seguridad Social en tal concepto, asumiendo las
-
-Corporaciones las cuotas empresariales que corresponda, salvo lo dispuesto en el artículo
-
-anterior. Dichas retribuciones no podrán superar en ningún caso los límites que se fijen, en
-
-su caso, en las Leyes de Presupuestos Generales del Estado. En los acuerdos plenarios de
-
-determinación de los cargos que lleven aparejada esta dedicación parcial y de las
-
-retribuciones de los mismos, se deberá contener el régimen de la dedicación mínima
-
-necesaria para la percepción de dichas retribuciones.
-
-Los miembros de las Corporaciones locales que sean personal de las Administraciones
-
-públicas y de los entes, organismos y empresas de ellas dependientes solamente podrán
-
-percibir retribuciones por su dedicación parcial a sus funciones fuera de su jornada en sus NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 468 –
-
-respectivos centros de trabajo, en los términos señalados en el artículo 5 de la Ley 53/1984,
-
-de 26 de diciembre, sin perjuicio de lo dispuesto en el apartado sexto del presente artículo.
-
-3. Sólo los miembros de la Corporación que no tengan dedicación exclusiva ni
-
-dedicación parcial percibirán asistencias por la concurrencia efectiva a las sesiones de los
-
-órganos colegiados de la Corporación de que formen parte, en la cuantía señalada por el
-
-pleno de la misma.
-
-4. Los miembros de las Corporaciones locales percibirán indemnizaciones por los gastos
-
-efectivos ocasionados en el ejercicio de su cargo, según las normas de aplicación general en
-
-las Administraciones públicas y las que en desarrollo de las mismas apruebe el pleno
-
-corporativo.
-
-5. Las Corporaciones locales consignarán en sus presupuestos las retribuciones,
-
-indemnizaciones y asistencias a que se hace referencia en los cuatro números anteriores,
-
-dentro de los límites que con carácter general se establezcan, en su caso. Deberán
-
-publicarse íntegramente en el "Boletín Oficial" de la Provincia y fijarse en el tablón de
-
-anuncios de la Corporación los acuerdos plenarios referentes a retribuciones de los cargos
-
-con dedicación exclusiva y parcial y régimen de dedicación de estos últimos,
-
-indemnizaciones y asistencias, así como los acuerdos del Presidente de la Corporación
-
-determinando los miembros de la misma que realizarán sus funciones en régimen de
-
-dedicación exclusiva o parcial.
-
-6. A efectos de lo dispuesto en el artículo 37.3.d) del Estatuto de los Trabajadores y en el
-
-artículo 30.2 de la Ley 30/1984, se entiende por tiempo indispensable para el desempeño del
-
-cargo electivo de una Corporación local, el necesario para la asistencia a las sesiones del
-
-pleno de la Corporación o de las Comisiones y atención a las Delegaciones de que forme
-
-parte o que desempeñe el interesado.
-
-7. Los representantes locales, así como los miembros no electos de la Junta de
-
-Gobierno Local, formularán declaración sobre causas de posible incompatibilidad y sobre
-
-cualquier actividad que les proporcione o pueda proporcionar ingresos económicos.
-
-Formularán asimismo declaración de sus bienes patrimoniales y de la participación en
-
-sociedades de todo tipo, con información de las sociedades por ellas participadas y de las
-
-autoliquidaciones de los impuestos sobre la Renta, Patrimonio y, en su caso, Sociedades.
-
-Tales declaraciones, efectuadas en los modelos aprobados por los plenos respectivos,
-
-se llevarán a cabo antes de la toma de posesión, con ocasión del cese y al final del mandato,
-
-así como cuando se modifiquen las circunstancias de hecho.
-
-Las declaraciones anuales de bienes y actividades serán publicadas con carácter anual,
-
-y en todo caso en el momento de la finalización del mandato, en los términos que fije el
-
-Estatuto municipal.
-
-Tales declaraciones se inscribirán en los siguientes Registros de intereses, que tendrán
-
-carácter público:
-
-a) La declaración sobre causas de posible incompatibilidad y actividades que
-
-proporcionen o puedan proporcionar ingresos económicos, se inscribirá, en el Registro de
-
-Actividades constituido en cada Entidad local.
-
-b) La declaración sobre bienes y derechos patrimoniales se inscribirá en el Registro de
-
-Bienes Patrimoniales de cada Entidad local, en los términos que establezca su respectivo
-
-estatuto.
-
-Los representantes locales y miembros no electos de la Junta de Gobierno Local
-
-respecto a los que, en virtud de su cargo, resulte amenazada su seguridad personal o la de
-
-sus bienes o negocios, la de sus familiares, socios, empleados o personas con quienes
-
-tuvieran relación económica o profesional podrán realizar la declaración de sus bienes y
-
-derechos patrimoniales ante el Secretario o la Secretaria de la Diputación Provincial o, en su
-
-caso, ante el órgano competente de la Comunidad Autónoma correspondiente. Tales
-
-declaraciones se inscribirán en el Registro Especial de Bienes Patrimoniales, creado a estos
-
-efectos en aquellas instituciones.
-
-En este supuesto, aportarán al Secretario o Secretaria de su respectiva entidad mera
-
-certificación simple y sucinta, acreditativa de haber cumplimentado sus declaraciones, y que
-
-éstas están inscritas en el Registro Especial de Intereses a que se refiere el párrafo anterior,
-
-que sea expedida por el funcionario encargado del mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 469 –
-
-8. Durante los dos años siguientes a la finalización de su mandato, a los representantes
-
-locales a que se refiere el apartado primero de este artículo que hayan ostentado
-
-responsabilidades ejecutivas en las diferentes áreas en que se organice el gobierno local, les
-
-serán de aplicación en el ámbito territorial de su competencia las limitaciones al ejercicio de
-
-actividades privadas establecidas en el artículo 15 de la Ley 3/2015, de 30 de marzo,
+1. Los miembros de las Corporaciones locales percibirán retribuciones por el ejercicio de sus cargos cuando los desempeñen con dedicación exclusiva, en cuyo caso serán dados de alta en el Régimen general de la Seguridad Social, asumiendo las Corporaciones el pago de las cuotas empresariales que corresponda, salvo lo dispuesto en el artículo anterior.
+En el supuesto de tales retribuciones, su percepción será incompatible con la de otras retribuciones con cargo a los presupuestos de las Administraciones públicas y de los entes, organismos o empresas de ellas dependientes, así como para el desarrollo de otras actividades, todo ello en los términos de la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas.
+2. Los miembros de las Corporaciones locales que desempeñen sus cargos con dedicación parcial por realizar funciones de presidencia, vicepresidencia u ostentar delegaciones, o desarrollar responsabilidades que así lo requieran, percibirán retribuciones por el tiempo de dedicación efectiva a las mismas, en cuyo caso serán igualmente dados de alta en el Régimen General de la Seguridad Social en tal concepto, asumiendo las Corporaciones las cuotas empresariales que corresponda, salvo lo dispuesto en el artículo anterior. Dichas retribuciones no podrán superar en ningún caso los límites que se fijen, en su caso, en las Leyes de Presupuestos Generales del Estado. En los acuerdos plenarios de determinación de los cargos que lleven aparejada esta dedicación parcial y de las retribuciones de los mismos, se deberá contener el régimen de la dedicación mínima necesaria para la percepción de dichas retribuciones.
+Los miembros de las Corporaciones locales que sean personal de las Administraciones públicas y de los entes, organismos y empresas de ellas dependientes solamente podrán percibir retribuciones por su dedicación parcial a sus funciones fuera de su jornada en sus respectivos centros de trabajo, en los términos señalados en el artículo 5 de la Ley 53/1984, de 26 de diciembre, sin perjuicio de lo dispuesto en el apartado sexto del presente artículo.
+3. Sólo los miembros de la Corporación que no tengan dedicación exclusiva ni dedicación parcial percibirán asistencias por la concurrencia efectiva a las sesiones de los órganos colegiados de la Corporación de que formen parte, en la cuantía señalada por el pleno de la misma.
+4. Los miembros de las Corporaciones locales percibirán indemnizaciones por los gastos efectivos ocasionados en el ejercicio de su cargo, según las normas de aplicación general en las Administraciones públicas y las que en desarrollo de las mismas apruebe el pleno corporativo.
+5. Las Corporaciones locales consignarán en sus presupuestos las retribuciones, indemnizaciones y asistencias a que se hace referencia en los cuatro números anteriores, dentro de los límites que con carácter general se establezcan, en su caso. Deberán publicarse íntegramente en el "Boletín Oficial" de la Provincia y fijarse en el tablón de anuncios de la Corporación los acuerdos plenarios referentes a retribuciones de los cargos con dedicación exclusiva y parcial y régimen de dedicación de estos últimos, indemnizaciones y asistencias, así como los acuerdos del Presidente de la Corporación determinando los miembros de la misma que realizarán sus funciones en régimen de dedicación exclusiva o parcial.
+6. A efectos de lo dispuesto en el artículo 37.3.d) del Estatuto de los Trabajadores y en el artículo 30.2 de la Ley 30/1984, se entiende por tiempo indispensable para el desempeño del cargo electivo de una Corporación local, el necesario para la asistencia a las sesiones del pleno de la Corporación o de las Comisiones y atención a las Delegaciones de que forme parte o que desempeñe el interesado.
+7. Los representantes locales, así como los miembros no electos de la Junta de Gobierno Local, formularán declaración sobre causas de posible incompatibilidad y sobre cualquier actividad que les proporcione o pueda proporcionar ingresos económicos.
+Formularán asimismo declaración de sus bienes patrimoniales y de la participación en sociedades de todo tipo, con información de las sociedades por ellas participadas y de las autoliquidaciones de los impuestos sobre la Renta, Patrimonio y, en su caso, Sociedades.
+Tales declaraciones, efectuadas en los modelos aprobados por los plenos respectivos, se llevarán a cabo antes de la toma de posesión, con ocasión del cese y al final del mandato, así como cuando se modifiquen las circunstancias de hecho.
+Las declaraciones anuales de bienes y actividades serán publicadas con carácter anual, y en todo caso en el momento de la finalización del mandato, en los términos que fije el Estatuto municipal.
+Tales declaraciones se inscribirán en los siguientes Registros de intereses, que tendrán carácter público:
+a) La declaración sobre causas de posible incompatibilidad y actividades que proporcionen o puedan proporcionar ingresos económicos, se inscribirá, en el Registro de Actividades constituido en cada Entidad local.
+b) La declaración sobre bienes y derechos patrimoniales se inscribirá en el Registro de Bienes Patrimoniales de cada Entidad local, en los términos que establezca su respectivo estatuto.
+Los representantes locales y miembros no electos de la Junta de Gobierno Local respecto a los que, en virtud de su cargo, resulte amenazada su seguridad personal o la de sus bienes o negocios, la de sus familiares, socios, empleados o personas con quienes tuvieran relación económica o profesional podrán realizar la declaración de sus bienes y derechos patrimoniales ante el Secretario o la Secretaria de la Diputación Provincial o, en su caso, ante el órgano competente de la Comunidad Autónoma correspondiente. Tales declaraciones se inscribirán en el Registro Especial de Bienes Patrimoniales, creado a estos efectos en aquellas instituciones.
+En este supuesto, aportarán al Secretario o Secretaria de su respectiva entidad mera certificación simple y sucinta, acreditativa de haber cumplimentado sus declaraciones, y que éstas están inscritas en el Registro Especial de Intereses a que se refiere el párrafo anterior, que sea expedida por el funcionario encargado del mismo.
+8. Durante los dos años siguientes a la finalización de su mandato, a los representantes locales a que se refiere el apartado primero de este artículo que hayan ostentado responsabilidades ejecutivas en las diferentes áreas en que se organice el gobierno local, les serán de aplicación en el ámbito territorial de su competencia las limitaciones al ejercicio de actividades privadas establecidas en el artículo 15 de la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
+A estos efectos, los Ayuntamientos podrán contemplar una compensación económica durante ese periodo para aquéllos que, como consecuencia del régimen de incompatibilidades, no puedan desempeñar su actividad profesional, ni perciban retribuciones económicas por otras actividades.
 
 ## Ficha `sub_div_032` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:10c69fb5c0ee · fuente: - · ingesta: - -->
+<!-- hash:dffe36bdfb4d · fuente: - · ingesta: - -->
 
 Artículo 73.  
 1. La determinación del número de miembros de las Corporaciones locales, el 
@@ -3145,9 +2853,7 @@ superiores a los que les hubiesen correspondido de permanecer en el grupo de pro
 y se ejercerán en la forma que determine el reglamento orgánico de cada corporación.
 Esta previsión no será de aplicación en el caso de candidaturas presentadas como 
 coalición electoral, cuando alguno de los partidos políticos que la integren decida 
-abandonarla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 467 –
+abandonarla. 
 Respecto a la dotación a que se refiere el párrafo segundo de este apartado 3, las 
 aportaciones que los grupos políticos destinen a los partidos políticos, de conformidad con lo 
 dispuesto en la normativa de financiación de estos últimos, no serán objeto de contabilidad 
@@ -3181,7 +2887,7 @@ el momento de la elección, sin que puedan ser trasladados u obligados a concurs
 plazas vacantes en distintos lugares.
 
 ## Ficha `sub_div_033` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:0294336eb90d · fuente: - · ingesta: - -->
+<!-- hash:dc7479ce7547 · fuente: - · ingesta: - -->
 
 Artículo 75 ter.  Limitación en el número de los cargos públicos de las Entidades Locales 
 con dedicación exclusiva.
@@ -3230,9 +2936,7 @@ prestar sus servicios en régimen de dedicación exclusiva no excederán, respec
 cuarenta y cinco y de treinta y dos.
 2. El número máximo de miembros que podrán prestar sus servicios en régimen de 
 dedicación exclusiva en las Diputaciones provinciales será el mismo que el del tramo 
-correspondiente a la Corporación del municipio más poblado de su provincia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 471 –
+correspondiente a la Corporación del municipio más poblado de su provincia. 
 3. En los Cabildos y Consejos Insulares el número máximo de miembros que podrán 
 prestar sus servicios en régimen de dedicación exclusiva se determinará en función del 
 siguiente criterio: en las islas con más de 800.000 habitantes se reduce en 2 respecto al 
@@ -3280,12 +2984,10 @@ derechos y acciones que les pertenezcan.
 2. Los bienes de las entidades locales son de dominio público o patrimoniales.
 3. Son bienes de dominio público los destinados a un uso o servicio público. Tienen la 
 consideración de comunales aquellos cuyo aprovechamiento corresponda al común de los 
-vecinos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 472 –
+vecinos.
 
 ## Ficha `sub_div_034` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:48053e6dad01 · fuente: - · ingesta: - -->
+<!-- hash:18136a42a157 · fuente: - · ingesta: - -->
 
 Artículo 85 bis.  
 1. La gestión directa de los servicios de la competencia local mediante las formas de 
@@ -3330,9 +3032,7 @@ de la entidad local.
 Las referencias efectuadas en el presente artículo a la Junta de Gobierno, se entenderán 
 efectuadas al Pleno en los municipios en que no exista aquélla.
 2. Los estatutos de los organismos autónomos locales y de las entidades públicas 
-empresariales locales comprenderán los siguientes extremos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 475 –
+empresariales locales comprenderán los siguientes extremos: 
 a) La determinación de los máximos órganos de dirección del organismo, ya sean 
 unipersonales o colegiados, así como su forma de designación, con respeto en todo caso a 
 lo dispuesto en el apartado anterior, con indicación de aquellos actos y resoluciones que 
@@ -3365,7 +3065,7 @@ General y del Consejo de Administración, así como los máximos órganos de dir
 mismas.
 
 ## Ficha `sub_div_035` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:534019772164 · fuente: - · ingesta: - -->
+<!-- hash:9f165fc31c97 · fuente: - · ingesta: - -->
 
 Artículo 80.  
 1. Los bienes comunales y demás bienes de dominio público son inalienables, 
@@ -3417,9 +3117,7 @@ respetándose en todo caso lo dispuesto en las correspondientes leyes sectoriale
 
 Artículo 84 bis.  
 1. Sin perjuicio de lo dispuesto en el artículo anterior, con carácter general, el ejercicio de 
-actividades no se someterá a la obtención de licencia u otro medio de control preventivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 473 –
+actividades no se someterá a la obtención de licencia u otro medio de control preventivo. 
 No obstante, podrá exigirse una licencia u otro medio de control preventivo respecto a 
 aquellas actividades económicas:
 a) Cuando esté justificado por razones de orden público, seguridad pública, salud pública 
@@ -3455,7 +3153,7 @@ necesarios, así como los de verificación posterior del cumplimiento de los req
 para el ejercicio de la misma por los interesados previstos en la legislación sectorial.
 
 ## Ficha `sub_div_036` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:293aa7c09ea8 · fuente: - · ingesta: - -->
+<!-- hash:7f2f3926a770 · fuente: - · ingesta: - -->
 
 Artículo 75 bis.  Régimen retributivo de los miembros de las Corporaciones Locales y del 
 personal al servicio de las Entidades Locales.
@@ -3499,9 +3197,7 @@ en ningún caso puedan acumularse ambos regímenes de dedicación.
 3. Solo los miembros de la Corporación que no tengan dedicación exclusiva ni 
 dedicación parcial percibirán asistencias por la concurrencia efectiva a las sesiones de los 
 órganos colegiados de la Corporación de que formen parte, en la cuantía señalada por el 
-Pleno de la misma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 470 –
+Pleno de la misma. 
 4. En el marco de lo establecido en la Ley Orgánica 2/2012, de 27 de abril, de 
 Estabilidad Presupuestaria y Sostenibilidad Financiera, y en el artículo 93.2 de esta Ley, las 
 Leyes anuales de Presupuestos Generales del Estado podrán establecer un límite máximo y 
@@ -3511,7 +3207,7 @@ los funcionarios públicos o equivalente del personal laboral, así como de otro
 se puedan determinar en las Leyes de Presupuestos Generales del Estado de cada año.
 
 ## Ficha `sub_div_037` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:4654fad1f6e4 · fuente: - · ingesta: - -->
+<!-- hash:974a9591483d · fuente: - · ingesta: - -->
 
 Artículo 85.  
 1. Son servicios públicos locales los que prestan las entidades locales en el ámbito de 
@@ -3530,9 +3226,7 @@ cuenta los criterios de rentabilidad económica y recuperación de la inversión
 deberá constar en el expediente la memoria justificativa del asesoramiento recibido que se 
 elevará al Pleno para su aprobación en donde se incluirán los informes sobre el coste del 
 servicio, así como, el apoyo técnico recibido, que deberán ser publicitados. A estos efectos, 
-se recabará informe del interventor local quien valorará la sostenibilidad financiera de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 474 –
+se recabará informe del interventor local quien valorará la sostenibilidad financiera de las 
 propuestas planteadas, de conformidad con lo previsto en el artículo 4 de la Ley Orgánica 
 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
 B) Gestión indirecta, mediante las distintas formas previstas para el contrato de gestión 
@@ -3544,13 +3238,9 @@ que respecta al ejercicio de funciones que corresponden en exclusiva a funcionar
 públicos.
 
 ## Ficha `sub_div_038` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:b2cfec92be6e · fuente: - · ingesta: - -->
+<!-- hash:c784a27ab45f · fuente: - · ingesta: - -->
 
-los hechos que se le imputan, cuando pudieran ser constitutivos de falta leve.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 479 –
+los hechos que se le imputan, cuando pudieran ser constitutivos de falta leve. 
 
 b) La Comunidad Autónoma respecto a funcionarios de corporaciones locales en su
 
@@ -3611,7 +3301,7 @@ La sanción de suspensión de funciones tendrá una duración máxima de seis a�
 las faltas muy graves, y de tres años para las faltas graves.
 
 ## Ficha `sub_div_039` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:1b44ca51c72b · fuente: - · ingesta: - -->
+<!-- hash:7bc9fed2e358 · fuente: - · ingesta: - -->
 
 Artículo 86.  
 1. Las Entidades Locales podrán ejercer la iniciativa pública para el desarrollo de 
@@ -3636,9 +3326,7 @@ por el órgano competente de la Comunidad Autónoma.
 3. En todo caso, la Administración del Estado podrá impugnar los actos y acuerdos 
 previstos en este artículo, con arreglo a lo dispuesto en el Capítulo III del Título V de esta 
 Ley, cuando incumplan la legislación de estabilidad presupuestaria y sostenibilidad 
-financiera.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 476 –
+financiera. 
 
 Artículo 87.  
 (Derogado) .
@@ -3683,9 +3371,7 @@ los criterios fijados en la normativa básica estatal.
 2. La selección de todo el personal, sea funcionario o laboral, debe realizarse de acuerdo 
 con la oferta de empleo público, mediante convocatoria pública y a través del sistema de 
 concurso, oposición o concurso-oposición libre en los que se garanticen, en todo caso, los 
-principios constitucionales de igualdad, mérito y capacidad, así como el de publicidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 477 –
+principios constitucionales de igualdad, mérito y capacidad, así como el de publicidad. 
 CAPÍTULO II
 Disposiciones comunes a los funcionarios de carrera
 
@@ -3705,7 +3391,7 @@ en desarrollo de la presente Ley, se reserven a los funcionarios para la mejor g
 objetividad, imparcialidad e independencia en el ejercicio de la función.
 
 ## Ficha `sub_div_040` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:6be338a05700 · fuente: - · ingesta: - -->
+<!-- hash:e4a5e1dd6cce · fuente: - · ingesta: - -->
 
 Artículo 92 bis.  Funcionarios de administración local con habilitación de carácter nacional.
 
@@ -3775,11 +3461,7 @@ habilitación de carácter nacional. En todo caso, el concurso será el sistema 
 
 provisión de puestos de trabajo. El ámbito territorial de los concursos será de carácter
 
-estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 478 –
+estatal. 
 
 Los méritos generales, de preceptiva valoración, se determinarán por la Administración
 
@@ -3894,7 +3576,7 @@ funcionarios de administración local con habilitación de carácter nacional lo
 a) El órgano correspondiente de la Corporación donde el funcionario hubiera cometido
 
 ## Ficha `sub_div_041` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f3e100ee02ba · fuente: - · ingesta: - -->
+<!-- hash:9e877824a5a0 · fuente: - · ingesta: - -->
 
 Artículo 93.  
 1. Las retribuciones básicas de los funcionarios locales tendrán la misma estructura e 
@@ -3919,9 +3601,7 @@ todas las Administraciones Públicas en el Estatuto básico de la función publi
 
 Artículo 96.  
 El Instituto de Estudios de Administración Local desarrollará cursos de 
-perfeccionamiento, especialización y promoción para los funcionarios al servicio de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 480 –
+perfeccionamiento, especialización y promoción para los funcionarios al servicio de las 
 entidades locales, y colaborará en dichas funciones con los Institutos o Escuelas de 
 funcionarios de las Comunidades Autónomas, así como con las instituciones de este tipo que 
 acuerden constituir las propias Corporaciones.
@@ -3936,7 +3616,6 @@ que se publicarán en el «Boletín Oficial del Estado».
 CAPÍTULO III
 Selección y formación de los funcionarios con habilitación de carácter nacional 
 y sistema de provisión de plazas
-Téngase en cuenta que este Capítulo, derogado por la disposición derogatoria única.d) de 
 la Ley del Estatuto Básico del Empleado Público, texto refundido aprobado por Real Decreto 
 Legislativo 5/2015, de 30 de octubre. Ref. BOE-A-2015-11719 . se mantendrá vigente en tanto 
 no se oponga a lo establecido en el mismo hasta que se dicten las Leyes de Función Pública y 
@@ -3959,7 +3638,7 @@ convocados para la provisión de las plazas o puestos de trabajo reservados a es
 funcionarios en las plantillas de cada entidad local.
 
 ## Ficha `sub_div_042` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:ef0c60d7b60b · fuente: - · ingesta: - -->
+<!-- hash:572409cb5fb5 · fuente: - · ingesta: - -->
 
 Artículo 100.  
 1. Es competencia de cada Corporación local la selección de los funcionarios con la 
@@ -3999,9 +3678,7 @@ Del personal laboral y eventual
 Artículo 103.  
 El personal laboral será seleccionado por la propia Corporación ateniéndose, en todo 
 caso, a lo dispuesto en el artículo 91 y con el máximo respeto al principio de igualdad de 
-oportunidades de cuantos reúnan los requisitos exigidos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 483 –
+oportunidades de cuantos reúnan los requisitos exigidos. 
 
 Artículo 103 bis.  Masa salarial del personal laboral del sector público local.
 1. Las Corporaciones locales aprobarán anualmente la masa salarial del personal laboral 
@@ -4034,7 +3711,7 @@ dedicación se publicarán en el «Boletín Oficial» de la Provincia y, en su c
 la Corporación.
 
 ## Ficha `sub_div_043` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:458622b2884f · fuente: - · ingesta: - -->
+<!-- hash:f04ce7b1b65f · fuente: - · ingesta: - -->
 
 Artículo 116 bis.  Contenido y seguimiento del plan económico-financiero.
 1. Cuando por incumplimiento del objetivo de estabilidad presupuestaria, del objetivo de 
@@ -4052,9 +3729,7 @@ c) Incremento de ingresos para financiar los servicios obligatorios que presta l
 Local.
 d) Racionalización organizativa.
 e) Supresión de entidades de ámbito territorial inferior al municipio que, en el ejercicio 
-presupuestario inmediato anterior, incumplan con el objetivo de estabilidad presupuestaria o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 487 –
+presupuestario inmediato anterior, incumplan con el objetivo de estabilidad presupuestaria o 
 con el objetivo de deuda pública o que el período medio de pago a proveedores supere en 
 más de treinta días el plazo máximo previsto en la normativa de morosidad.
 f) Una propuesta de fusión con un municipio colindante de la misma provincia.
@@ -4106,9 +3781,7 @@ Artículo 118.
 1. Corresponde a la Comisión:
 A) Emitir informe en los siguientes supuestos:
 a) Anteproyectos de Ley y proyectos de disposiciones administrativas de competencia 
-del Estado en las materias que afecten a la Administración local, tales como las referentes a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 488 –
+del Estado en las materias que afecten a la Administración local, tales como las referentes a 
 su régimen organizativo y de funcionamiento; régimen sustantivo de sus funciones y 
 servicios -incluidas la atribución o supresión de competencias-; régimen estatutario de sus 
 funcionarios; procedimiento administrativo, contratos, concesiones y demás formas de 
@@ -4137,7 +3810,7 @@ Esta misma solicitud podrá realizarla la representación de las entidades local
 Comisión.
 
 ## Ficha `sub_div_044` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:c69fed165a29 · fuente: - · ingesta: - -->
+<!-- hash:bd3f153fe977 · fuente: - · ingesta: - -->
 
 Artículo 104 bis.  Personal eventual de las Entidades Locales.
 1. Las dotaciones de puestos de trabajo cuya cobertura corresponda a personal eventual 
@@ -4162,9 +3835,7 @@ f) Los Ayuntamientos de Municipios con población superior a 75.000 y no superio
 por un número que no podrá exceder del número de concejales de la Corporación local.
 g) Los Ayuntamientos de Municipios con población superior a 500.000 habitantes podrán 
 incluir en sus plantillas puestos de trabajo de personal eventual por un número que no podrá 
-exceder al 0,7 por ciento del número total de puestos de trabajo de la plantilla de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 484 –
+exceder al 0,7 por ciento del número total de puestos de trabajo de la plantilla de las 
 respectivas Entidades Locales, considerando, a estos efectos, los entes que tengan la 
 consideración de Administración pública en el marco del Sistema Europeo de Cuentas.
 Estos Ayuntamientos, si lo fueran del Municipio de mayor población dentro de un Área 
@@ -4216,9 +3887,7 @@ Artículo 107.
 1. Las Ordenanzas fiscales reguladoras de los tributos locales comenzarán a aplicarse 
 en el momento de su publicación definitiva en el "Boletín Oficial" de la provincia o, en su 
 caso, de la Comunidad Autónoma uniprovincial, salvo que en las mismas se señale otra 
-fecha.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 485 –
+fecha. 
 2. Las Ordenanzas fiscales obligan en el territorio de la respectiva entidad local y se 
 aplican conforme a los principios de residencia efectiva y de territorialidad, según los casos.
 
@@ -4231,7 +3900,7 @@ de las Haciendas Locales. Dicho recurso tendrá carácter potestativo en los mun
 se refiere el título X de esta ley.
 
 ## Ficha `sub_div_045` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:552e1a259468 · fuente: - · ingesta: - -->
+<!-- hash:61f7e7f26fbf · fuente: - · ingesta: - -->
 
 Artículo 109.  
 1. La extinción total o parcial de las deudas que el Estado, las Comunidades Autónomas, 
@@ -4275,9 +3944,7 @@ Presupuestos de las entidades locales.
 3. Aprobado inicialmente el presupuesto, se expondrá al público durante el plazo que 
 señale la legislación del Estado reguladora de las Haciendas locales, con objeto de que los 
 interesados puedan interponer reclamaciones frente al mismo. Una vez resueltas las que se 
-hayan presentado, en los términos que prevea la Ley, el presupuesto definitivamente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 486 –
+hayan presentado, en los términos que prevea la Ley, el presupuesto definitivamente 
 aprobado será insertado en el «Boletín Oficial» de la Corporación, si lo tuviera, y resumido, 
 en el de la Provincia.
 4. La aprobación definitiva del presupuesto por el Pleno de la Corporación habrá de 
@@ -4317,7 +3984,7 @@ perjuicio de que pueda denunciarse ante el Tribunal de Cuentas la existencia de
 irregularidades en la gestión económica y en las cuentas aprobadas.
 
 ## Ficha `sub_div_046` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:dfdb953af980 · fuente: - · ingesta: - -->
+<!-- hash:41c91a1474c8 · fuente: - · ingesta: - -->
 
 Artículo 123.  Atribuciones del Pleno.
 1. Corresponden al Pleno las siguientes atribuciones:
@@ -4341,9 +4008,7 @@ por tales las grandes áreas de gobierno, los coordinadores generales, dependien
 directamente de los miembros de la Junta de Gobierno Local, con funciones de coordinación 
 de las distintas Direcciones Generales u órganos similares integradas en la misma área de 
 gobierno, y de la gestión de los servicios comunes de éstas u otras funciones análogas y las 
-Direcciones Generales u órganos similares que culminen la organización administrativa, sin NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 491 –
+Direcciones Generales u órganos similares que culminen la organización administrativa, sin 
 perjuicio de las atribuciones del Alcalde para determinar el número de cada uno de tales 
 órganos y establecer niveles complementarios inferiores.
 La regulación del órgano para la resolución de las reclamaciones económico-
@@ -4389,7 +4054,7 @@ Los demás acuerdos se adoptarán por mayoría simple de votos.
 d), k), m) y ñ) a favor de las comisiones referidas en el apartado 4 del artículo anterior.
 
 ## Ficha `sub_div_047` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:c0c25571e535 · fuente: - · ingesta: - -->
+<!-- hash:b90021c8f306 · fuente: - · ingesta: - -->
 
 Artículo 122.  Organización del Pleno.
 1. El Pleno, formado por el Alcalde y los Concejales, es el órgano de máxima 
@@ -4406,9 +4071,7 @@ que estarán formadas por los miembros que designen los grupos políticos en pro
 número de concejales que tengan en el Pleno.
 4. Corresponderán a las comisiones las siguientes funciones:
 a) El estudio, informe o consulta de los asuntos que hayan de ser sometidos a la 
-decisión del Pleno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 490 –
+decisión del Pleno. 
 b) El seguimiento de la gestión del Alcalde y de su equipo de gobierno, sin perjuicio del 
 superior control y fiscalización que, con carácter general, le corresponde al Pleno.
 c) Aquéllas que el Pleno les delegue, de acuerdo con lo dispuesto en esta ley.
@@ -4440,7 +4103,7 @@ los órganos directivos previstos en el artículo 130 de esta ley, sin perjuicio
 determinen a este respecto las normas orgánicas que regulen el Pleno.
 
 ## Ficha `sub_div_048` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:3e0454ea2878 · fuente: - · ingesta: - -->
+<!-- hash:d858bfd9b0d6 · fuente: - · ingesta: - -->
 
 Artículo 130.  Órganos superiores y directivos.
 1. Son órganos superiores y directivos municipales los siguientes:
@@ -4459,9 +4122,7 @@ f) El interventor general municipal.
 g) En su caso, el titular del órgano de gestión tributaria.
 2. Tendrán también la consideración de órganos directivos, los titulares de los máximos 
 órganos de dirección de los organismos autónomos y de las entidades públicas 
-empresariales locales, de conformidad con lo establecido en el artículo 85 bis, párrafo b).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 495 –
+empresariales locales, de conformidad con lo establecido en el artículo 85 bis, párrafo b). 
 3. El nombramiento de los coordinadores generales y de los directores generales, 
 atendiendo a criterios de competencia profesional y experiencia deberá efectuarse 
 entre funcionarios de carrera del Estado, de las Comunidades Autónomas, de las Entidades 
@@ -4514,9 +4175,7 @@ d) El ámbito en el que se realizará la fiscalización y el control de legalida
 será el presupuesto o el estado de previsión de ingresos y gastos, según proceda.
 e) Introducción de la exigencia del seguimiento de los costes de los servicios.
 f) La asignación de recursos, con arreglo a los principios de eficacia y eficiencia, se hará 
-en función de la definición y el cumplimiento de objetivos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 496 –
+en función de la definición y el cumplimiento de objetivos. 
 g) La administración y rentabilización de los excedentes líquidos y la concertación de 
 operaciones de tesorería se realizarán de acuerdo con las bases de ejecución del 
 presupuesto y el plan financiero aprobado.
@@ -4535,7 +4194,7 @@ Administración local con habilitación de carácter nacional, salvo el del órg
 las funciones de presupuestación.
 
 ## Ficha `sub_div_049` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:e46531df2a10 · fuente: - · ingesta: - -->
+<!-- hash:c7b0dadc3c76 · fuente: - · ingesta: - -->
 
 Artículo 120.  
 1. El Instituto de Estudios de Administración Local, adscrito al Ministerio de 
@@ -4564,9 +4223,7 @@ aprobado por el Ministerio de Administración Territorial, a propuesta del Conse
 Artículo 120 bis.  
 El Estado impulsará la colaboración con las comunidades autónomas con el fin de crear 
 órganos de cooperación conjuntos en materia de régimen local, tanto bajo la forma jurídica 
-de Conferencia Sectorial como de otra naturaleza, de acuerdo con lo dispuesto en el artículo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 489 –
+de Conferencia Sectorial como de otra naturaleza, de acuerdo con lo dispuesto en el artículo 
 5 de la ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones 
 Públicas y del procedimiento Administrativo Común.
  
@@ -4601,7 +4258,7 @@ CAPÍTULO II
 Organización y funcionamiento de los órganos municipales necesarios
 
 ## Ficha `sub_div_050` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f4cfa8cceb2d · fuente: - · ingesta: - -->
+<!-- hash:901a4f3d9707 · fuente: - · ingesta: - -->
 
 Artículo 124.  El Alcalde.
 1. El Alcalde ostenta la máxima representación del municipio.
@@ -4614,9 +4271,7 @@ colegiada de colaboración en la dirección política que, mediante el ejercicio
 ejecutivas y administrativas que le son atribuidas por esta ley, realice la Junta de Gobierno 
 Local.
 c) Establecer directrices generales de la acción de gobierno municipal y asegurar su 
-continuidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 492 –
+continuidad. 
 d) Convocar y presidir las sesiones del Pleno y las de la Junta de Gobierno Local y 
 decidir los empates con voto de calidad.
 e) Nombrar y cesar a los Tenientes de Alcalde y a los Presidentes de los Distritos.
@@ -4668,9 +4323,7 @@ por Sentencia del TC 103/2013, de 25 de abril. Ref. BOE-A-2013-5446 .
 En todo caso, para la válida constitución de la Junta de Gobierno Local se requiere que 
 el número de miembros de la Junta de Gobierno Local que ostentan la condición de 
 concejales presentes sea superior al número de aquellos miembros presentes que no 
-ostentan dicha condición.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 493 –
+ostentan dicha condición. 
 Los miembros de la Junta de Gobierno Local podrán asistir a las sesiones del Pleno e 
 intervenir en los debates, sin perjuicio de las facultades que corresponden a su Presidente.
 3. La Junta de Gobierno Local responde políticamente ante el Pleno de su gestión de 
@@ -4691,7 +4344,7 @@ podrán asistir los concejales no pertenecientes a la Junta y los titulares de l
 directivos, en ambos supuestos cuando sean convocados expresamente por el Alcalde.
 
 ## Ficha `sub_div_051` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:2b6a46704815 · fuente: - · ingesta: - -->
+<!-- hash:435ff2f40758 · fuente: - · ingesta: - -->
 
 Artículo 127.  Atribuciones de la Junta de Gobierno Local.
 1. Corresponde a la Junta de Gobierno Local:
@@ -4729,9 +4382,7 @@ l) Ejercer la potestad sancionadora salvo que por ley esté atribuida a otro ór
 m) Designar a los representantes municipales en los órganos colegiados de gobierno o 
 administración de los entes, fundaciones o sociedades, sea cual sea su naturaleza, en los 
 que el Ayuntamiento sea partícipe.
-n) Las demás que le correspondan, de acuerdo con las disposiciones legales vigentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 494 –
+n) Las demás que le correspondan, de acuerdo con las disposiciones legales vigentes. 
 2. La Junta de Gobierno Local podrá delegar en los Tenientes de Alcalde, en los demás 
 miembros de la Junta de Gobierno Local, en su caso, en los demás concejales, en los 
 coordinadores generales, directores generales u órganos similares, las funciones 
@@ -4767,7 +4418,7 @@ o de las entidades locales, a los que se exija para su ingreso el título de doc
 ingeniero, arquitecto o equivalente.
 
 ## Ficha `sub_div_052` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:d4bba53959dc · fuente: - · ingesta: - -->
+<!-- hash:e306db723047 · fuente: - · ingesta: - -->
 
 territorio los procesos de provisión para las plazas vacantes en el mismo, la facultad de
 
@@ -4857,11 +4508,7 @@ Disposición adicional cuarta.
 
 En el supuesto de que, en aplicación de lo previsto en el número 2 del artículo 42 de esta
 
-Ley, se impidiera de forma parcial y minoritaria la organización comarcal del conjunto del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 501 –
+Ley, se impidiera de forma parcial y minoritaria la organización comarcal del conjunto del 
 
 territorio de la Comunidad Autónoma, la Generalidad de Cataluña, por haber tenido
 
@@ -4980,7 +4627,7 @@ e) La intensidad de los daños ocasionados a los equipamientos, infraestructuras
 instalaciones o elementos de un servicio o de un espacio público.
 
 ## Ficha `sub_div_054` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:8cb588f60f63 · fuente: - · ingesta: - -->
+<!-- hash:64e547953793 · fuente: - · ingesta: - -->
 
 Artículo 135.  Órgano de Gestión Tributaria.
 1. Para la consecución de una gestión integral del sistema tributario municipal, regido por 
@@ -5019,9 +4666,7 @@ ejercicio de sus funciones.
 carácter nacional.
 
 Artículo 137.  Órgano para la resolución de las reclamaciones económico-administrativas.
-1. Existirá un órgano especializado en las siguientes funciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 497 –
+1. Existirá un órgano especializado en las siguientes funciones: 
 a) El conocimiento y resolución de las reclamaciones sobre actos de gestión, liquidación, 
 recaudación e inspección de tributos e ingresos de derecho público, que sean de 
 competencia municipal.
@@ -5072,15 +4717,13 @@ determinadas materias
 Artículo 139.  Tipificación de infracciones y sanciones en determinadas materias.
 Para la adecuada ordenación de las relaciones de convivencia de interés local y del uso 
 de sus servicios, equipamientos, infraestructuras, instalaciones y espacios públicos, los 
-entes locales podrán, en defecto de normativa sectorial específica, establecer los tipos de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 498 –
+entes locales podrán, en defecto de normativa sectorial específica, establecer los tipos de las 
 infracciones e imponer sanciones por el incumplimiento de deberes, prohibiciones o 
 limitaciones contenidos en las correspondientes ordenanzas, de acuerdo con los criterios 
 establecidos en los artículos siguientes.
 
 ## Ficha `sub_div_055` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:8aea361bbe36 · fuente: - · ingesta: - -->
+<!-- hash:e477b4fc1cb6 · fuente: - · ingesta: - -->
 
 Orgánica 3/1983, de 25 de febrero, del Estatuto de Autonomía de la Comunidad de Madrid,
 
@@ -5108,11 +4751,7 @@ lo que se oponga, contradiga o resulte incompatible con lo establecido en la pre
 
 Comunidades Autónomas respectivas, se podrán actualizar dichos regímenes especiales, a
 
-cuyo efecto, respetando el principio de autonomía local y a instancia de los correspondientes NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 502 –
+cuyo efecto, respetando el principio de autonomía local y a instancia de los correspondientes 
 
 Ayuntamientos, podrán establecerse las siguientes especialidades al régimen general de
 
@@ -5218,11 +4857,7 @@ b) La provisión de los puestos reservados a estos funcionarios se efectuará po
 
 sistemas previstos en el artículo 99 de esta ley y en las disposiciones reglamentarias de
 
-desarrollo y requerirá en todo caso una previa convocatoria pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 503 –
+desarrollo y requerirá en todo caso una previa convocatoria pública. 
 
 c) Las funciones que la legislación electoral general asigna a los secretarios de los
 
@@ -5259,7 +4894,7 @@ los actos y acuerdos de los órganos decisorios del ayuntamiento.
 Disposición adicional novena.  Redimensionamiento del sector público local.
 
 ## Ficha `sub_div_056` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:9ef17b713605 · fuente: - · ingesta: - -->
+<!-- hash:ce7cce55bf52 · fuente: - · ingesta: - -->
 
 2. El régimen previsto en el artículo 75.7 de esta Ley será de aplicación al personal
 
@@ -5303,11 +4938,7 @@ administración local con habilitación de carácter nacional prevista en el art
 
 concordantes de esta ley, se aplicará de conformidad con el artículo 149.1.18 de la
 
-Constitución y con la Ley Orgánica 6/2006 de 19 de julio, de Reforma del Estatuto de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 507 –
+Constitución y con la Ley Orgánica 6/2006 de 19 de julio, de Reforma del Estatuto de 
 
 Autonomía de Catalunya, teniendo en cuenta que todas las facultades previstas en el citado
 
@@ -5401,11 +5032,7 @@ hacerse en el plazo máximo de tres meses desde la entrada en vigor de esta Ley 
 
 los Ayuntamientos y Diputaciones en que, de acuerdo con ella, la existencia de tal órgano
 
-resulta preceptiva.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 508 –
+resulta preceptiva. 
 
 Disposición transitoria cuarta.
 
@@ -5452,7 +5079,7 @@ Disposición transitoria séptima.
 1. En tanto no se desarrolle lo dispuesto en esta Ley para los funcionarios públicos que
 
 ## Ficha `sub_div_057` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f1af1dda5d04 · fuente: - · ingesta: - -->
+<!-- hash:10a2f6aff1a9 · fuente: - · ingesta: - -->
 
 1. Las retribuciones a fijar en los contratos mercantiles o de alta dirección suscritos por
 
@@ -5472,11 +5099,7 @@ complemento variable. El complemento de puesto retribuiría las características
 
 de las funciones o puestos directivos y el complemento variable retribuiría la consecución de
 
-unos objetivos previamente establecidos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 505 –
+unos objetivos previamente establecidos. 
 
 2. Corresponde al Pleno de la Corporación local la clasificación de las entidades
 
@@ -5578,11 +5201,7 @@ b) A los restantes Cabildos Insulares de islas cuya población sea superior a 75
 
 habitantes, siempre que así lo decida mediante Ley el Parlamento Canario a iniciativa de los
 
-Plenos de los respectivos Cabildos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 506 –
+Plenos de los respectivos Cabildos. 
 
 2. Serán órganos insulares necesarios de los Cabildos el Pleno, el Presidente y el
 
@@ -5645,7 +5264,7 @@ efecto las decisiones oportunas y disponiendo para ello de un margen de autonom�
 de esas directrices generales.
 
 ## Ficha `sub_div_058` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:0f23855a5aef · fuente: - · ingesta: - -->
+<!-- hash:89e90484a67d · fuente: - · ingesta: - -->
 
 Artículo 141.  Límites de las sanciones económicas.
 
@@ -5677,11 +5296,7 @@ así como, si procediere, en los términos y con el alcance previstos en los art
 
 2. Las funciones administrativas que la presente Ley atribuye a las Comunidades
 
-Autónomas se entienden transferidas a las mencionadas en el número anterior, que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 499 –
+Autónomas se entienden transferidas a las mencionadas en el número anterior, que 
 
 ostentarán, asimismo, todas aquellas otras funciones de la misma índole que les transfiera la
 
@@ -5791,11 +5406,7 @@ Igualmente, de acuerdo con lo previsto en la disposición transitoria cuarta de 
 
 serán estas Instituciones Forales quienes acuerden su disolución si así procede en
 
-aplicación de la mencionada disposición.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 500 –
+aplicación de la mencionada disposición. 
 
 7. En el ámbito de la Comunidad Autónoma del País Vasco, la normativa reguladora de
 
@@ -5818,7 +5429,7 @@ de la oferta pública de empleo para cubrir las vacantes existentes de las plaza
 correspondientes a las mismas en su ámbito territorial, convocar exclusivamente para su
 
 ## Ficha `sub_div_059` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:fc5f06622bd6 · fuente: - · ingesta: - -->
+<!-- hash:1407d250bef5 · fuente: - · ingesta: - -->
 
 1. Las Entidades Locales del artículo 3.1 de esta Ley y los organismos autónomos de
 
@@ -5896,11 +5507,7 @@ consideración de Administración pública a efectos del Sistema Europeo de Cuen
 
 necesidad de financiación en términos del Sistema Europeo de Cuentas, mientras que para
 
-los demás entes se entenderá como la situación de desequilibrio financiero manifestada en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 504 –
+los demás entes se entenderá como la situación de desequilibrio financiero manifestada en 
 
 la existencia de resultados negativos de explotación en dos ejercicios contables
 
@@ -5989,7 +5596,7 @@ Disposición adicional duodécima.  Retribuciones en los contratos mercantiles y
 dirección del sector público local y número máximo de miembros de los órganos de gobierno.
 
 ## Ficha `sub_div_060` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:c4ad872952a3 · fuente: - · ingesta: - -->
+<!-- hash:c90217a6525c · fuente: - · ingesta: - -->
 
 precisen habilitación nacional, será de aplicación a quienes integran los actuales Cuerpos
 
@@ -6043,11 +5650,7 @@ Esta clasificación determinará los puestos a desempeñar, según los casos, po
 
 funcionarios públicos o por personal laboral fijo o temporal.
 
-De la citada clasificación podrán derivarse las modificaciones precisas en la plantilla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 509 –
+De la citada clasificación podrán derivarse las modificaciones precisas en la plantilla. 
 
 3. Todo el personal que haya prestado servicios como contratado administrativo de
 
@@ -6151,11 +5754,7 @@ d) El Reglamento de Contratación de las Corporaciones Locales, aprobado por Dec
 
 de 9 de enero de 1953, con las modificaciones de que haya sido objeto por disposiciones
 
-posteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 510 –
+posteriores. 
 
 e) El Reglamento de Bienes de las Entidades locales, aprobado por Decreto de 27 de
 
@@ -6188,7 +5787,7 @@ correrá a cargo de la MUNPAL, persona jurídica de Derecho público dotada de p
 capacidad jurídica y patrimonio propio para el cumplimiento de sus fines, adscrita
 
 ## Ficha `sub_div_061` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f2a18158ae61 · fuente: - · ingesta: - -->
+<!-- hash:9723cb726777 · fuente: - · ingesta: - -->
 
 orgánicamente al Ministerio de Administración Territorial, al que corresponde su superior
 
@@ -6252,14 +5851,10 @@ Municipios a que se refiere el párrafo anterior los medios económicos suficien
 
 mantenimiento del referido servicio en los términos previstos por la legislación sectorial
 
-correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 11  Ley Reguladora de las Bases del Régimen Local
-
-– 511 –
+correspondiente.
 
 ## Ficha `sub_div_062` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:f311689e64ab · fuente: - · ingesta: - -->
+<!-- hash:df4c2758d483 · fuente: - · ingesta: - -->
 
 Artículo 99.  
 1. El concurso será el sistema normal de provisión de puestos de trabajo y en él se 
@@ -6275,9 +5870,7 @@ conforme al baremo correspondiente. No regirá esta limitación cuando no se est
 otros méritos.
 Los méritos correspondientes al conocimiento de las especialidades de la organización 
 territorial de la Comunidad Autónoma y de su normativa específica se fijará por cada 
-Comunidad Autónoma, y su puntuación podrá alcanzar hasta un 10 por 100 del total posible.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 481 –
+Comunidad Autónoma, y su puntuación podrá alcanzar hasta un 10 por 100 del total posible. 
 Los méritos específicos se podrán determinar por cada Corporación local, y su 
 puntuación alcanzará hasta un 25 por 100 del total posible.
 Las Corporaciones locales aprobarán las bases del concurso, con inclusión de los 
@@ -6333,9 +5926,7 @@ resolución, previa constatación de la concurrencia de los requisitos exigidos 
 convocatoria, corresponden al Presidente de la Corporación, quien dará cuenta de esta 
 última al Pleno de la misma.
 3. La toma de posesión determina la adquisición de los derechos y deberes 
-funcionariales inherentes a la situación en activo, pasando a depender el funcionario de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 11  Ley Reguladora de las Bases del Régimen Local
-– 482 –
+funcionariales inherentes a la situación en activo, pasando a depender el funcionario de la 
 correspondiente Corporación, sin perjuicio de la facultad disciplinaria de destitución del cargo 
 y de separación definitiva del servicio que queda reservada en todo caso a la Administración 
 del Estado.

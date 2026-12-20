@@ -1,4 +1,4 @@
-# Correo electrónico: Outlook 365
+# Correo electrónico: Outlook 365. Conceptos elementales y funcionamiento. Crear, enviar, recibir, responder y reenviar mensajes. Reglas de mensaje. Libreta de direcciones. Entorno colaborativo: Microsoft Teams y OneDrive.
 
 - Oposición: **AUXILIAR** · bloque: `bloque_02` (Actividad Administrativa y Ofimática) · tema: `tema_11`
 - Publicado: sí · fichas: 8

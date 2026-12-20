@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 11
 
 ## Ficha `sub_div_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:b459a9545b97 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:ac6789245049 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 73. Fases del procedimiento de la gestión de los gastos.
 1. La gestión del Presupuesto de gastos del Estado, de sus organismos autónomos y de las entidades integrantes del sector público estatal con presupuesto limitativo, así como, de las Entidades gestoras y Servicios comunes de la Seguridad Social se realizará a través de las siguientes fases:
@@ -22,10 +22,9 @@ El reconocimiento de obligaciones con cargo a la Hacienda Pública estatal se pr
 5. La persona titular del Ministerio de Hacienda y Función Pública, a propuesta de la Intervención General de la Administración del Estado, con el fin de garantizar el avance en la transformación digital del ciclo de ejecución y control del gasto público, determinará los documentos y requisitos que conforme a cada tipo de gastos correspondan a las diferentes fases del procedimiento de gasto descrito en los párrafos 2, 3 y 4.
 6. De acuerdo con lo establecido en el apartado 1 del artículo 22 de esta ley, las obligaciones de la Administración General del Estado, de sus organismos autónomos y de la Seguridad Social se extinguen por el pago, la compensación, la prescripción o cualquier otro medio en los términos establecidos en esta ley y en las disposiciones especiales que resulten de aplicación.
 7. Cuando la naturaleza de la operación o gasto así lo determinen, se acumularán en un solo acto las fases de ejecución precisas.
-Se modifica por la disposición final 14.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica el apartado 1 por la disposición final 19.2 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 ## Ficha `sub_div_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:ccc6fad463db · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:0abb892058cc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 74. Competencias en materia de gestión de gastos.
 1. Corresponde a los Ministros y a los titulares de los demás órganos del Estado con dotaciones diferenciadas en los Presupuestos Generales del Estado aprobar y comprometer los gastos propios de sus presupuestos, salvo los casos reservados por la Ley a la competencia del Consejo de Ministros, así como reconocer las obligaciones económicas correspondientes, e interesar del Ordenador general de pagos del Estado la realización de los correspondientes pagos.
@@ -39,7 +38,6 @@ Asimismo, las modificaciones de convenios o contratos-programa autorizados por e
 También requerirán la previa autorización del Consejo de Ministros a que hace referencia el presente artículo aquellos acuerdos que tengan por objeto la resolución de convenios o contratos-programa cuya suscripción o modificación hubiera sido autorizada por dicho órgano conforme a lo dispuesto en los párrafos anteriores, con independencia del momento en que dichos negocios jurídicos hubieran sido suscritos.
 La autorización del Consejo de Ministros implicará la aprobación del gasto que se derive del convenio o contrato-programa.
 Con carácter previo a la suscripción de cualquier convenio o contrato-programa se tramitará el oportuno expediente de gasto, en el cual figurará el importe máximo de las obligaciones a adquirir, y en el caso de que se trate de gastos de carácter plurianual, la correspondiente distribución por anualidades. En los supuestos en que, conforme a los párrafos anteriores, resulte preceptiva la autorización del Consejo de Ministros, la tramitación del expediente de gasto se llevará a cabo antes de la elevación del asunto a dicho órgano.
-Se modifica el apartado 5 por la disposición final 17.5 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.5 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 5 por la disposición final 15.8 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 5, con efectos de 1 de enero de 2007, por la disposición final 9.5 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 75. Ordenación de pagos.
 1. Bajo la superior autoridad del Ministro de Economía, competen al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado.
@@ -48,12 +46,11 @@ Artículo 75. Ordenación de pagos.
 4. Los Ministros de Economía y de Trabajo y Asuntos Sociales, en los ámbitos de sus respectivas competencias, podrán disponer la modificación o eliminación de cualquiera de los procedimientos de pago a través de intermediario señalados en el apartado anterior.
 
 ## Ficha `sub_div_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:bb46d3159bb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:2b8f1ed538ab · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 76. Embargo de derechos de cobro.
 Las providencias y diligencias de embargo, mandamientos de ejecución, acuerdos de inicio de procedimiento administrativo de compensación y actos de contenido análogo, dictados por órganos judiciales o administrativos, en relación con derechos de cobro que los particulares ostenten frente a la Administración General del Estado o frente a la Administración de la Seguridad Social y que sean pagaderos a través de la Ordenación de Pagos del Estado o a través de la Ordenación de pagos de las entidades gestoras y servicios comunes de la Seguridad Social, se comunicarán necesariamente a la Dirección General del Tesoro y Política Financiera o a la Tesorería General de la Seguridad Social para su debida práctica mediante consulta al sistema de información contable y contendrán al menos la identificación del afectado con expresión del nombre o denominación social y su número de identificación fiscal, el importe del embargo, ejecución o retención y la especificación del derecho de cobro afectado con expresión del importe, órgano a quien corresponde la propuesta de pago y obligación a pagar.
 Los órganos de la Administración General del Estado, distintos de la Dirección General del Tesoro y Política Financiera, a los que se comuniquen los actos referidos en el párrafo anterior que recaigan sobre derechos de cobro pagaderos por la Ordenación de Pagos del Estado únicamente deberán remitirlos a la citada Dirección General cuando los mismos reúnan los requisitos especificados en el párrafo anterior. En caso contrario, aquéllos deberán proceder a la devolución motivada de los documentos recibidos al órgano judicial o administrativo que haya dictado el acuerdo.
-Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.4 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
 Artículo 77. Pagos indebidos y demás reintegros.
 1. A los efectos de esta Ley se entiende por pago indebido el que se realiza por error material, aritmético o de hecho, en favor de persona en quien no concurra derecho alguno de cobro frente a la Administración con respecto a dicho pago o en cuantía que excede de la consignada en el acto o documento que reconoció el derecho del acreedor.
@@ -61,10 +58,9 @@ Artículo 77. Pagos indebidos y demás reintegros.
 3. La revisión de los actos de los que se deriven reintegros distintos a los correspondientes a los pagos indebidos a que se refiere el apartado 1 anterior se realizará de acuerdo con los procedimientos de revisión de oficio de actos nulos o anulables, previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, o de conformidad con los procedimientos específicos de reintegro establecidos en las normas reguladoras de los distintos ingresos, según la causa que determine su invalidez. La efectividad de los ingresos por reintegro se someterá a lo establecido en el Capítulo II del Título I de esta Ley.
 4. A salvo de lo establecido por la normativa reguladora de los distintos reintegros, el reintegro de pagos indebidos o declarados inválidos con arreglo a lo establecido en el apartado anterior devengará el interés previsto en el artículo 17 de esta Ley, desde el momento en que se produjo el pago hasta la fecha en que se acuerde la procedencia del reintegro, o, en su caso, hasta la fecha en que el perceptor proceda a la devolución voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.
 Lo dispuesto en el párrafo anterior resultará también de aplicación en los casos en los que proceda el reintegro de las cantidades percibidas de la Hacienda Pública estatal por haber incumplido el perceptor de los fondos las condiciones establecidas para su entrega o por no haberse justificado correctamente su cumplimiento.
-Se modifica por la disposición final 14.6 de la ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2006, por la disposición adicional 42.2 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
 ## Ficha `sub_div_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:419bd387c04b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:87392a9d23a4 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 78. Anticipos de caja fija y fondos de maniobra.
 1. De acuerdo con lo preceptuado en esta Ley y en su desarrollo reglamentario, los ministros y los presidentes o directores de los organismos autónomos, previo informe de su Intervención Delegada en ambos casos, establecerán, en el ámbito de sus respectivas competencias, las normas que regulan los pagos satisfechos mediante anticipos de caja fija, determinando los criterios generales de los gastos que puedan ser satisfechos por tal sistema, los conceptos presupuestarios a los que serán aplicables los límites cuantitativos establecidos para cada uno de ellos, su aplicación al presupuesto y cuantas estimaciones se consideren oportunas.
@@ -76,10 +72,9 @@ El porcentaje indicado en el párrafo primero de este apartado podrá incrementa
 4. Igualmente, la cuantía global de los fondos de maniobra asignados a todos los centros de gestión pertenecientes a una misma entidad de la Seguridad Social no podrá exceder del tres por ciento de los créditos del capítulo destinado a gastos corrientes de bienes y servicios del presupuesto vigente en cada momento.
 Porcentaje que podrá ser elevado hasta un siete por ciento por el Ministro de Trabajo y Asuntos Sociales.
 5. Las unidades administrativas responsables de estos fondos, que formarán parte del Tesoro Público o del patrimonio de la Seguridad Social, según corresponda, justificarán su aplicación y situación conforme se establezca reglamentariamente.
-Se modifica el apartado 1, con efectos de 1 de enero de 2009, por la disposición final 10.4 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 ## Ficha `sub_div_005` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:67fd770a19dc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:155ea9296d10 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 79. Pagos a justificar.
 1. Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las obligaciones en el momento previsto en el apartado 4 del artículo 73, podrán tramitarse propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar.
@@ -92,7 +87,6 @@ En todo caso, la cantidad no invertida de los libramientos en el ejercicio en qu
 4. Los perceptores de estas órdenes de pago a justificar quedan obligados a rendir cuenta justificativa de la aplicación de las cantidades recibidas. El plazo de rendición de las cuentas será de tres meses, excepto las correspondientes a pagos de expropiaciones y pagos en el extranjero que podrán ser rendidas en el plazo de seis meses. El Ministro, o en quien éste delegue, y, en su caso, los presidentes o directores de los organismos autónomos del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social podrán, excepcionalmente, ampliar estos plazos a seis y doce meses respectivamente, a propuesta del órgano gestor del crédito y con informe de sus respectivas Intervenciones.
 5. Los perceptores de las órdenes de pago a justificar son responsables, en los términos previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta.
 6. En el curso de los dos meses siguientes a la fecha de aportación de los documentos justificativos a que se refieren los apartados anteriores de este artículo, se llevará a cabo la aprobación o reparo de la cuenta por la autoridad competente.
-Se modifica el apartado 3 por la disposición final 17.6 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica el apartado 4, con efectos de 1 de enero de 2009, por la disposición final 10.5 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 80. Gestión de Presupuestos de ingresos.
 1. La gestión del Presupuesto de ingresos se realizará en las siguientes fases sucesivas o simultáneas:
@@ -104,10 +98,9 @@ b) Extinción del derecho.
 Artículo 81. Devoluciones de ingresos.
 En la gestión de devoluciones de ingresos se distinguirá el reconocimiento del derecho a la devolución, cuyo origen será la realización de un ingreso indebido u otra causa legalmente establecida, y el pago de la devolución.
 Sin perjuicio de las especialidades en materia tributaria, en las devoluciones de ingresos indebidos derivadas de la revisión administrativa o judicial del acto del que dimane la obligación de ingreso, el derecho a la devolución integrará, además del importe ingresado, el resultante de aplicar sobre éste el interés legal del dinero fijado en la Ley de Presupuestos vigente en cada período desde la fecha en que se hubiese realizado el ingreso indebido en el Tesoro Público hasta la fecha en que se proponga el pago de la devolución.
-Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 ## Ficha `sub_div_006` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija.
-<!-- hash:6355ea665f39 · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:14765e5192b1 · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 1. Concepto.
 Se entienden por anticipos de Caja fija las provisiones de fondos de carácter extrapresupuestario y permanente que se realicen a Pagadurías, Cajas y Habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos, como los referentes a dietas, gastos de locomoción, material no inventariable, conservación, tracto sucesivo y otros de similares características. Estos anticipos de Caja fija no tendrán la consideración de pagos a justiciar.
@@ -118,7 +111,6 @@ Artículo 2. Ámbito de aplicación y Iímites.
 3. Cuando el sistema de anticipos de caja fija se haya establecido en un Ministerio u Organismo autónomo, no podrán tramitarse libramientos aplicados al presupuesto a favor de perceptores directos, excepto los destinados a reposición del anticipo, por importe inferior a 600 euros (99.832 pesetas), con imputación a los conceptos a que se refiere el artículo anterior.
 Por otra parte, no podrán realizarse con cargo al anticipo de caja fija pagos individualizados superiores a 5.000 euros (831.930 pesetas), excepto los destinados a gastos de teléfono, energía eléctrica, combustibles o indemnizaciones por razón del servicio.
 A efectos de aplicación de estos límites, no podrán acumularse en un solo justificante pagos que se deriven de diversos gastos, ni fraccionarse un único gasto en varios pagos.
-Se modifica el apartado 3 por art. único del Real Decreto 1469/2001, de 27 de diciembre. Ref. BOE-A-2002-802. Redactados los apartados 1 y 3 conforme a la corrección de errores publicada en BOE núm. 164, de 11 de julio de 1989. Ref. BOE-A-1989-16278
 
 Artículo 3. Concesión de los ancitipos de Caja fija.
 1. Corresponde a las mismas autoridades que pueden establecer el sistema de anticipos de Caja fija, acordar la distribución territorial y por Cajas pagadoras de los anticipos de Caja fija regulados por este Real Decreto, así como las modificaciones que puedan producirse en sus importes, siempre dentro del límite total del 7 por 100 establecido en el artículo anterior.
@@ -140,7 +132,7 @@ Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas
 Cuando se den las circunstancias previstas en el número dos de este artículo, los intereses que produzcan los referidos fondos se ingresarán por los Cajeros pagadores en el Tesoro o en la Tesorería de los respectivos Organismos autónomos según proceda, con aplicación al concepto oportuno del presupuesto de ingresos.
 
 ## Ficha `sub_div_007` — Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija.
-<!-- hash:c9c0679d05ad · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:7c07d04faecc · fuente: BOE legislación consolidada BOE-A-1989-14441 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 5. Procedimiento de gestión.
 Los gastos que hayan de atenderse con anticipos de Caja fija, deberá seguir la tramitación establecida en cada caso, y de la que quedará constancia documental. El «Páguese» del Órgano de gestión correspondiente, dirigido al cajero, deberá figurar, como mínimo, en las facturas, recibos o cualquier otro justificante que refleje la reclamación o derecho del acreedor.
@@ -151,7 +143,6 @@ Artículo 6. Disposición de fondos.
 Asimismo, podrán autorizar, si la estructura organizativa lo hace aconsejable, la existencia de Subcajas dependientes de una Caja pagadora central.
 3. Las disposiciones de fondos también podrán ser realizadas, de manera excepcional y cuando su necesidad esté debidamente justificada por no ser aplicables los medios ordinarios de disposición de fondos, mediante tarjeta bancaria, en los términos que reglamentariamente se establezca por Orden ministerial conjunta de los Ministerios con competencia en materia de Hacienda y de Economía.
 En aquellos organismos públicos que utilicen sistemas de pago similares a los de anticipos de caja fija, se podrá utilizar también como medio de pago la tarjeta de crédito, ajustándose su uso a los mismos requisitos establecidos por la normativa vigente.
-Se añade el apartado 3 por el art. 2 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915
 
 Artículo 7. Reposición de fondos e imputación del gasto al presupuesto.
 1. Los Cajeros pagadores rendirán cuentas por los gastos atendidos con anticipos de Caja fija a medida que sus necesidades de tesorería aconsejen la reposición de los fondos utilizados y, necesariamente, en el mes de diciembre de cada año. La estructura de las citadas cuentas se determinará por la Intervención General de la Administración del Estado.
@@ -213,12 +204,11 @@ Las Entidades de crédito en que se abran las citadas cuentas estarán obligadas
 4. Los intereses que, en su caso, produzcan los referidos fondos se ingresarán por los pagadores en el Tesoro o en la Tesorería de los respectivos Organismos autónomos con aplicación a los conceptos correspondientes de sus presupuestos de ingresos.
 
 ## Ficha `sub_div_010` — Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar».
-<!-- hash:b46ec08f746f · fuente: BOE legislación consolidada BOE-A-1987-12158 · ingesta: 2026-12-12T18:47:02.202090 -->
+<!-- hash:b4dcc0a30193 · fuente: BOE legislación consolidada BOE-A-1987-12158 · ingesta: 2026-12-12T18:47:02.202090 -->
 
 Artículo 6. Disposición de fondos.
 Las disposiciones de fondos de las cuentas a que se refiere el artículo 5.º de este real decreto se efectuará mediante cheques nominativos o transferencias bancarias, autorizados con las firmas mancomunadas del cajero pagador y del funcionario que designe el Jefe de la Unidad administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los mismos. Estas disposiciones de fondos también podrán ser realizadas, de manera excepcional y cuando su necesidad esté debidamente justificada por no ser aplicables los medios ordinarios de disposición de fondos, mediante tarjeta bancaria, en los términos que reglamentariamente se establezca por Orden ministerial conjunta de los Ministerios con competencia en materia de Hacienda y de Economía.
 En aquellos organismos públicos que utilicen sistemas de pago similares a los de pagos librados “a justificar”, se podrá utilizar también como medio de pago la tarjeta de crédito, ajustándose su uso a los mismos requisitos establecidos por la normativa vigente.
-Se modifica por el art. 1 del Real Decreto 813/2026, de 7 de octubre. Ref. BOE-A-2026-20915
 
 Art. 7. Pagos.
 1. Los gastos cuyos pagos hayan de realizarse con fondos a justificar serán acordados por los gestores competentes en cada caso, quienes ordenarte al Cajero pagador la procedencia de efectuar los pagos materiales, consecuencia de las indicadas operaciones, haciéndolo constar expresamente en los justificantes de las obligaciones de que se trate. El Cajero pagador extenderá cheques nominativos u órdenes de transferencia contra los fondos situados en las cuentas de «Anticipos de fondos a justificar».

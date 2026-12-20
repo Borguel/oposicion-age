@@ -53,7 +53,7 @@ Se reconoce la igualdad entre todos los funcionarios propios de las comunidades 
 4. Los funcionarios que reingresen al servicio activo en la Administración de origen, procedentes de la situación de servicio en otras Administraciones Públicas, obtendrán el reconocimiento profesional de los progresos alcanzados en el sistema de carrera profesional y sus efectos sobre la posición retributiva conforme al procedimiento previsto en los convenios de Conferencia Sectorial y demás instrumentos de colaboración que establecen medidas de movilidad interadministrativa, previstos en el artículo 84 del presente Estatuto. En defecto de tales convenios o instrumentos de colaboración, el reconocimiento se realizará por la Administración Pública en la que se produzca el reingreso.
 
 ## Ficha `sub_div_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:a4b7c8953a3e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:04.306297 -->
+<!-- hash:70384b01d75d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:04.306297 -->
 
 Artículo 89. Excedencia.
 1. La excedencia de los funcionarios de carrera podrá adoptar las siguientes modalidades:
@@ -81,7 +81,6 @@ Cuando las actuaciones judiciales lo exigieran se podrá prorrogar este periodo 
 Durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo.
 6. Los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista, así como los amenazados en los términos del artículo 5 de la Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo, previo reconocimiento del Ministerio del Interior o de sentencia judicial firme, tendrán derecho a disfrutar de un periodo de excedencia en las mismas condiciones que las víctimas de violencia de género o de violencia sexual.
 Dicha excedencia será autorizada y mantenida en el tiempo en tanto que resulte necesaria para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
-Se modifican los apartados 1.d), 5 y 6 por la disposición final 10.3 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se modifican los apartados 1 y 5 por la disposición final 16.8 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la letra d) del apartado 1 y el primer párrafo del apartado 5, con efectos desde el 7 de octubre de 2022, por la disposición final 15.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15
 
 ## Ficha `sub_div_004` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:87e64418dd25 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:04.306297 -->
@@ -204,7 +203,7 @@ El incumplimiento de estas obligaciones determinará el pase a la situación de 
 A los restantes efectos, incluido el régimen de incompatibilidades, esta situación se equipara a la de servicio activo.
 
 ## Ficha `sub_div_008` — Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcion
-<!-- hash:b5be2570a619 · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T19:36:04.306297 -->
+<!-- hash:b4a642b3bd09 · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T19:36:04.306297 -->
 
 Artículo 13. Excedencia forzosa
 1. La excedencia forzosa se produce por las siguientes causas:
@@ -232,7 +231,6 @@ Artículo 15. Excedencia voluntaria por prestación de servicios en el sector p�
 A efectos de lo previsto en el párrafo anterior, deben considerarse incluidas en el sector público aquellas empresas controladas por las Administraciones públicas por cualquiera de los medios previstos en la legislación mercantil, y en las que la participación directa o indirecta de las citadas Administraciones públicas sea igual o superior al porcentaje legalmente establecido.
 2. La declaración de excedencia voluntaria por prestación de servicios en el sector público procederá también en el caso de los funcionarios del Estado integrados en la función pública de las Comunidades Autónomas que ingresen voluntariamente en Cuerpos o Escalas de funcionarios propios de las mismas distintos a aquellos en que inicialmente se hubieran integrado.
 3. Los funcionarios podrán permanecer en esta situación en tanto se mantenga la relación de servicios que dio origen a la misma. Una vez producido el cese como funcionario de carrera o personal laboral fijo deberán solicitar el reingreso al servicio activo en el plazo máximo de un mes, declarándoseles, de no hacerlo, en la situación de excedencia voluntaria por interés particular.
-Se modifican los apartados 1 y 3 por el art. 2 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 ## Ficha `sub_div_009` — Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcion
 <!-- hash:d4db2438b71b · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T19:36:04.306297 -->
@@ -285,7 +283,7 @@ Artículo 23. Requisitos y efectos.
 2. En el supuesto de que la nueva situación conlleve el derecho a la reserva de un puesto de trabajo, los funcionarios podrán participar en convocatorias de concurso para la provisión de puestos de trabajo, permaneciendo en la situación que corresponda, y reservándoseles un puesto de igual nivel y similares retribuciones a las del puesto obtenido en el mismo Ministerio y Municipio.
 
 ## Ficha `sub_div_011` — Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas.
-<!-- hash:04642b47b236 · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
+<!-- hash:fce24a8e6787 · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
 
 Artículo primero.
 1. El personal comprendido en el ámbito de aplicación de esta Ley no podrá compatibilizar sus actividades con el desempeño, por sí o mediante sustitución, de un segundo puesto de trabajo, cargo o actividad en el sector público, salvo en los supuestos previstos en la misma.
@@ -307,7 +305,6 @@ h) El personal que preste servicios en Empresas en que la participación del cap
 i) El personal al servicio del Banco de España y de las instituciones financieras públicas.
 j) El restante personal al que resulte de aplicación el régimen estatutario de los funcionarios públicos.
 2. En el ámbito delimitado en el apartado anterior se entenderá incluido todo el personal, cualquiera que sea la naturaleza jurídica de la relación de empleo.
-Se modifican las letras a) y g) por la disposición final 3.1 de la Ley 7/2007, de 12 de abril. Ref. BOE-A-2007-7788
 
 Artículo tercero.
 1. El personal comprendido en el ámbito de aplicación de esta Ley sólo podrá desempeñar un segundo puesto de trabajo o actividad en el sector público en los supuestos previstos en la misma para las funciones docente y sanitaria, en los casos a que se refieren los artículo 5.º y 6.º y en los que, por razón de interés público, se determine por el Consejo de Ministros, mediante Real decreto, u órgano de gobierno de la Comunidad Autónoma, en el ámbito de sus respectivas competencias; en este último supuesto la actividad sólo podrá prestarse en régimen laboral, a tiempo parcial y con duración determinada, en las condiciones establecidas por la legislación laboral.
@@ -318,7 +315,7 @@ La percepción de las pensiones indicadas quedará en suspenso por el tiempo que
 Por excepción, en el ámbito laboral, será compatible la pensión de jubilación parcial con un puesto de trabajo a tiempo parcial.
 
 ## Ficha `sub_div_012` — Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas.
-<!-- hash:d6e4a41b96b8 · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
+<!-- hash:f0f91c521bc7 · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
 
 Artículo cuarto.
 1. Podrá autorizarse la compatibilidad, cumplidas las restantes exigencias de esta ley, para el desempeño de un puesto de trabajo en la esfera docente como Profesor universitario asociado o profesor universitario sustituto en régimen de dedicación no superior a la de tiempo parcial.
@@ -328,23 +325,20 @@ Asimismo, a los Profesores titulares de Escuelas Universitarias de Enfermería p
 Igualmente, podrá autorizarse la compatibilidad para el desempeño de un segundo puesto de trabajo o actividad a tiempo parcial en el sector público cultural, cumplidas las restantes exigencias de esta ley, salvo la prohibición establecida en el artículo 16.1, al personal funcionario y laboral de las Administraciones Locales de las enseñanzas establecidas en el artículo 45 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación y al profesorado perteneciente a los Cuerpos de Catedráticos y Catedráticas y Profesores y Profesoras de Enseñanzas Artísticas Profesionales o de Enseñanzas Artísticas Superiores que preste servicio en los centros públicos que impartan dichas enseñanzas.
 3. La dedicación del profesorado universitario será en todo caso compatible con la realización de los trabajos a que se refiere el artículo 60 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario.
 4. Asimismo, podrá autorizarse al profesorado de los Cuerpos de Catedráticos y Profesores de Enseñanza Secundaria, al de Profesores Especialistas en Sectores Singulares de Formación Profesional, al del Cuerpo a extinguir de Profesores Técnicos de Formación Profesional, así como al restante profesorado de formación profesional, sin perjuicio de lo establecido en el artículo 95 de la Ley Orgánica 2/2006, de 3 de mayo, de Educación, la compatibilidad para el desempeño de sus funciones, a tiempo parcial y cumpliendo las restantes exigencias de esta Ley, salvo la prohibición establecida en el artículo 16.1, en los centros de titularidad pública con oferta integrada, impartiendo todas las modalidades del sistema de formación profesional de conformidad con su perfil académico y profesional, y siempre que reúnan los requisitos para impartir los módulos incluidos en los títulos, cursos de especialización, certificados profesionales, certificados de competencia y acreditaciones parciales de competencia correspondientes, así como en acciones formativas de las otras modalidades del ámbito del sistema de la formación profesional.
-Se modifica por el art. 26.1 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437#a2-8 Se modifica el apartado 2 y se añade el 4 por la disposición final 1.1 y 2 de la Ley 1/2024, de 7 de junio. Ref. BOE-A-2024-11613#df Se modifica el apartado 1 por la disposición final 1 de la Ley Orgánica 2/2023, de 22 de marzo. Ref. BOE-A-2023-7500#df Redactada conforme a la corrección de erratas publicada en BOE núm. 87, de 12 de abril de 2023. Ref. BOE-A-2023-9044 Se modifica el párrafo primero del apartado 2 por la disposición final 1.1 de la Ley 14/2011, de 1 de junio. Ref. BOE-A-2011-9617. Se añade el párrafo 4 al apartado 2 por la disposición adicional 12 de la Ley 13/1996, de 30 de diciembre. Ref. BOE-A-1996-29117
 
 Artículo quinto.
 1. Por excepción, el personal incluido en el ámbito de aplicación de esta Ley podrá compatibilizar sus actividades con el desempeño de los cargos electivos siguientes:
 a) Miembros de las Asambleas Legislativas de las Comunidades Autónomas, salvo que perciban retribuciones periódicas por el desempeño de la función o que por las mismas se establezca la incompatibilidad.
 b) Miembros de las Corporaciones locales, salvo que desempeñen en las mismas cargos retribuidos en régimen de dedicación exclusiva.
 2. En los supuestos comprendidos en este artículo sólo podrá percibirse la retribución correspondiente a una de las dos actividades, sin perjuicio de las dietas, indemnizaciones o asistencias que correspondan por la otra. No obstante, en los supuestos de miembros de las Corporaciones locales en la situación de dedicación parcial a que hace referencia el artículo 75.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, se podrán percibir retribuciones por tal dedicación, siempre que la desempeñen fuera de su jornada de trabajo en la Administración, y sin superar en ningún caso los límites que con carácter general se establezcan, en su caso. La Administración en la que preste sus servicios un miembro de una Corporación local en régimen de dedicación parcial y esta última deberán comunicarse recíprocamente su jornada en cada una de ellas y las retribuciones que perciban, así como cualquier modificación que se produzca en ellas.
-Se modifica por el art. 39 de la Ley de 14/2000, de 29 de diciembre. Ref. BOE-A-2000-24357
 
 ## Ficha `sub_div_013` — Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas.
-<!-- hash:d0ba054e524c · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
+<!-- hash:6b26cd83a819 · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
 
 Artículo sexto.
 1. Sin perjuicio de lo previsto en el artículo 4. 3, excepcionalmente podrá autorizarse al personal incluido en el ámbito de esta ley la compatibilidad para el ejercicio de actividades de investigación de carácter no permanente, o de asesoramiento científico o técnico en supuestos concretos, que no correspondan a las funciones del personal adscrito a las respectivas Administraciones Públicas.
 Dicha excepción se acreditará por la asignación del encargo en concurso público, o por requerir especiales calificaciones que sólo ostenten personas afectadas por el ámbito de aplicación de esta ley.
 2. El personal investigador al servicio de los Organismos Públicos de Investigación, de las Universidades públicas y de otras entidades de investigación dependientes de las Administraciones Públicas, podrá ser autorizado a prestar servicios en sociedades creadas o participadas por los mismos en los términos establecidos en esta ley y en la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, por el Ministerio de la Presidencia o por los órganos competentes de las Universidades públicas o de las Administraciones Públicas.»
-Se modifica por la disposición final 1.2 de la Ley 14/2011, de 1 de junio. Ref. BOE-A-2011-9617.
 
 Artículo séptimo.
 1. Será requisito necesario para autorizar la compatibilidad de actividades públicas el que la cantidad total percibida por ambos puestos o actividades no supere la remuneración prevista en los Presupuestos Generales del Estado para el cargo de Director General, ni supere la correspondiente al principal, estimada en régimen de dedicación ordinaria, incrementada en:
@@ -355,7 +349,6 @@ Artículo séptimo.
 – Un 50 por 100, para los funcionarios del grupo E o personal equivalente.
 La superación de estos límites, en cómputo anual, requiere en cada caso acuerdo expreso del Gobierno, órgano competente de las Comunidades Autónomas o Pleno de las Corporaciones Locales en base a razones de especial interés para el servicio.
 2. Los servicio prestados en el segundo puesto o actividad no se computarán a efectos de trienios ni de derechos pasivos, pudiendo suspenderse la cotización a este último efecto. Las pagas extraordinarias, así como las prestaciones de carácter familiar, sólo podrán percibirse por uno de los puestos, cualquiera que sea su naturaleza.
-Se deroga el apartado 3 por la disposición derogatoria única.k) del Real Decreto legislativo 1/1994, de 20 de junio. Ref. BOE-A-1994-14960
 
 Artículo octavo.
 1. El personal incluido en el ámbito de aplicación de esta Ley que en representación del sector público pertenezca a Consejos de Administración u órganos de gobierno de Entidades o Empresas públicas o privadas, sólo podrá percibir las dietas o indemnizaciones que correspondan por su asistencia a los mismos, ajustándose en su cuantía al régimen general previsto para las Administraciones Públicas. Las cantidades devengadas por cualquier otro concepto serán ingresadas directamente por la Entidad o Empresa en la Tesorería pública que corresponda.
@@ -409,7 +402,7 @@ Téngase en cuenta que esta última actualización del apartado 1 establecida po
 Se modifica el apartado 3 por el art. 26.2 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437#a2-8 Se modifica el apartado 1 por la disposición final 3 del texto refundido de la Ley del Estatuto Básico del Empleado Público aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre. Ref. BOE-A-2015-11719#dftercera. Esta modificación producirá efectos en cada Administración Pública a partir de la entrada en vigor del capítulo III del título III con la aprobación de las leyes de Función Pública de las Administraciones Públicas que se dicten en desarrollo del citado Estatuto, según establece su disposición final 4. Se modifica el apartado 1 por la disposición final 3.2 de la Ley 7/2007, de 12 de abril. Ref. BOE-A-2007-7788 Téngase en cuenta la disposición final 4.2 para su aplicación. Se añade el apartado 4 por el art. 34 de la Ley 31/1991, de 30 de diciembre. Ref. BOE-A-1991-30903
 
 ## Ficha `sub_div_015` — Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas.
-<!-- hash:f5ec0c7dad52 · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
+<!-- hash:6f28946db9ef · fuente: BOE legislación consolidada BOE-A-1985-151 · ingesta: 2026-12-12T19:36:04.306297 -->
 
 Artículo diecisiete.
 1. Los Delegados del Gobierno en las Comunidades Autónomas, en relación al personal de los servicios periféricos de ámbito regional, y los Gobernadores civiles respecto al de los servicios periféricos provinciales, ejercerán las facultades que esta Ley atribuye a los Subsecretarios de los Departamentos respecto del personal de la Administración Civil del Estado y de sus Organismos autónomos y de la Seguridad Social.
@@ -428,7 +421,6 @@ e) El ejercicio del cargo de Presidente, Vocal o miembro de Juntas rectoras de M
 f) La producción y creación literaria, artística, científica y técnica, así como las publicaciones derivadas de aquéllas, siempre que no se originen como consecuencia de una relación de empleo o de prestación de servicios.
 g) La participación ocasional en coloquios y programas en cualquier medio de comunicación social; y
 h) La colaboración y la asistencia ocasional a Congresos, seminarios, conferencias o cursos de carácter profesional.
-Se modifica la letra b) por el art. 26.3 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437#a2-8
 
 Artículo veinte.
 1. El incumplimiento de lo dispuesto en los artículos anteriores será sancionado conforme al régimen disciplinario de aplicación, sin perjuicio de la ejecutividad de la incompatibilidad en que se haya incurrido.

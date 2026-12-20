@@ -44,11 +44,10 @@ Artículo 6. Información institucional, organizativa y de planificación.
 En el ámbito de la Administración General del Estado corresponde a las inspecciones generales de servicios la evaluación del cumplimiento de estos planes y programas.
 
 ## Ficha `sub_div_002` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
-<!-- hash:8f406618c598 · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->
+<!-- hash:02581d032640 · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->
 
 Artículo 6 bis. Registro de actividades de tratamiento.
 Los sujetos enumerados en el artículo 77.1 de la Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, publicarán su inventario de actividades de tratamiento en aplicación del artículo 31 de la citada Ley Orgánica.
-Se añade por la disposición final 11.1 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-11
 
 Artículo 7. Información de relevancia jurídica.
 Las Administraciones Públicas, en el ámbito de sus competencias, publicarán:
@@ -73,7 +72,6 @@ h) Las declaraciones anuales de bienes y actividades de los representantes local
 i) La información estadística necesaria para valorar el grado de cumplimiento y calidad de los servicios públicos que sean de su competencia, en los términos que defina cada administración competente.
 2. Los sujetos mencionados en el artículo 3 deberán publicar la información a la que se refieren las letras a) y b) del apartado primero de este artículo cuando se trate de contratos o convenios celebrados con una Administración Pública. Asimismo, habrán de publicar la información prevista en la letra c) en relación a las subvenciones que reciban cuando el órgano concedente sea una Administración Pública.
 3. Las Administraciones Públicas publicarán la relación de los bienes inmuebles que sean de su propiedad o sobre los que ostenten algún derecho real.
-Se modifica el apartado 1.a) por el art. único de la Ley 14/2022, de 8 de julio. Ref. BOE-A-2022-11392#au
 
 ## Ficha `sub_div_003` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
 <!-- hash:d6e73b882c0e · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->
@@ -119,7 +117,7 @@ l) La protección del medio ambiente.
 3. Las resoluciones que de conformidad con lo previsto en la sección 2.ª se dicten en aplicación de este artículo serán objeto de publicidad previa disociación de los datos de carácter personal que contuvieran y sin perjuicio de lo dispuesto en el apartado 3 del artículo 20, una vez hayan sido notificadas a los interesados.
 
 ## Ficha `sub_div_004` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
-<!-- hash:a411b13a041e · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->
+<!-- hash:d4203df30e8b · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->
 
 Artículo 15. Protección de datos personales.
 1. Si la información solicitada contuviera datos personales que revelen la ideología, afiliación sindical, religión o creencias, el acceso únicamente se podrá autorizar en caso de que se contase con el consentimiento expreso y por escrito del afectado, a menos que dicho afectado hubiese hecho manifiestamente públicos los datos con anterioridad a que se solicitase el acceso.
@@ -133,7 +131,6 @@ c) El menor perjuicio de los derechos de los afectados en caso de que los docume
 d) La mayor garantía de los derechos de los afectados en caso de que los datos contenidos en el documento puedan afectar a su intimidad o a su seguridad, o se refieran a menores de edad.
 4. No será aplicable lo establecido en los apartados anteriores si el acceso se efectúa previa disociación de los datos de carácter personal de modo que se impida la identificación de las personas afectadas.
 5. La normativa de protección de datos personales será de aplicación al tratamiento posterior de los obtenidos a través del ejercicio del derecho de acceso.
-Se modifica el apartado 1 por la disposición final 11.2 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-11
 
 Artículo 16. Acceso parcial.
 En los casos en que la aplicación de alguno de los límites previstos en el artículo 14 no afecte a la totalidad de la información, se concederá el acceso parcial previa omisión de la información afectada por el límite salvo que de ello resulte una información distorsionada o que carezca de sentido. En este caso, deberá indicarse al solicitante que parte de la información ha sido omitida.
@@ -244,7 +241,7 @@ Artículo 27. Infracciones y sanciones en materia de conflicto de intereses.
 El incumplimiento de las normas de incompatibilidades o de las que regulan las declaraciones que han de realizar las personas comprendidas en el ámbito de este título será sancionado de conformidad con lo dispuesto en la normativa en materia de conflictos de intereses de la Administración General del Estado y para el resto de Administraciones de acuerdo con su propia normativa que resulte de aplicación.
 
 ## Ficha `sub_div_007` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
-<!-- hash:2027609c65a5 · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->
+<!-- hash:0d62867f2133 · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->
 
 Artículo 28. Infracciones en materia de gestión económico-presupuestaria.
 Constituyen infracciones muy graves las siguientes conductas cuando sean culpables:
@@ -265,7 +262,6 @@ n) La no adopción en el plazo previsto del acuerdo de no disponibilidad al que 
 ñ) La no adopción de un acuerdo de no disponibilidad, la no constitución del depósito que se hubiere solicitado o la falta de ejecución de las medidas propuestas por la Comisión de Expertos cuando se hubiere formulado el requerimiento del Gobierno previsto en el artículo 26.1 de la Ley Orgánica 2/2012, de 27 de abril.
 o) El incumplimiento de las instrucciones dadas por el Gobierno para ejecutar las medidas previstas en el artículo 26.1 de la Ley Orgánica 2/2012, de 27 de abril.
 p) El incumplimiento de la obligación de rendir cuentas regulada en el artículo 137 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria u otra normativa presupuestaria que sea aplicable.
-Se modifican los apartados f) y n) por la disposición final 3 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 ## Ficha `sub_div_008` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
 <!-- hash:2399556259b4 · fuente: BOE legislación consolidada BOE-A-2013-12887 · ingesta: 2026-12-12T18:14:12.678787 -->

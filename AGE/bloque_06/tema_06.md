@@ -1,4 +1,4 @@
-# Bases de datos.
+# Bases de datos: Access 365. Principales funciones y utilidades. Tablas. Consultas. Formularios. Informes. Relaciones.
 
 - Oposición: **AGE** · bloque: `bloque_06` (Informática básica y ofimática) · tema: `tema_06`
 - Publicado: sí · fichas: 4
@@ -55,7 +55,7 @@ Access 365 utiliza principalmente el formato .accdb, introducido en Access 2007.
 Matiz: El formato .accdb no admite la replicación de bases de datos ni la seguridad a nivel de usuario (que sí existían en .mdb). Tampoco permite la creación de archivos .mde (equivalentes a .accde en versiones antiguas).
 
 ## Ficha `sub_div_002` — Epígrafe 1
-<!-- hash:95bfc643b912 · fuente: - · ingesta: - -->
+<!-- hash:7b7e6c4bcc82 · fuente: - · ingesta: - -->
 
 Recuerda: El formato nativo de Access 365 es .accdb. Los archivos .accde son versiones compiladas sin acceso al diseño.
 
@@ -85,7 +85,7 @@ Recuerda: Las fichas principales son Inicio, Crear, Datos externos, Herramientas
 
 10. Atajos de teclado
 
-Access 365 ofrece numerosos atajos de teclado para agilizar el trabajo. Algunos de los más importantes para el examen son: Ctrl+G (abrir la ventana Inmediato de VBA), Ctrl+N (crear una nueva base de datos en blanco), Ctrl+O (abrir una base de datos existente), Ctrl+S (guardar el objeto actual), Ctrl+P (imprimir), Ctrl+Z (deshacer), Ctrl+Y (rehacer), Ctrl+C (copiar), Ctrl+X (cortar), Ctrl+V (pegar), Ctrl+A (seleccionar todo), F11 (mostrar/ocultar el panel de navegación), F6 (cambiar entre el panel de navegación y el área de trabajo), F7 (revisar ortografía), Shift+F7 (abrir el diccionario de sinónimos), Ctrl+Shift+F2 (abrir el Generador de expresiones), Ctrl+Enter (insertar un salto de línea en un campo de texto), Ctrl+; (insertar la fecha actual), Ctrl+: (insertar la hora actual), Ctrl+’ (copiar el valor del campo anterior), Ctrl+’ (copiar el valor del campo anterior en la misma columna). En vista Diseño de consultas, F4 abre la hoja de propiedades. En vista Hoja de datos, Ctrl+Signo más (+) añade un nuevo registro.
+Access 365 ofrece numerosos atajos de teclado para agilizar el trabajo. Algunos de los más importantes para el examen son: Ctrl+U (crear una nueva base de datos en blanco), Ctrl+A (abrir una base de datos existente), Ctrl+G (guardar el objeto actual; dentro del editor de VBA, Ctrl+G abre la ventana Inmediato), Ctrl+P (imprimir), Ctrl+Z (deshacer), Ctrl+Y (rehacer), Ctrl+C (copiar), Ctrl+X (cortar), Ctrl+V (pegar), Ctrl+E (seleccionar todo), F11 (mostrar/ocultar el panel de navegación), F6 (cambiar entre el panel de navegación y el área de trabajo), F7 (revisar ortografía), Shift+F7 (abrir el diccionario de sinónimos), Ctrl+F2 (abrir el Generador), Ctrl+Enter (insertar un salto de línea en un campo de texto), Ctrl+; (insertar la fecha actual), Ctrl+: (insertar la hora actual), Ctrl+’ (copiar el valor del mismo campo del registro anterior). En vista Diseño de consultas, F4 abre la hoja de propiedades. En vista Hoja de datos, Ctrl+Signo más (+) añade un nuevo registro.
 
 Matiz: No confundir Ctrl+; (fecha) con Ctrl+: (hora). Ambos insertan valores actuales, pero en campos de tipo fecha/hora.
 
@@ -100,7 +100,7 @@ Matiz: La personalización de la cinta de opciones y la barra de herramientas de
 Recuerda: Las opciones de personalización
 
 ## Ficha `sub_div_003` — Epígrafe 2
-<!-- hash:94ce35e09b22 · fuente: - · ingesta: - -->
+<!-- hash:248508d535cc · fuente: - · ingesta: - -->
 
 Epígrafe 2 — Tablas
 
@@ -126,9 +126,9 @@ Access 365 ofrece varios tipos de datos para los campos de una tabla. Los princi
 - Texto corto: Almacena hasta 255 caracteres alfanuméricos. Es el tipo más común para nombres, direcciones, etc.
 - Texto largo (Memo): Almacena hasta 65.535 caracteres. Ideal para descripciones largas o notas. Tiene una propiedad "Solo anexar" que permite añadir texto al final sin modificar el existente.
 - Número: Almacena valores numéricos. Se puede especificar el tamaño (Byte, Entero, Entero largo, Simple, Doble, Decimal, etc.). Cada tamaño tiene un rango de valores diferente.
-- Fecha/Hora: Almacena fechas y horas. Permite formatos como Fecha general, Fecha larga, Fecha corta, Hora, etc.
+- Fecha y hora: Almacena fechas y horas. Permite formatos como Fecha general, Fecha larga, Fecha corta, Hora, etc.
 - Moneda: Almacena valores monetarios con precisión de hasta 4 decimales. Evita errores de redondeo.
-- Autonumérico: Genera un número único automáticamente para cada registro. Puede ser secuencial (incremento de 1) o aleatorio. Se usa a menudo como clave principal.
+- Autonumeración: Genera un número único automáticamente para cada registro. Puede ser secuencial (incremento de 1) o aleatorio. Se usa a menudo como clave principal.
 - Sí/No: Almacena valores booleanos (Verdadero/Falso, Sí/No, Activado/Desactivado). Se muestra como una casilla de verificación.
 - Objeto OLE: Almacena objetos como imágenes, documentos, etc. Está en desuso; se recomienda usar el tipo "Datos adjuntos".
 - Datos adjuntos: Permite adjuntar archivos (imágenes, documentos, etc.) a un registro. Almacena los archivos comprimidos dentro de la base de datos.
@@ -137,7 +137,7 @@ Access 365 ofrece varios tipos de datos para los campos de una tabla. Los princi
 
 Matiz: El tipo "Texto largo" (Memo) no se puede indexar completamente. Solo se puede indexar con la opción "Sin duplicados" o "Con duplicados" si se usa un índice de texto completo, pero no es recomendable.
 
-Recuerda: Los tipos principales son Texto corto, Texto largo, Número, Fecha/Hora, Moneda, Autonumérico, Sí/No, Datos adjuntos, Hipervínculo.
+Recuerda: Los tipos principales son Texto corto, Texto largo, Número, Fecha y hora, Moneda, Autonumeración, Sí/No, Datos adjuntos, Hipervínculo.
 
 4. Propiedades de campo
 
@@ -159,7 +159,7 @@ Recuerda: Las propiedades de campo se configuran en la vista Diseño, en el pane
 
 5. Clave principal y clave externa
 
-La clave principal (primary key) es un campo o conjunto de campos que identifica de forma única cada registro en una tabla. Debe ser única y no nula. Access 365 la marca con un icono de llave en la vista Diseño. Se puede establecer haciendo clic derecho sobre el campo y seleccionando "Clave principal", o usando el botón "Clave principal" en la ficha "Diseño". El tipo de datos más común para la clave principal es Autonumérico, pero también puede ser Texto corto (por ejemplo, un DNI) o Número. Una tabla puede tener una clave principal compuesta por varios campos (clave principal compuesta). La clave externa (foreign key) es un campo en una tabla que se relaciona con la clave principal de otra tabla. Por ejemplo, en una tabla "Pedidos", el campo "IdCliente" es una clave externa que se relaciona con la clave principal "IdCliente" de la tabla "Clientes". Las claves externas se utilizan para establecer relaciones entre tablas y garantizar la integridad referencial.
+La clave principal (primary key) es un campo o conjunto de campos que identifica de forma única cada registro en una tabla. Debe ser única y no nula. Access 365 la marca con un icono de llave en la vista Diseño. Se puede establecer haciendo clic derecho sobre el campo y seleccionando "Clave principal", o usando el botón "Clave principal" en la ficha "Diseño". El tipo de datos más común para la clave principal es Autonumeración, pero también puede ser Texto corto (por ejemplo, un DNI) o Número. Una tabla puede tener una clave principal compuesta por varios campos (clave principal compuesta). La clave externa (foreign key) es un campo en una tabla que se relaciona con la clave principal de otra tabla. Por ejemplo, en una tabla "Pedidos", el campo "IdCliente" es una clave externa que se relaciona con la clave principal "IdCliente" de la tabla "Clientes". Las claves externas se utilizan para establecer relaciones entre tablas y garantizar la integridad referencial.
 
 Matiz: No confundir clave principal con índice único. Un índice único también evita duplicados, pero no es necesario que sea la clave principal. La clave principal es un concepto lógico de diseño, mientras que el índice es una estructura física.
 

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 164
 
 ## Ficha `sub_div_001` — Constitución Española
-<!-- hash:64157c7864f2 · fuente: - · ingesta: - -->
+<!-- hash:ed394783e15b · fuente: - · ingesta: - -->
 
 Artículo 121.  
 Los daños causados por error judicial, así como los que sean consecuencia del 
@@ -59,9 +59,7 @@ los términos que la ley establezca.
 
 Artículo 127.  
 1. Los Jueces y Magistrados así como los Fiscales, mientras se hallen en activo, no 
-podrán desempeñar otros cargos públicos, ni pertenecer a partidos políticos o sindicatos. La NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 32 –
+podrán desempeñar otros cargos públicos, ni pertenecer a partidos políticos o sindicatos. La 
 ley establecerá el sistema y modalidades de asociación profesional de los Jueces, 
 Magistrados y Fiscales.
 2. La ley establecerá el régimen de incompatibilidades de los miembros del poder 
@@ -204,9 +202,7 @@ deroga cuantas normas se opongan al texto constitucional o la que regula los pro
 de declaración de inconstitucionalidad, completan el efecto del citado párrafo 1 del
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:9516bc5411d3 · fuente: - · ingesta: - -->
-
-§ 6
+<!-- hash:038818376bc9 · fuente: - · ingesta: - -->
 
 Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
 
@@ -217,8 +213,6 @@ Jefatura del Estado
 Última modificación: 17 de febrero de 2025
 
 Referencia: BOE-A-1985-12666
-
-Téngase en cuenta que, una vez constituidos e implantados de forma efectiva los Tribunales de Instancia, las
 
 menciones genéricas que se hacen en la presente Ley Orgánica a los Juzgados y Tribunales, se entenderán
 
@@ -275,8 +269,6 @@ del Estado y encomendándole, con exclusividad, el ejercicio de la potestad juri
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 102 –
 
 todo tipo de procesos, juzgando y haciendo ejecutar lo juzgado, según las normas de
 
@@ -384,11 +376,7 @@ III
 
 Las grandes líneas de la Ley están expresadas en su título preliminar. Se recogen en él
 
-los principios que se consagran en la Constitución. El primero de ellos es la independencia, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 103 –
+los principios que se consagran en la Constitución. El primero de ellos es la independencia, 
 
 que constituye la característica esencial del Poder Judicial en cuanto tal. Sus exigencias se
 
@@ -397,7 +385,7 @@ desenvuelven a través de mandatos concretos que delimitan con el rigor preciso 
 contenido. Así, se precisa que la independencia en el ejercicio de la función jurisdiccional se
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:f5444b65595d · fuente: - · ingesta: - -->
+<!-- hash:c6c952dc7e71 · fuente: - · ingesta: - -->
 
 Artículo 9.1 de la Constitución, disponiendo que las Leyes y
 
@@ -409,11 +397,7 @@ así la importancia de los valores propugnados por la Constitución como superio
 
 todos los demás principios generales del Derecho que de ellos derivan, como fuente del
 
-Derecho, lo que dota plenamente al ordenamiento de las características de plenitud y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 104 –
+Derecho, lo que dota plenamente al ordenamiento de las características de plenitud y 
 
 coherencia que le son exigibles y garantiza la eficacia de los preceptos constitucionales y la
 
@@ -519,11 +503,7 @@ General todas las atribuciones necesarias para la aplicación del estatuto orgá
 
 Jueces y Magistrados, en particular en materia de nombramientos, ascensos, inspección y
 
-régimen disciplinario. La Ley concibe las facultades de inspección de Juzgados y Tribunales, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 105 –
+régimen disciplinario. La Ley concibe las facultades de inspección de Juzgados y Tribunales, 
 
 no como una mera actividad represiva, sino, más bien, como una potestad que incorpora
 
@@ -572,7 +552,7 @@ Ley del mismo carácter 1/1980, de 10 de enero, cuya provisionalidad ya ha sido 
 manifiesto.
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:338b3c645806 · fuente: - · ingesta: - -->
+<!-- hash:510b19edad83 · fuente: - · ingesta: - -->
 
 La Ley Orgánica modifica el sistema de designación de las Salas de Gobierno,
 
@@ -638,11 +618,7 @@ no permiten que la sociedad española se dote de Jueces y Magistrados en número
 
 suficiente. Es obligado, pues, recurrir a mecanismos complementarios. A tal fin, la Ley
 
-Orgánica prevé un sistema de acceso a la carrera judicial de juristas de reconocido prestigio. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 106 –
+Orgánica prevé un sistema de acceso a la carrera judicial de juristas de reconocido prestigio. 
 
 Ello permitirá, en primer lugar, hacer frente a las necesidades y cubrir las vacantes que de
 
@@ -751,15 +727,11 @@ Regula también la Ley el personal que sirve a la Administración de Justicia,
 comprendiendo en él a los Secretarios, así como a los Médicos Forenses, Oficiales,
 
 ## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:606b03422741 · fuente: - · ingesta: - -->
+<!-- hash:52cf48a6886a · fuente: - · ingesta: - -->
 
 Auxiliares y Agentes, cuerpos todos ellos de funcionarios que en sus respectivas
 
-competencias auxilian y colaboran con los Jueces y Tribunales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 107 –
+competencias auxilian y colaboran con los Jueces y Tribunales. 
 
 Las funciones de los Secretarios merecen especial regulación en el Título IV del Libro III,
 
@@ -810,7 +782,7 @@ TÍTULO PRELIMINAR
 Del Poder Judicial y del ejercicio de la potestad jurisdiccional
 
 ## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:e7799153b010 · fuente: - · ingesta: - -->
+<!-- hash:8ed4a6068a40 · fuente: - · ingesta: - -->
 
 Artículo 1.  
 La justicia emana del pueblo y se administra en nombre del Rey por Jueces y 
@@ -833,9 +805,7 @@ Constitución a otros órganos.
 su organización y funcionamiento en el principio de unidad jurisdiccional y administran 
 Justicia en el ámbito estrictamente castrense y, en su caso, en las materias que establezca 
 la declaración del estado de sitio, de acuerdo con la Constitución y lo dispuesto en las leyes 
-penales, procesales y disciplinarias militares.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 108 –
+penales, procesales y disciplinarias militares. 
 
 Artículo 4.  
 La jurisdicción se extiende a todas las personas, a todas las materias y a todo el territorio 
@@ -888,16 +858,14 @@ sin que las resoluciones judiciales puedan restringir, menoscabar o inaplicar di
 individuales como colectivos, sin que en ningún caso pueda producirse indefensión. Para la 
 defensa de estos últimos se reconocerá la legitimación de las corporaciones, asociaciones, 
 organizaciones sindicales y grupos que resulten afectados o que estén legalmente 
-habilitados para su defensa y promoción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 109 –
+habilitados para su defensa y promoción. 
 
 Artículo 8.  
 Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación 
 administrativa, así como el sometimiento de ésta a los fines que la justifican.
 
 ## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:4f9e1ffc9631 · fuente: - · ingesta: - -->
+<!-- hash:821c9c866750 · fuente: - · ingesta: - -->
 
 Artículo 9.  
 1. Los jueces y juezas, así como los Tribunales ejercerán su jurisdicción exclusivamente 
@@ -949,9 +917,7 @@ que no le estén atribuidos privativamente.
 2. No obstante, la existencia de una cuestión prejudicial penal de la que no pueda 
 prescindirse para la debida decisión o que condicione directamente el contenido de ésta 
 determinará la suspensión del procedimiento mientras aquélla no sea resuelta por los 
-órganos penales a quienes corresponda, salvo las excepciones que la ley establezca.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 110 –
+órganos penales a quienes corresponda, salvo las excepciones que la ley establezca. 
 
 Artículo 11.  
 1. En todo tipo de procedimiento se respetarán las reglas de la buena fe. No surtirán 
@@ -1000,7 +966,7 @@ Ley.
 2. Se prohíben los Tribunales de Honor en la Administración de Justicia.
 
 ## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:472abc4c2719 · fuente: - · ingesta: - -->
+<!-- hash:ded835042c02 · fuente: - · ingesta: - -->
 
 Artículo 22 ter.
 
@@ -1102,11 +1068,7 @@ residencia habitual en España o, si la pretensión de alimentos se formula como
 
 una cuestión sobre el estado civil o de una acción de responsabilidad parental, cuando los
 
-Tribunales españoles fuesen competentes para conocer de esta última acción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 114 –
+Tribunales españoles fuesen competentes para conocer de esta última acción. 
 
 g) En materia de sucesiones, cuando el causante hubiera tenido su última residencia
 
@@ -1201,7 +1163,7 @@ de competencia previstos en las leyes españolas no contemplen dicha competencia
 2. Los Tribunales españoles apreciarán, de oficio o a instancia de parte, su competencia
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7f4d1393639d · fuente: - · ingesta: - -->
+<!-- hash:2ab2fc006fce · fuente: - · ingesta: - -->
 
 de conformidad con las normas vigentes y las circunstancias concurrentes en el momento de
 
@@ -1209,11 +1171,7 @@ presentación de la demanda, y el proceso se sustanciará hasta su conclusión a
 
 normas o circunstancias hayan sido modificadas con posterioridad, salvo que expresamente
 
-se determine lo contrario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 115 –
+se determine lo contrario. 
 
 3. Los Tribunales españoles se declararán incompetentes si su competencia no estuviera
 
@@ -1238,7 +1196,7 @@ Las excepciones de litispendencia y de conexidad internacionales se alegarán y
 tramitarán con arreglo a las normas generales que regulen las leyes procesales.
 
 ## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:f0ea4e18c0d2 · fuente: - · ingesta: - -->
+<!-- hash:e62672e5c6e3 · fuente: - · ingesta: - -->
 
 Artículo 23.
 
@@ -1320,11 +1278,7 @@ a) Genocidio, lesa humanidad o contra las personas y bienes protegidos en caso d
 
 conflicto armado, siempre que el procedimiento se dirija contra un español o contra un
 
-ciudadano extranjero que resida habitualmente en España, o contra un extranjero que se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 116 –
+ciudadano extranjero que resida habitualmente en España, o contra un extranjero que se 
 
 encontrara en España y cuya extradición hubiera sido denegada por las autoridades
 
@@ -1431,13 +1385,11 @@ que:
 constitución de un grupo u organización criminal con miras a su comisión en territorio
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:86fc8baecba3 · fuente: - · ingesta: - -->
+<!-- hash:fc5cd00ef411 · fuente: - · ingesta: - -->
 
 Artículo 24.  
 En el orden contencioso-administrativo será competente, en todo caso, la jurisdicción 
-española cuando la pretensión que se deduzca se refiera a disposiciones de carácter NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 119 –
+española cuando la pretensión que se deduzca se refiera a disposiciones de carácter 
 general o a actos de las Administraciones Públicas españolas. Asimismo conocerá de las 
 que se deduzcan en relación con actos de los poderes públicos españoles, de acuerdo con 
 lo que dispongan las leyes.
@@ -1487,9 +1439,7 @@ Artículo 29.
 1. La planta de los tribunales se establecerá por ley. Será revisada con base en la 
 evolución de las cargas de trabajo, población y otros parámetros que se consideren 
 relevantes, al menos, cada cinco años, previo informe del Consejo General del Poder 
-Judicial, para adaptarla a las nuevas necesidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 120 –
+Judicial, para adaptarla a las nuevas necesidades. 
 2. La revisión de la planta de los tribunales podrá ser instada por las comunidades 
 autónomas con competencia en materia de Justicia para adaptarla a las necesidades de su 
 ámbito territorial.
@@ -1540,9 +1490,7 @@ Artículo 36.
 La creación de las Secciones de las Audiencias y Tribunales y de plazas judiciales, 
 siempre que no suponga alteración de la demarcación judicial, corresponderá al Gobierno, 
 oídos preceptivamente la comunidad autónoma afectada y el Consejo General del Poder 
-Judicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 121 –
+Judicial. 
 
 Artículo 37.  
 1. Corresponde al Ministerio de Justicia o al órgano competente de la comunidad 
@@ -1558,7 +1506,7 @@ CAPÍTULO I
 De los conflictos de jurisdicción
 
 ## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c9835c67b2a7 · fuente: - · ingesta: - -->
+<!-- hash:70b5f8bf7320 · fuente: - · ingesta: - -->
 
 Artículo 17.  
 1. Todas las personas y entidades públicas y privadas están obligadas a prestar, en la 
@@ -1567,9 +1515,7 @@ curso del proceso y en la ejecución de lo resuelto, con las excepciones que est
 Constitución y las leyes, y sin perjuicio del resarcimiento de los gastos y del abono de las 
 remuneraciones debidas que procedan conforme a la ley.
 2. Las Administraciones Públicas, las autoridades y funcionarios, las corporaciones y 
-todas las entidades públicas y privadas, y los particulares, respetarán y, en su caso, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 111 –
+todas las entidades públicas y privadas, y los particulares, respetarán y, en su caso, 
 cumplirán las sentencias y las demás resoluciones judiciales que hayan ganado firmeza o 
 sean ejecutables de acuerdo con las leyes.
 
@@ -1618,9 +1564,7 @@ De la extensión y límites de la jurisdicción
 Artículo 21.  
 1. Los Tribunales civiles españoles conocerán de las pretensiones que se susciten en 
 territorio español con arreglo a lo establecido en los tratados y convenios internacionales en 
-los que España sea parte, en las normas de la Unión Europea y en las leyes españolas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 112 –
+los que España sea parte, en las normas de la Unión Europea y en las leyes españolas. 
 2. No obstante, no conocerán de las pretensiones formuladas respecto de sujetos o 
 bienes que gocen de inmunidad de jurisdicción y de ejecución de conformidad con la 
 legislación española y las normas de Derecho Internacional Público.
@@ -1655,7 +1599,7 @@ condiciones de llevar a cabo el juicio.
 España previa interposición de querella por el agraviado o por el Ministerio Fiscal.
 
 ## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:04caab1c6a30 · fuente: - · ingesta: - -->
+<!-- hash:7f8f23a03e0d · fuente: - · ingesta: - -->
 
 Artículo 22 bis.  
 1. En aquellas materias en que una norma expresamente lo permita, los Tribunales 
@@ -1688,20 +1632,14 @@ Se considerará igualmente que hay acuerdo escrito cuando esté consignado en un
 intercambio de escritos de demanda y contestación dentro del proceso iniciado en España, 
 en los cuales la existencia del acuerdo sea afirmada por una parte y no negada por la otra.
 3. Con independencia de los casos en los que su competencia resulte de otras 
-disposiciones, serán competentes los Tribunales españoles cuando comparezca ante ellos el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 113 –
+disposiciones, serán competentes los Tribunales españoles cuando comparezca ante ellos el 
 demandado. Esta regla no será de aplicación si la comparecencia tiene por objeto impugnar 
 la competencia.
 
 ## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:ac87b5d92eb5 · fuente: - · ingesta: - -->
+<!-- hash:6d8da3d15061 · fuente: - · ingesta: - -->
 
-español.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 117 –
+español. 
 
 j) Delitos de constitución, financiación o integración en grupo u organización criminal o
 
@@ -1805,11 +1743,7 @@ o cualquier otra clase de entidades o agrupaciones de personas que tengan su sed
 
 domicilio social en España;
 
-4.º la víctima tuviera nacionalidad española en el momento de comisión de los hechos; o,NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 118 –
+4.º la víctima tuviera nacionalidad española en el momento de comisión de los hechos; o, 
 
 5.º el delito se haya cometido contra una persona que tuviera residencia habitual en
 
@@ -1904,7 +1838,7 @@ de justicia o al hecho de que carece de ella, no puede hacer comparecer al acusa
 dispone de las pruebas y los testimonios necesarios o no está por otras razones en
 
 ## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:4b2355df96cb · fuente: - · ingesta: - -->
+<!-- hash:228256046759 · fuente: - · ingesta: - -->
 
 Artículo 38.  
 1. Los conflictos de jurisdicción entre los Juzgados o Tribunales y la Administración serán 
@@ -1941,9 +1875,7 @@ distinto orden jurisdiccional, integrados en el Poder Judicial, se resolverán p
 especial del Tribunal Supremo, presidida por el Presidente y compuesta por dos 
 Magistrados, uno por cada orden jurisdiccional en conflicto, que serán designados 
 anualmente por la Sala de Gobierno. Actuará como Secretario de esta Sala especial el de 
-Gobierno del Tribunal Supremo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 122 –
+Gobierno del Tribunal Supremo. 
 
 Artículo 43.  
 Los conflictos de competencia, tanto positivos como negativos, podrán ser promovidos 
@@ -1996,9 +1928,7 @@ resolución a que se refiere el apartado 6 del artículo 9 declare su falta de j
 proceso cuyos sujetos y pretensiones fuesen los mismos, podrá interponerse en el plazo de 
 diez días recurso por defecto de jurisdicción.
 2. El recurso se interpondrá ante el órgano que dictó la resolución, quien, tras oír a las 
-partes personadas, si las hubiere, remitirá las actuaciones a la Sala de Conflictos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 123 –
+partes personadas, si las hubiere, remitirá las actuaciones a la Sala de Conflictos. 
 3. La Sala reclamará del Juzgado o Tribunal que declaró en primer lugar su falta de 
 jurisdicción que le remita las actuaciones y, oído el Ministerio Fiscal por plazo no superior a 
 diez días, dictará auto dentro de los diez siguientes.
@@ -2013,7 +1943,7 @@ establecidas en las leyes procesales.
 se considere competente.
 
 ## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:79012b746669 · fuente: - · ingesta: - -->
+<!-- hash:cc16d020e8f0 · fuente: - · ingesta: - -->
 
 Artículo 61 ter.  
 La superior dirección del Gabinete Técnico será ejercida por el Presidente del Tribunal 
@@ -2039,9 +1969,7 @@ Gabinete Técnico, someterá a la Sala de Gobierno, para su aprobación, la prop
 candidatos a cubrir las plazas de Letrado del Gabinete Técnico.
 4. El Presidente del Tribunal Supremo elevará al Pleno del Consejo General del Poder 
 Judicial la propuesta de la Sala de Gobierno del Tribunal Supremo, para que proceda al 
-nombramiento de quienes vayan a ocupar las plazas de Letrado del Gabinete Técnico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 127 –
+nombramiento de quienes vayan a ocupar las plazas de Letrado del Gabinete Técnico. 
 Artículo 61 quinquies.  
 1. Los Letrados que fueren seleccionados serán nombrados por un año. Una vez 
 cumplido ese plazo, el Presidente del Tribunal Supremo, oídos el Presidente de Sala 
@@ -2092,12 +2020,10 @@ del Presidente del Tribunal, podrán ser adscritos por el Consejo General del Po
 total o parcialmente, y sin que ello signifique incremento retributivo alguno, a otra Sala de 
 diferente orden.
 Para la adscripción se valorarán la antigüedad en el escalafón y la especialidad o 
-experiencia de los magistrados afectados y, a ser posible, sus preferencias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 128 –
+experiencia de los magistrados afectados y, a ser posible, sus preferencias.
 
 ## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:890d4af380ca · fuente: - · ingesta: - -->
+<!-- hash:9fbc164a132f · fuente: - · ingesta: - -->
 
 Artículo 59.  
 La Sala de lo Social del Tribunal Supremo conocerá de los recursos de casación y 
@@ -2140,9 +2066,7 @@ formará parte de la misma para enjuiciarlas.
 Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los dos más 
 antiguos y los tres más modernos, conocerá del recurso de casación para la unificación de 
 doctrina cuando la contradicción se produzca entre sentencias dictadas en única instancia 
-por Secciones distintas de dicha Sala.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 126 –
+por Secciones distintas de dicha Sala. 
 
 Artículo 61 bis.  
 1. Al servicio del Tribunal Supremo existirá un Gabinete Técnico, que asistirá a la 
@@ -2172,7 +2096,7 @@ el Ministerio de Justicia adscribir temporalmente, con el límite máximo de un 
 adicional de miembros al servicio del Gabinete Técnico.
 
 ## Ficha `sub_div_020` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:2486e11b73c4 · fuente: - · ingesta: - -->
+<!-- hash:dc34eb3fcd91 · fuente: - · ingesta: - -->
 
 Artículo 52.  
 No podrán suscitarse cuestiones de competencia entre Jueces y Tribunales 
@@ -2207,9 +2131,7 @@ presente Ley y por el ordenamiento común a las demás Salas del Tribunal Suprem
 Artículo 55 bis.  
 Además de las competencias atribuidas a las Salas de lo Civil y de lo Penal del Tribunal 
 Supremo en los artículos 56 y 57, dichas Salas conocerán de la tramitación y enjuiciamiento 
-de las acciones civiles y penales, respectivamente, dirigidas contra la Reina consorte o el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 124 –
+de las acciones civiles y penales, respectivamente, dirigidas contra la Reina consorte o el 
 consorte de la Reina, la Princesa o Príncipe de Asturias y su consorte, así como contra el 
 Rey o Reina que hubiere abdicado y su consorte.
 
@@ -2262,9 +2184,7 @@ La Sala de lo Contencioso-administrativo del Tribunal Supremo conocerá:
 Primero. En única instancia, de los recursos contencioso-administrativos contra actos y 
 disposiciones del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y del 
 Consejo General del Poder Judicial y contra los actos y disposiciones de los órganos 
-competentes del Congreso de los Diputados y del Senado, del Tribunal Constitucional, del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 125 –
+competentes del Congreso de los Diputados y del Senado, del Tribunal Constitucional, del 
 Tribunal de Cuentas y del Defensor del Pueblo en los términos y materias que la Ley 
 establezca y de aquellos otros recursos que excepcionalmente le atribuya la ley.
 Segundo. De los recursos de casación y revisión en los términos que establezca la ley.
@@ -2278,15 +2198,13 @@ acuerdos de asunción o intervención de la gestión directa del servicio o los 
 explotación de redes.
 
 ## Ficha `sub_div_021` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:43cc64df5cf6 · fuente: - · ingesta: - -->
+<!-- hash:5ccd1270d101 · fuente: - · ingesta: - -->
 
 Artículo 72.  
 1. El Tribunal Superior de Justicia estará integrado por las siguientes Salas: de lo Civil y 
 Penal, de lo Contencioso-Administrativo y de lo Social.
 2. Se compondrá de un Presidente, que lo será también de su Sala de lo Civil y Penal, y 
-tendrá la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo; NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 130 –
+tendrá la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo; 
 de los Presidentes de Sala y de los Magistrados que determine la ley para cada una de las 
 Salas y, en su caso, de las Secciones que puedan dentro de ellas crearse.
 
@@ -2340,9 +2258,7 @@ Secciones de Menores de Tribunales de Instancia radicados en distintas provincia
 comunidad autónoma.
 6. En el caso de que el número de asuntos lo aconseje, podrán crearse una o más 
 Secciones e incluso Sala de lo Penal con su propia circunscripción territorial en aquellas 
-capitales que ya sean sedes de otras Salas del Tribunal Superior, a los solos efectos de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 131 –
+capitales que ya sean sedes de otras Salas del Tribunal Superior, a los solos efectos de 
 conocer los recursos de apelación a los que se refiere la letra c) del apartado 3 de este 
 artículo y aquellas otras apelaciones atribuidas por las leyes al Tribunal Superior de Justicia.
 Los nombramientos para Magistrados de estas Secciones o Salas, a propuesta del 
@@ -2356,7 +2272,7 @@ puesto en el escalafón. La antigüedad en órganos mixtos se computará de igua
 estos efectos. En su defecto, se nombrará a quien ostente mejor puesto en el escalafón.
 
 ## Ficha `sub_div_022` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:bcf5ce873cd9 · fuente: - · ingesta: - -->
+<!-- hash:88cd580c4c26 · fuente: - · ingesta: - -->
 
 Artículo 65.  
 La Sala de lo Penal de la Audiencia Nacional conocerá:
@@ -2411,9 +2327,7 @@ Artículo 66.
 La Sala de lo Contencioso-Administrativo de la Audiencia Nacional conocerá:
 a) En única instancia, de los recursos contencioso-administrativos contra disposiciones y 
 actos de los Ministros, Ministras, Secretarios y Secretarias de Estado que la ley no atribuya a 
-la Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 129 –
+la Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia. 
 b) En única instancia, de los recursos contencioso-administrativos contra los actos 
 dictados por la Comisión de Vigilancia de Actividades de Financiación del Terrorismo. 
 Conocerá, asimismo, de la posible prórroga de los plazos que le plantee dicha Comisión de 
@@ -2494,7 +2408,7 @@ cuando no estuvieren separadas por orden jurisdiccional o por especialidad. Si l
 la adscripción será funcional exclusivamente dentro de las del mismo orden o especialidad.
 
 ## Ficha `sub_div_024` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:9ef45f0a4735 · fuente: - · ingesta: - -->
+<!-- hash:6e01fc0164f0 · fuente: - · ingesta: - -->
 
 Artículo 74.  
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia 
@@ -2539,9 +2453,7 @@ Contencioso-Administrativo de los Tribunales de Instancia.
 4. Conocerán de las cuestiones de competencia entre las Secciones de lo Contencioso-
 Administrativo de los Tribunales de Instancia con sede en la comunidad autónoma.
 5. Corresponde a las Salas de lo Contencioso-Administrativo de los Tribunales 
-Superiores de Justicia autorizar, mediante auto, el requerimiento de información por parte de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 132 –
+Superiores de Justicia autorizar, mediante auto, el requerimiento de información por parte de 
 autoridades autonómicas de protección de datos a los operadores que presten servicios de 
 comunicaciones electrónicas disponibles al público y de los prestadores de servicios de la 
 sociedad de la información, cuando ello sea necesario de acuerdo con la legislación 
@@ -2588,14 +2500,12 @@ Artículo 79.
 La Ley de planta podrá, en aquellos Tribunales Superiores de Justicia en que el número 
 de asuntos lo justifique, reducir el de Magistrados, quedando compuestas las Salas por su 
 respectivo Presidente y por los Presidentes y Magistrados, en su caso, que aquélla 
-determine.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 133 –
+determine. 
 CAPÍTULO IV
 De las Audiencias Provinciales
 
 ## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:2f3d9ca2ab50 · fuente: - · ingesta: - -->
+<!-- hash:018498e42306 · fuente: - · ingesta: - -->
 
 Artículo 82.  
 1. Las Audiencias Provinciales conocerán en el orden penal:
@@ -2617,9 +2527,7 @@ Provincial el enjuiciamiento en primera instancia de asuntos instruidos por las 
 Violencia sobre la Mujer, por las Secciones de Violencia contra la Infancia y la Adolescencia 
 y por las Secciones de Instrucción de los Tribunales de Instancia de la provincia, en 
 procedimientos en los que las víctimas sean niños, niñas o adolescentes o víctimas de 
-violencia sobre la mujer.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 134 –
+violencia sobre la mujer. 
 4.º Las Audiencias Provinciales conocerán también de los recursos contra las 
 resoluciones de las Secciones de Menores de los Tribunales de Instancia con sede en la 
 provincia y de las cuestiones de competencia entre los mismos.
@@ -2664,7 +2572,7 @@ esté atribuida a la Sala especial existente a estos efectos en los Tribunales S
 Justicia.
 
 ## Ficha `sub_div_026` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:75d342d1ecc3 · fuente: - · ingesta: - -->
+<!-- hash:373f096d9333 · fuente: - · ingesta: - -->
 
 Artículo 84.  
 1. Habrá un Tribunal de Instancia en cada partido judicial, con sede en su capital, de la 
@@ -2690,9 +2598,7 @@ circunstancias:
 a) Que en el Tribunal de Instancia hubiere dos o más Secciones.
 b) Que en la Sección de que se trate existan ocho o más plazas judiciales.
 c) Que el número total de plazas judiciales del Tribunal de Instancia sea igual o superior 
-a doce.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 136 –
+a doce. 
 4. El ejercicio de la función jurisdiccional corresponde a los jueces, las juezas, los 
 magistrados y las magistradas destinados o destinadas en las diferentes Secciones que 
 integren los Tribunales de Instancia. Su adscripción a las referidas Secciones será funcional. 
@@ -2740,7 +2646,7 @@ ser que, con arreglo a lo acordado en los tratados y otras normas internacionale
 corresponda su conocimiento a otra Sección o Tribunal.
 
 ## Ficha `sub_div_027` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5547f99fc21f · fuente: - · ingesta: - -->
+<!-- hash:4d06c0cdcebb · fuente: - · ingesta: - -->
 
 Artículo 86.  
 1. Cuando se estime conveniente, en función de la carga de trabajo, se creará en el 
@@ -2750,9 +2656,7 @@ jurisdicción a todo el partido judicial.
 decreto, a propuesta del Consejo General del Poder Judicial y, en su caso, con informe 
 favorable de la comunidad autónoma con competencias en materia de Justicia, Secciones de 
 Familia, Infancia y Capacidad que extiendan su jurisdicción a dos o más partidos dentro de la 
-misma provincia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 137 –
+misma provincia. 
 3. El Consejo General del Poder Judicial, previo informe de las Salas de Gobierno, podrá 
 acordar que, en aquellos Tribunales de Instancia donde no hubiere una Sección de Familia, 
 Infancia y Capacidad y sea conveniente por razón de la carga de trabajo existente, el 
@@ -2805,14 +2709,12 @@ Artículo 86 bis.
 Artículo 86 ter.  
 (Suprimido)
 Artículo 86 quáter.  
-(Suprimido)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 138 –
+(Suprimido) 
 Artículo 86 quinquies.  
 (Suprimido)
 
 ## Ficha `sub_div_028` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:877b1af6060e · fuente: - · ingesta: - -->
+<!-- hash:c1406d4b05fb · fuente: - · ingesta: - -->
 
 Artículo 82 bis.  
 1. El Consejo General del Poder Judicial, oída la Sala de Gobierno del Tribunal Superior 
@@ -2825,9 +2727,7 @@ de Justicia, podrá acordar que una o varias secciones de la misma Audiencia Pro
 asuman el conocimiento de los recursos que se interpongan contra las resoluciones dictadas 
 en primera instancia por los jueces, las juezas, los magistrados y las magistradas de las 
 Secciones de Violencia sobre la Mujer, de las Secciones de Violencia contra la Infancia y la 
-Adolescencia y de las Secciones de Familia, Infancia y Capacidad de la provincia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 135 –
+Adolescencia y de las Secciones de Familia, Infancia y Capacidad de la provincia. 
 3. El Consejo General del Poder Judicial, oída la Sala de Gobierno del Tribunal Superior 
 de Justicia, podrá acordar que una o varias secciones de la misma Audiencia Provincial 
 asuman el conocimiento de los recursos que se interpongan contra las resoluciones dictadas 
@@ -2857,7 +2757,7 @@ CAPÍTULO V
 De los Tribunales de Instancia y del Tribunal Central de Instancia
 
 ## Ficha `sub_div_029` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:4f6100ad6b91 · fuente: - · ingesta: - -->
+<!-- hash:5578c3d9cbb4 · fuente: - · ingesta: - -->
 
 1.ª Las que en el procedimiento concursal debe adoptar en relación con la asistencia
 
@@ -2899,11 +2799,7 @@ judicial de concurso, a la persona jurídica concursada. En todo caso, quedará 
 
 esta jurisdicción la revisión de las acciones de responsabilidad que ejerzan las
 
-Administraciones Públicas en el ejercicio de su autotutela.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 140 –
+Administraciones Públicas en el ejercicio de su autotutela. 
 
 3.ª Las acciones de responsabilidad contra los auditores y auditoras por los daños y
 
@@ -2998,7 +2894,7 @@ conexión entre las acciones ejercitadas si al menos una de ellas estuviera basa
 registro o solicitud de marca de la Unión.
 
 ## Ficha `sub_div_030` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:43907e91878c · fuente: - · ingesta: - -->
+<!-- hash:beb1aa7d5538 · fuente: - · ingesta: - -->
 
 Artículo 87.
 
@@ -3100,11 +2996,7 @@ Funcionamiento de la Unión Europea y de los artículos 1 y 2 de la Ley 15/2007,
 
 de Defensa de la Competencia, así como de las pretensiones de resarcimiento del perjuicio
 
-ocasionado por la infracción del Derecho de la competencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 139 –
+ocasionado por la infracción del Derecho de la competencia. 
 
 c) De los recursos directos contra las calificaciones negativas de los registradores y las
 
@@ -3171,7 +3063,7 @@ b) Cuando el deudor o la deudora sea persona natural, la jurisdicción del juez 
 jueza del concurso será también exclusiva y excluyente en las siguientes materias:
 
 ## Ficha `sub_div_031` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7f0fa9b2c58b · fuente: - · ingesta: - -->
+<!-- hash:cbd2f2cb9e83 · fuente: - · ingesta: - -->
 
 Artículo 87 bis.  
 (Suprimido)
@@ -3179,9 +3071,7 @@ Artículo 87 bis.
 Artículo 87 ter.  
 (Suprimido)
 Artículo 87 quáter.  
-(Suprimido)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 141 –
+(Suprimido) 
 
 Artículo 88.  
 1. Con carácter general, en los Tribunales de Instancia, las Secciones de Instrucción o 
@@ -3238,9 +3128,7 @@ en su defecto, con los Presidentes o Presidentas de los Tribunales de Instancia 
 elaborará las normas para el reparto de asuntos concretos materia de la agrupación, que 
 posteriormente se aprobarán por la Sala de Gobierno del Tribunal Superior de Justicia 
 respectivo. Tales normas de reparto no podrán afectar a los procedimientos ya en trámite en 
-cada una de las Secciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 142 –
+cada una de las Secciones. 
 6. El reparto de asuntos entre las diferentes Secciones se realizará por el letrado o la 
 letrada directores del Servicio Común General del Tribunal de Instancia con mayor número 
 de habitantes de entre los que componen la agrupación. El Presidente o la Presidenta del 
@@ -3250,7 +3138,7 @@ puedan producirse, adoptando las medidas necesarias y promoviendo, en su caso, l
 exigencia de las responsabilidades que procedan.
 
 ## Ficha `sub_div_032` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:1a87bfe476af · fuente: - · ingesta: - -->
+<!-- hash:bb5b06d63a8b · fuente: - · ingesta: - -->
 
 Artículo 89.
 
@@ -3346,11 +3234,7 @@ g) De la instrucción de los procesos para exigir responsabilidad penal por el d
 
 quebrantamiento previsto y penado en el artículo 468 del Código Penal cuando la persona
 
-ofendida por el delito cuya condena, medida cautelar o medida de seguridad se haya NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 143 –
+ofendida por el delito cuya condena, medida cautelar o medida de seguridad se haya 
 
 quebrantado sea o haya sido su esposa, o mujer que esté o haya estado ligada al autor por
 
@@ -3435,7 +3319,7 @@ a) Que se trate de un proceso civil que tenga por objeto alguna de las materias 
 en el apartado 6 del presente artículo.
 
 ## Ficha `sub_div_033` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:27673ce76470 · fuente: - · ingesta: - -->
+<!-- hash:fc11acc40ef7 · fuente: - · ingesta: - -->
 
 Artículo 89 bis.  
 1. El Consejo General del Poder Judicial, previo informe de las Salas de Gobierno, podrá 
@@ -3465,9 +3349,7 @@ penal por los delitos recogidos en los Títulos del Código Penal relativos a:
 a) Homicidio, aborto, lesiones o lesiones al feto, cometidos contra niños, niñas y 
 adolescentes.
 b) Delitos contra la libertad, delito de torturas y contra la integridad moral, delitos contra 
-la intimidad, el derecho a la propia imagen y la inviolabilidad del domicilio, delitos contra la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 145 –
+la intimidad, el derecho a la propia imagen y la inviolabilidad del domicilio, delitos contra la 
 libertad e indemnidad sexual, delitos contra el honor, delitos contra las relaciones familiares, 
 o cualquier otro delito cometido con violencia o intimidación, cuando la víctima sea niño, niña 
 o adolescente.
@@ -3519,12 +3401,10 @@ procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean
 competentes.
 5. Corresponde a las Secciones de lo Penal la emisión y la ejecución de los instrumentos 
 de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la 
-ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 146 –
+ley.
 
 ## Ficha `sub_div_034` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:69b84c5593ad · fuente: - · ingesta: - -->
+<!-- hash:8518e58a70d5 · fuente: - · ingesta: - -->
 
 b) Que alguna de las partes del proceso civil sea víctima de actos de violencia de
 
@@ -3550,11 +3430,7 @@ una víctima de violencia de género.
 
 forma notoria, no constituyen expresión de violencia de género o de violencia sexual, podrá
 
-inadmitir la pretensión, remitiéndola al órgano judicial competente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 144 –
+inadmitir la pretensión, remitiéndola al órgano judicial competente. 
 
 9. En todos estos casos está vedada la utilización de los medios adecuados de solución
 
@@ -3609,7 +3485,7 @@ Igualmente, permitirá establecer un registro estadístico de las menores vícti
 violencia de género, que permita también la desagregación con indicador de discapacidad.
 
 ## Ficha `sub_div_035` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:1cb8778823be · fuente: - · ingesta: - -->
+<!-- hash:da63b54c15b8 · fuente: - · ingesta: - -->
 
 Artículo 91.  
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada 
@@ -3666,9 +3542,7 @@ instancia, de los recursos contencioso-administrativos contra actos que expresam
 atribuya la ley.
 5. También les corresponde autorizar, mediante auto, la entrada en los domicilios y en los 
 restantes edificios o lugares cuyo acceso requiera el consentimiento de su titular, cuando ello 
-proceda para la ejecución forzosa de actos de la Administración, salvo que se trate de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 147 –
+proceda para la ejecución forzosa de actos de la Administración, salvo que se trate de la 
 ejecución de medidas de protección de menores acordadas por la entidad pública 
 competente en la materia.
 6. A dichas Secciones les compete igualmente la autorización para la entrada en 
@@ -3690,7 +3564,7 @@ sobre materias propias de este orden jurisdiccional que no estén atribuidos a o
 del mismo.
 
 ## Ficha `sub_div_036` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7b1901c08072 · fuente: - · ingesta: - -->
+<!-- hash:d0a2c58a7f7e · fuente: - · ingesta: - -->
 
 Artículo 96.  
 1. El Consejo General del Poder Judicial podrá acordar, previo informe de las Salas de 
@@ -3724,9 +3598,7 @@ atribuir a los jueces, las juezas, los magistrados y las magistradas así especi
 asuntos que por disposición legal estuviesen atribuidos a otros u otras de diferente clase. 
 Tampoco podrán ser objeto de especialización por esta vía las plazas judiciales de las 
 Secciones de Instrucción, sin perjuicio de cualesquiera otras medidas de exención de reparto 
-o de refuerzo que fuese necesario adoptar por necesidades del servicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 149 –
+o de refuerzo que fuese necesario adoptar por necesidades del servicio. 
 4. Los acuerdos del Consejo General del Poder Judicial a que se refieren los apartados 
 anteriores se publicarán en el "Boletín Oficial del Estado" y producirán efectos desde el inicio 
 del año siguiente a aquel en que se adopte, salvo que, por razones de urgencia, 
@@ -3778,12 +3650,10 @@ Podrán ser nombrados Jueces de Paz, tanto titular como sustituto, quienes, aun 
 siendo licenciados en Derecho, reúnan los requisitos establecidos en esta ley para el ingreso 
 en la Carrera Judicial, y no estén incursos en ninguna de las causas de incapacidad o de 
 incompatibilidad previstas para el desempeño de las funciones judiciales, a excepción del 
-ejercicio de actividades profesionales o mercantiles.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 150 –
+ejercicio de actividades profesionales o mercantiles.
 
 ## Ficha `sub_div_037` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:d8bb80a0d6da · fuente: - · ingesta: - -->
+<!-- hash:44e3abd5a25b · fuente: - · ingesta: - -->
 
 Artículo 95.  
 En la Villa de Madrid y con jurisdicción en todo el territorio nacional existirá un Tribunal 
@@ -3820,9 +3690,7 @@ instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europe
 atribuya la ley y demás funciones que señale la ley, en relación con los delitos competencia 
 de la Audiencia Nacional. En todo caso, la competencia de esta Sección será preferente y 
 excluyente cuando el penado cumpla también otras condenas que no hubiesen sido 
-impuestas por la Audiencia Nacional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 148 –
+impuestas por la Audiencia Nacional. 
 e) Sección de lo Contencioso-Administrativo, que conocerá, en primera o única instancia, 
 de los recursos contencioso-administrativos contra disposiciones y actos emanados de 
 autoridades, organismos, órganos y entidades públicas con competencia en todo el territorio 
@@ -3847,7 +3715,7 @@ de servicios de la sociedad de la información, cuando ello sea necesario de acu
 legislación específica.
 
 ## Ficha `sub_div_038` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:2d9d6617bddd · fuente: - · ingesta: - -->
+<!-- hash:cbe0c5cdca4b · fuente: - · ingesta: - -->
 
 Artículo 103.  
 1. Los Jueces de Paz serán retribuidos por el sistema y en la cuantía que legalmente se 
@@ -3893,9 +3761,7 @@ respecto a su propio ámbito orgánico.
 TÍTULO II
 Del Consejo General del Poder Judicial
 Artículos 107 a 148.  
-(Derogados)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 151 –
+(Derogados) 
 TÍTULO III
 Del Gobierno interno de los Tribunales y Juzgados
 CAPÍTULO I
@@ -3940,13 +3806,11 @@ la Sala de Gobierno continuará en el ejercicio de sus funciones hasta la fecha 
 constitución de la nueva.
 
 ## Ficha `sub_div_039` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:882b24924513 · fuente: - · ingesta: - -->
+<!-- hash:5d88766b164d · fuente: - · ingesta: - -->
 
 Artículo 153.  
 1. Las Salas de Gobierno se reunirán, al menos, dos veces por mes, a no ser que no 
-hubiere asuntos pendientes, y cuantas veces, además, tengan que tratar de asuntos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 154 –
+hubiere asuntos pendientes, y cuantas veces, además, tengan que tratar de asuntos 
 urgentes de interés para la Administración de Justicia, cuando lo considere necesario el 
 Presidente del Tribunal Superior de Justicia, cuando lo solicite la tercera parte de sus 
 miembros mediante propuesta razonada y con expresión de lo que deba ser objeto de 
@@ -4001,9 +3865,7 @@ a tres días.
 
 Artículo 158.  
 1. El Secretario de Gobierno dará cuenta de los asuntos que se lleven a la Sala; estará 
-presente en su discusión y votación; redactará las actas, en que se hará mención de todos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 155 –
+presente en su discusión y votación; redactará las actas, en que se hará mención de todos 
 los acuerdos, refiriéndolos a los expedientes en que se insertare; anotará al margen los 
 apellidos de los que estén presentes en la sesión; custodiará el libro de actas y dará, en su 
 caso, las certificaciones correspondientes.
@@ -4023,7 +3885,7 @@ De los Presidentes y las Presidentas del Tribunal Supremo, de los Tribunales
 Superiores de Justicia y de las Audiencias
 
 ## Ficha `sub_div_040` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:13356ce2e0ef · fuente: - · ingesta: - -->
+<!-- hash:f00469bbc290 · fuente: - · ingesta: - -->
 
 Artículo 160.  
 Los Presidentes tendrán las siguientes funciones:
@@ -4059,9 +3921,7 @@ prevenciones necesarias.
 Artículo 161.  
 1. El Presidente del Tribunal Superior de Justicia ostenta la representación del Poder 
 Judicial en la Comunidad Autónoma correspondiente, siempre que no concurra el Presidente 
-del Tribunal Supremo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 156 –
+del Tribunal Supremo. 
 2. El Presidente de Sala a que se refiere el artículo 78 de esta Ley representa al Poder 
 Judicial en las provincias a que se extiende la jurisdicción de aquélla, salvo cuando concurra 
 el del Tribunal Superior de Justicia o el del Tribunal Supremo. En el caso de que existan, 
@@ -4111,12 +3971,10 @@ previsto en su respectivo régimen disciplinario.
 CAPÍTULO IV
 De la Presidencia de los Tribunales de Instancia y de sus Secciones, de la 
 Presidencia del Tribunal Central de Instancia y de sus Secciones, y de las 
-Juntas de Jueces y JuezasNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 157 –
+Juntas de Jueces y Juezas
 
 ## Ficha `sub_div_041` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c8c28baf3586 · fuente: - · ingesta: - -->
+<!-- hash:1716a54a8a0f · fuente: - · ingesta: - -->
 
 Artículo 152.  
 1. Las Salas de Gobierno, también las constituidas en régimen de Comisión, 
@@ -4143,9 +4001,7 @@ suplentes expresando las circunstancias personales y profesionales que en ellos 
 su idoneidad para el ejercicio del cargo y para su actuación en uno o varios órdenes 
 jurisdiccionales, las garantías de un desempeño eficaz de la función y la aptitud demostrada 
 por quienes ya hubieran actuado en el ejercicio de funciones judiciales o de sustitución en la 
-Carrera Fiscal, con razonada exposición del orden de preferencia propuesto y de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 153 –
+Carrera Fiscal, con razonada exposición del orden de preferencia propuesto y de las 
 exclusiones de solicitantes. Las propuestas de adscripción de magistrados suplentes como 
 medida de refuerzo estarán sujetas a idénticos requisitos de motivación de los nombres y del 
 orden de preferencia propuestos y de las exclusiones de solicitantes.
@@ -4199,7 +4055,7 @@ Sección tercera. Del funcionamiento de las Salas de Gobierno y del régimen de
 sus actos
 
 ## Ficha `sub_div_042` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:147ba732c337 · fuente: - · ingesta: - -->
+<!-- hash:115387367c9d · fuente: - · ingesta: - -->
 
 Artículo 151.  
 1. La elección de miembros de las Salas de Gobierno se llevará a cabo conforme a las 
@@ -4209,9 +4065,7 @@ admitiéndose el voto por correo. Deberá convocarse con dos meses de antelació
 terminación del mandato de los anteriores miembros electivos.
 2.ª Las candidaturas podrán incluir uno o varios candidatos, junto con su correspondiente 
 sustituto, hasta un número igual al de puestos a cubrir, y bastará para que puedan ser 
-presentadas que conste el consentimiento de quienes las integren, aunque también podrán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 152 –
+presentadas que conste el consentimiento de quienes las integren, aunque también podrán 
 ser avaladas por un grupo de electores o por una asociación profesional legalmente 
 constituida. Las candidaturas serán abiertas, y los electores podrán votar a tantos candidatos 
 y a otros tantos suplentes como plazas a cubrir.
@@ -4242,7 +4096,7 @@ puestos vacantes.
 Sección segunda. De las atribuciones de las Salas de Gobierno
 
 ## Ficha `sub_div_043` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:3396d51e8100 · fuente: - · ingesta: - -->
+<!-- hash:237f8119f3bd · fuente: - · ingesta: - -->
 
 Artículo 168.  
 1. Quienes ejerzan las Presidencias de los Tribunales de Instancia velarán por la buena 
@@ -4285,9 +4139,7 @@ c) Ejercer aquellas funciones que le delegue la Presidencia del Tribunal de Inst
 relación a su Sección.
 d) Convocar a la Junta de Sección a la que se refiere el artículo 170.
 e) Dar cuenta a la Presidencia del Tribunal de Instancia de la convocatoria de las Juntas 
-de Sección y de los acuerdos adoptados en ellas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 159 –
+de Sección y de los acuerdos adoptados en ellas. 
 4. Las funciones descritas en los apartados anteriores, en cuanto sean de aplicación, 
 corresponderán a la Presidencia del Tribunal Central de Instancia o en su caso, a las de la 
 Sección del Tribunal Central de Instancia que corresponda, dentro del ámbito de su 
@@ -4319,7 +4171,7 @@ para su remisión a la Sala de Gobierno.
 Tribunal Central de Instancia, en cuanto resulte compatible con su régimen jurídico.
 
 ## Ficha `sub_div_044` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:1d2433a6b84b · fuente: - · ingesta: - -->
+<!-- hash:c59a3fe561ab · fuente: - · ingesta: - -->
 
 Artículo 166.  
 1. Quienes ostenten la Presidencia de los Tribunales de Instancia serán nombrados por 
@@ -4376,9 +4228,7 @@ Social de los Tribunales de Instancia, para equilibrar la distribución de asunt
 materia les corresponde a cada uno de ellos según su clase, aun cuando alguno tuviese 
 atribuido, por disposición legal o por acuerdo del Pleno del propio Consejo General del Poder 
 Judicial, el despacho de asuntos de su competencia a una circunscripción de ámbito inferior 
-a la provincia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 158 –
+a la provincia. 
 4. La Presidencia del Tribunal de Instancia, valoradas las circunstancias concurrentes, 
 podrá proponer el nombramiento de los jueces, las juezas, los magistrados y las magistradas 
 a que se refiere el apartado 6 del artículo 84. El acuerdo se trasladará a la Sala de Gobierno 
@@ -4392,7 +4242,7 @@ exigencia de las responsabilidades que procedan. En el caso del Tribunal Central
 Instancia, estas funciones corresponderán a su Presidencia.
 
 ## Ficha `sub_div_045` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:4d38c1c55e0c · fuente: - · ingesta: - -->
+<!-- hash:4571f44c6f16 · fuente: - · ingesta: - -->
 
 Artículo 177.  
 1. El Juez o Magistrado que realice la inspección redactará un informe que elevará a 
@@ -4430,9 +4280,7 @@ de septiembre, o el siguiente día hábil, hasta el 31 de julio de cada año nat
 
 Artículo 180.  
 1. Durante el período en que los Tribunales interrumpan su actividad ordinaria, se 
-formará en los mismos una Sala compuesta por su Presidente y el número de Magistrados NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 162 –
+formará en los mismos una Sala compuesta por su Presidente y el número de Magistrados 
 que determine el Consejo General del Poder Judicial, la cual asumirá las atribuciones de las 
 Salas de gobierno y de Justicia, procurando que haya Magistrados de las diversas Salas.
 2. Los Magistrados que no formen parte de esta Sala podrán ausentarse, a partir del fin 
@@ -4475,9 +4323,7 @@ Artículo 185.
 1. Los plazos procesales se computarán con arreglo a lo dispuesto en el Código Civil. En 
 los señalados por días quedarán excluidos los inhábiles.
 2. Si el último día de plazo fuere inhábil, se entenderá prorrogado al primer día hábil 
-siguiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 163 –
+siguiente. 
 TÍTULO II
 Del modo de constituirse los Juzgados y Tribunales
 CAPÍTULO I
@@ -4510,7 +4356,7 @@ respectiva en los términos que exijan las necesidades del servicio, sin perjuic
 el horario establecido.
 
 ## Ficha `sub_div_046` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:1c9d11783ec8 · fuente: - · ingesta: - -->
+<!-- hash:8ae0afa96561 · fuente: - · ingesta: - -->
 
 Artículo 170.  
 1. Podrán reunirse en Junta de Sección del Tribunal de Instancia los jueces, juezas, 
@@ -4532,9 +4378,7 @@ Secciones de un mismo orden jurisdiccional en la forma y en los mismos supuestos
 previstos en los apartados anteriores.
 3. Los requisitos para la válida constitución de esta Junta, su régimen de organización y 
 funcionamiento, así como para la adopción de acuerdos, serán los mismos previstos en los 
-apartados 4 y 5 del artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 160 –
+apartados 4 y 5 del artículo anterior. 
 CAPÍTULO V
 De la inspección de los Juzgados y Tribunales
 
@@ -4585,9 +4429,7 @@ Magistrado o Presidente.
 inspeccionado, que podrán presentar los respectivos colegios de abogados, procuradores o, 
 en el caso de la jurisdicción social, graduados sociales en todo aquello que les afecte. A tal 
 fin, serán notificados, con la suficiente antelación, respecto a las circunstancias en que se 
-lleve a cabo la actividad inspectora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 161 –
+lleve a cabo la actividad inspectora. 
 
 Artículo 176.  
 1. La inspección comprenderá el examen de cuanto resulte necesario para conocer el 
@@ -4599,7 +4441,7 @@ administran Justicia, no podrá ser objeto de aprobación, censura o corrección
 a consecuencia de actos de inspección.
 
 ## Ficha `sub_div_047` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8586e77f8688 · fuente: - · ingesta: - -->
+<!-- hash:9bdd7a72bd71 · fuente: - · ingesta: - -->
 
 Artículo 190.  
 1. Corresponde al Presidente del Tribunal o al juez mantener el orden en la Sala, a cuyo 
@@ -4621,9 +4463,7 @@ en que incurran.
 Artículo 192.  
 Los que se resistieren a cumplir la orden de expulsión serán, además, sancionados con 
 multa cuyo máximo será la cuantía de la multa más elevada prevista en el Código Penal 
-como pena correspondiente a las faltas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 164 –
+como pena correspondiente a las faltas. 
 
 Artículo 193.  
 1. Con la misma multa serán sancionados los testigos, peritos o cualquiera otro que, 
@@ -4667,7 +4507,7 @@ aprobados anualmente por la Sala de Gobierno, a propuesta de aquél.
 defecto, por el Magistrado más antiguo de los que la integren.
 
 ## Ficha `sub_div_048` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5415aaa38be6 · fuente: - · ingesta: - -->
+<!-- hash:45509daede09 · fuente: - · ingesta: - -->
 
 Artículo 199.  
 1. Cuando no asistieren magistrados en número suficiente para constituir Sala en las 
@@ -4677,9 +4517,7 @@ respectivo, por el orden y de conformidad con las reglas siguientes:
 En primer lugar, se llamará a los magistrados del mismo órgano que obren en la relación 
 de suplentes profesionales a los que se refiere el artículo siguiente, comenzando por los de 
 la misma Sección, si los hubiere, llamando a continuación al resto siempre que se 
-encuentren libres de señalamiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 165 –
+encuentren libres de señalamiento. 
 En segundo, a los jueces y magistrados ajenos al órgano que obren en la relación de 
 miembros de la carrera judicial a los que se refiere el artículo siguiente, por el orden que allí 
 se establezca.
@@ -4735,9 +4573,7 @@ de que son titulares, así como el número y razón de las resoluciones pendient
 que les corresponden.
 2. A los efectos de lo previsto en el artículo anterior podrá haber en la Audiencia 
 Nacional, en los Tribunales Superiores de Justicia y en las Audiencias Provinciales una 
-relación de Magistrados suplentes no integrantes de la Carrera judicial, que serán llamados a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 166 –
+relación de Magistrados suplentes no integrantes de la Carrera judicial, que serán llamados a 
 formar Sala según la prelación que se establezca dentro de cada orden u órdenes 
 jurisdiccionales para el que hubieren sido nombrados.
 Para su llamamiento habrá de respetarse la disponibilidad presupuestaria y la prioridad 
@@ -4750,7 +4586,7 @@ respectiva para su aprobación provisional. Verificada ésta se elevarán al Con
 del Poder Judicial para su aprobación definitiva en los términos que procedan.
 
 ## Ficha `sub_div_049` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:f77625c67ec3 · fuente: - · ingesta: - -->
+<!-- hash:e686d5d7e434 · fuente: - · ingesta: - -->
 
 Artículo 201.  
 1. El cargo de Magistrado suplente será remunerado en la forma que 
@@ -4793,9 +4629,7 @@ Del Magistrado ponente
 Artículo 203.  
 1. En cada pleito o causa que se tramite ante un Tribunal o Audiencia habrá un 
 Magistrado ponente, designado según el turno establecido para la Sala o Sección al principio 
-del año judicial, exclusivamente sobre la base de criterios objetivos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 167 –
+del año judicial, exclusivamente sobre la base de criterios objetivos. 
 2. La designación se hará en la primera resolución que se dicte en el proceso y se 
 notificará a las partes el nombre del Magistrado ponente y, en su caso, del que con arreglo al 
 turno ya establecido le sustituya, con expresión de las causas que motiven la sustitución.
@@ -4847,12 +4681,10 @@ Artículo 209.
 1. Los Presidentes de las Salas y de las Secciones serán sustituidos por el Magistrado 
 con mejor puesto en el escalafón de la Sala o Sección de que se trate.
 2. En caso de vacante, asumirá la presidencia de la Sala el Presidente de la Audiencia o 
-Tribunal, si lo estimare procedente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 168 –
+Tribunal, si lo estimare procedente.
 
 ## Ficha `sub_div_050` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:cb55624ecc56 · fuente: - · ingesta: - -->
+<!-- hash:4662fffcefea · fuente: - · ingesta: - -->
 
 Artículo 210.  
 1. Las sustituciones de jueces, juezas, magistrados y magistradas en los Tribunales de 
@@ -4909,9 +4741,7 @@ observancia del régimen de sustitución y planes anuales de sustitución.
 
 Artículo 211.  
 A los efectos de lo previsto en los apartados 1.b) y 1.d) del artículo anterior, se 
-observarán las siguientes reglas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 169 –
+observarán las siguientes reglas: 
 1.ª Los jueces, juezas, magistrados y magistradas integrados en Secciones del mismo 
 orden jurisdiccional se sustituirán entre sí en la forma que acuerde la Sala de Gobierno del 
 Tribunal Superior de Justicia, a propuesta de la Junta de Jueces y Juezas del Tribunal de 
@@ -4951,7 +4781,7 @@ CAPÍTULO V
 De la abstención y recusación
 
 ## Ficha `sub_div_052` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:21165a4e8de3 · fuente: - · ingesta: - -->
+<!-- hash:34599c972b92 · fuente: - · ingesta: - -->
 
 Artículo 212.  
 1. Cuando resultare aconsejable para un mejor despacho de los asuntos, atendida la 
@@ -4981,9 +4811,7 @@ nombramiento.
 4. En ningún caso procederá efectuar llamamiento a jueces sustitutos sin constatar 
 previamente la existencia de disponibilidad presupuestaria.
 5. Reglamentariamente se determinará por el Gobierno la remuneración de los jueces 
-sustitutos dentro de las previsiones presupuestarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 170 –
+sustitutos dentro de las previsiones presupuestarias. 
 
 Artículo 214.  
 Los jueces desempeñarán las funciones inherentes a su juzgado, tanto en calidad de 
@@ -5007,7 +4835,7 @@ CAPÍTULO IV BIS
 De las medidas de refuerzo en la titularidad de los órganos judiciales
 
 ## Ficha `sub_div_053` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:2a8aacdd8b5c · fuente: - · ingesta: - -->
+<!-- hash:c2a5852139d4 · fuente: - · ingesta: - -->
 
 Artículo 216 bis.
 
@@ -5073,11 +4901,7 @@ oportunas propuestas al Ministerio de Justicia o a las Comunidades Autónomas co
 
 competencias en la materia, en orden a la adecuación de la plantilla del juzgado o tribunal
 
-afectado o a la corrección de la demarcación o planta que proceda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 171 –
+afectado o a la corrección de la demarcación o planta que proceda. 
 
 Artículo 216 bis 2.
 
@@ -5181,11 +5005,7 @@ Magistrados suplentes se solicitarán y se otorgarán por un plazo máximo de se
 
 comenzará a correr desde el momento de la incorporación de los designados a los Juzgados
 
-o Tribunales objeto de refuerzo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 172 –
+o Tribunales objeto de refuerzo. 
 
 No obstante, si durante dicho plazo no se hubiere logrado la actualización pretendida,
 
@@ -5194,7 +5014,7 @@ podrá proponerse la nueva aplicación de la medida por otro plazo igual o infer
 bastase a los fines de la normalización perseguida.
 
 ## Ficha `sub_div_054` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7dcd1020b44b · fuente: - · ingesta: - -->
+<!-- hash:668a69a6109d · fuente: - · ingesta: - -->
 
 Artículo 226.  
 1. En los procesos que se sustancien por los cauces del juicio verbal cualquiera que sea 
@@ -5242,9 +5062,7 @@ instructor del incidente de recusación.
 Artículo 228.  
 1. El auto que desestime la recusación acordará devolver al recusado el conocimiento 
 del pleito o causa, en el estado en que se hallare y condenará en las costas al recusante, 
-salvo que concurrieren circunstancias excepcionales que justifiquen otro pronunciamiento. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 176 –
+salvo que concurrieren circunstancias excepcionales que justifiquen otro pronunciamiento. 
 Cuando la resolución que decida el incidente declare expresamente la existencia de mala fe 
 en el recusante, se podrá imponer a éste una multa de 180 a 6.000 euros.
 2. El auto que estime la recusación apartará definitivamente al recusado del 
@@ -5277,7 +5095,7 @@ se determinen por la ley que regule el uso de las tecnologías en la Administrac
 Justicia, respetándose lo establecido en las leyes procesales.
 
 ## Ficha `sub_div_055` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:fb1ab8f9b8ea · fuente: - · ingesta: - -->
+<!-- hash:c255bfaf990b · fuente: - · ingesta: - -->
 
 Artículo 217.  
 El juez o magistrado en quien concurra alguna de las causas establecidas legalmente se 
@@ -5322,9 +5140,7 @@ contienda litigiosa.
 ocasión de los cuales haya participado directa o indirectamente en el asunto objeto del pleito 
 o causa o en otro relacionado con el mismo.
 14.ª En los procesos en que sea parte la Administración pública, encontrarse el juez o 
-magistrado con la autoridad o funcionario que hubiese dictado el acto o informado respecto NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 173 –
+magistrado con la autoridad o funcionario que hubiese dictado el acto o informado respecto 
 del mismo o realizado el hecho por razón de los cuales se sigue el proceso en alguna de las 
 circunstancias mencionadas en las causas 1.ª a 9.ª, 12.ª, 13.ª y 15.ª de este artículo.
 15.ª El vínculo matrimonial o situación de hecho asimilable, o el parentesco dentro del 
@@ -5365,7 +5181,7 @@ La abstención y la sustitución del juez o magistrado que se ha abstenido será
 comunicadas a las partes, incluyendo el nombre del sustituto.
 
 ## Ficha `sub_div_056` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:36485e37f1ce · fuente: - · ingesta: - -->
+<!-- hash:f4cb49a04496 · fuente: - · ingesta: - -->
 
 Artículo 223.  
 1. La recusación deberá proponerse tan pronto como se tenga conocimiento de la causa 
@@ -5382,9 +5198,7 @@ mismos. Este escrito estará firmado por el abogado y por procurador si intervin
 pleito, y por el recusante, o por alguien a su ruego, si no supiera firmar. En todo caso, el 
 procurador deberá acompañar poder especial para la recusación de que se trate. Si no 
 intervinieren procurador y abogado, el recusante habrá de ratificar la recusación ante el 
-secretario del tribunal de que se trate.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 174 –
+secretario del tribunal de que se trate. 
 3. Formulada la recusación, se dará traslado a las demás partes del proceso para que, 
 en el plazo común de tres días, manifiesten si se adhieren o se oponen a la causa de 
 recusación propuesta o si, en aquel momento, conocen alguna otra causa de recusación. La 
@@ -5438,9 +5252,7 @@ del artículo 223.
 sin más trámites.
 En caso contrario, el instructor, si admitiere a trámite la recusación propuesta, ordenará 
 la práctica, en el plazo de 10 días, de la prueba solicitada que sea pertinente y la que estime 
-necesaria y, acto seguido, remitirá lo actuado al tribunal competente para decidir el incidente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 175 –
+necesaria y, acto seguido, remitirá lo actuado al tribunal competente para decidir el incidente. 
 Recibidas las actuaciones por el tribunal competente para decidir la recusación, se dará 
 traslado de las mismas al Ministerio Fiscal para informe por plazo de tres días. Transcurrido 
 ese plazo, con o sin informe del Ministerio Fiscal, se decidirá el incidente dentro de los cinco 
@@ -5450,7 +5262,7 @@ recusación salvo en el orden jurisdiccional penal, en el que el juez de instruc
 legalmente sustituya al recusado continuará con la tramitación de la causa.
 
 ## Ficha `sub_div_057` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:3a22fc466cae · fuente: - · ingesta: - -->
+<!-- hash:bc2fa45186a1 · fuente: - · ingesta: - -->
 
 Artículo 230.  
 1. Los juzgados y tribunales y las fiscalías están obligados a utilizar cualesquiera medios 
@@ -5471,9 +5283,7 @@ podrán transcribirse, salvo en los casos expresamente previstos en la ley.
 4. Los procesos que se tramiten con soporte informático garantizarán la identificación y 
 el ejercicio de la función jurisdiccional por el órgano que la ejerce, así como la 
 confidencialidad, privacidad y seguridad de los datos de carácter personal que contengan en 
-los términos que establezca la ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 177 –
+los términos que establezca la ley. 
 5. Las personas que demanden la tutela judicial de sus derechos e intereses se 
 relacionarán obligatoriamente con la Administración de Justicia, cuando así se establezca en 
 las normas procesales, a través de los medios técnicos a que se refiere el apartado 1 
@@ -5529,9 +5339,7 @@ judicial y de la oficina fiscal facilitarán a los interesados cuanta informaci�
 estado de las actuaciones procesales, que podrán examinar y conocer, salvo que sean o 
 hubieren sido declaradas secretas o reservadas conforme a la ley.
 2. Las partes y cualquier persona que acredite un interés legítimo y directo tendrán 
-derecho a acceder a la información existente en los procedimientos judiciales y a consultar, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 178 –
+derecho a acceder a la información existente en los procedimientos judiciales y a consultar, 
 en la forma dispuesta en las leyes procesales y, en su caso, en la ley que regule el uso de 
 las tecnologías en la Administración de Justicia, los escritos y documentos que consten en 
 los autos, no declarados secretos ni reservados. También tendrán derecho a que se les 
@@ -5548,7 +5356,7 @@ especial deber de tutela o a la garantía del anonimato de las víctimas o perju
 proceda.
 
 ## Ficha `sub_div_058` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:6945ddf9f58b · fuente: - · ingesta: - -->
+<!-- hash:4253fbfa6dc7 · fuente: - · ingesta: - -->
 
 Artículo 235 bis.  
 1. Es público el acceso a los datos personales contenidos en los fallos de las sentencias 
@@ -5588,9 +5396,7 @@ b) Los artículos 257 y 258 de la Ley Orgánica 10/1995, de 23 de noviembre, del
 Penal, cuando el acreedor defraudado hubiese sido la Hacienda Pública.
 c) El artículo 2 de la Ley Orgánica 12/1995, de 12 de diciembre, de Represión del 
 Contrabando, siempre que exista un perjuicio para la Hacienda Pública estatal o de la Unión 
-Europea.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 179 –
+Europea. 
 2. En los casos previstos en el apartado anterior, el Letrado de la Administración de 
 Justicia emitirá certificado en el que se harán constar los siguientes datos:
 a) Los que permitan la identificación del proceso judicial.
@@ -5626,7 +5432,7 @@ por el órgano competente y, dentro de él, por quien tenga la competencia atrib
 normativa vigente.
 
 ## Ficha `sub_div_059` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:cec76fd27e01 · fuente: - · ingesta: - -->
+<!-- hash:fb60d8ee38ef · fuente: - · ingesta: - -->
 
 Artículo 237.  
 Salvo que la ley disponga otra cosa, se dará de oficio al proceso el curso que 
@@ -5651,9 +5457,7 @@ Artículo 239.
 1. Los tribunales cuya actuación se hubiere producido con intimidación o violencia, tan 
 luego como se vean libres de ella, declararán nulo todo lo practicado y promoverán la 
 formación de causa contra los culpables, poniendo los hechos en conocimiento del Ministerio 
-Fiscal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 183 –
+Fiscal. 
 2. También se declararán nulos los actos de las partes o de personas que intervengan en 
 el proceso si se acredita que se produjeron bajo intimidación o violencia.
 La nulidad de estos actos entrañará la de todos los demás relacionados con él o que 
@@ -5706,9 +5510,7 @@ Contra la resolución que resuelva el incidente no cabrá recurso alguno.
 
 Artículo 242.  
 Las actuaciones judiciales realizadas fuera del tiempo establecido sólo podrán anularse 
-si lo impusiere la naturaleza del término o plazo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 184 –
+si lo impusiere la naturaleza del término o plazo. 
 
 Artículo 243.  
 1. La nulidad de un acto no implicará la de los sucesivos que fueren independientes de 
@@ -5725,7 +5527,7 @@ CAPÍTULO IV
 De las resoluciones judiciales
 
 ## Ficha `sub_div_060` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:733f1043b31d · fuente: - · ingesta: - -->
+<!-- hash:816e142cdbd4 · fuente: - · ingesta: - -->
 
 supresión, oposición y limitación en los términos establecidos en la normativa general de
 
@@ -5795,11 +5597,7 @@ con la posible comisión de una infracción de la normativa de protección de da
 
 autoridades competentes a las que se refieran los apartados anteriores apreciasen la
 
-existencia de indicios que supongan la competencia de otra autoridad, darán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 182 –
+existencia de indicios que supongan la competencia de otra autoridad, darán 
 
 inmediatamente traslado a esta última a fin de que prosiga con la tramitación del
 
@@ -5848,7 +5646,7 @@ CAPÍTULO II
 Del impulso procesal
 
 ## Ficha `sub_div_061` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:ebf94216c5e1 · fuente: - · ingesta: - -->
+<!-- hash:56b8be68065e · fuente: - · ingesta: - -->
 
 Artículo 236 ter.
 
@@ -5884,11 +5682,7 @@ Ministerio Fiscal.
 
 3. No será necesario el consentimiento del interesado para que se proceda al tratamiento
 
-de los datos personales en el ejercicio de la actividad jurisdiccional, ya sean éstos facilitados NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 180 –
+de los datos personales en el ejercicio de la actividad jurisdiccional, ya sean éstos facilitados 
 
 por las partes o recabados a solicitud de los órganos competentes, sin perjuicio de lo
 
@@ -5994,11 +5788,7 @@ correcta aplicación de la normativa de protección de datos personales en la Of
 
 fiscal, adecuando los principios de la normativa general a los propios de la regulación
 
-procesal y organización de la Oficina judicial y fiscal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 181 –
+procesal y organización de la Oficina judicial y fiscal. 
 
 4. El Ministerio de Justicia y las Comunidades Autónomas con competencias en la
 
@@ -6039,7 +5829,7 @@ sean o hayan sido declaradas secretas o reservadas.
 los interesados podrán ejercitar los derechos de información, acceso, rectificación,
 
 ## Ficha `sub_div_062` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:0acbb3c912b6 · fuente: - · ingesta: - -->
+<!-- hash:6c18b76902a2 · fuente: - · ingesta: - -->
 
 Artículo 244.  
 1. Las resoluciones de los Tribunales cuando no estén constituidos en Sala de Justicia, 
@@ -6077,9 +5867,7 @@ Artículo 248.
 expresión de los jueces, juezas, magistrados o magistradas que lo integren y, en su caso, 
 indicación del nombre del o de la ponente cuando el Tribunal sea colegiado.
 2. La fórmula de las providencias se limitará a la determinación de lo mandado y del juez, 
-jueza o Tribunal que las disponga, sin más fundamento ni adiciones que la fecha en que se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 185 –
+jueza o Tribunal que las disponga, sin más fundamento ni adiciones que la fecha en que se 
 acuerden. No obstante, podrán ser sucintamente motivadas cuando así lo disponga la ley o 
 quien haya de dictarlas lo estime conveniente.
 3. Los autos serán siempre motivados y contendrán en párrafos separados y numerados 
@@ -6130,9 +5918,7 @@ distintos pronunciamientos de hecho o de derecho que hayan de hacerse, o parte d
 decisión que haya de dictarse.
 2. Votará primero el ponente y después los demás Magistrados por orden inverso al de 
 su antigüedad. El que presida votará el último.
-3. Empezada la votación, no podrá interrumpirse sino en caso de fuerza mayor.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 186 –
+3. Empezada la votación, no podrá interrumpirse sino en caso de fuerza mayor. 
 
 Artículo 255.  
 1. Los autos y sentencias se dictarán por mayoría absoluta de votos, salvo que 
@@ -6147,14 +5933,12 @@ aún no se hubieren fallado, salvo que concurriera causa de incompatibilidad o p
 anulación de aquélla por otro motivo.
 
 ## Ficha `sub_div_063` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7bea22fc1506 · fuente: - · ingesta: - -->
+<!-- hash:c68c643a5832 · fuente: - · ingesta: - -->
 
 Artículo 266.  
 1. Las sentencias, una vez extendidas y firmadas por el juez o por todos los Magistrados 
 que las hubieren dictado, serán depositadas en la Oficina judicial y se permitirá a cualquier 
-interesado el acceso al texto de las mismas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 188 –
+interesado el acceso al texto de las mismas. 
 El acceso al texto de las sentencias, o a determinados extremos de las mismas, podrá 
 quedar restringido cuando el mismo pudiera afectar al derecho a la intimidad, a los derechos 
 de las personas que requieran un especial deber de tutela o a la garantía del anonimato de 
@@ -6205,9 +5989,7 @@ Artículo 268.
 1. Las actuaciones judiciales deberán practicarse en la sede del órgano jurisdiccional.
 2. No obstante lo dispuesto en el apartado anterior, los Juzgados y Tribunales podrán 
 constituirse en cualquier lugar del territorio de su jurisdicción para la práctica de aquéllas, 
-cuando fuere necesario o conveniente para la buena administración de justicia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 189 –
+cuando fuere necesario o conveniente para la buena administración de justicia. 
 
 Artículo 269.  
 1. Los Juzgados y Tribunales sólo podrán celebrar juicios o vistas de asuntos fuera de la 
@@ -6237,7 +6019,7 @@ se refieran o puedan parar perjuicios, cuando así se disponga expresamente en a
 resoluciones, de conformidad con la ley.
 
 ## Ficha `sub_div_064` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:762b78677ddd · fuente: - · ingesta: - -->
+<!-- hash:8793ce54f0a8 · fuente: - · ingesta: - -->
 
 Artículo 271.  
 Los actos de comunicación se practicarán por medios electrónicos cuando los sujetos 
@@ -6261,9 +6043,7 @@ De la cooperación jurisdiccional
 
 Artículo 273.  
 Los Jueces y Tribunales cooperarán y se auxiliarán entre sí en el ejercicio de la función 
-jurisdiccional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 190 –
+jurisdiccional. 
 
 Artículo 274.  
 1. Se recabará la cooperación judicial cuando debiere practicarse una diligencia fuera de 
@@ -6308,9 +6088,7 @@ mínimos exigidos por las leyes para su tramitación.
 TÍTULO IV
 De la fe pública judicial y de la documentación
 Artículo 279 a 291.  
-(Derogados)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 191 –
+(Derogados) 
 TÍTULO V
 De la responsabilidad patrimonial del Estado por el funcionamiento de la 
 Administración de Justicia
@@ -6326,7 +6104,7 @@ individualizado con relación a una persona o grupo de personas.
 sola derecho a indemnización.
 
 ## Ficha `sub_div_065` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:d2f047e64226 · fuente: - · ingesta: - -->
+<!-- hash:6af9b54b090f · fuente: - · ingesta: - -->
 
 Artículo 305.  
 1. La Comisión de Selección, a la que se refiere el artículo anterior, estará compuesta 
@@ -6343,9 +6121,7 @@ a) El vocal del Consejo General del Poder Judicial, el Magistrado y el miembro d
 órganos técnicos del Consejo General del Poder Judicial, por el Pleno del Consejo General 
 del Poder Judicial.
 b) Los Fiscales, por el Fiscal General del Estado.
-c) El funcionario del Ministerio de Justicia, por el Ministro de Justicia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 195 –
+c) El funcionario del Ministerio de Justicia, por el Ministro de Justicia. 
 3. Los acuerdos de la Comisión de Selección serán adoptados por mayoría de sus 
 miembros. En caso de empate, decidirá el voto de su Presidente.
 4. La Comisión de Selección, además de lo dispuesto en el artículo anterior, será 
@@ -6374,7 +6150,7 @@ según lo dispuesto en dicho artículo.
 Judicial, tendrán la consideración de funcionarios en prácticas.
 
 ## Ficha `sub_div_066` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8854db3c17f3 · fuente: - · ingesta: - -->
+<!-- hash:8cab75d40fdf · fuente: - · ingesta: - -->
 
 Artículo 257.  
 1. Si después de la vista y antes de la votación algún Magistrado se imposibilitare y no 
@@ -6413,9 +6189,7 @@ Artículo 261.
 Cuando, después de fallado un pleito por un Tribunal, se imposibilite algún Magistrado de 
 los que votaron y no pudiere firmar, el que hubiere presidido el Tribunal lo hará por él, 
 expresando el nombre de aquel por quien firme y después las palabras «voto en Sala y no 
-pudo firmar».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 187 –
+pudo firmar». 
 
 Artículo 262.  
 1. Cuando en la votación de una sentencia o auto no resultare mayoría de votos sobre 
@@ -6469,7 +6243,7 @@ Administración de Justicia, un fichero en el que se incluyan las sentencias y a
 numerados por el orden en el que han sido firmados.
 
 ## Ficha `sub_div_067` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:878fb85843dd · fuente: - · ingesta: - -->
+<!-- hash:52c7f73ad736 · fuente: - · ingesta: - -->
 
 Artículo 301.  
 1. El ingreso en la carrera judicial estará basado en los principios de mérito y capacidad 
@@ -6511,9 +6285,7 @@ discapacidad y la compatibilidad para el desempeño de las funciones y tareas
 correspondientes en la forma que se determine reglamentariamente. El ingreso de las 
 personas con discapacidad en las Carreras judicial y fiscal se inspirará en los principios de 
 igualdad de oportunidades, no discriminación y compensación de desventajas, 
-procediéndose, en su caso, a la adaptación de los procesos selectivos a las necesidades NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 194 –
+procediéndose, en su caso, a la adaptación de los procesos selectivos a las necesidades 
 especiales y singularidades de estas personas, mediante las adaptaciones y ajustes 
 razonables de tiempos y medios en los procesos selectivos.
 Asimismo, una vez superados dichos procesos, se procederá a las adaptaciones y 
@@ -6554,7 +6326,7 @@ por esta de los respectivos integrantes del tribunal, salvo que existan causas q
 proponer solo a una o dos personas.
 
 ## Ficha `sub_div_068` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5fc3cb51cf41 · fuente: - · ingesta: - -->
+<!-- hash:f909a80ef086 · fuente: - · ingesta: - -->
 
 Artículo 307.  
 1. La Escuela Judicial, configurada como centro de selección y formación de jueces y 
@@ -6583,9 +6355,7 @@ También podrán dirigir vistas o actuaciones bajo la supervisión y dirección 
 4. Superada asimismo esta fase de prácticas tuteladas, existirá un periodo obligatorio en 
 el que los jueces en prácticas desempeñarán labores de sustitución y refuerzo conforme a lo 
 previsto en los artículos 210 y 216 bis, teniendo preferencia sobre los jueces sustitutos en 
-cualquier llamamiento para el ejercicio de tales funciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 196 –
+cualquier llamamiento para el ejercicio de tales funciones. 
 En esta última fase ejercerán la jurisdicción con idéntica amplitud a la de los titulares del 
 órgano judicial y quedarán a disposición del Presidente del Tribunal Superior de Justicia 
 correspondiente, quien deberá elaborar un informe sobre la dedicación y rendimiento en el 
@@ -6641,12 +6411,10 @@ Asimismo, las pruebas selectivas contemplarán el estudio de la tutela judicial 
 derechos de la infancia y la adolescencia, su protección y la aplicación del principio del 
 interés superior de la persona menor de edad. El temario deberá garantizar la adquisición de 
 conocimientos sobre normativa interna, europea e internacional, con especial atención a la 
-Convención sobre los Derechos del Niño y sus observaciones generales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 197 –
+Convención sobre los Derechos del Niño y sus observaciones generales.
 
 ## Ficha `sub_div_069` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5b65c9f926a5 · fuente: - · ingesta: - -->
+<!-- hash:5563eb738c2e · fuente: - · ingesta: - -->
 
 Artículo 293.  
 1. La reclamación de indemnización por causa de error deberá ir precedida de una 
@@ -6677,18 +6445,10 @@ las normas reguladoras de la responsabilidad patrimonial del estado. Contra la r
 cabrá recurso contencioso-administrativo. El derecho a reclamar la indemnización prescribirá 
 al año, a partir del día en que pudo ejercitarse.
 
-Artículo 294.  
-1. Tendrán derecho a indemnización quienes, después de haber sufrido prisión 
-preventiva, sean absueltos por inexistencia del hecho imputado  o por esta misma causa 
-haya sido dictado auto de sobreseimiento libre, siempre que se le hayan irrogado perjuicios.
-Téngase en cuenta que se declaran inconstitucionales y nulos los incisos destacados del 
-apartado 1 por Sentencia del TC 85/2019, de 19 de junio. Ref. BOE-A-2019-10913
-2. La cuantía de la indemnización se fijará en función del tiempo de privación de libertad 
-y de las consecuencias personales y familiares que se hayan producido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 192 –
-3. La petición indemnizatoria se tramitará de acuerdo con lo establecido en el apartado 2 
-del artículo anterior.
+Artículo 294.
+1. Tendrán derecho a indemnización quienes, después de haber sufrido prisión preventiva, sean absueltos por inexistencia del hecho imputado o por esta misma causa haya sido dictado auto de sobreseimiento libre, siempre que se le hayan irrogado perjuicios.
+2. La cuantía de la indemnización se fijará en función del tiempo de privación de libertad y de las consecuencias personales y familiares que se hayan producido.
+3. La petición indemnizatoria se tramitará de acuerdo con lo establecido en el apartado 2 del artículo anterior.
 
 Artículo 295.  
 En ningún caso habrá lugar a la indemnización cuando el error judicial o el anormal 
@@ -6733,9 +6493,7 @@ Artículo 299.
 1. La Carrera Judicial consta de tres categorías:
 – Magistrado del Tribunal Supremo.
 – Magistrado.
-– Juez.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 193 –
+– Juez. 
 2. Los Magistrados del Tribunal Supremo, sin perjuicio de su pertenencia a la Carrera 
 Judicial, tendrá el estatuto especial regulado en la presente Ley Orgánica.
 3. Sólo adquirirán la categoría de Magistrado del Tribunal Supremo quienes 
@@ -6750,7 +6508,7 @@ CAPÍTULO II
 Del ingreso y ascenso en la Carrera Judicial
 
 ## Ficha `sub_div_070` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:74b12691923d · fuente: - · ingesta: - -->
+<!-- hash:ce99566810ae · fuente: - · ingesta: - -->
 
 Artículo 311.  
 1. De cada cuatro vacantes que se produzcan en la categoría de Magistrado, dos darán 
@@ -6806,9 +6564,7 @@ discrecional.
 carrera judicial en concurso limitado conforme al apartado 3, no podrán ocupar plazas 
 correspondientes a un orden jurisdiccional o una especialidad distinta, salvo que superen las 
 pruebas selectivas o de especialización previstas en esta Ley en materia contencioso-
-administrativa, social, civil, mercantil, penal y de violencia sobre la mujer.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 198 –
+administrativa, social, civil, mercantil, penal y de violencia sobre la mujer. 
 7. Las vacantes que no resultaren cubiertas por este procedimiento acrecerán al turno de 
 pruebas selectivas y de especialización, si estuvieren convocadas, o, en otro caso, al de 
 antigüedad.
@@ -6834,7 +6590,7 @@ continua con perspectiva de género.
 programas se aprobarán por el Consejo General del Poder Judicial.
 
 ## Ficha `sub_div_071` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:9bc450654fd8 · fuente: - · ingesta: - -->
+<!-- hash:0c67ff40e3c9 · fuente: - · ingesta: - -->
 
 Artículo 326.  
 1. El ascenso y promoción profesional de los jueces y magistrados dentro de la carrera 
@@ -6846,9 +6602,7 @@ determina esta Ley, salvo los de Presidentes de las Audiencias, Tribunales Super
 Justicia y Audiencia Nacional, y Presidentes de Sala y Magistrados del Tribunal Supremo. La 
 provisión de Presidentes de las Audiencias, Tribunales Superiores de Justicia y Audiencia 
 Nacional y Presidentes de Sala y Magistrados del Tribunal Supremo se basará en una 
-convocatoria abierta que se publicará en el “Boletín Oficial del Estado”, cuyas bases, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 202 –
+convocatoria abierta que se publicará en el “Boletín Oficial del Estado”, cuyas bases, 
 aprobadas por el Pleno, establecerán de forma clara y separada cada uno de los méritos que 
 se vayan a tener en consideración, diferenciando las aptitudes de excelencia jurisdiccional 
 de las gubernativas, y los méritos comunes de los específicos para determinado puesto. La 
@@ -6898,7 +6652,7 @@ La ley que fije la planta determinará los criterios para clasificar las plazas 
 Tribunales de Instancia y establecer la categoría de quienes deban servirlas.
 
 ## Ficha `sub_div_072` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:eecb01dbe33d · fuente: - · ingesta: - -->
+<!-- hash:90ea61548e39 · fuente: - · ingesta: - -->
 
 Artículo 329.
 
@@ -6914,11 +6668,7 @@ Administrativo o de lo Social de los Tribunales de Instancia se resolverán en f
 
 quienes, ostentando la categoría de magistrado o magistrada especialista en los respectivos
 
-órdenes jurisdiccionales o habiendo pertenecido al extinguido Cuerpo de Magistrados de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 203 –
+órdenes jurisdiccionales o habiendo pertenecido al extinguido Cuerpo de Magistrados de 
 
 Trabajo, para los de lo Social, tengan mejor puesto en su escalafón. En su defecto, se
 
@@ -7032,11 +6782,7 @@ de especialista en sus respectivos órdenes, podrán continuar en su destino.
 
 7. Los concursos para la provisión de plazas en las Secciones de Violencia sobre la
 
-Mujer y de lo Penal especializados en Violencia sobre la Mujer de los Tribunales de Instancia NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 204 –
+Mujer y de lo Penal especializados en Violencia sobre la Mujer de los Tribunales de Instancia 
 
 se resolverán en favor de quienes, acreditando la especialización en los asuntos propios de
 
@@ -7075,15 +6821,13 @@ Tribunales de Instancia se resolverán en favor de quienes, acreditando la corre
 formación especializada en esta materia en la Escuela Judicial, tengan mejor puesto en su
 
 ## Ficha `sub_div_073` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:b649052181ab · fuente: - · ingesta: - -->
+<!-- hash:4e9bc3ce752f · fuente: - · ingesta: - -->
 
 Artículo 315.  
 Las oposiciones y concursos para cubrir las vacantes de la Carrera Judicial del 
 Secretariado y del resto del personal al servicio de la Administración de Justicia serán 
 convocadas, a instancia de la Comunidad Autónoma en cuyo ámbito territorial se produzcan 
-las vacantes, por el órgano competente y de acuerdo con lo dispuesto en esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 200 –
+las vacantes, por el órgano competente y de acuerdo con lo dispuesto en esta Ley. 
 CAPÍTULO III
 Del nombramiento y posesión de los Jueces y Magistrados
 
@@ -7134,9 +6878,7 @@ Autónoma correspondiente.
 2. Los Magistrados del Tribunal Supremo y de los Tribunales Superiores de Justicia que 
 fuesen nombrados sin haber pertenecido con anterioridad a la Carrera Judicial, en el mismo 
 acto de su toma de posesión ante las Salas de Gobierno respectivas, prestarán el juramento 
-o promesa en los términos previstos en el artículo 318.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 201 –
+o promesa en los términos previstos en el artículo 318. 
 
 Artículo 321.  
 1. Los jueces y las juezas prestarán el juramento o promesa, cuando proceda, ante la 
@@ -7179,7 +6921,7 @@ De la provisión de plazas en los Juzgados, en las Audiencias y en los
 Tribunales Superiores de Justicia
 
 ## Ficha `sub_div_074` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8b41e6f3a348 · fuente: - · ingesta: - -->
+<!-- hash:0bb1135f365a · fuente: - · ingesta: - -->
 
 Artículo 313.  
 1. El Consejo General del Poder Judicial, al tiempo de convocar los concursos de méritos 
@@ -7211,9 +6953,7 @@ Nacional de la Calidad y Acreditación.
 j) Haber aprobado alguno de los ejercicios que integren las pruebas de acceso por el 
 turno libre a la Carrera Judicial.
 3. También se incluirán en las bases la realización de pruebas prácticas relativas a la 
-elaboración de un dictamen que permita al tribunal valorar la aptitud del candidato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 199 –
+elaboración de un dictamen que permita al tribunal valorar la aptitud del candidato. 
 4. El Consejo General del Poder Judicial, al tiempo de convocarse el concurso, 
 determinará la puntuación máxima de los méritos comprendidos en cada una de las letras 
 del apartado 2 anterior, de modo que no supere la máxima que se atribuya a la suma de 
@@ -7310,7 +7050,7 @@ cualquier otra forma de provisión una plaza judicial perteneciente a la misma s
 que ya estuviera destinado o destinada, con la salvedad de las previstas en el artículo 96.2.
 
 ## Ficha `sub_div_076` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:2dc51e625c3c · fuente: - · ingesta: - -->
+<!-- hash:dc3d1fc2376a · fuente: - · ingesta: - -->
 
 Artículo 330.
 
@@ -7344,11 +7084,7 @@ tendrán preferencia aquellos magistrados que hayan prestado sus servicios en di
 
 jurisdiccional durante ocho años dentro de los doce años inmediatamente anteriores a la
 
-fecha de la convocatoria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 205 –
+fecha de la convocatoria. 
 
 3. En cada Sala o Sección de lo Social de los Tribunales Superiores de Justicia, una de
 
@@ -7462,11 +7198,7 @@ en su escalafón. Si la Sección se compusiera de cinco o más magistrados o mag
 
 número de plazas cubiertas por este sistema será de dos, manteniéndose idéntica
 
-proporción en los incrementos sucesivos. No obstante, si un miembro de la Sala o Sección NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 206 –
+proporción en los incrementos sucesivos. No obstante, si un miembro de la Sala o Sección 
 
 adquiriese la condición de especialista en este orden, podrá continuar en su destino hasta
 
@@ -7485,16 +7217,14 @@ d) En la Sección o Secciones a las que en virtud del artículo 80.3 se les atri
 exclusivamente el conocimiento en segunda instancia de los recursos interpuestos contra
 
 ## Ficha `sub_div_077` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c38f85f5c55f · fuente: - · ingesta: - -->
+<!-- hash:619197007fba · fuente: - · ingesta: - -->
 
 Artículo 340.  
 Los Presidentes de Sala de la Audiencia Nacional, los Presidentes de Sala de los 
 Tribunales Superiores de Justicia y los Presidentes de las Audiencias Provinciales que 
 cesaren en su cargo quedarán adscritos, a su elección, al Tribunal o Audiencia en que cesen 
 o a aquél del que provinieran en su último destino, hasta la adjudicación de la plaza 
-correspondiente del que hubieren elegido. Si hubieren agotado la totalidad del primer NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 209 –
+correspondiente del que hubieren elegido. Si hubieren agotado la totalidad del primer 
 período para el que fueron nombrados, tendrán preferencia, además, durante los dos años 
 siguientes al cese, a cualquier plaza de su categoría de las que deben proveerse por 
 concurso voluntario y para las que no se reconozca especial preferencia o reserva a 
@@ -7545,9 +7275,7 @@ A los efectos de la reserva de plazas en el orden jurisdiccional civil, los magi
 hubiesen superado las pruebas de especialización en materia mercantil se equipararán a los 
 que hubiesen superado las pruebas de selección en el orden jurisdiccional civil.
 b) Dos a magistrados que reunieren las condiciones generales para el acceso al Tribunal 
-Supremo señaladas en el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 210 –
+Supremo señaladas en el artículo anterior. 
 
 Artículo 344 bis.  
 1. Los Magistrados procedentes del Cuerpo Jurídico Militar serán nombrados para 
@@ -7581,7 +7309,7 @@ CAPÍTULO VI BIS
 De los Jueces de adscripción territorial
 
 ## Ficha `sub_div_078` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:e792460742c1 · fuente: - · ingesta: - -->
+<!-- hash:cf353c818db2 · fuente: - · ingesta: - -->
 
 todo tipo de resoluciones dictadas por las Secciones de lo Mercantil de los Tribunales de
 
@@ -7679,11 +7407,7 @@ más tiempo en órganos mixtos.
 
 6. En defecto de los criterios previstos en los apartados 2 a 5, la provisión de plazas se
 
-resolverá de conformidad con lo previsto en el apartado 1 de este artículo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 207 –
+resolverá de conformidad con lo previsto en el apartado 1 de este artículo. 
 
 7. Los concursos para la provisión de plazas de las salas de la Audiencia Nacional se
 
@@ -7712,7 +7436,7 @@ magistrado especialista que se convoquen no podrá ser superior al del número d
 a la fecha de la convocatoria.
 
 ## Ficha `sub_div_079` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5d7fec805839 · fuente: - · ingesta: - -->
+<!-- hash:b1b638c9acd1 · fuente: - · ingesta: - -->
 
 Artículo 331.  
 1. Quienes accedieren a un Tribunal Superior de Justicia sin pertenecer con anterioridad 
@@ -7754,9 +7478,7 @@ artículo 311 no fueran cubiertas por los jueces y juezas ascendidos a la catego
 magistrado o magistrada serán ofrecidas mediante concurso ordinario de traslado a los 
 miembros de la carrera con categoría de juez o jueza; de no ser cubiertas, se ofertarán a los 
 jueces o juezas egresados de la Escuela Judicial, pudiendo solicitar únicamente como primer 
-destino las plazas vacantes en los Tribunales de Instancia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 208 –
+destino las plazas vacantes en los Tribunales de Instancia. 
 
 Artículo 335.  
 1. Las plazas de Presidente de Sala de la Audiencia Nacional se proveerán en la forma 
@@ -7807,7 +7529,7 @@ proveerse por concurso voluntario y para las que no se reconozca especial prefer
 reserva a especialista.
 
 ## Ficha `sub_div_080` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:609b557c27f4 · fuente: - · ingesta: - -->
+<!-- hash:75de54a4b258 · fuente: - · ingesta: - -->
 
 Artículo 347 bis.  
 1. En cada Tribunal Superior de Justicia, y para el ámbito territorial de la provincia, se 
@@ -7829,9 +7551,7 @@ requieran, el Presidente del Tribunal Superior de Justicia podrá realizar llama
 4. Cuando el juez de adscripción territorial desempeñe funciones de sustitución, lo hará 
 con plenitud de jurisdicción en el órgano correspondiente. También le corresponderá asistir a 
 las Juntas de Jueces y demás actos de representación del órgano judicial en el que 
-sustituya, en ausencia de su titular.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 211 –
+sustituya, en ausencia de su titular. 
 5. Excepcionalmente, los jueces de adscripción territorial podrán realizar funciones de 
 refuerzo, cuando concurran las siguientes circunstancias:
 a) cuando todas las plazas del ámbito territorial del Tribunal Superior de Justicia estén 
@@ -7883,9 +7603,7 @@ correspondiente a la Carrera Judicial, cuando se encuentren adscritos provisiona
 cuando hayan sido nombrados jueces adjuntos, o cuando les haya sido conferida comisión 
 de servicio con carácter temporal.
 2. Cuando se produzca la supresión o reconversión con cambio de orden jurisdiccional 
-de una plaza de la que sea titular un juez o magistrado, éste quedará adscrito a disposición NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 212 –
+de una plaza de la que sea titular un juez o magistrado, éste quedará adscrito a disposición 
 del Presidente del Tribunal Superior de Justicia, en los términos establecidos en el artículo 
 118.2 y 3.
 
@@ -7907,7 +7625,7 @@ permanencia en comisión tendrá la consideración de servicios prestados en el 
 reservado.
 
 ## Ficha `sub_div_081` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:73aadbb8b998 · fuente: - · ingesta: - -->
+<!-- hash:02d32702cffa · fuente: - · ingesta: - -->
 
 Artículo 358.  
 1. La excedencia voluntaria, en sus distintas modalidades, no produce reserva de plaza. 
@@ -7950,9 +7668,7 @@ practicará las actuaciones necesarias para su comprobación.
 2. Los jueces y magistrados en situación administrativa de excedencia voluntaria que 
 soliciten el reingreso al servicio activo y, en su caso, obtengan la correspondiente 
 declaración de aptitud, vendrán obligados a participar en todos los concursos que se 
-anuncien para cubrir plazas de su categoría hasta obtener destino. De no hacerlo así, se les NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 216 –
+anuncien para cubrir plazas de su categoría hasta obtener destino. De no hacerlo así, se les 
 declarará en situación de excedencia voluntaria por interés particular, quedando sin efecto la 
 declaración de aptitud de haberse producido.
 
@@ -8001,7 +7717,7 @@ podrá exceder de seis meses, salvo en caso de paralización del procedimiento p
 imputable al interesado.
 
 ## Ficha `sub_div_082` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:cc50057f31da · fuente: - · ingesta: - -->
+<!-- hash:9a78202b43fc · fuente: - · ingesta: - -->
 
 Artículo 351.  
 Los jueces y magistrados serán declarados en la situación de servicios especiales:
@@ -8036,9 +7752,7 @@ inferior.
 
 Artículo 352.  
 Los Magistrados del Tribunal Supremo serán declarados en la situación de servicios 
-especiales si fueran designados para desempeñar alguno de los cargos siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 213 –
+especiales si fueran designados para desempeñar alguno de los cargos siguientes: 
 a) Vocal del Consejo General del Poder Judicial.
 b) Magistrado del Tribunal Constitucional.
 c) Miembro de Altos Tribunales Internacionales de Justicia.
@@ -8079,7 +7793,7 @@ efectos desde el día en que cesaron en el puesto o cargo desempeñados. El rein
 tendrá efectos económicos y administrativos desde la fecha de la solicitud.
 
 ## Ficha `sub_div_083` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:1b39ef9b4547 · fuente: - · ingesta: - -->
+<!-- hash:c1e0d784a413 · fuente: - · ingesta: - -->
 
 Artículo 355 bis.  
 1. Los destinos cuyos titulares se encuentren en situación de servicios especiales, 
@@ -8096,9 +7810,7 @@ correspondiente y sin merma de las retribuciones que vinieren percibiendo. Mient
 permanezcan en esta situación prestarán sus servicios en los puestos que determinen las 
 respectivas Salas de Gobierno, devengando las indemnizaciones correspondientes por 
 razón del servicio cuando éstos se prestaren en lugar distinto del de su residencia, que 
-permanecerá en el de la plaza reservada que hubiere ocupado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 214 –
+permanecerá en el de la plaza reservada que hubiere ocupado. 
 Mientras desempeñan la plaza reservada, una vez transcurrido un año desde que 
 accedieran a la misma, o en cualquier momento cuando se encuentren en situación de 
 adscripción, podrán acceder en propiedad a cualesquiera destinos por los mecanismos 
@@ -8154,9 +7866,7 @@ legislativas de las Comunidades Autónomas o Corporaciones locales.
 g) Cuando sean nombrados para cargo político o de confianza en virtud de Real Decreto, 
 Decreto autonómico o acuerdo de Pleno de entidad local, con rango superior a director 
 general, o elegidos para cargos públicos representativos en el Parlamento Europeo, 
-Congreso de los Diputados, Senado, Asambleas legislativas de las Comunidades NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 215 –
+Congreso de los Diputados, Senado, Asambleas legislativas de las Comunidades 
 Autónomas o Juntas Generales de los Territorios Históricos, o titular de la Presidencia de 
 una Corporación local.
 En este caso, así como en el supuesto previsto en la letra f), los jueces y magistrados, y 
@@ -8172,15 +7882,13 @@ artículo anterior y en el artículo 360 bis. En los demás casos quedará integ
 de excedencia voluntaria, dentro de la categoría de Magistrado.
 
 ## Ficha `sub_div_084` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:a59ffb5117f3 · fuente: - · ingesta: - -->
+<!-- hash:57277c221d10 · fuente: - · ingesta: - -->
 
 Artículo 363.  
 El suspenso provisional tendrá derecho a percibir sus retribuciones básicas, excepto en 
 el caso de paralización del procedimiento disciplinario por causa imputable al mismo, que 
 comportará la pérdida de toda retribución mientras se mantenga dicha paralización. 
-Asimismo, no se acreditará haber alguno en caso de incomparecencia o de rebeldía.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 217 –
+Asimismo, no se acreditará haber alguno en caso de incomparecencia o de rebeldía. 
 
 Artículo 364.  
 Cuando la suspensión no sea declarada definitiva ni se acuerde la separación, el tiempo 
@@ -8213,7 +7921,6 @@ Artículo 367.
 todos los concursos que se anuncien para cubrir plazas de su categoría hasta obtener 
 destino. De no hacer lo así, se le declarará en situación de excedencia voluntaria por interés 
 particular , quedando sin efecto la declaración de aptitud .
-Téngase en cuenta que se declaran inconstitucionales y nulos el apartado 1 y los incisos 
 destacados del apartado 2, por Sentencia del TC 135/2018, de 13 de diciembre. Ref. BOE-
 A-2019-460
 
@@ -8227,9 +7934,7 @@ c) Excedentes voluntarios.
 Artículo 369.  
 El cambio de la situación administrativa en que se hallen los jueces o magistrados podrá 
 tener lugar siempre que se reúnan los requisitos exigidos en cada caso sin necesidad de 
-reingreso al servicio activo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 218 –
+reingreso al servicio activo. 
 CAPÍTULO VIII
 De las licencias y permisos
 
@@ -8255,7 +7960,7 @@ peticiones de licencias en el territorio o por otras circunstancias excepcionale
 perjudicarse el regular funcionamiento de la Administración de Justicia.
 
 ## Ficha `sub_div_085` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:185c83589060 · fuente: - · ingesta: - -->
+<!-- hash:450d00e53d14 · fuente: - · ingesta: - -->
 
 Artículo 373.  
 1. Los jueces y magistrados tendrán derecho a licencias por razón de matrimonio de 15 
@@ -8287,9 +7992,7 @@ tres días hábiles, que podrá ser de hasta cinco días hábiles cuando a tal e
 un desplazamiento a otra localidad, en cuyo caso será de cinco días hábiles.
 Estos permisos quedarán reducidos a dos y cuatro días hábiles, respectivamente, 
 cuando el fallecimiento y las otras circunstancias señaladas afecten a familiares en segundo 
-grado de afinidad o consanguinidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 219 –
+grado de afinidad o consanguinidad. 
 6. Por el nacimiento, guarda con fines de adopción, acogimiento o adopción, los jueces y 
 magistrados tendrán derecho a un permiso de paternidad de cuatro semanas de duración, a 
 disfrutar por el padre o el otro progenitor a partir de la fecha del nacimiento, de la decisión 
@@ -8316,7 +8019,7 @@ del que inmediatamente dependa y solicitará la licencia acreditando la enfermed
 previsión médica sobre el tiempo preciso para su restablecimiento.
 
 ## Ficha `sub_div_086` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:47d2f3882229 · fuente: - · ingesta: - -->
+<!-- hash:14f78a71c3ca · fuente: - · ingesta: - -->
 
 Artículo 383.  
 La suspensión de los Jueces y Magistrados sólo tendrá lugar en los casos siguientes:
@@ -8352,9 +8055,7 @@ No obstante, podrán solicitar con dos meses de antelación a dicho momento la
 prolongación de la permanencia en el servicio activo hasta que cumplan como máximo 
 setenta y dos años de edad. Dicha solicitud vinculará al Consejo General del Poder Judicial 
 quien solo podrá denegarla cuando el solicitante no cumpla el requisito de edad o cuando 
-presentase la solicitud fuera del plazo indicado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 222 –
+presentase la solicitud fuera del plazo indicado. 
 2. También podrán jubilarse a partir de los sesenta y cinco años siempre que así lo 
 hubieren manifestado al Consejo y General del Poder Judicial con seis meses de antelación, 
 todo ello sin perjuicio de los demás supuestos de jubilación voluntaria legalmente previstos.
@@ -8405,9 +8106,7 @@ Artículo 390.
 artículo anterior fueren nombrados Jueces o Magistrados, deberán optar, en el plazo de ocho 
 días, por uno u otro cargo, o cesar en el ejercicio de la actividad incompatible.
 2. Quienes no hicieren uso de dicha opción en el indicado plazo se entenderá que 
-renuncian al nombramiento judicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 223 –
+renuncian al nombramiento judicial. 
 
 Artículo 391.  
 No podrán pertenecer a una misma Sala de Justicia o Audiencia Provincial, Magistrados 
@@ -8421,7 +8120,7 @@ unidos entre sí por cualquiera de los vínculos a que se refiere el párrafo an
 disposición es aplicable a los Presidentes.
 
 ## Ficha `sub_div_087` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:009bb87d161e · fuente: - · ingesta: - -->
+<!-- hash:2061245963c9 · fuente: - · ingesta: - -->
 
 Artículo 375.  
 1. Las licencias por enfermedad, transcurrido el sexto mes, sólo darán derecho al percibo 
@@ -8450,9 +8149,7 @@ incapacidad temporal derive de contingencias profesionales, la retribución a pe
 ser complementada desde el primer día, hasta alcanzar como máximo las retribuciones que 
 vinieran correspondiendo a dicho personal en el mes anterior al de causarse la incapacidad.
 A partir del día ciento ochenta y uno será de aplicación el subsidio establecido en el 
-apartado 1.B) del artículo 20 del Real Decreto Legislativo 3/2000, de 23 de junio, por el que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 220 –
+apartado 1.B) del artículo 20 del Real Decreto Legislativo 3/2000, de 23 de junio, por el que 
 se aprueba el texto refundido de las disposiciones legales vigentes sobre el Régimen 
 especial de Seguridad Social del personal al servicio de la Administración de Justicia.
 Por el órgano competente se determinarán los supuestos en los que con carácter 
@@ -8503,9 +8200,7 @@ e) Por haber incurrido en alguna de las causas de incapacidad, salvo que proceda
 jubilación.
 f) Por jubilación.
 2. La separación en los casos previstos en las letras b), c), d) y e) del apartado anterior 
-se acordará previo expediente, con intervención del Ministerio Fiscal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 221 –
+se acordará previo expediente, con intervención del Ministerio Fiscal. 
 
 Artículo 380.  
 Quienes hubieren perdido la condición de Juez o Magistrado por cualquiera de las 
@@ -8526,7 +8221,7 @@ El Juez o Magistrado que hubiere sido rehabilitado será destinado con arreglo a
 dispuesto en esta ley.
 
 ## Ficha `sub_div_088` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:bf86d8f894fd · fuente: - · ingesta: - -->
+<!-- hash:208cdda1908d · fuente: - · ingesta: - -->
 
 Artículo 392.  
 1. Los Jueces o Magistrados no podrán intervenir en la resolución de recursos relativos a 
@@ -8569,9 +8264,7 @@ circunscripción territorial una población en la que, por poseer el mismo, su c
 parientes de segundo grado de consanguinidad intereses económicos, tengan arraigo que 
 pueda obstaculizarles el imparcial ejercicio de la función jurisdiccional. Se exceptúan las 
 poblaciones superiores a cien mil habitantes en las que radique la sede del órgano 
-jurisdiccional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 224 –
+jurisdiccional. 
 3. En una Audiencia o en la plaza concreta de la Sección del Tribunal de Instancia donde 
 hayan ejercido la abogacía o el cargo de procurador o procuradora en los dos años 
 anteriores a su nombramiento.
@@ -8623,16 +8316,14 @@ judicial que corresponda las prevenciones que procedan para atender a la sustitu
 detenido.
 
 ## Ficha `sub_div_089` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:a45919389a82 · fuente: - · ingesta: - -->
+<!-- hash:7e5ebbbacd3a · fuente: - · ingesta: - -->
 
 Artículo 404 bis.  
 De conformidad con el principio de supremacía jurisdiccional que se recoge en el artículo 
 123 de la Constitución y de acuerdo con el carácter de magistratura de ejercicio contemplado 
 en la presente Ley, las remuneraciones de los Magistrados del Tribunal Supremo se 
 establecerán en cuantía similar a las de los titulares de otros altos Órganos Constitucionales, 
-atendiendo a la naturaleza de sus funciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 227 –
+atendiendo a la naturaleza de sus funciones. 
 TÍTULO III
 De la responsabilidad de los Jueces y Magistrados
 CAPÍTULO I
@@ -8677,9 +8368,7 @@ verosimilitud de la imputación.
 CAPÍTULO II
 De la responsabilidad civil
 Artículos 411 a 413.  
-(Suprimidos).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 228 –
+(Suprimidos). 
 CAPÍTULO III
 De la responsabilidad disciplinaria
 
@@ -8717,7 +8406,7 @@ paralizados durante seis meses por causa no imputable al Juez o Magistrado sujet
 expediente disciplinario.
 
 ## Ficha `sub_div_090` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5dea950e8331 · fuente: - · ingesta: - -->
+<!-- hash:3d92bf4d3b85 · fuente: - · ingesta: - -->
 
 Artículo 417.  
 Son faltas muy graves:
@@ -8736,9 +8425,7 @@ responsabilidad civil contraída en el ejercicio de la función por dolo o culpa
 al apartado 2 del artículo 296.
 6. El ejercicio de cualquiera de las actividades incompatibles con el cargo de juez o 
 magistrado, establecidas en el artículo 389 de esta ley, salvo las que puedan constituir falta 
-grave con arreglo a lo dispuesto en el artículo 418.14 de la misma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 229 –
+grave con arreglo a lo dispuesto en el artículo 418.14 de la misma. 
 7. Provocar el propio nombramiento para juzgados y tribunales cuando concurra en el 
 nombrado alguna de las situaciones de incompatibilidad o prohibición previstas en los 
 artículos 391 a 393 de esta ley, o mantenerse en el desempeño del cargo en dichos órganos 
@@ -8770,7 +8457,7 @@ hubieran sido canceladas o procedido la cancelación de las correspondientes ano
 conforme a lo establecido en el artículo 427 de esta ley.
 
 ## Ficha `sub_div_091` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:9e772d1d9488 · fuente: - · ingesta: - -->
+<!-- hash:4f060664170f · fuente: - · ingesta: - -->
 
 Artículo 418.  
 Son faltas graves:
@@ -8796,9 +8483,7 @@ respecto de quien dictó la resolución, y que conozca de la misma en vía de re
 secretarios y personal auxiliar subordinado, cuando conocieren o debieren conocer el 
 incumplimiento grave por los mismos de los deberes que les corresponden.
 8. Revelar el juez o magistrado y fuera de los cauces de información judicial 
-establecidos, hechos o datos de los que conozcan en el ejercicio de su función o con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 230 –
+establecidos, hechos o datos de los que conozcan en el ejercicio de su función o con 
 ocasión de ésta cuando no constituya la falta muy grave del apartado 12 del artículo 417 de 
 esta ley.
 9. El abandono del servicio o la ausencia injustificada y continuada por más de tres días 
@@ -8847,7 +8532,7 @@ realizasen el Consejo General del Poder Judicial, el Presidente del Tribunal Sup
 Audiencia Nacional y de los Tribunales Superiores de Justicia o Salas de Gobierno.
 
 ## Ficha `sub_div_092` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:289253091db2 · fuente: - · ingesta: - -->
+<!-- hash:d3b88145df41 · fuente: - · ingesta: - -->
 
 Artículo 420.  
 1. Las sanciones que se pueden imponer a los Jueces y Magistrados por faltas 
@@ -8857,9 +8542,7 @@ b) Multa de hasta 6.000 euros.
 c) Traslado forzoso a Juzgado o Tribunal con sede separada, al menos, en cien 
 kilómetros de aquella en que estuviera destinado.
 d) Suspensión de hasta tres años.
-e) Separación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 231 –
+e) Separación. 
 El Juez o Magistrado sancionado con traslado forzoso no podrá concursar en el plazo de 
 uno a tres años. La duración de la prohibición de concursar habrá de determinarse 
 necesariamente en la resolución que ponga fin al procedimiento.
@@ -8914,9 +8597,7 @@ Artículo 423.
 iniciará, por acuerdo de la Sala de Gobierno o Presidente que corresponda o, en su caso, de 
 la Comisión Disciplinaria o del Pleno del Consejo General del Poder Judicial, bien por propia 
 iniciativa, como consecuencia de orden o petición razonada de distinto órgano, o de 
-denuncia. También se iniciará a instancia del Ministerio Fiscal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 232 –
+denuncia. También se iniciará a instancia del Ministerio Fiscal. 
 2. Toda denuncia sobre el funcionamiento de la Administración de Justicia en general y 
 de la actuación de los jueces y magistrados en particular será objeto, en el plazo de un mes, 
 de informe del Jefe del Servicio de Inspección del Consejo General del Poder Judicial, en el 
@@ -8946,7 +8627,7 @@ recurso de alzada ante el Pleno del Consejo General del Poder Judicial, en los t
 establecidos en los artículos 142 y 143 de esta ley.
 
 ## Ficha `sub_div_093` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:6fd03d085603 · fuente: - · ingesta: - -->
+<!-- hash:af5c917d8d9e · fuente: - · ingesta: - -->
 
 Artículo 437.  
 1. A los efectos de esta ley orgánica se entiende por servicio común de tramitación 
@@ -8990,9 +8671,7 @@ De las unidades administrativas
 
 Artículo 439.  
 1. A los efectos de esta ley, se entiende por unidad administrativa aquélla que, sin estar 
-integrada en la Oficina judicial, se constituye en el ámbito de la organización de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 240 –
+integrada en la Oficina judicial, se constituye en el ámbito de la organización de la 
 Administración de Justicia para la prestación de servicios que se consideren necesarios o 
 convenientes para el funcionamiento del servicio público de Justicia. Estos servicios no 
 comprenderán la realización de funciones de carácter procesal que correspondan al personal 
@@ -9042,7 +8721,7 @@ CAPÍTULO IV
 De las Oficinas de Justicia en los municipios
 
 ## Ficha `sub_div_094` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:727f2585795a · fuente: - · ingesta: - -->
+<!-- hash:4cc15a23bd46 · fuente: - · ingesta: - -->
 
 Artículo 425.  
 1. El instructor delegado practicará cuantas pruebas y actuaciones sean necesarias para 
@@ -9071,9 +8750,7 @@ que sea competente.
 para que comprenda otros hechos en el pliego de cargos, complete la instrucción o someta 
 al interesado una propuesta de resolución que incluya una calificación jurídica de mayor 
 gravedad.
-6. La duración del procedimiento sancionador no excederá de un año.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 233 –
+6. La duración del procedimiento sancionador no excederá de un año. 
 7. La resolución que ponga término al procedimiento disciplinario será motivada y en ella 
 no se podrán contemplar hechos distintos de los que sirvieron de base a la propuesta de 
 resolución, sin perjuicio de su distinta valoración jurídica siempre que no sea de mayor 
@@ -9126,9 +8803,7 @@ De los Jueces en régimen de provisión temporal
 Artículo 428.  
 1. Podrán cubrirse en régimen de provisión temporal las vacantes de Jueces que 
 resulten desiertas en los concursos, y hasta tanto se cubran por los procedimientos 
-ordinarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 234 –
+ordinarios. 
 2. En las convocatorias de oposiciones habrán de incluirse todas las plazas vacantes, 
 incluidas las servidas por Jueces de provisión temporal. Estas últimas deberán anunciarse 
 en los concursos de traslado al menos una vez al año.
@@ -9142,7 +8817,7 @@ una relación de los Juzgados que exijan su provisión temporal inmediata, en un
 informe razonado que lo justifique.
 
 ## Ficha `sub_div_095` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c2cc90d95927 · fuente: - · ingesta: - -->
+<!-- hash:18bc85e05135 · fuente: - · ingesta: - -->
 
 Artículo 430.  
 El Consejo General, valorando dicho informe y todos los antecedentes de que disponga 
@@ -9183,9 +8858,7 @@ y tendrán derecho a percibir las remuneraciones que reglamentariamente se seña
 Gobierno dentro de las previsiones presupuestarias.
 2. Los nombramientos se harán por un año, que podrá prorrogarse por otro más, con 
 arreglo al mismo procedimiento, salvo lo previsto en la letra e) del apartado 1 del artículo 
-siguiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 235 –
+siguiente. 
 
 Artículo 433.  
 1. Quienes ocuparen plazas judiciales en régimen de provisión temporal cesarán:
@@ -9235,18 +8908,14 @@ naturaleza disciplinar sobre la tutela judicial de los derechos de los niños, n
 adolescentes. En todo caso, en los cursos de formación se introducirá el enfoque de la 
 discapacidad de los niños, niñas y adolescentes.
 TÍTULO VI
-Del Centro de Estudios Jurídicos de la Administración de JusticiaNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 236 –
+Del Centro de Estudios Jurídicos de la Administración de Justicia
 
 ## Ficha `sub_div_096` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:b6902816a06c · fuente: - · ingesta: - -->
+<!-- hash:d73a4c10997f · fuente: - · ingesta: - -->
 
 Artículo 399.  
 1. Las autoridades civiles y militares se abstendrán de intimar a los Jueces y Magistrados 
-y de citarlos para que comparezcan a su presencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 225 –
+y de citarlos para que comparezcan a su presencia. 
 Cuando una Autoridad civil o militar precise de datos o declaraciones que pueda facilitar 
 un Juez o Magistrado, y que no se refieran a su cargo o función, se solicitarán por escrito o 
 se recibirán en el despacho oficial de aquél, previo aviso.
@@ -9299,9 +8968,7 @@ f) Formas de elegirse los cargos directivos de la asociación.
 8.ª La suspensión o disolución de las asociaciones profesionales quedará sometida al 
 régimen establecido para el derecho de asociación en general.
 9.ª Serán de aplicación supletoria las normas reguladoras del derecho de asociación en 
-general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 226 –
+general. 
 CAPÍTULO V
 De la independencia económica
 
@@ -9341,13 +9008,11 @@ personal judicial a que den lugar los preceptos de esta ley y demás exigencias 
 Administración de Justicia.
 
 ## Ficha `sub_div_097` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:77c78e162f8f · fuente: - · ingesta: - -->
+<!-- hash:d616ea22e30a · fuente: - · ingesta: - -->
 
 Artículo 435.  
 1. La Oficina judicial es la organización de carácter instrumental que sirve de soporte y 
-apoyo a la actividad jurisdiccional de jueces y tribunales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 238 –
+apoyo a la actividad jurisdiccional de jueces y tribunales. 
 2. La estructura básica de la Oficina judicial, que será homogénea en todo el territorio 
 nacional como consecuencia del carácter único del Poder al que sirve, estará basada en los 
 principios de jerarquía, división de funciones y coordinación.
@@ -9403,9 +9068,7 @@ Administración de Justicia que lo integren en el ejercicio de las funciones de 
 técnico-procesal y demás previstas en la ley que éstos desempeñan en relación con el 
 personal destinado en el servicio común. Asimismo, el director o la directora que dirija un 
 servicio común deberá hacer cumplir, en el ámbito organizativo y funcional que le es propio, 
-las órdenes y circulares que reciba de sus superiores jerárquicos. En el ámbito jurisdiccional, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 239 –
+las órdenes y circulares que reciba de sus superiores jerárquicos. En el ámbito jurisdiccional, 
 responderán del estricto cumplimiento de cuantas actuaciones o decisiones adopten jueces, 
 juezas o tribunales en el ejercicio de sus competencias.
 7. Las jefaturas de áreas y equipos corresponderán a los funcionarios y funcionarias del 
@@ -9418,7 +9081,7 @@ todo momento a la Oficina judicial cuanta información consideren necesaria sobr
 procedimientos cuyo conocimiento tengan atribuido.
 
 ## Ficha `sub_div_098` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:aa65ad9d5716 · fuente: - · ingesta: - -->
+<!-- hash:0ebd030f65ea · fuente: - · ingesta: - -->
 
 Artículo 434.  
 1. El Centro de Estudios Jurídicos de la Administración de Justicia es una entidad de 
@@ -9468,9 +9131,7 @@ Artículo 434 ter.
 de elaborar con carácter anual un informe sobre la calidad del servicio público basado en 
 datos. Este informe, entre otras cuestiones, valorará la eficiencia, la accesibilidad universal y 
 la satisfacción del usuario o usuaria del sistema de Justicia, proponiendo a las 
-Administraciones competentes aquellas mejoras normativas o de funcionamiento y de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 237 –
+Administraciones competentes aquellas mejoras normativas o de funcionamiento y de 
 acceso a la Justicia para todas las personas, en condiciones de igualdad y no discriminación, 
 que estime pertinentes, así como fijando objetivos anuales y estándares comunes y 
 homogéneos que contribuyan a la mejora de la calidad del servicio público de Justicia. La 
@@ -9521,7 +9182,7 @@ CAPÍTULO II
 De la oficina judicial
 
 ## Ficha `sub_div_099` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:e92cdbc654fc · fuente: - · ingesta: - -->
+<!-- hash:72434c67d1e2 · fuente: - · ingesta: - -->
 
 Artículo 439 ter.
 
@@ -9535,11 +9196,7 @@ de los respectivos municipios.
 
 2. En cada municipio donde no tenga su sede un Tribunal de Instancia existirá una
 
-Oficina de Justicia, que prestará servicios en la localidad donde se encuentre ubicada. En NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 241 –
+Oficina de Justicia, que prestará servicios en la localidad donde se encuentre ubicada. En 
 
 ella el juez o jueza de paz dispondrá de recursos y espacios suficientes y adecuadamente
 
@@ -9645,11 +9302,7 @@ Artículo 439 quinquies.
 
 las que la carga de trabajo lo justifique estarán servidas por funcionarios de los Cuerpos al
 
-servicio de la Administración de Justicia, y su determinación corresponderá al Ministerio de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 242 –
+servicio de la Administración de Justicia, y su determinación corresponderá al Ministerio de 
 
 Justicia y a las comunidades autónomas con competencias asumidas, en sus respectivos
 
@@ -9712,7 +9365,7 @@ propia norma en que se constituyan las referidas agrupaciones. En todo caso, la 
 deberá recaer en personas mayores de edad que no estén incursas en causas que impidan
 
 ## Ficha `sub_div_100` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:add900d360ca · fuente: - · ingesta: - -->
+<!-- hash:5b8811959a1f · fuente: - · ingesta: - -->
 
 el ejercicio de un cargo público. El auxilio que preste este personal no comprenderá aquellas
 
@@ -9754,11 +9407,7 @@ El personal que presta sus servicios en las oficinas fiscales, sin perjuicio de 
 
 dependencia funcional, depende orgánicamente del Ministerio de Justicia o de las
 
-Comunidades Autónomas con competencias asumidas en sus respectivos ámbitos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 243 –
+Comunidades Autónomas con competencias asumidas en sus respectivos ámbitos. 
 
 TÍTULO II
 
@@ -9769,7 +9418,7 @@ CAPÍTULO I
 Estatuto personal
 
 ## Ficha `sub_div_101` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:b37a2006ab6f · fuente: - · ingesta: - -->
+<!-- hash:c55e42ac14f1 · fuente: - · ingesta: - -->
 
 Artículo 440.  
 Los Letrados de la Administración de Justicia son funcionarios públicos que constituyen 
@@ -9819,9 +9468,7 @@ empleo público.
 De no existir oferta de empleo público, el Ministerio de la Presidencia, Justicia y 
 Relaciones con las Cortes, con carácter extraordinario y previa autorización del Ministerio 
 para la Transformación Digital y de la Función Pública, podrá convocar un proceso de 
-promoción interna específico cuando las circunstancias en la Administración de Justicia lo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 244 –
+promoción interna específico cuando las circunstancias en la Administración de Justicia lo 
 aconsejen. El número de plazas convocadas por este sistema no podrá ser superior al 
 quince por ciento de las plazas vacantes. En este caso, las plazas que no se cubran no 
 podrán ofertarse para que lo sean por turno libre.
@@ -9860,7 +9507,7 @@ Administración de Justicia, que se publicará en el “Boletín Oficial del Est
 los datos personales y profesionales que se establezcan reglamentariamente.
 
 ## Ficha `sub_div_102` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:722b23c144f7 · fuente: - · ingesta: - -->
+<!-- hash:c1c58a2d6bc5 · fuente: - · ingesta: - -->
 
 Artículo 444.  
 1. Los funcionarios del Cuerpo de Letrados de la Administración de Justicia tendrán 
@@ -9875,9 +9522,7 @@ b) Especialización profesional en aquellos ámbitos, órdenes y materias que
 reglamentariamente se determinen.
 c) Libre asociación profesional.
 d) A que sus asociaciones profesionales sean oídas en todas aquellas materias que 
-afecten a su estatuto orgánico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 245 –
+afecten a su estatuto orgánico. 
 3. El régimen establecido en los apartados anteriores será aplicable a los Letrados de la 
 Administración de Justicia sustitutos, en la medida en que la naturaleza del derecho lo 
 permita.
@@ -9928,15 +9573,13 @@ f) El Letrado de la Administración de Justicia recusado, desde el momento en qu
 presentado el escrito de recusación, será reemplazado por su sustituto legal.
 
 ## Ficha `sub_div_103` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:ce999ecadb90 · fuente: - · ingesta: - -->
+<!-- hash:4285a8f1051b · fuente: - · ingesta: - -->
 
 Artículo 447.  
 1. Las retribuciones serán básicas y complementarias.
 2. Los conceptos retributivos básicos serán iguales a los establecidos en la Ley para la 
 Carrera Judicial.
-3. Los conceptos retributivos complementarios serán los siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 246 –
+3. Los conceptos retributivos complementarios serán los siguientes: 
 a) El complemento general de puesto, que retribuye las características generales de los 
 mismos;
 b) El complemento específico, único para cada puesto de trabajo y destinado a retribuir 
@@ -9989,9 +9632,7 @@ con derecho a devengo del sueldo el día primero de los meses indicados.
 vendrá determinada en la Ley de Presupuestos Generales del Estado para cada año.
 3. Por el Gobierno, mediante real decreto, a propuesta conjunta de los Ministros de 
 Justicia y Hacienda, se determinarán los diferentes tipos de puestos adscritos a los letrados 
-de la Administración de Justicia a efectos del complemento general de puesto, la asignación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 247 –
+de la Administración de Justicia a efectos del complemento general de puesto, la asignación 
 inicial de los complementos específicos que correspondan y las retribuciones que procedan 
 por sustituciones que impliquen el desempeño conjunto de otra función.
 4. La concreción de la cuantía individual del complemento de productividad y la 
@@ -10020,7 +9661,7 @@ señalado en el apartado primero se incrementará en las retribuciones complemen
 dicho puesto.
 
 ## Ficha `sub_div_104` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:ad73d1c38483 · fuente: - · ingesta: - -->
+<!-- hash:f2195964b1e9 · fuente: - · ingesta: - -->
 
 Artículo 453.  
 1. Corresponde a los Letrados de la Administración de Justicia, con exclusividad y 
@@ -10075,9 +9716,7 @@ exclusiva competencia, o cuando sea preciso o conveniente razonar su decisión. 
 siempre motivado y contendrá, en párrafos separados y numerados, los antecedentes de 
 hecho y los fundamentos de derecho en que se basa.
 4. Las diligencias de ordenación y los decretos serán recurribles en los casos y formas 
-previstos en las leyes procesales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 250 –
+previstos en las leyes procesales. 
 5. Las resoluciones de carácter gubernativo de los Letrados de la Administración de 
 Justicia se denominarán acuerdos.
 6. Los Letrados de la Administración de Justicia, cuando así lo prevean las leyes 
@@ -10123,7 +9762,7 @@ de registro a través de las aplicaciones informáticas correspondientes y, en s
 manualmente, impartiendo las oportunas instrucciones al personal de él dependiente.
 
 ## Ficha `sub_div_105` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8e1993d2c518 · fuente: - · ingesta: - -->
+<!-- hash:0fc5316d93bd · fuente: - · ingesta: - -->
 
 Artículo 450.  
 1. La provisión de puestos de trabajo se llevará a cabo por el procedimiento de concurso, 
@@ -10153,9 +9792,7 @@ funcionarios de nuevo ingreso. Los letrados de la Administración de Justicia qu
 destino definitivo, obligados a participar en los concursos de acuerdo con la normativa 
 vigente, están excluidos de esta limitación temporal.
 4. En aquellas comunidades autónomas que gocen de derecho civil, foral o especial, y 
-de idioma oficial propios, el conocimiento de los mismos se valorará como mérito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 248 –
+de idioma oficial propios, el conocimiento de los mismos se valorará como mérito. 
 
 Artículo 451.  
 1. Las suplencias por ausencia, enfermedad, suspensión o vacante de Letrados de la 
@@ -10208,12 +9845,10 @@ ostentan en materia de medios personales y materiales, dando cumplimiento a las
 instrucciones que a tal efecto reciban de sus superiores jerárquicos. Para una mejor 
 coordinación podrán constituirse Comisiones Mixtas de Letrados de la Administración de 
 Justicia y representantes de las comunidades autónomas con competencias asumidas, en 
-sus respectivos ámbitos territoriales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 249 –
+sus respectivos ámbitos territoriales.
 
 ## Ficha `sub_div_106` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:e4b134598256 · fuente: - · ingesta: - -->
+<!-- hash:939ea531eda4 · fuente: - · ingesta: - -->
 
 Artículo 468 bis.  
 1. Las faltas podrán ser muy graves, graves y leves.
@@ -10230,9 +9865,7 @@ e) La revelación o utilización por el Letrado de la Administración de Justici
 datos conocidos en el ejercicio de su función o con ocasión de ésta, cuando se cause 
 perjuicio a la tramitación de un proceso o a cualquier persona.
 f) La utilización indebida de la documentación o información a que tengan o hayan tenido 
-acceso por razón de su cargo o función.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 256 –
+acceso por razón de su cargo o función. 
 g) La negligencia en la custodia de documentos que dé lugar a su difusión o 
 conocimiento indebido.
 h) El retraso, la desatención o el incumplimiento reiterados de las funciones inherentes al 
@@ -10288,9 +9921,7 @@ destinados a la prestación del servicio.
 j) La utilización inadecuada de los medios informáticos y materiales empleados en el 
 ejercicio de sus funciones y el incumplimiento de las instrucciones facilitadas para su 
 utilización, así como la indebida utilización de las claves de acceso a los sistemas 
-informáticos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 257 –
+informáticos. 
 k) Las acciones u omisiones dirigidas a eludir los sistemas de control de horarios o a 
 impedir que sean detectados los incumplimientos injustificados de la jornada de trabajo.
 l) Dejar de promover la exigencia de la responsabilidad disciplinaria que proceda al 
@@ -10315,7 +9946,7 @@ e) El incumplimiento del horario de trabajo sin causa justificada cuando no cons
 falta grave.
 
 ## Ficha `sub_div_107` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5041787ef1d2 · fuente: - · ingesta: - -->
+<!-- hash:bfa4a3cf2c7c · fuente: - · ingesta: - -->
 
 Artículo 459.  
 1. Los letrados de la Administración de Justicia responderán del depósito de los bienes y 
@@ -10325,9 +9956,7 @@ que puedan establecerse reglamentariamente en cuanto al destino que deba darse a
 en supuestos especiales.
 2. Los letrados de la Administración de Justicia responderán del debido depósito en las 
 instituciones que se determinen de cuantas cantidades y valores, consignaciones y fianzas 
-se produzcan, siguiendo las instrucciones que al efecto se dicten.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 251 –
+se produzcan, siguiendo las instrucciones que al efecto se dicten. 
 
 Artículo 460.  
 Los letrados de la Administración de Justicia colaborarán con la Administración tributaria 
@@ -10381,9 +10010,7 @@ De la ordenación del Cuerpo de Secretarios
 
 Artículo 463.  
 1. Bajo la superior dependencia del Ministerio de Justicia el Cuerpo de Letrados de la 
-Administración de Justicia se ordena jerárquicamente en la forma que se determine en las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 252 –
+Administración de Justicia se ordena jerárquicamente en la forma que se determine en las 
 relaciones de puestos de trabajo. En este sentido, realizarán todas aquellas funciones de 
 naturaleza análoga a las que les son propias, inherentes al puesto de trabajo que ocupen y 
 que les sean encomendadas por sus superiores.
@@ -10402,7 +10029,7 @@ cuerpo. Su organización, funcionamiento y competencias se desarrollarán
 reglamentariamente.
 
 ## Ficha `sub_div_108` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c8d335e2a290 · fuente: - · ingesta: - -->
+<!-- hash:621a71adf5b5 · fuente: - · ingesta: - -->
 
 Artículo 464.  
 1. Habrá un Secretario de Gobierno en el Tribunal Supremo, en la Audiencia Nacional y 
@@ -10442,9 +10069,7 @@ dicho cargo, la plaza que vinieren ocupando con anterioridad a dicho nombramient
 su mandato, dicha plaza podrá ser cubierta en régimen de comisión de servicios.
 6. Las Administraciones públicas competentes, en sus respectivos territorios, dotarán a 
 los Secretarios o Secretarias de Gobierno de los medios materiales y recursos humanos 
-necesarios para el ejercicio de las funciones que tienen atribuidas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 253 –
+necesarios para el ejercicio de las funciones que tienen atribuidas. 
 
 Artículo 465.  
 Serán competencias de los Secretarios de Gobierno:
@@ -10491,7 +10116,7 @@ cada Comunidad Autónoma.
 Administración de Justicia.
 
 ## Ficha `sub_div_109` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7b1099fa11a2 · fuente: - · ingesta: - -->
+<!-- hash:24a5db0ad0a2 · fuente: - · ingesta: - -->
 
 Artículo 468.  
 1. Los Letrados de la Administración de Justicia estarán sujetos a responsabilidad 
@@ -10500,9 +10125,7 @@ Libro.
 2. No podrá imponerse sanción por la comisión de una falta grave o muy grave, sino en 
 virtud de expediente disciplinario instruido al efecto, mediante el procedimiento que se 
 establezca en el reglamento orgánico del Cuerpo de Letrados de la Administración de 
-Justicia que se dicte en desarrollo de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 255 –
+Justicia que se dicte en desarrollo de esta Ley. 
 Para la imposición de sanciones por faltas leves, no será preceptiva la previa instrucción 
 del expediente, salvo el trámite de audiencia al interesado.
 Además de los autores, serán responsables disciplinariamente los superiores que 
@@ -10543,7 +10166,7 @@ Sólo podrá recaer sanción penal y disciplinaria sobre los mismos hechos cuand
 hubiere identidad de fundamento jurídico y bien jurídico protegido.
 
 ## Ficha `sub_div_110` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:f7e69fbef6e3 · fuente: - · ingesta: - -->
+<!-- hash:99ef80aa1ba0 · fuente: - · ingesta: - -->
 
 Artículo 468 ter.  
 En la imposición de sanciones por los órganos competentes deberá observarse la debida 
@@ -10573,9 +10196,7 @@ año.
 Los Letrados de la Administración de Justicia a los que se sancione con traslado forzoso 
 no podrán obtener nuevo destino en el municipio de origen durante tres años, cuando 
 hubiese sido impuesta por falta muy grave, y durante uno, cuando hubiera correspondido a 
-la comisión de una falta grave.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 258 –
+la comisión de una falta grave. 
 La sanción de cese en el puesto de trabajo sólo será aplicable a los Letrados de la 
 Administración de Justicia suplentes por comisión de faltas graves o muy graves.
 La sanción de multa solo podrá imponerse por la comisión de faltas graves.
@@ -10624,9 +10245,7 @@ Administración de Justicia
 
 Artículo 470.  
 1. Este Libro tiene por objeto la determinación del estatuto jurídico, de conformidad con 
-lo previsto en el artículo 122 de la Constitución Española, de los funcionarios que integran NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 259 –
+lo previsto en el artículo 122 de la Constitución Española, de los funcionarios que integran 
 los Cuerpos de Médicos Forenses, de Facultativos del Instituto Nacional de Toxicología y 
 Ciencias Forenses, de Gestión Procesal y Administrativa, de Técnicos Especialistas del 
 Instituto Nacional de Toxicología y Ciencias Forenses, de Tramitación Procesal y 
@@ -10646,7 +10265,7 @@ situaciones administrativas, jornada laboral, horario de trabajo y régimen disc
 competencias en la materia, aprobarán los reglamentos que exija el desarrollo de este libro.
 
 ## Ficha `sub_div_111` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:836a871c60df · fuente: - · ingesta: - -->
+<!-- hash:2d137e096bcc · fuente: - · ingesta: - -->
 
 Artículo 480.  
 1. El Instituto Nacional de Toxicología y Ciencias Forenses es un órgano técnico adscrito 
@@ -10699,9 +10318,7 @@ cabo los análisis e investigación que les sean solicitados, emitirán los dict
 pertinentes y evacuarán las consultas que les sean planteadas por las autoridades citadas, 
 así como por los particulares en el curso de procesos judiciales y por organismos o 
 empresas públicas que afecten al interés general, y contribuirán a la prevención de 
-intoxicaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 265 –
+intoxicaciones. 
 Prestarán sus servicios en el Instituto Nacional de Toxicología y Ciencias Forenses, así 
 como en los Institutos de Medicina Legal y Ciencias Forenses y en las unidades 
 administrativas que se establezcan, en los supuestos y condiciones que se determinen en 
@@ -10727,15 +10344,13 @@ CAPÍTULO II
 Registro de personal
 
 ## Ficha `sub_div_112` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:bc9e50d9de95 · fuente: - · ingesta: - -->
+<!-- hash:9d5b7053e1cb · fuente: - · ingesta: - -->
 
 Artículo 479.  
 1. Los Institutos de Medicina Legal y Ciencias Forenses son órganos técnicos adscritos 
 al Ministerio de Justicia, o en su caso a aquellas Comunidades Autónomas con competencia 
 en la materia, cuya misión principal es auxiliar a la Administración de Justicia en el ámbito de 
-su disciplina científica y técnica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 263 –
+su disciplina científica y técnica. 
 2. Existirá un Instituto de Medicina Legal y Ciencias Forenses en cada ciudad donde 
 tenga su sede oficial un Tribunal Superior de Justicia.
 No obstante, el Gobierno, a propuesta del Ministerio de Justicia, previa petición, en su 
@@ -10791,14 +10406,12 @@ con plena independencia y bajo criterios estrictamente científicos.
 7. Los médicos forenses estarán destinados en un Instituto de Medicina Legal y Ciencias 
 Forenses o en el Instituto Nacional de Toxicología y Ciencias Forenses. Asimismo, en los 
 Institutos de Medicina Legal y Ciencias Forenses estará destinado el personal funcionario 
-que se determine en las relaciones de puestos de trabajo. También podrán prestar servicios NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 264 –
+que se determine en las relaciones de puestos de trabajo. También podrán prestar servicios 
 en los citados Institutos los psicólogos, trabajadores sociales y resto de personal laboral que 
 se determine.
 
 ## Ficha `sub_div_113` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:21b0323f7cc8 · fuente: - · ingesta: - -->
+<!-- hash:e15663d16ef2 · fuente: - · ingesta: - -->
 
 Artículo 476.  
 1. Corresponde al Cuerpo de Gestión Procesal y Administrativa colaborar en la actividad 
@@ -10818,9 +10431,7 @@ Administración de Justicia considere necesaria su intervención, ostentando en 
 la consideración de agente de la autoridad.
 d) Extender las notas que tengan por objeto unir al procedimiento datos o elementos que 
 no constituyan prueba en el mismo, a fin de garantizar su debida constancia y posterior 
-tramitación, dando cuenta de ello, a tal efecto, a la autoridad superior, así como elaborar NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 261 –
+tramitación, dando cuenta de ello, a tal efecto, a la autoridad superior, así como elaborar 
 notas, que podrán ser de referencia, de resumen de los autos y de examen del trámite a que 
 se refieran.
 e) Realizar las tareas de registro, recepción y distribución de escritos y documentos, 
@@ -10875,9 +10486,7 @@ Oficina judicial estén asignadas a este Cuerpo, en la forma y condiciones que e
 se establezcan.
 f) La posibilidad de ocupar puestos de las unidades administrativas, siempre que se 
 reúnan los requisitos y conocimientos necesarios exigidos para su desempeño en las 
-relaciones de puestos de trabajo de las mismas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 262 –
+relaciones de puestos de trabajo de las mismas. 
 g) Cuantas funciones puedan asumir en orden a la protección y apoyo a las víctimas, así 
 como de apoyo a actuaciones de justicia restaurativa y de solución extraprocesal.
 h) La realización de todas aquellas funciones que legal o reglamentariamente se 
@@ -10933,7 +10542,7 @@ expresamente en la descripción que la relación de puestos de trabajo efectúe 
 trabajo.
 
 ## Ficha `sub_div_115` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:213ea9ac117c · fuente: - · ingesta: - -->
+<!-- hash:5f44e993c4e5 · fuente: - · ingesta: - -->
 
 Artículo 496.  
 Los funcionarios tienen los siguientes derechos colectivos, en los términos establecidos 
@@ -10988,9 +10597,7 @@ No se podrá autorizar la compatibilidad para el ejercicio de una actividad priv
 se desempeñen puestos con dedicación especial. Tampoco procederá esta autorización, 
 para los médicos forenses y técnicos facultativos que desempeñen puestos de Director o 
 Subdirector en los Institutos de Medicina Legal o en el Instituto Nacional de Toxicología y 
-Ciencias Forenses y sus departamentos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 274 –
+Ciencias Forenses y sus departamentos. 
 3. En todo caso, su función será incompatible con:
 a) Por lo que se refiere a Cuerpos Especiales:
 1.º La intervención como particulares en los casos que pudieran tener relación con sus 
@@ -11014,7 +10621,7 @@ empleado de tales oficinas.
 6.º El ejercicio de funciones periciales privadas ante los Tribunales y Juzgados.
 
 ## Ficha `sub_div_116` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7e3fee00d372 · fuente: - · ingesta: - -->
+<!-- hash:0b22f120cbf8 · fuente: - · ingesta: - -->
 
 Artículo 489 bis.  
 1. La Conferencia Sectorial de Administración de Justicia, como órgano de cooperación 
@@ -11039,9 +10646,7 @@ serle atribuida.
 3. Componen la Comisión de Recursos Humanos de la Administración de Justicia los 
 titulares de aquellos órganos directivos con competencia en materia de recursos humanos 
 de la Administración General del Estado y de las Administraciones de las Comunidades 
-Autónomas con competencias asumidas en materia de Justicia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 270 –
+Autónomas con competencias asumidas en materia de Justicia. 
 4. La Comisión de Recursos Humanos de la Administración de Justicia elaborará sus 
 propias normas de organización y funcionamiento en el marco de lo previsto en la presente 
 Ley Orgánica y en su desarrollo reglamentario.
@@ -11090,9 +10695,7 @@ Toxicología y Ciencias Forenses podrán acceder mediante promoción interna al 
 Facultativos del Instituto Nacional de Toxicología y Ciencias Forenses, siempre que reúnan 
 los requisitos para ello.
 TÍTULO III
-Adquisición y pérdida de la condición de funcionarioNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 271 –
+Adquisición y pérdida de la condición de funcionario 
 
 Artículo 491.  
 1. La condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de 
@@ -11102,7 +10705,7 @@ Administración de Justicia.
 contemplados en el libro V para el Cuerpo de Letrados de la Administración de Justicia.
 
 ## Ficha `sub_div_117` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:2a20ba5ff2c6 · fuente: - · ingesta: - -->
+<!-- hash:848e3b9e1b20 · fuente: - · ingesta: - -->
 
 Artículo 483.  
 1. De acuerdo con los principios contenidos en el artículo 103.1 de la Constitución 
@@ -11124,9 +10727,7 @@ Profesional de los funcionarios al servicio de la Administración de Justicia" y
 el "Boletín Oficial del Estado" y en los "Boletines Oficiales" de las comunidades autónomas, 
 de forma simultánea. Si dicha simultaneidad no fuese posible, los términos y plazos 
 establecidos en la convocatoria, se contarán, en todo caso, a partir de la publicación en el 
-"Boletín Oficial del Estado".NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 267 –
+"Boletín Oficial del Estado". 
 4. Las bases de la convocatoria serán elaboradas por la Comisión de Selección de 
 Personal y aprobadas por el Ministerio de Justicia, previa negociación con las 
 organizaciones sindicales más representativas.
@@ -11181,9 +10782,7 @@ este libro, se encomendará a una Comisión de Selección de Personal, que estar
 por:
 Cuatro vocales representantes del Ministerio de Justicia, uno de los cuales asumirá la 
 Presidencia de la Comisión y tendrá voto dirimente en caso de empate en la adopción de 
-acuerdos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 268 –
+acuerdos. 
 Cuatro representantes de las comunidades autónomas con competencias en materias de 
 Administración de Justicia, uno de los cuales asumirá la Vicepresidencia de la Comisión.
 2. Esta Comisión determinará asimismo el programa formativo correspondiente al 
@@ -11198,7 +10797,7 @@ asimismo en el citado reglamento.
 el territorio del Estado.
 
 ## Ficha `sub_div_118` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:51f3d843d332 · fuente: - · ingesta: - -->
+<!-- hash:2bb690ac7e1b · fuente: - · ingesta: - -->
 
 Artículo 481.  
 1. En el Ministerio de Justicia existirá un Registro Central de personal funcionario al 
@@ -11228,9 +10827,7 @@ personal o social que no sea relevante para su trabajo.
 por orden de ingreso en el Cuerpo con mención de, al menos, los siguientes datos:
 a) Documento nacional de identidad.
 b) Nombre y apellidos.
-c) Tiempo de servicios en el Cuerpo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 266 –
+c) Tiempo de servicios en el Cuerpo. 
 TÍTULO II
 De la oferta de empleo público, ingreso y promoción profesional
 CAPÍTULO I
@@ -11262,7 +10859,7 @@ CAPÍTULO II
 Selección del personal funcionario al servicio de la Administración de Justicia
 
 ## Ficha `sub_div_119` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:4aa65162c157 · fuente: - · ingesta: - -->
+<!-- hash:7d34407c0f53 · fuente: - · ingesta: - -->
 
 Artículo 487.  
 1. El desarrollo y calificación de las pruebas selectivas corresponde a los tribunales 
@@ -11304,9 +10901,7 @@ Artículo 489.
 Autónomas que hayan recibido los traspasos de medios personales para el funcionamiento 
 de la Administración de Justicia, podrán nombrar funcionarios interinos por necesidades del 
 servicio, cuando no sea posible, con la urgencia exigida por las circunstancias, la prestación 
-por funcionario de carrera y siempre que concurra alguna de las siguientes circunstancias:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 269 –
+por funcionario de carrera y siempre que concurra alguna de las siguientes circunstancias: 
 a) La existencia de plazas vacantes cuando no sea posible su cobertura por funcionarios 
 de carrera.
 b) La sustitución transitoria de los titulares.
@@ -11338,7 +10933,7 @@ CAPÍTULO II BIS
 De la cooperación y coordinación en la Administración de Justicia
 
 ## Ficha `sub_div_120` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:42af56a39215 · fuente: - · ingesta: - -->
+<!-- hash:c9531a0d8974 · fuente: - · ingesta: - -->
 
 Artículo 502.  
 1. Los funcionarios tendrán derecho a disfrutar, durante cada año natural, de unas 
@@ -11394,9 +10989,7 @@ La licencia inicial se concederá por el tiempo que el facultativo haya consider
 previsible para la curación y, en ningún caso, por período superior a quince días. Si el estado 
 de enfermedad persistiera, la licencia inicial se prorrogará automáticamente en la forma que 
 se determine por la autoridad competente para su concesión, quedando sin efecto si con 
-anterioridad se produce la curación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 277 –
+anterioridad se produce la curación. 
 Tanto la licencia inicial como las prórrogas se concederán previa presentación del parte 
 de baja o certificación médica que acredite la certeza de la enfermedad y la imposibilidad de 
 asistir al trabajo.
@@ -11431,7 +11024,7 @@ correspondiente inspección médica la revisión de un proceso para determinar q
 que originaron la concesión de la licencia continúan subsistiendo.
 
 ## Ficha `sub_div_121` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:bfab836a3d4a · fuente: - · ingesta: - -->
+<!-- hash:700c5368412e · fuente: - · ingesta: - -->
 
 Artículo 499.  
 1. La abstención del funcionario se comunicará por escrito motivado a quien sea 
@@ -11461,9 +11054,7 @@ resolver para que decida el incidente.
 3. A los funcionarios del Cuerpo de Médicos Forenses, les serán de aplicación las 
 prescripciones que establezcan las normas procesales respecto a la recusación de peritos.
 CAPÍTULO II
-Jornada y horariosNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 275 –
+Jornada y horarios 
 
 Artículo 500.  
 1. La duración de la jornada general de trabajo efectivo en cómputo anual y de aquellas 
@@ -11519,12 +11110,10 @@ número de funcionarios que han de prestar dicho servicio, la permanencia en el 
 judicial o servicio o la situación de disponibilidad de los mismos y organizarán y distribuirán 
 el horario a realizar.
 CAPÍTULO III
-Vacaciones, permisos y licenciasNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 276 –
+Vacaciones, permisos y licencias
 
 ## Ficha `sub_div_122` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c272d87963a7 · fuente: - · ingesta: - -->
+<!-- hash:941d319ef0c8 · fuente: - · ingesta: - -->
 
 Artículo 536.  
 Las faltas podrán ser muy graves, graves y leves.
@@ -11565,9 +11154,7 @@ funciones.
 18. La arbitrariedad en el uso de autoridad que cause perjuicio grave a los subordinados 
 o al servicio.
 19. Las acciones y omisiones que hayan dado lugar en sentencia firme a una declaración 
-de responsabilidad civil contraída en el ejercicio de la función por dolo o culpa grave.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 291 –
+de responsabilidad civil contraída en el ejercicio de la función por dolo o culpa grave. 
 20. La comisión de una falta grave cuando hubiere sido anteriormente sancionado por 
 otras dos graves que hayan adquirido firmeza, sin que hubieren sido canceladas o procedido 
 la cancelación de las anotaciones correspondientes.
@@ -11619,9 +11206,7 @@ grave.
 más grave.
 4. La ausencia injustificada por un día.
 5. El incumplimiento del horario de trabajo sin causa justificada cuando no constituya 
-falta grave.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 292 –
+falta grave. 
 
 Artículo 537.  
 En el Reglamento General de Régimen Disciplinario de los funcionarios al servicio de la 
@@ -11633,7 +11218,7 @@ las sanciones que, en todo caso, se basarán en los siguientes principios:
 4.º Reiteración o reincidencia.
 
 ## Ficha `sub_div_123` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:475faa29a2fe · fuente: - · ingesta: - -->
+<!-- hash:432d108391a6 · fuente: - · ingesta: - -->
 
 Artículo 521.  
 1. La ordenación del personal funcionario de los Cuerpos a que se refieren los libros V y 
@@ -11676,9 +11261,7 @@ establezca como tales.
 g) En los Institutos de Medicina Legal y Ciencias Forenses, aquellos que su norma de 
 creación establezca como tales.
 h) En el Instituto Nacional de Toxicología y Ciencias Forenses, aquellos que su norma de 
-creación establezca como tales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 284 –
+creación establezca como tales. 
 i) La Mutualidad General Judicial.
 j) El Gabinete Técnico del Tribunal Supremo.
 k) Cada una de las Secretarías de Gobierno.
@@ -11726,7 +11309,7 @@ autónomas que la tengan reconocida como tal.
 su desempeño.
 
 ## Ficha `sub_div_124` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:1d45e7a54fb5 · fuente: - · ingesta: - -->
+<!-- hash:af8d383da701 · fuente: - · ingesta: - -->
 
 Artículo 519.  
 1. La cuantía de las retribuciones básicas será igual para cada uno de los cuerpos, con 
@@ -11778,9 +11361,7 @@ Artículo 520.
 desempeñarán los puestos de trabajo de las unidades en que se estructuren las Oficinas 
 judiciales, las Oficinas de Justicia en los municipios, las Secretarías de Gobierno, las 
 Oficinas de Registro Civil, las Oficinas fiscales y, en su caso, los correspondientes a las 
-unidades administrativas a que se refiere el artículo 439; los del Gabinete Técnico del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 283 –
+unidades administrativas a que se refiere el artículo 439; los del Gabinete Técnico del 
 Tribunal Supremo, los de los Institutos de Medicina Legal y Ciencias Forenses, y los del 
 Instituto de Toxicología y sus departamentos.
 2. Además podrán prestar servicios en el Consejo General del Poder Judicial, en el 
@@ -11795,7 +11376,7 @@ pública de la Administración en que se encuentren destinados y permanecerán e
 activo en su Administración de origen.
 
 ## Ficha `sub_div_125` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:be8818011467 · fuente: - · ingesta: - -->
+<!-- hash:279a60282f96 · fuente: - · ingesta: - -->
 
 Artículo 527.  
 Sin perjuicio de la posibilidad de nombramiento de funcionarios interinos por razones de 
@@ -11819,9 +11400,7 @@ sustituciones. Cuando se trate de un puesto de trabajo adscrito al Cuerpo de Let
 Administración de Justicia el procedimiento y requisitos aplicables a la sustitución será el 
 establecido expresamente para el nombramiento de secretarios sustitutos.
 Asimismo, los puestos de trabajo se podrán desempeñar temporalmente mediante 
-adscripción provisional, en los supuestos de cese y renuncia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 287 –
+adscripción provisional, en los supuestos de cese y renuncia. 
 Los funcionarios nombrados para puestos de libre designación, podrán ser cesados con 
 carácter discrecional, mediante resolución en la que la motivación se referirá exclusivamente 
 a la competencia para adoptarla.
@@ -11871,7 +11450,7 @@ de recursos humanos en los términos y conforme a lo previsto en la normativa vi
 los funcionarios de la Administración General del Estado.
 
 ## Ficha `sub_div_126` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:feac84cf90c3 · fuente: - · ingesta: - -->
+<!-- hash:e723087883a9 · fuente: - · ingesta: - -->
 
 Artículo 534.  
 1. Los letrados de la Administración de Justicia y los funcionarios de los cuerpos a que 
@@ -11902,9 +11481,7 @@ hubiere identidad de fundamento jurídico y bien jurídico protegido.
 como medida cautelar, que requerirá resolución motivada.
 7. Las sanciones disciplinarias serán anotadas en el registro de personal, con expresión 
 de los hechos imputados. Dichas anotaciones serán canceladas por el transcurso de los 
-plazos que se determinen reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 290 –
+plazos que se determinen reglamentariamente. 
 
 Artículo 535.  
 El procedimiento disciplinario que se establezca en desarrollo de esta ley orgánica 
@@ -11922,7 +11499,7 @@ sanciones que, en su caso, puedan imponerse, así como de la resolución sancion
 sindicales que determine.
 
 ## Ficha `sub_div_127` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:b3717704dda5 · fuente: - · ingesta: - -->
+<!-- hash:5d7daa0da360 · fuente: - · ingesta: - -->
 
 Artículo 544.  
 1. Los Abogados, Procuradores y Graduados Sociales, antes de iniciar su ejercicio 
@@ -11967,9 +11544,7 @@ Ministerio Fiscal en la averiguación de los delitos y en el descubrimiento y as
 los delincuentes. Esta función competerá, cuando fueren requeridos para prestarla, a todos 
 los miembros de las Fuerzas y Cuerpos de Seguridad, tanto si dependen del Gobierno 
 central como de las comunidades autónomas o de los entes locales, dentro del ámbito de 
-sus respectivas competencias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 295 –
+sus respectivas competencias. 
 
 Artículo 548.  
 1. Se establecerán unidades de Policía Judicial que dependerán funcionalmente de las 
@@ -12007,7 +11582,7 @@ TÍTULO IV
 De la representación y defensa del Estado y demás entes públicos
 
 ## Ficha `sub_div_128` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8b3b1ae70bee · fuente: - · ingesta: - -->
+<!-- hash:acee31d194fc · fuente: - · ingesta: - -->
 
 Artículo 576.  
 1. Corresponde a la Junta Electoral resolver cuantas cuestiones se planteen en el 
@@ -12039,9 +11614,7 @@ Judicial, pudiendo ser impugnadas las candidaturas presentadas dentro de los tre
 siguientes a su publicación.
 9. Transcurrido dicho plazo, la Junta Electoral resolverá dentro de los tres días siguientes 
 las impugnaciones que se hubieren formulado, procediendo de inmediato a la publicación del 
-acuerdo de proclamación de candidaturas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 305 –
+acuerdo de proclamación de candidaturas. 
 
 Artículo 577.  
 1. Contra la proclamación definitiva de candidaturas cabrá interponer recurso 
@@ -12095,7 +11668,7 @@ organización del Consejo, que se establecerán en el Reglamento de Organizació
 Funcionamiento del mismo.
 
 ## Ficha `sub_div_129` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:e029eb186fc6 · fuente: - · ingesta: - -->
+<!-- hash:35fd3a041b34 · fuente: - · ingesta: - -->
 
 Artículo 561.  
 1. Se someterán a informe del Consejo General del Poder Judicial los anteproyectos de 
@@ -12129,9 +11702,7 @@ Artículo 562.
 Todas las actividades internacionales del Consejo General del Poder Judicial se llevarán 
 a cabo en coordinación con el Ministerio de Asuntos Exteriores y de acuerdo con las 
 directrices en materia de política exterior que, en el ejercicio de sus competencias, sean 
-fijadas por éste, sin perjuicio de las competencias que en materia de cooperación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 300 –
+fijadas por éste, sin perjuicio de las competencias que en materia de cooperación 
 jurisdiccional internacional ostenta el Consejo General del Poder Judicial de acuerdo con lo 
 dispuesto en la presente Ley Orgánica.
 
@@ -12181,9 +11752,7 @@ está vinculado por los principios de estabilidad y sostenibilidad presupuestari
 TÍTULO II
 De los Vocales del Consejo General del Poder Judicial
 CAPÍTULO I
-Designación y sustitución de los VocalesNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 301 –
+Designación y sustitución de los Vocales 
 
 Artículo 566.  
 El Consejo General del Poder Judicial estará integrado por el Presidente del Tribunal 
@@ -12192,12 +11761,10 @@ Magistrados en servicio activo en la carrera judicial y ocho juristas de reconoc
 competencia.
 
 ## Ficha `sub_div_130` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:198703c5d023 · fuente: - · ingesta: - -->
+<!-- hash:7b582a191d41 · fuente: - · ingesta: - -->
 
 Artículo 580.  
-1. (Suprimido)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 306 –
+1. (Suprimido) 
 2. Regirán para los Vocales del Consejo General del Poder Judicial las causas de 
 abstención y recusación legalmente establecidas para las autoridades y personal al servicio 
 de la Administración General del Estado. En todo caso, deberán abstenerse de conocer 
@@ -12248,9 +11815,7 @@ del Vicepresidente del Tribunal Supremo y del Gabinete de Presidencia del
 Tribunal Supremo y del Consejo General del Poder Judicial
 CAPÍTULO I
 Del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial y 
-del Vicepresidente del Tribunal SupremoNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 307 –
+del Vicepresidente del Tribunal Supremo 
 
 Artículo 585.  
 El Presidente del Tribunal Supremo y del Consejo General del Poder Judicial es la 
@@ -12295,7 +11860,7 @@ mediación del Ministro de Justicia. En tales casos se procederá a nuevo nombra
 Presidente del Tribunal Supremo y del Consejo General del Poder Judicial.
 
 ## Ficha `sub_div_131` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:ba97972662ae · fuente: - · ingesta: - -->
+<!-- hash:356fdab22cc2 · fuente: - · ingesta: - -->
 
 Artículo 570 bis.  
 1. Cuando, por no haberse producido su renovación en el plazo legalmente previsto, el 
@@ -12312,9 +11877,7 @@ Magistrados.
 5.ª Ejercer la alta inspección de Tribunales, así como la supervisión y coordinación de la 
 actividad inspectora ordinaria de los Presidentes y Salas de Gobierno de los Tribunales.
 6.ª Cuidar de la publicación oficial de las sentencias y demás resoluciones que se 
-determinen del Tribunal Supremo y del resto de órganos judiciales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 303 –
+determinen del Tribunal Supremo y del resto de órganos judiciales. 
 7.ª Garantizar el funcionamiento y actualizar los programas formativos de la Escuela 
 Judicial.
 8.ª Ejercer la potestad reglamentaria en las siguientes materias:
@@ -12367,9 +11930,7 @@ al turno judicial se regirá por lo dispuesto en la presente Ley Orgánica.
 Artículo 573.  
 1. Cualquier Juez o Magistrado en servicio activo en la carrera judicial podrá presentar 
 su candidatura para ser elegido Vocal por el turno judicial, salvo que se halle en alguna de 
-las situaciones que, conforme a lo establecido en esta Ley, se lo impidan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 304 –
+las situaciones que, conforme a lo establecido en esta Ley, se lo impidan. 
 2. El Juez o Magistrado que, deseando presentar su candidatura para ser designado 
 Vocal, ocupare cargo incompatible se comprometerá a formalizar su renuncia al mencionado 
 cargo si resultare elegido.
@@ -12414,7 +11975,7 @@ será preciso informe favorable de la Administración competente que deba soport
 gasto.
 
 ## Ficha `sub_div_133` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8eacdf7c624c · fuente: - · ingesta: - -->
+<!-- hash:6c9b60dd0ef2 · fuente: - · ingesta: - -->
 
 Artículo 560.
 
@@ -12466,11 +12027,7 @@ A tal efecto el Consejo General del Poder Judicial, previo informe de las
 
 Administraciones competentes, establecerá reglamentariamente el modo en que se realizará
 
-la recopilación de las sentencias, su tratamiento, difusión y certificación, para velar por su NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 298 –
+la recopilación de las sentencias, su tratamiento, difusión y certificación, para velar por su 
 
 integridad, autenticidad y acceso, así como para asegurar el cumplimiento de la legislación
 
@@ -12582,11 +12139,7 @@ internacionales.
 
 El asesoramiento especializado a los jueces y magistrados en materia de conflictos de
 
-intereses, así como en las demás materias relacionadas con la integridad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 299 –
+intereses, así como en las demás materias relacionadas con la integridad. 
 
 El Consejo General del Poder Judicial se asegurará de que la Comisión de Ética Judicial,
 
@@ -12615,44 +12168,18 @@ previos que se consideren pertinentes y un dictamen de legalidad sobre el proyec
 En todo caso, se elaborará un informe previo de impacto de género.
 
 ## Ficha `sub_div_134` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:bc140816e611 · fuente: - · ingesta: - -->
+<!-- hash:c2e9fe04d5f8 · fuente: - · ingesta: - -->
 
-Artículo 567.  
-1. Las veinte personas Vocales del Consejo General del Poder Judicial serán designadas 
-por las Cortes Generales del modo establecido en la Constitución y en la presente Ley 
-Orgánica, atendiendo al principio de presencia equilibrada de mujeres y hombres.
-2. Cada una de las Cámaras elegirá, por mayoría de tres quintos de sus miembros, a 
-diez Vocales, cuatro entre juristas de reconocida competencia con más de quince años de 
-ejercicio en su profesión y seis correspondientes al turno judicial, conforme a lo previsto en el 
-Capítulo II del presente Título. En dicha elección, cada una de las Cámaras garantizará el 
-principio de presencia equilibrada de mujeres y hombres de forma que entre las diez 
-personas vocales se incluya como mínimo un cuarenta por ciento de cada uno de los sexos.
-Antes de su elección, los candidatos deberán comparecer ante la Comisión de 
-nombramientos de la correspondiente Cámara, a los efectos de que se evalúen los méritos 
-que acrediten su reconocido prestigio y su idoneidad. Los candidatos acompañarán una 
-memoria de méritos y objetivos. Dichas comparecencias se efectuarán en términos que 
-garanticen la igualdad y tendrán lugar en audiencia pública.
-3. Podrán ser elegidos por el turno de juristas de reconocida competencia quienes 
-tengan más de quince años de experiencia en cualquiera de las profesiones jurídicas y 
-acrediten méritos destacados en su ejercicio. No podrán ser elegidos por este turno quienes 
-sean miembros de la carrera judicial, salvo que se encuentren en situación administrativa 
-distinta a la del servicio activo al menos durante el año anterior a su elección. Tampoco 
-podrán ser elegidos por este turno quienes, en los cinco años anteriores:
-a) hayan sido nombrados titulares de un Ministerio o de una Secretaría de Estado o de 
-una Consejería de un Gobierno autonómico, o elegidos titulares de una Presidencia de 
-Corporación local; o
-b) hayan tenido la condición de diputado, senador, o miembro del Parlamento Europeo o 
-de una Asamblea legislativa de una Comunidad Autónoma.
+Artículo 567.
+1. Las veinte personas Vocales del Consejo General del Poder Judicial serán designadas por las Cortes Generales del modo establecido en la Constitución y en la presente Ley Orgánica, atendiendo al principio de presencia equilibrada de mujeres y hombres.
+2. Cada una de las Cámaras elegirá, por mayoría de tres quintos de sus miembros, a diez Vocales, cuatro entre juristas de reconocida competencia con más de quince años de ejercicio en su profesión y seis correspondientes al turno judicial, conforme a lo previsto en el Capítulo II del presente Título. En dicha elección, cada una de las Cámaras garantizará el principio de presencia equilibrada de mujeres y hombres de forma que entre las diez personas vocales se incluya como mínimo un cuarenta por ciento de cada uno de los sexos.
+Antes de su elección, los candidatos deberán comparecer ante la Comisión de nombramientos de la correspondiente Cámara, a los efectos de que se evalúen los méritos que acrediten su reconocido prestigio y su idoneidad. Los candidatos acompañarán una memoria de méritos y objetivos. Dichas comparecencias se efectuarán en términos que garanticen la igualdad y tendrán lugar en audiencia pública.
+3. Podrán ser elegidos por el turno de juristas de reconocida competencia quienes tengan más de quince años de experiencia en cualquiera de las profesiones jurídicas y acrediten méritos destacados en su ejercicio. No podrán ser elegidos por este turno quienes sean miembros de la carrera judicial, salvo que se encuentren en situación administrativa distinta a la del servicio activo al menos durante el año anterior a su elección. Tampoco podrán ser elegidos por este turno quienes, en los cinco años anteriores:
+a) hayan sido nombrados titulares de un Ministerio o de una Secretaría de Estado o de una Consejería de un Gobierno autonómico, o elegidos titulares de una Presidencia de Corporación local; o
+b) hayan tenido la condición de diputado, senador, o miembro del Parlamento Europeo o de una Asamblea legislativa de una Comunidad Autónoma.
 4. Las Cámaras designarán un suplente por cada uno de los vocales titulares.
-5. En ningún caso podrá recaer la designación de Vocales del Consejo General del 
-Poder Judicial en Vocales del Consejo saliente.
-6. El cómputo de los plazos en los procedimientos de designación de Vocales del 
-Consejo General del Poder Judicial y de elección del Presidente del Tribunal Supremo y del 
-Consejo General del Poder Judicial, así como del Vicepresidente del Tribunal Supremo, se 
-realizará por días hábiles cuando el plazo se señale por días, empezando a computarse 
-desde el día siguiente, y de fecha a fecha cuando se fije en meses o años. Cuando en el 
-mes del vencimiento no hubiera día equivalente al inicial del cómputo se entenderá que el 
-plazo expira el último del mes.
+5. En ningún caso podrá recaer la designación de Vocales del Consejo General del Poder Judicial en Vocales del Consejo saliente.
+6. El cómputo de los plazos en los procedimientos de designación de Vocales del Consejo General del Poder Judicial y de elección del Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, así como del Vicepresidente del Tribunal Supremo, se realizará por días hábiles cuando el plazo se señale por días, empezando a computarse desde el día siguiente, y de fecha a fecha cuando se fije en meses o años. Cuando en el mes del vencimiento no hubiera día equivalente al inicial del cómputo se entenderá que el plazo expira el último del mes.
 
 Artículo 568.  
 1. El Consejo General del Poder Judicial se renovará en su totalidad cada cinco años, 
@@ -12664,9 +12191,7 @@ renovación del Consejo, cuatro meses antes de la expiración del mencionado pla
 Presidente del Tribunal Supremo y del Consejo General del Poder Judicial dispondrá:
 a) la remisión a los Presidentes del Congreso de los Diputados y del Senado de los 
 datos del escalafón y del Registro de Asociaciones judiciales obrantes en dicha fecha en el 
-Consejo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 302 –
+Consejo. 
 b) la apertura del plazo de presentación de candidaturas para la designación de los 
 Vocales correspondientes al turno judicial.
 El Presidente del Tribunal Supremo dará cuenta al Pleno del Consejo General del Poder 
@@ -12707,7 +12232,7 @@ constituido el nuevo Consejo no servirá de justificación para revisar los acue
 hubieren adoptado hasta ese momento.
 
 ## Ficha `sub_div_135` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:d36c75646310 · fuente: - · ingesta: - -->
+<!-- hash:c45de420f048 · fuente: - · ingesta: - -->
 
 Artículo 601.  
 1. El Pleno del Consejo General del Poder Judicial elegirá anualmente a los Vocales de 
@@ -12745,9 +12270,7 @@ hayan de someter a la aprobación del Pleno.
 g) Autorizar el escalafón de la Carrera Judicial.
 h) Ejercer cuantas competencias le sean delegadas por el Pleno o le fueren atribuidas 
 por la ley.
-2. Los acuerdos de la Comisión Permanente son recurribles en alzada ante el Pleno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 312 –
+2. Los acuerdos de la Comisión Permanente son recurribles en alzada ante el Pleno. 
 CAPÍTULO IV
 La Comisión Disciplinaria y el Promotor de la Acción Disciplinaria
 
@@ -12800,7 +12323,7 @@ Promotor para su designación.
 caso, la consideración honorífica de Magistrado del Tribunal Supremo.
 
 ## Ficha `sub_div_136` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:886c3ca7aab0 · fuente: - · ingesta: - -->
+<!-- hash:f81b3dc1e790 · fuente: - · ingesta: - -->
 
 Artículo 589.  
 1. En el primer Pleno ordinario del Consejo General del Poder Judicial posterior a la 
@@ -12811,9 +12334,7 @@ del Pleno del Consejo General del Poder Judicial, a propuesta del Presidente. Pa
 en la propuesta será preciso tener la categoría de Magistrado del Tribunal Supremo, estar en 
 servicio activo y tener los requisitos para ser Presidente de Sala del mismo.
 3. La propuesta realizada por el Presidente del Tribunal Supremo deberá comunicarse a 
-los Vocales al menos con siete días de antelación, y se hará pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 308 –
+los Vocales al menos con siete días de antelación, y se hará pública. 
 4. De no alcanzarse mayoría absoluta en la votación, el Presidente del Tribunal Supremo 
 y del Consejo General del Poder Judicial deberá efectuar una nueva propuesta de 
 Vicepresidente.
@@ -12865,9 +12386,7 @@ reconocida competencia que reúnan los requisitos legalmente exigidos para poder
 la categoría de Magistrado del Tribunal Supremo.
 3. El Director del Gabinete de la Presidencia auxiliará al Presidente en sus funciones, 
 ejercerá aquellas otras que le encomiende el Presidente y dirigirá los Servicios de Secretaría 
-de Presidencia, tanto del Tribunal Supremo como del Consejo General del Poder Judicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 309 –
+de Presidencia, tanto del Tribunal Supremo como del Consejo General del Poder Judicial. 
 4. Mientras desempeñe el cargo, el Director del Gabinete de la Presidencia tendrá, a 
 efectos representativos, la consideración de Magistrado del Tribunal Supremo.
 5. El Reglamento de Organización y Funcionamiento del Consejo General del Poder 
@@ -12894,7 +12413,7 @@ La Presidencia del Tribunal Supremo y del Consejo General del Poder Judicial es 
 función inherente al cargo de Presidente del Tribunal Supremo.
 
 ## Ficha `sub_div_137` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c4b229ec4360 · fuente: - · ingesta: - -->
+<!-- hash:9c6839855826 · fuente: - · ingesta: - -->
 
 Artículo 598.  
 Corresponde a la Presidencia del Consejo General del Poder Judicial:
@@ -12921,9 +12440,7 @@ de Comunicación, así como al personal eventual al servicio del Presidente.
 Secretario General y del Vicesecretario General, así como, en los dos últimos casos, acordar 
 su cese.
 12.ª Podrá encargar cometidos a vocales concretos o a grupos de trabajo siempre que 
-este encargo no tenga carácter permanente ni indefinido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 310 –
+este encargo no tenga carácter permanente ni indefinido. 
 13.ª Las demás previstas en la presente Ley Orgánica.
 
 Artículo 598 bis.  
@@ -12975,9 +12492,7 @@ Consejo General del Poder Judicial.
 3. El Pleno podrá crear otras Comisiones, además de las enumeradas en el artículo 
 595.2, por una mayoría de tres quintos de los vocales. Estarán formadas por cinco Vocales, 
 de los cuales, tres serán del turno judicial y dos del turno de juristas de reconocida 
-competencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 311 –
+competencia. 
 
 Artículo 600.  
 1. El Pleno se reunirá en sesión ordinaria, a convocatoria del Presidente, una vez al mes.
@@ -12994,14 +12509,12 @@ CAPÍTULO III
 La Comisión Permanente
 
 ## Ficha `sub_div_138` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:a9ed540f9a65 · fuente: - · ingesta: - -->
+<!-- hash:d081184e79fb · fuente: - · ingesta: - -->
 
 Artículo 607.  
 1. El Promotor de la Acción Disciplinaria estará asistido por el número de Letrados del 
 Consejo General del Poder Judicial que establezca el Reglamento de Organización y 
-Funcionamiento del mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 313 –
+Funcionamiento del mismo. 
 2. Los Letrados del Consejo General del Poder Judicial bajo las órdenes del Promotor de 
 la Acción Disciplinaria no podrán ejercer ninguna otra función y sólo estarán sometidos a la 
 Secretaría General en cuestiones estrictamente atinentes a su relación de servicio.
@@ -13052,9 +12565,7 @@ Vocales, y atendiendo al principio de presencia equilibrada entre mujeres y homb
 componentes de la Comisión de Igualdad y designará, entre ellos, a su Presidente.
 2. La Comisión de Igualdad estará integrada por tres Vocales.
 3. La Comisión de Igualdad deberá actuar con la asistencia de todos sus componentes. 
-En caso de transitoria imposibilidad o ausencia justificada de alguno de los miembros, se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 314 –
+En caso de transitoria imposibilidad o ausencia justificada de alguno de los miembros, se 
 procederá a su sustitución por otro Vocal del Consejo General del Poder Judicial, 
 preferentemente del mismo sexo, que será designado por la Comisión Permanente.
 4. Corresponderá a la Comisión de Igualdad asesorar al Pleno sobre las medidas 
@@ -13089,7 +12600,7 @@ CAPÍTULO VIII
 La Comisión de Supervisión y Control de Protección de Datos
 
 ## Ficha `sub_div_139` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:26ae7ef7ea26 · fuente: - · ingesta: - -->
+<!-- hash:fc187e0f9437 · fuente: - · ingesta: - -->
 
 Artículo 616.  
 1. El Gabinete Técnico es el órgano encargado del asesoramiento y asistencia técnico-
@@ -13108,9 +12619,7 @@ Artículo 617.
 de selección y formación de los Jueces y Magistrados, de acuerdo con lo establecido en la 
 presente Ley Orgánica y en el Reglamento de la Escuela Judicial.
 2. El nombramiento del Director de la Escuela Judicial recaerá en un Magistrado con al 
-menos quince años de antigüedad en la carrera judicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 317 –
+menos quince años de antigüedad en la carrera judicial. 
 
 Artículo 618.  
 1. Los profesores de la Escuela Judicial serán seleccionados por la Comisión 
@@ -13164,9 +12673,7 @@ su mandato como después del mismo, con relación a las informaciones confidenci
 que hayan tenido conocimiento en el cumplimiento de sus funciones o en el ejercicio de sus 
 atribuciones. Este deber de secreto profesional se aplicará en particular a la información que 
 faciliten las personas físicas a la Dirección de Supervisión y Control de Protección de Datos 
-en materia de infracciones de la normativa de protección de datos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 318 –
+en materia de infracciones de la normativa de protección de datos. 
 4. El Consejo General del Poder Judicial velará porque la Dirección de Supervisión y 
 Control de Protección de Datos cuente, en todo caso, con todos los medios personales y 
 materiales necesarios para el adecuado ejercicio de sus funciones.
@@ -13176,7 +12683,7 @@ CAPÍTULO III
 El personal del Consejo General del Poder Judicial
 
 ## Ficha `sub_div_140` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8f2844eb7a9d · fuente: - · ingesta: - -->
+<!-- hash:dfb4e781be06 · fuente: - · ingesta: - -->
 
 Artículo 621.  
 1. En el Consejo General del Poder Judicial existirá un Cuerpo de Letrados. El ingreso 
@@ -13223,9 +12730,7 @@ Poder Judicial.
 Artículo 624.  
 En los órganos técnicos del Consejo General del Poder Judicial también podrán prestar 
 servicios miembros de las carreras judicial y fiscal, del Cuerpo de Letrados de la 
-Administración de Justicia, del Cuerpo de Gestión Procesal y Administrativa, del Cuerpo de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 319 –
+Administración de Justicia, del Cuerpo de Gestión Procesal y Administrativa, del Cuerpo de 
 Tramitación Procesal y Administrativa y del Cuerpo de Auxilio Judicial al servicio de la 
 Administración de Justicia, así como funcionarios de las Administraciones Públicas, en el 
 número que fijen las correspondientes relaciones de puestos de trabajo.
@@ -13275,12 +12780,10 @@ Del régimen de los actos del Consejo General del Poder Judicial
 
 Artículo 629.  
 Las deliberaciones de los órganos del Consejo General del Poder Judicial tendrán 
-carácter reservado, debiendo sus componentes guardar secreto de las mismas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 320 –
+carácter reservado, debiendo sus componentes guardar secreto de las mismas.
 
 ## Ficha `sub_div_141` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:e516dbba0e0a · fuente: - · ingesta: - -->
+<!-- hash:23faaa92ff4d · fuente: - · ingesta: - -->
 
 Artículo 610 ter.  
 1. El Pleno del Consejo General del Poder Judicial elegirá de entre sus Vocales a los 
@@ -13300,9 +12803,7 @@ conocimiento de estos recursos corresponderá a la sección prevista en el artí
 5. Los Vocales integrantes de la Comisión estarán sujetos al deber de secreto 
 profesional, tanto durante su mandato como después del mismo, con relación a las 
 informaciones confidenciales de las que hayan tenido conocimiento en el cumplimiento de 
-sus funciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 315 –
+sus funciones. 
 TÍTULO V
 De los órganos técnicos y del personal del Consejo General del Poder Judicial
 CAPÍTULO I
@@ -13351,9 +12852,7 @@ previstas legalmente.
 
 Artículo 613.  
 1. El Secretario General será auxiliado y, en su caso, sustituido por el Vicesecretario 
-General.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 316 –
+General. 
 2. El Vicesecretario General será nombrado por el Pleno, a propuesta del Presidente, 
 entre miembros del Cuerpo de Letrados del Consejo General del Poder Judicial que tuvieren 
 un mínimo de cinco años de servicios efectivos en el Consejo, y cesado libremente por el 
@@ -13386,7 +12885,7 @@ en el Servicio de Inspección quedarán en situación de servicios especiales.
 Sección 3.ª El Gabinete Técnico
 
 ## Ficha `sub_div_142` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:a169dcf1facf · fuente: - · ingesta: - -->
+<!-- hash:6a278fd591f7 · fuente: - · ingesta: - -->
 
 Artículo 630.  
 1. Los acuerdos de los órganos colegiados del Consejo General del Poder Judicial serán 
@@ -13441,9 +12940,7 @@ de Justicia, los acuerdos del Consejo General del Poder Judicial sobre el nombra
 Presidentes y Magistrados.
 2. Los nombramientos de Jueces se efectuarán por el Consejo General del Poder 
 Judicial mediante Orden.
-3. Todos ellos se publicarán en el "Boletín Oficial del Estado".NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 321 –
+3. Todos ellos se publicarán en el "Boletín Oficial del Estado". 
 
 Artículo 635.  
 1. Los Reglamentos aprobados por el Consejo General del Poder Judicial se publicarán 
@@ -13497,13 +12994,9 @@ La defensa en juicio de los actos del Consejo General del Poder Judicial corresp
 la Abogacía del Estado.
 
 ## Ficha `sub_div_143` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:eec8d1cc2e36 · fuente: - · ingesta: - -->
+<!-- hash:0774e40e16c6 · fuente: - · ingesta: - -->
 
-en la Ley de Procedimiento Laboral y en la Ley de Enjuiciamiento Civil.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 327 –
+en la Ley de Procedimiento Laboral y en la Ley de Enjuiciamiento Civil. 
 
 Disposición adicional decimosexta.  Límite a los llamamientos.
 
@@ -13603,11 +13096,7 @@ En el caso de que se interese la adscripción de Letrados de la Administración 
 
 Justicia, el Consejo General del Poder Judicial dirigirá su petición al Ministerio para la
 
-aprobación de las correspondientes comisiones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 328 –
+aprobación de las correspondientes comisiones. 
 
 Disposición adicional vigésima segunda.  Reserva de plazas.
 
@@ -13672,7 +13161,7 @@ cuando se refieran a las competencias que estos tengan en materia jurisdiccional
 otra que les venga atribuida por la legislación. Las referencias hechas a los Juzgados de
 
 ## Ficha `sub_div_144` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:f00f2844d6dd · fuente: - · ingesta: - -->
+<!-- hash:7cd9a36492f0 · fuente: - · ingesta: - -->
 
 apelación y queja, siempre que no se haya dictado resolviendo un recurso de apelación
 
@@ -13716,11 +13205,7 @@ abogado tendrá también habilitación legal para la representación de su defen
 
 caso, debe quedar garantizado siempre el derecho a la defensa de los internos en sus
 
-reclamaciones judiciales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 324 –
+reclamaciones judiciales. 
 
 10. En aquellas Audiencias donde haya más de una sección, mediante las normas de
 
@@ -13816,11 +13301,7 @@ Disposición adicional décima.
 
 1. La Ley de planta determinará las plazas que, en el Ministerio de Justicia, serán
 
-servidas por miembros de la Carrera Judicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 325 –
+servidas por miembros de la Carrera Judicial. 
 
 2. Las referidas plazas se cubrirán por concurso de méritos, que convocará y resolverá el
 
@@ -13861,7 +13342,7 @@ expresa o, en cualquier caso, transcurrido el citado plazo de un año, que se co
 de la entrada en vigor de la presente Ley Orgánica, los interesados podrán deducir sus
 
 ## Ficha `sub_div_145` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:ea596bf20c96 · fuente: - · ingesta: - -->
+<!-- hash:8eed58c76dea · fuente: - · ingesta: - -->
 
 pretensiones directamente ante los correspondientes órganos de la jurisdicción civil.
 
@@ -13923,11 +13404,7 @@ d) 50 euros, si el recurso fuera el de casación, incluido el de casación para 
 
 de doctrina.
 
-e) 50 euros, si fuera revisión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 326 –
+e) 50 euros, si fuera revisión. 
 
 4. Asimismo, para la interposición de recursos contra resoluciones dictadas por el juez o
 
@@ -14042,17 +13519,13 @@ de los recursos de suplicación o de casación en el orden jurisdiccional social
 en el orden jurisdiccional civil, que continuarán regulándose por lo previsto, respectivamente,
 
 ## Ficha `sub_div_146` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:61850c7a0da1 · fuente: - · ingesta: - -->
+<!-- hash:088257c9252b · fuente: - · ingesta: - -->
 
 Artículo 642.
 
 1. En todo cuanto no se hallare previsto en esta Ley Orgánica y en los Reglamentos del
 
-Consejo General del Poder Judicial, se observarán, en materia de procedimiento, recursos y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 322 –
+Consejo General del Poder Judicial, se observarán, en materia de procedimiento, recursos y 
 
 forma de los actos del Consejo General del Poder Judicial, en cuanto sean aplicables, las
 
@@ -14156,11 +13629,7 @@ suficiente. Una vez constituido dicho órgano colegiado en la propia sede del Tr
 
 Supremo, se anunciará ello en el «Boletín Oficial del Estado», a fin de que asuma, desde el
 
-día siguiente, las competencias que la Ley de Conflictos Jurisdiccionales, de 17 de julio de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 323 –
+día siguiente, las competencias que la Ley de Conflictos Jurisdiccionales, de 17 de julio de 
 
 1948, atribuye al Jefe del Estado y al Consejo de Ministros, incluso respecto de los conflictos
 
@@ -14229,7 +13698,7 @@ Penitenciaria del Tribunal Central de Instancia, tanto en materia de ejecución 
 de régimen penitenciario y demás materias, la competencia para conocer del recurso de
 
 ## Ficha `sub_div_147` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:50ef89a1ab75 · fuente: - · ingesta: - -->
+<!-- hash:d01d9879d9ca · fuente: - · ingesta: - -->
 
 entender de los civiles o de los penales que les correspondieren, por reparto o por el servicio
 
@@ -14311,11 +13780,7 @@ Fiscales de ingreso procedentes del antiguo Cuerpo de Fiscales de Distrito.
 
 3. Los tres años de servicios efectivos en la categoría tercera exigidos por el artículo 37,
 
-primero, dos, del Estatuto Orgánico del Ministerio Fiscal para acceder a la segunda categoría NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 331 –
+primero, dos, del Estatuto Orgánico del Ministerio Fiscal para acceder a la segunda categoría 
 
 a través de las pruebas selectivas, se entenderán referidos para todos los Abogados
 
@@ -14404,7 +13869,7 @@ aceptación del cargo, computándose como servicios efectivos en la Carrera Judi
 tiempo que hayan permanecido en dicha excedencia voluntaria.
 
 ## Ficha `sub_div_148` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c63cb49af177 · fuente: - · ingesta: - -->
+<!-- hash:f947221cdc03 · fuente: - · ingesta: - -->
 
 Paz, en todos los demás casos, se entenderán realizadas a las Oficinas de Justicia en los
 
@@ -14442,11 +13907,7 @@ Audiencias Territoriales.
 
 2. En tanto no entren en funcionamiento los Tribunales Superiores de Justicia,
 
-subsistirán las Audiencias Territoriales existentes a la fecha de entrada en vigor de esta ley, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 329 –
+subsistirán las Audiencias Territoriales existentes a la fecha de entrada en vigor de esta ley, 
 
 así como la Sala de lo Contencioso-Administrativo de la Audiencia Provincial de Santa Cruz
 
@@ -14552,11 +14013,7 @@ judicial se convertirán en Juzgados de Primera Instancia e Instrucción cuando 
 
 necesidades del servicio lo aconsejaren, y continuarán servidos por los Jueces y demás
 
-personal en ellos destinados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 330 –
+personal en ellos destinados. 
 
 Los restantes Juzgados de Distrito serán sustituidos por Juzgados de Paz, y el Juez,
 
@@ -14581,7 +14038,7 @@ Juzgados de Instrucción continuarán conociendo hasta su terminación de cuanto
 civiles y penales tuvieran en trámite, y, desde la fecha de la conversión, comenzarán a
 
 ## Ficha `sub_div_149` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:46ead5ee549a · fuente: - · ingesta: - -->
+<!-- hash:1dd7538c8eac · fuente: - · ingesta: - -->
 
 de plazas de especialistas en las Salas de lo Contencioso-Administrativo y de las plazas en
 
@@ -14639,11 +14096,7 @@ Magistrados de Trabajo la tendrán sobre los demás miembros de la Carrera Judic
 
 anexa al de la Carrera Judicial, conservando todos sus componentes la colocación,
 
-categoría y antigüedad que tienen en él; esta escala determinará entre ellos el orden de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 334 –
+categoría y antigüedad que tienen en él; esta escala determinará entre ellos el orden de 
 
 preferencia para la provisión de plazas en las Salas de lo Social y en los Juzgados de lo
 
@@ -14743,11 +14196,7 @@ Nacional o Tribunales Superiores de Justicia.
 
 3.ª En el momento en que se estructuren y entren en funcionamiento las Salas de lo
 
-Social de los Tribunales Superiores de Justicia, gozarán de absoluta preferencia los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 335 –
+Social de los Tribunales Superiores de Justicia, gozarán de absoluta preferencia los 
 
 Secretarios de la Jurisdicción de Trabajo de la actual categoría a, sobre los de la b, para
 
@@ -14762,7 +14211,7 @@ tercera categoría del Cuerpo de Letrados de la Administración de Justicia, de 
 ingreso y de ascenso.
 
 ## Ficha `sub_div_150` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c5aefd21e1ee · fuente: - · ingesta: - -->
+<!-- hash:9ca562ba9442 · fuente: - · ingesta: - -->
 
 Este régimen, y lo dispuesto en las letras f) de los artículos 351 y 356, es aplicable a los
 
@@ -14786,11 +14235,7 @@ categoría y, en su caso, turno en el Tribunal Supremo, Tribunales Superiores de
 
 Audiencia o Juzgados a que estuvieren adscritos, la que se les adjudicará fuera de concurso
 
-y con carácter preferente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 332 –
+y con carácter preferente. 
 
 Disposición transitoria novena.  Comisiones de servicio.
 
@@ -14890,11 +14335,7 @@ quedarán adscritos, respectivamente, a la Audiencia o al Tribunal Superior y se
 
 destinados para ocupar la primera vacante que se produzca en la Audiencia o Tribunal a que
 
-estuvieran adscritos, si no obtuvieran otra plaza, a su instancia, con anterioridad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 333 –
+estuvieran adscritos, si no obtuvieran otra plaza, a su instancia, con anterioridad. 
 
 No obstante, los Presidentes de las Audiencias Territoriales de Madrid y Barcelona, si
 
@@ -14943,7 +14384,7 @@ el régimen retributivo de los funcionarios al servicio del Poder Judicial.
 3. Tendrán preferencia sobre los demás miembros de la Carrera Judicial para la provisión
 
 ## Ficha `sub_div_151` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:fba6d19b8eeb · fuente: - · ingesta: - -->
+<!-- hash:b89b42709288 · fuente: - · ingesta: - -->
 
 2. A tal efecto, quienes, de acuerdo con lo dispuesto en la Ley Orgánica 5/1981, de 16
 
@@ -15037,11 +14478,7 @@ mientras queden miembros del Cuerpo a que se refiere esta disposición que reún
 
 requisitos legales para cubrirlas, se anunciarán, cuando vacaren, a concurso entre los
 
-mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 336 –
+mismos. 
 
 4. Declarada desierta una plaza que esté servida por Secretario del Cuerpo de
 
@@ -15109,8 +14546,6 @@ Será aplicable al personal a que se refiere esta disposición, desde la entrada
 
 la presente ley, el régimen de incompatibilidades establecido en el artículo 489.
 
-Téngase en cuenta que el apartado 3 queda derogado en lo que concierne al personal de la
-
 Escala de Delegados Profesionales Técnicos de los Tribunales Tutelares de Menores.
 
 Disposición transitoria vigésima séptima.  Juzgados de Peligrosidad y Rehabilitación
@@ -15118,7 +14553,7 @@ Disposición transitoria vigésima séptima.  Juzgados de Peligrosidad y Rehabil
 Social.
 
 ## Ficha `sub_div_152` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:0aad1bca75ca · fuente: - · ingesta: - -->
+<!-- hash:e261e5b7d91a · fuente: - · ingesta: - -->
 
 julio, del Registro Civil, serán considerados en situación de servicios especiales desde la
 
@@ -15202,11 +14637,7 @@ Disposición final segunda.
 
 La presente Ley Orgánica entrará en vigor al siguiente día de su publicación en el
 
-«Boletín Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 341 –
+«Boletín Oficial del Estado». 
 
 Información relacionada
 
@@ -15244,14 +14675,10 @@ A-2013-7061 .
 
 A-1994-24612 ., sobre responsabilidad disciplinaria judicial en el ámbito de la Jurisdicción
 
-Militar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 342 –
+Militar.
 
 ## Ficha `sub_div_153` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:35dbefc30acb · fuente: - · ingesta: - -->
+<!-- hash:5f6e0f68a37e · fuente: - · ingesta: - -->
 
 1. Los actuales Juzgados de Peligrosidad y Rehabilitación Social que tengan atribuidas
 
@@ -15275,11 +14702,7 @@ haya manifestado de modo principal la presunta peligrosidad.
 
 3. Mientras no se disponga otra cosa, la actual Sala de Peligrosidad y Rehabilitación
 
-Social, constituida en la Audiencia Nacional, seguirá conociendo de los recursos de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 337 –
+Social, constituida en la Audiencia Nacional, seguirá conociendo de los recursos de 
 
 apelación y de queja contra las resoluciones que dicten los Juzgados de Instrucción en la
 
@@ -15367,11 +14790,7 @@ superado o superen las pruebas de acceso ya convocadas, y para quienes superen l
 
 siguiente convocatoria que se realicen a partir de la entrada en vigor de esta disposición
 
-transitoria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 338 –
+transitoria. 
 
 Disposición transitoria trigésimo sexta.
 
@@ -15440,7 +14859,7 @@ los miembros del Cuerpo de Letrados de la Administración de Justicia y al resto
 al servicio de la Administración de Justicia tendrá lugar en la forma que establece el Real
 
 ## Ficha `sub_div_154` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:24524624f368 · fuente: - · ingesta: - -->
+<!-- hash:3cf8c4c27712 · fuente: - · ingesta: - -->
 
 Decreto-ley 20/2012, de 13 de julio, de medidas para garantizar la estabilidad presupuestaria
 
@@ -15468,11 +14887,7 @@ una disponerse la constitución de subsecciones para atender a materias específ
 
 presidida a efectos organizativos internos de los jueces de la sección, por el más antiguo,
 
-quien tendrá las mismas competencias que los Presidentes de sección de órganos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 339 –
+quien tendrá las mismas competencias que los Presidentes de sección de órganos 
 
 colegiados. En estos supuestos, los jueces o magistrados que compongan la sección podrán
 
@@ -15582,11 +14997,7 @@ reconozca especial preferencia o reserva a especialista.
 
 6. No obstante lo anterior, el tiempo durante el cual los jueces y magistrados afectados
 
-pueden permanecer en situación de adscripción provisional a las Presidencias de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 6  Ley Orgánica del Poder Judicial
-
-– 340 –
+pueden permanecer en situación de adscripción provisional a las Presidencias de los 
 
 Tribunales Superiores de Justicia podrá extenderse, a petición del propio interesado, a dos
 
@@ -15607,7 +15018,7 @@ funcionamiento del Registro Civil de forma íntegramente electrónica conforme a
 previsiones de la Ley 6/2021, de 28 de abril, por la que se modifica la Ley 20/2011, de 21 de
 
 ## Ficha `sub_div_155` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:b7ad5413f71e · fuente: - · ingesta: - -->
+<!-- hash:423a7af1153f · fuente: - · ingesta: - -->
 
 Artículo 466.  
 1. En cada provincia existirá un Secretario Coordinador o una Secretaria Coordinadora, 
@@ -15620,9 +15031,7 @@ Antes del nombramiento se oirá al Consejo del Secretariado sobre la idoneidad d
 candidatos solicitantes.
 Además, en la Comunidad Autónoma de las Illes Balears habrá un Secretario 
 Coordinador o una Secretaria Coordinadora en las islas de Menorca e Ibiza, y en la 
-Comunidad Autónoma de Canarias, otro u otra en las islas de Lanzarote y de La Palma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 254 –
+Comunidad Autónoma de Canarias, otro u otra en las islas de Lanzarote y de La Palma. 
 En las comunidades autónomas uniprovinciales, las funciones del Secretario 
 Coordinador o la Secretaria Coordinadora serán asumidas por el Secretario o Secretaria de 
 Gobierno, salvo en aquellas que, por razón del servicio, sea aconsejable su existencia.
@@ -15670,7 +15079,7 @@ CAPÍTULO IV
 De la responsabilidad disciplinaria
 
 ## Ficha `sub_div_156` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:2a84f1bbf97f · fuente: - · ingesta: - -->
+<!-- hash:1a97192bfa4b · fuente: - · ingesta: - -->
 
 Artículo 472.  
 1. Los funcionarios de carrera de los cuerpos mencionados, están vinculados a la 
@@ -15708,9 +15117,7 @@ será de aplicación lo dispuesto para estas situaciones en la normativa de la A
 pública de la que procedan.
 4. El personal laboral se regirá por las disposiciones legales y reglamentarias, por el 
 convenio colectivo que les sea de aplicación y por las estipulaciones de su contrato de 
-trabajo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 260 –
+trabajo. 
 
 Artículo 475.  
 Los cuerpos de funcionarios a que se refiere el artículo anterior se clasificarán en:
@@ -15747,7 +15154,7 @@ bases de las convocatorias de los procesos selectivos, de conformidad con el con
 los puestos de trabajo que se oferten.
 
 ## Ficha `sub_div_157` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:8cb13d292ba5 · fuente: - · ingesta: - -->
+<!-- hash:077e62fb95be · fuente: - · ingesta: - -->
 
 Artículo 492.  
 1. La jubilación de los funcionarios podrá ser:
@@ -15794,9 +15201,7 @@ circunstancias y entidad del delito o falta cometida.
 prórroga de permanencia en el servicio activo será acordada por el órgano competente del 
 Ministerio de Justicia o, en su caso, de la Comunidad Autónoma con competencias 
 asumidas. Ello sin perjuicio de que la rehabilitación procedente de jubilación por incapacidad 
-permanente para el personal al servicio de la Administración de Justicia será acordada, en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 272 –
+permanente para el personal al servicio de la Administración de Justicia será acordada, en 
 todo caso, por el Ministerio de Justicia, en la forma y de acuerdo con el procedimiento que se 
 establezca reglamentariamente.
 TÍTULO IV
@@ -15845,12 +15250,10 @@ junio, y disposiciones de desarrollo.
 l) A los derechos previstos en el artículo 444.2 de esta Ley.
 2. El régimen de derechos contenido en el apartado anterior será aplicable a los 
 funcionarios interinos en la medida que la naturaleza del derecho lo permita, quedando 
-integrados, a efectos de seguridad social, en el Régimen General de la Seguridad Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 273 –
+integrados, a efectos de seguridad social, en el Régimen General de la Seguridad Social.
 
 ## Ficha `sub_div_158` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7a6a512a6af2 · fuente: - · ingesta: - -->
+<!-- hash:4500cd00596f · fuente: - · ingesta: - -->
 
 Artículo 505.  
 1. El Ministerio de Justicia y las comunidades autónomas con competencias asumidas, 
@@ -15872,9 +15275,7 @@ Los funcionarios de carrera de los cuerpos a los que se refiere este libro, pued
 hallarse en alguna de las siguientes situaciones administrativas:
 a) Servicio activo.
 b) Servicios especiales.
-c) Excedencia voluntaria por cuidado de familiares.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 278 –
+c) Excedencia voluntaria por cuidado de familiares. 
 d) Excedencia voluntaria por prestación de servicios en el sector público.
 e) Excedencia voluntaria por interés particular.
 f) Excedencia voluntaria por agrupación familiar.
@@ -15930,9 +15331,7 @@ de los ascensos y trienios consolidados hasta el momento del ejercicio de este d
 de trabajo en la misma localidad, en condiciones y con retribuciones similares a las que 
 disfrutaban al pasar a ella, siempre que hubieran pasado a dicha situación, desde la de 
 servicio activo u otra que tuviera reconocido este mismo derecho. Si durante el tiempo de 
-permanencia en la situación de servicios especiales participasen en concursos, la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 279 –
+permanencia en la situación de servicios especiales participasen en concursos, la 
 reincorporación se efectuará, con referencia a la localidad y condiciones del destino 
 obtenidas en ellos.
 4. Los funcionarios en la situación de servicios especiales recibirán la retribución del 
@@ -15942,7 +15341,7 @@ perjuicio del derecho a percibir los trienios que tuviesen reconocidos.
 permanezcan en esta situación.
 
 ## Ficha `sub_div_159` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:9e012d0a592d · fuente: - · ingesta: - -->
+<!-- hash:ef57ecd80fc6 · fuente: - · ingesta: - -->
 
 Artículo 509.  
 1. Los funcionarios tendrán derecho a un período de excedencia no superior a tres años 
@@ -15991,9 +15390,7 @@ derecho público vinculadas a ellas.
 3. La suspensión provisional, podrá acordarse preventivamente, durante la tramitación 
 de un procedimiento judicial o disciplinario y tendrá lugar en los casos siguientes:
 a) Cuando por cualquier delito doloso el instructor del proceso penal la adopte como 
-medida cautelar. En todo caso se acordará cuando se hubiere dictado auto de prisión, de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 280 –
+medida cautelar. En todo caso se acordará cuando se hubiere dictado auto de prisión, de 
 libertad bajo fianza, de procesamiento o de apertura de juicio oral en el procedimiento 
 abreviado.
 b) Durante la tramitación de un expediente disciplinario, por la autoridad que ordenó la 
@@ -16027,7 +15424,7 @@ reservándoseles un puesto de igual nivel y similares retribuciones a las del pu
 en el mismo municipio.
 
 ## Ficha `sub_div_160` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:5e145daaafea · fuente: - · ingesta: - -->
+<!-- hash:ad6c1076f6e2 · fuente: - · ingesta: - -->
 
 Artículo 514.  
 1. Los funcionarios procedentes de situaciones administrativas con derecho a reserva de 
@@ -16049,9 +15446,7 @@ territorial en la que se hubiesen agrupado las vacantes a efecto de concurso.
 De no participar en el primer concurso convocado con posterioridad a la adscripción 
 provisional, pasará a la situación de excedencia voluntaria por interés particular.
 TÍTULO VI
-Régimen retributivoNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 281 –
+Régimen retributivo 
 
 Artículo 515.  
 Los funcionarios de los Cuerpos al servicio de la Administración de Justicia a que se 
@@ -16105,22 +15500,18 @@ selectivos de los previstos en el artículo 485, serán nombrados funcionarios e
 régimen retributivo será el establecido en esta ley para los funcionarios que estén realizando 
 el período de prácticas para acceso al Cuerpo de Letrados de la Administración de Justicia.
 2. Si las prácticas se realizasen desempeñando un puesto de trabajo, la cuantía 
-correspondiente a la retribución complementaria del mismo será abonada por el Ministerio de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 282 –
+correspondiente a la retribución complementaria del mismo será abonada por el Ministerio de 
 Justicia o las comunidades autónomas con competencias asumidas, en cuyo ámbito 
 territorial esté el puesto que se desempeña.
 
 ## Ficha `sub_div_161` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:77ac55766b69 · fuente: - · ingesta: - -->
+<!-- hash:86cb7b20cfd1 · fuente: - · ingesta: - -->
 
 Artículo 522.  
 1. El Ministerio de Justicia elaborará y aprobará, previa negociación con las 
 organizaciones sindicales más representativas, las relaciones de puestos de trabajo en que 
 se ordenen los puestos de trabajo de las oficinas y unidades previstas en el artículo 520.1, 
-correspondientes a su respectivo ámbito de actuación. La aprobación de las relaciones de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 285 –
+correspondientes a su respectivo ámbito de actuación. La aprobación de las relaciones de 
 puestos de trabajo se realizará mediante resolución de la persona titular del centro directivo 
 que tenga atribuida esta competencia.
 Asimismo, el Ministerio de Justicia, previa negociación con las organizaciones sindicales 
@@ -16172,9 +15563,7 @@ Serán competentes para la provisión de los puestos de trabajo ubicados en sus
 respectivos ámbitos territoriales, el Ministerio de Justicia y las comunidades autónomas con 
 competencias asumidas, en los supuestos, condiciones y conforme a los procedimientos que 
 se establezcan en esta ley orgánica y en el Reglamento General de Ingreso, Provisión de 
-Puestos de Trabajo y Promoción Profesional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 286 –
+Puestos de Trabajo y Promoción Profesional. 
 
 Artículo 526.  
 1. El concurso consiste en la comprobación y valoración de los méritos que puedan 
@@ -16207,7 +15596,7 @@ Estado" y Boletín Oficial de la comunidad autónoma, con indicación de la deno
 puesto, localización, y retribución, así como, en su caso, de los requisitos mínimos exigibles.
 
 ## Ficha `sub_div_162` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:06f8a97e639e · fuente: - · ingesta: - -->
+<!-- hash:8a49e519ae36 · fuente: - · ingesta: - -->
 
 Artículo 529.  
 1. El Ministerio de Justicia y las comunidades autónomas convocarán concursos de 
@@ -16217,9 +15606,7 @@ Profesional de los funcionarios de la Administración de Justicia establecerá l
 han de ajustarse las convocatorias, así como los méritos generales a valorar.
 2. Podrán participar en estos concursos los funcionarios, cualquiera que sea su situación 
 administrativa, excepto los declarados suspensos en firme que no podrán participar mientras 
-dure la suspensión, siempre que reúnan las condiciones generales exigidas y los requisitos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 288 –
+dure la suspensión, siempre que reúnan las condiciones generales exigidas y los requisitos 
 determinados en la convocatoria, en la fecha en que termine el plazo de presentación de 
 instancias y sin ninguna limitación por razón de la localidad de destino.
 3. No se podrá tomar parte en un concurso de traslado para la provisión de puestos de 
@@ -16273,9 +15660,7 @@ Artículo 532.
 competente en su ámbito territorial, procurando que las convocatorias y su resolución no 
 interfieran en los resultados de los concursos convocados por las respectivas 
 Administraciones, y podrán participar en ellos los funcionarios de la Administración de 
-Justicia, cualquiera que sea el ámbito territorial en que estén destinados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 289 –
+Justicia, cualquiera que sea el ámbito territorial en que estén destinados. 
 2. Se valorarán aquellos méritos generales que se determinen en el Reglamento General 
 de Ingreso, Provisión de Puestos de Trabajo y Promoción Profesional de los funcionarios de 
 la Administración de Justicia, conforme a los criterios que en el mismo se establezcan.
@@ -16300,7 +15685,7 @@ TÍTULO IX
 Responsabilidad disciplinaria
 
 ## Ficha `sub_div_163` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:c7571f8a6a1b · fuente: - · ingesta: - -->
+<!-- hash:d763cd3c657c · fuente: - · ingesta: - -->
 
 Artículo 538.  
 Las sanciones que se pueden imponer a los funcionarios por las faltas cometidas en el 
@@ -16346,9 +15731,7 @@ procedimiento disciplinario volviendo a computarse el plazo si el expediente per
 paralizado durante más de seis meses por causas no imputables al funcionario sujeto a 
 procedimiento.
 4. Las sanciones impuestas prescribirán a los cuatro meses en el caso de las faltas 
-leves; al año, en los casos de faltas graves y a los dos años, en los casos de faltas muy NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 293 –
+leves; al año, en los casos de faltas graves y a los dos años, en los casos de faltas muy 
 graves. El plazo de prescripción se computará a partir del día siguiente a aquel en que 
 adquiera firmeza la resolución en que se imponga.
 LIBRO VII
@@ -16397,16 +15780,14 @@ en los términos establecidos legalmente que, en todo caso, excluirán las ejecu
 hipotecarias de vivienda habitual, así como las derivadas de procesos en materia de familia, 
 las de desahucio por impago de rentas o cantidades debidas en viviendas habituales y los 
 lanzamientos de ocupantes de finca con posterioridad a la subasta de la misma si esta es 
-vivienda habitual.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 294 –
+vivienda habitual. 
 3. Será aplicable a los procuradores lo dispuesto en el apartado 3 del artículo anterior.
 4. En el ejercicio de su profesión los procuradores podrán ser sustituidos por otro 
 procurador. También para los actos y en la forma que se determine reglamentariamente 
 podrán ser sustituidos por oficial habilitado.
 
 ## Ficha `sub_div_164` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:3b51a3e82b08 · fuente: - · ingesta: - -->
+<!-- hash:650dc6695b65 · fuente: - · ingesta: - -->
 
 Artículo 551.  
 1. La representación y defensa del Estado y de sus organismos autónomos, así como la 
@@ -16424,9 +15805,7 @@ colaboradoras de la Seguridad Social, corresponderá a los Letrados de la Admini
 la Seguridad Social, integrados en el Servicio Jurídico de la Administración de la Seguridad 
 Social, sin perjuicio de que, de acuerdo con lo que reglamentariamente se determine, tales 
 funciones puedan ser encomendadas a Abogado colegiado especialmente designado al 
-efecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 296 –
+efecto. 
 2. La representación y defensa de las Cortes Generales, del Congreso de los Diputados, 
 del Senado, de la Junta Electoral Central y de los órganos e instituciones vinculados o 
 dependientes de aquéllas corresponderá a los Letrados de las Cortes Generales integrados 
@@ -16478,9 +15857,7 @@ implicado y el acuerdo que se adopte por el juez o por la sala.
 
 Artículo 556.  
 Contra el acuerdo de imposición de la corrección podrá interponerse, en el plazo de 
-cinco días, recurso de audiencia en justicia ante el letrado de la Administración de Justicia, el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 6  Ley Orgánica del Poder Judicial
-– 297 –
+cinco días, recurso de audiencia en justicia ante el letrado de la Administración de Justicia, el 
 juez o la sala, que lo resolverán en el siguiente día. Contra este acuerdo o contra el de 
 imposición de la sanción, en el caso de que no se hubiese utilizado el recurso de audiencia 
 en justicia, cabrá recurso de alzada, en el plazo de cinco días, ante la Sala de Gobierno, que 

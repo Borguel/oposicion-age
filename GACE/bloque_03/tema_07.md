@@ -1,12 +1,43 @@
-# Gobierno Abierto: concepto y principios. Planes de acción. Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno.
+# El Gobierno Abierto: concepto, principios informadores y planes de acción de España. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_07`
-- Publicado: sí · fichas: 29
+- Publicado: sí · fichas: 35
+
+## Ficha `propia_gobierno_abierto` — El Gobierno abierto: concepto, principios y planes de acción
+<!-- hash:dbfc29e0f718 · fuente: Contenido original de la plataforma (V Plan de Gobierno Abierto 2025-2029; Real Decreto 371/2026) · ingesta: 2026-12-20T09:24:56.752245 -->
+
+El Gobierno abierto: concepto, principios y planes de acción
+
+Concepto
+
+El Gobierno abierto es una forma de gobernar y de administrar que se basa en la transparencia, la participación ciudadana, la colaboración y la rendición de cuentas, con el fin de acercar las instituciones a las personas, mejorar la calidad de los servicios públicos y reforzar la confianza en ellas. Se apoya en el uso de las tecnologías de la información y de los datos abiertos.
+
+Principios informadores
+
+Transparencia: poner a disposición de la ciudadanía la información pública de forma proactiva y garantizar el derecho de acceso a la información (Ley 19/2013). Participación: abrir cauces para que la ciudadanía intervenga en el diseño y evaluación de las políticas públicas. Colaboración: cooperación entre Administraciones, y con la sociedad civil, las empresas y las personas. Rendición de cuentas e integridad: informar de los resultados de la acción pública y prevenir conductas contrarias a la ética pública.
+
+Alianza para el Gobierno Abierto y planes de acción
+
+La Alianza para el Gobierno Abierto (Open Government Partnership, OGP) es una iniciativa multilateral lanzada en 2011, a la que España pertenece desde su fundación. Los países miembros suscriben la Declaración de Gobierno Abierto y aprueban planes de acción con compromisos concretos que se someten a seguimiento y a evaluación independiente. Los Planes de Acción de Gobierno Abierto de España han sido: I Plan (2012-2014), en el que se aprobó la Ley de Transparencia; II Plan (2014-2016), con la puesta en marcha del Portal de la Transparencia; III Plan (2017-2019), que creó el Foro de Gobierno Abierto; IV Plan (2020-2024), con la ratificación por España del Convenio de Tromsø y la aprobación del Sistema de Integridad de la Administración General del Estado; y V Plan (2025-2029), que es el vigente.
+
+El V Plan de Gobierno Abierto de España 2025-2029
+
+Se aprobó el 6 de octubre de 2025 y está vigente hasta el 31 de diciembre de 2029; lo edita el Ministerio para la Transformación Digital y de la Función Pública. Tiene 10 compromisos y 218 iniciativas, que presentan la Administración General del Estado y el denominado «Estado abierto» (Comunidades Autónomas, Ciudad Autónoma de Melilla y Federación Española de Municipios y Provincias). Los compromisos son: 1) Participación y espacio cívico; 2) Transparencia y acceso a la información; 3) Integridad y rendición de cuentas; 4) Administración abierta; 5) Gobernanza digital e inteligencia artificial; 6) Cuentas claras y abiertas; 7) Información veraz / ecosistema informativo; 8) Difusión, formación y promoción del Gobierno Abierto; 9) Observatorio de Gobierno Abierto; 10) Estado abierto. Tiene dos ejes transversales: los Objetivos de Desarrollo Sostenible de la Agenda 2030, y la inclusión social, la igualdad y la accesibilidad universal.
+
+El Foro de Gobierno Abierto
+
+Es el órgano de colaboración entre las Administraciones y la sociedad civil, con composición paritaria. Se creó por la Orden HFP/134/2018, de 15 de febrero, y hoy lo regula el Real Decreto 371/2026, de 6 de mayo, por el que se crea y regula el Foro de Gobierno Abierto, que dejó sin efectos aquella orden (el real decreto figura entre las fichas oficiales de este tema). Es un órgano colegiado de los previstos en el artículo 22.2 de la Ley 40/2015, está adscrito a la Secretaría de Estado de Función Pública, cuyo titular ostenta su presidencia, y funciona en Pleno, en Comisión Permanente y en grupos de trabajo. Entre sus funciones están analizar y debatir las iniciativas de los Planes de Acción de Gobierno Abierto, examinar sus borradores, hacer su seguimiento y analizar sus informes de autoevaluación.
+
+Datos abiertos y reutilización
+
+La Ley 37/2007 regula la reutilización de la información del sector público y el portal datos.gob.es ofrece conjuntos de datos abiertos de las Administraciones, que cualquier persona puede reutilizar.
+
+Aviso para no confundir: la Orden DSA/819/2020 (fichas oficiales de este tema) regula el Consejo de Desarrollo Sostenible, el órgano de participación de la Agenda 2030 (ver la ficha siguiente); no regula el Foro de Gobierno Abierto.
+
+Recuerda: Gobierno abierto = transparencia + participación + colaboración (+ rendición de cuentas); OGP (2011); V Plan 2025-2029 (10 compromisos, 218 iniciativas); Foro de Gobierno Abierto: Real Decreto 371/2026.
 
 ## Ficha `sub_div_001` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:9d001f5f6ca8 · fuente: - · ingesta: - -->
-
-§ 12
+<!-- hash:819abdc88744 · fuente: - · ingesta: - -->
 
 Ley 27/2022, de 20 de diciembre, de institucionalización de la
 
@@ -77,8 +108,6 @@ en las sociedades más avanzadas, los últimos estudios llevados a cabo indican 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 512 –
 
 existe un único modelo de institucionalización de la evaluación. Por ejemplo, Estados Unidos
 
@@ -192,11 +221,7 @@ pública.
 
 A través de esta nueva regulación, la evaluación de políticas públicas adquiere un
 
-carácter integral y transversal, que abarca a todos los sectores y profundiza en la valoración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-
-– 513 –
+carácter integral y transversal, que abarca a todos los sectores y profundiza en la valoración 
 
 del impacto real que puede tener una política en el devenir del bienestar de los ciudadanos y
 
@@ -207,13 +232,11 @@ III
 Esta norma se enmarca en el Plan de Recuperación, Transformación y Resiliencia, en
 
 ## Ficha `sub_div_002` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:fd7b0edbcb85 · fuente: - · ingesta: - -->
+<!-- hash:af73f1f0a98f · fuente: - · ingesta: - -->
 
 Artículo 21.  Acceso e intercambio de información.
 1. El equipo evaluador diseñará un plan de recopilación de datos coherente con la 
-metodología definida en el diseño de la evaluación que contemplará, al menos, las fuentes NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 525 –
+metodología definida en el diseño de la evaluación que contemplará, al menos, las fuentes 
 de datos, el método y el instrumento de recopilación y la muestra. El plan de recopilación de 
 datos podrá ampliarse a lo largo de la evaluación.
 2. Se adoptarán las medidas necesarias para garantizar al equipo evaluador el acceso a 
@@ -264,9 +287,7 @@ las recomendaciones y, en su caso, justificará las razones que llevan a la inap
 aquellas que no se vayan a adoptar.
 3. La Unidad de Coordinación de Evaluación de políticas públicas será la encargada de 
 realizar el seguimiento de los resultados de las evaluaciones desarrolladas en su ministerio, 
-en coordinación con la Agencia Estatal de Evaluación de Políticas Públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 526 –
+en coordinación con la Agencia Estatal de Evaluación de Políticas Públicas. 
 TÍTULO III
 Marco institucional de la evaluación de políticas públicas
 CAPÍTULO I
@@ -299,7 +320,7 @@ Evaluación de Políticas Públicas. El seguimiento del Plan de Evaluación depa
 corresponderá igualmente a la Agencia Estatal de Evaluación de Políticas Públicas.
 
 ## Ficha `sub_div_003` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:132b765c1cba · fuente: - · ingesta: - -->
+<!-- hash:773a0dc34828 · fuente: - · ingesta: - -->
 
 Artículo 32.  Creación de un portal temático de evaluación de políticas públicas.
 1. Para facilitar el intercambio de información, y fomentar la difusión de las prácticas de 
@@ -309,9 +330,7 @@ participativo de las administraciones públicas y de la sociedad civil.
 2. La gestión y el mantenimiento del portal corresponderá a la Agencia Estatal de 
 Evaluación de Políticas Públicas, con independencia de las aportaciones que puedan 
 realizar las instituciones participantes, de conformidad con los acuerdos que se adopten al 
-efecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 529 –
+efecto. 
 Disposición adicional primera.  Colaboración del Instituto Nacional de Estadística en la 
 evaluación de políticas públicas.
 1. La actividad de evaluación de políticas públicas que realice la Agencia Estatal de 
@@ -359,9 +378,7 @@ principios, recomendaciones y herramientas propuestas por la Unión Europea en e
 Disposición transitoria única.  Instituto para la Evaluación de Políticas Públicas.
 1. Hasta la entrada en funcionamiento efectivo de la Agencia Estatal de Evaluación de 
 Políticas Públicas, el actual Instituto para la Evaluación de Políticas Públicas asumirá el 
-ejercicio de las funciones recogidas en el artículo 29 de la Ley que se adecúen al contenido NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 530 –
+ejercicio de las funciones recogidas en el artículo 29 de la Ley que se adecúen al contenido 
 de las funciones encomendadas por el artículo 14.6 del Real Decreto 682/2021, de 3 de 
 agosto, por el que se desarrolla la estructura orgánica básica del Ministerio de Hacienda y 
 Función Pública y se modifica el Real Decreto 139/2020, de 28 de enero, por el que se 
@@ -379,12 +396,10 @@ Se habilita al Gobierno para aprobar cuantas normas sean precisas para garantiza
 eficacia de las previsiones de la presente ley.
 Disposición final tercera.  Entrada en vigor.
 Esta ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del 
-Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 531 –
+Estado».
 
 ## Ficha `sub_div_004` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:e1452e690c53 · fuente: - · ingesta: - -->
+<!-- hash:20e7b1019d4e · fuente: - · ingesta: - -->
 
 sistema educativo español haya ido perdiendo parte de su rigidez inicial con el paso del
 
@@ -396,11 +411,7 @@ puedan retomarlos y completarlos y que las personas adultas puedan continuar su
 
 aprendizaje a lo largo de la vida exige concebir el sistema educativo de manera más flexible.
 
-Y esa flexibilidad implica establecer conexiones entre los distintos tipos de enseñanzas, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 917 –
+Y esa flexibilidad implica establecer conexiones entre los distintos tipos de enseñanzas, 
 
 facilitar el paso de unas a otras y permitir la configuración de vías formativas adaptadas a las
 
@@ -514,11 +525,7 @@ las universitarias. Cuando ya se ha desarrollado plenamente el marco de reparto 
 
 competencias, que en materia de educación estableció la Constitución española, las nuevas
 
-leyes que se aprueben deben conciliar el respeto a dicho reparto competencial con la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 918 –
+leyes que se aprueben deben conciliar el respeto a dicho reparto competencial con la 
 
 necesaria vertebración territorial del sistema educativo. La normativa básica estatal, de
 
@@ -559,7 +566,7 @@ de cero, y se ha optado, en cambio, por tener en cuenta la experiencia adquirida
 avances registrados. En última instancia, la Ley se asienta en la convicción de que las
 
 ## Ficha `sub_div_005` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:125ee9496e65 · fuente: - · ingesta: - -->
+<!-- hash:392f5a163700 · fuente: - · ingesta: - -->
 
 Artículo 119.  Participación en el funcionamiento y el gobierno de los centros públicos y 
 privados concertados.
@@ -579,9 +586,7 @@ de los centros a través de sus asociaciones. Las Administraciones educativas fa
 información y la formación dirigida a ellos.
 5. Los centros tendrán al menos los siguientes órganos colegiados de gobierno: Consejo 
 Escolar y Claustro del profesorado. En la composición del Consejo Escolar se deberá 
-promover la presencia equilibrada de mujeres y hombres.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 980 –
+promover la presencia equilibrada de mujeres y hombres. 
 CAPÍTULO II
 Autonomía de los centros
 
@@ -609,7 +614,7 @@ afectar a la obtención de títulos académicos o profesionales, deberán ser au
 expresamente por el Gobierno.
 
 ## Ficha `sub_div_006` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:7c9267ff5983 · fuente: - · ingesta: - -->
+<!-- hash:1ebfd8a4fec5 · fuente: - · ingesta: - -->
 
 sector público. Además, la Ley 11/2007, de 22 de junio, de acceso electrónico de los
 
@@ -721,11 +726,7 @@ relevancia jurídica y de naturaleza económica, presupuestaria y estadística.
 
 Para favorecer de forma decidida el acceso de todos a la información que se difunda se
 
-creará el Portal de la Transparencia, que incluirá, además de la información sobre la que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-
-– 1149 –
+creará el Portal de la Transparencia, que incluirá, además de la información sobre la que 
 
 existe una obligación de publicidad activa, aquella cuyo acceso se solicite con mayor
 
@@ -788,9 +789,7 @@ En materia de impugnaciones se crea una reclamación potestativa y previa a la v
 judicial de la que conocerá el Consejo de Transparencia y Buen Gobierno, organismo de
 
 ## Ficha `sub_div_007` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:53684840e5b6 · fuente: - · ingesta: - -->
-
-§ 28
+<!-- hash:a9403d4dd9f1 · fuente: - · ingesta: - -->
 
 Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la
 
@@ -863,8 +862,6 @@ pública–.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1147 –
 
 En estas tres vertientes, la Ley supone un importante avance en la materia y establece
 
@@ -976,14 +973,10 @@ participación pública y de acceso a la justicia en materia de medio ambiente y
 
 Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público,
 
-que regula el uso privado de documentos en poder de Administraciones y organismos del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-
-– 1148 –
+que regula el uso privado de documentos en poder de Administraciones y organismos del
 
 ## Ficha `sub_div_008` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:2775bfc82e82 · fuente: - · ingesta: - -->
+<!-- hash:dd8c27df301f · fuente: - · ingesta: - -->
 
 Artículo 8.  Información económica, presupuestaria y estadística.
 1. Teniendo en cuenta las competencias legislativas de las Comunidades Autónomas, los 
@@ -1025,9 +1018,7 @@ f) Las retribuciones percibidas anualmente por los altos cargos y máximos respo
 de las entidades incluidas en el ámbito de la aplicación de este título. Igualmente, se harán 
 públicas las indemnizaciones percibidas, en su caso, con ocasión del abandono del cargo.
 g) Las resoluciones de autorización o reconocimiento de compatibilidad que afecten a los 
-empleados públicos así como las que autoricen el ejercicio de actividad privada al cese de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1154 –
+empleados públicos así como las que autoricen el ejercicio de actividad privada al cese de 
 los altos cargos de la Administración General del Estado o asimilados según la normativa 
 autonómica o local.
 h) Las declaraciones anuales de bienes y actividades de los representantes locales, en 
@@ -1075,7 +1066,7 @@ Administración Local podrán adoptar otras medidas complementarias y de colabor
 el cumplimiento de las obligaciones de transparencia recogidas en este capítulo.
 
 ## Ficha `sub_div_009` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:8111312b77ed · fuente: - · ingesta: - -->
+<!-- hash:987cb5890737 · fuente: - · ingesta: - -->
 
 naturaleza independiente de nueva creación, y que sustituye a los recursos administrativos.
 
@@ -1125,11 +1116,7 @@ obligación de indemnizar a la Hacienda Pública. Debe señalarse que estas sanc
 
 inspiran en las ya previstas en la Ley 5/2006, de 10 de abril, de conflictos de intereses de
 
-miembros del Gobierno y de los altos cargos de la Administración General del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-
-– 1150 –
+miembros del Gobierno y de los altos cargos de la Administración General del Estado. 
 
 Además, se establece la previsión de que los autores de infracciones muy graves no
 
@@ -1204,7 +1191,7 @@ circunstancias que conllevará la aplicación de sus diversas disposiciones.
 TÍTULO PRELIMINAR
 
 ## Ficha `sub_div_010` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:8700de48ad55 · fuente: - · ingesta: - -->
+<!-- hash:3534338939ba · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 Esta Ley tiene por objeto ampliar y reforzar la transparencia de la actividad pública, 
@@ -1217,9 +1204,7 @@ CAPÍTULO I
 Ámbito subjetivo de aplicación
 
 Artículo 2.  Ámbito subjetivo de aplicación.
-1. Las disposiciones de este título se aplicarán a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1151 –
+1. Las disposiciones de este título se aplicarán a: 
 a) La Administración General del Estado, las Administraciones de las Comunidades 
 Autónomas y de las Ciudades de Ceuta y Melilla y las entidades que integran la 
 Administración Local.
@@ -1270,9 +1255,7 @@ suministrar a la Administración, organismo o entidad de las previstas en el art
 que se encuentren vinculadas, previo requerimiento, toda la información necesaria para el 
 cumplimiento por aquéllos de las obligaciones previstas en este título. Esta obligación se 
 extenderá a los adjudicatarios de contratos del sector público en los términos previstos en el 
-respectivo contrato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1152 –
+respectivo contrato. 
 CAPÍTULO II
 Publicidad activa
 
@@ -1304,7 +1287,7 @@ en formatos adecuados de manera que resulten accesibles y comprensibles, conform
 principio de accesibilidad universal y diseño para todos.
 
 ## Ficha `sub_div_011` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:560240d3da81 · fuente: - · ingesta: - -->
+<!-- hash:9204585f29a4 · fuente: - · ingesta: - -->
 
 Artículo 6.  Información institucional, organizativa y de planificación.
 1. Los sujetos comprendidos en el ámbito de aplicación de este título publicarán 
@@ -1329,9 +1312,7 @@ Artículo 7.  Información de relevancia jurídica.
 Las Administraciones Públicas, en el ámbito de sus competencias, publicarán:
 a) Las directrices, instrucciones, acuerdos, circulares o respuestas a consultas 
 planteadas por los particulares u otros órganos en la medida en que supongan una 
-interpretación del Derecho o tengan efectos jurídicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1153 –
+interpretación del Derecho o tengan efectos jurídicos. 
 b) Los Anteproyectos de Ley y los proyectos de Decretos Legislativos cuya iniciativa les 
 corresponda, cuando se soliciten los dictámenes a los órganos consultivos correspondientes. 
 En el caso en que no sea preceptivo ningún dictamen la publicación se realizará en el 
@@ -1347,7 +1328,7 @@ e) Los documentos que, conforme a la legislación sectorial vigente, deban ser s
 a un período de información pública durante su tramitación.
 
 ## Ficha `sub_div_012` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:2442dda16194 · fuente: - · ingesta: - -->
+<!-- hash:70ccd8152edf · fuente: - · ingesta: - -->
 
 Artículo 11.  Principios técnicos.
 El Portal de la Transparencia contendrá información publicada de acuerdo con las 
@@ -1357,9 +1338,7 @@ a) Accesibilidad: se proporcionará información estructurada sobre los document
 recursos de información con vistas a facilitar la identificación y búsqueda de la información.
 b) Interoperabilidad: la información publicada será conforme al Esquema Nacional de 
 Interoperabilidad, aprobado por el Real Decreto 4/2010, de 8 enero, así como a las normas 
-técnicas de interoperabilidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1155 –
+técnicas de interoperabilidad. 
 c) Reutilización: se fomentará que la información sea publicada en formatos que permita 
 su reutilización, de acuerdo con lo previsto en la Ley 37/2007, de 16 de noviembre, sobre 
 reutilización de la información del sector público y en su normativa de desarrollo.
@@ -1411,9 +1390,7 @@ que se contase con el consentimiento expreso y por escrito del afectado, a menos
 afectado hubiese hecho manifiestamente públicos los datos con anterioridad a que se 
 solicitase el acceso.
 Si la información incluyese datos personales que hagan referencia al origen racial, a la 
-salud o a la vida sexual, incluyese datos genéticos o biométricos o contuviera datos relativos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1156 –
+salud o a la vida sexual, incluyese datos genéticos o biométricos o contuviera datos relativos 
 a la comisión de infracciones penales o administrativas que no conllevasen la amonestación 
 pública al infractor, el acceso solo se podrá autorizar en caso de que se cuente con el 
 consentimiento expreso del afectado o si aquel estuviera amparado por una norma con 
@@ -1455,7 +1432,7 @@ información ha sido omitida.
 Sección 2.ª Ejercicio del derecho de acceso a la información pública
 
 ## Ficha `sub_div_013` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:a56847f9ae5c · fuente: - · ingesta: - -->
+<!-- hash:f240a13d6849 · fuente: - · ingesta: - -->
 
 Artículo 21.  Unidades de información.
 1. Las Administraciones Públicas incluidas en el ámbito de aplicación de este título 
@@ -1500,9 +1477,7 @@ Artículo 23.  Recursos.
 1. La reclamación prevista en el artículo siguiente tendrá la consideración de sustitutiva 
 de los recursos administrativos de conformidad con lo dispuesto en el artículo 107.2 de la 
 Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y 
-del Procedimiento Administrativo Común.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1159 –
+del Procedimiento Administrativo Común. 
 2. No obstante lo dispuesto en el apartado anterior, contra las resoluciones dictadas por 
 los órganos previstos en el artículo 2.1.f) sólo cabrá la interposición de recurso contencioso-
 administrativo.
@@ -1551,7 +1526,7 @@ disposiciones contenidas en este título no afectará, en ningún caso, a la con
 electo que pudieran ostentar.
 
 ## Ficha `sub_div_014` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:b23e651d8a12 · fuente: - · ingesta: - -->
+<!-- hash:313eb7059d5b · fuente: - · ingesta: - -->
 
 Artículo 17.  Solicitud de acceso a la información.
 1. El procedimiento para el ejercicio del derecho de acceso se iniciará con la 
@@ -1566,9 +1541,7 @@ b) La información que se solicita.
 c) Una dirección de contacto, preferentemente electrónica, a efectos de comunicaciones.
 d) En su caso, la modalidad que se prefiera para acceder a la información solicitada.
 3. El solicitante no está obligado a motivar su solicitud de acceso a la información. Sin 
-embargo, podrá exponer los motivos por los que solicita la información y que podrán ser NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1157 –
+embargo, podrá exponer los motivos por los que solicita la información y que podrán ser 
 tenidos en cuenta cuando se dicte la resolución. No obstante, la ausencia de motivación no 
 será por si sola causa de rechazo de la solicitud.
 4. Los solicitantes de información podrán dirigirse a las Administraciones Públicas en 
@@ -1622,9 +1595,7 @@ expresamente al interesado que el acceso sólo tendrá lugar cuando haya transcu
 plazo del artículo 22.2.
 3. Cuando la mera indicación de la existencia o no de la información supusiera la 
 vulneración de alguno de los límites al acceso se indicará esta circunstancia al desestimarse 
-la solicitud.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1158 –
+la solicitud. 
 4. Transcurrido el plazo máximo para resolver sin que se haya dictado y notificado 
 resolución expresa se entenderá que la solicitud ha sido desestimada.
 5. Las resoluciones dictadas en materia de acceso a la información pública son 
@@ -1635,16 +1606,14 @@ consideración de infracción grave a los efectos de la aplicación a sus respon
 régimen disciplinario previsto en la correspondiente normativa reguladora.
 
 ## Ficha `sub_div_015` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:45f8bcae59bf · fuente: - · ingesta: - -->
+<!-- hash:48bf7ea677fa · fuente: - · ingesta: - -->
 
 Artículo 26.  Principios de buen gobierno.
 1. Las personas comprendidas en el ámbito de aplicación de este título observarán en el 
 ejercicio de sus funciones lo dispuesto en la Constitución Española y en el resto del 
 ordenamiento jurídico y promoverán el respeto a los derechos fundamentales y a las 
 libertades públicas.
-2. Asimismo, adecuarán su actividad a los siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1160 –
+2. Asimismo, adecuarán su actividad a los siguientes: 
 a) Principios generales:
 1.º Actuarán con transparencia en la gestión de los asuntos públicos, de acuerdo con los 
 principios de eficacia, economía y eficiencia y con el objetivo de satisfacer el interés general.
@@ -1694,7 +1663,7 @@ intereses de la Administración General del Estado y para el resto de Administra
 acuerdo con su propia normativa que resulte de aplicación.
 
 ## Ficha `sub_div_016` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:4041521b3492 · fuente: - · ingesta: - -->
+<!-- hash:79e984f8f768 · fuente: - · ingesta: - -->
 
 Artículo 29.  Infracciones disciplinarias.
 1. Son infracciones muy graves:
@@ -1749,9 +1718,7 @@ grave o la conducta no se encuentre tipificada en otra norma.
 Artículo 30.  Sanciones.
 1. Las infracciones leves serán sancionadas con una amonestación.
 2. Por la comisión de una infracción grave se impondrán al infractor algunas de las 
-siguientes sanciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1163 –
+siguientes sanciones: 
 a) La declaración del incumplimiento y su publicación en el «Boletín Oficial del Estado» o 
 diario oficial que corresponda.
 b) La no percepción, en el caso de que la llevara aparejada, de la correspondiente 
@@ -1796,7 +1763,7 @@ b) La obligación de indemnizar a la Hacienda Pública en los términos del art�
 la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 
 ## Ficha `sub_div_017` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:ebc3953d5b9c · fuente: - · ingesta: - -->
+<!-- hash:8ccb578358c1 · fuente: - · ingesta: - -->
 
 Artículo 31.  Órgano competente y procedimiento.
 1. El procedimiento sancionador se iniciará de oficio, por acuerdo del órgano 
@@ -1808,9 +1775,7 @@ caso, la incoación del oportuno procedimiento de responsabilidad contable.
 2. El órgano competente para ordenar la incoación será:
 a) Cuando el alto cargo tenga la condición de miembro del Gobierno o de Secretario de 
 Estado, el Consejo de Ministros a propuesta del Ministro de Hacienda y Administraciones 
-Públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1164 –
+Públicas. 
 b) Cuando los presuntos responsables sean personas al servicio de la Administración 
 General del Estado distintas de los anteriores, el Ministro de Hacienda y Administraciones 
 Públicas.
@@ -1862,9 +1827,7 @@ de sus fines.
 
 Artículo 34.  Fines.
 El Consejo de Transparencia y Buen Gobierno tiene por finalidad promover la 
-transparencia de la actividad pública, velar por el cumplimiento de las obligaciones de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1165 –
+transparencia de la actividad pública, velar por el cumplimiento de las obligaciones de 
 publicidad, salvaguardar el ejercicio de derecho de acceso a la información pública y 
 garantizar la observancia de las disposiciones de buen gobierno.
 
@@ -1897,7 +1860,7 @@ A esta reunión podrá ser convocado un representante de la Administración Loca
 por la Federación Española de Municipios y Provincias.
 
 ## Ficha `sub_div_018` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:a006a6073483 · fuente: - · ingesta: - -->
+<!-- hash:110561890a34 · fuente: - · ingesta: - -->
 
 Artículo 37.  Presidente del Consejo de Transparencia y Buen Gobierno.
 1. El Presidente del Consejo de Transparencia y Buen Gobierno será nombrado por un 
@@ -1921,9 +1884,7 @@ empresarial y otras entidades.
 
 Artículo 38.  Funciones.
 1. Para la consecución de sus objetivos, el Consejo de Transparencia y Buen Gobierno 
-tiene encomendadas las siguientes funciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1166 –
+tiene encomendadas las siguientes funciones: 
 a) Adoptar recomendaciones para el mejor cumplimiento de las obligaciones contenidas 
 en esta Ley.
 b) Asesorar en materia de transparencia, acceso a la información pública y buen 
@@ -1978,9 +1939,7 @@ funcionamiento, así como todos los aspectos que sean necesarios para el cumplim
 sus funciones.
 3. Con carácter general, los puestos de trabajo del Consejo de Transparencia y Buen 
 Gobierno serán desempeñados por funcionarios públicos de acuerdo con lo establecido en la 
-Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, y las normas de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1167 –
+Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, y las normas de 
 función pública aplicables al personal funcionario de la Administración General del Estado. El 
 personal laboral podrá desempeñar puestos de trabajo que se ajusten a la normativa de 
 función pública de la Administración General del Estado. Asimismo, el personal que pase a 
@@ -1996,7 +1955,7 @@ del mismo.
 c) Cualesquiera otros que legalmente puedan serle atribuidos.
 
 ## Ficha `sub_div_019` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:8f4e586f0211 · fuente: - · ingesta: - -->
+<!-- hash:46834d24b719 · fuente: - · ingesta: - -->
 
 y 149.1.18.ª de la Constitución. Se exceptúa lo dispuesto en el segundo párrafo del
 
@@ -2020,14 +1979,10 @@ el «Boletín Oficial del Estado».
 
 – Los órganos de las Comunidades Autónomas y Entidades Locales dispondrán de un
 
-plazo máximo de dos años para adaptarse a las obligaciones contenidas en esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-
-– 1170 –
+plazo máximo de dos años para adaptarse a las obligaciones contenidas en esta Ley.
 
 ## Ficha `sub_div_020` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:0ce0392aa30d · fuente: - · ingesta: - -->
+<!-- hash:36f1d09dc558 · fuente: - · ingesta: - -->
 
 Artículo 40.  Relaciones con las Cortes Generales.
 
@@ -2103,11 +2058,7 @@ corporaciones de Derecho Público podrán celebrar convenios de colaboración co
 
 Administración Pública correspondiente o, en su caso, con el organismo que ejerza la
 
-representación en su ámbito concreto de actividad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-
-– 1168 –
+representación en su ámbito concreto de actividad. 
 
 Disposición adicional cuarta.  Reclamación.
 
@@ -2197,11 +2148,7 @@ El Gobierno adoptará las medidas necesarias para optimizar el uso de los medios
 
 técnicos y humanos que se adscriban al Consejo de Transparencia y Buen Gobierno.
 
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-
-– 1169 –
+[ . . . ] 
 
 Disposición final séptima.  Desarrollo reglamentario.
 
@@ -2215,12 +2162,11 @@ Ley en el «Boletín Oficial del Estado», un Real Decreto por el que se apruebe
 
 orgánico del Consejo de Transparencia y Buen Gobierno.
 
-Disposición final octava.  Título competencial.
-
-La presente Ley se dicta al amparo de lo dispuesto en los artículos 149.1.1.ª, 149.1.13.ª
+Disposición final octava. Título competencial.
+La presente Ley se dicta al amparo de lo dispuesto en los artículos 149.1.1.ª, 149.1.13.ª y 149.1.18.ª de la Constitución. Se exceptúa lo dispuesto en el segundo párrafo del apartado 2 del artículo 6, el artículo 9, los apartados 1 y 2 del artículo 10, el artículo 11, el apartado 2 del artículo 21, el apartado 1 del artículo 25, el título III y la disposición adicional segunda.
 
 ## Ficha `sub_div_021` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:6e5bda388ee5 · fuente: - · ingesta: - -->
+<!-- hash:f47373ef9f29 · fuente: - · ingesta: - -->
 
 Artículo 13.  Funciones.
 1. La Presidencia del Consejo, además de impulsar la acción del mismo para el 
@@ -2236,9 +2182,7 @@ c) Velar por el cumplimiento de las obligaciones de publicidad de acuerdo con lo
 en el artículo 9 de la Ley 19/2013, de 9 de diciembre, y adoptar, en su caso, las medidas 
 necesarias para el cese del incumplimiento de estas obligaciones.
 d) Conocer de las reclamaciones que se presenten en aplicación del artículo 24 de la Ley 
-19/2013, de 9 de diciembre.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1458 –
+19/2013, de 9 de diciembre. 
 e) Responder las consultas que, con carácter facultativo, le planteen los órganos 
 encargados de tramitar y resolver las solicitudes de acceso a la información.
 f) Instar el inicio del procedimiento sancionador previsto en el título II de la Ley 19/2013, 
@@ -2294,16 +2238,14 @@ las letras b), f), i) y j) del apartado 2 y en la letra b), d), h) y k) del apar
 
 Artículo 14.  Régimen de suplencia.
 En los supuestos de ausencia, vacancia o enfermedad de la persona titular de la 
-Presidencia del Consejo, así como cuando haya sido declarada su abstención o recusación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1459 –
+Presidencia del Consejo, así como cuando haya sido declarada su abstención o recusación 
 en los términos de la legislación básica reguladora de la materia, corresponderá la suplencia 
 a las personas titulares de los órganos con rango de subdirección general mencionados en 
 el artículo 11.3, según el orden en que figuran.
 Sección 3.ª De la Comisión de Transparencia y Buen Gobierno
 
 ## Ficha `sub_div_022` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:9c01dc19ffde · fuente: - · ingesta: - -->
+<!-- hash:c589064d58c9 · fuente: - · ingesta: - -->
 
 Así, la norma atiende a la necesidad de adecuar la estructura orgánica del Consejo de
 
@@ -2327,11 +2269,7 @@ Pública, de acuerdo con el Consejo de Estado, y previa deliberación del Consej
 
 Ministros en su reunión del día 2 de julio de 2024,
 
-DISPONGO:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-
-– 1454 –
+DISPONGO: 
 
 Artículo único.  Aprobación del Estatuto del Consejo de Transparencia y Buen Gobierno.
 
@@ -2360,9 +2298,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_023` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:a0fba6d0e87e · fuente: - · ingesta: - -->
-
-§ 36
+<!-- hash:3a9a1d55a293 · fuente: - · ingesta: - -->
 
 Real Decreto 615/2024, de 2 de julio, por el que se aprueba el
 
@@ -2445,8 +2381,6 @@ una reserva material de ley. Todo ello sin perjuicio de que, en una etapa poster
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1453 –
 
 culminación de la programada reforma de la Ley 19/2013, de 9 de diciembre, se haya de
 
@@ -2535,7 +2469,7 @@ reglamentaria, según establece el artículo 129.1 de la Ley 39/2015, de 1 de oc
 Procedimiento Administrativo Común de las Administraciones Públicas.
 
 ## Ficha `sub_div_024` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:9362cf48dbc8 · fuente: - · ingesta: - -->
+<!-- hash:d6ac93044354 · fuente: - · ingesta: - -->
 
 Artículo 8.  Programación.
 1. La Presidencia del Consejo aprobará con carácter cuatrienal un Plan Estratégico que 
@@ -2576,9 +2510,7 @@ página web del Consejo.
 e) El Consejo articulará mecanismos de participación como vía de colaboración con los 
 ciudadanos y con las organizaciones de la sociedad civil en el mejor desempeño de las 
 funciones del organismo y para favorecer el cumplimiento de la normativa de transparencia y 
-buen gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1457 –
+buen gobierno. 
 CAPÍTULO II
 Órganos del Consejo de Transparencia y Buen Gobierno
 Sección 1.ª Estructura orgánica del Consejo de Transparencia y Buen Gobierno
@@ -2617,7 +2549,7 @@ el régimen retributivo de los máximos responsables y directivos en el sector p
 empresarial y otras entidades.
 
 ## Ficha `sub_div_025` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:487e86f4f672 · fuente: - · ingesta: - -->
+<!-- hash:2f04d1615eb2 · fuente: - · ingesta: - -->
 
 Artículo 1.  Naturaleza y régimen jurídico.
 1. El Consejo de Transparencia y Buen Gobierno es una autoridad administrativa 
@@ -2652,9 +2584,7 @@ De acuerdo con lo dispuesto en el artículo 34 de la Ley 19/2013, de 9 de diciem
 Consejo es la Autoridad Administrativa Independiente encargada de promover la 
 transparencia de la actividad pública, velar por el cumplimiento de las obligaciones de 
 publicidad activa, salvaguardar el ejercicio del derecho de acceso a la información pública y 
-garantizar la observancia de las normas de buen gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1455 –
+garantizar la observancia de las normas de buen gobierno. 
 
 Artículo 3.  Funciones.
 Para la consecución de sus objetivos, el Consejo tiene encomendadas las siguientes 
@@ -2706,9 +2636,7 @@ común.
 c) La emisión de informes no preceptivos con la finalidad de expresar propuestas o 
 actuaciones que incidan en el ámbito de sus competencias.
 d) El intercambio de información a través de medios electrónicos que posibilite la 
-creación de repositorios de materias de interés compartido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1456 –
+creación de repositorios de materias de interés compartido. 
 
 Artículo 7.  Colaboración internacional.
 El Consejo, a través de la Presidencia, colaborará con los órganos de naturaleza 
@@ -2717,7 +2645,7 @@ y buen gobierno. Su actividad en este ámbito se desarrollará en coordinación 
 Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.
 
 ## Ficha `sub_div_026` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:e26ed3e0dded · fuente: - · ingesta: - -->
+<!-- hash:9582cd00e41b · fuente: - · ingesta: - -->
 
 Artículo 15.  Funciones.
 Corresponde a la Comisión de Transparencia y Buen Gobierno el ejercicio de las 
@@ -2767,9 +2695,7 @@ g) La Autoridad Independiente de Responsabilidad Fiscal propondrá a un represen
 anterior se hará entre titulares de puestos que tengan, como mínimo, rango de Subdirección 
 General.
 3. Las propuestas serán elevadas al Gobierno por conducto de la persona titular del 
-Ministerio para la Transformación Digital y de la Función Pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1460 –
+Ministerio para la Transformación Digital y de la Función Pública. 
 4. Las personas que ostenten las vocalías de la Comisión de Transparencia y Buen 
 Gobierno serán nombradas y, en su caso, cesadas por acuerdo del Gobierno, respetando el 
 principio de presencia equilibrada de mujeres y hombres.
@@ -2813,7 +2739,7 @@ cargo continuarán en sus funciones hasta que las nuevas identidades sean debida
 comunicadas.
 
 ## Ficha `sub_div_027` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:44fc3a890e88 · fuente: - · ingesta: - -->
+<!-- hash:9128116b745b · fuente: - · ingesta: - -->
 
 Artículo 25.  Secretaría General.
 La Secretaría General del Consejo, a la que corresponde la gestión de los servicios 
@@ -2843,9 +2769,7 @@ actuaciones y prestación de los servicios en materia de tecnologías de la info
 comunicaciones, la gestión y mantenimiento de la sede electrónica y de los sitios web, la 
 gestión de la red interna de comunicaciones, la gestión de los medios informáticos y 
 telemáticos y su asignación a las distintas unidades orgánicas.
-k) Aquellas otras que les sean encomendadas por la Presidencia del Consejo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1463 –
+k) Aquellas otras que les sean encomendadas por la Presidencia del Consejo. 
 CAPÍTULO III
 Régimen económico, patrimonial y de personal
 Sección 1.ª Régimen económico-financiero, patrimonial y de contratación
@@ -2887,7 +2811,7 @@ Sección 2.ª Régimen presupuestario, de contabilidad y control económico-
 financiero
 
 ## Ficha `sub_div_028` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:fe6f482db0e6 · fuente: - · ingesta: - -->
+<!-- hash:ebdfaaa60864 · fuente: - · ingesta: - -->
 
 Artículo 20.  Funcionamiento.
 1. La comisión se regirá por lo dispuesto en este estatuto y, en su defecto, por la 
@@ -2901,9 +2825,7 @@ presentes la Presidencia, la Secretaría y la mitad de las vocalías nombradas y
 convocatoria, si están presentes la Presidencia, la Secretaría y una tercera parte de las 
 vocalías nombradas.
 5. La comisión podrá reunirse y adoptar acuerdos tanto de forma presencial como a 
-distancia. En las sesiones que se celebren a distancia, sus miembros podrán encontrarse en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1461 –
+distancia. En las sesiones que se celebren a distancia, sus miembros podrán encontrarse en 
 distintos lugares siempre y cuando se asegure por medios electrónicos su identidad, el 
 contenido de sus manifestaciones, el momento en que estas se producen, así como la 
 interactividad e intercomunicación entre ellos en tiempo real y la disponibilidad de los medios 
@@ -2956,9 +2878,7 @@ disposiciones previstas en el capítulo III del título I de la Ley 19/2013, de 
 c) Relacionarse con los órganos jurisdiccionales a efectos de la remisión de los 
 expedientes y documentación que soliciten, la recepción de sus notificaciones, y, el 
 seguimiento de la ejecución de sus sentencias en relación con las reclamaciones de la letra 
-a) de este artículo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1462 –
+a) de este artículo. 
 d) Tramitar las consultas relativas a la aplicación de las disposiciones reguladoras del 
 derecho de acceso a la información pública que, con carácter facultativo, puedan 
 presentarse ante el Consejo.
@@ -2979,7 +2899,7 @@ a) de este artículo.
 d) Aquellas otras que le sean encomendadas por la Presidencia del Consejo.
 
 ## Ficha `sub_div_029` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:35ad7ebbfcd5 · fuente: - · ingesta: - -->
+<!-- hash:7105e0089e6b · fuente: - · ingesta: - -->
 
 Artículo 33.  Régimen de personal.
 1. Con carácter general, el personal al servicio del Consejo tendrá el carácter de 
@@ -3017,6 +2937,203 @@ La asistencia jurídica del Consejo de Transparencia y Buen Gobierno, consistent
 asesoramiento jurídico y en la representación y defensa en juicio, se encomienda a la 
 Abogacía General del Estado mediante la formalización del oportuno convenio en los 
 términos de la Ley 52/1997, de 27 de noviembre, de Asistencia Jurídica al Estado e 
-Instituciones Públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1466 –
+Instituciones Públicas.
+
+## Ficha `sub_rd371_001` — Real Decreto 371/2026, de 6 de mayo, por el que se crea y regula el Foro de Gobierno Abierto.
+<!-- hash:7ac2138f0a38 · fuente: BOE legislación consolidada BOE-A-2026-9880 · ingesta: 2026-12-20T09:24:56.752245 -->
+
+Artículo 1. Objeto.
+El presente real decreto tiene por objeto la creación y regulación del Foro de Gobierno Abierto, determinando su naturaleza jurídica, funciones, composición y régimen de funcionamiento.
+
+Artículo 2. Naturaleza y adscripción.
+1. Se crea el Foro de Gobierno Abierto (en adelante, el Foro) como órgano colegiado de los previstos en el artículo 22.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, para la participación, con carácter paritario, de la sociedad civil en materia de gobierno abierto, destinado a garantizar la colaboración efectiva entre las administraciones públicas y la ciudadanía en el diseño, seguimiento y evaluación de las políticas públicas de transparencia, participación, rendición de cuentas e innovación democrática.
+2. El Foro está adscrito a la Secretaría de Estado de Función Pública.
+
+Artículo 3. Fines y funciones.
+1. El Foro tiene como finalidad la institucionalización de la colaboración y el fortalecimiento del diálogo permanente entre las administraciones públicas y la sociedad civil, con el objeto de asegurar la participación activa de esta última en los procesos de elaboración, ejecución y evaluación y seguimiento de las políticas públicas en materia de gobierno abierto.
+2. Son funciones del Foro:
+a) Analizar y debatir las iniciativas vinculadas a los Planes de Acción de Gobierno Abierto, al objeto de formular recomendaciones sobre su orientación estratégica.
+b) Examinar los borradores de los Planes de Acción de Gobierno Abierto y formular propuestas de mejora dirigidas a reforzar la participación ciudadana, la transparencia y la rendición de cuentas.
+c) Conocer y realizar el seguimiento del desarrollo y ejecución de los Planes de Acción de Gobierno Abierto, emitiendo las recomendaciones que se estimen oportunas para su adecuada implementación.
+d) Analizar los informes de autoevaluación de los Planes de Acción y formular propuestas para la mejora continua de las políticas públicas en materia de gobierno abierto.
+e) Conocer los informes de evaluación elaborados por terceros en relación con los Planes de Acción de Gobierno Abierto, contribuyendo a su difusión y a su adecuada comprensión por parte de los actores implicados.
+f) Impulsar y fortalecer el diálogo entre las administraciones públicas y la sociedad civil en el diseño, ejecución y evaluación de iniciativas de gobierno abierto, promoviendo la colaboración y la corresponsabilidad.
+g) Canalizar, promover y difundir las iniciativas de gobierno abierto impulsadas por las instituciones representadas en el Foro, favoreciendo su visibilidad y replicabilidad.
+h) Identificar y difundir buenas prácticas, tanto de ámbito nacional como internacional, en materia de Gobierno Abierto, elaborando los informes que se consideren pertinentes.
+i) Promover actuaciones de sensibilización y divulgación en materia de Gobierno Abierto, dirigidas a la ciudadanía y a los actores institucionales.
+j) Realizar diagnósticos compartidos y formular propuestas sobre los asuntos que se planteen en el seno del Foro, en el marco de sus competencias.
+k) Informar al público sobre sus actividades, deliberaciones y resultados, garantizando la transparencia y la rendición de cuentas de su funcionamiento.
+l) Conocer, debatir y acordar las propuestas o iniciativas presentadas a instancia de las vocalías electas que representan a la sociedad civil y que se encuentren incluidas en el orden del día.
+m) Publicar y difundir las normas que afectan al Foro, así como guías sobre el desarrollo y aplicación de los principios de Gobierno Abierto.
+
+Artículo 4. Composición.
+El Foro tendrá la siguiente composición:
+a) La Presidencia.
+b) Las vicepresidencias.
+c) Las vocalías.
+d) La secretaría.
+Para el cumplimiento de sus fines, el Foro funcionará en Pleno, en Comisión Permanente y grupos de trabajo.
+
+Artículo 5. La Presidencia y las vicepresidencias.
+1. Corresponde la Presidencia del Foro a la persona titular de la Secretaría de Estado de Función Pública, quien ostentará su representación y ejercerá las funciones establecidas en el artículo 19.2 de la Ley 40/2015, de 1 de octubre.
+2. Ostentará la Vicepresidencia Primera del Foro la persona titular de la Dirección General de Gobernanza Pública, en tanto que vocal permanente del Foro. Sus funciones serán las de prestar apoyo a la Presidencia en la planificación y seguimiento de las actividades del Foro, coordinar internamente a los distintos departamentos y unidades administrativas, impulsar la agenda institucional en el Foro garantizando su alineación con las políticas públicas y marcos normativos, y representar al Foro en actos oficiales cuando la Presidencia lo delegue.
+Asimismo, a la persona titular de la Vicepresidencia Primera le corresponde sustituir a la persona titular de la presidencia en los casos de vacante, ausencia, enfermedad u otras causas justificadas, ejerciendo, en ese caso, las funciones atribuidas a ésta.
+A su vez, la Vicepresidencia Primera podrá ser suplida en caso de ausencia, vacante o enfermedad por la persona titular de la Subdirección General de Gobierno Abierto.
+3. Corresponderá la Vicepresidencia Segunda del Foro a una de las vocalías electas en representación de la sociedad civil, previo acuerdo del Pleno, y que se ejercerá con carácter rotativo de manera anual.
+El calendario de rotación será aprobado por el Foro y publicado en el Portal de la Transparencia.
+Sus funciones serán las de canalizar las propuestas y demandas de las organizaciones de la sociedad civil hacia el Foro, garantizar la participación inclusiva, velando por la diversidad y representatividad de la sociedad civil en los debates, impulsar el diálogo entre actores sociales y administración, y supervisar el cumplimiento de los compromisos desde una perspectiva ciudadana, asegurando que se mantenga la lógica colaborativa.
+4. Corresponde a la Presidencia, junto a las personas titulares de la Vicepresidencia Primera y Segunda, preparar las reuniones del Pleno del Foro.
+
+## Ficha `sub_rd371_002` — Real Decreto 371/2026, de 6 de mayo, por el que se crea y regula el Foro de Gobierno Abierto.
+<!-- hash:008c6ce84279 · fuente: BOE legislación consolidada BOE-A-2026-9880 · ingesta: 2026-12-20T09:24:56.752245 -->
+
+Artículo 6. El Pleno.
+1. El Pleno del Foro estará integrado por la persona que ostente la Presidencia, la Secretaría y sesenta y cuatro vocales, treinta y dos en representación de las administraciones públicas y treinta y dos en representación de la sociedad civil, conforme a los principios de pluralidad, participación y eficacia.
+2. Serán miembros del Foro en representación de las administraciones públicas:
+a) Vocalías permanentes:
+1.º La persona titular de la Dirección General de Gobernanza Pública.
+2.º Una vocalía por cada Comunidad Autónoma representada en la Comisión Sectorial de Gobierno Abierto con rango, al menos, de Directora o Director General, designadas por los órganos competentes de cada Comunidad Autónoma. Cada Comunidad Autónoma podrá designar asimismo una persona suplente, con el mismo rango mínimo, perteneciente, en su caso, a otro órgano directivo con competencias en materias de Gobierno Abierto.
+3.º Una vocalía por cada una de las ciudades de Ceuta y Melilla representadas en la Comisión Sectorial con rango, al menos de Directora o Director General, designadas por los órganos competentes de estas ciudades.
+4.º Cuatro vocalías para la Federación Española de Municipios y Provincias (FEMP) en representación de las administraciones locales.
+b) Vocalías designadas: ocho vocalías en representación de la Administración General del Estado.
+3. Serán miembros del Foro en representación de la sociedad civil las vocalías electas, concretamente treinta y dos vocalías designadas por la persona titular de la Secretaría de Estado de Función Pública, a propuesta de las organizaciones e instituciones correspondientes, manteniéndose la representación de la sociedad civil en un número equivalente al de las vocalías en representación de las administraciones públicas, y garantizándose en todo caso la paridad y el equilibrio institucional en la composición del Foro. Las vocalías electas serán designadas, de acuerdo con la siguiente distribución:
+a) Seis catedráticas o catedráticos o profesoras o profesores de universidades españolas, de las cuales cuatro serán a propuesta de la Conferencia de Rectores y Rectoras de Universidades Españolas (CRUE) y dos a propuesta del Centro de Estudios Políticos y Constitucionales (CEPC).
+b) Catorce personas representantes de asociaciones, corporaciones de Derecho público y fundaciones sin ánimo de lucro representativas de la sociedad civil, seleccionadas de acuerdo con el procedimiento de convocatoria establecido en el artículo 8 del presente real decreto.
+c) Seis personas en representación del Consejo de Consumidores y Usuarios.
+d) Seis representantes de las entidades del Tercer Sector, a propuesta de la Plataforma del Tercer Sector.
+En los criterios de elección para estas vocalías se deberá valorar que realicen actividades relacionadas con el contenido del Plan de Gobierno Abierto vigente, así como con la transición ecológica, la igualdad de género y la inclusión social, con especial atención a la no discriminación por razón de edad, discapacidad, origen racial o étnico, orientación o identidad sexual, o cualquier motivo de los recogidos en el artículo 2.1 de la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.
+4. Las vocalías ejercerán sus funciones desde la fecha de efectos de la resolución de designación y mantendrán su condición hasta la finalización del correspondiente Plan de Acción o hasta que se produzca su cese conforme a lo previsto en este real decreto.
+5. Por su parte, podrán participar en calidad de observadoras las entidades que contribuyan al fortalecimiento del Gobierno Abierto mediante su experiencia, conocimiento técnico o representatividad sectorial o territorial.
+La inclusión de entidades observadoras contribuirá a ampliar la pluralidad del Foro, a reforzar su legitimidad y a mejorar la calidad de los procesos de cocreación, sin alterar su composición paritaria formal.
+Las entidades observadoras tendrán voz, pero no voto, podrán intervenir en las sesiones del Foro y colaborar en sus grupos de trabajo. Su participación será propuesta por la persona titular de la Secretaría de Estado de Función Pública, validada por el Pleno del Foro, previa solicitud por parte de las entidades. En el caso de las entidades referidas en la letra g) del siguiente párrafo, la elección de estas se hará en coordinación con el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación.
+Entre las entidades que podrán ejercer esta función observadora, si así lo solicitan, se incluyen:
+a) La Real Academia de Ciencias Morales y Políticas.
+b) Consejo de Transparencia y Buen Gobierno. A.A.I., así como los Consejos y Comisionados Autonómicos de Transparencia.
+c) Autoridad Independiente de Protección de los Informantes.
+d) La Federación de Asociaciones de Periodistas de España.
+e) Entidades del sector público institucional con competencia en materias incluidas en del Plan de Gobierno Abierto vigente en ese momento.
+f) Representantes de colectivos ciudadanos, territorios o sectores infrarrepresentados.
+g) Organismos internacionales o multilaterales con presencia en España.
+h) Centro de Estudios Políticos y Constitucionales.
+i) Cualquier otro organismo o entidad previo acuerdo del Pleno del Foro.
+
+Artículo 7. Selección y designación de las vocalías en representación de la Administración General del Estado.
+1. Las vocalías en representación de la Administración General del Estado serán designadas por la persona titular de la Secretaría de Estado de Función Pública, a propuesta de la persona titular de las Subsecretarías de los departamentos ministeriales correspondientes, de entre personas que ostenten un rango, al menos, de Directora o Director General.
+2. La designación de las vocalías atenderá a criterios de implicación en políticas de Gobierno Abierto, participación ciudadana, transparencia, integridad pública o innovación institucional, de acuerdo con el Plan de Gobierno Abierto vigente en el momento de renovación de las vocalías del Foro.
+3. Cuando el número de ministerios interesados exceda el de vocalías disponibles, podrá establecerse un sistema de rotación o, en su caso, una agrupación por áreas temáticas, garantizando en todo caso la participación equilibrada y funcional de los distintos departamentos ministeriales en el marco del Grupo Interministerial de Gobierno Abierto.
+4. Las personas designadas para ocupar las vocalías en representación de las administraciones públicas conservarán tal condición mientras ostenten el cargo para el que fueron nombradas y en el caso de que se produzca el cese en dicho cargo serán sustituidas por las personas que les sustituyan en el mismo, tras informar al Pleno.
+
+## Ficha `sub_rd371_003` — Real Decreto 371/2026, de 6 de mayo, por el que se crea y regula el Foro de Gobierno Abierto.
+<!-- hash:50459347933f · fuente: BOE legislación consolidada BOE-A-2026-9880 · ingesta: 2026-12-20T09:24:56.752245 -->
+
+Artículo 8. Selección y designación de las vocalías en representación de la sociedad civil.
+1. Las vocalías designadas en representación de la sociedad civil serán seleccionadas y designadas conforme a lo previsto en este artículo, garantizando en todo momento los principios de transparencia, participación y equilibrio institucional. Asimismo, se garantizará el principio de presencia equilibrada de mujeres y hombres previsto en la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, salvo por razones fundadas y objetivas, debidamente motivadas.
+2. El procedimiento de designación y elección de las vocalías se iniciará dentro del mes siguiente a la entrada en vigor del presente real decreto. En los procesos de renovación posteriores, dicho procedimiento se iniciará dentro del mes siguiente a la aprobación del correspondiente Plan de Gobierno Abierto. En ambos casos, deberá concluir en un plazo máximo de cuatro meses desde la fecha de inicio.
+3. La designación como vocal del Foro se realizará mediante resolución de la persona titular de la Secretaría de Estado de Función Pública, que será publicada en el Portal de la Transparencia.
+
+Artículo 9. Convocatoria para la selección de las vocalías en representación de asociaciones y fundaciones sin ánimo de lucro representativas de la sociedad civil.
+1. La selección de las catorce vocalías en representación de asociaciones, corporaciones de Derecho público y fundaciones sin ánimo de lucro representativas de la sociedad civil, a que se refiere el artículo 6.3, se efectuará mediante convocatoria pública dictada por la persona titular de la Secretaría de Estado de Función Pública.
+2. La resolución de convocatoria establecerá los requisitos de participación conforme a lo previsto en este real decreto, así como los plazos, procedimientos y documentación exigible para la presentación de candidaturas. En todo caso, se valorará la afinidad temática de las entidades candidatas con los proyectos e iniciativas incluidos en el Plan de Gobierno Abierto vigente.
+De acuerdo con lo dispuesto en el artículo 28.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las personas interesadas no estarán obligadas a aportar documentos que ya obren en poder de la Administración actuante o hayan sido elaborados por otra Administración, salvo que se opusieran a ello.
+3. La valoración de las candidaturas corresponderá a una Comisión de Valoración de carácter técnico, integrada por los siguientes miembros:
+a) La Presidencia, que será ejercida por la persona titular de la Subdirección General de Gobierno Abierto.
+b) Cuatro vocalías ocupadas por personal empleado público dependiente de la Secretaría de Estado de Función Pública, que desempeñen puestos de trabajo de, al menos, nivel 28.
+c) La Secretaría, que será desempeñada por una persona funcionaria de carrera adscrita a la Subdirección General de Gobierno Abierto, que ocupe un puesto de trabajo de, al menos, nivel 20.
+Las designaciones deberán respetar el principio de presencia equilibrada de mujeres y hombres, salvo concurrencia de razones fundadas y objetivas, debidamente motivadas.
+4. En los supuestos de ausencia, vacante, enfermedad u otra causa legal, la persona titular de la Presidencia será sustituida conforme al criterio previsto en el artículo 19.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+La persona titular de la Secretaría será suplida por una de las vocalías, previa decisión adoptada por la propia Comisión de Valoración.
+5. El régimen de abstención y recusación aplicable a los miembros de la Comisión de Valoración será el establecido en los artículos 23 y 24 de la Ley 40/2015, de 1 de octubre.
+6. Finalizado el plazo de presentación de candidaturas o propuestas, la Comisión de Valoración verificará el cumplimiento de los requisitos establecidos y elaborará la propuesta de designación de las vocalías electas en representación de la sociedad civil, que será elevada a la persona titular de la Secretaría de Estado de Función Pública para su resolución.
+
+Artículo 10. Pérdida de condición de vocal.
+1. Las personas titulares de las vocalías del Foro de Gobierno Abierto perderán su condición de miembro por cualquiera de las siguientes causas:
+a) Renuncia expresa.
+b) Fallecimiento o declaración de incapacidad permanente.
+c) Pérdida de los requisitos que motivaron su designación.
+d) Expiración del plazo para el que fueron nombradas, en caso de no ser renovadas.
+e) Acuerdo de la Presidencia del Foro, previa solicitud de la entidad que hubiera propuesto su designación.
+f) Acuerdo de la Presidencia del Foro, previa deliberación del Pleno, cuando concurran causas justificadas que afecten gravemente al adecuado desempeño de las funciones de la vocalía o resulten manifiestamente incompatibles con los principios de Gobierno Abierto, previa audiencia de la persona interesada.
+g) Falta de participación activa y continuada en las reuniones del Foro, en los grupos de trabajo o en los procesos de elaboración, ejecución o evaluación de los Planes de Acción de Gobierno Abierto. El cese requerirá apercibimiento previo por escrito de la Presidencia del Foro, audiencia de la persona interesada y deliberación del Pleno.
+2. En todo caso, el cese de las vocalías se formalizará mediante resolución dictada en la misma forma que su designación.
+
+Artículo 11. Régimen de sustituciones.
+1. La Presidencia del Foro podrá ser sustituida por la Vicepresidencia Primera en los términos establecidos en el artículo 5.
+2. Las personas titulares de las vocalías designadas en representación de los departamentos ministeriales serán sustituidas, en caso de vacante, ausencia, enfermedad o cualquier otra causa justificada, por suplentes con rango de Subdirectora o Subdirector general pertenecientes a los mismos ministerios y designados conforme al mismo procedimiento que las personas titulares o por personal funcionario de carrera del subgrupo A1 de nivel mínimo 28.
+3. Las vocalías designadas en representación de otras administraciones públicas podrán ser sustituidas, cuando concurra causa justificada que impida su asistencia, por una persona funcionaria del mismo departamento u órgano equivalente, de acuerdo con sus normas de organización interna.
+4. Las vocalías en representación de la sociedad civil podrán ser sustituidas, cuando concurra causa justificada que impida su asistencia, por la persona que designe la institución académica, entidad, corporación, fundación o asociación a la que pertenezcan.
+
+## Ficha `sub_rd371_004` — Real Decreto 371/2026, de 6 de mayo, por el que se crea y regula el Foro de Gobierno Abierto.
+<!-- hash:95289dc95758 · fuente: BOE legislación consolidada BOE-A-2026-9880 · ingesta: 2026-12-20T09:24:56.752245 -->
+
+Artículo 12. Régimen de funcionamiento.
+1. El Pleno del Foro se reunirá, con carácter ordinario, al menos dos veces al año, y con carácter extraordinario cuando así lo convoque su Presidencia, por iniciativa propia, o a solicitud de, al menos, un tercio de sus miembros.
+2. Las convocatorias se realizarán con una antelación mínima de diez días hábiles, salvo en casos de urgencia debidamente justificados, y deberán incluir el orden del día propuesto.
+3. Las sesiones del Foro podrán celebrarse de forma presencial, a distancia o en modalidad híbrida, garantizando en todo caso la participación efectiva de todos sus miembros en los términos y condiciones previstos en el artículo 17.1 de la Ley 40/2015, de 1 de octubre.
+4. Las decisiones del Foro se adoptarán preferentemente por consenso. En caso de no alcanzarse, se procederá a votación, requiriéndose mayoría simple de los miembros asistentes con derecho a voto.
+5. El Foro podrá constituir grupos de trabajo para el análisis de cuestiones específicas, en los que podrán participar tanto miembros del Foro como personas expertas externas, previa aprobación de la Presidencia.
+6. El Foro establecerá normas internas de funcionamiento que complementen lo previsto en este real decreto, siempre que no contradigan su contenido. Las normas internas de funcionamiento deberán ser publicadas en el Portal de la Transparencia de la Administración General del Estado.
+7. Desde la aprobación de cada Plan de Gobierno Abierto y hasta la efectiva constitución de la composición renovada del Foro de Gobierno Abierto, las vocalías salientes permanecerán en funciones con el fin de garantizar la continuidad institucional del sistema de gobernanza del Gobierno Abierto.
+Durante este periodo, el Foro en funciones ejercerá exclusivamente actuaciones de carácter ordinario y de apoyo a la transición, limitándose a aquellas tareas indispensables para el funcionamiento básico del Foro, sin poder adoptar acuerdos que condicionen estratégicamente la actuación del Foro en su composición renovada.
+Asimismo, durante el tiempo en que el Foro se encuentre en funciones, la Comisión Permanente actuará como órgano de continuidad, de acuerdo con lo previsto en el artículo 14.
+8. En todo lo no previsto en este real decreto y en sus normas internas de funcionamiento, el Foro se ajustará a lo establecido en el título preliminar, capítulo II, sección 3.ª, de la Ley 40/2015, de 1 de octubre.
+9. El Foro elaborará, con carácter anual, un informe de seguimiento de sus actividades y del grado de implementación de sus recomendaciones y propuestas, con participación de los propios miembros en su elaboración. Dicho informe será publicado en el Portal de la Transparencia en formato reutilizable y accesible, e incluirá indicadores verificables sobre la calidad y efectividad de la participación, la representatividad de los actores y el cumplimiento de los compromisos adoptados.
+
+Artículo 13. La Secretaría.
+1. La Secretaría del Foro será desempeñada por la persona titular de la Subdirección General de Gobierno Abierto, que actuará con voz y sin voto y ejercerá las funciones previstas en los artículos 16.2 y 19.4 de la Ley 40/2015, de 1 de octubre.
+2. La persona titular de la Secretaría será sustituida, en los casos de vacante, ausencia, enfermedad u otra causa legal, por una persona funcionaria de carrera del subgrupo A1 adscrita a la misma unidad.
+
+Artículo 14. Comisión Permanente.
+1. La Comisión Permanente actúa como órgano de enlace entre el Pleno y los grupos de trabajo del Foro, así como órgano de continuidad para garantizar el funcionamiento ordinario del Foro hasta la renovación de sus vocalías conforme a lo previsto en este real decreto.
+2. La Comisión Permanente estará integrada por:
+a) La persona titular de la Vicepresidencia Primera del Foro, que ejercerá la Presidencia de la Comisión Permanente.
+b) La persona titular de la Vicepresidencia Segunda del Foro.
+c) Una vocalía por cada grupo de trabajo constituido.
+d) La persona titular de la Subdirección General de Gobierno Abierto, que ejercerá las funciones de Secretaría de la Comisión Permanente.
+3. La Comisión Permanente no tendrá funciones decisorias y se reunirá cuando lo convoque su Presidencia o a solicitud de un tercio de sus miembros. Sus reuniones podrán celebrarse de forma presencial, a distancia o en modalidad híbrida, garantizando la participación efectiva de todos sus integrantes en los términos previstos en el artículo 17.1 de la Ley 40/2015, de 1 de octubre, y las actas de sus sesiones serán publicadas.
+
+Artículo 15. Designación de vocalías en la Comisión Permanente.
+1. Cada grupo de trabajo designará, de entre sus miembros, una vocalía para integrarse en la Comisión Permanente. La designación se realizará por acuerdo adoptado por mayoría simple de los miembros del grupo de trabajo.
+2. La Secretaría del Foro verificará que la composición resultante de la Comisión Permanente cumple los criterios de paridad y equilibrio institucional establecidos en este real decreto, así como el principio de presencia equilibrada de mujeres y hombres, salvo por razones fundadas y objetivas, debidamente motivadas. Una vez realizada dicha nominación, el Pleno elevará la relación de vocalías designadas a la Presidencia para su validación.
+3. La condición de miembro de la Comisión Permanente se mantendrá mientras la persona designada conserve su condición de vocal del Foro y forme parte del grupo de trabajo que la propuso, sin perjuicio del régimen de sustituciones que pueda acordarse conforme a las normas internas de funcionamiento del Foro.
+4. En caso de renovación de las vocalías del Foro, la Comisión Permanente continuará en funciones hasta la constitución de los nuevos grupos de trabajo y la designación de sus representantes conforme a lo previsto en este artículo.
+
+## Ficha `sub_rd371_005` — Real Decreto 371/2026, de 6 de mayo, por el que se crea y regula el Foro de Gobierno Abierto.
+<!-- hash:fd8cb5dfefc3 · fuente: BOE legislación consolidada BOE-A-2026-9880 · ingesta: 2026-12-20T09:24:56.752245 -->
+
+Artículo 16. Grupos de trabajo.
+1. Con el fin de garantizar la operatividad del Foro en el cumplimiento de sus fines, el Pleno acordará por mayoría de sus miembros la creación de grupos de trabajo de composición paritaria, a propuesta de la persona titular de la Presidencia, en función de las áreas de estudio, debate o diálogo que resulten de interés, especialmente aquellas vinculadas al Plan de Acción vigente. En su composición se atenderá al principio de presencia equilibrada de mujeres y hombres, salvo por razones fundadas y objetivas, debidamente motivadas.
+2. El acuerdo de creación de cada grupo de trabajo especificará su objeto, finalidad, duración y composición.
+3. Los grupos de trabajo tendrán como objetivo la realización de estudios, el análisis de cuestiones específicas, el seguimiento de las iniciativas de su ámbito en el Plan de acción vigente y, en su caso, la formulación de propuestas a la Comisión Permanente en su ámbito, que contribuyan a una respuesta ágil y eficaz en el marco del Gobierno Abierto.
+4. Los grupos de trabajo podrán dotarse de sus propias reglas de funcionamiento, que serán aprobadas por mayoría de sus miembros.
+5. Cada grupo de trabajo contará entre sus miembros con una persona coordinadora miembro del Foro, designada por la Comisión Permanente del Foro entre los miembros representantes de la sociedad civil. Una persona funcionaria de carrera de la Subdirección General de Gobierno Abierto apoyará a la persona coordinadora, ejerciendo las labores de secretaría del grupo de trabajo.
+6. Adicionalmente, podrán participar en las reuniones de los grupos de trabajo, con voz, pero sin voto:
+a) Personas responsables a nivel ministerial de los compromisos incluidos en el Plan de Acción vigente independientemente de que cuenten o no con vocalía formal en el Pleno. Esta participación técnica permitirá reforzar el seguimiento, la coordinación interministerial y el diálogo estructurado con la sociedad civil.
+b) Personas expertas, asesoras o representantes de empresas emergentes u otros agentes del ecosistema de innovación.
+c) Cualquier miembro del Pleno interesado en la materia objeto de estudio.
+d) Aquellas personas invitadas por la persona coordinadora del grupo, previa comunicación a los miembros del grupo de trabajo.
+7. Las reuniones de los grupos de trabajo podrán celebrarse de forma presencial o a distancia, mediante videoconferencia u otros medios telemáticos que permitan la participación a distancia, conforme a lo dispuesto en el artículo 17.1 de la Ley 40/2015, de 1 de octubre.
+
+Artículo 17. Coordinación con el Grupo Interministerial de Gobierno Abierto.
+1. El Grupo Interministerial de Gobierno Abierto está conformado por los responsables de las Unidades de Información de Transparencia de todos los ministerios, correspondiendo su coordinación a la Dirección General de Gobernanza Pública.
+2. El Foro mantendrá una coordinación permanente con el Grupo Interministerial de Gobierno Abierto, especialmente en lo relativo al seguimiento, ejecución y evaluación del Plan de Gobierno Abierto vigente, con el fin de asegurar la coherencia entre las actuaciones de los departamentos ministeriales y los procesos de participación y cocreación desarrollados en el seno del Foro.
+3. El Grupo Interministerial de Gobierno Abierto podrá elevar al Foro propuestas, informes o recomendaciones en materia de participación ciudadana, transparencia, integridad pública, datos abiertos o innovación institucional, sin perjuicio de las competencias propias del Foro.
+4. El Grupo Interministerial de Gobierno Abierto se encargará, en el ámbito de la Administración General del Estado, de coordinar la participación de los departamentos ministeriales en la Semana de la Administración Abierta y de asegurar la adecuada publicidad institucional de las actividades programadas, de conformidad con las directrices establecidas por la persona titular de la Secretaría de Estado de Función Pública.
+5. La Secretaría de Estado de Función Pública, a través de la Dirección General de Gobernanza Pública, garantizará la adecuada articulación entre el Foro y el Grupo Interministerial de Gobierno Abierto, promoviendo el intercambio de información, la coordinación de iniciativas y la complementariedad de sus funciones en el marco del sistema de gobernanza del Gobierno Abierto.
+
+Artículo 18. HazLab.
+1. Los grupos de trabajo constituidos en el seno del Foro podrán desarrollar sus actividades en el Laboratorio de Innovación para la Participación, HazLab, dependiente de la Secretaría de Estado de Función Pública, que se reconoce como espacio técnico de referencia para la colaboración, el diseño participativo y la innovación en políticas de Gobierno Abierto.
+2. HazLab facilitará el apoyo metodológico, técnico y logístico necesario para el funcionamiento de los grupos de trabajo, así como para la elaboración, ejecución, seguimiento y evaluación de los Planes de Acción de Gobierno Abierto.
+3. El uso de HazLab como espacio de trabajo se articulará conforme a las normas internas de funcionamiento del Foro y a las directrices que establezca la persona titular de la Secretaría de Estado de Función Pública.
+
+Artículo 19. Observatorio de Gobierno Abierto.
+1. El Observatorio de Gobierno Abierto se configura como un espacio virtual destinado a identificar, recopilar, sistematizar y difundir buenas prácticas en materia de Gobierno Abierto desarrolladas por las administraciones públicas, las organizaciones de la sociedad civil y otros actores relevantes.
+2. El Observatorio contará con un entorno propio dentro del Portal de la Transparencia, accesible, intuitivo y visualmente adaptado para facilitar la consulta, búsqueda y difusión de las buenas prácticas incorporadas. Su diseño y mantenimiento corresponderán al Ministerio para la Transformación Digital y de la Función Pública, a través de la Secretaría de Estado de Función Pública.
+3. El Observatorio tendrá carácter dinámico y se actualizará de forma continua mediante la incorporación de nuevas buenas prácticas, seleccionadas conforme a criterios de alcance, impacto, carácter innovador, calidad técnica, contribución a los principios del Gobierno Abierto y potencial de replicabilidad en otros contextos institucionales.
+4. El Observatorio se consolidará como un punto de referencia para la visibilización, el intercambio y la inspiración en torno a experiencias exitosas en los distintos pilares del Gobierno Abierto, entre otros:
+a) Transparencia.
+b) Participación ciudadana.
+c) Rendición de cuentas.
+d) Integridad pública.
+e) Colaboración y cocreación.
+5. El Foro de Gobierno Abierto participará en la identificación, valoración y propuesta de incorporación de buenas prácticas al Observatorio, pudiendo elevar recomendaciones sobre criterios de selección, metodologías de análisis y mecanismos de difusión. Podrá constituirse un grupo de trabajo para tales efectos.
+6. Las administraciones públicas, organizaciones de la sociedad civil y otros actores podrán proponer la inclusión de buenas prácticas en el Observatorio mediante la cumplimentación de formularios u otros cauces de participación que se habiliten al efecto por parte de la Dirección General de Gobernanza Pública, garantizando la transparencia, la trazabilidad y la participación en el proceso de selección.

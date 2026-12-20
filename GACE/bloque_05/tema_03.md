@@ -4,9 +4,7 @@
 - Publicado: sí · fichas: 31
 
 ## Ficha `sub_div_001` — Orden HFP/688/2017, de 20 de julio, por la que se establecen las bases comunes que regirán los procesos selectivos para
-<!-- hash:69a68c3a40c8 · fuente: - · ingesta: - -->
-
-§ 47
+<!-- hash:77fa411f1ae6 · fuente: - · ingesta: - -->
 
 Orden HFP/688/2017, de 20 de julio, por la que se establecen las
 
@@ -89,8 +87,6 @@ empleo público correspondiente, por el órgano competente, esto es, la Subsecre
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2214 –
 
 Departamento ministerial de adscripción del Cuerpo o Escala, y la Secretaría de Estado de
 
@@ -186,16 +182,12 @@ de oposición, con las pruebas, valoraciones, ejercicios y puntuaciones que se e
 
 en el anexo I de cada convocatoria. De forma adicional, la convocatoria podrá establecer una
 
-fase de concurso, así como un curso selectivo y/o periodo de prácticas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2215 –
+fase de concurso, así como un curso selectivo y/o periodo de prácticas. 
 
 Séptimo.  Programas.
 
 ## Ficha `sub_div_002` — Orden HFP/688/2017, de 20 de julio, por la que se establecen las bases comunes que regirán los procesos selectivos para
-<!-- hash:244811e70ba2 · fuente: - · ingesta: - -->
+<!-- hash:0d363ca82801 · fuente: - · ingesta: - -->
 
 Los programas que regirán las pruebas selectivas se detallarán en el anexo II de cada
 
@@ -293,11 +285,7 @@ cualquiera de las Administraciones Públicas o de los Organismos Constitucionale
 
 Estatutarios de las Comunidades Autónomas, ni hallarse en inhabilitación absoluta o
 
-especial para empleos o cargos públicos por resolución judicial, para el acceso a Cuerpos o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2216 –
+especial para empleos o cargos públicos por resolución judicial, para el acceso a Cuerpos o 
 
 Escalas de funcionarios, ni pertenecer al mismo Cuerpo o Escala al que se presenta. En el
 
@@ -390,7 +378,7 @@ corresponda, en las convocatorias específicas.
 participación en las convocatorias. Quienes soliciten participar por el cupo reserva de
 
 ## Ficha `sub_div_003` — Orden HFP/688/2017, de 20 de julio, por la que se establecen las bases comunes que regirán los procesos selectivos para
-<!-- hash:d3514a6a9cbb · fuente: - · ingesta: - -->
+<!-- hash:ed8f5544ced4 · fuente: - · ingesta: - -->
 
 administracion.gob.es/PAG/PID. En este caso, y previa conformidad del interesado, el
 
@@ -446,11 +434,7 @@ La aportación del título de familia numerosa no será necesaria cuando el mism
 
 sido obtenido en alguna de las Comunidades Autónomas que figuran en la dirección http://
 
-administracion.gob.es/PAG/PID. En este caso, y salvo que conste oposición expresa del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2219 –
+administracion.gob.es/PAG/PID. En este caso, y salvo que conste oposición expresa del 
 
 interesado, el órgano gestor podrá verificar esta condición mediante el acceso a la
 
@@ -560,14 +544,10 @@ las circunstancias previstas en el artículo 23 de la Ley 40/2015, de 1 de octub
 
 7. A efectos de comunicaciones y demás incidencias, cada convocatoria determinará la
 
-sede del Tribunal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2220 –
+sede del Tribunal.
 
 ## Ficha `sub_div_004` — Orden HFP/688/2017, de 20 de julio, por la que se establecen las bases comunes que regirán los procesos selectivos para
-<!-- hash:cc9732a5aa00 · fuente: - · ingesta: - -->
+<!-- hash:23bc5482bb33 · fuente: - · ingesta: - -->
 
 siguiente al de la publicación de dicha relación, para efectuar las alegaciones pertinentes.
 
@@ -619,11 +599,7 @@ del cumplimiento de los requisitos exigidos en la convocatoria.
 
 de un número superior de aprobados al de plazas convocadas, excepto cuando así lo prevea
 
-la propia convocatoria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2222 –
+la propia convocatoria. 
 
 7. La adjudicación de los puestos entre los aspirantes que superen el proceso selectivo
 
@@ -667,14 +643,10 @@ Disposición final.  Entrada en vigor.
 
 La presente Orden entrará en vigor el día siguiente al de su publicación en el «Boletín
 
-Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2223 –
+Oficial del Estado».
 
 ## Ficha `sub_div_005` — Orden HFP/688/2017, de 20 de julio, por la que se establecen las bases comunes que regirán los procesos selectivos para
-<!-- hash:5651de1f39d1 · fuente: - · ingesta: - -->
+<!-- hash:6f2079028b20 · fuente: - · ingesta: - -->
 
 8. Los Tribunales tendrán la categoría que corresponda al Grupo del Cuerpo o Escala
 
@@ -780,11 +752,7 @@ página web del organismo convocante, en el lugar o lugares de su celebración y
 
 del Tribunal, la relación de aspirantes que hayan alcanzado el mínimo establecido para
 
-superarlo, con indicación de la puntuación obtenida.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2221 –
+superarlo, con indicación de la puntuación obtenida. 
 
 Decimoctavo.  Acceso por promoción interna.
 
@@ -843,7 +811,7 @@ méritos de la fase de concurso, con indicación de la puntuación obtenida en c
 total. Los aspirantes dispondrán de un plazo de diez días hábiles, a contar a partir del
 
 ## Ficha `sub_div_046` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:75e14a161dba · fuente: - · ingesta: - -->
+<!-- hash:d290a330b457 · fuente: - · ingesta: - -->
 
 parte, mejorar la calidad del trabajo de duración determinada garantizando el respeto al
 
@@ -947,11 +915,7 @@ Públicas. El objetivo de la reforma es situar la tasa de temporalidad estructur
 
 del 8 por ciento en el conjunto de las Administraciones Públicas españolas, actuando la
 
-reforma en tres dimensiones: adopción de medidas inmediatas para remediar la elevada NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2674 –
+reforma en tres dimensiones: adopción de medidas inmediatas para remediar la elevada 
 
 temporalidad existente, articulación de medidas eficaces para prevenir y sancionar el abuso
 
@@ -1020,9 +984,7 @@ Igualmente, en el marco del diálogo social, la propuesta se ha negociado con la
 organizaciones sindicales presentes en la Mesa General de Negociación de las
 
 ## Ficha `sub_div_047` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:1eeae819866d · fuente: - · ingesta: - -->
-
-§ 61
+<!-- hash:564fdc07a3a1 · fuente: - · ingesta: - -->
 
 Ley 20/2021, de 28 de diciembre, de medidas urgentes para la
 
@@ -1095,8 +1057,6 @@ la atención de necesidades de carácter estrictamente coyuntural.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2672 –
 
 La consolidación del Estado del bienestar y el intenso proceso de descentralización
 
@@ -1210,11 +1170,7 @@ El escenario descrito ha de completarse con la importante incidencia que la Dire
 
 1999/70 CE del Consejo, de 28 de junio de 1999, relativa al Acuerdo Marco de la CES, la
 
-UNICE y el CEEP sobre el contrato de duración determinada, (en adelante, el Acuerdo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2673 –
+UNICE y el CEEP sobre el contrato de duración determinada, (en adelante, el Acuerdo 
 
 Marco), ha tenido y tiene en el ordenamiento jurídico español y, por tanto, en la evolución de
 
@@ -1225,11 +1181,7 @@ El Acuerdo Marco destaca en su preámbulo la preeminencia de la contratación in
 como «forma más común de relación laboral» y persigue dos grandes objetivos: por una
 
 ## Ficha `sub_div_048` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:784d0195030c · fuente: - · ingesta: - -->
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2679 –
+<!-- hash:dac3b6309967 · fuente: - · ingesta: - -->
 
 En un contexto en que la intervención de los poderes públicos resulta crítica para mitigar
 
@@ -1343,11 +1295,7 @@ relación con la Administración por la no superación del proceso selectivo de 
 
 Hacia el futuro, la reforma de la legislación básica pretende activar un conjunto de
 
-medidas regulatorias directamente ordenadas a atajar la excesiva temporalidad. Las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2680 –
+medidas regulatorias directamente ordenadas a atajar la excesiva temporalidad. Las 
 
 medidas de carácter preventivo actúan mediante una delimitación de la causa y término en la
 
@@ -1394,7 +1342,7 @@ indirectamente suponga el incumplimiento por parte de la Administración de los 
 máximos de permanencia como personal temporal. En cuarto lugar, en el caso de las
 
 ## Ficha `sub_div_049` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:0947d9b9d567 · fuente: - · ingesta: - -->
+<!-- hash:8dbd24dc958f · fuente: - · ingesta: - -->
 
 Administraciones Públicas y se ha plasmado en un Acuerdo entre el Gobierno de España y
 
@@ -1440,11 +1388,7 @@ funcionarios de carrera por un máximo de tres años; en el supuesto de nombrami
 
 sustitución, por el tiempo estrictamente indispensable que motive el nombramiento; en el
 
-supuesto de nombramiento para ejecutar programas de carácter temporal, por un máximo de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2675 –
+supuesto de nombramiento para ejecutar programas de carácter temporal, por un máximo de 
 
 tres años, ampliable a doce meses más por las leyes de función pública de cada
 
@@ -1558,11 +1502,7 @@ irregulares en la aplicación del artículo 10 darán lugar a la exigencia de re
 
 que procedan de conformidad con la normativa vigente en cada una de las Administraciones
 
-Públicas, constituyendo un mecanismo proporcionado, eficaz y disuasorio para el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2676 –
+Públicas, constituyendo un mecanismo proporcionado, eficaz y disuasorio para el 
 
 cumplimiento del deber de evitar abusos en la temporalidad del personal al servicio de las
 
@@ -1573,7 +1513,7 @@ La premisa de partida sobre la que se fundamenta la disposición es la de la nul
 pleno derecho de toda actuación cuyo contenido incumpla directa o indirectamente los
 
 ## Ficha `sub_div_050` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:71ca5f0bee68 · fuente: - · ingesta: - -->
+<!-- hash:28a105347480 · fuente: - · ingesta: - -->
 
 plazos máximos de permanencia como personal temporal, sea mediante acto, pacto,
 
@@ -1679,11 +1619,7 @@ Una reforma de este calado ha de tener muy en cuenta a la administración local,
 
 introduciendo medidas que faciliten el desarrollo de los procesos de selección. Así la
 
-disposición adicional primera determina la posibilidad de que los municipios, especialmente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2677 –
+disposición adicional primera determina la posibilidad de que los municipios, especialmente 
 
 aquellos con una capacidad de gestión más limitada, encomienden la gestión material de la
 
@@ -1748,7 +1684,7 @@ La disposición adicional cuarta establece que las Administraciones Públicas de
 asegurar el cumplimiento del plazo establecido para la ejecución de los procesos de
 
 ## Ficha `sub_div_051` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:fcd1a8ca466b · fuente: - · ingesta: - -->
+<!-- hash:7aea161bc087 · fuente: - · ingesta: - -->
 
 estabilización mediante la adopción de medidas apropiadas para un desarrollo ágil de los
 
@@ -1800,11 +1736,7 @@ ante la ley de la ciudadanía, lo que obliga al legislador y a la Administració
 
 fundadas en criterios objetivos y presididos por los cánones de mérito y capacidad que el
 
-artículo 103.3 CE dispone (SSTC 67/1989, 27/1991 y 60/1994).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2678 –
+artículo 103.3 CE dispone (SSTC 67/1989, 27/1991 y 60/1994). 
 
 Entre las condiciones que, de acuerdo con la jurisprudencia constitucional, han de darse
 
@@ -1916,7 +1848,7 @@ pública configurado por nuestra Constitución Española, sino que compromete la
 
 prestación de los servicios públicos, en la medida en que la temporalidad impide articular
 
-políticas de recursos humanos dirigidas a garantizar la calidad de los servicios públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+políticas de recursos humanos dirigidas a garantizar la calidad de los servicios públicos.
 
 ## Ficha `sub_div_052` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
 <!-- hash:f9a0181b08eb · fuente: - · ingesta: - -->
@@ -1952,7 +1884,7 @@ actividad económica.
 [ . . . ]
 
 ## Ficha `sub_div_053` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:ac56c248a1ba · fuente: - · ingesta: - -->
+<!-- hash:f7621c62d7ed · fuente: - · ingesta: - -->
 
 funcionarios de Administración Local.
 
@@ -2034,11 +1966,7 @@ Estado para el año 2018, siempre que las mismas estén incluidas en las corresp
 
 ofertas de empleo público de estabilización y no hubieran sido convocadas o, habiendo sido
 
-convocadas y resueltas, hayan quedado sin cubrir y deban volver a convocarse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2683 –
+convocadas y resueltas, hayan quedado sin cubrir y deban volver a convocarse. 
 
 Disposición adicional sexta.  Convocatoria excepcional de estabilización de empleo
 
@@ -2130,10 +2058,10 @@ Generales del Estado para el año 2017 y 19.Uno.9 de la Ley 6/2018, de 3 de juli
 
 Presupuestos Generales del Estado para el año 2018, deberán finalizar antes del 31 de
 
-diciembre de 2024.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+diciembre de 2024.
 
 ## Ficha `sub_div_054` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:8ff46e48e2b2 · fuente: - · ingesta: - -->
+<!-- hash:91459e50182a · fuente: - · ingesta: - -->
 
 Artículo 2.  Procesos de estabilización de empleo temporal.
 
@@ -2165,11 +2093,7 @@ de junio, de Presupuestos Generales del Estado para el año 2017, y 19.Uno.9 de 
 
 incluidas dentro del proceso de estabilización descrito en el párrafo anterior, siempre que
 
-hubieran estado incluidas en las correspondientes ofertas de empleo público de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2681 –
+hubieran estado incluidas en las correspondientes ofertas de empleo público de 
 
 estabilización y llegada la fecha de entrada en vigor de la presente Ley, no hubieran sido
 
@@ -2279,11 +2203,7 @@ Disposición adicional primera.  Medidas para el ámbito local.
 
 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, podrán encomendar la
 
-gestión material de la selección de su personal funcionario de carrera o laboral fijo a las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2682 –
+gestión material de la selección de su personal funcionario de carrera o laboral fijo a las 
 
 diputaciones provinciales, cabildos, consejos insulares, entes supramunicipales u órganos
 
@@ -2306,11 +2226,7 @@ artículos 8 y 9 del Real Decreto 896/1991, de 7 de junio, por el que se estable
 básicas y los programas mínimos a que debe ajustarse el procedimiento de selección de los
 
 ## Ficha `sub_div_055` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:bfc8a698e29e · fuente: - · ingesta: - -->
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2684 –
+<!-- hash:5fc11a180132 · fuente: - · ingesta: - -->
 
 Disposición transitoria segunda.  Efectos.
 
@@ -2360,11 +2276,7 @@ Información relacionada
 
 Real Decreto-ley 14/2021, de 6 de julio, de medidas urgentes para la reducción de la
 
-temporalidad en el empleo público. Ref. BOE-A-2021-11233NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 61  Ley de medidas urgentes para la reducción de la temporalidad en el empleo público
-
-– 2685 –
+temporalidad en el empleo público. Ref. BOE-A-2021-11233
 
 ## Ficha `sub_n_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:1f470597f105 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:35:16.579015 -->
@@ -2594,13 +2506,12 @@ Artículo 25. Nombramientos.
 2. Los nombramientos deberán publicarse en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_n_007` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:0a46ca4443ba · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
+<!-- hash:0f9cb71a789d · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
 
 Artículo 26. Asignación inicial de puestos de trabajo.
 1. La adjudicación de puestos de trabajo a los funcionarios de nuevo ingreso se efectuará de acuerdo con las peticiones de los interesados entre los puestos ofertados a los mismos, según el orden obtenido en el proceso selectivo, siempre que reúnan los requisitos objetivos determinados para cada puesto en las relaciones de puestos de trabajo.
 Estos destinos tendrán carácter definitivo, equivalente a todos los efectos a los obtenidos por concurso.
 2. (Derogado)
-Se deroga el apartado 2 por la disposición derogatoria única del Real Decreto 2271/2004, de 3 de diciembre. Ref. BOE-A-2004-21221
 
 Artículo 27. Selección y nombramiento.
 1. El nombramiento del personal funcionario interino se efectuará, con arreglo a los principios de mérito y capacidad, por el Subsecretario del Departamento al que figuren adscritos los correspondientes Cuerpos y Escalas o por el Director general de la Función Pública, cuando se trate de Cuerpos y Escalas dependientes de la Secretaría de Estado para la Administración Pública.
@@ -2671,7 +2582,7 @@ Artículo 42. Presentación de solicitudes de participación.
 2. El plazo de presentación de instancias será de quince días hábiles, contados a partir del siguiente al de la publicación de la convocatoria en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_n_009` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:1123777a7eca · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
+<!-- hash:0a7e217a4225 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
 
 Artículo 44. Méritos.
 1. En los concursos deberán valorarse los méritos adecuados a las características de los puestos ofrecidos, así como la posesión de un determinado grado personal, la valoración del trabajo desarrollado, los cursos de formación y perfeccionamiento superados y la antigüedad, de acuerdo con los siguientes criterios:
@@ -2688,7 +2599,6 @@ c) El cuidado de un familiar, hasta el segundo grado inclusive de consaguinidad 
 4. En caso de empate en la puntuación se acudirá para dirimirlo a la otorgada a los méritos enunciados en el apartado 1 del presente artículo, por el orden expresado. De persistir el empate se acudirá a la fecha de ingreso como funcionario de carrera en el Cuerpo o Escala desde el que se concursa y, en su defecto, al número obtenido en el proceso selectivo.
 5. Los méritos se valorarán con referencia a la fecha del cierre del plazo de presentación de instancias y se acreditarán documentalmente con la solicitud de participación. En los procesos de valoración podrán recabarse de los interesados las aclaraciones o, en su caso, la documentación adicional que se estimen necesarias para la comprobación de los méritos alegados.
 6. En las convocatorias deberá fijarse una puntuación mínima para la adjudicación de destino.
-Se modifican los apartados 1.c) y 2 por el art. 1.1 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 45. Concursos específicos.
 1. Cuando, en atención a la naturaleza de los puestos a cubrir, así se determine en las convocatorias, los concursos podrán constar de dos fases. En la primera se valorarán los méritos enunciados en los párrafos b), c), d) y e) del apartado 1 del artículo anterior conforme a los criterios establecidos en el mismo. La segunda fase consistirá en la comprobación y valoración de los méritos específicos adecuados a las características de cada puesto. A tal fin podrá establecerse la elaboración de memorias o la celebración de entrevistas, que deberán especificarse necesariamente en la convocatoria.
@@ -2817,7 +2727,7 @@ b) Supresión del puesto de trabajo, con arreglo a lo dispuesto en el artículo 
 c) Reingreso al servicio activo de los funcionarios sin reserva de puesto de trabajo, con arreglo a lo dispuesto en el artículo 62.2 de este Reglamento.
 
 ## Ficha `sub_n_013` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:497e5c817d38 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
+<!-- hash:34d3fe24a18c · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
 
 Artículo 64. Comisiones de servicios.
 1. Cuando un puesto de trabajo quede vacante podrá ser cubierto, en caso de urgente e inaplazable necesidad, en comisión de servicios de carácter voluntario, con un funcionario que reúna los requisitos establecidos para su desempeño en la relación de puestos de trabajo.
@@ -2845,10 +2755,9 @@ Artículo 66 bis. Movilidad por razones de salud o de rehabilitación.
 La adscripción tendrá carácter definitivo cuando el funcionario ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en el nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia del funcionario, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.2 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 ## Ficha `sub_n_014` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:38000786c260 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
+<!-- hash:db6ab94fb227 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
 
 Artículo 66 ter. Movilidad de la funcionaria víctima de violencia de género.
 1. La funcionaria víctima de violencia de género que, para hacer efectiva su protección o el derecho a la asistencia social integral, se vea obligada a abandonar el puesto de trabajo donde venía prestando sus servicios podrá solicitar el traslado a un puesto de trabajo en distinta unidad administrativa, en la misma o en otra localidad.
@@ -2857,7 +2766,6 @@ En dicha solicitud se indicará la localidad o localidades a las que solicita el
 La adscripción tendrá carácter definitivo cuando la funcionaria ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en su nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento o en el caso de que la funcionaria se vea obligada a abandonar el puesto de trabajo por ser víctima de nuevo de violencia de género y así se acredite en la forma señalada en el párrafo segundo del apartado 1 de este artículo o si así se requiere para recibir la asistencia social integral. Estos traslados, cuando impliquen cambio de residencia, tendrán la consideración de forzosos.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia de la funcionaria, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.3 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 Artículo 67. Convocatorias de Comunidades Autónomas.
 Los funcionarios de la Administración General del Estado podrán obtener destino en las Administraciones de las Comunidades Autónomas mediante la participación en concursos para la provisión de puestos de trabajo o por el sistema de libre designación.
@@ -2873,7 +2781,7 @@ Artículo 69. Comisiones de servicios.
 A petición de las Administraciones de las Comunidades Autónomas, los Departamentos ministeriales podrán autorizar comisiones de servicios con carácter voluntario de hasta dos años de duración a los funcionarios que presten servicio en aquéllos. A estas comisiones de servicios no será de aplicación lo dispuesto en el artículo 64, apartado 5, de este Reglamento.
 
 ## Ficha `sub_n_015` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:12546d0a6976 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
+<!-- hash:d175cf6e3389 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T19:35:16.579015 -->
 
 Artículo 70. Grado personal.
 1. Los puestos de trabajo se clasifican en 30 niveles.
@@ -2896,7 +2804,6 @@ El grado reconocido por los órganos competentes de otra Administración públic
 Los servicios prestados en otra Administración pública que no lleguen a completar el tiempo necesario para consolidar el grado personal serán tenidos en cuenta a efectos de consolidación del grado, cuando el funcionario reingrese o se reintegre a la Administración General del Estado, en el mismo cuerpo o escala en el que estuviera dicho grado en proceso de consolidación y siempre dentro de los intervalos de niveles previstos en el artículo 71 de este Reglamento.
 Lo dispuesto en el párrafo anterior se realizará de conformidad con las previsiones que, para la consolidación de grado personal, se establecen en este reglamento.
 12. El grado personal comporta el derecho a la percepción como mínimo del complemento de destino de los puestos del nivel correspondiente al mismo.
-Se modifican los apartados 6 y 11 por el art. 1.4 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 71. Intervalos de niveles.
 1. Los intervalos de los niveles de puestos de trabajo que corresponden a cada Cuerpo o Escala, de acuerdo con el Grupo en el que figuren clasificados, son los siguientes:

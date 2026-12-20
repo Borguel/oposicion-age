@@ -1,303 +1,138 @@
 # El presupuesto comunitario. Los fondos europeos. La cohesión económica y social.
 
 - Oposición: **GACE** · bloque: `bloque_02` (Unión Europea) · tema: `tema_05`
-- Publicado: sí · fichas: 9
+- Publicado: sí · fichas: 10
 
 ## Ficha `sub_div_001` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:d0f4fe55f6c2 · fuente: - · ingesta: - -->
+<!-- hash:9f8bf1fd2b0e · fuente: - · ingesta: - -->
 
-Artículo 310  
-(antiguo artículo 268 TCE)  
-1. Todos los ingresos y gastos de la Unió n deberán estar comprendidos en las previsiones 
-correspondientes a cada ejercicio presupuestario y consignados en el presupuesto.  
-El Parlamento Europeo y el Consejo establecerán el presupuesto anual de la Unión con arreglo al 
-artículo 314.  
-El presupuesto deberá estar equilibrado en cuanto a ingresos y gastos.  
-2. Los gastos consignados en el presupuesto serán autorizados para todo el ejercicio presupues ­
-tario anual de conformidad con el reglamento a que se refiere el artículo 322.  
-3. La ejecución de gastos consignados en el presupuesto requerirá la adopción previa de un acto 
-jurídicamente vinculante de la Unión que otorgue un fundamento jurídico a su acción y a la 
-ejecución del correspondiente gasto de conformidad con el reglamento a que se refiere el artícu ­
-lo 322, salvo en las excepciones que dicho reglamento establezca.  
-4. A fin de garantizar la disciplina presupuestaria, la Unión no adoptará actos que puedan incidir 
-de manera considerable en el presupuesto sin dar garantías de que los gastos derivados de dichos 
-actos puedan ser financiados dentro del límite de los recursos propios de la Unión y dentro del 
-marco financiero plurianual a que se refiere el artículo 312.  
-5. El presupuesto se ejecutará con arreglo al principio de buena gestión financiera. Los Estados 
-miembros y la Unión cooperarán para que los créditos consignados en el presupuesto se utilicen de 
-acuerdo con dicho principio.  
-6. La Unión y los Estados miembros, de conformidad con el artículo 325, combatirán el fraude y 
-cualquier otra actividad ilegal que perjudique a los intereses financieros de la Unión.  
-CAPÍTULO 1  
-RECURSOS PROPIOS DE LA UNIÓN
+TÍTULO II
 
-Artículo 311  
-(antiguo artículo 269 TCE)  
-La Unión se dotará de los medios necesarios para alcanzar sus objetivos y para llevar a cabo sus 
-políticas.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/181
- 
-Sin perjuicio del concurso de otros ingresos, el presupuesto será financiado íntegramente con cargo a 
-los recursos propios.  
-El Consejo adoptará, con arreglo a un procedimiento legislativo especial, por unanimidad y previa 
-consulta al Parlamento Europeo, una decisión que establezca las disposiciones aplicables al sistema de 
-recursos propios de la Unión. En este contexto se podrá establecer nuevas categorías de recursos 
-propios o suprimir una categoría existente. Dicha deci sión sólo entrará en vigor una vez que haya 
-sido aprobada por los Estados miembros, de conformidad con sus respectivas normas constitucio ­
-nales.  
-El Consejo fijará, mediante reglamentos adoptados con arreglo a un procedimiento legislativo espe ­
-cial, las medidas de ejecución del sistema de recursos propios de la Unión siempre que así lo 
-disponga la decisión adoptada con arreglo al párrafo tercero. El Consejo se pronunciará previa 
-aprobación del Parlamento Europeo.  
-CAPÍTULO 2  
-MARCO FINANCIERO PLURIANUAL
+Artículo 310
+1. Todos los ingresos y gastos de la Unión deberán estar comprendidos en las previsiones correspondientes a cada ejercicio presupuestario y consignados en el presupuesto.
+El Parlamento Europeo y el Consejo establecerán el presupuesto anual de la Unión con arreglo al artículo 314.
+El presupuesto deberá estar equilibrado en cuanto a ingresos y gastos.
+2. Los gastos consignados en el presupuesto serán autorizados para todo el ejercicio presupuestario anual de conformidad con el reglamento a que se refiere el artículo 322.
+3. La ejecución de gastos consignados en el presupuesto requerirá la adopción previa de un acto jurídicamente vinculante de la Unión que otorgue un fundamento jurídico a su acción y a la ejecución del correspondiente gasto de conformidad con el reglamento a que se refiere el artículo 322, salvo en las excepciones que dicho reglamento establezca.
+4. A fin de garantizar la disciplina presupuestaria, la Unión no adoptará actos que puedan incidir de manera considerable en el presupuesto sin dar garantías de que los gastos derivados de dichos actos puedan ser financiados dentro del límite de los recursos propios de la Unión y dentro del marco financiero plurianual a que se refiere el artículo 312.
+5. El presupuesto se ejecutará con arreglo al principio de buena gestión financiera. Los Estados miembros y la Unión cooperarán para que los créditos consignados en el presupuesto se utilicen de acuerdo con dicho principio.
+6. La Unión y los Estados miembros, de conformidad con el artículo 325, combatirán el fraude y cualquier otra actividad ilegal que perjudique a los intereses financieros de la Unión.
 
-Artículo 312  
-1. El marco financiero plurianual tendrá por objeto garantizar la evolución ordenada de los gastos 
-de la Unión dentro del límite de sus recursos propios.  
-Se establecerá para un período mínimo de cinco años.  
-El presupuesto anual de la Unión respetará el marco financiero plurianual.  
-2. El Consejo adoptará con arreglo a un procedimiento legislativo especial un reglamento que fije 
-el marco financiero plurianual. El Consejo se pronunciará por unanimidad, previa aprobación del 
-Parlamento Europeo, que se pronunciará por mayoría de los miembros que lo componen.  
-El Consejo Europeo podrá adoptar por unanimidad una decisión que permita al Consejo pronun ­
-ciarse por mayoría cualificada cuando adopte el reglamento contemplado en el párrafo primero.  
-3. El marco financiero fijará los importes de los límites máximos anuales de créditos para com ­
-promisos, por categoría de gastos, y del límite máximo anual de créditos para pagos. Las categorías 
-de gastos, cuyo número deberá ser limitado, corresponderán a los grandes sectores de actividad de la 
-Unión.  
-El marco financiero establecerá cualesquiera otras disposiciones adecuadas para el buen desarrollo del 
-procedimiento presupuestario anual.  
-4. Si, al vencimiento del marco financiero anterior, no se ha adoptado el reglamento del Consejo 
-por el que se establece un nuevo marco financiero, se prorrogarán los límites máximos y las demás 
-disposiciones correspondientes al último año de aquél hasta que se adopte dicho acto.ES C 202/182 Diario Oficial de la Unión Europea 7.6.2016
- 
-5. Durante el procedimiento conducente a la adopción del marco financiero, el Parlamento 
-Europeo, el Consejo y la Comisión adoptarán todas las medidas necesarias para facilitar dicha 
-adopción.  
-CAPÍTULO 3  
-PRESUPUESTO ANUAL DE LA UNIÓN
+CAPÍTULO 1
 
-Artículo 313  
-(antiguo artículo 272, apartado 1, TCE)  
+Artículo 311
+La Unión se dotará de los medios necesarios para alcanzar sus objetivos y para llevar a cabo sus políticas.
+Sin perjuicio del concurso de otros ingresos, el presupuesto será financiado íntegramente con cargo a los recursos propios.
+El Consejo adoptará, con arreglo a un procedimiento legislativo especial, por unanimidad y previa consulta al Parlamento Europeo, una decisión que establezca las disposiciones aplicables al sistema de recursos propios de la Unión. En este contexto se podrá establecer nuevas categorías de recursos propios o suprimir una categoría existente. Dicha decisión sólo entrará en vigor una vez que haya sido aprobada por los Estados miembros, de conformidad con sus respectivas normas constitucionales.
+El Consejo fijará, mediante reglamentos adoptados con arreglo a un procedimiento legislativo especial, las medidas de ejecución del sistema de recursos propios de la Unión siempre que así lo disponga la decisión adoptada con arreglo al párrafo tercero. El Consejo se pronunciará previa aprobación del Parlamento Europeo.
+
+CAPÍTULO 2
+
+Artículo 312
+1. El marco financiero plurianual tendrá por objeto garantizar la evolución ordenada de los gastos de la Unión dentro del límite de sus recursos propios.
+Se establecerá para un período mínimo de cinco años.
+El presupuesto anual de la Unión respetará el marco financiero plurianual.
+2. El Consejo adoptará con arreglo a un procedimiento legislativo especial un reglamento que fije el marco financiero plurianual. El Consejo se pronunciará por unanimidad, previa aprobación del Parlamento Europeo, que se pronunciará por mayoría de los miembros que lo componen.
+El Consejo Europeo podrá adoptar por unanimidad una decisión que permita al Consejo pronunciarse por mayoría cualificada cuando adopte el reglamento contemplado en el párrafo primero.
+3. El marco financiero fijará los importes de los límites máximos anuales de créditos para compromisos, por categoría de gastos, y del límite máximo anual de créditos para pagos. Las categorías de gastos, cuyo número deberá ser limitado, corresponderán a los grandes sectores de actividad de la Unión.
+El marco financiero establecerá cualesquiera otras disposiciones adecuadas para el buen desarrollo del procedimiento presupuestario anual.
+4. Si, al vencimiento del marco financiero anterior, no se ha adoptado el reglamento del Consejo por el que se establece un nuevo marco financiero, se prorrogarán los límites máximos y las demás disposiciones correspondientes al último año de aquél hasta que se adopte dicho acto.
+5. Durante el procedimiento conducente a la adopción del marco financiero, el Parlamento Europeo, el Consejo y la Comisión adoptarán todas las medidas necesarias para facilitar dicha adopción.
+
+CAPÍTULO 3
+
+Artículo 313
 El ejercicio presupuestario comenzará el 1 de enero y finalizará el 31 de diciembre.
 
 ## Ficha `sub_div_002` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:febf189f89e6 · fuente: - · ingesta: - -->
+<!-- hash:3357759424a9 · fuente: - · ingesta: - -->
 
-Artículo 314  
-(antiguo artículo 272, apartados 2 a 10, TCE)  
-El Parlamento Europeo y el Consejo establecerán el presupuesto anual de la Unión con arreglo a un 
-procedimiento legislativo especial, atendiendo a las disposiciones siguientes.  
-1. Cada institución, excepto el Banco Central Europeo, elaborará, antes del 1 de julio, un estado 
-de previsiones de sus gastos para el ejercicio presupuestario siguiente. La Comisión reunirá estas 
-previsiones en un proyecto de presupuesto, que podrá contener previsiones divergentes.  
-Este proyecto comprenderá una previsión de ingresos y una previsión de gastos.  
-2. La Comisión presentará al Parlamento Europeo y al Consejo una propuesta que contenga el 
-proyecto de presupuesto, a más tardar el 1 de septiembre del año que precede al de su ejecución.  
-La Comisión podrá modificar el proyecto de presupuesto durante el procedimiento, hasta la convo ­
-catoria del Comité de Conciliación contemplado en el apartado 5.  
-3. El Consejo adoptará su posición sobre el proyecto de presupuesto y la transmitirá al Parlamento 
-Europeo, a más tardar el 1 de octubre del año que precede al de la ejecución del presupuesto. 
-Informará cumplidamente al Parlamento Europeo de las razones que le hayan llevado a adoptar su 
-posición.  
-4. Si, en un plazo de cuarenta y dos días desde dicha transmisión, el Parlamento Europeo:  
-a) aprueba la posición del Consejo, el presupuesto quedará adoptado;  
-b) no se pronuncia, el presupuesto se considerará adoptado;  
-c) aprueba enmiendas por mayoría de los miembros que lo componen, el proyecto así enmendado 
-será transmitido al Consejo y a la Comisión. El Presidente del Parlamento Europeo, de acuerdo 
-con el Presidente del Consejo, convocará sin demora al Comité de Conciliación. No obstante, siES 7.6.2016 Diario Oficial de la Unión Europea C 202/183
- 
-en un plazo de diez días a partir de la transmisión del proyecto el Consejo comunica al 
-Parlamento Europeo que aprueba todas sus enmiendas, el Comité de Conciliación no se reunirá.  
-5. El Comité de Conciliación, que estará compuesto por los miembros del Consejo o sus repre ­
-sentantes y por un número igual de miembros que representen al Parlamento Europeo, tendrá por 
-misión alcanzar, en un plazo de veintiún días a partir de su convocatoria, un acuerdo por mayoría 
-cualificada de los miembros del Consejo o sus representantes y por mayoría de los miembros que 
-representen al Parlamento Europeo, sobre un texto conjunto basado en las posiciones del Parlamento 
-Europeo y del Consejo.  
-La Comisión participará en los trabajos del Comité de Conciliación y tomará todas las iniciativas 
-necesarias para propiciar un acercamiento entre las posiciones del Parlamento Europeo y del Consejo.  
-6. Si, en el plazo de veintiún días mencionado en el apartado 5, el Comité de Conciliación 
-alcanza un acuerdo sobre un texto conjunto, el Parlamento Europeo y el Consejo dispondrán cada 
-uno de catorce días a partir de la fecha de dicho acuerdo para aprobar el texto conjunto.  
-7. Si, en el plazo de catorce días mencionado en el apartado 6:  
-a) el Parlamento Europeo y el Consejo aprueban el texto conjunto o no adoptan decisión alguna, o 
-si una de estas instituciones aprueba el texto conjunto mientras que la otra no adopta decisión 
-alguna, el presupuesto se considerará definitivamente adoptado de conformidad con el texto 
-conjunto, o bien  
-b) el Parlamento Europeo, por mayoría de los miembros que lo componen, y el Consejo rechazan el 
-texto conjunto, o si una de estas instituciones rechaza el texto conjunto mientras que la otra no 
-adopta decisión alguna, la Comisión presentará un nuevo proyecto de presupuesto, o bien  
-c) el Parlamento Europeo, por mayoría de los miembros que lo componen, rechaza el texto 
-conjunto mientras que el Consejo lo aprueba, la Comisión presentará un nuevo proyecto de 
-presupuesto, o bien  
-d) el Parlamento Europeo aprueba el texto conjunto mientras que el Consejo lo rechaza, el Parla ­
-mento Europeo podrá, en un plazo de catorce días a partir de la fecha del rechazo del Consejo, 
-decidir por mayoría de los miembros que lo componen y tres quintas partes de los votos 
-emitidos que confirma en su totalidad o en parte las enmiendas a que se refiere la letra c) 
-del apartado 4. Si no se confirma una enmienda del Parlamento Europeo, se mantendrá la 
-posición adoptada en el Comité de Conciliación con respecto a la línea presupuestaria objeto 
-de la enmienda. El presupuesto se considerará definitivamente adoptado sobre esta base.  
-8. Si, en el plazo de veintiún días mencionado en el apartado 5, el Comité de Conciliación no 
-alcanza un acuerdo sobre un texto conjunto, la Comisión presentará un nuevo proyecto de presu ­
-puesto.ES C 202/184 Diario Oficial de la Unión Europea 7.6.2016
- 
-9. Cuando haya concluido el procedimiento establecido en el presente artículo, el Presidente del 
-Parlamento Europeo declarará que el presupuesto ha quedado definitivamente adoptado.  
-10. Cada institución ejercerá las competencias que le atribuye el presente artículo dentro del 
-respeto a los Tratados y a los actos adoptados en virtud de éstos, en particular en materia de 
-recursos propios de la Unión y de equilibrio entre los ingresos y los gastos.
+Artículo 314
+El Parlamento Europeo y el Consejo establecerán el presupuesto anual de la Unión con arreglo a un procedimiento legislativo especial, atendiendo a las disposiciones siguientes.
+1. Cada institución, excepto el Banco Central Europeo, elaborará, antes del 1 de julio, un estado de previsiones de sus gastos para el ejercicio presupuestario siguiente. La Comisión reunirá estas previsiones en un proyecto de presupuesto, que podrá contener previsiones divergentes.
+Este proyecto comprenderá una previsión de ingresos y una previsión de gastos.
+2. La Comisión presentará al Parlamento Europeo y al Consejo una propuesta que contenga el proyecto de presupuesto, a más tardar el 1 de septiembre del año que precede al de su ejecución.
+La Comisión podrá modificar el proyecto de presupuesto durante el procedimiento, hasta la convocatoria del Comité de Conciliación contemplado en el apartado 5.
+3. El Consejo adoptará su posición sobre el proyecto de presupuesto y la transmitirá al Parlamento Europeo, a más tardar el 1 de octubre del año que precede al de la ejecución del presupuesto. Informará cumplidamente al Parlamento Europeo de las razones que le hayan llevado a adoptar su posición.
+4. Si, en un plazo de cuarenta y dos días desde dicha transmisión, el Parlamento Europeo:
+a) aprueba la posición del Consejo, el presupuesto quedará adoptado;
+b) no se pronuncia, el presupuesto se considerará adoptado;
+c) aprueba enmiendas por mayoría de los miembros que lo componen, el proyecto así enmendado será transmitido al Consejo y a la Comisión. El Presidente del Parlamento Europeo, de acuerdo con el Presidente del Consejo, convocará sin demora al Comité de Conciliación. No obstante, si en un plazo de diez días a partir de la transmisión del proyecto el Consejo comunica al Parlamento Europeo que aprueba todas sus enmiendas, el Comité de Conciliación no se reunirá.
+5. El Comité de Conciliación, que estará compuesto por los miembros del Consejo o sus representantes y por un número igual de miembros que representen al Parlamento Europeo, tendrá por misión alcanzar, en un plazo de veintiún días a partir de su convocatoria, un acuerdo por mayoría cualificada de los miembros del Consejo o sus representantes y por mayoría de los miembros que representen al Parlamento Europeo, sobre un texto conjunto basado en las posiciones del Parlamento Europeo y del Consejo.
+La Comisión participará en los trabajos del Comité de Conciliación y tomará todas las iniciativas necesarias para propiciar un acercamiento entre las posiciones del Parlamento Europeo y del Consejo.
+6. Si, en el plazo de veintiún días mencionado en el apartado 5, el Comité de Conciliación alcanza un acuerdo sobre un texto conjunto, el Parlamento Europeo y el Consejo dispondrán cada uno de catorce días a partir de la fecha de dicho acuerdo para aprobar el texto conjunto.
+7. Si, en el plazo de catorce días mencionado en el apartado 6:
+a) el Parlamento Europeo y el Consejo aprueban el texto conjunto o no adoptan decisión alguna, o si una de estas instituciones aprueba el texto conjunto mientras que la otra no adopta decisión alguna, el presupuesto se considerará definitivamente adoptado de conformidad con el texto conjunto, o bien
+b) el Parlamento Europeo, por mayoría de los miembros que lo componen, y el Consejo rechazan el texto conjunto, o si una de estas instituciones rechaza el texto conjunto mientras que la otra no adopta decisión alguna, la Comisión presentará un nuevo proyecto de presupuesto, o bien
+c) el Parlamento Europeo, por mayoría de los miembros que lo componen, rechaza el texto conjunto mientras que el Consejo lo aprueba, la Comisión presentará un nuevo proyecto de presupuesto, o bien
+d) el Parlamento Europeo aprueba el texto conjunto mientras que el Consejo lo rechaza, el Parlamento Europeo podrá, en un plazo de catorce días a partir de la fecha del rechazo del Consejo, decidir por mayoría de los miembros que lo componen y tres quintas partes de los votos emitidos que confirma en su totalidad o en parte las enmiendas a que se refiere la letra c) del apartado 4. Si no se confirma una enmienda del Parlamento Europeo, se mantendrá la posición adoptada en el Comité de Conciliación con respecto a la línea presupuestaria objeto de la enmienda. El presupuesto se considerará definitivamente adoptado sobre esta base.
+8. Si, en el plazo de veintiún días mencionado en el apartado 5, el Comité de Conciliación no alcanza un acuerdo sobre un texto conjunto, la Comisión presentará un nuevo proyecto de presupuesto.
+9. Cuando haya concluido el procedimiento establecido en el presente artículo, el Presidente del Parlamento Europeo declarará que el presupuesto ha quedado definitivamente adoptado.
+10. Cada institución ejercerá las competencias que le atribuye el presente artículo dentro del respeto a los Tratados y a los actos adoptados en virtud de éstos, en particular en materia de recursos propios de la Unión y de equilibrio entre los ingresos y los gastos.
 
-Artículo 315  
-(antiguo artículo 273 TCE)  
-Si, al iniciarse un ejercicio presupuestario, aún no se ha adoptado definitivamente el presupuesto, los 
-gastos podrán efectuarse mensualmente por capítulos, según lo dispuesto en el reglamento adoptado 
-en virtud del artículo 322, dentro del límite de la doceava parte de los créditos consignados en el 
-capítulo correspondiente del presupuesto del ejercicio precedente, sin que pueda superarse la doceava 
-parte de los créditos previstos para el mismo capítulo en el proyecto de presupuesto.  
-El Consejo, a propuesta de la Comisión, podrá autorizar gastos que excedan de la doceava parte, 
-siempre que se respeten las restantes condiciones establecidas en el párrafo primero, de conformidad 
-con el reglamento adoptado en virtud del artículo 322. Comunicará inmediatamente su decisión al 
-Parlamento Europeo.  
-La decisión a que se refiere el párrafo segundo deberá prever las medidas necesarias en materia de 
-recursos para la aplicación del presente artículo, respetando los actos mencionados en el artícu ­
-lo 311.  
-Dicha decisión entrará en vigor a los treinta días de su adopción, a menos que dentro de ese plazo el 
-Parlamento Europeo decida, por mayoría de los miembros que lo componen, reducir los gastos.
-
-Artículo 316  
-(antiguo artículo 271 TCE)  
-En las condiciones que se determinen en aplicación del artículo 322, los créditos que no corres ­
-pondan a gastos de personal y que queden sin utilizar al final del ejercicio presupuestario sólo 
-podrán ser prorrogados hasta el ejercicio siguiente.  
-Los créditos se especificarán por capítulos, que agruparán los gastos según su naturaleza o destino y 
-se subdividirán de conformidad con el reglamento adoptado en virtud del artículo 322.  
-Los gastos del Parlamento Europeo, del Consejo Europeo y del Consejo, de la Comisión, así como del 
-Tribunal de Justicia de la Unión Europea figurarán en partidas separadas del presupuesto, sin perjuicio 
-de un régimen especial para determinados gastos comunes.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/185
- 
-CAPÍTULO 4  
-EJECUCIÓN DEL PRESUPUESTO Y APROBACIÓN DE LA GESTIÓN
-
-Artículo 317  
-(antiguo artículo 274 TCE)  
-La Comisión, bajo su propia responsabilidad y dentro del límite de los créditos autorizados, ejecutará 
-el presupuesto en cooperación con los Estados miembros de conformidad con las disposiciones de 
-los reglamentos adoptados en virtud del artículo 322, con arreglo al principio de buena gestión 
-financiera. Los Estados miembros cooperarán con la Comisión para garantizar que los créditos 
-autorizados se utilizan de acuerdo con el principio de buena gestión financiera.  
-El reglamento determinará las obligaciones de control y auditoría de los Estados miembros en la 
-ejecución del presupuesto, así como las responsabilidades que de ello se derivan. Establecerá asi ­
-mismo las responsabilidades y las formas específicas de participación de cada institución en la 
-ejecución de sus propios gastos.  
-Dentro del presupuesto, la Comisión podrá transferir créditos de capítulo a capítulo o de subdivisión 
-a subdivisión, con los límites y en las condiciones que establezca el reglamento adoptado en virtud 
-del artículo 322.
+Artículo 315
+Si, al iniciarse un ejercicio presupuestario, aún no se ha adoptado definitivamente el presupuesto, los gastos podrán efectuarse mensualmente por capítulos, según lo dispuesto en el reglamento adoptado en virtud del artículo 322, dentro del límite de la doceava parte de los créditos consignados en el capítulo correspondiente del presupuesto del ejercicio precedente, sin que pueda superarse la doceava parte de los créditos previstos para el mismo capítulo en el proyecto de presupuesto.
+El Consejo, a propuesta de la Comisión, podrá autorizar gastos que excedan de la doceava parte, siempre que se respeten las restantes condiciones establecidas en el párrafo primero, de conformidad con el reglamento adoptado en virtud del artículo 322. Comunicará inmediatamente su decisión al Parlamento Europeo.
+La decisión a que se refiere el párrafo segundo deberá prever las medidas necesarias en materia de recursos para la aplicación del presente artículo, respetando los actos mencionados en el artículo 311.
+Dicha decisión entrará en vigor a los treinta días de su adopción, a menos que dentro de ese plazo el Parlamento Europeo decida, por mayoría de los miembros que lo componen, reducir los gastos.
 
 ## Ficha `sub_div_003` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:4a904b8127d7 · fuente: - · ingesta: - -->
+<!-- hash:942846c30262 · fuente: - · ingesta: - -->
 
-Artículo 318  
-(antiguo artículo 275 TCE)  
-La Comisión presentará cada año al Parlamento Europeo y al Consejo las cuentas del ejercicio 
-cerrado relativas a las operaciones del presupuesto. Además, les remitirá un balance financiero del 
-activo y pasivo de la Unión.  
-La Comisión presentará asimismo al Parlamento Europeo y al Consejo un informe de evaluación de 
-las finanzas de la Unión basado en los resultados obtenidos, en particular, en relación con las 
-indicaciones dadas por el Parlamento Europeo y el Consejo en virtud del artículo 319.
+Artículo 316
+En las condiciones que se determinen en aplicación del artículo 322, los créditos que no correspondan a gastos de personal y que queden sin utilizar al final del ejercicio presupuestario sólo podrán ser prorrogados hasta el ejercicio siguiente.
+Los créditos se especificarán por capítulos, que agruparán los gastos según su naturaleza o destino y se subdividirán de conformidad con el reglamento adoptado en virtud del artículo 322.
+Los gastos del Parlamento Europeo, del Consejo Europeo y del Consejo, de la Comisión, así como del Tribunal de Justicia de la Unión Europea figurarán en partidas separadas del presupuesto, sin perjuicio de un régimen especial para determinados gastos comunes.
 
-Artículo 319  
-(antiguo artículo 276 TCE)  
-1. El Parlamento Europeo, por recomendación del Consejo, aprobará la gestión de la Comisión en 
-la ejecución del presupuesto. A tal fin, examinará, después del Consejo, las cuentas, el balance 
-financiero y el informe de evaluación mencionados en el artículo 318, el informe anual del Tribunal 
-de Cuentas, acompañado de las respuestas de las instituciones controladas a las observaciones del 
-Tribunal de Cuentas, la declaración de fiabilidad a que se refiere el párrafo segundo del apartado 1 
-del artículo 287 y los informes especiales pertinentes del Tribunal de Cuentas.ES C 202/186 Diario Oficial de la Unión Europea 7.6.2016
- 
-2. Antes de aprobar la gestión de la Comisión, o con cualquier otra finalidad relacionada con el 
-ejercicio de las atribuciones de ésta en materia de ejecución del presupuesto, el Parlamento Europeo 
-podrá solicitar explicaciones a la Comisión sobre la ejecución de los gastos o el funcionamiento de 
-los sistemas de fiscalización financiera. La Comisión facilitará al Parlamento Europeo, a instancia de 
-éste, toda la información necesaria.  
-3. La Comisión hará todo lo necesario para dar efecto a las observaciones que acompañen a las 
-decisiones de aprobación de la gestión y las dem ás observaciones del Parlamento Europeo relativas a 
-la ejecución de los gastos, así como a los comentarios que acompañen a las recomendaciones de 
-aprobación adoptadas por el Consejo.  
-A instancia del Parlamento Europeo o del Consejo, la Comisión informará acerca de las medidas 
-adoptadas como consecuencia de dichas observaciones y comentarios y, en particular, acerca de las 
-instrucciones impartidas a los servicios encargados de la ejecución del presupuesto. Dichos informes 
-se enviarán también al Tribunal de Cuentas.  
-CAPÍTULO 5  
-DISPOSICIONES COMUNES
+CAPÍTULO 4
 
-Artículo 320  
-(antiguo artículo 277 TCE)  
+Artículo 317
+La Comisión, bajo su propia responsabilidad y dentro del límite de los créditos autorizados, ejecutará el presupuesto en cooperación con los Estados miembros de conformidad con las disposiciones de los reglamentos adoptados en virtud del artículo 322, con arreglo al principio de buena gestión financiera. Los Estados miembros cooperarán con la Comisión para garantizar que los créditos autorizados se utilizan de acuerdo con el principio de buena gestión financiera.
+El reglamento determinará las obligaciones de control y auditoría de los Estados miembros en la ejecución del presupuesto, así como las responsabilidades que de ello se derivan. Establecerá asimismo las responsabilidades y las formas específicas de participación de cada institución en la ejecución de sus propios gastos.
+Dentro del presupuesto, la Comisión podrá transferir créditos de capítulo a capítulo o de subdivisión a subdivisión, con los límites y en las condiciones que establezca el reglamento adoptado en virtud del artículo 322.
+
+Artículo 318
+La Comisión presentará cada año al Parlamento Europeo y al Consejo las cuentas del ejercicio cerrado relativas a las operaciones del presupuesto. Además, les remitirá un balance financiero del activo y pasivo de la Unión.
+La Comisión presentará asimismo al Parlamento Europeo y al Consejo un informe de evaluación de las finanzas de la Unión basado en los resultados obtenidos, en particular, en relación con las indicaciones dadas por el Parlamento Europeo y el Consejo en virtud del artículo 319.
+
+Artículo 319
+1. El Parlamento Europeo, por recomendación del Consejo, aprobará la gestión de la Comisión en la ejecución del presupuesto. A tal fin, examinará, después del Consejo, las cuentas, el balance financiero y el informe de evaluación mencionados en el artículo 318, el informe anual del Tribunal de Cuentas, acompañado de las respuestas de las instituciones controladas a las observaciones del Tribunal de Cuentas, la declaración de fiabilidad a que se refiere el párrafo segundo del apartado 1 del artículo 287 y los informes especiales pertinentes del Tribunal de Cuentas.
+2. Antes de aprobar la gestión de la Comisión, o con cualquier otra finalidad relacionada con el ejercicio de las atribuciones de ésta en materia de ejecución del presupuesto, el Parlamento Europeo podrá solicitar explicaciones a la Comisión sobre la ejecución de los gastos o el funcionamiento de los sistemas de fiscalización financiera. La Comisión facilitará al Parlamento Europeo, a instancia de éste, toda la información necesaria.
+3. La Comisión hará todo lo necesario para dar efecto a las observaciones que acompañen a las decisiones de aprobación de la gestión y las demás observaciones del Parlamento Europeo relativas a la ejecución de los gastos, así como a los comentarios que acompañen a las recomendaciones de aprobación adoptadas por el Consejo.
+A instancia del Parlamento Europeo o del Consejo, la Comisión informará acerca de las medidas adoptadas como consecuencia de dichas observaciones y comentarios y, en particular, acerca de las instrucciones impartidas a los servicios encargados de la ejecución del presupuesto. Dichos informes se enviarán también al Tribunal de Cuentas.
+
+CAPÍTULO 5
+
+Artículo 320
 El marco financiero plurianual y el presupuesto anual se establecerán en euros.
 
-Artículo 321  
-(antiguo artículo 278 TCE)  
-La Comisión podrá transferir a la moneda de uno de los Estados miembros los activos que posea en 
-la moneda de otro Estado miembro, en la medida necesaria para que puedan ser utilizados para los 
-fines que les asignan los Tratados, siempre que infor me de ello a las autoridades competentes de los 
-Estados miembros interesados. La Comisión evitará, en la medida de lo posible, proceder a tales 
-transferencias si posee activos disponibles o realizables en las monedas que precise.  
-La Comisión se relacionará con cada uno de los Estados miembros por intermedio de la autoridad 
-que éstos designen. Para la ejecución de las operaciones financieras, la Comisión recurrirá al banco de 
-emisión del Estado miembro interesado, o a otra institución financiera autorizada por éste.
+Artículo 321
+La Comisión podrá transferir a la moneda de uno de los Estados miembros los activos que posea en la moneda de otro Estado miembro, en la medida necesaria para que puedan ser utilizados para los fines que les asignan los Tratados, siempre que informe de ello a las autoridades competentes de los Estados miembros interesados. La Comisión evitará, en la medida de lo posible, proceder a tales transferencias si posee activos disponibles o realizables en las monedas que precise.
+La Comisión se relacionará con cada uno de los Estados miembros por intermedio de la autoridad que éstos designen. Para la ejecución de las operaciones financieras, la Comisión recurrirá al banco de emisión del Estado miembro interesado, o a otra institución financiera autorizada por éste.
 
-Artículo 322  
-(antiguo artículo 279 TCE)  
-1. El Parlamento Europeo y el Consejo adoptarán mediante reglamentos, con arreglo al procedi ­
-miento legislativo ordinario y tras consultar al Tribunal de Cuentas:  
-a) las normas financieras por las que se determinarán, en particular, las modalidades de estableci ­
-miento y ejecución del presupuesto, así como las referentes a la rendición y censura de cuentas;ES 7.6.2016 Diario Oficial de la Unión Europea C 202/187
- 
-b) las normas por las que se organizará el control de la responsabilidad de los agentes financieros, en 
-particular de los ordenadores de pagos y de los contables.  
-2. El Consejo, a propuesta de la Comisión, previa consulta al Parlamento Europeo y al Tribunal de 
-Cuentas, fijará las modalidades y el procedimiento con arreglo a los cuales deberán ponerse a 
-disposición de la Comisión los ingresos presupuestarios previstos en el régimen de recursos propios 
-de la Unión y definirá las medidas que deban aplicarse para hacer frente, en su caso, a las necesidades 
-de tesorería.
+Artículo 322
+1. El Parlamento Europeo y el Consejo adoptarán mediante reglamentos, con arreglo al procedimiento legislativo ordinario y tras consultar al Tribunal de Cuentas:
+a) las normas financieras por las que se determinarán, en particular, las modalidades de establecimiento y ejecución del presupuesto, así como las referentes a la rendición y censura de cuentas;
+b) las normas por las que se organizará el control de la responsabilidad de los agentes financieros, en particular de los ordenadores de pagos y de los contables.
+2. El Consejo, a propuesta de la Comisión, previa consulta al Parlamento Europeo y al Tribunal de Cuentas, fijará las modalidades y el procedimiento con arreglo a los cuales deberán ponerse a disposición de la Comisión los ingresos presupuestarios previstos en el régimen de recursos propios de la Unión y definirá las medidas que deban aplicarse para hacer frente, en su caso, a las necesidades de tesorería.
 
-Artículo 323  
-El Parlamento Europeo, el Consejo y la Comisión velarán por que la Unión disponga de los medios 
-financieros que le permitan cumplir sus obligaciones jurídicas frente a terceros.
+Artículo 323
+El Parlamento Europeo, el Consejo y la Comisión velarán por que la Unión disponga de los medios financieros que le permitan cumplir sus obligaciones jurídicas frente a terceros.
 
-Artículo 324  
-Por iniciativa de la Comisión, se convocarán reuniones periódicas de los Presidentes del Parlamento 
-Europeo, del Consejo y de la Comisión en el marco de los procedimientos presupuestarios contem ­
-plados en el presente título. Los Presidentes adoptarán todas las medidas necesarias para propiciar la 
-concertación y el acercamiento de las posiciones de las instituciones que presiden a fin de facilitar la 
-aplicación del presente título.  
-CAPÍTULO 6  
-LUCHA CONTRA EL FRAUDE
+Artículo 324
+Por iniciativa de la Comisión, se convocarán reuniones periódicas de los Presidentes del Parlamento Europeo, del Consejo y de la Comisión en el marco de los procedimientos presupuestarios contemplados en el presente título. ◄ Los Presidentes adoptarán todas las medidas necesarias para propiciar la concertación y el acercamiento de las posiciones de las instituciones que presiden a fin de facilitar la aplicación del presente título.
 
-Artículo 325  
-(antiguo artículo 280 TCE)  
-1. La Unión y los Estados miembros combatirán el fraude y toda actividad ilegal que afecte a los 
-intereses financieros de la Unión mediante medidas adoptadas en virtud de lo dispuesto en el 
-presente artículo, que deberán tener un efecto disuasorio y ser capaces de ofrecer una protección 
-eficaz en los Estados miembros y en las instituciones, órganos y organismos de la Unión.  
-2. Los Estados miembros adoptarán para combatir el fraude que afecte a los intereses financieros 
-de la Unión las mismas medidas que para combatir el fraude que afecte a sus propios intereses 
-financieros.  
-3. Sin perjuicio de otras disposiciones de los Tratados, los Estados miembros coordinarán sus 
-acciones encaminadas a proteger los intereses financieros de la Unión contra el fraude. A tal fin, 
-organizarán, junto con la Comisión, una colaboración estrecha y regular entre las autoridades 
-competentes.ES C 202/188 Diario Oficial de la Unión Europea 7.6.2016
- 
-4. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Tribunal de Cuentas, adoptarán las medidas necesarias en los ámbitos de la prevención y 
-lucha contra el fraude que afecte a los intereses financieros de la Unión con miras a ofrecer una 
-protección eficaz y equivalente en los Estados miembros y en las instituciones, órganos y organismos 
-de la Unión.  
-5. La Comisión, en cooperación con los Estados miembros, presentará anualmente al Parlamento 
-Europeo y al Consejo un informe sobre las medidas adoptadas para la aplicación del presente 
-artículo.  
-TÍTULO III  
-COOPERACIONES REFORZADAS
+## Ficha `sub_div_003_1` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:4c2f41138ba7 · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+CAPÍTULO 6
+
+Artículo 325
+1. La Unión y los Estados miembros combatirán el fraude y toda actividad ilegal que afecte a los intereses financieros de la Unión mediante medidas adoptadas en virtud de lo dispuesto en el presente artículo, que deberán tener un efecto disuasorio y ser capaces de ofrecer una protección eficaz en los Estados miembros y en las instituciones, órganos y organismos de la Unión.
+2. Los Estados miembros adoptarán para combatir el fraude que afecte a los intereses financieros de la Unión las mismas medidas que para combatir el fraude que afecte a sus propios intereses financieros.
+3. Sin perjuicio de otras disposiciones de los Tratados, los Estados miembros coordinarán sus acciones encaminadas a proteger los intereses financieros de la Unión contra el fraude. A tal fin, organizarán, junto con la Comisión, una colaboración estrecha y regular entre las autoridades competentes.
+4. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Tribunal de Cuentas, adoptarán las medidas necesarias en los ámbitos de la prevención y lucha contra el fraude que afecte a los intereses financieros de la Unión con miras a ofrecer una protección eficaz y equivalente en los Estados miembros y en las instituciones, órganos y organismos de la Unión.
+5. La Comisión, en cooperación con los Estados miembros, presentará anualmente al Parlamento Europeo y al Consejo un informe sobre las medidas adoptadas para la aplicación del presente artículo.
 
 ## Ficha `sub_div_004` — La cohesión económica, social y territorial
 <!-- hash:0439320404b1 · fuente: - · ingesta: - -->

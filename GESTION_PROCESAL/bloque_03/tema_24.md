@@ -4,12 +4,11 @@
 - Publicado: sí · fichas: 13
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:ee70439df9e3 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:bd5f7ce07132 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 649.
 Cuando se mande abrir el juicio oral, el Secretario judicial comunicará la causa al Fiscal, o al acusador privado si versa sobre delito que no pueda ser perseguido de oficio, para que en el término de cinco días califiquen por escrito los hechos.
 Dictada que sea esta resolución, serán públicos todos los actos del proceso.
-Se modifica por el art. 2.79 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 650.
 El escrito de calificación se limitará a determinar en conclusiones precisas y numeradas:
@@ -25,22 +24,19 @@ El acusador privado, en su caso, y el Ministerio Fiscal cuando sostenga la acci�
 Artículo 651.
 Devuelta la causa por el Fiscal, el Secretario judicial la pasará por igual término y con el mismo objeto al acusador particular, si lo hubiere, quien presentará el escrito de calificación, firmado por su Abogado y Procurador en la forma anteriormente indicada.
 Si hubiere actor civil se le pasará la causa en cuanto sea devuelta por el Fiscal o acusador particular para que, a su vez, en término igual al fijado en los artículos anteriores y con idéntica formalidad, presente conclusiones numeradas acerca de los dos últimos puntos del artículo precedente.
-Se modifica el párrafo primero por el art. 2.80 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 652.
 Seguidamente el Secretario judicial comunicará la causa a los procesados y a las terceras personas civilmente responsables, para que en igual término y por su orden manifiesten también, por conclusiones numeradas y correlativas a las de la calificación que a ellos se refiera, si están o no conformes con cada una, o en otro caso consignen los puntos de divergencia.
 Por el Secretario judicial se interesará la designación al efecto de Abogado y Procurador, si no los tuviesen.
-Se modifica por el art. 2.81 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 653.
 Las partes podrán presentar, sobre cada uno de los pun­tos que han de ser objeto de la calificación, dos o más conclusiones en forma alternativa, para que si no resultare del juicio la procedencia de la primera, pueda estimarse cualquiera de las demás en la sentencia.
 
 Artículo 654.
 El Secretario judicial, al dar traslado de la causa a las partes en cumplimiento de lo dispuesto en los artículos anteriores, dispondrá lo que considere conveniente para que éstas puedan examinar la correspondencia, libros, papeles y demás piezas de convicción, sin peligro de alteración en su estado.
-Se modifica por el art. 2.82 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5c542f5c393c · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:6c1d3b848fda · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 655.
 1. Al evacuar la representación del procesado el traslado de calificación, podrá manifestar su conformidad absoluta con aquella que más gravemente hubiere calificado, si hubiere más de una, y con la pena que se le pida; expresándose además por la asistencia letrada si esto, no obstante, conceptúa necesaria la continuación del juicio.
@@ -56,15 +52,13 @@ Si el letrado o la letrada del procesado no conceptúa necesaria la continuació
 Si ésta no fuese la procedente según dicha calificación, sino otra mayor, acordará el Tribunal la continuación del juicio.
 También continuará el juicio si fuesen varios los procesados y no todos manifestaren igual conformidad.
 Cuando el procesado o procesados disintiesen únicamente respecto de la responsabilidad civil, se limitará el juicio a la prueba y discusión de los puntos relativos a dicha responsabilidad.
-Téngase en cuenta que esta actualización, establecida por el art. 20.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "Si la pena pedida por las partes acusadoras fuese de carácter correccional, al evacuar la representación del procesado el traslado de calificación podrá manifestar su conformidad absoluta con aquella que más gravemente hubiere calificado, si hubiere más de una, y con la pena que se le pida; expresándose además por el Letrado defensor si, esto no obstante, conceptúa necesaria la continuación del juicio. Si no la conceptúa necesaria, el Tribunal, previa ratificación del procesado, dictará sin más trámites la sentencia que proceda según la calificación mutuamente aceptada, sin que pueda imponer pena mayor que la solicitada. Si ésta no fuese la procedente según dicha calificación, sino otra mayor, acordará el Tribunal la continuación del juicio. También continuará el juicio si fuesen varios los procesados y no todos manifestaren igual conformidad. Cuando el procesado o procesados disintiesen únicamente respecto de la responsabilidad civil, se limitará el juicio a la prueba y discusión de los puntos relativos a dicha responsabilidad."
-Se modifica, con efectos de 3 de abril de 2025, por el art. 20.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2
 
 Artículo 656.
 El Ministerio Fiscal y las partes manifestarán en sus respectivos escritos de calificación las pruebas de que intenten valerse, presentando listas de peritos y testigos que hayan de declarar a su instancia.
 En las listas de peritos y testigos se expresarán sus nombres y apellidos, el apodo, si por él fueren conocidos, y su domicilio o residencia; manifestando además la parte que los presente si los peritos y testigos han de ser citados judicialmente o si se encarga de hacerles concurrir.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:48ff7ed60d37 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:98bc79dedd1f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 657.
 Cada parte presentará tantas copias de las listas de peritos y testigos cuantas sean las demás personadas en la causa, a cada una de las cuales se entregará una de dichas copias en el mismo día en que fueren presentadas.
@@ -73,7 +67,6 @@ Podrán pedir además las partes que se practiquen desde luego aquellas diligenc
 
 Artículo 658.
 Presentados los escritos de calificación, o recogida la causa de poder de quien la tuviere después de transcurrido el término señalado en el artículo 649, el Secretario judicial dictará diligencia teniendo por hecha la calificación, y acordará pasar la causa al ponente, por término de tercer día, para el examen de las pruebas propuestas.
-Se modifica por el art. 2.83 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 659.
 Devuelta que sea la causa por el Ponente, el Tribunal examinará las pruebas propuestas e inmediatamente dictará auto, admitiendo las que considere pertinentes y rechazando las demás.
@@ -88,19 +81,16 @@ Los criterios generales y las concretas y específicas instrucciones que fijen l
 4.º La prioridad de otras causas;
 5.º La complejidad de la prueba propuesta o cualquier circunstancia modificativa, según hayan podido determinar una vez estudiado el asunto o pleito de que se trate.
 En todo caso, aunque no sea parte en el proceso ni deba intervenir, el Secretario judicial deberá informar a la víctima por escrito de la fecha y lugar de celebración del juicio.
-Se modifica el párrafo quinto y se añaden los párrafos sexto y séptimo por el art. 2.84 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 660.
 El Secretario judicial expedirá los exhortos o mandamientos necesarios para la citación de los peritos y testigos que la parte hubiese designado con este objeto.
 Los exhortos o mandamientos serán remitidos de oficio para su cumplimiento, a no ser que la parte pida que se le entreguen.
 En este caso, el Secretario judicial señalará un plazo dentro del cual habrá de devolverlos cumplimentados.
-Se modifica por el art. 2.85 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 661.
 Las citaciones de peritos y testigos se practicarán en la forma establecida en el título VII del libro I.
 Los peritos y testigos citados que no comparezcan, sin causa legítima que se lo impida, incurrirán en la multa señalada en el número 5.º del artículo 175.
 Si vueltos a citar dejaren también de comparecer, serán procesados por el delito de obstrucción a la justicia, tipificado en el artículo 463.1 del Código Penal.
-Se modifica el párrafo tercero por el art. 5.2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 Artículo 662.
 Las partes podrán recusar a los peritos expresados en las listas por cualquiera de las causas mencionadas en el artículo 468.
@@ -109,7 +99,6 @@ Alegada la recusación, el Secretario judicial dará traslado del escrito por ig
 Transcurrido el término y devueltos o recogidos los autos, se recibirán a prueba por seis días, durante los cuales cada una de las partes practicará la que le convenga.
 Transcurrido el término de prueba, el Secretario judicial señalará día para la vista, a la que podrán asistir las partes y sus defensores, y dentro del término legal el Tribunal resolverá el incidente.
 Contra el auto no se dará recurso alguno.
-Se modifican los párrafos tercero y quinto por el art. 2.86 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 663.
 El perito que no sea recusado en el término fijado en el artículo anterior no podrá serlo después, a no ser que incurriera con posterioridad en alguna de las causas de recusación.
@@ -117,7 +106,6 @@ El perito que no sea recusado en el término fijado en el artículo anterior no 
 Artículo 664.
 El Tribunal dispondrá también que los procesados que se hallen presos sean inmediatamente conducidos a la cárcel de la población en que haya de continuarse el juicio, citándoles el Secretario judicial para el mismo, así como a los que estuvieren en libertad provisional para que se presenten en el día señalado, e igualmente notificará el auto a los fiadores o dueños de los bienes dados en fianza, expidiéndose para todo ello los exhortos y mandamientos necesarios.
 La falta de la citación expresada en el párrafo anterior será motivo de casación, si la parte que no hubiere sido citada no comparece en el juicio.
-Se modifica el párrafo primero por el art. 2.87 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 665.
 Cuando presentados los escritos de calificación y examinadas las pruebas propuestas entendiere el Presidente de la Audiencia o Sala de lo Criminal que procede constituir una sección en determinada localidad para la celebración del juicio, lo acordará así, poniéndolo en conocimiento del Ministerio de Gracia y Justicia.
@@ -131,7 +119,7 @@ Serán tan sólo objeto de artículos de previo pronunciamiento las cuestiones o
 5.ª La falta de autorización administrativa para procesar en los casos en que sea necesaria, con arreglo a la Constitución y a Leyes especiales.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:131552be0ae9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:de71e1819d72 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 667.
 Las cuestiones expresadas en el artículo anterior podrán proponerse en el término de tres días, a contar desde el de la entrega de los autos para la calificación de los hechos.
@@ -157,7 +145,6 @@ En los artículos de previo pronunciamiento no se admitirá prueba testifical.
 
 Artículo 673.
 Transcurrido el término de prueba, el Secretario judicial señalará inmediatamente día para la vista, en la que podrán informar lo que convenga a su derecho los defensores de las partes si éstas lo pidiesen.
-Se modifica por el art. 2.88 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 674.
 En el día siguiente al de la vista, el Tribunal dictará auto resolviendo sobre las cuestiones propuestas.
@@ -186,10 +173,9 @@ Siendo desestimadas las cuestiones propuestas, se comunicará nuevamente la caus
 
 Artículo 680.
 Los debates del juicio oral serán públicos, bajo pena de nulidad, sin perjuicio de lo dispuesto en el artículo siguiente.
-Se modifica por la disposición final 1.16 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:c0bf96675cfc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:04912ee6b324 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 681.
 1. El Juez o Tribunal podrá acordar, de oficio o a instancia de cualquiera de las partes, previa audiencia a las mismas, que todos o alguno de los actos o las sesiones del juicio se celebren a puerta cerrada, cuando así lo exijan razones de seguridad u orden público, o la adecuada protección de los derechos fundamentales de los intervinientes, en particular, el derecho a la intimidad de la víctima, el respeto debido a la misma o a su familia, o resulte necesario para evitar a las víctimas perjuicios relevantes que, de otro modo, podrían derivar del desarrollo ordinario del proceso. Sin embargo, el Juez o el Presidente del Tribunal podrán autorizar la presencia de personas que acrediten un especial interés en la causa. La anterior restricción, sin perjuicio de lo dispuesto en el artículo 707, no será aplicable al Ministerio Fiscal, a las personas lesionadas por el delito, a los procesados, al acusador privado, al actor civil y a los respectivos defensores.
@@ -197,14 +183,12 @@ Artículo 681.
 a) Prohibir la divulgación o publicación de información relativa a la identidad de la víctima, de datos que puedan facilitar su identificación de forma directa o indirecta, o de aquellas circunstancias personales que hubieran sido valoradas para resolver sobre sus necesidades de protección.
 b) Prohibir la obtención, divulgación o publicación de imágenes de la víctima o de sus familiares.
 3. Queda prohibida, en todo caso, la divulgación o publicación de información relativa a la identidad de víctimas menores de edad, de víctimas con discapacidad necesitadas de especial protección y de las víctimas de los delitos de violencia sexual referidos en el artículo 3 de la Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual, así como de datos que puedan facilitar su identificación de forma directa o indirecta, o de aquellas circunstancias personales que hubieran sido valoradas para resolver sobre sus necesidades de protección, así como la obtención, divulgación o publicación de imágenes suyas o de sus familiares.
-Se modifica el apartado 3 , en la redacción dada a la disposición final 1.4 de la Ley Orgánica 10/2022, de 6 de septiembre, por la disposición final 11.2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-11 Se modifica el apartado 3, con efectos desde el 7 de octubre de 2022, por la disposición final 1.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df Se modifica por la disposición final 1.17 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera.
 
 Artículo 682.
 El Juez o Tribunal, previa audiencia de las partes, podrá restringir la presencia de los medios de comunicación audiovisuales en las sesiones del juicio y prohibir que se graben todas o alguna de las audiencias cuando resulte imprescindible para preservar el orden de las sesiones y los derechos fundamentales de las partes y de los demás intervinientes, especialmente el derecho a la intimidad de las víctimas, el respeto debido a la misma o a su familia, o la necesidad de evitar a las víctimas perjuicios relevantes que, de otro modo, podrían derivar del desarrollo ordinario del proceso. A estos efectos, podrá:
 a) Prohibir que se grabe el sonido o la imagen en la práctica de determinadas pruebas, o determinar qué diligencias o actuaciones pueden ser grabadas y difundidas.
 b) Prohibir que se tomen y difundan imágenes de alguna o algunas de las personas que en él intervengan.
 c) Prohibir que se facilite la identidad de las víctimas, de los testigos o peritos o de cualquier otra persona que intervenga en el juicio.
-Se modifica por la disposición final 1.18 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera.
 
 Artículo 683.
 El Presidente dirigirá los debates cuidando de impedir las discusiones impertinentes y que no conduzcan al esclarecimiento de la verdad, sin coartar por esto a los defensores la libertad necesaria para la defensa.
@@ -226,13 +210,11 @@ Artículo 687.
 Cuando el acusado altere el orden con una conducta inconveniente y persista en ella a pesar de las advertencias del Presidente y del apercibimiento de hacerle abandonar el local, el Tribunal podrá decidir que sea expulsado por cierto tiempo o por toda la duración de las sesiones, continuando éstas en su ausencia.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e01f0cc75170 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:7e7654ce3773 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 688.
 En el día señalado para dar principio a las sesiones, el letrado o la letrada de la Administración de Justicia velará por que se encuentren en el local del Tribunal las piezas de convicción que se hubieren recogido, y el Presidente, en el momento oportuno, declarará abierta la sesión.
 Preguntará el Presidente a cada uno de los acusados si se confiesa reo del delito que se le haya imputado en el escrito de calificación y responsable civilmente a la restitución de la cosa o al pago de la cantidad fijada en dicho escrito por razón de daños y perjuicios.
-Téngase en cuenta que esta actualización, establecida por el art. 20.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "En el día señalado para dar principio a las sesiones, el Secretario judicial velará por que se encuentren en el local del Tribunal las piezas de convicción que se hubieren recogido, y el Presidente, en el momento oportuno, declarará abierta la sesión. Si la causa que haya de verse fuese por delito para cuyo castigo se pida la imposición de pena correccional, preguntará el Presidente a cada uno de los acusados si se confiesa reo del delito que se le haya imputado en el escrito de calificación, y responsable civilmente a la restitución de la cosa o al pago de la cantidad fijada en dicho escrito por razón de daños y perjuicios."
-Se modifica, con efectos de 3 de abril de 2025, por el art. 20.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica el párrafo primero por el art. 2.89 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 689.
 Si en la causa hubiere, además de la calificación fiscal, otra del querellante particular o diversas calificaciones de querellantes de esta clase, se preguntará al procesado si se confiesa reo del delito, según la calificación más grave, y civilmente responsable por la cantidad mayor que se hubiese fijado.
@@ -278,13 +260,11 @@ Si persistiere en su negativa, se le declarará confeso, y la causa se fallará 
 Lo mismo se hará cuando el procesado, después de haber confesado su responsabilidad criminal, se negare a contestar sobre la civil.
 
 ## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:574971ddcb74 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:2b08fd1c7929 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 701.
 Cuando el juicio deba continuar, por falta de conformidad de los acusados con la acusación, se procederá del modo siguiente: Se dará cuenta del hecho que haya motivado la formación del sumario y del día en que éste se comenzó a instruir, expresando además si el procesado está en prisión o en libertad provisional, con o sin fianza. Se dará lectura a los escritos de calificación y a las listas de peritos y testigos que se hubiesen presentado oportunamente, haciendo relación de las pruebas propuestas y admitidas. Acto continuo se pasará a la práctica de las diligencias de prueba y al examen de los testigos, empezando por la que hubiere ofrecido el Ministerio Fiscal, continuando con la propuesta por los demás actores, y por último con la de los procesados.
 Las pruebas de cada parte se practicarán según el orden con que hayan sido propuestas en el escrito correspondiente. Los testigos serán examinados también por el orden con que figuren sus nombres en las listas. No obstante lo anterior, si a propuesta de su defensa el acusado solicitara declarar en último lugar, el Presidente así lo acordará expresamente. Sin perjuicio de lo previsto en el párrafo anterior, el Presidente, podrá alterar el orden a instancia de parte y aun de oficio cuando así lo considere conveniente para el mayor esclarecimiento de los hechos o para el más seguro descubrimiento de la verdad, sin revocar el derecho del acusado a testificar en último lugar.
-Téngase en cuenta que esta actualización, establecida por el art. 20.6 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "Cuando el juicio deba continuar, ya por falta de conformidad de los acusados con la acusación, ya por tratarse de delito para cuyo castigo se haya pedido pena aflictiva, se procederá del modo siguiente: Se dará cuenta del hecho que haya motivado la formación del sumario y del día en que éste se comenzó a instruir, expresando además si el procesado está en prisión o en libertad provisional, con o sin fianza. Se dará lectura a los escritos de calificación y a las listas de peritos y testigos que se hubiesen presentado oportunamente, haciendo relación de las pruebas propuestas y admitidas. Acto continuo se pasará a la práctica de las diligencias de prueba y al examen de los testigos, empezando por la que hubiere ofrecido el Ministerio Fiscal, continuando con la propuesta por los demás actores, y por último con la de los procesados. Las pruebas de cada parte se practicarán según el orden con que hayan sido propuestas en el escrito correspondiente. Los testigos serán examinados también por el orden con que figuren sus nombres en las listas. El Presidente, sin embargo, podrá alterar este orden a instancia de parte y aun de oficio cuando así lo considere conveniente para el mayor esclarecimiento de los hechos o para el más seguro descubrimiento de la verdad."
-Se modifica, con efectos de 3 de abril de 2025, por el art. 20.6 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifican los párrafos segundo y tercero por el art. 2.90 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 702.
 Todos los que, con arreglo a lo dispuesto en los ar­tículos 410 a 412, inclusive están obligados a declarar, lo harán concurriendo ante el Tribunal, sin otra excepción que las personas mencionadas en el apartado 1, del artículo 412, las cuales podrán hacerlo por escrito.
@@ -297,7 +277,6 @@ Artículo 703 bis.
 Cuando en fase de instrucción, en aplicación de lo dispuesto en el artículo 449 bis y siguientes, se haya practicado como prueba preconstituida la declaración de un testigo, se procederá, a instancia de la parte interesada, a la reproducción en la vista de la grabación audiovisual, de conformidad con el artículo 730.2, sin que sea necesaria la presencia del testigo en la vista.
 En los supuestos previstos en el artículo 449 ter, la autoridad judicial solo podrá acordar la intervención del testigo en el acto del juicio, con carácter excepcional, cuando sea interesada por alguna de las partes y considerada necesaria en resolución motivada, asegurando que la grabación audiovisual cuenta con los apoyos de accesibilidad cuando el testigo sea una persona con discapacidad.
 En todo caso, la autoridad judicial encargada del enjuiciamiento, a instancia de parte, podrá acordar su intervención en la vista cuando la prueba preconstituida no reúna todos los requisitos previstos en el artículo 449 bis y cause indefensión a alguna de las partes.
-Se añade por la disposición final 1.10 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df
 
 Artículo 704.
 Los testigos que hayan de declarar en el juicio oral permanecerán, hasta que sean llamados a prestar sus declaraciones, en un local a propósito, sin comunicación con los que ya hubiesen declarado ni con otra persona.
@@ -309,13 +288,12 @@ Artículo 706.
 Hallándose presente el testigo mayor de catorce años ante el Tribunal, el Presidente le recibirá juramento en la forma establecida en el artículo 434.
 
 ## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:1794ed412185 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:776d569ebd41 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 707.
 Todos los testigos están obligados a declarar lo que supieren sobre lo que les fuere preguntado, con excepción de las personas expresadas en los artículos 416, 417 y 418, en sus respectivos casos.
 Fuera de los casos previstos en el artículo 703 bis, cuando una persona menor de dieciocho años o una persona con discapacidad necesitada de especial protección deba intervenir en el acto del juicio, su declaración se llevará a cabo, cuando resulte necesario para impedir o reducir los perjuicios que para ella puedan derivar del desarrollo del proceso o de la práctica de la diligencia, evitando la confrontación visual con la persona inculpada. Con este fin podrá ser utilizado cualquier medio técnico que haga posible la práctica de esta prueba, incluyéndose la posibilidad de que los testigos puedan ser oídos sin estar presentes en la sala mediante la utilización de tecnologías de la comunicación accesible.
 Estas medidas serán igualmente aplicables a las declaraciones de las víctimas cuando de su evaluación inicial o posterior derive la necesidad de estas medidas de protección.
-Se modifica el párrafo segundo por la disposición final 1.11 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df Se modifica por la disposición final 1.19 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera. Se modifica el párrafo último por la disposición final 1.3 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Se añade el párrafo segundo por el art. 3.9 de la Ley Orgánica 14/1999, de 9 de junio. Ref. BOE-A-1999-12907.
 
 Artículo 708.
 El Presidente preguntará al testigo acerca de las circunstancias expresadas en el primer párrafo del artículo 436, después de lo cual la parte que le haya presentado podrá hacerle las preguntas que tenga por conveniente. Las demás partes podrán dirigirle también las preguntas que consideren oportunas y fueren pertinentes en vista de sus contestaciones.
@@ -326,7 +304,6 @@ El Presidente no permitirá que el testigo conteste a preguntas o repreguntas ca
 El Presidente podrá adoptar medidas para evitar que se formulen a la víctima preguntas innecesarias relativas a la vida privada, en particular a la intimidad sexual, que no tengan relevancia para el hecho delictivo enjuiciado, salvo que, excepcionalmente y teniendo en cuenta las circunstancias particulares del caso, el Presidente considere que sean pertinentes y necesarias. Si esas preguntas fueran formuladas, el Presidente no permitirá que sean contestadas.
 Contra la resolución que sobre este extremo adopte podrá interponerse en su día el recurso de casación, si se hiciere en el acto la correspondiente protesta.
 En este caso, constará en el acta la pregunta o repregunta a que el Presidente haya prohibido contestar.
-Se modifica el párrafo segundo, con efectos desde el 7 de octubre de 2022, por la disposición final 1.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df Se modifica por la disposición final 1.20 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera. Se modifica el párrafo tercero por el art. 2.91 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 710.
 Los testigos expresarán la razón de su dicho y, si fueren de referencia, precisarán el origen de la noticia, designando con su nombre y apellido, o con las señas con que fuere conocida, a la persona que se la hubiere comunicado.
@@ -340,7 +317,6 @@ Podrán las partes pedir que el testigo reconozca los instrumentos o efectos del
 Artículo 713.
 En los careos del testigo con los procesados o de los testigos entre sí no permitirá el Presidente que medien insultos ni amenazas, limitándose la diligencia a dirigirse los careados los cargos y a hacerse las observaciones que creyeren convenientes para ponerse de acuerdo y llegar a descubrir la verdad.
 No se practicarán careos con testigos que sean menores de edad salvo que el Juez o Tribunal lo considere imprescindible y no lesivo para el interés de dichos testigos, previo informe pericial.
-Se añade el párrafo segundo por el art. 3.10 de la Ley Orgánica 14/1999, de 9 de junio. Ref. BOE-A-1999-12907.
 
 Artículo 714.
 Cuando la declaración del testigo en el juicio oral no sea conforme en lo sustancial con la prestada en el sumario, podrá pedirse la lectura de ésta por cualquiera de las partes.
@@ -353,13 +329,12 @@ Fuera del caso previsto en el párrafo anterior, en los demás podrá exigirse a
 Artículo 716.
 El testigo que se niegue a declarar incurrirá en la multa de 200 a 5.000 euros, que se impondrá en el acto.
 Si a pesar de esto persiste en su negativa, se procederá contra él como autor del delito de desobediencia grave a la Autoridad.
-Se modifica el párrafo primero por el art. 4.5 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 Artículo 717.
 Las declaraciones de las Autoridades y funcionarios de Policía judicial tendrán el valor de declaraciones testificales, apreciables como éstas según las reglas del criterio racional.
 
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:da137824a127 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:7aebbba0821a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 718.
 Cuando el testigo no hubiere comparecido por imposibilidad y el Tribunal considere de importancia su declaración para el éxito del juicio, el Presidente designará a uno de los individuos del mismo para que, constituyéndose en la residencia del testigo, si la tuviere en el lugar del juicio, puedan las partes hacerle las preguntas que consideren oportunas.
@@ -368,7 +343,6 @@ El Secretario extenderá diligencia, haciendo constar las preguntas y repregunta
 Artículo 719.
 Si el testigo imposibilitado de concurrir a la sesión no residiere en el punto en que la misma se celebre, el Secretario judicial librará exhorto o mandamiento para que sea examinado ante el Juez correspondiente, con sujeción a las prescripciones contenidas en esta sección.
 Cuando la parte o las partes prefieran que en el exhorto o mandamiento se consignen por escrito las preguntas o repreguntas, el Presidente accederá a ello si no fueren capciosas, sugestivas o imper­tinentes.
-Se modifica el párrafo primero por el art. 2.92 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 720.
 Lo dispuesto en los artículos anteriores tendrá también aplicación al caso en que el Tribunal ordene que el testigo declare o practique cualquier reconocimiento en un lugar determinado, fuera de aquel en que se celebre la audiencia.
@@ -379,7 +353,6 @@ Cuando se desestime cualquier pregunta por capciosa, sugestiva o impertinente en
 Artículo 722.
 Los testigos que comparezcan a declarar ante el Tribunal tendrán derecho a una indemnización, si la reclamaren.
 El Secretario judicial la fijará el mediante decreto, teniendo en cuenta únicamente los gastos del viaje y el importe de los jornales perdidos por el testigo con motivo de su comparecencia para declarar.
-Se modifica el párrafo segundo por el art. 2.93 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 723.
 Los peritos podrán ser recusados por las causas y en la forma prescrita en los artículos 468, 469 y 470.
@@ -412,17 +385,15 @@ Se exceptúan de lo dispuesto en el artículo anterior:
 Artículo 730.
 1. Podrán también leerse o reproducirse a instancia de cualquiera de las partes las diligencias practicadas en el sumario, que, por causas independientes de la voluntad de aquellas, no puedan ser reproducidas en el juicio oral.
 2. A instancia de cualquiera de las partes, se podrá reproducir la grabación audiovisual de la declaración de la víctima o testigo practicada como prueba preconstituida durante la fase de instrucción conforme a lo dispuesto en el artículo 449 bis.
-Se modifica por la disposición final 1.12 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df Se modifica por la disposición final 1.21 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera.
 
 Artículo 731.
 El Tribunal adoptará las disposiciones convenientes para evitar que los procesados que se hallen en libertad provisional se ausenten o dejen de comparecer a las sesiones desde que éstas den principio hasta que se pronuncie la sentencia.
 
 Artículo 731 bis.
 El Tribunal, de oficio o a instancia de parte, por razones de utilidad, seguridad o de orden público, así como en aquellos supuestos en que la comparecencia de quien haya de intervenir en cualquier tipo de procedimiento penal como imputado, testigo, perito, o en otra condición resulte gravosa o perjudicial, y, especialmente, cuando se trate de un menor, podrá acordar que su actuación se realice a través de videoconferencia u otro sistema similar que permita la comunicación bidireccional y simultánea de la imagen y el sonido, de acuerdo con lo dispuesto en el apartado 3 del artículo 229 de la Ley Orgánica del Poder Judicial.
-Se modifica por la disposición final 1.4 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Se añade por el art. 4.3 de la Ley Orgánica 13/2003, de 24 de octubre. Ref. BOE-A-2003-19748.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:fedcd2cb8c25 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:ccf00831b62b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 732.
 Practicadas las diligencias de la prueba, las partes podrán modificar las conclusiones de los escritos de calificación.
@@ -468,20 +439,17 @@ En la sentencia se resolverán todas las cuestiones que hayan sido objeto de jui
 También se resolverán en la sentencia todas las cuestiones referentes a la responsabilidad civil que hayan sido objeto del juicio.
 Lo dispuesto en el párrafo quinto del artículo 635 sobre el destino de las piezas de convicción que entrañen, por su naturaleza, algún peligro grave para los intereses que en el mismo se expresan, será aplicable a las sentencias absolutorias.
 El Secretario judicial notificará la sentencia por escrito a los ofendidos y perjudicados por el delito, aunque no se hayan mostrado parte en la causa.
-Se añade el párrafo cuarto por el art. 2.94 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:c77eabba4a2d · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:8a54c214a06e · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 743.
 1. El desarrollo de las sesiones del juicio oral y resto de actuaciones orales se documentarán conforme a lo preceptuado en los artículos 146 y 147 de la Ley de Enjuiciamiento Civil. La oficina judicial deberá asegurar la correcta incorporación de la grabación al expediente judicial electrónico. Si los sistemas no proveen expediente judicial electrónico, el letrado o letrada de la Administración de Justicia deberá custodiar el documento electrónico que sirva de soporte a la grabación.
 Las partes podrán pedir a su costa copia o, en su caso, acceso electrónico de las grabaciones originales.
 '2. Siempre que se cuente con los medios tecnológicos necesarios, estos garantizarán la autenticidad e integridad de lo grabado o reproducido. A tal efecto, el letrado o letrada de la Administración de Justicia hará uso de la firma electrónica u otro sistema de seguridad que conforme a la ley ofrezca tales garantías. En este caso, la celebración del acto no requerirá la presencia en la sala del letrado o letrada de la Administración de Justicia salvo que lo hubieran solicitado las partes, al menos dos días antes de la celebración de la vista, o que excepcionalmente lo considere necesario el letrado o letrada de la Administración de Justicia atendiendo a la complejidad del asunto, al número y naturaleza de las pruebas a practicar, al número de intervinientes, a la posibilidad de que se produzcan incidencias que no pudieran registrarse, o a la concurrencia de otras circunstancias igualmente excepcionales que lo justifiquen. En estos casos, el letrado o letrada de la Administración de Justicia extenderá acta sucinta en los términos previstos.
-Téngase en cuenta que esta actualización de los apartados 1 y 2, establecida por el art. 101.9 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-13, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "1. El desarrollo de las sesiones del juicio oral se registrará en soporte apto para la grabación y reproducción del sonido y de la imagen. El Secretario judicial deberá custodiar el documento electrónico que sirva de soporte a la grabación. Las partes podrán pedir, a su costa, copia de las grabaciones originales. 2. Siempre que se cuente con los medios tecnológicos necesarios el Secretario judicial garantizará la autenticidad e integridad de lo grabado o reproducido mediante la utilización de la firma electrónica reconocida u otro sistema de seguridad que conforme a la ley ofrezca tales garantías. En este caso, la celebración del acto no requerirá la presencia en la sala del Secretario judicial salvo que lo hubieran solicitado las partes, al menos dos días antes de la celebración de la vista, o que excepcionalmente lo considere necesario el Secretario judicial, atendiendo a la complejidad del asunto, al número y naturaleza de las pruebas a practicar, al número de intervinientes, a la posibilidad de que se produzcan incidencias que no pudieran registrarse, o a la concurrencia de otras circunstancias igualmente excepcionales que lo justifiquen, supuesto en el cual el Secretario judicial extenderá acta sucinta en los términos previstos en el apartado siguiente."
 3. Si los mecanismos de garantía previstos en el apartado anterior no se pudiesen utilizar el Secretario judicial deberá consignar en el acta, al menos, los siguientes datos: número y clase de procedimiento; lugar y fecha de celebración; tiempo de duración, asistentes al acto; peticiones y propuestas de las partes; en caso de proposición de pruebas, declaración de pertinencia y orden en la práctica de las mismas; resoluciones que adopte el Juez o Tribunal; así como las circunstancias e incidencias que no pudieran constar en aquel soporte.
 4. Cuando los medios de registro previstos en este artículo no se pudiesen utilizar por cualquier causa, el Secretario judicial extenderá acta de cada sesión, recogiendo en ella, con la extensión y detalle necesarios, el contenido esencial de la prueba practicada, las incidencias y reclamaciones producidas y las resoluciones adoptadas.
 5. El acta prevista en los apartados 3 y 4 de este artículo, se extenderá por procedimientos informáticos, sin que pueda ser manuscrita más que en las ocasiones en que la sala en que se esté celebrando la actuación carezca de medios informáticos. En estos casos, al terminar la sesión el Secretario judicial leerá el acta, haciendo en ella las rectificaciones que las partes reclamen, si las estima procedentes. Este acta se firmará por el Presidente y miembros del Tribunal, por el Fiscal y por los defensores de las partes.
-Se modifican los apartados 1 y 2 por el art. 101.9 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-13 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 2.95 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 744.
 Abierto el juicio oral, continuará durante todas las sesiones consecutivas que sean necesarias hasta su conclusión.
@@ -490,7 +458,7 @@ Artículo 745.
 No obstante lo dispuesto en el artículo anterior, el Presidente del Tribunal podrá suspender la apertura de las sesiones cuando las partes, por motivos independientes de su voluntad, no tuvieren preparadas las pruebas ofrecidas en sus respectivos escritos.
 
 ## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:09013c36709e · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:4965d044ff01 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 746.
 Procederá además la suspensión del juicio oral en los casos siguientes:
@@ -508,7 +476,6 @@ No se suspenderá el juicio por la enfermedad o incomparecencia de alguno de los
 Cuando el procesado sea una persona jurídica, se estará a lo dispuesto en el artículo 786 bis de esta Ley.
 7.º Si se trata de un proceso en el que la persona profesional de la abogacía ha sido designada por el turno de oficio, solo se suspenderá el procedimiento por el tiempo que demore el Colegio profesional correspondiente en proveer la designación de nuevo profesional para evitar causar indefensión a la parte. Si la suspensión se solicita por haberse producido o iniciado el parto de manera repentina, o sin tiempo suficiente como para que otro abogado o abogada pueda hacerse cargo del asunto y prepararlo, se suspenderá el señalamiento por el tiempo mínimo imprescindible en atención a su complejidad.
 Téngase en cuenta que esta actualización, establecida por el art. 223.1 del Real Decreto-ley 5/2023, de 28 de junio, Ref. BOE-A-2023-15135#a2-35, entra en vigor el 29 de julio de 2023, según establece su disposición final 9. Redacción anterior: "Procederá además la suspensión del juicio oral en los casos siguientes: 1.º Cuando el Tribunal tuviere que resolver durante los debates alguna cuestión incidental que por cualquier causa fundada no pueda decidirse en el acto. 2.º Cuando con arreglo a este Código el Tribunal o alguno de sus individuos tuviere que practicar alguna diligencia fuera del lugar de las sesiones y no pudiere verificarse en el tiempo intermedio entre una y otra sesión. 3.º Cuando no comparezcan los testigos de cargo y de descargo ofrecidos por las partes y el Tribunal considere necesaria la declaración de los mismos. Podrá, sin embargo, el Tribunal acordar en este caso la continuación del juicio y la práctica de las demás pruebas; y después que se hayan hecho, suspenderlo hasta que comparezcan los testigos ausentes. Si la no comparecencia del testigo fuere por el motivo expuesto en el artículo 718, se procederá como se determina en el mismo y en los dos siguientes. 4.º Cuando algún individuo del Tribunal o el defensor de cualquiera de las partes enfermare repentinamente hasta el punto de que no pueda continuar tomando parte en el juicio ni pueda ser reemplazado el último sin grave inconveniente para la defensa del interesado. Lo dispuesto en este número respecto a los defensores de las partes se entiende aplicable al Fiscal. 5.º Cuando alguno de los procesados se halle en el caso del número anterior, en términos de que no pueda estar presente en el juicio. La suspensión no se acordará por esta causa sino después de haber oído a los facultativos nombrados de oficio para el reconocimiento del enfermo. 6.º Cuando revelaciones o retractaciones inesperadas produzcan alteraciones sustanciales en los juicios, haciendo necesarios nuevos elementos de prueba o alguna sumaria instrucción suplementaria. No se suspenderá el juicio por la enfermedad o incomparecencia de alguno de los procesados citados personalmente, siempre que el Tribunal estimare, con audiencia de las partes y haciendo constar en el acta del juicio las razones de la decisión, que existen elementos suficientes para juzgarles con independencia. Cuando el procesado sea una persona jurídica, se estará a lo dispuesto en el artículo 786 bis de esta Ley."
-Se modifica por el art. 223.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-35 Esta modificación entra en vigor el 29 de julio de 2023, según establece la disposición final 9 del citado Real Decreto-ley. Se añade el párrafo final por el art. 1.7 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
 Artículo 747.
 En los casos 1.º, 2.º, 4.º y 5.º, del artículo anterior, el Tribunal podrá decretar de oficio la suspensión. En los demás casos la decretará siendo procedente, a instancia de parte.
@@ -518,10 +485,9 @@ En los autos de suspensión que se dicten se fijará el tiempo de la suspensión
 Contra estos autos no se dará recurso alguno.
 
 ## Ficha `sub_div_013` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:a3425389f7b6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:5ec9831664a9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 749.
 Cuando por razón de los casos previstos en los números 4º y 5º del artículo 746 haya de prolongarse indefinidamente la suspensión del juicio, o por un tiempo demasiado largo, se declarará sin efecto la parte del juicio celebrada.
 Lo mismo podrá acordar el Tribunal en el caso del número 6º, si la preparación de los elementos de prueba o la sumaria instrucción suplementaria exigiere algún tiempo.
 En ambos casos, el Secretario judicial señalará día para nuevo juicio cuando desaparezca la causa de la suspensión o puedan ser reemplazadas las personas reemplazables.
-Se modifica por el art. 2.96 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.

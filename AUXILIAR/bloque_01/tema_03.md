@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 7
 
 ## Ficha `sub_div_001` — Constitución Española.
-<!-- hash:9d5b676a6842 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T18:13:46.720198 -->
+<!-- hash:00db17ce0051 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T18:13:46.720198 -->
 
 Artículo 66
 1. Las Cortes Generales representan al pueblo español y están formadas por el Congreso de los Diputados y el Senado.
@@ -32,7 +32,6 @@ Artículo 69
 4. Las poblaciones de Ceuta y Melilla elegirán cada una de ellas dos Senadores.
 5. Las Comunidades Autónomas designarán además un Senador y otro más por cada millón de habitantes de su respectivo territorio. La designación corresponderá a la Asamblea legislativa o, en su defecto, al órgano colegiado superior de la Comunidad Autónoma, de acuerdo con lo que establezcan los Estatutos, que asegurarán, en todo caso, la adecuada representación proporcional.
 6. El Senado es elegido por cuatro años. El mandato de los Senadores termina cuatro años después de su elección o el día de la disolución de la Cámara.
-Se modifica el apartado 3 por el art. único de la Reforma de 19 de mayo de 2026. Ref. BOE-A-2026-10881 La eficacia de la creación de las circunscripciones electorales de Ibiza y Formentera quedará pospuesta hasta la convocatoria de las primeras elecciones al Senado que se celebren tras la entrada en vigor de la citada Reforma, según establece su disposición transitoria única.
 
 Artículo 70
 1. La ley electoral determinará las causas de inelegibilidad e incompatibilidad de los Diputados y Senadores, que comprenderán, en todo caso:
@@ -170,7 +169,7 @@ Artículo 96
 2. Para la denuncia de los tratados y convenios internacionales se utilizará el mismo procedimiento previsto para su aprobación en el artículo 94.
 
 ## Ficha `sub_div_004` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo.
-<!-- hash:32f2b5a73773 · fuente: BOE legislación consolidada BOE-A-1981-10325 · ingesta: 2026-12-12T18:13:46.720198 -->
+<!-- hash:ec9dbfb492f8 · fuente: BOE legislación consolidada BOE-A-1981-10325 · ingesta: 2026-12-12T18:13:46.720198 -->
 
 Artículo primero.
 El Defensor del Pueblo es el alto comisionado de las Cortes Generales designado por éstas para la defensa de los derechos comprendidos en el Título I de la Constitución, a cuyo efecto podrá supervisar la actividad de la Administración, dando cuenta a las Cortes Generales. Ejercerá las funciones que le encomienda la Constitución y la presente Ley.
@@ -182,7 +181,6 @@ Tres. Dicha Comisión se reunirá cuando así lo acuerden conjuntamente el Presi
 Cuatro. Propuesto el candidato o candidatos, se convocará en término no inferior a diez días al Pleno del Congreso para que proceda a su elección. Será designado quien obtuviese una votación favorable de las tres quintas partes de los miembros del Congreso y posteriormente, en un plazo máximo de veinte días, fuese ratificado por esta misma mayoría del Senado.
 Cinco. Caso de no alcanzarse las mencionadas mayorías, se procederá en nueva sesión de la Comisión, y en el plazo máximo de un mes, a formular sucesivas propuestas. En tales casos, una vez conseguida la mayoría de los tres quintos en el Congreso, la designación quedará realizada al alcanzarse la mayoría absoluta del Senado.
 Seis. Designado el Defensor del Pueblo se reunirá de nuevo la Comisión Mixta Congreso-Senado para otorgar su conformidad previa al nombramiento de los adjuntos que le sean propuestos por aquél.
-Se modifican los apartados 2, 3, 5 y 6 por el art. único.1 a 4 de la Ley Orgánica 2/1992, de 5 de marzo. Ref. BOE-A-1992-5304.
 
 Artículo tercero.
 Podrá ser elegido Defensor del Pueblo cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos.
@@ -224,13 +222,12 @@ Uno. El Defensor del Pueblo podrá iniciar y proseguir de oficio o a petición d
 Dos. Las atribuciones del Defensor del Pueblo se extienden a la actividad de los ministros, autoridades administrativas, funcionarios y cualquier persona que actúe al servicio de las Administraciones públicas.
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo.
-<!-- hash:b7012b2b1ecf · fuente: BOE legislación consolidada BOE-A-1981-10325 · ingesta: 2026-12-12T18:13:46.720198 -->
+<!-- hash:2de50e52d68b · fuente: BOE legislación consolidada BOE-A-1981-10325 · ingesta: 2026-12-12T18:13:46.720198 -->
 
 Artículo diez.
 Uno. Podrá dirigirse al Defensor del Pueblo toda persona natural o jurídica que invoque un interés legítimo, sin restricción alguna. No podrán constituir impedimento para ello la nacionalidad, residencia, sexo, minoría de edad, la incapacidad legal del sujeto, el internamiento en un centro penitenciario o de reclusión o, en general, cualquier relación especial de sujeción o dependencia de una Administración o Poder público.
 Dos. Los Diputados y Senadores individualmente, las comisiones de investigación o relacionadas con la defensa general o parcial de los derechos y libertades públicas y, principalmente, la Comisión Mixta Congreso-Senado de relaciones con el Defensor del Pueblo podrán solicitar, mediante escrito motivado, la intervención del Defensor del Pueblo para la investigación o esclarecimiento de actos, resoluciones y conductas concretas producidas en las Administraciones públicas, que afecten a un ciudadano o grupo de ciudadanos, en el ámbito de sus competencias.
 Tres. No podrá presentar quejas ante el Defensor del Pueblo ninguna autoridad administrativa en asuntos de su competencia.
-Se modifica el apartado 2 por el art. único.5 de la Ley Orgánica 2/1992, de 5 de marzo. Ref. BOE-A-1992-5304.
 
 Artículo once.
 Uno. La actividad del Defensor del Pueblo no se verá interrumpida en los casos en que las Cortes Generales no se encuentren reunidas, hubieren sido disueltas o hubiere expirado su mandato.
@@ -270,7 +267,7 @@ Dos. En la fase de comprobación e investigación de una queja o en expediente i
 Tres. A estos efectos no podrá negársele el acceso a ningún expediente o documentación administrativa o que se encuentre relacionada con la actividad o servicio objeto de la investigación, sin perjuicio de lo que se dispone en el artículo veintidós de esta Ley.
 
 ## Ficha `sub_div_006` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo.
-<!-- hash:41c86529fb56 · fuente: BOE legislación consolidada BOE-A-1981-10325 · ingesta: 2026-12-12T18:13:46.720198 -->
+<!-- hash:36bc884a5956 · fuente: BOE legislación consolidada BOE-A-1981-10325 · ingesta: 2026-12-12T18:13:46.720198 -->
 
 Artículo veinte.
 Uno. Cuando la queja a investigar afectare a la conducta de las personas al servicio de la Administración, en relación con la función que desempeñan, el Defensor del Pueblo dará cuenta de la misma al afectado y a su inmediato superior u Organismo de quien aquél dependiera.
@@ -285,7 +282,6 @@ Artículo veintidós.
 Uno. El Defensor del Pueblo podrá solicitar a los poderes públicos todos los documentos que considere necesarios para el desarrollo de su función, incluidos aquéllos clasificados con el carácter de secretos de acuerdo con la ley. En este último supuesto la no remisión de dichos documentos deberá ser acordada por el Consejo de Ministros y se acompañará una certificación acreditativa del acuerdo denegatorio.
 Dos. Las investigaciones que realice el Defensor del Pueblo y el personal dependiente del mismo, así como los trámites procedimentales, se verificarán dentro de la más absoluta reserva, tanto con respecto a los particulares como a las dependencias y demás Organismos públicos, sin perjuicio de las consideraciones que el Defensor del Pueblo considere oportuno incluir en sus informes a las Cortes Generales. Se dispondrán medidas especiales de protección en relación con los documentos clasificados como secretos.
 Tres. Cuando entienda que un documento declarado secreto y no remitido por la Administración pudiera afectar de forma decisiva a la buena marcha de su investigación, lo pondrá en conocimiento de la Comisión Mixta Congreso-Senado a que se refiere el artículo 2.° de esta Ley.
-Se modifica el apartado 3 por el art. único.6 de la Ley Orgánica 2/1992, de 5 de marzo. Ref. BOE-A-1992-5304.
 
 Artículo veintitrés.
 Cuando las actuaciones practicadas revelen que la queja ha sido originada presumiblemente por el abuso, arbitrariedad, discriminación, error, negligencia u omisión de un funcionario, el Defensor del Pueblo podrá dirigirse al afectado haciéndole constar su criterio al respecto. Con la misma fecha dará traslado de dicho escrito al superior jerárquico, formulando las sugerencias que considere oportunas.

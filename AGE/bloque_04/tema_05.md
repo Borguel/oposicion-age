@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 17
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:9cdc0e04e059 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:3f9e0ff7a05d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 14. Derechos individuales.
 Los empleados públicos tienen los siguientes derechos de carácter individual en correspondencia con la naturaleza jurídica de su relación de servicio:
@@ -26,7 +26,6 @@ n) A la jubilación según los términos y condiciones establecidas en las norma
 o) A las prestaciones de la Seguridad Social correspondientes al régimen que les sea de aplicación.
 p) A la libre asociación profesional.
 q) A los demás derechos reconocidos por el ordenamiento jurídico.
-Se modifican las letras h) e i) por la disposición final 16.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se añade la letra j bis) por la disposición final 14 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-14
 
 Artículo 15. Derechos individuales ejercidos colectivamente.
 Los empleados públicos tienen los siguientes derechos individuales que se ejercen de forma colectiva:
@@ -53,7 +52,7 @@ a) Se articulará un sistema de grados, categorías o escalones de ascenso fijá
 b) Se deberá valorar la trayectoria y actuación profesional, la calidad de los trabajos realizados, los conocimientos adquiridos y el resultado de la evaluación del desempeño. Podrán incluirse asimismo otros méritos y aptitudes por razón de la especificidad de la función desarrollada y la experiencia adquirida.
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:469e0373620b · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:921292c10327 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 18. Promoción interna de los funcionarios de carrera.
 1. La promoción interna se realizará mediante procesos selectivos que garanticen el cumplimiento de los principios constitucionales de igualdad, mérito y capacidad así como los contemplados en el artículo 55.2 de este Estatuto.
@@ -91,7 +90,6 @@ Artículo 53. Principios éticos.
 10. Cumplirán con diligencia las tareas que les correspondan o se les encomienden y, en su caso, resolverán dentro de plazo los procedimientos o expedientes de su competencia.
 11. Ejercerán sus atribuciones según el principio de dedicación al servicio público absteniéndose no solo de conductas contrarias al mismo, sino también de cualesquiera otras que comprometan la neutralidad en el ejercicio de los servicios públicos.
 12. Guardarán secreto de las materias clasificadas u otras cuya difusión esté prohibida legalmente, y mantendrán la debida discreción sobre aquellos asuntos que conozcan por razón de su cargo, sin que puedan hacer uso de la información obtenida para beneficio propio o de terceros, o en perjuicio del interés público.
-Se modifica el apartado 4 por la disposición final 16.6 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16
 
 ## Ficha `sub_div_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:767773dff1b6 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:45.087339 -->
@@ -133,7 +131,7 @@ Artículo 81. Movilidad del personal funcionario de carrera.
 3. En caso de urgente e inaplazable necesidad, los puestos de trabajo podrán proveerse con carácter provisional debiendo procederse a su convocatoria pública dentro del plazo que señalen las normas que sean de aplicación.
 
 ## Ficha `sub_div_004` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:334afcf6b229 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:c64bb7e601bf · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 82. Movilidad por razón de violencia de género, violencia sexual y violencia terrorista.
 1. Las mujeres víctimas de violencia de género o de violencia sexual que se vean obligadas a abandonar el puesto de trabajo en la localidad donde venían prestando sus servicios, para hacer efectiva su protección o el derecho a la asistencia social integral, tendrán derecho al traslado a otro puesto de trabajo propio de su cuerpo, escala o categoría profesional, de análogas características, sin necesidad de que sea vacante de necesaria cobertura. Aun así, en tales supuestos la Administración pública competente, estará obligada a comunicarle las vacantes ubicadas en la misma localidad o en las localidades que la interesada expresamente solicite.
@@ -143,7 +141,6 @@ En las actuaciones y procedimientos relacionados con la violencia de género o c
 Este traslado tendrá la consideración de traslado forzoso.
 En todo caso este derecho podrá ser ejercitado en tanto resulte necesario para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
 En las actuaciones y procedimientos relacionados con la violencia terrorista se protegerá la intimidad de las víctimas, en especial, sus datos personales, los de sus descendientes y los de cualquier persona que esté bajo su guarda o custodia.
-Se modifica el apartado 1 por la disposición final 10.2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se modifica el apartado 1 por la disposición final 16.7 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la rúbrica y el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 15.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15
 
 Artículo 83. Provisión de puestos y movilidad del personal laboral.
 La provisión de puestos y movilidad del personal laboral se realizará de conformidad con lo que establezcan los convenios colectivos que sean de aplicación y, en su defecto por el sistema de provisión de puestos y movilidad del personal funcionario de carrera.
@@ -289,13 +286,12 @@ Artículo 25. Nombramientos.
 2. Los nombramientos deberán publicarse en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_008` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:0a46ca4443ba · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:0f9cb71a789d · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 26. Asignación inicial de puestos de trabajo.
 1. La adjudicación de puestos de trabajo a los funcionarios de nuevo ingreso se efectuará de acuerdo con las peticiones de los interesados entre los puestos ofertados a los mismos, según el orden obtenido en el proceso selectivo, siempre que reúnan los requisitos objetivos determinados para cada puesto en las relaciones de puestos de trabajo.
 Estos destinos tendrán carácter definitivo, equivalente a todos los efectos a los obtenidos por concurso.
 2. (Derogado)
-Se deroga el apartado 2 por la disposición derogatoria única del Real Decreto 2271/2004, de 3 de diciembre. Ref. BOE-A-2004-21221
 
 Artículo 27. Selección y nombramiento.
 1. El nombramiento del personal funcionario interino se efectuará, con arreglo a los principios de mérito y capacidad, por el Subsecretario del Departamento al que figuren adscritos los correspondientes Cuerpos y Escalas o por el Director general de la Función Pública, cuando se trate de Cuerpos y Escalas dependientes de la Secretaría de Estado para la Administración Pública.
@@ -366,7 +362,7 @@ Artículo 42. Presentación de solicitudes de participación.
 2. El plazo de presentación de instancias será de quince días hábiles, contados a partir del siguiente al de la publicación de la convocatoria en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_010` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:1123777a7eca · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:0a7e217a4225 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 44. Méritos.
 1. En los concursos deberán valorarse los méritos adecuados a las características de los puestos ofrecidos, así como la posesión de un determinado grado personal, la valoración del trabajo desarrollado, los cursos de formación y perfeccionamiento superados y la antigüedad, de acuerdo con los siguientes criterios:
@@ -383,7 +379,6 @@ c) El cuidado de un familiar, hasta el segundo grado inclusive de consaguinidad 
 4. En caso de empate en la puntuación se acudirá para dirimirlo a la otorgada a los méritos enunciados en el apartado 1 del presente artículo, por el orden expresado. De persistir el empate se acudirá a la fecha de ingreso como funcionario de carrera en el Cuerpo o Escala desde el que se concursa y, en su defecto, al número obtenido en el proceso selectivo.
 5. Los méritos se valorarán con referencia a la fecha del cierre del plazo de presentación de instancias y se acreditarán documentalmente con la solicitud de participación. En los procesos de valoración podrán recabarse de los interesados las aclaraciones o, en su caso, la documentación adicional que se estimen necesarias para la comprobación de los méritos alegados.
 6. En las convocatorias deberá fijarse una puntuación mínima para la adjudicación de destino.
-Se modifican los apartados 1.c) y 2 por el art. 1.1 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 45. Concursos específicos.
 1. Cuando, en atención a la naturaleza de los puestos a cubrir, así se determine en las convocatorias, los concursos podrán constar de dos fases. En la primera se valorarán los méritos enunciados en los párrafos b), c), d) y e) del apartado 1 del artículo anterior conforme a los criterios establecidos en el mismo. La segunda fase consistirá en la comprobación y valoración de los méritos específicos adecuados a las características de cada puesto. A tal fin podrá establecerse la elaboración de memorias o la celebración de entrevistas, que deberán especificarse necesariamente en la convocatoria.
@@ -512,7 +507,7 @@ b) Supresión del puesto de trabajo, con arreglo a lo dispuesto en el artículo 
 c) Reingreso al servicio activo de los funcionarios sin reserva de puesto de trabajo, con arreglo a lo dispuesto en el artículo 62.2 de este Reglamento.
 
 ## Ficha `sub_div_014` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:497e5c817d38 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:34d3fe24a18c · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 64. Comisiones de servicios.
 1. Cuando un puesto de trabajo quede vacante podrá ser cubierto, en caso de urgente e inaplazable necesidad, en comisión de servicios de carácter voluntario, con un funcionario que reúna los requisitos establecidos para su desempeño en la relación de puestos de trabajo.
@@ -540,10 +535,9 @@ Artículo 66 bis. Movilidad por razones de salud o de rehabilitación.
 La adscripción tendrá carácter definitivo cuando el funcionario ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en el nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia del funcionario, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.2 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 ## Ficha `sub_div_015` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:38000786c260 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:db6ab94fb227 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 66 ter. Movilidad de la funcionaria víctima de violencia de género.
 1. La funcionaria víctima de violencia de género que, para hacer efectiva su protección o el derecho a la asistencia social integral, se vea obligada a abandonar el puesto de trabajo donde venía prestando sus servicios podrá solicitar el traslado a un puesto de trabajo en distinta unidad administrativa, en la misma o en otra localidad.
@@ -552,7 +546,6 @@ En dicha solicitud se indicará la localidad o localidades a las que solicita el
 La adscripción tendrá carácter definitivo cuando la funcionaria ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en su nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento o en el caso de que la funcionaria se vea obligada a abandonar el puesto de trabajo por ser víctima de nuevo de violencia de género y así se acredite en la forma señalada en el párrafo segundo del apartado 1 de este artículo o si así se requiere para recibir la asistencia social integral. Estos traslados, cuando impliquen cambio de residencia, tendrán la consideración de forzosos.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia de la funcionaria, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.3 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 Artículo 67. Convocatorias de Comunidades Autónomas.
 Los funcionarios de la Administración General del Estado podrán obtener destino en las Administraciones de las Comunidades Autónomas mediante la participación en concursos para la provisión de puestos de trabajo o por el sistema de libre designación.
@@ -568,7 +561,7 @@ Artículo 69. Comisiones de servicios.
 A petición de las Administraciones de las Comunidades Autónomas, los Departamentos ministeriales podrán autorizar comisiones de servicios con carácter voluntario de hasta dos años de duración a los funcionarios que presten servicio en aquéllos. A estas comisiones de servicios no será de aplicación lo dispuesto en el artículo 64, apartado 5, de este Reglamento.
 
 ## Ficha `sub_div_016` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:12546d0a6976 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
+<!-- hash:d175cf6e3389 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:45.087339 -->
 
 Artículo 70. Grado personal.
 1. Los puestos de trabajo se clasifican en 30 niveles.
@@ -591,7 +584,6 @@ El grado reconocido por los órganos competentes de otra Administración públic
 Los servicios prestados en otra Administración pública que no lleguen a completar el tiempo necesario para consolidar el grado personal serán tenidos en cuenta a efectos de consolidación del grado, cuando el funcionario reingrese o se reintegre a la Administración General del Estado, en el mismo cuerpo o escala en el que estuviera dicho grado en proceso de consolidación y siempre dentro de los intervalos de niveles previstos en el artículo 71 de este Reglamento.
 Lo dispuesto en el párrafo anterior se realizará de conformidad con las previsiones que, para la consolidación de grado personal, se establecen en este reglamento.
 12. El grado personal comporta el derecho a la percepción como mínimo del complemento de destino de los puestos del nivel correspondiente al mismo.
-Se modifican los apartados 6 y 11 por el art. 1.4 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 71. Intervalos de niveles.
 1. Los intervalos de los niveles de puestos de trabajo que corresponden a cada Cuerpo o Escala, de acuerdo con el Grupo en el que figuren clasificados, son los siguientes:

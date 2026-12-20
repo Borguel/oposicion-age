@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 57
 
 ## Ficha `sub_div_001` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:741b6c268733 · fuente: - · ingesta: - -->
+<!-- hash:b059a99f09c9 · fuente: - · ingesta: - -->
 
 Artículo 78.  Escolarización.
 1. Corresponde a las Administraciones públicas favorecer la incorporación al sistema 
@@ -27,9 +27,7 @@ los alumnos en los grupos ordinarios, conforme al nivel y evolución de su apren
 que los padres o tutores del alumnado que se incorpora tardíamente al sistema educativo 
 reciban el asesoramiento necesario sobre los derechos, deberes y oportunidades que 
 comporta la incorporación al sistema educativo español.
-Sección cuarta. Alumnado con dificultades específicas de aprendizajeNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 962 –
+Sección cuarta. Alumnado con dificultades específicas de aprendizaje 
 
 Artículo 79 bis.  Medidas de escolarización y atención.
 1. Corresponde a las Administraciones educativas adoptar las medidas necesarias para 
@@ -83,14 +81,12 @@ este alumnado dentro de los centros educativos.
 acciones de acompañamiento y tutorización con el alumnado que se encuentre en esta 
 situación y con sus familias.
 4. Sin perjuicio de lo dispuesto en el capítulo I de este mismo título, las Administraciones 
-educativas dotarán a los centros públicos y privados concertados de los recursos humanos y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 963 –
+educativas dotarán a los centros públicos y privados concertados de los recursos humanos y 
 materiales necesarios para compensar la situación de los alumnos que tengan especiales 
 dificultades para alcanzar los objetivos educativos, debido a sus condiciones sociales.
 
 ## Ficha `sub_div_002` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:441d8db607fd · fuente: - · ingesta: - -->
+<!-- hash:62bd6b864976 · fuente: - · ingesta: - -->
 
 Artículo 2 ter.  Integración de los inmigrantes.
 1. Los poderes públicos promoverán la plena integración de los extranjeros en la 
@@ -112,9 +108,7 @@ factores esenciales de integración.
 las Ciudades de Ceuta y Melilla y los Ayuntamientos para la consecución de las finalidades 
 descritas en el presente artículo, en el marco de un plan estratégico plurianual que incluirá 
 entre sus objetivos atender a la integración de los menores extranjeros no acompañados. En 
-todo caso, la Administración General del Estado, las Comunidades Autónomas y los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1074 –
+todo caso, la Administración General del Estado, las Comunidades Autónomas y los 
 Ayuntamientos colaborarán y coordinarán sus acciones en este ámbito tomando como 
 referencia sus respectivos planes de integración.
 4. De conformidad con los criterios y prioridades del Plan Estratégico de Inmigración, el 
@@ -166,9 +160,7 @@ las leyes, o las acordadas por la autoridad judicial, con carácter cautelar o e
 penal o de extradición en el que el extranjero tenga la condición de imputado, víctima o 
 testigo, o como consecuencia de sentencia firme.
 2. No obstante, podrán establecerse medidas limitativas específicas cuando se acuerden 
-en la declaración de estado de excepción o de sitio, en los términos previstos en la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1075 –
+en la declaración de estado de excepción o de sitio, en los términos previstos en la 
 Constitución, y, excepcionalmente por razones de seguridad pública, de forma 
 individualizada, motivada y en proporción a las circunstancias que concurran en cada caso, 
 por resolución del Ministro del Interior, adoptada de acuerdo con las garantías jurídicas del 
@@ -179,16 +171,14 @@ autoridades competentes y en el alejamiento de fronteras o núcleos de població
 concretados singularmente.
 
 ## Ficha `sub_div_003` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:80849c2dce1d · fuente: - · ingesta: - -->
+<!-- hash:2aaaf96abbc3 · fuente: - · ingesta: - -->
 
 Artículo 16.  Derecho a la intimidad familiar.
 1. Los extranjeros residentes tienen derecho a la vida en familia y a la intimidad familiar 
 en la forma prevista en esta Ley Orgánica y de acuerdo con lo dispuesto en los Tratados 
 internacionales suscritos por España.
 2. Los extranjeros residentes en España tienen derecho a reagrupar con ellos a los 
-familiares que se determinan en el artículo 17.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1077 –
+familiares que se determinan en el artículo 17. 
 3. El cónyuge que hubiera adquirido la residencia en España por causa familiar y sus 
 familiares con él agrupados conservarán la residencia aunque se rompa el vínculo 
 matrimonial que dio lugar a la adquisición.
@@ -244,9 +234,7 @@ necesidad de haber adquirido la residencia de larga duración.
 4. La persona que mantenga con el extranjero residente una relación de afectividad 
 análoga a la conyugal se equiparará al cónyuge a todos los efectos previstos en este 
 capítulo, siempre que dicha relación esté debidamente acreditada y reúna los requisitos 
-necesarios para producir efectos en España.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1078 –
+necesarios para producir efectos en España. 
 En todo caso, las situaciones de matrimonio y de análoga relación de afectividad se 
 considerarán incompatibles entre sí.
 No podrá reagruparse a más de una persona con análoga relación de afectividad, 
@@ -256,9 +244,8 @@ reagrupación así como para acreditar, a estos efectos, la relación de afectiv
 conyugal.
 
 ## Ficha `sub_div_004` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:6e28b4f5b901 · fuente: - · ingesta: - -->
+<!-- hash:d4f639cc4a1d · fuente: - · ingesta: - -->
 
-§ 26
 Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de 
 los extranjeros en España y su integración social
 Jefatura del Estado
@@ -294,7 +281,6 @@ las Delegaciones ante los Organismos intergubernamentales con sede en España o 
 Conferencias internacionales que se celebren en España, así como sus familiares.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 1073 –
 c) Los funcionarios destinados en Organizaciones internacionales o 
 intergubernamentales con sede en España, así como sus familiares, a quienes los Tratados 
 en los que sea parte España eximan de las obligaciones mencionadas en el párrafo a) de 
@@ -330,7 +316,7 @@ atendiendo a las especiales circunstancias de aquellos territorios en los que lo
 migratorios tengan una especial incidencia.
 
 ## Ficha `sub_div_005` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:d0cc89d87405 · fuente: - · ingesta: - -->
+<!-- hash:f99430526bbb · fuente: - · ingesta: - -->
 
 Artículo 18.  Requisitos para la reagrupación familiar.
 1. Los extranjeros podrán ejercer el derecho a la reagrupación familiar cuando hayan 
@@ -379,9 +365,7 @@ necesidad de ningún otro trámite administrativo.
 cuando disponga de medios económicos suficientes para cubrir sus propias necesidades.
 En caso de que la cónyuge reagrupada fuera víctima de violencia de género, sin 
 necesidad de que se haya cumplido el requisito anterior, podrá obtener la autorización de 
-residencia y trabajo independiente, desde el momento en que se hubiera dictado a su favor NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1079 –
+residencia y trabajo independiente, desde el momento en que se hubiera dictado a su favor 
 una orden de protección o, en su defecto, informe del Ministerio Fiscal que indique la 
 existencia de indicios de violencia de género.
 3. Los hijos reagrupados podrán obtener una autorización de residencia independiente 
@@ -417,7 +401,7 @@ extranjería será el previsto con carácter general en la legislación vigente,
 en esta Ley para la tramitación de expedientes de expulsión con carácter preferente.
 
 ## Ficha `sub_div_006` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:0f8a802fc4f7 · fuente: - · ingesta: - -->
+<!-- hash:fd54b7924a4e · fuente: - · ingesta: - -->
 
 Artículo 6.  Participación pública.
 1. Los extranjeros residentes en España podrán ser titulares del derecho de sufragio, en 
@@ -462,9 +446,7 @@ su mejor integración social.
 4. Los extranjeros residentes que tengan en España menores a su cargo en edad de 
 escolarización obligatoria, deberán acreditar dicha escolarización, mediante informe emitido 
 por las autoridades autonómicas competentes, en las solicitudes de renovación de su 
-autorización o en su solicitud de residencia de larga duración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1076 –
+autorización o en su solicitud de residencia de larga duración. 
 
 Artículo 10.  Derecho al trabajo y a la Seguridad Social.
 1. Los extranjeros residentes que reúnan los requisitos previstos en esta Ley Orgánica y 
@@ -513,13 +495,11 @@ CAPÍTULO II
 Reagrupación familiar
 
 ## Ficha `sub_div_007` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:154e54f453bc · fuente: - · ingesta: - -->
+<!-- hash:69fbfcd60e6d · fuente: - · ingesta: - -->
 
 Artículo 25.  Requisitos para la entrada en territorio español.
 1. El extranjero que pretenda entrar en España deberá hacerlo por los puestos 
-habilitados al efecto, hallarse provisto del pasaporte o documento de viaje que acredite su NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1081 –
+habilitados al efecto, hallarse provisto del pasaporte o documento de viaje que acredite su 
 identidad, que se considere válido para tal fin en virtud de convenios internacionales 
 suscritos por España y no estar sujeto a prohibiciones expresas. Asimismo, deberá presentar 
 los documentos que se determinen reglamentariamente que justifiquen el objeto y 
@@ -575,9 +555,7 @@ no laborales o servicios de voluntariado, no remunerados laboralmente.
 g) Visado de investigación, que habilita al extranjero a permanecer en España para 
 realizar proyectos de investigación en el marco de un convenio de acogida firmado con un 
 organismo de investigación.
-3. Reglamentariamente, se desarrollarán los diferentes tipos de visados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1082 –
+3. Reglamentariamente, se desarrollarán los diferentes tipos de visados. 
 
 Artículo 26.  Prohibición de entrada en España.
 1. No podrán entrar en España, ni obtener un visado a tal fin, los extranjeros que hayan 
@@ -591,7 +569,7 @@ y de su derecho a la asistencia letrada, que podrá ser de oficio, y de intérpr
 comenzará en el momento mismo de efectuarse el control en el puesto fronterizo.
 
 ## Ficha `sub_div_008` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:8d5865a9d5fd · fuente: - · ingesta: - -->
+<!-- hash:d10e3c7c4b9c · fuente: - · ingesta: - -->
 
 Artículo 27.  Expedición del visado.
 1. El visado se solicitará y expedirá en las Misiones Diplomáticas y Oficinas Consulares 
@@ -634,9 +612,7 @@ Carácter Personal.
 2. Excepcionalmente, el Ministro del Interior podrá prohibir la salida del territorio español 
 por razones de seguridad nacional o de salud pública. La instrucción y resolución de los 
 expedientes de prohibición tendrá siempre carácter individual.
-3. La salida será obligatoria en los siguientes supuestos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1083 –
+3. La salida será obligatoria en los siguientes supuestos: 
 a) Expulsión del territorio español por orden judicial, en los casos previstos en el Código 
 Penal.
 b) Expulsión o devolución acordadas por resolución administrativa en los casos previstos 
@@ -677,7 +653,7 @@ autorización para residir.
 residencia de larga duración.
 
 ## Ficha `sub_div_009` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:0736a98cfbbe · fuente: - · ingesta: - -->
+<!-- hash:b9518a72f2be · fuente: - · ingesta: - -->
 
 Artículo 22.  Derecho a la asistencia jurídica gratuita.
 1. Los extranjeros que se hallen en España tienen derecho a la asistencia jurídica 
@@ -697,9 +673,7 @@ realizada en los términos previstos en las normas que regulan la asistencia jur
 La constancia expresa de la voluntad de interponer el recurso o ejercitar la acción 
 correspondiente deberá realizarse de conformidad con lo previsto en la Ley 1/2000, de 7 de 
 enero, de Enjuiciamiento Civil, o en caso de que el extranjero pudiera hallarse privado de 
-libertad, en la forma y ante el funcionario público que reglamentariamente se determinen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1080 –
+libertad, en la forma y ante el funcionario público que reglamentariamente se determinen. 
 A los efectos previstos en este apartado, cuando el extranjero tuviera derecho a la 
 asistencia jurídica gratuita y se encontrase fuera de España, la solicitud de la misma y, en su 
 caso, la manifestación de la voluntad de recurrir, podrán realizarse ante la misión diplomática 
@@ -747,7 +721,7 @@ CAPÍTULO I
 De la entrada y salida del territorio español
 
 ## Ficha `sub_div_010` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:ce6a294c9253 · fuente: - · ingesta: - -->
+<!-- hash:45d3c499cb46 · fuente: - · ingesta: - -->
 
 Artículo 31.  Situación de residencia temporal.
 1. La residencia temporal es la situación que autoriza a permanecer en España por un 
@@ -762,9 +736,7 @@ suficiencia de dichos medios.
 3. La Administración podrá conceder una autorización de residencia temporal por 
 situación de arraigo, así como por razones humanitarias, de colaboración con la Justicia u 
 otras circunstancias excepcionales que se determinen reglamentariamente.
-En estos supuestos no será exigible el visado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1084 –
+En estos supuestos no será exigible el visado. 
 4. La autorización inicial de residencia temporal y trabajo, que autorizará a realizar 
 actividades lucrativas por cuenta propia y/o ajena, se concederá de acuerdo a lo dispuesto 
 por los artículos 36 y siguientes de esta Ley.
@@ -819,9 +791,7 @@ favor de sus hijos menores de edad o con discapacidad, o de residencia y trabajo
 mayores de dieciséis años, previstas en el párrafo anterior, que se encuentren en España en 
 el momento de la denuncia. Las autorizaciones provisionales eventualmente concedidas 
 concluirán en el momento en que se concedan o denieguen definitivamente las 
-autorizaciones por circunstancias excepcionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1085 –
+autorizaciones por circunstancias excepcionales. 
 4. Cuando el procedimiento penal concluyera con una sentencia condenatoria o con una 
 resolución judicial de la que se deduzca que la mujer ha sido víctima de violencia de género 
 o de violencia sexual, incluido el archivo de la causa por encontrarse el investigado en 
@@ -834,15 +804,11 @@ género o sexual, se incoará el expediente administrativo sancionador por infra
 artículo 53.1.a) o se continuará, en el supuesto de que se hubiera suspendido inicialmente.
 
 ## Ficha `sub_div_011` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:d54c4e410cf5 · fuente: - · ingesta: - -->
+<!-- hash:0ad785b55d08 · fuente: - · ingesta: - -->
 
 minoría de edad no pudiera ser establecida con seguridad al que se refiere el apartado 2, se
 
-practicarán en la comunidad o ciudad autónoma de destino las actuaciones del expediente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1091 –
+practicarán en la comunidad o ciudad autónoma de destino las actuaciones del expediente 
 
 de determinación de edad a que se refiere el artículo 35.3, en su caso, y las restantes que
 
@@ -954,18 +920,14 @@ competencias que se derive de su propia normativa de aplicación. A estos efecto
 
 participar en la Conferencia Sectorial de Infancia y Adolescencia en los términos que
 
-establezca la legislación autonómica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1092 –
+establezca la legislación autonómica. 
 
 CAPÍTULO III
 
 De las autorizaciones para la realización de actividades lucrativas
 
 ## Ficha `sub_div_012` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:db28a7962d18 · fuente: - · ingesta: - -->
+<!-- hash:1780a9298810 · fuente: - · ingesta: - -->
 
 Artículo 35 bis.  Contingencia migratoria extraordinaria para la protección del interés 
 superior de la infancia y la adolescencia migrante no acompañada.
@@ -977,9 +939,7 @@ como finalmente los criterios para la aplicación de dicho Plan, que incluirán,
 los necesarios para determinar en qué supuestos procede que se ordene el traslado de 
 personas menores extranjeras no acompañadas de una comunidad o ciudad autónoma a 
 otra por resolución de la persona que presida la Conferencia Sectorial de Infancia y 
-Adolescencia, previa comunicación y acreditación de dicha contingencia por parte de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1089 –
+Adolescencia, previa comunicación y acreditación de dicha contingencia por parte de la 
 comunidad o ciudad autónoma afectada. El Acuerdo, de adoptarse, debe ser único y recoger 
 el conjunto de estos elementos.
 En defecto de dicho acuerdo unánime, los requisitos para la declaración de la situación 
@@ -1003,7 +963,7 @@ edad extranjera no acompañada, en cada caso, en los términos previstos en los 
 ter y 35 quáter.
 
 ## Ficha `sub_div_013` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:fb8ebdcd72c7 · fuente: - · ingesta: - -->
+<!-- hash:f8dfbf0cb186 · fuente: - · ingesta: - -->
 
 Artículo 35 ter.  Modelo de gestión de contingencias migratorias extraordinarias para la
 
@@ -1071,11 +1031,7 @@ e) Un 10 por ciento en razón inversa al dimensionamiento estructural de sistema
 
 plazas de acogida estimado por el Ministerio de Juventud e Infancia, a partir de los
 
-acogimientos residenciales del Boletín de datos estadísticos de medidas de protección a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1090 –
+acogimientos residenciales del Boletín de datos estadísticos de medidas de protección a la 
 
 infancia y la adolescencia (Boletín número 26), actualizados a 19 de febrero de 2025, con la
 
@@ -1186,7 +1142,7 @@ destino en la que será ubicada la persona menor extranjera.
 5. En el supuesto de la persona menor extranjera no acompañada indocumentada cuya
 
 ## Ficha `sub_div_014` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:c2e3f8ec66c0 · fuente: - · ingesta: - -->
+<!-- hash:42eade2a8504 · fuente: - · ingesta: - -->
 
 Artículo 32.  Residencia de larga duración.
 1. La residencia de larga duración es la situación que autoriza a residir y trabajar en 
@@ -1232,12 +1188,10 @@ cese o la revocación de la citada protección.
 duración podrán recuperar dicho estatuto mediante un procedimiento simplificado que se 
 desarrollará reglamentariamente.
 Dicho procedimiento se aplicará sobre todo en el caso de personas que hayan residido 
-en otro Estado miembro para la realización de estudios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1086 –
+en otro Estado miembro para la realización de estudios.
 
 ## Ficha `sub_div_015` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:85ce2ac19cfb · fuente: - · ingesta: - -->
+<!-- hash:6c63a5933052 · fuente: - · ingesta: - -->
 
 Artículo 33.  Régimen de admisión a efectos de estudios, intercambio de alumnos, prácticas 
 no laborales o servicios de voluntariado.
@@ -1293,9 +1247,7 @@ Artículo 34.  Residencia de apátridas, indocumentados y refugiados.
 manifestando que carecen de nacionalidad reúnen los requisitos previstos en la Convención 
 sobre el Estatuto de Apátridas, hecha en Nueva York el 28 de septiembre de 1954, y les 
 expedirá la documentación prevista en el artículo 27 de la citada Convención. El estatuto de 
-apátrida comportará el régimen específico que reglamentariamente se determine.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1087 –
+apátrida comportará el régimen específico que reglamentariamente se determine. 
 2. En cualquier caso, el extranjero que se presente en dependencias del Ministerio del 
 Interior acreditando que no puede ser documentado por las autoridades de ningún país y que 
 desea ser documentado por España, una vez verificada la pertinente información y siempre 
@@ -1315,7 +1267,7 @@ artículo 33 de la Convención sobre el Estatuto de los Refugiados, hecha en Gin
 julio de 1951.
 
 ## Ficha `sub_div_016` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:070351cdc5ba · fuente: - · ingesta: - -->
+<!-- hash:ec6868f52dd7 · fuente: - · ingesta: - -->
 
 Artículo 35.  Menores no acompañados.
 1. El Gobierno promoverá el establecimiento de Acuerdos de colaboración con los países 
@@ -1355,9 +1307,7 @@ personalmente o a través del representante que designen.
 Cuando se trate de menores de dieciséis años, con juicio suficiente, que hubieran 
 manifestado una voluntad contraria a la de quien ostenta su tutela o representación, se 
 suspenderá el curso del procedimiento, hasta el nombramiento del defensor judicial que les 
-represente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1088 –
+represente. 
 7. Se considerará regular, a todos los efectos, la residencia de los menores que sean 
 tutelados en España por una Administración Pública o en virtud de resolución judicial, por 
 cualquier otra entidad. A instancia del organismo que ejerza la tutela y una vez que haya 
@@ -1404,7 +1354,7 @@ tutela y custodia, con el fin de garantizar a los menores unas mejores condicion
 integración.
 
 ## Ficha `sub_div_017` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:028e0f58bdfd · fuente: - · ingesta: - -->
+<!-- hash:36ebdb7d4811 · fuente: - · ingesta: - -->
 
 Artículo 36.  Autorización de residencia y trabajo.
 1. Los extranjeros mayores de dieciséis años precisarán, para ejercer cualquier actividad 
@@ -1455,12 +1405,10 @@ geográfico no superior al de una Comunidad Autónoma, y a un sector de activida
 duración se determinará reglamentariamente.
 3. La concesión de la autorización inicial de trabajo, en necesaria coordinación con la 
 que corresponde al Estado en materia de residencia, corresponderá a las Comunidades 
-Autónomas de acuerdo con las competencias asumidas en los correspondientes Estatutos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1093 –
+Autónomas de acuerdo con las competencias asumidas en los correspondientes Estatutos.
 
 ## Ficha `sub_div_018` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:368bf5984579 · fuente: - · ingesta: - -->
+<!-- hash:b3817c7152ea · fuente: - · ingesta: - -->
 
 Artículo 40.  Supuestos específicos de exención de la situación nacional de empleo.
 1. No se tendrá en cuenta la situación nacional de empleo cuando el contrato de trabajo 
@@ -1494,9 +1442,7 @@ cuando se trate de víctimas de violencia de género o de trata de seres humanos
 k) Los extranjeros que hayan sido titulares de autorizaciones de trabajo para actividades 
 de temporada, durante dos años naturales, y hayan retornado a su país.
 l) Los extranjeros que hayan renunciado a su autorización de residencia y trabajo en 
-virtud de un programa de retorno voluntario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1095 –
+virtud de un programa de retorno voluntario. 
 2. Tampoco se tendrá en cuenta la situación nacional de empleo, en las condiciones que 
 se determinen reglamentariamente para:
 a) La cobertura de puestos de confianza y directivos de empresas.
@@ -1544,7 +1490,7 @@ como de organismos promovidos o participados mayoritariamente por una Administra
 pública.
 
 ## Ficha `sub_div_019` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:cafb4717b6ea · fuente: - · ingesta: - -->
+<!-- hash:4bf9b873c093 · fuente: - · ingesta: - -->
 
 Artículo 42.  Régimen especial de los trabajadores de temporada.
 1. El Gobierno regulará reglamentariamente la autorización de residencia y trabajo para 
@@ -1553,9 +1499,7 @@ entrada y salida del territorio nacional, así como la documentación de su situ
 acuerdo con las características de las citadas campañas y la información que le suministren 
 las Comunidades Autónomas donde se promuevan.
 2. Para conceder las autorizaciones de residencia y trabajo deberá garantizarse que los 
-trabajadores temporeros serán alojados en condiciones de dignidad e higiene adecuadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1096 –
+trabajadores temporeros serán alojados en condiciones de dignidad e higiene adecuadas. 
 3. Las Administraciones públicas promoverán la asistencia de los servicios sociales 
 adecuados.
 4. Las ofertas de empleo de temporada se orientarán preferentemente hacia los países 
@@ -1607,9 +1551,7 @@ en materia de autorización de trabajo, les corresponderá el devengo del rendim
 tasas.
 2. En los casos de autorización de residencia y trabajo por cuenta ajena a favor de 
 trabajadores de servicio doméstico de carácter parcial o discontinuo, el devengo de la tasa 
-se producirá en el momento de afiliación y/o alta del trabajador en la Seguridad Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1097 –
+se producirá en el momento de afiliación y/o alta del trabajador en la Seguridad Social. 
 3. En los casos de renovación de la autorización de residencia y trabajo por cuenta 
 ajena, en ausencia de empleador, y cuando se trate de trabajadores de servicio doméstico 
 de carácter parcial o discontinuo, el devengo de la tasa se producirá en el momento de alta 
@@ -1629,7 +1571,7 @@ servicio doméstico de carácter parcial o discontinuo, en que lo será el propi
 pagar en todo o en parte el importe de las tasas establecidas.
 
 ## Ficha `sub_div_020` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:f69224378d5f · fuente: - · ingesta: - -->
+<!-- hash:28fb9b0c5599 · fuente: - · ingesta: - -->
 
 Artículo 47.  Exención.
 No vendrán obligados al pago de las tasas por la concesión de las autorizaciones para 
@@ -1667,9 +1609,7 @@ número de entradas autorizadas, el carácter de la residencia, así como, en su
 de que se expida en frontera. También se tendrán en cuenta los costes complementarios que 
 se originen por la expedición de visados, cuando, a petición del interesado, deba hacerse 
 uso de procedimientos tales como mensajería, correo electrónico, correo urgente, telefax, 
-telegrama o conferencia telefónica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1098 –
+telegrama o conferencia telefónica. 
 b) En la concesión de autorizaciones para la prórroga de estancia en España, la duración 
 de la prórroga.
 c) En la concesión de autorizaciones de residencia, la duración de la autorización, así 
@@ -1709,7 +1649,7 @@ cualquiera de las infracciones tipificadas en los artículos siguientes.
 clasifican en leves, graves y muy graves.
 
 ## Ficha `sub_div_021` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:f9f2ad538dc2 · fuente: - · ingesta: - -->
+<!-- hash:a28d453a834e · fuente: - · ingesta: - -->
 
 Artículo 38.  Autorización de residencia y trabajo por cuenta ajena.
 1. Para la concesión inicial de la autorización de residencia y trabajo, en el caso de 
@@ -1765,9 +1705,7 @@ Artículo 38 bis.  Régimen especial de los investigadores.
 (Derogado).
 
 Artículo 38 ter.  Residencia y trabajo de profesionales altamente cualificados.
-(Derogado).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1094 –
+(Derogado). 
 
 Artículo 39.  Gestión colectiva de contrataciones en origen.
 1. El Ministerio de Trabajo e Inmigración, teniendo en cuenta la situación nacional de 
@@ -1845,7 +1783,7 @@ admitida a trámite, de conformidad con lo establecido en la Ley 12/2009, de 30 
 reguladora del derecho de asilo y de la protección subsidiaria.
 
 ## Ficha `sub_div_023` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:4130cfb757cf · fuente: - · ingesta: - -->
+<!-- hash:a3321b9ea5c1 · fuente: - · ingesta: - -->
 
 Artículo 52.  Infracciones leves.
 Son infracciones leves:
@@ -1860,9 +1798,7 @@ d) Encontrarse trabajando en una ocupación, sector de actividad, o ámbito geog
 contemplado por la autorización de residencia y trabajo de la que se es titular.
 e) La contratación de trabajadores cuya autorización no les habilita para trabajar en esa 
 ocupación o ámbito geográfico, incurriéndose en una infracción por cada uno de los 
-trabajadores extranjeros ocupados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1099 –
+trabajadores extranjeros ocupados. 
 f) La ausencia de comunicación a la autoridad pública por parte de las entidades cuyo 
 objeto se refiera total o parcialmente a la atención de personas menores de edad extranjeras 
 no acompañadas, así como de las personas que actúen en su representación o encuadradas 
@@ -1916,19 +1852,15 @@ transcurrido el período de tiempo permitido por su visado o autorización. Para
 sanción se tendrán en cuenta las circunstancias personales y familiares concurrentes.
 d) Consentir la inscripción de un extranjero en el Padrón Municipal por parte del titular de 
 una vivienda habilitado para tal fin, cuando dicha vivienda no constituya el domicilio real del 
-extranjero. Se incurrirá en una infracción por cada persona indebidamente inscrita.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1100 –
+extranjero. Se incurrirá en una infracción por cada persona indebidamente inscrita.
 
 ## Ficha `sub_div_024` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:48078c4ca2a9 · fuente: - · ingesta: - -->
+<!-- hash:0e456033af53 · fuente: - · ingesta: - -->
 
 Artículo 55.  Sanciones.
 1. Las infracciones tipificadas en los artículos anteriores serán sancionadas en los 
 términos siguientes:
-a) Las infracciones leves con multa de hasta 500 euros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1101 –
+a) Las infracciones leves con multa de hasta 500 euros. 
 b) Las infracciones graves con multa de 501 hasta 10.000 euros. En el supuesto 
 contemplado en el artículo 53.2.a) de esta Ley, además de la sanción indicada, el 
 empresario también estará obligado a sufragar los costes derivados del viaje.
@@ -1983,9 +1915,7 @@ económicas derivadas de las sanciones, como de las demás responsabilidades der
 tales hechos que correspondan al empresario con las Administraciones públicas o con el 
 trabajador. El contratista o subcontratista intermedios no podrán ser considerados 
 responsables si hubieran respetado la diligencia debida definida en el cumplimiento de sus 
-obligaciones contractuales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1102 –
+obligaciones contractuales. 
 
 Artículo 56.  Prescripción de las infracciones y de las sanciones.
 1. Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y 
@@ -1997,7 +1927,7 @@ empezará a contar hasta que haya transcurrido el período de prohibición de en
 la resolución con un máximo de diez años.
 
 ## Ficha `sub_div_025` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:e1e5712ba9d4 · fuente: - · ingesta: - -->
+<!-- hash:9cf3a2044401 · fuente: - · ingesta: - -->
 
 Artículo 59 bis.  Víctimas de la trata de seres humanos.
 1. Las autoridades competentes adoptarán las medidas necesarias para la identificación 
@@ -2037,9 +1967,7 @@ invocado de forma indebida. La denegación o revocación deberán estar motivada
 ser recurridas según lo establecido en la Ley 30/1992, de 26 de noviembre, de Régimen 
 Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
 4. La autoridad competente podrá declarar a la víctima exenta de respon-sabilidad 
-administrativa y podrá facilitarle, a su elección, el retorno asistido a su país de procedencia o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1106 –
+administrativa y podrá facilitarle, a su elección, el retorno asistido a su país de procedencia o 
 la autorización de residencia y trabajo por circunstancias excepcionales cuando lo considere 
 necesario a causa de su cooperación para los fines de investigación o de las acciones 
 penales, o en atención a su situación personal, y facilidades para su integración social, de 
@@ -2075,7 +2003,7 @@ denegación de entrada será comunicada al Ministerio de Asuntos Exteriores y a 
 o consulado de su país.
 
 ## Ficha `sub_div_026` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:3e134ab79ff7 · fuente: - · ingesta: - -->
+<!-- hash:921ebd5b221b · fuente: - · ingesta: - -->
 
 Artículo 57.  Expulsión del territorio.
 
@@ -2167,11 +2095,7 @@ propias necesidades debido a su estado de salud, que estén a su cargo.
 
 devolución, o afecte a las mujeres embarazadas, cuando la medida pueda suponer un riesgo
 
-para la gestación o la salud de la madre.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1103 –
+para la gestación o la salud de la madre. 
 
 7. a) Cuando el extranjero se encuentre procesado o imputado en un procedimiento
 
@@ -2279,7 +2203,7 @@ tramitación del procedimiento de revocación previsto en la normativa vigente e
 materia de protección internacional.
 
 ## Ficha `sub_div_028` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:af4baa4538fe · fuente: - · ingesta: - -->
+<!-- hash:cab53e91ff5d · fuente: - · ingesta: - -->
 
 Artículo 61.  Medidas cautelares.
 1. Desde el momento en que se incoe un procedimiento sancionador en el que pueda 
@@ -2298,9 +2222,7 @@ f) Cualquier otra medida cautelar que el juez estime adecuada y suficiente.
 2. En los expedientes sancionadores en la comisión de infracciones por transportistas, si 
 éstos infringen la obligación de tomar a cargo al extranjero transportado ilegalmente, podrá 
 acordarse la suspensión de sus actividades, la prestación de fianzas, avales, o la 
-inmovilización del medio de transporte utilizado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1107 –
+inmovilización del medio de transporte utilizado. 
 
 Artículo 62.  Ingreso en centros de internamiento.
 1. Incoado el expediente por alguno de los supuestos contemplados en las letras a) y b) 
@@ -2344,7 +2266,7 @@ derechos fundamentales. Igualmente, podrá visitar tales centros cuando conozca 
 incumplimiento grave o cuando lo considere conveniente.
 
 ## Ficha `sub_div_029` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:9182d19a1779 · fuente: - · ingesta: - -->
+<!-- hash:be239c7dfd6f · fuente: - · ingesta: - -->
 
 Artículo 62 bis.  Derechos de los extranjeros internados.
 1. Los centros de internamiento de extranjeros son establecimientos públicos de carácter 
@@ -2360,9 +2282,7 @@ que sea preservada su dignidad y su intimidad.
 c) A que se facilite el ejercicio de los derechos reconocidos por el ordenamiento jurídico, 
 sin más limitaciones que las derivadas de su situación de internamiento.
 d) A recibir asistencia médica y sanitaria adecuada y ser asistidos por los servicios de 
-asistencia social del centro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1108 –
+asistencia social del centro. 
 e) A que se comunique inmediatamente a la persona que designe en España y a su 
 abogado el ingreso en el centro, así como a la oficina consular del país del que es nacional.
 f) A ser asistido de abogado, que se proporcionará de oficio en su caso, y a comunicarse 
@@ -2375,7 +2295,6 @@ si careciese de medios económicos.
 i) A tener en su compañía a sus hijos menores, siempre que el Ministerio Fiscal informe 
 favorablemente tal medida y existan en el centro módulos que garanticen la unidad e 
 intimidad familiar .
-Téngase en cuenta que se declara inaplicable el inciso destacado en negrita de la letra i) 
 por Sentencia del TS de 10 de febrero de 2015. Ref. BOE-A-2015-5487 .
 j) A entrar en contacto con organizaciones no gubernamentales y organismos 
 nacionales, internacionales y no gubernamentales de protección de inmigrantes.
@@ -2387,14 +2306,12 @@ inmigrantes y los organismos internacionales pertinentes podrán visitar los cen
 internamiento; reglamentariamente se desarrollarán las condiciones de las mismas.
 
 ## Ficha `sub_div_030` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:4f908599d7f0 · fuente: - · ingesta: - -->
+<!-- hash:908565eb8b40 · fuente: - · ingesta: - -->
 
 Artículo 58.  Efectos de la expulsión y devolución.
 1. La expulsión llevará consigo la prohibición de entrada en territorio español. La 
 duración de la prohibición se determinará en consideración a las circunstancias que 
-concurran en cada caso y su vigencia no excederá de cinco años.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1104 –
+concurran en cada caso y su vigencia no excederá de cinco años. 
 2. Excepcionalmente, cuando el extranjero suponga una amenaza grave para el orden 
 público, la seguridad pública, la seguridad nacional o para la salud pública, podrá imponerse 
 un período de prohibición de entrada de hasta diez años.
@@ -2424,7 +2341,6 @@ reiniciación del cómputo del plazo de prohibición de entrada que hubiese acor
 resolución de expulsión quebrantada. Asimismo, toda devolución acordada en aplicación 
 del párrafo b) del mismo apartado de este artículo llevará consigo la prohibición de 
 entrada en territorio español por un plazo máximo de tres años.
-Téngase en cuenta que se declara inconstitucional y nulo el inciso destacado del apartado 7 
 (antiguo apartado 6 en la redacción dada por la Ley Orgánica 14/2003) por Sentencia de TC 
 17/2013, de 31 de enero. Ref. BOE-A-2013-2167 .
 
@@ -2445,9 +2361,7 @@ El instructor del expediente sancionador informará de las actuaciones en relaci
 este apartado a la autoridad encargada de la instrucción del procedimiento penal.
 3. A los extranjeros que hayan quedado exentos de responsabilidad administrativa se les 
 podrá facilitar, a su elección, el retorno asistido a su país de procedencia o la autorización de 
-residencia y trabajo por circunstancias excepcionales, y facilidades para su integración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1105 –
+residencia y trabajo por circunstancias excepcionales, y facilidades para su integración 
 social, de acuerdo con lo establecido en la presente Ley velando, en su caso, por su 
 seguridad y protección.
 4. Cuando el Ministerio Fiscal tenga conocimiento de que un extranjero, contra el que se 
@@ -2467,7 +2381,7 @@ organizaciones no gubernamentales sin ánimo de lucro que tengan por objeto la a
 protección de las víctimas de los delitos señalados en el apartado primero.
 
 ## Ficha `sub_div_031` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:9664d6b6f583 · fuente: - · ingesta: - -->
+<!-- hash:1f1c32827df8 · fuente: - · ingesta: - -->
 
 Artículo 63.  Procedimiento preferente.
 1. Incoado el expediente en el que pueda proponerse la expulsión por tratarse de uno de 
@@ -2487,9 +2401,7 @@ de la expulsión que hubiese recaído, podrán adoptarse las medidas cautelares 
 internamiento establecidas en los artículos 61 y 62.
 3. Se garantizará el derecho del extranjero a asistencia letrada, que se le proporcionará 
 de oficio, en su caso, y a ser asistido por intérprete, si no comprende o no habla castellano, y 
-de forma gratuita en el caso de que careciese de medios económicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1110 –
+de forma gratuita en el caso de que careciese de medios económicos. 
 4. Iniciado el expediente, se dará traslado al interesado del acuerdo de iniciación 
 debidamente motivado y por escrito, para que alegue lo que considere adecuado, en el plazo 
 de 48 horas, advirtiéndole de las consecuencias de no hacerlo así.
@@ -2525,7 +2437,7 @@ cumplimiento voluntario, podrá adoptarse alguna o algunas de las medidas cautel
 establecidas en el artículo 61, excepto la de internamiento prevista en la letra e).
 
 ## Ficha `sub_div_032` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:80ba35750019 · fuente: - · ingesta: - -->
+<!-- hash:af20df8c6107 · fuente: - · ingesta: - -->
 
 Artículo 62 ter.  Deberes de los extranjeros internados.
 El extranjero sometido a internamiento estará obligado:
@@ -2552,9 +2464,7 @@ derechos y obligaciones, las cuestiones de organización general, las normas de
 funcionamiento del centro, las normas disciplinarias y los medios para formular peticiones o 
 quejas. La información se les facilitará en un idioma que entiendan.
 2. Los internados podrán formular, verbalmente o por escrito, peticiones y quejas sobre 
-cuestiones referentes a su situación de internamiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1109 –
+cuestiones referentes a su situación de internamiento. 
 Dichas peticiones o quejas también podrán ser presentadas al director del centro, el cual 
 las atenderá si son de su competencia o las pondrá en conocimiento de la autoridad 
 competente, en caso contrario.
@@ -2588,7 +2498,7 @@ asegurar el cumplimiento de sus derechos, y de la imposición de medidas a los i
 no respeten las normas de correcta convivencia o régimen interior.
 
 ## Ficha `sub_div_033` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:5a99b54fc314 · fuente: - · ingesta: - -->
+<!-- hash:60fd0266e048 · fuente: - · ingesta: - -->
 
 Artículo 66.  Obligaciones de los transportistas.
 1. Cuando así lo determinen las autoridades españolas respecto de las rutas 
@@ -2614,9 +2524,7 @@ autoridades españolas encargadas del control de entrada la información compren
 número de billetes de vuelta no utilizados por los pasajeros que previamente hubiesen 
 transportado a España, ya sea por vía aérea, marítima o terrestre, y con independencia de 
 que el transporte sea en tránsito o como destino final, de rutas procedentes de fuera del 
-Espacio Schengen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1112 –
+Espacio Schengen. 
 Cuando así lo determinen las autoridades españolas, en los términos y a los efectos 
 indicados en el apartado anterior, la información comprenderá, además, para pasajeros no 
 nacionales de la Unión Europea, del Espacio Económico Europeo o de países con los que 
@@ -2666,12 +2574,10 @@ comprobar el cumplimiento del principio de igualdad y no discriminación de los 
 extranjeros, así como el cumplimiento efectivo de la normativa en materia de autorización de 
 trabajo de extranjeros, todo ello sin perjuicio de las facultades de planificación que 
 correspondan a las Comunidades Autónomas con competencias en materia de ejecución de 
-la legislación laboral.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1113 –
+la legislación laboral.
 
 ## Ficha `sub_div_034` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:4e4ceaa1dab6 · fuente: - · ingesta: - -->
+<!-- hash:9449e9d308e7 · fuente: - · ingesta: - -->
 
 Artículo 64.  Ejecución de la expulsión.
 1. Expirado el plazo de cumplimiento voluntario sin que el extranjero haya abandonado el 
@@ -2694,9 +2600,7 @@ d) Las necesidades especiales de personas vulnerables.
 empleador que hubiera sido sancionado por las infracciones previstas en el artículo 53.2 a) o 
 54.1.d) de esta Ley o, en el resto de los supuestos, a costa del extranjero si tuviere medios 
 económicos para ello. De no darse ninguna de dichas condiciones, se comunicará al 
-representante diplomático o consular de su país, a los efectos oportunos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-– 1111 –
+representante diplomático o consular de su país, a los efectos oportunos. 
 4. Cuando un extranjero sea detenido en territorio español y se constate que contra él se 
 ha dictado una resolución de expulsión por un Estado miembro de la Unión Europea, se 
 procederá a ejecutar inmediatamente la resolución, sin necesidad de incoar nuevo 
@@ -2782,7 +2686,7 @@ estudio y análisis, y con capacidad para elevar propuestas de actuación, en ma
 contra el racismo y la xenofobia.
 
 ## Ficha `sub_div_036` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:6418f07eef62 · fuente: - · ingesta: - -->
+<!-- hash:03d883758afd · fuente: - · ingesta: - -->
 
 b) Presentación de la solicitud fuera del plazo legalmente establecido.
 
@@ -2832,11 +2736,7 @@ fecha (en su caso, última fecha) prevista de salida del territorio de los Estad
 
 la Unión Europea; en el que figuren al menos dos páginas en blanco; y expedido dentro de
 
-los diez años anteriores a la presentación de la solicitud de visado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1116 –
+los diez años anteriores a la presentación de la solicitud de visado. 
 
 d) Cuando no se aporte fotografía del solicitante, acorde a lo dispuesto en la normativa
 
@@ -2948,11 +2848,7 @@ Igualmente, la aplicación informática común dará acceso a las Comunidades Au
 
 competencias en materia de autorización de trabajo a la información necesaria para el
 
-ejercicio de sus competencias, entre la que se encontrará aquella relativa a la concesión y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1117 –
+ejercicio de sus competencias, entre la que se encontrará aquella relativa a la concesión y 
 
 extinción de autorizaciones de reagrupación familiar concedidas en su territorio así como de
 
@@ -2971,7 +2867,7 @@ análisis e intercambio de la información cualitativa y cuantitativa relacionad
 movimientos migratorios al servicio de las entidades responsables de gestionar las políticas
 
 ## Ficha `sub_div_037` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:aa2ac097058b · fuente: - · ingesta: - -->
+<!-- hash:704eb43e695d · fuente: - · ingesta: - -->
 
 Artículo 72.  Comisión Laboral Tripartita de Inmigración.
 
@@ -2979,11 +2875,7 @@ Artículo 72.  Comisión Laboral Tripartita de Inmigración.
 
 Ministerio competente en materia de inmigración, de la que forman parte las organizaciones
 
-sindicales y empresariales más representativas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1114 –
+sindicales y empresariales más representativas. 
 
 2. La Comisión Laboral Tripartita de Inmigración será informada sobre la evolución de los
 
@@ -3089,11 +2981,7 @@ competente para su tramitación o a la necesidad de presentación personal de so
 
 2. Cuando el sujeto legitimado se encuentre en territorio extranjero, la presentación de
 
-solicitudes de visado y su recogida se realizarán personalmente ante la misión diplomática u NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1115 –
+solicitudes de visado y su recogida se realizarán personalmente ante la misión diplomática u 
 
 oficina consular en cuya demarcación aquél resida. Excepcionalmente, cuando el interesado
 
@@ -3154,7 +3042,7 @@ los procedimientos regulados en esta ley, en los siguientes supuestos:
 a) Falta de legitimación del solicitante, o insuficiente acreditación de la representación.
 
 ## Ficha `sub_div_038` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:6f74fc766071 · fuente: - · ingesta: - -->
+<!-- hash:e0e4af144d9f · fuente: - · ingesta: - -->
 
 prorrogarse un año, mediante real decreto y previo informe de la Conferencia Sectorial de
 
@@ -3172,11 +3060,7 @@ personas menores de edad extranjeras no acompañadas actualizada anualmente, las
 
 resoluciones derivadas de la aplicación de esta ley que pueda establecer la Administración
 
-General del Estado sobre la reubicación de las personas menores de edad extranjeras no NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1119 –
+General del Estado sobre la reubicación de las personas menores de edad extranjeras no 
 
 acompañadas no resultarán de cumplimiento obligatorio para las comunidades y ciudades
 
@@ -3268,11 +3152,7 @@ actualización de los datos del sistema de información de Schengen, facilitando
 
 del derecho a la rectificación o supresión de datos a las personas cuyos datos figuren en el
 
-mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1120 –
+mismo. 
 
 Disposición final quinta bis.Código  Comunitario de Visados.
 
@@ -3310,14 +3190,10 @@ Disposición final novena.  Entrada en vigor.
 
 Esta Ley Orgánica entrará en vigor a los veinte días de su completa publicación en el
 
-«Boletín Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1121 –
+«Boletín Oficial del Estado».
 
 ## Ficha `sub_div_039` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:fcc5b72a6a01 · fuente: - · ingesta: - -->
+<!-- hash:90ced40512c2 · fuente: - · ingesta: - -->
 
 públicas en dichas materias.
 
@@ -3397,11 +3273,7 @@ derechos humanos y de protección internacional de la que España es parte.
 
 efecto en los pasos fronterizos y se tramitarán conforme a lo establecido en la normativa en
 
-materia de protección internacional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 26  Ley Orgánica sobre derechos y libertades de los extranjeros en España
-
-– 1118 –
+materia de protección internacional. 
 
 Disposición adicional undécima.  Capacidad ordinaria de los sistemas para la adecuada
 
@@ -3498,7 +3370,7 @@ Presupuestaria.
 edad extranjeras no acompañadas establecida en esta disposición adicional, solo podrá
 
 ## Ficha `sub_div_040` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:1766ad6e1df4 · fuente: - · ingesta: - -->
+<!-- hash:beb41d7c40a2 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de la ley.
 La presente Ley, de acuerdo con lo previsto en el apartado cuatro del artículo 13 de la 
@@ -3533,9 +3405,7 @@ regresasen a su país de origen en el caso de los nacionales o, al de su anterio
 habitual en el caso de los apátridas, se enfrentarían a un riesgo real de sufrir alguno de los 
 daños graves previstos en el artículo 10 de esta Ley, y que no pueden o, a causa de dicho 
 riesgo, no quieren, acogerse a la protección del país de que se trate, siempre que no 
-concurra alguno de los supuestos mencionados en los artículos 11 y 12 de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1126 –
+concurra alguno de los supuestos mencionados en los artículos 11 y 12 de esta Ley. 
 
 Artículo 5.  Derechos garantizados con el asilo y la protección subsidiaria.
 La protección concedida con el derecho de asilo y la protección subsidiaria consiste en la 
@@ -3575,9 +3445,7 @@ f) actos de naturaleza sexual que afecten a adultos o a niños.
 con los motivos mencionados en el artículo siguiente.
 
 ## Ficha `sub_div_041` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:7a72a5d8abae · fuente: - · ingesta: - -->
-
-§ 27
+<!-- hash:0a8778e9e68e · fuente: - · ingesta: - -->
 
 Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de
 
@@ -3654,8 +3522,6 @@ Consejo, de 1 de diciembre, sobre normas mínimas para los procedimientos que de
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1122 –
 
 aplicar los Estados miembros para conceder o retirar la condición de refugiado; y el Capítulo
 
@@ -3766,17 +3632,13 @@ en la Ley.
 El Título I se dedica a los requisitos que deben cumplirse para dar lugar a la concesión
 
 ## Ficha `sub_div_042` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:6e6269768478 · fuente: - · ingesta: - -->
+<!-- hash:d9ccdf505c7b · fuente: - · ingesta: - -->
 
 del derecho de asilo derivado del reconocimiento de la condición de persona refugiada o
 
 beneficiaria de protección subsidiaria. Se detallan y delimitan, también por vez primera,
 
-todos los elementos que integran la clásica definición de refugiado: persecución, motivo de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-
-– 1123 –
+todos los elementos que integran la clásica definición de refugiado: persecución, motivo de 
 
 persecución y agente perseguidor. Es en este Título en el que encuentran cabida algunos de
 
@@ -3890,11 +3752,7 @@ internacional. En este sentido, se regulan las causas que motivan cada una de di
 
 decisiones administrativas respecto a las personas beneficiarias del estatuto de refugiado o
 
-de la protección subsidiaria. El Título da respuesta, así, a las nuevas exigencias derivadas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-
-– 1124 –
+de la protección subsidiaria. El Título da respuesta, así, a las nuevas exigencias derivadas 
 
 de los más recientes actos jurídicos de la Unión Europea e introduce medidas adecuadas
 
@@ -3943,7 +3801,7 @@ programas de reasentamiento en colaboración con el ACNUR y, en su caso, con otr
 Organizaciones Internacionales relevantes, con la finalidad de hacer efectivo el principio de
 
 ## Ficha `sub_div_043` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:9f8e36d9c0d7 · fuente: - · ingesta: - -->
+<!-- hash:d5d61dccd10a · fuente: - · ingesta: - -->
 
 solidaridad y de dar cumplimiento al designio constitucional de cooperar con el resto de
 
@@ -4011,11 +3869,7 @@ no devolución y garantizando que ninguna persona sea repatriada a un país en e
 
 persecución» añadiendo, a renglón seguido, que «la presente Directiva respeta los derechos
 
-fundamentales y observa los principios reconocidos en particular, por la Carta de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-
-– 1125 –
+fundamentales y observa los principios reconocidos en particular, por la Carta de los 
 
 Derechos Fundamentales de la Unión Europea. En especial, la presente Directiva tiene por
 
@@ -4050,7 +3904,7 @@ TÍTULO PRELIMINAR
 Disposiciones generales
 
 ## Ficha `sub_div_044` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:ab2707bedf24 · fuente: - · ingesta: - -->
+<!-- hash:4f2c4d098d11 · fuente: - · ingesta: - -->
 
 Artículo 7.  Motivos de persecución.
 1. Al valorar los motivos de persecución se tendrán en cuenta los siguientes elementos:
@@ -4062,9 +3916,7 @@ o en público, ya sea individualmente o en comunidad, así como otros actos o ex
 que comporten una opinión de carácter religioso, o formas de conducta personal o 
 comunitaria basadas en cualquier creencia religiosa u ordenadas por ésta;
 c) el concepto de nacionalidad no se limitará a poseer o no la ciudadanía, sino que 
-comprenderá, en particular, la pertenencia a un grupo determinado por su identidad cultural, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1127 –
+comprenderá, en particular, la pertenencia a un grupo determinado por su identidad cultural, 
 étnica o lingüística, sus orígenes geográficos o políticos comunes o su relación con la 
 población de otro Estado;
 d) el concepto de opiniones políticas comprenderá, en particular, la profesión de 
@@ -4118,9 +3970,7 @@ de la condición de refugiado, un delito grave, entendiéndose por tal los que l
 al Código Penal español y que afecten a la vida, la libertad, la indemnidad o la libertad 
 sexual, la integridad de las personas o el patrimonio, siempre que fuesen realizados con 
 fuerza en las cosas, o violencia o intimidación en las personas, así como en los casos de la 
-delincuencia organizada, debiendo entenderse incluida, en todo caso, en el término NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1128 –
+delincuencia organizada, debiendo entenderse incluida, en todo caso, en el término 
 delincuencia organizada la recogida en el apartado cuarto del artículo 282 bis de la Ley de 
 Enjuiciamiento Criminal, en relación con los delitos enumerados;
 c) son culpables de actos contrarios a las finalidades y a los principios de las Naciones 
@@ -4147,7 +3997,7 @@ c) las amenazas graves contra la vida o la integridad de los civiles motivadas p
 violencia indiscriminada en situaciones de conflicto internacional o interno.
 
 ## Ficha `sub_div_045` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:7b4c1429fd33 · fuente: - · ingesta: - -->
+<!-- hash:966a4409be15 · fuente: - · ingesta: - -->
 
 Artículo 11.  Causas de exclusión.
 1. Quedarán excluidas de la condición de beneficiarias de la protección subsidiaria 
@@ -4174,9 +4024,7 @@ público.
 los delitos o actos mencionados en los mismos, o bien participen en su comisión.
 
 Artículo 12.  Causas de denegación.
-En todo caso, la protección subsidiaria se denegará a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1129 –
+En todo caso, la protección subsidiaria se denegará a: 
 a) las personas que constituyan, por razones fundadas, un peligro para la seguridad de 
 España;
 b) las personas que, habiendo sido objeto de una condena firme por delito grave 
@@ -4219,9 +4067,7 @@ residencia habitual.
 2. En estos supuestos, se ponderará, a efectos de no reconocer la condición de 
 refugiado, el hecho de que el riesgo de persecución esté basado en circunstancias 
 expresamente creadas por la persona solicitante tras abandonar su país de origen o, en el 
-caso de apátridas, el de su residencia habitual.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1130 –
+caso de apátridas, el de su residencia habitual. 
 TÍTULO II
 De las reglas procedimentales para el reconocimiento de la protección 
 internacional
@@ -4246,7 +4092,7 @@ la protección subsidiaria. De este extremo se informará en debida forma al sol
 solicitud, tendrá carácter confidencial.
 
 ## Ficha `sub_div_046` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:d13c0f922af8 · fuente: - · ingesta: - -->
+<!-- hash:2e4b639560ea · fuente: - · ingesta: - -->
 
 Artículo 17.  Presentación de la solicitud.
 1. El procedimiento se inicia con la presentación de la solicitud, que deberá efectuarse 
@@ -4276,9 +4122,7 @@ solicitante de protección internacional.
 4. La solicitud se formalizará mediante entrevista personal que se realizará siempre 
 individualmente. De forma excepcional, podrá requerirse la presencia de otros miembros de 
 la familia de los solicitantes, si ello se considerase imprescindible para la adecuada 
-formalización de la solicitud.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1131 –
+formalización de la solicitud. 
 5. La Administración adoptará las medidas necesarias para que, cuando sea preciso, en 
 la entrevista se preste un tratamiento diferenciado por razón del sexo de la persona 
 solicitante o demás circunstancias previstas en el artículo 46 de esta Ley. De este trámite se 
@@ -4323,7 +4167,7 @@ e) informar, asimismo, a la autoridad competente o comparecer ante ella, cuando 
 les requiera con relación a cualquier circunstancia de su solicitud.
 
 ## Ficha `sub_div_047` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:4da6013f5014 · fuente: - · ingesta: - -->
+<!-- hash:f773b538401b · fuente: - · ingesta: - -->
 
 Artículo 19.  Efectos de la presentación de la solicitud.
 1. Solicitada la protección, la persona extranjera no podrá ser objeto de retorno, 
@@ -4336,9 +4180,7 @@ ejecución del fallo de cualquier proceso de extradición de la persona interesa
 pendiente. A tal fin, la solicitud será comunicada inmediatamente al órgano judicial o al 
 órgano gubernativo ante el que en ese momento tuviera lugar el correspondiente proceso.
 3. No obstante lo previsto en los apartados anteriores, podrá entregarse o extraditarse a 
-una persona solicitante, según proceda, a otro Estado miembro de la Unión Europea en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1132 –
+una persona solicitante, según proceda, a otro Estado miembro de la Unión Europea en 
 virtud de las obligaciones dimanantes de una orden europea de detención y entrega, o a un 
 país tercero ante órganos judiciales penales internacionales.
 4. Las personas solicitantes de asilo tienen derecho a entrevistarse con un abogado en 
@@ -4357,7 +4199,7 @@ Administrativo Común, para su resolución y notificación, se informará a la p
 interesada del motivo de la demora.
 
 ## Ficha `sub_div_048` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:f07759feb465 · fuente: - · ingesta: - -->
+<!-- hash:53c4b5d121db · fuente: - · ingesta: - -->
 
 Artículo 20.  No admisión de solicitudes presentadas dentro del territorio español.
 1. El Ministro del Interior, a propuesta de la Oficina de Asilo y Refugio, podrá, mediante 
@@ -4396,9 +4238,7 @@ el solicitante fuera a ese país. Para la aplicación del concepto de tercer pa�
 podrá requerirse la existencia de una relación entre el solicitante de asilo y el tercer país de 
 que se trate por la que sería razonable que el solicitante fuera a ese país;
 e) cuando la persona solicitante hubiese reiterado una solicitud ya denegada en España 
-o presentado una nueva solicitud con otros datos personales, siempre que no se planteen NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1133 –
+o presentado una nueva solicitud con otros datos personales, siempre que no se planteen 
 nuevas circunstancias relevantes en cuanto a las condiciones particulares o a la situación del 
 país de origen o de residencia habitual de la persona interesada;
 f) cuando la persona solicitante sea nacional de un Estado miembro de la Unión 
@@ -4443,7 +4283,7 @@ degradante, o que hayan sido víctimas de conflictos armados recibirán la asist
 y psicológica adecuada y la asistencia cualificada que precisen.
 
 ## Ficha `sub_div_050` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:e59646b0c0c7 · fuente: - · ingesta: - -->
+<!-- hash:70108767372f · fuente: - · ingesta: - -->
 
 Artículo 21.  Solicitudes presentadas en puestos fronterizos.
 1. Cuando una persona extranjera que no reúna los requisitos necesarios para entrar en 
@@ -4483,9 +4323,7 @@ En todo caso, durante la tramitación de la petición de reexamen y del recurso 
 reposición previstos en los apartados cuarto y quinto del artículo 21 de la presente Ley, así 
 como en los supuestos en los que se solicite la adopción de las medidas a las que se refiere 
 el apartado segundo de su artículo 29, la persona solicitante de asilo permanecerá en las 
-dependencias habilitadas a tal efecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1134 –
+dependencias habilitadas a tal efecto. 
 CAPÍTULO II
 De la tramitación de las solicitudes
 
@@ -4516,7 +4354,7 @@ perjuicio de la obligación de la Administración de resolver expresamente y de 
 el apartado séptimo del artículo 19 de la presente Ley.
 
 ## Ficha `sub_div_051` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:e6a61f3c4172 · fuente: - · ingesta: - -->
+<!-- hash:d66f8a89cf45 · fuente: - · ingesta: - -->
 
 Artículo 43.  Cese de la protección subsidiaria.
 1. La protección subsidiaria cesará cuando:
@@ -4548,9 +4386,7 @@ una amenaza para la comunidad.
 normativa vigente en materia de extranjería e inmigración, y, cuando así procediera, la 
 tramitación del correspondiente expediente administrativo sancionador para la expulsión del 
 territorio nacional de la persona interesada, de conformidad con lo previsto en el artículo 57 
-de la Ley Orgánica 4/2000, de 11 de enero, y en su normativa de desarrollo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1142 –
+de la Ley Orgánica 4/2000, de 11 de enero, y en su normativa de desarrollo. 
 3. A los efectos previstos en el apartado anterior, la Oficina de Asilo y Refugio dará 
 traslado inmediato de la revocación al órgano competente para incoar el correspondiente 
 expediente sancionador.
@@ -4600,14 +4436,12 @@ dicho plazo, y habida cuenta de las suspensiones o ampliaciones que fuesen aplic
 tendrá por caducado el expediente, procediéndose de oficio a su archivo.
 8. Las resoluciones previstas en este Título pondrán fin a la vía administrativa y serán 
 susceptibles de recurso de reposición con carácter potestativo ante el Ministro del Interior y 
-de recurso contencioso-administrativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1143 –
+de recurso contencioso-administrativo. 
 TÍTULO V
 De los menores y otras personas vulnerables
 
 ## Ficha `sub_div_052` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:042ab925fd3b · fuente: - · ingesta: - -->
+<!-- hash:28991623b91d · fuente: - · ingesta: - -->
 
 Artículo 31.  Acogida de los solicitantes de protección internacional.
 1. Los servicios de acogida, su definición, disponibilidad, programas y servicios, 
@@ -4653,9 +4487,7 @@ La falta de constitución y acreditación de la garantía ante el órgano compet
 la retención del pago de la retribución, hasta el momento en que se acredite, pudiendo dar 
 lugar a la pérdida del derecho al pago de forma definitiva cuando, habiéndose realizado 
 requerimiento previo del órgano concedente para que se acredite la constitución de la 
-garantía, éste no fuera atendido en el plazo de 15 días.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1137 –
+garantía, éste no fuera atendido en el plazo de 15 días. 
 Reglamentariamente se desarrollarán, entre otras materias, los aspectos y criterios de la 
 organización de los servicios de acogida a través de la acción concertada, las condiciones 
 que deben cumplir las entidades para obtener la correspondiente autorización, los supuestos 
@@ -4700,7 +4532,7 @@ Intervención del Alto Comisionado de las Naciones Unidas para los Refugiados
 (ACNUR)
 
 ## Ficha `sub_div_053` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:8bcddbb22b7e · fuente: - · ingesta: - -->
+<!-- hash:f39de12bb7fe · fuente: - · ingesta: - -->
 
 Artículo 25.  Tramitación de urgencia.
 1. El Ministerio del Interior, de oficio o a petición del interesado, acordará la aplicación de 
@@ -4727,9 +4559,7 @@ urgencia prevista en el presente artículo.
 3. La Comisión Interministerial de Asilo y Refugio será informada de los expedientes que 
 vayan a ser tramitados con carácter de urgencia.
 4. Será de aplicación al presente procedimiento lo dispuesto en el artículo 24 de la Ley, 
-salvo en materia de plazos que se verán reducidos a la mitad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1135 –
+salvo en materia de plazos que se verán reducidos a la mitad. 
 
 Artículo 26.  Evaluación de las solicitudes.
 1. La Administración General del Estado velará por que la información necesaria para la 
@@ -4783,9 +4613,7 @@ De las condiciones de acogida de los solicitantes de protección internacional
 Artículo 30.  Derechos sociales generales.
 1. Se proporcionará a las personas solicitantes de protección internacional, siempre que 
 carezcan de recursos económicos, los servicios sociales y de acogida necesarios con la 
-finalidad de asegurar la satisfacción de sus necesidades básicas en condiciones de dignidad, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1136 –
+finalidad de asegurar la satisfacción de sus necesidades básicas en condiciones de dignidad, 
 sin perjuicio, en tanto que extranjeros, de lo establecido en la Ley Orgánica 4/2000, de 11 de 
 enero, sobre derechos y libertades de los extranjeros en España y su integración social, y en 
 su normativa de desarrollo.
@@ -4798,7 +4626,7 @@ reservados a personas que carezcan de recursos económicos, se procederá a la
 reclamación de su reembolso.
 
 ## Ficha `sub_div_054` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:4934e514cd17 · fuente: - · ingesta: - -->
+<!-- hash:8e65836ea112 · fuente: - · ingesta: - -->
 
 Artículo 34.  Intervención en el procedimiento de solicitud.
 La presentación de las solicitudes de protección internacional se comunicará al ACNUR, 
@@ -4806,9 +4634,7 @@ quien podrá informarse de la situación de los expedientes, estar presente en l
 la persona solicitante y presentar informes para su inclusión en el expediente.
 A estos efectos, tendrá acceso a las personas solicitantes, incluidas las que se 
 encuentren en dependencias fronterizas o en centros de internamiento de extranjeros o 
-penitenciarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1138 –
+penitenciarios. 
 
 Artículo 35.  Intervención en la tramitación de protección internacional.
 1. El representante en España del ACNUR será convocado a las sesiones de la 
@@ -4862,9 +4688,7 @@ oportunidades y la no discriminación en su acceso a los servicios generales.
 de todos o algunos de los programas o prestaciones de que hubieran disfrutado con 
 anterioridad a la concesión del estatuto en aquellos casos en que circunstancias especiales 
 así lo requieran, con sometimiento al régimen previsto para tales programas y prestaciones 
-por el Ministerio de Trabajo e Inmigración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1139 –
+por el Ministerio de Trabajo e Inmigración. 
 4. En casos específicos, debido a dificultades sociales o económicas, las 
 Administraciones Públicas podrán poner en marcha servicios complementarios a los 
 sistemas públicos de acceso al empleo, a la vivienda y a los servicios educativos generales, 
@@ -4899,7 +4723,7 @@ TÍTULO III
 De la unidad familiar de las personas beneficiarias de protección internacional
 
 ## Ficha `sub_div_055` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:bea8b333c6a0 · fuente: - · ingesta: - -->
+<!-- hash:2ad78630ea51 · fuente: - · ingesta: - -->
 
 Artículo 39.  Mantenimiento de la unidad familiar.
 1. Se garantizará el mantenimiento de la familia de las personas refugiadas y 
@@ -4916,9 +4740,7 @@ Artículo 40.  Extensión familiar del derecho de asilo o de la protección subs
 1. El restablecimiento de la unidad familiar de las personas refugiadas y beneficiarias de 
 protección subsidiaria podrá garantizarse mediante la concesión, respectivamente, del 
 derecho de asilo o de la protección subsidiaria por extensión familiar, en los siguientes 
-supuestos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1140 –
+supuestos: 
 a) Los ascendientes en primer grado que acreditasen la dependencia y sus 
 descendientes en primer grado que fueran menores de edad, quedando exceptuado el 
 derecho a la extensión familiar en los supuestos de distinta nacionalidad.
@@ -4972,9 +4794,7 @@ TÍTULO IV
 Del cese y la revocación de la protección internacional
 
 Artículo 42.  Cese del estatuto de refugiado.
-1. Cesarán en la condición de refugiados quienes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-– 1141 –
+1. Cesarán en la condición de refugiados quienes: 
 a) expresamente así lo soliciten;
 b) se hayan acogido de nuevo, voluntariamente, a la protección del país de su 
 nacionalidad;
@@ -4998,7 +4818,7 @@ efectos se tendrá en cuenta el período de tiempo que los interesados hayan res
 legalmente en nuestro país.
 
 ## Ficha `sub_div_056` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:f72956bc8e0a · fuente: - · ingesta: - -->
+<!-- hash:b798989c026b · fuente: - · ingesta: - -->
 
 apátridas como refugiados o personas que necesitan otro tipo de protección internacional, y
 
@@ -5018,14 +4838,10 @@ Disposición Final Cuarta.  Entrada en vigor.
 
 La presente Ley entrará en vigor a los veinte días de su publicación en el Boletín Oficial
 
-del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-
-– 1146 –
+del Estado.
 
 ## Ficha `sub_div_057` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:e302daef5a55 · fuente: - · ingesta: - -->
+<!-- hash:31014cd405aa · fuente: - · ingesta: - -->
 
 Artículo 48.  Menores no acompañados.
 
@@ -5077,11 +4893,7 @@ que podrán ser objeto de reasentamiento en España en virtud de estos programas
 
 Los refugiados reasentados en España tendrán el mismo estatuto que los refugiados
 
-reconocidos en virtud de las disposiciones de la presente Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-
-– 1144 –
+reconocidos en virtud de las disposiciones de la presente Ley. 
 
 Disposición Adicional Segunda.  Desplazados.
 
@@ -5167,11 +4979,7 @@ instruirán y resolverán de acuerdo con lo previsto en ella, salvo que los inte
 
 expresamente la aplicación de la normativa vigente en el momento de presentación de la
 
-solicitud, por considerarlo más favorable a sus intereses.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 27  Ley reguladora del derecho de asilo y de la protección subsidiaria
-
-– 1145 –
+solicitud, por considerarlo más favorable a sus intereses. 
 
 Disposición Transitoria Segunda.  Normativa aplicable a las personas autorizadas a residir
 

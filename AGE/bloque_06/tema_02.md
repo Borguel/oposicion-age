@@ -1,4 +1,4 @@
-# Introducción al sistema operativo.
+# Introducción al sistema operativo: el entorno Windows. Fundamentos. Trabajo en el entorno gráfico de Windows: ventanas, iconos, menús contextuales, cuadros de diálogo. El escritorio y sus elementos. El menú inicio.
 
 - Oposición: **AGE** · bloque: `bloque_06` (Informática básica y ofimática) · tema: `tema_02`
 - Publicado: sí · fichas: 4

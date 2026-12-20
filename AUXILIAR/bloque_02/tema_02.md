@@ -80,7 +80,7 @@ f) De asistencia a los ciudadanos en el ejercicio del derecho de petición, reco
 Las unidades de información administrativa orientarán a los ciudadanos sobre la naturaleza y el modo de ejercer este derecho, así como sobre las autoridades y órganos a los que hayan de dirigir sus escritos; sin perjuicio de ello, estas unidades deberán elevar a los órganos competentes las peticiones que reciban, en las que no figure el destinatario o conste erróneamente.
 
 ## Ficha `sub_div_004` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:700fbc52e33f · fuente: BOE legislación consolidada BOE-A-1996-4997 · ingesta: 2026-12-12T17:33:39.272426 -->
+<!-- hash:f484d5d1bcd7 · fuente: BOE legislación consolidada BOE-A-1996-4997 · ingesta: 2026-12-12T17:33:39.272426 -->
 
 Artículo 5. Unidades departamentales de información administrativa.
 1. En cada Ministerio el titular de la Subdirección General que tenga encomendada la competencia sobre la información administrativa ostentará la jefatura de la unidad departamental de información administrativa.

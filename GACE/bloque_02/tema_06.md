@@ -1,2925 +1,1290 @@
-# Políticas de la Unión Europea: mercado interior, política económica y monetaria, política exterior y de seguridad común, espacio de seguridad, libertad y justicia, defensa de la competencia, política agrícola y pesquera.
+# Políticas de la Unión Europea: mercado interior. Política económica y monetaria. Política exterior y de seguridad común. El espacio de seguridad, libertad y justicia. Defensa de la competencia. Política agrícola y pesquera.
 
 - Oposición: **GACE** · bloque: `bloque_02` (Unión Europea) · tema: `tema_06`
-- Publicado: sí · fichas: 87
+- Publicado: sí · fichas: 95
 
 ## Ficha `sub_div_001` — Tratado de la Unión Europea (TUE)
-<!-- hash:26f409f69680 · fuente: - · ingesta: - -->
+<!-- hash:24fbee212f3c · fuente: - · ingesta: - -->
 
-Artículo 42  
-(antiguo artículo 17 TUE)  
-1. La política común de seguridad y defensa forma parte integrante de la política exterior y de 
-seguridad común. Ofrecerá a la Unión una capacidad operativa basada en medios civiles y militares. 
-La Unión podrá recurrir a dichos medios en misiones fuera de la Unión que tengan por objetivo 
-garantizar el mantenimiento de la paz, la preve nción de conflictos y el fortalecimiento de la seguridad 
-internacional, conforme a los principios de la Carta de las Naciones Unidas. La ejecución de estas 
-tareas se apoyará en las capacidades proporcionadas por los Estados miembros.  
-2. La política común de seguridad y defensa incluirá la definición progresiva de una política 
-común de defensa de la Unión. Ésta conducirá a una defensa común una vez que el Consejo Europeo 
-lo haya decidido por unanimidad. En este caso, el Consejo Europeo recomendará a los Estados 
-miembros que adopten una decisión en este sent ido de conformidad con sus respectivas normas 
-constitucionales.  
-La política de la Unión con arreglo a la presente sección no afectará al carácter específico de la 
-política de seguridad y de defensa de determinados Estados miembros, respetará las obligaciones 
-derivadas del Tratado del Atlántico Norte para determinados Estados miembros que consideran que 
-su defensa común se realiza dentro de la Organización del Tratado del Atlántico Norte (OTAN) y 
-será compatible con la política común de seguridad y de defensa establecida en dicho marco.  
-3. Los Estados miembros pondrán a disposición de la Unión, a efectos de la aplicación de la 
-política común de seguridad y defensa, capacidades civiles y militares para contribuir a los objetivos 
-definidos por el Consejo. Los Estados miembros que constituyan entre ellos fuerzas multinacionales 
-podrán asimismo ponerlas a disposición de la política común de seguridad y defensa.  
-Los Estados miembros se comprometen a mejorar progresivamente sus capacidades militares. La 
-Agencia en el ámbito del desarrollo de las capacidades de defensa, la investigación, la adquisición 
-y el armamento (en lo sucesivo denominada «Agencia Europea de Defensa») determinará las necesi ­
-dades operativas, fomentará medidas para satisfacerlas, contribuirá a definir y, en su caso, a aplicar 
-cualquier medida oportuna para reforzar la base industrial y tecnológica del sector de la defensa, 
-participará en la definición de una política europea de capacidades y de armamento y asistirá al 
-Consejo en la evaluación de la mejora de las capacidades militares.ES C 202/38 Diario Oficial de la Unión Europea 7.6.2016
- 
-4. El Consejo adoptará por unanimidad, a propuesta del Alto Representante de la Unión para 
-Asuntos Exteriores y Política de Seguridad o a iniciativa de un Estado miembro, las decisiones 
-relativas a la política común de seguridad y defensa, incluidas las relativas al inicio de una misión 
-contemplada en el presente artículo. El Alto Representante podrá proponer que se recurra a medios 
-nacionales y a los instrumentos de la Unión, en su caso conjuntamente con la Comisión.  
-5. El Consejo podrá encomendar la realización de una misión, en el marco de la Unión, a un 
-grupo de Estados miembros a fin de defender los valores y favorecer los intereses de la Unión. La 
-realización de esta misión se regirá por el artículo 44.  
-6. Los Estados miembros que cumplan criterios más elevados de capacidades militares y que hayan 
-suscrito compromisos más vinculantes en la materia para realizar las misiones más exigentes esta ­
-blecerán una cooperación estructurada permanente en el marco de la Unión. Esta cooperación se 
-regirá por el artículo 46 y no afectará a lo dispuesto en el artículo 43.  
-7. Si un Estado miembro es objeto de una agresión armada en su territorio, los demás Estados 
-miembros le deberán ayuda y asistencia con todos los medios a su alcance, de conformidad con el 
-artículo 51 de la Carta de las Naciones Unidas. Ello se entiende sin perjuicio del carácter específico 
-de la política de seguridad y defensa de determinados Estados miembros.  
-Los compromisos y la cooperación en este ámbito seguirán ajustándose a los compromisos adqui ­
-ridos en el marco de la Organización del Tratado del Atlántico Norte, que seguirá siendo, para los 
-Estados miembros que forman parte de la misma, el fundamento de su defensa colectiva y el 
-organismo de ejecución de ésta.
+SECCIÓN 2
 
-Artículo 43  
-1. Las misiones contempladas en el apartado 1 del artículo 42, en las que la Unión podrá 
-recurrir a medios civiles y militares, abarcarán las actuaciones conjuntas en materia de desarme, 
-las misiones humanitarias y de rescate, las misiones de asesoramiento y asistencia en cuestiones 
-militares, las misiones de prevención de conflictos y de mantenimiento de la paz, las misiones en las 
-que intervengan fuerzas de combate para la gestión de crisis, incluidas las misiones de restableci ­
-miento de la paz y las operaciones de estabilización al término de los conflictos. Todas estas 
-misiones podrán contribuir a la lucha contra el terrorismo, entre otras cosas mediante el apoyo 
-prestado a terceros países para combatirlo en su territorio.  
-2. El Consejo adoptará las decisiones relativas a las misiones contempladas en el apartado 1, y en 
-ellas definirá el objetivo y el alcance de estas misiones y las normas generales de su ejecución. El Alto 
-Representante de la Unión para Asuntos Exteriores y Política de Seguridad, bajo la autoridad del 
-Consejo y en contacto estrecho y permanente con el Comité Político y de Seguridad, se hará cargo de 
-la coordinación de los aspectos civiles y militares de dichas misiones.
+Artículo 42
+1. La política común de seguridad y defensa forma parte integrante de la política exterior y de seguridad común. Ofrecerá a la Unión una capacidad operativa basada en medios civiles y militares. La Unión podrá recurrir a dichos medios en misiones fuera de la Unión que tengan por objetivo garantizar el mantenimiento de la paz, la prevención de conflictos y el fortalecimiento de la seguridad internacional, conforme a los principios de la Carta de las Naciones Unidas. La ejecución de estas tareas se apoyará en las capacidades proporcionadas por los Estados miembros.
+2. La política común de seguridad y defensa incluirá la definición progresiva de una política común de defensa de la Unión. Ésta conducirá a una defensa común una vez que el Consejo Europeo lo haya decidido por unanimidad. En este caso, el Consejo Europeo recomendará a los Estados miembros que adopten una decisión en este sentido de conformidad con sus respectivas normas constitucionales.
+La política de la Unión con arreglo a la presente sección no afectará al carácter específico de la política de seguridad y de defensa de determinados Estados miembros, respetará las obligaciones derivadas del Tratado del Atlántico Norte para determinados Estados miembros que consideran que su defensa común se realiza dentro de la Organización del Tratado del Atlántico Norte (OTAN) y será compatible con la política común de seguridad y de defensa establecida en dicho marco.
+3. Los Estados miembros pondrán a disposición de la Unión, a efectos de la aplicación de la política común de seguridad y defensa, capacidades civiles y militares para contribuir a los objetivos definidos por el Consejo. Los Estados miembros que constituyan entre ellos fuerzas multinacionales podrán asimismo ponerlas a disposición de la política común de seguridad y defensa.
+Los Estados miembros se comprometen a mejorar progresivamente sus capacidades militares. La Agencia en el ámbito del desarrollo de las capacidades de defensa, la investigación, la adquisición y el armamento (en lo sucesivo denominada «Agencia Europea de Defensa») determinará las necesidades operativas, fomentará medidas para satisfacerlas, contribuirá a definir y, en su caso, a aplicar cualquier medida oportuna para reforzar la base industrial y tecnológica del sector de la defensa, participará en la definición de una política europea de capacidades y de armamento y asistirá al Consejo en la evaluación de la mejora de las capacidades militares.
+4. El Consejo adoptará por unanimidad, a propuesta del Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad o a iniciativa de un Estado miembro, las decisiones relativas a la política común de seguridad y defensa, incluidas las relativas al inicio de una misión contemplada en el presente artículo. El Alto Representante podrá proponer que se recurra a medios nacionales y a los instrumentos de la Unión, en su caso conjuntamente con la Comisión.
+5. El Consejo podrá encomendar la realización de una misión, en el marco de la Unión, a un grupo de Estados miembros a fin de defender los valores y favorecer los intereses de la Unión. La realización de esta misión se regirá por el artículo 44.
+6. Los Estados miembros que cumplan criterios más elevados de capacidades militares y que hayan suscrito compromisos más vinculantes en la materia para realizar las misiones más exigentes establecerán una cooperación estructurada permanente en el marco de la Unión. Esta cooperación se regirá por el artículo 46 y no afectará a lo dispuesto en el artículo 43.
+7. Si un Estado miembro es objeto de una agresión armada en su territorio, los demás Estados miembros le deberán ayuda y asistencia con todos los medios a su alcance, de conformidad con el artículo 51 de la Carta de las Naciones Unidas. Ello se entiende sin perjuicio del carácter específico de la política de seguridad y defensa de determinados Estados miembros.
+Los compromisos y la cooperación en este ámbito seguirán ajustándose a los compromisos adquiridos en el marco de la Organización del Tratado del Atlántico Norte, que seguirá siendo, para los Estados miembros que forman parte de la misma, el fundamento de su defensa colectiva y el organismo de ejecución de ésta.
 
-Artículo 44  
-1. En el marco de las decisiones adoptadas de conformidad con el artículo 43, el Consejo podrá 
-encomendar la realización de una misión a un grupo de Estados miembros que lo deseen y que 
-dispongan de las capacidades necesarias para tal misión. La gestión de la misión se acordará entre 
-dichos Estados miembros, en asociación con el Alto Representante de la Unión para Asuntos 
-Exteriores y Política de Seguridad.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/39
- 
-2. Los Estados miembros que participen en la realización de la misión informarán periódicamente 
-al Consejo acerca del desarrollo de la misma, por propia iniciativa o a petición de un Estado 
-miembro. Los Estados miembros participantes comunicarán de inmediato al Consejo si la realización 
-de la misión acarrea consecuencias importantes o exige una modificación del objetivo, alcance o 
-condiciones de la misión establecidos en las decisiones a que se refiere el apartado 1. En tales casos, 
-el Consejo adoptará las decisiones necesarias.
+Artículo 43
+1. Las misiones contempladas en el apartado 1 del artículo 42, en las que la Unión podrá recurrir a medios civiles y militares, abarcarán las actuaciones conjuntas en materia de desarme, las misiones humanitarias y de rescate, las misiones de asesoramiento y asistencia en cuestiones militares, las misiones de prevención de conflictos y de mantenimiento de la paz, las misiones en las que intervengan fuerzas de combate para la gestión de crisis, incluidas las misiones de restablecimiento de la paz y las operaciones de estabilización al término de los conflictos. Todas estas misiones podrán contribuir a la lucha contra el terrorismo, entre otras cosas mediante el apoyo prestado a terceros países para combatirlo en su territorio.
+2. El Consejo adoptará las decisiones relativas a las misiones contempladas en el apartado 1, y en ellas definirá el objetivo y el alcance de estas misiones y las normas generales de su ejecución. El Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad, bajo la autoridad del Consejo y en contacto estrecho y permanente con el Comité Político y de Seguridad, se hará cargo de la coordinación de los aspectos civiles y militares de dichas misiones.
 
-Artículo 45  
-1. La Agencia Europea de Defensa a que se refiere el apartado 3 del artículo 42 estará bajo la 
-autoridad del Consejo y tendrá como misión:  
-a) contribuir a definir los objetivos de capacidades mi litares de los Estados miembros y a evaluar el 
-respeto de los compromisos de capacidades contraídos por los Estados miembros;  
-b) fomentar la armonización de las necesidades operativas y la adopción de métodos de adquisición 
-eficaces y compatibles;  
-c) proponer proyectos multilaterales para cumplir los objetivos de capacidades militares y coordinar 
-los programas ejecutados por los Estados miembros y la gestión de programas de cooperación 
-específicos;  
-d) apoyar la investigación sobre tecnología de defensa y coordinar y planificar actividades de inves ­
-tigación conjuntas y estudios de soluciones técnicas que respondan a las futuras necesidades 
-operativas;  
-e) contribuir a definir y, en su caso, aplicar cualquier medida oportuna para reforzar la base indus ­
-trial y tecnológica del sector de la defensa y para mejorar la eficacia de los gastos militares.  
-2. Podrán participar en la Agencia Europea de Defensa todos los Estados miembros que lo deseen. 
-El Consejo adoptará por mayoría cualificada una decisión en la que se determinará el estatuto, la sede 
-y la forma de funcionamiento de la Agencia. La decisión tendrá en cuenta el grado de participación 
-efectiva en las actividades de la Agencia. Dentro de ésta se constituirán grupos específicos, formados 
-por los Estados miembros que realicen proyectos conjuntos. La Agencia desempeñará sus funciones 
-manteniéndose, en caso necesario, en contacto con la Comisión.
+Artículo 44
+1. En el marco de las decisiones adoptadas de conformidad con el artículo 43, el Consejo podrá encomendar la realización de una misión a un grupo de Estados miembros que lo deseen y que dispongan de las capacidades necesarias para tal misión. La gestión de la misión se acordará entre dichos Estados miembros, en asociación con el Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad.
+2. Los Estados miembros que participen en la realización de la misión informarán periódicamente al Consejo acerca del desarrollo de la misma, por propia iniciativa o a petición de un Estado miembro. Los Estados miembros participantes comunicarán de inmediato al Consejo si la realización de la misión acarrea consecuencias importantes o exige una modificación del objetivo, alcance o condiciones de la misión establecidos en las decisiones a que se refiere el apartado 1. En tales casos, el Consejo adoptará las decisiones necesarias.
 
 ## Ficha `sub_div_002` — Tratado de la Unión Europea (TUE)
-<!-- hash:c99349825c5a · fuente: - · ingesta: - -->
+<!-- hash:31095eebfdeb · fuente: - · ingesta: - -->
 
-Artículo 38  
-(antiguo artículo 25 TUE)  
-Sin perjuicio de las disposiciones del artículo 24 0 del Tratado de Funcionamiento de la Unión 
-Europea, un Comité Político y de Seguridad seguirá la situación internacional en los ámbitos con ­
-cernientes a la política exterior y de seguridad común y contribuirá a definir la política mediante la 
-emisión de dictámenes dirigidos al Consejo, bien a instancia de éste, del Alto Representante de la 
-Unión para Asuntos Exteriores y Política de Seguridad o por propia iniciativa. Asimismo supervisará 
-la ejecución de las políticas acordadas, sin perjuicio de las competencias del Alto Representante.  
-En el marco del presente capítulo, el Comité Político y de Seguridad ejercerá, bajo la responsabilidad 
-del Consejo y del Alto Representante, el control político y la dirección estratégica de las operaciones 
-de gestión de crisis contempladas en el artículo 43.  
-A efectos de una operación de gestión de crisis y para el tiempo que dure dicha operación, según 
-determine el Consejo, éste podrá autorizar al Comité a que adopte las decisiones adecuadas en lo que 
-se refiere al control político y a la dirección estratégica de la operación.
+Artículo 45
+1. La Agencia Europea de Defensa a que se refiere el apartado 3 del artículo 42 estará bajo la autoridad del Consejo y tendrá como misión:
+a) contribuir a definir los objetivos de capacidades militares de los Estados miembros y a evaluar el respeto de los compromisos de capacidades contraídos por los Estados miembros;
+b) fomentar la armonización de las necesidades operativas y la adopción de métodos de adquisición eficaces y compatibles;
+c) proponer proyectos multilaterales para cumplir los objetivos de capacidades militares y coordinar los programas ejecutados por los Estados miembros y la gestión de programas de cooperación específicos;
+d) apoyar la investigación sobre tecnología de defensa y coordinar y planificar actividades de investigación conjuntas y estudios de soluciones técnicas que respondan a las futuras necesidades operativas;
+e) contribuir a definir y, en su caso, aplicar cualquier medida oportuna para reforzar la base industrial y tecnológica del sector de la defensa y para mejorar la eficacia de los gastos militares.
+2. Podrán participar en la Agencia Europea de Defensa todos los Estados miembros que lo deseen. El Consejo adoptará por mayoría cualificada una decisión en la que se determinará el estatuto, la sede y la forma de funcionamiento de la Agencia. La decisión tendrá en cuenta el grado de participación efectiva en las actividades de la Agencia. Dentro de ésta se constituirán grupos específicos, formados por los Estados miembros que realicen proyectos conjuntos. La Agencia desempeñará sus funciones manteniéndose, en caso necesario, en contacto con la Comisión.
 
-Artículo 39  
-De conformidad con el artículo 16 del Tratado de Funcionamiento de la Unión Europea, y no 
-obstante lo dispuesto en su apartado 2, el Consejo adoptará una decisión que fije las normas sobre 
-protección de las personas físicas respecto del tratamiento de datos de carácter personal por los 
-Estados miembros en el ejercicio de las actividades comprendidas en el ámbito de aplicación del 
-presente capítulo, y sobre la libre circulación de dichos datos. El respeto de dichas normas estará 
-sometido al control de autoridades independientes.ES C 202/36 Diario Oficial de la Unión Europea 7.6.2016
+Artículo 38
+Sin perjuicio de las disposiciones del artículo 240 del Tratado de Funcionamiento de la Unión Europea, un Comité Político y de Seguridad seguirá la situación internacional en los ámbitos concernientes a la política exterior y de seguridad común y contribuirá a definir la política mediante la emisión de dictámenes dirigidos al Consejo, bien a instancia de éste, del Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad o por propia iniciativa. Asimismo supervisará la ejecución de las políticas acordadas, sin perjuicio de las competencias del Alto Representante.
+En el marco del presente capítulo, el Comité Político y de Seguridad ejercerá, bajo la responsabilidad del Consejo y del Alto Representante, el control político y la dirección estratégica de las operaciones de gestión de crisis contempladas en el artículo 43.
+A efectos de una operación de gestión de crisis y para el tiempo que dure dicha operación, según determine el Consejo, éste podrá autorizar al Comité a que adopte las decisiones adecuadas en lo que se refiere al control político y a la dirección estratégica de la operación.
 
-Artículo 40  
-(antiguo artículo 47 TUE)  
-La ejecución de la política exterior y de seguridad común no afectará a la aplicación de los proce ­
-dimientos y al alcance respectivo de las atribuciones de las instituciones establecidos en los Tratados 
-para el ejercicio de las competencias de la Unión mencionadas en los artículos 3 a 6 del Tratado de 
-Funcionamiento de la Unión Europea.  
-Asimismo, la ejecución de las políticas mencionadas en dichos artículos no afectará a la aplicación de 
-los procedimientos y al alcance respectivo de las atribuciones de las instituciones establecidos en los 
-Tratados para el ejercicio de las competencias de la Unión en virtud del presente capítulo.
+Artículo 39
+De conformidad con el artículo 16 del Tratado de Funcionamiento de la Unión Europea, y no obstante lo dispuesto en su apartado 2, el Consejo adoptará una decisión que fije las normas sobre protección de las personas físicas respecto del tratamiento de datos de carácter personal por los Estados miembros en el ejercicio de las actividades comprendidas en el ámbito de aplicación del presente capítulo, y sobre la libre circulación de dichos datos. El respeto de dichas normas estará sometido al control de autoridades independientes.
 
-Artículo 41  
-(antiguo artículo 28 TUE)  
-1. Los gastos administrativos que la aplicación del presente capítulo ocasione a las instituciones 
-correrán a cargo del presupuesto de la Unión.  
-2. Los gastos operativos derivados de la aplicación del presente capítulo también correrán a cargo 
-del presupuesto de la Unión, excepto los relativos a las operaciones que tengan repercusiones en el 
-ámbito militar o de la defensa y los casos en que el Consejo decida, por unanimidad, otra cosa.  
-Cuando los gastos no corran a cargo del presupuesto de la Unión, correrán a cargo de los Estados 
-miembros con arreglo a una clave de reparto basada en el producto nacional bruto, a menos que el 
-Consejo decida otra cosa por unanimidad. En cuanto a los gastos derivados de las operaciones que 
-tengan repercusiones en el ámbito militar o de la defensa, los Estados miembros cuyos representantes 
-en el Consejo hayan efectuado una declaración formal con arreglo al párrafo segundo del apartado 1 
-del artículo 31 no estarán obligados a contribuir a su financiación.  
-3. El Consejo adoptará una decisión por la que se establezcan los procedimientos específicos para 
-garantizar el acceso rápido a los créditos del presupuesto de la Unión destinados a la financiación 
-urgente de iniciativas en el marco de la política exterior y de seguridad común, en particular los 
-preparativos de una de las misiones contempladas en el apartado 1 del artículo 42 y en el 
-artículo 43. El Consejo se pronunciará previa consulta al Parlamento Europeo.  
-Los preparativos de las misiones contempladas en el apartado 1 del artículo 42 y en el artículo 43 
-que no se imputen al presupuesto de la Unión se financiarán mediante un fondo inicial constituido 
-por contribuciones de los Estados miembros.  
-El Consejo adoptará por mayoría cualificada, a propuesta del Alto Representante de la Unión para 
-Asuntos Exteriores y Política de Seguridad, las decisiones que establezcan:  
-a) las modalidades de constitución y de financiación del fondo inicial, en particular los importes 
-financieros asignados al mismo;  
-b) las modalidades de gestión del fondo inicial;ES 7.6.2016 Diario Oficial de la Unión Europea C 202/37
- 
-c) las modalidades de control financiero.  
-Cuando la misión prevista de conformidad con el apartado 1 del artículo 42 y el artículo 43 no 
-pueda imputarse al presupuesto de la Unión, el Consejo autorizará al Alto Representante a utilizar 
-dicho fondo. El Alto Representante informará al Consejo acerca de la ejecución de este mandato.  
-SECCIÓN 2  
-DISPOSICIONES SOBRE LA POLÍTICA COMÚN DE SEGURIDAD Y DEFENSA
+Artículo 40
+La ejecución de la política exterior y de seguridad común no afectará a la aplicación de los procedimientos y al alcance respectivo de las atribuciones de las instituciones establecidos en los Tratados para el ejercicio de las competencias de la Unión mencionadas en los artículos 3 a 6 del Tratado de Funcionamiento de la Unión Europea.
+Asimismo, la ejecución de las políticas mencionadas en dichos artículos no afectará a la aplicación de los procedimientos y al alcance respectivo de las atribuciones de las instituciones establecidos en los Tratados para el ejercicio de las competencias de la Unión en virtud del presente capítulo.
+
+Artículo 41
+1. Los gastos administrativos que la aplicación del presente capítulo ocasione a las instituciones correrán a cargo del presupuesto de la Unión.
+2. Los gastos operativos derivados de la aplicación del presente capítulo también correrán a cargo del presupuesto de la Unión, excepto los relativos a las operaciones que tengan repercusiones en el ámbito militar o de la defensa y los casos en que el Consejo decida, por unanimidad, otra cosa.
+Cuando los gastos no corran a cargo del presupuesto de la Unión, correrán a cargo de los Estados miembros con arreglo a una clave de reparto basada en el producto nacional bruto, a menos que el Consejo decida otra cosa por unanimidad. En cuanto a los gastos derivados de las operaciones que tengan repercusiones en el ámbito militar o de la defensa, los Estados miembros cuyos representantes en el Consejo hayan efectuado una declaración formal con arreglo al párrafo segundo del apartado 1 del artículo 31 no estarán obligados a contribuir a su financiación.
+3. El Consejo adoptará una decisión por la que se establezcan los procedimientos específicos para garantizar el acceso rápido a los créditos del presupuesto de la Unión destinados a la financiación urgente de iniciativas en el marco de la política exterior y de seguridad común, en particular los preparativos de una de las misiones contempladas en el apartado 1 del artículo 42 y en el artículo 43. El Consejo se pronunciará previa consulta al Parlamento Europeo.
+Los preparativos de las misiones contempladas en el apartado 1 del artículo 42 y en el artículo 43 que no se imputen al presupuesto de la Unión se financiarán mediante un fondo inicial constituido por contribuciones de los Estados miembros.
+El Consejo adoptará por mayoría cualificada, a propuesta del Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad, las decisiones que establezcan:
+a) las modalidades de constitución y de financiación del fondo inicial, en particular los importes financieros asignados al mismo;
+b) las modalidades de gestión del fondo inicial;
+c) las modalidades de control financiero.
+Cuando la misión prevista de conformidad con el apartado 1 del artículo 42 y el artículo 43 no pueda imputarse al presupuesto de la Unión, el Consejo autorizará al Alto Representante a utilizar dicho fondo. El Alto Representante informará al Consejo acerca de la ejecución de este mandato.
 
 ## Ficha `sub_div_003` — Tratado de la Unión Europea (TUE)
-<!-- hash:f391b66c24d4 · fuente: - · ingesta: - -->
+<!-- hash:e3d620aca6af · fuente: - · ingesta: - -->
 
-Artículo 24  
-(antiguo artículo 11 TUE)  
-1. La competencia de la Unión en materia de política exterior y de seguridad común abarcará 
-todos los ámbitos de la política exterior y todas las cuestiones relativas a la seguridad de la Unión, 
-incluida la definición progresiva de una política común de defensa que podrá conducir a una defensa 
-común.  
-La política exterior y de seguridad común se regirá por reglas y procedimientos específicos. La 
-definirán y aplicarán el Consejo Europeo y el Consejo, que deberán pronunciarse por unanimidad 
-salvo cuando los Tratados dispongan otra cosa. Queda excluida la adopción de actos legislativos. La 
-política exterior y de seguridad común será ejecutada por el Alto Representante de la Unión para 
-Asuntos Exteriores y Política de Seguridad y por los Estados miembros, de conformidad con los 
-Tratados. La función específica del Parlamento Europeo y de la Comisión en este ámbito se define en 
-los Tratados. El Tribunal de Justicia de la Unión Europea no tendrá competencia respecto de estas 
-disposiciones, con la salvedad de su competencia para controlar el respeto del artículo 40 del 
-presente Tratado y para controlar la legalidad de determinadas decisiones contempladas en el párrafo 
-segundo del artículo 275 del Tratado de Funcionamiento de la Unión Europea.  
-2. En el marco de los principios y de los objetivos de su acción exterior, la Unión dirigirá, definirá 
-y ejecutará una política exterior y de seguridad común basada en el desarrollo de la solidaridad 
-política mutua de los Estados miembros, en la identificación de los asuntos que presenten un interés 
-general y en la consecución de una convergencia cada vez mayor de la actuación de los Estados 
-miembros.  
-3. Los Estados miembros apoyarán activamente y sin reservas la política exterior y de seguridad de 
-la Unión, con espíritu de lealtad y solidaridad mutua y respetarán la acción de la Unión en este 
-ámbito.ES C 202/30 Diario Oficial de la Unión Europea 7.6.2016
- 
-Los Estados miembros trabajarán conjuntamente para intensificar y desarrollar su solidaridad política 
-mutua. Se abstendrán de toda acción contraria a los intereses de la Unión o que pueda perjudicar su 
-eficacia como fuerza de cohesión en las relaciones internacionales.  
+Artículo 24
+1. La competencia de la Unión en materia de política exterior y de seguridad común abarcará todos los ámbitos de la política exterior y todas las cuestiones relativas a la seguridad de la Unión, incluida la definición progresiva de una política común de defensa que podrá conducir a una defensa común.
+La política exterior y de seguridad común se regirá por reglas y procedimientos específicos. La definirán y aplicarán el Consejo Europeo y el Consejo, que deberán pronunciarse por unanimidad salvo cuando los Tratados dispongan otra cosa. Queda excluida la adopción de actos legislativos. La política exterior y de seguridad común será ejecutada por el Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad y por los Estados miembros, de conformidad con los Tratados. La función específica del Parlamento Europeo y de la Comisión en este ámbito se define en los Tratados. El Tribunal de Justicia de la Unión Europea no tendrá competencia respecto de estas disposiciones, con la salvedad de su competencia para controlar el respeto del artículo 40 del presente Tratado y para controlar la legalidad de determinadas decisiones contempladas en el párrafo segundo del artículo 275 del Tratado de Funcionamiento de la Unión Europea.
+2. En el marco de los principios y de los objetivos de su acción exterior, la Unión dirigirá, definirá y ejecutará una política exterior y de seguridad común basada en el desarrollo de la solidaridad política mutua de los Estados miembros, en la identificación de los asuntos que presenten un interés general y en la consecución de una convergencia cada vez mayor de la actuación de los Estados miembros.
+3. Los Estados miembros apoyarán activamente y sin reservas la política exterior y de seguridad de la Unión, con espíritu de lealtad y solidaridad mutua y respetarán la acción de la Unión en este ámbito.
+Los Estados miembros trabajarán conjuntamente para intensificar y desarrollar su solidaridad política mutua. Se abstendrán de toda acción contraria a los intereses de la Unión o que pueda perjudicar su eficacia como fuerza de cohesión en las relaciones internacionales.
 El Consejo y el Alto Representante velarán por que se respeten estos principios.
 
-Artículo 25  
-(antiguo artículo 12 TUE)  
-La Unión dirigirá la política exterior y de seguridad común:  
-a) definiendo sus orientaciones generales;  
-b) adoptando decisiones por las que se establezcan:  
-i) las acciones que va a realizar la Unión;  
-ii) las posiciones que va a adoptar la Unión;  
-iii) las modalidades de ejecución de las decisiones contempladas en los incisos i) y ii);  
-y 
-c) fortaleciendo la cooperación sistemática entre los Estados miembros para llevar a cabo sus 
-políticas.
+Artículo 25
+La Unión dirigirá la política exterior y de seguridad común:
+a) definiendo sus orientaciones generales;
+b) adoptando decisiones por las que se establezcan:
+i) las acciones que va a realizar la Unión; ii) las posiciones que va a adoptar la Unión; iii) las modalidades de ejecución de las decisiones contempladas en los incisos i) y ii); y
+c) fortaleciendo la cooperación sistemática entre los Estados miembros para llevar a cabo sus políticas.
 
-Artículo 26  
-(antiguo artículo 13 TUE)  
-1. El Consejo Europeo determinará los intereses estratégicos de la Unión, fijará los objetivos y 
-definirá las orientaciones generales de la política exterior y de seguridad común, incluidos los asuntos 
-que tengan repercusiones en el ámbito de la defensa. Adoptará las decisiones que resulten necesarias.  
-Si un acontecimiento internacional así lo exige, el Presidente del Consejo Europeo convocará una 
-reunión extraordinaria del Consejo Europeo para definir las líneas estratégicas de la política de la 
-Unión ante dicho acontecimiento.  
-2. Basándose en las orientaciones generales y en las líneas estratégicas definidas por el Consejo 
-Europeo, el Consejo elaborará la política exterior y de seguridad común y adoptará las decisiones 
-necesarias para definir y aplicar dicha política.  
-El Consejo y el Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad 
-velarán por la unidad, la coherencia y la eficacia de la acción de la Unión.  
-3. La política exterior y de seguridad común será ejecutada por el Alto Representante y por los 
-Estados miembros, utilizando los medios nacionales y los de la Unión.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/31
+Artículo 26
+1. El Consejo Europeo determinará los intereses estratégicos de la Unión, fijará los objetivos y definirá las orientaciones generales de la política exterior y de seguridad común, incluidos los asuntos que tengan repercusiones en el ámbito de la defensa. Adoptará las decisiones que resulten necesarias.
+Si un acontecimiento internacional así lo exige, el Presidente del Consejo Europeo convocará una reunión extraordinaria del Consejo Europeo para definir las líneas estratégicas de la política de la Unión ante dicho acontecimiento.
+2. Basándose en las orientaciones generales y en las líneas estratégicas definidas por el Consejo Europeo, el Consejo elaborará la política exterior y de seguridad común y adoptará las decisiones necesarias para definir y aplicar dicha política.
+El Consejo y el Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad velarán por la unidad, la coherencia y la eficacia de la acción de la Unión.
+3. La política exterior y de seguridad común será ejecutada por el Alto Representante y por los Estados miembros, utilizando los medios nacionales y los de la Unión.
 
-Artículo 27  
-1. El Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad, que presidirá 
-el Consejo de Asuntos Exteriores, contribuirá con sus propuestas a elaborar la política exterior y de 
-seguridad común y se encargará de ejecutar las decisiones adoptadas por el Consejo Europeo y el 
-Consejo.  
-2. El Alto Representante representará a la Unión en las materias concernientes a la política 
-exterior y de seguridad común. Dirigirá el diálogo político con terceros en nombre de la Unión y 
-expresará la posición de la Unión en las organizaciones internacionales y en las conferencias inter ­
-nacionales.  
-3. En el ejercicio de su mandato, el Alto Representante se apoyará en un servicio europeo de 
-acción exterior. Este servicio trabajará en colaboración con los servicios diplomáticos de los Estados 
-miembros y estará compuesto por funcionarios de los servicios competentes de la Secretaría General 
-del Consejo y de la Comisión y por personal en comisión de servicios de los servicios diplomáticos 
-nacionales. La organización y el funcionamiento del servicio europeo de acción exterior se estable ­
-cerán mediante decisión del Consejo, que se pronunciará a propuesta del Alto Representante, previa 
-consulta al Parlamento Europeo y previa aprobación de la Comisión.
+Artículo 27
+1. El Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad, que presidirá el Consejo de Asuntos Exteriores, contribuirá con sus propuestas a elaborar la política exterior y de seguridad común y se encargará de ejecutar las decisiones adoptadas por el Consejo Europeo y el Consejo.
+2. El Alto Representante representará a la Unión en las materias concernientes a la política exterior y de seguridad común. Dirigirá el diálogo político con terceros en nombre de la Unión y expresará la posición de la Unión en las organizaciones internacionales y en las conferencias internacionales.
+3. En el ejercicio de su mandato, el Alto Representante se apoyará en un servicio europeo de acción exterior. Este servicio trabajará en colaboración con los servicios diplomáticos de los Estados miembros y estará compuesto por funcionarios de los servicios competentes de la Secretaría General del Consejo y de la Comisión y por personal en comisión de servicios de los servicios diplomáticos nacionales. La organización y el funcionamiento del servicio europeo de acción exterior se establecerán mediante decisión del Consejo, que se pronunciará a propuesta del Alto Representante, previa consulta al Parlamento Europeo y previa aprobación de la Comisión.
 
-Artículo 28  
-(antiguo artículo 14 TUE)  
-1. Cuando una situación internacional exija una acción operativa de la Unión, el Consejo adoptará 
-las decisiones necesarias. Éstas fijarán los objetivos, el alcance, los medios que haya que facilitar a la 
-Unión, las condiciones de su ejecución y, en caso necesario, su duración.  
-Si se produjera un cambio de circunstancias con clara incidencia sobre un asunto objeto de tal 
-decisión, el Consejo revisará los principios y objetivos de dicha decisión y adoptará las decisiones 
-necesarias.  
-2. Las decisiones contempladas en el apartado 1 serán vinculantes para los Estados miembros en 
-las posiciones que adopten y en el desarrollo de su acción.  
-3. Cuando exista cualquier plan para adoptar una posición nacional o emprender una acción 
-nacional en aplicación de una de las decisiones contempla das en el apartado 1, el Estado miembro 
-de que se trate proporcionará información en un plazo que permita, en caso necesario, una con ­
-certación previa en el seno del Consejo. La obligación de información previa no se aplicará a las 
-medidas que constituyan una mera transposición al ámbito nacional de las decisiones del Consejo.  
-4. En caso de imperiosa necesidad derivada de la evolución de la situación y a falta de revisión de 
-una de las decisiones del Consejo a que se refiere el apartado 1, los Estados miembros podrán 
-adoptar con carácter de urgencia las medidas necesarias, teniendo en cuenta los objetivos generales de 
-dicha decisión. El Estado miembro de que se trate informará al Consejo inmediatamente de tales 
-medidas.  
-5. En caso de que un Estado miembro tenga dificultades importantes para aplicar una decisión 
-contemplada en el presente artículo, solicitará al Consejo que delibere al respecto y busque las 
-soluciones adecuadas. Estas soluciones no podrán ser contrarias a los objetivos de la decisión 
-contemplada en el apartado 1 ni mermar su eficacia.ES C 202/32 Diario Oficial de la Unión Europea 7.6.2016
+## Ficha `sub_div_003_1` — Tratado de la Unión Europea (TUE)
+<!-- hash:b2b34a40f8ba · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
 
-Artículo 29  
-(antiguo artículo 15 TUE)  
-El Consejo adoptará decisiones que definirán el enfoqu e de la Unión sobre un asunto concreto de 
-carácter geográfico o temático. Los Estados miembros velarán por la conformidad de sus políticas 
-nacionales con las posiciones de la Unión.
+Artículo 28
+1. Cuando una situación internacional exija una acción operativa de la Unión, el Consejo adoptará las decisiones necesarias. Éstas fijarán los objetivos, el alcance, los medios que haya que facilitar a la Unión, las condiciones de su ejecución y, en caso necesario, su duración.
+Si se produjera un cambio de circunstancias con clara incidencia sobre un asunto objeto de tal decisión, el Consejo revisará los principios y objetivos de dicha decisión y adoptará las decisiones necesarias.
+2. Las decisiones contempladas en el apartado 1 serán vinculantes para los Estados miembros en las posiciones que adopten y en el desarrollo de su acción.
+3. Cuando exista cualquier plan para adoptar una posición nacional o emprender una acción nacional en aplicación de una de las decisiones contempladas en el apartado 1, el Estado miembro de que se trate proporcionará información en un plazo que permita, en caso necesario, una concertación previa en el seno del Consejo. La obligación de información previa no se aplicará a las medidas que constituyan una mera transposición al ámbito nacional de las decisiones del Consejo.
+4. En caso de imperiosa necesidad derivada de la evolución de la situación y a falta de revisión de una de las decisiones del Consejo a que se refiere el apartado 1, los Estados miembros podrán adoptar con carácter de urgencia las medidas necesarias, teniendo en cuenta los objetivos generales de dicha decisión. El Estado miembro de que se trate informará al Consejo inmediatamente de tales medidas.
+5. En caso de que un Estado miembro tenga dificultades importantes para aplicar una decisión contemplada en el presente artículo, solicitará al Consejo que delibere al respecto y busque las soluciones adecuadas.
+Estas soluciones no podrán ser contrarias a los objetivos de la decisión contemplada en el apartado 1 ni mermar su eficacia.
 
-Artículo 30  
-(antiguo artículo 22 TUE)  
-1. Cualquier Estado miembro, el Alto Representante de la Unión para Asuntos Exteriores y Política 
-de Seguridad, o el Alto Representante con el apoyo de la Comisión, podrá plantear al Consejo 
-cualquier cuestión relacionada con la política exterior y de seguridad común y presentar, respecti ­
-vamente, iniciativas o propuestas al Consejo.  
-2. En los casos que requieran una decisión rápida, el Alto Representante convocará, de oficio o a 
-petición de un Estado miembro, una reunión extraordinaria del Consejo, en un plazo de cuarenta y 
-ocho horas o, en caso de necesidad absoluta, en un plazo más breve.
+Artículo 29
+El Consejo adoptará decisiones que definirán el enfoque de la Unión sobre un asunto concreto de carácter geográfico o temático. Los Estados miembros velarán por la conformidad de sus políticas nacionales con las posiciones de la Unión.
+
+Artículo 30
+1. Cualquier Estado miembro, el Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad, o el Alto Representante con el apoyo de la Comisión, podrá plantear al Consejo cualquier cuestión relacionada con la política exterior y de seguridad común y presentar, respectivamente, iniciativas o propuestas al Consejo.
+2. En los casos que requieran una decisión rápida, el Alto Representante convocará, de oficio o a petición de un Estado miembro, una reunión extraordinaria del Consejo, en un plazo de cuarenta y ocho horas o, en caso de necesidad absoluta, en un plazo más breve.
 
 ## Ficha `sub_div_004` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:70c2fb3e7dd7 · fuente: - · ingesta: - -->
+<!-- hash:13107746a9d3 · fuente: - · ingesta: - -->
 
-Artículo 81  
-(antiguo artículo 65 TCE)  
-1. La Unión desarrollará una cooperación judicial en asuntos civiles con repercusión transfronte ­
-riza, basada en el principio de reconocimiento mutuo de las resoluciones judiciales y extrajudiciales. 
-Esta cooperación podrá incluir la adopción de medidas de aproximación de las disposiciones legales y 
-reglamentarias de los Estados miembros.  
-2. A los efectos del apartado 1, y en particular cuando resulte necesario para el buen funciona ­
-miento del mercado interior, el Parlamento Europeo y el Consejo adoptarán, con arreglo al proce ­
-dimiento legislativo ordinario, medidas para garantizar:  
-a) el reconocimiento mutuo, entre los Estados miembros, de las resoluciones judiciales y extrajudi ­
-ciales, así como su ejecución;  
-b) la notificación y el traslado transfronterizos de documentos judiciales y extrajudiciales;  
-c) la compatibilidad de las normas aplicables en los Estados miembros en materia de conflictos de 
-leyes y de jurisdicción;  
-d) la cooperación en la obtención de pruebas;  
-e) una tutela judicial efectiva;  
-f) la eliminación de los obstáculos al buen funcionamiento de los procedimientos civiles, fomen ­
-tando si es necesario la compatibilidad de las normas de procedimiento civil aplicables en los 
-Estados miembros;ES C 202/78 Diario Oficial de la Unión Europea 7.6.2016
- 
-g) el desarrollo de métodos alternativos de resolución de litigios;  
-h) el apoyo a la formación de magistrados y del personal al servicio de la administración de justicia.  
-3. No obstante lo dispuesto en el apartado 2, las medidas relativas al Derecho de familia con 
-repercusión transfronteriza se establecerán por el Consejo, con arreglo a un procedimiento legislativo 
-especial. El Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.  
-El Consejo, a propuesta de la Comisión, podrá adoptar una decisión que determine los aspectos del 
-Derecho de familia con repercusión transfronteriza que puedan ser objeto de actos adoptados 
-mediante el procedimiento legislativo ordinario. El Co nsejo se pronunciará por unanimidad, previa 
-consulta al Parlamento Europeo.  
-La propuesta a que se refiere el párrafo segundo se comunicará a los Parlamentos nacionales. En caso 
-de que un Parlamento nacional notifique su oposición en los seis meses posteriores a la comunica ­
-ción, la decisión no será adoptada. En ausencia de oposición, el Consejo podrá adoptar la decisión.  
-CAPÍTULO 4  
-COOPERACIÓN JUDICIAL EN MATERIA PENAL
+CAPÍTULO 3
 
-Artículo 82  
-(antiguo artículo 31 TUE)  
-1. La cooperación judicial en materia penal en la Unión se basará en el principio de reconoci ­
-miento mutuo de las sentencias y resoluciones judiciales e incluye la aproximación de las disposi ­
-ciones legales y reglamentarias de los Estados miembros en los ámbitos mencionados en el apar ­
-tado 2 y en el artículo 83.  
-El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, 
-medidas tendentes a:  
-a) establecer normas y procedimientos para garantizar el reconocimiento en toda la Unión de las 
-sentencias y resoluciones judiciales en todas sus formas;  
-b) prevenir y resolver los conflictos de jurisdicción entre los Estados miembros;  
-c) apoyar la formación de magistrados y del personal al servicio de la administración de justicia;  
-d) facilitar la cooperación entre las autoridades judiciales o equivalentes de los Estados miembros en 
-el marco del procedimiento penal y de la ejecución de resoluciones.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/79
- 
-2. En la medida en que sea necesario para facilitar el reconocimiento mutuo de las sentencias y 
-resoluciones judiciales y la cooperación policial y judicial en asuntos penales con dimensión trans ­
-fronteriza, el Parlamento Europeo y el Conse jo podrán establecer normas mínimas mediante direc ­
-tivas adoptadas con arreglo al procedimiento legislativo ordinario. Estas normas mínimas tendrán en 
-cuenta las diferencias entre las tradiciones y los sistemas jurídicos de los Estados miembros.  
-Estas normas se referirán a:  
-a) la admisibilidad mutua de pruebas entre los Estados miembros;  
-b) los derechos de las personas durante el procedimiento penal;  
-c) los derechos de las víctimas de los delitos;  
-d) otros elementos específicos del procedimiento penal, que el Consejo habrá determinado previa ­
-mente mediante una decisión. Para la adopción de esta decisión, el Consejo se pronunciará por 
-unanimidad, previa aprobación del Parlamento Europeo.  
-La adopción de las normas mínimas contempladas en el presente apartado no impedirá que los 
-Estados miembros mantengan o instauren un nivel más elevado de protección de las personas.  
-3. Cuando un miembro del Consejo considere que un proyecto de directiva contemplada en el 
-apartado 2 afecta a aspectos fundamentales de su sistema de justicia penal, podrá solicitar que el 
-asunto se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedimiento legislativo 
-ordinario. Previa deliberación, y en caso de que se alcance un consenso, el Consejo Europeo, en el 
-plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo, poniendo fin 
-con ello a la suspensión del procedimiento legislativo ordinario.  
-Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren 
-establecer una cooperación reforzada con arreglo al proyecto de directiva de que se trate, lo comu ­
-nicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para iniciar la 
-cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la Unión 
-Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se 
-aplicarán las disposiciones relativas a la cooperación reforzada.
+Artículo 81
+1. La Unión desarrollará una cooperación judicial en asuntos civiles con repercusión transfronteriza, basada en el principio de reconocimiento mutuo de las resoluciones judiciales y extrajudiciales. Esta cooperación podrá incluir la adopción de medidas de aproximación de las disposiciones legales y reglamentarias de los Estados miembros.
+2. A los efectos del apartado 1, y en particular cuando resulte necesario para el buen funcionamiento del mercado interior, el Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, medidas para garantizar:
+a) el reconocimiento mutuo, entre los Estados miembros, de las resoluciones judiciales y extrajudiciales, así como su ejecución;
+b) la notificación y el traslado transfronterizos de documentos judiciales y extrajudiciales;
+c) la compatibilidad de las normas aplicables en los Estados miembros en materia de conflictos de leyes y de jurisdicción;
+d) la cooperación en la obtención de pruebas;
+e) una tutela judicial efectiva;
+f) la eliminación de los obstáculos al buen funcionamiento de los procedimientos civiles, fomentando si es necesario la compatibilidad de las normas de procedimiento civil aplicables en los Estados miembros;
+g) el desarrollo de métodos alternativos de resolución de litigios;
+h) el apoyo a la formación de magistrados y del personal al servicio de la administración de justicia.
+3. No obstante lo dispuesto en el apartado 2, las medidas relativas al Derecho de familia con repercusión transfronteriza se establecerán por el Consejo, con arreglo a un procedimiento legislativo especial. El Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.
+El Consejo, a propuesta de la Comisión, podrá adoptar una decisión que determine los aspectos del Derecho de familia con repercusión transfronteriza que puedan ser objeto de actos adoptados mediante el procedimiento legislativo ordinario. El Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.
+La propuesta a que se refiere el párrafo segundo se comunicará a los Parlamentos nacionales. En caso de que un Parlamento nacional notifique su oposición en los seis meses posteriores a la comunicación, la decisión no será adoptada. En ausencia de oposición, el Consejo podrá adoptar la decisión.
 
-Artículo 83  
-(antiguo artículo 31 TUE)  
-1. El Parlamento Europeo y el Consejo podrán establecer, mediante directivas adoptadas con 
-arreglo al procedimiento legislativo ordinario, normas mínimas relativas a la definición de las in ­
-fracciones penales y de las sanciones en ámbitos delictivos que sean de especial gravedad y tengan 
-una dimensión transfronteriza derivada del carácter o de las repercusiones de dichas infracciones o de 
-una necesidad particular de combatirlas según criterios comunes.ES C 202/80 Diario Oficial de la Unión Europea 7.6.2016
- 
-Estos ámbitos delictivos son los siguientes: el ter rorismo, la trata de seres humanos y la explotación 
-sexual de mujeres y niños, el tráfico ilícito de drogas, el tráfico ilícito de armas, el blanqueo de 
-capitales, la corrupción, la falsificación de medios de pago, la delincuencia informática y la delin ­
-cuencia organizada.  
-Teniendo en cuenta la evolución de la delincuencia, el Consejo podrá adoptar una decisión que 
-determine otros ámbitos delictivos que respondan a los criterios previstos en el presente apartado. Se 
-pronunciará por unanimidad, previa aprobación del Parlamento Europeo.  
-2. Cuando la aproximación de las disposiciones legales y reglamentarias de los Estados miembros 
-en materia penal resulte imprescindible para garantizar la ejecución eficaz de una política de la Unión 
-en un ámbito que haya sido objeto de medidas de armonización, se podrá establecer mediante 
-directivas normas mínimas relativas a la definición de las infracciones penales y de las sanciones 
-en el ámbito de que se trate. Dichas directivas se adoptarán con arreglo a un procedimiento 
-legislativo ordinario o especial idéntico al empleado para la adopción de las medidas de armonización 
-en cuestión, sin perjuicio del artículo 76.  
-3. Cuando un miembro del Consejo considere que un proyecto de directiva contemplada en los 
-apartados 1 ó 2 afecta a aspectos fundamentales de su sistema de justicia penal, podrá solicitar que 
-el asunto se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedimiento legisla ­
-tivo ordinario. Previa deliberación, y en caso de que se alcance un consenso, el Consejo Europeo, en 
-el plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo, poniendo fin 
-con ello a la suspensión del procedimiento legislativo ordinario.  
-Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren 
-establecer una cooperación reforzada con arreglo al proyecto de directiva de que se trate, lo comu ­
-nicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para iniciar la 
-cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la Unión 
-Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se 
-aplicarán las disposiciones relativas a la cooperación reforzada.
+CAPÍTULO 4
+
+Artículo 82
+1. La cooperación judicial en materia penal en la Unión se basará en el principio de reconocimiento mutuo de las sentencias y resoluciones judiciales e incluye la aproximación de las disposiciones legales y reglamentarias de los Estados miembros en los ámbitos mencionados en el apartado 2 y en el artículo 83.
+El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, medidas tendentes a:
+a) establecer normas y procedimientos para garantizar el reconocimiento en toda la Unión de las sentencias y resoluciones judiciales en todas sus formas;
+b) prevenir y resolver los conflictos de jurisdicción entre los Estados miembros;
+c) apoyar la formación de magistrados y del personal al servicio de la administración de justicia;
+d) facilitar la cooperación entre las autoridades judiciales o equivalentes de los Estados miembros en el marco del procedimiento penal y de la ejecución de resoluciones.
+2. En la medida en que sea necesario para facilitar el reconocimiento mutuo de las sentencias y resoluciones judiciales y la cooperación policial y judicial en asuntos penales con dimensión transfronteriza, el Parlamento Europeo y el Consejo podrán establecer normas mínimas mediante directivas adoptadas con arreglo al procedimiento legislativo ordinario. Estas normas mínimas tendrán en cuenta las diferencias entre las tradiciones y los sistemas jurídicos de los Estados miembros.
+Estas normas se referirán a:
+a) la admisibilidad mutua de pruebas entre los Estados miembros;
+b) los derechos de las personas durante el procedimiento penal;
+c) los derechos de las víctimas de los delitos;
+d) otros elementos específicos del procedimiento penal, que el Consejo habrá determinado previamente mediante una decisión. Para la adopción de esta decisión, el Consejo se pronunciará por unanimidad, previa aprobación del Parlamento Europeo.
+La adopción de las normas mínimas contempladas en el presente apartado no impedirá que los Estados miembros mantengan o instauren un nivel más elevado de protección de las personas.
+3. Cuando un miembro del Consejo considere que un proyecto de directiva contemplada en el apartado 2 afecta a aspectos fundamentales de su sistema de justicia penal, podrá solicitar que el asunto se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedimiento legislativo ordinario. Previa deliberación, y en caso de que se alcance un consenso, el Consejo Europeo, en el plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo, poniendo fin con ello a la suspensión del procedimiento legislativo ordinario.
+Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren establecer una cooperación reforzada con arreglo al proyecto de directiva de que se trate, lo comunicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para iniciar la cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la Unión Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se aplicarán las disposiciones relativas a la cooperación reforzada.
 
 ## Ficha `sub_div_005` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:a6ceea71c88f · fuente: - · ingesta: - -->
+<!-- hash:1ea3f7b45923 · fuente: - · ingesta: - -->
 
-Artículo 50  
-(antiguo artículo 44 TCE)  
-1. A efectos de alcanzar la libertad de establecimiento en una determinada actividad, el Parlamento 
-Europeo y el Consejo decidirán, mediante directivas, con arreglo al procedimiento legislativo ordi ­
-nario y previa consulta al Comité Económico y Social.  
-2. El Parlamento Europeo, el Consejo y la Comisión ejercerán las funciones que les atribuyen las 
-disposiciones precedentes, en particular:  
-a) ocupándose, en general, con prioridad, de las actividades en las que la libertad de establecimiento 
-contribuya de manera especialmente útil al desarr ollo de la producción y de los intercambios;  
-b) asegurando una estrecha colaboración entre las administraciones nacionales competentes a fin de 
-conocer las situaciones particulares, dentro de la Unión, de las distintas actividades afectadas;  
-c) eliminando aquellos procedimientos y prácticas administrativos que resulten de la legislación 
-nacional o de acuerdos celebrados con anterioridad entre los Estados miembros, cuyo manteni ­
-miento suponga un obstáculo para la libertad de establecimiento;  
-d) velando por que los trabajadores asalariados de uno de los Estados miembros, empleados en el 
-territorio de otro Estado miembro, puedan permanecer en dicho territorio para emprender una 
-actividad no asalariada, cuando cumplan las condiciones que les serían exigibles si entraran en el 
-citado Estado en el momento de querer iniciar dicha actividad;  
-e) haciendo posible la adquisición y el aprovechamiento de propiedades inmuebles situadas en el 
-territorio de un Estado miembro por un nacional de otro Estado miembro, en la medida en que 
-no se contravengan los principios establecidos en el apartado 2 del artículo 39;  
-f) aplicando la supresión progresiva de las restricciones a la libertad de establecimiento, en cada 
-rama de actividad contemplada, tanto en lo que respecta a las condiciones de apertura, en el 
-territorio de un Estado miembro, de agencias, sucursales o filiales, como a las condiciones de 
-admisión del personal de la sede central en los órganos de gestión o de control de aquéllas;  
-g) coordinando, en la medida necesaria y con objeto de hacerlas equivalentes, las garantías exigidas 
-en los Estados miembros a las sociedades definidas en el párrafo segundo del artículo 54, para 
-proteger los intereses de socios y terceros;  
-h) asegurándose de que las condiciones para el establecimiento no resultan falseadas mediante ayudas 
-otorgadas por los Estados miembros.
+Artículo 83
+1. El Parlamento Europeo y el Consejo podrán establecer, mediante directivas adoptadas con arreglo al procedimiento legislativo ordinario, normas mínimas relativas a la definición de las infracciones penales y de las sanciones en ámbitos delictivos que sean de especial gravedad y tengan una dimensión transfronteriza derivada del carácter o de las repercusiones de dichas infracciones o de una necesidad particular de combatirlas según criterios comunes.
+Estos ámbitos delictivos son los siguientes: el terrorismo, la trata de seres humanos y la explotación sexual de mujeres y niños, el tráfico ilícito de drogas, el tráfico ilícito de armas, el blanqueo de capitales, la corrupción, la falsificación de medios de pago, la delincuencia informática y la delincuencia organizada.
+Teniendo en cuenta la evolución de la delincuencia, el Consejo podrá adoptar una decisión que determine otros ámbitos delictivos que respondan a los criterios previstos en el presente apartado. Se pronunciará por unanimidad, previa aprobación del Parlamento Europeo.
+2. Cuando la aproximación de las disposiciones legales y reglamentarias de los Estados miembros en materia penal resulte imprescindible para garantizar la ejecución eficaz de una política de la Unión en un ámbito que haya sido objeto de medidas de armonización, se podrá establecer mediante directivas normas mínimas relativas a la definición de las infracciones penales y de las sanciones en el ámbito de que se trate. Dichas directivas se adoptarán con arreglo a un procedimiento legislativo ordinario o especial idéntico al empleado para la adopción de las medidas de armonización en cuestión, sin perjuicio del artículo 76.
+3. Cuando un miembro del Consejo considere que un proyecto de directiva contemplada en los apartados 1 ó 2 afecta a aspectos fundamentales de su sistema de justicia penal, podrá solicitar que el asunto se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedimiento legislativo ordinario. Previa deliberación, y en caso de que se alcance un consenso, el Consejo Europeo, en el plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo, poniendo fin con ello a la suspensión del procedimiento legislativo ordinario.
+Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren establecer una cooperación reforzada con arreglo al proyecto de directiva de que se trate, lo comunicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para iniciar la cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la Unión Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se aplicarán las disposiciones relativas a la cooperación reforzada.
 
-Artículo 51  
-(antiguo artículo 45 TCE)  
-Las disposiciones del presente capítulo no se aplicarán, en lo que respecta al Estado miembro 
-interesado, a las actividades que, en dicho Estado, estén relacionadas, aunque sólo sea de manera 
-ocasional, con el ejercicio del poder público.ES C 202/68 Diario Oficial de la Unión Europea 7.6.2016
- 
-El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, podrán 
-excluir determinadas actividades de la aplicación de las disposiciones del presente capítulo.
+Artículo 50
+1. A efectos de alcanzar la libertad de establecimiento en una determinada actividad, el Parlamento Europeo y el Consejo decidirán, mediante directivas, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social.
+2. El Parlamento Europeo, el Consejo y la Comisión ejercerán las funciones que les atribuyen las disposiciones precedentes, en particular:
+a) ocupándose, en general, con prioridad, de las actividades en las que la libertad de establecimiento contribuya de manera especialmente útil al desarrollo de la producción y de los intercambios;
+b) asegurando una estrecha colaboración entre las administraciones nacionales competentes a fin de conocer las situaciones particulares, dentro de la Unión, de las distintas actividades afectadas;
+c) eliminando aquellos procedimientos y prácticas administrativos que resulten de la legislación nacional o de acuerdos celebrados con anterioridad entre los Estados miembros, cuyo mantenimiento suponga un obstáculo para la libertad de establecimiento;
+d) velando por que los trabajadores asalariados de uno de los Estados miembros, empleados en el territorio de otro Estado miembro, puedan permanecer en dicho territorio para emprender una actividad no asalariada, cuando cumplan las condiciones que les serían exigibles si entraran en el citado Estado en el momento de querer iniciar dicha actividad;
+e) haciendo posible la adquisición y el aprovechamiento de propiedades inmuebles situadas en el territorio de un Estado miembro por un nacional de otro Estado miembro, en la medida en que no se contravengan los principios establecidos en el apartado 2 del artículo 39;
+f) aplicando la supresión progresiva de las restricciones a la libertad de establecimiento, en cada rama de actividad contemplada, tanto en lo que respecta a las condiciones de apertura, en el territorio de un Estado miembro, de agencias, sucursales o filiales, como a las condiciones de admisión del personal de la sede central en los órganos de gestión o de control de aquéllas;
+g) coordinando, en la medida necesaria y con objeto de hacerlas equivalentes, las garantías exigidas en los Estados miembros a las sociedades definidas en el párrafo segundo del artículo 54, para proteger los intereses de socios y terceros;
+h) asegurándose de que las condiciones para el establecimiento no resultan falseadas mediante ayudas otorgadas por los Estados miembros.
 
-Artículo 52  
-(antiguo artículo 46 TCE)  
-1. Las disposiciones del presente capítulo y las medidas adoptadas en virtud de las mismas no 
-prejuzgarán la aplicabilidad de las disposiciones legales, reglamentarias y administrativas que prevean 
-un régimen especial para los extranjeros y que estén justificadas por razones de orden público, 
-seguridad y salud públicas.  
-2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adop ­
-tarán directivas para la coordinación de las mencionadas disposiciones.
+Artículo 51
+Las disposiciones del presente capítulo no se aplicarán, en lo que respecta al Estado miembro interesado, a las actividades que, en dicho Estado, estén relacionadas, aunque sólo sea de manera ocasional, con el ejercicio del poder público.
+El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, podrán excluir determinadas actividades de la aplicación de las disposiciones del presente capítulo.
 
-Artículo 53  
-(antiguo artículo 47 TCE)  
-1. A fin de facilitar el acceso a las actividades no asalariadas y su ejercicio, el Parlamento Europeo 
-y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán directivas para el reco ­
-nocimiento mutuo de diplomas, certificados y otros títulos, así como para la coordinación de las 
-disposiciones legales, reglamentarias y administrativas de los Estados miembros relativas al acceso a 
-las actividades por cuenta propia y a su ejercicio.  
-2. En cuanto a las profesiones médicas, paramédicas y farmacéuticas, la progresiva supresión de 
-las restricciones quedará subordinada a la coordinación de las condiciones exigidas para su ejercicio 
-en los diferentes Estados miembros.
-
-Artículo 54  
-(antiguo artículo 48 TCE)  
-Las sociedades constituidas de conformidad con la legislación de un Estado miembro y cuya sede 
-social, administración central o centro de actividad principal se encuentre dentro de la Unión 
-quedarán equiparadas, a efectos de aplicación de las disposiciones del presente capítulo, a las per ­
-sonas físicas nacionales de los Estados miembros.  
-Por sociedades se entiende las sociedades de Derecho civil o mercantil, incluso las sociedades coo ­
-perativas, y las demás personas jurídicas de Derecho público o privado, con excepción de las que no 
-persigan un fin lucrativo.
-
-Artículo 55  
-(antiguo artículo 294 TCE)  
-Los Estados miembros aplicarán a los nacionales de los demás Estados miembros el trato de nacional 
-en lo que respecta a su participación financiera en el capital de las sociedades definidas en el 
-artículo 54, sin perjuicio de la aplicación de las restantes disposiciones de los Tratados.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/69
- 
-CAPÍTULO 3  
-SERVICIOS
-
-Artículo 56  
-(antiguo artículo 49 TCE)  
-En el marco de las disposiciones siguientes, quedarán prohibidas las restricciones a la libre prestación 
-de servicios dentro de la Unión para los nacionales de los Estados miembros establecidos en un 
-Estado miembro que no sea el del destinatario de la prestación.  
-El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, podrán 
-extender el beneficio de las disposiciones del presente capítulo a los prestadores de servicios que 
-sean nacionales de un tercer Estado y se hallen establecidos dentro de la Unión.
-
-Artículo 57  
-(antiguo artículo 50 TCE)  
-Con arreglo a los Tratados, se considerarán como servicios las prestaciones realizadas normalmente a 
-cambio de una remuneración, en la medida en que no se rijan por las disposiciones relativas a la libre 
-circulación de mercancías, capitales y personas.  
-Los servicios comprenderán, en particular:  
-a) actividades de carácter industrial;  
-b) actividades de carácter mercantil;  
-c) actividades artesanales;  
-d) actividades propias de las profesiones liberales.  
-Sin perjuicio de las disposiciones del capítulo relativo al derecho de establecimiento, el prestador de 
-un servicio podrá, con objeto de realizar dicha prestación, ejercer temporalmente su actividad en el 
-Estado miembro donde se lleve a cabo la prestación, en las mismas condiciones que imponga ese 
-Estado a sus propios nacionales.
-
-Artículo 58  
-(antiguo artículo 51 TCE)  
-1. La libre prestación de servicios, en materia de transportes, se regirá por las disposiciones del 
-título relativo a los transportes.  
-2. La liberalización de los servicios bancarios y de seguros vinculados a los movimientos de 
-capitales se realizará en armonía con la liberalización de la circulación de capitales.ES C 202/70 Diario Oficial de la Unión Europea 7.6.2016
-
-Artículo 59  
-(antiguo artículo 52 TCE)  
-1. A efectos de alcanzar la liberalización de un servicio determinado, el Parlamento Europeo y el 
-Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y 
-Social, decidirán mediante directivas.  
-2. Las directivas previstas en el apartado 1 se referirán, en general, con prioridad, a los servicios 
-que influyan de forma directa en los costes de producción o cuya liberalización contribuya a facilitar 
-los intercambios de mercancías.
-
-Artículo 60  
-(antiguo artículo 53 TCE)  
-Los Estados miembros se esforzarán por proceder a una liberalización de los servicios más amplia 
-que la exigida en virtud de las directivas adoptadas en aplicación del apartado 1 del artículo 59, si 
-su situación económica general y la del sector afectado se lo permiten.  
-La Comisión dirigirá, a este fin, recomendaciones a los Estados miembros interesados.
-
-Artículo 61  
-(antiguo artículo 54 TCE)  
-En tanto no se supriman las restricciones a la libre prestación de servicios, cada uno de los Estados 
-miembros aplicará tales restricciones, sin distinción de nacionalidad o residencia, a todos los pres ­
-tadores de servicios a que se refiere el párrafo primero del artículo 56.
-
-Artículo 62  
-(antiguo artículo 55 TCE)  
-Las disposiciones de los artículos 51 a 54, ambos inclusive, serán aplicables a las materias reguladas 
-por el presente capítulo.  
-CAPÍTULO 4  
-CAPITAL Y PAGOS
-
-Artículo 63  
-(antiguo artículo 56 TCE)  
-1. En el marco de las disposiciones del presente capítulo, quedan prohibidas todas las restricciones 
-a los movimientos de capitales entre Estados miembros y entre Estados miembros y terceros países.  
-2. En el marco de las disposiciones del presente capítulo, quedan prohibidas cualesquiera res ­
-tricciones sobre los pagos entre Estados miembros y entre Estados miembros y terceros países.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/71
+Artículo 52
+1. Las disposiciones del presente capítulo y las medidas adoptadas en virtud de las mismas no prejuzgarán la aplicabilidad de las disposiciones legales, reglamentarias y administrativas que prevean un régimen especial para los extranjeros y que estén justificadas por razones de orden público, seguridad y salud públicas.
+2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán directivas para la coordinación de las mencionadas disposiciones.
 
 ## Ficha `sub_div_006` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:c92f9e833529 · fuente: - · ingesta: - -->
+<!-- hash:c17db2a95060 · fuente: - · ingesta: - -->
 
-Artículo 36  
-(antiguo artículo 30 TCE)  
-Las disposiciones de los artículos 34 y 35 no serán obstáculo para las prohibiciones o restricciones 
-a la importación, exportación o tránsito justificadas por razones de orden público, moralidad y 
-seguridad públicas, protección de la salud y vida de las personas y animales, preservación de los 
-vegetales, protección del patrimonio artístico, histórico o arqueológico nacional o protección de la 
-propiedad industrial y comercial. No obstante, tales prohibiciones o restricciones no deberán cons ­
-tituir un medio de discriminación arbitraria ni una restricción encubierta del comercio entre los 
-Estados miembros.
+Artículo 53
+1. A fin de facilitar el acceso a las actividades no asalariadas y su ejercicio, el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán directivas para el reconocimiento mutuo de diplomas, certificados y otros títulos, así como para la coordinación de las disposiciones legales, reglamentarias y administrativas de los Estados miembros relativas al acceso a las actividades por cuenta propia y a su ejercicio.
+2. En cuanto a las profesiones médicas, paramédicas y farmacéuticas, la progresiva supresión de las restricciones quedará subordinada a la coordinación de las condiciones exigidas para su ejercicio en los diferentes Estados miembros.
 
-Artículo 37  
-(antiguo artículo 31 TCE)  
-1. Los Estados miembros adecuarán los monopolios nacionales de carácter comercial de tal modo 
-que quede asegurada la exclusión de toda discriminación entre los nacionales de los Estados miem ­
-bros respecto de las condiciones de abastecimiento y de mercado.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/61
- 
-Las disposiciones del presente artículo se aplicarán a cualquier organismo mediante el cual un Estado 
-miembro,  de iure  o de facto , directa o indirectamente, controle, dirija o influya sensiblemente en las 
-importaciones o las exportaciones entre los Estados miembros. Tales disposiciones se aplicarán 
-igualmente a los monopolios cedidos por el Estado a terceros.  
-2. Los Estados miembros se abstendrán de cualquier nueva medida contraria a los principios 
-enunciados en el apartado 1 o que restrinja el alcance de los artículos relativos a la prohibición 
-de los derechos de aduana y de las restricciones cuantitativas entre los Estados miembros.  
-3. En caso de que un monopolio de carácter comercial implique una regulación destinada a 
-facilitar la comercialización o a mejorar la rentabilidad de los productos agrícolas, deberán adoptarse 
-las medidas necesarias para asegurar, en la aplicación de las normas del presente artículo, garantías 
-equivalentes para el empleo y el nivel de vida de los productores interesados.  
-TÍTULO III  
-AGRICULTURA Y PESCA
+Artículo 54
+Las sociedades constituidas de conformidad con la legislación de un Estado miembro y cuya sede social, administración central o centro de actividad principal se encuentre dentro de la Unión quedarán equiparadas, a efectos de aplicación de las disposiciones del presente capítulo, a las personas físicas nacionales de los Estados miembros.
+Por sociedades se entiende las sociedades de Derecho civil o mercantil, incluso las sociedades cooperativas, y las demás personas jurídicas de Derecho público o privado, con excepción de las que no persigan un fin lucrativo.
 
-Artículo 38  
-(antiguo artículo 32 TCE)  
-1. La Unión definirá y aplicará una política común de agricultura y pesca.  
-El mercado interior abarcará la agricultura, la pesca y el comercio de los productos agrícolas. Por 
-productos agrícolas se entienden los productos de la tierra, de la ganadería y de la pesca, así como los 
-productos de primera transformación directamente relacionad os con aquéllos. Se entenderá que las 
-referencias a la política agrícola común o a la agricultura y la utilización del término «agrícola» 
-abarcan también la pesca, atendiendo a las características particulares de este sector.  
-2. Salvo disposición en contrario de los artículos 39 a 44, ambos inclusive, las normas previstas 
-para el establecimiento o el funcionamiento del mercado interior serán aplicables a los productos 
-agrícolas.  
-3. Los productos a los que serán de aplicación los artículos 39 a 44, ambos inclusive, son los 
-que figuran en la lista del anexo I.  
-4. El funcionamiento y desarrollo del mercado interior para los productos agrícolas deberán ir 
-acompañados del establecimiento de una política agrícola común.
+Artículo 55
+Los Estados miembros aplicarán a los nacionales de los demás Estados miembros el trato de nacional en lo que respecta a su participación financiera en el capital de las sociedades definidas en el artículo 54, sin perjuicio de la aplicación de las restantes disposiciones de los Tratados.
 
-Artículo 39  
-(antiguo artículo 33 TCE)  
-1. Los objetivos de la política agrícola común serán:  
-a) incrementar la productividad agrícola, fomentando el progreso técnico, asegurando el desarrollo 
-racional de la producción agrícola, así como el empleo óptimo de los factores de producción, en 
-particular, de la mano de obra;ES C 202/62 Diario Oficial de la Unión Europea 7.6.2016
- 
-b) garantizar así un nivel de vida equitativo a la población agrícola, en especial, mediante el aumento 
-de la renta individual de los que trabajan en la agricultura;  
-c) estabilizar los mercados;  
-d) garantizar la seguridad de los abastecimientos;  
-e) asegurar al consumidor suministros a precios razonables.  
-2. En la elaboración de la política agrícola común y de los métodos especiales que ésta pueda 
-llevar consigo, se deberán tener en cuenta:  
-a) las características especiales de la actividad agrícola, que resultan de la estructura social de la 
-agricultura y de las desigualdades estructurales y naturales entre las distintas regiones agrícolas;  
-b) la necesidad de efectuar gradualmente las oportunas adaptaciones;  
-c) el hecho de que, en los Estados miembros, la agricultura constituye un sector estrechamente 
-vinculado al conjunto de la economía.
+CAPÍTULO 3
 
-Artículo 40  
-(antiguo artículo 34 TCE)  
-1. Para alcanzar los objetivos previstos en el artículo 39, se crea una organización común de los 
-mercados agrícolas.  
-Según los productos, esta organización adoptará una de las formas siguientes:  
-a) normas comunes sobre la competencia;  
-b) una coordinación obligatoria de las diversas organizaciones nacionales de mercado;  
-c) una organización europea del mercado.  
-2. La organización común establecida bajo una de las formas indicadas en el apartado 1 podrá 
-comprender todas las medidas necesarias para alcanzar los objetivos definidos en el artículo 39, en 
-particular, la regulación de precios, subvenciones a la producción y a la comercialización de los 
-diversos productos, sistemas de almacenamiento y de compensación de remanentes, mecanismos 
-comunes de estabilización de las importaciones o exportaciones.  
-La organización común deberá limitarse a conseguir los objetivos enunciados en el artículo 39 y 
-deberá excluir toda discriminación entre productores o consumidores de la Unión.  
-Cualquier política común de precios deberá basarse en criterios comunes y en métodos uniformes de 
-cálculo.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/63
- 
-3. Para permitir que la organización común a que hace referencia el apartado 1 alcance sus 
-objetivos, se podrán crear uno o más fondos de orientación y de garantía agrícolas.
+Artículo 56
+En el marco de las disposiciones siguientes, quedarán prohibidas las restricciones a la libre prestación de servicios dentro de la Unión para los nacionales de los Estados miembros establecidos en un Estado miembro que no sea el del destinatario de la prestación.
+El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, podrán extender el beneficio de las disposiciones del presente capítulo a los prestadores de servicios que sean nacionales de un tercer Estado y se hallen establecidos dentro de la Unión.
 
-Artículo 41  
-(antiguo artículo 35 TCE)  
-Para alcanzar los objetivos definidos en el artículo 39, podrán preverse, en el ámbito de la política 
-agrícola común, medidas tales como:  
-a) una eficaz coordinación de los esfuerzos empren didos en los sectores de la formación profesional, 
-investigación y divulgación de conocimientos agronómicos, que podrá comprender proyectos o 
-instituciones financiados en común;  
-b) acciones comunes para el desarrollo del consumo de determinados productos.
+Artículo 57
+Con arreglo a los Tratados, se considerarán como servicios las prestaciones realizadas normalmente a cambio de una remuneración, en la medida en que no se rijan por las disposiciones relativas a la libre circulación de mercancías, capitales y personas.
+Los servicios comprenderán, en particular:
+a) actividades de carácter industrial;
+b) actividades de carácter mercantil;
+c) actividades artesanales;
+d) actividades propias de las profesiones liberales.
+Sin perjuicio de las disposiciones del capítulo relativo al derecho de establecimiento, el prestador de un servicio podrá, con objeto de realizar dicha prestación, ejercer temporalmente su actividad en el Estado miembro donde se lleve a cabo la prestación, en las mismas condiciones que imponga ese Estado a sus propios nacionales.
 
-Artículo 42  
-(antiguo artículo 36 TCE)  
-Las disposiciones del capítulo relativo a las normas sobre la competencia serán aplicables a la 
-producción y al comercio de los productos agrícolas sólo en la medida determinada por el Parla ­
-mento Europeo y el Consejo, en el marco de las disposiciones y de acuerdo con el procedimiento 
-previsto en el apartado 2 del artículo 43, teniendo en cuenta los objetivos enunciados en el 
-artículo 39.  
-El Consejo, a propuesta de la Comisión, podrá autorizar la concesión de ayudas:  
-a) para la protección de las explotaciones desfavorecidas por condiciones estructurales o naturales;  
-b) en el marco de programas de desarrollo económico.
+Artículo 58
+1. La libre prestación de servicios, en materia de transportes, se regirá por las disposiciones del título relativo a los transportes.
+2. La liberalización de los servicios bancarios y de seguros vinculados a los movimientos de capitales se realizará en armonía con la liberalización de la circulación de capitales.
+
+Artículo 59
+1. A efectos de alcanzar la liberalización de un servicio determinado, el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, decidirán mediante directivas.
+2. Las directivas previstas en el apartado 1 se referirán, en general, con prioridad, a los servicios que influyan de forma directa en los costes de producción o cuya liberalización contribuya a facilitar los intercambios de mercancías.
+
+Artículo 60
+Los Estados miembros se esforzarán por proceder a una liberalización de los servicios más amplia que la exigida en virtud de las directivas adoptadas en aplicación del apartado 1 del artículo 59, si su situación económica general y la del sector afectado se lo permiten.
+La Comisión dirigirá, a este fin, recomendaciones a los Estados miembros interesados.
+
+Artículo 61
+En tanto no se supriman las restricciones a la libre prestación de servicios, cada uno de los Estados miembros aplicará tales restricciones, sin distinción de nacionalidad o residencia, a todos los prestadores de servicios a que se refiere el párrafo primero del artículo 56.
+
+Artículo 62
+Las disposiciones de los artículos 51 a 54, ambos inclusive, serán aplicables a las materias reguladas por el presente capítulo.
+
+CAPÍTULO 4
+
+Artículo 63
+1. En el marco de las disposiciones del presente capítulo, quedan prohibidas todas las restricciones a los movimientos de capitales entre Estados miembros y entre Estados miembros y terceros países.
+2. En el marco de las disposiciones del presente capítulo, quedan prohibidas cualesquiera restricciones sobre los pagos entre Estados miembros y entre Estados miembros y terceros países.
+
+Artículo 36
+Las disposiciones de los artículos 34 y 35 no serán obstáculo para las prohibiciones o restricciones a la importación, exportación o tránsito justificadas por razones de orden público, moralidad y seguridad públicas, protección de la salud y vida de las personas y animales, preservación de los vegetales, protección del patrimonio artístico, histórico o arqueológico nacional o protección de la propiedad industrial y comercial. No obstante, tales prohibiciones o restricciones no deberán constituir un medio de discriminación arbitraria ni una restricción encubierta del comercio entre los Estados miembros.
 
 ## Ficha `sub_div_007` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:f8a689275f3e · fuente: - · ingesta: - -->
+<!-- hash:4504bea3b3df · fuente: - · ingesta: - -->
 
-Artículo 43  
-(antiguo artículo 37 TCE)  
-1. La Comisión presentará propuestas relativas a la elaboración y ejecución de la política agrícola 
-común, incluida la sustitución de las organizaciones nacionales por alguna de las formas de orga ­
-nización común previstas en el apartado 1 del artículo 40, así como a la aplicación de las medidas 
-especificadas en el presente título.  
-Tales propuestas deberán tener en cuenta la interdependencia de las cuestiones agrícolas mencionadas 
-en el presente título.  
-2. El Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo 
-ordinario y previa consulta al Comité Económico y Social, la organización común de los mercados 
-agrícolas prevista en el apartado 1 del artículo 40, así como las demás disposiciones que resulten 
-necesarias para la consecución de los objetivos de la política común de agricultura y pesca.ES C 202/64 Diario Oficial de la Unión Europea 7.6.2016
- 
-3. El Consejo, a propuesta de la Comisión, adoptará las medidas relativas a la fijación de los 
-precios, las exacciones, las ayudas y las limitaciones cuantitativas, así como a la fijación y el reparto 
-de las posibilidades de pesca.  
-4. En las condiciones previstas en el apartado 2, se podrá sustituir las organizaciones nacionales 
-de mercado por la organización común prevista en el apartado 1 del artículo 40:  
-a) cuando la organización común ofrezca a los Estados miembros que se opongan a esta medida y 
-dispongan de una organización nacional para la producción de que se trate garantías equivalentes 
-para el empleo y el nivel de vida de los productores interesados, teniendo en cuenta el ritmo de 
-las posibles adaptaciones y de las necesarias especializaciones; y  
-b) cuando dicha organización asegure a los intercambios dentro de la Unión condiciones análogas a 
-las existentes en un mercado nacional.  
-5. En caso de crearse una organización común para determinadas materias primas, sin que exista 
-todavía una organización común para los corre spondientes productos transformados, tales materias 
-primas utilizadas en los productos transformados destinados a la exportación a terceros países 
-podrán ser importadas del exterior de la Unión.
+Artículo 37
+1. Los Estados miembros adecuarán los monopolios nacionales de carácter comercial de tal modo que quede asegurada la exclusión de toda discriminación entre los nacionales de los Estados miembros respecto de las condiciones de abastecimiento y de mercado.
+Las disposiciones del presente artículo se aplicarán a cualquier organismo mediante el cual un Estado miembro, de iure o de facto, directa o indirectamente, controle, dirija o influya sensiblemente en las importaciones o las exportaciones entre los Estados miembros. Tales disposiciones se aplicarán igualmente a los monopolios cedidos por el Estado a terceros.
+2. Los Estados miembros se abstendrán de cualquier nueva medida contraria a los principios enunciados en el apartado 1 o que restrinja el alcance de los artículos relativos a la prohibición de los derechos de aduana y de las restricciones cuantitativas entre los Estados miembros.
+3. En caso de que un monopolio de carácter comercial implique una regulación destinada a facilitar la comercialización o a mejorar la rentabilidad de los productos agrícolas, deberán adoptarse las medidas necesarias para asegurar, en la aplicación de las normas del presente artículo, garantías equivalentes para el empleo y el nivel de vida de los productores interesados.
 
-Artículo 44  
-(antiguo artículo 38 TCE)  
-Cuando en un Estado miembro un producto esté sujeto a una organización nacional de mercado o a 
-cualquier regulación interna de efecto equivalente que afecte a la situación competitiva de una 
-producción similar en otro Estado miembro, los Estados miembros aplicarán un gravamen compen ­
-satorio a la entrada de este producto procedente del Estado miembro que posea la organización o la 
-regulación anteriormente citadas, a menos que dicho Estado aplique ya un gravamen compensatorio 
-a la salida del producto.  
-La Comisión fijará el importe de dichos gravámenes en la medida necesaria para restablecer el 
-equilibrio, pudiendo autorizar igualmente la adopción de otras medidas en las condiciones y moda ­
-lidades que determine.  
-TÍTULO IV  
-LIBRE CIRCULACIÓN DE PERSONAS, SERVICIOS Y CAPITALES  
-CAPÍTULO 1  
-TRABAJADORES
+TÍTULO III
 
-Artículo 45  
-(antiguo artículo 39 TCE)  
-1. Quedará asegurada la libre circulación de los trabajadores dentro de la Unión.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/65
- 
-2. La libre circulación supondrá la abolición de toda discriminación por razón de la nacionalidad 
-entre los trabajadores de los Estados miembros, con respecto al empleo, la retribución y las demás 
-condiciones de trabajo.  
-3. Sin perjuicio de las limitaciones justificadas por razones de orden público, seguridad y salud 
-públicas, la libre circulación de los trabajadores implicará el derecho:  
-a) de responder a ofertas efectivas de trabajo;  
-b) de desplazarse libremente para este fin en el territorio de los Estados miembros;  
-c) de residir en uno de los Estados miembros con objeto de ejercer en él un empleo, de conformidad 
-con las disposiciones legales, reglamentarias y administrativas aplicables al empleo de los traba ­
-jadores nacionales;  
-d) de permanecer en el territorio de un Estado miembro después de haber ejercido en él un empleo, 
-en las condiciones previstas en los reglamentos establecidos por la Comisión.  
-4. Las disposiciones del presente artículo no serán aplicables a los empleos en la administración 
-pública.
+Artículo 38
+1. La Unión definirá y aplicará una política común de agricultura y pesca.
+El mercado interior abarcará la agricultura, la pesca y el comercio de los productos agrícolas. Por productos agrícolas se entienden los productos de la tierra, de la ganadería y de la pesca, así como los productos de primera transformación directamente relacionados con aquéllos. Se entenderá que las referencias a la política agrícola común o a la agricultura y la utilización del término «agrícola» abarcan también la pesca, atendiendo a las características particulares de este sector.
+2. Salvo disposición en contrario de los artículos 39 a 44, ambos inclusive, las normas previstas para el establecimiento o el funcionamiento del mercado interior serán aplicables a los productos agrícolas.
+3. Los productos a los que serán de aplicación los artículos 39 a 44, ambos inclusive, son los que figuran en la lista del anexo I.
+4. El funcionamiento y desarrollo del mercado interior para los productos agrícolas deberán ir acompañados del establecimiento de una política agrícola común.
 
-Artículo 46  
-(antiguo artículo 40 TCE)  
-El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social, adoptarán, mediante directivas o reglamentos, las medidas 
-necesarias a fin de hacer efectiva la libre circulación de los trabajadores, tal como queda definida en el 
-artículo 45, en especial:  
-a) asegurando una estrecha colaboración entre las administraciones nacionales de trabajo;  
-b) eliminando aquellos procedimientos y prácticas administrativos, así como los plazos de acceso a 
-los empleos disponibles, que resulten de la legislación nacional o de acuerdos celebrados con 
-anterioridad entre los Estados miembros, cuyo mantenimiento suponga un obstáculo para la 
-liberalización de los movimientos de los trabajadores;  
-c) eliminando todos los plazos y demás restricciones previstos en las legislaciones nacionales o en 
-los acuerdos celebrados con anterioridad entre los Estados miembros, que impongan a los tra ­
-bajadores de los demás Estados miembros condiciones distintas de las impuestas a los trabajadores 
-nacionales para la libre elección de un empleo;  
-d) estableciendo los mecanismos adecuados para poner en relación las ofertas y las demandas de 
-empleo y facilitar su equilibrio en condiciones tales que no se ponga en grave peligro el nivel de 
-vida y de empleo en las diversas regiones e industrias.ES C 202/66 Diario Oficial de la Unión Europea 7.6.2016
+Artículo 39
+1. Los objetivos de la política agrícola común serán:
+a) incrementar la productividad agrícola, fomentando el progreso técnico, asegurando el desarrollo racional de la producción agrícola, así como el empleo óptimo de los factores de producción, en particular, de la mano de obra;
+b) garantizar así un nivel de vida equitativo a la población agrícola, en especial, mediante el aumento de la renta individual de los que trabajan en la agricultura;
+c) estabilizar los mercados;
+d) garantizar la seguridad de los abastecimientos;
+e) asegurar al consumidor suministros a precios razonables.
+2. En la elaboración de la política agrícola común y de los métodos especiales que ésta pueda llevar consigo, se deberán tener en cuenta:
+a) las características especiales de la actividad agrícola, que resultan de la estructura social de la agricultura y de las desigualdades estructurales y naturales entre las distintas regiones agrícolas;
+b) la necesidad de efectuar gradualmente las oportunas adaptaciones;
+c) el hecho de que, en los Estados miembros, la agricultura constituye un sector estrechamente vinculado al conjunto de la economía.
 
-Artículo 47  
-(antiguo artículo 41 TCE)  
-Los Estados miembros facilitarán, en el marco de un programa común, el intercambio de trabajadores 
-jóvenes.
+Artículo 40
+1. Para alcanzar los objetivos previstos en el artículo 39, se crea una organización común de los mercados agrícolas.
+Según los productos, esta organización adoptará una de las formas siguientes:
+a) normas comunes sobre la competencia;
+b) una coordinación obligatoria de las diversas organizaciones nacionales de mercado;
+c) una organización europea del mercado.
+2. La organización común establecida bajo una de las formas indicadas en el apartado 1 podrá comprender todas las medidas necesarias para alcanzar los objetivos definidos en el artículo 39, en particular, la regulación de precios, subvenciones a la producción y a la comercialización de los diversos productos, sistemas de almacenamiento y de compensación de remanentes, mecanismos comunes de estabilización de las importaciones o exportaciones.
+La organización común deberá limitarse a conseguir los objetivos enunciados en el artículo 39 y deberá excluir toda discriminación entre productores o consumidores de la Unión.
+Cualquier política común de precios deberá basarse en criterios comunes y en métodos uniformes de cálculo.
+3. Para permitir que la organización común a que hace referencia el apartado 1 alcance sus objetivos, se podrán crear uno o más fondos de orientación y de garantía agrícolas.
 
-Artículo 48  
-(antiguo artículo 42 TCE)  
-El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán, en 
-materia de seguridad social, las medidas necesarias para el establecimiento de la libre circulación de 
-los trabajadores, creando, en especial, un sistema que permita garantizar a los trabajadores migrantes 
-por cuenta ajena y por cuenta propia, así como a sus derechohabientes:  
-a) la acumulación de todos los períodos tomados en consideración por las distintas legislaciones 
-nacionales para adquirir y conservar el derecho a las prestaciones sociales, así como para el 
-cálculo de éstas;  
-b) el pago de las prestaciones a las personas que residan en los territorios de los Estados miembros.  
-Cuando un miembro del Consejo declare que un proyecto de acto legislativo de los previstos en el 
-párrafo primero perjudica a aspectos importantes de su sistema de seguridad social, como su ámbito 
-de aplicación, coste o estructura financiera, o afecta al equilibrio financiero de dicho sistema, podrá 
-solicitar que el asunto se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedi ­
-miento legislativo ordinario. Previa deliberación y en un plazo de cuatro meses a partir de dicha 
-suspensión, el Consejo Europeo:  
-a) devolverá el proyecto al Consejo, poniendo fin con ello a la suspensión del procedimiento 
-legislativo ordinario, o bien  
-b) no se pronunciará o pedirá a la Comisión que presente una nueva propuesta. En tal caso, el acto 
-propuesto inicialmente se considerará no adoptado.  
-CAPÍTULO 2  
-DERECHO DE ESTABLECIMIENTO
+Artículo 41
+Para alcanzar los objetivos definidos en el artículo 39, podrán preverse, en el ámbito de la política agrícola común, medidas tales como:
+a) una eficaz coordinación de los esfuerzos emprendidos en los sectores de la formación profesional, investigación y divulgación de conocimientos agronómicos, que podrá comprender proyectos o instituciones financiados en común;
+b) acciones comunes para el desarrollo del consumo de determinados productos.
 
-Artículo 49  
-(antiguo artículo 43 TCE)  
-En el marco de las disposiciones siguientes, quedarán prohibidas las restricciones a la libertad de 
-establecimiento de los nacionales de un Estado miembro en el territorio de otro Estado miembro. 
-Dicha prohibición se extenderá igualmente a las restricciones relativas a la apertura de agencias, 
-sucursales o filiales por los nacionales de un Estado miembro establecidos en el territorio de otro 
-Estado miembro.  
-La libertad de establecimiento comprenderá el acceso a las actividades no asalariadas y su ejercicio, 
-así como la constitución y gestión de empresas y, especialmente, de sociedades, tal como se definen 
-en el párrafo segundo del artículo 54, en las condiciones fijadas por la legislación del país de 
-establecimiento para sus propios nacionales, sin perjuicio de las disposiciones del capítulo relativo 
-a los capitales.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/67
+Artículo 42
+Las disposiciones del capítulo relativo a las normas sobre la competencia serán aplicables a la producción y al comercio de los productos agrícolas sólo en la medida determinada por el Parlamento Europeo y el Consejo, en el marco de las disposiciones y de acuerdo con el procedimiento previsto en el apartado 2 del artículo 43, teniendo en cuenta los objetivos enunciados en el artículo 39.
+El Consejo, a propuesta de la Comisión, podrá autorizar la concesión de ayudas:
+a) para la protección de las explotaciones desfavorecidas por condiciones estructurales o naturales;
+b) en el marco de programas de desarrollo económico.
 
 ## Ficha `sub_div_008` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:39bb522fb4a4 · fuente: - · ingesta: - -->
+<!-- hash:da54a63ff01d · fuente: - · ingesta: - -->
 
-Artículo 75  
-(antiguo artículo 60 TCE)  
-Cuando sea necesario para lograr los objetivos enunciados en el artículo 67, en lo que se refiere a la 
-prevención y lucha contra el terrorismo y las actividades con él relacionadas, el Parlamento Europeo 
-y el Consejo definirán mediante reglamentos, con arreglo al procedimiento legislativo ordinario, un 
-marco de medidas administrativas sobre movimiento de capitales y pagos, tales como la inmovili ­
-zación de fondos, activos financieros o beneficios económicos cuya propiedad, posesión o tenencia 
-ostenten personas físicas o jurídicas, grupos o entidades no estatales.  
-El Consejo adoptará, a propuesta de la Comisión, medidas para aplicar el marco mencionado en el 
-párrafo primero.  
-Los actos contemplados en el presente artículo incluirán las disposiciones necesarias en materia de 
-garantías jurídicas.
+Artículo 43
+1. La Comisión presentará propuestas relativas a la elaboración y ejecución de la política agrícola común, incluida la sustitución de las organizaciones nacionales por alguna de las formas de organización común previstas en el apartado 1 del artículo 40, así como a la aplicación de las medidas especificadas en el presente título.
+Tales propuestas deberán tener en cuenta la interdependencia de las cuestiones agrícolas mencionadas en el presente título.
+2. El Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, la organización común de los mercados agrícolas prevista en el apartado 1 del artículo 40, así como las demás disposiciones que resulten necesarias para la consecución de los objetivos de la política común de agricultura y pesca.
+3. El Consejo, a propuesta de la Comisión, adoptará las medidas relativas a la fijación de los precios, las exacciones, las ayudas y las limitaciones cuantitativas, así como a la fijación y el reparto de las posibilidades de pesca.
+4. En las condiciones previstas en el apartado 2, se podrá sustituir las organizaciones nacionales de mercado por la organización común prevista en el apartado 1 del artículo 40:
+a) cuando la organización común ofrezca a los Estados miembros que se opongan a esta medida y dispongan de una organización nacional para la producción de que se trate garantías equivalentes para el empleo y el nivel de vida de los productores interesados, teniendo en cuenta el ritmo de las posibles adaptaciones y de las necesarias especializaciones; y
+b) cuando dicha organización asegure a los intercambios dentro de la Unión condiciones análogas a las existentes en un mercado nacional.
+5. En caso de crearse una organización común para determinadas materias primas, sin que exista todavía una organización común para los correspondientes productos transformados, tales materias primas utilizadas en los productos transformados destinados a la exportación a terceros países podrán ser importadas del exterior de la Unión.
 
-Artículo 76  
-Los actos contemplados en los capítulos 4 y 5, así como las medidas mencionadas en el artículo 74 
-que garanticen la cooperación administrativa en los ámbitos a que se refieren esos capítulos, se 
-adoptarán:  
-a) a propuesta de la Comisión, o  
-b) por iniciativa de la cuarta parte de los Estados miembros.  
-CAPÍTULO 2  
-POLÍTICAS SOBRE CONTROLES EN LAS FRONTERAS, ASILO E INMIGRACIÓN
+Artículo 44
+Cuando en un Estado miembro un producto esté sujeto a una organización nacional de mercado o a cualquier regulación interna de efecto equivalente que afecte a la situación competitiva de una producción similar en otro Estado miembro, los Estados miembros aplicarán un gravamen compensatorio a la entrada de este producto procedente del Estado miembro que posea la organización o la regulación anteriormente citadas, a menos que dicho Estado aplique ya un gravamen compensatorio a la salida del producto.
+La Comisión fijará el importe de dichos gravámenes en la medida necesaria para restablecer el equilibrio, pudiendo autorizar igualmente la adopción de otras medidas en las condiciones y modalidades que determine.
 
-Artículo 77  
-(antiguo artículo 62 TCE)  
-1. La Unión desarrollará una política que tendrá por objetivo:  
-a) garantizar la ausencia total de controles de las personas, sea cual sea su nacionalidad, cuando 
-crucen las fronteras interiores;ES 7.6.2016 Diario Oficial de la Unión Europea C 202/75
- 
-b) garantizar los controles de las personas y la vigilancia eficaz en el cruce de las fronteras exteriores;  
-c) instaurar progresivamente un sistema integrado de gestión de las fronteras exteriores.  
-2. A efectos del apartado 1, el Parlamento Europeo y el Consejo adoptarán, con arreglo al 
-procedimiento legislativo ordinario, medidas relativas a:  
-a) la política común de visados y otros permisos de residencia de corta duración;  
-b) los controles a los cuales se someterá a las personas que crucen las fronteras exteriores;  
-c) las condiciones en las que los nacionales de terceros países podrán circular libremente por la 
-Unión durante un corto período;  
-d) cualquier medida necesaria para el establecimiento progresivo de un sistema integrado de gestión 
-de las fronteras exteriores;  
-e) la ausencia total de controles de las personas, sea cual sea su nacionalidad, cuando crucen las 
-fronteras interiores.  
-3. Si resulta necesaria una acción de la Unión para facilitar el ejercicio del derecho, establecido en 
-la letra a) del apartado 2 del artículo 20, y a menos que los Tratados hayan previsto poderes de 
-actuación a tal efecto, el Consejo podrá establecer, con arreglo a un procedimiento legislativo 
-especial, disposiciones relativas a los pasaportes, documentos de identidad, permisos de residencia 
-o cualquier otro documento asimilado. El Consejo se pronunciará por unanimidad, previa consulta al 
-Parlamento Europeo.  
-4. El presente artículo no afectará a la competencia de los Estados miembros respecto de la 
-delimitación geográfica de sus fronteras, de conformidad con el Derecho internacional.
+TÍTULO IV
 
-Artículo 78  
-(antiguos artículos 63, puntos 1 y 2, y 64, apartado 2, TCE)  
-1. La Unión desarrollará una política común en materia de asilo, protección subsidiaria y protec ­
-ción temporal destinada a ofrecer un estatuto apropiado a todo nacional de un tercer país que 
-necesite protección internacional y a garantizar el respeto del principio de no devolución. Esta 
-política deberá ajustarse a la Convención de Ginebra de 28 de julio de 1951 y al Protocolo 
-de 31 de enero de 1967 sobre el Estatuto de los Refugiados, así como a los demás tratados 
-pertinentes.  
-2. A efectos del apartado 1, el Parlamento Europeo y el Consejo adoptarán, con arreglo al 
-procedimiento legislativo ordinario, medidas relativas a un sistema europeo común de asilo que 
-incluya:  
-a) un estatuto uniforme de asilo para nacionales de terceros países, válido en toda la Unión;  
-b) un estatuto uniforme de protección subsidiaria para los nacionales de terceros países que, sin 
-obtener el asilo europeo, necesiten protección internacional;ES C 202/76 Diario Oficial de la Unión Europea 7.6.2016
- 
-c) un sistema común para la protección temporal de las personas desplazadas, en caso de afluencia 
-masiva;  
-d) procedimientos comunes para conceder o retirar el estatuto uniforme de asilo o de protección 
-subsidiaria;  
-e) criterios y mecanismos para determinar el Estado miembro responsable de examinar una solicitud 
-de asilo o de protección subsidiaria;  
-f) normas relativas a las condiciones de acogida de los solicitantes de asilo o de protección subsi ­
-diaria;  
-g) la asociación y la cooperación con terceros países para gestionar los flujos de personas que 
-solicitan asilo o una protección subsidiaria o temporal.  
-3. Si uno o varios Estados miembros se enfrentan a una situación de emergencia caracterizada por 
-la afluencia repentina de nacionales de terceros países, el Consejo podrá adoptar, a propuesta de la 
-Comisión, medidas provisionales en beneficio de los Estados miembros afectados. El Consejo se 
-pronunciará previa consulta al Parlamento Europeo.
+Artículo 45
+1. Quedará asegurada la libre circulación de los trabajadores dentro de la Unión.
+2. La libre circulación supondrá la abolición de toda discriminación por razón de la nacionalidad entre los trabajadores de los Estados miembros, con respecto al empleo, la retribución y las demás condiciones de trabajo.
+3. Sin perjuicio de las limitaciones justificadas por razones de orden público, seguridad y salud públicas, la libre circulación de los trabajadores implicará el derecho:
+a) de responder a ofertas efectivas de trabajo;
+b) de desplazarse libremente para este fin en el territorio de los Estados miembros;
+c) de residir en uno de los Estados miembros con objeto de ejercer en él un empleo, de conformidad con las disposiciones legales, reglamentarias y administrativas aplicables al empleo de los trabajadores nacionales;
+d) de permanecer en el territorio de un Estado miembro después de haber ejercido en él un empleo, en las condiciones previstas en los reglamentos establecidos por la Comisión.
+4. Las disposiciones del presente artículo no serán aplicables a los empleos en la administración pública.
 
-Artículo 79  
-(antiguo artículo 63, puntos 3 y 4, TCE)  
-1. La Unión desarrollará una política común de inmigración destinada a garantizar, en todo 
-momento, una gestión eficaz de los flujos migratorios, un trato equitativo de los nacionales de 
-terceros países que residan legalmente en los Estados miembros, así como una prevención de la 
-inmigración ilegal y de la trata de seres humanos y una lucha reforzada contra ambas.  
-2. A efectos del apartado 1, el Parlamento Europeo y el Consejo adoptarán, con arreglo al 
-procedimiento legislativo ordinario, medidas en los ámbitos siguientes:  
-a) las condiciones de entrada y residencia y las normas relativas a la expedición por los Estados 
-miembros de visados y permisos de residencia de larga duración, incluidos los destinados a la 
-reagrupación familiar;  
-b) la definición de los derechos de los nacionale s de terceros países que residan legalmente en un 
-Estado miembro, con inclusión de las condiciones que rigen la libertad de circulación y de 
-residencia en los demás Estados miembros;  
-c) la inmigración y residencia ilegales, incluidas la expulsión y la repatriación de residentes en 
-situación ilegal;  
-d) la lucha contra la trata de seres humanos, en particular de mujeres y niños.  
-3. La Unión podrá celebrar con terceros países acuerdos para la readmisión, en sus países de 
-origen o de procedencia, de nacionales de terceros paíse s que no cumplan o que hayan dejado de 
-cumplir las condiciones de entrada, presencia o residencia en el territorio de uno de los Estados 
-miembros.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/77
- 
-4. El Parlamento Europeo y el Consejo podrán establecer, con arreglo al procedimiento legislativo 
-ordinario, medidas para fomentar y apoyar la acción de los Estados miembros destinada a propiciar 
-la integración de los nacionales de terceros países que residan legalmente en su territorio, con 
-exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miem ­
-bros.  
-5. El presente artículo no afectará al derecho de los Estados miembros a establecer volúmenes de 
-admisión en su territorio de nacionales de terceros países procedentes de terceros países con el fin de 
-buscar trabajo por cuenta ajena o por cuenta propia.
+Artículo 46
+El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, adoptarán, mediante directivas o reglamentos, las medidas necesarias a fin de hacer efectiva la libre circulación de los trabajadores, tal como queda definida en el artículo 45, en especial:
+a) asegurando una estrecha colaboración entre las administraciones nacionales de trabajo;
+b) eliminando aquellos procedimientos y prácticas administrativos, así como los plazos de acceso a los empleos disponibles, que resulten de la legislación nacional o de acuerdos celebrados con anterioridad entre los Estados miembros, cuyo mantenimiento suponga un obstáculo para la liberalización de los movimientos de los trabajadores;
+c) eliminando todos los plazos y demás restricciones previstos en las legislaciones nacionales o en los acuerdos celebrados con anterioridad entre los Estados miembros, que impongan a los trabajadores de los demás Estados miembros condiciones distintas de las impuestas a los trabajadores nacionales para la libre elección de un empleo;
+d) estableciendo los mecanismos adecuados para poner en relación las ofertas y las demandas de empleo y facilitar su equilibrio en condiciones tales que no se ponga en grave peligro el nivel de vida y de empleo en las diversas regiones e industrias.
 
-Artículo 80  
-Las políticas de la Unión mencionadas en el presente capítulo y su ejecución se regirán por el 
-principio de solidaridad y de reparto equitativo de la responsabilidad entre los Estados miembros, 
-también en el aspecto financiero. Cada vez que sea necesario, los actos de la Unión adoptados en 
-virtud del presente capítulo contendrán medidas apropiadas para la aplicación de este principio.  
-CAPÍTULO 3  
-COOPERACIÓN JUDICIAL EN MATERIA CIVIL
+Artículo 47
+Los Estados miembros facilitarán, en el marco de un programa común, el intercambio de trabajadores jóvenes.
 
 ## Ficha `sub_div_009` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:2272efd31e21 · fuente: - · ingesta: - -->
+<!-- hash:e16471616398 · fuente: - · ingesta: - -->
 
-Artículo 84  
-El Parlamento Europeo y el Consejo podrán establecer, con arreglo al procedimiento legislativo 
-ordinario, medidas que impulsen y apoyen la actuación de los Estados miembros en el ámbito de 
-la prevención de la delincuencia, con exclusión de toda armonización de las disposiciones legales y 
-reglamentarias de los Estados miembros.
+Artículo 48
+El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán, en materia de seguridad social, las medidas necesarias para el establecimiento de la libre circulación de los trabajadores, creando, en especial, un sistema que permita garantizar a los trabajadores migrantes por cuenta ajena y por cuenta propia, así como a sus derechohabientes:
+a) la acumulación de todos los períodos tomados en consideración por las distintas legislaciones nacionales para adquirir y conservar el derecho a las prestaciones sociales, así como para el cálculo de éstas;
+b) el pago de las prestaciones a las personas que residan en los territorios de los Estados miembros.
+Cuando un miembro del Consejo declare que un proyecto de acto legislativo de los previstos en el párrafo primero perjudica a aspectos importantes de su sistema de seguridad social, como su ámbito de aplicación, coste o estructura financiera, o afecta al equilibrio financiero de dicho sistema, podrá solicitar que el asunto se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedimiento legislativo ordinario. Previa deliberación y en un plazo de cuatro meses a partir de dicha suspensión, el Consejo Europeo:
+a) devolverá el proyecto al Consejo, poniendo fin con ello a la suspensión del procedimiento legislativo ordinario, o bien
+b) no se pronunciará o pedirá a la Comisión que presente una nueva propuesta. En tal caso, el acto propuesto inicialmente se considerará no adoptado.
 
-Artículo 85  
-(antiguo artículo 31 TUE)  
-1. La función de Eurojust es apoyar y reforzar la coordinación y la cooperación entre las auto ­
-ridades nacionales encargadas de investigar y perseguir la delincuencia grave que afecte a dos o más 
-Estados miembros o que deba perseguirse según criterios comunes, basándose en las operaciones 
-efectuadas y en la información proporcionada por las autoridades de los Estados miembros y por 
-Europol.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/81
- 
-A tal fin, el Parlamento Europeo y el Conse jo determinarán, mediante reglamentos adoptados con 
-arreglo al procedimiento legislativo ordinario, la estructura, el funcionamiento, el ámbito de actua ­
-ción y las competencias de Eurojust. Estas competencias podrán incluir:  
-a) el inicio de diligencias de investigación penal, así como la propuesta de incoación de procedi ­
-mientos penales por las autoridades nacionales competentes, en particular los relativos a infrac ­
-ciones que perjudiquen a los intereses financieros de la Unión;  
-b) la coordinación de las investigaciones y los procedimientos mencionados en la letra a);  
-c) la intensificación de la cooperación judicial, entre otras cosas mediante la resolución de conflictos 
-de jurisdicción y una estrecha cooperación con la Red Judicial Europea.  
-En dichos reglamentos se determinará asimismo el procedimiento de participación del Parlamento 
-Europeo y de los Parlamentos nacionales en la evaluación de las actividades de Eurojust.  
-2. En el contexto de las acciones penales contempladas en el apartado 1, y sin perjuicio del 
-artículo 86, los actos formales de carácter procesal serán llevados a cabo por los funcionarios 
-nacionales competentes.
+CAPÍTULO 2
 
-Artículo 86  
-1. Para combatir las infracciones que perjudiquen a los intereses financieros de la Unión, el 
-Consejo podrá crear, mediante reglamentos adoptados con arreglo a un procedimiento legislativo 
-especial, una Fiscalía Europea a partir de Eurojust. El Consejo se pronunciará por unanimidad, previa 
-aprobación del Parlamento Europeo.  
-En caso de falta de unanimidad, un grupo de al menos nueve Estados miembros podrá solicitar que 
-el proyecto de reglamento se remita al Consejo Europeo, en cuyo caso quedará suspendido el 
-procedimiento en el Consejo. Previa deliberación, y en caso de alcanzarse un consenso, el Consejo 
-Europeo, en el plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo 
-para su adopción.  
-Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren 
-establecer una cooperación reforzada con arreglo al proyect o de reglamento de que se trate, lo 
-comunicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para 
-iniciar la cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la 
-Unión Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se 
-aplicarán las disposiciones relativas a la cooperación reforzada.  
-2. La Fiscalía Europea, en su caso en colaboración con Europol, será competente para descubrir a 
-los autores y cómplices de infracciones que pe rjudiquen a los intereses financieros de la Unión 
-definidos en el reglamento contemplado en el apartado 1, y para incoar un procedimiento penal 
-y solicitar la apertura de juicio contra ellos. Ejercerá ante los órganos jurisdiccionales competentes de 
-los Estados miembros la acción penal relativa a dichas infracciones.ES C 202/82 Diario Oficial de la Unión Europea 7.6.2016
- 
-3. Los reglamentos contemplados en el apartado 1 fijarán el Estatuto de la Fiscalía Europea, las 
-condiciones para el desempeño de sus funciones, las normas de procedimiento aplicables a sus 
-actividades y aquéllas que rijan la admisibilidad de las pruebas, así como las normas aplicables al 
-control jurisdiccional de los actos procesales realizados en el desempeño de sus funciones.  
-4. Simultáneamente o con posterioridad, el Consejo Europeo podrá adoptar una decisión que 
-modifique el apartado 1 con el fin de ampliar las competencias de la Fiscalía Europea a la lucha 
-contra la delincuencia grave que tenga una dimensión transfronteriza, y que modifique en conse ­
-cuencia el apartado 2 en lo referente a los autores y cómplices de delitos graves que afectan a varios 
-Estados miembros. El Consejo Europeo se pronunciará por unanimidad, previa aprobación del 
-Parlamento Europeo y previa consulta a la Comisión.  
-CAPÍTULO 5  
-COOPERACIÓN POLICIAL
+Artículo 49
+En el marco de las disposiciones siguientes, quedarán prohibidas las restricciones a la libertad de establecimiento de los nacionales de un Estado miembro en el territorio de otro Estado miembro. Dicha prohibición se extenderá igualmente a las restricciones relativas a la apertura de agencias, sucursales o filiales por los nacionales de un Estado miembro establecidos en el territorio de otro Estado miembro.
+La libertad de establecimiento comprenderá el acceso a las actividades no asalariadas y su ejercicio, así como la constitución y gestión de empresas y, especialmente, de sociedades, tal como se definen en el párrafo segundo del artículo 54, en las condiciones fijadas por la legislación del país de establecimiento para sus propios nacionales, sin perjuicio de las disposiciones del capítulo relativo a los capitales.
 
-Artículo 87  
-(antiguo artículo 30 TUE)  
-1. La Unión desarrollará una cooperación policial en la que participen todas las autoridades 
-competentes de los Estados miembros, incluidos los servicios de policía, los servicios de aduanas y 
-otros servicios con funciones coercitivas especializados en la prevención y en la detección e inves ­
-tigación de infracciones penales.  
-2. A los efectos del apartado 1, el Parlamento Europeo y el Consejo podrán adoptar, con arreglo 
-al procedimiento legislativo ordinario, medidas relativas a:  
-a) la recogida, almacenamiento, tratamiento, análisis e intercambio de información pertinente;  
-b) el apoyo a la formación de personal, así como la cooperación para el intercambio de personal, los 
-equipos y la investigación científica policial;  
-c) las técnicas comunes de investigación relacionadas con la detección de formas graves de delin ­
-cuencia organizada.  
-3. El Consejo podrá establecer, con arreglo a un procedimiento legislativo especial, medidas 
-relativas a la cooperación operativa entre las autoridades a que se refiere el presente artículo. El 
-Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.  
-En caso de falta de unanimidad, un grupo de al menos nueve Estados miembros podrá solicitar que 
-el proyecto de medidas se remita al Consejo Europeo, en cuyo caso quedará suspendido el proce ­
-dimiento en el Consejo. Previa deliberación, y en caso de alcanzarse un consenso, el Consejo 
-Europeo, en el plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo 
-para su adopción.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/83
- 
-Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren 
-establecer una cooperación reforzada con arreglo al proyecto de medidas de que se trate, lo comu ­
-nicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para iniciar la 
-cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la Unión 
-Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se 
-aplicarán las disposiciones relativas a la cooperación reforzada.  
-El procedimiento específico establecido en los párrafos segundo y tercero no será de aplicación a los 
-actos que constituyan un desarrollo del acervo de Schengen.
+Artículo 75
+Cuando sea necesario para lograr los objetivos enunciados en el artículo 67, en lo que se refiere a la prevención y lucha contra el terrorismo y las actividades con él relacionadas, el Parlamento Europeo y el Consejo definirán mediante reglamentos, con arreglo al procedimiento legislativo ordinario, un marco de medidas administrativas sobre movimiento de capitales y pagos, tales como la inmovilización de fondos, activos financieros o beneficios económicos cuya propiedad, posesión o tenencia ostenten personas físicas o jurídicas, grupos o entidades no estatales.
+El Consejo adoptará, a propuesta de la Comisión, medidas para aplicar el marco mencionado en el párrafo primero.
+Los actos contemplados en el presente artículo incluirán las disposiciones necesarias en materia de garantías jurídicas.
 
-Artículo 88  
-(antiguo artículo 30 TUE)  
-1. La función de Europol es apoyar y reforzar la actuación de las autoridades policiales y de los 
-demás servicios con funciones coercitivas de los Estados miembros, así como su colaboración mutua 
-en la prevención de la delincuencia grave que afecte a dos o más Estados miembros, del terrorismo y 
-de las formas de delincuencia que lesionen un interés común que sea objeto de una política de la 
-Unión, así como en la lucha en contra de ellos.  
-2. El Parlamento Europeo y el Consejo determinarán, mediante reglamentos adoptados con arreglo 
-al procedimiento legislativo ordinario, la estructura, el funcionamiento, el ámbito de actuación y las 
-competencias de Europol. Estas competencias podrán incluir:  
-a) la recogida, almacenamiento, tratamiento, análisis e intercambio de la información, en particular la 
-transmitida por las autoridades de los Estados miembros o de terceros países o terceras instancias;  
-b) la coordinación, organización y realización de investigaciones y actividades operativas, llevadas a 
-cabo conjuntamente con las autoridades competentes de los Estados miembros o en el marco de 
-equipos conjuntos de investigación, en su caso en colaboración con Eurojust.  
-En dichos reglamentos se fijará asimismo el procedimiento de control de las actividades de Europol 
-por el Parlamento Europeo, control en el que participarán los Parlamentos nacionales.  
-3. Cualquier actividad operativa de Europol deberá llevarse a cabo en contacto y de acuerdo con 
-las autoridades de los Estados miembros cuyo territorio resulte afectado. La aplicación de medidas 
-coercitivas corresponderá exclusivamente a las autoridades nacionales competentes.
+Artículo 76
+Los actos contemplados en los capítulos 4 y 5, así como las medidas mencionadas en el artículo 74 que garanticen la cooperación administrativa en los ámbitos a que se refieren esos capítulos, se adoptarán:
+a) a propuesta de la Comisión, o
+b) por iniciativa de la cuarta parte de los Estados miembros.
+
+CAPÍTULO 2
+
+Artículo 77
+1. La Unión desarrollará una política que tendrá por objetivo:
+a) garantizar la ausencia total de controles de las personas, sea cual sea su nacionalidad, cuando crucen las fronteras interiores;
+b) garantizar los controles de las personas y la vigilancia eficaz en el cruce de las fronteras exteriores;
+c) instaurar progresivamente un sistema integrado de gestión de las fronteras exteriores.
+2. A efectos del apartado 1, el Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, medidas relativas a:
+a) la política común de visados y otros permisos de residencia de corta duración;
+b) los controles a los cuales se someterá a las personas que crucen las fronteras exteriores;
+c) las condiciones en las que los nacionales de terceros países podrán circular libremente por la Unión durante un corto período;
+d) cualquier medida necesaria para el establecimiento progresivo de un sistema integrado de gestión de las fronteras exteriores;
+e) la ausencia total de controles de las personas, sea cual sea su nacionalidad, cuando crucen las fronteras interiores.
+3. Si resulta necesaria una acción de la Unión para facilitar el ejercicio del derecho, establecido en la letra a) del apartado 2 del artículo 20, y a menos que los Tratados hayan previsto poderes de actuación a tal efecto, el Consejo podrá establecer, con arreglo a un procedimiento legislativo especial, disposiciones relativas a los pasaportes, documentos de identidad, permisos de residencia o cualquier otro documento asimilado. El Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.
+4. El presente artículo no afectará a la competencia de los Estados miembros respecto de la delimitación geográfica de sus fronteras, de conformidad con el Derecho internacional.
 
 ## Ficha `sub_div_010` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:6c7094fa490f · fuente: - · ingesta: - -->
+<!-- hash:76590ead7396 · fuente: - · ingesta: - -->
 
-Artículo 64  
-(antiguo artículo 57 TCE)  
-1. Lo dispuesto en el artículo 63 se entenderá sin perjuicio de la aplicación a terceros países de 
-las restricciones que existan el 31 de diciembre de 1993 de conformidad con el Derecho nacional 
-o con el Derecho de la Unión en materia de movimientos de capitales, con destino a terceros países 
-o procedentes de ellos, que supongan inversiones directas, incluidas las inmobiliarias, el estableci ­
-miento, la prestación de servicios financieros o la admisión de valores en los mercados de capitales. 
-Respecto de las restricciones existentes en virtud de la legislación nacional en Bulgaria, Estonia y 
-Hungría, la fecha aplicable será el 31 de diciembre de 1999. Respecto de las restricciones exis ­
-tentes en Croacia en virtud de la legislación nacional, la fecha aplicable será el 31 de diciembre 
-de 2002.  
-2. Aunque procurando alcanzar el objetivo de la libre circulación de capitales entre Estados 
-miembros y terceros países en el mayor grado posible, y sin perjuicio de lo dispuesto en los demás 
-capítulos de los Tratados, el Parlamento Europeo y el Consejo, con arreglo al procedimiento legis ­
-lativo ordinario, adoptarán medidas relativas a los movimientos de capitales, con destino a terceros 
-países o procedentes de ellos, que supongan inversiones directas, incluidas las inmobiliarias, el 
-establecimiento, la prestación de servicios financieros o la admisión de valores en los mercados de 
-capitales.  
-3. No obstante lo dispuesto en el apartado 2, sólo el Consejo, con arreglo a un procedimiento 
-legislativo especial, por unanimidad y previa consulta al Parlamento Europeo, podrá establecer 
-medidas que supongan un retroceso en el Derecho de la Unión respecto de la liberalización de 
-los movimientos de capitales con destino a terceros países o procedentes de ellos.
+Artículo 78
+(antiguos artículos 63, puntos 1 y 2, y 64, apartado 2, TCE)
+1. La Unión desarrollará una política común en materia de asilo, protección subsidiaria y protección temporal destinada a ofrecer un estatuto apropiado a todo nacional de un tercer país que necesite protección internacional y a garantizar el respeto del principio de no devolución. Esta política deberá ajustarse a la Convención de Ginebra de 28 de julio de 1951 y al Protocolo de 31 de enero de 1967 sobre el Estatuto de los Refugiados, así como a los demás tratados pertinentes.
+2. A efectos del apartado 1, el Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, medidas relativas a un sistema europeo común de asilo que incluya:
+a) un estatuto uniforme de asilo para nacionales de terceros países, válido en toda la Unión;
+b) un estatuto uniforme de protección subsidiaria para los nacionales de terceros países que, sin obtener el asilo europeo, necesiten protección internacional;
+c) un sistema común para la protección temporal de las personas desplazadas, en caso de afluencia masiva;
+d) procedimientos comunes para conceder o retirar el estatuto uniforme de asilo o de protección subsidiaria;
+e) criterios y mecanismos para determinar el Estado miembro responsable de examinar una solicitud de asilo o de protección subsidiaria;
+f) normas relativas a las condiciones de acogida de los solicitantes de asilo o de protección subsidiaria;
+g) la asociación y la cooperación con terceros países para gestionar los flujos de personas que solicitan asilo o una protección subsidiaria o temporal.
+3. Si uno o varios Estados miembros se enfrentan a una situación de emergencia caracterizada por la afluencia repentina de nacionales de terceros países, el Consejo podrá adoptar, a propuesta de la Comisión, medidas provisionales en beneficio de los Estados miembros afectados.
+El Consejo se pronunciará previa consulta al Parlamento Europeo.
 
-Artículo 65  
-(antiguo artículo 58 TCE)  
-1. Lo dispuesto en el artículo 63 se aplicará sin perjuicio del derecho de los Estados miembros a:  
-a) aplicar las disposiciones pertinentes de su Derecho fiscal que distingan entre contribuyentes cuya 
-situación difiera con respecto a su lugar de residencia o con respecto a los lugares donde esté 
-invertido su capital;  
-b) adoptar las medidas necesarias para impedir las infracciones a su Derecho y normativas nacio ­
-nales, en particular en materia fiscal y de supervisión prudencial de entidades financieras, esta ­
-blecer procedimientos de declaración de movimientos de capitales a efectos de información 
-administrativa o estadística o tomar medidas justificadas por razones de orden público o de 
-seguridad pública.  
-2. Las disposiciones del presente capítulo no serán obstáculo para la aplicación de restricciones del 
-derecho de establecimiento compatibles con los Tratados.  
-3. Las medidas y procedimientos a que se hace referencia en los apartados 1 y 2 no deberán 
-constituir ni un medio de discriminación arbitraria ni una restricción encubierta de la libre circula ­
-ción de capitales y pagos tal y como la define el artículo 63.ES C 202/72 Diario Oficial de la Unión Europea 7.6.2016
- 
-4. A falta de medidas de aplicación del apartado 3 del artículo 64, la Comisión o, a falta de una 
-decisión de la Comisión dentro de un período de tres meses a partir de la solicitud del Estado 
-miembro interesado, el Consejo, podrá adoptar una decisión que declare que las medidas fiscales 
-restrictivas adoptadas por un Estado miembro con respecto a uno o varios terceros países deben 
-considerarse compatibles con los Tratados en la medida en que las justifique uno de los objetivos de 
-la Unión y sean compatibles con el correcto funcionamiento del mercado interior. El Consejo se 
-pronunciará por unanimidad a instancia de un Estado miembro.
+Artículo 79
+1. La Unión desarrollará una política común de inmigración destinada a garantizar, en todo momento, una gestión eficaz de los flujos migratorios, un trato equitativo de los nacionales de terceros países que residan legalmente en los Estados miembros, así como una prevención de la inmigración ilegal y de la trata de seres humanos y una lucha reforzada contra ambas.
+2. A efectos del apartado 1, el Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, medidas en los ámbitos siguientes:
+a) las condiciones de entrada y residencia y las normas relativas a la expedición por los Estados miembros de visados y permisos de residencia de larga duración, incluidos los destinados a la reagrupación familiar;
+b) la definición de los derechos de los nacionales de terceros países que residan legalmente en un Estado miembro, con inclusión de las condiciones que rigen la libertad de circulación y de residencia en los demás Estados miembros;
+c) la inmigración y residencia ilegales, incluidas la expulsión y la repatriación de residentes en situación ilegal;
+d) la lucha contra la trata de seres humanos, en particular de mujeres y niños.
+3. La Unión podrá celebrar con terceros países acuerdos para la readmisión, en sus países de origen o de procedencia, de nacionales de terceros países que no cumplan o que hayan dejado de cumplir las condiciones de entrada, presencia o residencia en el territorio de uno de los Estados miembros.
+4. El Parlamento Europeo y el Consejo podrán establecer, con arreglo al procedimiento legislativo ordinario, medidas para fomentar y apoyar la acción de los Estados miembros destinada a propiciar la integración de los nacionales de terceros países que residan legalmente en su territorio, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.
+5. El presente artículo no afectará al derecho de los Estados miembros a establecer volúmenes de admisión en su territorio de nacionales de terceros países procedentes de terceros países con el fin de buscar trabajo por cuenta ajena o por cuenta propia.
 
-Artículo 66  
-(antiguo artículo 59 TCE)  
-Cuando en circunstancias excepcionales los movimientos de capitales con destino a terceros países o 
-procedentes de ellos causen, o amenacen causar, dificultades graves para el funcionamiento de la 
-unión económica y monetaria, el Consejo, a propuesta de la Comisión y previa consulta al Banco 
-Central Europeo, podrá adoptar respecto a terceros países, por un plazo que no sea superior a seis 
-meses, las medidas de salvaguardia estrictamente necesarias.  
-TÍTULO V  
-ESPACIO DE LIBERTAD, SEGURIDAD Y JUSTICIA  
-CAPÍTULO 1  
-DISPOSICIONES GENERALES
+Artículo 80
+Las políticas de la Unión mencionadas en el presente capítulo y su ejecución se regirán por el principio de solidaridad y de reparto equitativo de la responsabilidad entre los Estados miembros, también en el aspecto financiero. Cada vez que sea necesario, los actos de la Unión adoptados en virtud del presente capítulo contendrán medidas apropiadas para la aplicación de este principio.
 
-Artículo 67  
-(antiguo artículo 61 TCE y antiguo artículo 29 TUE)  
-1. La Unión constituye un espacio de libertad, seguridad y justicia dentro del respeto de los 
-derechos fundamentales y de los distintos sistemas y tradiciones jurídicos de los Estados miembros.  
-2. Garantizará la ausencia de controles de las personas en las fronteras interiores y desarrollará 
-una política común de asilo, inmigración y control de las fronteras exteriores que esté basada en la 
-solidaridad entre Estados miembros y sea equitativa respecto de los nacionales de terceros países. A 
-efectos del presente título, los apátridas se asimil arán a los nacionales de terceros países.  
-3. La Unión se esforzará por garantizar un nivel elevado de seguridad mediante medidas de 
-prevención de la delincuencia, el racismo y la xenofobia y de lucha en contra de ellos, medidas 
-de coordinación y cooperación entre autoridades policiales y judiciales y otras autoridades compe ­
-tentes, así como mediante el reconocimiento mutuo de las resoluciones judiciales en materia penal y, 
-si es necesario, mediante la aproximación de las legislaciones penales.  
-4. La Unión facilitará la tutela judicial, garantizando en especial el principio de reconocimiento 
-mutuo de las resoluciones judiciales y extrajudiciales en materia civil.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/73
+Artículo 84
+El Parlamento Europeo y el Consejo podrán establecer, con arreglo al procedimiento legislativo ordinario, medidas que impulsen y apoyen la actuación de los Estados miembros en el ámbito de la prevención de la delincuencia, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.
 
-Artículo 68  
-El Consejo Europeo definirá las orientaciones estratégicas de la programación legislativa y operativa 
-en el espacio de libertad, seguridad y justicia.
-
-Artículo 69  
-En relación con las propuestas e iniciativas legislativas presentadas en el marco de los capítulos 4 
-y 5, los Parlamentos nacionales velarán por que se respete el principio de subsidiariedad, de 
-conformidad con el Protocolo sobre la aplicación de los principios de subsidiariedad y proporcio ­
-nalidad.
-
-Artículo 70  
-Sin perjuicio de los artículos 258, 259 y 260, el Consejo podrá adoptar, a propuesta de la 
-Comisión, medidas que establezcan los procedimientos que seguirán los Estados miembros para 
-efectuar, en colaboración con la Comisión, una evaluación objetiva e imparcial de la aplicación, 
-por las autoridades de los Estados miembros, de las políticas de la Unión contempladas en el presente 
-título, en particular con objeto de favorecer la plena aplicación del principio de reconocimiento 
-mutuo. Se informará al Parlamento Europeo y a los Parlamentos nacionales del contenido y los 
-resultados de esta evaluación.
-
-Artículo 71  
-(antiguo artículo 36 TUE)  
-Se creará un comité permanente en el Consejo con objeto de garantizar dentro de la Unión el 
-fomento y la intensificación de la cooperación operativa en materia de seguridad interior. Sin 
-perjuicio del artículo 240, dicho comité propiciará la coordinación de la actuación de las autoridades 
-competentes de los Estados miembros. Podrán participar en sus trabajos los representantes de los 
-órganos y organismos de la Unión afectados. Se mantendrá informados de dichos trabajos al 
-Parlamento Europeo y a los Parlamentos nacionales.
-
-Artículo 72  
-(antiguo artículo 64, apartado 1, TCE y antiguo artículo 33 TUE)  
-El presente título se entenderá sin perjuicio del ejercicio de las responsabilidades que incumben a los 
-Estados miembros en cuanto al mantenimiento del orden público y la salvaguardia de la seguridad 
-interior.
-
-Artículo 73  
-Los Estados miembros tendrán la posibilidad de organizar entre ellos y bajo su responsabilidad 
-formas de cooperación y coordinación en la medida en que lo estimen apropiado, entre los servicios 
-competentes de sus administraciones responsables de velar por la seguridad nacional.ES C 202/74 Diario Oficial de la Unión Europea 7.6.2016
-
-Artículo 74  
-(antiguo artículo 66 TCE)  
-El Consejo adoptará medidas para garantizar la cooperación administrativa entre los servicios com ­
-petentes de los Estados miembros en los ámbitos a que se refiere el presente título, así como entre 
-dichos servicios y la Comisión. Se pronunciará a propuesta de la Comisión, sin perjuicio del artícu ­
-lo 76, y previa consulta al Parlamento Europeo.
+Artículo 85
+1. La función de Eurojust es apoyar y reforzar la coordinación y la cooperación entre las autoridades nacionales encargadas de investigar y perseguir la delincuencia grave que afecte a dos o más Estados miembros o que deba perseguirse según criterios comunes, basándose en las operaciones efectuadas y en la información proporcionada por las autoridades de los Estados miembros y por Europol.
+A tal fin, el Parlamento Europeo y el Consejo determinarán, mediante reglamentos adoptados con arreglo al procedimiento legislativo ordinario, la estructura, el funcionamiento, el ámbito de actuación y las competencias de Eurojust. Estas competencias podrán incluir:
+a) el inicio de diligencias de investigación penal, así como la propuesta de incoación de procedimientos penales por las autoridades nacionales competentes, en particular los relativos a infracciones que perjudiquen a los intereses financieros de la Unión;
+b) la coordinación de las investigaciones y los procedimientos mencionados en la letra a);
+c) la intensificación de la cooperación judicial, entre otras cosas mediante la resolución de conflictos de jurisdicción y una estrecha cooperación con la Red Judicial Europea.
+En dichos reglamentos se determinará asimismo el procedimiento de participación del Parlamento Europeo y de los Parlamentos nacionales en la evaluación de las actividades de Eurojust.
+2. En el contexto de las acciones penales contempladas en el apartado 1, y sin perjuicio del artículo 86, los actos formales de carácter procesal serán llevados a cabo por los funcionarios nacionales competentes.
 
 ## Ficha `sub_div_011` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:5d24abc1f54f · fuente: - · ingesta: - -->
+<!-- hash:473fa494bfe0 · fuente: - · ingesta: - -->
 
-Artículo 89  
-(antiguo artículo 32 TUE)  
-El Consejo fijará, con arreglo a un procedimiento legislativo especial, las condiciones y límites dentro 
-de los cuales las autoridades competentes de los Estados miembros mencionadas en los artículos 82 
-y 87 podrán actuar en el territorio de otro Estado miembro en contacto y de acuerdo con las 
-autoridades de dicho Estado. El Consejo se pronunciará por unanimidad, previa consulta al Parla ­
-mento Europeo.ES C 202/84 Diario Oficial de la Unión Europea 7.6.2016
- 
-TÍTULO VI  
-TRANSPORTES
+Artículo 86
+1. Para combatir las infracciones que perjudiquen a los intereses financieros de la Unión, el Consejo podrá crear, mediante reglamentos adoptados con arreglo a un procedimiento legislativo especial, una Fiscalía Europea a partir de Eurojust. El Consejo se pronunciará por unanimidad, previa aprobación del Parlamento Europeo.
+En caso de falta de unanimidad, un grupo de al menos nueve Estados miembros podrá solicitar que el proyecto de reglamento se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedimiento en el Consejo. Previa deliberación, y en caso de alcanzarse un consenso, el Consejo Europeo, en el plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo para su adopción.
+Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren establecer una cooperación reforzada con arreglo al proyecto de reglamento de que se trate, lo comunicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para iniciar la cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la Unión Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se aplicarán las disposiciones relativas a la cooperación reforzada.
+2. La Fiscalía Europea, en su caso en colaboración con Europol, será competente para descubrir a los autores y cómplices de infracciones que perjudiquen a los intereses financieros de la Unión definidos en el reglamento contemplado en el apartado 1, y para incoar un procedimiento penal y solicitar la apertura de juicio contra ellos. Ejercerá ante los órganos jurisdiccionales competentes de los Estados miembros la acción penal relativa a dichas infracciones.
+3. Los reglamentos contemplados en el apartado 1 fijarán el Estatuto de la Fiscalía Europea, las condiciones para el desempeño de sus funciones, las normas de procedimiento aplicables a sus actividades y aquéllas que rijan la admisibilidad de las pruebas, así como las normas aplicables al control jurisdiccional de los actos procesales realizados en el desempeño de sus funciones.
+4. Simultáneamente o con posterioridad, el Consejo Europeo podrá adoptar una decisión que modifique el apartado 1 con el fin de ampliar las competencias de la Fiscalía Europea a la lucha contra la delincuencia grave que tenga una dimensión transfronteriza, y que modifique en consecuencia el apartado 2 en lo referente a los autores y cómplices de delitos graves que afectan a varios Estados miembros. El Consejo Europeo se pronunciará por unanimidad, previa aprobación del Parlamento Europeo y previa consulta a la Comisión.
 
-Artículo 90  
-(antiguo artículo 70 TCE)  
-Los objetivos de los Tratados se perseguirán, en la materia regulada por el presente título, en el 
-marco de una política común de transportes.
+CAPÍTULO 5
 
-Artículo 91  
-(antiguo artículo 71 TCE)  
-1. Para la aplicación del artículo 90, y teniendo en cuenta las peculiaridades del sector de los 
-transportes, el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y 
-previa consulta al Comité Económico y Social y al Comité de las Regiones, establecerán:  
-a) normas comunes aplicables a los transportes internacionales efectuados desde el territorio de un 
-Estado miembro o con destino al mismo o a través del territorio de uno o varios Estados 
-miembros;  
-b) condiciones con arreglo a las cuales los transportistas no residentes podrán prestar servicios de 
-transportes en un Estado miembro;  
-c) medidas que permitan mejorar la seguridad en los transportes;  
-d) cualesquiera otras disposiciones oportunas.  
-2. Cuando se adopten las medidas contempladas en el apartado 1, se tendrán en cuenta los casos 
-en que su aplicación pueda afectar gravemente al nivel de vida y al empleo de ciertas regiones, así 
-como a la explotación del material de transporte.
-
-Artículo 92  
-(antiguo artículo 72 TCE)  
-Hasta la adopción de las disposiciones a que se refiere el apartado 1 del artículo 91, ningún Estado 
-miembro podrá, salvo que el Consejo adopte por unanimidad una medida por la que se conceda una 
-excepción, hacer que las diferentes disposiciones que estuvieran regulando esta materia el 1 de enero 
-de 1958 o, para los Estados que se hayan adherido, en la fecha de su adhesión, produzcan efectos 
-que, directa o indirectamente, desfavorezcan a los transportistas de los demás Estados miembros con 
-respecto a los transportistas nacionales.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/85
-
-Artículo 93  
-(antiguo artículo 73 TCE)  
-Serán compatibles con los Tratados las ayudas que respondan a las necesidades de coordinación de 
-los transportes o que correspondan al reembolso de determinadas obligaciones inherentes a la noción 
-de servicio público.
-
-Artículo 94  
-(antiguo artículo 74 TCE)  
-Toda medida en materia de precios y condiciones de transporte, adoptada en el marco de los 
-Tratados, deberá tener en cuenta la situación económica de los transportistas.
-
-Artículo 95  
-(antiguo artículo 75 TCE)  
-1. Quedan prohibidas, respecto del tráfico dentro de la Unión, las discriminaciones que consistan 
-en la aplicación por un transportista, para las mismas mercancías y las mismas relaciones de tráfico, 
-de precios y condiciones de transporte diferentes en razón del país de origen o de destino de los 
-productos transportados.  
-2. El apartado 1 no excluye que el Parlamento Europeo y el Consejo puedan adoptar otras 
-medidas en aplicación del apartado 1 del artículo 91.  
-3. El Consejo, a propuesta de la Comisión y previa consulta al Parlamento Europeo y al Comité 
-Económico y Social, establecerá una regulación que garantice la aplicación de lo dispuesto en el 
-apartado 1.  
-En particular, podrá adoptar las disposiciones necesarias para permitir a las instituciones de la Unión 
-controlar el cumplimiento de lo dispuesto en el apartado 1 y asegurar a los usuarios el pleno 
-beneficio de tal disposición.  
-4. La Comisión, por propia iniciativa o a instancia de un Estado miembro, examinará los casos de 
-discriminación a que se hace referencia en el apartado 1 y, previa consulta a cualquier Estado 
-miembro interesado, tomará las decisiones que considere necesarias en el ámbito de la regulación 
-establecida de conformidad con lo dispuesto en el apartado 3.
-
-Artículo 96  
-(antiguo artículo 76 TCE)  
-1. Quedará prohibida la imposición por un Estado miembro, al transporte dentro de la Unión, de 
-precios y condiciones que impliquen en cualquier forma una ayuda o protección a una o más 
-empresas o industrias determinadas, a menos que tal imposición haya sido autorizada por la Comi ­
-sión.ES C 202/86 Diario Oficial de la Unión Europea 7.6.2016
- 
-2. La Comisión, por propia iniciativa o a instancia de un Estado miembro, examinará los precios y 
-condiciones mencionados en el apartado 1, teniendo especialmente en cuenta, por una parte, las 
-exigencias de una política económica regional adecuada, las necesidades de las regiones subdesarro ­
-lladas y los problemas de las regiones gravemente afectadas por circunstancias políticas y, por otra, la 
-incidencia de tales precios y condiciones en la competencia entre los distintos tipos de transporte.  
-La Comisión, previa consulta a todos los Estados miembros interesados, tomará las decisiones 
-necesarias.  
-3. La prohibición a que se alude en el apartado 1 no afectará a las tarifas de competencia.
-
-Artículo 97  
-(antiguo artículo 77 TCE)  
-Los derechos o cánones que, independientemente de los precios de transporte, exija un transportista 
-por cruzar las fronteras no deberán sobrepasar un nivel razonable, teniendo en cuenta los gastos 
-reales a que efectivamente dé lugar el paso por esas fronteras.  
-Los Estados miembros procurarán reducir progresivamente dichos gastos.  
-La Comisión podrá dirigir a los Estados miembros recomendaciones relativas a la aplicación del 
-presente artículo.
-
-Artículo 98  
-(antiguo artículo 78 TCE)  
-Las disposiciones del presente título no obstarán a las medidas adoptadas en la República Federal de 
-Alemania, siempre que fueren necesarias para compensar las desventajas económicas que la división 
-de Alemania ocasiona a la economía de determinadas regiones de la República Federal, afectadas por 
-esta división. Cinco años después de la entrada en vigor del Tratado de Lisboa, el Consejo podrá 
-adoptar, a propuesta de la Comisión, una decisión por la que se derogue el presente artículo.
-
-Artículo 99  
-(antiguo artículo 79 TCE)  
-Se crea un Comité Consultivo adjunto a la Comisión, compuesto por expertos designados por los 
-Gobiernos de los Estados miembros. La Comisión consultará a este Comité en materia de transportes, 
-siempre que lo estime conveniente.
-
-Artículo 100  
-(antiguo artículo 80 TCE)  
-1. Las disposiciones del presente título se aplicarán a los transportes por ferrocarril, carretera o 
-vías navegables.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/87
- 
-2. El Parlamento Europeo y el Consejo podrán establecer, con arreglo al procedimiento legislativo 
-ordinario, disposiciones apropiadas para la navegación marítima y aérea. Se pronunciarán previa 
-consulta al Comité Económico y Social y al Comité de las Regiones.  
-TÍTULO VII  
-NORMAS COMUNES SOBRE COMPETENCIA, FISCALIDAD Y APROXIMACIÓN DE 
-LAS LEGISLACIONES  
-CAPÍTULO 1  
-NORMAS SOBRE COMPETENCIA  
-SECCIÓN PRIMERA  
-DISPOSICIONES APLICABLES A LAS EMPRESAS
+Artículo 87
+1. La Unión desarrollará una cooperación policial en la que participen todas las autoridades competentes de los Estados miembros, incluidos los servicios de policía, los servicios de aduanas y otros servicios con funciones coercitivas especializados en la prevención y en la detección e investigación de infracciones penales.
+2. A los efectos del apartado 1, el Parlamento Europeo y el Consejo podrán adoptar, con arreglo al procedimiento legislativo ordinario, medidas relativas a:
+a) la recogida, almacenamiento, tratamiento, análisis e intercambio de información pertinente;
+b) el apoyo a la formación de personal, así como la cooperación para el intercambio de personal, los equipos y la investigación científica policial;
+c) las técnicas comunes de investigación relacionadas con la detección de formas graves de delincuencia organizada.
+3. El Consejo podrá establecer, con arreglo a un procedimiento legislativo especial, medidas relativas a la cooperación operativa entre las autoridades a que se refiere el presente artículo. El Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.
+En caso de falta de unanimidad, un grupo de al menos nueve Estados miembros podrá solicitar que el proyecto de medidas se remita al Consejo Europeo, en cuyo caso quedará suspendido el procedimiento en el Consejo. Previa deliberación, y en caso de alcanzarse un consenso, el Consejo Europeo, en el plazo de cuatro meses a partir de dicha suspensión, devolverá el proyecto al Consejo para su adopción.
+Si no hay acuerdo dentro de ese mismo plazo, y al menos nueve Estados miembros quieren establecer una cooperación reforzada con arreglo al proyecto de medidas de que se trate, lo comunicarán al Parlamento Europeo, al Consejo y a la Comisión. En tal caso, la autorización para iniciar la cooperación reforzada a que se refieren el apartado 2 del artículo 20 del Tratado de la Unión Europea y el apartado 1 del artículo 329 del presente Tratado se considerará concedida, y se aplicarán las disposiciones relativas a la cooperación reforzada.
+El procedimiento específico establecido en los párrafos segundo y tercero no será de aplicación a los actos que constituyan un desarrollo del acervo de Schengen.
 
 ## Ficha `sub_div_012` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:580032c49dd2 · fuente: - · ingesta: - -->
+<!-- hash:6e530759a417 · fuente: - · ingesta: - -->
 
-Artículo 101  
-(antiguo artículo 81 TCE)  
-1. Serán incompatibles con el mercado interior y quedarán prohibidos todos los acuerdos entre 
-empresas, las decisiones de asociaciones de empresas y las prácticas concertadas que puedan afectar al 
-comercio entre los Estados miembros y que tengan por objeto o efecto impedir, restringir o falsear el 
-juego de la competencia dentro del mercado interior y, en particular, los que consistan en:  
-a) fijar directa o indirectamente los precios de compra o de venta u otras condiciones de transacción;  
-b) limitar o controlar la producción, el mercado, el desarrollo técnico o las inversiones;  
-c) repartirse los mercados o las fuentes de abastecimiento;  
-d) aplicar a terceros contratantes condiciones desiguales para prestaciones equivalentes, que ocasio ­
-nen a éstos una desventaja competitiva;  
-e) subordinar la celebración de contratos a la aceptación, por los otros contratantes, de prestaciones 
-suplementarias que, por su naturaleza o según los usos mercantiles, no guarden relación alguna 
-con el objeto de dichos contratos.  
-2. Los acuerdos o decisiones prohibidos por el presente artículo serán nulos de pleno derecho.  
-3. No obstante, las disposiciones del apartado 1 podrán ser declaradas inaplicables a:  
-— cualquier acuerdo o categoría de acuerdos entre empresas,  
-— cualquier decisión o categoría de decisiones de asociaciones de empresas,ES C 202/88 Diario Oficial de la Unión Europea 7.6.2016
- 
-— cualquier práctica concertada o categoría de prácticas concertadas,  
-que contribuyan a mejorar la producción o la distribución de los productos o a fomentar el progreso 
-técnico o económico, y reserven al mismo tiempo a los usuarios una participación equitativa en el 
-beneficio resultante, y sin que:  
-a) impongan a las empresas interesadas restricciones que no sean indispensables para alcanzar tales 
-objetivos;  
-b) ofrezcan a dichas empresas la posibilidad de eliminar la competencia respecto de una parte 
-sustancial de los productos de que se trate.
+Artículo 88
+1. La función de Europol es apoyar y reforzar la actuación de las autoridades policiales y de los demás servicios con funciones coercitivas de los Estados miembros, así como su colaboración mutua en la prevención de la delincuencia grave que afecte a dos o más Estados miembros, del terrorismo y de las formas de delincuencia que lesionen un interés común que sea objeto de una política de la Unión, así como en la lucha en contra de ellos.
+2. El Parlamento Europeo y el Consejo determinarán, mediante reglamentos adoptados con arreglo al procedimiento legislativo ordinario, la estructura, el funcionamiento, el ámbito de actuación y las competencias de Europol. Estas competencias podrán incluir:
+a) la recogida, almacenamiento, tratamiento, análisis e intercambio de la información, en particular la transmitida por las autoridades de los Estados miembros o de terceros países o terceras instancias;
+b) la coordinación, organización y realización de investigaciones y actividades operativas, llevadas a cabo conjuntamente con las autoridades competentes de los Estados miembros o en el marco de equipos conjuntos de investigación, en su caso en colaboración con Eurojust.
+En dichos reglamentos se fijará asimismo el procedimiento de control de las actividades de Europol por el Parlamento Europeo, control en el que participarán los Parlamentos nacionales.
+3. Cualquier actividad operativa de Europol deberá llevarse a cabo en contacto y de acuerdo con las autoridades de los Estados miembros cuyo territorio resulte afectado. La aplicación de medidas coercitivas corresponderá exclusivamente a las autoridades nacionales competentes.
 
-Artículo 102  
-(antiguo artículo 82 TCE)  
-Será incompatible con el mercado interior y quedará prohibida, en la medida en que pueda afectar al 
-comercio entre los Estados miembros, la explotación abusiva, por parte de una o más empresas, de 
-una posición dominante en el mercado interior o en una parte sustancial del mismo.  
-Tales prácticas abusivas podrán consistir, particularmente, en:  
-a) imponer directa o indirectamente precios de compra, de venta u otras condiciones de transacción 
-no equitativas;  
-b) limitar la producción, el mercado o el desarrollo técnico en perjuicio de los consumidores;  
-c) aplicar a terceros contratantes condiciones desiguales para prestaciones equivalentes, que ocasio ­
-nen a éstos una desventaja competitiva;  
-d) subordinar la celebración de contratos a la aceptación, por los otros contratantes, de prestaciones 
-suplementarias que, por su naturaleza o según los usos mercantiles, no guarden relación alguna 
-con el objeto de dichos contratos.
+Artículo 64
+1. Lo dispuesto en el artículo 63 se entenderá sin perjuicio de la aplicación a terceros países de las restricciones que existan el 31 de diciembre de 1993 de conformidad con el Derecho nacional o con el Derecho de la Unión en materia de movimientos de capitales, con destino a terceros países o procedentes de ellos, que supongan inversiones directas, incluidas las inmobiliarias, el establecimiento, la prestación de servicios financieros o la admisión de valores en los mercados de capitales. Respecto de las restricciones existentes en virtud de la legislación nacional en Bulgaria, Estonia y Hungría, la fecha aplicable será el 31 de diciembre de 1999.  Respecto de las restricciones existentes en Croacia en virtud de la legislación nacional, la fecha aplicable será el 31 de diciembre de 2002. ◄
+2. Aunque procurando alcanzar el objetivo de la libre circulación de capitales entre Estados miembros y terceros países en el mayor grado posible, y sin perjuicio de lo dispuesto en los demás capítulos de los Tratados, el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán medidas relativas a los movimientos de capitales, con destino a terceros países o procedentes de ellos, que supongan inversiones directas, incluidas las inmobiliarias, el establecimiento, la prestación de servicios financieros o la admisión de valores en los mercados de capitales.
+3. No obstante lo dispuesto en el apartado 2, sólo el Consejo, con arreglo a un procedimiento legislativo especial, por unanimidad y previa consulta al Parlamento Europeo, podrá establecer medidas que supongan un retroceso en el Derecho de la Unión respecto de la liberalización de los movimientos de capitales con destino a terceros países o procedentes de ellos.
 
-Artículo 103  
-(antiguo artículo 83 TCE)  
-1. El Consejo, a propuesta de la Comisión y previa consulta al Parlamento Europeo, adoptará los 
-reglamentos o directivas apropiados para la aplicación de los principios enunciados en los artícu ­
-los 101 y 102.  
-2. Las disposiciones a que se refiere el apartado 1 tendrán especialmente por objeto:  
-a) garantizar la observancia de las prohibiciones mencionadas en el apartado 1 del artículo 101 y 
-en el artículo 102, mediante el establecimiento de multas y multas coercitivas;ES 7.6.2016 Diario Oficial de la Unión Europea C 202/89
- 
-b) determinar las modalidades de aplicación del apartado 3 del artículo 101, teniendo en cuenta la 
-necesidad, por una parte, de asegurar una vigilancia eficaz y, por otra, de simplificar en lo posible 
-el control administrativo;  
-c) precisar, eventualmente, respecto de los distintos sectores económicos, el ámbito de aplicación de 
-los artículos 101 y 102;  
-d) definir las respectivas funciones de la Comisión y del Tribunal de Justicia de la Unión Europea en 
-la aplicación de las disposiciones establecidas en el presente apartado;  
-e) definir las relaciones entre las legislaciones nacionales, por una parte, y las disposiciones de la 
-presente sección y las adoptadas en aplicación del presente artículo, por otra.
+Artículo 65
+1. Lo dispuesto en el artículo 63 se aplicará sin perjuicio del derecho de los Estados miembros a:
+a) aplicar las disposiciones pertinentes de su Derecho fiscal que distingan entre contribuyentes cuya situación difiera con respecto a su lugar de residencia o con respecto a los lugares donde esté invertido su capital;
+b) adoptar las medidas necesarias para impedir las infracciones a su Derecho y normativas nacionales, en particular en materia fiscal y de supervisión prudencial de entidades financieras, establecer procedimientos de declaración de movimientos de capitales a efectos de información administrativa o estadística o tomar medidas justificadas por razones de orden público o de seguridad pública.
+2. Las disposiciones del presente capítulo no serán obstáculo para la aplicación de restricciones del derecho de establecimiento compatibles con los Tratados.
+3. Las medidas y procedimientos a que se hace referencia en los apartados 1 y 2 no deberán constituir ni un medio de discriminación arbitraria ni una restricción encubierta de la libre circulación de capitales y pagos tal y como la define el artículo 63.
+4. A falta de medidas de aplicación del apartado 3 del artículo 64, la Comisión o, a falta de una decisión de la Comisión dentro de un período de tres meses a partir de la solicitud del Estado miembro interesado, el Consejo, podrá adoptar una decisión que declare que las medidas fiscales restrictivas adoptadas por un Estado miembro con respecto a uno o varios terceros países deben considerarse compatibles con los Tratados en la medida en que las justifique uno de los objetivos de la Unión y sean compatibles con el correcto funcionamiento del mercado interior. El Consejo se pronunciará por unanimidad a instancia de un Estado miembro.
 
-Artículo 104  
-(antiguo artículo 84 TCE)  
-Hasta la entrada en vigor de las disposiciones adoptadas en aplicación del artículo 103, las auto ­
-ridades de los Estados miembros decidirán sobre la admisibilidad de los acuerdos, decisiones y 
-prácticas concertadas y sobre la explotación abusiva de una posición dominante en el mercado 
-interior, de conformidad con su propio Derecho y las disposiciones del artículo 101, en particular 
-las de su apartado 3, y las del artículo 102.
-
-Artículo 105  
-(antiguo artículo 85 TCE)  
-1. Sin perjuicio de lo dispuesto en el artículo 104, la Comisión velará por la aplicación de los 
-principios enunciados en los artículos 101 y 102. A instancia de un Estado miembro o de oficio, y 
-en colaboración con las autoridades competentes de los Estados miembros, que le prestarán su 
-asistencia, la Comisión investigará los casos de supuesta infracción de los principios antes mencio ­
-nados. Si comprobare la existencia de una infracción, propondrá las medidas adecuadas para poner 
-término a ella.  
-2. En caso de que no se ponga fin a tales infracciones, la Comisión hará constar su existencia 
-mediante una decisión motivada. Podrá publicar dicha decisión y autorizar a los Estados miembros 
-para que adopten las medidas necesarias, en las condiciones y modalidades que ella determine, para 
-remediar esta situación.  
-3. La Comisión podrá adoptar reglamentos relativos a las categorías de acuerdos sobre las que el 
-Consejo haya adoptado un reglamento o una directiva con arreglo a la letra b) del apartado 2 del 
-artículo 103.
-
-Artículo 106  
-(antiguo artículo 86 TCE)  
-1. Los Estados miembros no adoptarán ni mantendrán, respecto de las empresas públicas y 
-aquellas empresas a las que concedan derechos especiales o exclusivos, ninguna medida contraria 
-a las normas de los Tratados, especialmente las previstas en los artículos 18 y 101 a 109, ambos 
-inclusive.ES C 202/90 Diario Oficial de la Unión Europea 7.6.2016
- 
-2. Las empresas encargadas de la gestión de servicios de interés económico general o que tengan 
-el carácter de monopolio fiscal quedarán sometidas a las normas de los Tratados, en especial a las 
-normas sobre competencia, en la medida en que la aplicación de dichas normas no impida, de hecho 
-o de derecho, el cumplimiento de la misión específica a ellas confiada. El desarrollo de los inter ­
-cambios no deberá quedar afectado en forma tal que sea contraria al interés de la Unión.  
-3. La Comisión velará por la aplicación de las disposiciones del presente artículo y, en tanto fuere 
-necesario, dirigirá a los Estados miembros directivas o decisiones apropiadas.  
-SECCIÓN SEGUNDA  
-AYUDAS OTORGADAS POR LOS ESTADOS
+Artículo 66
+Cuando en circunstancias excepcionales los movimientos de capitales con destino a terceros países o procedentes de ellos causen, o amenacen causar, dificultades graves para el funcionamiento de la unión económica y monetaria, el Consejo, a propuesta de la Comisión y previa consulta al Banco Central Europeo, podrá adoptar respecto a terceros países, por un plazo que no sea superior a seis meses, las medidas de salvaguardia estrictamente necesarias.
 
 ## Ficha `sub_div_013` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:b9ba3b84ed4d · fuente: - · ingesta: - -->
+<!-- hash:5e2c14e81a4a · fuente: - · ingesta: - -->
 
-Artículo 157  
-(antiguo artículo 141 TCE)  
-1. Cada Estado miembro garantizará la aplicación del principio de igualdad de retribución entre 
-trabajadores y trabajadoras para un mismo trabajo o para un trabajo de igual valor.  
-2. Se entiende por retribución, a tenor del presente artículo, el salario o sueldo normal de base o 
-mínimo, y cualesquiera otras gratificaciones satisfechas, directa o indirectamente, en dinero o en 
-especie, por el empresario al trabajador en razón de la relación de trabajo.  
-La igualdad de retribución, sin discriminación por razón de sexo, significa:  
-a) que la retribución establecida para un mismo trabajo remunerado por unidad de obra realizada se 
-fija sobre la base de una misma unidad de medida;ES 7.6.2016 Diario Oficial de la Unión Europea C 202/117
- 
-b) que la retribución establecida para un trabajo remunerado por unidad de tiempo es igual para un 
-mismo puesto de trabajo.  
-3. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social, adoptarán medidas para garantizar la aplicación del principio 
-de igualdad de oportunidades e igualdad de trato para hombres y mujeres en asuntos de empleo y 
-ocupación, incluido el principio de igualdad de retribución para un mismo trabajo o para un trabajo 
-de igual valor.  
-4. Con objeto de garantizar en la práctica la plena igualdad entre hombres y mujeres en la vida 
-laboral, el principio de igualdad de trato no impedirá a ningún Estado miembro mantener o adoptar 
-medidas que ofrezcan ventajas concretas destinadas a facilitar al sexo menos representado el ejercicio 
-de actividades profesionales o a evitar o compensar desventajas en sus carreras profesionales.
+TÍTULO V
 
-Artículo 158  
-(antiguo artículo 142 TCE)  
-Los Estados miembros procurarán mantener la equivalencia existente entre los regímenes de vaca ­
-ciones retribuidas.
+Artículo 67
+1. La Unión constituye un espacio de libertad, seguridad y justicia dentro del respeto de los derechos fundamentales y de los distintos sistemas y tradiciones jurídicos de los Estados miembros.
+2. Garantizará la ausencia de controles de las personas en las fronteras interiores y desarrollará una política común de asilo, inmigración y control de las fronteras exteriores que esté basada en la solidaridad entre Estados miembros y sea equitativa respecto de los nacionales de terceros países. A efectos del presente título, los apátridas se asimilarán a los nacionales de terceros países.
+3. La Unión se esforzará por garantizar un nivel elevado de seguridad mediante medidas de prevención de la delincuencia, el racismo y la xenofobia y de lucha en contra de ellos, medidas de coordinación y cooperación entre autoridades policiales y judiciales y otras autoridades competentes, así como mediante el reconocimiento mutuo de las resoluciones judiciales en materia penal y, si es necesario, mediante la aproximación de las legislaciones penales.
+4. La Unión facilitará la tutela judicial, garantizando en especial el principio de reconocimiento mutuo de las resoluciones judiciales y extrajudiciales en materia civil.
 
-Artículo 159  
-(antiguo artículo 143 TCE)  
-La Comisión elaborará un informe anual sobre la evolución en la consecución de los objetivos del 
-artículo 151, que incluirá la situación demográfica en la Unión. La Comisión remitirá dicho informe 
-al Parlamento Europeo, al Consejo y al Comité Económico y Social.
+Artículo 68
+El Consejo Europeo definirá las orientaciones estratégicas de la programación legislativa y operativa en el espacio de libertad, seguridad y justicia.
 
-Artículo 160  
-(antiguo artículo 144 TCE)  
-El Consejo, por mayoría simple, previa consulta al Parlamento Europeo, creará un Comité de 
-Protección Social, de carácter consultivo, para fomentar la cooperación en materia de protección 
-social entre los Estados miembros y con la Comisión. El Comité tendrá por misión:  
-— supervisar la situación social y la evolución de las políticas de protección social de los Estados 
-miembros y de la Unión,  
-— facilitar el intercambio de información, experiencias y buenas prácticas entre los Estados miem ­
-bros y con la Comisión,  
-— sin perjuicio de lo dispuesto en el artículo 240, elaborar informes, emitir dictámenes o em ­
-prender otras actividades en los ámbitos que sean de su competencia, ya sea a petición del 
-Consejo o de la Comisión, ya por propia iniciativa.  
-Para llevar a cabo su mandato, el Comité entablará los contactos adecuados con los interlocutores 
-sociales.ES C 202/118 Diario Oficial de la Unión Europea 7.6.2016
- 
-Cada uno de los Estados miembros y la Comisión designarán dos miembros del Comité.
+Artículo 69
+En relación con las propuestas e iniciativas legislativas presentadas en el marco de los capítulos 4 y 5, los Parlamentos nacionales velarán por que se respete el principio de subsidiariedad, de conformidad con el Protocolo sobre la aplicación de los principios de subsidiariedad y proporcionalidad.
 
-Artículo 161  
-(antiguo artículo 145 TCE)  
-La Comisión dedicará un capítulo especial de su informe anual al Parlamento Europeo a la evolución 
-de la situación social en la Unión.  
-El Parlamento Europeo podrá invitar a la Comisión a elaborar informes sobre problemas particulares 
-relativos a la situación social.  
-TÍTULO XI  
-EL FONDO SOCIAL EUROPEO
+Artículo 70
+Sin perjuicio de los artículos 258, 259 y 260, el Consejo podrá adoptar, a propuesta de la Comisión, medidas que establezcan los procedimientos que seguirán los Estados miembros para efectuar, en colaboración con la Comisión, una evaluación objetiva e imparcial de la aplicación, por las autoridades de los Estados miembros, de las políticas de la Unión contempladas en el presente título, en particular con objeto de favorecer la plena aplicación del principio de reconocimiento mutuo. Se informará al Parlamento Europeo y a los Parlamentos nacionales del contenido y los resultados de esta evaluación.
 
-Artículo 162  
-(antiguo artículo 146 TCE)  
-Para mejorar las posibilidades de empleo de los trabajadores en el mercado interior y contribuir así a 
-la elevación del nivel de vida, se crea, en el marco de las disposiciones siguientes, un Fondo Social 
-Europeo destinado a fomentar, dentro de la Unión, las oportunidades de empleo y la movilidad 
-geográfica y profesional de los trabajadores, así como a facilitar su adaptación a las transformaciones 
-industriales y a los cambios de los sistemas de producción, especialmente mediante la formación y la 
-reconversión profesionales.
+Artículo 71
+Se creará un comité permanente en el Consejo con objeto de garantizar dentro de la Unión el fomento y la intensificación de la cooperación operativa en materia de seguridad interior. Sin perjuicio del artículo 240, dicho comité propiciará la coordinación de la actuación de las autoridades competentes de los Estados miembros. Podrán participar en sus trabajos los representantes de los órganos y organismos de la Unión afectados. Se mantendrá informados de dichos trabajos al Parlamento Europeo y a los Parlamentos nacionales.
 
-Artículo 163  
-(antiguo artículo 147 TCE)  
-La administración del Fondo corresponderá a la Comisión.  
-En dicha tarea, la Comisión estará asistida por un Comité, presidido por un miembro de la Comisión 
-y compuesto por representantes de los Gobiernos, de las organizaciones sindicales de trabajadores y 
-de las asociaciones empresariales.
+Artículo 72
+El presente título se entenderá sin perjuicio del ejercicio de las responsabilidades que incumben a los Estados miembros en cuanto al mantenimiento del orden público y la salvaguardia de la seguridad interior.
 
-Artículo 164  
-(antiguo artículo 148 TCE)  
-El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario y 
-previa consulta al Comité Económico y Social y al Comité de las Regiones, los reglamentos de 
-aplicación relativos al Fondo Social Europeo.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/119
- 
-TÍTULO XII  
-EDUCACIÓN, FORMACIÓN PROFESIONAL, JUVENTUD Y DEPORTE
+Artículo 73
+Los Estados miembros tendrán la posibilidad de organizar entre ellos y bajo su responsabilidad formas de cooperación y coordinación en la medida en que lo estimen apropiado, entre los servicios competentes de sus administraciones responsables de velar por la seguridad nacional.
 
-Artículo 165  
-(antiguo artículo 149 TCE)  
-1. La Unión contribuirá al desarrollo de una educación de calidad fomentando la cooperación 
-entre los Estados miembros y, si fuere necesario, apoyand o y completando la acción de éstos en el 
-pleno respeto de sus responsabilidades en cuanto a los contenidos de la enseñanza y a la organi ­
-zación del sistema educativo, así como de su diversidad cultural y lingüística.  
-La Unión contribuirá a fomentar los aspectos europeos del deporte, teniendo en cuenta sus carac ­
-terísticas específicas, sus estructuras basadas en el voluntariado y su función social y educativa.  
-2. La acción de la Unión se encaminará a:  
-— desarrollar la dimensión europea en la enseñanza, especialmente a través del aprendizaje y de la 
-difusión de las lenguas de los Estados miembros,  
-— favorecer la movilidad de estudiantes y profesores, fomentando en particular el reconocimiento 
-académico de los títulos y de los períodos de estudios,  
-— promover la cooperación entre los centros docentes,  
-— incrementar el intercambio de información y de experiencias sobre las cuestiones comunes a los 
-sistemas de formación de los Estados miembros,  
-— favorecer el incremento de los intercambios de jóvenes y de animadores socioeducativos, y 
-fomentar la participación de los jóvenes en la vida democrática de Europa,  
-— fomentar el desarrollo de la educación a distancia,  
-— desarrollar la dimensión europea del deporte, promoviendo la equidad y la apertura en las 
-competiciones deportivas y la cooperación entre los organismos responsables del deporte, y 
-protegiendo la integridad física y moral de los deportistas, especialmente la de los más jóvenes.  
-3. La Unión y los Estados miembros favorecerán la cooperación con terceros países y con las 
-organizaciones internacionales competentes en materia de educación y de deporte y, en particular, 
-con el Consejo de Europa.  
-4. Para contribuir a la realización de los obj etivos contemplados en el presente artículo:  
-— el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social y al Comité de las Regiones, adoptarán medidas de 
-fomento, con exclusión de toda armonización de las disposiciones legales y reglamentarias de 
-los Estados miembros,ES C 202/120 Diario Oficial de la Unión Europea 7.6.2016
- 
-— el Consejo adoptará, a propuesta de la Comisión, recomendaciones.
+Artículo 74
+El Consejo adoptará medidas para garantizar la cooperación administrativa entre los servicios competentes de los Estados miembros en los ámbitos a que se refiere el presente título, así como entre dichos servicios y la Comisión. Se pronunciará a propuesta de la Comisión, sin perjuicio del artículo 76, y previa consulta al Parlamento Europeo.
 
-Artículo 166  
-(antiguo artículo 150 TCE)  
-1. La Unión desarrollará una política de formación profesional que refuerce y complete las 
-acciones de los Estados miembros, respetando plenamente la responsabilidad de los mismos en lo 
-relativo al contenido y a la organización de dicha formación.  
-2. La acción de la Unión se encaminará a:  
-— facilitar la adaptación a las transformaciones industriales, especialmente mediante la formación y 
-la reconversión profesionales,  
-— mejorar la formación profesional inicial y permanente, para facilitar la inserción y la reinserción 
-profesional en el mercado laboral,  
-— facilitar el acceso a la formación profesional y favorecer la movilidad de los educadores y de las 
-personas en formación, especialmente de los jóvenes,  
-— estimular la cooperación en materia de formación entre centros de enseñanza y empresas,  
-— incrementar el intercambio de información y de experiencias sobre las cuestiones comunes a los 
-sistemas de formación de los Estados miembros.  
-3. La Unión y los Estados miembros favorecerán la cooperación con terceros países y con las 
-organizaciones internacionales competentes en materia de formación profesional.  
-4. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social y al Comité de las Regiones, adoptarán medidas para 
-contribuir a la realización de los objetivos establec idos en el presente artículo, con exclusión de 
-toda armonización de las disposiciones legales y reglamentarias de los Estados miembros, y el 
-Consejo adoptará, a propuesta de la Comisión, recomendaciones.  
-TÍTULO XIII  
-CULTURA
+Artículo 89
+El Consejo fijará, con arreglo a un procedimiento legislativo especial, las condiciones y límites dentro de los cuales las autoridades competentes de los Estados miembros mencionadas en los artículos 82 y 87 podrán actuar en el territorio de otro Estado miembro en contacto y de acuerdo con las autoridades de dicho Estado. El Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.
+
+TÍTULO VI
+
+Artículo 90
+Los objetivos de los Tratados se perseguirán, en la materia regulada por el presente título, en el marco de una política común de transportes.
+
+Artículo 91
+1. Para la aplicación del artículo 90, y teniendo en cuenta las peculiaridades del sector de los transportes, el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, establecerán:
+a) normas comunes aplicables a los transportes internacionales efectuados desde el territorio de un Estado miembro o con destino al mismo o a través del territorio de uno o varios Estados miembros;
+b) condiciones con arreglo a las cuales los transportistas no residentes podrán prestar servicios de transportes en un Estado miembro;
+c) medidas que permitan mejorar la seguridad en los transportes;
+d) cualesquiera otras disposiciones oportunas.
+2. Cuando se adopten las medidas contempladas en el apartado 1, se tendrán en cuenta los casos en que su aplicación pueda afectar gravemente al nivel de vida y al empleo de ciertas regiones, así como a la explotación del material de transporte.
+
+Artículo 92
+Hasta la adopción de las disposiciones a que se refiere el apartado 1 del artículo 91, ningún Estado miembro podrá, salvo que el Consejo adopte por unanimidad una medida por la que se conceda una excepción, hacer que las diferentes disposiciones que estuvieran regulando esta materia el 1 de enero de 1958 o, para los Estados que se hayan adherido, en la fecha de su adhesión, produzcan efectos que, directa o indirectamente, desfavorezcan a los transportistas de los demás Estados miembros con respecto a los transportistas nacionales.
+
+Artículo 93
+Serán compatibles con los Tratados las ayudas que respondan a las necesidades de coordinación de los transportes o que correspondan al reembolso de determinadas obligaciones inherentes a la noción de servicio público.
+
+Artículo 94
+Toda medida en materia de precios y condiciones de transporte, adoptada en el marco de los Tratados, deberá tener en cuenta la situación económica de los transportistas.
 
 ## Ficha `sub_div_014` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:a811c6d7e3a2 · fuente: - · ingesta: - -->
+<!-- hash:22570e2f05ab · fuente: - · ingesta: - -->
 
-Artículo 114  
-(antiguo artículo 95 TCE)  
-1. Salvo que los Tratados dispongan otra cosa, se aplicarán las disposiciones siguientes para la 
-consecución de los objetivos enunciados en el artíc ulo 26. El Parlamento Europeo y el Consejo, con 
-arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, 
-adoptarán las medidas relativas a la aproximación de las disposiciones legales, reglamentarias y 
-administrativas de los Estados miembros que tengan por objeto el establecimiento y el funciona ­
-miento del mercado interior.  
-2. El apartado 1 no se aplicará a las disposiciones fiscales, a las disposiciones relativas a la libre 
-circulación de personas ni a las relativas a los derechos e intereses de los trabajadores por cuenta 
-ajena.  
-3. La Comisión, en sus propuestas previstas en el apartado 1 referentes a la aproximación de las 
-legislaciones en materia de salud, seguridad, protección del medio ambiente y protección de los 
-consumidores, se basará en un nivel de protección elevado, teniendo en cuenta especialmente 
-cualquier novedad basada en hechos científicos. En el marco de sus respectivas competencias, el 
-Parlamento Europeo y el Consejo procurarán también alcanzar ese objetivo.  
-4. Si, tras la adopción por el Parlamento Europeo y el Consejo, por el Consejo o por la Comisión 
-de una medida de armonización, un Estado miembro estimare necesario mantener disposiciones 
-nacionales, justificadas por alguna de las razones importantes contempladas en el artículo 36 o 
-relacionadas con la protección del medio de trabajo o del medio ambiente, dicho Estado miembro 
-notificará a la Comisión dichas disposiciones así como los motivos de su mantenimiento.  
-5. Asimismo, sin perjuicio del apartado 4, si tras la adopción de una medida de armonización por 
-el Parlamento Europeo y el Consejo, por el Consejo o por la Comisión, un Estado miembro estimara 
-necesario establecer nuevas disposiciones nacionales basadas en novedades científicas relativas a la 
-protección del medio de trabajo o del medio ambiente y justificadas por un problema específico de 
-dicho Estado miembro surgido con posterioridad a la adopción de la medida de armonización, 
-notificará a la Comisión las disposiciones previstas así como los motivos de su adopción.ES C 202/94 Diario Oficial de la Unión Europea 7.6.2016
- 
-6. La Comisión aprobará o rechazará, en un plazo de seis meses a partir de las notificaciones a 
-que se refieren los apartados 4 y 5, las disposiciones nacionales mencionadas, después de haber 
-comprobado si se trata o no de un medio de discriminación arbitraria o de una restricción encubierta 
-del comercio entre Estados miembros y si constituyen o no un obstáculo para el funcionamiento del 
-mercado interior.  
-Si la Comisión no se hubiera pronunciado en el citado plazo, las disposiciones nacionales a que se 
-refieren los apartados 4 y 5 se considerarán aprobadas.  
-Cuando esté justificado por la complejidad del asunto y no haya riesgos para la salud humana, la 
-Comisión podrá notificar al Estado miembro afectado que el plazo mencionado en este apartado se 
-amplía por un período adicional de hasta seis meses.  
-7. Cuando, de conformidad con el apartado 6, se autorice a un Estado miembro a mantener o 
-establecer disposiciones nacionales que se aparten de una medida de armonización, la Comisión 
-estudiará inmediatamente la posibilidad de proponer una adaptación a dicha medida.  
-8. Cuando un Estado miembro plantee un problema concreto relacionado con la salud pública en 
-un ámbito que haya sido objeto de medidas de armonización previas, deberá informar de ello a la 
-Comisión, la cual examinará inmediatamente la conveniencia de proponer al Consejo las medidas 
-adecuadas.  
-9. Como excepción al procedimiento previsto en los artículos 258 y 259, la Comisión y 
-cualquier Estado miembro podrá recurrir directamente al Tribunal de Justicia de la Unión Europea 
-si considera que otro Estado miembro abusa de las facultades previstas en el presente artículo.  
-10. Las medidas de armonización anteriormente mencionadas incluirán, en los casos apropiados, 
-una cláusula de salvaguardia que autorice a los Estados miembros a adoptar, por uno o varios de los 
-motivos no económicos indicados en el artículo 36, medidas provisionales sometidas a un proce ­
-dimiento de control de la Unión.
+Artículo 95
+1. Quedan prohibidas, respecto del tráfico dentro de la Unión, las discriminaciones que consistan en la aplicación por un transportista, para las mismas mercancías y las mismas relaciones de tráfico, de precios y condiciones de transporte diferentes en razón del país de origen o de destino de los productos transportados.
+2. El apartado 1 no excluye que el Parlamento Europeo y el Consejo puedan adoptar otras medidas en aplicación del apartado 1 del artículo 91.
+3. El Consejo, a propuesta de la Comisión y previa consulta al Parlamento Europeo y al Comité Económico y Social, establecerá una regulación que garantice la aplicación de lo dispuesto en el apartado 1.
+En particular, podrá adoptar las disposiciones necesarias para permitir a las instituciones de la Unión controlar el cumplimiento de lo dispuesto en el apartado 1 y asegurar a los usuarios el pleno beneficio de tal disposición.
+4. La Comisión, por propia iniciativa o a instancia de un Estado miembro, examinará los casos de discriminación a que se hace referencia en el apartado 1 y, previa consulta a cualquier Estado miembro interesado, tomará las decisiones que considere necesarias en el ámbito de la regulación establecida de conformidad con lo dispuesto en el apartado 3.
 
-Artículo 115  
-(antiguo artículo 94 TCE)  
-Sin perjuicio del artículo 114, el Consejo adoptará, por unanimidad con arreglo a un procedimiento 
-legislativo especial, y previa consulta al Parlamento Europeo y al Comité Económico y Social, 
-directivas para la aproximación de las disposiciones legales, reglamentarias y administrativas de los 
-Estados miembros que incidan directamente en el establecimiento o funcionamiento del mercado 
-interior.
+Artículo 96
+1. Quedará prohibida la imposición por un Estado miembro, al transporte dentro de la Unión, de precios y condiciones que impliquen en cualquier forma una ayuda o protección a una o más empresas o industrias determinadas, a menos que tal imposición haya sido autorizada por la Comisión.
+2. La Comisión, por propia iniciativa o a instancia de un Estado miembro, examinará los precios y condiciones mencionados en el apartado 1, teniendo especialmente en cuenta, por una parte, las exigencias de una política económica regional adecuada, las necesidades de las regiones subdesarrolladas y los problemas de las regiones gravemente afectadas por circunstancias políticas y, por otra, la incidencia de tales precios y condiciones en la competencia entre los distintos tipos de transporte.
+La Comisión, previa consulta a todos los Estados miembros interesados, tomará las decisiones necesarias.
+3. La prohibición a que se alude en el apartado 1 no afectará a las tarifas de competencia.
 
-Artículo 116  
-(antiguo artículo 96 TCE)  
-En caso de que la Comisión compruebe que una divergencia entre las disposiciones legales, regla ­
-mentarias o administrativas de los Estados miembros falsea las condiciones de competencia en el 
-mercado interior y provoca, por tal motivo, una distorsión que deba eliminarse, procederá a celebrar 
-consultas con los Estados miembros interesados.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/95
- 
-Si tales consultas no permitieren llegar a un acuerdo para suprimir dicha distorsión, el Parlamento 
-Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, las directivas 
-necesarias a este fin. Podrán adoptarse cualesquiera otras medidas apropiadas previstas en los Tra ­
-tados.
+Artículo 97
+Los derechos o cánones que, independientemente de los precios de transporte, exija un transportista por cruzar las fronteras no deberán sobrepasar un nivel razonable, teniendo en cuenta los gastos reales a que efectivamente dé lugar el paso por esas fronteras.
+Los Estados miembros procurarán reducir progresivamente dichos gastos.
+La Comisión podrá dirigir a los Estados miembros recomendaciones relativas a la aplicación del presente artículo.
 
-Artículo 117  
-(antiguo artículo 97 TCE)  
-1. Cuando exista motivo para temer que la adopción o la modificación de una disposición legal, 
-reglamentaria o administrativa pueda provocar una distorsión en el sentido definido en el artícu ­
-lo 116, el Estado miembro que pretenda adoptar tales medidas consultará a la Comisión. Después de 
-haber consultado a los Estados miembros, la Comisión recomendará a los Estados interesados las 
-medidas apropiadas para evitar tal distorsión.  
-2. Si el Estado que pretendiere adoptar o modificar disposiciones nacionales no se atiene a la 
-recomendación que la Comisión le haya dirigido, no pod rá pedirse a los demás Estados miembros, en 
-aplicación del artículo 116, que modifiquen sus disposiciones nacionales para eliminar dicha dis ­
-torsión. Si el Estado miembro que no ha tenido en cuenta la recomendación de la Comisión 
-provocare una distorsión únicamente en perjuicio propio, no serán aplicables las disposiciones del 
-artículo 116.
+Artículo 98
+Las disposiciones del presente título no obstarán a las medidas adoptadas en la República Federal de Alemania, siempre que fueren necesarias para compensar las desventajas económicas que la división de Alemania ocasiona a la economía de determinadas regiones de la República Federal, afectadas por esta división. Cinco años después de la entrada en vigor del Tratado de Lisboa, el Consejo podrá adoptar, a propuesta de la Comisión, una decisión por la que se derogue el presente artículo.
 
-Artículo 118  
-En el ámbito del establecimiento o del funcionamiento del mercado interior, el Parlamento Europeo y 
-el Consejo establecerán, con arreglo al procedimiento legislativo ordinario, las medidas relativas a la 
-creación de títulos europeos para garantizar una protección uniforme de los derechos de propiedad 
-intelectual e industrial en la Unión y al establecimiento de regímenes de autorización, coordinación y 
-control centralizados a escala de la Unión.  
-El Consejo establecerá con arreglo a un procedimiento legislativo especial, mediante reglamentos, los 
-regímenes lingüísticos de los títulos europeos. El Consejo se pronunciará por unanimidad, previa 
-consulta al Parlamento Europeo.  
-TÍTULO VIII  
-POLÍTICA ECONÓMICA Y MONETARIA
+Artículo 99
+Se crea un Comité Consultivo adjunto a la Comisión, compuesto por expertos designados por los Gobiernos de los Estados miembros. La Comisión consultará a este Comité en materia de transportes, siempre que lo estime conveniente.
 
-Artículo 119  
-(antiguo artículo 4 TCE)  
-1. Para alcanzar los fines enunciados en el artículo 3 del Tratado de la Unión Europea, la acción 
-de los Estados miembros y de la Unión incluirá, en las condiciones previstas en los Tratados, la 
-adopción de una política económica que se basará en la estrecha coordinación de las políticas 
-económicas de los Estados miembros, en el mercado interior y en la definición de objetivos comunes, 
-y que se llevará a cabo de conformidad con el respeto al principio de una economía de mercado 
-abierta y de libre competencia.ES C 202/96 Diario Oficial de la Unión Europea 7.6.2016
- 
-2. Paralelamente, en las condiciones y según los procedimientos previstos en los Tratados, dicha 
-acción supondrá una moneda única, el euro, la definición y la aplicación de una política monetaria y 
-de tipos de cambio única cuyo objetivo primordial sea mantener la estabilidad de precios y, sin 
-perjuicio de dicho objetivo, el apoyo a la política económica general de la Unión, de conformidad 
-con los principios de una economía de mercado abierta y de libre competencia.  
-3. Dichas acciones de los Estados miembros y de la Unión implican el respeto de los siguientes 
-principios rectores: precios estables, finanzas públicas y condiciones monetarias sólidas y balanza de 
-pagos estable.  
-CAPÍTULO 1  
-POLÍTICA ECONÓMICA
+Artículo 100
+1. Las disposiciones del presente título se aplicarán a los transportes por ferrocarril, carretera o vías navegables.
+2. El Parlamento Europeo y el Consejo podrán establecer, con arreglo al procedimiento legislativo ordinario, disposiciones apropiadas para la navegación marítima y aérea. Se pronunciarán previa consulta al Comité Económico y Social y al Comité de las Regiones.
+
+TÍTULO VII
+
+Artículo 101
+1. Serán incompatibles con el mercado interior y quedarán prohibidos todos los acuerdos entre empresas, las decisiones de asociaciones de empresas y las prácticas concertadas que puedan afectar al comercio entre los Estados miembros y que tengan por objeto o efecto impedir, restringir o falsear el juego de la competencia dentro del mercado interior y, en particular, los que consistan en:
+a) fijar directa o indirectamente los precios de compra o de venta u otras condiciones de transacción;
+b) limitar o controlar la producción, el mercado, el desarrollo técnico o las inversiones;
+c) repartirse los mercados o las fuentes de abastecimiento;
+d) aplicar a terceros contratantes condiciones desiguales para prestaciones equivalentes, que ocasionen a éstos una desventaja competitiva;
+e) subordinar la celebración de contratos a la aceptación, por los otros contratantes, de prestaciones suplementarias que, por su naturaleza o según los usos mercantiles, no guarden relación alguna con el objeto de dichos contratos.
+2. Los acuerdos o decisiones prohibidos por el presente artículo serán nulos de pleno derecho.
+3. No obstante, las disposiciones del apartado 1 podrán ser declaradas inaplicables a:
+— cualquier acuerdo o categoría de acuerdos entre empresas,
+— cualquier decisión o categoría de decisiones de asociaciones de empresas,
+— cualquier práctica concertada o categoría de prácticas concertadas, que contribuyan a mejorar la producción o la distribución de los productos o a fomentar el progreso técnico o económico, y reserven al mismo tiempo a los usuarios una participación equitativa en el beneficio resultante, y sin que:
+a) impongan a las empresas interesadas restricciones que no sean indispensables para alcanzar tales objetivos;
+b) ofrezcan a dichas empresas la posibilidad de eliminar la competencia respecto de una parte sustancial de los productos de que se trate.
 
 ## Ficha `sub_div_015` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:a6fbe525f62f · fuente: - · ingesta: - -->
+<!-- hash:82b884bcaa73 · fuente: - · ingesta: - -->
 
-Artículo 140  
-(antiguos artículos 121, apartado 1, 122, apartado 2, segunda frase, y 123, apartado 5, TCE)  
-1. Una vez cada dos años como mínimo, o a petición de cualquier Estado miembro acogido a una 
-excepción, la Comisión y el Banco Central Europeo presentarán informes al Consejo acerca de los 
-avances que hayan realizado los Estados miembros acogidos a una excepción en el cumplimiento de 
-sus obligaciones en relación con la realización de la unión económica y monetaria. Estos informesES C 202/108 Diario Oficial de la Unión Europea 7.6.2016
- 
-incluirán un examen de la compatibilidad de la legislación nacional de cada uno de estos Estados 
-miembros, incluidos los Estatutos de su banco central nacional, con el artículo 130 y el artículo 131, 
-así como con los Estatutos del SEBC y del BCE. Estos informes examinarán también la consecución 
-de un alto grado de convergencia sostenible, atendiendo al cumplimiento de los siguientes criterios 
-por parte de cada uno de los Estados miembros:  
-— el logro de un alto grado de estabilidad de precios, que deberá quedar de manifiesto a través de 
-una tasa de inflación que esté próxima a la de, como máximo, los tres Estados miembros más 
-eficaces en cuanto a la estabilidad de precios,  
-— las finanzas públicas deberán encontrarse en una situación sostenible, lo que quedará demostrado 
-en caso de haberse conseguido una situación del presupuesto sin un déficit público excesivo, 
-definido de conformidad con lo dispuesto en el apartado 6 del artículo 126,  
-— el respeto, durante dos años como mínimo, sin que se haya producido devaluación frente al euro, 
-de los márgenes normales de fluctuación que establece el mecanismo de tipos de cambio del 
-sistema monetario europeo,  
-— el carácter duradero de la convergencia conseguida por el Estado miembro acogido a una 
-excepción y de su participación en el mecanismo de tipos de cambio deberá verse reflejado en 
-los niveles de tipos de interés a largo plazo.  
-Los cuatro criterios mencionados en el presente apartado y los períodos pertinentes durante los 
-cuales deberán respetarse dichos criterios se explicitan más en un Protocolo anejo a los Tratados. Los 
-informes de la Comisión y del Banco Cen tral Europeo deberán tomar en consideración asimismo los 
-resultados de la integración de los mercados, la situación y la evolución de las balanzas de pagos por 
-cuenta corriente y un estudio de la evolución de los costes laborales unitarios y de otros índices de 
-precios.  
-2. Tras consultar al Parlamento Europeo y una vez debatida la cuestión en el Consejo Europeo, el 
-Consejo, a propuesta de la Comisión, decidirá qué Estados miembros acogidos a una excepción 
-reúnen las condiciones necesarias con arreglo a los criterios expuestos en el apartado 1, y suprimirá 
-las excepciones de los Estados miembros de que se trate.  
-El Consejo se pronunciará tras recibir una recomendación de una mayoría cualificada de sus miem ­
-bros que represente a los Estados miembros cuya moneda es el euro. Dichos miembros se pronun ­
-ciarán en un plazo de seis meses a partir de la recepción por el Consejo de la propuesta de la 
-Comisión.  
-La mayoría cualificada de dichos miembros, a que se refiere el párrafo segundo, se definirá de 
-conformidad con la letra a) del apartado 3 del artículo 238.  
-3. Si, con arreglo al procedimiento establecido en el apartado 2, se decide poner fin a una 
-excepción, el Consejo, por unanimidad de los Estados miembros cuya moneda es el euro y del 
-Estado miembro de que se trate, a propuesta de la Comisión y previa consulta al Banco CentralES 7.6.2016 Diario Oficial de la Unión Europea C 202/109
- 
-Europeo, fijará irrevocablemente el tipo al que el euro sustituirá a la moneda del Estado miembro de 
-que se trate, así como las restantes medidas necesarias para la introducción del euro como moneda 
-única en el Estado miembro de que se trate.
+Artículo 102
+Será incompatible con el mercado interior y quedará prohibida, en la medida en que pueda afectar al comercio entre los Estados miembros, la explotación abusiva, por parte de una o más empresas, de una posición dominante en el mercado interior o en una parte sustancial del mismo.
+Tales prácticas abusivas podrán consistir, particularmente, en:
+a) imponer directa o indirectamente precios de compra, de venta u otras condiciones de transacción no equitativas;
+b) limitar la producción, el mercado o el desarrollo técnico en perjuicio de los consumidores;
+c) aplicar a terceros contratantes condiciones desiguales para prestaciones equivalentes, que ocasionen a éstos una desventaja competitiva;
+d) subordinar la celebración de contratos a la aceptación, por los otros contratantes, de prestaciones suplementarias que, por su naturaleza o según los usos mercantiles, no guarden relación alguna con el objeto de dichos contratos.
 
-Artículo 141  
-(antiguos artículos 123, apartado 3, y 117, apartado 2, cinco primeros guiones, TCE)  
-1. En caso de que haya Estados miembros acogidos a una excepción, y hasta tanto los haya, y sin 
-perjuicio del apartado 1 del artículo 129, el Consejo General del Banco Central Europeo mencio ­
-nado en el artículo 44 de los Estatutos del SEBC y del BCE se constituirá como tercer órgano 
-decisorio del Banco Central Europeo.  
-2. Mientras haya Estados miembros acogidos a una excepción, el Banco Central Europeo, en lo 
-que se refiere a esos Estados miembros:  
-— reforzará la cooperación entre los bancos centrales nacionales,  
-— reforzará la coordinación de las políticas monetarias de los Estados miembros con el fin de 
-garantizar la estabilidad de precios,  
-— supervisará el funcionamiento del mecanismo de tipos de cambio,  
-— celebrará consultas sobre asuntos que sean competencia de los bancos centrales nacionales y que 
-afecten a la estabilidad de las entidades y mercados financieros,  
-— ejercerá las antiguas funciones del Fondo Europeo de Cooperación Monetaria, que anteriormente 
-había asumido el Instituto Monetario Europeo.
+Artículo 103
+1. El Consejo, a propuesta de la Comisión y previa consulta al Parlamento Europeo, adoptará los reglamentos o directivas apropiados para la aplicación de los principios enunciados en los artículos 101 y
+2. Las disposiciones a que se refiere el apartado 1 tendrán especialmente por objeto:
+a) garantizar la observancia de las prohibiciones mencionadas en el apartado 1 del artículo 101 y en el artículo 102, mediante el establecimiento de multas y multas coercitivas;
+b) determinar las modalidades de aplicación del apartado 3 del artículo 101, teniendo en cuenta la necesidad, por una parte, de asegurar una vigilancia eficaz y, por otra, de simplificar en lo posible el control administrativo;
+c) precisar, eventualmente, respecto de los distintos sectores económicos, el ámbito de aplicación de los artículos 101 y 102;
+d) definir las respectivas funciones de la Comisión y del Tribunal de Justicia de la Unión Europea en la aplicación de las disposiciones establecidas en el presente apartado;
+e) definir las relaciones entre las legislaciones nacionales, por una parte, y las disposiciones de la presente sección y las adoptadas en aplicación del presente artículo, por otra.
 
-Artículo 142  
-(antiguo artículo 124, apartado 1, TCE)  
-Cada Estado miembro acogido a una excepción considerará su política de cambio como una cuestión 
-de interés común. Los Estados miembros tendrán en cuenta al hacerlo las experiencias adquiridas 
-mediante la cooperación en el marco del mecanismo de tipos de cambio.
+Artículo 104
+Hasta la entrada en vigor de las disposiciones adoptadas en aplicación del artículo 103, las autoridades de los Estados miembros decidirán sobre la admisibilidad de los acuerdos, decisiones y prácticas concertadas y sobre la explotación abusiva de una posición dominante en el mercado interior, de conformidad con su propio Derecho y las disposiciones del artículo 101, en particular las de su apartado 3, y las del artículo 102.
 
-Artículo 143  
-(antiguo artículo 119 TCE)  
-1. En caso de dificultades o de amenaza grave de dificultades en la balanza de pagos de un Estado 
-miembro acogido a una excepción, originadas por un desequilibrio global de dicha balanza o por el 
-tipo de divisas de que disponga, que puedan, en particular, comprometer el funcionamiento del 
-mercado interior o la realización de la política comercial común, la Comisión procederá sin demora a 
-examinar la situación de dicho Estado, así como la acción que éste haya emprendido o pueda 
-emprender con arreglo a lo dispuesto en los Tratados, recurriendo a todos los medios que estén a 
-su alcance. La Comisión indicará las medidas cuya adopción recomienda al Estado interesado.ES C 202/110 Diario Oficial de la Unión Europea 7.6.2016
- 
-Si la acción emprendida por un Estado miembro acogido a una excepción y las medidas sugeridas 
-por la Comisión resultaren insuficientes para superar las dificultades surgidas o la amenaza de 
-dificultades, la Comisión recomendará al Consejo, previa consulta al Comité Económico y Financiero, 
-la concesión de una asistencia mutua y los métodos pertinentes.  
-La Comisión deberá informar regularmente al Consejo sobre la situación y su evolución.  
-2. El Consejo concederá dicha asistencia mutua y adoptará directivas o tomará decisiones para 
-determinar las condiciones y modalidades de la misma. La asistencia mutua podrá revestir, en 
-particular, la forma de:  
-a) una acción concertada ante otras organizaciones internacionales a las que puedan recurrir los 
-Estados miembros acogidos a una excepción;  
-b) medidas necesarias para evitar desviaciones del tráfico comercial, cuando el Estado miembro 
-acogido a una excepción que esté en dificultades mantenga o restablezca restricciones cuantitativas 
-respecto de terceros países;  
-c) concesión de créditos limitados por parte de otros Estados miembros, cuando éstos den su 
-consentimiento.  
-3. Si el Consejo no aprobare la asistencia mutua recomendada por la Comisión o si la asistencia 
-mutua aprobada y las medidas adoptadas fueren insuficientes, la Comisión autorizará al Estado 
-miembro acogido a una excepción que atraviese dificultades para que adopte medidas de salvaguardia 
-en las condiciones y modalidades que ella determine.  
-El Consejo podrá revocar dicha autorización y modificar sus condiciones y modalidades.
+Artículo 105
+1. Sin perjuicio de lo dispuesto en el artículo 104, la Comisión velará por la aplicación de los principios enunciados en los artículos 101 y 102. A instancia de un Estado miembro o de oficio, y en colaboración con las autoridades competentes de los Estados miembros, que le prestarán su asistencia, la Comisión investigará los casos de supuesta infracción de los principios antes mencionados. Si comprobare la existencia de una infracción, propondrá las medidas adecuadas para poner término a ella.
+2. En caso de que no se ponga fin a tales infracciones, la Comisión hará constar su existencia mediante una decisión motivada. Podrá publicar dicha decisión y autorizar a los Estados miembros para que adopten las medidas necesarias, en las condiciones y modalidades que ella determine, para remediar esta situación.
+3. La Comisión podrá adoptar reglamentos relativos a las categorías de acuerdos sobre las que el Consejo haya adoptado un reglamento o una directiva con arreglo a la letra b) del apartado 2 del artículo 103.
+
+Artículo 106
+1. Los Estados miembros no adoptarán ni mantendrán, respecto de las empresas públicas y aquellas empresas a las que concedan derechos especiales o exclusivos, ninguna medida contraria a las normas de los Tratados, especialmente las previstas en los artículos 18 y 101 a 109, ambos inclusive.
+2. Las empresas encargadas de la gestión de servicios de interés económico general o que tengan el carácter de monopolio fiscal quedarán sometidas a las normas de los Tratados, en especial a las normas sobre competencia, en la medida en que la aplicación de dichas normas no impida, de hecho o de derecho, el cumplimiento de la misión específica a ellas confiada. El desarrollo de los intercambios no deberá quedar afectado en forma tal que sea contraria al interés de la Unión.
+3. La Comisión velará por la aplicación de las disposiciones del presente artículo y, en tanto fuere necesario, dirigirá a los Estados miembros directivas o decisiones apropiadas.
+SECCIÓN SEGUNDA AYUDAS OTORGADAS POR LOS ESTADOS
+
+Artículo 157
+1. Cada Estado miembro garantizará la aplicación del principio de igualdad de retribución entre trabajadores y trabajadoras para un mismo trabajo o para un trabajo de igual valor.
+2. Se entiende por retribución, a tenor del presente artículo, el salario o sueldo normal de base o mínimo, y cualesquiera otras gratificaciones satisfechas, directa o indirectamente, en dinero o en especie, por el empresario al trabajador en razón de la relación de trabajo.
+La igualdad de retribución, sin discriminación por razón de sexo, significa:
+a) que la retribución establecida para un mismo trabajo remunerado por unidad de obra realizada se fija sobre la base de una misma unidad de medida;
+b) que la retribución establecida para un trabajo remunerado por unidad de tiempo es igual para un mismo puesto de trabajo.
+3. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, adoptarán medidas para garantizar la aplicación del principio de igualdad de oportunidades e igualdad de trato para hombres y mujeres en asuntos de empleo y ocupación, incluido el principio de igualdad de retribución para un mismo trabajo o para un trabajo de igual valor.
+4. Con objeto de garantizar en la práctica la plena igualdad entre hombres y mujeres en la vida laboral, el principio de igualdad de trato no impedirá a ningún Estado miembro mantener o adoptar medidas que ofrezcan ventajas concretas destinadas a facilitar al sexo menos representado el ejercicio de actividades profesionales o a evitar o compensar desventajas en sus carreras profesionales.
+
+Artículo 158
+Los Estados miembros procurarán mantener la equivalencia existente entre los regímenes de vacaciones retribuidas.
 
 ## Ficha `sub_div_016` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:0b747b6f06fd · fuente: - · ingesta: - -->
+<!-- hash:7c067761176b · fuente: - · ingesta: - -->
 
-Artículo 144  
-(antiguo artículo 120 TCE)  
-1. En caso de crisis súbita en la balanza de pagos y de no tomarse inmediatamente una decisión 
-de acuerdo con lo establecido en el apartado 2 del artículo 143, el Estado miembro acogido a una 
-excepción podrá adoptar, con carácter cautelar, las medidas de salvaguardia necesarias. Dichas me ­
-didas deberán producir la menor perturbación posible en el funcionamiento del mercado interior y 
-no podrán tener mayor alcance del estrictamente indispensable para superar las dificultades que 
-hayan surgido súbitamente.  
-2. La Comisión y los demás Estados miembros deberán ser informados de dichas medidas de 
-salvaguardia, a más tardar, en el momento de su entrada en vigor. La Comisión podrá recomendar al 
-Consejo la concesión de una asistencia mutua con arreglo a lo previsto en el artículo 143.  
-3. Previa recomendación de la Comisión y previa consulta al Comité Económico y Financiero, el 
-Consejo podrá decidir que el Estado miembro interesado modifique, suspenda o suprima las medidas 
-de salvaguardia antes mencionadas.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/111
- 
-TÍTULO IX  
-EMPLEO
+Artículo 159
+La Comisión elaborará un informe anual sobre la evolución en la consecución de los objetivos del artículo 151, que incluirá la situación demográfica en la Unión. La Comisión remitirá dicho informe al Parlamento Europeo, al Consejo y al Comité Económico y Social.
 
-Artículo 145  
-(antiguo artículo 125 TCE)  
-Los Estados miembros y la Unión se esforzarán, de conformidad con el presente título, por desa ­
-rrollar una estrategia coordinada para el empleo, en particular para potenciar una mano de obra 
-cualificada, formada y adaptable y mercados laborales con capacidad de respuesta al cambio econó ­
-mico, con vistas a lograr los objetivos definidos en el artículo 3 del Tratado de la Unión Europea.
+Artículo 160
+El Consejo, por mayoría simple, previa consulta al Parlamento Europeo, creará un Comité de Protección Social, de carácter consultivo, para fomentar la cooperación en materia de protección social entre los Estados miembros y con la Comisión. El Comité tendrá por misión:
+— supervisar la situación social y la evolución de las políticas de protección social de los Estados miembros y de la Unión,
+— facilitar el intercambio de información, experiencias y buenas prácticas entre los Estados miembros y con la Comisión,
+— sin perjuicio de lo dispuesto en el artículo 240, elaborar informes, emitir dictámenes o emprender otras actividades en los ámbitos que sean de su competencia, ya sea a petición del Consejo o de la Comisión, ya por propia iniciativa.
+Para llevar a cabo su mandato, el Comité entablará los contactos adecuados con los interlocutores sociales.
+Cada uno de los Estados miembros y la Comisión designarán dos miembros del Comité.
 
-Artículo 146  
-(antiguo artículo 126 TCE)  
-1. Los Estados miembros, mediante sus políticas de empleo, contribuirán al logro de los objetivos 
-contemplados en el artículo 145, de forma compatible con las orientaciones generales de las 
-políticas económicas de los Estados miembros y de la Unión adoptadas con arreglo al apartado 2 
-del artículo 121.  
-2. Teniendo en cuenta las prácticas nacionales relativas a las responsabilidades de los interlocu ­
-tores sociales, los Estados miembros considerarán el fomento del empleo como un asunto de interés 
-común y coordinarán sus actuaciones al respecto en el seno del Consejo, de conformidad con lo 
-dispuesto en el artículo 148.
+Artículo 161
+La Comisión dedicará un capítulo especial de su informe anual al Parlamento Europeo a la evolución de la situación social en la Unión.
+El Parlamento Europeo podrá invitar a la Comisión a elaborar informes sobre problemas particulares relativos a la situación social.
 
-Artículo 147  
-(antiguo artículo 127 TCE)  
-1. La Unión contribuirá a un alto nivel de empleo mediante el fomento de la cooperación entre 
-los Estados miembros, así como apoyando y, en caso necesario, complementando sus respectivas 
-actuaciones. Al hacerlo, se respetarán las competencias de los Estados miembros.  
-2. Al formular y aplicar las políticas y medidas de la Unión deberá tenerse en cuenta el objetivo de 
-un alto nivel de empleo.
+TÍTULO XI
 
-Artículo 148  
-(antiguo artículo 128 TCE)  
-1. El Consejo Europeo examinará anualmente la situación del empleo en la Unión y adoptará 
-conclusiones al respecto, basándose en un informe conjunto anual elaborado por el Consejo y la 
-Comisión.  
-2. Basándose en las conclusiones del Consejo Europeo, el Consejo, a propuesta de la Comisión, 
-previa consulta al Parlamento Europeo, al Comité Económico y Social, al Comité de las Regiones y al 
-Comité de Empleo previsto en el artículo 150, elaborará anualmente orientaciones que los Estados 
-miembros tendrán en cuenta en sus respectivas políticas de empleo. Dichas orientaciones serán 
-compatibles con las orientaciones generales adoptadas con arreglo a lo dispuesto en el apartado 2 
-del artículo 121.ES C 202/112 Diario Oficial de la Unión Europea 7.6.2016
- 
-3. Cada Estado miembro facilitará al Consejo y a la Comisión un informe anual sobre las 
-principales medidas adoptadas para aplicar su política de empleo, a la vista de las orientaciones 
-referentes al empleo contempladas en el apartado 2.  
-4. El Consejo, basándose en los informes a que se refiere el apartado 3 y tras recibir las opiniones 
-del Comité de Empleo, efectuará anualmente un examen de la aplicación de las políticas de empleo 
-de los Estados miembros a la vista de las orientaciones referentes al empleo. El Consejo, sobre la base 
-de una recomendación de la Comisión, podrá formular recomendaciones a los Estados miembros, si 
-lo considera pertinente a la vista de dicho examen.  
-5. Sobre la base del resultado de dicho examen, el Consejo y la Comisión prepararán un informe 
-anual conjunto para el Consejo Europeo sobre la situación del empleo en la Unión y sobre la 
-aplicación de las orientaciones para el empleo.
+Artículo 162
+Para mejorar las posibilidades de empleo de los trabajadores en el mercado interior y contribuir así a la elevación del nivel de vida, se crea, en el marco de las disposiciones siguientes, un Fondo Social Europeo destinado a fomentar, dentro de la Unión, las oportunidades de empleo y la movilidad geográfica y profesional de los trabajadores, así como a facilitar su adaptación a las transformaciones industriales y a los cambios de los sistemas de producción, especialmente mediante la formación y la reconversión profesionales.
 
-Artículo 149  
-(antiguo artículo 129 TCE)  
-El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social y al Comité de las Regiones, podrán adoptar medidas de 
-fomento para alentar la cooperación entre los Estados miembros y apoyar la actuación de estos 
-últimos en el ámbito del empleo, a través de iniciativas destinadas a desarrollar los intercambios de 
-información y buenas prácticas, facilitar análisis comparativos y asesoramiento, así como promover 
-planteamientos innovadores y evaluar experiencias, en particular recurriendo a proyectos piloto.  
-Estas medidas no incluirán armonización alguna de las disposiciones legales y reglamentarias de los 
-Estados miembros.
+Artículo 163
+La administración del Fondo corresponderá a la Comisión.
+En dicha tarea, la Comisión estará asistida por un Comité, presidido por un miembro de la Comisión y compuesto por representantes de los Gobiernos, de las organizaciones sindicales de trabajadores y de las asociaciones empresariales.
 
-Artículo 150  
-(antiguo artículo 130 TCE)  
-El Consejo, por mayoría simple, previa consulta al Parlamento Europeo, creará un Comité de Empleo 
-de carácter consultivo para fomentar la coordinación entre los Estados miembros en materia de 
-políticas de empleo y del mercado laboral. Las tareas de dicho Comité serán las siguientes:  
-— supervisar la situación del empleo y las políticas en materia de empleo de los Estados miembros y 
-de la Unión,  
-— elaborar, sin perjuicio de lo dispuesto en el artículo 240, dictámenes a petición del Consejo, de la 
-Comisión o por propia iniciativa, y contribuir a la preparación de las medidas del Consejo a las 
-que se refiere el artículo 148.  
-Para llevar a cabo su mandato, el Comité deberá consultar a los interlocutores sociales.  
-Cada uno de los Estados miembros y la Comisión designarán dos miembros del Comité.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/113
- 
-TÍTULO X  
-POLÍTICA SOCIAL
+Artículo 164
+El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, los reglamentos de aplicación relativos al Fondo Social Europeo.
 
-Artículo 151  
-(antiguo artículo 136 TCE)  
-La Unión y los Estados miembros, teniendo presentes derechos sociales fundamentales como los que 
-se indican en la Carta Social Europea, firmada en Turín el 18 de octubre de 1961, y en la Carta 
-comunitaria de los derechos sociales fundamentales de los trabajadores, de 1989, tendrán como 
-objetivo el fomento del empleo, la mejora de las condicio nes de vida y de trabajo, a fin de conseguir 
-su equiparación por la vía del progreso, una protección social adecuada, el diálogo social, el desa ­
-rrollo de los recursos humanos para conseguir un nivel de empleo elevado y duradero y la lucha 
-contra las exclusiones.  
-A tal fin, la Unión y los Estados miembros emprenderán acciones en las que se tenga en cuenta la 
-diversidad de las prácticas nacionales, en particular en el ámbito de las relaciones contractuales, así 
-como la necesidad de mantener la competitividad de la economía de la Unión.  
-Consideran que esta evolución resultará tanto del funcionamiento del mercado interior, que favore ­
-cerá la armonización de los sistemas sociales, como de los procedimientos previstos en los Tratados y 
-de la aproximación de las disposiciones legales, reglamentarias y administrativas.
+TÍTULO XII
 
-Artículo 152  
-La Unión reconocerá y promoverá el papel de los interlocutores sociales en su ámbito, teniendo en 
-cuenta la diversidad de los sistemas nacionales. Facilitará el diálogo entre ellos, dentro del respeto de 
-su autonomía.  
-La cumbre social tripartita para el crecimiento y el empleo contribuirá al diálogo social.
+Artículo 165
+1. La Unión contribuirá al desarrollo de una educación de calidad fomentando la cooperación entre los Estados miembros y, si fuere necesario, apoyando y completando la acción de éstos en el pleno respeto de sus responsabilidades en cuanto a los contenidos de la enseñanza y a la organización del sistema educativo, así como de su diversidad cultural y lingüística.
+La Unión contribuirá a fomentar los aspectos europeos del deporte, teniendo en cuenta sus características específicas, sus estructuras basadas en el voluntariado y su función social y educativa.
+2. La acción de la Unión se encaminará a:
+— desarrollar la dimensión europea en la enseñanza, especialmente a través del aprendizaje y de la difusión de las lenguas de los Estados miembros,
+— favorecer la movilidad de estudiantes y profesores, fomentando en particular el reconocimiento académico de los títulos y de los períodos de estudios,
+— promover la cooperación entre los centros docentes,
+— incrementar el intercambio de información y de experiencias sobre las cuestiones comunes a los sistemas de formación de los Estados miembros,
+— favorecer el incremento de los intercambios de jóvenes y de animadores socioeducativos, y fomentar la participación de los jóvenes en la vida democrática de Europa,
+— fomentar el desarrollo de la educación a distancia,
+— desarrollar la dimensión europea del deporte, promoviendo la equidad y la apertura en las competiciones deportivas y la cooperación entre los organismos responsables del deporte, y protegiendo la integridad física y moral de los deportistas, especialmente la de los más jóvenes.
+3. La Unión y los Estados miembros favorecerán la cooperación con terceros países y con las organizaciones internacionales competentes en materia de educación y de deporte y, en particular, con el Consejo de Europa.
+4. Para contribuir a la realización de los objetivos contemplados en el presente artículo:
+— el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, adoptarán medidas de fomento, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros,
+— el Consejo adoptará, a propuesta de la Comisión, recomendaciones.
 
 ## Ficha `sub_div_017` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:31035be648f5 · fuente: - · ingesta: - -->
+<!-- hash:e9422a77224d · fuente: - · ingesta: - -->
 
-Artículo 120  
-(antiguo artículo 98 TCE)  
-Los Estados miembros llevarán a cabo sus políticas económicas con vistas a contribuir a la realiza ­
-ción de los objetivos de la Unión, definidos en el artículo 3 del Tratado de la Unión Europea, y en el 
-marco de las orientaciones generales contempladas en el apartado 2 del artículo 121. Los Estados 
-miembros y la Unión actuarán respetando el principio de una economía de mercado abierta y de 
-libre competencia, favoreciendo una eficiente asignación de recursos y de conformidad con los 
-principios enunciados en el artículo 119.
+Artículo 166
+1. La Unión desarrollará una política de formación profesional que refuerce y complete las acciones de los Estados miembros, respetando plenamente la responsabilidad de los mismos en lo relativo al contenido y a la organización de dicha formación.
+2. La acción de la Unión se encaminará a:
+— facilitar la adaptación a las transformaciones industriales, especialmente mediante la formación y la reconversión profesionales,
+— mejorar la formación profesional inicial y permanente, para facilitar la inserción y la reinserción profesional en el mercado laboral,
+— facilitar el acceso a la formación profesional y favorecer la movilidad de los educadores y de las personas en formación, especialmente de los jóvenes,
+— estimular la cooperación en materia de formación entre centros de enseñanza y empresas,
+— incrementar el intercambio de información y de experiencias sobre las cuestiones comunes a los sistemas de formación de los Estados miembros.
+3. La Unión y los Estados miembros favorecerán la cooperación con terceros países y con las organizaciones internacionales competentes en materia de formación profesional.
+4. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, adoptarán medidas para contribuir a la realización de los objetivos establecidos en el presente artículo, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros, y el Consejo adoptará, a propuesta de la Comisión, recomendaciones.
 
-Artículo 121  
-(antiguo artículo 99 TCE)  
-1. Los Estados miembros considerarán sus políticas económicas como una cuestión de interés 
-común y las coordinarán en el seno del Consejo, conforme a lo dispuesto en el artículo 120.  
-2. El Consejo, sobre la base de una recomendación de la Comisión, elaborará un proyecto de 
-orientaciones generales para las políticas económicas de los Estados miembros y de la Unión y 
-presentará un informe al respecto al Consejo Europeo.  
-Sobre la base del informe del Consejo, el Consejo Europeo debatirá unas conclusiones sobre las 
-orientaciones generales de las políticas económicas de los Estados miembros y de la Unión.  
-Con arreglo a estas conclusiones, el Consejo, adoptará una recomendación en la que establecerá 
-dichas orientaciones generales. El Consejo informará de su recomendación al Parlamento Europeo.  
-3. Con el fin de garantizar una coordinación más estrecha de las políticas económicas y una 
-convergencia sostenida de los resultados económicos de los Estados miembros, el Consejo, basándose 
-en informes presentados por la Comisión, supervisará la evolución económica de cada uno de los 
-Estados miembros y de la Unión, así como la coherencia de las políticas económicas con las 
-orientaciones generales contempladas en el apartado 2, y procederá regularmente a una evaluación 
-global.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/97
- 
-A efectos de esta supervisión multilateral, los Estados miembros informarán a la Comisión acerca de 
-las medidas importantes que hayan adoptado en relación con su política económica, así como de 
-todos los demás aspectos que consideren necesarios.  
-4. Cuando, con arreglo al procedimiento establecido en el apartado 3, se compruebe que la 
-política económica de un Estado miembro contradice las orientaciones generales mencionadas en 
-el apartado 2 o puede poner en peligro el correcto funcionamiento de la unión económica y 
-monetaria, la Comisión podrá dirigir una advertencia a dicho Estado miembro. El Consejo, por 
-recomendación de la Comisión, podrá dirigir las recomendaciones necesarias al Estado miembro 
-de que se trate. El Consejo, a propuesta de la Comisión, podrá decidir hacer públicas sus recomen ­
-daciones.  
-A efectos del presente apartado, el Consejo se pronunciará sin tomar en consideración el voto del 
-miembro del Consejo que represente al Estado miembro de que se trate.  
-La mayoría cualificada de los demás miembros del Consejo se definirá de conformidad con la letra a) 
-del apartado 3 del artículo 238.  
-5. El Presidente del Consejo y la Comisión informarán al Parlamento Europeo acerca de los 
-resultados de la supervisión multilateral. Si el Consejo hubiere hecho públicas sus recomendaciones, 
-se podrá invitar a su Presidente a que comparezca ante la comisión competente del Parlamento 
-Europeo.  
-6. El Parlamento Europeo y el Consejo podrán adoptar mediante reglamentos, con arreglo al 
-procedimiento legislativo ordinario, normas relativas al procedimiento de supervisión multilateral 
-contemplado en los apartados 3 y 4.
+CAPÍTULO 3
 
-Artículo 122  
-(antiguo artículo 100 TCE)  
-1. Sin perjuicio de los demás procedimientos establecidos en los Tratados, el Consejo, a propuesta 
-de la Comisión, podrá decidir, con un espíritu de solidaridad entre Estados miembros, medidas 
-adecuadas a la situación económica, en particular si surgieren dificultades graves en el suministro 
-de determinados productos, especialmente en el ámbito de la energía.  
-2. En caso de dificultades o en caso de serio riesgo de dificultades graves en un Estado miembro, 
-ocasionadas por catástrofes naturales o acontecimientos excepcionales que dicho Estado no pudiere 
-controlar, el Consejo, a propuesta de la Comisión, podrá acordar, en determinadas condiciones, una 
-ayuda financiera de la Unión al Estado miembro en cuestión. El Presidente del Consejo informará al 
-Parlamento Europeo acerca de la decisión tomada.ES C 202/98 Diario Oficial de la Unión Europea 7.6.2016
+Artículo 114
+1. Salvo que los Tratados dispongan otra cosa, se aplicarán las disposiciones siguientes para la consecución de los objetivos enunciados en el artículo 26. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, adoptarán las medidas relativas a la aproximación de las disposiciones legales, reglamentarias y administrativas de los Estados miembros que tengan por objeto el establecimiento y el funcionamiento del mercado interior.
+2. El apartado 1 no se aplicará a las disposiciones fiscales, a las disposiciones relativas a la libre circulación de personas ni a las relativas a los derechos e intereses de los trabajadores por cuenta ajena.
+3. La Comisión, en sus propuestas previstas en el apartado 1 referentes a la aproximación de las legislaciones en materia de salud, seguridad, protección del medio ambiente y protección de los consumidores, se basará en un nivel de protección elevado, teniendo en cuenta especialmente cualquier novedad basada en hechos científicos.
+En el marco de sus respectivas competencias, el Parlamento Europeo y el Consejo procurarán también alcanzar ese objetivo.
+4. Si, tras la adopción por el Parlamento Europeo y el Consejo, por el Consejo o por la Comisión de una medida de armonización, un Estado miembro estimare necesario mantener disposiciones nacionales, justificadas por alguna de las razones importantes contempladas en el artículo 36 o relacionadas con la protección del medio de trabajo o del medio ambiente, dicho Estado miembro notificará a la Comisión dichas disposiciones así como los motivos de su mantenimiento.
+5. Asimismo, sin perjuicio del apartado 4, si tras la adopción de una medida de armonización por el Parlamento Europeo y el Consejo, por el Consejo o por la Comisión, un Estado miembro estimara necesario establecer nuevas disposiciones nacionales basadas en novedades científicas relativas a la protección del medio de trabajo o del medio ambiente y justificadas por un problema específico de dicho Estado miembro surgido con posterioridad a la adopción de la medida de armonización, notificará a la Comisión las disposiciones previstas así como los motivos de su adopción.
+6. La Comisión aprobará o rechazará, en un plazo de seis meses a partir de las notificaciones a que se refieren los apartados 4 y 5, las disposiciones nacionales mencionadas, después de haber comprobado si se trata o no de un medio de discriminación arbitraria o de una restricción encubierta del comercio entre Estados miembros y si constituyen o no un obstáculo para el funcionamiento del mercado interior.
+Si la Comisión no se hubiera pronunciado en el citado plazo, las disposiciones nacionales a que se refieren los apartados 4 y 5 se considerarán aprobadas.
+Cuando esté justificado por la complejidad del asunto y no haya riesgos para la salud humana, la Comisión podrá notificar al Estado miembro afectado que el plazo mencionado en este apartado se amplía por un período adicional de hasta seis meses.
+7. Cuando, de conformidad con el apartado 6, se autorice a un Estado miembro a mantener o establecer disposiciones nacionales que se aparten de una medida de armonización, la Comisión estudiará inmediatamente la posibilidad de proponer una adaptación a dicha medida.
+8. Cuando un Estado miembro plantee un problema concreto relacionado con la salud pública en un ámbito que haya sido objeto de medidas de armonización previas, deberá informar de ello a la Comisión, la cual examinará inmediatamente la conveniencia de proponer al Consejo las medidas adecuadas.
+9. Como excepción al procedimiento previsto en los artículos 258 y 259, la Comisión y cualquier Estado miembro podrá recurrir directamente al Tribunal de Justicia de la Unión Europea si considera que otro Estado miembro abusa de las facultades previstas en el presente artículo.
+10. Las medidas de armonización anteriormente mencionadas incluirán, en los casos apropiados, una cláusula de salvaguardia que autorice a los Estados miembros a adoptar, por uno o varios de los motivos no económicos indicados en el artículo 36, medidas provisionales sometidas a un procedimiento de control de la Unión.
 
-Artículo 123  
-(antiguo artículo 101 TCE)  
-1. Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de 
-créditos por el Banco Central Europeo y por los bancos centrales de los Estados miembros, deno ­
-minados en lo sucesivo «bancos centrales nacionales», en favor de instituciones, órganos u organis ­
-mos de la Unión, Gobiernos centrales, autoridades regionales o locales u otras autoridades públicas, 
-organismos de Derecho público o empresas públicas de los Estados miembros, así como la adqui ­
-sición directa a los mismos de instrumentos de deuda por el Banco Central Europeo o los bancos 
-centrales nacionales.  
-2. Las disposiciones del apartado 1 no afectarán a las entidades de crédito públicas, que, en el 
-marco de la provisión de reservas por los bancos centrales, deberán recibir por parte de los bancos 
-centrales nacionales y del Banco Central Europeo el mismo trato que las entidades de crédito 
-privadas.
-
-Artículo 124  
-(antiguo artículo 102 TCE)  
-Queda prohibida cualquier medida que no se base en consideraciones prudenciales que establezca un 
-acceso privilegiado a las entidades financieras para las instituciones, órganos u organismos de la 
-Unión, Gobiernos centrales, autoridades regionales, locales u otras autoridades públicas, organismos 
-de Derecho público o empresas públicas de los Estados miembros.
-
-Artículo 125  
-(antiguo artículo 103 TCE)  
-1. La Unión no asumirá ni responderá de los compromisos de los Gobiernos centrales, autorida ­
-des regionales o locales u otras autoridades públicas, organismos de Derecho público o empresas 
-públicas de los Estados miembros, sin perjuicio de las garantías financieras mutuas para la realización 
-conjunta de proyectos específicos. Los Estados miembros no asumirán ni responderán de los com ­
-promisos de los Gobiernos centrales, autoridades regionales o locales u otras autoridades públicas, 
-organismos de Derecho público o empresas públicas de otro Estado miembro, sin perjuicio de las 
-garantías financieras mutuas para la realización conjunta de proyectos específicos.  
-2. Si fuese necesario, el Consejo, a propuesta de la Comisión y previa consulta al Parlamento 
-Europeo, podrá especificar las definiciones para la aplicac ión de las prohibiciones a que se refieren los 
-artículos 123 y 124 y el presente artículo.
+Artículo 115
+Sin perjuicio del artículo 114, el Consejo adoptará, por unanimidad con arreglo a un procedimiento legislativo especial, y previa consulta al Parlamento Europeo y al Comité Económico y Social, directivas para la aproximación de las disposiciones legales, reglamentarias y administrativas de los Estados miembros que incidan directamente en el establecimiento o funcionamiento del mercado interior.
 
 ## Ficha `sub_div_018` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:5f4574cbd3e6 · fuente: - · ingesta: - -->
+<!-- hash:3d71ae6323da · fuente: - · ingesta: - -->
 
-Artículo 167  
-(antiguo artículo 151 TCE)  
-1. La Unión contribuirá al florecimiento de las culturas de los Estados miembros, dentro del 
-respeto de su diversidad nacional y regional, poniendo de relieve al mismo tiempo el patrimonio 
-cultural común.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/121
- 
-2. La acción de la Unión favorecerá la cooperación entre Estados miembros y, si fuere necesario, 
-apoyará y completará la acción de éstos en los siguientes ámbitos:  
-— la mejora del conocimiento y la difusión de la cultura y la historia de los pueblos europeos,  
-— la conservación y protección del patrimonio cultural de importancia europea,  
-— los intercambios culturales no comerciales,  
-— la creación artística y literaria, incluido el sector audiovisual.  
-3. La Unión y los Estados miembros fomentarán la cooperación con los terceros países y con las 
-organizaciones internacionales competentes en el ámbito de la cultura, especialmente con el Consejo 
-de Europa.  
-4. La Unión tendrá en cuenta los aspectos culturales en su actuación en virtud de otras disposi ­
-ciones del presente Tratado, en particular a fin de respetar y fomentar la diversidad de sus culturas.  
-5. Para contribuir a la consecución de los objetivos del presente artículo:  
-— el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité de las Regiones, adoptarán medidas de fomento, con exclusión de toda 
-armonización de las disposiciones legales y reglamentarias de los Estados miembros,  
-— el Consejo adoptará, a propuesta de la Comisión, recomendaciones.  
-TÍTULO XIV  
-SALUD PÚBLICA
+Artículo 116
+En caso de que la Comisión compruebe que una divergencia entre las disposiciones legales, reglamentarias o administrativas de los Estados miembros falsea las condiciones de competencia en el mercado interior y provoca, por tal motivo, una distorsión que deba eliminarse, procederá a celebrar consultas con los Estados miembros interesados.
+Si tales consultas no permitieren llegar a un acuerdo para suprimir dicha distorsión, el Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, las directivas necesarias a este fin. Podrán adoptarse cualesquiera otras medidas apropiadas previstas en los Tratados.
 
-Artículo 168  
-(antiguo artículo 152 TCE)  
-1. Al definirse y ejecutarse todas las políticas y acciones de la Unión se garantizará un alto nivel 
-de protección de la salud humana.  
-La acción de la Unión, que complementará las políticas nacionales, se encaminará a mejorar la salud 
-pública, prevenir las enfermedades humanas y evitar las fuentes de peligro para la salud física y 
-psíquica. Dicha acción abarcará la lucha contra las enfermedades más graves y ampliamente difun ­
-didas, apoyando la investigación de su etiología, de su transmisión y de su prevención, así como la 
-información y la educación sanitarias, y la vigilancia de las amenazas transfronterizas graves para la 
-salud, la alerta en caso de tales amenazas y la lucha contra ellas.  
-La Unión complementará la acción de los Estados miembros dirigida a reducir los daños a la salud 
-producidos por las drogas, incluidas la información y la prevención.ES C 202/122 Diario Oficial de la Unión Europea 7.6.2016
- 
-2. La Unión fomentará la cooperación entre los Estados miembros en los ámbitos contemplados 
-en el presente artículo y, en caso necesario, prestará apoyo a su acción. Fomentará, en particular, la 
-cooperación entre los Estados miembros destinada a mejorar la complementariedad de sus servicios 
-de salud en las regiones fronterizas.  
-Los Estados miembros, en colaboración con la Comisión, coordinarán entre sí sus políticas y 
-programas respectivos en los ámbitos a que se refiere el apartado 1. La Comisión, en estrecho 
-contacto con los Estados miembros, podrá adoptar cualquier iniciativa útil para fomentar dicha 
-coordinación, en particular iniciativas tendentes a establecer orientaciones e indicadores, organizar 
-el intercambio de mejores prácticas y preparar los elementos necesarios para el control y la evalua ­
-ción periódicos. Se informará cumplidamente al Parlamento Europeo.  
-3. La Unión y los Estados miembros favorecerán la cooperación con terceros países y las orga ­
-nizaciones internacionales competentes en materia de salud pública.  
-4. No obstante lo dispuesto en el apartado 5 del artículo 2 y en la letra a) del artículo 6, y de 
-conformidad con la letra k) del apartado 2 del artículo 4, el Parlamento Europeo y el Consejo, con 
-arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al 
-Comité de las Regiones, contribuirán a la consecución de los objetivos del presente artículo adop ­
-tando, para hacer frente a los problemas comunes de seguridad:  
-a) medidas que establezcan altos niveles de calidad y seguridad de los órganos y sustancias de origen 
-humano, así como de la sangre y derivados de la sangre; estas medidas no impedirán a ningún 
-Estado miembro mantener o introducir medidas de protección más estrictas;  
-b) medidas en los ámbitos veterinario y fitosanitario que tengan como objetivo directo la protección 
-de la salud pública;  
-c) medidas que establezcan normas elevadas de calidad y seguridad de los medicamentos y produc ­
-tos sanitarios.  
-5. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social y al Comité de las Regiones, podrán adoptar también 
-medidas de fomento destinadas a proteger y mejorar la salud humana y, en particular, a luchar 
-contra las pandemias transfronterizas, medidas relativas a la vigilancia de las amenazas transfronte ­
-rizas graves para la salud, a la alerta en caso de tales amenazas y a la lucha contra las mismas, así 
-como medidas que tengan directamente como objetivo la protección de la salud pública en lo que se 
-refiere al tabaco y al consumo excesivo de alcohol, con exclusión de toda armonización de las 
-disposiciones legales y reglamentarias de los Estados miembros.  
-6. El Consejo, a propuesta de la Comisión, podrá también adoptar recomendaciones para los fines 
-establecidos en el presente artículo.  
-7. La acción de la Unión en el ámbito de la salud pública respetará las responsabilidades de los 
-Estados miembros por lo que respecta a la definición de su política de salud, así como a la 
-organización y prestación de servicios sanitarios y atención médica. Las responsabilidadesES 7.6.2016 Diario Oficial de la Unión Europea C 202/123
- 
-de los Estados miembros incluyen la gestión de los servicios de salud y de atención médica, así como 
-la asignación de los recursos que se destinan a dichos servicios. Las medidas contempladas en la 
-letra a) del apartado 4 se entenderán sin perjuicio de las disposiciones nacionales en materia de 
-donaciones o uso médico de órganos y sangre.  
-TÍTULO XV  
-PROTECCIÓN DE LOS CONSUMIDORES
+Artículo 117
+1. Cuando exista motivo para temer que la adopción o la modificación de una disposición legal, reglamentaria o administrativa pueda provocar una distorsión en el sentido definido en el artículo 116, el Estado miembro que pretenda adoptar tales medidas consultará a la Comisión. Después de haber consultado a los Estados miembros, la Comisión recomendará a los Estados interesados las medidas apropiadas para evitar tal distorsión.
+2. Si el Estado que pretendiere adoptar o modificar disposiciones nacionales no se atiene a la recomendación que la Comisión le haya dirigido, no podrá pedirse a los demás Estados miembros, en aplicación del artículo 116, que modifiquen sus disposiciones nacionales para eliminar dicha distorsión. Si el Estado miembro que no ha tenido en cuenta la recomendación de la Comisión provocare una distorsión únicamente en perjuicio propio, no serán aplicables las disposiciones del artículo 116.
 
-Artículo 169  
-(antiguo artículo 153 TCE)  
-1. Para promover los intereses de los consumidores y garantizarles un alto nivel de protección, la 
-Unión contribuirá a proteger la salud, la seguridad y los intereses económicos de los consumidores, 
-así como a promover su derecho a la información, a la educación y a organizarse para salvaguardar 
-sus intereses.  
-2. La Unión contribuirá a que se alcancen los objetivos a que se refiere el apartado 1 mediante:  
-a) medidas que adopte en virtud del artículo 114 en el marco de la realización del mercado interior;  
-b) medidas que apoyen, complementen y supervisen la política llevada a cabo por los Estados 
-miembros.  
-3. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social, adoptarán las medidas mencionadas en la letra b) del 
-apartado 2.  
-4. Las medidas que se adopten en virtud del apartado 3 no obstarán para que cada uno de los 
-Estados miembros mantenga y adopte medidas de mayor protección. Dichas medidas deberán ser 
-compatibles con los Tratados. Se notificarán a la Comisión.  
-TÍTULO XVI  
-REDES TRANSEUROPEAS
+Artículo 118
+En el ámbito del establecimiento o del funcionamiento del mercado interior, el Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario, las medidas relativas a la creación de títulos europeos para garantizar una protección uniforme de los derechos de propiedad intelectual e industrial en la Unión y al establecimiento de regímenes de autorización, coordinación y control centralizados a escala de la Unión.
+El Consejo establecerá con arreglo a un procedimiento legislativo especial, mediante reglamentos, los regímenes lingüísticos de los títulos europeos. El Consejo se pronunciará por unanimidad, previa consulta al Parlamento Europeo.
 
-Artículo 170  
-(antiguo artículo 154 TCE)  
-1. A fin de contribuir a la realización de los objetivos contemplados en los artículos 26 y 174 y 
-de permitir que los ciudadanos de la Unión, los operadores económicos y los entes regionales y 
-locales participen plenamente de los beneficios resultantes de la creación de un espacio sin fronteras 
-interiores, la Unión contribuirá al establecimiento y al desarrollo de redes transeuropeas en los 
-sectores de las infraestructuras de transportes, de las telecomunicaciones y de la energía.ES C 202/124 Diario Oficial de la Unión Europea 7.6.2016
- 
-2. En el contexto de un sistema de mercados abiertos y competitivos, la acción de la Unión tendrá 
-por objetivo favorecer la interconexión e interoperabilidad de las redes nacionales, así como el acceso 
-a dichas redes. Tendrá en cuenta, en particular, la necesidad de establecer enlaces entre las regiones 
-insulares, sin litoral y periféricas y las regiones centrales de la Unión.
+TÍTULO VIII
+
+Artículo 119
+1. Para alcanzar los fines enunciados en el artículo 3 del Tratado de la Unión Europea, la acción de los Estados miembros y de la Unión incluirá, en las condiciones previstas en los Tratados, la adopción de una política económica que se basará en la estrecha coordinación de las políticas económicas de los Estados miembros, en el mercado interior y en la definición de objetivos comunes, y que se llevará a cabo de conformidad con el respeto al principio de una economía de mercado abierta y de libre competencia.
+2. Paralelamente, en las condiciones y según los procedimientos previstos en los Tratados, dicha acción supondrá una moneda única, el euro, la definición y la aplicación de una política monetaria y de tipos de cambio única cuyo objetivo primordial sea mantener la estabilidad de precios y, sin perjuicio de dicho objetivo, el apoyo a la política económica general de la Unión, de conformidad con los principios de una economía de mercado abierta y de libre competencia.
+3. Dichas acciones de los Estados miembros y de la Unión implican el respeto de los siguientes principios rectores: precios estables, finanzas públicas y condiciones monetarias sólidas y balanza de pagos estable.
 
 ## Ficha `sub_div_019` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:631b633d0cd2 · fuente: - · ingesta: - -->
+<!-- hash:d50920986524 · fuente: - · ingesta: - -->
 
-Artículo 153  
-(antiguo artículo 137 TCE)  
-1. Para la consecución de los objetivos del artículo 151, la Unión apoyará y completará la acción 
-de los Estados miembros en los siguientes ámbitos:  
-a) la mejora, en concreto, del entorno de trabajo, para proteger la salud y la seguridad de los 
-trabajadores;  
-b) las condiciones de trabajo;  
-c) la seguridad social y la protección social de los trabajadores;  
-d) la protección de los trabajadores en caso de rescisión del contrato laboral;  
-e) la información y la consulta a los trabajadores;ES C 202/114 Diario Oficial de la Unión Europea 7.6.2016
- 
-f) la representación y la defensa colectiva de los intereses de los trabajadores y de los empresarios, 
-incluida la cogestión, sin perjuicio de lo dispuesto en el apartado 5;  
-g) las condiciones de empleo de los nacionales de terceros países que residan legalmente en el 
-territorio de la Unión;  
-h) la integración de las personas excluidas del mercado laboral, sin perjuicio del artículo 166;  
-i) la igualdad entre hombres y mujeres por lo que respecta a las oportunidades en el mercado 
-laboral y al trato en el trabajo;  
-j) la lucha contra la exclusión social;  
-k) la modernización de los sistemas de protección social, sin perjuicio de la letra c).  
-2. A tal fin, el Parlamento Europeo y el Consejo:  
-a) podrán adoptar medidas destinadas a fomentar la cooperación entre los Estados miembros me ­
-diante iniciativas para mejorar los conocimientos, desarrollar el intercambio de información y de 
-buenas prácticas, promover fórmulas innovadoras y evaluar experiencias, con exclusión de toda 
-armonización de las disposiciones legales y reglamentarias de los Estados miembros;  
-b) podrán adoptar, en los ámbitos mencionados en las letras a) a i) del apartado 1, mediante 
-directivas, las disposiciones mínimas que habrán de aplicarse progresivamente, teniendo en cuenta 
-las condiciones y reglamentaciones técnicas existentes en cada uno de los Estados miembros. Tales 
-directivas evitarán establecer trabas de carácter administrativo, financiero y jurídico que obstacu ­
-licen la creación y el desarrollo de pequeñas y medianas empresas.  
-El Parlamento Europeo y el Consejo decidirán, con arreglo al procedimiento legislativo ordinario y 
-previa consulta al Comité Económico y Social y al Comité de las Regiones.  
-En los ámbitos mencionados en las letras c), d), f) y g) del apartado 1, el Consejo decidirá con 
-arreglo a un procedimiento legislativo especial, por unanimidad, previa consulta al Parlamento 
-Europeo y a dichos Comités.  
-El Consejo, por unanimidad, a propuesta de la Comisión y previa consulta al Parlamento Europeo, 
-podrá decidir que el procedimiento legislativo ordinario sea aplicable a las letras d), f) y g) del 
-apartado 1.  
-3. Todo Estado miembro podrá confiar a los interlocutores sociales, a petición conjunta de estos 
-últimos, la aplicación de las directivas adoptadas en virtud del apartado 2, o, en su caso, la aplicación 
-de una decisión del Consejo adoptada de conformidad con el artículo 155.  
-En tal caso se asegurará de que, a más tardar en la fecha en la que deba estar transpuesta o aplicada 
-una directiva o una decisión, los interlocutores sociales hayan establecido, mediante acuerdo, las 
-disposiciones necesarias; el Estado miembro interesado deberá tomar todas las disposiciones necesa ­
-rias para poder garantizar, en todo momento, los resultados fijados por dicha directiva o dicha 
-decisión.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/115
- 
-4. Las disposiciones adoptadas en virtud del presente artículo:  
-— no afectarán a la facultad reconocida a los Estados miembros de definir los principios funda ­
-mentales de su sistema de seguridad social, ni deberán afectar de modo sensible al equilibrio 
-financiero de éste,  
-— no impedirán a los Estados miembros mantener o introducir medidas de protección más estrictas 
-compatibles con los Tratados.  
-5. Las disposiciones del presente artículo no se aplicarán a las remuneraciones, al derecho de 
-asociación y sindicación, al derecho de huelga ni al derecho de cierre patronal.
+Artículo 140
+(antiguos artículos 121, apartado 1, 122, apartado 2, segunda frase, y 123, apartado 5, TCE)
+1. Una vez cada dos años como mínimo, o a petición de cualquier Estado miembro acogido a una excepción, la Comisión y el Banco Central Europeo presentarán informes al Consejo acerca de los avances que hayan realizado los Estados miembros acogidos a una excepción en el cumplimiento de sus obligaciones en relación con la realización de la unión económica y monetaria. Estos informes incluirán un examen de la compatibilidad de la legislación nacional de cada uno de estos Estados miembros, incluidos los Estatutos de su banco central nacional, con el artículo 130 y el artículo 131, así como con los Estatutos del SEBC y del BCE. Estos informes examinarán también la consecución de un alto grado de convergencia sostenible, atendiendo al cumplimiento de los siguientes criterios por parte de cada uno de los Estados miembros:
+— el logro de un alto grado de estabilidad de precios, que deberá quedar de manifiesto a través de una tasa de inflación que esté próxima a la de, como máximo, los tres Estados miembros más eficaces en cuanto a la estabilidad de precios,
+— las finanzas públicas deberán encontrarse en una situación sostenible, lo que quedará demostrado en caso de haberse conseguido una situación del presupuesto sin un déficit público excesivo, definido de conformidad con lo dispuesto en el apartado 6 del artículo 126,
+— el respeto, durante dos años como mínimo, sin que se haya producido devaluación frente al euro, de los márgenes normales de fluctuación que establece el mecanismo de tipos de cambio del sistema monetario europeo,
+— el carácter duradero de la convergencia conseguida por el Estado miembro acogido a una excepción y de su participación en el mecanismo de tipos de cambio deberá verse reflejado en los niveles de tipos de interés a largo plazo.
+Los cuatro criterios mencionados en el presente apartado y los períodos pertinentes durante los cuales deberán respetarse dichos criterios se explicitan más en un Protocolo anejo a los Tratados. Los informes de la Comisión y del Banco Central Europeo deberán tomar en consideración asimismo los resultados de la integración de los mercados, la situación y la evolución de las balanzas de pagos por cuenta corriente y un estudio de la evolución de los costes laborales unitarios y de otros índices de precios.
+2. Tras consultar al Parlamento Europeo y una vez debatida la cuestión en el Consejo Europeo, el Consejo, a propuesta de la Comisión, decidirá qué Estados miembros acogidos a una excepción reúnen las condiciones necesarias con arreglo a los criterios expuestos en el apartado 1, y suprimirá las excepciones de los Estados miembros de que se trate.
+El Consejo se pronunciará tras recibir una recomendación de una mayoría cualificada de sus miembros que represente a los Estados miembros cuya moneda es el euro. Dichos miembros se pronunciarán en un plazo de seis meses a partir de la recepción por el Consejo de la propuesta de la Comisión.
+La mayoría cualificada de dichos miembros, a que se refiere el párrafo segundo, se definirá de conformidad con la letra a) del apartado 3 del artículo 238.
+3. Si, con arreglo al procedimiento establecido en el apartado 2, se decide poner fin a una excepción, el Consejo, por unanimidad de los Estados miembros cuya moneda es el euro y del Estado miembro de que se trate, a propuesta de la Comisión y previa consulta al Banco Central Europeo, fijará irrevocablemente el tipo al que el euro sustituirá a la moneda del Estado miembro de que se trate, así como las restantes medidas necesarias para la introducción del euro como moneda única en el Estado miembro de que se trate.
 
-Artículo 154  
-(antiguo artículo 138 TCE)  
-1. La Comisión tendrá como cometido fomentar la consulta a los interlocutores sociales a nivel de 
-la Unión y adoptar todas las disposiciones necesarias para facilitar su diálogo, velando por que ambas 
-partes reciban un apoyo equilibrado.  
-2. A tal efecto, antes de presentar propuestas en el ámbito de la política social, la Comisión 
-consultará a los interlocutores sociales sobre la posible orientación de una acción de la Unión.  
-3. Si, tras dicha consulta, la Comisión estimase conveniente una acción de la Unión, consultará a 
-los interlocutores sociales sobre el contenido de la propuesta contemplada. Los interlocutores sociales 
-remitirán a la Comisión un dictamen o, en su caso, una recomendación.  
-4. Con ocasión de las consultas contempladas en los apartados 2 y 3, los interlocutores sociales 
-podrán informar a la Comisión sobre su voluntad de iniciar el proceso previsto en el artículo 155. 
-La duración de dicho proceso no podrá exceder de nueve meses, salvo si los interlocutores sociales 
-afectados decidieran prolongarlo de común acuerdo con la Comisión.
+Artículo 141
+(antiguos artículos 123, apartado 3, y 117, apartado 2, cinco primeros guiones, TCE)
+1. En caso de que haya Estados miembros acogidos a una excepción, y hasta tanto los haya, y sin perjuicio del apartado 1 del artículo 129, el Consejo General del Banco Central Europeo mencionado en el artículo 44 de los Estatutos del SEBC y del BCE se constituirá como tercer órgano decisorio del Banco Central Europeo.
+2. Mientras haya Estados miembros acogidos a una excepción, el Banco Central Europeo, en lo que se refiere a esos Estados miembros:
+— reforzará la cooperación entre los bancos centrales nacionales,
+— reforzará la coordinación de las políticas monetarias de los Estados miembros con el fin de garantizar la estabilidad de precios,
+— supervisará el funcionamiento del mecanismo de tipos de cambio,
+— celebrará consultas sobre asuntos que sean competencia de los bancos centrales nacionales y que afecten a la estabilidad de las entidades y mercados financieros,
+— ejercerá las antiguas funciones del Fondo Europeo de Cooperación Monetaria, que anteriormente había asumido el Instituto Monetario Europeo.
 
-Artículo 155  
-(antiguo artículo 139 TCE)  
-1. El diálogo entre interlocutores sociales en el ámbito de la Unión podrá conducir, si éstos lo 
-desean, al establecimiento de relaci ones convencionales, acuerdos incluidos.  
-2. La aplicación de los acuerdos celebrados a nivel de la Unión se realizará, ya sea según los 
-procedimientos y prácticas propios de los interlocutores sociales y de los Estados miembros, ya sea, 
-en los ámbitos sujetos al artículo 153, y a petición conjunta de las partes firmantes, sobre la base de 
-una decisión del Consejo adoptada a propuesta de la Comisión. Se informará al Parlamento Europeo.  
-El Consejo decidirá por unanimidad cuando el acuerdo en cuestión contenga una o más disposiciones 
-relativas a alguno de los ámbitos para los que se requiera la unanimidad en virtud del apartado 2 del 
-artículo 153.ES C 202/116 Diario Oficial de la Unión Europea 7.6.2016
-
-Artículo 156  
-(antiguo artículo 140 TCE)  
-Con el fin de alcanzar los objetivos expuestos en el artículo 151, y sin perjuicio de las demás 
-disposiciones de los Tratados, la Comisión fomentará la colaboración entre los Estados miembros y 
-facilitará la coordinación de sus acciones en los ámbitos de la política social tratados en el presente 
-capítulo, particularmente en las materias relacionadas con:  
-— el empleo,  
-— el derecho del trabajo y las condiciones de trabajo,  
-— la formación y perfeccionamiento profesionales,  
-— la seguridad social,  
-— la protección contra los accidentes de trabajo y las enfermedades profesionales,  
-— la higiene del trabajo,  
-— el derecho de sindicación y las negociaciones colectivas entre empresarios y trabajadores.  
-A tal fin, la Comisión actuará en estrecho contacto con los Estados miembros, mediante estudios, 
-dictámenes y la organización de consultas, tanto para los problemas que se planteen a nivel nacional 
-como para aquellos que interesen a las organizaciones internacionales, en particular mediante ini ­
-ciativas tendentes a establecer orientaciones e indicadores, organizar el intercambio de mejores 
-prácticas y preparar los elementos necesarios para el control y la evaluación periódicos. Se informará 
-cumplidamente al Parlamento Europeo.  
-Antes de emitir los dictámenes previstos en el presente artículo, la Comisión consultará al Comité 
-Económico y Social.
+Artículo 142
+Cada Estado miembro acogido a una excepción considerará su política de cambio como una cuestión de interés común. Los Estados miembros tendrán en cuenta al hacerlo las experiencias adquiridas mediante la cooperación en el marco del mecanismo de tipos de cambio.
 
 ## Ficha `sub_div_020` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:46c63636b8cd · fuente: - · ingesta: - -->
+<!-- hash:2e2ca44df2eb · fuente: - · ingesta: - -->
 
-Artículo 196  
-1. La Unión fomentará la cooperación entre los Estados miembros con el fin de mejorar la eficacia 
-de los sistemas de prevención de las catástrofes naturales o de origen humano y de protección frente 
-a ellas.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/135
- 
-La acción de la Unión tendrá por objetivo:  
-a) apoyar y complementar la acción de los Estados miembros a escala nacional, regional y local por 
-lo que respecta a la prevención de riesgos, la preparación de las personas encargadas de la 
-protección civil en los Estados miembros y la intervención en caso de catástrofes naturales o 
-de origen humano dentro de la Unión;  
-b) fomentar una cooperación operativa rápida y eficaz dentro de la Unión entre los servicios de 
-protección civil nacionales;  
-c) favorecer la coherencia de las acciones emprendidas a escala internacional en materia de protec ­
-ción civil.  
-2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, esta ­
-blecerán las medidas necesarias para contribuir a la consecución de los objetivos contemplados en el 
-apartado 1, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los 
-Estados miembros.  
-TÍTULO XXIV  
-COOPERACIÓN ADMINISTRATIVA
+Artículo 143
+1. En caso de dificultades o de amenaza grave de dificultades en la balanza de pagos de un Estado miembro acogido a una excepción, originadas por un desequilibrio global de dicha balanza o por el tipo de divisas de que disponga, que puedan, en particular, comprometer el funcionamiento del mercado interior o la realización de la política comercial común, la Comisión procederá sin demora a examinar la situación de dicho Estado, así como la acción que éste haya emprendido o pueda emprender con arreglo a lo dispuesto en los Tratados, recurriendo a todos los medios que estén a su alcance. La Comisión indicará las medidas cuya adopción recomienda al Estado interesado.
+Si la acción emprendida por un Estado miembro acogido a una excepción y las medidas sugeridas por la Comisión resultaren insuficientes para superar las dificultades surgidas o la amenaza de dificultades, la Comisión recomendará al Consejo, previa consulta al Comité Económico y Financiero, la concesión de una asistencia mutua y los métodos pertinentes.
+La Comisión deberá informar regularmente al Consejo sobre la situación y su evolución.
+2. El Consejo concederá dicha asistencia mutua y adoptará directivas o tomará decisiones para determinar las condiciones y modalidades de la misma. La asistencia mutua podrá revestir, en particular, la forma de:
+a) una acción concertada ante otras organizaciones internacionales a las que puedan recurrir los Estados miembros acogidos a una excepción;
+b) medidas necesarias para evitar desviaciones del tráfico comercial, cuando el Estado miembro acogido a una excepción que esté en dificultades mantenga o restablezca restricciones cuantitativas respecto de terceros países;
+c) concesión de créditos limitados por parte de otros Estados miembros, cuando éstos den su consentimiento.
+3. Si el Consejo no aprobare la asistencia mutua recomendada por la Comisión o si la asistencia mutua aprobada y las medidas adoptadas fueren insuficientes, la Comisión autorizará al Estado miembro acogido a una excepción que atraviese dificultades para que adopte medidas de salvaguardia en las condiciones y modalidades que ella determine.
+El Consejo podrá revocar dicha autorización y modificar sus condiciones y modalidades.
 
-Artículo 197  
-1. La aplicación efectiva del Derecho de la Unión por los Estados miembros, que es esencial para 
-el buen funcionamiento de la Unión, se considerará asunto de interés común.  
-2. La Unión podrá respaldar los esfuerzos de los Estados miembros por mejorar su capacidad 
-administrativa para aplicar el Derecho de la Unión. Esta acción podrá consistir especialmente en 
-facilitar el intercambio de información y funcionarios, así como en apoyar programas de formación. 
-Ningún Estado miembro estará obligado a valerse de tal apoyo. El Parlamento Europeo y el Consejo, 
-mediante reglamentos adoptados con arreglo al procedimiento legislativo ordinario, establecerán las 
-medidas necesarias a este fin, con exclusión de toda armonización de las disposiciones legales y 
-reglamentarias de los Estados miembros.  
-3. El presente artículo se entenderá sin perjuicio de la obligación de los Estados miembros de 
-aplicar el Derecho de la Unión, ni de las prerrogativas y deberes de la Comisión. Se entenderá 
-también sin perjuicio de las demás disposiciones de los Tratados que prevén una cooperación 
-administrativa entre los Estados miembros y entre éstos y la Unión.ES C 202/136 Diario Oficial de la Unión Europea 7.6.2016
- 
-CUARTA PARTE  
-ASOCIACIÓN DE LOS PAÍSES Y TERRITORIOS DE ULTRAMAR
+Artículo 144
+1. En caso de crisis súbita en la balanza de pagos y de no tomarse inmediatamente una decisión de acuerdo con lo establecido en el apartado 2 del artículo 143, el Estado miembro acogido a una excepción podrá adoptar, con carácter cautelar, las medidas de salvaguardia necesarias. Dichas medidas deberán producir la menor perturbación posible en el funcionamiento del mercado interior y no podrán tener mayor alcance del estrictamente indispensable para superar las dificultades que hayan surgido súbitamente.
+2. La Comisión y los demás Estados miembros deberán ser informados de dichas medidas de salvaguardia, a más tardar, en el momento de su entrada en vigor. La Comisión podrá recomendar al Consejo la concesión de una asistencia mutua con arreglo a lo previsto en el artículo 143.
+3. Previa recomendación de la Comisión y previa consulta al Comité Económico y Financiero, el Consejo podrá decidir que el Estado miembro interesado modifique, suspenda o suprima las medidas de salvaguardia antes mencionadas.
 
-Artículo 198  
-(antiguo artículo 182 TCE)  
-Los Estados miembros convienen en asociar a la Unión los países y territorios no europeos que 
-mantienen relaciones especiales con Dinamarca, Francia, Países Bajos y Reino Unido. Dichos países y 
-territorios, que en lo sucesivo se denominarán «países y territorios», se enumeran en la lista que 
-constituye el anexo II.  
-El fin de la asociación será la promoción del desarrollo económico y social de los países y territorios, 
-así como el establecimiento de estrechas relaciones económicas entre éstos y la Unión en su 
-conjunto.  
-De conformidad con los principios enunciados en el preámbulo del presente Tratado, la asociación 
-deberá, en primer lugar, contribuir a favorecer los intereses de los habitantes de dichos países y 
-territorios y su prosperidad, de modo que puedan alcanzar el desarrollo económico, social y cultural 
-al que aspiran.
+TÍTULO IX
 
-Artículo 199  
-(antiguo artículo 183 TCE)  
-La asociación perseguirá los siguientes objetivos:  
-1) Los Estados miembros aplicarán a sus intercambios comerciales con los países y territorios el 
-régimen que se otorguen entre sí en virtud de los Tratados.  
-2) Cada país o territorio aplicará a sus intercambios comerciales con los Estados miembros y con los 
-demás países y territorios el régimen que aplique al Estado europeo con el que mantenga 
-relaciones especiales.  
-3) Los Estados miembros contribuirán a las inversiones que requiera el desarrollo progresivo de estos 
-países y territorios.  
-4) Para las inversiones financiadas por la Unión, la participación en las convocatorias para la 
-adjudicación de obras, servicios y suministros quedará abierta, en igualdad de condiciones, a 
-todas las personas físicas y jurídicas que tengan la nacionalidad de los Estados miembros o de 
-los países y territorios.  
-5) En las relaciones entre los Estados miembros y los países y territorios, el derecho de estableci ­
-miento de los nacionales y sociedades se regulará de conformidad con las disposiciones y normas 
-de procedimiento previstas en el capítulo relativo al derecho de establecimiento y sobre una base 
-no discriminatoria, sin perjuicio de las disposiciones especiales que se adopten en virtud del 
-artículo 203.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/137
+Artículo 145
+Los Estados miembros y la Unión se esforzarán, de conformidad con el presente título, por desarrollar una estrategia coordinada para el empleo, en particular para potenciar una mano de obra cualificada, formada y adaptable y mercados laborales con capacidad de respuesta al cambio económico, con vistas a lograr los objetivos definidos en el artículo 3 del Tratado de la Unión Europea.
 
-Artículo 200  
-(antiguo artículo 184 TCE)  
-1. Las importaciones de mercancías originarias de los países y territorios se beneficiarán, a su 
-entrada en los Estados miembros, de la prohibición de los derechos de aduana llevada a cabo entre 
-los Estados miembros de acuerdo con las disposiciones de los Tratados.  
-2. Los derechos de aduana que graven, a su entrada en cada país y territorio, las importaciones 
-procedentes de los Estados miembros y de los demás países y territorios quedarán prohibidos de 
-conformidad con lo dispuesto en el artículo 30.  
-3. No obstante, los países y territorios podrán percibir derechos de aduana para satisfacer las 
-exigencias de su desarrollo y las necesidades de su industrialización o derechos de carácter fiscal 
-destinados a nutrir su presupuesto.  
-Los derechos mencionados en el párrafo anterior no podrán ser superiores a los que graven las 
-importaciones de productos procedentes del Estado miemb ro con el que cada país o territorio 
-mantenga relaciones especiales.  
-4. El apartado 2 no será aplicable a los países y territorios que, por estar sujetos a obligaciones 
-internacionales especiales, estén aplicando un arancel aduanero no discriminatorio.  
-5. El establecimiento o la modificación de los derechos de aduana que graven las mercancías 
-importadas por los países y territorios no deberá provocar, de hecho o de derecho, una discrimina ­
-ción directa o indirecta entre las importaciones procedentes de los distintos Estados miembros.
+Artículo 146
+1. Los Estados miembros, mediante sus políticas de empleo, contribuirán al logro de los objetivos contemplados en el artículo 145, de forma compatible con las orientaciones generales de las políticas económicas de los Estados miembros y de la Unión adoptadas con arreglo al apartado 2 del artículo 121.
+2. Teniendo en cuenta las prácticas nacionales relativas a las responsabilidades de los interlocutores sociales, los Estados miembros considerarán el fomento del empleo como un asunto de interés común y coordinarán sus actuaciones al respecto en el seno del Consejo, de conformidad con lo dispuesto en el artículo 148.
 
-Artículo 201  
-(antiguo artículo 185 TCE)  
-Si la cuantía de los derechos aplicables a las mercancías procedentes de un tercer país a su entrada en 
-un país o territorio fuere tal que, teniendo en cuenta lo dispuesto en el apartado 1 del artículo 200, 
-pudiere originar desviaciones del tráfico comercial en perjuicio de uno de los Estados miembros, éste 
-podrá pedir a la Comisión que proponga a los demás Estados miembros las medidas necesarias para 
-corregir dicha situación.
+Artículo 147
+1. La Unión contribuirá a un alto nivel de empleo mediante el fomento de la cooperación entre los Estados miembros, así como apoyando y, en caso necesario, complementando sus respectivas actuaciones. Al hacerlo, se respetarán las competencias de los Estados miembros.
+2. Al formular y aplicar las políticas y medidas de la Unión deberá tenerse en cuenta el objetivo de un alto nivel de empleo.
 
-Artículo 202  
-(antiguo artículo 186 TCE)  
-Sin perjuicio de las disposiciones relativas a la salud y seguridad públicas y al orden público, la 
-libertad de circulación de los trabajadores de los países y territorios en los Estados miembros, así 
-como la de los trabajadores de los Estados miembros en los países y territorios, se regirá por actos 
-adoptados de conformidad con el artículo 203.ES C 202/138 Diario Oficial de la Unión Europea 7.6.2016
-
-Artículo 203  
-(antiguo artículo 187 TCE)  
-El Consejo, a la luz de los resultados alcanzados en el marco de la asociación de los países y 
-territorios a la Unión y basándose en los principios contenidos en los Tratados, adoptará, por 
-unanimidad, a propuesta de la Comisión, las disposiciones relativas a las modalidades y el procedi ­
-miento para la asociación de los países y territorios a la Unión. Cuando el Consejo adopte dichas 
-disposiciones con arreglo a un procedimiento legislativo especial, se pronunciará por unanimidad, a 
-propuesta de la Comisión y previa consulta al Parlamento Europeo.
-
-Artículo 204  
-(antiguo artículo 188 TCE)  
-Las disposiciones de los artículos 198 a 203 serán aplicables a Groenlandia, sin perjuicio de las 
-disposiciones específicas para Groenlandia que figuran en el Protocolo sobre el régimen particular 
-aplicable a Groenlandia, incorporado como anexo a los Tratados.  
-QUINTA PARTE  
-ACCIÓN EXTERIOR DE LA UNIÓN  
-TÍTULO I  
-DISPOSICIONES GENERALES RELATIVAS A LA ACCIÓN EXTERIOR DE LA UNIÓN
-
-Artículo 205  
-La acción de la Unión en la escena internacional, en virtud de la presente parte, se basará en los 
-principios, perseguirá los objetivos y se realizará de conformidad con las disposiciones generales 
-contempladas en el capítulo 1 del título V del Tratado de la Unión Europea.  
-TÍTULO II  
-POLÍTICA COMERCIAL COMÚN
+Artículo 148
+1. El Consejo Europeo examinará anualmente la situación del empleo en la Unión y adoptará conclusiones al respecto, basándose en un informe conjunto anual elaborado por el Consejo y la Comisión.
+2. Basándose en las conclusiones del Consejo Europeo, el Consejo, a propuesta de la Comisión, previa consulta al Parlamento Europeo, al Comité Económico y Social, al Comité de las Regiones y al Comité de Empleo previsto en el artículo 150, elaborará anualmente orientaciones que los Estados miembros tendrán en cuenta en sus respectivas políticas de empleo. Dichas orientaciones serán compatibles con las orientaciones generales adoptadas con arreglo a lo dispuesto en el apartado 2 del artículo 121.
+3. Cada Estado miembro facilitará al Consejo y a la Comisión un informe anual sobre las principales medidas adoptadas para aplicar su política de empleo, a la vista de las orientaciones referentes al empleo contempladas en el apartado 2.
+4. El Consejo, basándose en los informes a que se refiere el apartado 3 y tras recibir las opiniones del Comité de Empleo, efectuará anualmente un examen de la aplicación de las políticas de empleo de los Estados miembros a la vista de las orientaciones referentes al empleo.
+El Consejo, sobre la base de una recomendación de la Comisión, podrá formular recomendaciones a los Estados miembros, si lo considera pertinente a la vista de dicho examen.
+5. Sobre la base del resultado de dicho examen, el Consejo y la Comisión prepararán un informe anual conjunto para el Consejo Europeo sobre la situación del empleo en la Unión y sobre la aplicación de las orientaciones para el empleo.
 
 ## Ficha `sub_div_021` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:78f4e7001c42 · fuente: - · ingesta: - -->
+<!-- hash:1def1541a91e · fuente: - · ingesta: - -->
 
-Artículo 179  
-(antiguo artículo 163 TCE)  
-1. La Unión tendrá por objetivo fortalecer sus bases científicas y tecnológicas, mediante la re ­
-alización de un espacio europeo de investigación en el que los investigadores, los conocimientos 
-científicos y las tecnologías circulen libremente, y favorecer el desarrollo de su competitividad, 
-incluida la de su industria, así como fomentar las acciones de investigación que se consideren 
-necesarias en virtud de los demás capítulos de los Tratados.  
-2. A tal fin, la Unión estimulará en todo su territorio a las empresas, incluidas las pequeñas y 
-medianas, a los centros de investigación y a las universidades en sus esfuerzos de investigación y de 
-desarrollo tecnológico de alta calidad; apoyará sus esfuerzos de cooperación con el fin, especialmente, 
-de permitir que los investigadores cooperen libremen te por encima de las fronteras y que las 
-empresas aprovechen las posibilidades del mercado interior, en particular por medio de la apertura 
-de la contratación pública nacional, la definición de normas comunes y la supresión de los obs ­
-táculos jurídicos y fiscales que se opongan a dicha cooperación.ES C 202/128 Diario Oficial de la Unión Europea 7.6.2016
- 
-3. Todas las acciones de la Unión que se realicen en virtud de los Tratados, incluidas las acciones 
-de demostración, en el ámbito de la investigación y del desarrollo tecnológico se decidirán y se 
-ejecutarán de conformidad con lo dispuesto en el presente título.
+Artículo 149
+El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, podrán adoptar medidas de fomento para alentar la cooperación entre los Estados miembros y apoyar la actuación de estos últimos en el ámbito del empleo, a través de iniciativas destinadas a desarrollar los intercambios de información y buenas prácticas, facilitar análisis comparativos y asesoramiento, así como promover planteamientos innovadores y evaluar experiencias, en particular recurriendo a proyectos piloto.
+Estas medidas no incluirán armonización alguna de las disposiciones legales y reglamentarias de los Estados miembros.
 
-Artículo 180  
-(antiguo artículo 164 TCE)  
-Para la consecución de los mencionados objetivos, la Unión realizará las siguientes acciones, que, a su 
-vez, completarán las acciones emprendidas en los Estados miembros:  
-a) ejecución de programas de investigación, de desarrollo tecnológico y de demostración, promo ­
-viendo la cooperación con las empresas, los centros de investigación y las universidades, y de estas 
-entidades entre sí;  
-b) promoción de la cooperación en materia de investigación, de desarrollo tecnológico y de demos ­
-tración de la Unión con los terceros países y las organizaciones internacionales;  
-c) difusión y explotación de los resultados de las actividades en materia de investigación, de desa ­
-rrollo tecnológico y de demostración de la Unión;  
-d) estímulo a la formación y a la movilidad de los investigadores de la Unión.
+Artículo 150
+El Consejo, por mayoría simple, previa consulta al Parlamento Europeo, creará un Comité de Empleo de carácter consultivo para fomentar la coordinación entre los Estados miembros en materia de políticas de empleo y del mercado laboral. Las tareas de dicho Comité serán las siguientes:
+— supervisar la situación del empleo y las políticas en materia de empleo de los Estados miembros y de la Unión,
+— elaborar, sin perjuicio de lo dispuesto en el artículo 240, dictámenes a petición del Consejo, de la Comisión o por propia iniciativa, y contribuir a la preparación de las medidas del Consejo a las que se refiere el artículo 148.
+Para llevar a cabo su mandato, el Comité deberá consultar a los interlocutores sociales.
+Cada uno de los Estados miembros y la Comisión designarán dos miembros del Comité.
 
-Artículo 181  
-(antiguo artículo 165 TCE)  
-1. La Unión y sus Estados miembros coordinarán su acción en materia de investigación y de 
-desarrollo tecnológico, con el fin de garantizar la co herencia recíproca de las políticas nacionales y de 
-la política de la Unión.  
-2. La Comisión, en estrecha colaboración con los Estados miembros, podrá adoptar cualquier 
-iniciativa apropiada para promover la coordinación prevista en el apartado 1, en particular iniciativas 
-tendentes a establecer orientaciones e indicadores, organizar el intercambio de mejores prácticas y 
-preparar los elementos necesarios para el control y la evaluación periódicos. Se informará cumpli ­
-damente al Parlamento Europeo.
+TÍTULO X
 
-Artículo 182  
-(antiguo artículo 166 TCE)  
-1. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social, establecerán un programa marco plurianual que incluirá el 
-conjunto de las acciones de la Unión.  
-El programa marco:  
-— fijará los objetivos científicos y tecnológicos que deban alcanzarse mediante las acciones contem ­
-pladas en el artículo 180 y las prioridades correspondientes,ES 7.6.2016 Diario Oficial de la Unión Europea C 202/129
- 
-— indicará las grandes líneas de dichas acciones,  
-— fijará el importe global máximo y la participación financiera de la Unión en el programa marco, 
-así como la proporción representada por cada una de las acciones previstas.  
-2. El programa marco se adaptará o completará en función de la evolución de las situaciones.  
-3. El programa marco se ejecutará mediante programas específicos desarrollados dentro de cada 
-una de las acciones. Cada programa específico precisará las modalidades de su realización, fijará su 
-duración y preverá los medios que se estimen necesarios. La suma de los importes que se estimen 
-necesarios fijados para los programas específicos no podrá superar el importe global máximo fijado 
-para el programa marco y para cada acción.  
-4. Los programas específicos serán adoptados por el Consejo, con arreglo a un procedimiento 
-legislativo especial y previa consulta al Parlamento Europeo y al Comité Económico y Social.  
-5. Como complemento de las acciones previstas en el programa marco plurianual, el Parlamento 
-Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social, las medidas necesarias para la realización del espacio 
-europeo de investigación.
+Artículo 151
+La Unión y los Estados miembros, teniendo presentes derechos sociales fundamentales como los que se indican en la Carta Social Europea, firmada en Turín el 18 de octubre de 1961, y en la Carta comunitaria de los derechos sociales fundamentales de los trabajadores, de 1989, tendrán como objetivo el fomento del empleo, la mejora de las condiciones de vida y de trabajo, a fin de conseguir su equiparación por la vía del progreso, una protección social adecuada, el diálogo social, el desarrollo de los recursos humanos para conseguir un nivel de empleo elevado y duradero y la lucha contra las exclusiones.
+A tal fin, la Unión y los Estados miembros emprenderán acciones en las que se tenga en cuenta la diversidad de las prácticas nacionales, en particular en el ámbito de las relaciones contractuales, así como la necesidad de mantener la competitividad de la economía de la Unión.
+Consideran que esta evolución resultará tanto del funcionamiento del mercado interior, que favorecerá la armonización de los sistemas sociales, como de los procedimientos previstos en los Tratados y de la aproximación de las disposiciones legales, reglamentarias y administrativas.
 
-Artículo 183  
-(antiguo artículo 167 TCE)  
-Para la ejecución del programa marco plurianual, la Unión:  
-— fijará las normas para la participación de las empresas, los centros de investigación y las univer ­
-sidades,  
-— fijará las normas aplicables a la difusión de los resultados de la investigación.
+Artículo 152
+La Unión reconocerá y promoverá el papel de los interlocutores sociales en su ámbito, teniendo en cuenta la diversidad de los sistemas nacionales. Facilitará el diálogo entre ellos, dentro del respeto de su autonomía.
+La cumbre social tripartita para el crecimiento y el empleo contribuirá al diálogo social.
 
-Artículo 184  
-(antiguo artículo 168 TCE)  
-Al ejecutarse el programa marco plurianual, podrán aprobarse programas complementarios en los 
-que solamente participen aquellos Estados miembros que aseguren su financiación, sin perjuicio de 
-una posible participación de la Unión.  
-La Unión establecerá las normas aplicables a los programas complementarios, especialmente en 
-materia de difusión de los conocimientos y de acceso de otros Estados miembros.ES C 202/130 Diario Oficial de la Unión Europea 7.6.2016
+CAPÍTULO 1
 
-Artículo 185  
-(antiguo artículo 169 TCE)  
-En la ejecución del programa marco plurianual, la Unión podrá prever, de acuerdo con los Estados 
-miembros interesados, una participación en programas de investigación y desarrollo emprendidos por 
-varios Estados miembros, incluida la participación en las estructuras creadas para la ejecución de 
-dichos programas.
-
-Artículo 186  
-(antiguo artículo 170 TCE)  
-En la ejecución del programa marco plurianual, la Unión podrá prever una cooperación en materia 
-de investigación, de desarrollo tecnológico y de demostración de la Unión con terceros países o con 
-organizaciones internacionales.  
-Las modalidades de esta cooperación podrán ser objeto de acuerdos entre la Unión y las terceras 
-partes interesadas.
-
-Artículo 187  
-(antiguo artículo 171 TCE)  
-La Unión podrá crear empresas comunes o cualquier otra estructura que se considere necesaria para 
-la correcta ejecución de los programas de investig ación, de desarrollo tecnológico y de demostración 
-de la Unión.
-
-Artículo 188  
-(antiguo artículo 172 TCE)  
-El Consejo adoptará, a propuesta de la Comisión y previa consulta al Parlamento Europeo y al 
-Comité Económico y Social, las disposiciones previstas en el artículo 187.  
-El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social, adoptarán las disposiciones contempladas en los artícu ­
-los 183, 184 y 185. La aprobación de los programas complementarios requerirá el acuerdo de los 
-Estados miembros interesados.
-
-Artículo 189  
-1. A fin de favorecer el progreso científico y técnico, la competitividad industrial y la aplicación de 
-sus políticas, la Unión elaborará una política espacial europea. Para ello podrá fomentar iniciativas 
-comunes, apoyar la investigación y el desarrollo tecnológico y coordinar los esfuerzos necesarios para 
-la exploración y utilización del espacio.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/131
- 
-2. Para contribuir a la consecución de los objetivos mencionados en el apartado 1, el Parlamento 
-Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario, las medidas 
-necesarias, que podrán tener la forma de un programa espacial europeo, con exclusión de toda 
-armonización de las disposiciones legales y reglamentarias de los Estados miembros.  
-3. La Unión establecerá las relaciones que sean apropiadas con la Agencia Espacial Europea.  
-4. El presente artículo se entenderá sin perjuicio de las demás disposiciones del presente título.
-
-Artículo 190  
-(antiguo artículo 173 TCE)  
-Al principio de cada año, la Comisión presentará un informe al Parlamento Europeo y al Consejo. 
-Dicho informe versará en particular sobre las actividades realizadas en materia de investigación y 
-desarrollo tecnológico y de difusión de los resultados durante el año precedente, así como sobre el 
-programa de trabajo del año en curso.  
-TÍTULO XX  
-MEDIO AMBIENTE
+Artículo 120
+Los Estados miembros llevarán a cabo sus políticas económicas con vistas a contribuir a la realización de los objetivos de la Unión, definidos en el artículo 3 del Tratado de la Unión Europea, y en el marco de las orientaciones generales contempladas en el apartado 2 del artículo 121. Los Estados miembros y la Unión actuarán respetando el principio de una economía de mercado abierta y de libre competencia, favoreciendo una eficiente asignación de recursos y de conformidad con los principios enunciados en el artículo 119.
 
 ## Ficha `sub_div_022` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:031b42ff7de1 · fuente: - · ingesta: - -->
+<!-- hash:a550be6b5fb5 · fuente: - · ingesta: - -->
 
-Artículo 206  
-(antiguo artículo 131 TCE)  
-Mediante el establecimiento de una unión aduanera de conformidad con los artículos 28 a 32, la 
-Unión contribuirá, en el interés común, al desarrollo armonioso del comercio mundial, a la supresión 
-progresiva de las restricciones a los intercambios internacionales y a las inversiones extranjeras 
-directas, así como a la reducción de las barreras arancelarias y de otro tipo.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/139
+Artículo 121
+1. Los Estados miembros considerarán sus políticas económicas como una cuestión de interés común y las coordinarán en el seno del Consejo, conforme a lo dispuesto en el artículo 120.
+2. El Consejo, sobre la base de una recomendación de la Comisión, elaborará un proyecto de orientaciones generales para las políticas económicas de los Estados miembros y de la Unión y presentará un informe al respecto al Consejo Europeo.
+Sobre la base del informe del Consejo, el Consejo Europeo debatirá unas conclusiones sobre las orientaciones generales de las políticas económicas de los Estados miembros y de la Unión.
+Con arreglo a estas conclusiones, el Consejo, adoptará una recomendación en la que establecerá dichas orientaciones generales. El Consejo informará de su recomendación al Parlamento Europeo.
+3. Con el fin de garantizar una coordinación más estrecha de las políticas económicas y una convergencia sostenida de los resultados económicos de los Estados miembros, el Consejo, basándose en informes presentados por la Comisión, supervisará la evolución económica de cada uno de los Estados miembros y de la Unión, así como la coherencia de las políticas económicas con las orientaciones generales contempladas en el apartado 2, y procederá regularmente a una evaluación global.
+A efectos de esta supervisión multilateral, los Estados miembros informarán a la Comisión acerca de las medidas importantes que hayan adoptado en relación con su política económica, así como de todos los demás aspectos que consideren necesarios.
+4. Cuando, con arreglo al procedimiento establecido en el apartado 3, se compruebe que la política económica de un Estado miembro contradice las orientaciones generales mencionadas en el apartado 2 o puede poner en peligro el correcto funcionamiento de la unión económica y monetaria, la Comisión podrá dirigir una advertencia a dicho Estado miembro. El Consejo, por recomendación de la Comisión, podrá dirigir las recomendaciones necesarias al Estado miembro de que se trate. El Consejo, a propuesta de la Comisión, podrá decidir hacer públicas sus recomendaciones.
+A efectos del presente apartado, el Consejo se pronunciará sin tomar en consideración el voto del miembro del Consejo que represente al Estado miembro de que se trate.
+La mayoría cualificada de los demás miembros del Consejo se definirá de conformidad con la letra a) del apartado 3 del artículo 238.
+5. El Presidente del Consejo y la Comisión informarán al Parlamento Europeo acerca de los resultados de la supervisión multilateral.
+Si el Consejo hubiere hecho públicas sus recomendaciones, se podrá invitar a su Presidente a que comparezca ante la comisión competente del Parlamento Europeo.
+6. El Parlamento Europeo y el Consejo podrán adoptar mediante reglamentos, con arreglo al procedimiento legislativo ordinario, normas relativas al procedimiento de supervisión multilateral contemplado en los apartados 3 y 4.
 
-Artículo 207  
-(antiguo artículo 133 TCE)  
-1. La política comercial común se basará en principios uniformes, en particular por lo que se 
-refiere a las modificaciones arancelarias, la celebración de acuerdos arancelarios y comerciales rela ­
-tivos a los intercambios de mercancías y de servicios, y los aspectos comerciales de la propiedad 
-intelectual e industrial, las inversiones extranjeras directas, la uniformización de las medidas de 
-liberalización, la política de exportación, así como las medidas de protección comercial, entre ellas 
-las que deban adoptarse en caso de dumping y subvenciones. La política comercial común se llevará 
-a cabo en el marco de los principios y objetivos de la acción exterior de la Unión.  
-2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adop ­
-tarán mediante reglamentos las medidas por las que se defina el marco de aplicación de la política 
-comercial común.  
-3. En caso de que deban negociarse y celebrarse acuerdos con uno o más terceros países u 
-organizaciones internacionales, se aplicará el artículo 218, sin perjuicio de las disposiciones especí ­
-ficas del presente artículo.  
-La Comisión presentará recomendaciones al Consejo, que la autorizará a iniciar las negociaciones 
-necesarias. Corresponderá al Consejo y a la Comisión velar por que los acuerdos negociados sean 
-compatibles con las políticas y normas internas de la Unión.  
-La Comisión llevará a cabo dichas negociaciones en consulta con un comité especial designado por el 
-Consejo para asistirla en dicha tarea y con arreglo a las directrices que el Consejo pueda dirigirle. La 
-Comisión informará periódicamente al comité especial y al Parlamento Europeo de la marcha de las 
-negociaciones.  
-4. Para la negociación y celebración de los acuerdos mencionados en el apartado 3, el Consejo 
-decidirá por mayoría cualificada.  
-Para la negociación y celebración de acuerdos en los ámbitos del comercio de servicios y de los 
-aspectos comerciales de la propiedad intelectual e industrial, así como de las inversiones extranjeras 
-directas, el Consejo se pronunciará por unanimidad cuando dichos acuerdos contengan disposiciones 
-en las que se requiere la unanimidad para la adopción de normas internas.  
-El Consejo se pronunciará también por unanimidad para la negociación y la celebración de acuerdos:  
-a) en el ámbito del comercio de servicios culturales y audiovisuales, cuando dichos acuerdos puedan 
-perjudicar a la diversidad cultural y lingüística de la Unión;  
-b) en el ámbito del comercio de servicios sociales, educativos y sanitarios, cuando dichos acuerdos 
-puedan perturbar gravemente la organización nacional de dichos servicios y perjudicar a la 
-responsabilidad de los Estados miembros en la prestación de los mismos.  
-5. La negociación y la celebración de acuerdos internacionales en el ámbito de los transportes se 
-regirán por el título VI de la tercera parte y por el artículo 218.ES C 202/140 Diario Oficial de la Unión Europea 7.6.2016
- 
-6. El ejercicio de las competencias atribuidas por el presente artículo en el ámbito de la política 
-comercial común no afectará a la delimitación de las competencias entre la Unión y los Estados 
-miembros ni conllevará una armonización de las disposiciones legales o reglamentarias de los Estados 
-miembros en la medida en que los Tratados excluyan dicha armonización.  
-TÍTULO III  
-COOPERACIÓN CON TERCEROS PAÍSES Y AYUDA HUMANITARIA  
-CAPÍTULO 1  
-COOPERACIÓN PARA EL DESARROLLO
+Artículo 122
+1. Sin perjuicio de los demás procedimientos establecidos en los Tratados, el Consejo, a propuesta de la Comisión, podrá decidir, con un espíritu de solidaridad entre Estados miembros, medidas adecuadas a la situación económica, en particular si surgieren dificultades graves en el suministro de determinados productos, especialmente en el ámbito de la energía.
+2. En caso de dificultades o en caso de serio riesgo de dificultades graves en un Estado miembro, ocasionadas por catástrofes naturales o acontecimientos excepcionales que dicho Estado no pudiere controlar, el Consejo, a propuesta de la Comisión, podrá acordar, en determinadas condiciones, una ayuda financiera de la Unión al Estado miembro en cuestión. El Presidente del Consejo informará al Parlamento Europeo acerca de la decisión tomada.
 
-Artículo 208  
-(antiguo artículo 177 TCE)  
-1. La política de la Unión en el ámbito de la cooperación para el desarrollo se llevará a cabo en el 
-marco de los principios y objetivos de la acción exterior de la Unión. Las políticas de cooperación 
-para el desarrollo de la Unión y de los Estados miembros se complementarán y reforzarán mutua ­
-mente.  
-El objetivo principal de la política de la Unión en este ámbito será la reducción y, finalmente, la 
-erradicación de la pobreza. La Unión tendrá en cuenta los objetivos de la cooperación para el 
-desarrollo al aplicar las políticas que puedan afectar a los países en desarrollo.  
-2. La Unión y los Estados miembros respetarán los compromisos y tendrán en cuenta los obje ­
-tivos que han acordado en el marco de las Naciones Unidas y de otras organizaciones internacionales 
-competentes.
+Artículo 123
+1. Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de créditos por el Banco Central Europeo y por los bancos centrales de los Estados miembros, denominados en lo sucesivo «bancos centrales nacionales», en favor de instituciones, órganos u organismos de la Unión, Gobiernos centrales, autoridades regionales o locales u otras autoridades públicas, organismos de Derecho público o empresas públicas de los Estados miembros, así como la adquisición directa a los mismos de instrumentos de deuda por el Banco Central Europeo o los bancos centrales nacionales.
+2. Las disposiciones del apartado 1 no afectarán a las entidades de crédito públicas, que, en el marco de la provisión de reservas por los bancos centrales, deberán recibir por parte de los bancos centrales nacionales y del Banco Central Europeo el mismo trato que las entidades de crédito privadas.
 
-Artículo 209  
-(antiguo artículo 179 TCE)  
-1. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adop ­
-tarán las medidas necesarias para ejecutar la política de cooperación para el desarrollo, que podrán 
-referirse a programas plurianuales de cooperación con países en desarrollo o a programas que tengan 
-un enfoque temático.  
-2. La Unión podrá celebrar con los terceros países y con las organizaciones internacionales 
-competentes cualquier acuerdo adecuado para la consecución de los objetivos enunciados en los 
-artículos 21 del Tratado de la Unión Europea y 208 del presente Tratado.  
-El párrafo primero se entenderá sin perjuicio de las competencias de los Estados miembros para 
-negociar en los foros internacionales y celebrar acuerdos.  
-3. El Banco Europeo de Inversiones contribuirá, en las condiciones previstas en sus Estatutos, a la 
-ejecución de las acciones contempladas en el apartado 1.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/141
+Artículo 124
+Queda prohibida cualquier medida que no se base en consideraciones prudenciales que establezca un acceso privilegiado a las entidades financieras para las instituciones, órganos u organismos de la Unión, Gobiernos centrales, autoridades regionales, locales u otras autoridades públicas, organismos de Derecho público o empresas públicas de los Estados miembros.
 
-Artículo 210  
-(antiguo artículo 180 TCE)  
-1. Con objeto de favorecer la complementariedad y la eficacia de sus acciones, la Unión y los 
-Estados miembros coordinarán sus políticas en materia de cooperación al desarrollo y concertarán 
-sus programas de ayuda, también en el marco de organizaciones internacionales y de conferencias 
-internacionales. Podrán emprender acciones conjuntas. Los Estados miembros contribuirán, si fuere 
-necesario, a la ejecución de los programas de ayuda de la Unión.  
-2. La Comisión podrá adoptar cualquier iniciativa adecuada para fomentar la coordinación a que 
-se refiere el apartado 1.
-
-Artículo 211  
-(antiguo artículo 181 TCE)  
-En el marco de sus respectivas competencias, la Unión y los Estados miembros cooperarán con los 
-terceros países y las organizaciones internacionales competentes.  
-CAPÍTULO 2  
-COOPERACIÓN ECONÓMICA, FINANCIERA Y TÉCNICA CON TERCEROS PAÍSES
-
-Artículo 212  
-(antiguo artículo 181 A TCE)  
-1. Sin perjuicio de las demás disposiciones de los Tratados, y en particular las de los artículos 208 
-a 211, la Unión llevará a cabo acciones de cooperación económica, financiera y técnica, entre ellas 
-acciones de ayuda en particular en el ámbito financiero, con terceros países distintos de los países en 
-desarrollo. Estas acciones serán coherentes con la política de desarrollo de la Unión y se llevarán a 
-cabo conforme a los principios y objetivos de su acción exterior. Las acciones de la Unión y de los 
-Estados miembros se complementarán y reforzarán mutuamente.  
-2. El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordi ­
-nario, las medidas necesarias para la aplicación del apartado 1.  
-3. En el marco de sus respectivas competencias, la Unión y los Estados miembros cooperarán con 
-los terceros países y con las organizaciones internacionales competentes. Las modalidades de coo ­
-peración de la Unión podrán ser objeto de acuerdos entre ésta y las terceras partes interesadas.  
-El párrafo primero no afectará a las competencias de los Estados miembros para negociar en los 
-organismos internacionales y celebrar acuerdos internacionales.ES C 202/142 Diario Oficial de la Unión Europea 7.6.2016
-
-Artículo 213  
-Cuando la situación en un tercer país requiera que la Unión preste ayuda financiera urgente, el 
-Consejo adoptará, a propuesta de la Comisión, las decisiones necesarias.  
-CAPÍTULO 3  
-AYUDA HUMANITARIA
+Artículo 125
+1. La Unión no asumirá ni responderá de los compromisos de los Gobiernos centrales, autoridades regionales o locales u otras autoridades públicas, organismos de Derecho público o empresas públicas de los Estados miembros, sin perjuicio de las garantías financieras mutuas para la realización conjunta de proyectos específicos. Los Estados miembros no asumirán ni responderán de los compromisos de los Gobiernos centrales, autoridades regionales o locales u otras autoridades públicas, organismos de Derecho público o empresas públicas de otro Estado miembro, sin perjuicio de las garantías financieras mutuas para la realización conjunta de proyectos específicos.
+2. Si fuese necesario, el Consejo, a propuesta de la Comisión y previa consulta al Parlamento Europeo, podrá especificar las definiciones para la aplicación de las prohibiciones a que se refieren los artículos 123 y 124 y el presente artículo.
 
 ## Ficha `sub_div_023` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:045a7ffeefb1 · fuente: - · ingesta: - -->
+<!-- hash:e4ee430afa1e · fuente: - · ingesta: - -->
 
-Artículo 222  
-1. La Unión y sus Estados miembros actuarán conjuntamente con espíritu de solidaridad si un 
-Estado miembro es objeto de un ataque terrorista o víctima de una catástrofe natural o de origen 
-humano. La Unión movilizará todos los instrumentos de que disponga, incluidos los medios militares 
-puestos a su disposición por los Estados miembros, para:  
-a) — prevenir la amenaza terrorista en el territorio de los Estados miembros;  
-— proteger a las instituciones democráticas y a la población civil de posibles ataques terroristas;  
-— prestar asistencia a un Estado miembro en el territorio de éste, a petición de sus autoridades 
-políticas, en caso de ataque terrorista;  
-b) prestar asistencia a un Estado miembro en el territorio de éste, a petición de sus autoridades 
-políticas, en caso de catástrofe natural o de origen humano.  
-2. Si un Estado miembro es objeto de un ataque terrorista o víctima de una catástrofe natural o de 
-origen humano, a petición de sus autoridades políticas los demás Estados miembros le prestarán 
-asistencia. Con este fin, los Estados miembros se coordinarán en el seno del Consejo.  
-3. Las modalidades de aplicación por la Unión de la presente cláusula de solidaridad serán 
-definidas mediante decisión adoptada por el Consejo, a propuesta conjunta de la Comisión y del 
-Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad. Cuando dicha 
-decisión tenga repercusiones en el ámbito de la defensa, el Consejo se pronunciará de conformidad 
-con el apartado 1 del artículo 31 del Tratado de la Unión Europea. Se informará al Parlamento 
-Europeo.  
-A efectos del presente apartado, y sin perjuicio del artículo 240, el Consejo estará asistido por el 
-Comité Político y de Seguridad, con el apoyo de las estructuras creadas en el marco de la política 
-común de seguridad y defensa, y por el comité contemplado en el artículo 71, que le presentarán, en 
-su caso, dictámenes conjuntos.  
-4. Para asegurar la eficacia de la actuación de la Unión y de sus Estados miembros, el Consejo 
-Europeo evaluará de forma periódica las amenazas a que se enfrenta la Unión.ES C 202/148 Diario Oficial de la Unión Europea 7.6.2016
- 
-SEXTA PARTE  
-DISPOSICIONES INSTITUCIONALES Y FINANCIERAS  
-TÍTULO I  
-DISPOSICIONES INSTITUCIONALES  
-CAPÍTULO 1  
-INSTITUCIONES  
-SECCIÓN PRIMERA  
-EL PARLAMENTO EUROPEO
+TÍTULO XIII
 
-Artículo 223  
-(antiguo artículo 190, apartados 4 y 5, TCE)  
-1. El Parlamento Europeo elaborará un proyecto encaminado a establecer las disposiciones nece ­
-sarias para hacer posible la elección de sus miembros por sufragio universal directo, de acuerdo con 
-un procedimiento uniforme en todos los Estados miembros o de acuerdo con principios comunes a 
-todos los Estados miembros.  
-El Consejo establecerá las disposiciones necesarias por unanimidad con arreglo a un procedimiento 
-legislativo especial, previa aprobación del Parlamento Europeo, que se pronunciará por mayoría de 
-los miembros que lo componen. Dichas disposiciones entrarán en vigor una vez que hayan sido 
-aprobadas por los Estados miembros de conformidad con sus respectivas normas constitucionales.  
-2. El Parlamento Europeo establecerá mediante reglamentos adoptados por propia iniciativa, con 
-arreglo a un procedimiento legislativo especial, el estatuto y las condiciones generales de ejercicio de 
-las funciones de sus miembros, previo dictamen de la Comisión y con la aprobación del Consejo. 
-Toda norma o condición relativas al régimen fiscal de los miembros o de los antiguos miembros se 
-decidirán en el Consejo por unanimidad.
+Artículo 167
+1. La Unión contribuirá al florecimiento de las culturas de los Estados miembros, dentro del respeto de su diversidad nacional y regional, poniendo de relieve al mismo tiempo el patrimonio cultural común.
+2. La acción de la Unión favorecerá la cooperación entre Estados miembros y, si fuere necesario, apoyará y completará la acción de éstos en los siguientes ámbitos:
+— la mejora del conocimiento y la difusión de la cultura y la historia de los pueblos europeos,
+— la conservación y protección del patrimonio cultural de importancia europea,
+— los intercambios culturales no comerciales,
+— la creación artística y literaria, incluido el sector audiovisual.
+3. La Unión y los Estados miembros fomentarán la cooperación con los terceros países y con las organizaciones internacionales competentes en el ámbito de la cultura, especialmente con el Consejo de Europa.
+4. La Unión tendrá en cuenta los aspectos culturales en su actuación en virtud de otras disposiciones del presente Tratado, en particular a fin de respetar y fomentar la diversidad de sus culturas.
+5. Para contribuir a la consecución de los objetivos del presente artículo:
+— el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité de las Regiones, adoptarán medidas de fomento, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros,
+— el Consejo adoptará, a propuesta de la Comisión, recomendaciones.
 
-Artículo 224  
-(antiguo artículo 191, párrafo segundo, TCE)  
-El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, establecerán 
-mediante reglamentos el estatuto de los partidos políticos a escala europea, a los que se hace 
-referencia en el apartado 4 del artículo 10 del Tratado de la Unión Europea, y en particular las 
-normas relativas a su financiación.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/149
+TÍTULO XIV
 
-Artículo 225  
-(antiguo artículo 192, párrafo segundo, TCE)  
-Por decisión de la mayoría de los miembros qu e lo componen, el Parlamento Europeo podrá solicitar 
-a la Comisión que presente las propuestas oportunas sobre cualquier asunto que a juicio de aquél 
-requiera la elaboración de un acto de la Unión para la aplicación de los Tratados. Si la Comisión no 
-presenta propuesta alguna, comunicará las razones al Parlamento Europeo.
-
-Artículo 226  
-(antiguo artículo 193 TCE)  
-En cumplimiento de sus cometidos y a petición de la cuarta parte de los miembros que lo compo ­
-nen, el Parlamento Europeo podrá constituir una comisión temporal de investigación para examinar, 
-sin perjuicio de las competencias que los Tratados confieren a otras instituciones u órganos, alega ­
-ciones de infracción o de mala administración en la aplicación del Derecho de la Unión, salvo que de 
-los hechos alegados esté conociendo un órgano jurisdiccional, hasta tanto concluya el procedimiento 
-jurisdiccional.  
-La existencia de la comisión temporal de investigación terminará con la presentación de su informe.  
-El Parlamento Europeo determinará las modalidades de ejercicio del derecho de investigación me ­
-diante reglamentos adoptados por propia iniciativa, con arreglo a un procedimiento legislativo 
-especial, previa aprobación del Consejo y de la Comisión.
-
-Artículo 227  
-(antiguo artículo 194 TCE)  
-Cualquier ciudadano de la Unión, así como cualquier persona física o jurídica que resida o tenga su 
-domicilio social en un Estado miembro, tendrá derecho a presentar al Parlamento Europeo, indivi ­
-dualmente o asociado con otros ciudadanos o personas, una petición sobre un asunto propio de los 
-ámbitos de actuación de la Unión que le afecte directamente.
-
-Artículo 228  
-(antiguo artículo 195 TCE)  
-1. El Parlamento Europeo elegirá a un Defensor del Pueblo Europeo, que estará facultado para 
-recibir las reclamaciones de cualquier ciudadano de la Unión o de cualquier persona física o jurídica 
-que resida o tenga su domicilio social en un Estado miembro, relativas a casos de mala adminis ­
-tración en la acción de las instituciones, órganos u organismos de la Unión, con exclusión del 
-Tribunal de Justicia de la Unión Europea en el ejercicio de sus funciones jurisdiccionales. Instruirá 
-estas reclamaciones e informará al respecto.  
-En el desempeño de su misión, el Defensor del Pueblo llevará a cabo las investigaciones que 
-considere justificadas, bien por iniciativa propia, bien sobre la base de las reclamaciones recibidas 
-directamente o a través de un miembro del Parlamento Europeo, salvo que los hechos alegados sean 
-o hayan sido objeto de un procedimiento jurisdiccional. Cuando el Defensor del Pueblo haya com ­
-probado un caso de mala administración, lo pondrá en conocimiento de la institución, órgano u 
-organismo interesado, que dispondrá de un plazo de tres meses para exponer su posición al Defensor 
-del Pueblo. Éste remitirá a continuación un informe al Parlamento Europeo y a la institución, órgano 
-u organismo interesado. La persona de quien emane la reclamación será informada del resultado de 
-estas investigaciones.ES C 202/150 Diario Oficial de la Unión Europea 7.6.2016
- 
-El Defensor del Pueblo presentará cada año al Parlamento Europeo un informe sobre el resultado de 
-sus investigaciones.  
-2. El Defensor del Pueblo será elegido después de cada elección del Parlamento Europeo para toda 
-la legislatura. Su mandato será renovable.  
-A petición del Parlamento Europeo, el Tribunal de Justicia podrá destituir al Defensor del Pueblo si 
-éste dejare de cumplir las condiciones necesarias para el ejercicio de sus funciones o hubiere 
-cometido una falta grave.  
-3. El Defensor del Pueblo ejercerá sus funciones con total independencia. En el ejercicio de tales 
-funciones no solicitará ni admitirá instrucciones de ningún gobierno, institución, órgano u organis ­
-mo. Durante su mandato, el Defensor del Pueblo no podrá desempeñar ninguna otra actividad 
-profesional, sea o no retribuida.  
-4. El Parlamento Europeo fijará, mediante reglamentos adoptados por propia iniciativa, con arre ­
-glo a un procedimiento legislativo especial, el Estatuto y las condiciones generales de ejercicio de las 
-funciones del Defensor del Pueblo, previo dictamen de la Comisión y con la aprobación del Consejo.
-
-Artículo 229  
-(antiguo artículo 196 TCE)  
-El Parlamento Europeo celebrará cada año un período de sesiones. Se reunirá sin necesidad de previa 
-convocatoria el segundo martes de marzo.  
-El Parlamento Europeo podrá reunirse en período parcial de sesiones extraordinario a petición de la 
-mayoría de los miembros que lo componen, del Consejo o de la Comisión.
+Artículo 168
+1. Al definirse y ejecutarse todas las políticas y acciones de la Unión se garantizará un alto nivel de protección de la salud humana.
+La acción de la Unión, que complementará las políticas nacionales, se encaminará a mejorar la salud pública, prevenir las enfermedades humanas y evitar las fuentes de peligro para la salud  física y psíquica ◄. Dicha acción abarcará la lucha contra las enfermedades más graves y ampliamente difundidas, apoyando la investigación de su etiología, de su transmisión y de su prevención, así como la información y la educación sanitarias  , y la vigilancia de las amenazas transfronterizas graves para la salud, la alerta en caso de tales amenazas y la lucha contra ellas. ◄ La Unión complementará la acción de los Estados miembros dirigida a reducir los daños a la salud producidos por las drogas, incluidas la información y la prevención.
+2. La Unión fomentará la cooperación entre los Estados miembros en los ámbitos contemplados en el presente artículo y, en caso necesario, prestará apoyo a su acción. Fomentará, en particular, la cooperación entre los Estados miembros destinada a mejorar la complementariedad de sus servicios de salud en las regiones fronterizas.
+Los Estados miembros, en colaboración con la Comisión, coordinarán entre sí sus políticas y programas respectivos en los ámbitos a que se refiere el apartado 1. La Comisión, en estrecho contacto con los Estados miembros, podrá adoptar cualquier iniciativa útil para fomentar dicha coordinación, en particular iniciativas tendentes a establecer orientaciones e indicadores, organizar el intercambio de mejores prácticas y preparar los elementos necesarios para el control y la evaluación periódicos. Se informará cumplidamente al Parlamento Europeo.
+3. La Unión y los Estados miembros favorecerán la cooperación con terceros países y las organizaciones internacionales competentes en materia de salud pública.
+4. No obstante lo dispuesto en el apartado 5 del artículo 2 y en la letra a) del artículo 6, y de conformidad con la letra k) del apartado 2 del artículo 4, el Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, contribuirán a la consecución de los objetivos del presente artículo adoptando, para hacer frente a los problemas comunes de seguridad:
+a) medidas que establezcan altos niveles de calidad y seguridad de los órganos y sustancias de origen humano, así como de la sangre y derivados de la sangre; estas medidas no impedirán a ningún Estado miembro mantener o introducir medidas de protección más estrictas;
+b) medidas en los ámbitos veterinario y fitosanitario que tengan como objetivo directo la protección de la salud pública;
+c) medidas que establezcan normas elevadas de calidad y seguridad de los medicamentos y productos sanitarios.
+5. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, podrán adoptar también medidas de fomento destinadas a proteger y mejorar la salud humana y, en particular, a luchar contra las pandemias transfronterizas, medidas relativas a la vigilancia de las amenazas transfronterizas graves para la salud, a la alerta en caso de tales amenazas y a la lucha contra las mismas, así como medidas que tengan directamente como objetivo la protección de la salud pública en lo que se refiere al tabaco y al consumo excesivo de alcohol, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.
+6. El Consejo, a propuesta de la Comisión, podrá también adoptar recomendaciones para los fines establecidos en el presente artículo.
+7. La acción de la Unión en el ámbito de la salud pública respetará las responsabilidades de los Estados miembros por lo que respecta a la definición de su política de salud, así como a la organización y prestación de servicios sanitarios y atención médica. Las responsabilidades de los Estados miembros incluyen la gestión de los servicios de salud y de atención médica, así como la asignación de los recursos que se destinan a dichos servicios. Las medidas contempladas en la letra a) del apartado 4 se entenderán sin perjuicio de las disposiciones nacionales en materia de donaciones o uso médico de órganos y sangre.
 
 ## Ficha `sub_div_024` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:948b642d50f7 · fuente: - · ingesta: - -->
+<!-- hash:f3098d568b0d · fuente: - · ingesta: - -->
 
-Artículo 191  
-(antiguo artículo 174 TCE)  
-1. La política de la Unión en el ámbito del medio ambiente contribuirá a alcanzar los siguientes 
-objetivos:  
-— la conservación, la protección y la mejora de la calidad del medio ambiente,  
-— la protección de la salud de las personas,  
-— la utilización prudente y racional de los recursos naturales,  
-— el fomento de medidas a escala internacional destinadas a hacer frente a los problemas regionales 
-o mundiales del medio ambiente. y en particular a luchar contra el cambio climático.  
-2. La política de la Unión en el ámbito del medio ambiente tendrá como objetivo alcanzar un 
-nivel de protección elevado, teniendo presente la diversidad de situaciones existentes en las distintas 
-regiones de la Unión. Se basará en los principios de cautela y de acción preventiva, en el principio de 
-corrección de los atentados al medio ambiente, preferentemente en la fuente misma, y en el principio 
-de quien contamina paga.  
-En este contexto, las medidas de armonización necesarias para responder a exigencias de la protec ­
-ción del medio ambiente incluirán, en los casos apropiados, una cláusula de salvaguardia que autorice 
-a los Estados miembros a adoptar, por motivos medioambientales no económicos, medidas provi ­
-sionales sometidas a un procedimiento de control de la Unión.ES C 202/132 Diario Oficial de la Unión Europea 7.6.2016
- 
-3. En la elaboración de su política en el área del medio ambiente, la Unión tendrá en cuenta:  
-— los datos científicos y técnicos disponibles,  
-— las condiciones del medio ambiente en las diversas regiones de la Unión,  
-— las ventajas y las cargas que puedan resultar de la acción o de la falta de acción,  
-— el desarrollo económico y social de la Unión en su conjunto y el desarrollo equilibrado de sus 
-regiones.  
-4. En el marco de sus respectivas competencias, la Unión y los Estados miembros cooperarán con 
-los terceros países y las organizaciones internacionales competentes. Las modalidades de la coo ­
-peración de la Unión podrán ser objeto de acuerdos entre ésta y las terceras partes interesadas.  
-El párrafo precedente se entenderá sin perjuicio de la competencia de los Estados miembros para 
-negociar en las instituciones internacionales y para concluir acuerdos internacionales.
+TÍTULO XV
 
-Artículo 192  
-(antiguo artículo 175 TCE)  
-1. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa 
-consulta al Comité Económico y Social y al Comité de las Regiones, decidirán las acciones que deba 
-emprender la Unión para la realización de los objetivos fijados en el artículo 191.  
-2. No obstante el procedimiento de toma de decisiones contemplado en el apartado 1, y sin 
-perjuicio del artículo 114, el Consejo, por unanimidad con arreglo a un procedimiento legislativo 
-especial, a propuesta de la Comisión y previa consulta al Parlamento Europeo, al Comité Económico 
-y Social y al Comité de las Regiones, adoptará:  
-a) disposiciones esencialmente de carácter fiscal;  
-b) las medidas que afecten a:  
-— la ordenación territorial,  
-— la gestión cuantitativa de los recursos hídricos o que afecten directa o indirectamente a la 
-disponibilidad de dichos recursos,  
-— la utilización del suelo, con excepción de la gestión de los residuos;  
-c) las medidas que afecten de forma significativa a la elección por un Estado miembro entre 
-diferentes fuentes de energía y a la estructura general de su abastecimiento energético.  
-El Consejo, por unanimidad, a propuesta de la Comisión y previa consulta al Parlamento Europeo, al 
-Comité Económico y Social y al Comité de las Regiones, podrá disponer que el procedimiento 
-legislativo ordinario sea aplicable a los ámbitos mencionados en el párrafo primero.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/133
- 
-3. El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordi ­
-nario y previa consulta al Comité Económico y Social y al Comité de las Regiones, programas de 
-acción de carácter general que fijen los objetivos prioritarios que hayan de alcanzarse.  
-Las medidas necesarias para la ejecución de dichos programas se adoptarán de conformidad con las 
-condiciones contempladas en el apartado 1 o en el apartado 2, según proceda.  
-4. Sin perjuicio de determinadas medidas adoptadas por la Unión, los Estados miembros tendrán a 
-su cargo la financiación y la ejecución de la política en materia de medio ambiente.  
-5. Sin perjuicio del principio de quien contamina paga, cuando una medida adoptada con arreglo 
-a lo dispuesto en el apartado 1 implique costes que se consideren desproporcionados para las 
-autoridades públicas de un Estado miembro, dicha medida establecerá las disposiciones adecuadas 
-en forma de:  
-— excepciones de carácter temporal,  
-— apoyo financiero con cargo al Fondo de Cohesión creado de conformidad con lo dispuesto en el 
-artículo 177, o ambas posibilidades.
+Artículo 169
+1. Para promover los intereses de los consumidores y garantizarles un alto nivel de protección, la Unión contribuirá a proteger la salud, la seguridad y los intereses económicos de los consumidores, así como a promover su derecho a la información, a la educación y a organizarse para salvaguardar sus intereses.
+2. La Unión contribuirá a que se alcancen los objetivos a que se refiere el apartado 1 mediante:
+a) medidas que adopte en virtud del artículo 114 en el marco de la realización del mercado interior;
+b) medidas que apoyen, complementen y supervisen la política llevada a cabo por los Estados miembros.
+3. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, adoptarán las medidas mencionadas en la letra b) del apartado 2.
+4. Las medidas que se adopten en virtud del apartado 3 no obstarán para que cada uno de los Estados miembros mantenga y adopte medidas de mayor protección. Dichas medidas deberán ser compatibles con los Tratados. Se notificarán a la Comisión.
 
-Artículo 193  
-(antiguo artículo 176 TCE)  
-Las medidas de protección adoptadas en virtud del artículo 192 no serán obstáculo para el man ­
-tenimiento y la adopción, por parte de cada Estado miembro, de medidas de mayor protección. 
-Dichas medidas deberán ser compatibles con los Tratados y se notificarán a la Comisión.  
-TÍTULO XXI  
-ENERGÍA
+TÍTULO XVI
 
-Artículo 194  
-1. En el marco del establecimiento o del funcionamiento del mercado interior y atendiendo a la 
-necesidad de preservar y mejorar el medio ambiente, la política energética de la Unión tendrá por 
-objetivo, con un espíritu de solidaridad entre los Estados miembros:  
-a) garantizar el funcionamiento del mercado de la energía;  
-b) garantizar la seguridad del abastecimiento energético en la Unión;  
-c) fomentar la eficiencia energética y el ahorro energético así como el desarrollo de energías nuevas y 
-renovables; y  
-d) fomentar la interconexión de las redes energéticas.ES C 202/134 Diario Oficial de la Unión Europea 7.6.2016
- 
-2. Sin perjuicio de la aplicación de otras disposiciones de los Tratados, el Parlamento Europeo y el 
-Consejo establecerán, con arreglo al procedimiento legislativo ordinario, las medidas necesarias para 
-alcanzar los objetivos mencionados en el apartado 1. Dichas medidas se adoptarán previa consulta al 
-Comité Económico y Social y al Comité de las Regiones.  
-No afectarán al derecho de un Estado miembro a determinar las condiciones de explotación de sus 
-recursos energéticos, sus posibilidades de elegir entre distintas fuentes de energía y la estructura 
-general de su abastecimiento energético, sin perjuicio de la letra c) del apartado 2 del artículo 192.  
-3. No obstante lo dispuesto en el apartado 2, el Consejo, con arreglo a un procedimiento 
-legislativo especial, por unanimidad y previa consulta al Parlamento Europeo, establecerá las medidas 
-mencionadas en ese apartado cuando sean esencialmente de carácter fiscal.  
-TÍTULO XXII  
-TURISMO
+Artículo 170
+1. A fin de contribuir a la realización de los objetivos contemplados en los artículos 26 y 174 y de permitir que los ciudadanos de la Unión, los operadores económicos y los entes regionales y locales participen plenamente de los beneficios resultantes de la creación de un espacio sin fronteras interiores, la Unión contribuirá al establecimiento y al desarrollo de redes transeuropeas en los sectores de las infraestructuras de transportes, de las telecomunicaciones y de la energía.
+2. En el contexto de un sistema de mercados abiertos y competitivos, la acción de la Unión tendrá por objetivo favorecer la interconexión e interoperabilidad de las redes nacionales, así como el acceso a dichas redes. Tendrá en cuenta, en particular, la necesidad de establecer enlaces entre las regiones insulares, sin litoral y periféricas y las regiones centrales de la Unión.
 
-Artículo 195  
-1. La Unión complementará la acción de los Estados miembros en el sector turístico, en particular 
-promoviendo la competitividad de las empresas de la Unión en este sector.  
-Con este fin, la Unión tendrá por objetivo:  
-a) fomentar la creación de un entorno favorable al desarrollo de las empresas en este sector;  
-b) propiciar la cooperación entre Estados miembros, en particular mediante el intercambio de buenas 
-prácticas.  
-2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, esta ­
-blecerán las medidas específicas destinadas a complementar las acciones llevadas a cabo en los 
-Estados miembros para conseguir los objetivos mencionados en el presente artículo, con exclusión 
-de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.  
-TÍTULO XXIII  
-PROTECCIÓN CIVIL
+Artículo 153
+1. Para la consecución de los objetivos del artículo 151, la Unión apoyará y completará la acción de los Estados miembros en los siguientes ámbitos:
+a) la mejora, en concreto, del entorno de trabajo, para proteger la salud y la seguridad de los trabajadores;
+b) las condiciones de trabajo;
+c) la seguridad social y la protección social de los trabajadores;
+d) la protección de los trabajadores en caso de rescisión del contrato laboral;
+e) la información y la consulta a los trabajadores;
+f) la representación y la defensa colectiva de los intereses de los trabajadores y de los empresarios, incluida la cogestión, sin perjuicio de lo dispuesto en el apartado 5;
+g) las condiciones de empleo de los nacionales de terceros países que residan legalmente en el territorio de la Unión;
+h) la integración de las personas excluidas del mercado laboral, sin perjuicio del artículo 166;
+i) la igualdad entre hombres y mujeres por lo que respecta a las oportunidades en el mercado laboral y al trato en el trabajo;
+j) la lucha contra la exclusión social;
+k) la modernización de los sistemas de protección social, sin perjuicio de la letra c).
+2. A tal fin, el Parlamento Europeo y el Consejo:
+a) podrán adoptar medidas destinadas a fomentar la cooperación entre los Estados miembros mediante iniciativas para mejorar los conocimientos, desarrollar el intercambio de información y de buenas prácticas, promover fórmulas innovadoras y evaluar experiencias, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros;
+b) podrán adoptar, en los ámbitos mencionados en las letras a) a i) del apartado 1, mediante directivas, las disposiciones mínimas que habrán de aplicarse progresivamente, teniendo en cuenta las condiciones y reglamentaciones técnicas existentes en cada uno de los Estados miembros. Tales directivas evitarán establecer trabas de carácter administrativo, financiero y jurídico que obstaculicen la creación y el desarrollo de pequeñas y medianas empresas.
+El Parlamento Europeo y el Consejo decidirán, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones.
+En los ámbitos mencionados en las letras c), d), f) y g) del apartado 1, el Consejo decidirá con arreglo a un procedimiento legislativo especial, por unanimidad, previa consulta al Parlamento Europeo y a dichos Comités.
+El Consejo, por unanimidad, a propuesta de la Comisión y previa consulta al Parlamento Europeo, podrá decidir que el procedimiento legislativo ordinario sea aplicable a las letras d), f) y g) del apartado 1.
+3. Todo Estado miembro podrá confiar a los interlocutores sociales, a petición conjunta de estos últimos, la aplicación de las directivas adoptadas en virtud del apartado 2, o, en su caso, la aplicación de una decisión del Consejo adoptada de conformidad con el artículo 155.
+En tal caso se asegurará de que, a más tardar en la fecha en la que deba estar transpuesta o aplicada una directiva o una decisión, los interlocutores sociales hayan establecido, mediante acuerdo, las disposiciones necesarias; el Estado miembro interesado deberá tomar todas las disposiciones necesarias para poder garantizar, en todo momento, los resultados fijados por dicha directiva o dicha decisión.
+4. Las disposiciones adoptadas en virtud del presente artículo:
+— no afectarán a la facultad reconocida a los Estados miembros de definir los principios fundamentales de su sistema de seguridad social, ni deberán afectar de modo sensible al equilibrio financiero de éste,
+— no impedirán a los Estados miembros mantener o introducir medidas de protección más estrictas compatibles con los Tratados.
+5. Las disposiciones del presente artículo no se aplicarán a las remuneraciones, al derecho de asociación y sindicación, al derecho de huelga ni al derecho de cierre patronal.
 
 ## Ficha `sub_div_025` — Tratado de Funcionamiento de la Unión Europea (TFUE)
-<!-- hash:1cd4c083b17b · fuente: - · ingesta: - -->
+<!-- hash:38f56b67bdfe · fuente: - · ingesta: - -->
 
-Artículo 214  
-1. Las acciones de la Unión en el ámbito de la ayuda humanitaria se llevarán a cabo en el marco 
-de los principios y objetivos de la acción ext erior de la Unión. Dichas acciones tendrán por objeto, en 
-casos concretos, prestar asistencia y socorro a las poblaciones de los terceros países víctimas de 
-catástrofes naturales o de origen humano, y protegerlas, para hacer frente a las necesidades huma ­
-nitarias resultantes de esas diversas situaciones. Las acciones de la Unión y de los Estados miembros 
-se complementarán y reforzarán mutuamente.  
-2. Las acciones de ayuda humanitaria se llevarán a cabo conforme a los principios del Derecho 
-internacional y a los principios de imparcialidad, neutralidad y no discriminación.  
-3. El Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo 
-ordinario, las medidas que determinen el marco en el que se realizarán las acciones de ayuda 
-humanitaria de la Unión.  
-4. La Unión podrá celebrar con los terceros países y con las organizaciones internacionales 
-competentes cualquier acuerdo adecuado para la consecución de los objetivos enunciados en el 
-apartado 1 y en el artículo 21 del Tratado de la Unión Europea.  
-El párrafo primero se entenderá sin perjuicio de las competencias de los Estados miembros para 
-negociar en los foros internacionales y celebrar acuerdos.  
-5. A fin de establecer un marco para que los jóvenes europeos puedan aportar contribuciones 
-comunes a las acciones de ayuda humanitaria de la Unión, se creará un Cuerpo Voluntario Europeo 
-de Ayuda Humanitaria. El Parlamento Europeo y el Consejo fijarán mediante reglamentos, con 
-arreglo al procedimiento legislativo ordinario, su estatuto y sus normas de funcionamiento.  
-6. La Comisión podrá adoptar cualquier iniciativa adecuada para fomentar la coordinación entre 
-las acciones de la Unión y las de los Estados miembros, con objeto de aumentar la eficacia y la 
-complementariedad de los mecanismos de la Unión y de los mecanismos nacionales de ayuda 
-humanitaria.  
-7. La Unión velará por que sus acciones de ayuda humanitaria estén coordinadas y sean cohe ­
-rentes con las de las organizaciones y organismos internacionales, en particular los que forman parte 
-del sistema de las Naciones Unidas.ES 7.6.2016 Diario Oficial de la Unión Europea C 202/143
- 
-TÍTULO IV  
-MEDIDAS RESTRICTIVAS
+Artículo 154
+1. La Comisión tendrá como cometido fomentar la consulta a los interlocutores sociales a nivel de la Unión y adoptar todas las disposiciones necesarias para facilitar su diálogo, velando por que ambas partes reciban un apoyo equilibrado.
+2. A tal efecto, antes de presentar propuestas en el ámbito de la política social, la Comisión consultará a los interlocutores sociales sobre la posible orientación de una acción de la Unión.
+3. Si, tras dicha consulta, la Comisión estimase conveniente una acción de la Unión, consultará a los interlocutores sociales sobre el contenido de la propuesta contemplada. Los interlocutores sociales remitirán a la Comisión un dictamen o, en su caso, una recomendación.
+4. Con ocasión de las consultas contempladas en los apartados 2 y 3, los interlocutores sociales podrán informar a la Comisión sobre su voluntad de iniciar el proceso previsto en el artículo 155. La duración de dicho proceso no podrá exceder de nueve meses, salvo si los interlocutores sociales afectados decidieran prolongarlo de común acuerdo con la Comisión.
 
-Artículo 215  
-(antiguo artículo 301 TCE)  
-1. Cuando una decisión adoptada de conformidad con el capítulo 2 del título V del Tratado de la 
-Unión Europea prevea la interrupción o la reducción, total o parcial, de las relaciones económicas y 
-financieras con uno o varios terceros países, el Consejo adoptará por mayoría cualificada, a propuesta 
-conjunta del Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad y de la 
-Comisión, las medidas necesarias. Informará de ello al Parlamento Europeo.  
-2. Cuando una decisión adoptada de conformidad con el capítulo 2 del título V del Tratado de la 
-Unión Europea así lo prevea, el Consejo podrá adoptar por el procedimiento establecido en el 
-apartado 1 medidas restrictivas contra personas físicas o jurídicas, grupos o entidades no estatales.  
-3. Los actos contemplados en el presente artículo incluirán las disposiciones necesarias en materia 
-de garantías jurídicas.  
-TÍTULO V  
-ACUERDOS INTERNACIONALES
+Artículo 155
+1. El diálogo entre interlocutores sociales en el ámbito de la Unión podrá conducir, si éstos lo desean, al establecimiento de relaciones convencionales, acuerdos incluidos.
+2. La aplicación de los acuerdos celebrados a nivel de la Unión se realizará, ya sea según los procedimientos y prácticas propios de los interlocutores sociales y de los Estados miembros, ya sea, en los ámbitos sujetos al artículo 153, y a petición conjunta de las partes firmantes, sobre la base de una decisión del Consejo adoptada a propuesta de la Comisión. Se informará al Parlamento Europeo.
+El Consejo decidirá por unanimidad cuando el acuerdo en cuestión contenga una o más disposiciones relativas a alguno de los ámbitos para los que se requiera la unanimidad en virtud del apartado 2 del artículo 153.
 
-Artículo 216  
-1. La Unión podrá celebrar un acuerdo con uno o varios terceros países u organizaciones inter ­
-nacionales cuando así lo prevean los Tratados o cuando la celebración de un acuerdo bien sea 
-necesaria para alcanzar, en el contexto de las políticas de la Unión, alguno de los objetivos esta ­
-blecidos en los Tratados, bien esté prevista en un acto jurídicamente vinculante de la Unión, o bien 
-pueda afectar a normas comunes o alterar el alcance de las mismas.  
-2. Los acuerdos celebrados por la Unión vincularán a las instituciones de la Unión y a los Estados 
-miembros.
+Artículo 156
+Con el fin de alcanzar los objetivos expuestos en el artículo 151, y sin perjuicio de las demás disposiciones de los Tratados, la Comisión fomentará la colaboración entre los Estados miembros y facilitará la coordinación de sus acciones en los ámbitos de la política social tratados en el presente capítulo, particularmente en las materias relacionadas con:
+— el empleo,
+— el derecho del trabajo y las condiciones de trabajo,
+— la formación y perfeccionamiento profesionales,
+— la seguridad social,
+— la protección contra los accidentes de trabajo y las enfermedades profesionales,
+— la higiene del trabajo,
+— el derecho de sindicación y las negociaciones colectivas entre empresarios y trabajadores.
+A tal fin, la Comisión actuará en estrecho contacto con los Estados miembros, mediante estudios, dictámenes y la organización de consultas, tanto para los problemas que se planteen a nivel nacional como para aquellos que interesen a las organizaciones internacionales, en particular mediante iniciativas tendentes a establecer orientaciones e indicadores, organizar el intercambio de mejores prácticas y preparar los elementos necesarios para el control y la evaluación periódicos. Se informará cumplidamente al Parlamento Europeo.
+Antes de emitir los dictámenes previstos en el presente artículo, la Comisión consultará al Comité Económico y Social.
 
-Artículo 217  
-(antiguo artículo 310 TCE)  
-La Unión podrá celebrar con uno o varios terceros países o con organizaciones internacionales 
-acuerdos que establezcan una asociación que entrañe derechos y obligaciones recíprocos, acciones 
-comunes y procedimientos particulares.
+TÍTULO XXIII
+
+Artículo 196
+1. La Unión fomentará la cooperación entre los Estados miembros con el fin de mejorar la eficacia de los sistemas de prevención de las catástrofes naturales o de origen humano y de protección frente a ellas.
+La acción de la Unión tendrá por objetivo:
+a) apoyar y complementar la acción de los Estados miembros a escala nacional, regional y local por lo que respecta a la prevención de riesgos, la preparación de las personas encargadas de la protección civil en los Estados miembros y la intervención en caso de catástrofes naturales o de origen humano dentro de la Unión;
+b) fomentar una cooperación operativa rápida y eficaz dentro de la Unión entre los servicios de protección civil nacionales;
+c) favorecer la coherencia de las acciones emprendidas a escala internacional en materia de protección civil.
+2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, establecerán las medidas necesarias para contribuir a la consecución de los objetivos contemplados en el apartado 1, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.
+
+TÍTULO XXIV
+
+Artículo 197
+1. La aplicación efectiva del Derecho de la Unión por los Estados miembros, que es esencial para el buen funcionamiento de la Unión, se considerará asunto de interés común.
+2. La Unión podrá respaldar los esfuerzos de los Estados miembros por mejorar su capacidad administrativa para aplicar el Derecho de la Unión. Esta acción podrá consistir especialmente en facilitar el intercambio de información y funcionarios, así como en apoyar programas de formación. Ningún Estado miembro estará obligado a valerse de tal apoyo. El Parlamento Europeo y el Consejo, mediante reglamentos adoptados con arreglo al procedimiento legislativo ordinario, establecerán las medidas necesarias a este fin, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.
+3. El presente artículo se entenderá sin perjuicio de la obligación de los Estados miembros de aplicar el Derecho de la Unión, ni de las prerrogativas y deberes de la Comisión. Se entenderá también sin perjuicio de las demás disposiciones de los Tratados que prevén una cooperación administrativa entre los Estados miembros y entre éstos y la Unión.
+CUARTA PARTE ASOCIACIÓN DE LOS PAÍSES Y TERRITORIOS DE ULTRAMAR
+
+Artículo 198
+Los Estados miembros convienen en asociar a la Unión los países y territorios no europeos que mantienen relaciones especiales con Dinamarca, Francia, Países Bajos y Reino Unido. Dichos países y territorios, que en lo sucesivo se denominarán «países y territorios», se enumeran en la lista que constituye el anexo II.
+El fin de la asociación será la promoción del desarrollo económico y social de los países y territorios, así como el establecimiento de estrechas relaciones económicas entre éstos y la Unión en su conjunto.
+De conformidad con los principios enunciados en el preámbulo del presente Tratado, la asociación deberá, en primer lugar, contribuir a favorecer los intereses de los habitantes de dichos países y territorios y su prosperidad, de modo que puedan alcanzar el desarrollo económico, social y cultural al que aspiran.
+
+## Ficha `sub_div_025_1` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:b0e19640321c · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+Artículo 199
+La asociación perseguirá los siguientes objetivos:
+1) Los Estados miembros aplicarán a sus intercambios comerciales con los países y territorios el régimen que se otorguen entre sí en virtud de los Tratados.
+2) Cada país o territorio aplicará a sus intercambios comerciales con los Estados miembros y con los demás países y territorios el régimen que aplique al Estado europeo con el que mantenga relaciones especiales.
+3) Los Estados miembros contribuirán a las inversiones que requiera el desarrollo progresivo de estos países y territorios.
+4) Para las inversiones financiadas por la Unión, la participación en las convocatorias para la adjudicación de obras, servicios y suministros quedará abierta, en igualdad de condiciones, a todas las personas físicas y jurídicas que tengan la nacionalidad de los Estados miembros o de los países y territorios.
+5) En las relaciones entre los Estados miembros y los países y territorios, el derecho de establecimiento de los nacionales y sociedades se regulará de conformidad con las disposiciones y normas de procedimiento previstas en el capítulo relativo al derecho de establecimiento y sobre una base no discriminatoria, sin perjuicio de las disposiciones especiales que se adopten en virtud del artículo 203.
+
+Artículo 200
+1. Las importaciones de mercancías originarias de los países y territorios se beneficiarán, a su entrada en los Estados miembros, de la prohibición de los derechos de aduana llevada a cabo entre los Estados miembros de acuerdo con las disposiciones de los Tratados.
+2. Los derechos de aduana que graven, a su entrada en cada país y territorio, las importaciones procedentes de los Estados miembros y de los demás países y territorios quedarán prohibidos de conformidad con lo dispuesto en el artículo 30.
+3. No obstante, los países y territorios podrán percibir derechos de aduana para satisfacer las exigencias de su desarrollo y las necesidades de su industrialización o derechos de carácter fiscal destinados a nutrir su presupuesto.
+Los derechos mencionados en el párrafo anterior no podrán ser superiores a los que graven las importaciones de productos procedentes del Estado miembro con el que cada país o territorio mantenga relaciones especiales.
+4. El apartado 2 no será aplicable a los países y territorios que, por estar sujetos a obligaciones internacionales especiales, estén aplicando un arancel aduanero no discriminatorio.
+5. El establecimiento o la modificación de los derechos de aduana que graven las mercancías importadas por los países y territorios no deberá provocar, de hecho o de derecho, una discriminación directa o indirecta entre las importaciones procedentes de los distintos Estados miembros.
+
+Artículo 201
+Si la cuantía de los derechos aplicables a las mercancías procedentes de un tercer país a su entrada en un país o territorio fuere tal que, teniendo en cuenta lo dispuesto en el apartado 1 del artículo 200, pudiere originar desviaciones del tráfico comercial en perjuicio de uno de los Estados miembros, éste podrá pedir a la Comisión que proponga a los demás Estados miembros las medidas necesarias para corregir dicha situación.
+
+Artículo 202
+Sin perjuicio de las disposiciones relativas a la salud y seguridad públicas y al orden público, la libertad de circulación de los trabajadores de los países y territorios en los Estados miembros, así como la de los trabajadores de los Estados miembros en los países y territorios, se regirá por actos adoptados de conformidad con el artículo 203.
+
+Artículo 203
+El Consejo, a la luz de los resultados alcanzados en el marco de la asociación de los países y territorios a la Unión y basándose en los principios contenidos en los Tratados, adoptará, por unanimidad, a propuesta de la Comisión, las disposiciones relativas a las modalidades y el procedimiento para la asociación de los países y territorios a la Unión. Cuando el Consejo adopte dichas disposiciones con arreglo a un procedimiento legislativo especial, se pronunciará por unanimidad, a propuesta de la Comisión y previa consulta al Parlamento Europeo.
+
+Artículo 204
+Las disposiciones de los artículos 198 a 203 serán aplicables a Groenlandia, sin perjuicio de las disposiciones específicas para Groenlandia que figuran en el Protocolo sobre el régimen particular aplicable a Groenlandia, incorporado como anexo a los Tratados.
+QUINTA PARTE ACCIÓN EXTERIOR DE LA UNIÓN
+
+TÍTULO I
+
+Artículo 205
+La acción de la Unión en la escena internacional, en virtud de la presente parte, se basará en los principios, perseguirá los objetivos y se realizará de conformidad con las disposiciones generales contempladas en el capítulo 1 del título V del Tratado de la Unión Europea.
+
+TÍTULO XIX
+
+Artículo 179
+1. La Unión tendrá por objetivo fortalecer sus bases científicas y tecnológicas, mediante la realización de un espacio europeo de investigación en el que los investigadores, los conocimientos científicos y las tecnologías circulen libremente, y favorecer el desarrollo de su competitividad, incluida la de su industria, así como fomentar las acciones de investigación que se consideren necesarias en virtud de los demás capítulos de los Tratados.
+2. A tal fin, la Unión estimulará en todo su territorio a las empresas, incluidas las pequeñas y medianas, a los centros de investigación y a las universidades en sus esfuerzos de investigación y de desarrollo tecnológico de alta calidad; apoyará sus esfuerzos de cooperación con el fin, especialmente, de permitir que los investigadores cooperen libremente por encima de las fronteras y que las empresas aprovechen las posibilidades del mercado interior, en particular por medio de la apertura de la contratación pública nacional, la definición de normas comunes y la supresión de los obstáculos jurídicos y fiscales que se opongan a dicha cooperación.
+3. Todas las acciones de la Unión que se realicen en virtud de los Tratados, incluidas las acciones de demostración, en el ámbito de la investigación y del desarrollo tecnológico se decidirán y se ejecutarán de conformidad con lo dispuesto en el presente título.
+
+## Ficha `sub_div_025_2` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:fdfeb4c44b1b · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+Artículo 180
+Para la consecución de los mencionados objetivos, la Unión realizará las siguientes acciones, que, a su vez, completarán las acciones emprendidas en los Estados miembros:
+a) ejecución de programas de investigación, de desarrollo tecnológico y de demostración, promoviendo la cooperación con las empresas, los centros de investigación y las universidades, y de estas entidades entre sí;
+b) promoción de la cooperación en materia de investigación, de desarrollo tecnológico y de demostración de la Unión con los terceros países y las organizaciones internacionales;
+c) difusión y explotación de los resultados de las actividades en materia de investigación, de desarrollo tecnológico y de demostración de la Unión;
+d) estímulo a la formación y a la movilidad de los investigadores de la Unión.
+
+Artículo 181
+1. La Unión y sus Estados miembros coordinarán su acción en materia de investigación y de desarrollo tecnológico, con el fin de garantizar la coherencia recíproca de las políticas nacionales y de la política de la Unión.
+2. La Comisión, en estrecha colaboración con los Estados miembros, podrá adoptar cualquier iniciativa apropiada para promover la coordinación prevista en el apartado 1, en particular iniciativas tendentes a establecer orientaciones e indicadores, organizar el intercambio de mejores prácticas y preparar los elementos necesarios para el control y la evaluación periódicos. Se informará cumplidamente al Parlamento Europeo.
+
+Artículo 182
+1. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, establecerán un programa marco plurianual que incluirá el conjunto de las acciones de la Unión.
+El programa marco:
+— fijará los objetivos científicos y tecnológicos que deban alcanzarse mediante las acciones contempladas en el artículo 180 y las prioridades correspondientes,
+— indicará las grandes líneas de dichas acciones,
+— fijará el importe global máximo y la participación financiera de la Unión en el programa marco, así como la proporción representada por cada una de las acciones previstas.
+2. El programa marco se adaptará o completará en función de la evolución de las situaciones.
+3. El programa marco se ejecutará mediante programas específicos desarrollados dentro de cada una de las acciones. Cada programa específico precisará las modalidades de su realización, fijará su duración y preverá los medios que se estimen necesarios. La suma de los importes que se estimen necesarios fijados para los programas específicos no podrá superar el importe global máximo fijado para el programa marco y para cada acción.
+4. Los programas específicos serán adoptados por el Consejo, con arreglo a un procedimiento legislativo especial y previa consulta al Parlamento Europeo y al Comité Económico y Social.
+5. Como complemento de las acciones previstas en el programa marco plurianual, el Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, las medidas necesarias para la realización del espacio europeo de investigación.
+
+Artículo 183
+Para la ejecución del programa marco plurianual, la Unión:
+— fijará las normas para la participación de las empresas, los centros de investigación y las universidades,
+— fijará las normas aplicables a la difusión de los resultados de la investigación.
+
+Artículo 184
+Al ejecutarse el programa marco plurianual, podrán aprobarse programas complementarios en los que solamente participen aquellos Estados miembros que aseguren su financiación, sin perjuicio de una posible participación de la Unión.
+La Unión establecerá las normas aplicables a los programas complementarios, especialmente en materia de difusión de los conocimientos y de acceso de otros Estados miembros.
+
+Artículo 185
+En la ejecución del programa marco plurianual, la Unión podrá prever, de acuerdo con los Estados miembros interesados, una participación en programas de investigación y desarrollo emprendidos por varios Estados miembros, incluida la participación en las estructuras creadas para la ejecución de dichos programas.
+
+Artículo 186
+En la ejecución del programa marco plurianual, la Unión podrá prever una cooperación en materia de investigación, de desarrollo tecnológico y de demostración de la Unión con terceros países o con organizaciones internacionales.
+Las modalidades de esta cooperación podrán ser objeto de acuerdos entre la Unión y las terceras partes interesadas.
+
+Artículo 187
+La Unión podrá crear empresas comunes o cualquier otra estructura que se considere necesaria para la correcta ejecución de los programas de investigación, de desarrollo tecnológico y de demostración de la Unión.
+
+Artículo 188
+El Consejo adoptará, a propuesta de la Comisión y previa consulta al Parlamento Europeo y al Comité Económico y Social, las disposiciones previstas en el artículo 187.
+El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social, adoptarán las disposiciones contempladas en los artículos 183, 184 y
+185. La aprobación de los programas complementarios requerirá el acuerdo de los Estados miembros interesados.
+
+Artículo 189
+1. A fin de favorecer el progreso científico y técnico, la competitividad industrial y la aplicación de sus políticas, la Unión elaborará una política espacial europea. Para ello podrá fomentar iniciativas comunes, apoyar la investigación y el desarrollo tecnológico y coordinar los esfuerzos necesarios para la exploración y utilización del espacio.
+2. Para contribuir a la consecución de los objetivos mencionados en el apartado 1, el Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario, las medidas necesarias, que podrán tener la forma de un programa espacial europeo, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.
+3. La Unión establecerá las relaciones que sean apropiadas con la Agencia Espacial Europea.
+4. El presente artículo se entenderá sin perjuicio de las demás disposiciones del presente título.
+
+Artículo 190
+Al principio de cada año, la Comisión presentará un informe al Parlamento Europeo y al Consejo. Dicho informe versará en particular sobre las actividades realizadas en materia de investigación y desarrollo tecnológico y de difusión de los resultados durante el año precedente, así como sobre el programa de trabajo del año en curso.
+
+## Ficha `sub_div_025_3` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:bae00af11241 · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+TÍTULO II
+
+Artículo 206
+Mediante el establecimiento de una unión aduanera de conformidad con los artículos 28 a 32, la Unión contribuirá, en el interés común, al desarrollo armonioso del comercio mundial, a la supresión progresiva de las restricciones a los intercambios internacionales y a las inversiones extranjeras directas, así como a la reducción de las barreras arancelarias y de otro tipo.
+
+Artículo 207
+1. La política comercial común se basará en principios uniformes, en particular por lo que se refiere a las modificaciones arancelarias, la celebración de acuerdos arancelarios y comerciales relativos a los intercambios de mercancías y de servicios, y los aspectos comerciales de la propiedad intelectual e industrial, las inversiones extranjeras directas, la uniformización de las medidas de liberalización, la política de exportación, así como las medidas de protección comercial, entre ellas las que deban adoptarse en caso de dumping y subvenciones. La política comercial común se llevará a cabo en el marco de los principios y objetivos de la acción exterior de la Unión.
+2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán mediante reglamentos las medidas por las que se defina el marco de aplicación de la política comercial común.
+3. En caso de que deban negociarse y celebrarse acuerdos con uno o más terceros países u organizaciones internacionales, se aplicará el artículo 218, sin perjuicio de las disposiciones específicas del presente artículo.
+La Comisión presentará recomendaciones al Consejo, que la autorizará a iniciar las negociaciones necesarias. Corresponderá al Consejo y a la Comisión velar por que los acuerdos negociados sean compatibles con las políticas y normas internas de la Unión.
+La Comisión llevará a cabo dichas negociaciones en consulta con un comité especial designado por el Consejo para asistirla en dicha tarea y con arreglo a las directrices que el Consejo pueda dirigirle. La Comisión informará periódicamente al comité especial y al Parlamento Europeo de la marcha de las negociaciones.
+4. Para la negociación y celebración de los acuerdos mencionados en el apartado 3, el Consejo decidirá por mayoría cualificada.
+Para la negociación y celebración de acuerdos en los ámbitos del comercio de servicios y de los aspectos comerciales de la propiedad intelectual e industrial, así como de las inversiones extranjeras directas, el Consejo se pronunciará por unanimidad cuando dichos acuerdos contengan disposiciones en las que se requiere la unanimidad para la adopción de normas internas.
+El Consejo se pronunciará también por unanimidad para la negociación y la celebración de acuerdos:
+a) en el ámbito del comercio de servicios culturales y audiovisuales, cuando dichos acuerdos puedan perjudicar a la diversidad cultural y lingüística de la Unión;
+b) en el ámbito del comercio de servicios sociales, educativos y sanitarios, cuando dichos acuerdos puedan perturbar gravemente la organización nacional de dichos servicios y perjudicar a la responsabilidad de los Estados miembros en la prestación de los mismos.
+5. La negociación y la celebración de acuerdos internacionales en el ámbito de los transportes se regirán por el título VI de la tercera parte y por el artículo 218.
+6. El ejercicio de las competencias atribuidas por el presente artículo en el ámbito de la política comercial común no afectará a la delimitación de las competencias entre la Unión y los Estados miembros ni conllevará una armonización de las disposiciones legales o reglamentarias de los Estados miembros en la medida en que los Tratados excluyan dicha armonización.
+
+TÍTULO III
+
+Artículo 208
+1. La política de la Unión en el ámbito de la cooperación para el desarrollo se llevará a cabo en el marco de los principios y objetivos de la acción exterior de la Unión. Las políticas de cooperación para el desarrollo de la Unión y de los Estados miembros se complementarán y reforzarán mutuamente.
+El objetivo principal de la política de la Unión en este ámbito será la reducción y, finalmente, la erradicación de la pobreza. La Unión tendrá en cuenta los objetivos de la cooperación para el desarrollo al aplicar las políticas que puedan afectar a los países en desarrollo.
+2. La Unión y los Estados miembros respetarán los compromisos y tendrán en cuenta los objetivos que han acordado en el marco de las Naciones Unidas y de otras organizaciones internacionales competentes.
+
+Artículo 209
+1. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, adoptarán las medidas necesarias para ejecutar la política de cooperación para el desarrollo, que podrán referirse a programas plurianuales de cooperación con países en desarrollo o a programas que tengan un enfoque temático.
+2. La Unión podrá celebrar con los terceros países y con las organizaciones internacionales competentes cualquier acuerdo adecuado para la consecución de los objetivos enunciados en los artículos 21 del Tratado de la Unión Europea y 208 del presente Tratado.
+El párrafo primero se entenderá sin perjuicio de las competencias de los Estados miembros para negociar en los foros internacionales y celebrar acuerdos.
+3. El Banco Europeo de Inversiones contribuirá, en las condiciones previstas en sus Estatutos, a la ejecución de las acciones contempladas en el apartado 1.
+
+Artículo 210
+1. Con objeto de favorecer la complementariedad y la eficacia de sus acciones, la Unión y los Estados miembros coordinarán sus políticas en materia de cooperación al desarrollo y concertarán sus programas de ayuda, también en el marco de organizaciones internacionales y de conferencias internacionales. Podrán emprender acciones conjuntas.
+Los Estados miembros contribuirán, si fuere necesario, a la ejecución de los programas de ayuda de la Unión.
+2. La Comisión podrá adoptar cualquier iniciativa adecuada para fomentar la coordinación a que se refiere el apartado 1.
+
+Artículo 211
+En el marco de sus respectivas competencias, la Unión y los Estados miembros cooperarán con los terceros países y las organizaciones internacionales competentes.
+
+## Ficha `sub_div_025_4` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:fb990180a289 · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+CAPÍTULO 2
+
+Artículo 212
+1. Sin perjuicio de las demás disposiciones de los Tratados, y en particular las de los artículos 208 a 211, la Unión llevará a cabo acciones de cooperación económica, financiera y técnica, entre ellas acciones de ayuda en particular en el ámbito financiero, con terceros países distintos de los países en desarrollo. Estas acciones serán coherentes con la política de desarrollo de la Unión y se llevarán a cabo conforme a los principios y objetivos de su acción exterior. Las acciones de la Unión y de los Estados miembros se complementarán y reforzarán mutuamente.
+2. El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario, las medidas necesarias para la aplicación del apartado 1.
+3. En el marco de sus respectivas competencias, la Unión y los Estados miembros cooperarán con los terceros países y con las organizaciones internacionales competentes. Las modalidades de cooperación de la Unión podrán ser objeto de acuerdos entre ésta y las terceras partes interesadas.
+El párrafo primero no afectará a las competencias de los Estados miembros para negociar en los organismos internacionales y celebrar acuerdos internacionales.
+
+Artículo 213
+Cuando la situación en un tercer país requiera que la Unión preste ayuda financiera urgente, el Consejo adoptará, a propuesta de la Comisión, las decisiones necesarias.
+
+TÍTULO VII
+
+Artículo 222
+1. La Unión y sus Estados miembros actuarán conjuntamente con espíritu de solidaridad si un Estado miembro es objeto de un ataque terrorista o víctima de una catástrofe natural o de origen humano. La Unión movilizará todos los instrumentos de que disponga, incluidos los medios militares puestos a su disposición por los Estados miembros, para:
+a) — prevenir la amenaza terrorista en el territorio de los Estados miembros;
+— proteger a las instituciones democráticas y a la población civil de posibles ataques terroristas;
+— prestar asistencia a un Estado miembro en el territorio de éste, a petición de sus autoridades políticas, en caso de ataque terrorista;
+b) prestar asistencia a un Estado miembro en el territorio de éste, a petición de sus autoridades políticas, en caso de catástrofe natural o de origen humano.
+2. Si un Estado miembro es objeto de un ataque terrorista o víctima de una catástrofe natural o de origen humano, a petición de sus autoridades políticas los demás Estados miembros le prestarán asistencia.
+Con este fin, los Estados miembros se coordinarán en el seno del Consejo.
+3. Las modalidades de aplicación por la Unión de la presente cláusula de solidaridad serán definidas mediante decisión adoptada por el Consejo, a propuesta conjunta de la Comisión y del Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad. Cuando dicha decisión tenga repercusiones en el ámbito de la defensa, el Consejo se pronunciará de conformidad con el apartado 1 del artículo 31 del Tratado de la Unión Europea. Se informará al Parlamento Europeo.
+A efectos del presente apartado, y sin perjuicio del artículo 240, el Consejo estará asistido por el Comité Político y de Seguridad, con el apoyo de las estructuras creadas en el marco de la política común de seguridad y defensa, y por el comité contemplado en el artículo 71, que le presentarán, en su caso, dictámenes conjuntos.
+4. Para asegurar la eficacia de la actuación de la Unión y de sus Estados miembros, el Consejo Europeo evaluará de forma periódica las amenazas a que se enfrenta la Unión.
+SEXTA PARTE DISPOSICIONES INSTITUCIONALES Y FINANCIERAS
+
+TÍTULO I
+
+Artículo 223
+1. El Parlamento Europeo elaborará un proyecto encaminado a establecer las disposiciones necesarias para hacer posible la elección de sus miembros por sufragio universal directo, de acuerdo con un procedimiento uniforme en todos los Estados miembros o de acuerdo con principios comunes a todos los Estados miembros.
+El Consejo establecerá las disposiciones necesarias por unanimidad con arreglo a un procedimiento legislativo especial, previa aprobación del Parlamento Europeo, que se pronunciará por mayoría de los miembros que lo componen. Dichas disposiciones entrarán en vigor una vez que hayan sido aprobadas por los Estados miembros de conformidad con sus respectivas normas constitucionales.
+2. El Parlamento Europeo establecerá mediante reglamentos adoptados por propia iniciativa, con arreglo a un procedimiento legislativo especial, el estatuto y las condiciones generales de ejercicio de las funciones de sus miembros, previo dictamen de la Comisión y con la aprobación del Consejo. Toda norma o condición relativas al régimen fiscal de los miembros o de los antiguos miembros se decidirán en el Consejo por unanimidad.
+
+Artículo 224
+El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, establecerán mediante reglamentos el estatuto de los partidos políticos a escala europea, a los que se hace referencia en el apartado 4 del artículo 10 del Tratado de la Unión Europea, y en particular las normas relativas a su financiación.
+
+Artículo 225
+Por decisión de la mayoría de los miembros que lo componen, el Parlamento Europeo podrá solicitar a la Comisión que presente las propuestas oportunas sobre cualquier asunto que a juicio de aquél requiera la elaboración de un acto de la Unión para la aplicación de los Tratados. Si la Comisión no presenta propuesta alguna, comunicará las razones al Parlamento Europeo.
+
+Artículo 226
+En cumplimiento de sus cometidos y a petición de la cuarta parte de los miembros que lo componen, el Parlamento Europeo podrá constituir una comisión temporal de investigación para examinar, sin perjuicio de las competencias que los Tratados confieren a otras instituciones u órganos, alegaciones de infracción o de mala administración en la aplicación del Derecho de la Unión, salvo que de los hechos alegados esté conociendo un órgano jurisdiccional, hasta tanto concluya el procedimiento jurisdiccional.
+La existencia de la comisión temporal de investigación terminará con la presentación de su informe.
+El Parlamento Europeo determinará las modalidades de ejercicio del derecho de investigación mediante reglamentos adoptados por propia iniciativa, con arreglo a un procedimiento legislativo especial, previa aprobación del Consejo y de la Comisión.
+
+## Ficha `sub_div_025_5` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:311400ef4b5d · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+Artículo 227
+Cualquier ciudadano de la Unión, así como cualquier persona física o jurídica que resida o tenga su domicilio social en un Estado miembro, tendrá derecho a presentar al Parlamento Europeo, individualmente o asociado con otros ciudadanos o personas, una petición sobre un asunto propio de los ámbitos de actuación de la Unión que le afecte directamente.
+
+Artículo 228
+1. El Parlamento Europeo elegirá a un Defensor del Pueblo Europeo, que estará facultado para recibir las reclamaciones de cualquier ciudadano de la Unión o de cualquier persona física o jurídica que resida o tenga su domicilio social en un Estado miembro, relativas a casos de mala administración en la acción de las instituciones, órganos u organismos de la Unión, con exclusión del Tribunal de Justicia de la Unión Europea en el ejercicio de sus funciones jurisdiccionales. Instruirá estas reclamaciones e informará al respecto.
+En el desempeño de su misión, el Defensor del Pueblo llevará a cabo las investigaciones que considere justificadas, bien por iniciativa propia, bien sobre la base de las reclamaciones recibidas directamente o a través de un miembro del Parlamento Europeo, salvo que los hechos alegados sean o hayan sido objeto de un procedimiento jurisdiccional.
+Cuando el Defensor del Pueblo haya comprobado un caso de mala administración, lo pondrá en conocimiento de la institución, órgano u organismo interesado, que dispondrá de un plazo de tres meses para exponer su posición al Defensor del Pueblo. Éste remitirá a continuación un informe al Parlamento Europeo y a la institución, órgano u organismo interesado. La persona de quien emane la reclamación será informada del resultado de estas investigaciones.
+El Defensor del Pueblo presentará cada año al Parlamento Europeo un informe sobre el resultado de sus investigaciones.
+2. El Defensor del Pueblo será elegido después de cada elección del Parlamento Europeo para toda la legislatura. Su mandato será renovable.
+A petición del Parlamento Europeo, el Tribunal de Justicia podrá destituir al Defensor del Pueblo si éste dejare de cumplir las condiciones necesarias para el ejercicio de sus funciones o hubiere cometido una falta grave.
+3. El Defensor del Pueblo ejercerá sus funciones con total independencia. En el ejercicio de tales funciones no solicitará ni admitirá instrucciones de ningún gobierno, institución, órgano u organismo. Durante su mandato, el Defensor del Pueblo no podrá desempeñar ninguna otra actividad profesional, sea o no retribuida.
+4. El Parlamento Europeo fijará, mediante reglamentos adoptados por propia iniciativa, con arreglo a un procedimiento legislativo especial, el Estatuto y las condiciones generales de ejercicio de las funciones del Defensor del Pueblo, previo dictamen de la Comisión y con la aprobación del Consejo.
+
+Artículo 229
+El Parlamento Europeo celebrará cada año un período de sesiones. Se reunirá sin necesidad de previa convocatoria el segundo martes de marzo.
+El Parlamento Europeo podrá reunirse en período parcial de sesiones extraordinario a petición de la mayoría de los miembros que lo componen, del Consejo o de la Comisión.
+
+TÍTULO XX
+
+Artículo 191
+1. La política de la Unión en el ámbito del medio ambiente contribuirá a alcanzar los siguientes objetivos:
+— la conservación, la protección y la mejora de la calidad del medio ambiente,
+— la protección de la salud de las personas,
+— la utilización prudente y racional de los recursos naturales,
+— el fomento de medidas a escala internacional destinadas a hacer frente a los problemas regionales o mundiales del medio ambiente. y en particular a luchar contra el cambio climático.
+2. La política de la Unión en el ámbito del medio ambiente tendrá como objetivo alcanzar un nivel de protección elevado, teniendo presente la diversidad de situaciones existentes en las distintas regiones de la Unión. Se basará en los principios de cautela y de acción preventiva, en el principio de corrección de los atentados al medio ambiente, preferentemente en la fuente misma, y en el principio de quien contamina paga.
+En este contexto, las medidas de armonización necesarias para responder a exigencias de la protección del medio ambiente incluirán, en los casos apropiados, una cláusula de salvaguardia que autorice a los Estados miembros a adoptar, por motivos medioambientales no económicos, medidas provisionales sometidas a un procedimiento de control de la Unión.
+3. En la elaboración de su política en el área del medio ambiente, la Unión tendrá en cuenta:
+— los datos científicos y técnicos disponibles,
+— las condiciones del medio ambiente en las diversas regiones de la Unión,
+— las ventajas y las cargas que puedan resultar de la acción o de la falta de acción,
+— el desarrollo económico y social de la Unión en su conjunto y el desarrollo equilibrado de sus regiones.
+4. En el marco de sus respectivas competencias, la Unión y los Estados miembros cooperarán con los terceros países y las organizaciones internacionales competentes. Las modalidades de la cooperación de la Unión podrán ser objeto de acuerdos entre ésta y las terceras partes interesadas.
+El párrafo precedente se entenderá sin perjuicio de la competencia de los Estados miembros para negociar en las instituciones internacionales y para concluir acuerdos internacionales.
+
+## Ficha `sub_div_025_6` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:87ff66728113 · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+Artículo 192
+1. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, decidirán las acciones que deba emprender la Unión para la realización de los objetivos fijados en el artículo 191.
+2. No obstante el procedimiento de toma de decisiones contemplado en el apartado 1, y sin perjuicio del artículo 114, el Consejo, por unanimidad con arreglo a un procedimiento legislativo especial, a propuesta de la Comisión y previa consulta al Parlamento Europeo, al Comité Económico y Social y al Comité de las Regiones, adoptará:
+a) disposiciones esencialmente de carácter fiscal;
+b) las medidas que afecten a:
+— la ordenación territorial,
+— la gestión cuantitativa de los recursos hídricos o que afecten directa o indirectamente a la disponibilidad de dichos recursos,
+— la utilización del suelo, con excepción de la gestión de los residuos;
+c) las medidas que afecten de forma significativa a la elección por un Estado miembro entre diferentes fuentes de energía y a la estructura general de su abastecimiento energético.
+El Consejo, por unanimidad, a propuesta de la Comisión y previa consulta al Parlamento Europeo, al Comité Económico y Social y al Comité de las Regiones, podrá disponer que el procedimiento legislativo ordinario sea aplicable a los ámbitos mencionados en el párrafo primero.
+3. El Parlamento Europeo y el Consejo adoptarán, con arreglo al procedimiento legislativo ordinario y previa consulta al Comité Económico y Social y al Comité de las Regiones, programas de acción de carácter general que fijen los objetivos prioritarios que hayan de alcanzarse.
+Las medidas necesarias para la ejecución de dichos programas se adoptarán de conformidad con las condiciones contempladas en el apartado 1 o en el apartado 2, según proceda.
+4. Sin perjuicio de determinadas medidas adoptadas por la Unión, los Estados miembros tendrán a su cargo la financiación y la ejecución de la política en materia de medio ambiente.
+5. Sin perjuicio del principio de quien contamina paga, cuando una medida adoptada con arreglo a lo dispuesto en el apartado 1 implique costes que se consideren desproporcionados para las autoridades públicas de un Estado miembro, dicha medida establecerá las disposiciones adecuadas en forma de:
+— excepciones de carácter temporal,
+— apoyo financiero con cargo al Fondo de Cohesión creado de conformidad con lo dispuesto en el artículo 177, o ambas posibilidades.
+
+Artículo 193
+Las medidas de protección adoptadas en virtud del artículo 192 no serán obstáculo para el mantenimiento y la adopción, por parte de cada Estado miembro, de medidas de mayor protección. Dichas medidas deberán ser compatibles con los Tratados y se notificarán a la Comisión.
+
+TÍTULO XXI
+
+Artículo 194
+1. En el marco del establecimiento o del funcionamiento del mercado interior y atendiendo a la necesidad de preservar y mejorar el medio ambiente, la política energética de la Unión tendrá por objetivo, con un espíritu de solidaridad entre los Estados miembros:
+a) garantizar el funcionamiento del mercado de la energía;
+b) garantizar la seguridad del abastecimiento energético en la Unión;
+c) fomentar la eficiencia energética y el ahorro energético así como el desarrollo de energías nuevas y renovables; y
+d) fomentar la interconexión de las redes energéticas.
+2. Sin perjuicio de la aplicación de otras disposiciones de los Tratados, el Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario, las medidas necesarias para alcanzar los objetivos mencionados en el apartado 1. Dichas medidas se adoptarán previa consulta al Comité Económico y Social y al Comité de las Regiones.
+No afectarán al derecho de un Estado miembro a determinar las condiciones de explotación de sus recursos energéticos, sus posibilidades de elegir entre distintas fuentes de energía y la estructura general de su abastecimiento energético, sin perjuicio de la letra c) del apartado 2 del artículo 192.
+3. No obstante lo dispuesto en el apartado 2, el Consejo, con arreglo a un procedimiento legislativo especial, por unanimidad y previa consulta al Parlamento Europeo, establecerá las medidas mencionadas en ese apartado cuando sean esencialmente de carácter fiscal.
+
+TÍTULO XXII
+
+Artículo 195
+1. La Unión complementará la acción de los Estados miembros en el sector turístico, en particular promoviendo la competitividad de las empresas de la Unión en este sector.
+Con este fin, la Unión tendrá por objetivo:
+a) fomentar la creación de un entorno favorable al desarrollo de las empresas en este sector;
+b) propiciar la cooperación entre Estados miembros, en particular mediante el intercambio de buenas prácticas.
+2. El Parlamento Europeo y el Consejo, con arreglo al procedimiento legislativo ordinario, establecerán las medidas específicas destinadas a complementar las acciones llevadas a cabo en los Estados miembros para conseguir los objetivos mencionados en el presente artículo, con exclusión de toda armonización de las disposiciones legales y reglamentarias de los Estados miembros.
+
+## Ficha `sub_div_025_7` — Tratado de Funcionamiento de la Unión Europea (TFUE)
+<!-- hash:9ffb30ef26b0 · fuente: EUR-Lex, versión consolidada oficial · ingesta: 2026-12-20T10:10:30.986379 -->
+
+CAPÍTULO 3
+
+Artículo 214
+1. Las acciones de la Unión en el ámbito de la ayuda humanitaria se llevarán a cabo en el marco de los principios y objetivos de la acción exterior de la Unión. Dichas acciones tendrán por objeto, en casos concretos, prestar asistencia y socorro a las poblaciones de los terceros países víctimas de catástrofes naturales o de origen humano, y protegerlas, para hacer frente a las necesidades humanitarias resultantes de esas diversas situaciones. Las acciones de la Unión y de los Estados miembros se complementarán y reforzarán mutuamente.
+2. Las acciones de ayuda humanitaria se llevarán a cabo conforme a los principios del Derecho internacional y a los principios de imparcialidad, neutralidad y no discriminación.
+3. El Parlamento Europeo y el Consejo establecerán, con arreglo al procedimiento legislativo ordinario, las medidas que determinen el marco en el que se realizarán las acciones de ayuda humanitaria de la Unión.
+4. La Unión podrá celebrar con los terceros países y con las organizaciones internacionales competentes cualquier acuerdo adecuado para la consecución de los objetivos enunciados en el apartado 1 y en el artículo 21 del Tratado de la Unión Europea.
+El párrafo primero se entenderá sin perjuicio de las competencias de los Estados miembros para negociar en los foros internacionales y celebrar acuerdos.
+5. A fin de establecer un marco para que los jóvenes europeos puedan aportar contribuciones comunes a las acciones de ayuda humanitaria de la Unión, se creará un Cuerpo Voluntario Europeo de Ayuda Humanitaria. El Parlamento Europeo y el Consejo fijarán mediante reglamentos, con arreglo al procedimiento legislativo ordinario, su estatuto y sus normas de funcionamiento.
+6. La Comisión podrá adoptar cualquier iniciativa adecuada para fomentar la coordinación entre las acciones de la Unión y las de los Estados miembros, con objeto de aumentar la eficacia y la complementariedad de los mecanismos de la Unión y de los mecanismos nacionales de ayuda humanitaria.
+7. La Unión velará por que sus acciones de ayuda humanitaria estén coordinadas y sean coherentes con las de las organizaciones y organismos internacionales, en particular los que forman parte del sistema de las Naciones Unidas.
+
+TÍTULO IV
+
+Artículo 215
+1. Cuando una decisión adoptada de conformidad con el capítulo 2 del título V del Tratado de la Unión Europea prevea la interrupción o la reducción, total o parcial, de las relaciones económicas y financieras con uno o varios terceros países, el Consejo adoptará por mayoría cualificada, a propuesta conjunta del Alto Representante de la Unión para Asuntos Exteriores y Política de Seguridad y de la Comisión, las medidas necesarias. Informará de ello al Parlamento Europeo.
+2. Cuando una decisión adoptada de conformidad con el capítulo 2 del título V del Tratado de la Unión Europea así lo prevea, el Consejo podrá adoptar por el procedimiento establecido en el apartado 1 medidas restrictivas contra personas físicas o jurídicas, grupos o entidades no estatales.
+3. Los actos contemplados en el presente artículo incluirán las disposiciones necesarias en materia de garantías jurídicas.
+
+TÍTULO V
+
+Artículo 216
+1. La Unión podrá celebrar un acuerdo con uno o varios terceros países u organizaciones internacionales cuando así lo prevean los Tratados o cuando la celebración de un acuerdo bien sea necesaria para alcanzar, en el contexto de las políticas de la Unión, alguno de los objetivos establecidos en los Tratados, bien esté prevista en un acto jurídicamente vinculante de la Unión, o bien pueda afectar a normas comunes o alterar el alcance de las mismas.
+2. Los acuerdos celebrados por la Unión vincularán a las instituciones de la Unión y a los Estados miembros.
+
+Artículo 217
+La Unión podrá celebrar con uno o varios terceros países o con organizaciones internacionales acuerdos que establezcan una asociación que entrañe derechos y obligaciones recíprocos, acciones comunes y procedimientos particulares.
 
 ## Ficha `sub_div_026` — El mercado interior: principios generales
 <!-- hash:69bc4105276f · fuente: - · ingesta: - -->

@@ -1,4 +1,4 @@
-# Informática básica.
+# Informática básica: conceptos fundamentales sobre el hardware y el software. Sistemas de almacenamiento de datos. Sistemas operativos. Nociones básicas de seguridad de la información.
 
 - Oposición: **AGE** · bloque: `bloque_06` (Informática básica y ofimática) · tema: `tema_01`
 - Publicado: sí · fichas: 8

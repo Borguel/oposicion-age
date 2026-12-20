@@ -1,12 +1,10 @@
-# Política económica actual. Política presupuestaria. Evolución y distribución del gasto público. Política fiscal. Unidad de mercado.
+# Política económica actual. Política presupuestaria. Evolución y distribución actual del gasto público. Política fiscal. La unidad de mercado.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_02`
 - Publicado: sí · fichas: 22
 
 ## Ficha `sub_div_001` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:501b021e134d · fuente: - · ingesta: - -->
-
-§ 18
+<!-- hash:ec2abe8d1648 · fuente: - · ingesta: - -->
 
 Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
 
@@ -79,8 +77,6 @@ las ganancias de una mayor dimensión en términos de productividad y costes, en
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 627 –
 
 creación de empleo y de crecimiento, y en beneficio último de los consumidores y usuarios
 
@@ -192,14 +188,10 @@ uniformar los ordenamientos jurídicos puesto que, como ya ha señalado el Tribu
 
 Constitucional en numerosas ocasiones, unidad no significa uniformidad, ya que la misma
 
-configuración territorial del Estado español y la existencia de entidades con autonomía NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 628 –
+configuración territorial del Estado español y la existencia de entidades con autonomía
 
 ## Ficha `sub_div_002` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:bd06d4ce688b · fuente: - · ingesta: - -->
+<!-- hash:9f47f3af9c42 · fuente: - · ingesta: - -->
 
 política, como son las Comunidades Autónomas, supone una diversidad de regímenes
 
@@ -311,11 +303,7 @@ circulación», desarrolla los principios generales necesarios para garantizar l
 
 mercado. En concreto el principio de no discriminación, el principio de cooperación y
 
-confianza mutua, el principio de necesidad y proporcionalidad de las actuaciones de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 629 –
+confianza mutua, el principio de necesidad y proporcionalidad de las actuaciones de las 
 
 autoridades competentes, el principio de eficacia de las mismas en todo el territorio nacional,
 
@@ -388,7 +376,7 @@ limitaciones técnicas de esa actividad o por la prestación de servicios públi
 tarifas reguladas, incluidos aquellos cuya prestación necesita la utilización del dominio
 
 ## Ficha `sub_div_003` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:504727585d67 · fuente: - · ingesta: - -->
+<!-- hash:8936da8c9d9e · fuente: - · ingesta: - -->
 
 público o porque se trate de servicios que puedan poner en riesgo su adecuada prestación,
 
@@ -432,11 +420,7 @@ legalmente establecido, o cualquier bien legalmente producido y puesto en circul
 
 ejercer la actividad económica o circular en todo el territorio nacional sin que quepa en
 
-principio exigirles nuevas autorizaciones o trámites adicionales de otras autoridades NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 630 –
+principio exigirles nuevas autorizaciones o trámites adicionales de otras autoridades 
 
 competentes diferentes. Se regulan con detalle diferentes supuestos de acreditaciones,
 
@@ -550,11 +534,7 @@ La disposición derogatoria y las disposiciones finales primera y segunda, efect
 
 derogaciones y modificaciones de las normas con rango de Ley que resultan afectadas por
 
-la entrada en vigor de esta norma. En particular se modifica la Ley 29/1998, de 13 de julio, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 631 –
+la entrada en vigor de esta norma. En particular se modifica la Ley 29/1998, de 13 de julio, 
 
 reguladora de la Jurisdicción Contencioso-Administrativa, para regular los nuevos
 
@@ -592,7 +572,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_005` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:b05342a64143 · fuente: - · ingesta: - -->
+<!-- hash:99a0c2cc9b92 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 1. Esta Ley tiene por objeto establecer las disposiciones necesarias para hacer efectivo 
@@ -628,9 +608,7 @@ establecimiento o residencia del operador económico.
 Artículo 4.  Principio de cooperación y confianza mutua.
 Con el fin de garantizar la aplicación uniforme de los principios recogidos en este 
 capítulo y la supervisión adecuada de los operadores económicos, las autoridades 
-competentes cooperarán en el marco de los instrumentos establecidos en el capítulo III.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 18  Ley de garantía de la unidad de mercado
-– 632 –
+competentes cooperarán en el marco de los instrumentos establecidos en el capítulo III. 
 Las autoridades competentes, en sus relaciones, actuarán de acuerdo con el principio de 
 confianza mutua, respetando el ejercicio legítimo por otras autoridades de sus competencias, 
 reconociendo sus actuaciones y ponderando en el ejercicio de competencias propias la 
@@ -679,7 +657,7 @@ recogidos en el artículo 9.2 de esta Ley son fácilmente accesibles, y cumplen 
 la Ley 19/2013 de Transparencia, Acceso a la Información Pública y Buen Gobierno.
 
 ## Ficha `sub_div_006` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:20360165933b · fuente: - · ingesta: - -->
+<!-- hash:2e7b533e9447 · fuente: - · ingesta: - -->
 
 Artículo 9.  Garantía de las libertades de los operadores económicos.
 1. Todas las autoridades competentes velarán, en las actuaciones administrativas, 
@@ -687,9 +665,7 @@ disposiciones y medios de intervención adoptados en su ámbito de actuación, p
 observancia de los principios de no discriminación, cooperación y confianza mutua, 
 necesidad y proporcionalidad de sus actuaciones, simplificación de cargas y transparencia.
 2. En particular, garantizarán que las siguientes disposiciones y actos cumplen los 
-principios citados en el apartado anterior:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 18  Ley de garantía de la unidad de mercado
-– 633 –
+principios citados en el apartado anterior: 
 a) Las disposiciones de carácter general que regulen una determinada actividad 
 económica o incidan en ella.
 b) Las autorizaciones, licencias y concesiones administrativas, así como los requisitos 
@@ -740,9 +716,7 @@ g) Aprobación del informe a que se refiere la letra g) del artículo 11.
 h) Impulso de las tareas de cooperación en la elaboración de proyectos normativos 
 establecidas en el artículo 14.
 i) Impulso y revisión de los resultados de la evaluación periódica de la normativa a que 
-se refiere el artículo 15.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 18  Ley de garantía de la unidad de mercado
-– 634 –
+se refiere el artículo 15. 
 
 Artículo 11.  Funciones de la Secretaría para la Unidad de Mercado.
 La Secretaría para la Unidad de Mercado es el órgano técnico de coordinación y 
@@ -772,12 +746,10 @@ i) Elaboración de una memoria anual sobre la unidad de mercado de España en el
 período correspondiente.
 
 ## Ficha `sub_div_007` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:18a80521954e · fuente: - · ingesta: - -->
+<!-- hash:68f6d285f10b · fuente: - · ingesta: - -->
 
 Artículo 20.  Eficacia en todo el territorio nacional de las actuaciones administrativas.
-(Anulado).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 18  Ley de garantía de la unidad de mercado
-– 638 –
+(Anulado). 
 CAPÍTULO VI
 Supervisión de los operadores económicos
 
@@ -812,7 +784,7 @@ Mecanismos de protección de los operadores económicos en el ámbito de la
 libertad de establecimiento y de la libertad de circulación
 
 ## Ficha `sub_div_008` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:39a9d045cb87 · fuente: - · ingesta: - -->
+<!-- hash:dd793c530b16 · fuente: - · ingesta: - -->
 
 Artículo 12.  Cooperación en el marco de las conferencias sectoriales.
 1. A través de las conferencias sectoriales, las diferentes autoridades competentes 
@@ -841,9 +813,7 @@ principios de esta ley.
 3. Sin perjuicio del resto de funciones que tiene establecidas en esta ley, la Secretaría 
 para la Unidad de Mercado colaborará con las secretarías de las conferencias sectoriales en 
 aplicación de lo establecido en este artículo. En particular colaborará para la difusión de los 
-obstáculos identificados en el marco de los mecanismos previstos en los artículos 26 y 28.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 18  Ley de garantía de la unidad de mercado
-– 635 –
+obstáculos identificados en el marco de los mecanismos previstos en los artículos 26 y 28. 
 4. La cooperación en el marco de las conferencias sectoriales se llevará a cabo de 
 conformidad con lo establecido en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del 
 Sector Público, y según lo dispuesto en el reglamento interno de cada conferencia sectorial.
@@ -898,16 +868,14 @@ sectoriales impulsarán la evaluación periódica en las materias de su competen
 los cambios normativos que puedan proceder, en el marco de lo establecido en el artículo 
 12.
 4. Asimismo, la Conferencia Sectorial para la Mejora Regulatoria y el Clima de Negocios 
-podrá impulsar la evaluación del marco jurídico vigente en un sector económico NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 18  Ley de garantía de la unidad de mercado
-– 636 –
+podrá impulsar la evaluación del marco jurídico vigente en un sector económico 
 determinado, cuando se hayan detectado obstáculos a la unidad de mercado, conforme a lo 
 establecido en el artículo 10.
 CAPÍTULO IV
 Garantías al libre establecimiento y circulación
 
 ## Ficha `sub_div_009` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:ad29517ee441 · fuente: - · ingesta: - -->
+<!-- hash:1922e886ffef · fuente: - · ingesta: - -->
 
 Artículo 16.  Libre iniciativa económica.
 El acceso a las actividades económicas y su ejercicio será libre en todo el territorio 
@@ -953,9 +921,7 @@ mercado.
 soportadas por los operadores económicos, de manera que, una vez aplicado el principio de 
 necesidad y proporcionalidad de acuerdo con los apartados anteriores, elegirán un único 
 medio de intervención, bien sea la presentación de una comunicación, de una declaración 
-responsable o la solicitud de una autorización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 18  Ley de garantía de la unidad de mercado
-– 637 –
+responsable o la solicitud de una autorización. 
 
 Artículo 18.  Actuaciones que limitan la libertad de establecimiento y la libertad de 
 circulación.
@@ -1007,7 +973,7 @@ Artículo 19.  Libre iniciativa económica en todo el territorio nacional.
 (Anulado).
 
 ## Ficha `sub_div_010` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:60bfb3b27ff6 · fuente: - · ingesta: - -->
+<!-- hash:4b9e3f8e14ff · fuente: - · ingesta: - -->
 
 Artículo 26.  Procedimiento en defensa de la libertad de establecimiento y de circulación por
 
@@ -1045,11 +1011,7 @@ interesados hayan manifestado su conformidad con una resolución sancionadora.
 
 2. Las organizaciones representativas de los operadores económicos y de los
 
-consumidores y usuarios, incluidas las Cámaras Oficiales de Comercio y las asociaciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 639 –
+consumidores y usuarios, incluidas las Cámaras Oficiales de Comercio y las asociaciones 
 
 profesionales y empresariales, podrán acudir al procedimiento previsto en el apartado
 
@@ -1159,11 +1121,7 @@ satisfechos sus derechos o intereses legítimos, podrá dirigir su solicitud a l
 
 Nacional de los Mercados y la Competencia, conforme a lo establecido en el artículo
 
-siguiente en un plazo de cinco días.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 640 –
+siguiente en un plazo de cinco días. 
 
 10. Cuando existiesen motivos de impugnación distintos de la vulneración de la libertad
 
@@ -1190,7 +1148,7 @@ los recursos jurisdiccionales que procedan se iniciará cuando se produzca la in
 parte de la Secretaría para la Unidad de Mercado o la notificación por parte de dicha
 
 ## Ficha `sub_div_011` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:340a661b9d12 · fuente: - · ingesta: - -->
+<!-- hash:82cc253a60fc · fuente: - · ingesta: - -->
 
 A efectos de esta Ley, se entenderá por:
 
@@ -1254,11 +1212,7 @@ como la constitución y gestión de empresas y especialmente de sociedades, en l
 
 condiciones fijadas por la legislación, por una duración indeterminada, en particular por
 
-medio de una infraestructura estable.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 645 –
+medio de una infraestructura estable. 
 
 h) Operador económico: cualquier persona física o jurídica o entidad que realice una
 
@@ -1270,14 +1224,10 @@ acreditado nacional o internacionalmente, que proporcionan reglas, directrices o
 
 características dirigidas al desarrollo de las actividades económicas o a la calidad de sus
 
-resultados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 646 –
+resultados.
 
 ## Ficha `sub_div_012` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:4e6a510ed342 · fuente: - · ingesta: - -->
+<!-- hash:313d52943f63 · fuente: - · ingesta: - -->
 
 Artículo 28.  Mecanismos adicionales de eliminación de obstáculos o barreras detectados
 
@@ -1305,11 +1255,7 @@ relacionadas con la aplicación de esta ley que hayan recurrido en vía administ
 
 iniciará este mecanismo hasta que se resuelva el recurso en cuestión y el interesado
 
-manifieste su interés en ello.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 641 –
+manifieste su interés en ello. 
 
 2. Se podrá solicitar informe de valoración a la Secretaría para la Unidad de Mercado por
 
@@ -1413,11 +1359,7 @@ regulación, supervisión y control para el acceso o ejercicio de una actividad 
 
 corresponda al Estado, la eficacia en el territorio nacional quedará garantizada por la
 
-intervención estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 642 –
+intervención estatal. 
 
 Disposición adicional segunda.  Productos regulados.
 
@@ -1499,7 +1441,7 @@ Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administ
 Secretaría de la eventual desestimación de la reclamación por la autoridad competente.
 
 ## Ficha `sub_div_015` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:c1a253f68ecf · fuente: - · ingesta: - -->
+<!-- hash:cd18199742e3 · fuente: - · ingesta: - -->
 
 Será pública la acción para exigir ante los órganos administrativos y, a través de la
 
@@ -1553,11 +1495,7 @@ Disposición adicional octava.  Plan de trabajo de las conferencias sectoriales.
 
 Con el fin de garantizar la cooperación en el marco de las conferencias sectoriales, éstas
 
-serán convocadas en el plazo de tres meses desde la entrada en vigor de esta Ley para que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 643 –
+serán convocadas en el plazo de tres meses desde la entrada en vigor de esta Ley para que 
 
 analicen la normativa estatal y autonómica y, en su caso, local, reguladora de los
 
@@ -1565,35 +1503,15 @@ correspondientes sectores económicos y elaboren una propuesta de cambios normat
 
 para cumplir con los principios recogidos en esta Ley.
 
-Disposición adicional novena.  Creación del Observatorio de Buenas Prácticas
-
-Regulatorias.
-
-Se crea el Observatorio de Buenas Prácticas Regulatorias en el marco de la Conferencia
-
-Sectorial para la Mejora Regulatoria y el Clima de Negocios.
-
-Este órgano estará gestionado por la Secretaría para la Unidad de Mercado y será el
-
-encargado de desempeñar las siguientes funciones:
-
-a) Identificación y seguimiento de las buenas prácticas regulatorias de las diferentes
-
-Administraciones.
-
-b) Elaboración y actualización continua de un Catálogo de buenas prácticas regulatorias
-
-que deberá ser aprobado por la Conferencia Sectorial para la Mejora Regulatoria y el Clima
-
-de Negocios. En particular, este Catálogo contendrá buenas prácticas en relación con la
-
-aplicación del principio de cooperación y confianza mutua del artículo 4.
-
-c) Impulso de actuaciones de formación, comunicación, difusión e información de las
-
-buenas prácticas identificadas.
-
-d) Seguimiento y difusión de las directrices de la Unión Europea en esta materia.
+Disposición adicional novena. Secretaría del Régimen 20 y Observatorio de Buenas Prácticas Regulatorias.
+1. Se crea la Secretaría del Régimen 20 y Observatorio de Buenas Prácticas Regulatorias, en el marco de la Conferencia Sectorial para la Mejora Regulatoria y el Clima de Negocios, como órgano técnico de cooperación para el impulso de la buena regulación económica, la coordinación administrativa y la simplificación normativa y procedimental.
+2. El órgano estará integrado, al menos, por las personas que formen parte de la red de puntos de contacto para la unidad de mercado prevista en el artículo 26.4 y por una persona representante de la Administración local.
+3. La dirección corresponderá a la Secretaría para la Unidad de Mercado. Ejercerán funciones adjuntas a la dirección una persona representante de las comunidades autónomas y de las ciudades de Ceuta y Melilla y una persona representante de la Administración local. Estas personas serán designadas con carácter rotatorio entre quienes formen parte del órgano en representación de las respectivas Administraciones.
+4. Corresponden a la Secretaría del Régimen 20 y Observatorio de Buenas Prácticas Regulatorias las siguientes funciones:
+a) Identificar, seguir, comunicar y difundir buenas prácticas regulatorias de las diferentes Administraciones Públicas, incluyendo las directrices de la Unión Europea en materia de buena regulación y simplificación administrativa.
+b) Impulsar la coordinación regulatoria entre las Administraciones públicas, con el fin de favorecer la coherencia de los marcos normativos y evitar la fragmentación del mercado.
+c) Coordinar los esfuerzos de simplificación administrativa y reducción de cargas que desarrollen las distintas Administraciones públicas, en el marco del Régimen 20 y sin perjuicio de las competencias atribuidas a otros departamentos ministeriales.
+d) Cualquier otra que se le atribuya reglamentariamente.
 
 Disposición adicional décima.  Determinación de la autoridad de origen.
 
@@ -1651,11 +1569,7 @@ evaluación periódica de la normativa respectivamente.
 
 b) La disposición adicional sexta relativa a la evaluación normativa de unidad de
 
-mercado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 18  Ley de garantía de la unidad de mercado
-
-– 644 –
+mercado. 
 
 Disposición final quinta.  Adaptación de la normativa vigente.
 
@@ -1696,7 +1610,7 @@ ANEXO
 Definiciones
 
 ## Ficha `sub_div_016` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:8be6177c2540 · fuente: - · ingesta: - -->
+<!-- hash:15674c8e8242 · fuente: - · ingesta: - -->
 
 Artículo 101.  Tasas en materia de telecomunicaciones.
 1. Las tasas en materia de telecomunicaciones gestionadas por la Administración 
@@ -1714,9 +1628,7 @@ e) los gastos de cooperación internacional, armonización y normalización y el
 mercado.
 3. Sin perjuicio de lo dispuesto en el apartado 2, las tasas establecidas por reserva del 
 dominio público radioeléctrico, la numeración y el dominio público necesario para la 
-instalación de redes de comunicaciones electrónicas tendrán como finalidad la necesidad de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 752 –
+instalación de redes de comunicaciones electrónicas tendrán como finalidad la necesidad de 
 garantizar el uso óptimo de estos recursos, teniendo en cuenta el valor del bien cuyo uso se 
 otorga y su escasez. Dichas tasas deberán ser no discriminatorias, transparentes, 
 justificadas objetivamente y ser proporcionadas a su fin. Asimismo, deberán fomentar el 
@@ -1766,12 +1678,10 @@ conformidad con esta ley y su normativa de desarrollo.
 4. Para la realización de determinadas actividades de inspección técnica, la Comisión 
 Nacional de los Mercados y la Competencia, en materias de su competencia en el ámbito de 
 aplicación de esta ley, podrá solicitar la actuación del Ministerio de Asuntos Económicos y 
-Transformación Digital.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 753 –
+Transformación Digital.
 
 ## Ficha `sub_div_017` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:d6136595b856 · fuente: - · ingesta: - -->
+<!-- hash:78211c9a607c · fuente: - · ingesta: - -->
 
 Artículo 117.  Módulos de concierto.
 1. La cuantía global de los fondos públicos destinados al sostenimiento de los centros 
@@ -1824,9 +1734,7 @@ características específicas de las cooperativas de enseñanza y de los profeso
 laboral con la titularidad del centro, a fin de facilitar la gestión de sus recursos económicos y 
 humanos.
 9. En la Ley de Presupuestos Generales del Estado se determinará el importe máximo 
-de las cuotas que los centros con concierto singular podrán percibir de las familias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 979 –
+de las cuotas que los centros con concierto singular podrán percibir de las familias. 
 TÍTULO V
 Participación, autonomía y gobierno de los centros
 CAPÍTULO I
@@ -1857,7 +1765,7 @@ infantil. Esta adaptación deberá respetar, en todo caso, los principios de aut
 participación de la comunidad educativa recogidos en el mismo.
 
 ## Ficha `sub_div_018` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:71871f539c30 · fuente: - · ingesta: - -->
+<!-- hash:4129bdf735c3 · fuente: - · ingesta: - -->
 
 vos.
 Las Administraciones educativas podrán establecer una denominación específica para 
@@ -1871,9 +1779,7 @@ porcentaje equivalente al de las retribuciones de los funcionarios públicos dep
 las Administraciones del Estado.
 2. Las Administraciones educativas posibilitarán, para el ejercicio de la función directiva 
 en los centros privados concertados, unas compensaciones económicas, análogas a las 
-previstas para los cargos directivos de los centros públicos, de las mismas características.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1005 –
+previstas para los cargos directivos de los centros públicos, de las mismas características. 
 Disposición adicional vigesimoctava.  Convenios con centros que impartan ciclos de 
 formación profesional.
 Las Administraciones educativas podrán establecer convenios educativos con los 
@@ -1924,9 +1830,7 @@ Autónomas, los procedimientos de reconocimiento y acreditación de las competen
 profesionales adquiridas a través de la experiencia laboral o aprendizajes no formales e 
 informales, de forma que permita a todos los ciudadanos la obtención de una acreditación de 
 sus competencias profesionales. A tal fin las administraciones competentes promoverán un 
-incremento de los procedimientos para el reconocimiento y la agilización y la flexibilización NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1006 –
+incremento de los procedimientos para el reconocimiento y la agilización y la flexibilización 
 de los procesos. Estos se basarán en los principios de simplicidad, claridad y proximidad a 
 los ciudadanos, eficacia en el cumplimiento de los objetivos fijados, y eficiencia y adecuación 
 de los medios a los fines institucionales.
@@ -1956,15 +1860,13 @@ Organización del Bachillerato Internacional, con sede en Ginebra (Suiza).
 cali
 
 ## Ficha `sub_div_019` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:4d8d1d3ed8e3 · fuente: - · ingesta: - -->
+<!-- hash:6dfbf119578f · fuente: - · ingesta: - -->
 
 Artículo 28.  Infracciones en materia de gestión económico-presupuestaria.
 Constituyen infracciones muy graves las siguientes conductas cuando sean culpables:
 a) La incursión en alcance en la administración de los fondos públicos cuando la 
 conducta no sea subsumible en ninguno de los tipos que se contemplan en las letras 
-siguientes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1161 –
+siguientes. 
 b) La administración de los recursos y demás derechos de la Hacienda Pública sin 
 sujeción a las disposiciones que regulan su liquidación, recaudación o ingreso en el Tesoro.
 c) Los compromisos de gastos, reconocimiento de obligaciones y ordenación de pagos 
@@ -2021,12 +1923,10 @@ o) El incumplimiento de las instrucciones dadas por el Gobierno para ejecutar la
 medidas previstas en el artículo 26.1 de la Ley Orgánica 2/2012, de 27 de abril.
 p) El incumplimiento de la obligación de rendir cuentas regulada en el artículo 137 de la 
 Ley 47/2003, de 26 de noviembre, General Presupuestaria u otra normativa presupuestaria 
-que sea aplicable.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 28  Ley de transparencia, acceso a la información pública y buen gobierno
-– 1162 –
+que sea aplicable.
 
 ## Ficha `sub_div_020` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:283df26e66b4 · fuente: - · ingesta: - -->
+<!-- hash:3652e7c3f971 · fuente: - · ingesta: - -->
 
 Artículo 29.  Presupuestos.
 1. Con carácter anual, el Consejo elaborará y la Presidencia aprobará un anteproyecto 
@@ -2040,9 +1940,7 @@ vinculante por su cuantía total, y de las subvenciones nominativas y las atenci
 protocolarias y representativas, que tendrán carácter limitativo y vinculante cualquiera que 
 sea el nivel de la clasificación económica al que se establezcan.
 2. Las modificaciones del presupuesto que supongan un incremento global de los 
-créditos inicialmente aprobados, se ajustarán a lo siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1464 –
+créditos inicialmente aprobados, se ajustarán a lo siguiente: 
 a) Corresponde a la Presidencia del Consejo autorizar las variaciones presupuestarias 
 que impliquen hasta un tres por ciento de la cifra inicial de su presupuesto total de gastos, 
 siempre que no se incrementen los créditos para gastos de personal.
@@ -2098,9 +1996,7 @@ General de la Administración del Estado, serán aprobadas dentro del primer sem
 año siguiente al que se refieran.
 2. La Presidencia rendirá las cuentas anuales al Tribunal de Cuentas, por conducto de la 
 Intervención General de la Administración del Estado, en el plazo de los siete meses 
-siguientes a la terminación del ejercicio económico y una vez aprobadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 36  Estatuto del Consejo de Transparencia y Buen Gobierno, A.A.I.
-– 1465 –
+siguientes a la terminación del ejercicio económico y una vez aprobadas. 
 
 Artículo 32.  Control de la gestión económica y financiera.
 1. El control externo de la gestión económico-financiera del Consejo corresponderá al 
@@ -2113,7 +2009,7 @@ en el Consejo.
 Sección 3.ª Régimen de personal
 
 ## Ficha `sub_div_021` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:60501a861b87 · fuente: - · ingesta: - -->
+<!-- hash:998dbe8dc56b · fuente: - · ingesta: - -->
 
 Artículo 56.  Creación del Fondo Estatal de Contribución a la Movilidad Sostenible (FECMO-
 FCPJ).
@@ -2132,9 +2028,7 @@ destinará a atender el cumplimiento de los objetivos previstos en esta ley.
 través de la Secretaría de Estado de Transportes y Movilidad Sostenible. Este departamento 
 ministerial publicará anualmente la relación de acciones financiadas con cargo al mismo.
 3. El FECMO-FCPJ se regirá por lo dispuesto en esta ley, en la Ley 40/2015, de 1 de 
-octubre, de Régimen Jurídico del Sector Público, y en cuanto a su régimen de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1523 –
+octubre, de Régimen Jurídico del Sector Público, y en cuanto a su régimen de 
 presupuestación, contabilidad y control, por lo previsto en la Ley 47/2003, de 26 de 
 noviembre, General Presupuestaria.
 4. La gestión y dirección del fondo corresponderá a un Consejo rector adscrito al 
@@ -2174,7 +2068,7 @@ Transportes y Movilidad Sostenible, con arreglo al procedimiento establecido en 
 el apartado 1.
 
 ## Ficha `sub_div_022` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:ea008a9f9888 · fuente: - · ingesta: - -->
+<!-- hash:9b047d5443c8 · fuente: - · ingesta: - -->
 
 los citados convenios se ajustarán a lo establecido en la legislación presupuestaria.
 
@@ -2212,11 +2106,7 @@ Ordenación de Transporte Terrestre, en las que se ha superado el plazo de durac
 
 contrato sin que la administración haya adjudicado un nuevo contrato de concesión de
 
-servicios, se aplicarán las siguientes reglas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1561 –
+servicios, se aplicarán las siguientes reglas: 
 
 a) El concesionario podrá continuar explotando el servicio por un período máximo de 18
 
@@ -2244,106 +2134,15 @@ podrán ser objeto de tramitación urgente, siempre que se cumplan los requisito
 
 el artículo 119 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.
 
-Disposición transitoria tercera.  Instrumentos de mejora de la calidad del gasto en la
-
-financiación de las obligaciones de servicio público ferroviarias.
-
-1. Durante el tiempo que esté vigente el Contrato entre la Administración General del
-
-Estado y la Sociedad Mercantil Estatal Renfe Viajeros, S.M.E., S.A., para la Prestación de
-
-los Servicios Públicos de Transporte de Viajeros por Ferrocarril de «Cercanías», «Media
-
-Distancia Convencional», «Alta Velocidad Media Distancia (Avant)» y «Ancho Métrico»,
-
-Competencia de la Administración General del Estado, Sujetos a obligaciones de servicio
-
-público en el Periodo 2018-2027 las Comunidades Autónomas, con el acuerdo de los
-
-municipios afectados, antes del 30 de junio de cada año, podrán solicitar al Ministerio de
-
-Transportes y Movilidad Sostenible la modificación que implique una rebaja de costes, la
-
-reducción o supresión de un servicio ferroviario declarado obligación de servicio público así
-
-como la implementación de alternativas de gestión ferroviaria más eficientes que conlleven
-
-un mejor servicio y, en su caso, proponer la implantación de unos servicios de movilidad
-
-alternativos que supongan una mejora en la adaptación a las necesidades de las personas
-
-usuarias, continuidad, regularidad, capacidad o precios.
-
-Una vez vencido ese contrato entre la Administración General del Estado y la Sociedad
-
-Mercantil Estatal Renfe Viajeros, S.M.E., S.A., para las futuras licitaciones se debe valorar el
-
-nivel de servicios y su financiación pública de manera multimodal, considerándose la oferta
-
-de servicios por otros modos competitivos cuyas rutas se solapan.
-
-2. La propuesta de modificación, reducción o supresión de un servicio ferroviario deberá
-
-ir acompañada de un análisis socioeconómico y ambiental en que, como mínimo, se
-
-determinen los impactos socioeconómicos y ambientales que resultarían de la modificación,
-
-reducción o supresión del servicio ferroviario con relación a los que generen los servicios de
-
-movilidad alternativos que se propongan.
-
-3. Si el servicio sobre el que se solicita la modificación, reducción o supresión afecta a
-
-varias Comunidades Autónomas, todas deberán manifestar su conformidad.
-
-4. Si el Ministerio de Transportes y Movilidad Sostenible considera justificada la
-
-propuesta, podrá participar en la financiación de los nuevos servicios propuestos con el
-
-límite del coste de compensación de los servicios que se suprimirían, descontado el importe
-
-de los ingresos del administrador de infraestructuras ferroviarias.
-
-En tal caso, previo trámite de audiencia a la Sociedad Mercantil Estatal Renfe Viajeros,
-
-S.M.E., S.A., se podrá llevar a cabo una modificación del Contrato referido en el apartado 1
-
-de esta disposición transitoria por el procedimiento previsto en el propio contrato, en la que
-
-se procurará el mantenimiento del equilibrio económico financiero del contrato, teniendo en
-
-cuenta las inversiones pendientes de amortizar y las alegaciones formuladas por Renfe
-
-Viajeros, S.M.E., S.A.
-
-De igual forma, se dará trámite de audiencia a los administradores generales de
-
-infraestructuras titulares de las estaciones afectadas por la reducción o supresión de
-
-servicios al objeto de la valoración económica que esta medida supondría a efectos de
-
-cánones ferroviarios y amortizaciones pendientes sobre inversiones que se hubieran llevado
-
-a cabo para el mantenimiento de los servicios financiados.
-
-A tal efecto, los Presupuestos Generales del Estado del año siguiente incluirán la partida
-
-correspondiente y se firmará un convenio con la comunidad autónoma o comunidades NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1562 –
-
-autónomas afectadas, para comprometer esta financiación por un plazo máximo de 5 años,
-
-prorrogables hasta el final del contrato firmado entre la AGE y Renfe.
-
-5. El conjunto de estas actuaciones no deberá suponer en ningún caso un aumento
-
-global del gasto público.
-
-Las personas empleadas por las empresas operadoras de transporte ferroviario de
-
-viajeros declarado obligación de servicio público de competencia estatal que tengan
-
-encomendadas las funciones de control e inspección de títulos de transporte de viajeros, en
+Disposición transitoria tercera. Instrumentos de mejora de la calidad del gasto en la financiación de las obligaciones de servicio público ferroviarias.
+1. Durante el tiempo que esté vigente el Contrato entre la Administración General del Estado y la Sociedad Mercantil Estatal Renfe Viajeros, S.M.E., S.A., para la Prestación de los Servicios Públicos de Transporte de Viajeros por Ferrocarril de «Cercanías», «Media Distancia Convencional», «Alta Velocidad Media Distancia (Avant)» y «Ancho Métrico», Competencia de la Administración General del Estado, Sujetos a obligaciones de servicio público en el Periodo 2018-2027 las Comunidades Autónomas, con el acuerdo de los municipios afectados, antes del 30 de junio de cada año, podrán solicitar al Ministerio de Transportes y Movilidad Sostenible la modificación que implique una rebaja de costes, la reducción o supresión de un servicio ferroviario declarado obligación de servicio público así como la implementación de alternativas de gestión ferroviaria más eficientes que conlleven un mejor servicio y, en su caso, proponer la implantación de unos servicios de movilidad alternativos que supongan una mejora en la adaptación a las necesidades de las personas usuarias, continuidad, regularidad, capacidad o precios.
+Una vez vencido ese contrato entre la Administración General del Estado y la Sociedad Mercantil Estatal Renfe Viajeros, S.M.E., S.A., para las futuras licitaciones se debe valorar el nivel de servicios y su financiación pública de manera multimodal, considerándose la oferta de servicios por otros modos competitivos cuyas rutas se solapan.
+2. La propuesta de modificación, reducción o supresión de un servicio ferroviario deberá ir acompañada de un análisis socioeconómico y ambiental en que, como mínimo, se determinen los impactos socioeconómicos y ambientales que resultarían de la modificación, reducción o supresión del servicio ferroviario con relación a los que generen los servicios de movilidad alternativos que se propongan.
+3. Si el servicio sobre el que se solicita la modificación, reducción o supresión afecta a varias Comunidades Autónomas, todas deberán manifestar su conformidad.
+4. Si el Ministerio de Transportes y Movilidad Sostenible considera justificada la propuesta, podrá participar en la financiación de los nuevos servicios propuestos con el límite del coste de compensación de los servicios que se suprimirían, descontado el importe de los ingresos del administrador de infraestructuras ferroviarias.
+En tal caso, previo trámite de audiencia a la Sociedad Mercantil Estatal Renfe Viajeros, S.M.E., S.A., se podrá llevar a cabo una modificación del Contrato referido en el apartado 1 de esta disposición transitoria por el procedimiento previsto en el propio contrato, en la que se procurará el mantenimiento del equilibrio económico financiero del contrato, teniendo en cuenta las inversiones pendientes de amortizar y las alegaciones formuladas por Renfe Viajeros, S.M.E., S.A.
+De igual forma, se dará trámite de audiencia a los administradores generales de infraestructuras titulares de las estaciones afectadas por la reducción o supresión de servicios al objeto de la valoración económica que esta medida supondría a efectos de cánones ferroviarios y amortizaciones pendientes sobre inversiones que se hubieran llevado a cabo para el mantenimiento de los servicios financiados.
+A tal efecto, los Presupuestos Generales del Estado del año siguiente incluirán la partida correspondiente y se firmará un convenio con la comunidad autónoma o comunidades autónomas afectadas, para comprometer esta financiación por un plazo máximo de 5 años, prorrogables hasta el final del contrato firmado entre la AGE y Renfe.
+5. El conjunto de estas actuaciones no deberá suponer en ningún caso un aumento global del gasto público.
+Las personas empleadas por las empresas operadoras de transporte ferroviario de viajeros declarado obligación de servicio público de competencia estatal que tengan encomendadas las funciones de control e inspección de títulos de transporte de viajeros, en los actos de servicio y en los actos motivados por estos, actuarán como personal habilitado y con autoridad decisiva en relación con el ejercicio de sus funciones de vigilancia inmediata de la observancia en el control de la posesión por los viajeros de un título válido de transporte.
+Dichas personas deberán ejercer las correspondientes funciones inspectoras y habrán de dar cuenta de las infracciones detectadas a los órganos administrativos competentes.

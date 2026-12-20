@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 17
 
 ## Ficha `sub_div_001` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:cf8dce23a9d1 · fuente: - · ingesta: - -->
+<!-- hash:dfe3a83a8fc6 · fuente: - · ingesta: - -->
 
 TÍTULO II
 Organización y funcionamiento del sector público institucional
@@ -34,9 +34,7 @@ sea su naturaleza jurídica.
 La integración y gestión de dicho Inventario y su publicación dependerá de la 
 Intervención General de la Administración del Estado.
 2. El Inventario de Entidades del Sector Público contendrá, al menos, información 
-actualizada sobre la naturaleza jurídica, finalidad, fuentes de financiación, estructura de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2098 –
+actualizada sobre la naturaleza jurídica, finalidad, fuentes de financiación, estructura de 
 dominio, en su caso, la condición de medio propio, regímenes de contabilidad, 
 presupuestario y de control así como la clasificación en términos de contabilidad nacional, de 
 cada una de las entidades integrantes del sector público institucional.
@@ -87,9 +85,7 @@ c) Las sociedades mercantiles estatales.
 d) Los consorcios.
 e) Las fundaciones del sector público.
 f) Los fondos sin personalidad jurídica.
-g) Las universidades públicas no transferidas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2099 –
+g) Las universidades públicas no transferidas. 
 2. La Administración General del Estado o entidad integrante del sector público 
 institucional estatal no podrá, por sí misma ni en colaboración con otras entidades públicas o 
 privadas, crear, ni ejercer el control efectivo, directa ni indirectamente, sobre ningún otro tipo 
@@ -104,7 +100,7 @@ de la Ley 27/1984, de 26 de julio, sobre reconversión y reindustrialización.
 que no esté previsto en su normativa específica.
 
 ## Ficha `sub_div_002` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:02bb09c069b4 · fuente: - · ingesta: - -->
+<!-- hash:82ab08a41efb · fuente: - · ingesta: - -->
 
 Artículo 84 bis.  Presencia equilibrada entre mujeres y hombres en las entidades del sector 
 público institucional estatal.
@@ -146,9 +142,7 @@ Las actuaciones de planificación, ejecución y evaluación correspondientes a l
 supervisión continua se determinarán reglamentariamente.
 4. Las actuaciones de control de eficacia y supervisión continua tomarán en 
 consideración:
-a) La información económico financiera disponible.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2100 –
+a) La información económico financiera disponible. 
 b) El suministro de información por parte de los organismos públicos y entidades 
 sometidas al Sistema de control de eficacia y supervisión continúa.
 c) Las propuestas de las inspecciones de los servicios de los departamentos 
@@ -185,7 +179,7 @@ dispuesto en el apartado anterior y que, en este supuesto de nueva creación, de
 informada por la Intervención General de la Administración del Estado.
 
 ## Ficha `sub_div_003` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:df89dfc5ddfa · fuente: - · ingesta: - -->
+<!-- hash:0d9621d012ad · fuente: - · ingesta: - -->
 
 Artículo 87.  Transformaciones de las entidades integrantes del sector público institucional 
 estatal.
@@ -204,9 +198,7 @@ estatales que deberá efectuarse por ley.
 transforme en una entidad pública empresarial, Agencias Estatales, sociedad mercantil 
 estatal o en una fundación del sector público, el Real Decreto o la Ley mediante el que se 
 lleve a cabo la transformación deberá ir acompañado de la siguiente documentación:
-a) Una memoria que incluya:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2101 –
+a) Una memoria que incluya: 
 1.º Una justificación de la transformación por no poder asumir sus funciones 
 manteniendo su naturaleza jurídica originaria.
 2.º Un análisis de eficiencia que incluirá una previsión del ahorro que generará la 
@@ -257,9 +249,7 @@ tesorería propios, así como autonomía de gestión, en los términos previstos
 precisas para el cumplimiento de sus fines, en los términos que prevean sus estatutos, salvo 
 la potestad expropiatoria.
 Los estatutos podrán atribuir a los organismos públicos la potestad de ordenar aspectos 
-secundarios del funcionamiento para cumplir con los fines y el servicio encomendado, en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2102 –
+secundarios del funcionamiento para cumplir con los fines y el servicio encomendado, en el 
 marco y con el alcance establecido por las disposiciones que fijen el régimen jurídico básico 
 de dicho servicio.
 Los actos y resoluciones dictados por los organismos públicos en el ejercicio de 
@@ -285,7 +275,7 @@ como la cuantía máxima de la retribución total, con determinación del porcen
 complemento de puesto y variable.
 
 ## Ficha `sub_div_004` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:5a82bea984d7 · fuente: - · ingesta: - -->
+<!-- hash:023fb7fdc42f · fuente: - · ingesta: - -->
 
 Artículo 91.  Creación de organismos públicos estatales.
 1. La creación de los organismos públicos se efectuará por Ley.
@@ -316,9 +306,7 @@ inicialmente para el comienzo de su actividad y la sostenibilidad futura del org
 atendiendo a las fuentes futuras de financiación de los gastos y las inversiones, así como a 
 la incidencia que tendrá sobre los presupuestos generales del Estado.
 e) Los objetivos del organismo, justificando su suficiencia o idoneidad, los indicadores 
-para medirlos, y la programación plurianual de carácter estratégico para alcanzarlos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2103 –
+para medirlos, y la programación plurianual de carácter estratégico para alcanzarlos, 
 especificando los medios económicos y personales que dedicará, concretando en este último 
 caso la forma de provisión de los puestos de trabajo, su procedencia, coste, retribuciones e 
 indemnizaciones, así como el ámbito temporal en que se prevé desarrollar la actividad del 
@@ -361,7 +349,7 @@ del Ministerio al que el organismo esté vinculado o sea dependiente.
 funcionamiento efectivo del organismo público.
 
 ## Ficha `sub_div_005` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:d61bf23e70d0 · fuente: - · ingesta: - -->
+<!-- hash:77ca80b97e7c · fuente: - · ingesta: - -->
 
 Artículo 94.  Fusión de organismos públicos estatales.
 1. Los organismos públicos estatales de la misma naturaleza jurídica podrán fusionarse 
@@ -376,9 +364,7 @@ para la adecuación de las estructuras organizativas, inmobiliarias, de personal
 resultantes de la nueva situación y en el que debe quedar acreditado el ahorro que generará 
 la fusión.
 Si alguno de los organismos públicos estuviese en situación de desequilibrio financiero 
-se podrá prever, como parte del plan de redimensionamiento, que las obligaciones, bienes y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2104 –
+se podrá prever, como parte del plan de redimensionamiento, que las obligaciones, bienes y 
 derechos patrimoniales que se consideren liquidables y derivados de la actividad que 
 ocasionó el desequilibrio, se integren en un fondo, sin personalidad jurídica y con 
 contabilidad separada, adscrito al nuevo organismo público o al absorbente, según 
@@ -434,9 +420,7 @@ Artículo 95.  Gestión compartida de servicios comunes.
 1. La norma de creación de los organismos públicos del sector público estatal incluirá la 
 gestión compartida de algunos o todos los servicios comunes, salvo que la decisión de no 
 compartirlos se justifique, en la memoria que acompañe a la norma de creación, en términos 
-de eficiencia, conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2105 –
+de eficiencia, conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad 
 Presupuestaria y Sostenibilidad Financiera, en razones de seguridad nacional o cuando la 
 organización y gestión compartida afecte a servicios que deban prestarse de forma 
 autónoma en atención a la independencia del organismo.
@@ -453,7 +437,7 @@ e) Publicaciones.
 f) Contratación pública.
 
 ## Ficha `sub_div_006` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:19efa61e5152 · fuente: - · ingesta: - -->
+<!-- hash:77c805375308 · fuente: - · ingesta: - -->
 
 Artículo 96.  Disolución de organismos públicos estatales.
 1. Los Organismos públicos estatales deberán disolverse:
@@ -494,9 +478,7 @@ todo el activo y el pasivo del organismo público en la Administración General 
 le sucederá universalmente en todos sus derechos y obligaciones. El órgano o entidad 
 designada como liquidador determinará, en cada caso, el órgano o entidad concreta, de la 
 Administración General del Estado, donde se integrarán los elementos que forman parte del 
-activo y del pasivo del organismo público liquidado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2106 –
+activo y del pasivo del organismo público liquidado. 
 La responsabilidad que le corresponda al empleado público como miembro de la entidad 
 u órgano liquidador será directamente asumida por la entidad o la Administración General 
 del Estado que lo designó. La Administración General del Estado podrá exigir de oficio al 
@@ -550,12 +532,10 @@ a este departamento cuantos acuerdos o resoluciones adopte en aplicación del r�
 específico de personal establecido en su Ley de creación o en sus estatutos.
 2. La contratación de los organismos autónomos se ajustará a lo dispuesto en la 
 legislación sobre contratación del sector público. El titular del máximo órgano de dirección 
-del organismo autónomo será el órgano de contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2107 –
+del organismo autónomo será el órgano de contratación.
 
 ## Ficha `sub_div_007` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:d39d105f51a5 · fuente: - · ingesta: - -->
+<!-- hash:520cbccc4e9d · fuente: - · ingesta: - -->
 
 Artículo 101.  Régimen económico-financiero y patrimonial.
 1. Los organismos autónomos tendrán, para el cumplimiento de sus fines, un patrimonio 
@@ -610,9 +590,7 @@ el resto de normas de derecho administrativo general y especial que le sean de a
 Artículo 105.  Ejercicio de potestades administrativas.
 1. Las potestades administrativas atribuidas a las entidades públicas empresariales sólo 
 pueden ser ejercidas por aquellos órganos de éstas a los que los estatutos se les asigne 
-expresamente esta facultad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2108 –
+expresamente esta facultad. 
 2. No obstante, a los efectos de esta Ley, los órganos de las entidades públicas 
 empresariales no son asimilables en cuanto a su rango administrativo al de los órganos de la 
 Administración General del Estado, salvo las excepciones que, a determinados efectos se 
@@ -645,7 +623,7 @@ legalmente atribuidas los Organismos autónomos.
 contenidas al respecto en la legislación de contratos del sector público.
 
 ## Ficha `sub_div_008` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:d7044e3f2afc · fuente: - · ingesta: - -->
+<!-- hash:5cbc038b4f98 · fuente: - · ingesta: - -->
 
 Artículo 107.  Régimen económico-financiero y patrimonial.
 1. Las entidades públicas empresariales tendrán, para el cumplimiento de sus fines, un 
@@ -669,9 +647,7 @@ entidades públicas.
 c) Las donaciones, legados, patrocinios y otras aportaciones de entidades privadas y de 
 particulares.
 3. Las entidades público empresariales se financiarán mayoritariamente con ingresos de 
-mercado, a excepción de aquellas que tengan la condición o reúnan los requisitos para ser NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2109 –
+mercado, a excepción de aquellas que tengan la condición o reúnan los requisitos para ser 
 declaradas medio propio personificado de conformidad con la Ley de Contratos del Sector 
 Público. Se entiende que se financian mayoritariamente con ingresos de mercado cuando 
 tengan la consideración de productor de mercado de conformidad con el Sistema Europeo 
@@ -699,7 +675,7 @@ naturaleza de Agencia Estatales deberá figurar en su denominación la indicaci�
 “Agencia Estatal”.
 
 ## Ficha `sub_div_009` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:23e29caf4c7c · fuente: - · ingesta: - -->
+<!-- hash:a7718f5522b9 · fuente: - · ingesta: - -->
 
 Artículo 108 ter.  Régimen jurídico.
 
@@ -755,11 +731,7 @@ contenido de la Ley de Presupuestos Generales del Estado del ejercicio correspon
 
 g) El procedimiento para la introducción de las modificaciones o adaptaciones anuales
 
-que, en su caso, procedan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2110 –
+que, en su caso, procedan. 
 
 3. En el contrato de gestión se determinarán los mecanismos que permitan la exigencia
 
@@ -869,11 +841,7 @@ cuenta en los procesos de selección que se lleven a cabo.
 
 5. Las agencias estatales elaboran, convocan y, a propuesta de órganos especializados
 
-en selección de personal, resuelven las correspondientes convocatorias de provisión de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2111 –
+en selección de personal, resuelven las correspondientes convocatorias de provisión de 
 
 puestos de trabajo de personal funcionario, de conformidad con los principios generales y
 
@@ -900,7 +868,7 @@ Estatuto del Empleado Público. Dicha carrera tendrá elementos que permitan cri
 homogeneidad dentro de agencias estatales del mismo ámbito, facilitando similares
 
 ## Ficha `sub_div_010` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:4dfd67b07e6d · fuente: - · ingesta: - -->
+<!-- hash:46367ae9b656 · fuente: - · ingesta: - -->
 
 retribuciones para niveles profesionales semejantes y posibilitando las medidas de movilidad
 
@@ -986,11 +954,7 @@ necesarias para el cargo, según se determine en el Estatuto.
 
 Artículo 108 quinquies.  Régimen económico financiero y contratación.
 
-1. Las Agencias Estatales se financian con los siguientes recursos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2112 –
+1. Las Agencias Estatales se financian con los siguientes recursos: 
 
 a) Las transferencias consignadas en los Presupuestos Generales del Estado.
 
@@ -1085,7 +1049,7 @@ y las atenciones protocolarias y representativas que tendrán carácter limitati
 cualquiera que sea el nivel de la clasificación económica al que se establezcan.
 
 ## Ficha `sub_div_011` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:11519553d941 · fuente: - · ingesta: - -->
+<!-- hash:cb4f6d6fbbd8 · fuente: - · ingesta: - -->
 
 3. La autorización de las variaciones presupuestarias corresponde:
 
@@ -1101,11 +1065,7 @@ denegar las modificaciones presupuestarias, en los supuestos de competencia de l
 
 directores de las agencias estatales, cuando exista informe negativo de la Intervención
 
-Delegada y el titular de la competencia lo remita en discrepancia al Ministro Hacienda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2113 –
+Delegada y el titular de la competencia lo remita en discrepancia al Ministro Hacienda. 
 
 b) A la persona titular de la Dirección de la propia agencia estatal, todas las restantes
 
@@ -1211,11 +1171,7 @@ el artículo 125 de la Ley General Presupuestaria.
 
 Dirección en el plazo de tres meses desde el cierre del ejercicio económico. Una vez
 
-auditadas dichas cuentas por la Intervención General de la Administración del Estado son NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2114 –
+auditadas dichas cuentas por la Intervención General de la Administración del Estado son 
 
 sometidas al Consejo Rector, para su aprobación antes del 30 de junio del año siguiente al
 
@@ -1258,7 +1214,7 @@ CAPÍTULO IV
 Las autoridades administrativas independientes de ámbito estatal
 
 ## Ficha `sub_div_012` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:e3d843706922 · fuente: - · ingesta: - -->
+<!-- hash:baf7c708b34d · fuente: - · ingesta: - -->
 
 Artículo 109.  Definición.
 1. Son autoridades administrativas independientes de ámbito estatal las entidades de 
@@ -1286,9 +1242,7 @@ noviembre, así como el resto de las normas de derecho administrativo general y 
 que le sea de aplicación. En defecto de norma administrativa, se aplicará el derecho común.
 2. Las autoridades administrativas independientes estarán sujetas al principio de 
 sostenibilidad financiera de acuerdo con lo previsto en la Ley Orgánica 2/2012, de 27 de 
-abril.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2115 –
+abril. 
 CAPÍTULO V
 De las sociedades mercantiles estatales
 
@@ -1340,9 +1294,7 @@ existentes.
 b) Un análisis que justifique que la forma jurídica propuesta resulta más eficiente frente a 
 la creación de un organismo público u otras alternativas de organización que se hayan 
 descartado.
-c) Los objetivos anuales y los indicadores para medirlos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2116 –
+c) Los objetivos anuales y los indicadores para medirlos. 
 Al acuerdo de creación de la sociedad mercantil estatal se acompañará un informe 
 preceptivo favorable del Ministerio de Hacienda y Administraciones Públicas o la 
 Intervención General de la Administración del Estado, según se determine 
@@ -1364,7 +1316,7 @@ grave conforme a lo previsto en las leyes administrativas en materia de responsa
 patrimonial.
 
 ## Ficha `sub_div_013` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:84311ebebb6e · fuente: - · ingesta: - -->
+<!-- hash:bfef0344ba67 · fuente: - · ingesta: - -->
 
 Artículo 115.  Régimen de responsabilidad aplicable a los miembros de los consejos de 
 administración de las sociedades mercantiles estatales designados por la Administración 
@@ -1401,9 +1353,7 @@ determinadas actividades, cuando resulte de interés público su ejecución.
 de los Presupuestos de Explotación y Capital de acuerdo con lo dispuesto en la Ley 47/2003, 
 de 26 de noviembre, el órgano de administración no podrá iniciar la cumplimentación de la 
 instrucción sin contar con la autorización del órgano competente para efectuar la 
-modificación correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2117 –
+modificación correspondiente. 
 6. En este caso, los administradores de las sociedades a las que se hayan impartido 
 estas instrucciones actuarán diligentemente para su ejecución, y quedarán exonerados de la 
 responsabilidad prevista en el artículo 236 del Real Decreto Legislativo 1/2010, de 2 de julio, 
@@ -1455,12 +1405,10 @@ que se someterá a lo dispuesto en el artículo 97, y en su defecto, el Real Dec
 Legislativo 1/2010, de 2 de julio.
 3. Las normas establecidas en la Ley 7/1985, de 2 de abril, y en la Ley 27/2013, de 21 de 
 diciembre, de racionalización y sostenibilidad de la Administración Local sobre los 
-Consorcios locales tendrán carácter supletorio respecto a lo dispuesto en esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2118 –
+Consorcios locales tendrán carácter supletorio respecto a lo dispuesto en esta Ley.
 
 ## Ficha `sub_div_014` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:26c033513242 · fuente: - · ingesta: - -->
+<!-- hash:949944cf381d · fuente: - · ingesta: - -->
 
 Artículo 120.  Régimen de adscripción.
 1. Los estatutos de cada consorcio determinarán la Administración Pública a la que 
@@ -1515,9 +1463,7 @@ previsto en la Ley Orgánica 2/2012, de 27 de abril.
 2. A efectos de determinar la financiación por parte de las Administraciones 
 consorciadas, se tendrán en cuenta tanto los compromisos estatutarios o convencionales 
 existentes como la financiación real, mediante el análisis de los desembolsos efectivos de 
-todas las aportaciones realizadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2119 –
+todas las aportaciones realizadas. 
 3. El órgano de control interno de la Administración a la que se haya adscrito el 
 consorcio, deberá realizar la auditoría de cuentas anuales de aquellos consorcios en los que, 
 a fecha de cierre del ejercicio, concurran, al menos, dos de las tres circunstancias siguientes:
@@ -1564,7 +1510,7 @@ suscrito junto con los estatutos, así como sus modificaciones, serán objeto de
 el «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_015` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:028a98c78e9b · fuente: - · ingesta: - -->
+<!-- hash:9e4c8e58065d · fuente: - · ingesta: - -->
 
 Artículo 124.  Contenido de los estatutos.
 Los estatutos de cada consorcio determinarán la Administración Pública a la que estará 
@@ -1574,9 +1520,7 @@ a) Sede, objeto, fines y funciones.
 b) Identificación de participantes en el consorcio así como las aportaciones de sus 
 miembros. A estos efectos, en aplicación del principio de responsabilidad previsto en el 
 artículo 8 de la Ley Orgánica 2/2012, de 27 de abril, los estatutos incluirán cláusulas que 
-limiten las actividades del consorcio si las entidades consorciadas incumplieran los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2120 –
+limiten las actividades del consorcio si las entidades consorciadas incumplieran los 
 compromisos de financiación o de cualquier otro tipo, así como fórmulas tendentes al 
 aseguramiento de las cantidades comprometidas por las entidades consorciadas con 
 carácter previo a la realización de las actividades presupuestadas.
@@ -1631,9 +1575,7 @@ condiciones del pago de la deuda que corresponda a quien ejerce el derecho de se
 si la cuota es negativa.
 La efectiva separación del consorcio se producirá una vez determinada la cuota de 
 separación, en el supuesto en que ésta resulte positiva, o una vez se haya pagado la deuda, 
-si la cuota es negativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2121 –
+si la cuota es negativa. 
 b) Si el consorcio estuviera adscrito, de acuerdo con lo previsto en la Ley, a la 
 Administración que ha ejercido el derecho de separación, tendrá que acordarse por el 
 consorcio a quien se adscribe, de las restantes Administraciones o entidades u organismos 
@@ -1641,7 +1583,7 @@ públicos vinculados o dependientes de una Administración que permanecen en el 
 en aplicación de los criterios establecidos en la Ley.
 
 ## Ficha `sub_div_016` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:08a72cd9dc66 · fuente: - · ingesta: - -->
+<!-- hash:5d3e778d0e03 · fuente: - · ingesta: - -->
 
 Artículo 127.  Disolución del consorcio.
 1. La disolución del consorcio produce su liquidación y extinción. En todo caso será 
@@ -1688,9 +1630,7 @@ bienes o derechos aportados o cedidos por la Administración General del Estado 
 cualquiera de los sujetos integrantes del sector público institucional estatal con carácter 
 permanente.
 c) La mayoría de derechos de voto en su patronato corresponda a representantes de la 
-Administración General del Estado o del sector público institucional estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2122 –
+Administración General del Estado o del sector público institucional estatal. 
 2. Son actividades propias de las fundaciones del sector público estatal las realizadas, 
 sin ánimo de lucro, para el cumplimiento de fines de interés general, con independencia de 
 que el servicio se preste de forma gratuita o mediante contraprestación.
@@ -1742,13 +1682,11 @@ materias en que le sea de aplicación la normativa presupuestaria, contable, de 
 económico-financiero y de contratación del sector público.
 
 ## Ficha `sub_div_017` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (Título II. Organización y funcionamiento del secto
-<!-- hash:6a034b566cf3 · fuente: - · ingesta: - -->
+<!-- hash:caf47a27e71c · fuente: - · ingesta: - -->
 
 Artículo 131.  Régimen de contratación.
 La contratación de las fundaciones del sector público estatal se ajustará a lo dispuesto 
-en la legislación sobre contratación del sector público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2123 –
+en la legislación sobre contratación del sector público. 
 
 Artículo 132.  Régimen presupuestario, de contabilidad, de control económico-financiero y 
 de personal.
@@ -1803,9 +1741,7 @@ responsabilidad patrimonial.
 
 Artículo 136.  Fusión, disolución, liquidación y extinción.
 A las fundaciones del sector público estatal le resultará de aplicación el régimen de 
-fusión, disolución, liquidación y extinción previsto en los artículos 94, 96 y 97.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2124 –
+fusión, disolución, liquidación y extinción previsto en los artículos 94, 96 y 97. 
 CAPÍTULO VIII
 De los fondos carentes de personalidad jurídica del sector público estatal
 

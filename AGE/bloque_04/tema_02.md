@@ -226,13 +226,12 @@ Artículo 25. Nombramientos.
 2. Los nombramientos deberán publicarse en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_007` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:0a46ca4443ba · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
+<!-- hash:0f9cb71a789d · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
 
 Artículo 26. Asignación inicial de puestos de trabajo.
 1. La adjudicación de puestos de trabajo a los funcionarios de nuevo ingreso se efectuará de acuerdo con las peticiones de los interesados entre los puestos ofertados a los mismos, según el orden obtenido en el proceso selectivo, siempre que reúnan los requisitos objetivos determinados para cada puesto en las relaciones de puestos de trabajo.
 Estos destinos tendrán carácter definitivo, equivalente a todos los efectos a los obtenidos por concurso.
 2. (Derogado)
-Se deroga el apartado 2 por la disposición derogatoria única del Real Decreto 2271/2004, de 3 de diciembre. Ref. BOE-A-2004-21221
 
 Artículo 27. Selección y nombramiento.
 1. El nombramiento del personal funcionario interino se efectuará, con arreglo a los principios de mérito y capacidad, por el Subsecretario del Departamento al que figuren adscritos los correspondientes Cuerpos y Escalas o por el Director general de la Función Pública, cuando se trate de Cuerpos y Escalas dependientes de la Secretaría de Estado para la Administración Pública.
@@ -303,7 +302,7 @@ Artículo 42. Presentación de solicitudes de participación.
 2. El plazo de presentación de instancias será de quince días hábiles, contados a partir del siguiente al de la publicación de la convocatoria en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_009` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:1123777a7eca · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
+<!-- hash:0a7e217a4225 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
 
 Artículo 44. Méritos.
 1. En los concursos deberán valorarse los méritos adecuados a las características de los puestos ofrecidos, así como la posesión de un determinado grado personal, la valoración del trabajo desarrollado, los cursos de formación y perfeccionamiento superados y la antigüedad, de acuerdo con los siguientes criterios:
@@ -320,7 +319,6 @@ c) El cuidado de un familiar, hasta el segundo grado inclusive de consaguinidad 
 4. En caso de empate en la puntuación se acudirá para dirimirlo a la otorgada a los méritos enunciados en el apartado 1 del presente artículo, por el orden expresado. De persistir el empate se acudirá a la fecha de ingreso como funcionario de carrera en el Cuerpo o Escala desde el que se concursa y, en su defecto, al número obtenido en el proceso selectivo.
 5. Los méritos se valorarán con referencia a la fecha del cierre del plazo de presentación de instancias y se acreditarán documentalmente con la solicitud de participación. En los procesos de valoración podrán recabarse de los interesados las aclaraciones o, en su caso, la documentación adicional que se estimen necesarias para la comprobación de los méritos alegados.
 6. En las convocatorias deberá fijarse una puntuación mínima para la adjudicación de destino.
-Se modifican los apartados 1.c) y 2 por el art. 1.1 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 45. Concursos específicos.
 1. Cuando, en atención a la naturaleza de los puestos a cubrir, así se determine en las convocatorias, los concursos podrán constar de dos fases. En la primera se valorarán los méritos enunciados en los párrafos b), c), d) y e) del apartado 1 del artículo anterior conforme a los criterios establecidos en el mismo. La segunda fase consistirá en la comprobación y valoración de los méritos específicos adecuados a las características de cada puesto. A tal fin podrá establecerse la elaboración de memorias o la celebración de entrevistas, que deberán especificarse necesariamente en la convocatoria.
@@ -449,7 +447,7 @@ b) Supresión del puesto de trabajo, con arreglo a lo dispuesto en el artículo 
 c) Reingreso al servicio activo de los funcionarios sin reserva de puesto de trabajo, con arreglo a lo dispuesto en el artículo 62.2 de este Reglamento.
 
 ## Ficha `sub_div_013` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:497e5c817d38 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
+<!-- hash:34d3fe24a18c · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
 
 Artículo 64. Comisiones de servicios.
 1. Cuando un puesto de trabajo quede vacante podrá ser cubierto, en caso de urgente e inaplazable necesidad, en comisión de servicios de carácter voluntario, con un funcionario que reúna los requisitos establecidos para su desempeño en la relación de puestos de trabajo.
@@ -477,10 +475,9 @@ Artículo 66 bis. Movilidad por razones de salud o de rehabilitación.
 La adscripción tendrá carácter definitivo cuando el funcionario ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en el nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia del funcionario, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.2 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 ## Ficha `sub_div_014` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:38000786c260 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
+<!-- hash:db6ab94fb227 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
 
 Artículo 66 ter. Movilidad de la funcionaria víctima de violencia de género.
 1. La funcionaria víctima de violencia de género que, para hacer efectiva su protección o el derecho a la asistencia social integral, se vea obligada a abandonar el puesto de trabajo donde venía prestando sus servicios podrá solicitar el traslado a un puesto de trabajo en distinta unidad administrativa, en la misma o en otra localidad.
@@ -489,7 +486,6 @@ En dicha solicitud se indicará la localidad o localidades a las que solicita el
 La adscripción tendrá carácter definitivo cuando la funcionaria ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en su nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento o en el caso de que la funcionaria se vea obligada a abandonar el puesto de trabajo por ser víctima de nuevo de violencia de género y así se acredite en la forma señalada en el párrafo segundo del apartado 1 de este artículo o si así se requiere para recibir la asistencia social integral. Estos traslados, cuando impliquen cambio de residencia, tendrán la consideración de forzosos.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia de la funcionaria, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.3 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 Artículo 67. Convocatorias de Comunidades Autónomas.
 Los funcionarios de la Administración General del Estado podrán obtener destino en las Administraciones de las Comunidades Autónomas mediante la participación en concursos para la provisión de puestos de trabajo o por el sistema de libre designación.
@@ -505,7 +501,7 @@ Artículo 69. Comisiones de servicios.
 A petición de las Administraciones de las Comunidades Autónomas, los Departamentos ministeriales podrán autorizar comisiones de servicios con carácter voluntario de hasta dos años de duración a los funcionarios que presten servicio en aquéllos. A estas comisiones de servicios no será de aplicación lo dispuesto en el artículo 64, apartado 5, de este Reglamento.
 
 ## Ficha `sub_div_015` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:12546d0a6976 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
+<!-- hash:d175cf6e3389 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:47:30.352111 -->
 
 Artículo 70. Grado personal.
 1. Los puestos de trabajo se clasifican en 30 niveles.
@@ -528,7 +524,6 @@ El grado reconocido por los órganos competentes de otra Administración públic
 Los servicios prestados en otra Administración pública que no lleguen a completar el tiempo necesario para consolidar el grado personal serán tenidos en cuenta a efectos de consolidación del grado, cuando el funcionario reingrese o se reintegre a la Administración General del Estado, en el mismo cuerpo o escala en el que estuviera dicho grado en proceso de consolidación y siempre dentro de los intervalos de niveles previstos en el artículo 71 de este Reglamento.
 Lo dispuesto en el párrafo anterior se realizará de conformidad con las previsiones que, para la consolidación de grado personal, se establecen en este reglamento.
 12. El grado personal comporta el derecho a la percepción como mínimo del complemento de destino de los puestos del nivel correspondiente al mismo.
-Se modifican los apartados 6 y 11 por el art. 1.4 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 71. Intervalos de niveles.
 1. Los intervalos de los niveles de puestos de trabajo que corresponden a cada Cuerpo o Escala, de acuerdo con el Grupo en el que figuren clasificados, son los siguientes:

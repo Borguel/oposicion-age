@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 10
 
 ## Ficha `sub_div_001` — Constitución Española
-<!-- hash:03631b74242e · fuente: - · ingesta: - -->
+<!-- hash:9ccb836f94ef · fuente: - · ingesta: - -->
 
 Artículo 13.  
 1. Los extranjeros gozarán en España de las libertades públicas que garantiza el 
@@ -28,9 +28,7 @@ Sección 1.ª De los derechos fundamentales y de las libertades públicas
 
 Artículo 15.  
 Todos tienen derecho a la vida y a la integridad física y moral, sin que, en ningún caso, 
-puedan ser sometidos a tortura ni a penas o tratos inhumanos o degradantes. Queda abolida NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 12 –
+puedan ser sometidos a tortura ni a penas o tratos inhumanos o degradantes. Queda abolida 
 la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de 
 guerra.
 
@@ -83,9 +81,7 @@ b) A la producción y creación literaria, artística, científica y técnica.
 c) A la libertad de cátedra.
 d) A comunicar o recibir libremente información veraz por cualquier medio de difusión. La 
 ley regulará el derecho a la cláusula de conciencia y al secreto profesional en el ejercicio de 
-estas libertades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 13 –
+estas libertades. 
 2. El ejercicio de estos derechos no puede restringirse mediante ningún tipo de censura 
 previa.
 3. La ley regulará la organización y el control parlamentario de los medios de 
@@ -116,7 +112,7 @@ de resolución judicial motivada.
 5. Se prohíben las asociaciones secretas y las de carácter paramilitar.
 
 ## Ficha `sub_div_002` — Constitución Española
-<!-- hash:dc0afd45d063 · fuente: - · ingesta: - -->
+<!-- hash:09c86f6a8887 · fuente: - · ingesta: - -->
 
 Artículo 23.  
 1. Los ciudadanos tienen el derecho a participar en los asuntos públicos, directamente o 
@@ -143,9 +139,7 @@ momento de producirse no constituyan delito, falta o infracción administrativa,
 legislación vigente en aquel momento.
 2. Las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia 
 la reeducación y reinserción social y no podrán consistir en trabajos forzados. El condenado 
-a pena de prisión que estuviere cumpliendo la misma gozará de los derechos fundamentales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 14 –
+a pena de prisión que estuviere cumpliendo la misma gozará de los derechos fundamentales 
 de este Capítulo, a excepción de los que se vean expresamente limitados por el contenido 
 del fallo condenatorio, el sentido de la pena y la ley penitenciaria. En todo caso, tendrá 
 derecho a un trabajo remunerado y a los beneficios correspondientes de la Seguridad Social, 
@@ -197,9 +191,7 @@ Artículo 29.
 en la forma y con los efectos que determine la ley.
 2. Los miembros de las Fuerzas o Institutos armados o de los Cuerpos sometidos a 
 disciplina militar podrán ejercer este derecho sólo individualmente y con arreglo a lo 
-dispuesto en su legislación específica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 15 –
+dispuesto en su legislación específica. 
 Sección 2.ª De los derechos y deberes de los ciudadanos
 
 Artículo 30.  
@@ -226,7 +218,7 @@ Artículo 32.
 derechos y deberes de los cónyuges, las causas de separación y disolución y sus efectos.
 
 ## Ficha `sub_div_003` — Constitución Española
-<!-- hash:39487ac34bf6 · fuente: - · ingesta: - -->
+<!-- hash:47d8d7c6c033 · fuente: - · ingesta: - -->
 
 Artículo 49.  
 1. Las personas con discapacidad ejercen los derechos previstos en este Título en 
@@ -248,9 +240,7 @@ cultura y ocio.
 Artículo 51.  
 1. Los poderes públicos garantizarán la defensa de los consumidores y usuarios, 
 protegiendo, mediante procedimientos eficaces, la seguridad, la salud y los legítimos 
-intereses económicos de los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 18 –
+intereses económicos de los mismos. 
 2. Los poderes públicos promoverán la información y la educación de los consumidores y 
 usuarios, fomentarán sus organizaciones y oirán a éstas en las cuestiones que puedan 
 afectar a aquéllos, en los términos que la ley establezca.
@@ -300,9 +290,7 @@ para personas determinadas, en relación con las investigaciones correspondiente
 actuación de bandas armadas o elementos terroristas.
 La utilización injustificada o abusiva de las facultades reconocidas en dicha ley orgánica 
 producirá responsabilidad penal, como violación de los derechos y libertades reconocidos 
-por las leyes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 19 –
+por las leyes. 
 TÍTULO II
 De la Corona
 
@@ -318,7 +306,7 @@ siempre refrendados en la forma establecida en el artículo 64, careciendo de va
 dicho refrendo, salvo lo dispuesto en el artículo 65, 2.
 
 ## Ficha `sub_div_004` — Constitución Española
-<!-- hash:fc8c2508fa7d · fuente: - · ingesta: - -->
+<!-- hash:6793436464f1 · fuente: - · ingesta: - -->
 
 Artículo 33.  
 1. Se reconoce el derecho a la propiedad privada y a la herencia.
@@ -348,9 +336,7 @@ funcionamiento de los Colegios deberán ser democráticos.
 Artículo 37.  
 1. La ley garantizará el derecho a la negociación colectiva laboral entre los 
 representantes de los trabajadores y empresarios, así como la fuerza vinculante de los 
-convenios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 16 –
+convenios. 
 2. Se reconoce el derecho de los trabajadores y empresarios a adoptar medidas de 
 conflicto colectivo. La ley que regule el ejercicio de este derecho, sin perjuicio de las 
 limitaciones que puedan establecer, incluirá las garantías precisas para asegurar el 
@@ -401,9 +387,7 @@ Artículo 43.
 medidas preventivas y de las prestaciones y servicios necesarios. La ley establecerá los 
 derechos y deberes de todos al respecto.
 3. Los poderes públicos fomentarán la educación sanitaria, la educación física y el 
-deporte. Asimismo facilitarán la adecuada utilización del ocio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 17 –
+deporte. Asimismo facilitarán la adecuada utilización del ocio. 
 
 Artículo 44.  
 1. Los poderes públicos promoverán y tutelarán el acceso a la cultura, a la que todos 
@@ -439,9 +423,7 @@ Los poderes públicos promoverán las condiciones para la participación libre y
 la juventud en el desarrollo político, social, económico y cultural.
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
-<!-- hash:a4c55408abba · fuente: - · ingesta: - -->
-
-§ 3
+<!-- hash:63114e8d3eca · fuente: - · ingesta: - -->
 
 Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
 
@@ -510,8 +492,6 @@ una votación favorable de las tres quintas partes de los miembros del Congreso 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 47 –
 
 posteriormente, en un plazo máximo de veinte días, fuese ratificado por esta misma mayoría
 
@@ -601,11 +581,7 @@ Uno. El Defensor del Pueblo no estará sujeto a mandato imperativo alguno. No re
 
 instrucciones de ninguna Autoridad. Desempeñará sus funciones con autonomía y según su
 
-criterio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 48 –
+criterio. 
 
 Dos. El Defensor del Pueblo gozará de inviolabilidad. No podrá ser detenido,
 
@@ -664,7 +640,7 @@ Segundo, en los que podrá delegar sus funciones y que le sustituirán por su or
 ejercicio de las mismas, en los supuestos de imposibilidad temporal y en los de cese.
 
 ## Ficha `sub_div_006` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
-<!-- hash:b09130eb6754 · fuente: - · ingesta: - -->
+<!-- hash:ba137244b74e · fuente: - · ingesta: - -->
 
 Dos. El Defensor del Pueblo nombrará y separará a sus Adjuntos previa conformidad de
 
@@ -700,11 +676,7 @@ Dos. Las atribuciones del Defensor del Pueblo se extienden a la actividad de los
 
 ministros, autoridades administrativas, funcionarios y cualquier persona que actúe al servicio
 
-de las Administraciones públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 49 –
+de las Administraciones públicas. 
 
 Artículo diez.
 
@@ -792,11 +764,7 @@ El Defensor del Pueblo velará por el respeto de los derechos proclamados en el 
 
 primero de la Constitución en el ámbito de la Administración Militar, sin que ella pueda
 
-entrañar una interferencia en el mando de la Defensa Nacional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 50 –
+entrañar una interferencia en el mando de la Defensa Nacional. 
 
 CAPÍTULO TERCERO
 
@@ -873,7 +841,7 @@ cuenta del contenido sustancial de la solicitud al Organismo o a la Dependencia
 administrativa procedente con el fin de que por su Jefe en el plazo máximo de quince días,
 
 ## Ficha `sub_div_007` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
-<!-- hash:01cf7779ec1b · fuente: - · ingesta: - -->
+<!-- hash:3c88e347e383 · fuente: - · ingesta: - -->
 
 se remita informe escrito. Tal plazo será ampliable cuando concurran circunstancias que lo
 
@@ -895,11 +863,7 @@ Artículo diecinueve.
 
 Uno. Todos los poderes públicos están obligados a auxiliar, con carácter preferente y
 
-urgente, al Defensor del Pueblo en sus investigaciones e inspecciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 51 –
+urgente, al Defensor del Pueblo en sus investigaciones e inspecciones. 
 
 Dos. En la fase de comprobación e investigación de una queja o en expediente iniciado
 
@@ -1001,11 +965,7 @@ Administración pudiera afectar de forma decisiva a la buena marcha de su invest
 
 pondrá en conocimiento de la Comisión Mixta Congreso-Senado a que se refiere el artículo
 
-2.° de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 52 –
+2.° de esta Ley. 
 
 CAPÍTULO SEXTO
 
@@ -1090,13 +1050,9 @@ Uno. El Defensor del Pueblo, aun no siendo competente para modificar o anular lo
 actos y resoluciones de la Administración Pública, podrá, sin embargo, sugerir la
 
 ## Ficha `sub_div_008` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
-<!-- hash:82edb4842347 · fuente: - · ingesta: - -->
+<!-- hash:f86dfd1c842f · fuente: - · ingesta: - -->
 
-modificación de los criterios utilizados para la producción de aquéllos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 53 –
+modificación de los criterios utilizados para la producción de aquéllos. 
 
 Dos. Si como consecuencia de sus investigaciones llegase al convencimiento de que el
 
@@ -1190,11 +1146,7 @@ Uno. El Defensor del Pueblo dará cuenta anualmente a las Cortes Generales de la
 
 gestión realizada en un informe que presentará ante las mismas cuando se hallen reunidas
 
-en periodo ordinario de sesiones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 54 –
+en periodo ordinario de sesiones. 
 
 Dos. Cuando la gravedad o urgencia de los hechos lo aconsejen podrá presentar un
 
@@ -1276,11 +1228,7 @@ Artículo treinta y siete.
 
 La dotación económica necesaria para el funcionamiento de la institución constituirá una
 
-partida dentro de los Presupuestos de las Cortes Generales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 3  Ley Orgánica del Defensor del Pueblo
-
-– 55 –
+partida dentro de los Presupuestos de las Cortes Generales. 
 
 Disposición transitoria.
 
@@ -1307,7 +1255,7 @@ el ejercicio de las funciones propias del Mecanismo Nacional de Prevención, que
 presidido por el Adjunto en el que el Defensor del Pueblo delegue las funciones previstas en
 
 ## Ficha `sub_div_009` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:bbde4c54f697 · fuente: - · ingesta: - -->
+<!-- hash:5b88c058fa24 · fuente: - · ingesta: - -->
 
 autónomas o de sus autoridades o funcionarios o agentes, podrán dar lugar al recurso de
 
@@ -1387,11 +1335,7 @@ en razón del cual se formule el recurso o que ostenten un interés legítimo en
 
 Dos. El Ministerio Fiscal intervendrá en todos los procesos de amparo, en defensa de la
 
-legalidad, de los derechos de los ciudadanos y del interés público tutelado por la Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 67 –
+legalidad, de los derechos de los ciudadanos y del interés público tutelado por la Ley. 
 
 CAPÍTULO II
 
@@ -1479,21 +1423,9 @@ subsanación dentro del plazo fijado en dicho precepto, la Sección acordará la
 
 mediante providencia, contra la cual no cabrá recurso alguno
 
-Artículo cincuenta y uno.
-
-Uno. Admitida la demanda de amparo, la Sala requerirá con carácter urgente al órgano o
-
-a la autoridad de que dimane la decisión, el acto o el hecho, o al Juez o Tribunal que conoció
-
-del procedimiento precedente para que, en plazo que no podrá exceder de diez días, remita
-
-las actuaciones o testimonio de ellas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 4  Ley Orgánica del Tribunal Constitucional
-
-– 68 –
-
-Dos. El órgano, autoridad, Juez o Tribunal acusará inmediato recibo del requerimiento,
+Artículo cincuenta y uno
+Uno. Admitida la demanda de amparo, la Sala requerirá con carácter urgente al órgano o a la autoridad de que dimane la decisión, el acto o el hecho, o al Juez o Tribunal que conoció del procedimiento precedente para que, en plazo que no podrá exceder de diez días, remita las actuaciones o testimonio de ellas.
+Dos. El órgano, autoridad, Juez o Tribunal acusará inmediato recibo del requerimiento, cumplimentará el envío dentro del plazo señalado y emplazará a quienes fueron parte en el procedimiento antecedente para que puedan comparecer en el proceso constitucional en el plazo de diez días.
 
 ## Ficha `sub_div_010` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
 <!-- hash:bee91485bef7 · fuente: - · ingesta: - -->

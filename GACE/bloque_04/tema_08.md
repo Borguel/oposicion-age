@@ -1,10 +1,10 @@
-# Régimen patrimonial de las Administraciones públicas. Dominio público y bienes patrimoniales del Estado. Patrimonio Nacional. Bienes comunales.
+# El régimen patrimonial de las Administraciones públicas. El dominio público. Los bienes patrimoniales del Estado. El Patrimonio Nacional. Los bienes comunales.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_08`
 - Publicado: sí · fichas: 60
 
 ## Ficha `sub_div_001` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:89360b076deb · fuente: - · ingesta: - -->
+<!-- hash:eae06dd0b9d6 · fuente: - · ingesta: - -->
 
 De esta manera, la globalidad u omnicomprensividad del enfoque, que constituye uno de
 
@@ -116,11 +116,7 @@ hacer efectiva la común y general afectación de los bienes y derechos de la Ad
 
 General del Estado y sus organismos públicos a la realización de los fines y al ejercicio de
 
-las competencias estatales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 1974 –
+las competencias estatales. 
 
 En cuanto a los medios instrumentales, la coordinación se ha construido, en lo que atañe
 
@@ -177,9 +173,7 @@ que el régimen patrimonial no constituye sino una parcela, y la "legislación b
 contratos y concesiones administrativas".
 
 ## Ficha `sub_div_002` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:4ad8109df83e · fuente: - · ingesta: - -->
-
-§ 44
+<!-- hash:c4e0b2a3251f · fuente: - · ingesta: - -->
 
 Ley 33/2003, de 3 de noviembre, del Patrimonio de las
 
@@ -254,8 +248,6 @@ progresiva complejidad el marco de sus relaciones con la Administración General
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1972 –
 
 La adaptación de la legislación patrimonial a este nuevo escenario se ha tratado de llevar
 
@@ -367,14 +359,10 @@ A partir de este planteamiento inicial, se ha entendido que la política patrimo
 
 estar definida por la globalidad de su alcance, su coordinación centralizada y su apoyo en
 
-unos principios básicos explicitados por la propia ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 1973 –
+unos principios básicos explicitados por la propia ley.
 
 ## Ficha `sub_div_003` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:a2870f289f7d · fuente: - · ingesta: - -->
+<!-- hash:6b11f4ea30bf · fuente: - · ingesta: - -->
 
 La aprobación de esta legislación básica satisface dos requerimientos esenciales, desde
 
@@ -432,11 +420,7 @@ Sectorial de Política Patrimonial, con la misión de canalizar las relaciones d
 
 cooperación entre la Administración General del Estado y las comunidades autónomas en
 
-esta materia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 1975 –
+esta materia. 
 
 IV
 
@@ -546,14 +530,10 @@ Por último, dentro de las sociedades mercantiles estatales, se prevén normas e
 
 para aquellas cuyo capital corresponde íntegramente a la Administración General del Estado
 
-o a sus organismos públicos y que tienen una neta vocación instrumental. Debido a estas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+o a sus organismos públicos y que tienen una neta vocación instrumental. Debido a estas
 
 ## Ficha `sub_div_004` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:18663be4a40f · fuente: - · ingesta: - -->
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 1976 –
+<!-- hash:f2c83acb5619 · fuente: - · ingesta: - -->
 
 características, estas sociedades son exceptuadas del cumplimiento de algunas
 
@@ -574,7 +554,7 @@ CAPÍTULO I
 Objeto y ámbito de aplicación
 
 ## Ficha `sub_div_005` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:daf6f3feda4b · fuente: - · ingesta: - -->
+<!-- hash:7cf257df433e · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de la ley.
 Esta ley tiene por objeto establecer las bases del régimen patrimonial de las 
@@ -613,9 +593,7 @@ ley otorgue expresamente el carácter de demaniales.
 3. Los inmuebles de titularidad de la Administración General del Estado o de los 
 organismos públicos vinculados a ella o dependientes de la misma en que se alojen 
 servicios, oficinas o dependencias de sus órganos o de los órganos constitucionales del 
-Estado se considerarán, en todo caso, bienes de dominio público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1977 –
+Estado se considerarán, en todo caso, bienes de dominio público. 
 4. Los bienes y derechos de dominio público se regirán por las leyes y disposiciones 
 especiales que les sean de aplicación y, a falta de normas especiales, por esta ley y las 
 disposiciones que la desarrollen o complementen. Las normas generales del derecho 
@@ -666,9 +644,7 @@ e) Colaboración y coordinación entre las diferentes Administraciones públicas
 de optimizar la utilización y el rendimiento de sus bienes.
 2. En todo caso, la gestión de los bienes patrimoniales deberá coadyuvar al desarrollo y 
 ejecución de las distintas políticas públicas en vigor y, en particular, al de la política de 
-vivienda, en coordinación con las Administraciones competentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1978 –
+vivienda, en coordinación con las Administraciones competentes. 
 CAPÍTULO III
 Patrimonio del Estado
 
@@ -689,13 +665,11 @@ en sus estatutos, con sujeción en todo caso a lo establecido para dichos bienes
 en esta ley.
 
 ## Ficha `sub_div_007` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:581bd9de2359 · fuente: - · ingesta: - -->
+<!-- hash:f9f989c9581e · fuente: - · ingesta: - -->
 
 Artículo 11.  Desconcentración y avocación de competencias.
 1. Las competencias relativas a la adquisición, gestión, administración y enajenación de 
-bienes y derechos del Patrimonio del Estado podrán ser objeto de desconcentración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1980 –
+bienes y derechos del Patrimonio del Estado podrán ser objeto de desconcentración 
 mediante real decreto acordado en Consejo de Ministros a propuesta del Ministro de 
 Hacienda.
 2. El Consejo de Ministros podrá avocar discrecionalmente el conocimiento y 
@@ -746,9 +720,7 @@ Dirección General de Patrimonio del Estado, podrá solicitar de los departament
 ministeriales, organismos públicos dependientes de la Administración General del Estado y 
 entidades previstas en el artículo 166.2 cuantos datos considere necesarios sobre el uso y 
 situación de los bienes y derechos que tuvieran afectados o adscritos, que utilicen en 
-arrendamiento o, que fueran de su propiedad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1981 –
+arrendamiento o, que fueran de su propiedad. 
 TÍTULO I
 Adquisición de bienes y derechos
 CAPÍTULO ÚNICO
@@ -783,7 +755,7 @@ título de dueño, y sin perjuicio de los derechos de tercero.
 habrá de entablar la acción que corresponda ante los órganos del orden jurisdiccional civil.
 
 ## Ficha `sub_div_008` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:0fe441eaecde · fuente: - · ingesta: - -->
+<!-- hash:d02094e6df10 · fuente: - · ingesta: - -->
 
 Artículo 10.  Competencias.
 1. Corresponde al Consejo de Ministros, a propuesta del Ministro de Hacienda:
@@ -821,9 +793,7 @@ b) Ejercer las funciones relativas a la vigilancia, protección jurídica, defen
 administración, conservación, y demás actuaciones que requiera el correcto uso de los 
 bienes y derechos del Patrimonio del Estado que tengan afectados o cuya administración y 
 gestión les corresponda. De acuerdo con ello, y en relación con los tributos que graven estos 
-bienes y derechos, cada Departamento tendrá la consideración de obligado tributario, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1979 –
+bienes y derechos, cada Departamento tendrá la consideración de obligado tributario, 
 conforme a lo previsto en el artículo 35.4 de la Ley 58/2003, de 17 de diciembre, General 
 Tributaria.
 c) Ejercer las funciones de administración, gestión e ingreso en el Tesoro Público de los 
@@ -877,7 +847,7 @@ bienes inmuebles cuando éstos dejen de ser necesarios para el cumplimiento de s
 así sea procedente conforme a lo señalado en el artículo 80 de esta ley.
 
 ## Ficha `sub_div_009` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:2327fc7183c9 · fuente: - · ingesta: - -->
+<!-- hash:b4e8921fc0de · fuente: - · ingesta: - -->
 
 Artículo 20 bis.  Procedimiento para la declaración de la Administración del Estado como 
 heredera abintestato.
@@ -891,9 +861,7 @@ En el caso de que el llamamiento corresponda a la Administración General del Es
 órgano competente para acordar la incoación será el Director General del Patrimonio del 
 Estado.
 2. El expediente será instruido por la Delegación de Economía y Hacienda 
-correspondiente al lugar del último domicilio conocido del causante en territorio español. De NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1983 –
+correspondiente al lugar del último domicilio conocido del causante en territorio español. De 
 no haber tenido nunca domicilio en España, será competente la correspondiente al lugar 
 donde estuviere la mayor parte de sus bienes.
 En caso de que se considere que la tramitación del expediente no corresponde a la 
@@ -947,7 +915,7 @@ VIII de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Adminis
 Públicas y del Procedimiento Administrativo Común.
 
 ## Ficha `sub_div_010` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:ffcae214b417 · fuente: - · ingesta: - -->
+<!-- hash:3199430c57a6 · fuente: - · ingesta: - -->
 
 Artículo 35.  Control de la inscripción en el Inventario General de Bienes y Derechos del 
 Estado.
@@ -1002,9 +970,7 @@ certificación en el tablón del Ayuntamiento, y en el “Boletín Oficial del E
 Comunidad Autónoma o en el de la provincia, según cuál sea la Administración que la haya 
 expedido, sin que se haya formulado oposición por quien acredite tener derecho sobre los 
 bienes. En la certificación se hará constar el título de adquisición del bien o derecho y el 
-tiempo que lleva la Administración titular en la posesión pacífica del mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1991 –
+tiempo que lleva la Administración titular en la posesión pacífica del mismo. 
 Las inscripciones practicadas en esta forma estarán afectadas por la limitación de 
 efectos establecida en el artículo 207 de la Ley Hipotecaria.
 4. La certificación administrativa expedida por órgano competente de las 
@@ -1040,7 +1006,7 @@ pertenecientes a la Administración General del Estado, la comunicación se har�
 de Economía y Hacienda.
 
 ## Ficha `sub_div_011` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:5d590023b5af · fuente: - · ingesta: - -->
+<!-- hash:1e56f6f4a643 · fuente: - · ingesta: - -->
 
 Artículo 18.  Saldos y depósitos abandonados.
 1. Corresponden a la Administración General del Estado los valores, dinero y demás 
@@ -1061,9 +1027,7 @@ la naturaleza del bien o derecho, estime más adecuado, previa justificación ra
 respectivo expediente.
 4. Las entidades depositarias estarán obligadas a comunicar al Ministerio de Hacienda la 
 existencia de tales depósitos y saldos en la forma que se determine por orden del Ministro 
-titular de este Departamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1982 –
+titular de este Departamento. 
 5. En los informes de auditoría que se emitan en relación con las cuentas de estas 
 entidades se hará constar, en su caso, la existencia de saldos y depósitos incursos en 
 abandono conforme a lo dispuesto en el apartado 1 de este artículo.
@@ -1108,15 +1072,13 @@ debidamente el fallecimiento de la persona de cuya sucesión se trate, la proced
 apertura de la sucesión intestada y constatada la ausencia de otros herederos legítimos.
 
 ## Ficha `sub_div_012` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:a3bdd3453f9d · fuente: - · ingesta: - -->
+<!-- hash:50696650566d · fuente: - · ingesta: - -->
 
 Artículo 20 ter.  Efectos de la declaración de heredero abintestato.
 1. Realizada la declaración administrativa de heredero abintestato, que supondrá la 
 aceptación de la herencia a beneficio de inventario, se podrá proceder a tomar posesión de 
 los bienes y derechos del causante y, en su caso, a recabar de la autoridad judicial la 
-entrega de los que se encuentren bajo su custodia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1984 –
+entrega de los que se encuentren bajo su custodia. 
 2. Los bienes y derechos del causante no incluidos en el inventario judicial y que se 
 identifiquen con posterioridad a la declaración de la Administración General del Estado como 
 heredera abintestato y a la adjudicación de los bienes y derechos hereditarios, se 
@@ -1172,9 +1134,7 @@ Generales del Estado para atender las transferencias para fines de interés soci
 con la asignación tributaria para esta finalidad derivada de la cuota íntegra del Impuesto 
 sobre la Renta de las Personas Físicas.
 5. A los exclusivos efectos de la cuantificación del premio por denuncia, en los casos en 
-que la Administración General del Estado haya sido declarada heredera abintestato y, por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1985 –
+que la Administración General del Estado haya sido declarada heredera abintestato y, por 
 aplicación del artículo 1.006 del Código Civil, haya aceptado la herencia de quien por 
 testamento instituyó heredero a la persona de la que la Administración General del Estado 
 fue declarada heredera abintestato, se considerará que existe un único caudal hereditario 
@@ -1190,7 +1150,7 @@ previsto en los apartados 3 y 4 del artículo 48 de la Ley 33/2003, de 3 de novi
 Patrimonio de las Administraciones Públicas.
 
 ## Ficha `sub_div_013` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:08af3620031e · fuente: - · ingesta: - -->
+<!-- hash:59fe99244487 · fuente: - · ingesta: - -->
 
 Artículo 26.  Adjudicaciones de bienes y derechos en otros procedimientos judiciales o 
 administrativos.
@@ -1213,9 +1173,7 @@ de la Administración General del Estado de los bienes y derechos adjudicados.
 3. A falta de previsiones específicas, en las adjudicaciones a favor de los organismos 
 públicos dependientes de la Administración General del Estado o vinculados a ella se 
 observarán las reglas establecidas en el apartado anterior, en cuanto fueren de aplicación, si 
-bien la adjudicación deberá autorizarse por el presidente o director del organismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1987 –
+bien la adjudicación deberá autorizarse por el presidente o director del organismo. 
 
 Artículo 27.  Toma de posesión de los bienes adjudicados.
 La Administración podrá tomar posesión de los bienes adjudicados en vía administrativa, 
@@ -1266,9 +1224,7 @@ créditos del Departamento responsable, mediante reasignación presupuestaria. A
 efectos, se procederá a tramitar una transferencia de crédito, aprobada por el Ministro de 
 Hacienda y Función Pública, a iniciativa de la Dirección General del Patrimonio del Estado y 
 a propuesta de la Subsecretaria de Hacienda y Función Pública, por un importe equivalente 
-al valor de tasación del bien o derecho adjudicado, desde los créditos presupuestarios del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1988 –
+al valor de tasación del bien o derecho adjudicado, desde los créditos presupuestarios del 
 Departamento responsable y a los créditos del programa presupuestario 923A “Gestión del 
 Patrimonio del Estado”, que se hará efectiva dentro del primer trimestre del ejercicio 
 siguiente a aquél en que se haya producido la pérdida del bien o derecho. Estas 
@@ -1287,7 +1243,7 @@ CAPÍTULO III
 Del inventario patrimonial
 
 ## Ficha `sub_div_014` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:8332550efeae · fuente: - · ingesta: - -->
+<!-- hash:524ff3383770 · fuente: - · ingesta: - -->
 
 Artículo 21.  Adquisiciones a título gratuito.
 1. Corresponde al Ministro de Hacienda aceptar las herencias, legados y donaciones a 
@@ -1330,9 +1286,7 @@ regirán por la Ley de 16 de diciembre de 1954, de Expropiación Forzosa, y por 
 2. En estos casos, la afectación del bien o derecho al uso general, al servicio público, o a 
 fines y funciones de carácter público se entenderá implícita en la expropiación.
 3. La posterior desafectación del bien o derecho o la mutación de su destino no darán 
-derecho a instar su reversión cuando se produzcan en la forma y con los requisitos previstos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1986 –
+derecho a instar su reversión cuando se produzcan en la forma y con los requisitos previstos 
 en el apartado 2 del artículo 54 de la Ley de 16 de diciembre de 1954, de Expropiación 
 Forzosa, y en el apartado 2 del artículo 40 de la Ley 6/1998, de 13 de abril, sobre Régimen 
 del Suelo y Valoraciones.
@@ -1363,7 +1317,7 @@ fin de que por el referido órgano se acuerde lo que proceda sobre la oportunida
 dicha adjudicación.
 
 ## Ficha `sub_div_015` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:cffee57f12da · fuente: - · ingesta: - -->
+<!-- hash:d8c73537884a · fuente: - · ingesta: - -->
 
 Artículo 32.  Obligación de formar inventario.
 1. Las Administraciones públicas están obligadas a inventariar los bienes y derechos que 
@@ -1400,9 +1354,7 @@ dependientes de ella, que actuarán como órganos auxiliares.
 2. La Dirección General del Patrimonio del Estado llevará directamente el inventario 
 correspondiente a los siguientes bienes y derechos del Patrimonio del Estado, ya sean 
 demaniales o patrimoniales:
-a) Los bienes inmuebles y derechos reales sobre los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1989 –
+a) Los bienes inmuebles y derechos reales sobre los mismos. 
 b) Los derechos de arrendamiento y cualesquiera otros de carácter personal en virtud de 
 los cuales se atribuya a la Administración General del Estado el uso o disfrute de inmuebles 
 ajenos.
@@ -1455,12 +1407,10 @@ y física de los bienes y derechos cuyo inventario corresponda al referido centr
 destino o uso de los mismos.
 2. El Ministerio de Hacienda podrá dirigir instrucciones sobre cualquier cuestión 
 relacionada con la formación y actualización del Inventario General de Bienes y Derechos 
-del Estado, y recabar igualmente cuantos datos o documentos considere necesarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1990 –
+del Estado, y recabar igualmente cuantos datos o documentos considere necesarios.
 
 ## Ficha `sub_div_016` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:f17dbf43dedc · fuente: - · ingesta: - -->
+<!-- hash:8dec6c76baa9 · fuente: - · ingesta: - -->
 
 Artículo 47.  Procedimiento de investigación.
 Reglamentariamente se regulará el procedimiento que ha de seguirse para la 
@@ -1501,9 +1451,7 @@ calculándose sobre el importe líquido obtenido por su venta.
 4. Si los bienes no se hubieran vendido, el denunciante podrá reclamar el abono del 
 premio una vez transcurrido un plazo de cinco años desde la incorporación de los bienes 
 siempre que no se encuentre pendiente un procedimiento administrativo o judicial del que 
-pueda derivarse la revocación de la titularidad sobre el inmueble incorporado. En este NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1994 –
+pueda derivarse la revocación de la titularidad sobre el inmueble incorporado. En este 
 supuesto, el importe del premio se calculará tomando como base el valor catastral de los 
 bienes o derechos.
 
@@ -1535,7 +1483,7 @@ tenga afectados o al que corresponda su gestión o administración.
 la competencia se ejercerá por sus presidentes o directores.
 
 ## Ficha `sub_div_017` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:3757fceb73b2 · fuente: - · ingesta: - -->
+<!-- hash:d96ffbc83b23 · fuente: - · ingesta: - -->
 
 Artículo 39.  Promoción de la inscripción.
 Los registradores de la propiedad, cuando tuvieren conocimiento de la existencia de 
@@ -1553,9 +1501,7 @@ Sección 1.ª Normas generales
 
 Artículo 41.  Facultades y prerrogativas.
 1. Para la defensa de su patrimonio, las Administraciones públicas tendrán las siguientes 
-facultades y prerrogativas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1992 –
+facultades y prerrogativas: 
 a) Investigar la situación de los bienes y derechos que presumiblemente pertenezcan a 
 su patrimonio.
 b) Deslindar en vía administrativa los inmuebles de su titularidad.
@@ -1608,9 +1554,7 @@ Sección 2.ª De la investigación de bienes y derechos
 Artículo 45.  Facultad de investigación.
 Las Administraciones públicas tienen la facultad de investigar la situación de los bienes y 
 derechos que presumiblemente formen parte de su patrimonio, a fin de determinar la 
-titularidad de los mismos cuando ésta no les conste de modo cierto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1993 –
+titularidad de los mismos cuando ésta no les conste de modo cierto. 
 
 Artículo 46.  Órganos competentes.
 1. Respecto de los bienes y derechos que presumiblemente sean de la titularidad de la 
@@ -1629,7 +1573,7 @@ otras entidades públicas dependientes de la Administración General del Estado,
 necesario el informe previo del órgano al que corresponda su asesoramiento jurídico.
 
 ## Ficha `sub_div_018` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:ebfbab676e0e · fuente: - · ingesta: - -->
+<!-- hash:aa6ed805673b · fuente: - · ingesta: - -->
 
 Artículo 52.  Procedimiento de deslinde.
 Reglamentariamente se regulará el procedimiento que ha de seguirse para el ejercicio de 
@@ -1654,9 +1598,7 @@ apartado anterior. Una vez el acuerdo resolutorio del deslinde sea firme, y si r
 necesario, se procederá al amojonamiento, con la intervención de los interesados que lo 
 soliciten, y se inscribirá en el Registro de la Propiedad correspondiente.
 e) El plazo máximo para resolver el procedimiento de deslinde será de 18 meses, 
-contados desde la fecha del acuerdo de iniciación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1995 –
+contados desde la fecha del acuerdo de iniciación. 
 Transcurrido este plazo sin haberse dictado y notificado la correspondiente resolución, 
 caducará el procedimiento y se acordará el archivo de las actuaciones.
 
@@ -1710,12 +1652,10 @@ períodos de ocho días hasta que se produzca el desalojo.
 En estos supuestos, serán de cuenta del usurpador los gastos derivados de la 
 tramitación del procedimiento de recuperación, cuyo importe, junto con el de los daños y 
 perjuicios que se hubiesen ocasionado a los bienes usurpados, podrá hacerse efectivo por el 
-procedimiento de apremio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1996 –
+procedimiento de apremio.
 
 ## Ficha `sub_div_019` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:63b822c7dadc · fuente: - · ingesta: - -->
+<!-- hash:9e691e1ba0d1 · fuente: - · ingesta: - -->
 
 Artículo 70.  Procedimiento para la desafectación de los bienes y derechos demaniales.
 1. Los bienes y derechos afectados a fines o servicios de los departamentos 
@@ -1757,9 +1697,7 @@ servicio público de su competencia. Este supuesto de mutación entre Administra
 públicas no alterará la titularidad de los bienes ni su carácter demanial, y será aplicable a las 
 comunidades autónomas cuando éstas prevean en su legislación la posibilidad de afectar 
 bienes demaniales de su titularidad a la Administración General del Estado o sus organismos 
-públicos para su dedicación a un uso o servicio de su competencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2000 –
+públicos para su dedicación a un uso o servicio de su competencia. 
 
 Artículo 72.  Procedimiento para la mutación demanial.
 1. La mutación de destino de los bienes inmuebles de la Administración General del 
@@ -1808,7 +1746,7 @@ adscritos al cumplimiento de fines propios de otro.
 3. La adscripción no alterará la titularidad sobre el bien.
 
 ## Ficha `sub_div_020` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:887b5f9d88c3 · fuente: - · ingesta: - -->
+<!-- hash:fc8873164ad2 · fuente: - · ingesta: - -->
 
 Artículo 65.  Afectación de bienes y derechos patrimoniales al uso general o al servicio 
 público.
@@ -1818,9 +1756,7 @@ servicio público, y su consiguiente integración en el dominio público.
 Artículo 66.  Forma de la afectación.
 1. Salvo que la afectación derive de una norma con rango legal, ésta deberá hacerse en 
 virtud de acto expreso por el órgano competente, en el que se indicará el bien o derecho a 
-que se refiera, el fin al que se destina, la circunstancia de quedar aquél integrado en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1998 –
+que se refiera, el fin al que se destina, la circunstancia de quedar aquél integrado en el 
 dominio público y el órgano al que corresponda el ejercicio de las competencias demaniales, 
 incluidas las relativas a su administración, defensa y conservación.
 2. Sin perjuicio de lo señalado en el apartado anterior y de lo dispuesto en el artículo 73 
@@ -1875,9 +1811,7 @@ propuesta del departamento ministerial interesado en la afectación.
 el artículo 66.1 de esta ley, surtirá efectos a partir de la recepción de los bienes por el 
 departamento a que se destinen y mediante suscripción de la correspondiente acta por el 
 representante designado por dicho departamento y el nombrado por la Dirección General del 
-Patrimonio del Estado. Una vez suscrita el acta, el departamento al que se hayan afectado NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1999 –
+Patrimonio del Estado. Una vez suscrita el acta, el departamento al que se hayan afectado 
 los bienes o derechos utilizará los mismos de acuerdo con el fin señalado, y ejercerá 
 respecto de ellos las correspondientes competencias demaniales.
 3. La afectación de los bienes y derechos de los organismos públicos al cumplimiento de 
@@ -1892,7 +1826,7 @@ uso general o al servicio público.
 siempre de forma expresa.
 
 ## Ficha `sub_div_021` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:6c47f44288c4 · fuente: - · ingesta: - -->
+<!-- hash:ac3024a1f90f · fuente: - · ingesta: - -->
 
 Artículo 57.  Órganos competentes.
 1. Respecto de los bienes y derechos de la Administración General del Estado, las 
@@ -1944,9 +1878,7 @@ Artículo 61.  Colaboración del personal al servicio de la Administración.
 protección, defensa y administración de los bienes y derechos de los patrimonios públicos. A 
 tal fin facilitarán a los órganos competentes en materia patrimonial cuantos informes y 
 documentos soliciten en relación con los mismos, prestarán el auxilio y cooperación que 
-precisen para el adecuado ejercicio de sus competencias, y pondrán en su conocimiento los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 1997 –
+precisen para el adecuado ejercicio de sus competencias, y pondrán en su conocimiento los 
 hechos que pudiesen ser lesivos para la integridad física de los bienes o conculcar los 
 derechos que pudiesen ostentar las Administraciones públicas sobre los mismos.
 2. En particular, las Fuerzas y Cuerpos de Seguridad, de acuerdo con lo previsto en la 
@@ -1990,7 +1922,7 @@ CAPÍTULO I
 Afectación, desafectación y mutación de destino de los bienes y derechos
 
 ## Ficha `sub_div_022` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:5f9d909d0e78 · fuente: - · ingesta: - -->
+<!-- hash:1e8648634ede · fuente: - · ingesta: - -->
 
 Artículo 83.  Régimen de publicidad registral.
 1. Si los actos a que se refiere el artículo anterior tuviesen por objeto bienes inmuebles o 
@@ -2003,9 +1935,7 @@ Patrimonio del Estado, si no se acredita que se ha efectuado la preceptiva comun
 acto a este Centro directivo para su constancia en el Inventario General.
 3. En el caso de supresión de organismos públicos, la inscripción en el Registro de la 
 Propiedad a favor de la Administración General del Estado se practicará con la presentación 
-de la disposición en cuya virtud se hubiese producido la supresión del organismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2003 –
+de la disposición en cuya virtud se hubiese producido la supresión del organismo. 
 TÍTULO IV
 Uso y explotación de los bienes y derechos
 CAPÍTULO I
@@ -2055,9 +1985,7 @@ público
 Artículo 87.  Bienes destinados a la prestación de servicios públicos reglados.
 La utilización de los bienes y derechos destinados a la prestación de un servicio público 
 se supeditará a lo dispuesto en las normas reguladoras del mismo y, subsidiariamente, se 
-regirá por esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2004 –
+regirá por esta ley. 
 
 Artículo 88.  Bienes destinados a otros servicios públicos.
 Los bienes destinados a otros servicios públicos se utilizarán de conformidad con lo 
@@ -2079,7 +2007,7 @@ por el que se aprueba el texto refundido de la Ley de Contratos de las Administr
 Públicas.
 
 ## Ficha `sub_div_023` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:b48ead7c2f25 · fuente: - · ingesta: - -->
+<!-- hash:71edcf205aac · fuente: - · ingesta: - -->
 
 Artículo 74.  Procedimiento para la adscripción.
 1. La adscripción se acordará por el Ministro de Hacienda. La instrucción del 
@@ -2088,9 +2016,7 @@ que lo incoará de oficio o a propuesta del organismo u organismos públicos int
 cursada a través del departamento del que dependan.
 2. La adscripción requerirá, para su efectividad, de la firma de la correspondiente acta, 
 otorgada por representantes de la Dirección General del Patrimonio del Estado y del 
-organismo u organismos respectivos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2001 –
+organismo u organismos respectivos. 
 
 Artículo 75.  Carácter finalista de la adscripción.
 1. Los bienes y derechos deberán destinarse al cumplimiento de los fines que motivaron 
@@ -2144,9 +2070,7 @@ de los organismos públicos
 Artículo 80.  Supuestos de incorporación.
 1. Los bienes inmuebles y derechos reales de los organismos públicos vinculados a la 
 Administración General del Estado que no les sean necesarios para el cumplimiento de sus 
-fines se incorporarán, previa desafectación, en su caso, al patrimonio de ésta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2002 –
+fines se incorporarán, previa desafectación, en su caso, al patrimonio de ésta. 
 2. Se exceptúan de lo dispuesto en el apartado anterior y, en consecuencia, podrán ser 
 enajenados por los organismos públicos los bienes adquiridos por ellos con el propósito de 
 devolverlos al tráfico jurídico patrimonial de acuerdo con sus fines peculiares.
@@ -2179,7 +2103,7 @@ Los actos de afectación, mutación demanial, desafectación, adscripción, desa
 e incorporación se harán constar en el correspondiente inventario patrimonial.
 
 ## Ficha `sub_div_024` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:bb4bbe53023f · fuente: - · ingesta: - -->
+<!-- hash:376e44790e41 · fuente: - · ingesta: - -->
 
 Artículo 92.  Autorizaciones.
 1. Las autorizaciones se otorgarán directamente a los peticionarios que reúnan las 
@@ -2224,9 +2148,7 @@ b) El régimen económico a que queda sujeta la autorización.
 c) La garantía a prestar, en su caso.
 d) La asunción de los gastos de conservación y mantenimiento, impuestos, tasas y 
 demás tributos, así como el compromiso de utilizar el bien según su naturaleza y de 
-entregarlo en el estado en que se recibe.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2006 –
+entregarlo en el estado en que se recibe. 
 e) El compromiso de previa obtención a su costa de cuantas licencias y permisos 
 requiera el uso del bien o la actividad a realizar sobre el mismo.
 f) La asunción de la responsabilidad derivada de la ocupación, con mención, en su caso, 
@@ -2245,7 +2167,7 @@ uso previstas en el artículo 90 de esta ley, en lo que no sea incompatible con 
 finalidad.
 
 ## Ficha `sub_div_025` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:c5453befe781 · fuente: - · ingesta: - -->
+<!-- hash:fb8d9e9364f3 · fuente: - · ingesta: - -->
 
 Artículo 98.  Transmisión de derechos reales.
 1. Los derechos sobre las obras, construcciones e instalaciones de carácter inmobiliario 
@@ -2258,9 +2180,7 @@ hipotecados como garantía de los préstamos contraídos por el titular de la co
 financiar la realización, modificación o ampliación de las obras, construcciones e 
 instalaciones de carácter fijo situadas sobre la dependencia demanial ocupada.
 En todo caso, para constituir la hipoteca será necesaria la previa autorización de la 
-autoridad competente para el otorgamiento de la concesión. Si en la escritura de constitución NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2008 –
+autoridad competente para el otorgamiento de la concesión. Si en la escritura de constitución 
 de la hipoteca no constase esta autorización, el registrador de la propiedad denegará la 
 inscripción.
 Las hipotecas constituidas sobre dichos bienes y derechos se extinguen con la extinción 
@@ -2316,12 +2236,10 @@ cuenta para determinar la cuantía y receptores de la indemnización.
 se sigan para extinguir la concesión por incumplimiento de sus cláusulas y condiciones 
 conforme a lo previsto en el párrafo f) del artículo anterior, para que puedan comparecer en 
 defensa de sus derechos y, en su caso, propongan un tercero que pueda sustituir al 
-concesionario que viniere incumpliendo las cláusulas de la concesión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2009 –
+concesionario que viniere incumpliendo las cláusulas de la concesión.
 
 ## Ficha `sub_div_026` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:4c0da1dec933 · fuente: - · ingesta: - -->
+<!-- hash:2d5b56522931 · fuente: - · ingesta: - -->
 
 Artículo 90.  Autorizaciones especiales de uso sobre bienes afectados o adscritos.
 1. El ministro titular del departamento o el presidente o director del organismo que 
@@ -2357,9 +2275,7 @@ caso, informe previo favorable del Ministro de Hacienda, que será igualmente pr
 vinculante cuando se pretenda establecer excepciones a las condiciones aprobadas con 
 carácter general por éste.
 3. Las condiciones para el otorgamiento de autorizaciones y concesiones podrán 
-contemplar la imposición al titular de obligaciones accesorias, tales como la adquisición de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2005 –
+contemplar la imposición al titular de obligaciones accesorias, tales como la adquisición de 
 valores, la adopción y mantenimiento de determinados requisitos societarios, u otras de 
 análoga naturaleza, cuando así se considere necesario por razones de interés público.
 4. Las autorizaciones y concesiones que habiliten para una ocupación de bienes de 
@@ -2372,7 +2288,7 @@ No será necesario obtener estas autorizaciones o concesiones cuando el contrato
 administrativo habilite para la ocupación de los bienes de dominio público.
 
 ## Ficha `sub_div_027` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:79847a9cfa8f · fuente: - · ingesta: - -->
+<!-- hash:473656a576bd · fuente: - · ingesta: - -->
 
 Artículo 93.  Concesiones demaniales.
 1. El otorgamiento de concesiones sobre bienes de dominio público se efectuará en 
@@ -2410,9 +2326,7 @@ las personas en quienes concurra alguna de las prohibiciones de contratar regula
 Real Decreto Legislativo 2/2000, de 16 de junio, por el que se aprueba el texto refundido de 
 la Ley de Contratos de las Administraciones Públicas.
 Cuando, posteriormente al otorgamiento de la concesión, el titular incurra en alguna de 
-las prohibiciones de contratación se producirá la extinción de la concesión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2007 –
+las prohibiciones de contratación se producirá la extinción de la concesión. 
 
 Artículo 95.  Competencia para el otorgamiento de autorizaciones y concesiones.
 Las concesiones y autorizaciones sobre los bienes y derechos demaniales del 
@@ -2458,7 +2372,7 @@ los límites establecidos en la presente sección de esta ley, los derechos y ob
 propietario.
 
 ## Ficha `sub_div_028` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:582711734dde · fuente: - · ingesta: - -->
+<!-- hash:a8b3dbc76d04 · fuente: - · ingesta: - -->
 
 Artículo 106.  Contratos para la explotación de bienes patrimoniales.
 1. La explotación de los bienes o derechos patrimoniales podrá efectuarse a través de 
@@ -2483,9 +2397,7 @@ bienes patrimoniales se someterán a previo informe de la Abogacía del Estado o
 al que corresponda el asesoramiento jurídico de las entidades públicas vinculadas a la 
 Administración General del Estado.
 3. Los contratos y demás negocios jurídicos para la explotación de bienes se 
-formalizarán en la forma prevenida en el artículo 113 de esta ley y se regirán por las normas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2011 –
+formalizarán en la forma prevenida en el artículo 113 de esta ley y se regirán por las normas 
 de Derecho privado correspondientes a su naturaleza, con las especialidades previstas en 
 esta ley.
 4. A petición del adjudicatario podrá prorrogarse el contrato para la explotación de bienes 
@@ -2534,9 +2446,7 @@ las previsiones recogidas en el artículo 147 de esta ley.
 surjan sobre estos contratos entre las partes. No obstante, se considerarán actos jurídicos 
 separables los que se dicten en relación con su preparación y adjudicación y, en 
 consecuencia, podrán ser impugnados ante el orden jurisdiccional contencioso-
-administrativo de acuerdo con su normativa reguladora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2012 –
+administrativo de acuerdo con su normativa reguladora. 
 
 Artículo 111.  Libertad de pactos.
 1. Los contratos, convenios y demás negocios jurídicos sobre los bienes y derechos 
@@ -2554,7 +2464,7 @@ las normas correspondientes al negocio jurídico patrimonial que constituya su o
 principal.
 
 ## Ficha `sub_div_029` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:f178646ae3a6 · fuente: - · ingesta: - -->
+<!-- hash:3aea35e3ddcf · fuente: - · ingesta: - -->
 
 Artículo 112.  Expediente patrimonial.
 1. Podrán establecerse pliegos generales de pactos y condiciones para determinadas 
@@ -2595,9 +2505,7 @@ formalizarse en escritura pública, para poder ser inscritos. Los gastos generad
 serán a costa de la parte que haya solicitado la citada formalización.
 2. Las cesiones gratuitas de bienes inmuebles o derechos reales sobre los mismos, 
 cuando el cesionario sea otra Administración pública, organismo o entidad vinculada o 
-dependiente, así como las enajenaciones de inmuebles rústicos cuyo precio de venta sea NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2013 –
+dependiente, así como las enajenaciones de inmuebles rústicos cuyo precio de venta sea 
 inferior a 150.000 euros se formalizarán en documento administrativo, que será título 
 suficiente para su inscripción en el Registro de la Propiedad.
 3. Compete a la Dirección General del Patrimonio del Estado realizar los trámites 
@@ -2650,7 +2558,7 @@ gasto se tramitará únicamente por el importe correspondiente a la prima que, e
 hubiese establecido para conceder la opción.
 
 ## Ficha `sub_div_030` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:1072d66b7f13 · fuente: - · ingesta: - -->
+<!-- hash:0d33de624a4b · fuente: - · ingesta: - -->
 
 Artículo 120.  Adquisición de bienes muebles.
 1. La adquisición de bienes muebles por la Administración General del Estado o sus 
@@ -2675,9 +2583,7 @@ y derechos sobre los mismos.
 contratos administrativos, se aplicará lo dispuesto en la legislación de contratos de las 
 Administraciones públicas. La adquisición de estos derechos por medio de convenios de 
 colaboración se ajustará a sus normas especiales y a lo establecido en los propios 
-convenios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2016 –
+convenios. 
 CAPÍTULO III
 Arrendamiento de inmuebles
 
@@ -2731,9 +2637,7 @@ en cada momento.
 Artículo 126.  Utilización del bien arrendado.
 1. Los contratos de arrendamiento se concertarán con expresa mención de que el 
 inmueble arrendado podrá ser utilizado por cualquier órgano de la Administración General 
-del Estado o de los organismos públicos de ella dependientes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2017 –
+del Estado o de los organismos públicos de ella dependientes. 
 2. La Dirección General del Patrimonio del Estado, a propuesta del ministerio 
 correspondiente, podrá autorizar la concertación del arrendamiento para la utilización 
 exclusiva del inmueble por un determinado órgano de la Administración General del Estado o 
@@ -2753,7 +2657,7 @@ Esta resolución se notificará al arrendador, para el que será obligatoria la 
 contractual sin que proceda el incremento de la renta.
 
 ## Ficha `sub_div_031` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:4e912807ec9d · fuente: - · ingesta: - -->
+<!-- hash:e4ca2995b051 · fuente: - · ingesta: - -->
 
 Artículo 128.  Contratos mixtos.
 1. Para la conclusión de contratos de arrendamiento financiero y otros contratos mixtos 
@@ -2783,9 +2687,7 @@ del Estado compete a la Dirección General del Patrimonio del Estado a través d
 Delegaciones de Economía y Hacienda.
 2. La conservación de los bienes y derechos patrimoniales de los organismos públicos 
 dependientes de la Administración General del Estado o vinculados a ella compete a los 
-organismos que sean sus titulares.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2018 –
+organismos que sean sus titulares. 
 CAPÍTULO V
 Enajenación y gravamen
 Sección 1.ª Normas generales
@@ -2836,9 +2738,7 @@ corresponderá a la Dirección General del Patrimonio del Estado.
 2. En relación con los inmuebles y derechos reales pertenecientes a los organismos 
 públicos serán competentes para acordar su enajenación sus presidentes o directores o, si 
 así está previsto en sus normas de creación o en sus estatutos, los órganos colegiados de 
-dirección.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2019 –
+dirección. 
 3. En los supuestos previstos en los dos apartados anteriores, cuando el valor del bien o 
 derecho, según tasación, exceda de 20 millones de euros, la enajenación deberá ser 
 autorizada por el Consejo de Ministros, a propuesta del Ministro de Hacienda.
@@ -2853,7 +2753,7 @@ deslinde o sujetos a cargas o gravámenes, siempre que estas circunstancias se p
 conocimiento del adquirente y sean aceptadas por éste.
 
 ## Ficha `sub_div_032` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:8b23609841c5 · fuente: - · ingesta: - -->
+<!-- hash:71ae0aa5b95b · fuente: - · ingesta: - -->
 
 Artículo 102.  Liquidación de concesiones y autorizaciones sobre bienes desafectados.
 1. La propuesta de desafectación de bienes y derechos del patrimonio de la 
@@ -2909,9 +2809,7 @@ Artículo 104.  Reservas demaniales.
 su titularidad destinados al uso general para la realización de fines de su competencia, 
 cuando existan razones de utilidad pública o interés general que lo justifiquen.
 2. La duración de la reserva se limitará al tiempo necesario para el cumplimiento de los 
-fines para los que se acordó.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2010 –
+fines para los que se acordó. 
 3. La declaración de reserva se efectuará por acuerdo del Consejo de Ministros, que 
 deberá publicarse en el "Boletín Oficial del Estado" e inscribirse en el Registro de la 
 Propiedad.
@@ -2943,13 +2841,11 @@ estudiarán y, en su caso, resolverán las peticiones contenidas en estos proyec
 afecten a estos bienes y derechos.
 
 ## Ficha `sub_div_033` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:d247a827ee9e · fuente: - · ingesta: - -->
+<!-- hash:85e2f58f4107 · fuente: - · ingesta: - -->
 
 Artículo 116.  Procedimiento de adquisición de inmuebles o derechos sobre los mismos.
 1. En el ámbito de la Administración General del Estado, la competencia para adquirir a 
-título oneroso bienes inmuebles o derechos sobre los mismos corresponde al Ministro de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2014 –
+título oneroso bienes inmuebles o derechos sobre los mismos corresponde al Ministro de 
 Hacienda, que podrá ejercerla por propia iniciativa, cuando lo estime conveniente para 
 atender a las necesidades que, según las previsiones efectuadas, puedan surgir en el futuro, 
 o a petición razonada del departamento interesado, a la que deberá acompañar, cuando se 
@@ -3004,9 +2900,7 @@ suelo y a la obra realizada, según certificación de los servicios técnicos co
 d) El resto del precio podrá abonarse a la entrega del inmueble o contra las 
 correspondientes certificaciones de obra conformadas por los servicios técnicos.
 e) El plazo previsto para su terminación y entrega a la Administración adquirente no 
-podrá exceder de dos años.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2015 –
+podrá exceder de dos años. 
 f) El vendedor deberá garantizar suficientemente la entrega del edificio terminado en el 
 plazo y condiciones pactados.
 g) El adquirente deberá establecer los mecanismos necesarios para asegurar que el 
@@ -3036,7 +2930,7 @@ del Estado y otro de la sociedad, entidad o fundación de cuyo capital o fondos 
 proceda el bien o derecho.
 
 ## Ficha `sub_div_034` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:01ad77f848b7 · fuente: - · ingesta: - -->
+<!-- hash:2554ec76d9e1 · fuente: - · ingesta: - -->
 
 Artículo 138.  Procedimiento de enajenación.
 1. El expediente de enajenación de bienes inmuebles y derechos sobre los mismos 
@@ -3064,9 +2958,7 @@ atendida la naturaleza y características del bien.
 La Dirección General del Patrimonio del Estado podrá establecer otros mecanismos 
 complementarios tendentes a difundir información sobre los bienes inmuebles en proceso de 
 venta, incluida la creación, con sujeción a las previsiones de la Ley Orgánica 15/1999, de 13 
-de diciembre, de Protección de Datos de Carácter Personal, de ficheros con los datos de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2021 –
+de diciembre, de Protección de Datos de Carácter Personal, de ficheros con los datos de las 
 personas que voluntaria y expresamente soliciten les sea remitida información sobre dichos 
 bienes.
 4. La suspensión del procedimiento, una vez efectuado el anuncio, sólo podrá efectuarse 
@@ -3118,13 +3010,11 @@ correspondiente y de su contenido.
 Artículo 141.  Enajenación de bienes inmuebles en el extranjero.
 La enajenación de bienes inmuebles y derechos sobre los mismos de la Administración 
 General del Estado en el extranjero será acordada por el Ministro de Asuntos Exteriores, 
-previo informe favorable del Ministro de Hacienda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2022 –
+previo informe favorable del Ministro de Hacienda. 
 Sección 3.ª Enajenación de muebles
 
 ## Ficha `sub_div_035` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:de368fdd1f5b · fuente: - · ingesta: - -->
+<!-- hash:c825b19e9cef · fuente: - · ingesta: - -->
 
 Artículo 137.  Formas de enajenación.
 1. La enajenación de los inmuebles podrá realizarse mediante subasta, concurso o 
@@ -3167,9 +3057,7 @@ f) Cuando se trate de fincas rústicas que no lleguen a constituir una superfici
 económicamente explotable o no sean susceptibles de prestar una utilidad acorde con su 
 naturaleza, y la venta se efectúe a un propietario colindante.
 g) Cuando la titularidad del bien o derecho corresponda a dos o más propietarios y la 
-venta se efectúe a favor de uno o más copropietarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2020 –
+venta se efectúe a favor de uno o más copropietarios. 
 h) Cuando la venta se efectúe a favor de quien ostente un derecho de adquisición 
 preferente reconocido por disposición legal.
 i) Cuando por razones excepcionales se considere conveniente efectuar la venta a favor 
@@ -3200,7 +3088,7 @@ La garantía constituida en efectivo o en cheque conformado o bancario por el
 adjudicatario se aplicará al pago del precio de venta.
 
 ## Ficha `sub_div_036` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:0a1861c2161c · fuente: - · ingesta: - -->
+<!-- hash:9fd9e3a5aff8 · fuente: - · ingesta: - -->
 
 Artículo 148.  Vinculación al fin.
 1. Los bienes y derechos objeto de la cesión sólo podrán destinarse a los fines que la 
@@ -3225,9 +3113,7 @@ derechos que hubiesen cedido.
 
 Artículo 149.  Procedimiento.
 1. La solicitud de cesión gratuita de bienes o derechos del patrimonio de la 
-Administración General del Estado se dirigirá a la Dirección General del Patrimonio del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2024 –
+Administración General del Estado se dirigirá a la Dirección General del Patrimonio del 
 Estado, con indicación del bien o derecho cuya cesión se solicita y el fin o fines a que se 
 destinará, acompañado de la acreditación de la persona que formula la solicitud, así como 
 de que se cuenta con los medios necesarios para el cumplimiento de los fines previstos.
@@ -3280,13 +3166,11 @@ razones debidamente justificadas en el expediente resulte conveniente para el in
 público, y la diferencia de valor entre los bienes o derechos que se trate de permutar, según 
 tasación, no sea superior al 50 por ciento de los que lo tengan mayor. Si la diferencia fuese 
 mayor, el expediente se tramitará como enajenación con pago de parte del precio en 
-especie.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2025 –
+especie. 
 La permuta podrá tener por objeto edificios a construir.
 
 ## Ficha `sub_div_037` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:3d85bbce1408 · fuente: - · ingesta: - -->
+<!-- hash:457872533f47 · fuente: - · ingesta: - -->
 
 Artículo 158.  Comisión de Coordinación financiera de Actuaciones Inmobiliarias y 
 Patrimoniales.
@@ -3332,9 +3216,7 @@ generales de otras políticas en vigor, especialmente, las de consolidación pre
 modernización administrativa y vivienda.
 f. Aprobar las normas internas de funcionamiento de la Comisión Permanente.
 4. La Comisión Permanente de la Comisión de Coordinación financiera de Actuaciones 
-Inmobiliarias y Patrimoniales tendrá la composición que se determine por el Pleno, formando NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2027 –
+Inmobiliarias y Patrimoniales tendrá la composición que se determine por el Pleno, formando 
 parte de la misma como presidente el Subsecretario de Hacienda y Administraciones 
 Públicas y como vicepresidente el Director General del Patrimonio del Estado. En su 
 composición estarán adecuadamente representados los intereses de los Ministerios que son 
@@ -3385,7 +3267,7 @@ restricciones económicas, funcionales o de naturaleza cultural o medioambiental
 determinen.
 
 ## Ficha `sub_div_038` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:1e4fc6d2159a · fuente: - · ingesta: - -->
+<!-- hash:dbbe626fbc30 · fuente: - · ingesta: - -->
 
 Artículo 142.  Competencia.
 1. La competencia para enajenar los bienes muebles del Patrimonio del Estado 
@@ -3438,9 +3320,7 @@ Artículo 145.  Concepto.
 afectación o explotación no se juzgue previsible podrán ser cedidos gratuitamente, para la 
 realización de fines de utilidad pública o interés social de su competencia, a comunidades 
 autónomas, entidades locales, fundaciones públicas o asociaciones declaradas de utilidad 
-pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2023 –
+pública. 
 2. Igualmente, estos bienes y derechos podrán ser cedidos a Estados extranjeros y 
 organizaciones internacionales, cuando la cesión se efectúe en el marco de operaciones de 
 mantenimiento de la paz, cooperación policial o ayuda humanitaria y para la realización de 
@@ -3474,7 +3354,7 @@ Estado o, en los casos previstos en el apartado 2 del artículo anterior, previa
 Consejo de Ministros.
 
 ## Ficha `sub_div_039` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:0a5d8f08274f · fuente: - · ingesta: - -->
+<!-- hash:1b3de18bf62c · fuente: - · ingesta: - -->
 
 Artículo 154.  Procedimiento para la permuta de bienes y derechos.
 1. Serán de aplicación a la permuta las normas previstas para la enajenación de bienes y 
@@ -3521,9 +3401,7 @@ administrativos vinculados a los mismos.
 d) De imagen unificada, que evidencie la titularidad de los edificios, y que transmita los 
 valores de austeridad, eficiencia y dignidad inherentes al servicio público.
 e) De coordinación por el Ministerio de Hacienda de los aspectos económicos de los 
-criterios anteriores y de verificación por dicho departamento del cumplimiento de los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2026 –
+criterios anteriores y de verificación por dicho departamento del cumplimiento de los mismos. 
 CAPÍTULO II
 Órganos de coordinación
 
@@ -3534,7 +3412,7 @@ Hacienda y Administraciones Públicas con la asistencia de la Comisión de Coord
 financiera de Actuaciones Inmobiliarias y Patrimoniales.
 
 ## Ficha `sub_div_040` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:ea82d1861122 · fuente: - · ingesta: - -->
+<!-- hash:3101215b5174 · fuente: - · ingesta: - -->
 
 Artículo 170.  Competencias del Ministerio de Hacienda.
 1. Corresponde al Ministro de Hacienda la fijación de criterios para la gestión de los 
@@ -3561,9 +3439,7 @@ aplicación.
 4. Corresponde a la Dirección General del Patrimonio del Estado la tenencia y 
 administración de las acciones y participaciones sociales en las sociedades mercantiles en 
 que participe la Administración General del Estado, la formalización de los negocios de 
-adquisición y enajenación de las mismas, y la propuesta de actuaciones sobre los fondos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2032 –
+adquisición y enajenación de las mismas, y la propuesta de actuaciones sobre los fondos 
 propios de las entidades públicas que impliquen reducción o incremento del mismo como 
 contrapartida a operaciones que supongan la escisión o fusión de actividades o bien la 
 incorporación de bienes al Patrimonio de la Administración General del Estado o la 
@@ -3618,23 +3494,19 @@ sociedades mercantiles estatales. Asimismo, corresponde a la Dirección General 
 Patrimonio del Estado la formalización, en nombre de la Administración General del Estado, 
 de las adquisiciones o enajenaciones de títulos representativos del capital.
 2. El Ministerio de Hacienda, por medio de dicha Dirección General, podrá dar a los 
-representantes del capital estatal en los consejos de administración de dichas empresas las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2033 –
+representantes del capital estatal en los consejos de administración de dichas empresas las 
 instrucciones que considere oportunas para el adecuado ejercicio de los derechos inherentes 
 a la titularidad de las acciones.
 3. Los títulos o los resguardos de depósito correspondientes se custodiarán en el 
 Ministerio de Hacienda.
 
 ## Ficha `sub_div_041` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:614a2893a528 · fuente: - · ingesta: - -->
+<!-- hash:54bcb7540043 · fuente: - · ingesta: - -->
 
 Artículo 161.  Programas de actuación.
 El Consejo de Ministros aprobará, a propuesta del de Hacienda, programas anuales de 
 actuación para la optimización del uso de los edificios administrativos y la cobertura de las 
-nuevas necesidades a través de la construcción, adquisición o arrendamiento de inmuebles.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2028 –
+nuevas necesidades a través de la construcción, adquisición o arrendamiento de inmuebles. 
 
 Artículo 162.  Planes de optimización.
 1. La elaboración de planes para la optimización del uso de los edificios de uso 
@@ -3691,16 +3563,14 @@ Inmobiliarias y Patrimoniales.
 Artículo 165.  Verificación de proyectos de obras.
 La aprobación de proyectos de construcción, transformación o rehabilitación de edificios 
 administrativos requerirá informe favorable del Ministro de Hacienda cuando su coste exceda 
-de 10 millones de euros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2029 –
+de 10 millones de euros. 
 TÍTULO VII
 Patrimonio empresarial de la Administración General del Estado
 CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_042` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:ac91790e5452 · fuente: - · ingesta: - -->
+<!-- hash:616614456216 · fuente: - · ingesta: - -->
 
 Artículo 174.  Competencia para la enajenación de títulos representativos de capital.
 1. La enajenación por la Administración General del Estado de títulos representativos del 
@@ -3752,9 +3622,7 @@ el procedimiento de venta que, normalmente, se realizará por concurso o por sub
 obstante, el órgano competente podrá acordar la adjudicación directa cuando concurra 
 alguno de los siguientes supuestos:
 a) Existencia de limitaciones estatutarias a la libre transmisibilidad de las acciones, o 
-existencia de derechos de adquisición preferente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2034 –
+existencia de derechos de adquisición preferente. 
 b) Cuando el adquirente sea cualquier persona jurídica de derecho público o privado 
 perteneciente al sector público.
 c) Cuando fuera declarada desierta una subasta o ésta resultase fallida como 
@@ -3785,7 +3653,7 @@ Disposiciones especiales para las sociedades a que se refiere el artículo 166.2
 de esta ley
 
 ## Ficha `sub_div_043` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:c24c30f6d818 · fuente: - · ingesta: - -->
+<!-- hash:bf6b1312e02d · fuente: - · ingesta: - -->
 
 Artículo 166.  Ámbito de aplicación.
 1. Las disposiciones de este título serán de aplicación a las siguientes entidades:
@@ -3833,12 +3701,10 @@ Derecho privado, salvo en materia de bienes de dominio público en que les será
 aplicación las disposiciones reguladoras de estos bienes.
 2. Las entidades a que se refiere el párrafo c) del apartado 1 del artículo anterior 
 ajustarán la gestión de su patrimonio al Derecho privado, sin perjuicio de las disposiciones 
-de esta ley que les resulten expresamente de aplicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2030 –
+de esta ley que les resulten expresamente de aplicación.
 
 ## Ficha `sub_div_044` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:a5c812b9bab4 · fuente: - · ingesta: - -->
+<!-- hash:2911873b9f88 · fuente: - · ingesta: - -->
 
 Artículo 168.  Reestructuración del sector público empresarial.
 1. El Consejo de Ministros, mediante acuerdo adoptado a propuesta del Ministro de 
@@ -3894,9 +3760,7 @@ Sin perjuicio de las autorizaciones del Consejo de Ministros a que esta ley y ot
 específicas someten determinadas actuaciones de gestión del sector público empresarial del 
 Estado, compete al Consejo de Ministros:
 a) Determinar las directrices y estrategias de gestión del sector público empresarial del 
-Estado, en coherencia con la política económica y la estabilidad presupuestaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2031 –
+Estado, en coherencia con la política económica y la estabilidad presupuestaria. 
 b) Aprobar planes de reestructuración del sector público empresarial del Estado y 
 ordenar la ejecución de los mismos.
 c) Autorizar reasignaciones del patrimonio inmobiliario susceptible de uso administrativo 
@@ -3929,7 +3793,7 @@ k) Autorizar las operaciones de adquisición o enajenación de acciones que conl
 operaciones de saneamiento con un coste estimado superior a 10 millones de euros.
 
 ## Ficha `sub_div_045` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:78810da094b1 · fuente: - · ingesta: - -->
+<!-- hash:98b46731f17c · fuente: - · ingesta: - -->
 
 Artículo 185.  Iniciativa de las Administraciones para la gestión de bienes públicos.
 En el marco de las relaciones de cooperación y coordinación, y en relación con bienes 
@@ -3965,9 +3829,7 @@ totalidad de las operaciones contempladas en el mismo se consideran integradas e
 y el cumplimiento de los trámites establecidos en la Ley 30/1992, de 26 de noviembre, de 
 Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo 
 Común y en el Real Decreto Legislativo 1091/1988, de 23 de septiembre, por el que se 
-aprueba el texto refundido de la Ley General Presupuestaria, y los restantes requisitos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2037 –
+aprueba el texto refundido de la Ley General Presupuestaria, y los restantes requisitos 
 procedimentales previstos para las operaciones patrimoniales que contemplen. Una vez 
 firmados, constituirán título suficiente para inscribir en el Registro de la Propiedad u otros 
 registros las operaciones contempladas en los mismos.
@@ -4021,12 +3883,10 @@ las actuaciones de urbanización o adscriban a ellas terrenos afectados o destin
 o servicios públicos de competencia estatal, la Administración General del Estado o los 
 organismos públicos titulares de los mismos que los hayan adquirido por expropiación u otra 
 forma onerosa participarán en la equidistribución de beneficios y cargas en los términos que 
-establezca la legislación sobre ordenación territorial y urbanística.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2038 –
+establezca la legislación sobre ordenación territorial y urbanística.
 
 ## Ficha `sub_div_046` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:bf3fedacc6d7 · fuente: - · ingesta: - -->
+<!-- hash:36cfe218a8a0 · fuente: - · ingesta: - -->
 
 Artículo 191.  Régimen urbanístico de los inmuebles desafectados.
 1. Cuando los inmuebles del Patrimonio del Estado dejen de estar afectados a un uso o 
@@ -4077,9 +3937,7 @@ cantidad de 10.000 euros y no exceda de 1.000.000 de euros.
 b) La realización de obras, trabajos u otras actuaciones no autorizadas en bienes de 
 dominio público, cuando produzcan alteraciones irreversibles en ellos.
 c) La retención de bienes de dominio público una vez extinguido el título que legitima su 
-ocupación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2039 –
+ocupación. 
 d) El uso común especial o privativo de bienes de dominio público sin la correspondiente 
 autorización o concesión.
 e) El uso de bienes de dominio público objeto de concesión o autorización sin sujetarse a 
@@ -4107,7 +3965,7 @@ ley.
 f) Cualquier otro incumplimiento de las obligaciones establecidas en esta ley.
 
 ## Ficha `sub_div_047` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:77eb97ebd526 · fuente: - · ingesta: - -->
+<!-- hash:7bdff97f8381 · fuente: - · ingesta: - -->
 
 Artículo 176.  Ministerio de tutela.
 1. Al autorizar la constitución de una sociedad de las previstas en el artículo 166.2 de 
@@ -4133,9 +3991,7 @@ de su capital.
 3. La Dirección General del Patrimonio del Estado, en el caso de sociedades cuyo capital 
 corresponda en su integridad a la Administración General del Estado, o el organismo público 
 titular de su capital establecerán los sistemas de control que permitan la adecuada 
-supervisión financiera de estas sociedades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2035 –
+supervisión financiera de estas sociedades. 
 4. Para aquellas sociedades en que sea necesario definir un escenario presupuestario, 
 financiero y de actuación a medio plazo, el marco de relaciones con la Administración 
 General del Estado se establecerá preferentemente sobre la base de un convenio o contrato-
@@ -4189,9 +4045,7 @@ Estado o sus organismos públicos a las sociedades previstas en el artículo 166
 no será necesario el informe de expertos independientes previsto en el artículo 38 del Real 
 Decreto Legislativo 1564/1989, de 22 de diciembre, por el que se aprueba el Texto 
 Refundido de la Ley de Sociedades Anónimas, que será sustituido por la tasación prevista 
-en el artículo 114 de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2036 –
+en el artículo 114 de esta ley. 
 TÍTULO VIII
 Relaciones interadministrativas
 CAPÍTULO I
@@ -4209,7 +4063,7 @@ y las comunidades autónomas en materia patrimonial, se crea la Conferencia Sect
 Política Patrimonial, que será convocada por el Ministro de Hacienda.
 
 ## Ficha `sub_div_048` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:2270c0cf711c · fuente: - · ingesta: - -->
+<!-- hash:bc38c6de50b0 · fuente: - · ingesta: - -->
 
 Artículo 193.  Sanciones.
 1. Las infracciones muy graves serán sancionadas con multa de hasta 10 millones de 
@@ -4240,9 +4094,7 @@ Las sanciones impuestas por faltas muy graves prescribirán a los tres años, la
 impuestas por faltas graves a los dos años y las impuestas por faltas leves al año.
 2. El cómputo de estos plazos se efectuará de conformidad con lo establecido en el 
 artículo 132 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las 
-Administraciones Públicas y del Procedimiento Administrativo Común.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2040 –
+Administraciones Públicas y del Procedimiento Administrativo Común. 
 CAPÍTULO II
 Normas procedimentales
 
@@ -4264,7 +4116,7 @@ previsto en el Reglamento del procedimiento para el ejercicio de la potestad san
 aprobado por Real Decreto 1398/1993, de 4 de agosto.
 
 ## Ficha `sub_div_049` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:3b503c7bd748 · fuente: - · ingesta: - -->
+<!-- hash:a1d9cf8f786f · fuente: - · ingesta: - -->
 
 Patrimonio Sindical Acumulado y a las Entidades Gestoras y Servicios Comunes de la
 
@@ -4304,11 +4156,7 @@ seguro y responsabilidad civil.
 
 La afectación, adscripción o cesión del uso de un inmueble del Patrimonio del Estado
 
-implicará, en relación con los contratos de seguro que en su caso se hubiesen suscrito sobre NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2044 –
+implicará, en relación con los contratos de seguro que en su caso se hubiesen suscrito sobre 
 
 el bien, la aplicación de lo dispuesto en los artículos 34 y 35 de la Ley 8/1980, de 8 de
 
@@ -4414,11 +4262,7 @@ mismo susceptible de aprovechamiento independiente y la presentación deberá ha
 
 quien tenga su disponibilidad y capacidad jurídica suficiente para concluir el negocio de que
 
-se trate. El sistema deberá garantizar la confidencialidad de las ofertas presentadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2045 –
+se trate. El sistema deberá garantizar la confidencialidad de las ofertas presentadas. 
 
 La participación en el sistema de licitación restringida será gratuita para los interesados.
 
@@ -4443,11 +4287,9 @@ su caso, el precio máximo considerado admisible, y los criterios que se aplicar
 valoración de las ofertas.
 
 ## Ficha `sub_div_050` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:61f86fad4533 · fuente: - · ingesta: - -->
+<!-- hash:33d2f4ffc3a1 · fuente: - · ingesta: - -->
 
 importe neto que corresponda, una vez deducida la comisión pactada.
-
-Téngase en cuenta que esta disposición deja de tener vigencia el 31 de diciembre de 2016,
 
 según establece la disposición final 14 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-
 
@@ -4537,11 +4379,7 @@ la forma, términos y condiciones de realización de los trabajos, que se efectu
 
 SEGIPSA con libertad de pactos y sujeción al Derecho privado. Se podrá prever en dicho
 
-encargo que SEGIPSA actúe en nombre y por cuenta de quien le efectúe el encargo que, en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2043 –
+encargo que SEGIPSA actúe en nombre y por cuenta de quien le efectúe el encargo que, en 
 
 todo momento, podrá supervisar la correcta realización del objeto del encargo. Cuando tenga
 
@@ -4614,7 +4452,7 @@ los tipos de contratos relacionados en el apartado 1 del mismo artículo.
 de Trabajo y Economía Social, y de Inclusión, Seguridad Social y Migraciones respecto del
 
 ## Ficha `sub_div_051` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:5d7b21aff740 · fuente: - · ingesta: - -->
+<!-- hash:a44d3299b2f4 · fuente: - · ingesta: - -->
 
 Artículo 197.  Ejecución de las sanciones.
 
@@ -4674,11 +4512,7 @@ párrafo e) del apartado 3 de este mismo artículo.
 
 c) El Director General de la Tesorería General de la Seguridad Social, las sanciones
 
-correspondientes a las restantes infracciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2041 –
+correspondientes a las restantes infracciones. 
 
 2. El inventario de los bienes y derechos que integran el Patrimonio de la Seguridad
 
@@ -4776,11 +4610,7 @@ Reforma de las Administraciones Públicas que se concretan en la ejecución del 
 
 para la Puesta en Valor de los Activos Inmobiliarios del Estado, en los negocios e
 
-instrumentos jurídicos por los que la Dirección General del Patrimonio del Estado encargue a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2042 –
+instrumentos jurídicos por los que la Dirección General del Patrimonio del Estado encargue a 
 
 un tercero la venta, administración o puesta en explotación de bienes patrimoniales, la
 
@@ -4793,7 +4623,7 @@ importes máximos que, en su caso, estuvieran legalmente establecidos. En este c
 liquidación que deba practicarse para su ingreso en el Tesoro Público podrá realizarse por el
 
 ## Ficha `sub_div_052` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:bcfcf4b2418e · fuente: - · ingesta: - -->
+<!-- hash:01d40684a49e · fuente: - · ingesta: - -->
 
 Discapacidad un programa dirigido a promover la mejora de las condiciones educativas de
 
@@ -4885,11 +4715,7 @@ ley respecto de los bienes demaniales de los que las Administraciones públicas 
 
 actualmente titulares, éstas tendrán un plazo de cinco años, contados a partir de la entrada
 
-en vigor de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2048 –
+en vigor de esta ley. 
 
 Disposición derogatoria única.  Derogación normativa.
 
@@ -4920,7 +4746,7 @@ la Administración General del Estado queda redactado como sigue:
 "
 
 ## Ficha `sub_div_053` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:960b93daa540 · fuente: - · ingesta: - -->
+<!-- hash:6cbd6b42eb35 · fuente: - · ingesta: - -->
 
 f) Todos los interesados admitidos en el sistema y cuyas ofertas indicativas respondan a
 
@@ -5000,109 +4826,13 @@ cargas sobre los mismos y, en general, todas aquellas que correspondieran al ext
 
 Instituto para la Promoción de la Vivienda, a excepción de la percepción de ingresos, que se
 
-regirá por las mismas normas que son de aplicación a los restantes ingresos del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+regirá por las mismas normas que son de aplicación a los restantes ingresos del Estado. 
 
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2046 –
-
-Disposición adicional vigésima.  Régimen patrimonial de SEPES.
-
-El régimen patrimonial de la Entidad pública empresarial del suelo (SEPES) se regirá por
-
-lo establecido en sus normas de creación o de organización y funcionamiento. En lo no
-
-previsto en ellas será de aplicación lo dispuesto en esta ley.
-
-Disposición adicional vigésima primera.  Bienes de determinadas entidades públicas.
-
-No se entenderán incluidos en el Patrimonio del Estado aquellos activos de entidades
-
-públicas empresariales y otras entidades análogas que estuviesen afectos a la cobertura de
-
-provisiones u otras reservas que viniesen obligadas a constituir o que tengan
-
-funcionalidades específicas según la legislación reguladora de la entidad pública de que se
-
-trate.
-
-Disposición adicional vigésima segunda.  Régimen de incorporación de bienes en
-
-determinados organismos públicos.
-
-El régimen previsto en el artículo 80.3 de esta ley será de aplicación a los organismos
-
-públicos Puertos del Estado y Autoridades Portuarias, Mutualidad General de Funcionarios
-
-Civiles del Estado, Mutualidad General Judicial, Instituto Social de las Fuerzas Armadas y
-
-Mancomunidad de los Canales del Taibilla.
-
-Disposición adicional vigésima tercera.  Régimen patrimonial de los Consorcios de Zona
-
-Franca.
-
-1. Los bienes y derechos de titularidad de los Consorcios de Zona Franca, destinados
-
-específicamente al desarrollo y dinamización económica y social de su área de influencia, no
-
-se consideran integrados en el Patrimonio del Estado y, por tanto, su adquisición, gestión,
-
-explotación, administración y enajenación no se regirá por la normativa reguladora del
-
-patrimonio de las Administraciones Públicas, debiendo respetar, en todo caso, los siguientes
-
-principios:
-
-a) Eficiencia y economía en su gestión;
-
-b) eficacia y rentabilidad en la explotación de estos bienes y derechos;
-
-c) publicidad, transparencia, concurrencia y objetividad en la adquisición explotación y
-
-enajenación;
-
-d) identificación y control a través del inventario y registro correspondiente.
-
-2. Los restantes bienes y derechos del patrimonio de los Consorcios de las Zonas
-
-Francas, tanto propios como adscritos, se regirán por lo dispuesto en la presente Ley.
-
-3. Corresponderá al Pleno acordar los actos de disposición relativos a los bienes o
-
-derechos a que se refiere el apartado 1 y en especial los de adquisición y enajenación, ya
-
-sea a título gratuito u oneroso, cesión o permuta y al Comité Ejecutivo acordar los que sean
-
-de mera administración.
-
-Disposición adicional vigésima cuarta.  Sucesión abintestato del Hospital de Nuestra
-
-Señora de Gracia de Zaragoza.
-
-La declaración como heredero abintestato del Hospital de Nuestra Señora de Gracia de
-
-Zaragoza se realizará por la Diputación General de Aragón.
-
-Disposición adicional vigésima quinta.  Sucesión abintestato de las Diputaciones forales
-
-de los territorios históricos del País Vasco.
-
-La declaración como herederas abintestato de las Diputaciones forales de los Territorios
-
-Históricos del País Vasco se realizará por la Diputación Foral correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-
-– 2047 –
-
-Disposición adicional vigésima sexta.  Programa para la Mejora de las Condiciones
-
-Educativas de las Personas con Discapacidad y destino de los saldos y depósitos
-
-abandonados.
-
-La Administración General del Estado desarrollará a través del Real Patronato sobre
+Disposición adicional vigésima. Régimen patrimonial de CASA 47 Entidad Pública Empresarial.
+1. El régimen patrimonial de CASA 47 Entidad Pública Empresarial se regirá por lo establecido en sus normas de creación o de organización y funcionamiento. En lo no previsto en ellas será de aplicación lo dispuesto en esta ley.
+2. En la enajenación de viviendas titularidad de CASA 47 Entidad Pública Empresarial, o promovidas en solares de uso residencial enajenados por la Entidad, el precio de venta no podrá superar la cantidad resultante de aplicar a la superficie registral de la vivienda el módulo más alto de los contemplados en la legislación en materia de vivienda protegida de la comunidad autónoma en la que se ubiquen las viviendas y que se encuentre vigente en el momento de la transmisión.
+Esta limitación se extenderá a las sucesivas transmisiones, debiendo incorporarse en los pliegos que rijan la enajenación y en las escrituras públicas o títulos correspondientes, y se hará constar en el Registro de la Propiedad.
+En el caso de viviendas que sean calificadas con algún régimen de protección pública de conformidad con la legislación autonómica aplicable, dicha limitación comenzará a regir finalizado el plazo de protección.
 
 ## Ficha `sub_div_054` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
 <!-- hash:8c144aeaa74c · fuente: - · ingesta: - -->
@@ -5115,7 +4845,7 @@ la Administración General del Estado queda redactado como sigue:
 "
 
 ## Ficha `sub_div_055` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:8efdf6a396f3 · fuente: - · ingesta: - -->
+<!-- hash:3cbb54e9792d · fuente: - · ingesta: - -->
 
 Artículo 56.  Patrimonio de las entidades públicas empresariales.
 El régimen patrimonial de las entidades públicas empresariales será el 
@@ -5145,9 +4875,7 @@ civiles forales o especiales, allí donde existan: Artículo 4; artículo 5, apa
 artículo 7, apartado 1; artículo 15; artículo 17; artículo 18; artículo 20, apartados 2, 3 y 6; 
 artículo 22; artículo 23; artículo 30, apartados 1 y 2; artículo 37, apartados 1, 2 y 3; 
 artículo 38, apartados 1 y 2; artículo 39; artículo 40; artículo 49; artículo 53; artículo 83, 
-apartado 1; artículo 97; artículo 98; y artículo 99, apartado 1.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2049 –
+apartado 1; artículo 97; artículo 98; y artículo 99, apartado 1. 
 3. La disposición adicional tercera de esta Ley se dicta al amparo de la competencia 
 atribuida al Estado por del artículo 149.1.17.ª de la Constitución sobre el "régimen 
 económico de la Seguridad Social", y es de aplicación general.
@@ -5191,12 +4919,10 @@ permitan la aplicación de medios electrónicos, informáticos y telemáticos a 
 patrimonial y a la protección y defensa del Patrimonio del Estado.
 Disposición final sexta.  Entrada en vigor.
 La presente ley entrará en vigor a los tres meses de su publicación en el "Boletín Oficial 
-del Estado".NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 44  Ley del Patrimonio de las Administraciones Públicas
-– 2050 –
+del Estado".
 
 ## Ficha `sub_div_056` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:77ba2740f001 · fuente: - · ingesta: - -->
+<!-- hash:ff855d000d52 · fuente: - · ingesta: - -->
 
 entidades dependientes, que conlleve la formulación periódica de propuestas de
 
@@ -5252,11 +4978,7 @@ así.
 
 De este modo, se establecen dos tipos de controles de las entidades integrantes del
 
-sector público estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2057 –
+sector público estatal. 
 
 Una supervisión continua, desde su creación hasta su extinción, a cargo del Ministerio de
 
@@ -5368,16 +5090,12 @@ Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad
 
 seguridad nacional o cuando la organización y gestión compartida afecte a servicios que
 
-deban prestarse de forma autónoma en atención a la independencia del organismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2058 –
+deban prestarse de forma autónoma en atención a la independencia del organismo. 
 
 Por primera vez, se incluye para el sector público estatal un régimen de
 
 ## Ficha `sub_div_057` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:2bcb889cabc2 · fuente: - · ingesta: - -->
+<!-- hash:97ba6cdb4c38 · fuente: - · ingesta: - -->
 
 Artículo 83.  Inscripción en el Inventario de Entidades del Sector Público Estatal, 
 Autonómico y Local.
@@ -5422,9 +5140,7 @@ c) Las sociedades mercantiles estatales.
 d) Los consorcios.
 e) Las fundaciones del sector público.
 f) Los fondos sin personalidad jurídica.
-g) Las universidades públicas no transferidas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2099 –
+g) Las universidades públicas no transferidas. 
 2. La Administración General del Estado o entidad integrante del sector público 
 institucional estatal no podrá, por sí misma ni en colaboración con otras entidades públicas o 
 privadas, crear, ni ejercer el control efectivo, directa ni indirectamente, sobre ningún otro tipo 
@@ -5451,7 +5167,7 @@ entidad.
 los órganos colegiados de gobierno de las entidades.
 
 ## Ficha `sub_div_058` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:a1400cd72b51 · fuente: - · ingesta: - -->
+<!-- hash:5d3fde767401 · fuente: - · ingesta: - -->
 
 Artículo 117.  Régimen presupuestario, de contabilidad, control económico-financiero y de 
 personal.
@@ -5498,9 +5214,7 @@ que se someterá a lo dispuesto en el artículo 97, y en su defecto, el Real Dec
 Legislativo 1/2010, de 2 de julio.
 3. Las normas establecidas en la Ley 7/1985, de 2 de abril, y en la Ley 27/2013, de 21 de 
 diciembre, de racionalización y sostenibilidad de la Administración Local sobre los 
-Consorcios locales tendrán carácter supletorio respecto a lo dispuesto en esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2118 –
+Consorcios locales tendrán carácter supletorio respecto a lo dispuesto en esta Ley. 
 
 Artículo 120.  Régimen de adscripción.
 1. Los estatutos de cada consorcio determinarán la Administración Pública a la que 
@@ -5548,7 +5262,7 @@ por parte del consorcio para el ejercicio de dichas funciones, en los términos 
 correspondiente Ley de Presupuestos Generales del Estado.
 
 ## Ficha `sub_div_059` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:47708d58b35b · fuente: - · ingesta: - -->
+<!-- hash:7f400036823e · fuente: - · ingesta: - -->
 
 Artículo 122.  Régimen presupuestario, de contabilidad, control económico-financiero y 
 patrimonial.
@@ -5558,9 +5272,7 @@ previsto en la Ley Orgánica 2/2012, de 27 de abril.
 2. A efectos de determinar la financiación por parte de las Administraciones 
 consorciadas, se tendrán en cuenta tanto los compromisos estatutarios o convencionales 
 existentes como la financiación real, mediante el análisis de los desembolsos efectivos de 
-todas las aportaciones realizadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2119 –
+todas las aportaciones realizadas. 
 3. El órgano de control interno de la Administración a la que se haya adscrito el 
 consorcio, deberá realizar la auditoría de cuentas anuales de aquellos consorcios en los que, 
 a fecha de cierre del ejercicio, concurran, al menos, dos de las tres circunstancias siguientes:
@@ -5614,9 +5326,7 @@ a) Sede, objeto, fines y funciones.
 b) Identificación de participantes en el consorcio así como las aportaciones de sus 
 miembros. A estos efectos, en aplicación del principio de responsabilidad previsto en el 
 artículo 8 de la Ley Orgánica 2/2012, de 27 de abril, los estatutos incluirán cláusulas que 
-limiten las actividades del consorcio si las entidades consorciadas incumplieran los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2120 –
+limiten las actividades del consorcio si las entidades consorciadas incumplieran los 
 compromisos de financiación o de cualquier otro tipo, así como fórmulas tendentes al 
 aseguramiento de las cantidades comprometidas por las entidades consorciadas con 
 carácter previo a la realización de las actividades presupuestadas.
@@ -5629,7 +5339,7 @@ a los compromisos de financiación de las actividades del mismo.
 d) Causas de disolución.
 
 ## Ficha `sub_div_060` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:1787c918e03a · fuente: - · ingesta: - -->
+<!-- hash:68f5e634d9aa · fuente: - · ingesta: - -->
 
 bienes y derechos incautados en aplicación de la normativa sobre responsabilidades
 
@@ -5721,11 +5431,7 @@ a la Agencia Estatal de la Administración Tributaria, la decimoctava relativa a
 
 Nacional de Inteligencia, la decimonovena relativa al Banco de España y la vigésima relativa
 
-al Fondo de Reestructuración Ordenada Bancaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 45  Ley de Régimen Jurídico del Sector Público
-
-– 2140 –
+al Fondo de Reestructuración Ordenada Bancaria. 
 
 Disposición final decimoquinta.  Desarrollo normativo de la Ley.
 
@@ -5769,34 +5475,7 @@ anterioridad a la aprobación de esta Ley seguirán rigiéndose por su legislaci
 
 hasta que se produzca la citada adaptación normativa.
 
-Disposición final decimoctava.  Entrada en vigor.
-
-1. La presente Ley entrará en vigor al año de su publicación en el «Boletín Oficial del
-
-Estado», a excepción del punto cuatro de la disposición final quinta, de modificación de la
-
-Ley 22/2003, de 9 de julio, Concursal, de los puntos uno a once de la disposición final
-
-novena, de modificación del Texto Refundido de la Ley de Contratos del Sector Público,
-
-aprobado por Real Decreto Legislativo 3/2011, de 14 de noviembre y la disposición final
-
-decimosegunda, de restitución o compensación a los partidos políticos de bienes y derechos
-
-incautados en aplicación de la normativa sobre responsabilidades políticas que entrarán en
-
-vigor a los veinte días de su publicación en el «Boletín Oficial del Estado», y el punto doce
-
-de la misma disposición final novena, que lo hará a los seis meses de la citada publicación
-
-en el «Boletín Oficial del Estado».
-
-2. No obstante, entrarán en vigor el día siguiente al de su publicación en el «Boletín
-
-Oficial del Estado» la disposición final primera, de modificación de la Ley 23/1982, de 16 de
-
-junio, reguladora del Patrimonio Nacional, la disposición final segunda, de modificación del
-
-Real Decreto-Ley 12/1995, de 28 de diciembre, sobre medidas urgentes en materia
-
-presupuestaria, tributaria y financiera, los puntos uno a tres de la disposición final quinta, de
+Disposición final decimoctava. Entrada en vigor.
+1. La presente Ley entrará en vigor al año de su publicación en el «Boletín Oficial del Estado», a excepción del punto cuatro de la disposición final quinta, de modificación de la Ley 22/2003, de 9 de julio, Concursal, de los puntos uno a once de la disposición final novena, de modificación del Texto Refundido de la Ley de Contratos del Sector Público, aprobado por Real Decreto Legislativo 3/2011, de 14 de noviembre y la disposición final decimosegunda, de restitución o compensación a los partidos políticos de bienes y derechos incautados en aplicación de la normativa sobre responsabilidades políticas que entrarán en vigor a los veinte días de su publicación en el «Boletín Oficial del Estado», y el punto doce de la misma disposición final novena, que lo hará a los seis meses de la citada publicación en el «Boletín Oficial del Estado».
+2. No obstante, entrarán en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado» la disposición final primera, de modificación de la Ley 23/1982, de 16 de junio, reguladora del Patrimonio Nacional, la disposición final segunda, de modificación del Real Decreto-Ley 12/1995, de 28 de diciembre, sobre medidas urgentes en materia presupuestaria, tributaria y financiera, los puntos uno a tres de la disposición final quinta, de modificación de la Ley 22/2003, de 9 de julio, Concursal, la disposición final séptima, de modificación de la Ley 38/2003, de 17 de noviembre, General de Subvenciones y la disposición final undécima, de modificación de la Ley 20/2015, de 14 de julio, de ordenación, supervisión y solvencia de las entidades aseguradoras y reaseguradoras.
+3. La disposición final décima de modificación de la disposición adicional décima tercera de la Ley 17/2012, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2013, entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado», sin perjuicio de que los apartados Uno, primer y segundo párrafo; Dos; Tres, párrafos primero y segundo; Cuatro; Cinco, párrafos primero a cuarto y, Seis, surtirán efectos a partir del 1 de enero de 2013, y de lo dispuesto en el apartado Siete.

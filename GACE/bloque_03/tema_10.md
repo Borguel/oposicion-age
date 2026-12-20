@@ -1,12 +1,31 @@
-# Otras políticas públicas: sistema sanitario, política exterior y cooperación al desarrollo, telecomunicaciones y sociedad de la información. Agenda 2030 y Objetivos de Desarrollo Sostenible.
+# Otras políticas públicas. El sistema sanitario: distribución de competencias, gestión y financiación. Política exterior y de cooperación al desarrollo. Régimen de telecomunicaciones y desarrollo de la sociedad de la información. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_10`
-- Publicado: sí · fichas: 131
+- Publicado: sí · fichas: 132
+
+## Ficha `propia_agenda_2030` — La Agenda 2030 y los Objetivos de Desarrollo Sostenible
+<!-- hash:089440501dea · fuente: Contenido original de la plataforma (Resolución 70/1 de la ONU; Estrategia de Desarrollo Sostenible 2030 revisada, 2026) · ingesta: 2026-12-20T09:24:57.630210 -->
+
+La Agenda 2030 y los Objetivos de Desarrollo Sostenible
+
+La Agenda 2030 para el Desarrollo Sostenible fue aprobada por la Asamblea General de las Naciones Unidas el 25 de septiembre de 2015 (Resolución 70/1, «Transformar nuestro mundo: la Agenda 2030 para el Desarrollo Sostenible»). Es un plan de acción en favor de las personas, el planeta y la prosperidad, que busca también fortalecer la paz universal y el acceso a la justicia; se resume en las «cinco P»: personas, planeta, prosperidad, paz y alianzas (partnerships). Se concreta en 17 Objetivos de Desarrollo Sostenible (ODS) y 169 metas, de carácter integrado e indivisible, que se aplican a todos los países y deben alcanzarse en 2030.
+
+Los 17 Objetivos de Desarrollo Sostenible
+
+1. Fin de la pobreza. 2. Hambre cero. 3. Salud y bienestar. 4. Educación de calidad. 5. Igualdad de género. 6. Agua limpia y saneamiento. 7. Energía asequible y no contaminante. 8. Trabajo decente y crecimiento económico. 9. Industria, innovación e infraestructura. 10. Reducción de las desigualdades. 11. Ciudades y comunidades sostenibles. 12. Producción y consumo responsables. 13. Acción por el clima. 14. Vida submarina. 15. Vida de ecosistemas terrestres. 16. Paz, justicia e instituciones sólidas. 17. Alianzas para lograr los objetivos.
+
+La Agenda 2030 en España
+
+España impulsa su implementación mediante el Plan de Acción para la Implementación de la Agenda 2030 (2018) y la Estrategia de Desarrollo Sostenible 2030, aprobada en 2021 y revisada en 2026 (Estrategia de Desarrollo Sostenible 2030 (Revisada), edición de febrero de 2026, del Ministerio de Derechos Sociales, Consumo y Agenda 2030). La revisión actualiza el diagnóstico, las metas y las políticas públicas, y reestructura los Retos País, que pasan de ocho a cuatro: 1) un estado del bienestar fuerte y universal para acabar con la pobreza y la desigualdad; 2) un sistema económico circular generador de bienestar y justicia social, laboral y ambiental; 3) una vertebración territorial sostenible para mejorar la cohesión social y abordar la emergencia climática y ambiental; y 4) vidas libres, iguales y en comunidad. A ellos se suma una dimensión transversal de gobernanza y coherencia de las políticas de desarrollo sostenible.
+
+La gobernanza se articula mediante órganos como la Comisión Delegada del Gobierno para la Agenda 2030, la Conferencia Sectorial y el Consejo de Desarrollo Sostenible, en el que participa la sociedad civil (regulado por la Orden DSA/819/2020, entre las fichas oficiales del tema sobre Gobierno Abierto y Agenda 2030). La coordinación corresponde al departamento ministerial con competencias en Agenda 2030 (actualmente, el Ministerio de Derechos Sociales, Consumo y Agenda 2030).
+
+Matiz: los ODS no son una norma jurídica vinculante, sino un compromiso político internacional que los Estados desarrollan mediante sus propias políticas y normas.
+
+Recuerda: Agenda 2030 = ONU, 25-9-2015; 17 ODS y 169 metas; horizonte 2030; cinco «P»; en España, Estrategia de Desarrollo Sostenible 2030 (2021), revisada en 2026 con 4 Retos País.
 
 ## Ficha `sub_div_001` — Ley 9/2014, de 9 de mayo, General de Telecomunicaciones. [Inclusión parcial]
-<!-- hash:182cf212bfdf · fuente: - · ingesta: - -->
-
-§ 19
+<!-- hash:919c8f3c7e84 · fuente: - · ingesta: - -->
 
 Ley 9/2014, de 9 de mayo, General de Telecomunicaciones.
 
@@ -79,8 +98,6 @@ código de país correspondiente a España (.es), de acuerdo con la política de
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 647 –
 
 se determine por el Ministerio de Industria, Energía y Turismo y en la normativa
 
@@ -189,7 +206,7 @@ abril, que regula el Régimen Jurídico de las Tasas y Precios Públicos, de una
 económico-financiera que justificará el importe de los mismos que se proponga y el grado de
 
 ## Ficha `sub_div_002` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:fd2043b1bb14 · fuente: - · ingesta: - -->
+<!-- hash:de101138f64f · fuente: - · ingesta: - -->
 
 amplio de telecomunicaciones, de forma que incluye las novedades que en materia de
 
@@ -261,11 +278,7 @@ asociados y la utilización compartida de los tramos finales de las redes de acc
 
 También se introducen importantes novedades en materia de dominio público
 
-radioeléctrico, incorporando medidas que facilitan el uso compartido del espectro NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 654 –
+radioeléctrico, incorporando medidas que facilitan el uso compartido del espectro 
 
 radioeléctrico por operadores y evitando restricciones indebidas a la implantación de puntos
 
@@ -366,17 +379,13 @@ En relación con los objetivos y principios, la ley reordena los ya enumerados e
 anterior ley, contribuyendo a su mejor comprensión y a una mejor visualización de aquellos
 
 ## Ficha `sub_div_003` — Ley 9/2014, de 9 de mayo, General de Telecomunicaciones. [Inclusión parcial]
-<!-- hash:df763042f2c2 · fuente: - · ingesta: - -->
+<!-- hash:c5611c884e37 · fuente: - · ingesta: - -->
 
 cobertura financiera de los costes correspondientes.
 
 La gestión recaudatoria de los precios públicos referidos en este apartado corresponde a
 
-la entidad pública empresarial Red.es que determinará el procedimiento para su liquidación y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 19  Ley General de Telecomunicaciones de 2014 [parcial]
-
-– 648 –
+la entidad pública empresarial Red.es que determinará el procedimiento para su liquidación y 
 
 pago mediante la Instrucción mencionada en el párrafo anterior en la que se establecerán los
 
@@ -478,26 +487,16 @@ El ejercicio de las potestades administrativas de comprobación, inspección, sa
 
 general, de control deberá respetar los parámetros y requerimientos técnicos esenciales
 
-necesarios para garantizar el funcionamiento de las distintas redes y servicios de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 19  Ley General de Telecomunicaciones de 2014 [parcial]
-
-– 649 –
+necesarios para garantizar el funcionamiento de las distintas redes y servicios de 
 
 comunicaciones electrónicas mencionados en el artículo 34.4 y en la disposición adicional
 
 undécima.
 
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 19  Ley General de Telecomunicaciones de 2014 [parcial]
-
-– 650 –
+[ . . . ]
 
 ## Ficha `sub_div_004` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:71c254d3e9e6 · fuente: - · ingesta: - -->
-
-§ 20
+<!-- hash:4e0b711bc70a · fuente: - · ingesta: - -->
 
 Ley 11/2022, de 28 de junio, General de Telecomunicaciones
 
@@ -570,8 +569,6 @@ las Tecnologías de la Información y el Conocimiento el 3,23 por ciento del PIB
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 651 –
 
 dando empleo a 446.881 personas. Además, según datos de evolución del mercado de la
 
@@ -682,17 +679,13 @@ dispersión poblacional y complicada orografía, resulta imprescindible para pos
 adecuado desarrollo económico y fomentar el emprendimiento y la creación de empleo.
 
 ## Ficha `sub_div_005` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:69720d427487 · fuente: - · ingesta: - -->
+<!-- hash:4166abfa7561 · fuente: - · ingesta: - -->
 
 En cuanto a los efectos económicos de la tecnología 5G, los análisis de la Comisión
 
 Europea sobre los beneficios estimados de su introducción en cuatro sectores productivos
 
-(automoción, salud, transporte y utilities) prevén un aumento progresivo hasta alcanzar los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 652 –
+(automoción, salud, transporte y utilities) prevén un aumento progresivo hasta alcanzar los 
 
 62.500 millones de euros de impacto directo anual dentro de la Unión Europea en 2025, lo
 
@@ -804,11 +797,7 @@ recuperación sostenible tras la pandemia por COVID-19, tal y como se refleja en
 
 recuperación y en el marco financiero plurianual 2021-2027, acordado por los líderes de la
 
-Unión Europea el 21 de julio de 2020.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 653 –
+Unión Europea el 21 de julio de 2020. 
 
 El Código refunde y actualiza, conforme a la Estrategia de Mercado Único Digital del año
 
@@ -849,7 +838,7 @@ vigente. No obstante, la presente ley sí recoge lo establecido en dicha Directi
 estando vigente. Esta ley aborda también otros aspectos incluidos dentro del concepto
 
 ## Ficha `sub_div_006` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:17d67a0c5bfc · fuente: - · ingesta: - -->
+<!-- hash:a2719ab64c9a · fuente: - · ingesta: - -->
 
 que deben ser considerados como prioritarios. Asimismo, añade determinados principios
 
@@ -861,11 +850,7 @@ Por último, se establecen aquellos servicios de telecomunicaciones que tienen l
 
 consideración de servicio público como son los servicios de telecomunicaciones para la
 
-seguridad y defensa nacionales, la seguridad pública, la seguridad vial y la protección civil.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 655 –
+seguridad y defensa nacionales, la seguridad pública, la seguridad vial y la protección civil. 
 
 El título II regula el régimen general de suministro de redes y de prestación de servicios y
 
@@ -979,11 +964,7 @@ para solucionar los desacuerdos, como que finalmente el Gobierno pueda autorizar
 
 ubicación o el itinerario concreto de una infraestructura de red de comunicaciones
 
-electrónicas, si bien en este caso, habida cuenta de las especialidades que rodean la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 656 –
+electrónicas, si bien en este caso, habida cuenta de las especialidades que rodean la 
 
 instalación de una red de comunicaciones electrónicas, y en aras de respetar las
 
@@ -1079,7 +1060,7 @@ TÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_008` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:016b53de53a1 · fuente: - · ingesta: - -->
+<!-- hash:8ce71d36a05e · fuente: - · ingesta: - -->
 
 Artículo 3.  Objetivos y principios de la ley.
 Los objetivos y principios de esta ley son los siguientes:
@@ -1118,9 +1099,7 @@ servicios de comunicaciones electrónicas, en recursos asociados y servicios aso
 toda la Unión;
 g) promover la inversión eficiente en materia de infraestructuras, especialmente en las 
 redes de muy alta capacidad, incluyendo, cuando proceda y con carácter prioritario, la 
-competencia basada en infraestructuras, reduciendo progresivamente la intervención ex ante NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 658 –
+competencia basada en infraestructuras, reduciendo progresivamente la intervención ex ante 
 en los mercados, posibilitando la coinversión y el uso compartido y fomentando la 
 innovación, teniendo debidamente en cuenta los riesgos en que incurren las empresas 
 inversoras;
@@ -1157,7 +1136,7 @@ necesitan de la instalación de redes de comunicaciones electrónicas y la mejor
 existentes para permitir impulsar distintas actividades económicas y sociales.
 
 ## Ficha `sub_div_009` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a4e9ecc48bf0 · fuente: - · ingesta: - -->
+<!-- hash:f51f90b31d0c · fuente: - · ingesta: - -->
 
 Artículo 6.  Requisitos exigibles para el suministro de las redes y la prestación de los 
 servicios de comunicaciones electrónicas.
@@ -1195,9 +1174,7 @@ g) una estimación de la fecha estimada de inicio de la actividad;
 h) Estados miembros afectados.
 3. Se regularán mediante real decreto los requisitos, la información a proporcionar y el 
 procedimiento para efectuar las notificaciones a que se refiere el apartado anterior. En todo 
-caso, cuando el Registro de operadores constate que las notificaciones no reúnen las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 661 –
+caso, cuando el Registro de operadores constate que las notificaciones no reúnen las 
 condiciones y requisitos establecidos dictará resolución motivada en un plazo máximo de 
 quince días hábiles desde su presentación, no teniendo por realizadas aquéllas.
 4. Los datos de las notificaciones contempladas en el apartado 2 que deban ser incluidos 
@@ -1251,7 +1228,7 @@ en los que efectuar las comunicaciones al Ministerio de Asuntos Económicos y
 Transformación Digital referidas en los apartados anteriores.
 
 ## Ficha `sub_div_010` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a91667b0f47f · fuente: - · ingesta: - -->
+<!-- hash:53177737cdf7 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto y ámbito de aplicación.
 1. El objeto de esta ley es la regulación de las telecomunicaciones, que comprende la 
@@ -1261,9 +1238,7 @@ radioeléctricos y los equipos terminales de telecomunicación, de conformidad c
 149.1.21.ª de la Constitución.
 En particular, esta ley es de aplicación al dominio público radioeléctrico utilizado por 
 parte de todas las redes de comunicaciones electrónicas, ya sean públicas o no, y con 
-independencia del servicio que haga uso del mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 657 –
+independencia del servicio que haga uso del mismo. 
 2. Quedan excluidos del ámbito de esta ley los servicios de comunicación audiovisual, 
 los servicios de intercambio de vídeos a través de plataforma, los contenidos audiovisuales 
 transmitidos a través de las redes, así como el régimen básico de los medios de 
@@ -1283,7 +1258,7 @@ de libre competencia.
 servicio público los servicios regulados en el artículo 4 y en el título III, respectivamente.
 
 ## Ficha `sub_div_011` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:e88bb3e77f60 · fuente: - · ingesta: - -->
+<!-- hash:c08bacd2fcbf · fuente: - · ingesta: - -->
 
 Artículo 4.  Servicios de telecomunicaciones para la seguridad nacional, la defensa 
 nacional, la seguridad pública, la seguridad vial y la protección civil.
@@ -1306,9 +1281,7 @@ Digital coordinarán la planificación del sistema de telecomunicaciones de las 
 Armadas, a fin de asegurar, en la medida de lo posible, su compatibilidad con los servicios 
 civiles. Asimismo, elaborarán los programas de coordinación tecnológica precisos que 
 faciliten la armonización, homologación y utilización, conjunta o indistinta, de los medios, 
-sistemas y redes civiles y militares en el ámbito de las telecomunicaciones. Para el estudio e NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 659 –
+sistemas y redes civiles y militares en el ámbito de las telecomunicaciones. Para el estudio e 
 informe de estas materias, se constituirán los órganos interministeriales que se consideren 
 adecuados, con la composición y competencia que se determinen mediante real decreto.
 4. En los ámbitos del orden público, la seguridad pública, seguridad vial y de la 
@@ -1363,9 +1336,7 @@ los de intervenir o explotar las redes a los que se refiere este apartado deber�
 comunicados por el Gobierno en el plazo de veinticuatro horas al órgano jurisdiccional 
 competente para que, en un plazo de cuarenta y ocho horas, establezca si los mismos 
 resultan acordes con los derechos fundamentales y libertades públicas reconocidas en el 
-ordenamiento jurídico, procediendo a su anulación en caso negativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 660 –
+ordenamiento jurídico, procediendo a su anulación en caso negativo. 
 7. La regulación contenida en esta ley se entiende sin perjuicio de lo previsto en la 
 normativa específica sobre las telecomunicaciones relacionadas con el orden público, la 
 seguridad pública, la defensa nacional y la seguridad nacional.
@@ -1376,15 +1347,13 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_012` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:f5b48589bebd · fuente: - · ingesta: - -->
+<!-- hash:587239761aaf · fuente: - · ingesta: - -->
 
 Artículo 7.  Registro de operadores.
 1. Se crea, dependiente de la Comisión Nacional de los Mercados y la Competencia, el 
 Registro de operadores. Dicho Registro será de carácter público y su regulación se hará por 
 real decreto. Se garantizará que el acceso a dicho Registro pueda efectuarse por medios 
-electrónicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 662 –
+electrónicos. 
 2. En el Registro deberán inscribirse los datos que se determinen mediante real decreto 
 relativos a las personas físicas o jurídicas que hayan notificado, en los términos indicados en 
 el apartado 2 del artículo 6, su intención de suministrar redes públicas o prestar servicios de 
@@ -1436,7 +1405,7 @@ CAPÍTULO III
 Acceso a las redes y recursos asociados e interconexión
 
 ## Ficha `sub_div_015` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:061bc5f725f9 · fuente: - · ingesta: - -->
+<!-- hash:6cdf6aaf7cd2 · fuente: - · ingesta: - -->
 
 Artículo 14.  Principios generales aplicables al acceso a las redes y recursos asociados y a 
 su interconexión.
@@ -1476,9 +1445,7 @@ b) en casos justificados, cuando la conectividad de extremo a extremo entre usua
 finales esté en peligro debido a una falta de interoperabilidad entre los servicios de 
 comunicaciones interpersonales, y en la medida en que sea necesario para garantizar la 
 conectividad de extremo a extremo entre usuarios finales, obligaciones a los proveedores de 
-servicios de comunicaciones interpersonales independientes de la numeración para que sus NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 668 –
+servicios de comunicaciones interpersonales independientes de la numeración para que sus 
 servicios sean interoperables. Estas obligaciones únicamente podrán imponerse cuando se 
 den las dos circunstancias siguientes:
 1.º en la medida necesaria para garantizar la interoperabilidad de los servicios de 
@@ -1514,7 +1481,7 @@ CAPÍTULO IV
 Regulación ex ante de los mercados
 
 ## Ficha `sub_div_016` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:3b5e0cc53dc3 · fuente: - · ingesta: - -->
+<!-- hash:fff110d632f3 · fuente: - · ingesta: - -->
 
 Artículo 9.  Obligaciones de suministro de información.
 1. El Ministerio de Asuntos Económicos y Transformación Digital y la Comisión Nacional 
@@ -1537,9 +1504,7 @@ electrónicas por parte de operadores controlados directa o indirectamente por
 Administraciones públicas cumplen las condiciones establecidas por esta ley y sus normas 
 de desarrollo;
 d) evaluar la procedencia de las solicitudes de derechos de uso del dominio público 
-radioeléctrico y de la numeración;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 663 –
+radioeléctrico y de la numeración; 
 e) comprobar el uso efectivo y eficiente de frecuencias y números y el cumplimiento de 
 las obligaciones que resulten de los derechos de uso del dominio público radioeléctrico, de la 
 numeración o de la ocupación del dominio público o de la propiedad privada;
@@ -1595,9 +1560,7 @@ autoridades no dispongan de la información solicitada o la misma no pueda ser
 proporcionada al ser confidencial por razones de seguridad o de secreto comercial o 
 industrial, los órganos competentes de las Administraciones públicas podrán solicitar dicha 
 información en materia de telecomunicaciones de las personas físicas o jurídicas que 
-suministren redes o presten servicios de comunicaciones electrónicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 664 –
+suministren redes o presten servicios de comunicaciones electrónicas. 
 3. La Comisión Nacional de los Mercados y la Competencia podrá solicitar información 
 del punto de información único establecido de acuerdo al Real Decreto 330/2016, de 9 de 
 septiembre, relativo a medidas para reducir el coste del despliegue de las redes de 
@@ -1610,7 +1573,7 @@ pueda afectar a la seguridad e integridad de las redes y de los servicios de com
 electrónicas o al secreto comercial o industrial.
 
 ## Ficha `sub_div_017` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:54995cec93ac · fuente: - · ingesta: - -->
+<!-- hash:9d0697701932 · fuente: - · ingesta: - -->
 
 Artículo 13.  Suministro de redes públicas y prestación de servicios de comunicaciones
 
@@ -1656,11 +1619,7 @@ explotación de redes públicas o la prestación de servicios de comunicaciones 
 
 disponibles al público y, en especial, los criterios, condiciones y requisitos para que dichos
 
-operadores actúen con sujeción al principio de inversor privado en una economía de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 666 –
+operadores actúen con sujeción al principio de inversor privado en una economía de 
 
 mercado. En particular, en dicho real decreto se establecerán los supuestos en los que,
 
@@ -1770,11 +1729,7 @@ estos locales, que se determinen reglamentariamente.
 
 b) cuando se desarrollen iniciativas que agregan y permiten el acceso recíproco o de otra
 
-forma a sus RLAN por parte de diferentes usuarios finales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 667 –
+forma a sus RLAN por parte de diferentes usuarios finales. 
 
 c) cuando el suministro de acceso a una red pública de comunicaciones electrónicas a
 
@@ -1799,7 +1754,7 @@ Comisión Europea y sus Servicios o entidades se regirá en exclusiva por el ins
 regule el otorgamiento de las ayudas y el resto de normativa europea, no siendo necesaria la
 
 ## Ficha `sub_div_018` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:8d679b71211f · fuente: - · ingesta: - -->
+<!-- hash:1648ee89858a · fuente: - · ingesta: - -->
 
 Artículo 10.  Normas técnicas.
 1. El Ministerio de Asuntos Económicos y Transformación Digital garantizará la utilización 
@@ -1842,9 +1797,7 @@ Artículo 11.  Derechos derivados de la notificación.
 1. La notificación a que se refiere el artículo 6.2 habilita a ejercer los derechos 
 establecidos en esta ley y su normativa de desarrollo.
 2. En particular, la notificación habilita a la siguiente lista mínima de derechos:
-a) suministrar redes y prestar servicios de comunicaciones electrónicas;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 665 –
+a) suministrar redes y prestar servicios de comunicaciones electrónicas; 
 b) poder obtener derechos de uso y ocupación de propiedad privada y de dominio 
 público en los términos indicados en el título III;
 c) poder obtener derechos de uso de dominio público radioeléctrico en los términos 
@@ -1880,7 +1833,7 @@ asociadas con las redes o servicios de comunicaciones electrónicas sea inferior
 millones de euros en la Unión Europea.
 
 ## Ficha `sub_div_019` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:ce9f5a42f753 · fuente: - · ingesta: - -->
+<!-- hash:ea092f8f7ae2 · fuente: - · ingesta: - -->
 
 Artículo 15.  Definición de mercados de referencia.
 1. La Comisión Nacional de los Mercados y la Competencia, teniendo en cuenta la 
@@ -1900,9 +1853,7 @@ autoridad nacional de reglamentación de otro u otros Estados miembros una solic
 motivada al ORECE, a fin de que este organismo efectúe un análisis relativo a la posible 
 existencia de un mercado transnacional, para su posterior valoración por la Comisión 
 Europea. En el caso de mercados transnacionales determinados por la Comisión Europea, 
-las autoridades nacionales de reglamentación afectadas efectuarán un análisis conjunto de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 669 –
+las autoridades nacionales de reglamentación afectadas efectuarán un análisis conjunto de 
 mercado y se pronunciarán concertadamente sobre la imposición, el mantenimiento, la 
 modificación o la supresión de las obligaciones específicas.
 3. La Comisión Nacional de los Mercados y la Competencia, junto con la autoridad 
@@ -1958,9 +1909,7 @@ plurianuales de actuación que apruebe y en los que debe constar sus objetivos y
 a tenor de lo dispuesto en el artículo 20.16 de la Ley 3/2013, de 4 de junio, de creación de la 
 Comisión Nacional de los Mercados y la Competencia, deberá identificar los mercados 
 relevantes que vaya a analizar y las actuaciones necesarias para la adecuada realización de 
-dicho análisis dentro de los plazos previstos en este artículo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 670 –
+dicho análisis dentro de los plazos previstos en este artículo. 
 5. La persona titular de la Presidencia de la Comisión Nacional de los Mercados y la 
 Competencia, en el marco del control parlamentario anual a que se refiere el artículo 39.1 de 
 la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la 
@@ -1968,7 +1917,7 @@ Competencia, deberá dar cuenta del resultado de los análisis de los mercados y
 cumplimiento de los plazos establecidos en este artículo.
 
 ## Ficha `sub_div_020` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:223d6356097b · fuente: - · ingesta: - -->
+<!-- hash:2a8efdbf087d · fuente: - · ingesta: - -->
 
 Artículo 18.  Obligaciones específicas aplicables a los operadores con peso significativo en
 
@@ -2058,11 +2007,7 @@ uso de obra civil, incluidos, entre otros, edificios o accesos a edificios, cabl
 
 torres y otras estructuras de soporte, postes, mástiles, conductos, tuberías, cámaras de
 
-inspección, bocas de inspección y armarios, en situaciones en las que se llegue a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 672 –
+inspección, bocas de inspección y armarios, en situaciones en las que se llegue a la 
 
 conclusión de que la denegación de acceso o el acceso otorgado en virtud de términos y
 
@@ -2159,7 +2104,7 @@ servicios de extremo a extremo ofrecidos a los usuarios o la itinerancia en rede
 i) proporcione acceso a sistemas de apoyo operativos o a sistemas informáticos similares
 
 ## Ficha `sub_div_021` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:7a3b64293c5b · fuente: - · ingesta: - -->
+<!-- hash:0397da176886 · fuente: - · ingesta: - -->
 
 Artículo 17.  Procedimiento para la imposición de obligaciones específicas.
 1. La Comisión Nacional de los Mercados y la Competencia, previo informe de la 
@@ -2208,9 +2153,7 @@ impuestas.
 5. Cuando la Comisión Nacional de los Mercados y la Competencia determine que en un 
 mercado considerado se justifica la imposición de las obligaciones específicas, determinará, 
 identificará y hará públicos, previo informe de la Secretaría de Estado de Economía y Apoyo 
-a la Empresa y de la Secretaría de Estado de Telecomunicaciones e Infraestructuras NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 671 –
+a la Empresa y de la Secretaría de Estado de Telecomunicaciones e Infraestructuras 
 Digitales, el operador u operadores que, individual o conjuntamente, poseen un peso 
 significativo en cada mercado considerado.
 Cuando un operador tenga un peso significativo en un mercado determinado, la 
@@ -2223,7 +2166,7 @@ obligaciones específicas adecuadas en el mercado estrechamente relacionado, en 
 artículo 18.
 
 ## Ficha `sub_div_022` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:4cb698c38996 · fuente: - · ingesta: - -->
+<!-- hash:f2d4d2c0161b · fuente: - · ingesta: - -->
 
 necesarios para garantizar condiciones equitativas de competencia en la prestación de
 
@@ -2241,11 +2184,7 @@ conveniencia de imponer cualesquiera de las posibles obligaciones específicas p
 
 el apartado 2, y en particular al evaluar, de conformidad con el principio de proporcionalidad,
 
-si dichas obligaciones deberían imponerse y de qué manera, analizará si otras formas de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 673 –
+si dichas obligaciones deberían imponerse y de qué manera, analizará si otras formas de 
 
 acceso a los insumos al por mayor, bien en el mismo mercado o en un mercado mayorista
 
@@ -2357,11 +2296,7 @@ mercado, la Comisión Nacional de los Mercados y la Competencia valorará sin de
 
 necesario revisar las obligaciones impuestas a los operadores que hayan sido declarados
 
-con peso significativo en el mercado y modificar cualquier decisión previa, incluidas la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 674 –
+con peso significativo en el mercado y modificar cualquier decisión previa, incluidas la 
 
 supresión de obligaciones o la imposición de nuevas, previa realización de la notificación
 
@@ -2390,7 +2325,7 @@ referencia considerados en este artículo y determinará las condiciones para su
 modificación o supresión.
 
 ## Ficha `sub_div_023` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:e4eefd12a787 · fuente: - · ingesta: - -->
+<!-- hash:15a5da4573e7 · fuente: - · ingesta: - -->
 
 Artículo 19.  Compromisos de acceso o coinversión ofrecidos por el operador.
 1. Los operadores que hayan sido calificados con peso significativo en el mercado 
@@ -2431,9 +2366,7 @@ Nacional de los Mercados y la Competencia comunicará al operador que haya sido
 declarado con peso significativo en el mercado sus conclusiones preliminares sobre si los 
 compromisos ofrecidos cumplen o no los objetivos, criterios y procedimientos previstos en el 
 presente artículo y las condiciones en las que podría otorgar carácter vinculante a los citados 
-compromisos. El operador podrá revisar su oferta inicial para tener en cuenta las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 675 –
+compromisos. El operador podrá revisar su oferta inicial para tener en cuenta las 
 conclusiones preliminares de la Comisión Nacional de los Mercados y la Competencia y para 
 cumplir los criterios establecidos.
 3. La Comisión Nacional de los Mercados y la Competencia podrá adoptar una decisión 
@@ -2464,7 +2397,7 @@ acceso y los acuerdos de coinversión se entenderán sin perjuicio de la aplicac
 mismos de la normativa en materia de competencia.
 
 ## Ficha `sub_div_024` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:9f90dcca2de7 · fuente: - · ingesta: - -->
+<!-- hash:e72b06733b9b · fuente: - · ingesta: - -->
 
 Artículo 24.  Obligaciones en mercados minoristas.
 1. La Comisión Nacional de los Mercados y la Competencia se abstendrá de aplicar 
@@ -2516,9 +2449,7 @@ La imposición de la obligación de separación funcional prevista en el present
 entenderá sin perjuicio de las medidas estructurales que se pudieran adoptar en aplicación 
 de la normativa en materia de competencia.
 2. Cuando la Comisión Nacional de los Mercados y la Competencia se proponga imponer 
-una obligación de separación funcional, elaborará una propuesta que incluya:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 679 –
+una obligación de separación funcional, elaborará una propuesta que incluya: 
 a) motivos que justifiquen las conclusiones a las que ha llegado;
 b) razones por las que hay pocas posibilidades, o ninguna, de competencia basada en la 
 infraestructura en un plazo razonable;
@@ -2556,7 +2487,7 @@ Comisión Nacional de los Mercados y la Competencia impondrá, mantendrá, modif
 suprimirá las obligaciones específicas correspondientes.
 
 ## Ficha `sub_div_025` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:65ed45d7c140 · fuente: - · ingesta: - -->
+<!-- hash:d07bb72c22e6 · fuente: - · ingesta: - -->
 
 Artículo 21.  Operadores exclusivamente mayoristas.
 1. La Comisión Nacional de los Mercados y la Competencia, cuando designe a un 
@@ -2579,9 +2510,7 @@ de no discriminación o de acceso a elementos o a recursos específicos de las r
 recursos asociados y a su utilización, establecidas en el artículo 18.1.b) y e) o en relación 
 con la fijación de precios justos y razonables si así lo justifica un análisis del mercado que 
 incluya una evaluación prospectiva del comportamiento probable del operador con peso 
-significativo en el mercado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 677 –
+significativo en el mercado. 
 3. La Comisión Nacional de los Mercados y la Competencia revisará en cualquier 
 momento las obligaciones impuestas al operador exclusivamente mayorista con arreglo al 
 presente artículo si llega a la conclusión de que las condiciones establecidas en el apartado 
@@ -2637,14 +2566,12 @@ Comunicaciones Electrónicas.
 velará por el cumplimiento de la aplicación de las tarifas de terminación de llamadas de voz 
 establecidas a escala europea. En cualquier momento, la Comisión Nacional de los 
 Mercados y la Competencia podrá exigir a un operador de servicios de terminación de 
-llamadas de voz que modifique la tarifa que cobra a otros operadores si no cumple las tarifas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 678 –
+llamadas de voz que modifique la tarifa que cobra a otros operadores si no cumple las tarifas 
 máximas de terminación de llamadas de voz en redes fijas y en redes móviles establecidas 
 por la Comisión Europea.
 
 ## Ficha `sub_div_026` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:6ab3ec8d7bc3 · fuente: - · ingesta: - -->
+<!-- hash:c821d79b059e · fuente: - · ingesta: - -->
 
 Artículo 20.  Compromisos de coinversión en redes de muy alta capacidad.
 1. Los operadores que hayan sido declarados con peso significativo en el mercado en 
@@ -2672,9 +2599,7 @@ capacidad de la red en la medida en que sea objeto de coinversión;
 infraestructura objeto de coinversión;
 c) el operador la hace pública al menos seis meses antes del inicio del despliegue de la 
 nueva red, salvo que se trate de un operador exclusivamente mayorista en los términos 
-indicados en el artículo 21;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 676 –
+indicados en el artículo 21; 
 d) los operadores solicitantes de acceso que no participen en la coinversión pueden 
 beneficiarse desde el principio de la misma calidad y velocidad, de las mismas condiciones y 
 de la misma penetración entre los usuarios finales disponible antes del despliegue, 
@@ -2709,7 +2634,7 @@ Comisión Nacional de los Mercados y la Competencia de resolver los conflictos q
 planteen entre empresas en el marco de un acuerdo de coinversión.
 
 ## Ficha `sub_div_027` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:85aa4489f79e · fuente: - · ingesta: - -->
+<!-- hash:66a3f6454ceb · fuente: - · ingesta: - -->
 
 Artículo 31.  Planes nacionales de numeración.
 1. Los planes nacionales de numeración y sus disposiciones de desarrollo designarán los 
@@ -2720,9 +2645,7 @@ de desarrollo podrán incluir los principios de fijación de precios y los preci
 puedan aplicarse a los efectos de garantizar la protección de los consumidores.
 2. El contenido de los citados planes y el de los actos derivados de su desarrollo y 
 gestión serán públicos, salvo en lo relativo a materias que puedan afectar a la seguridad 
-nacional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 683 –
+nacional. 
 3. A fin de cumplir con las obligaciones y recomendaciones internacionales o para 
 garantizar la disponibilidad suficiente de números, la persona titular del Ministerio de Asuntos 
 Económicos y Transformación Digital podrá, mediante orden que se publicará con la debida 
@@ -2778,9 +2701,7 @@ Internacionales de Llamada Gratuita.
 3. Asimismo, mediante real decreto, previo informe de la Comisión Nacional de los 
 Mercados y la Competencia, se establecerán las condiciones en las que los operadores de 
 redes públicas de comunicaciones electrónicas o servicios de comunicaciones electrónicas 
-disponibles al público lleven a cabo el bloqueo de acceso a números o servicios, siempre NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 684 –
+disponibles al público lleven a cabo el bloqueo de acceso a números o servicios, siempre 
 que esté justificado por motivos de tráfico no permitido y de tráfico irregular con fines 
 fraudulentos, y los casos en que los prestadores de servicios de comunicaciones 
 electrónicas retengan los correspondientes ingresos por interconexión u otros servicios. La 
@@ -2799,15 +2720,13 @@ de numeración sólo sean accesibles previa petición expresa del usuario, en la
 que se fijen mediante orden.
 
 ## Ficha `sub_div_028` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:bacb9bd613d3 · fuente: - · ingesta: - -->
+<!-- hash:121dcfec870e · fuente: - · ingesta: - -->
 
 Artículo 29.  Resolución de conflictos transfronterizos.
 1. En caso de producirse un conflicto transfronterizo en el que una de las partes esté 
 radicada en otro Estado miembro de la Unión Europea, salvo cuando el conflicto verse sobre 
 la coordinación del espectro radioeléctrico, la Comisión Nacional de los Mercados y la 
-Competencia, en caso de que cualquiera de las partes así lo solicite, coordinará sus NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 681 –
+Competencia, en caso de que cualquiera de las partes así lo solicite, coordinará sus 
 esfuerzos para encontrar una solución al conflicto con la otra u otras autoridades nacionales 
 de reglamentación afectadas.
 2. Cuando el conflicto afecte a las relaciones comerciales entre España y otro Estado 
@@ -2834,7 +2753,7 @@ CAPÍTULO VII
 Numeración
 
 ## Ficha `sub_div_029` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:ce02cbcbf311 · fuente: - · ingesta: - -->
+<!-- hash:1c776dfdca78 · fuente: - · ingesta: - -->
 
 Artículo 26.  Separación funcional voluntaria.
 1. En el supuesto de que un operador que haya sido declarado con peso significativo en 
@@ -2855,9 +2774,7 @@ discriminatorio de terceros. La oferta de compromisos incluirá detalles suficie
 términos de calendario de ejecución y duración, a fin de permitir a la Comisión Nacional de 
 los Mercados y la Competencia que pueda llevar a cabo sus funciones. Tales compromisos 
 podrán extenderse más allá del período máximo para las revisiones de los mercados 
-relevantes establecidos en el artículo 16.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 680 –
+relevantes establecidos en el artículo 16. 
 3. En el caso de que se realice la separación funcional voluntaria, la Comisión Nacional 
 de los Mercados y la Competencia evaluará el efecto de la transacción prevista, junto con los 
 compromisos propuestos en su caso, sobre las obligaciones reglamentarias impuestas a esa 
@@ -2908,7 +2825,7 @@ la Competencia no impide que cualquiera de las partes pueda emprender acciones l
 ante los órganos jurisdiccionales.
 
 ## Ficha `sub_div_030` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:522a51549866 · fuente: - · ingesta: - -->
+<!-- hash:057cb18098ab · fuente: - · ingesta: - -->
 
 Artículo 33.  Conservación de los números por los usuarios finales y fomento de la provisión 
 inalámbrica para facilitar el cambio de operador.
@@ -2948,9 +2865,7 @@ pertinentes para que los usuarios finales con discapacidad puedan tener el mejor
 posible a los servicios prestados a través de los números armonizados europeos que 
 comienzan por las cifras 116. En la atribución de tales números, dicho Ministerio establecerá 
 las condiciones que faciliten el acceso a los servicios que se presten a través de ellos por los 
-usuarios finales con discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 685 –
+usuarios finales con discapacidad. 
 Entre las referidas condiciones podrán incluirse, en función del servicio en concreto de 
 valor social que se trate, la de posibilitar la comunicación total a través de voz, texto y video 
 para que las personas con discapacidad sensorial no se queden excluidas.
@@ -2999,12 +2914,10 @@ en condiciones de precio, cobertura y calidad de servicio similares a aquellas e
 operadores designados deben prestarlas, podrá, previo informe de la Comisión Nacional de 
 los Mercados y la Competencia y audiencia a los interesados, determinar el cese de su 
 prestación como obligación de servicio público y, en consecuencia, de la financiación 
-prevista para tales obligaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 686 –
+prevista para tales obligaciones.
 
 ## Ficha `sub_div_031` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:042dffc2d077 · fuente: - · ingesta: - -->
+<!-- hash:97903dec6265 · fuente: - · ingesta: - -->
 
 Artículo 30.  Principios generales.
 1. Para los servicios de comunicaciones electrónicas disponibles al público se 
@@ -3035,9 +2948,7 @@ discriminatorios, proporcionados y transparentes. Estos procedimientos se establ
 mediante real decreto.
 Las decisiones relativas a los otorgamientos de derechos de uso se adoptarán, 
 comunicarán y harán públicas en el plazo máximo de tres semanas desde la recepción de la 
-solicitud completa, salvo cuando se apliquen procedimientos de selección comparativa o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 682 –
+solicitud completa, salvo cuando se apliquen procedimientos de selección comparativa o 
 competitiva, en cuyo caso, el plazo máximo será de seis semanas desde el fin del plazo de 
 recepción de ofertas. En estas decisiones se especificará si el titular de los derechos puede 
 cederlos, y en qué condiciones.
@@ -3086,7 +2997,7 @@ concretos dentro de la Unión Europea cuando ello promueva al mismo tiempo el
 funcionamiento del mercado interior y el desarrollo de servicios paneuropeos.
 
 ## Ficha `sub_div_032` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:792507af0ec8 · fuente: - · ingesta: - -->
+<!-- hash:c989e5a69cea · fuente: - · ingesta: - -->
 
 Artículo 38.  Asequibilidad del servicio universal.
 1. Los precios minoristas en los que se prestan los servicios incluidos dentro del servicio 
@@ -3099,9 +3010,7 @@ determinar de que los consumidores tienen rentas bajas o necesidades sociales es
 Ministerio de Asuntos Económicos y Transformación Digital y con el departamento ministerial 
 competente en materia de protección de los consumidores y usuarios, supervisará la 
 evolución y el nivel de la tarificación al público de los servicios incluidos en el servicio 
-universal, bien sean prestados por todos los operadores o bien sean prestados por el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 687 –
+universal, bien sean prestados por todos los operadores o bien sean prestados por el 
 operador u operadores designados, en particular en relación con los niveles nacionales de 
 precios al consumo y de rentas.
 3. Todos los operadores que presten servicios de acceso a una internet de banda ancha 
@@ -3158,9 +3067,7 @@ y los servicios de comunicaciones vocales que se presten a través de una conexi
 subyacente en una ubicación fija en el marco del servicio universal deben garantizar el 
 cumplimiento de las condiciones de velocidad de acceso a internet y de prestación de los 
 servicios normativamente establecidas así como las que figuren en los correspondientes 
-contratos con los consumidores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 688 –
+contratos con los consumidores. 
 
 Artículo 39.  Accesibilidad del servicio universal.
 1. Los consumidores con discapacidad deben tener un acceso a los servicios incluidos 
@@ -3219,7 +3126,7 @@ determinación de los servicios que forman parte del servicio universal, así co
 de las obligaciones de servicio universal.
 
 ## Ficha `sub_div_034` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:244d7037fdf7 · fuente: - · ingesta: - -->
+<!-- hash:b2fd6a3aeb71 · fuente: - · ingesta: - -->
 
 Artículo 40.  Designación de los operadores encargados de la prestación del servicio 
 universal.
@@ -3264,9 +3171,7 @@ relacionados en la parte A del anexo VI del Código Europeo de Comunicaciones
 Electrónicas, a fin de permitir a los consumidores el seguimiento y control de sus propios 
 gastos.
 2. Dichos operadores deberán implantar un sistema para evitar la desconexión 
-injustificada del servicio de comunicaciones vocales o de un servicio de acceso adecuado a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 689 –
+injustificada del servicio de comunicaciones vocales o de un servicio de acceso adecuado a 
 internet de banda ancha de los consumidores con rentas bajas o con necesidades sociales 
 especiales, incluido un mecanismo adecuado para verificar el interés por seguir utilizando el 
 servicio.
@@ -3275,7 +3180,7 @@ universal no pueden verse obligados al pago de facilidades o servicios adicional
 sean necesarios o que resulten superfluos para el servicio solicitado.
 
 ## Ficha `sub_div_035` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:f5ac8f064594 · fuente: - · ingesta: - -->
+<!-- hash:3c14d685a9ba · fuente: - · ingesta: - -->
 
 Artículo 46.  Ubicación compartida y uso compartido de la propiedad pública o privada.
 1. Los operadores de redes públicas de comunicaciones electrónicas podrán celebrar de 
@@ -3299,9 +3204,7 @@ privada en que se van a establecer las redes públicas de comunicaciones electr�
 uso compartido de los elementos de red y recursos asociados, determinando, en su caso, los 
 criterios para compartir los gastos que produzca la ubicación o el uso compartido.
 Cuando una Administración Pública competente considere que por razones de medio 
-ambiente, salud pública, seguridad pública u ordenación urbana y territorial se justifica la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 692 –
+ambiente, salud pública, seguridad pública u ordenación urbana y territorial se justifica la 
 imposición de la utilización compartida del dominio público o la propiedad privada, podrá 
 instar de manera motivada al Ministerio de Asuntos Económicos y Transformación Digital el 
 inicio del procedimiento establecido en el párrafo anterior. En estos casos, antes de que el 
@@ -3336,7 +3239,7 @@ radioeléctrico que pueden verse afectados y se deberán respetar los principios
 transparencia y publicidad.
 
 ## Ficha `sub_div_036` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:351f09374e78 · fuente: - · ingesta: - -->
+<!-- hash:f3037e7b83e1 · fuente: - · ingesta: - -->
 
 Artículo 42.  Coste y financiación del servicio universal.
 1. Todas las obligaciones que se incluyen en el servicio universal estarán sujetas a los 
@@ -3386,9 +3289,7 @@ Los operadores sujetos a obligaciones de prestación del servicio universal reci
 este fondo la cantidad correspondiente al coste neto que les supone dicha obligación, 
 calculado según el procedimiento establecido en este artículo.
 La Comisión Nacional de los Mercados y la Competencia se encargará de la gestión del 
-Fondo nacional del servicio universal. Mediante real decreto se determinará su estructura, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 690 –
+Fondo nacional del servicio universal. Mediante real decreto se determinará su estructura, 
 organización, mecanismos de control y la forma y plazos en los que se realizarán las 
 aportaciones.
 6. Mediante real decreto podrá preverse la existencia de un mecanismo de 
@@ -3420,7 +3321,7 @@ ser beneficiarios en el procedimiento de expropiación forzosa y al
 establecimiento a su favor de servidumbres y de limitaciones a la propiedad
 
 ## Ficha `sub_div_037` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:d518d204f17c · fuente: - · ingesta: - -->
+<!-- hash:023a1cad925d · fuente: - · ingesta: - -->
 
 Artículo 44.  Derecho de ocupación de la propiedad privada.
 1. Los operadores tendrán derecho, en los términos de este capítulo, a la ocupación de 
@@ -3443,9 +3344,7 @@ ocupación para la instalación de redes públicas de comunicaciones electrónic
 de lo previsto en la legislación de expropiación forzosa.
 3. Con carácter previo a la aprobación del proyecto técnico, se recabará informe del 
 órgano de la Comunidad Autónoma competente en materia de ordenación del territorio, que 
-habrá de ser emitido en el plazo máximo de treinta días hábiles desde su solicitud. Si el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 691 –
+habrá de ser emitido en el plazo máximo de treinta días hábiles desde su solicitud. Si el 
 proyecto afecta a un área geográfica relevante o pudiera tener afecciones ambientales, este 
 plazo será ampliado hasta tres meses. Asimismo, se recabará informe de los Ayuntamientos 
 afectados sobre compatibilidad del proyecto técnico con la ordenación urbanística vigente, 
@@ -3481,11 +3380,7 @@ se entenderá aprobado si no hubiera pronunciamiento expreso en contra justifica
 adecuadamente.
 
 ## Ficha `sub_div_038` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:30efdf063042 · fuente: - · ingesta: - -->
-
-§ 20  Ley General de Telecomunicaciones
-
-– 697 –
+<!-- hash:79316c67e98b · fuente: - · ingesta: - -->
 
 La instalación de los puntos de acceso inalámbrico para pequeñas áreas y sus recursos
 
@@ -3540,7 +3435,7 @@ dichos operadores y los órganos encargados de la regulación y gestión de los 
 utilización del dominio público correspondiente.
 
 ## Ficha `sub_div_039` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:69d0354e0af5 · fuente: - · ingesta: - -->
+<!-- hash:936a54612d4c · fuente: - · ingesta: - -->
 
 Artículo 48.  Estudios geográficos.
 1. El Ministerio de Asuntos Económicos y Transformación Digital efectuará anualmente 
@@ -3565,9 +3460,7 @@ ofrezca velocidades de descarga o transferencia de al menos 100 Mbps o redes de 
 capacidad o de mejorar o extender significativamente sus redes hasta alcanzar una 
 velocidad de descarga o transferencia de al menos 100 Mbps. Esta declaración de 
 intenciones supone un compromiso en firme por parte del operador, de forma que su 
-incumplimiento por causas imputables al operador que produzca un perjuicio al interés NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 693 –
+incumplimiento por causas imputables al operador que produzca un perjuicio al interés 
 público en el diseño de planes nacionales de banda ancha, en la determinación de 
 obligaciones de cobertura ligadas a los derechos de uso del espectro radioeléctrico o en la 
 verificación de la disponibilidad de servicios en el marco de la obligación de servicio 
@@ -3612,7 +3505,7 @@ Sección 2.ª Normativa de las Administraciones públicas que afecte a la
 instalación o explotación de redes públicas de comunicaciones electrónicas
 
 ## Ficha `sub_div_040` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:674e32915ed1 · fuente: - · ingesta: - -->
+<!-- hash:54ea8c79810a · fuente: - · ingesta: - -->
 
 su uso por razones técnicas los operadores podrán efectuar despliegues aéreos siguiendo
 
@@ -3680,11 +3573,7 @@ Para la instalación y despliegue de redes públicas de comunicaciones electrón
 
 recursos asociados que deban realizarse en dominio público, las Administraciones públicas
 
-podrán establecer, cada una en el ámbito exclusivo de sus competencias y para todos o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 696 –
+podrán establecer, cada una en el ámbito exclusivo de sus competencias y para todos o 
 
 algunos de los casos, que la tramitación se realice mediante declaración responsable o
 
@@ -3794,10 +3683,10 @@ edificios o lugares de valor arquitectónico, histórico o natural que estén pr
 
 acuerdo con la legislación nacional o, en su caso, por motivos de seguridad pública o
 
-seguridad nacional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+seguridad nacional.
 
 ## Ficha `sub_div_041` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:bfc938566e04 · fuente: - · ingesta: - -->
+<!-- hash:044e73b16a8b · fuente: - · ingesta: - -->
 
 Artículo 49.  Colaboración entre Administraciones públicas en la instalación o explotación de
 
@@ -3821,11 +3710,7 @@ su previsión en los instrumentos de planificación urbanística tiene el carác
 
 determinaciones estructurantes. Su instalación y despliegue constituyen obras de interés
 
-general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 694 –
+general. 
 
 3. La normativa elaborada por las Administraciones públicas que afecte a la instalación o
 
@@ -3939,11 +3824,7 @@ la presentación de la solicitud, salvo en caso de expropiación. No obstante lo
 
 obtención de permisos, autorizaciones o licencias relativos a las obras civiles necesarias
 
-para desplegar elementos de las redes públicas de comunicaciones electrónicas de alta o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 695 –
+para desplegar elementos de las redes públicas de comunicaciones electrónicas de alta o 
 
 muy alta capacidad, las Administraciones públicas concederán o denegarán los mismos
 
@@ -3990,16 +3871,14 @@ comunicaciones electrónicas.
 En los casos en los que no existan dichas canalizaciones o no sea posible o razonable
 
 ## Ficha `sub_div_042` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a4b411b86eec · fuente: - · ingesta: - -->
+<!-- hash:e51ad1d7be4a · fuente: - · ingesta: - -->
 
 Artículo 51.  Previsión de infraestructuras de comunicaciones electrónicas en proyectos de 
 urbanización y en obras civiles financiadas con recursos públicos.
 1. Cuando se acometan proyectos de urbanización, el proyecto técnico de urbanización 
 deberá ir acompañado de un proyecto específico de telecomunicaciones que deberá prever 
 la instalación de infraestructura de obra civil para facilitar la instalación y explotación de las 
-redes públicas de comunicaciones electrónicas, pudiendo incluir adicionalmente elementos y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 700 –
+redes públicas de comunicaciones electrónicas, pudiendo incluir adicionalmente elementos y 
 equipos de red pasivos en los términos que determine la normativa técnica de 
 telecomunicaciones que se dicte en desarrollo de este artículo.
 Las infraestructuras que se instalen para facilitar la instalación y explotación de las redes 
@@ -4019,183 +3898,29 @@ Sección 3.ª Acceso a infraestructuras susceptibles de alojar redes públicas d
 comunicaciones electrónicas y coordinación de obras civiles
 
 ## Ficha `sub_div_043` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:778c5257e1a7 · fuente: - · ingesta: - -->
-
-Artículo 50.  Mecanismos de colaboración entre el Ministerio de Asuntos Económicos y
-
-Transformación Digital y las Administraciones públicas para la instalación y explotación de
-
-las redes públicas de comunicaciones electrónicas.
-
-1. El Ministerio de Asuntos Económicos y Transformación Digital y las Administraciones
-
-públicas tienen los deberes de recíproca información y de colaboración y cooperación
-
-mutuas en el ejercicio de sus actuaciones de regulación y que puedan afectar a las
-
-telecomunicaciones, según lo establecido por el ordenamiento vigente.
-
-Esta colaboración se articulará, entre otros, a través de los mecanismos establecidos en
-
-los siguientes apartados, que podrán ser complementados mediante acuerdos de
-
-coordinación y cooperación entre el Ministerio de Asuntos Económicos y Transformación
-
-Digital y las Administraciones públicas competentes, garantizando en todo caso un trámite
-
-de audiencia para los interesados.
-
-2. Los órganos encargados de los procedimientos de aprobación, modificación o revisión
-
-de los instrumentos de planificación territorial o urbanística que afecten a la instalación o
-
-explotación de las redes públicas de comunicaciones electrónicas y recursos asociados
-
-deberán recabar el oportuno informe del Ministerio de Asuntos Económicos y Transformación
-
-Digital. Dicho informe versará sobre la adecuación de dichos instrumentos de planificación
-
-con la presente ley y con la normativa sectorial de telecomunicaciones y sobre las
-
-necesidades de redes públicas de comunicaciones electrónicas en el ámbito territorial a que
-
-se refieran.
-
-El referido informe preceptivo será previo a la aprobación del instrumento de
-
-planificación de que se trate y tendrá carácter vinculante en lo que se refiere a su
-
-adecuación a la normativa sectorial de telecomunicaciones, en particular, al régimen jurídico
-
-de las telecomunicaciones establecido por la presente ley y su normativa de desarrollo, y a
-
-las necesidades de redes públicas de comunicaciones electrónicas, debiendo señalar
-
-expresamente los puntos y aspectos respecto de los cuales se emite con ese carácter
-
-vinculante.
-
-El Ministerio de Asuntos Económicos y Transformación Digital emitirá el informe en un
-
-plazo máximo de tres meses. Sin perjuicio de lo dispuesto en el artículo 80.4 de la Ley
-
-39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 698 –
-
-Públicas, transcurrido dicho plazo, el informe se entenderá emitido con carácter favorable y
-
-podrá continuarse con la tramitación del instrumento de planificación.
-
-A falta de solicitud del preceptivo informe, no podrá aprobarse el correspondiente
-
-instrumento de planificación territorial o urbanística en lo que se refiere al ejercicio de las
-
-competencias estatales en materia de telecomunicaciones.
-
-En el caso de que el informe no sea favorable, los órganos encargados de la tramitación
-
-de los procedimientos de aprobación, modificación o revisión de los instrumentos de
-
-planificación territorial o urbanística dispondrán de un plazo máximo de un mes, a contar
-
-desde la recepción del informe, para remitir al Ministerio de Asuntos Económicos y
-
-Transformación Digital sus alegaciones al informe, motivadas por razones de medio
-
-ambiente, salud pública, seguridad pública u ordenación urbana y territorial.
-
-El Ministerio de Asuntos Económicos y Transformación Digital, a la vista de las
-
-alegaciones presentadas, emitirá un nuevo informe en el plazo máximo de un mes a contar
-
-desde la recepción de las alegaciones. Sin perjuicio de lo dispuesto en el artículo 80.4 de la
-
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
-
-Administraciones Públicas, transcurrido dicho plazo, el informe se entenderá emitido con
-
-carácter favorable y podrá continuarse con la tramitación del instrumento de planificación. El
-
-informe tiene carácter vinculante, de forma que si el informe vuelve a ser no favorable, no
-
-podrá aprobarse el correspondiente instrumento de planificación territorial o urbanística en lo
-
-que se refiere al ejercicio de las competencias estatales en materia de telecomunicaciones.
-
-3. Mediante orden de la persona titular del Ministerio de Asuntos Económicos y
-
-Transformación Digital se podrá establecer la forma en que han de solicitarse los informes a
-
-que se refiere el apartado anterior y la información a facilitar por parte del órgano solicitante,
-
-en función del tipo de instrumento de planificación territorial o urbanística, pudiendo exigirse
-
-a las Administraciones públicas competentes su tramitación por vía electrónica.
-
-4. En la medida en que la instalación y despliegue de las redes de comunicaciones
-
-electrónicas y recursos asociados constituyen obras de interés general, el conjunto de
-
-Administraciones públicas tiene la obligación de facilitar el despliegue de infraestructuras de
-
-redes de comunicaciones electrónicas en su ámbito territorial, para lo cual deben dar debido
-
-cumplimiento a los deberes de recíproca información y de colaboración y cooperación
-
-mutuas en el ejercicio de sus actuaciones y de sus competencias.
-
-En defecto de acuerdo entre las Administraciones públicas, cuando quede plenamente
-
-justificada la necesidad de redes públicas de comunicaciones electrónicas, y siempre y
-
-cuando se cumplan los parámetros y requerimientos técnicos esenciales para garantizar el
-
-funcionamiento de las redes y servicios de comunicaciones electrónicas establecidos en el
-
-apartado 5 del artículo 49, el Consejo de Ministros podrá autorizar la ubicación o el itinerario
-
-concreto de una infraestructura de red de comunicaciones electrónicas, en cuyo caso la
-
-Administración Pública competente deberá incorporar necesariamente en sus respectivos
-
-instrumentos de ordenación las rectificaciones imprescindibles para acomodar sus
-
-determinaciones a aquéllas, salvo que esté plenamente justificada su imposibilidad por
-
-razones de medio ambiente u ordenación urbana y territorial, o por su ubicación en
-
-edificaciones afectas a las Fuerzas y Cuerpos de Seguridad, en cuyo caso deberá ir
-
-acompañado de las alternativas oportunas, factibles y viables que permitan el despliegue
-
-efectivo de la red y garantizar en la práctica el derecho de ocupación de los operadores y su
-
-ejercicio en igualdad de condiciones.
-
-5. La tramitación por la Administración Pública competente de una medida cautelar que
-
-impida o paralice o de una resolución que deniegue o imposibilite la instalación de la
-
-infraestructura de red o recursos asociados que cumpla los parámetros y requerimientos
-
-técnicos esenciales para garantizar el funcionamiento de las distintas redes y servicios de
-
-comunicaciones electrónicas establecidos en el apartado 5 del artículo 49, excepto en
-
-edificaciones del patrimonio histórico-artístico con la categoría de bien de interés cultural,
-
-será objeto de previo informe preceptivo del Ministerio de Asuntos Económicos y
-
-Transformación Digital, que dispone del plazo máximo de un mes para su emisión y que será
-
-evacuado tras, en su caso, los intentos que procedan de encontrar una solución negociada
-
-con los órganos encargados de la tramitación de la citada medida o resolución.
-
-Sin perjuicio de lo dispuesto en el artículo 80.4 de la Ley 39/2015, de 1 de octubre, del
+<!-- hash:50149c9f4cc8 · fuente: - · ingesta: - -->
+
+Artículo 50. Mecanismos de colaboración entre el Ministerio de Asuntos Económicos y Transformación Digital y las Administraciones públicas para la instalación y explotación de las redes públicas de comunicaciones electrónicas.
+1. El Ministerio de Asuntos Económicos y Transformación Digital y las Administraciones públicas tienen los deberes de recíproca información y de colaboración y cooperación mutuas en el ejercicio de sus actuaciones de regulación y que puedan afectar a las telecomunicaciones, según lo establecido por el ordenamiento vigente.
+Esta colaboración se articulará, entre otros, a través de los mecanismos establecidos en los siguientes apartados, que podrán ser complementados mediante acuerdos de coordinación y cooperación entre el Ministerio de Asuntos Económicos y Transformación Digital y las Administraciones públicas competentes, garantizando en todo caso un trámite de audiencia para los interesados.
+2. Los órganos encargados de los procedimientos de aprobación, modificación o revisión de los instrumentos de planificación territorial o urbanística que afecten a la instalación o explotación de las redes públicas de comunicaciones electrónicas y recursos asociados deberán recabar el oportuno informe del Ministerio de Asuntos Económicos y Transformación Digital. Dicho informe versará sobre la adecuación de dichos instrumentos de planificación con la presente ley y con la normativa sectorial de telecomunicaciones y sobre las necesidades de redes públicas de comunicaciones electrónicas en el ámbito territorial a que se refieran.
+El referido informe preceptivo será previo a la aprobación del instrumento de planificación de que se trate y tendrá carácter vinculante en lo que se refiere a su adecuación a la normativa sectorial de telecomunicaciones, en particular, al régimen jurídico de las telecomunicaciones establecido por la presente ley y su normativa de desarrollo, y a las necesidades de redes públicas de comunicaciones electrónicas, debiendo señalar expresamente los puntos y aspectos respecto de los cuales se emite con ese carácter vinculante.
+El Ministerio de Asuntos Económicos y Transformación Digital emitirá el informe en un plazo máximo de tres meses. Sin perjuicio de lo dispuesto en el artículo 80.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, transcurrido dicho plazo, el informe se entenderá emitido con carácter favorable y podrá continuarse con la tramitación del instrumento de planificación.
+A falta de solicitud del preceptivo informe, no podrá aprobarse el correspondiente instrumento de planificación territorial o urbanística en lo que se refiere al ejercicio de las competencias estatales en materia de telecomunicaciones.
+En el caso de que el informe no sea favorable, los órganos encargados de la tramitación de los procedimientos de aprobación, modificación o revisión de los instrumentos de planificación territorial o urbanística dispondrán de un plazo máximo de un mes, a contar desde la recepción del informe, para remitir al Ministerio de Asuntos Económicos y Transformación Digital sus alegaciones al informe, motivadas por razones de medio ambiente, salud pública, seguridad pública u ordenación urbana y territorial.
+El Ministerio de Asuntos Económicos y Transformación Digital, a la vista de las alegaciones presentadas, emitirá un nuevo informe en el plazo máximo de un mes a contar desde la recepción de las alegaciones. Sin perjuicio de lo dispuesto en el artículo 80.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, transcurrido dicho plazo, el informe se entenderá emitido con carácter favorable y podrá continuarse con la tramitación del instrumento de planificación. El informe tiene carácter vinculante, de forma que si el informe vuelve a ser no favorable, no podrá aprobarse el correspondiente instrumento de planificación territorial o urbanística en lo que se refiere al ejercicio de las competencias estatales en materia de telecomunicaciones.
+3. Mediante orden de la persona titular del Ministerio de Asuntos Económicos y Transformación Digital se podrá establecer la forma en que han de solicitarse los informes a que se refiere el apartado anterior y la información a facilitar por parte del órgano solicitante, en función del tipo de instrumento de planificación territorial o urbanística, pudiendo exigirse a las Administraciones públicas competentes su tramitación por vía electrónica.
+4. En la medida en que la instalación y despliegue de las redes de comunicaciones electrónicas y recursos asociados constituyen obras de interés general, el conjunto de Administraciones públicas tiene la obligación de facilitar el despliegue de infraestructuras de redes de comunicaciones electrónicas en su ámbito territorial, para lo cual deben dar debido cumplimiento a los deberes de recíproca información y de colaboración y cooperación mutuas en el ejercicio de sus actuaciones y de sus competencias.
+En defecto de acuerdo entre las Administraciones públicas, cuando quede plenamente justificada la necesidad de redes públicas de comunicaciones electrónicas, y siempre y cuando se cumplan los parámetros y requerimientos técnicos esenciales para garantizar el funcionamiento de las redes y servicios de comunicaciones electrónicas establecidos en el apartado 5 del artículo 49, el Consejo de Ministros podrá autorizar la ubicación o el itinerario concreto de una infraestructura de red de comunicaciones electrónicas, en cuyo caso la Administración Pública competente deberá incorporar necesariamente en sus respectivos instrumentos de ordenación las rectificaciones imprescindibles para acomodar sus determinaciones a aquéllas, salvo que esté plenamente justificada su imposibilidad por razones de medio ambiente u ordenación urbana y territorial, o por su ubicación en edificaciones afectas a las Fuerzas y Cuerpos de Seguridad, en cuyo caso deberá ir acompañado de las alternativas oportunas, factibles y viables que permitan el despliegue efectivo de la red y garantizar en la práctica el derecho de ocupación de los operadores y su ejercicio en igualdad de condiciones.
+5. La tramitación por la Administración Pública competente de una medida cautelar que impida o paralice o de una resolución que deniegue o imposibilite la instalación de la infraestructura de red o recursos asociados que cumpla los parámetros y requerimientos técnicos esenciales para garantizar el funcionamiento de las distintas redes y servicios de comunicaciones electrónicas establecidos en el apartado 5 del artículo 49, excepto en edificaciones del patrimonio histórico-artístico con la categoría de bien de interés cultural, será objeto de previo informe preceptivo del Ministerio de Asuntos Económicos y Transformación Digital, que dispone del plazo máximo de un mes para su emisión y que será evacuado tras, en su caso, los intentos que procedan de encontrar una solución negociada con los órganos encargados de la tramitación de la citada medida o resolución.
+Sin perjuicio de lo dispuesto en el artículo 80.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, transcurrido dicho plazo, el informe se entenderá emitido con carácter favorable y podrá continuarse con la tramitación de la medida o resolución.
+A falta de solicitud del preceptivo informe, así como en el supuesto de que el informe no sea favorable, no se podrá aprobar la medida o resolución.
+6. El Ministerio de Asuntos Económicos y Transformación Digital promoverá con la asociación de entidades locales de ámbito estatal con mayor implantación la elaboración de un modelo tipo de declaración responsable a que se refiere el apartado 9 del artículo 49.
+7. Igualmente, el Ministerio de Asuntos Económicos y Transformación Digital aprobará recomendaciones para la elaboración por parte de las Administraciones públicas competentes de las normas o instrumentos contemplados en la presente sección, que podrán contener modelos de ordenanzas municipales elaborados conjuntamente con la asociación de entidades locales de ámbito estatal con mayor implantación. En el caso de municipios se podrá reemplazar la solicitud de informe a que se refiere el apartado 2 de este artículo por la presentación al Ministerio de Asuntos Económicos y Transformación Digital del proyecto de instrumento acompañado de la declaración del Alcalde del municipio acreditando el cumplimiento de dichas recomendaciones.
+8. El Ministerio de Asuntos Económicos y Transformación Digital creará un punto de gestión único a través del cual los operadores de redes públicas de comunicaciones electrónicas y de servicios de comunicaciones electrónicas disponibles al público accederán por vía electrónica a toda la información relativa sobre las condiciones y procedimientos aplicables para la instalación y despliegue de redes de comunicaciones electrónicas y sus recursos asociados, así como a la información para el cumplimiento de las obligaciones tributarias específicas de ámbito autonómico y local, a través de los enlaces de las administraciones correspondientes.
+Las Comunidades Autónomas y las Corporaciones Locales podrán, mediante la suscripción del oportuno convenio de colaboración con el Ministerio de Asuntos Económicos y Transformación Digital, adherirse al punto de gestión único, en cuyo caso, los operadores de comunicaciones electrónicas deberán presentar en formato electrónico a través de dicho punto las declaraciones responsables a que se refiere el apartado 5 del artículo 49 y permisos de toda índole para el despliegue de dichas redes que vayan dirigidas a la respectiva Comunidad Autónoma o Corporación Local. En el ámbito tributario, el punto de gestión único permitirá la conexión con la sede electrónica de dichas Administraciones, al objeto de que se pueda disponer de información de manera centralizada, más simplificada, accesible y eficiente, por parte de los operadores de redes públicas de comunicaciones electrónicas y de servicios de comunicaciones electrónicas disponibles al público, facilitando el cumplimiento de las obligaciones tributarias específicas en los ámbitos autonómico y local, sin perjuicio de las competencias que, en el ámbito de aplicación de los tributos, corresponden a las citadas administraciones.
+El punto de gestión único será gestionado por el Ministerio de Asuntos Económicos y Transformación Digital y será el encargado de remitir a la Comunidad Autónoma o Corporación Local que se haya adherido a dicho punto todas las declaraciones responsables y solicitudes para la instalación y despliegue de redes de comunicaciones electrónicas y sus recursos asociados que les hayan presentado los operadores de redes públicas de comunicaciones electrónicas.
+El Ministerio de Asuntos Económicos y Transformación Digital, las Comunidades Autónomas y la asociación de entidades locales de ámbito estatal con mayor implantación fomentarán el uso de este punto de gestión único por el conjunto de las Administraciones públicas con vistas a reducir cargas y costes administrativos, facilitar la interlocución de los operadores con la Administración y simplificar el cumplimiento de los trámites administrativos.
 
 ## Ficha `sub_div_044` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
 <!-- hash:6a21b2a5fb9f · fuente: - · ingesta: - -->
@@ -4232,7 +3957,7 @@ Sección 4.ª Infraestructuras comunes y redes de comunicaciones electrónicas
 en los edificios
 
 ## Ficha `sub_div_045` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:6497114f2a92 · fuente: - · ingesta: - -->
+<!-- hash:64a211e1c8a1 · fuente: - · ingesta: - -->
 
 Artículo 52.  Acceso a las infraestructuras susceptibles de alojar redes públicas de
 
@@ -4304,11 +4029,7 @@ disponibles para el público;
 
 c) empresas que proporcionen infraestructuras físicas destinadas a prestar servicios de
 
-transporte, incluidos los ferrocarriles, las carreteras, los puertos y los aeropuertos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 701 –
+transporte, incluidos los ferrocarriles, las carreteras, los puertos y los aeropuertos, 
 
 incluyendo a las entidades o sociedades encargadas de la gestión de infraestructuras de
 
@@ -4418,16 +4139,12 @@ artículo;
 
 e) los riesgos de interferencias graves de los servicios de comunicaciones electrónicas
 
-previstos con la prestación de otros servicios a través de la misma infraestructura física;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 702 –
+previstos con la prestación de otros servicios a través de la misma infraestructura física; 
 
 f) la disponibilidad de medios alternativos viables de acceso a la infraestructura de red
 
 ## Ficha `sub_div_046` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:eff6b99de86d · fuente: - · ingesta: - -->
+<!-- hash:09702eb4ffa6 · fuente: - · ingesta: - -->
 
 física al por mayor facilitados por el sujeto obligado y que sean adecuados para el suministro
 
@@ -4537,11 +4254,7 @@ dispuesto en la Directiva 2014/61/UE, del Parlamento Europeo y del Consejo, de 1
 
 de 2014, relativa a medidas para reducir el coste del despliegue de las redes de
 
-comunicaciones electrónicas de alta velocidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 703 –
+comunicaciones electrónicas de alta velocidad. 
 
 15. Lo previsto en este artículo se entenderá sin perjuicio de lo dispuesto en la normativa
 
@@ -4554,7 +4267,7 @@ medidas adecuadas para garantizar el respeto de la confidencialidad y el secreto
 operativo.
 
 ## Ficha `sub_div_047` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:354e6a5a278e · fuente: - · ingesta: - -->
+<!-- hash:592a703b7ff2 · fuente: - · ingesta: - -->
 
 Artículo 53.  Coordinación de obras civiles.
 1. Todo sujeto obligado, en los términos indicados en el artículo 52, tendrá derecho a 
@@ -4605,9 +4318,7 @@ salud o seguridad pública, de confidencialidad o de secreto comercial u operati
 con las solicitudes de información mínima relativa a las obras civiles, ante la Comisión 
 Nacional de los Mercados y la Competencia quien, teniendo plenamente en cuenta el 
 principio de proporcionalidad, resolverá la diferencia en un plazo máximo de dos meses 
-desde la recepción de toda la información.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 704 –
+desde la recepción de toda la información. 
 10. El Ministerio de Asuntos Económicos y Transformación Digital gestionará el punto de 
 información único de coordinación de obras civiles a través del cual los operadores que 
 instalen o exploten redes públicas de comunicaciones electrónicas podrán acceder a la 
@@ -4623,7 +4334,7 @@ solicitudes de coordinación de obra civil y sin perjuicio asimismo de lo dispue
 normativa de defensa de la competencia.
 
 ## Ficha `sub_div_048` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:c01a72767f93 · fuente: - · ingesta: - -->
+<!-- hash:dc2ba6460c89 · fuente: - · ingesta: - -->
 
 los recursos asociados a las redes fijas de comunicaciones electrónicas de alta y muy alta
 
@@ -4699,11 +4410,7 @@ justas, no discriminatorias y razonables a una red de muy alta capacidad. La Com
 
 Nacional de los Mercados y la Competencia podrá hacer extensiva esta exención a otros
 
-operadores que ofrezcan, en condiciones justas, no discriminatorias y razonables, acceso a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 707 –
+operadores que ofrezcan, en condiciones justas, no discriminatorias y razonables, acceso a 
 
 una red de muy alta capacidad. Esta exención no podrá aplicarse cuando las redes públicas
 
@@ -4722,7 +4429,7 @@ protección de los datos personales y derechos y obligaciones de carácter
 público vinculados con las redes y servicios de comunicaciones electrónicas
 
 ## Ficha `sub_div_049` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:c3218437500d · fuente: - · ingesta: - -->
+<!-- hash:3dd8b665c9b4 · fuente: - · ingesta: - -->
 
 Artículo 55.  Infraestructuras comunes y redes de comunicaciones electrónicas en los
 
@@ -4742,11 +4449,7 @@ sistemas individuales en defecto de infraestructuras comunes de comunicaciones
 
 electrónicas, y el régimen de instalación de éstas en todos aquellos aspectos no previstos en
 
-las disposiciones con rango legal reguladoras de la materia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 705 –
+las disposiciones con rango legal reguladoras de la materia. 
 
 2. La normativa técnica básica de edificación que regule la infraestructura de obra civil en
 
@@ -4860,11 +4563,7 @@ El procedimiento del párrafo anterior no será aplicable al operador que se pro
 
 instalar los tramos finales de redes fijas de comunicaciones electrónicas de alta y muy alta
 
-capacidad y sus recursos asociados en un edificio o conjunto inmobiliario en el que otro NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 706 –
+capacidad y sus recursos asociados en un edificio o conjunto inmobiliario en el que otro 
 
 operador haya iniciado o instalado tramos finales de dichas redes; o en aquellos casos, sean
 
@@ -4935,7 +4634,7 @@ nacionalidad, el lugar de residencia o el lugar de establecimiento del usuario f
 que dicho trato diferente se justifique de forma objetiva.
 
 ## Ficha `sub_div_051` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a3d092f4eb2d · fuente: - · ingesta: - -->
+<!-- hash:32a266c06e88 · fuente: - · ingesta: - -->
 
 Artículo 58.  Secreto de las comunicaciones.
 
@@ -4967,11 +4666,7 @@ establecen en este artículo y en los reglamentos correspondientes.
 
 comunicación que tenga como origen o destino el punto de terminación de red o el terminal
 
-específico que se determine a partir de la orden de interceptación legal, incluso aunque esté NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 708 –
+específico que se determine a partir de la orden de interceptación legal, incluso aunque esté 
 
 destinada a dispositivo de almacenamiento o procesamiento de la información; asimismo, la
 
@@ -5081,11 +4776,7 @@ c) número de titular de servicio (tanto el número de directorio como todas las
 
 identificaciones de comunicaciones electrónicas del abonado);
 
-d) número de identificación del terminal;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 709 –
+d) número de identificación del terminal; 
 
 e) número de cuenta asignada por el proveedor de servicios internet;
 
@@ -5155,7 +4846,7 @@ interceptaciones con una calidad no inferior a la que obtiene el destinatario de
 comunicación.
 
 ## Ficha `sub_div_053` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:9b2778ddcee4 · fuente: - · ingesta: - -->
+<!-- hash:b1900fa9a546 · fuente: - · ingesta: - -->
 
 Artículo 62.  Cifrado en las redes y servicios de comunicaciones electrónicas.
 1. Cualquier tipo de información que se transmita por redes de comunicaciones 
@@ -5187,9 +4878,7 @@ técnica, pudiendo incluir el cifrado.
 garantizarán la integridad de las mismas a fin de asegurar la continuidad en la prestación de 
 los servicios que utilizan dichas redes.
 3. Los operadores que suministren redes públicas o presten servicios de comunicaciones 
-electrónicas disponibles al público notificarán al Ministerio de Asuntos Económicos y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 712 –
+electrónicas disponibles al público notificarán al Ministerio de Asuntos Económicos y 
 Transformación Digital los incidentes de seguridad que hayan tenido un impacto significativo 
 en el suministro de las redes o los servicios.
 Con el fin de determinar la importancia del impacto de un incidente de seguridad se 
@@ -5243,14 +4932,12 @@ públicas.
 8. Lo dispuesto en el presente artículo será sin perjuicio de la aplicación del Reglamento 
 (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016 y de la Ley 
 Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los 
-derechos digitales y su normativa de desarrollo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 713 –
+derechos digitales y su normativa de desarrollo. 
 CAPÍTULO IV
 Derechos de los usuarios finales
 
 ## Ficha `sub_div_054` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:aba4960a7c05 · fuente: - · ingesta: - -->
+<!-- hash:fe70eba9d834 · fuente: - · ingesta: - -->
 
 Artículo 59.  Interceptación de las comunicaciones electrónicas por los servicios técnicos.
 1. Con pleno respeto al derecho al secreto de las comunicaciones y a la exigencia, 
@@ -5271,9 +4958,7 @@ divulgación.
 2. Las mismas reglas se aplicarán para la vigilancia del adecuado empleo de las redes y 
 la correcta prestación de los servicios de comunicaciones electrónicas.
 3. Lo establecido en este artículo se entiende sin perjuicio de las facultades que a la 
-Administración atribuye el artículo 85.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 710 –
+Administración atribuye el artículo 85.
 
 ## Ficha `sub_div_055` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
 <!-- hash:f33388158a8f · fuente: - · ingesta: - -->
@@ -5322,7 +5007,7 @@ electrónicas, así como la inspección y sanción por su incumplimiento, estar�
 autoridad que se determine en esta ley y su desarrollo reglamentario.
 
 ## Ficha `sub_div_056` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:da1484d6b1a2 · fuente: - · ingesta: - -->
+<!-- hash:4c886dc6fda8 · fuente: - · ingesta: - -->
 
 Artículo 65.  Derechos específicos de los usuarios finales y consumidores de redes y
 
@@ -5342,11 +5027,7 @@ contenido mínimo de dichos contratos, en los términos establecidos en el artí
 
 b) el derecho a rescindir el contrato anticipadamente y sin penalización en los supuestos
 
-contemplados en el artículo 67;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 714 –
+contemplados en el artículo 67; 
 
 c) el derecho a la información, que deberá ser veraz, eficaz, suficiente, transparente,
 
@@ -5456,11 +5137,7 @@ Los usuarios finales no podrán ejercer este derecho cuando se trate de comunica
 
 de emergencia a través del número de emergencia 112 o comunicaciones efectuadas a
 
-entidades que presten servicios de emergencia que se determinen mediante real decreto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 715 –
+entidades que presten servicios de emergencia que se determinen mediante real decreto. 
 
 Por un período de tiempo limitado, los usuarios finales no podrán ejercer este derecho
 
@@ -5521,7 +5198,7 @@ departamento o servicio de atención a la clientela único para todo el grupo.
 A los efectos de esta ley, se entenderá por:
 
 ## Ficha `sub_div_057` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:6284a0cd3ff6 · fuente: - · ingesta: - -->
+<!-- hash:04f3ceb3bede · fuente: - · ingesta: - -->
 
 a) Incidencia: cualquier gestión relativa a la ejecución del contrato o de la oferta
 
@@ -5575,11 +5252,7 @@ presentación a éste del documento de cargo correspondiente a la facturación d
 
 comunicaciones electrónicas, el operador pueda acordar, previo aviso al usuario, su
 
-suspensión temporal. Asimismo, la presentación de una reclamación por parte del usuario NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 716 –
+suspensión temporal. Asimismo, la presentación de una reclamación por parte del usuario 
 
 final, ya sea ante el operador o ante algún sistema de resolución extrajudicial de conflictos,
 
@@ -5640,7 +5313,7 @@ oficial de la Comunidad Autónoma correspondiente, cuando así sea requerido por
 final o consumidor.
 
 ## Ficha `sub_div_058` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:9a3f0c3166a8 · fuente: - · ingesta: - -->
+<!-- hash:33fdb1785d63 · fuente: - · ingesta: - -->
 
 usuario final o sean de una naturaleza estrictamente administrativa y no tengan efectos
 
@@ -5706,14 +5379,10 @@ máquina, los derechos a que se refieren los apartados 8 y 10 sólo deberán ben
 
 usuarios finales que sean consumidores, microempresas o pequeñas empresas u
 
-organizaciones sin ánimo de lucro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 720 –
+organizaciones sin ánimo de lucro.
 
 ## Ficha `sub_div_059` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:c96e41a02a38 · fuente: - · ingesta: - -->
+<!-- hash:2d8c6e875e47 · fuente: - · ingesta: - -->
 
 Artículo 67.  Contratos.
 
@@ -5739,11 +5408,7 @@ Código Europeo de Comunicaciones Electrónicas.
 
 El operador facilitará dicha información de manera clara y comprensible en un soporte
 
-duradero, tal como se define en el artículo 59 bis.1.q) del texto refundido de la Ley General NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 718 –
+duradero, tal como se define en el artículo 59 bis.1.q) del texto refundido de la Ley General 
 
 para la Defensa de los Consumidores y Usuarios aprobado por el Real Decreto Legislativo
 
@@ -5855,11 +5520,7 @@ correspondiente que supere un determinado límite financiero o de volumen.
 
 comunicaciones electrónicas disponibles al público distintos de los servicios de transmisión
 
-utilizados para la prestación de servicios máquina a máquina, no tendrán un período de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 719 –
+utilizados para la prestación de servicios máquina a máquina, no tendrán un período de 
 
 vigencia superior a veinticuatro meses. Esta duración también será aplicable a los contratos
 
@@ -5910,7 +5571,7 @@ disponibles al público les anuncie que propone introducir cambios en las condic
 contractuales, a menos que los cambios propuestos sean exclusivamente en beneficio del
 
 ## Ficha `sub_div_060` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:44b2001f2ab4 · fuente: - · ingesta: - -->
+<!-- hash:7448d8b778fd · fuente: - · ingesta: - -->
 
 Artículo 68.  Transparencia, comparación de ofertas y publicación de información.
 1. Los operadores de servicios de acceso a internet o servicios de comunicaciones 
@@ -5966,9 +5627,7 @@ cuando proceda, por las mismas vías que las utilizadas normalmente en sus comun
 con los usuarios finales. Dicha información, que será facilitada a los operadores en un 
 formato normalizado, cubrirá, entre otros, los siguientes aspectos:
 a) los usos más comunes de los servicios de acceso a internet y de los servicios de 
-comunicaciones interpersonales disponibles al público basados en numeración para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 721 –
+comunicaciones interpersonales disponibles al público basados en numeración para 
 desarrollar actividades ilícitas o para difundir contenidos nocivos, en particular cuando ello 
 puede atentar contra los derechos y libertades de terceros, incluyendo las infracciones de los 
 derechos de protección de datos, los derechos de autor y derechos afines, así como sus 
@@ -5994,7 +5653,7 @@ c) las condiciones particulares de todos los servicios, tarifas y planes de prec
 como sus modificaciones.
 
 ## Ficha `sub_div_061` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:d4ba7915422e · fuente: - · ingesta: - -->
+<!-- hash:522a6c098b70 · fuente: - · ingesta: - -->
 
 Artículo 70.  Cambio de operador y conservación de los números por los usuarios finales.
 1. Los usuarios finales tienen derecho a cambiar de operador y los que tengan números 
@@ -6048,9 +5707,7 @@ conservación del número se complete mediante el aprovisionamiento inalámbrico
 recursos, excepto cuando un usuario final solicite lo contrario.
 La Comisión Nacional de los Mercados y la Competencia podrá adoptar medidas 
 adecuadas que garanticen que los usuarios finales queden adecuadamente informados y 
-protegidos durante todo el proceso de cambio y conservación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 723 –
+protegidos durante todo el proceso de cambio y conservación. 
 7. Los operadores donantes reembolsarán, a petición del consumidor y sin dilaciones 
 indebidas, cualquier crédito pendiente a los consumidores que usen servicios de prepago. El 
 reembolso solo podrá estar sujeto a una tasa si se estipula así en el contrato. Esa tasa será 
@@ -6066,7 +5723,7 @@ para la resolución de los contratos no deberán constituir un factor disuasorio
 operador.
 
 ## Ficha `sub_div_062` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:e08bce106a8c · fuente: - · ingesta: - -->
+<!-- hash:750945557176 · fuente: - · ingesta: - -->
 
 Artículo 69.  Calidad de servicio.
 1. La Comisión Nacional de los Mercados y la Competencia, previo informe de la 
@@ -6099,9 +5756,7 @@ conjunto de usuarios radicados en el resto del país.
 Las medidas que establezcan los operadores de servicios de acceso a internet y de 
 servicios de comunicaciones interpersonales disponibles al público para garantizar la calidad 
 de sus servicios, serán conformes al Reglamento (UE) 2015/2120, del Parlamento Europeo y 
-del Consejo, de 25 de noviembre de 2015, por el que se establecen medidas en relación con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 722 –
+del Consejo, de 25 de noviembre de 2015, por el que se establecen medidas en relación con 
 el acceso a una internet abierta y tarifas al por menor para comunicaciones intracomunitarias 
 reguladas y se modifican la Directiva 2002/22/CE y el Reglamento (UE) 531/2012.
 
@@ -6139,7 +5794,7 @@ hayan acordado expresamente renunciar a la totalidad o parte de lo establecido e
 mismos.
 
 ## Ficha `sub_div_064` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:17ff6f19995e · fuente: - · ingesta: - -->
+<!-- hash:6bc2ca70aa5a · fuente: - · ingesta: - -->
 
 Artículo 74.  Comunicaciones de emergencia y número de emergencia 112.
 1. Los usuarios finales de los servicios de comunicaciones interpersonales disponibles al 
@@ -6178,9 +5833,7 @@ para los usuarios finales con discapacidad será equivalente al que disfrutan ot
 finales. Mediante real decreto, oído en todo caso el Consejo Nacional de la Discapacidad, se 
 establecerán las medidas adecuadas para garantizar que, en sus desplazamientos a otro 
 Estado miembro de la Unión Europea, los usuarios finales con discapacidad puedan acceder 
-a los servicios de emergencia en igualdad de condiciones que el resto de los usuarios finales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 726 –
+a los servicios de emergencia en igualdad de condiciones que el resto de los usuarios finales 
 y, si fuera factible, sin necesidad de registro previo. Estas medidas procurarán garantizar la 
 interoperabilidad entre los Estados miembros y se basarán en la mayor medida posible en 
 las normas o las especificaciones europeas pertinentes.
@@ -6218,7 +5871,7 @@ alertas al público debe ser gratuita para los usuarios finales y para la entida
 la emisión de las alertas.
 
 ## Ficha `sub_div_065` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:3686616685fe · fuente: - · ingesta: - -->
+<!-- hash:100ed7460461 · fuente: - · ingesta: - -->
 
 Artículo 72.  Guías de abonados y servicios de información sobre números de abonado.
 1. La elaboración y comercialización de las guías de abonados a los servicios de 
@@ -6230,9 +5883,7 @@ dar curso a todas las solicitudes razonables de suministro de información perti
 prestación de los servicios de información sobre números de abonados y guías accesibles al 
 público, en un formato acordado y en unas condiciones equitativas, objetivas, orientadas en 
 función de los costes y no discriminatorias, estando sometidos el suministro de la citada 
-información y su posterior utilización a la presente ley y su normativa de desarrollo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 724 –
+información y su posterior utilización a la presente ley y su normativa de desarrollo. 
 La Comisión Nacional de los Mercados y la Competencia deberá suministrar 
 gratuitamente los datos que le faciliten los citados operadores a las siguientes entidades:
 a) entidades que elaboren guías telefónicas de abonados;
@@ -6287,9 +5938,7 @@ números de abonado que deberán ser objetivas, equitativas, no discriminatorias
 transparentes.
 4. La Comisión Nacional de los Mercados y la Competencia adoptará medidas para 
 garantizar el acceso directo de los usuarios finales al servicio de información sobre números 
-de abonados de otro país comunitario mediante llamada vocal o SMS.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 725 –
+de abonados de otro país comunitario mediante llamada vocal o SMS. 
 5. Lo dispuesto en el presente artículo se entenderá sin perjuicio de la aplicación de la 
 normativa en materia de protección de datos personales aplicable.
 
@@ -6309,7 +5958,7 @@ b) se beneficien de la posibilidad de elección de operadores y servicios dispon
 la mayoría de usuarios finales.
 
 ## Ficha `sub_div_066` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:5254381b400f · fuente: - · ingesta: - -->
+<!-- hash:edb1699ce039 · fuente: - · ingesta: - -->
 
 Artículo 77.  Itinerancia en la Unión Europea y comunicaciones intracomunitarias reguladas.
 1. La regulación de la prestación de los servicios de comunicaciones electrónicas de voz, 
@@ -6338,9 +5987,7 @@ operadores y otros agentes que intervienen el mercado de las telecomunicaciones 
 obligados a someterse al procedimiento, así como a cumplir la resolución que le ponga fin. 
 En cualquier caso, el procedimiento que se adopte establecerá el plazo máximo en el que 
 deberá notificarse la resolución expresa, transcurrido el cual se podrá entender desestimada 
-la reclamación por silencio administrativo, sin perjuicio de que el Ministerio de Asuntos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 729 –
+la reclamación por silencio administrativo, sin perjuicio de que el Ministerio de Asuntos 
 Económicos y Transformación Digital tenga la obligación de resolver la reclamación de forma 
 expresa, de acuerdo con lo establecido en el artículo 21 de la Ley 39/2015, de 1 de octubre, 
 del Procedimiento Administrativo Común de las Administraciones Públicas. La resolución 
@@ -6394,9 +6041,7 @@ esta ley.
 organismos de evaluación de la conformidad, sus subcontratas y filiales y los procedimientos 
 para su acreditación y para la evaluación y notificación a la Comisión Europea por el 
 Ministerio de Asuntos Económicos y Transformación Digital, como Autoridad Notificante, de 
-organismos de evaluación de la conformidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 730 –
+organismos de evaluación de la conformidad. 
 5. El Ministerio de Asuntos Económicos y Transformación Digital podrá promover 
 procedimientos complementarios de certificación voluntaria para los equipos de 
 telecomunicación que incluirán, al menos, la evaluación de la conformidad indicada en los 
@@ -6428,7 +6073,7 @@ sobre la gestión del tráfico en su red y su capacidad, así como podrá solici
 de los documentos que justifiquen todas las medidas de gestión del tráfico aplicadas.
 
 ## Ficha `sub_div_068` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:f9208d04dca9 · fuente: - · ingesta: - -->
+<!-- hash:a398c175f2b0 · fuente: - · ingesta: - -->
 
 Artículo 84.  Condiciones que deben cumplir las instalaciones e instaladores.
 1. La instalación de los equipos de telecomunicación deberá ser realizada siguiendo las 
@@ -6481,9 +6126,7 @@ equipos o sistemas de telecomunicación se pusiera en peligro la seguridad de la
 o de las redes públicas de telecomunicaciones, la Secretaría de Estado de 
 Telecomunicaciones e Infraestructuras Digitales podrá dictar resolución motivada por la que, 
 previa audiencia del interesado, se adopte de forma cautelar e inmediata y por el tiempo 
-imprescindible para ello la suspensión del ejercicio de la actividad de instalación para el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 733 –
+imprescindible para ello la suspensión del ejercicio de la actividad de instalación para el 
 interesado, sin perjuicio de que se pueda incoar el oportuno expediente sancionador de 
 conformidad con lo establecido en el título VIII.
 Será libre la prestación a terceros temporal u ocasional en el territorio español de 
@@ -6505,7 +6148,7 @@ TÍTULO V
 Dominio público radioeléctrico
 
 ## Ficha `sub_div_069` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:bf26a46743d9 · fuente: - · ingesta: - -->
+<!-- hash:65bd057a310e · fuente: - · ingesta: - -->
 
 Artículo 76.  Acceso abierto a internet.
 
@@ -6547,11 +6190,7 @@ Ello no impedirá que los operadores de servicios de acceso a internet apliquen 
 
 razonables de gestión del tráfico. Para ser consideradas razonables, dichas medidas
 
-deberán ser transparentes, no discriminatorias y proporcionadas, y no podrán basarse en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 727 –
+deberán ser transparentes, no discriminatorias y proporcionadas, y no podrán basarse en 
 
 consideraciones comerciales, sino en requisitos objetivamente diferentes de calidad técnica
 
@@ -6663,11 +6302,7 @@ manera en que desviaciones significativas de las velocidades respectivas descend
 
 ascendente anunciadas podrían afectar al ejercicio de los derechos de los usuarios finales
 
-establecidos en el apartado 1;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 728 –
+establecidos en el apartado 1; 
 
 e) una explicación clara y comprensible de las vías de resolución de reclamaciones y
 
@@ -6702,7 +6337,7 @@ supervisión certificado por una autoridad competente, como una falta de conform
 rendimiento a efectos de abrir las vías de recurso disponibles para los consumidores.
 
 ## Ficha `sub_div_070` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:9f40cd854048 · fuente: - · ingesta: - -->
+<!-- hash:0c43cc157011 · fuente: - · ingesta: - -->
 
 Artículo 85.  De la administración del dominio público radioeléctrico.
 1. El espectro radioeléctrico es un bien de dominio público, cuya titularidad y 
@@ -6737,9 +6372,7 @@ c) garantizar la previsibilidad y coherencia en la concesión, renovación, modi
 restricción o supresión de los derechos de utilización del dominio público radioeléctrico con 
 miras a promover inversiones a largo plazo;
 d) procurar la prevención de las interferencias perjudiciales, y adoptar a tal fin medidas 
-apropiadas, tanto preventivas como correctoras;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 734 –
+apropiadas, tanto preventivas como correctoras; 
 e) promover el uso compartido del espectro radioeléctrico entre usos similares o 
 diferentes de conformidad con la normativa de competencia;
 f) aplicar el sistema de autorización más apropiado y menos oneroso posible, de forma 
@@ -6784,7 +6417,7 @@ duración. En todo caso, la gestión podrá también llevarse a cabo mediante co
 organismos internacionales.
 
 ## Ficha `sub_div_071` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:fb1c5c4d32c0 · fuente: - · ingesta: - -->
+<!-- hash:197963e9bc15 · fuente: - · ingesta: - -->
 
 Artículo 83.  Vigilancia del mercado de equipos de telecomunicación.
 1. La Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, como 
@@ -6840,16 +6473,14 @@ reclamar al operador económico responsable de la comercialización de los equip
 totalidad de los costes de sus actividades con respecto a casos de incumplimiento de la 
 normativa que resulte de aplicación. Dichos costes podrán incluir los costes de los ensayos, 
 los costes de almacenamiento y los costes de actividades relacionadas con equipos 
-considerados no conformes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 732 –
+considerados no conformes. 
 6. Asimismo, la Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales 
 podrá proceder a la recuperación de equipos de telecomunicación de los usuarios que los 
 posean cuando se hubieran causado interferencias perjudiciales o cuando se considere, 
 justificadamente, que dichos equipos pueden causar las citadas interferencias.
 
 ## Ficha `sub_div_072` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:e570df479283 · fuente: - · ingesta: - -->
+<!-- hash:4964b9378a82 · fuente: - · ingesta: - -->
 
 Artículo 81.  Reconocimiento mutuo.
 1. Los equipos de telecomunicación que hayan evaluado su conformidad con los 
@@ -6898,12 +6529,10 @@ No obstante, se podrán llevar a cabo las actividades anteriores excepcionalment
 necesidades relacionadas con la seguridad pública, la defensa nacional, la seguridad 
 nacional, la seguridad de la navegación aérea, la seguridad de la navegación marítima y la 
 seguridad de las instituciones penitenciarias. Mediante real decreto se determinarán los 
-mecanismos para su autorización y control.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 731 –
+mecanismos para su autorización y control.
 
 ## Ficha `sub_div_073` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a906a88246a1 · fuente: - · ingesta: - -->
+<!-- hash:23b21202380a · fuente: - · ingesta: - -->
 
 Artículo 87.  Coordinación transfronteriza del espectro radioeléctrico.
 1. El Ministerio de Asuntos Económicos y Transformación Digital llevará a cabo una 
@@ -6916,9 +6545,7 @@ pertinentes, como el Reglamento de Radiocomunicaciones de la Unión Internaciona
 Telecomunicaciones (UIT) y los acuerdos regionales de radiocomunicaciones de la UIT.
 2. Se cooperará con los Estados miembros de la Unión Europea y, cuando proceda, a 
 través del Grupo de Política del Espectro Radioeléctrico (RSPG, en inglés), en la 
-coordinación transfronteriza en el uso del espectro radioeléctrico al objeto de:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 736 –
+coordinación transfronteriza en el uso del espectro radioeléctrico al objeto de: 
 a) garantizar el uso del espectro radioeléctrico armonizado de conformidad con la 
 legislación de la Unión Europea;
 b) resolver cualquier problema o disputa en relación con la coordinación transfronteriza o 
@@ -6947,7 +6574,7 @@ de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones (UIT) y 
 acuerdos regionales de radiocomunicaciones de la UIT.
 
 ## Ficha `sub_div_074` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:56eef4139985 · fuente: - · ingesta: - -->
+<!-- hash:7ba6d5ac5afa · fuente: - · ingesta: - -->
 
 Artículo 86.  Facultades del Gobierno para la administración del dominio público 
 radioeléctrico.
@@ -6958,9 +6585,7 @@ a) el procedimiento para la elaboración de los planes de utilización del espec
 radioeléctrico, que incluyen el Cuadro Nacional de Atribución de Frecuencias, los planes 
 técnicos nacionales de radiodifusión y televisión, cuya aprobación corresponderá al 
 Gobierno, y las necesidades de espectro radioeléctrico para la defensa nacional. Los datos 
-relativos a esta última materia tendrán el carácter de reservados;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 735 –
+relativos a esta última materia tendrán el carácter de reservados; 
 b) el procedimiento de determinación, control e inspección de los niveles únicos de 
 emisión radioeléctrica tolerable y que no supongan un peligro para la salud pública, que 
 deberán ser respetados en todo caso y momento por las diferentes instalaciones o 
@@ -7005,7 +6630,7 @@ g) la adecuada utilización del espectro radioeléctrico mediante el empleo de e
 aparatos.
 
 ## Ficha `sub_div_075` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:2a9dfb01e1f5 · fuente: - · ingesta: - -->
+<!-- hash:748835755cc4 · fuente: - · ingesta: - -->
 
 Artículo 88.  Títulos habilitantes para el uso del dominio público radioeléctrico.
 
@@ -7063,11 +6688,7 @@ acceso no estarán sujetos a la previa obtención de un título habilitante, sin
 
 el uso del dominio público radioeléctrico deba llevarse a cabo en las bandas de frecuencias y
 
-con las características técnicas que se establezcan al efecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 737 –
+con las características técnicas que se establezcan al efecto. 
 
 3. Los títulos habilitantes mediante los que se otorguen derechos de uso del dominio
 
@@ -7175,11 +6796,7 @@ espectro radioeléctrico armonizado.
 
 La decisión que permita el uso alternativo de forma excepcional de una banda o parte de
 
-ella estará sujeta a revisión periódica, y en cualquier caso se revisará con prontitud a raíz de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 738 –
+ella estará sujeta a revisión periódica, y en cualquier caso se revisará con prontitud a raíz de 
 
 una petición debidamente justificada de uso de la banda de conformidad con las condiciones
 
@@ -7188,7 +6805,7 @@ armonizadas.
 8. Es competencia de la Secretaría de Estado de Telecomunicaciones e Infraestructuras
 
 ## Ficha `sub_div_076` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:afa8fa562ea1 · fuente: - · ingesta: - -->
+<!-- hash:fdf1e7bd09c2 · fuente: - · ingesta: - -->
 
 Digitales el otorgamiento de los títulos habilitantes, salvo en los supuestos de otorgamiento
 
@@ -7292,14 +6909,10 @@ identificada la titularidad de cada uno de los transmisores instalados susceptib
 
 emisiones radioeléctricas y una relación actualizada de las frecuencias utilizadas por cada
 
-transmisor.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 739 –
+transmisor.
 
 ## Ficha `sub_div_077` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:3589cd2acfd6 · fuente: - · ingesta: - -->
+<!-- hash:c5d38e5e0dab · fuente: - · ingesta: - -->
 
 Artículo 91.  Condiciones asociadas a los títulos habilitantes para el uso del dominio público 
 radioeléctrico.
@@ -7325,9 +6938,7 @@ comunicaciones electrónicas disponibles al público no podrán restringir o imp
 unilateralmente la posibilidad de que los usuarios:
 a) accedan a las RLAN que prefieran suministradas por terceros, o
 b) permitan el acceso recíproco o más en general a las redes de tales proveedores por 
-parte de otros usuarios finales a través de redes de área local radioeléctricas, también si se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 741 –
+parte de otros usuarios finales a través de redes de área local radioeléctricas, también si se 
 trata de iniciativas de terceros que agregan y permiten el acceso público a las RLAN de 
 diferentes usuarios finales.
 5. Se permite que los usuarios finales permitan el acceso de forma recíproca o de otra 
@@ -7353,7 +6964,7 @@ los supuestos en los que procede la inspección previa o una certificación expe
 técnico competente.
 
 ## Ficha `sub_div_078` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:fb6efa9461f1 · fuente: - · ingesta: - -->
+<!-- hash:4d7fe4091065 · fuente: - · ingesta: - -->
 
 Artículo 94.  Duración de los títulos habilitantes para el uso del dominio público 
 radioeléctrico.
@@ -7406,9 +7017,7 @@ sobre el otorgamiento de la prórroga.
 previstos anteriormente cuando esté debidamente justificado en los siguientes casos:
 a) en zonas geográficas limitadas en las que el acceso a redes de alta capacidad sea 
 muy deficiente o inexistente;
-b) para proyectos específicos a corto plazo;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 744 –
+b) para proyectos específicos a corto plazo; 
 c) para uso experimental;
 d) para aquellos usos del dominio público radioeléctrico que, de conformidad con los 
 principios de neutralidad tecnológica y de servicios, puedan coexistir con servicios de banda 
@@ -7441,7 +7050,7 @@ Toda decisión de renovación podrá ir acompañada de una revisión de las cond
 asociadas al título habilitante.
 
 ## Ficha `sub_div_079` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:25cca7b17069 · fuente: - · ingesta: - -->
+<!-- hash:38e0e1516238 · fuente: - · ingesta: - -->
 
 Artículo 89.  Títulos habilitantes otorgados mediante un procedimiento de licitación.
 1. Cuando sea preciso para garantizar el uso eficaz y eficiente del dominio público 
@@ -7495,9 +7104,7 @@ límites en la cantidad de frecuencias a utilizar por un mismo operador o grupo 
 la fijación de plazos estrictos para la explotación de los derechos de uso por parte de su 
 titular, pudiendo establecer un período de tiempo durante el cual no se pueden efectuar 
 operaciones de mercado secundario con los títulos habilitantes o los derechos de uso del 
-dominio público radioeléctrico;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 740 –
+dominio público radioeléctrico; 
 b) imponer condiciones a la concesión de tales derechos, como podría ser el suministro 
 de acceso al por mayor, o la itinerancia nacional o inferior, en determinadas bandas o grupos 
 de bandas con características similares;
@@ -7528,7 +7135,7 @@ refiere al despliegue de las redes. Al hacerlo, tendrá en cuenta el enfoque del
 mercado expuesto en los apartados 1 a 3 del artículo 17.
 
 ## Ficha `sub_div_080` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:03f83c4da74a · fuente: - · ingesta: - -->
+<!-- hash:7ddfb7dcdbd2 · fuente: - · ingesta: - -->
 
 Artículo 92.  Uso compartido.
 1. El Ministerio de Asuntos Económicos y Transformación Digital, previo informe de la 
@@ -7561,9 +7168,7 @@ a) la necesidad de maximizar la conectividad a lo largo de los principales corre
 transporte y en áreas territoriales particulares;
 b) la posibilidad de aumentar considerablemente las posibilidades de elección y una 
 mejor calidad de servicio para los usuarios finales;
-c) el uso eficiente del dominio público radioeléctrico;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 742 –
+c) el uso eficiente del dominio público radioeléctrico; 
 d) la viabilidad técnica de la compartición y las condiciones conexas;
 e) el estado de la competencia basada en las infraestructuras, así como el de la 
 competencia basada en los servicios;
@@ -7618,15 +7223,13 @@ establezcan de conformidad con los apartados anteriores sólo podrán adoptarse 
 dado a las partes interesadas la oportunidad de formular observaciones sobre la medida 
 propuesta, en un plazo razonable.
 4. Periódicamente, la Secretaría de Estado de Telecomunicaciones e Infraestructuras 
-Digitales revisará la pertinencia de mantener las restricciones a la utilización de bandas de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 743 –
+Digitales revisará la pertinencia de mantener las restricciones a la utilización de bandas de 
 frecuencias que, en su caso, se establezcan de conformidad con los apartados anteriores, 
 hará públicos los resultados de estas revisiones y elevará las propuestas correspondientes al 
 órgano competente para su aprobación.
 
 ## Ficha `sub_div_081` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:34cf04e89d00 · fuente: - · ingesta: - -->
+<!-- hash:13e29a34e532 · fuente: - · ingesta: - -->
 
 Artículo 95.  Modificación, extinción y revocación de los títulos habilitantes para el uso del 
 dominio público radioeléctrico.
@@ -7651,9 +7254,7 @@ existían cuando se otorgó el título, podrá consistir en prolongar la duraci�
 existentes, incluso más allá de las duraciones establecidas en el artículo anterior.
 2. Los títulos habilitantes para el uso del dominio público se extinguirán por:
 a) las causas que resulten aplicables de las reseñadas en el artículo 100 de la Ley 
-33/2003, de 3 de noviembre, de Patrimonio de las Administraciones públicas;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 745 –
+33/2003, de 3 de noviembre, de Patrimonio de las Administraciones públicas; 
 b) muerte del titular del derecho de uso del dominio público radioeléctrico o extinción de 
 la persona jurídica titular;
 c) renuncia del titular, con efectos desde su aceptación por el órgano competente del 
@@ -7689,7 +7290,7 @@ haya motivado su asignación, siempre que no sean aplicables algunas de las rest
 previstas en los apartados 1 o 2 del artículo 93.
 
 ## Ficha `sub_div_082` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:e7a5f24903a6 · fuente: - · ingesta: - -->
+<!-- hash:ada0e0385350 · fuente: - · ingesta: - -->
 
 Artículo 98.  Competencias de la Administración General del Estado y de sus organismos 
 públicos.
@@ -7714,9 +7315,7 @@ Europea. Asimismo, colaborarán con ambas instituciones, a fin de determinar qu�
 instrumentos y soluciones son los más apropiados para tratar situaciones particulares de 
 mercado.
 3. En el desarrollo de las competencias que tengan encomendadas, dichas autoridades, 
-deberán tener en cuenta en la mayor medida posible los objetivos enunciados en el artículo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 747 –
+deberán tener en cuenta en la mayor medida posible los objetivos enunciados en el artículo 
 3 y aplicarán principios reguladores objetivos, transparentes, no discriminatorios y 
 proporcionados, con arreglo a los siguientes fines y criterios:
 a) promover un entorno regulador previsible, garantizando un enfoque regulador 
@@ -7741,7 +7340,7 @@ g) ejercer sus responsabilidades de tal modo que se promueva la eficiencia, la
 competencia sostenible y el máximo beneficio para los usuarios finales.
 
 ## Ficha `sub_div_083` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:13a9de8fbf65 · fuente: - · ingesta: - -->
+<!-- hash:7464be2f3ebf · fuente: - · ingesta: - -->
 
 Artículo 96.  Protección activa del dominio público radioeléctrico.
 1. La Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales, en 
@@ -7764,9 +7363,7 @@ b) se efectuará un trámite de previa audiencia a la persona física o jurídic
 efectuando la ocupación o el uso de la frecuencia o canal radioeléctrico sin título habilitante 
 o, en su caso, al titular de las infraestructuras, de la finca o del inmueble desde donde se 
 produce la emisión en esa frecuencia, para que en el plazo de diez días hábiles alegue lo 
-que estime oportuno;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 746 –
+que estime oportuno; 
 c) en su caso, una vez efectuado el trámite de previa audiencia, se requerirá a la 
 persona o titular mencionado anteriormente con el que se evacuó dicho trámite, para que en 
 el plazo de ocho días hábiles proceda al cese de las emisiones no autorizadas;
@@ -7797,7 +7394,7 @@ TÍTULO VI
 La administración de las telecomunicaciones
 
 ## Ficha `sub_div_084` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:d721420704c2 · fuente: - · ingesta: - -->
+<!-- hash:cf40f3ae91a8 · fuente: - · ingesta: - -->
 
 Artículo 99.  Ministerio de Asuntos Económicos y Transformación Digital.
 
@@ -7861,11 +7458,7 @@ f) proponer al Gobierno la política a seguir para facilitar el desarrollo y la 
 
 obligaciones de servicio público a las que se hace referencia en el capítulo I del título III y la
 
-desarrollará asumiendo la competencia de control y seguimiento de las obligaciones de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 748 –
+desarrollará asumiendo la competencia de control y seguimiento de las obligaciones de 
 
 servicio público que correspondan a los distintos operadores en la explotación de redes o la
 
@@ -7979,10 +7572,10 @@ derechos de uso, en el ámbito territorial correspondiente, no hayan sido otorga
 
 7.º la gestión de la asignación de los recursos órbita-espectro para comunicaciones por
 
-satélite;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+satélite;
 
 ## Ficha `sub_div_085` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:897ebb65a2c6 · fuente: - · ingesta: - -->
+<!-- hash:3c750d0db210 · fuente: - · ingesta: - -->
 
 Artículo 100.  La Comisión Nacional de los Mercados y la Competencia.
 
@@ -8064,11 +7657,7 @@ y cierre o sustitución de partes de la red por una infraestructura nueva;
 
 i) evaluar y, en su caso, imponer tarifas máximas de terminación de llamadas de voz en
 
-redes fijas y en redes móviles, o ambas, así como supervisar y velar por el cumplimiento de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 750 –
+redes fijas y en redes móviles, o ambas, así como supervisar y velar por el cumplimiento de 
 
 la aplicación de las tarifas de terminación de llamadas de voz establecidas a escala europea,
 
@@ -8173,11 +7762,7 @@ t) asesorar sobre la configuración del mercado y sobre elementos relativos a la
 competencia en los procesos de otorgamiento de los derechos de uso del dominio público
 
 ## Ficha `sub_div_086` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:878e1a33e106 · fuente: - · ingesta: - -->
-
-§ 20  Ley General de Telecomunicaciones
-
-– 749 –
+<!-- hash:ba02938052bf · fuente: - · ingesta: - -->
 
 8.º la elaboración de estudios e informes y, en general, el asesoramiento de la
 
@@ -8208,7 +7793,7 @@ presente ley y su normativa de desarrollo;
 r) realizar cualesquiera otras funciones que le sean atribuidas por ley o por real decreto.
 
 ## Ficha `sub_div_087` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:144157f8bb17 · fuente: - · ingesta: - -->
+<!-- hash:7c9bd17a9e01 · fuente: - · ingesta: - -->
 
 radioeléctrico para las redes y servicios de comunicaciones electrónicas;
 
@@ -8220,11 +7805,7 @@ competentes;
 
 v) evaluar y supervisar las cuestiones de configuración del mercado y de competencia en
 
-relación con el acceso abierto a internet;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 751 –
+relación con el acceso abierto a internet; 
 
 w) verificar el cumplimiento de los requisitos y las condiciones establecidas en el
 
@@ -8299,7 +7880,7 @@ TÍTULO VII
 Tasas en materia de telecomunicaciones
 
 ## Ficha `sub_div_088` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a21594e807f5 · fuente: - · ingesta: - -->
+<!-- hash:adec29c1460a · fuente: - · ingesta: - -->
 
 Artículo 104.  Responsabilidad por las infracciones en materia de telecomunicaciones.
 La responsabilidad administrativa por las infracciones de las normas reguladoras de las 
@@ -8330,9 +7911,7 @@ d) en el caso de infracciones cometidas en materia de evaluación de la conformi
 puesta en el mercado de equipos de telecomunicación, será compatible la exigencia de 
 responsabilidad de distintos agentes por los mismos hechos, en función de las obligaciones 
 establecidas a cada uno de ellos por la legislación de armonización de la Unión Europea en 
-materia de equipos de telecomunicación, esta ley y su normativa de desarrollo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 755 –
+materia de equipos de telecomunicación, esta ley y su normativa de desarrollo. 
 
 Artículo 105.  Clasificación de las infracciones.
 Las infracciones de las normas reguladoras de las telecomunicaciones se clasifican en 
@@ -8388,12 +7967,10 @@ sometimiento voluntario de las partes.
 15. La interceptación, sin autorización, de telecomunicaciones no destinadas al público 
 en general, así como la divulgación del contenido.
 16. El incumplimiento reiterado mediante infracciones tipificadas como graves en los 
-términos expresados en el artículo 109.6.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 756 –
+términos expresados en el artículo 109.6.
 
 ## Ficha `sub_div_089` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:cca90ee85157 · fuente: - · ingesta: - -->
+<!-- hash:3782c18b9075 · fuente: - · ingesta: - -->
 
 Artículo 107.  Infracciones graves.
 
@@ -8505,11 +8082,7 @@ a los que se refiere el artículo 84.
 
 edificios y conjuntos inmobiliarios que sean causa de daños en las redes públicas de
 
-comunicaciones electrónicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 757 –
+comunicaciones electrónicas. 
 
 16. La alteración, la manipulación o la omisión de las características técnicas en la
 
@@ -8590,7 +8163,7 @@ título III y su normativa de desarrollo.
 30. La vulneración de los derechos de los consumidores y usuarios finales, según lo
 
 ## Ficha `sub_div_090` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:3297a882bba1 · fuente: - · ingesta: - -->
+<!-- hash:9f1542299867 · fuente: - · ingesta: - -->
 
 Artículo 110.  Criterios para la determinación de la cuantía de la sanción.
 1. La cuantía de la sanción que se imponga, dentro de los límites indicados, se graduará 
@@ -8617,9 +8190,7 @@ geográficos a que se refiere el artículo 48 tipificada en el artículo 107.32,
 cuantía de la sanción se tendrá en cuenta, entre otros criterios, si el comportamiento de la 
 empresa o autoridad pública ha tenido un efecto negativo sobre la competencia y, en 
 particular, si, contrariamente a la información proporcionada originalmente o a cualquier 
-actualización de la misma, la empresa o autoridad pública ha desplegado, extendido o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 761 –
+actualización de la misma, la empresa o autoridad pública ha desplegado, extendido o 
 mejorado una red o no ha desplegado una red y ha incumplido su obligación de presentar 
 una justificación objetiva para este cambio de planes.
 3. El infractor vendrá obligado, en su caso, al pago de las tasas que hubiera debido 
@@ -8670,7 +8241,7 @@ de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de l
 Administraciones Públicas.
 
 ## Ficha `sub_div_091` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:941a31561af5 · fuente: - · ingesta: - -->
+<!-- hash:8aca1d7499d7 · fuente: - · ingesta: - -->
 
 Artículo 103.  Facultades de inspección.
 1. Los funcionarios destinados en la Secretaría de Estado de Telecomunicaciones e 
@@ -8727,9 +8298,7 @@ siguientes de este título, como obstrucción a la labor inspectora.
 6. En particular, el personal de inspección tendrá las siguientes facultades:
 a) precintar todos los locales, instalaciones, equipos, libros o documentos y demás 
 bienes de la empresa durante el tiempo y en la medida en que sea necesario para la 
-inspección;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 754 –
+inspección; 
 b) realizar comprobaciones, mediciones, obtener fotografías, vídeos, y grabaciones de 
 imagen o sonido.
 7. Las actuaciones de inspección, comprobación o investigación llevadas a cabo por el 
@@ -8753,7 +8322,7 @@ las autoridades competentes de otros Estados, emitidos conforme a los tratados
 internacionales de que España sea parte acreditarán la producción de las interferencias.
 
 ## Ficha `sub_div_092` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:00a2e9dabb33 · fuente: - · ingesta: - -->
+<!-- hash:b1753eb6ac28 · fuente: - · ingesta: - -->
 
 establecido en el título III y su normativa de desarrollo, incluidos los derechos de
 
@@ -8789,11 +8358,7 @@ obligación de servicio universal, o bien un perjuicio a otro operador.
 
 reguladora de las comunicaciones electrónicas, los datos requeridos por la Administración de
 
-telecomunicaciones una vez transcurridos un mes a contar desde la finalización del plazo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 758 –
+telecomunicaciones una vez transcurridos un mes a contar desde la finalización del plazo 
 
 otorgado en el requerimiento de información o una vez finalizado el plazo otorgado en el
 
@@ -8870,7 +8435,7 @@ comunicaciones impuestas en desarrollo del artículo 58.
 términos expresados en el artículo 109.6.
 
 ## Ficha `sub_div_093` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:11bae8865792 · fuente: - · ingesta: - -->
+<!-- hash:2e36c40c42d0 · fuente: - · ingesta: - -->
 
 Artículo 108.  Infracciones leves.
 Se consideran infracciones leves:
@@ -8889,9 +8454,7 @@ condiciones autorizadas o que se les impongan por el Ministerio de Asuntos Econ�
 Transformación Digital.
 6. El suministro de redes o la prestación de servicios de comunicaciones electrónicas sin 
 cumplir los requisitos exigibles para realizar tales actividades establecidos en esta ley y su 
-normativa de desarrollo, distintos de los previstos en los artículos 6.1 y 6.2.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 759 –
+normativa de desarrollo, distintos de los previstos en los artículos 6.1 y 6.2. 
 7. El incumplimiento de las obligaciones que tiene el fabricante, el representante 
 autorizado de un fabricante, el importador, el prestador de servicios logísticos o el distribuidor 
 de equipos de telecomunicación, según lo dispuesto en el título IV y su normativa de 
@@ -8919,7 +8482,7 @@ radioeléctricas respecto de las cuales, con posterioridad, se constaten incumpl
 normativa de telecomunicaciones que hubieran debido ser detectados en ellas.
 
 ## Ficha `sub_div_094` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:4913444516df · fuente: - · ingesta: - -->
+<!-- hash:c23e676af0b6 · fuente: - · ingesta: - -->
 
 Artículo 109.  Sanciones.
 1. Por la comisión de las infracciones tipificadas en los artículos anteriores se impondrán 
@@ -8950,9 +8513,7 @@ hasta 100.000 euros.
 artículos 106, 107 y 108 podrán llevar aparejada, como sanción accesoria, en tanto no se 
 disponga del título habilitante que resulte necesario para el ejercicio de la actividad realizada 
 por el infractor, o teniendo dicho título, mientras se efectúen emisiones radioeléctricas con 
-parámetros o características técnicas distintas a las autorizadas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 760 –
+parámetros o características técnicas distintas a las autorizadas: 
 a) el cese inmediato de emisiones radioeléctricas no autorizadas, ya sea por carecer de 
 título habilitante o por efectuarse con parámetros o características técnicas distintas a las 
 autorizadas;
@@ -8983,7 +8544,7 @@ reiterado la sanción firme en vía administrativa por la comisión de dos o má
 mismo tipo infractor en un período de tres años.
 
 ## Ficha `sub_div_095` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:d23f493b64f1 · fuente: - · ingesta: - -->
+<!-- hash:9b98c6b9f2e0 · fuente: - · ingesta: - -->
 
 Artículo 114.  Competencias y procedimiento sancionador.
 
@@ -9065,11 +8626,7 @@ emisiones radioeléctricas o una línea de tendido eléctrico de alta tensión o
 
 ferrocarril no soterradas y cualquiera de las antenas receptoras de la estación será de 1.000
 
-metros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 764 –
+metros. 
 
 La instalación de transmisores radioeléctricos en las proximidades de la estación se
 
@@ -9207,16 +8764,12 @@ Frecuencia central (MHz) Anchura de banda de canal (kHz) Densidad espectral de f
 
 (2) Para sistemas interferentes con condiciones de propagación variables en el tiempo los niveles dados no podrán ser excedidos en la medida en que la pérdida de datos supere el
 
-2 %.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 765 –
+2 %. 
 
 b) para la protección de las instalaciones de observatorios de astrofísica, la limitación de
 
 ## Ficha `sub_div_096` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:155d6003f82b · fuente: - · ingesta: - -->
+<!-- hash:4b31e9efd836 · fuente: - · ingesta: - -->
 
 la intensidad de campo eléctrico, en cualquier frecuencia, será de 88,8 dB (µV/m) en la
 
@@ -9304,11 +8857,7 @@ compatibles con ellas.
 
 El importe de las multas coercitivas previstas en esta disposición se ingresará en el
 
-Tesoro Público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 766 –
+Tesoro Público. 
 
 Disposición adicional séptima.  Obligaciones en materia de acceso condicional, acceso a
 
@@ -9415,16 +8964,14 @@ utiliza como medio principal de recepción de programas de servicios de comunica
 audiovisual, cuando resulte necesario para alcanzar objetivos de interés general claramente
 
 ## Ficha `sub_div_097` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a03b33bb440e · fuente: - · ingesta: - -->
+<!-- hash:b45821a80795 · fuente: - · ingesta: - -->
 
 Artículo 112.  Medidas cautelares en el procedimiento sancionador.
 1. Una vez incoado el procedimiento sancionador, las infracciones a las que se refieren 
 los artículos 106, 107 y 108, de conformidad con el artículo 56 de la Ley 39/2015, de 1 de 
 octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, podrán 
 dar lugar a la adopción de las siguientes medidas cautelares:
-a) ordenar el cese inmediato de emisiones radioeléctricas no autorizadas;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 762 –
+a) ordenar el cese inmediato de emisiones radioeléctricas no autorizadas; 
 b) ordenar el cese inmediato de cualquier otra actividad presuntamente infractora. Entre 
 ellas:
 1.º poner fin a la prestación de un servicio o de una serie de servicios, o aplazarla 
@@ -9480,9 +9027,7 @@ expediente sancionador estuviera paralizado durante más de un mes por causa no 
 al presunto responsable.
 En el supuesto de infracción continuada, la fecha inicial del cómputo será aquella en que 
 deje de realizarse la actividad infractora o la del último acto con que la infracción se 
-consume. No obstante, se entenderá que persiste la infracción en tanto los equipos de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 763 –
+consume. No obstante, se entenderá que persiste la infracción en tanto los equipos de 
 telecomunicación o instalaciones objeto del expediente no se encuentren a disposición de la 
 Administración o quede constancia fehaciente de su imposibilidad de uso.
 2. Las sanciones impuestas por faltas muy graves prescribirán a los tres años; las 
@@ -9494,13 +9039,9 @@ procedimiento de ejecución, volviendo a correr el plazo si aquél está paraliz
 de un mes por causa no imputable al infractor.
 
 ## Ficha `sub_div_098` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:d0bbd0d1409f · fuente: - · ingesta: - -->
+<!-- hash:74ae7466108c · fuente: - · ingesta: - -->
 
-definidos y de forma proporcionada, transparente y periódicamente revisable.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 767 –
+definidos y de forma proporcionada, transparente y periódicamente revisable. 
 
 Asimismo, podrán establecerse mediante real decreto condiciones a los proveedores de
 
@@ -9606,11 +9147,7 @@ equipos utilizados por radioaficionados.
 
 posibilidad de devolver los equipos terminales de televisión digital de forma gratuita y
 
-sencilla, a menos que el proveedor demuestre la completa interoperabilidad del equipo con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 768 –
+sencilla, a menos que el proveedor demuestre la completa interoperabilidad del equipo con 
 
 los servicios de televisión digital de otros proveedores, entre ellos aquel al que se haya
 
@@ -9687,7 +9224,7 @@ las previstas en el artículo 43, obligaciones de supervisión de la informació
 gestionada en dichas redes o servicios o de colaboración con los agentes facultados
 
 ## Ficha `sub_div_099` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a5b5bc58b0b9 · fuente: - · ingesta: - -->
+<!-- hash:850db6297c79 · fuente: - · ingesta: - -->
 
 competencias y funciones asignadas en las materias a que se refiere la presente ley y que
 
@@ -9737,11 +9274,7 @@ En la comunicación se deberá proporcionar la siguiente información mínima:
 
 a) nombre y apellidos o, en su caso, denominación o razón social y nacionalidad del
 
-operador;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 771 –
+operador; 
 
 b) datos de inscripción en el registro mercantil u otro registro público similar en el que
 
@@ -9843,11 +9376,7 @@ f) una exposición sucinta del trazado del cable submarino y de sus principales
 
 características técnicas y, en particular, del lugar en el que se produce el enganche, acceso
 
-o interconexión a redes de comunicaciones electrónicas ubicadas en territorio español.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 772 –
+o interconexión a redes de comunicaciones electrónicas ubicadas en territorio español. 
 
 Disposición adicional vigésima cuarta.  Reconversión de la infraestructura de los
 
@@ -9886,7 +9415,7 @@ Disposición adicional vigésima séptima.  Adaptación de la contratación con 
 finales por los operadores de comunicaciones electrónicas.
 
 ## Ficha `sub_div_100` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:5ff1ee352ee8 · fuente: - · ingesta: - -->
+<!-- hash:15b3be6dc4fe · fuente: - · ingesta: - -->
 
 1. Los operadores de comunicaciones electrónicas dispondrán de un plazo de dos
 
@@ -9946,11 +9475,7 @@ acontecimiento excepcional de interés público a los efectos de lo dispuesto en
 
 de la Ley 49/2002, de 23 de diciembre, de régimen fiscal de las entidades sin fines lucrativos
 
-y de los incentivos fiscales al mecenazgo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 773 –
+y de los incentivos fiscales al mecenazgo. 
 
 2. La duración del programa de apoyo a este acontecimiento abarcará desde la entrada
 
@@ -10054,18 +9579,14 @@ En la tramitación de la orden ministerial se evacuará un trámite de audiencia
 
 solicitante y se dará a todas las partes interesadas la oportunidad de manifestar su punto de
 
-vista a través de un procedimiento público de consulta conforme con lo dispuesto en la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 774 –
+vista a través de un procedimiento público de consulta conforme con lo dispuesto en la 
 
 disposición adicional décima. Asimismo, se solicitará el informe previo de la Comisión
 
 Nacional de los Mercados y la Competencia e informe de la Abogacía del Estado.
 
 ## Ficha `sub_div_101` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:298d3b42fa7a · fuente: - · ingesta: - -->
+<!-- hash:caee993db35c · fuente: - · ingesta: - -->
 
 Disposición transitoria tercera.  Condiciones ligadas a las concesiones de uso de dominio
 
@@ -10159,11 +9680,7 @@ c) por la expedición de certificaciones de cumplimiento de especificaciones té
 
 equipos de telecomunicación, 345,65 euros;
 
-d) por cada acto de inspección previa o comprobación técnica efectuado, 363,42 euros;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 775 –
+d) por cada acto de inspección previa o comprobación técnica efectuado, 363,42 euros; 
 
 e) por la presentación de cada certificación expedida por técnico competente sustitutiva
 
@@ -10248,7 +9765,7 @@ diez días desde su solicitud.»
 Dos. El artículo 10.2.c) queda redactado como sigue:
 
 ## Ficha `sub_div_102` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:206573579917 · fuente: - · ingesta: - -->
+<!-- hash:984ac8747e61 · fuente: - · ingesta: - -->
 
 respecto al tráfico gestionado, requerirá el informe preceptivo del Ministerio de Asuntos
 
@@ -10276,11 +9793,7 @@ La solicitud del preceptivo informe del Ministerio de Asuntos Económicos y
 
 Transformación Digital se considera un requisito esencial en la tramitación de la norma o
 
-acto administrativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 769 –
+acto administrativo. 
 
 Disposición adicional duodécima.  Creación de la Comisión sobre radiofrecuencias y
 
@@ -10382,11 +9895,7 @@ a) superar las brechas digitales y garantizar el acceso a internet de los colect
 
 vulnerables o con necesidades especiales y de entornos familiares y sociales
 
-económicamente desfavorecidos;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 770 –
+económicamente desfavorecidos; 
 
 b) impulsar la existencia de espacios de conexión de acceso público y
 
@@ -10437,7 +9946,7 @@ o actos de trámite dictados por el Ministerio de Asuntos Económicos y Transfor
 y la Comisión Nacional de los Mercados y la Competencia en el ejercicio de las
 
 ## Ficha `sub_div_103` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:547e5555fed1 · fuente: - · ingesta: - -->
+<!-- hash:560e5e6a87f1 · fuente: - · ingesta: - -->
 
 Telecomunicaciones e Infraestructuras Digitales y por la Comisión Nacional de los Mercados
 
@@ -10487,11 +9996,7 @@ devengo de la tasa.
 
 o la prestación de servicios de comunicaciones electrónicas unos ingresos brutos de
 
-explotación anuales superiores a 1 millón de euros estarán obligados a satisfacer la tasa NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 778 –
+explotación anuales superiores a 1 millón de euros estarán obligados a satisfacer la tasa 
 
 general de operadores, cuyo importe no podrá exceder el 1 por mil de sus ingresos brutos de
 
@@ -10601,11 +10106,7 @@ derechos de uso.
 
 La tasa se devengará el 1 de enero de cada año, excepto la del período inicial, que se
 
-devengará en la fecha que se produzca el otorgamiento de los derechos de uso.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 779 –
+devengará en la fecha que se produzca el otorgamiento de los derechos de uso. 
 
 El procedimiento para su exacción se establecerá por real decreto. El importe de dicha
 
@@ -10616,7 +10117,7 @@ hayan otorgado por el valor de cada uno de ellos, que podrá ser diferente en fu
 servicios y planes correspondientes.
 
 ## Ficha `sub_div_104` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:67273b277def · fuente: - · ingesta: - -->
+<!-- hash:6fa99a261475 · fuente: - · ingesta: - -->
 
 Con carácter general, el valor de cada número del Plan nacional de numeración para la
 
@@ -10716,11 +10217,7 @@ Indicativo de red móvil (IRM). Recomendación UIT-T E.212. 1.000
 
 El valor de la tasa por numeración se fijará anualmente en la Ley de Presupuestos
 
-Generales del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 780 –
+Generales del Estado. 
 
 2. No obstante lo dispuesto en el epígrafe anterior, en la fijación del importe a satisfacer
 
@@ -10791,7 +10288,7 @@ geográficas;
 b) el tipo de servicio para el que se pretende utilizar la reserva y, en particular, si este
 
 ## Ficha `sub_div_105` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:2309d2513eb4 · fuente: - · ingesta: - -->
+<!-- hash:5876e09888d4 · fuente: - · ingesta: - -->
 
 lleva aparejadas las obligaciones de servicio público recogidas en los artículos 40 y 43;
 
@@ -10827,11 +10324,7 @@ Presupuestos Generales del Estado. La reducción del parámetro indicado en el p
 
 del epígrafe 1 de este apartado de la tasa por reserva de dominio público radioeléctrico, que
 
-se determinará en la Ley de Presupuestos Generales del Estado, será de hasta el 75 por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 781 –
+se determinará en la Ley de Presupuestos Generales del Estado, será de hasta el 75 por 
 
 100 del valor de dicho coeficiente para las redes y servicios de comunicaciones electrónicas
 
@@ -10941,11 +10434,7 @@ que, con carácter obligatorio, vengan establecidas en esta ley o en otras dispo
 
 rango legal; la presentación de certificaciones expedidas por técnico competente sustitutivas
 
-de dichas actuaciones inspectoras o de comprobación; la tramitación de concesiones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 782 –
+de dichas actuaciones inspectoras o de comprobación; la tramitación de concesiones 
 
 demaniales o autorizaciones para el uso privativo del dominio público radioeléctrico; la
 
@@ -10972,7 +10461,7 @@ telecomunicación la correspondiente declaración responsable; aquella a la que 
 practicar las actuaciones inspectoras de carácter obligatorio; la que presente certificaciones
 
 ## Ficha `sub_div_106` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:4f4f21ddc91f · fuente: - · ingesta: - -->
+<!-- hash:fc4cca414be9 · fuente: - · ingesta: - -->
 
 expedidas por técnico competente sustitutivas de dichas actuaciones inspectoras o de
 
@@ -11054,11 +10543,7 @@ servicios de la sociedad de información o de servicios de contenidos de radiodi
 
 incluye, entre otras cosas, el acceso a elementos de redes y recursos asociados que pueden
 
-requerir la conexión de equipos por medios fijos y no fijos (en particular, esto incluye el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 783 –
+requerir la conexión de equipos por medios fijos y no fijos (en particular, esto incluye el 
 
 acceso al bucle local y a recursos y servicios necesarios para facilitar servicios a través del
 
@@ -11167,7 +10652,7 @@ transmisión, emisión o recepción a distancia de signos, señales, escritos, i
 o informaciones de cualquier naturaleza por hilo, radioelectricidad, medios ópticos u otros
 
 ## Ficha `sub_div_107` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:fe3ba0d05e20 · fuente: - · ingesta: - -->
+<!-- hash:e007a245c63d · fuente: - · ingesta: - -->
 
 sistemas electromagnéticos.
 
@@ -11175,11 +10660,7 @@ sistemas electromagnéticos.
 
 la seguridad de las personas en general, a la salud y la seguridad en el trabajo, a la
 
-protección de los consumidores, al medio ambiente, a la seguridad pública o a otros NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 784 –
+protección de los consumidores, al medio ambiente, a la seguridad pública o a otros 
 
 intereses públicos protegidos por la legislación de armonización de la Unión aplicable, en un
 
@@ -11293,11 +10774,7 @@ aplicaciones externas, puesta a disposición por los radiodifusores o proveedore
 
 servicios, y los recursos del equipo avanzado de televisión digital para los servicios de radio
 
-y televisión digital.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 785 –
+y televisión digital. 
 
 29. Interfaz en línea: todo programa informático, incluidos los sitios web, partes de sitios
 
@@ -11352,7 +10829,7 @@ parte importante de la misma situada en más de un Estado miembro.
 37. Microempresa: empresa definida en los términos establecidos en el artículo 2 del
 
 ## Ficha `sub_div_108` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:d9d77718da51 · fuente: - · ingesta: - -->
+<!-- hash:54ca2a53ea7d · fuente: - · ingesta: - -->
 
 anexo I del Reglamento (UE) n.º 651/2014 de la Comisión, de 17 de junio de 2014, por el
 
@@ -11412,11 +10889,7 @@ operadores.
 
 conjuntamente con otros, disfruta de una posición equivalente a una posición dominante,
 
-esto es, una posición de fuerza económica que permite que su comportamiento sea, en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 786 –
+esto es, una posición de fuerza económica que permite que su comportamiento sea, en 
 
 medida apreciable, independiente de los competidores, los clientes y, en última instancia, los
 
@@ -11526,18 +10999,14 @@ de una autoridad pública o de una organización privada reconocida por el Estad
 
 red pública de comunicaciones electrónicas. Cuando se trate de redes en las que se
 
-produzcan operaciones de conmutación o encaminamiento, el punto de terminación de la red NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 787 –
+produzcan operaciones de conmutación o encaminamiento, el punto de terminación de la red 
 
 estará identificado mediante una dirección de red específica, la cual podrá estar vinculada a
 
 un número o a un nombre de usuario final.
 
 ## Ficha `sub_div_109` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:d0263ece8afe · fuente: - · ingesta: - -->
+<!-- hash:9cc7aa7d53c0 · fuente: - · ingesta: - -->
 
 76. Servicio de emergencia: un servicio mediante el que se proporciona asistencia rápida
 
@@ -11557,11 +11026,7 @@ previa.
 
 78. Suministro de una red de comunicación electrónica: la instalación, la explotación, el
 
-control o la puesta a disposición de dicha red.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 789 –
+control o la puesta a disposición de dicha red. 
 
 79. Telecomunicaciones: toda transmisión, emisión o recepción de signos, señales,
 
@@ -11629,14 +11094,10 @@ tipo;
 
 10.º) redes sociales y mensajería instantánea;
 
-11.º) llamadas telefónicas y videollamadas (calidad estándar).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 790 –
+11.º) llamadas telefónicas y videollamadas (calidad estándar).
 
 ## Ficha `sub_div_110` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:e6a589ea7727 · fuente: - · ingesta: - -->
+<!-- hash:c08a5c734eb7 · fuente: - · ingesta: - -->
 
 56. Radiocomunicación: toda telecomunicación transmitida por medio de ondas
 
@@ -11744,11 +11205,7 @@ dichas redes y servicios, de los datos almacenados, procesados o transmitidos y 
 
 seguridad de los servicios conexos que dichas redes y servicios de comunicaciones
 
-electrónicas ofrecen o hacen accesibles.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 788 –
+electrónicas ofrecen o hacen accesibles. 
 
 68. Servicios asociados: aquellos servicios asociados con una red de comunicaciones
 
@@ -11841,9 +11298,7 @@ real que proporciona transferencia bidireccional simétrica en tiempo real de v�
 movimiento, texto en tiempo real y voz entre usuarios de dos o más ubicaciones.
 
 ## Ficha `sub_div_111` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:2311a8562d5f · fuente: - · ingesta: - -->
-
-§ 23
+<!-- hash:0ad712a19c9c · fuente: - · ingesta: - -->
 
 Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
@@ -11854,8 +11309,6 @@ Jefatura del Estado
 Última modificación: 8 de junio de 2024
 
 Referencia: BOE-A-2006-7899
-
-Téngase en cuenta, sobre la aplicación de las modificaciones introducidas por la Ley Orgánica 3/2020, de 29
 
 de diciembre. Ref. BOE-A-2020-17264 , el calendario de implantación regulado en la disposición final 5 de la
 
@@ -11916,8 +11369,6 @@ Tanto aquéllas como éstos han depositado históricamente en la educación sus 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 913 –
 
 de progreso y de desarrollo. La concepción de la educación como un instrumento de mejora
 
@@ -12028,7 +11479,7 @@ servicio público de la educación considera a ésta como un servicio esencial d
 que debe hacer que la educación escolar sea asequible a todos, sin distinción de ninguna
 
 ## Ficha `sub_div_112` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:4cd64b49c074 · fuente: - · ingesta: - -->
+<!-- hash:7fc3a7f69fce · fuente: - · ingesta: - -->
 
 Artículo 3.  Las enseñanzas.
 1. El sistema educativo se organiza en etapas, ciclos, grados, cursos y niveles de 
@@ -12049,9 +11500,7 @@ j) Enseñanza universitaria.
 grado básico constituyen la educación básica.
 4. La educación secundaria se divide en educación secundaria obligatoria y educación 
 secundaria postobligatoria. Constituyen la educación secundaria postobligatoria el 
-bachillerato, la formación profesional de grado medio, las enseñanzas artísticas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 926 –
+bachillerato, la formación profesional de grado medio, las enseñanzas artísticas 
 profesionales tanto de música y de danza como de artes plásticas y diseño de grado medio y 
 las enseñanzas deportivas de grado medio.
 5. La enseñanza universitaria, las enseñanzas artísticas superiores, la formación 
@@ -12108,9 +11557,7 @@ Artículo 5.  El aprendizaje a lo largo de la vida.
 1. Todas las personas deben tener la posibilidad de formarse a lo largo de la vida, dentro 
 y fuera del sistema educativo, con el fin de adquirir, actualizar, completar y ampliar sus 
 capacidades, conocimientos, habilidades, aptitudes y competencias para su desarrollo 
-personal y profesional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 927 –
+personal y profesional. 
 2. El sistema educativo tiene como principio básico propiciar la educación permanente. A 
 tal efecto, preparará a los alumnos para aprender por sí mismos y facilitará a las personas 
 adultas su incorporación a las distintas enseñanzas, favoreciendo la conciliación del 
@@ -12130,7 +11577,7 @@ orientación sobre las ofertas de aprendizaje permanente y las posibilidades de 
 mismas.
 
 ## Ficha `sub_div_113` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:c27a0448944c · fuente: - · ingesta: - -->
+<!-- hash:389468b1dc93 · fuente: - · ingesta: - -->
 
 Artículo 17.  Objetivos de la educación primaria.
 La educación primaria contribuirá a desarrollar en los niños y niñas las capacidades que 
@@ -12168,9 +11615,7 @@ k) Valorar la higiene y la salud, aceptar el propio cuerpo y el de los otros, re
 diferencias y utilizar la educación física, el deporte y la alimentación como medios para 
 favorecer el desarrollo personal y social.
 l) Conocer y valorar los animales más próximos al ser humano y adoptar modos de 
-comportamiento que favorezcan la empatía y su cuidado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 933 –
+comportamiento que favorezcan la empatía y su cuidado. 
 m) Desarrollar sus capacidades afectivas en todos los ámbitos de la personalidad y en 
 sus relaciones con los demás, así como una actitud contraria a la violencia, a los prejuicios 
 de cualquier tipo y a los estereotipos sexistas.
@@ -12212,7 +11657,7 @@ comunidades autónomas afectadas determinen, garantizando, en todo caso, el obje
 competencia lingüística suficiente en ambas lenguas oficiales.
 
 ## Ficha `sub_div_114` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:254163fd8a9b · fuente: - · ingesta: - -->
+<!-- hash:0615ed1a777c · fuente: - · ingesta: - -->
 
 Artículo 14.  Ordenación y principios pedagógicos.
 1. La etapa de educación infantil se ordena en dos ciclos. El primero comprende hasta 
@@ -12226,9 +11671,7 @@ y relación social, así como al descubrimiento del entorno, de los seres vivos 
 conviven y de las características físicas y sociales del medio en el que viven. También se 
 incluirán la educación en valores, la educación para el consumo responsable y sostenible y 
 la promoción y educación para la salud. Además se facilitará que niñas y niños elaboren una 
-imagen de sí mismos positiva y equilibrada e igualitaria y adquieran autonomía personal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 931 –
+imagen de sí mismos positiva y equilibrada e igualitaria y adquieran autonomía personal. 
 4. Los contenidos educativos de la educación infantil se organizarán en áreas 
 correspondientes a ámbitos propios de la experiencia y del desarrollo infantil y se abordarán 
 por medio de actividades globalizadas que tengan interés y significado para los niños.
@@ -12283,9 +11726,7 @@ apartado 2 del artículo 14 y deberán contar con el personal cualificado en los
 recogidos en el artículo 92.
 5. Las Administraciones educativas asegurarán la coordinación entre los equipos 
 pedagógicos de los centros que actualmente imparten distintos ciclos y de estos con los 
-centros de educación primaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 932 –
+centros de educación primaria. 
 CAPÍTULO II
 Educación primaria
 
@@ -12304,7 +11745,7 @@ experiencias y aprendizajes del alumnado con una perspectiva global y se adaptar
 ritmos de trabajo.
 
 ## Ficha `sub_div_115` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:40273fad91e7 · fuente: - · ingesta: - -->
+<!-- hash:9a81f58d91ec · fuente: - · ingesta: - -->
 
 Artículo 25.  Organización del cuarto curso de educación secundaria obligatoria.
 1. Las materias que deberá cursar todo el alumnado de 4.º curso serán las siguientes:
@@ -12320,9 +11761,7 @@ las Comunidades Autónomas.
 con el marco que establezcan las Administraciones educativas, que tendrá en cuenta, en su 
 caso, la continuidad de las materias a las que se refiere el artículo 24.3. Estas materias 
 podrán configurarse como un trabajo monográfico o un proyecto de colaboración con un 
-servicio a la comunidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 938 –
+servicio a la comunidad. 
 4. Este cuarto curso tendrá carácter orientador, tanto para los estudios postobligatorios 
 como para la incorporación a la vida laboral. A fin de orientar la elección de los alumnos y 
 alumnas, se podrán establecer agrupaciones de las materias mencionadas en el apartado 
@@ -12378,9 +11817,7 @@ los primeros cursos de la etapa, los profesores con la debida cualificación imp
 una materia al mismo grupo de alumnos.
 4. Corresponde a las Administraciones educativas promover las medidas necesarias 
 para que la tutoría personal de los alumnos y la orientación educativa, psicopedagógica y 
-profesional, constituyan un elemento fundamental en la ordenación de esta etapa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 939 –
+profesional, constituyan un elemento fundamental en la ordenación de esta etapa. 
 5. Asimismo, corresponde a las Administraciones educativas regular soluciones 
 específicas para la atención de aquellos alumnos que manifiesten dificultades especiales de 
 aprendizaje o de integración en la actividad ordinaria de los centros, de los alumnos de alta 
@@ -12393,7 +11830,7 @@ y evaluación de las lenguas extranjeras para el alumnado con necesidad específ
 apoyo educativo que presenta dificultades en su comprensión y expresión.
 
 ## Ficha `sub_div_116` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:f1db50a83c94 · fuente: - · ingesta: - -->
+<!-- hash:22436cfc9f57 · fuente: - · ingesta: - -->
 
 Artículo 24.  Organización de los cursos primero a tercero de educación secundaria 
 obligatoria.
@@ -12410,9 +11847,7 @@ h) Matemáticas.
 i) Música.
 j) Tecnología y Digitalización.
 Las Administraciones educativas podrán incluir una segunda lengua extranjera entre las 
-materias a las que se refiere este apartado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 937 –
+materias a las que se refiere este apartado. 
 2. En cada uno de los cursos todos los alumnos y alumnas cursarán las materias 
 siguientes:
 a) Biología y Geología y/o Física y Química.
@@ -12454,7 +11889,7 @@ comunidades autónomas afectadas determinen garantizando, en todo caso, el objet
 competencia lingüística suficiente en ambas lenguas oficiales.
 
 ## Ficha `sub_div_117` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:1e61c4ae2eac · fuente: - · ingesta: - -->
+<!-- hash:40bcf7a59fea · fuente: - · ingesta: - -->
 
 Artículo 22.  Principios generales.
 1. La etapa de educación secundaria obligatoria comprende cuatro cursos, que se 
@@ -12494,9 +11929,7 @@ Artículo 23.  Objetivos.
 La educación secundaria obligatoria contribuirá a desarrollar en los alumnos y las 
 alumnas las capacidades que les permitan:
 a) Asumir responsablemente sus deberes, conocer y ejercer sus derechos en el respeto 
-a los demás, practicar la tolerancia, la cooperación y la solidaridad entre las personas y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 936 –
+a los demás, practicar la tolerancia, la cooperación y la solidaridad entre las personas y 
 grupos, ejercitarse en el diálogo afianzando los derechos humanos como valores comunes 
 de una sociedad plural y prepararse para el ejercicio de la ciudadanía democrática.
 b) Desarrollar y consolidar hábitos de disciplina, estudio y trabajo individual y en equipo 
@@ -12537,7 +11970,7 @@ Artículo 23 bis.  Ciclos de Educación Secundaria Obligatoria.
 (Suprimido).
 
 ## Ficha `sub_div_118` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:3bc84b742f7d · fuente: - · ingesta: - -->
+<!-- hash:04043f9ca89f · fuente: - · ingesta: - -->
 
 Artículo 27.  Programas de diversificación curricular.
 1. El Gobierno y las Administraciones educativas definirán, en el ámbito de sus 
@@ -12584,9 +12017,7 @@ acuerdo con lo dispuesto por las Administraciones educativas. Esta circunstancia
 en cuenta a los efectos de promoción y titulación previstos en los apartados anteriores.
 5. La permanencia en el mismo curso se considerará una medida de carácter 
 excepcional y se tomará tras haber agotado las medidas ordinarias de refuerzo y apoyo para 
-solventar las dificultades de aprendizaje del alumno o alumna. En todo caso, el alumno o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 940 –
+solventar las dificultades de aprendizaje del alumno o alumna. En todo caso, el alumno o 
 alumna podrá permanecer en el mismo curso una sola vez y dos veces como máximo a lo 
 largo de la enseñanza obligatoria. Independientemente de que se hayan agotado el máximo 
 de permanencias, de forma excepcional en el cuarto curso se podrá permanecer en él un 
@@ -12620,7 +12051,7 @@ los procesos asociados a la evaluación se adapten a las necesidades del alumnad
 necesidad específica de apoyo educativo.
 
 ## Ficha `sub_div_119` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:6f5d83dc9c7e · fuente: - · ingesta: - -->
+<!-- hash:bbfb02158dde · fuente: - · ingesta: - -->
 
 Artículo 34.  Organización general del Bachillerato.
 1. Las modalidades del bachillerato que podrán ofrecer las Administraciones educativas 
@@ -12653,9 +12084,7 @@ e) Lengua Castellana y Literatura y, si la hubiere, Lengua Cooficial y Literatur
 f) Lengua Extranjera.
 7. Corresponde a las Administraciones educativas la ordenación de las materias 
 optativas. Los centros podrán hacer propuestas de otras optativas propias, que requerirán la 
-aprobación previa por parte de la Administración educativa correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 944 –
+aprobación previa por parte de la Administración educativa correspondiente. 
 8. El Gobierno, previa consulta a las Comunidades Autónomas, regulará el régimen de 
 reconocimiento recíproco entre los estudios de bachillerato y los ciclos formativos de grado 
 medio de formación profesional, de enseñanzas artísticas y de enseñanzas deportivas, a fin 
@@ -12708,14 +12137,12 @@ Artículo 36 bis.  Evaluación final de Bachillerato.
 (Suprimido).
 
 ## Ficha `sub_div_120` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:46000676770d · fuente: - · ingesta: - -->
+<!-- hash:00b896d8f529 · fuente: - · ingesta: - -->
 
 Artículo 37.  Título de Bachiller.
 1. Para obtener el título de Bachiller será necesaria la evaluación positiva en todas las 
 materias de los dos cursos de bachillerato. El Gobierno, previa consulta a las Comunidades 
-Autónomas, establecerá las condiciones y procedimientos para que, excepcionalmente, el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 945 –
+Autónomas, establecerá las condiciones y procedimientos para que, excepcionalmente, el 
 equipo docente pueda decidir la obtención del título de Bachiller por el alumno o alumna que 
 haya superado todas las materias salvo una, siempre que en ella no se haya producido una 
 inasistencia continuada y no justificada y se considere que ha alcanzado los objetivos y 
@@ -12768,12 +12195,9 @@ superado la prueba de acceso. Podrá participar en estos procedimientos, en igua
 condiciones, todo el alumnado que cumpla las condiciones para el acceso, con 
 independencia de donde haya realizado sus estudios previos, de la matriculación e 
 incorporación de los mismos a la universidad de su elección, así como de si presentan 
-necesidad específica de apoyo educativo o discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 946 –
+necesidad específica de apoyo educativo o discapacidad. 
 CAPÍTULO V
 Formación profesional
-Téngase en cuenta que la ordenación de las enseñanzas de formación profesional 
 comprendidas en el articulado de este capítulo, se entenderá efectuada de acuerdo con lo que 
 se dispone en la Ley Orgánica 3/2022, de 31 de marzo, de ordenación e integración de la 
 Formación Profesional, y todas las referencias que se realicen en la normativa a estos 
@@ -12781,7 +12205,7 @@ preceptos, se entenderán asimismo efectuadas de acuerdo con lo que se dispone e
 ley orgánica, según establece su disposición final tercera. Ref. BOE-A-2022-5139
 
 ## Ficha `sub_div_121` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:8186b32e68cd · fuente: - · ingesta: - -->
+<!-- hash:52182d643b72 · fuente: - · ingesta: - -->
 
 Artículo 53.  Titulaciones.
 1. El alumnado que supere el grado medio de artes plásticas y diseño recibirá el título de 
@@ -12812,9 +12236,7 @@ Artículo 56.  Enseñanzas de conservación y restauración de bienes culturales
 (Suprimido)
 
 Artículo 57.  Estudios superiores de artes plásticas y diseño.
-(Suprimido)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 954 –
+(Suprimido) 
 
 Artículo 58.  Regulación de las enseñanzas artísticas superiores.
 Las enseñanzas artísticas superiores se regularán por la Ley 1/2024, de 7 de junio, por 
@@ -12868,9 +12290,7 @@ intermedio y avanzado.
 Artículo 62.  Correspondencia con otras enseñanzas.
 1. El Gobierno determinará, previa consulta a las Comunidades Autónomas, las 
 equivalencias entre los títulos de las Enseñanzas de Idiomas y el resto de los títulos de las 
-enseñanzas del sistema educativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 955 –
+enseñanzas del sistema educativo. 
 2. Sin perjuicio de lo dispuesto en el apartado anterior, las Administraciones educativas 
 facilitarán la realización de pruebas homologadas para obtener la certificación oficial del 
 conocimiento de las lenguas cursadas por los alumnos de educación secundaria y formación 
@@ -12879,13 +12299,11 @@ CAPÍTULO VIII
 Enseñanzas deportivas
 
 ## Ficha `sub_div_122` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:d7ea3d5836ac · fuente: - · ingesta: - -->
+<!-- hash:feb326443455 · fuente: - · ingesta: - -->
 
 Artículo 47.  Correspondencia con otras enseñanzas.
 1. Las Administraciones educativas facilitarán la posibilidad de cursar simultáneamente 
-las enseñanzas artísticas profesionales y la educación secundaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 952 –
+las enseñanzas artísticas profesionales y la educación secundaria. 
 2. Con objeto de hacer efectivo lo previsto en el apartado anterior, se podrán adoptar las 
 oportunas medidas de organización y de ordenación académica que incluirán, entre otras, 
 las convalidaciones y la creación de centros integrados.
@@ -12925,12 +12343,9 @@ determinadas en todo caso por el Gobierno, de acuerdo con el régimen de convali
 regulado para cada uno de los citados itinerarios.
 Sección segunda. Enseñanzas profesionales de artes plásticas y diseño
 
-Artículo 51.  Organización.
-1. Las enseñanzas de artes plásticas y diseño se organizarán en ciclos de formación 
-específica, según lo dispuesto al efecto en el capítulo V del título I de la presente Ley, con 
-las salvedades que se establecen en los artículos siguientes.
-2. Los ciclos formativos a los que se refiere este artículo incluirán fases de formación 
-práctica en empresas, estudios y talleres.
+Artículo 51. Organización.
+1. Las enseñanzas de artes plásticas y diseño se organizarán en ciclos de formación específica, según lo dispuesto al efecto en el capítulo V del título I de la presente Ley, con las salvedades que se establecen en los artículos siguientes.
+2. Los ciclos formativos a los que se refiere este artícu­lo incluirán fases de formación práctica en empresas, estudios y talleres.
 
 Artículo 52.  Requisitos de acceso.
 1. Para acceder al grado medio de las enseñanzas de artes plásticas y diseño será 
@@ -12938,9 +12353,7 @@ necesario estar en posesión del título de Graduado en Educación Secundaria Ob
 además, acreditar las aptitudes necesarias mediante la superación de una prueba 
 específica.
 2. Podrán acceder al grado superior de artes plásticas y diseño quienes tengan el título 
-de Bachiller o el de Técnico o Técnica de Formación Profesional y superen una prueba que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 953 –
+de Bachiller o el de Técnico o Técnica de Formación Profesional y superen una prueba que 
 permita demostrar las aptitudes necesarias para cursar con aprovechamiento las 
 enseñanzas de que se trate. Asimismo, podrán acceder a estas enseñanzas quienes estén 
 en posesión del título de Técnico o Técnica de Artes Plásticas y Diseño.
@@ -12990,7 +12403,7 @@ aquellos centros públicos que ofrezcan enseñanzas agrupadas de manera distinta
 definidas en los puntos anteriores.
 
 ## Ficha `sub_div_124` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:13eddda5e0cf · fuente: - · ingesta: - -->
+<!-- hash:9358587d2bbf · fuente: - · ingesta: - -->
 
 Artículo 123.  Proyecto de gestión de los centros públicos.
 1. Los centros públicos que impartan enseñanzas reguladas por la presente Ley 
@@ -13046,9 +12459,7 @@ inmediatamente ejecutivas.
 3. Los miembros del equipo directivo y los profesores y profesoras serán considerados 
 autoridad pública. En los procedimientos de adopción de medidas correctoras, los hechos 
 constatados por profesores, profesoras y miembros del equipo directivo de los centros 
-docentes tendrán valor probatorio y disfrutarán de presunción de veracidad «iuris tantum» o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 983 –
+docentes tendrán valor probatorio y disfrutarán de presunción de veracidad «iuris tantum» o 
 salvo prueba en contrario, sin perjuicio de las pruebas que, en defensa de los respectivos 
 derechos o intereses, puedan señalar o aportar los propios alumnos y alumnas.
 4. Las Administraciones educativas facilitarán que los centros, en el marco de su 
@@ -13074,7 +12485,7 @@ públicos
 Sección primera. Consejo Escolar
 
 ## Ficha `sub_div_125` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:766a3bbb44a4 · fuente: - · ingesta: - -->
+<!-- hash:85bcf7112230 · fuente: - · ingesta: - -->
 
 Artículo 144.  Evaluaciones de diagnóstico.
 1. El Instituto Nacional de Evaluación Educativa y los organismos correspondientes de 
@@ -13084,9 +12495,7 @@ los artículos 21 y 29 de esta Ley. Los centros docentes realizarán una evaluac
 sus alumnos y alumnas en cuarto curso de educación primaria y en segundo curso de 
 educación secundaria obligatoria, según dispongan las Administraciones educativas. La 
 finalidad de esta evaluación será diagnóstica y en ella se comprobará al menos el grado de 
-dominio de la competencia en comunicación lingüística y de la competencia matemática. Los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 991 –
+dominio de la competencia en comunicación lingüística y de la competencia matemática. Los 
 centros educativos tendrán en cuenta los resultados de estas evaluaciones en el diseño de 
 sus planes de mejora.
 2. En el marco de sus respectivas competencias, corresponde a las Administraciones 
@@ -13139,9 +12548,7 @@ evaluación del sistema educativo.
 2. Corresponde a las Administraciones públicas competentes ordenar, regular y ejercer la 
 inspección educativa dentro del respectivo ámbito territorial.
 3. La inspección educativa se realizará sobre todos los elementos y aspectos del sistema 
-educativo, a fin de asegurar el cumplimiento de las leyes, la garantía de los derechos y la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 992 –
+educativo, a fin de asegurar el cumplimiento de las leyes, la garantía de los derechos y la 
 observancia de los deberes de cuantos participan en los procesos de enseñanza y 
 aprendizaje, la mejora del sistema educativo y la calidad y equidad de la enseñanza.
 CAPÍTULO I
@@ -13181,7 +12588,7 @@ CAPÍTULO II
 Inspección educativa
 
 ## Ficha `sub_div_126` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:6424709b5794 · fuente: - · ingesta: - -->
+<!-- hash:e1a620c29b81 · fuente: - · ingesta: - -->
 
 Artículo 140.  Finalidad de la evaluación.
 1. La evaluación del sistema educativo tendrá como finalidad:
@@ -13214,9 +12621,7 @@ determinen, que evaluarán el sistema educativo en el ámbito de sus competencia
 y funciones del Instituto Nacional de Evaluación Educativa, en el que se garantizará la 
 participación de las Administraciones educativas.
 3. Los equipos directivos y el profesorado de los centros docentes colaborarán con las 
-Administraciones educativas en las evaluaciones que se realicen en sus centros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 990 –
+Administraciones educativas en las evaluaciones que se realicen en sus centros. 
 
 Artículo 143.  Evaluación general del sistema educativo.
 1. El Instituto Nacional de Evaluación Educativa, en colaboración con las 
@@ -13266,7 +12671,7 @@ estadístico conjunto, que permita un mejor análisis de los factores que afecta
 trayectorias y al rendimiento educativo y la comparación basada en el valor añadido.
 
 ## Ficha `sub_div_127` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:4b15547c518c · fuente: - · ingesta: - -->
+<!-- hash:1b75196e3418 · fuente: - · ingesta: - -->
 
 Artículo 132.  Competencias del director o directora.
 Son competencias del director o directora:
@@ -13296,9 +12701,7 @@ competencias.
 j) Realizar las contrataciones de obras, servicios y suministros, así como autorizar los 
 gastos de acuerdo con el presupuesto del centro, ordenar los pagos y visar las 
 certificaciones y documentos oficiales del centro, todo ello de acuerdo con lo que 
-establezcan las Administraciones educativas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 987 –
+establezcan las Administraciones educativas. 
 k) Proponer a la Administración educativa el nombramiento y cese de los miembros del 
 equipo directivo, previa información al Claustro del profesorado y al Consejo Escolar del 
 centro.
@@ -13374,16 +12777,14 @@ tienen ese carácter en todo su territorio o lenguas no oficiales que gocen de p
 podrán ofrecerlas en los términos que determine su normativa reguladora.
 
 ## Ficha `sub_div_129` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:7f6f7549769c · fuente: - · ingesta: - -->
+<!-- hash:440386b8adae · fuente: - · ingesta: - -->
 
 ella.
 Disposición transitoria duodécima.  Acceso a las enseñanzas de idiomas a menores de 
 dieciséis años.
 No obstante lo dispuesto en el artículo 59.2 de esta Ley, los alumnos que a la entrada en 
 vigor de esta Ley hayan completado los dos primeros cursos de la educación secundaria 
-obligatoria podrán acceder a las enseñanzas de idiomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1014 –
+obligatoria podrán acceder a las enseñanzas de idiomas. 
 Disposición transitoria decimotercera.  Maestros especialistas.
 En tanto el Gobierno determine las enseñanzas a las que se refiere el artículo 93.2 de la 
 presente Ley, la enseñanza de la música, de la educación física y de los idiomas extranjeros 
@@ -13434,9 +12835,7 @@ límites máximos establecidos de forma general para la función pública.
 docente se realizará mediante un procedimiento selectivo en el que, en la fase de concurso 
 se valorarán la formación académica y, de forma preferente, la experiencia docente previa en 
 los centros públicos de la misma etapa educativa, hasta los límites legales permitidos. La 
-fase de oposición, que tendrá una sola prueba, versará sobre los contenidos de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1015 –
+fase de oposición, que tendrá una sola prueba, versará sobre los contenidos de la 
 especialidad que corresponda, la aptitud pedagógica y el dominio de las técnicas necesarias 
 para el ejercicio de la docencia. Para la regulación de este procedimiento de concurso-
 oposición, se tendrá en cuenta lo previsto en el apartado anterior, a cuyos efectos se 
@@ -13476,7 +12875,7 @@ formación profesional y artes aplicadas y oficios artísticos en los centros p�
 autonomía de gestión económica de los
 
 ## Ficha `sub_div_130` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:7ed085957bc0 · fuente: - · ingesta: - -->
+<!-- hash:5bee7b3e6692 · fuente: - · ingesta: - -->
 
 centros docentes públicos no universitarios.
 Disposición final quinta.  Título competencial.
@@ -13488,9 +12887,7 @@ y 11.3; 12.4; 14.6; 15.3; 18.4; 18.5; 22.8; 24.6; 24.7; 26.1; 26.2; 35; 42.3; 47
 100.3; 101; 102.3 y 102.4; 103.1; 105.2; 106.2 y 106.3; 111 bis.4; 112.2, 112.4; 112.5 y 112.6; 
 113.3 y 113.4; 122.2 y 122.3; 122 bis; 123.2, 123.3, 123.4 y 123.5; 124.1, 124.2 y 124.4; 125; 
 130.1; 131.2 y 131.5; 144.3; 145; 146; 147.2; 154; disposición adicional decimoquinta, 
-apartados 1, 4, 5 y 7; disposición adicional trigésima cuarta, disposición adicional NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1016 –
+apartados 1, 4, 5 y 7; disposición adicional trigésima cuarta, disposición adicional 
 cuadragésima, disposición adicional cuadragésima primera, disposición final tercera y 
 disposición final cuarta.
 2. Los artículos 30.4; 31.1 y 2; 37; 39.6, primer inciso; 41.2 y 3; 44.1, 2 y 3; 50; 53; 54.2 y 
@@ -13513,16 +12910,15 @@ capítulo IV del título IV; los artículos 118; 119; 126.1 y 126.2; 127; 128; 1
 trigésima tercera y trigésima sexta; el apartado uno de la disposición adicional trigésima 
 novena; la disposición transitoria sexta, apartado tercero; la disposición transitoria décima; 
 las disposiciones finales primera, sexta y séptima, y la disposición derogatoria única.
-Disposición final séptima bis.  Bases de la educación plurilingüe.
-(Anulada)
+Disposición final séptima bis. Bases de la educación plurilingüe.
+El Gobierno establecerá las bases de la educación plurilingüe desde segundo ciclo de Educación Infantil hasta Bachillerato, previa consulta a las Comunidades Autónomas.
+
 Disposición final octava.  Entrada en vigor.
 La presente Ley orgánica entrará en vigor a los veinte días de su publicación en el 
-«Boletín Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1017 –
+«Boletín Oficial del Estado».
 
 ## Ficha `sub_div_131` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c1d404f51593 · fuente: - · ingesta: - -->
+<!-- hash:22a7f24ee05a · fuente: - · ingesta: - -->
 
 Artículo 90.  Punto de Acceso Nacional de Transporte Multimodal y otros portales de datos 
 de transportes y movilidad del Ministerio de Transportes y Movilidad Sostenible.
@@ -13564,9 +12960,7 @@ de información y venta en el transporte.
 1. Las Administraciones públicas fomentarán la implantación de aplicaciones de 
 movilidad como servicio y de sistemas integrados de información y venta para el sistema de 
 transportes público y, en su caso, los servicios de movilidad, priorizando los servicios de 
-movilidad cotidiana. Estas aplicaciones y sistemas incorporarán asimismo la información en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1539 –
+movilidad cotidiana. Estas aplicaciones y sistemas incorporarán asimismo la información en 
 tiempo real disponible sobre retrasos, incidencias y cancelaciones de los servicios de 
 transporte público y los servicios de movilidad.
 2. En el marco del Sistema General de Movilidad Sostenible se elaborará y aprobará por 

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 121
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:9015056d176f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:4183b07463d4 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo único. Aprobación del texto refundido de la Ley Concursal.
 Se aprueba el texto refundido de la Ley Concursal que se inserta a continuación.
@@ -13,7 +13,6 @@ Artículo 1. Presupuesto subjetivo.
 1. La declaración de concurso procederá respecto de cualquier deudor, sea persona natural o jurídica.
 2. Los deudores incluidos en el ámbito de aplicación del libro tercero se sujetarán exclusivamente a las disposiciones de ese libro.
 3. Las entidades que integran la organización territorial del Estado, los organismos públicos y demás entes de derecho público no podrán ser declarados en concurso.
-Se renumera el apartado 2 como 3 y se añade un nuevo 2 por el art. único.1 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 2. Presupuesto objetivo.
 1. La declaración de concurso procederá en caso de insolvencia del deudor.
@@ -26,7 +25,6 @@ Artículo 2. Presupuesto objetivo.
 4.º El sobreseimiento generalizado en el pago corriente de las obligaciones del deudor.
 5.º El sobreseimiento generalizado en el pago de las obligaciones tributarias exigibles durante los tres meses anteriores a la solicitud de concurso; el de las cuotas de la seguridad social y demás conceptos de recaudación conjunta durante el mismo período, o el de los salarios e indemnizaciones a los trabajadores y demás retribuciones derivadas de las relaciones de trabajo correspondientes a las tres últimas mensualidades.
 6.º El alzamiento o la liquidación apresurada o ruinosa de sus bienes por el deudor.
-Se modifica el apartado 3 por el art. único.2 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 3. Legitimación.
 1. Para solicitar la declaración de concurso están legitimados el deudor y cualquiera de sus acreedores.
@@ -45,10 +43,9 @@ Artículo 5. Deber de solicitar la declaración de concurso.
 Artículo 6. Solicitud del deudor.
 1. El deudor que inste la declaración del propio concurso deberá expresar en la solicitud el estado de insolvencia actual o inminente en que se encuentre y acompañar todos los documentos que considere necesarios para acreditar la existencia de ese estado.
 2. La solicitud se presentará por procurador en el modelo oficial, con la firma de este y de abogado. El poder en el que el deudor otorgue la representación al procurador habrá de estar autorizado por notario o ser conferido apud acta por comparecencia personal ante el letrado de la Administración de Justicia de cualquier oficina judicial o por comparecencia electrónica en la correspondiente sede judicial y deberá ser especial para solicitar el concurso.
-Se modifica el apartado 2 por el art. único.3 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:3dc0d8d5ae37 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:8a31f800e034 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 7. Documentos generales.
 A la solicitud de declaración de concurso, el deudor acompañará los documentos siguientes:
@@ -58,7 +55,6 @@ Si el deudor fuera persona jurídica, indicará en la memoria la identidad de lo
 2.º Un inventario de los bienes y derechos que integren su patrimonio, con expresión de la naturaleza que tuvieran, las características, el lugar en que se encuentren y, si estuvieran inscritos en un registro público, los datos de identificación registral de cada uno de los bienes y derechos relacionados, el valor de adquisición, las correcciones valorativas que procedan y la estimación del valor de mercado a la fecha de la solicitud. Se indicarán también en el inventario los derechos, los gravámenes, las trabas y las cargas que afecten a estos bienes y derechos, a favor de acreedor o de tercero, con expresión de la naturaleza que tuvieren y, en su caso, los datos de identificación registral.
 3.º La relación de acreedores con expresión de la identidad, el domicilio y la dirección electrónica, si la tuviere, de cada uno de ellos, así como de la cuantía y el vencimiento de los respectivos créditos y las garantías personales o reales constituidas. Si algún acreedor hubiera reclamado judicialmente el pago del crédito, se identificará el procedimiento correspondiente y se indicará el estado de las actuaciones.
 4.º Si el deudor fuera empleador, el número de trabajadores, con expresión del centro de trabajo al que estuvieran afectos, y la identidad de los integrantes del órgano de representación de los mismos si los hubiere, con expresión de la dirección electrónica de cada uno de ellos.
-Se modifica por el art. único.4 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 8. Documentos contables y complementarios.
 1. Si el deudor estuviera legalmente obligado a llevar contabilidad, acompañará a la solicitud de declaración de concurso, además, los documentos siguientes:
@@ -74,19 +70,17 @@ Cuando el deudor no acompañe a la solicitud alguno de los documentos exigidos o
 Artículo 10. Provisión sobre la solicitud del deudor.
 1. La solicitud de concurso presentada por el deudor será repartida y remitida a la oficina judicial que corresponda el mismo día de la presentación o el siguiente día hábil. En el mismo día o, si no fuera posible, en el siguiente día hábil al del reparto, el juez competente examinará la solicitud.
 2. Si el juez se considera competente y si de la documentación aportada, apreciada en conjunto, resulta que concurren los presupuestos subjetivo y objetivo para la declaración, el juez declarará el concurso de acreedores el primer día hábil siguiente.
-Se modifica el apartado 1 por el art. único.5 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 11. Subsanación de la solicitud del deudor.
 1. Si el juez estimara que la solicitud de declaración de concurso presentada por el deudor o la documentación que la acompaña adolecen de algún defecto material o procesal o que la documentación es insuficiente, señalará al solicitante un único plazo de justificación o de subsanación que no podrá exceder de tres días.
 2. Si el deudor no procede dentro de plazo a la justificación o a la subsanación requerida, el juez dictará auto inadmitiendo a trámite la solicitud.
 3. Una vez justificado o subsanado el defecto o la insuficiencia dentro de ese plazo, el juez en el mismo día o, si no fuera posible, en el siguiente hábil dictará auto declarando el concurso o desestimando la solicitud.
-Se modifica el apartado 1 por el art. único.6 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 12. Recurso contra el auto de inadmisión o desestimación de la solicitud del deudor.
 Contra el auto que inadmita o desestime la solicitud de declaración del concurso presentada por el deudor el solicitante solo podrá interponer recurso de reposición.
 
 ## Ficha `sub_div_003` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:2a2cb057c3bd · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:3411db700e58 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 13. Solicitud de acreedor y de los demás legitimados.
 1. El acreedor que inste la declaración de concurso deberá expresar en la solicitud el origen, la naturaleza, el importe, las fechas de adquisición y vencimiento y la situación actual del crédito, del que acompañará documento o documentos acreditativos, así como el hecho o los hechos externos reveladores del estado de insolvencia de entre los enumerados en esta ley en que funde esa solicitud.
@@ -100,7 +94,6 @@ Artículo 14. Provisión sobre la solicitud de acreedor y otros legitimados.
 2.º Si la solicitud presentada por el acreedor se fundara en alguno de los hechos externos reveladores del estado de insolvencia enumerados en esta ley distinto de los anteriores o si la solicitud procediera de cualquier otro legitimado, el juez el primer día hábil siguiente dictará auto admitiéndola a trámite, ordenando el emplazamiento del deudor, con traslado de la solicitud, para que comparezca en el plazo de cinco días, dentro del cual se le pondrán de manifiesto los autos y podrá formular oposición a la solicitud, proponiendo los medios de prueba de que intente valerse.
 3. En el auto de admisión a trámite de la solicitud, el juez ordenará la formación de la sección primera, que se encabezará por la solicitud y todos los documentos que la acompañaren.
 4. Esta resolución judicial se notificará el mismo día de su adopción por medios electrónicos a los organismos y a las administraciones públicas a las que deba notificarse la declaración de concurso.
-Se modifican los apartados 1 y 4 por el art. único.7 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 15. Acumulación de solicitudes.
 Admitida a trámite la solicitud, las que se presenten con posterioridad se acumularán a la primeramente repartida y se unirán a los autos, teniendo por comparecidos a los nuevos solicitantes sin retrotraer las actuaciones.
@@ -125,12 +118,11 @@ Artículo 19. Allanamiento del deudor.
 2. El mismo efecto que el allanamiento tendrá el hecho de que, con posterioridad a la solicitud de cualquier legitimado, el deudor, antes de ser emplazado, hubiera solicitado la declaración del propio concurso o, una vez emplazado, no hubiera formulado oposición dentro de plazo.
 
 ## Ficha `sub_div_004` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:243c02253077 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:a815d41fa489 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 20. Oposición del deudor.
 1. El deudor podrá basar la oposición a la solicitud de declaración de concurso en la falta de legitimación del solicitante; en la inexistencia del hecho externo revelador del estado de insolvencia en que se fundamente la solicitud, o en que, aun habiéndose producido ese hecho, no se encontraba en estado de insolvencia o ya no se encuentra en ese estado.
 2. Si el deudor alegase que no se encuentra en estado de insolvencia, le incumbirá la prueba de su solvencia.
-Se modifica el apartado 2 por el art. único.8 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 21. Citación para la vista.
 En caso de oposición, el Letrado de la Administración de Justicia, al siguiente día, citará a las partes a una vista, a celebrar en el plazo de los diez días siguientes a aquel en que hubiera formulado oposición, previniéndolas para que comparezcan a ella con todos los medios de la prueba que pueda practicarse en el acto y, si el deudor estuviera obligado legalmente a la llevanza de contabilidad, advirtiendo a este para que comparezca con los libros contables de llevanza obligatoria.
@@ -146,12 +138,10 @@ Artículo 23. Proposición y práctica de la prueba.
 2. Las pruebas declaradas pertinentes se practicarán de inmediato si se pudieran realizar en la propia vista. En otro caso, ese mismo día o, si no fuera posible, en el siguiente hábil, el letrado de la Administración de Justicia señalará fecha para la práctica de las restantes. La práctica de estas otras pruebas deberá realizarse en el más breve plazo posible, sin que pueda exceder de diez días.
 3. El juez podrá interrogar directamente a las partes, a los testigos y a los peritos.
 4. El juez apreciará las pruebas que se practiquen conforme a las reglas de valoración contenidas en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-Se modifica el apartado 2 por el art. único.9 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 24. Resolución sobre la solicitud.
 1. Una vez practicadas las pruebas declaradas pertinentes o transcurrido el plazo fijado para ello, el juez, dentro de los tres días siguientes, dictará auto declarando el concurso o desestimando la solicitud.
 2. En caso de declaración de concurso a solicitud de acreedor o de los demás legitimados distintos del deudor, las costas tendrán la consideración de créditos contra la masa. En caso de desestimación de la solicitud, el auto condenará al solicitante al pago de las costas, salvo que el juez aprecie, y así lo razone, que el caso presentaba serias dudas de hecho o derecho. La condena al pago de las costas al acreedor que hubiera solicitado la declaración de concurso no procederá si el crédito de que fuera titular hubiera vencido seis meses antes de la presentación de la solicitud, salvo caso de temeridad o mala fe.
-Se modifica el apartado 2 por el art. único.10 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 25. Recursos contra el auto estimatorio o desestimatorio de la solicitud de concurso presentada por acreedor.
 1. Contra el pronunciamiento del auto sobre la estimación o desestimación de la solicitud de declaración de concurso presentada por acreedor o por cualquier otro legitimado distinto del deudor podrá interponerse recurso de apelación. La interposición del recurso no tendrá efecto suspensivo salvo que, excepcionalmente, el juez acuerde lo contrario. En ese caso, al admitir a trámite el recurso, el juez deberá pronunciarse sobre el mantenimiento, total o parcial, de las medidas cautelares que hubiera acordado o adoptar aquellas que considere necesarias.
@@ -164,7 +154,7 @@ Artículo 26. Estimación del recurso.
 En el caso de que, interpuesto recurso de apelación contra el auto de desestimación de la solicitud, el recurso fuera estimado por el tribunal superior, en el auto se fijará como fecha de la declaración de concurso la de la resolución apelada.
 
 ## Ficha `sub_div_005` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:49051c5e3ce4 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:10f3cdf01cfb · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 27. Indemnización de daños y perjuicios.
 1. En caso de desestimación de la solicitud de concurso, una vez firme el auto, el deudor podrá presentar escrito ante el juez que hubiera conocido de la misma solicitando liquidación de los daños y perjuicios que considere que le han sido causados por esa solicitud, acompañando una relación detallada de esos daños y perjuicios. Al escrito podrá acompañar los documentos, dictámenes e informes periciales que estime convenientes.
@@ -181,7 +171,6 @@ Artículo 28. Auto de declaración de concurso.
 2. En caso de concurso necesario, el auto deberá contener, además, el requerimiento al concursado para que, en el plazo de diez días a contar desde la notificación de la declaración de concurso, presente los mismos documentos que el deudor debe acompañar a la solicitud de concurso.
 3. En el auto de declaración de concurso, el juez podrá acordar las medidas cautelares que considere necesarias para asegurar la integridad, la conservación o la administración de la masa activa hasta que el administrador o los administradores concursales acepten el cargo.
 4. En caso de que el deudor fuera empleador, el auto de declaración de concurso se notificará a la representación legal de las personas trabajadoras aún en los supuestos en los que no se hubiese personado o no hubiera comparecido como parte en el procedimiento.
-Se modifica el apartado 1 y se añade el 4 por el art. único.11 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 29. Concurso voluntario y concurso necesario.
 1. El concurso de acreedores tendrá la consideración de voluntario cuando la primera de las solicitudes presentadas hubiera sido la del propio deudor. En los demás casos, el concurso se considerará necesario.
@@ -194,7 +183,6 @@ Artículo 30. Apertura de la fase común.
 Artículo 31. Apertura de secciones.
 1. El mismo día de la declaración de concurso, el letrado de la Administración de Justicia procederá a la formación de la sección primera, si el concurso se hubiera declarado a solicitud del deudor, que se encabezará con la solicitud y todos los documentos que la acompañaren, y, cualquiera que hubiera sido el solicitante, la formación de las secciones segunda, tercera y cuarta, cada una de las cuales se encabezará por el auto o, en su caso, la sentencia de declaración de concurso.
 2. Si el deudor hubiera solicitado la liquidación de la masa activa, el letrado de la Administración de Justicia procederá a la formación de la sección quinta, que se encabezará por la solicitud de liquidación.
-Se modifica por el art. único.12 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 32. Eficacia del auto de declaración de concurso.
 El auto de declaración de concurso producirá de inmediato los efectos establecidos en esta ley y tendrá fuerza ejecutiva aunque no sea firme.
@@ -203,19 +191,17 @@ Artículo 33. Notificación del auto de declaración de concurso.
 1. El Letrado de la Administración de Justicia notificará el auto a las partes que hubiesen comparecido. Si el deudor no hubiera comparecido, la publicación de la declaración de concurso en el «Boletín Oficial del Estado» producirá, respecto de él, los efectos de notificación del auto.
 2. Si el concursado estuviera casado, el auto se notificará al cónyuge. Del mismo modo procederá el Letrado de la Administración de Justicia en el caso de que el concursado tuviera pareja inscrita.
 3. El auto de declaración de concurso se notificará por medios electrónicos a la Agencia Estatal de Administración Tributaria y a la Tesorería General de la Seguridad Social.
-Se añade el apartado 3 por el art. único.13 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 34. Fecha de las notificaciones.
 Las notificaciones de la declaración judicial de concurso se efectuarán bajo la dirección del Letrado de la Administración de Justicia en el mismo día de la fecha del auto.
 
 ## Ficha `sub_div_006` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:a8f5af4a5ae6 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:9e67965267db · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 35. Publicidad de la declaración de concurso.
 1. El mismo día de la aceptación del cargo por el administrador concursal, el letrado de la Administración de Justicia remitirá por medios electrónicos al "Boletín Oficial del Estado", para su publicación en el suplemento del tablón judicial edictal único, y al Registro público concursal el edicto relativo a la declaración de concurso, redactado en el modelo oficial para que sea publicado con la mayor urgencia. La publicación del edicto tendrá carácter gratuito.
 El edicto contendrá los datos indispensables para la identificación del concursado, incluyendo el número de identificación fiscal que tuviera; el órgano judicial que hubiera declarado el concurso, el número de autos y el número de identificación general del procedimiento; la fecha de presentación de la solicitud, la fecha en que se hubiera repartido, la fecha del auto de declaración de concurso; el régimen de intervención o de suspensión de las facultades de administración y disposición del concursado sobre los bienes y derechos que integren la masa activa; la identidad del administrador o de los administradores concursales; el plazo para la comunicación de los créditos, la dirección electrónica y postal, para que los acreedores efectúen la comunicación de créditos y cuantas otras comunicaciones dirijan a la administración concursal, y la dirección electrónica del Registro público concursal en el que se publicarán las resoluciones que traigan causa del concurso.
 2. En el mismo auto de declaración del concurso o en resolución posterior, el juez, de oficio o a instancia de interesado, podrá acordar cualquier publicidad complementaria que considere imprescindible para la efectiva difusión del concurso de acreedores.
-Se modifica el apartado 1 por el art. único.14 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 36. Anotación e inscripción en los registros públicos de personas.
 1. Si el concursado fuera persona natural, se anotarán y, una vez el auto devenga firme, se inscribirán en el Registro civil la declaración de concurso, con indicación del órgano judicial que la hubiera dictado, del carácter de la resolución y de la fecha en que se hubiera producido; la intervención o, en su caso, la suspensión de las facultades de administración y disposición del concursado sobre los bienes y derechos que integren la masa activa, así como la identidad del administrador o de los administradores concursales.
@@ -232,10 +218,9 @@ a) El concursado carezca de bienes y derechos que sean legalmente embargables.
 b) El coste de realización de los bienes y derechos del concursado fuera manifiestamente desproporcionado respecto al previsible valor venal.
 c) Los bienes y derechos del concursado libres de cargas fueran de valor inferior al previsible coste del procedimiento.
 d) Los gravámenes y las cargas existentes sobre los bienes y derechos del concursado lo sean por importe superior al valor de mercado de esos bienes y derechos.
-Se añade por el art. único.15 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_007` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:69bf2ab726e0 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:2060b9f753b5 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 37 ter. Especialidades de la declaración de concurso sin masa.
 1. Si de la solicitud de declaración de concurso y de los documentos que la acompañen resultare que el deudor se encuentra en cualquiera de las situaciones a que se refiere el artículo anterior, el juez dictará auto declarando el concurso de acreedores, con expresión del pasivo que resulte de la documentación, sin más pronunciamientos, ordenando la remisión telemática al «Boletín Oficial del Estado» para su publicación en el suplemento del tablón edictal judicial único y la publicación en el Registro público concursal con llamamiento al acreedor o a los acreedores que representen, al menos, el cinco por ciento del pasivo a fin de que, en el plazo de quince días a contar del siguiente a la publicación del edicto, puedan solicitar el nombramiento de un administrador concursal para que presente informe razonado y documentado sobre los siguientes extremos:
@@ -244,17 +229,14 @@ Artículo 37 ter. Especialidades de la declaración de concurso sin masa.
 3.º Si existen indicios suficientes de que el concurso pudiera ser calificado de culpable.
 2. En el caso de que, dentro de plazo, ningún legitimado hubiera formulado esa solicitud, el deudor que fuera persona natural podrá presentar solicitud de exoneración del pasivo insatisfecho.
 3. El auto de declaración de concurso, en caso de que el deudor fuera empleador, se notificará a la representación legal de las personas trabajadoras.
-Se añade por el art. único.15 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 37 quater. Solicitud de nombramiento de administrador concursal.
 1. En el caso de que, dentro de plazo, acreedor o acreedores que representen, al menos, el cinco por ciento del pasivo formularan solicitud de nombramiento de administrador concursal para que emita el informe a que se refiere el artículo anterior, el juez, mediante auto, procederá al nombramiento para que, en el plazo de un mes a contar desde la aceptación, emita el informe solicitado. En el mismo auto fijará la retribución del administrador por la emisión del informe encomendado, cuya satisfacción corresponderá al acreedor o acreedores que lo hubieran solicitado.
 2. El deudor deberá facilitar de inmediato toda la información que le sea requerida por el administrador concursal para la elaboración del informe a que se refiere el artículo anterior.
-Se añade por el art. único.15 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 37 quinquies. Auto complementario.
 1. Si en el informe el administrador concursal apreciara la existencia de los indicios a que se refiere el artículo 37 ter, el juez dictará auto complementario con los demás pronunciamientos de la declaración de concurso y apertura de la fase de liquidación de la masa activa, continuando el procedimiento conforme a lo establecido en esta ley.
 2. El administrador concursal deberá ejercitar las acciones rescisorias y las acciones sociales de responsabilidad antes de que transcurran dos meses a contar desde la presentación del informe a que se refiere el artículo anterior. Si no lo hiciera, el acreedor o los acreedores que hubieran solicitado el nombramiento de administrador concursal estarán legitimados para el ejercicio de esas acciones dentro de los dos meses siguientes. El régimen de las costas y de los gastos será el establecido en esta ley para los casos de ejercicio subsidiario de acciones por los acreedores.
-Se añade por el art. único.15 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 38. Declaración conjunta de concurso voluntario de varios deudores.
 Aquellos deudores que sean cónyuges, socios o administradores total o parcialmente responsables de las deudas de una persona jurídica y las sociedades pertenecientes al mismo grupo podrán solicitar la declaración judicial conjunta de los respectivos concursos.
@@ -277,11 +259,10 @@ Artículo 43. Consolidación de masas.
 Excepcionalmente, el juez, de oficio o a solicitud de cualquier interesado, podrá acordar la consolidación de las masas de concursos declarados conjuntamente o acumulados cuando exista confusión de patrimonios y no sea posible deslindar la titularidad de activos y pasivos sin incurrir en demora en la tramitación del concurso o en un gasto injustificado.
 
 ## Ficha `sub_div_008` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:4c1ce1647c8c · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:3b23dadf6668 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 44. Competencia objetiva.
 Son competentes para declarar y tramitar el concurso de acreedores los jueces de lo mercantil.
-Se modifica por el art. único.16 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 45. Competencia territorial.
 1. La competencia para declarar y tramitar el concurso corresponde al juez en cuyo territorio tenga el deudor el centro de sus intereses principales. Por centro de los intereses principales se entenderá el lugar donde el deudor ejerce de modo habitual y reconocible por terceros la administración de tales intereses.
@@ -291,12 +272,10 @@ Artículo 45. Competencia territorial.
 Artículo 46. Competencia en caso de concursos conexos.
 1. Será juez competente para la declaración conjunta de concurso el del lugar donde tenga el centro de sus intereses principales el deudor con mayor pasivo y, si se trata de un grupo de sociedades, el de la sociedad dominante o, en supuestos en que el concurso no se solicite respecto de esta, el de la sociedad de mayor pasivo. Si ya hubiera sido declarado el concurso de la sociedad dominante, será juez competente para la declaración del concurso de cualquiera de las sociedades del grupo aquel que esté conociendo del concurso de aquella.
 2. Será competente para decidir sobre la acumulación de los concursos conexos, si estos hubiesen sido declarados por diferentes juzgados, y para su posterior tramitación conjunta, el juez que estuviera conociendo del concurso del deudor con mayor pasivo en el momento de la presentación de la solicitud de concurso o, en su caso, del concurso de la sociedad dominante o cuando esta no haya sido declarada en concurso, el que primero hubiera conocido del concurso de cualquiera de las sociedades del grupo.
-Se suprime el apartado 3 y se modifica el apartado 1 por el art. único.17 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 47. Efectos de la declaración de concurso.
 1. Los efectos del concurso declarado conforme a las reglas de competencia establecidas en el artículo que regula la competencia territorial tendrán alcance universal. En el ámbito internacional, el concurso declarado conforme a esas reglas tendrá la consideración de concurso principal.
 2. La masa activa comprenderá todos los bienes y derechos del deudor, estén situados dentro o fuera del territorio español, con independencia de que se abra o no en el extranjero un concurso territorial. En el caso de que sobre los bienes y derechos situados en el territorio extranjero se abra un procedimiento de insolvencia, se tendrán en cuenta las reglas sobre reconocimiento de procedimientos extranjeros y coordinación de procedimientos paralelos previstas en el libro cuarto.
-Se modifica el apartado 2 por el art. único.18 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 48. Preferencia para la declaración de concurso.
 Si se hubieran presentado solicitudes de declaración del concurso ante dos o más juzgados competentes, será preferente aquel ante el que se hubiera presentado la primera solicitud, aunque esa solicitud o la documentación que la acompañe adolezcan de algún defecto procesal o material o aunque la documentación sea insuficiente.
@@ -304,7 +283,6 @@ Si se hubieran presentado solicitudes de declaración del concurso ante dos o m�
 Artículo 49. Competencia por razón de radicar en España un establecimiento.
 1. Si el centro de los intereses principales del deudor no se hallare en territorio español pero tuviese en este un establecimiento, será competente para declarar y tramitar el concurso de acreedores el juez en cuyo territorio radique ese establecimiento y, de existir varios, donde se encuentre cualquiera de ellos, a elección del solicitante. Por establecimiento se entenderá todo lugar de operaciones en el que el deudor ejerza de forma no transitoria una actividad económica con medios humanos y materiales.
 2. Los efectos de este concurso, que en el ámbito internacional se considerará concurso territorial, se limitarán a los bienes y derechos del deudor, afectos o no a la actividad de ese establecimiento, que estén situados en territorio español. En el caso de que sobre los bienes y derechos situados en el extranjero se abra un procedimiento de insolvencia, se tendrán en cuenta las reglas sobre reconocimiento de procedimientos extranjeros y coordinación de procedimientos paralelos previstas en el libro cuarto.
-Se modifica el apartado 2 por el art. único.19 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 50. Examen de oficio de la competencia.
 El juez examinará de oficio su competencia y determinará la regla legal en la que se funde.
@@ -313,10 +291,9 @@ Artículo 51. Declinatoria.
 1. El deudor podrá plantear cuestión de competencia internacional y territorial por declinatoria dentro de los cinco días siguientes a aquel en que se le hubiera emplazado. También podrán plantearla los demás legitimados para solicitar la declaración de concurso, en el plazo de diez días desde la publicación del edicto de la declaración del concurso en el «Boletín Oficial del Estado».
 2. La interposición de declinatoria, en la que el promotor estará obligado a indicar cuál es el órgano competente para conocer del concurso, no suspenderá el procedimiento concursal. En ningún caso se pronunciará el juez sobre la oposición del deudor sin que, previa audiencia del Ministerio Fiscal, haya resuelto la cuestión de competencia planteada. En caso de que estime la cuestión de competencia, deberá inhibirse a favor del órgano al que corresponda, con emplazamiento de las partes y remisión de lo actuado.
 3. Aunque se estime la declinatoria por falta de competencia territorial será válido todo lo actuado en el concurso.
-Se modifica el apartado 3 por el art. único.20 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_009` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:d9309bd1ce15 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:fa82f59fc3ca · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 52. Carácter exclusivo y excluyente de la jurisdicción.
 1. La jurisdicción del juez del concurso será exclusiva y excluyente en las siguientes materias:
@@ -333,7 +310,6 @@ Artículo 52. Carácter exclusivo y excluyente de la jurisdicción.
 1.ª Las acciones de reclamación de deudas sociales que se ejerciten contra los socios de la sociedad concursada que sean subsidiariamente responsables del pago de esas deudas, cualquiera que sea la fecha en que se hubieran contraído, y las acciones para exigir a los socios de la sociedad concursada el desembolso de las aportaciones sociales diferidas o el cumplimiento de las prestaciones accesorias.
 2.ª Las acciones de responsabilidad contra los administradores o liquidadores, de derecho o de hecho; contra la persona natural designada para el ejercicio permanente de las funciones propias del cargo de administrador persona jurídica y contra las personas, cualquiera que sea su denominación, que tengan atribuidas facultades de la más alta dirección de la sociedad cuando no exista delegación permanente de facultades del consejo de administración en uno o varios consejeros delegados o en una comisión ejecutiva, por los daños y perjuicios causados, antes o después de la declaración judicial de concurso, a la persona jurídica concursada.
 3.ª Las acciones de responsabilidad contra los auditores por los daños y perjuicios causados, antes o después de la declaración judicial de concurso, a la persona jurídica concursada.
-Se modifica por el art. único.21 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 53. Jurisdicción del juez del concurso en materia laboral.
 1. La jurisdicción del juez del concurso es exclusiva y excluyente para conocer de las acciones sociales que tengan por objeto la modificación sustancial de las condiciones de trabajo, el traslado, el despido, la suspensión de contratos y la reducción de jornada por causas económicas, técnicas, organizativas o de producción que, conforme a la legislación laboral y a lo establecido en esta ley, tengan carácter colectivo, así como de las que versen sobre la suspensión o extinción de contratos de alta dirección.
@@ -358,7 +334,7 @@ Artículo 58. Administración concursal dual.
 2. La representación de la administración concursal frente a terceros recaerá sobre el primer administrador concursal.
 
 ## Ficha `sub_div_010` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:9b84adcb9b04 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:2dd2fedfbfd8 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 59. Administración concursal en los concursos conexos y acumulados.
 1. En los concursos conexos, el juez competente para la declaración y tramitación de estos, podrá nombrar, cuando resulte conveniente, una administración concursal única.
@@ -367,20 +343,17 @@ Artículo 59. Administración concursal en los concursos conexos y acumulados.
 Artículo 60. Carácter obligatorio de la inscripción.
 1. Solo podrán ser nombradas como administrador concursal las personas naturales o jurídicas que estén inscritas en la sección cuarta del Registro público concursal.
 2. En la solicitud de inscripción en el Registro o después de haberse practicado esta, la persona interesada deberá hacer constar el ámbito territorial específico en el que esté en condiciones de ejercer las funciones propias del cargo.
-Se modifica el apartado 2 por el art. único.22 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 61. Requisitos para la inscripción.
 1. Solo podrán inscribirse en el Registro público concursal como administradores concursales las personas naturales que tengan la titulación y superen el examen de aptitud profesional que se establezca en el Reglamento de la administración concursal. Excepcionalmente se podrá excluir de la realización de la prueba a los abogados, economistas, titulados mercantiles y auditores que acrediten la experiencia previa como administrador concursal que se determine reglamentariamente.
 2. Las personas jurídicas podrán inscribirse en el Registro público concursal cuando cumplan los requisitos establecidos en el Reglamento de la administración concursal, si bien sus socios o representantes legales deberán sujetarse a lo establecido en el apartado anterior.
 3. La inscripción se practicará especificando las clases de concursos en las que puede ser nombrado el administrador concursal. A tales efectos, en el Reglamento de la administración concursal los concursos de clasificarán en tres clases por razón de la complejidad que previsiblemente tuvieren y se precisarán los requisitos que el administrador concursal ha de cumplir para poder ser inscrito en cada clase. Los inscritos en una clase superior se entienden habilitados para actuar como administradores concursales en concursos de la clase o clases inferiores.
 4. Quienes superen el examen de aptitud profesional estarán habilitados para el desempeño de sus funciones en los concursos de menor complejidad.
-Se modifica por el art. único.23 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 62. Del nombramiento.
 1. Como regla general, el nombramiento del administrador concursal deberá recaer en la persona natural o jurídica inscrita en el Registro público concursal que corresponda por turno correlativo en función de la clase de concurso de que se trate, siempre que hubiera hecho constar estar en condiciones para actuar en el ámbito territorial del juzgado que realice el nombramiento.
 2. En los concursos de mayor complejidad el nombramiento recaerá en la persona natural o jurídica inscrita en el Registro público concursal habilitada para ejercer las funciones propias del cargo en dichos concursos que el juez designe, debiendo motivar la designación en la adecuación de la experiencia, los conocimientos o la formación de la persona nombrada a las particularidades del concurso, en los términos que se determinen reglamentariamente. En todo caso, antes de efectuar el nombramiento, el juez deberá consultar el Registro público concursal.
 3. En los concursos con elementos transfronterizos, el nombramiento deberá recaer en persona que, además, acredite en el momento de su aceptación el conocimiento suficiente de la lengua del país o países relacionados con esos elementos o, al menos, el conocimiento suficiente de la lengua inglesa. Alternativamente, podrá acreditar que cuenta con personas trabajadoras o ha contratado a un traductor jurado con dichos conocimientos.
-Se modifica por el art. único.24 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 63. Representación de la persona jurídica administradora concursal.
 1. Cuando el nombramiento de administrador concursal recaiga en una persona jurídica, esta, al aceptar el cargo, deberá comunicar la identidad de la persona natural que haya de representarla para el ejercicio de las funciones propias del cargo.
@@ -395,14 +368,13 @@ No podrán ser nombrados administradores concursales:
 3.º Quienes se encuentren, cualquiera que sea su condición o profesión, en alguna de las situaciones de incompatibilidad previstas en la legislación en materia de auditoría de cuentas, en relación con el propio deudor, sus directivos o administradores, o con un acreedor que represente más del diez por ciento de la masa pasiva del concurso.
 
 ## Ficha `sub_div_011` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:11d17d662694 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:0a01511a299b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 65. Prohibiciones.
 1. No podrán ser nombrados administradores concursales quienes estén especialmente relacionados con alguna persona que haya prestado cualquier clase de servicios profesionales al deudor o a personas especialmente relacionadas con este en los últimos tres años.
 2. En el caso de que existan suficientes personas disponibles en el listado de inscritos, no podrán ser nombrados administradores concursales ni auxiliares delegados en los concursos de mayor complejidad aquellas personas naturales o jurídicas que hubieran sido nombradas discrecionalmente para cualquiera de esos cargos por el mismo juzgado o por el mismo juez en tres concursos dentro de los dos años anteriores contados desde la fecha del primer nombramiento. En el cómputo del límite máximo de nombramientos se incluirán los concursos en los que esas personas hubieran sido designadas representantes de la persona jurídica nombrada para el ejercicio de las funciones propias del cargo de administradora concursal o de auxiliar-delegada. Los nombramientos efectuados en concursos de sociedades pertenecientes al mismo grupo de empresas se computarán como uno solo.
 3. No podrán ser nombrados administradores concursales quienes hubieran sido separados de este cargo dentro de los tres años anteriores, ni quienes se encuentren inhabilitados por aplicación de lo dispuesto en esta ley.
 4. No podrá ser nombrado administrador concursal quien en la negociación de un plan de reestructuración hubiera sido nombrado experto en la reestructuración.
-Se modifica por el art. único.25 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 66. Deber de aceptación.
 1. El nombramiento de administrador concursal será comunicado al designado por el medio más rápido. Dentro de los cinco días siguientes al de recibo de la comunicación, el designado deberá comparecer ante el juzgado y aceptar el cargo.
@@ -414,7 +386,6 @@ Artículo 67. Régimen de la aceptación.
 3. En el caso de que concurra en el administrador concursal nombrado alguna causa de recusación, estará obligado a manifestarla en ese momento.
 4. Cuando el nombrado fuera una persona natural, deberá manifestar si se encuentra integrado en alguna persona jurídica profesional al objeto de extender el mismo régimen de incompatibilidades a los restantes socios o colaboradores.
 5. En los concursos de mayor complejidad, en el momento de la aceptación del cargo, el nombrado deberá entregar al juzgado declaración firmada de los concursos de acreedores en que haya sido nombrado administrador concursal o auxiliar delegado que todavía se encuentren en tramitación, con indicación del tribunal que le haya nombrado, la fecha de la declaración de concurso y el juez que la haya dictado. Si alguno de estos concursos de acreedores se encontrara en fase de liquidación, se indicará la fecha de la resolución de apertura de esa fase y, en el caso de que haya transcurrido más de un año desde la misma, las razones por las cuales el concurso no se encuentra concluido.
-Se añade el apartado 5 por el art. único.26 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 68. Credencial del administrador concursal.
 1. En el mismo momento de aceptación del cargo, el Letrado de la Administración de Justicia expedirá y entregará al nombrado documento acreditativo de su condición de administrador concursal.
@@ -442,11 +413,10 @@ Artículo 74. Régimen de la recusación.
 3. La recusación no tendrá efectos suspensivos. En tanto se tramita el incidente, el recusado seguirá actuando como administrador concursal, sin que la resolución que recaiga afecte a la validez de las actuaciones.
 
 ## Ficha `sub_div_012` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:ba880b520dcb · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:99b14bad35e9 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 75. Auxiliares delegados.
 Cuando la complejidad del concurso así lo exija, la administración concursal podrá solicitar del juez el nombramiento de uno o varios auxiliares delegados, con especificación de las funciones a delegar, que pueden incluir las relativas a la continuación de la totalidad o parte de la actividad del deudor.
-Se suprime el apartado 2 por el art. único.27 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 77. Régimen legal de los auxiliares delegados.
 1. La resolución judicial en la que se nombren auxiliar o auxiliares delegados especificará las funciones delegadas y establecerá la retribución de cada uno de ellos.
@@ -462,7 +432,6 @@ Artículo 79. Carácter irrecurrible de la resolución.
 Artículo 80. Deberes del administrador concursal.
 1. Los administradores concursales y los auxiliares delegados desempeñarán el cargo con la debida diligencia, del modo más eficiente para el interés del concurso.
 2. Los administradores concursales deberán actuar con imparcialidad e independencia respecto del deudor y, si fuera persona jurídica, de sus socios, administradores y directores generales, así como respecto de los acreedores concursales y de la masa.
-Se modifica la rúbrica y el contenido por el art. único.29 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 81. Ejercicio de funciones en caso de administración concursal dual.
 1. Cuando la administración concursal esté integrada por dos miembros, las funciones de este órgano concursal se ejercitarán de forma mancomunada. En caso de disconformidad, resolverá el juez.
@@ -482,14 +451,13 @@ Artículo 85. Determinación de la retribución.
 La retribución de la administración concursal se determinará mediante un arancel que se aprobará reglamentariamente. El arancel atenderá a las funciones que efectivamente desempeñe la administración concursal, al número de acreedores, al tamaño del concurso según la clasificación establecida a los efectos del nombramiento de la administración concursal y a la acumulación de concursos.
 
 ## Ficha `sub_div_013` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:764e8a7ae089 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:750408c84b9d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 86. Reglas de determinación de la retribución.
 1. El arancel que determine la retribución de la administración concursal se ajustará necesariamente a las siguientes reglas:
 1.ª Regla de la exclusividad. Los administradores concursales solo podrán percibir por su intervención en el concurso las cantidades que resulten de lo establecido de la aplicación del arancel. En consecuencia, no podrá devengarse con cargo a la masa activa cantidad alguna adicional a la fijada inicialmente, en favor del administrador concursal o de persona especialmente vinculada al mismo por cualquier actuación de asistencia técnica o jurídica ni por la interposición de cualquier tipo de recursos, en el marco del concurso.
 2.ª Regla de la limitación. La cantidad total máxima que la administración concursal puede percibir por su intervención en el concurso será la menor de entre la cantidad de un millón de euros un millón quinientos mil euros y la que resulte de multiplicar la valoración del activo del concursado por un cuatro por ciento.
 El juez, oídas las partes, podrá aprobar de forma motivada una remuneración que supere el límite anterior, cuando debido a la complejidad del concurso, lo justifiquen los costes asumidos por la administración concursal, sin que en ningún caso se pueda exceder de cincuenta por ciento de dicho límite.
-Téngase en cuenta que esta última actualización de la regla 2ª del apartado 1, establecida por la disposición final 28.1 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-28, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "2.ª Regla de la limitación. La cantidad total máxima que la administración concursal puede percibir por su intervención en el concurso será la menor de entre la cantidad de un millón de euros y la que resulte de multiplicar la valoración del activo del concursado por un cuatro por ciento. El juez, oídas las partes, podrá aprobar de forma motivada una remuneración que supere el límite anterior cuando, debido a la complejidad del concurso, lo justifiquen los costes asumidos por la administración concursal, sin que en ningún caso pueda exceder del cincuenta por ciento de dicho límite."
 3.ª Regla de la duración del concurso.
 a) Cuando la fase común exceda de seis meses, la retribución de la administración concursal aprobada para esta fase será reducida en un cincuenta por ciento, salvo que el juez de manera motivada, en el plazo de tres días a contar desde la solicitud, entienda que existan circunstancias objetivas que justifiquen ese retraso o que la conducta del administrador hubiese sido diligente en el cumplimiento de las demás funciones.
 b) Cuando la fase de convenio exceda de seis meses, la retribución de la administración concursal aprobada para esta fase será reducida en un cincuenta por ciento, salvo que el juez de manera motivada, en el plazo de tres días a contar desde la solicitud, entienda que existan circunstancias objetivas que justifiquen ese retraso o que la conducta del administrador hubiese sido diligente en el cumplimiento de las demás funciones.
@@ -500,7 +468,6 @@ La retribución inicialmente fijada será reducida por el juez de manera motivad
 Si el retraso consistiera en exceder en más de la mitad del plazo legal que la administración concursal deba observar o el procedimiento concursal se dilatara en más de dieciséis meses desde la fecha de declaración del concurso, o se incumpliera el deber de información de los acreedores, el juez deberá reducir la retribución, salvo que el administrador concursal demuestre que el retraso no le resulta imputable, que existan circunstancias objetivas que justifiquen ese retraso o que la conducta del administrador hubiese sido diligente en el cumplimiento de las demás funciones.
 Se considerará que la calidad del trabajo es deficiente cuando se resuelvan impugnaciones sobre el inventario o la relación de acreedores en favor de los demandantes en proporción igual o superior al quince por ciento del valor del inventario provisional o del importe de la relación provisional de acreedores presentada por la administración concursal. En este último caso, el juez deberá reducir la retribución, al menos, en la misma proporción que la modificación, salvo que concurran circunstancias objetivas que justifiquen esa valoración o ese importe o que la conducta del administrador hubiese sido diligente en el cumplimiento de las demás funciones.
 2. En aquellos concursos que concluyan por la insuficiencia de la masa activa para satisfacer los créditos contra la masa se garantizará a la administración concursal el pago de un mínimo retributivo mediante una cuenta de garantía arancelaria.
-Se modifica la regla 2 del apartado 1, con efectos de 3 abril de 2025, por la disposición final 28.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-28 Se modifica el apartado 1 por el art. único.30 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 87. Cuantía de la retribución y vencimiento del crédito.
 1. La cuantía de la retribución se fijará por medio de auto conforme al arancel.
@@ -557,14 +524,13 @@ Artículo 99. Juez competente y procedimiento aplicable.
 Las acciones previstas en esta sección, cuando se dirijan a exigir responsabilidad civil, se sustanciarán ante el juez que conozca o haya conocido del concurso por los trámites del juicio declarativo que corresponda.
 
 ## Ficha `sub_div_015` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:eaf1947fc7c3 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:58cbb639ea2a · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 100. Separación y revocación.
 1. Cuando concurra justa causa, el juez, de oficio o a instancia de cualquiera de las personas legitimadas para solicitar la declaración de concurso o del otro miembro de la administración concursal, podrá separar del cargo a cualquiera de los administradores concursales o revocar el nombramiento de los auxiliares delegados.
 2. En todo caso será causa de separación del administrador concursal el incumplimiento grave del deber de diligencia, así como el incumplimiento del deber de imparcialidad e independencia respecto del deudor y, si fuera persona jurídica, de sus administradores y directores generales, así como respecto de los acreedores concursales. No obstante la concurrencia de esta causa de separación, el juez podrá mantener al administrador concursal en el ejercicio del cargo cuando concurran circunstancias objetivas que así lo aconsejen.
 3. La separación o revocación del representante de una persona jurídica implicará el cese automático de esta como administrador concursal o como auxiliar delegado.
 4. La resolución judicial de cese por separación o revocación revestirá forma de auto, en el que se consignarán los motivos en los que el juez funde la decisión.
-Se modifica el apartado 2 por el art. único.31 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 101. Nuevo nombramiento.
 1. En todos los casos de cese de un administrador concursal, el juez procederá de inmediato a efectuar un nuevo nombramiento. Al cese y al nuevo nombramiento se dará la misma publicidad que hubiera tenido el nombramiento del administrador concursal sustituido.
@@ -573,7 +539,6 @@ Artículo 101. Nuevo nombramiento.
 Artículo 102. Rendición de cuentas.
 1. En el caso de cese del administrador concursal antes de la conclusión del concurso, el juez le requerirá para que en el plazo de un mes presente una completa rendición de cuentas.
 2. Esta rendición de cuentas se regirá por lo establecido en la sección 3.ª del capítulo I del título XI del libro primero.
-Se modifica por el art. único.32 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 103. Recursos contra el nombramiento, revocación y cese de los administradores concursales y auxiliares delegados.
 1. Contra las resoluciones sobre nombramiento, revocación y cese de los administradores concursales y auxiliares delegados cabrá recurso de reposición y, contra el auto que lo resuelva, el de apelación que no tendrá efecto suspensivo.
@@ -758,7 +723,7 @@ Artículo 142. Prohibición de inicio de ejecuciones y apremios.
 Desde la declaración de concurso, no podrán iniciarse ejecuciones singulares, judiciales o extrajudiciales, ni tampoco apremios administrativos, incluidos los tributarios, contra los bienes o derechos de la masa activa.
 
 ## Ficha `sub_div_020` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:bf74eae44179 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:12d287bc2404 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 143. Suspensión de las actuaciones y de los procedimientos de ejecución.
 1. Las actuaciones y los procedimientos de ejecución contra los bienes o derechos de la masa activa que se hallaran en tramitación quedarán en suspenso desde la fecha de declaración de concurso, sin perjuicio del tratamiento concursal que corresponda dar a los respectivos créditos. Serán nulas cuantas actuaciones se hubieran realizado desde ese momento.
@@ -769,7 +734,6 @@ Artículo 144. Excepciones a la suspensión de las actuaciones y de los procedim
 1.º Las ejecuciones laborales en las que el embargo de ese bien o derecho fuese anterior a la fecha de declaración del concurso.
 2.º Los procedimientos administrativos de ejecución en los que la diligencia de embargo fuera anterior a la fecha de declaración del concurso.
 2. El dinero obtenido con la ejecución se destinará al pago del crédito que hubiera dado lugar a la misma y el sobrante se integrará en la masa activa. No obstante, si en tercería de mejor derecho ejercitada por la administración concursal se determinase la existencia de créditos concursales con preferencia de cobro, el importe de lo obtenido al que alcance esa preferencia se pondrá a disposición del concurso.
-Se suprime el apartado 3 por el art. único.33 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 145. Efectos sobre las ejecuciones de garantías reales.
 1. Desde la declaración de concurso, los titulares de derechos reales de garantía, sean o no acreedores concursales, sobre bienes o derechos de la masa activa necesarios para la continuidad de la actividad profesional o empresarial del concursado, no podrán iniciar procedimientos de ejecución o realización forzosa sobre esos bienes o derechos.
@@ -793,10 +757,9 @@ Artículo 148. Fin de la prohibición de inicio o continuación de ejecuciones d
 Artículo 149. Efectos de la apertura de la fase de liquidación de la masa activa sobre las ejecuciones de garantías reales.
 1. La apertura de la fase de liquidación producirá la pérdida del derecho a iniciar la ejecución o la realización forzosa de la garantía sobre bienes y derechos de la masa activa por aquellos acreedores que no hubieran ejercitado estas acciones antes de la declaración de concurso o no las hubieran iniciado transcurrido un año desde la declaración de concurso. Los titulares de garantías reales recuperarán el derecho de ejecución o realización forzosa cuando transcurra un año desde la apertura de la liquidación sin que se haya enajenado el bien o derecho afecto.
 2. Las ejecuciones que hubieran quedado suspendidas como consecuencia de la declaración de concurso se acumularán al concurso de acreedores como pieza separada. Desde que se produzca la acumulación, la suspensión quedará sin efecto.
-Se modifica el apartado 1 por el art. único.34 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_021` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:d70145a2ff8d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:0beb95e9fc3d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 150. Régimen de las acciones de recuperación.
 Lo establecido en los artículos anteriores será de aplicación a las siguientes acciones:
@@ -829,7 +792,6 @@ Artículo 155. Interrupción de la prescripción.
 
 Artículo 156. Principio general de vigencia de los contratos.
 La declaración de concurso no es causa de resolución anticipada del contrato. Se tendrán por no puestas las cláusulas que establezcan la facultad de la otra parte de suspender o de modificar las obligaciones o los efectos del contrato, así como la facultad de resolución o la de extinción del contrato por la declaración de concurso de cualquiera de ellas o por la apertura de la fase de liquidación de la masa activa.
-Se modifica por el art. único.35 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 157. Efectos sobre los contratos pendientes de cumplimiento por uno de los contratantes.
 En los contratos con obligaciones recíprocas, cuando al momento de la declaración del concurso una de las partes hubiera cumplido íntegramente sus obligaciones y la otra tuviese pendiente el cumplimiento total o parcial de las que fueran a su cargo, el crédito o la deuda que corresponda al concursado se incluirá, según proceda, en la masa activa o en la pasiva del concurso.
@@ -851,27 +813,24 @@ Artículo 162. Ejercicio de la acción de resolución.
 La acción de resolución del contrato por incumplimiento se ejercitará ante el juez del concurso y se sustanciará por los trámites del incidente concursal.
 
 ## Ficha `sub_div_022` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:a10f6e9d5d0f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:38fdf258ea8d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 163. Efectos de la resolución del contrato.
 1. En caso de resolución del contrato por incumplimiento, quedarán extinguidas las obligaciones pendientes de vencimiento.
 2. Si el incumplimiento del concursado hubiera sido anterior a la declaración del concurso, el crédito que corresponda al acreedor que hubiera cumplido sus obligaciones y el correspondiente a la indemnización de los daños y perjuicios causados por ese incumplimiento tendrán la consideración de crédito concursal, cualquiera que sea la fecha de la resolución.
 3. Si el incumplimiento del concursado fuera posterior a la declaración de concurso, el crédito que corresponda al acreedor que hubiera cumplido sus obligaciones y el correspondiente a la indemnización de daños y perjuicios causados por el incumplimiento tendrán la consideración de crédito contra la masa.
-Se modifica por el art. único.36 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 164. Mantenimiento del contrato por resolución del juez del concurso.
 1. Ejercitada la acción de resolución de un contrato de tracto sucesivo por incumplimiento anterior a la declaración de concurso o de cualquier contrato, sea o no de tracto sucesivo, por incumplimiento posterior a esa declaración, el concursado, en caso de intervención, o la administración concursal, en caso de suspensión, podrán oponerse a la resolución solicitando en interés del concurso que se mantenga en vigor el contrato incumplido. Si el incumplimiento fuera posterior a la declaración de concurso, al formular oposición deberá ofrecerse al demandante el pago con cargo a la masa, dentro de los tres meses siguientes a la fecha de la sentencia, de las cantidades adeudadas por las prestaciones realizadas.
 2. El juez, oído el demandante, resolverá sobre el mantenimiento del contrato según proceda.
 3. En caso de estimación de la oposición a la resolución solicitada, si el pago de las cantidades adeudadas no se realizase dentro de plazo, el mantenimiento del contrato quedará sin efecto.
 4. Contra la sentencia que acuerde el mantenimiento del contrato la parte que se considere perjudicada podrá interponer recurso de apelación.
-Se modifica la rúbrica y el contenido por el art. único.37 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 165. Resolución judicial del contrato en interés del concurso.
 1. Aunque no exista causa de resolución, el concursado, en caso de intervención, y, la administración concursal, en caso de suspensión, podrán solicitar la resolución de cualquier contrato con obligaciones recíprocas si lo estimaran necesario o conveniente para el interés del concurso.
 2. Antes de presentar la demanda ante el juez del concurso, las personas legitimadas podrán solicitar al Letrado de la Administración de Justicia que cite al concursado, a la administración concursal y a la otra parte en el contrato a una comparecencia ante el juez del concurso. Celebrada la comparecencia, de existir acuerdo en cuanto a la resolución y sus efectos, el juez dictará auto declarando resuelto el contrato de conformidad con lo acordado. Si hubiere discrepancias, cualquiera de los legitimados podrá presentar demanda de resolución conforme a lo establecido en el apartado anterior.
 3. La demanda de resolución se tramitará por los cauces del incidente concursal. El juez decidirá acerca de la resolución solicitada acordando, en su caso, las restituciones que procedan. El crédito que, en su caso, corresponda a la contraparte en concepto de indemnización de daños y perjuicios tendrá la consideración de crédito concursal.
 Si el contrato a resolver fuera de arrendamiento financiero, a la demanda se acompañará tasación pericial independiente del valor de los bienes cedidos, que el juez podrá tener en cuenta para fijar la indemnización.
-Se modifica el apartado 3 por el art. único.38 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 166. Rehabilitación de contratos de financiación.
 1. La administración concursal, por propia iniciativa o a instancia del concursado, podrá rehabilitar a favor de este los contratos de crédito, préstamo y demás de financiación cuyo vencimiento anticipado por impago de cuotas de amortización o de intereses devengados se haya producido dentro de los tres meses precedentes a la declaración de concurso.
@@ -966,7 +925,7 @@ Artículo 185. Extinción del contrato por voluntad del trabajador.
 3. El auto que acuerde el despido colectivo producirá efectos de cosa juzgada sobre los procesos individuales suspendidos, que se archivarán sin más trámites.
 
 ## Ficha `sub_div_025` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:f32fbd87aa2e · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:ffe07511d57b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 186. Extinción y suspensión de los contratos del personal de alta dirección por decisión de la administración concursal.
 1. Durante la tramitación del concurso, la administración concursal, por propia iniciativa o a instancia del concursado, podrá extinguir o suspender los contratos de este con el personal de alta dirección.
@@ -999,7 +958,6 @@ Artículo 194. Derechos de adquisición del cónyuge del concursado.
 1. El cónyuge del concursado tendrá derecho a adquirir la totalidad de cada uno de los bienes gananciales o comunes incluidos en la masa activa satisfaciendo a la masa la mitad de su valor.
 2. El precio de adquisición será el que de común acuerdo determinen el cónyuge del concursado y la administración concursal. En defecto de acuerdo, se estará al que, oídas las partes, determine el juez del concurso como valor de mercado. Cuando lo estime oportuno, el juez podrá solicitar informe de experto.
 3. Por excepción a lo establecido en el apartado anterior, se considerará que el valor de la vivienda habitual del matrimonio será el mayor entre el valor de tasación que tuviera establecido o el de mercado.
-Se modifica el apartado 3 por el art. único.39 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 195. Presunción de donaciones.
 1. Si el concursado estuviera casado en régimen de separación de bienes, se presumirá en beneficio de la masa activa, salvo prueba en contrario, que el concursado había donado a su cónyuge la mitad de la contraprestación satisfecha por este durante el año anterior a la declaración de concurso para la adquisición a título oneroso de bienes o derechos.
@@ -1012,16 +970,14 @@ Los bienes adquiridos por ambos cónyuges con pacto de sobrevivencia se consider
 Artículo 197. Cuentas indistintas.
 1. En caso de concurso del titular de una cuenta indistinta se presumirá, salvo prueba en contrario, que la totalidad del saldo acreedor de la cuenta es propiedad del deudor. La administración concursal, cualquiera que sea el régimen de limitación de las facultades de administración y de disposición de la masa activa, ordenará de inmediato bien la transferencia del saldo a la cuenta intervenida o bien ordenará a la entidad financiera la modificación pertinente en el régimen.
 2. Cualquier interesado podrá impugnar la decisión sobre el saldo. La impugnación se sustanciará por los trámites del incidente concursal.
-Se modifica el apartado 1 por el art. único.40 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_026` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:94a325a4b3fe · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:0bcc035449fd · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 198. Deber de elaboración del inventario.
 1. La administración concursal deberá elaborar un inventario de la masa activa, que incluirá la relación y la valoración de los bienes y derechos de que se componía el día de la solicitud de concurso. En el inventario se indicará si alguno de esos bienes o derechos que en él figuren hubiera dejado de pertenecer al concursado o hubiera variado de valor entre la fecha de la solicitud y el día inmediatamente anterior al de presentación del informe de la administración concursal.
 2. En caso de concurso de persona casada en régimen de gananciales o cualquier otro de comunidad de bienes, se incluirán en el inventario la relación y la valoración de los bienes y derechos privativos del concursado, así como las de los bienes y derechos gananciales o comunes cuando deban responder de todas o algunas de las obligaciones de este, con expresa indicación de ese carácter.
 3. Los bienes de propiedad ajena en poder del concursado y sobre los que este tenga derecho de uso, no se incluirán en el inventario, ni será necesario su avalúo. Por excepción se incluirá en el inventario el derecho de uso sobre un bien de propiedad ajena si el concursado fuera arrendatario financiero.
-Se modifican los apartados 1 y 2 por el art. único.41 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 199. Descripción de los bienes y derechos.
 La administración concursal expresará en el inventario la naturaleza, las características, el lugar en que se encuentren y, en su caso, los datos de identificación registral de cada uno de los bienes y derechos relacionados. Se indicarán también en el inventario los derechos, los gravámenes, las trabas y las cargas que afecten a estos bienes y derechos, a favor de acreedor o de tercero, con expresión de la naturaleza que tuvieren y, en su caso, los datos de identificación registral.
@@ -1043,18 +999,15 @@ Artículo 203. Asesoramiento de expertos independientes.
 2. La retribución de los expertos independientes será a cargo de la administración concursal.
 3. Los informes emitidos por los expertos y el detalle de los honorarios devengados se unirán al inventario.
 4. Será de aplicación a los expertos independientes el régimen de incompatibilidades, prohibiciones, recusación y responsabilidad establecido para los administradores concursales y sus representantes.
-Se modifica por el art. único.42 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 204. Deber de conservación.
 En tanto no sean enajenados, la administración concursal deberá conservar los elementos que integren la masa activa del modo más conveniente para el interés del concurso. A tal fin, la administración concursal podrá solicitar del juzgado el auxilio que estime necesario.
-Se modifica por el art. único.43 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 205. Prohibición de enajenación.
 Hasta la aprobación del convenio o hasta la apertura de la fase de liquidación, los bienes y derechos que integran la masa activa no se podrán enajenar o gravar sin autorización del juez.
-Se modifica por el art. único.44 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_027` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:b5da0002ba3d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:2a305fe9345f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 206. Excepciones a la prohibición legal de enajenación.
 1. Se exceptúan de lo dispuesto en el artículo anterior:
@@ -1065,7 +1018,6 @@ La administración concursal deberá comunicar inmediatamente al juez del concur
 2. Se exceptúan igualmente de lo dispuesto en el artículo anterior los actos de disposición de bienes que no sean necesarios para continuidad de la actividad cuando se presenten ofertas que coincidan sustancialmente con el valor que se les haya dado en el inventario. Se entenderá que esa coincidencia es sustancial si en el caso de inmuebles la diferencia es inferior a un diez por ciento y en el caso de muebles a un veinte por ciento, y no constare oferta superior.
 La administración concursal deberá comunicar inmediatamente al juez del concurso la oferta recibida con justificación del carácter no necesario de los bienes. La oferta presentada quedará aprobada si en plazo de diez días no se presenta una superior.
 3. Cuando se presente a inscripción en los registros de bienes cualquier título relativo a un acto de enajenación o gravamen de bienes o derechos de la masa activa realizado por la administración concursal antes de la aprobación judicial del convenio o de la apertura de la fase de liquidación, la administración concursal deberá declarar en el instrumento público el motivo de la enajenación o gravamen sin que el registrador pueda exigir que se acredite la existencia del motivo alegado.
-Se añade el apartado 3 por el art. único.45 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 207. Enajenación de bienes y derechos litigiosos.
 1. Los bienes o derechos sobre cuya titularidad o disponibilidad exista cuestión litigiosa promovida, podrán enajenarse con tal carácter, quedando el adquirente a las resultas del litigio.
@@ -1077,7 +1029,6 @@ Artículo 208. Prohibición de adquirir bienes y derechos de la masa activa.
 
 Artículo 209. Modo de realización de los bienes afectos.
 La realización de los bienes y derechos afectos a créditos con privilegio especial se hará por el administrador concursal mediante subasta electrónica, salvo que el juez autorice otro modo de realización.
-Se modifica la rúbrica y el contenido por el art. único.46 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 210. Realización directa de los bienes afectos.
 1. En cualquier estado del concurso, el juez podrá autorizar la realización directa de los bienes y derechos afectos a créditos con privilegio especial.
@@ -1092,7 +1043,7 @@ Artículo 211. Dación en pago o para pago de los bienes afectos.
 4. La autorización de la dación para pago deberá exigir que la posterior realización del bien o derecho afecto al crédito con privilegio especial se efectúe por un valor no inferior al de mercado según tasación oficial actualizada por entidad homologada para el caso de bienes inmuebles y valoración por entidad especializada para bienes muebles. Si hubiera remanente, corresponderá a la masa activa. Si no se consiguiese la completa satisfacción del crédito, la parte no satisfecha será reconocida en el concurso con la clasificación que corresponda.
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:1ce195db61a5 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:22b9536a48cb · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 212. Enajenación de bienes y derechos afectos con subsistencia del gravamen.
 1. A solicitud de la administración concursal, el juez, previa audiencia de los interesados, podrá autorizar la enajenación de bienes y derechos de la masa activa afectos a créditos con privilegio especial con subsistencia del gravamen y con subrogación del adquirente en la obligación del deudor. Subrogado el adquirente, el crédito quedará excluido de la masa pasiva.
@@ -1112,11 +1063,9 @@ Si el precio a percibir fuese igual o superior al valor de la garantía, no ser�
 
 Artículo 215. Modo ordinario de enajenación de unidades productivas.
 Hasta la aprobación del convenio o hasta la apertura de la fase de liquidación, la enajenación del conjunto de una empresa o de una o varias unidades productivas se hará mediante subasta electrónica, salvo que el juez autorice otro modo de realización.
-Se modifica por el art. único.47 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 216. Autorización judicial para la enajenación directa o a través de persona o entidad especializada.
 En cualquier estado del concurso, o cuando la subasta quede desierta, el juez, mediante auto, podrá autorizar la enajenación directa del conjunto de la empresa o de una o varias unidades productivas o la enajenación a través de persona o de entidad especializada.
-Se modifica y se suprimen los apartados 2, 3 y 4 por el art. único.48 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 217. Determinaciones a cargo de la administración concursal.
 En caso de enajenación del conjunto de la empresa o de una o varias unidades productivas, la administración concursal, cualquiera que sea el sistema de enajenación, deberá determinar el plazo para la presentación de las ofertas y especificar, antes de la iniciación de ese plazo, los gastos realizados con cargo a la masa activa para la conservación en funcionamiento de la actividad del conjunto de la empresa o de la unidad o unidades productivas objeto de enajenación, así como los previsibles hasta la adjudicación definitiva.
@@ -1131,21 +1080,19 @@ Cualquiera que sea el sistema de enajenación, las ofertas deberán tener, al me
 Artículo 219. Regla de la preferencia.
 1. En caso de subasta, el juez, mediante auto, podrá acordar la adjudicación al oferente cuya oferta no difiera en más del quince por ciento de la oferta superior cuando considere que garantiza en mayor medida la continuidad de la empresa en su conjunto o, en su caso, de la unidad productiva y de los puestos de trabajo, así como la mejor y más rápida satisfacción de los créditos de los acreedores.
 2. Esta regla se aplicará también a las ofertas de personas trabajadoras interesadas en la sucesión de la empresa mediante la constitución de sociedad cooperativa o laboral.
-Se modifica por el art. único.49 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 220. Audiencia de los representantes de los trabajadores.
 1. Las resoluciones que el juez adopte en relación con la enajenación de la empresa o de una o varias unidades productivas deberán ser dictadas previa audiencia, por plazo de quince días, de los representantes de los trabajadores, si existieran.
 2. En el caso de que las operaciones de enajenación implicaran la modificación sustancial de las condiciones de trabajo, el traslado, el despido, la suspensión de contrato o la reducción de jornada de carácter colectivo, se estará a lo dispuesto en esta ley en materia de contratos de trabajo.
 
 ## Ficha `sub_div_029` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:5447346b1332 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:f2be0f9552d5 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 221. Sucesión de empresa.
 1. En caso de enajenación de una unidad productiva, se considerará, a los efectos laborales y de seguridad social, que existe sucesión de empresa.
 2. El juez del concurso será el único competente para declarar la existencia de sucesión de empresa, así como para delimitar los activos, pasivos y relaciones laborales que la componen.
 3. En estos casos el juez podrá recabar informe de la Inspección de Trabajo y Seguridad Social relativo a las relaciones laborales afectas a la enajenación de la unidad productiva y las posibles deudas de seguridad social relativas a estos trabajadores.
 El informe deberá emitirse por la Inspección de Trabajo y Seguridad Social en el plazo improrrogable de diez días.
-Se modifica el apartado 2 y se añade el 3 por el art. único.50 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 222. Subrogación del adquirente.
 1. En caso de transmisión de una o varias unidades productivas, el adquirente quedará subrogado en los contratos afectos a la continuidad de la actividad profesional o empresarial que se desarrolle en la unidad o unidades productivas objeto de transmisión, sin necesidad de consentimiento de la otra parte.
@@ -1163,7 +1110,7 @@ Artículo 224. Efectos sobre los créditos pendientes de pago.
 2. No será de aplicación lo dispuesto en el apartado anterior cuando los adquirentes de las unidades productivas sean personas especialmente relacionadas con el concursado.
 
 ## Ficha `sub_div_030` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:be7bf0a9db9a · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:5d7bf1e62cee · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 224 bis. Solicitud de concurso con presentación de oferta de adquisición de una o varias unidades productivas.
 1. El deudor puede presentar, junto con la solicitud de declaración de concurso, una propuesta escrita vinculante de acreedor o de tercero para la adquisición de una o varias unidades productivas.
@@ -1177,35 +1124,29 @@ En la propuesta el acreedor o el tercero deberá asumir la obligación de contin
 El juez podrá exigir al proponente adjudicatario que preste caución o garantía suficiente de consumación de la adquisición si las condiciones suspensivas se cumplieran en el plazo máximo para ello establecido en la oferta vinculante, o de resarcimiento de los gastos o costes incurridos por el concurso en otro caso.
 8. La transmisión de la unidad o de las unidades productivas al adjudicatario estará sometida a las demás reglas establecidas en esta ley para esta clase de transmisiones.
 9. La oferta de adquisición de una o varias unidades productivas se publicará en el portal de liquidaciones concursales del Registro público concursal el mismo día que se publique la declaración de concurso en la sección primera de dicho Registro. El juez podrá requerir tanto al deudor como al autor o autores de la oferta cuanta información considere necesaria o conveniente para facilitar la presentación de otras ofertas por acreedores o terceros. La información requerida se publicará igualmente en dicho portal.
-Se añade por el art. único.51 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_031` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:b19106d5c2e7 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:a1a2a90b25a5 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 224 ter. Solicitud de nombramiento de experto para recabar ofertas de adquisición de la unidad productiva.
 En caso de probabilidad de insolvencia, de insolvencia inminente o de insolvencia actual, el deudor, sea persona natural o jurídica, cualquiera que sea la actividad a la que se dedique, podrá solicitar del juzgado competente para la declaración de concurso el nombramiento de un experto que recabe ofertas de terceros para la adquisición, con pago al contado, de una o de varias unidades productivas de que sea titular el solicitante, aunque hubieran cesado en la actividad.
-Se añade por el art. único.52 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 224 quater. Nombramiento del experto.
 1. El nombramiento del experto podrá recaer en persona natural o jurídica que reúna las condiciones para ser nombrado experto en reestructuraciones o administrador concursal. La aceptación del nombramiento es voluntaria.
 2. En la resolución el juez establecerá la duración del encargo y fijará al experto la retribución que considere procedente atendiendo el valor de la unidad o unidades productivas. El derecho a percibir la retribución podrá estar total o parcialmente en función del resultado.
 La resolución por la que se acuerde el nombramiento del experto se mantendrá reservada.
-Se añade por el art. único.52 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 224 quinquies. Deber de solicitar el concurso.
 El nombramiento del experto no exime al deudor del deber de solicitar la declaración de concurso dentro de los dos meses siguientes a la fecha en que hubiera conocido o debido conocer el estado de insolvencia actual.
-Se añade por el art. único.52 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 224 sexies. Especialidades del concurso posterior.
 1. Será competente para la declaración de concurso el juez que hubiera nombrado al experto.
 2. En la declaración del concurso, el juez podrá revocar o ratificar el nombramiento del experto. Si lo ratificara tendrá este la condición de administrador concursal.
 3. La retribución que no hubiera percibido el experto tendrá la consideración de crédito contra la masa.
-Se añade por el art. único.52 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 224 septies. Presentación de ofertas.
 1. Quien realice la oferta no podrá actuar por cuenta del propio deudor.
 2. En la oferta el oferente deberá asumir la obligación de continuar o de reiniciar la actividad con la unidad o unidades productivas a las que se refiera la oferta por un mínimo de dos años. El incumplimiento de este compromiso dará lugar a que cualquier afectado pueda reclamar al adquirente la indemnización de los daños y perjuicios causados.
-Se añade por el art. único.52 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 225. Cancelación de cargas.
 1. En el decreto del Letrado de la Administración de Justicia por el que se apruebe el remate o en el auto del juez por el que autorice la transmisión de los bienes o derechos ya sea de forma separada, por lotes o formando parte de una empresa o unidad productiva, se acordará la cancelación de todas las cargas anteriores al concurso constituidas a favor de créditos concursales. Los gastos de la cancelación serán a cargo del adquirente.
@@ -1216,7 +1157,6 @@ Artículo 226. Acciones rescisorias de los actos del deudor.
 2. Son igualmente rescindibles los actos perjudiciales para la masa activa realizados por el deudor dentro de los dos años anteriores a la fecha de la comunicación de la existencia de negociaciones con los acreedores o la intención de iniciarlas, para alcanzar un plan de reestructuración, así como los realizados desde esa fecha a la de la declaración de concurso, aunque no hubiere existido intención fraudulenta, siempre que concurran las dos siguientes condiciones:
 1.º Que no se hubiera aprobado un plan de reestructuración o que, aun aprobado, no hubiera sido homologado por el juez.
 2.º Que el concurso se declare dentro del año siguiente a la finalización de los efectos de esa comunicación o de la prórroga que hubiera sido concedida.
-Se modifica por el art. único.53 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 227. Presunciones absolutas de perjuicio.
 El perjuicio patrimonial se presume, sin admitir prueba en contrario, cuando se trate de actos de disposición a título gratuito, salvo las liberalidades de uso, y de pagos u otros actos de extinción de obligaciones cuyo vencimiento fuere posterior a la declaración del concurso, excepto si contasen con garantía real.
@@ -1231,7 +1171,7 @@ Artículo 229. Prueba del perjuicio.
 Cuando se trate de actos no comprendidos en el artículo anterior, el perjuicio patrimonial para la masa activa deberá ser probado por quien ejercite la acción rescisoria.
 
 ## Ficha `sub_div_032` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:4cdd088b003f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:3326eb86ce84 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 230. Actos no rescindibles.
 En ningún caso podrán ser objeto de rescisión:
@@ -1240,7 +1180,6 @@ En ningún caso podrán ser objeto de rescisión:
 3.º Los actos de constitución de garantías a favor del Fondo de Garantía Salarial.
 4.º Los actos comprendidos en el ámbito de leyes especiales reguladoras de los sistemas de pagos y compensación y liquidación de valores e instrumentos derivados.
 5.º Las operaciones mediante las que se instrumenten las medidas de resolución de entidades de crédito y empresas de servicios de inversión.
-Se modifica el numeral 2º por el art. único.54 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 231. Legitimación activa de la administración concursal.
 La legitimación activa para el ejercicio de las acciones rescisorias corresponderá a la administración concursal.
@@ -1271,7 +1210,6 @@ Artículo 236. Régimen del derecho a la contraprestación.
 
 Artículo 237. Recurso contra la sentencia de rescisión.
 Quienes hubieran sido parte en el incidente de rescisión podrán interponer contra la sentencia recurso de apelación. La tramitación y la resolución del recurso tendrán carácter preferente.
-Se modifica por el art. único.55 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 238. Otras acciones de impugnación de los actos del deudor.
 1. Declarado el concurso, también podrán impugnarse mediante el ejercicio de cualesquiera otras acciones que procedan conforme al derecho general los actos del deudor anteriores a la fecha de la declaración.
@@ -1294,7 +1232,7 @@ Artículo 241. Separación de buques y aeronaves.
 2. Si la ejecución separada no se hubiera iniciado en el plazo de un año desde la fecha de la declaración de concurso, ya no podrá efectuarse, y la clasificación de estos créditos se regirá por lo establecido en esta ley.
 
 ## Ficha `sub_div_034` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:a25644b1f31b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:5115a355d158 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 242. Créditos contra la masa.
 1. Son créditos contra la masa:
@@ -1317,13 +1255,12 @@ Artículo 242. Créditos contra la masa.
 17.º El cincuenta por ciento del importe de los créditos derivados de la financiación interina o de la nueva financiación concedidos en el marco de un plan de reestructuración homologado cuando los créditos afectados por ese plan representen al menos el cincuenta y uno por ciento del pasivo total. En el caso de que esa financiación haya sido concedida o comprometida por personas especialmente relacionadas con el deudor, será necesario que los créditos afectados por el plan representen más del sesenta por ciento del pasivo total, con deducción de los créditos de aquellas para calcular esa mayoría.
 18.º Cualesquiera otros créditos a los que esta ley atribuya expresamente tal consideración.
 2. Cualquier acreedor de la masa podrá requerir en cualquier momento a la administración concursal para que se pronuncie sobre si la masa es insuficiente o es previsible que lo sea para el pago de esos créditos. Si el administrador concursal no contestara al requerimiento en el término de tres días o lo hiciera en términos genéricos o imprecisos, el acreedor de la masa podrá solicitar auxilio del juez del concurso a fin de que requiera al administrador concursal para que se pronuncie de inmediato o para que lo haga en términos concretos y precisos, con la advertencia, según tenga por conveniente, de la posible reducción de la retribución fijada o de la separación del cargo.
-Se modifica por el art. único.56 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 243. Fondo de Garantía Salarial.
 La subrogación del Fondo de Garantía de Salarios en la titularidad de cualesquiera créditos contra la masa o concursales no afectará al carácter y a la clasificación de esos créditos.
 
 ## Ficha `sub_div_035` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:69f524fa8ff9 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:b4ee9594860f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 244. Pago de los créditos contra la masa.
 El pago de créditos contra la masa se hará con cargo a los bienes y derechos no afectos al pago de créditos con privilegio especial.
@@ -1345,14 +1282,12 @@ Artículo 248. Ejecuciones relativas a créditos contra la masa.
 
 Artículo 249. Deber de comunicación de la insuficiencia de la masa activa.
 En cuanto conste que la masa activa es insuficiente o es previsible que lo sea para el pago de los créditos contra la masa, la administración concursal lo comunicará al juez del concurso. El letrado de la Administración de Justicia notificará por medios electrónicos esta comunicación a las partes personadas.
-Se modifica por el art. único.57 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 250. Pago de los créditos contra la masa en caso de insuficiencia de la masa activa.
 1. Desde que la administración concursal comunique al juez del concurso que la masa activa es insuficiente para el pago de los créditos contra la masa, tendrán preferencia de cobro los créditos vencidos o que venzan después de esa comunicación que sean imprescindibles para la liquidación de la masa activa.
 2. En todo caso, se consideran imprescindibles para la liquidación los créditos por salarios de los trabajadores devengados después de la apertura de la fase de liquidación mientras continúen prestando sus servicios, la retribución de la administración concursal durante la fase de liquidación; y las cantidades adeudadas a partir de la apertura de la fase de liquidación en concepto de rentas de los inmuebles arrendados para la conservación de bienes y derechos de la masa activa. Si la masa activa fuera insuficiente para atender estos créditos, el pago de los que hubieran vencido se realizará a prorrata.
 3. El pago de los créditos contra la masa que no sean imprescindibles para la liquidación de la masa activa se satisfarán por el orden establecido en el artículo 242.1, sin perjuicio de lo establecido en el siguiente apartado.
 4. Tendrán prelación sobre los créditos del artículo 242.1.2.º los créditos por salarios e indemnizaciones por despido o extinción de los contratos de trabajo generados tras la declaración del concurso en la cuantía que resulte de multiplicar el triple del salario mínimo interprofesional por el número de días de salario pendientes de pago.
-Se modifica por el art. único.58 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 251. Principio de universalidad.
 1. Todos los créditos contra el deudor, ordinarios o no, a la fecha de la declaración de concurso, cualquiera que sea la nacionalidad y el domicilio del acreedor, quedarán de derecho integrados en la masa pasiva, estén o no reconocidos en el procedimiento, salvo que tengan la consideración de créditos contra la masa.
@@ -1415,7 +1350,7 @@ Artículo 263. Créditos garantizados con un patrimonio adicional de responsabil
 Una vez realizado el pago, con subrogación del fiador en la posición jurídica del acreedor afianzado, la administración concursal deberá reclasificar el crédito optando por la clasificación de inferior grado de entre las que correspondan al acreedor o al fiador.
 
 ## Ficha `sub_div_037` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:f7de49b8e195 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c7c432358607 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 264. Reconocimiento en caso de pagos parciales previos.
 A solicitud del acreedor que hubiese cobrado parte de su crédito de un avalista, fiador o deudor solidario del concursado, podrán incluirse a su favor en la lista de acreedores tanto el resto de su crédito no satisfecho como la totalidad del que, por reembolso o por cuota de solidaridad, corresponda a quien hubiere hecho el pago parcial, aunque este no hubiere comunicado su crédito o hubiere hecho remisión de la deuda.
@@ -1453,11 +1388,9 @@ Son créditos con privilegio especial:
 5.º Los créditos con garantía de valores representados mediante anotaciones en cuenta, sobre los valores gravados.
 6.º Los créditos garantizados con prenda constituida en documento público, sobre los bienes o derechos pignorados que estén en posesión del acreedor o de un tercero.
 7.º Los créditos a favor de los tenedores de bonos garantizados, respecto de los préstamos y créditos, y otros activos que los garanticen, integrados en el conjunto de cobertura, conforme al Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea en las materias de bonos garantizados, distribución transfronteriza de organismos de inversión colectiva, datos abiertos y reutilización de la información del sector público, ejercicio de derechos de autor y derechos afines aplicables a determinadas transmisiones en línea y a las retransmisiones de programas de radio y televisión, exenciones temporales a determinadas importaciones y suministros, de personas consumidoras y para la promoción de vehículos de transporte por carretera limpios y energéticamente eficientes, hasta donde alcance su valor.
-Téngase en cuenta que este apartado 7, añadido por la disposición final 4.1 del Real Decreto-ley 24/2021, de 2 de noviembre. Ref. BOE-A-2021-17910#df-4, entra en vigor el 8 de julio de 2022 según establece su disposición final 10.a).
-Se añade el apartado 7º por la disposición final 4.1 del Real Decreto-ley 24/2021, de 2 de noviembre. Ref. BOE-A-2021-17910#df-4 Téngase en cuenta que este apartado 7 entra en vigor el 8 de julio de 2022, según establece la disposición final 10.a) del citado Real Decreto-ley.
 
 ## Ficha `sub_div_038` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:369ff30f9db0 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:4cc644474644 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 271. Requisitos del privilegio especial.
 1. Los créditos a que se refieren los números 1.º a 5.º del artículo anterior deberán tener constituida la respectiva garantía antes de la declaración de concurso con los requisitos y formalidades establecidos por la legislación específica para que sea oponible a terceros, salvo que se trate de los créditos con hipoteca legal tácita o de los refaccionarios de los trabajadores.
@@ -1470,7 +1403,6 @@ Artículo 271. Requisitos del privilegio especial.
 Artículo 272. Límite del privilegio especial.
 1. A los efectos del convenio y de los planes de reestructuración, el privilegio especial estará limitado al valor razonable del bien o derecho sobre el que se hubiera constituido la garantía, con las deducciones establecidas en esta ley.
 2. El importe del crédito que exceda del reconocido como privilegio especial será clasificado según corresponda.
-Se modifica el apartado 1 por el art. único.59 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 273. Determinación del valor razonable.
 1. A los efectos de la determinación del límite del privilegio especial, se entenderá por valor razonable de los bienes y derechos de la masa activa:
@@ -1501,7 +1433,7 @@ Artículo 278. Coste de los informes y de las valoraciones.
 2. Si el acreedor afectado solicitase un informe de valoración contradictorio, se emitirá a su costa.
 
 ## Ficha `sub_div_039` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:47f374bea780 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:e759c8f23ca6 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 279. Modificación del límite del privilegio especial.
 1. Si concurrieran nuevas circunstancias que pudieran modificar significativamente el valor razonable de los bienes o derechos sobre los que se hubiera constituido la garantía, deberá aportarse un nuevo informe de sociedad de tasación homologada e inscrita en el Registro especial del Banco de España o de experto independiente, según proceda.
@@ -1516,7 +1448,6 @@ Son créditos con privilegio general:
 5.º Los créditos por responsabilidad civil extracontractual por daños causados antes de la declaración de concurso distintos de aquellos a que se refiere el número 1.º del apartado 1 del artículo 242, las liquidaciones vinculadas a delito contra la Hacienda Pública reguladas en el Título VI de la Ley 58/2003, de 17 de diciembre, General Tributaria, y los créditos por responsabilidad civil derivada del delito contra la Hacienda Pública y contra la Tesorería General de la Seguridad Social, cualquiera que sea la fecha de la resolución judicial que los declare. Si los daños estuvieran asegurados, el crédito del asegurador por subrogación, regreso o reembolso tendrá la consideración de crédito concursal ordinario.
 6.º El cincuenta por ciento del importe de los créditos derivados de la financiación interina o de la nueva financiación concedidos en el marco de un plan de reestructuración homologado cuando los créditos afectados por ese plan representen al menos el cincuenta y uno por ciento del pasivo total. En el caso de que la financiación hubiera sido concedida o comprometida por personas especialmente relacionadas con el deudor, será necesario que los créditos afectados por el plan representen más del sesenta por ciento del pasivo total, con deducción de los créditos de aquellas personas para calcular esa mayoría.
 7.º Los créditos de que fuera titular el acreedor a instancia del cual se hubiere declarado el concurso excluidos los que tuvieren el carácter de subordinados, hasta el cincuenta por ciento de su importe.
-Se modifican los ordinales 1º, 5º y 6º por el art. único.60 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 281. Créditos subordinados.
 1. Son créditos subordinados:
@@ -1531,7 +1462,6 @@ Artículo 281. Créditos subordinados.
 1.º Los créditos por alimentos nacidos y vencidos antes de la declaración de concurso, que tendrán la consideración de créditos contra la masa, de acuerdo con lo que dispone el artículo 242.1.3.º.
 2.º Los créditos a que se refiere el número 1.º del artículo 280 cuando el concursado sea persona natural.
 3.º Los créditos a que se refieren los números 1.º y 4.º del artículo 283 cuando los titulares respectivos reúnan las condiciones de participación en el capital que allí se indican, salvo que procedan de préstamos o de actos con análoga finalidad.
-Se modifica el apartado 2.1º por el art. único.61 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_040` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
 <!-- hash:0826a6e97792 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
@@ -1574,7 +1504,7 @@ Si en el momento de la presentación de la lista de acreedores no estuviera en t
 4.º Los restantes créditos. En esta clase se incluirán los de los acreedores por operaciones comerciales y el resto de acreedores no incluidos en las categorías anteriores.
 
 ## Ficha `sub_div_041` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:d9858ba82252 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:aa75a2123680 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 288. Relación de créditos contra la masa.
 En relación adjunta a la lista de acreedores se detallarán y cuantificarán los créditos contra la masa ya devengados y pendientes de pago, con indicación de los respectivos vencimientos.
@@ -1582,7 +1512,6 @@ En relación adjunta a la lista de acreedores se detallarán y cuantificarán lo
 Artículo 289. Comunicación del proyecto de inventario y de la lista de acreedores.
 1. Con una antelación mínima de diez días al de la presentación del informe al juez, la administración concursal dirigirá comunicación electrónica al concursado y a aquellos de cuya dirección electrónica tenga constancia que hubiesen comunicado sus créditos, remitiéndoles el proyecto de inventario y de la lista de acreedores, estén o no incluidos en la misma. En la comunicación se expresará el día en que tendrá lugar la presentación del informe.
 2. Hasta tres días antes de la presentación del informe al juez, el concursado y los acreedores podrán solicitar a la administración concursal, igualmente por medios electrónicos, que rectifique cualquier error o que complemente los datos comunicados. La administración concursal dirigirá al concursado y a los acreedores, igualmente por medios electrónicos, una relación de las solicitudes de rectificación o complemento recibidas.
-Se suprime el apartado 3 por el art. único.62 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 290. Deber de presentación del informe.
 Dentro de los dos meses siguientes a contar desde la fecha de aceptación, el administrador concursal presentará al juzgado un informe con el contenido y los documentos establecidos en los artículos siguientes. En caso de administración dual, el plazo para la presentación del informe se contará desde la fecha en que se produzca la última de las aceptaciones.
@@ -1607,13 +1536,11 @@ Artículo 293. Documentos anejos al informe.
 2.º La lista de acreedores, junto con la relación de créditos contra la masa ya devengados y pendientes de pago, con expresión de los vencimientos respectivos.
 2. Si una empresa formara parte de la masa activa, se acompañará al informe la valoración de la empresa en su conjunto y de cada una de las unidades productivas que la integren, tanto en las hipótesis de continuidad de las actividades como de liquidación.
 3. Si se hubiese presentado propuesta de convenio se acompañará al informe el escrito de evaluación.
-Se modifica el apartado 3 por el art. único.63 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 294. Publicidad de la presentación del informe.
 1. El mismo día de la presentación del informe, el letrado de la Administración de Justicia lo remitirá por medios electrónicos junto con los documentos anejos al Registro público concursal.
 2. El mismo día de la presentación del informe la administración concursal remitirá el informe y los documentos anejos por correo electrónico al deudor, a aquellos que hubiesen comunicado sus créditos de cuya dirección electrónica tenga constancia, estén o no incluidos en la lista de acreedores, y a quienes, aunque no fueran acreedores, estuvieran personados en el concurso. Si no tuviera constancia fehaciente de la recepción del correo electrónico, deberá intentar la comunicación por cualquier otro medio que permita al acreedor conocer de su publicación en el Registro público concursal. Si no tuviera constancia de la dirección electrónica, el administrador concursal efectuará la remisión al procurador que los represente.
 3. El juez podrá acordar, de oficio o a instancia del interesado, cualquier publicidad complementaria que considere imprescindible, en medios oficiales o privados.
-Se modifican los apartados 1 y 2 por el art. único.64 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 296. Infracción del deber de presentación del informe.
 1. El administrador concursal que no presente el informe dentro del plazo legal o, en su caso, dentro de la prórroga concedida por el juez del concurso perderá el derecho a la remuneración y deberá devolver a la masa activa las cantidades percibidas. Contra la resolución judicial que acuerde imponer esta sanción cabrá recurso de apelación.
@@ -1623,15 +1550,13 @@ Artículo 296. Infracción del deber de presentación del informe.
 Artículo 296 bis. Finalización de la fase común.
 1. Dentro de los quince días siguientes al de presentación del informe de la administración concursal con los documentos anejos, el letrado de la Administración de Justicia dictará decreto poniendo fin a la fase común del concurso, con simultánea apertura de la fase de liquidación si todavía no estuviera abierta.
 2. La apertura de la fase de liquidación no procederá si se hubiera presentado propuesta de convenio, esté o no admitida a trámite.
-Se añade por el art. único.66 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_042` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:36e519c2b7e8 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:b7b6b51af359 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 297. Legitimación y plazo para impugnar.
 1. Dentro del plazo de diez días las partes personadas en el concurso de acreedores podrán impugnar el inventario y la lista de acreedores.
 2. El plazo para impugnar el inventario y la lista de acreedores se contará desde la inserción de esos documentos en el Registro público concursal.
-Se modifica el apartado 2 por el art. único.67 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 298. Contenido de la impugnación.
 1. La impugnación del inventario podrá consistir en la solicitud de la inclusión o de la exclusión de bienes o derechos, o del aumento o disminución del avalúo de los incluidos.
@@ -1651,7 +1576,6 @@ Artículo 302. Cancelación de garantías.
 Artículo 304. Remisión de los textos definitivos.
 1. El mismo día de la presentación de los documentos definitivos, el letrado de la Administración de Justicia los remitirá por medios electrónicos al Registro público concursal.
 2. El mismo día de la presentación de los documentos definitivos, el administrador concursal los remitirá por medios electrónicos al deudor y a los acreedores reconocidos de cuya dirección electrónica tenga constancia y a quienes estuvieran personados en el concurso, aunque no fueran acreedores. Si no tuviera constancia de la dirección electrónica, el administrador concursal efectuará la remisión al procurador que los represente.
-Se modifica por el art. único.69 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 308. Modificaciones de la lista definitiva de acreedores.
 El texto definitivo de la lista de acreedores podrá modificarse en los casos siguientes:
@@ -1669,7 +1593,7 @@ En caso de que resulten reconocidos, los créditos tendrán la siguiente clasifi
 2.º En los demás casos, la que les corresponda con arreglo a su naturaleza, sin que sea posible su subordinación por comunicación tardía.
 
 ## Ficha `sub_div_043` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:e3fb12527efa · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:12a9b5260f28 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 310. Sustituciones del acreedor inicial en la lista definitiva de acreedores.
 1. En caso de sustitución de un acreedor reconocido, bien por adquisición del crédito, bien por subrogación en la titularidad del mismo, se mantendrá la clasificación del crédito correspondiente al acreedor inicial.
@@ -1712,15 +1636,13 @@ Artículo 317. Contenido de la propuesta de convenio.
 1. La propuesta de convenio deberá contener proposiciones de quita, de espera o de quita y espera. La espera no podrá ser superior a diez años.
 2. La propuesta de convenio podrá contener, para todos o algunos acreedores o para determinadas clases de acreedores, con excepción de los acreedores públicos, cuantas proposiciones adicionales considere convenientes el proponente o proponentes sin más limitaciones que las establecidas por la ley.
 3. En la propuesta de convenio podrá incluirse la modificación estructural de la persona jurídica concursada.
-Se modifica el apartado 3 por la disposición final 4.2 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#df-4
 
 ## Ficha `sub_div_044` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:723807c4c098 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c9e7edc19f9b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 317 bis. Propuesta de convenio con modificación estructural.
 1. En la propuesta de convenio podrá incluirse la modificación estructural de la persona jurídica concursada. En ese caso la propuesta deberá ser firmada, además, por los respectivos representantes, con poder suficiente, de la entidad o entidades que sean parte en cualquiera de esas modificaciones estructurales.
 2. En ningún caso la sociedad transformada, la sociedad absorbente, la nueva sociedad, las sociedades beneficiarias de la escisión o la sociedad cesionaria pueden llegar a tener un patrimonio neto negativo como consecuencia de la modificación estructural.
-Se modifica por la disposición final 4.3 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#df-4 Se añade por el art. único.70 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 318. Prohibiciones.
 1. En ningún caso la propuesta de convenio podrá suponer:
@@ -1729,7 +1651,6 @@ Artículo 318. Prohibiciones.
 3.º La liquidación de la masa activa para la satisfacción de los créditos.
 2. La propuesta de convenio no podrá suponer para los créditos de derecho público ni para los créditos laborales el cambio de la ley aplicable; el cambio de deudor, sin perjuicio de que un tercero asuma sin liberación de ese deudor la obligación de pago; la modificación o extinción de las garantías que tuvieren; o la conversión de los créditos en acciones o participaciones sociales, en créditos o préstamos participativos o en cualquier otro crédito de características o de rango distintos de aquellos que tuviere el crédito originario.
 3. La propuesta de convenio no podrá suponer quita ni espera respecto de los créditos correspondientes a los porcentajes de las cuotas de la seguridad social a abonar por el empresario por contingencias comunes y por contingencias profesionales, así como respecto de los créditos correspondientes a los porcentajes de la cuota del trabajador que se refieran a contingencias comunes o accidentes de trabajo y enfermedad profesional.
-Se modifica por el art. único.71 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 319. Propuestas condicionadas.
 1. La propuesta que someta la eficacia del convenio a cualquier clase de condición se tendrá por no presentada.
@@ -1741,7 +1662,6 @@ Cuando la propuesta de convenio no contenga proposiciones de quita podrá inclui
 Artículo 321. Propuesta con limitación de facultades.
 1. La propuesta de convenio podrá contener medidas prohibitivas o limitativas del ejercicio por el deudor de las facultades de administración y de disposición, durante el periodo de cumplimiento del convenio, sobre bienes y derechos de la masa activa.
 2. Las medidas prohibitivas o limitativas serán inscribibles en los registros públicos correspondientes y, en particular, en los que figuren inscritos los bienes o derechos afectados por ellas.
-Se suprime el segundo párrafo del apartado 2 por el art. único.72 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 322. Propuesta con atribución de funciones a la administración concursal durante el período de cumplimiento del convenio.
 En la propuesta de convenio se podrá atribuir a cualquier miembro de la administración concursal o al auxiliar delegado, con el previo consentimiento del interesado o interesados, el ejercicio de funciones determinadas durante el período de cumplimiento del convenio, fijando la remuneración que se considere oportuna.
@@ -1763,11 +1683,10 @@ Artículo 326. Facultad de elección.
 2. El plazo para el ejercicio de la facultad de elección no podrá ser superior a un mes a contar desde la fecha de la firmeza de la resolución judicial que apruebe el convenio.
 
 ## Ficha `sub_div_045` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:044dd31fb9d2 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:d92c741db573 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 327. Propuesta de convenio con conversión de créditos.
 En la propuesta de convenio de contenido alternativo se podrá incluir como una de las alternativas la conversión de los créditos en acciones, participaciones o cuotas o en obligaciones convertibles de la propia sociedad concursada o de otra sociedad, o la conversión de los créditos en créditos participativos por período no superior a diez años, en créditos subordinados, en créditos con intereses capitalizables o en cualquier otro instrumento financiero con características, rango o vencimiento distintos de aquellos que tuvieran los créditos originarios.
-Se suprime el apartado 2 y se deja el apartado 1 sin numeración, por el art. único.73 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 328. Propuesta de convenio con conversión de créditos en acciones o participaciones sociales.
 1. La conversión de créditos en acciones o participaciones sociales, con o sin prima, podrá realizarse aunque los créditos a compensar no sean líquidos, no estén vencidos o no sean exigibles.
@@ -1793,28 +1712,23 @@ Artículo 332. El plan de viabilidad.
 
 Artículo 337. Presentación de la propuesta de convenio por el concursado.
 El concursado podrá presentar propuesta de convenio, acompañada o no de las adhesiones que considere conveniente, junto con la solicitud de declaración de concurso o en cualquier momento posterior siempre que no hayan transcurrido quince días a contar desde la presentación del informe de la administración concursal.
-Se modifica por el art. único.74 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 338. Presentación de la propuesta de convenio por los acreedores.
 1. Desde la declaración de concurso hasta que finalice el plazo establecido en el artículo anterior, el acreedor o acreedores personados cuyos créditos, individual o conjuntamente, superen una quinta parte del total pasivo podrán presentar propuesta de convenio.
 2. Si la propuesta se presenta antes de que la administración concursal hubiera presentado la lista provisional de acreedores, ese porcentaje se calculará por la lista que el deudor hubiera acompañado a la solicitud o, en caso de concurso necesario, por la que hubiera presentado, una vez declarado el concurso, dentro del plazo establecido por la ley. Si la propuesta de convenio se presenta después de la presentación de la lista provisional de acreedores, se estará lo que resulte de esta lista.
-Se modifica por el art. único.74 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 339. Efectos de la no admisión a trámite de las propuestas de convenio.
 Si la propuesta o propuestas presentadas no se hubieran admitido a trámite, el juez acordará de oficio, mediante auto, la apertura de la liquidación el mismo día en que hubiera tenido lugar esa inadmisión.
-Se modifica por el art. único.74 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 340. Efectos de la falta de presentación de propuestas de convenio.
 Dentro de los tres días siguientes al de la finalización del plazo para la presentación sin que se hubiera presentado propuesta de convenio, el juez, de oficio, acordará mediante auto la apertura de la fase de liquidación.
-Se modifica por el art. único.74 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 341. Traslado de la propuesta de convenio.
 1. El letrado de la Administración de Justicia dará traslado de la propuesta o propuestas presentadas a las partes personadas en el procedimiento.
 2. El traslado de la propuesta o propuestas no procederá a aquellos acreedores que se hubieran adherido a la misma.
-Se modifica por el art. único.75 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_046` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:a1c16eaef1ab · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:804fc77264e2 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 342. Admisión a trámite de la propuesta de convenio.
 1. El juez admitirá a trámite la propuesta o las propuestas de convenio si cumplieran las condiciones de tiempo, forma y contenido establecidas en esta ley.
@@ -1824,23 +1738,18 @@ Artículo 342. Admisión a trámite de la propuesta de convenio.
 Artículo 343. Forma y momento de la admisión a trámite.
 1. Cuando la propuesta de convenio se hubiera presentado con la solicitud de concurso voluntario, el juez resolverá sobre su admisión a trámite en el mismo auto de declaración de concurso.
 2. Cuando la propuesta de convenio se hubiera presentado después de la declaración de concurso, el juez resolverá sobre su admisión a trámite mediante auto, que dictará dentro de los tres días siguientes al de la presentación.
-Se modifica por el art. único.76 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 344. Defectos de la propuesta de convenio.
 De apreciar algún defecto en la propuesta o propuestas de convenio presentadas, el juez, dentro del mismo plazo establecido para la admisión a trámite, dispondrá que se notifique al concursado y, en su caso, a los acreedores para que dentro de los tres días siguientes al de la notificación puedan subsanarlo.
-Se suprime el apartado 2 y se deja el apartado 1 sin numeración, por el art. único.77 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 345. Recursos.
 Contra el pronunciamiento judicial que resolviere sobre la admisión a trámite de cualquier propuesta de convenio solo podrá interponerse recurso de reposición. Contra el auto resolutorio del recurso de reposición no cabrá recurso alguno.
-Se modifica por el art. único.78 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 346. Prohibición de modificar o revocar la propuesta de convenio.
 Las propuestas de convenio no podrán modificarse ni revocarse una vez hayan sido admitidas a trámite, pero el concursado podrá dejarlas sin efecto en cualquier momento mediante la solicitud de la liquidación de la masa activa.
-Se modifica por el art. único.79 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 347. Evaluación de la propuesta de convenio por la administración concursal.
 En la resolución que admita a trámite cualquier propuesta de convenio se acordará dar traslado de la misma a la administración concursal para que, en el plazo improrrogable de diez días, presente evaluación de la propuesta.
-Se suprime el apartado 2 y se deja el apartado 1 sin numeración, por el art. único.80 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 348. Contenido de la evaluación de la propuesta de convenio.
 1. La administración concursal evaluará el contenido de la propuesta de convenio en relación con el plan de pagos y, en su caso, con el plan de viabilidad que la acompañe.
@@ -1854,93 +1763,76 @@ Artículo 351. Adhesión u oposición.
 1. Los acreedores podrán aceptar cualquier propuesta de convenio mediante la adhesión a la misma dentro de los plazos y con los efectos establecidos en esta ley.
 2. En caso de existir más de una propuesta de convenio, el acreedor podrá adherirse a una sola, a varias o a todas las presentadas expresando en esos casos el orden en el que debe computarse la adhesión. De no indicar el orden se considerará que opta por el orden legal de verificación de las propuestas.
 3. Los acreedores podrán oponerse a cualquier propuesta de convenio dentro de los plazos y con los efectos establecidos en esta ley.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 352. Acreedores sin derecho de adhesión.
 1. Los titulares de créditos subordinados no tendrán derecho de adhesión a la propuesta de convenio, así como tampoco las personas especialmente relacionadas con el concursado que hubiesen adquirido un crédito ordinario o privilegiado por actos entre vivos después de la declaración de concurso.
 2. Los acreedores a que se refiere el apartado anterior podrán adherirse a la propuesta de convenio por los demás créditos de que fueran titulares.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 353. Acreedores sindicados.
 En caso de créditos que, tras la declaración del concurso, continúen sujetos a un régimen o pacto de sindicación, se considerará que los titulares de esos créditos se adhieren a la propuesta de convenio cuando la suma de las adhesiones represente, al menos, el setenta y cinco por ciento de los créditos sindicados, salvo que en el régimen o el pacto de sindicación se hubiera establecido una mayoría inferior.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_047` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:09c3b34b41b3 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:87b6811e507c · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 354. Contenido de la adhesión.
 1. En la adhesión a la propuesta de convenio el acreedor expresará el importe del crédito o de los créditos de que fuera titular con los que se adhiere, así como su clase. Si la adhesión tuviere lugar antes de la presentación de la lista de acreedores, el importe y clase deberán ser los que se hubieran comunicado a la administración concursal. Si la adhesión tuviera lugar después, el importe y la clase deberán ser los que figuren en esa lista.
 2. La adhesión a la propuesta de convenio será pura y simple, sin introducir modificación ni condicionamiento alguno. En otro caso, se tendrá al acreedor por no adherido.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 355. Formas de adhesión y de oposición.
 La adhesión o la oposición a la propuesta de convenio habrá de efectuarse por escrito con firma ológrafa o electrónica basada en un certificado cualificado que se entregará o remitirá a la administración concursal con acreditación de la identidad del firmante y, en su caso, de las facultades representativas que tuviere.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 356. Acreedores con créditos de distinta clase.
 En el caso de que un acreedor sea simultáneamente titular de créditos privilegiados y ordinarios, la adhesión se presumirá realizada exclusivamente respecto de los ordinarios, y solo afectará a los créditos privilegiados si así se hubiera manifestado expresamente en el acto de adhesión.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 357. Adhesión de acreedores públicos.
 La adhesión a la propuesta de convenio por parte de los titulares de créditos públicos se realizará conforme a las normas legales y reglamentarlas especiales que resulten aplicables.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 358. Plazo de adhesión o de oposición.
 1. Los acreedores podrán adherirse u oponerse a la propuesta o propuestas de convenio durante los dos meses siguientes a contar desde la fecha de la admisión a trámite de cada una de ellas. Si el término final venciera después del plazo legal para la presentación de la lista provisional de acreedores por la administración concursal, el plazo para la adhesión o la oposición se prorrogará automáticamente hasta los quince días siguientes a la fecha de presentación de la lista provisional.
 2. Si las adhesiones presentadas fueran suficientes para considerar aceptada la propuesta de convenio presentada por el concursado, podrá este dar por finalizado en cualquier momento el periodo de adhesiones mediante simple comunicación al juzgado, aunque no hubiera finalizado el plazo de adhesión de otra u otras que hubieran presentado los acreedores.
 3. Siempre que exista causa justificada y conste suficientemente acreditada, el juez del concurso podrá conceder, a instancias del deudor, una prórroga del plazo para recoger adhesiones a la propuesta de convenio, que, en ningún caso, podrá exceder del plazo de dos meses a contar desde la finalización del plazo de adhesiones previsto en el apartado 1 de este artículo.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 359. Aceptación de la propuesta de convenio por el concursado.
 1. El concursado podrá aceptar la propuesta o propuestas de convenio presentada por los acreedores dentro del plazo para las adhesiones. La aceptación no supone revocación de la que el concursado hubiera presentado.
 2. En defecto de aceptación, el convenio al que la propuesta o propuestas de los acreedores se refieran no podrá ser aprobado por el juez.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 360. Revocación de la adhesión.
 1. Las adhesiones que hubieran tenido lugar antes de la presentación de la lista provisional de acreedores por la administración concursal podrán revocarse dentro de los quince días siguientes a la fecha de la presentación de esa lista si el importe o la clase del crédito o créditos expresado en la adhesión no coincidiera con los que figuren en esa lista.
 2. La revocación deberá realizarse mediante la misma forma utilizada para la adhesión.
 3. Una vez aprobado el convenio, aunque la sentencia que recaiga en el incidente de impugnación modifique el importe o la clase del crédito, la adhesión efectuada en tiempo y forma no podrá ser revocada.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 361. Resultado de las adhesiones.
 1. Al siguiente día hábil al del vencimiento del plazo de revocación, la administración concursal presentará al juzgado escrito haciendo constar el resultado de las adhesiones, acompañado de una relación de los créditos ordinarios o privilegiados adheridos, con expresión del importe total que representen, y de una relación de los que se hubieran opuesto, con expresión del importe total que representen, acompañadas de copia de los escritos de adhesión y de oposición.
 2. El escrito en el que conste el resultado y las dos relaciones adjuntas se remitirán por el administrador concursal al concursado y a los acreedores de cuya dirección electrónica tenga conocimiento. Estos documentos y las copias de los escritos de adhesión y de oposición quedarán de manifiesto en la oficina judicial donde podrán ser examinados por quienes estén personados en el procedimiento.
-Se modifica por el art. único.83 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_048` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:64371916601d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:a8230dbfa673 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 376. Mayorías necesarias para la aceptación de propuestas de convenio.
 1. Cuando la propuesta de convenio consista en el pago íntegro de los créditos ordinarios en plazo no superior a tres años o en el pago inmediato de los créditos ordinarios vencidos con quita inferior al veinte por ciento y el resto a su respectivo vencimiento, será necesario que el pasivo que representen los acreedores adheridos a la propuesta sea superior al pasivo de los acreedores que hubieran manifestado su oposición a la misma.
 2. Cuando la propuesta de convenio contenga quitas iguales o inferiores a la mitad del importe del crédito, o esperas, ya sean de principal, de intereses o de cualquier otra cantidad adeudada, con un plazo no superior a cinco años, será necesario que el pasivo que representen los acreedores adheridos a la propuesta sea superior al cincuenta por ciento del pasivo ordinario.
 3. Cuando la propuesta de convenio o alguna de las alternativas que contenga tuviera cualquier otro contenido, será necesario el sesenta y cinco por ciento del pasivo ordinario.
-Se modifica por el art. único.84 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 377. Regla de cómputo del pasivo ordinario.
 A los efectos de la aceptación del convenio, se considerará pasivo ordinario la suma de los créditos ordinarios y de aquellos créditos privilegiados, especiales o generales, de los acreedores firmantes de la propuesta o que se hubieran adherido a ella.
-Se modifica por el art. único.84 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 378. Trato singular.
 1. Para que se considere aceptada una propuesta de convenio que atribuya un trato singular a ciertos créditos o a grupos de créditos determinados por sus características será preciso, además de la obtención de la mayoría que corresponda, la adhesión, en la misma proporción, del pasivo no afectado por el trato singular.
 2. A estos efectos, no se considerará que existe un trato singular cuando la propuesta de convenio mantenga a favor de los acreedores privilegiados que se adhieran a la propuesta las ventajas propias del privilegio de que gocen, siempre que esos acreedores queden sujetos a quita, espera o a ambas en la misma medida que los ordinarios.
 3. Tampoco se considera como trato singular la aplicación de las prohibiciones del artículo 318.
-Se modifica por el art. único.84 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 379. Determinación de la aceptación de las propuestas.
 1. El orden legal de verificación de las propuestas para determinar la aceptación de las mismas se iniciará por la presentada por el concursado. Si no resultara aceptada, se procederá a la determinación de la aceptación de las presentadas por los acreedores que hubieran sido aceptadas por el concursado por el orden que resulte de la cuantía mayor o menor del total de los créditos titulados por quienes las hubieran presentado.
 2. Aceptada una propuesta no procederá computar el resultado de las siguientes.
-Se modifica por el art. único.87 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 380. Proclamación del resultado.
 Aceptada una propuesta de convenio por los acreedores ordinarios el letrado de la Administración de Justicia proclamará el resultado mediante decreto que dictará dentro de los tres días siguientes a aquel en que hubiere finalizado el plazo de adhesiones, con advertencia a los legitimados del derecho a oponerse a la aprobación judicial del convenio.
-Se modifica por el art. único.87 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 381. Sometimiento a la aprobación judicial.
 Si la propuesta de convenio hubiera obtenido la aceptación de los acreedores con las mayorías del pasivo concursal exigidas por la ley, el Letrado de la Administración de Justicia, en el mismo día de la proclamación del resultado o en el siguiente hábil, someterá el convenio aceptado a la aprobación del juez.
 
 Artículo 382. Legitimación para formular oposición.
 La legitimación activa para oponerse a la aprobación judicial del convenio corresponde a quienes no se hubieran adherido a la propuesta, así como a la administración concursal.
-Se modifica por el art. único.88 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 383. Motivos de oposición.
 La oposición solo podrá fundarse en los siguientes motivos:
@@ -1950,7 +1842,6 @@ La oposición solo podrá fundarse en los siguientes motivos:
 4.º En el error en la proclamación del resultado de las adhesiones.
 5.º En caso de propuesta de convenio presentada por acreedores, en la falta de aceptación de esa propuesta por el deudor.
 6.º En caso de que quien formule oposición podría obtener en la liquidación de la masa activa una cuota de satisfacción en cualquiera de los créditos de que fuera titular superior a la que obtendría con el cumplimiento del convenio. A estos efectos se comparará el valor de lo que habría de obtener conforme al convenio con el valor de lo que pueda razonablemente presumirse que recibiría en caso de que la liquidación de la masa activa se realizase dentro de los dos años a partir de la fecha en que finalice el plazo para oponerse a la aprobación judicial del convenio.
-Se modifica por el art. único.89 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 384. Oposición por inviabilidad objetiva del cumplimiento del convenio.
 Los acreedores legitimados para formular oposición a la aprobación judicial del convenio que, individualmente o agrupados, sean titulares, al menos, del cinco por ciento de los créditos ordinarios y la administración concursal podrán oponerse, además, a la aprobación judicial del convenio cuando el cumplimiento de este sea objetivamente inviable.
@@ -1959,7 +1850,7 @@ Artículo 385. Plazo de oposición.
 La oposición a la aprobación judicial del convenio deberá presentarse en el plazo de diez días, contados desde el siguiente a la fecha de proclamación del resultado por el Letrado de la Administración de Justicia.
 
 ## Ficha `sub_div_049` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:ae9e7fffe06e · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:7a2d29117e34 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 386. Tramitación de la oposición.
 La oposición a la aprobación judicial del convenio se ventilará por los cauces del incidente concursal.
@@ -1979,11 +1870,9 @@ A la sentencia por la que se apruebe el convenio se le dará la misma publicidad
 
 Artículo 391. Sentencia estimatoria de la oposición.
 La sentencia que estime la oposición declarará rechazado el convenio. Contra la misma podrá interponerse recurso de apelación.
-Se modifica por el art. único.90 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 392. Rechazo de oficio del convenio aceptado.
 El juez rechazará de oficio el convenio aceptado por los acreedores si apreciare la existencia de motivo de oposición, aunque esta no hubiera sido presentada o lo hubiera sido por motivo distinto a aquel en que se fundamente el rechazo.
-Se modifica por el art. único.91 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 393. Comienzo de la eficacia del convenio.
 1. El convenio adquirirá eficacia desde la fecha de la sentencia que lo apruebe.
@@ -2001,10 +1890,9 @@ Artículo 395. Cese de la administración concursal.
 Artículo 396. Extensión necesaria del convenio.
 1. El contenido del convenio vinculará al deudor y a los acreedores ordinarios y subordinados, respecto de los créditos de cualquiera de estas clases que fuesen anteriores a la declaración de concurso, aunque no se hubieran adherido a la propuesta de convenio o aunque, por cualquier causa, no hubiesen sido reconocidos.
 2. Los acreedores subordinados quedarán afectados por las mismas quitas y esperas establecidas en el convenio para los ordinarios, pero cada uno de los plazos anuales de espera establecidos para los créditos ordinarios se computarán como plazos trimestrales de espera para los créditos subordinados desde el íntegro cumplimiento del convenio respecto de los primeros sin que la totalidad de la espera desde el comienzo del cumplimiento del convenio pueda ser superior a diez años para todos los acreedores. Quedan a salvo los efectos que pueda producir el ejercicio de la facultad de elección por los acreedores subordinados.
-Se modifica por el art. único.92 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_050` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:06ad8f8e69a5 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:03f420a005ae · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 397. Extensión del convenio a los créditos privilegiados.
 1. Los acreedores privilegiados quedarán vinculados al convenio aprobado por el juez si hubieren sido autores de la propuesta o si se hubieran adherido a ella, salvo que hubieran revocado la adhesión, así como si se adhieren en forma al convenio ya aceptado por los acreedores o aprobado por el juez antes de la declaración judicial de su cumplimiento.
@@ -2013,7 +1901,6 @@ Artículo 397. Extensión del convenio a los créditos privilegiados.
 2.º El setenta y cinco por ciento del importe de los créditos privilegiados de la misma clase, en los convenios que tuvieran otro contenido.
 En el caso de acreedores con privilegio especial, el cómputo de las mayorías se hará en función de la proporción de las garantías aceptantes sobre el valor total de las garantías otorgadas dentro de cada clase.
 En el caso de los acreedores con privilegio general, el cómputo se realizará en función del pasivo aceptante sobre el total del pasivo que se beneficie de privilegio general dentro de cada clase.
-Se modifica el apartado 1 por el art. único.93 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 398. Eficacia objetiva del convenio.
 Los créditos ordinarios y los créditos subordinados quedarán extinguidos en la parte a que alcance la quita, aplazados en su exigibilidad por el tiempo de espera y, en general, afectados por el contenido del convenio. La misma regla será de aplicación a aquellos créditos privilegiados a los que se extienda la eficacia del convenio.
@@ -2025,12 +1912,10 @@ Artículo 399. Conservación de derechos.
 Artículo 399 bis. Aumento del capital en ejecución de convenio.
 1. Si el convenio en que se hubiera previsto la conversión de créditos concursales en acciones o participaciones de la sociedad deudora fuera aprobado por el juez, los administradores de la sociedad estarán facultados para aumentar el capital social en la medida necesaria para la conversión de los créditos, sin necesidad de acuerdo de la junta general de socios. En la suscripción de las nuevas acciones o en la asunción de las nuevas participaciones los socios no tendrán derecho de preferencia.
 2. Aunque los estatutos sociales contengan cláusulas limitativas de la libre transmisibilidad de las acciones, las nuevas que se emitan en ejecución del convenio serán libremente transmisibles por actos inter vivos hasta que transcurran diez años a contar desde la inscripción del aumento del capital en el registro mercantil. Las nuevas participaciones sociales que se creen en ejecución del convenio serán libremente transmisibles hasta que transcurran diez años a contar desde la inscripción del aumento del capital en el registro mercantil.
-Se añade por el art. único.94 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 399 ter. Fusión, escisión o cesión global de activo y pasivo en ejecución del convenio.
 1. En el caso de que el convenio previera una modificación estructural los acreedores concursales no tendrán los derechos de tutela individual reconocidos en el libro primero del Real Decreto-ley 5/2023, de 28 de junio, por el que se adoptan y prorrogan determinadas medidas de respuesta a las consecuencias económicas y sociales de la Guerra de Ucrania, de apoyo a la reconstrucción de la isla de La Palma y a otras situaciones de vulnerabilidad; de transposición de Directivas de la Unión Europea en materia de modificaciones estructurales de sociedades mercantiles y conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores; y de ejecución y cumplimiento del Derecho de la Unión Europea.
 2. La inscripción de la fusión, de la escisión total o la cesión global de activo y pasivo que produzca la extinción de la sociedad declarada en concurso, será causa de conclusión del concurso de acreedores.
-Se modifica el apartado 1 por la disposición final 4.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#df-4 Se añade por el art. único.94 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 400. Información periódica.
 Con periodicidad semestral, contada desde la fecha de eficacia total o parcial de la sentencia aprobatoria del convenio, el concursado informará al juez del concurso acerca de su cumplimiento.
@@ -2040,7 +1925,7 @@ Artículo 401. Cumplimiento.
 2. Transcurridos quince días desde la puesta de manifiesto, el juez, si estimare cumplido el convenio, lo declarará mediante auto, al que dará la misma publicidad que la de su aprobación.
 
 ## Ficha `sub_div_051` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:82bd069c7e37 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:3938667338cd · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 401 bis. De la modificación del convenio.
 1. Transcurridos dos años de su vigencia, el concursado podrá presentar propuesta de modificación del convenio que se encuentre en riesgo de incumplimiento por causa que no le sea imputable a título de dolo, culpa o negligencia y siempre que se justifique debidamente que la modificación resulta imprescindible para asegurar la viabilidad de la empresa. A la solicitud deberá acompañar una relación de los créditos concursales satisfechos, de los que estuvieran pendientes de pago y de aquellos que, devengados o habiendo sido contraídos durante el periodo de cumplimiento del convenio, no hubieran sido satisfechos, junto con un inventario de sus bienes y derechos, un plan de viabilidad y un plan de pagos.
@@ -2048,43 +1933,37 @@ Artículo 401 bis. De la modificación del convenio.
 3. En ningún caso la modificación afectará a los créditos devengados o contraídos durante el periodo de cumplimiento del convenio originario ni a los acreedores privilegiados a los que se hubiera extendido la eficacia del convenio o se hubieran adherido a él una vez aprobado, a menos que se adhieran expresamente a la propuesta de modificación.
 4. Mientras se encuentre en tramitación una propuesta de modificación de convenio no se admitirá a trámite solicitud de incumplimiento de convenio y de apertura de liquidación.
 5. En ningún caso se admitirá que, modificado el convenio, el concursado proponga nueva modificación.
-Se añade por el art. único.95 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 402. Legitimación para solicitar la declaración de incumplimiento.
 1. Cualquier acreedor que estime incumplido el convenio en lo que le afecte podrá solicitar del juez la declaración de incumplimiento.
 2. La infracción de las medidas prohibitivas o limitativas del ejercicio por el deudor de las facultades de administración y de disposición sobre bienes y derechos de la masa activa durante el periodo de cumplimiento del convenio constituirá incumplimiento del convenio, cuya declaración podrá ser solicitada del juez por cualquier acreedor.
-Se modifica por el art. único.96 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 403. Régimen de la solicitud y de la declaración de incumplimiento.
 1. La acción para solicitar la declaración de incumplimiento del convenio podrá ejercitarse desde que se produzca el incumplimiento y caducará a los dos meses contados desde la última publicación del auto de cumplimiento.
 2. La demanda de declaración de incumplimiento del convenio se tramitará por el cauce del incidente concursal.
 3. En el caso de ser estimada, en la declaración de incumplimiento del convenio, el juez lo declarará resuelto y abrirá la fase de liquidación de la masa activa.
 4. Contra la sentencia que resuelva el incidente cabrá recurso de apelación.
-Se modifica por el art. único.96 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 404. Efectos de la declaración de incumplimiento.
 1. Desde que alcance firmeza la declaración de incumplimiento, las quitas, las esperas y cualesquiera otras modificaciones de los créditos que hubieran sido pactadas en el convenio quedarán sin efectos.
 Asimismo, a partir de ese momento, los acreedores con privilegio especial a los que se hubiera extendido la eficacia del convenio o se hubieran adherido a él una vez aprobado podrán reiniciar o reanudar la ejecución separada de la garantía con independencia de la apertura de la fase de liquidación. En este caso, el acreedor ejecutante hará suyo el importe resultante de la ejecución en cantidad que no exceda de la deuda originaria. El resto, si lo hubiere, corresponderá a la masa activa del concurso.
 2. La declaración de incumplimiento del convenio no afectará a la validez y eficacia de los actos realizados por el concursado o por terceros en ejecución del convenio. En particular, producirán plenos efectos los pagos realizados, las garantías de financiación constituidas y cualesquiera acuerdos societarios adoptados para dar cumplimiento a aquel, incluidas las modificaciones del capital social, de los estatutos y las estructurales.
-Se modifica por el art. único.96 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 405. Anulación o rescisión de actos del concursado durante el periodo de cumplimiento del convenio.
 1. No obstante lo establecido en el artículo anterior, desde que alcance firmeza la declaración de incumplimiento serán anulables los actos realizados durante el periodo de cumplimiento del convenio que supongan contravención del propio convenio o alteración de la igualdad de trato de los acreedores que se encuentren en igualdad de circunstancias.
 2. Serán rescindibles conforme a lo establecido en el capítulo IV del título IV del libro primero los actos perjudiciales para la masa activa realizados por el deudor durante los dos años anteriores a la solicitud de declaración de incumplimiento del convenio o, en caso de imposibilidad de cumplimiento, de la solicitud de apertura de la fase de liquidación de la masa activa.
-Se modifica por el art. único.96 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 406. Apertura de la liquidación a solicitud del deudor.
 El deudor podrá pedir la liquidación en cualquier momento y el juez, dentro de los diez días siguientes a la solicitud, dictará auto abriendo la fase de liquidación.
 
 Artículo 407. Deber de solicitar la liquidación.
 Durante la vigencia del convenio, el concursado deberá pedir la liquidación desde que conozca la imposibilidad de cumplir los pagos comprometidos en este y las obligaciones contraídas con posterioridad a la aprobación de aquel.
-Se modifica por el art. único.97 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 408. Apertura de la liquidación a solicitud de la administración concursal.
 La administración concursal podrá solicitar la apertura de la fase de liquidación en caso de cese total o parcial de la actividad profesional o empresarial. De la solicitud se dará traslado al concursado por plazo de tres días. El juez resolverá sobre la solicitud mediante auto dentro de los cinco días siguientes.
 
 ## Ficha `sub_div_052` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:bb2dc755b9fb · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:5ce60b2ff211 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 409. Apertura de oficio de la liquidación.
 1. La apertura de la fase de liquidación procederá de oficio en los siguientes casos:
@@ -2096,7 +1975,6 @@ Artículo 409. Apertura de oficio de la liquidación.
 2. En los casos 1.º y 2.º del apartado anterior, la apertura de la fase de liquidación se acordará por el juez sin más trámites, en el momento en que proceda, mediante auto que se notificará al concursado, a la administración concursal y a todas las partes personadas en el procedimiento.
 En cualquiera de los demás casos, la apertura de la fase de liquidación se acordará en la propia resolución judicial que la motive y se hará efectiva una vez esta adquiera firmeza.
 3. Contra el auto o la sentencia de apertura de la fase de liquidación el concursado podrá interponer recurso de apelación.
-Se modifica por el art. único.98 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 410. Publicidad de la apertura de la liquidación.
 A la resolución judicial que declare la apertura de la fase de liquidación, se dará la misma publicidad que a la del auto de declaración de concurso.
@@ -2113,7 +1991,6 @@ Artículo 413. Efectos especiales sobre el concursado.
 2.º La extinción del derecho a alimentos con cargo a la masa activa, salvo cuando fuere imprescindible para atender a las necesidades mínimas del concursado, su cónyuge o pareja de hecho inscrita, descendientes bajo su potestad y ascendientes a su cargo.
 3.º El derecho a solicitar la exoneración del pasivo insatisfecho, si concurren los presupuestos y requisitos establecidos en esta ley.
 2. Si la concursada fuera persona jurídica, la resolución judicial que abra la fase de liquidación contendrá la declaración de disolución si esa persona jurídica no estuviese disuelta y, en todo caso, el cese de los administradores o liquidadores, que serán sustituidos a todos los efectos por la administración concursal, sin perjuicio de continuar aquellos en representación de la concursada en el procedimiento concursal y en los incidentes en los que sea parte.
-Se modifica por el art. único.99 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 414. Efectos sobre los créditos concursales.
 Además de los efectos establecidos en el capítulo III del título III del libro I de esta ley, la apertura de la liquidación producirá el vencimiento anticipado de los créditos concursales aplazados y la conversión en dinero de aquellos que consistan en otras prestaciones.
@@ -2121,10 +1998,9 @@ Además de los efectos establecidos en el capítulo III del título III del libr
 Artículo 414 bis. Especialidades en caso de incumplimiento del convenio.
 1. Los créditos contraídos por el deudor durante el periodo de cumplimiento del convenio tendrán la consideración de créditos concursales.
 2. Las mismas reglas serán de aplicación en los casos de apertura de oficio de la declaración por nulidad del convenio aprobado.
-Se añade por el art. único.100 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_053` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:86b5ecb7272b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:4a4dd3a51955 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 415. Reglas especiales de liquidación.
 1. Al acordar la apertura de la liquidación de la masa activa o en resolución posterior, el juez, previa audiencia o informe del administrador concursal a evacuar en el plazo máximo de diez días naturales, podrá establecer las reglas especiales de liquidación que considere oportunas¸ así como, bien de oficio bien a solicitud de la administración concursal, modificar las que hubiera establecido. Las reglas especiales de liquidación establecidas por el juez podrán ser modificadas o dejadas sin efecto en cualquier momento, bien de oficio bien a solicitud de la administración concursal.
@@ -2132,41 +2008,33 @@ Artículo 415. Reglas especiales de liquidación.
 3. Contra el pronunciamiento de la resolución judicial de apertura de la fase de liquidación de la masa activa relativa al establecimiento de reglas especiales de liquidación o contra la resolución judicial posterior que las establezca, así como contra la resolución judicial que les modifique o deje sin efecto, los interesados solo podrán interponer recurso de reposición.
 4. Las reglas especiales de liquidación establecidas por el juez quedarán sin efecto si así lo solicitaren acreedores cuyos créditos representen más del cincuenta por ciento del pasivo ordinario o más del cincuenta por ciento del total del pasivo.
 5. Cuando se presente a inscripción en los Registros de bienes, cualquier título relativo a un acto de enajenación de bienes y derechos de la masa activa realizado por la administración concursal durante la fase de liquidación, el registrador comprobará en el Registro público concursal si el juez ha fijado o no reglas especiales de la liquidación, y no solo podrá exigir a la administración concursal que acredite la existencia de tales reglas, si no constare referencia alguna a las mismas en la resolución judicial ni en el Registro Público concursal.
-Téngase en cuenta que esta última actualización del apartado 5, establecida por la disposición final 28.2 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-28, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "5. Cuando se presente a inscripción en los registros de bienes, cualquier título relativo a un acto de enajenación de bienes y derechos de la masa activa realizado por la administración concursal durante la fase de liquidación, el registrador comprobará en el Registro público concursal si el juez ha fijado o no reglas especiales de la liquidación, y no podrá exigir a la administración concursal que acredite la existencia de tales reglas."
-Se modifica el apartado 5, con efectos de 3 abril de 2025, por la disposición final 28.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-28 Se modifica por el art. único.101 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 415 bis. Publicidad de los bienes y derechos objeto de liquidación.
 En el caso de concursado persona jurídica, la administración concursal, una vez establecidas las reglas especiales de liquidación o acordado que la liquidación se realice mediante las reglas legales supletorias, deberá remitir, para su publicación en el portal de liquidaciones concursales del Registro público concursal, cuanta información resulte necesaria para facilitar la enajenación de la masa activa en los términos que reglamentariamente se determinen.
-Se añade por el art. único.101 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 421. Regla general en materia de liquidación.
 De no haber establecido el juez reglas especiales de liquidación, el administrador concursal realizará los bienes y derechos de la masa activa del modo más conveniente para el interés del concurso, sin más limitaciones que las establecidas en los artículos siguientes y en el capítulo III del título IV del libro primero.
-Se modifica por el art. único.103 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 422. Regla del conjunto.
 1. El conjunto de los establecimientos, explotaciones y cualesquiera otras unidades productivas de bienes o de servicios de la masa activa se enajenará como un todo, salvo que el juez, al establecer las reglas especiales de liquidación, hubiera autorizado la enajenación individualizada.
 2. En todo caso, la administración concursal, cuando lo estime conveniente para el interés del concurso, podrá solicitar del juez la autorización para la enajenación individualizada de los establecimientos, explotaciones y cualesquiera otras unidades productivas o de algunas de ellas, o de los elementos de que se compongan.
 3. Contra el auto que acuerde la enajenación individualizada de los establecimientos, explotaciones y cualesquiera otras unidades productivas o de algunas de ellas, o de los elementos de que se compongan, no cabrá recurso alguno.
-Se modifica por el art. único.103 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 423. Regla de la subasta.
 1. La realización durante la fase de liquidación de la masa activa de cualquier bien o derecho o conjunto de bienes o derechos que, según el último inventario presentado por la administración concursal tuviera un valor superior al cinco por ciento del valor total de los bienes y derechos inventariados, se realizará mediante subasta electrónica, salvo que el juez, al establecer las reglas especiales de liquidación, hubiera decidido otra cosa.
 2. La subasta electrónica de los bienes y derechos deberá realizarse mediante la inclusión de esos bienes o derechos o parte de ellos, bien en el portal de subastas de la Agencia Estatal Boletín Oficial del Estado, bien en cualquier otro portal electrónico especializado en la liquidación de activos.
-Se modifica por el art. único.103 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_054` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:f38a7e921744 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:e0fae1129241 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 423 bis. Adjudicación de bienes hipotecados o pignorados subastados en caso de falta de postores.
 1. Si en la subasta de bienes o derechos hipotecados o pignorados realizada a iniciativa del administrador concursal o del titular del derecho real de garantía no hubiera ningún postor, el beneficiario de la garantía tendrá derecho a adjudicarse el bien o el derecho en los términos y dentro de los plazos establecidos por la legislación procesal civil.
 2. En el caso de que no ejercitase ese derecho, si el valor de los bienes subastados, según el inventario de la masa activa, fuera inferior a la deuda garantizada, el juez, oídos el administrador concursal y el titular del derecho real de garantía, los adjudicará a este por ese valor, o a la persona natural o jurídica que el interesado hubiera señalado. Si el valor del bien o del derecho fuera superior, ordenará la celebración de nueva subasta sin postura mínima.
-Se añade por el art. único.103 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 424. Informes trimestrales de liquidación.
 1. Cada tres meses, a contar de la apertura de la fase de liquidación, la administración concursal presentará al juez del concurso un informe sobre el estado de las operaciones. A ese informe se acompañará una relación de los créditos contra la masa, en la que se detallarán y cuantificarán los devengados y pendientes de pago, con indicación de sus respectivos vencimientos.
 2. El informe trimestral quedará de manifiesto en la oficina judicial y será remitido por la administración concursal de forma telemática a los acreedores de cuya dirección electrónica tenga constancia. El incumplimiento de este deber podrá determinar la separación de la administración concursal y la exigencia de la responsabilidad si ese incumplimiento hubiera causado daño a los acreedores.
 3. El informe trimestral que se presente transcurrido un año desde la apertura de la fase de liquidación de la masa activa, deberá contener como anejo un plan detallado, meramente informativo, del modo y tiempo de liquidación de aquellos bienes y derechos de la masa activa que todavía no hubieran sido realizados por la administración concursal. En los siguientes informes trimestrales, la administración concursal detallará los actos realizados para el cumplimento de ese plan o las razones que hubieran impedido ese cumplimiento.
-Se modifica el apartado 2 y se añade el 3 por el art. único.104 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 425. De la consignación preventiva.
 1. El juez, de oficio o a instancia de parte, podrá ordenar la consignación en la cuenta del juzgado de hasta un quince por ciento de lo que se obtenga en cada una de las enajenaciones de los bienes y derechos que integran la masa activa o de los pagos en efectivo que se realicen con cargo a la misma.
@@ -2192,7 +2060,7 @@ Artículo 430. Pago de créditos con privilegio especial.
 3. El importe obtenido por la realización de los bienes o derechos afectos se destinará al pago del acreedor privilegiado en cantidad que no exceda de la deuda originaria. El resto, si lo hubiere, corresponderá a la masa activa. Si no se consiguiese la completa satisfacción del crédito, la parte no satisfecha será tratada en el concurso con la clasificación que le corresponda.
 
 ## Ficha `sub_div_055` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:2e866e2adcdc · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:904ab35e67d1 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 431. Prioridad temporal.
 Si un mismo bien o derecho se encontrase afecto a más de un crédito con privilegio especial, los pagos se realizarán conforme a la prioridad temporal que para cada crédito resulte del cumplimiento de los requisitos y formalidades previstos en su legislación específica para su oponibilidad a terceros. La prioridad para el pago de los créditos con hipoteca legal tácita será la que resulte de la regulación de esta.
@@ -2214,7 +2082,6 @@ Artículo 435. Pago de los créditos subordinados.
 1. El pago de los créditos subordinados no se realizará hasta que hayan quedado íntegramente satisfechos los créditos ordinarios.
 2. El pago de estos créditos se realizará por el orden establecido en esta ley y, en su caso, a prorrata dentro de cada número.
 3. Siempre que no cause perjuicio a tercero y forme parte de él el deudor, el pacto de subordinación relativa entre acreedores se reconocerá en el concurso y será ejecutable dentro del mismo. La administración concursal realizará los pagos conforme a los previsto en los pactos.
-Se añade el apartado 3 por el art. único.106 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 436. Pago anticipado.
 Si el pago de un crédito se realizare antes del vencimiento que tuviere a la fecha de la apertura de la liquidación, se hará con el descuento correspondiente, calculado al tipo de interés legal.
@@ -2241,7 +2108,7 @@ Artículo 442. Concurso culpable.
 El concurso se calificará como culpable cuando en la generación o agravación del estado de insolvencia hubiera mediado dolo o culpa grave del deudor o, si los tuviere, de sus representantes legales y, en caso de persona jurídica, de sus administradores o liquidadores, de derecho o de hecho, directores generales, y de quienes, dentro de los dos años anteriores a la fecha de declaración del concurso, hubieren tenido cualquiera de estas condiciones.
 
 ## Ficha `sub_div_056` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:9c906dc9d023 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:1ace99c40b6d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 443. Supuestos especiales.
 En todo caso, el concurso se calificará como culpable en los siguientes supuestos:
@@ -2260,7 +2127,6 @@ El concurso se presume culpable, salvo prueba en contrario, cuando el deudor o, 
 
 Artículo 445. Cómplices.
 Se consideran cómplices las personas que, con dolo o culpa grave, hubieran cooperado con el deudor o, si los tuviere, con sus representantes legales y, en caso de persona jurídica, con sus administradores o liquidadores, tanto de derecho como de hecho, o con sus directores generales, a la realización de cualquier acto que haya fundado la calificación del concurso como culpable.
-Se modifica por el art. único.107 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 445 bis. Incumplimiento culpable del convenio.
 1. El incumplimiento del convenio se calificará como culpable cuando hubiera mediado dolo o culpa grave del deudor o, si los tuviere, de sus representantes legales y, en caso de persona jurídica, de sus administradores o liquidadores, de derecho o de hecho, de sus directores generales y de quienes, dentro del periodo de cumplimiento del convenio, hubieren reunido cualquiera de estas condiciones.
@@ -2271,19 +2137,16 @@ Artículo 445 bis. Incumplimiento culpable del convenio.
 1.º Si durante el cumplimiento del convenio el deudor no hubiera reclamado el cumplimiento de las obligaciones exigibles.
 2.º Si el deudor hubiera incumplido el deber de solicitar la liquidación de la masa activa.
 3.º Si el deudor obligado legalmente a la llevanza de contabilidad, no hubiera formulado en tiempo y forma las cuentas anuales en alguno de los tres últimos ejercicios anteriores a aquel en que hubiera incumplido el convenio; no hubiera sometido esas cuentas a auditoría, debiendo hacerlo, o, una vez aprobadas, no las hubiera depositado en el Registro mercantil o en el registro correspondiente.
-Se añade por el art. único.108 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 446. Formación de la sección sexta.
 1. En el mismo auto por el que se ponga fin a la fase común, el juez ordenará la formación de la sección sexta.
 2. La sección se encabezará con copia auténtica del auto por el que se haya procedido a su formación y se incorporarán a ella copia auténtica de la solicitud de declaración de concurso, de la documentación aportada por el deudor, del auto de declaración de concurso y del informe de la administración concursal con los documentos anejos.
-Se modifica por el art. único.109 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 447. Alegaciones sobre la calificación del concurso.
 Durante el plazo para la comunicación de créditos cualquier acreedor o cualquier personado en el concurso podrá remitir por correo electrónico a la administración concursal cuanto considere relevante para fundar la calificación del concurso como culpable, acompañando, en su caso, los documentos que considere oportunos.
-Se modifica por el art. único.110 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_057` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:53d457078e67 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:051195484503 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 448. Informe de calificación del administrador concursal.
 1. Dentro de los quince días siguientes al de la presentación del inventario y de la lista de acreedores provisionales, la administración concursal presentará un informe razonado y documentado sobre los hechos relevantes para la calificación del concurso, con propuesta de resolución. Si los acreedores o los que sin ser acreedores se hayan personado en el concurso hubieran formulado alegaciones para la calificación del concurso como culpable, esas alegaciones se unirán como anejo al informe de calificación.
@@ -2291,11 +2154,9 @@ Artículo 448. Informe de calificación del administrador concursal.
 3. Si la administración concursal propusiera la calificación del concurso como culpable, el informe expresará la identidad de las personas a las que deba afectar la calificación y la de las que hayan de ser consideradas cómplices, justificando la causa, así como la determinación de los daños y perjuicios que, en su caso, se hayan causado por las personas anteriores y las demás pretensiones que se consideren procedentes conforme a lo previsto por la ley.
 4. El mismo día de la presentación, el administrador concursal remitirá el informe a la dirección de correo electrónico de quienes hubieran formulado alegaciones sobre la calificación del concurso.
 5. Si después de la presentación del informe de calificación la administración concursal tuviera conocimiento de algún hecho relevante para la calificación, podrá presentar una ampliación de su informe.
-Se modifica por el art. único.111 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 449. Informe de calificación de los acreedores.
 Dentro de los diez días siguientes al de la remisión del informe de calificación del administrador concursal, los acreedores que hubieran formulado alegaciones para la calificación del concurso como culpable podrán presentar también un informe razonado y documentado sobre los hechos relevantes para la calificación del concurso como culpable, con propuesta de resolución del concurso como culpable conforme a lo establecido en el artículo anterior, siempre que representen, al menos, el cinco por ciento del pasivo o sean titulares de créditos por importe superior a un millón de euros según la lista provisional presentada por la administración concursal.
-Se modifica por el art. único.112 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 450. Tramitación de la sección.
 1. Si en alguno de los informes emitidos se hubiera solicitado la calificación del concurso como culpable, el juez, dentro de los cinco días siguientes a aquel en que hubiera transcurrido el plazo a que se refiere el artículo anterior, ordenará, mediante providencia, que se dé audiencia al concursado por plazo de diez días y, en la misma resolución, ordenará emplazar a todas las demás personas que, según resulte de lo actuado, pudieran ser afectadas por la calificación del concurso o declaradas cómplices, a fin de que, en plazo de cinco días, comparezcan en la sección si no lo hubieran hecho con anterioridad.
@@ -2304,46 +2165,39 @@ Artículo 450. Tramitación de la sección.
 4. Si la prueba propuesta en los informes emitidos en los que se hubiera solicitado la calificación del concurso como culpable y en las alegaciones presentadas por el deudor, las demás personas afectadas por la calificación y los cómplices, fuese únicamente documental, el juez podrá dejar sin efecto el señalamiento para la celebración de la vista.
 5. Salvo en caso de allanamiento, las alegaciones del deudor, de las demás personas afectadas por la calificación y de los cómplices deberán tener la estructura propia de una contestación a la demanda.
 6. Si el informe de la administración concursal solicitara la calificación del concurso como fortuito y los acreedores legitimados no hubieran presentado informe de calificación, el juez, sin más trámites, ordenará, mediante auto, el archivo de las actuaciones. Contra el auto que ordene el archivo de las actuaciones no cabrá recurso alguno.
-Se modifica por el art. único.113 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 450 bis. Elevación de los informes al Ministerio Fiscal.
 En el caso de que en cualquiera de los informes de calificación se pusiera de manifiesto la posible existencia de un hecho constitutivo de delito no perseguible únicamente a instancia de persona agraviada, el juez, en la misma resolución por la que acuerde el emplazamiento de las personas que pudieran quedar afectadas por la calificación o declaradas cómplices, lo pondrá en conocimiento del Ministerio Fiscal por si hubiere lugar al ejercicio de la acción penal.
-Se añade por el art. único.114 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 450 ter. Personación de acreedores y demás legitimados.
 Si el informe de calificación de la administración concursal solicitara la calificación del concurso como culpable, cualquier acreedor o persona que acredite interés legítimo podrá personarse en la sección sexta para defender esa calificación.
-Se añade por el art. único.115 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 451. Oposición a la calificación.
 1. Si el concursado o alguno de los comparecidos formulase oposición deberá hacerlo en la forma prevista para un escrito de contestación a la demanda. Para los trámites posteriores el procedimiento se sustanciará según lo previsto para el incidente concursal. De ser varias las oposiciones, se sustanciarán juntas en el mismo incidente.
 2. Si no se hubiere formulado oposición, el juez dictará sentencia en el plazo de cinco días.
 
 ## Ficha `sub_div_058` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:291ed002474f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:914ef36fb809 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 451 bis. Transacción.
 1. La administración concursal, los acreedores que hubieran presentado informe de calificación y las personas que, según cualquiera de esos informes, pudieran quedar afectadas por la calificación o ser declaradas cómplices podrán alcanzar un acuerdo transaccional sobre el contenido económico de la calificación.
 2. La eficacia del acuerdo transaccional está condicionada a la aprobación por el juez del concurso. Presentada la solicitud de aprobación, el letrado de la Administración de Justicia dará traslado de esa solicitud a los personados en la sección para que, en el plazo de diez días, aleguen lo que a su derecho convenga.
 3. Contra el auto por el que se apruebe la transacción los personados en la sección que hubieran alegado en contra de que la transacción fuera aprobada podrán interponer recurso de apelación. Contra el auto por el que se deniegue la aprobación no cabrá interponer recurso alguno.
-Se añade por el art. único.116 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 452. Especialidades de la formación de la sección de calificación en caso de incumplimiento del convenio.
 1. En la misma resolución judicial que acuerde la apertura de la liquidación por razón de incumplimiento del convenio, el juez procederá del siguiente modo:
 1.º Si en la sección sexta se hubiera dictado sentencia de calificación o auto de archivo de la sección, ordenará la reapertura de esa sección, con incorporación a ella de la propia resolución que ordene esa reapertura.
 2.º Si continuara en tramitación, ordenará la formación de una pieza separada dentro de la sección de calificación que se hallare abierta, para su tramitación de forma autónoma y conforme a las normas establecidas en este título que le sean de aplicación.
 2. El plazo para la presentación del informe o informes de calificación se iniciará al siguiente día de la notificación de la apertura de la liquidación al administrador concursal y a los acreedores personados en el concurso.
-Se modifica por el art. único.117 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 453. Personación de acreedores y demás legitimados.
 En caso de incumplimiento del convenio, si el informe o informes de calificación solicitaran la calificación del concurso como culpable, cualquier acreedor o persona que acredite interés legítimo podrá personarse en la sección sexta o en la pieza separada, antes de la celebración de la vista, para defender esta calificación.
-Se modifica por el art. único.118 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 454. Contenido de los informes.
 En el caso de reapertura de la sección o de formación de pieza separada, el informe o informes de calificación se limitarán a determinar si ha concurrido dolo o culpa grave en el incumplimiento del convenio, con propuesta de resolución.
-Se modifica por el art. único.119 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_059` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:cdb65429ce5b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:1afb4fdce4dc · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 455. Sentencia de calificación.
 1. La sentencia declarará el concurso como fortuito o como culpable. Si lo calificara como culpable, expresará la causa o causas en que se fundamente la calificación.
@@ -2362,7 +2216,6 @@ Excepcionalmente, en caso de convenio, si así lo hubiera solicitado la administ
 1.ª La sentencia que desestime la solicitud de calificación del concurso como culpable a solicitud de la administración concursal no condenará a esta al pago de las costas, salvo que concurra temeridad.
 2.ª La sentencia que estime la solicitud de calificación del concurso como culpable no condenará a las personas afectadas por la calificación o declarados cómplices al pago de las costas en que hubieran incurrido los legitimados personados en la sección sexta para defender la calificación del concurso como culpable.
 4. La sentencia declarará el incumplimiento del convenio como fortuito o como culpable. La sentencia que califique ese incumplimiento como culpable contendrá, además, los pronunciamientos a que se refieren los apartados 1 y 2.
-Se modifican los ordinales 2º y 5º del apartado 2 y se añaden los apartados 3 y 4 por el art. único.120 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 456. Condena a la cobertura del déficit.
 1. Cuando la sección de calificación hubiera sido formada o reabierta como consecuencia de la apertura de la fase de liquidación, el juez, en la sentencia de calificación, podrá condenar, con o sin solidaridad, a la cobertura, total o parcial, del déficit a todos o a algunos de los administradores, liquidadores, de derecho o de hecho, o directores generales de la persona jurídica concursada que hubieran sido declarados personas afectadas por la calificación en la medida que la conducta de estas personas que haya determinado la calificación del concurso como culpable hubiera generado o agravado la insolvencia.
@@ -2388,17 +2241,15 @@ Artículo 461. Ejecución de la sentencia de calificación.
 2. Todas las cantidades que se obtengan en ejecución de la sentencia de calificación se integrarán en la masa activa del concurso.
 
 ## Ficha `sub_div_060` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:07baeb12df3f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:63673fee8b94 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 462. Regla de la no vinculación de los jueces de lo penal ni de los órganos de la jurisdicción contencioso-administrativa.
 La calificación no vinculará a los jueces de lo penal que conozcan de aquellas actuaciones de las personas afectadas por la calificación o declaradas cómplices que pudieran ser constitutivas de delito, ni a los órganos de la jurisdicción contencioso-administrativa que conozcan de actuaciones sobre responsabilidad en el ámbito administrativo de terceras personas relacionadas con el concursado.
-Se modifica por el art. único.121 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 463. Formación de la sección de calificación.
 1. En los casos de adopción de medidas administrativas que comporten la disolución y liquidación de una entidad y excluyan la posibilidad de declarar el concurso, la autoridad supervisora que las hubiera acordado comunicará inmediatamente la resolución al juez que fuera competente para la declaración de concurso de esa entidad.
 2. Una vez recibida la comunicación y, aunque la resolución administrativa no sea firme, el juez, de oficio o a solicitud de la autoridad administrativa, dictará auto acordando la formación de una sección autónoma de calificación, sin previa declaración de concurso.
 3. Se dará al auto la publicidad prevista en esta ley para la resolución judicial de apertura de la liquidación.
-Se modifica el apartado 2 por el art. único.122 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 464. Especialidades de la tramitación.
 1. La sección se encabezará con la resolución administrativa que hubiere acordado las medidas.
@@ -2415,7 +2266,6 @@ La conclusión del concurso con el archivo de las actuaciones procederá en los 
 6.º Cuando se hayan liquidado los bienes y derechos de la masa activa y aplicado lo obtenido en la liquidación a la satisfacción de los créditos.
 7.º Cuando, en cualquier estado del procedimiento, se compruebe la insuficiencia de la masa activa para satisfacer los créditos contra la masa, y concurran las demás condiciones establecidas en esta ley.
 8.º Cuando, en los casos admitidos por la ley, la sociedad declarada en concurso se hubiera fusionado con otra u otras o hubiera sido absorbida por otra, se hubiera escindido totalmente o hubiera cedido globalmente el activo y el pasivo que tuviere.
-Se modifica por el art. único.123 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 466. Revocación de la declaración de concurso.
 La conclusión del concurso se acordará mediante diligencia por el Letrado de la Administración de Justicia, una vez conste en el juzgado la firmeza del auto de la Audiencia Provincial que revoque el auto de declaración de concurso.
@@ -2436,7 +2286,7 @@ Artículo 469. Oposición a la conclusión.
 2. Si no se formulase oposición en el plazo indicado, el juez resolverá sobre la conclusión del procedimiento en la misma resolución que decida sobre la rendición de cuentas.
 
 ## Ficha `sub_div_061` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:796e6039d3b9 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:8829acb7183c · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 473. Informe de la administración concursal sobre la insuficiencia sobrevenida.
 1. En caso de insuficiencia sobrevenida de la masa activa para satisfacer todos los créditos contra la masa, la administración concursal, una vez pagados o consignado el importe de aquellos ya devengados conforme al orden establecido en esta ley, deberá solicitar del juez la conclusión del concurso de acreedores, con rendición de cuentas.
@@ -2447,18 +2297,15 @@ Artículo 473. Informe de la administración concursal sobre la insuficiencia so
 4.º Que lo que se pudiera obtener del ejercicio de las correspondientes acciones no sería suficiente para el pago de los créditos contra la masa pendientes de pago.
 3. El mismo día de la presentación de la solicitud de conclusión del concurso la administración concursal remitirá el informe a los acreedores de cuya dirección electrónica tenga constancia.
 4. El mismo día de la presentación de la solicitud de conclusión o, si no fuera posible, en el siguiente, el letrado de la Administración de Justicia lo pondrá de manifiesto en la oficina judicial a todas las partes personadas por el plazo de diez días.
-Se modifica por el art. único.125 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 474. Presupuesto de la solicitud.
 La administración concursal no podrá solicitar la conclusión del concurso por insuficiencia sobrevenida de la masa activa mientras esté en tramitación incidente de rescisión de cualquier acto del deudor perjudicial para la masa activa o de exigencia de responsabilidad de terceros o se encuentre en tramitación la sección de calificación, salvo que las correspondientes acciones ya ejercitadas hubiesen sido objeto de cesión o fuese manifiesto que lo que se obtuviera de ellas no sería suficiente para la satisfacción de los créditos contra la masa.
-Se modifica por el art. único.126 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 475. Oposición a la conclusión.
 1. Dentro del plazo en que el informe estuviera de manifiesto en la oficina judicial, cualquier persona que acredite interés legítimo podrá formular oposición a la conclusión del concurso, siempre que justifique la existencia de indicios suficientes para considerar que pueden ejercitarse acciones de reintegración o de exigencia de responsabilidad o acrediten por escrito hechos relevantes que pudieran conducir a la calificación de concurso como culpable.
 2. Al escrito de oposición deberá acompañar documento acreditativo de la constitución de depósito o la consignación en el juzgado de una cantidad suficiente para la satisfacción de los previsibles créditos contra la masa. El depósito o consignación podrá hacerse también mediante aval solidario de duración indefinida, pagadero a primer requerimiento, emitido por entidad de crédito o sociedad de garantía recíproca, o por cualquier otro medio que, a juicio del tribunal, garantice la inmediata disponibilidad de la cantidad.
 3. Si el juez considerase suficientes los indicios y los hechos acreditados por quien hubiera formulado oposición y suficiente la garantía, la admitirá a trámite conforme a lo establecido para el incidente concursal. Si considerase insuficiente la garantía concederá a quien hubiera formulado oposición el plazo de cinco días para que pueda mejorarla.
 4. Si dentro del plazo establecido por la ley ninguna persona con interés legítimo formulase oposición a la conclusión del concurso, el juez resolverá mediante auto sobre la conclusión solicitada.
-Se modifica por el art. único.127 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 476. Solicitud de continuación del concurso.
 1. Hasta la fecha en que se dicte el auto de conclusión del concurso, los acreedores y cualquier otro legitimado podrán solicitar la continuación del concurso siempre que justifiquen la existencia de indicios suficientes para considerar que pueden ejercitarse determinadas acciones de reintegración o aporten por escrito hechos relevantes que pudieran conducir a la calificación de concurso culpable y la constitución de depósito o la consignación en el juzgado de una cantidad suficiente para la satisfacción de los previsibles créditos contra la masa. El depósito o consignación podrá hacerse también mediante aval solidario de duración indefinida, pagadero a primer requerimiento, emitido por entidad de crédito o sociedad de garantía recíproca, o por cualquier otro medio que, a juicio del tribunal, garantice la inmediata disponibilidad de la cantidad.
@@ -2466,7 +2313,7 @@ Artículo 476. Solicitud de continuación del concurso.
 3. Si continuase el concurso, el instante estará legitimado para el ejercicio de las acciones de reintegración que hubiere identificado en la solicitud, estando en cuanto a las costas y gastos a lo establecido en esta ley para el ejercicio subsidiario de acciones por los acreedores.
 
 ## Ficha `sub_div_062` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:ba83dbfb6790 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:5e58d51f8bdf · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 477. Conclusión por satisfacción a los acreedores, desistimiento o renuncia.
 1. El concursado, la administración concursal o cualquiera de los acreedores podrá alegar como causa de conclusión del concurso el pago o la consignación de la totalidad de los créditos reconocidos o la íntegra satisfacción de los acreedores por cualquier otro medio, así como, una vez terminada la fase común del concurso, la firmeza de la resolución que acepte el desistimiento o la renuncia de la totalidad de los acreedores reconocidos. La solicitud de conclusión del concurso de acreedores podrá presentarse aunque se encuentre en tramitación la sección sexta.
@@ -2479,7 +2326,6 @@ Artículo 478. Rendición de cuentas.
 1. Con el informe final de liquidación, con el informe justificativo de la procedencia de la conclusión del concurso por cualquier otra causa de conclusión del concurso o con el escrito en el que informe favorablemente la solicitud de conclusión deducida por otros legitimados, el administrador concursal presentará escrito de rendición de cuentas.
 2. En el escrito de rendición de cuentas, el administrador concursal justificará cumplidamente la utilización que haya hecho de las facultades conferidas; señalará las acciones de reintegración de la masa activa y las acciones de responsabilidad que hubiera ejercitado, con expresión de los respectivos resultados; expondrá las operaciones de liquidación de la masa activa que hubiera realizado y la fecha y el modo en que hubieran sido hechas; enumerará los pagos y, en su caso, las consignaciones realizadas de los créditos contra la masa y de los créditos concursales; expresará los pagos de cualesquiera expertos, tasadores y entidades especializadas que hubiera contratado, con cargo a la retribución del propio administrador concursal; detallará la retribución que le hubiera sido fijada por el juez, especificando las cantidades y las fechas en que hubieran sido percibidas, con expresión de los pagos del auxiliar o auxiliares delegados, si hubieran sido nombrados. Asimismo, precisará el número de trabajadores o personal contratado a estos efectos que se hubieren asignado por la administración concursal al concurso y el número total de horas dedicadas por el conjunto de estos trabajadores al concurso.
 3. El letrado de la Administración de Justicia remitirá el escrito de rendición de cuentas por medios electrónicos al Registro público concursal.
-Se modifican los apartados 2 y 3 por el art. único.128 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 479. Oposición y resolución.
 1. Dentro del plazo de audiencia para formular oposición a la conclusión del concurso, tanto el concursado como los acreedores podrán formular oposición razonada a la aprobación de las cuentas.
@@ -2508,18 +2354,16 @@ Artículo 484. Efectos específicos en caso de concurso de persona natural.
 2. Los acreedores podrán iniciar ejecuciones singulares, en tanto no se acuerde la reapertura del concurso o no se declare nuevo concurso. Para tales ejecuciones, la inclusión de su crédito en la lista definitiva de acreedores se equipara a una sentencia firme de condena.
 
 ## Ficha `sub_div_063` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:2ca2aa9688f0 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:7af625eda17f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 485. Efectos específicos en caso de concurso de persona jurídica.
 1. En la resolución que acuerde la conclusión del concurso por finalización de la liquidación o por insuficiencia de la masa activa del concursado persona jurídica, el juez ordenará el cierre provisional de la hoja abierta a esa persona jurídica en el registro público en el que figure inscrita. En cuanto esta resolución devenga firme, el letrado de la Administración de Justicia expedirá mandamiento conteniendo testimonio de la resolución, con expresión de la firmeza, que remitirá por medios electrónicos al registro correspondiente.
 2. Transcurrido un año a contar desde que se hubiera ordenado por el juez el cierre de la hoja registral sin que se haya producido la reapertura del concurso, el registrador procederá a la cancelación de la inscripción de la persona jurídica, con cierre definitivo de la hoja.
-Se modifica por el art. único.129 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 486. Ámbito de aplicación.
 El deudor persona natural, sea o no empresario, podrá solicitar la exoneración del pasivo insatisfecho en los términos y condiciones establecidos en esta ley, siempre que sea deudor de buena fe:
 1.º Con sujeción a un plan de pagos sin previa liquidación de la masa activa, conforme al régimen de exoneración contemplado en la subsección 1.ª de la sección 3.ª siguiente; o
 2.º Con liquidación de la masa activa sujetándose en este caso la exoneración al régimen previsto en la subsección 2.ª de la sección 3.ª siguiente si la causa de conclusión del concurso fuera la finalización de la fase de liquidación de la masa activa o la insuficiencia de esa masa para satisfacer los créditos contra la masa.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 487. Excepción.
 1. No podrá obtener la exoneración del pasivo insatisfecho el deudor que se encuentre en alguna de las circunstancias siguientes:
@@ -2535,16 +2379,14 @@ b) El nivel social y profesional del deudor.
 c) Las circunstancias personales del sobreendeudamiento.
 d) En caso de empresarios, si el deudor utilizó herramientas de alerta temprana puestas a su disposición por las Administraciones Públicas.
 2. En los casos a que se refieren los números 3.º y 4.º del apartado anterior, si la calificación no fuera aún firme, el juez suspenderá la decisión sobre la exoneración del pasivo insatisfecho hasta la firmeza de la calificación. En relación con el supuesto contemplado en el número 6.º del apartado anterior, corresponderá al juez del concurso la apreciación de las circunstancias concurrentes respecto de la aplicación o no de la excepción, sin perjuicio de la prejudicialidad civil o penal.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 488. Prohibición.
 1. Para presentar una nueva solicitud de exoneración del pasivo insatisfecho tras una exoneración mediante plan de pagos será preciso que hayan transcurrido, al menos, dos años desde la exoneración definitiva.
 2. Para presentar una nueva solicitud de exoneración del pasivo insatisfecho tras una exoneración con liquidación de la masa activa será preciso que hayan transcurrido, al menos, cinco años desde la resolución que hubiera concedido la exoneración.
 3. Las nuevas solicitudes de exoneración del pasivo insatisfecho no alcanzarán en ningún caso al crédito público.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_064` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:39cf41c8e142 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:10e5fc89effe · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 489. Extensión de la exoneración.
 1. La exoneración del pasivo insatisfecho se extenderá a la totalidad de las deudas insatisfechas, salvo las siguientes:
@@ -2558,21 +2400,17 @@ Artículo 489. Extensión de la exoneración.
 8.º Las deudas con garantía real, sean por principal, intereses o cualquier otro concepto debido, dentro del límite del privilegio especial, calculado conforme a lo establecido en esta ley.
 2. Excepcionalmente, el juez podrá declarar que no son total o parcialmente exonerables deudas no relacionadas en el apartado anterior cuando sea necesario para evitar la insolvencia del acreedor afectado por la extinción del derecho de crédito.
 3. El crédito público será exonerable en la cuantía establecida en el párrafo segundo del apartado 1.5.º, pero únicamente en la primera exoneración del pasivo insatisfecho, no siendo exonerable importe alguno en las sucesivas exoneraciones que pudiera obtener el mismo deudor.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 490. Efectos de la exoneración sobre los acreedores.
 Los acreedores cuyos créditos se extingan por razón de la exoneración no podrán ejercer ningún tipo de acción frente el deudor para su cobro, salvo la de solicitar la revocación de la exoneración.
 Los acreedores por créditos no exonerables mantendrán sus acciones contra el deudor y podrán promover la ejecución judicial o extrajudicial de aquellos.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 491. Efectos de la exoneración respecto de los bienes conyugales comunes.
 Si el concursado tuviere un régimen económico matrimonial de gananciales u otro de comunidad y no se hubiere procedido a la liquidación de ese régimen, la exoneración del pasivo insatisfecho que afecte a deudas gananciales contraídas por el cónyuge del concursado o por ambos cónyuges no se extenderá a aquel, en tanto no haya obtenido él mismo el beneficio de la exoneración del pasivo insatisfecho.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 492. Efectos de la exoneración sobre obligados solidarios, fiadores, avalistas, aseguradores y quienes, por disposición legal o contractual, tengan obligación de satisfacer la deuda afectada por la exoneración.
 1. La exoneración no afectará a los derechos de los acreedores frente a los obligados solidariamente con el deudor y frente a sus fiadores, avalistas, aseguradores, hipotecante no deudor o quienes, por disposición legal o contractual, tengan obligación de satisfacer todo o parte de la deuda exonerada, quienes no podrán invocar la exoneración del pasivo insatisfecho obtenido por el deudor.
 2. Los créditos por acciones de repetición o regreso quedarán afectados por la exoneración con liquidación de la masa activa o derivada del plan de pagos en las mismas condiciones que el crédito principal. Si el crédito de repetición o regreso gozare de garantía real será tratado como crédito garantizado.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 492 bis. Efectos de la exoneración sobre las deudas con garantía real.
 1. Cuando se haya ejecutado la garantía real antes de la aprobación provisional del plan o antes de la exoneración en caso de liquidación, solo se exonerará la deuda remanente.
@@ -2580,15 +2418,13 @@ Artículo 492 bis. Efectos de la exoneración sobre las deudas con garantía rea
 1.ª Se mantendrán las fechas de vencimiento pactadas, pero la cuantía de las cuotas del principal y, en su caso, intereses, se recalculará tomando para ello solo la parte de la deuda pendiente que no supere el valor de la garantía. En caso de intereses variables, se efectuará el cálculo tomando como tipo de interés de referencia el que fuera de aplicación conforme a lo pactado a la fecha de aprobación del plan, sin perjuicio de su revisión o actualización posterior prevista en el contrato.
 2.ª A la parte de la deuda que exceda del valor de la garantía se le aplicará lo dispuesto en el artículo 496 bis y recibirá en el plan de pagos el tratamiento que le corresponda según su clase. La parte no satisfecha quedará exonerada de conformidad con lo dispuesto en el artículo 500.
 3. Cualquier exoneración declarada respecto de una deuda con garantía real quedará revocada por ministerio de la ley si, ejecutada la garantía, el producto de la ejecución fuese suficiente para satisfacer, en todo o en parte, deuda provisional o definitivamente exonerada.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_065` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:13a528c63e50 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:8b2ad6382129 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 492 ter. Efectos de la exoneración respecto de sistemas de información crediticia.
 1. La resolución judicial que apruebe la exoneración mediante liquidación de la masa activa o la exoneración definitiva en caso de plan de pagos incorporará mandamiento a los acreedores afectados para que comuniquen la exoneración a los sistemas de información crediticia a los que previamente hubieran informado del impago o mora de deuda exonerada para la debida actualización de sus registros.
 2. El deudor podrá recabar testimonio de la resolución para requerir directamente a los sistemas de información crediticia la actualización de sus registros para dejar constancia de la exoneración.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 493. Supuestos de revocación de la concesión de la exoneración.
 1. Cualquier acreedor afectado por la exoneración estará legitimado para solicitar del juez del concurso la revocación de la exoneración del pasivo insatisfecho en los siguientes casos:
@@ -2596,32 +2432,27 @@ Artículo 493. Supuestos de revocación de la concesión de la exoneración.
 2.º Si, durante los tres años siguientes a la exoneración con liquidación de la masa activa, o a la exoneración provisional, en caso de plan de pagos, mejorase sustancialmente la situación económica del deudor por causa de herencia, legado o donación, o por juego de suerte, envite o azar, de manera que pudiera pagar la totalidad o al menos una parte de los créditos exonerados. En caso de que la posibilidad de pago fuera parcial, la revocación de la exoneración solo afectará a esa parte.
 3.º Si en el momento de la solicitud estuviera en tramitación un procedimiento penal o administrativo de los previstos en los ordinales 1.º y 2.º del apartado 1 del artículo 487, y dentro de los tres años siguientes a la exoneración en caso de inexistencia o liquidación de la masa activa, o a la exoneración provisional en caso de plan de pagos, recayera sentencia condenatoria firme o resolución administrativa firme.
 2. La revocación no podrá ser solicitada una vez transcurridos tres años a contar desde la exoneración con liquidación de la masa activa, o desde la exoneración provisional en caso de plan de pagos.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 493 bis. Régimen de la revocación.
 1. La solicitud de revocación se tramitará conforme a lo establecido para el juicio verbal.
 2. Hasta la celebración de la vista, cualquier acreedor podrá personarse para defender la solicitud de revocación de la exoneración. Cualquier acreedor afectado por la exoneración podrá solicitar averiguación de bienes a través de los medios electrónicos de los que disponga la Administración de Justicia. En cuanto a las titularidades de bienes inmuebles y derechos reales, podrá solicitarse a través de la página web de registradores, o en cualquier registro de la propiedad.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 493 ter. Efectos de la revocación de la concesión de la exoneración.
 1. En los casos a que se refieren los ordinales 1.º y 3.º del apartado 1 del artículo 493, el juez, en la misma resolución en la que revoque la exoneración, acordará la reapertura del concurso de acreedores con simultánea reapertura de la sección de calificación.
 2. En el caso a que se refiere el ordinal 2.º del apartado 1 del artículo 493, el juez dictará auto revocando total o parcialmente la exoneración concedida.
 Los acreedores recuperarán sus acciones frente al deudor para hacer efectivos los créditos no satisfechos a la conclusión del concurso.
 3. La resolución en la que se revoque total o parcialmente la exoneración se notificará a los acreedores personados en el concurso de acreedores del deudor a los que pudiera beneficiar.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 494. Efectos del pago por terceros de la deuda no exonerable o no exonerada.
 1. Quienes, por disposición legal o contractual, tengan obligación de pago de la totalidad o parte de deuda no exonerable o no exonerada, adquirirán por el pago los derechos de repetición, regreso y subrogación frente al deudor y frente a los obligados solidariamente con el deudor, sus fiadores, avalistas, aseguradores y demás obligados por causa legal o contractual respecto de la deuda.
 2. Lo previsto en el apartado 1 se aplicará igualmente, en los términos establecidos en la legislación civil, en caso de pago voluntario hecho por tercero de deuda no exonerable o no exonerada.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 495. Solicitud de exoneración mediante plan de pagos.
 1. El deudor podrá solicitar la exoneración del pasivo con sujeción a un plan de pagos y sin liquidación de la masa activa. En la solicitud, el deudor deberá aceptar que la concesión de la exoneración se haga constar en el Registro público concursal durante el plazo de cinco años o el plazo inferior que se establezca en el plan de pagos. Deberá acompañar a la solicitud las declaraciones presentadas o que debieran presentarse del impuesto sobre la renta de las personas físicas correspondientes a los tres últimos ejercicios finalizados a la fecha de la solicitud, y las de las restantes personas de su unidad familiar.
 2. La solicitud de exoneración mediante plan de pagos podrá presentarse en cualquier momento antes de que el juez acuerde la liquidación de la masa activa.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_066` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:0d2493b18ad0 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:071f68342d97 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 496. Contenido del plan de pagos.
 1. En la propuesta de plan de pagos deberá incluir expresamente el deudor el calendario de pagos de los créditos exonerables que, según esa propuesta, vayan a ser satisfechos dentro del plazo que haya establecido el plan.
@@ -2629,13 +2460,11 @@ Artículo 496. Contenido del plan de pagos.
 El plan de pagos podrá incluir cesiones en pago de bienes o derechos, siempre que no resulten necesarios para la actividad empresarial o profesional del deudor durante el plazo del plan de pagos; que su valor razonable, calculado conforme a lo previsto en el artículo 273, sea igual o inferior al crédito que se extingue o, en otro caso, el acreedor integrará la diferencia en el patrimonio del deudor; y que se cuente con el consentimiento o aceptación del acreedor.
 El plan podrá establecer pagos de cuantía determinada, pagos de cuantía determinable en función de la evolución de la renta y recursos disponibles del deudor o combinaciones de unos y otros.
 El plan de pagos no podrá consistir en la liquidación total del patrimonio del deudor, ni alterar el orden de pago de los créditos legalmente establecidos, salvo con el expreso consentimiento de los acreedores preteridos o postergados.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 496 bis. Vencimiento e intereses.
 1. Los créditos afectados por la exoneración se entenderán vencidos con la resolución judicial que conceda la exoneración provisional, descontándose su valor al tipo de interés legal.
 2. Los créditos exonerables no devengarán intereses durante el plazo del plan de pagos.
 3. Los créditos no exonerables tampoco devengarán intereses, salvo que gocen de garantía real, hasta el valor de garantía, conforme a las reglas establecidas en este capítulo.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 497. Duración del plan de pagos.
 1. La duración del plan de pagos será, con carácter general, de tres años.
@@ -2643,12 +2472,10 @@ Artículo 497. Duración del plan de pagos.
 1.º Cuando no se realice la vivienda habitual del deudor y, cuando corresponda, de su familia.
 2.º Cuando el importe de los pagos dependa exclusiva o fundamentalmente de la evolución de la renta y recursos disponibles del deudor.
 3. El plazo del plan de pagos comenzará a correr desde la fecha de la aprobación judicial.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 498. Aprobación del plan de pagos.
 1. El letrado de la Administración de Justicia dará traslado de la propuesta de plan de pagos a los acreedores personados, a fin de que, dentro del plazo de diez días, puedan alegar cuanto estimen oportuno en relación con la concurrencia de los presupuestos y requisitos legales para la exoneración o con la propuesta de plan de pagos presentada. Los acreedores personados podrán proponer el establecimiento de medidas limitativas o prohibitivas de los derechos de disposición o administración del deudor, durante el plan de pagos.
 2. Presentadas las alegaciones de los acreedores, o transcurrido el plazo a que se refiere el apartado anterior, el juez, previa verificación de la concurrencia de los presupuestos y requisitos establecidos en esta ley, del contenido del plan de pagos y de las posibilidades objetivas de que pueda ser cumplido, denegará o concederá provisionalmente la exoneración del pasivo insatisfecho, con aprobación del plan de pagos en los términos de la propuesta o con las modificaciones que estime oportunas, consten o no en las alegaciones de los acreedores.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 498 bis. Impugnación del plan de pagos.
 1. Dentro de los diez días siguientes, cualquier acreedor afectado por la exoneración podrá impugnarla, y el juez no la concederá, en cualquiera de siguientes casos:
@@ -2659,60 +2486,51 @@ Artículo 498 bis. Impugnación del plan de pagos.
 5.º Cuando no concurran los presupuestos y requisitos legales para la exoneración.
 2. Todas las impugnaciones se tramitarán conjuntamente por el cauce del incidente concursal. De las impugnaciones presentadas se dará traslado al deudor, y al resto de acreedores para que puedan formular oposición.
 3. La sentencia que resuelva la impugnación deberá dictarse dentro de los treinta días siguientes a aquel en que hubiera finalizado la tramitación del incidente y será susceptible de recurso de apelación, sin efectos suspensivos.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_067` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:327a8b296ebc · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:0b5d828131a1 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 498 ter. Efectos de la exoneración provisional.
 1. La resolución judicial que conceda la exoneración provisional producirá efectos desde el término del plazo para la impugnación, si no se hubiera deducido, o desde la fecha de la sentencia judicial que la rechace.
 2. Desde la eficacia de la exoneración provisional, cesarán todos los efectos de la declaración de concurso, que quedarán sustituidos por los que, en su caso, se establezcan en el propio plan de pagos.
 3. Los deberes de colaboración e información subsistirán hasta la exoneración definitiva. Con periodicidad semestral, el deudor informará al juez del concurso acerca del cumplimiento del plan de pagos, así como de cualquier alteración patrimonial significativa.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 499. Extensión de la exoneración en caso de plan de pagos.
 1. La exoneración se extenderá a la parte del pasivo exonerable que, conforme al plan, vaya a quedar insatisfecha.
 2. Las acciones declarativas y de ejecución de los acreedores de deuda no exonerable o de las nuevas obligaciones asumidas por el deudor durante el plazo del plan de pagos se ejercitarán ante el juez del concurso por los trámites del incidente concursal.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 499 bis. Alteración significativa de la situación económica del deudor.
 1. Cuando, tras la eficacia de la exoneración provisional, se produjera una alteración significativa de la situación económica del deudor, tanto este como cualquiera de los acreedores afectados por la exoneración podrán solicitar del juez la modificación del plan de pagos aprobado.
 2. De la solicitud se dará traslado al deudor y a los acreedores afectados.
 3. La tramitación, aprobación e impugnación de la modificación del plan de pagos se realizará en los plazos y en la forma prevista para el plan de pagos original, y producirá los mismos efectos.
 4. No podrá aprobarse más de una modificación del plan de pagos conforme a lo previsto en este artículo.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 499 ter. Revocación de la exoneración en caso de plan de pagos.
 1. Cualquier acreedor afectado por la exoneración estará legitimado para solicitar del juez del concurso la revocación de la concesión provisional de la exoneración del pasivo insatisfecho si el deudor incumpliere el plan de pagos.
 2. En el caso de que los pagos previstos en el plan dependan exclusiva o fundamentalmente de la evolución de la renta y recursos disponibles del deudor, también podrá revocarse la exoneración provisional a solicitud de cualquiera de esos acreedores si, al término del plazo del plan de pagos, se evidenciase que el deudor no hubiera destinado a la satisfacción de la deuda exonerable la totalidad de las rentas y recursos efectivos del deudor que excedan del mínimo legalmente inembargable, de lo preciso para el cumplimiento de las nuevas obligaciones del deudor durante el plazo del plan de pagos, siempre que se entiendan razonables a la vista de las circunstancias, y de lo requerido para el cumplimiento de los vencimientos de la deuda no exonerable durante el plazo del plan de pagos.
 3. La revocación de la exoneración provisional supondrá la resolución del plan de pagos y de sus efectos sobre los créditos, y la apertura de la liquidación de la masa activa. No obstante, los actos realizados en ejecución del plan de pagos producirán plenos efectos, salvo que se probare la existencia de fraude, contravención del propio plan, o alteración de la igualdad de trato de los acreedores.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 500. Exoneración definitiva en caso de plan de pagos.
 1. Transcurrido el plazo fijado para el cumplimiento del plan de pagos sin que se haya revocado la exoneración, el juez del concurso dictará auto concediendo la exoneración definitiva del pasivo insatisfecho.
 2. Aunque el deudor no hubiese cumplido en su integridad el plan de pagos, el juez, previa audiencia de los acreedores, atendiendo a las circunstancias del caso, podrá conceder la exoneración definitiva del pasivo insatisfecho cuando el incumplimiento del plan de pagos resultara de accidente o enfermedad, u otros acontecimientos graves e imprevisibles, que afecten al deudor o a quienes con él convivan, siempre que el deudor hubiera en todo caso cumplido las limitaciones o prohibiciones a las facultades de disposición o administración, así como las medidas de cesión en pago, que se establezcan en el plan de pagos.
 3. La resolución por la que se conceda la exoneración definitiva del pasivo insatisfecho se publicará en el Registro público concursal. Contra esta resolución no cabrá recurso alguno.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 500 bis. Cambio de modalidad de exoneración.
 El deudor que hubiera solicitado y obtenido la exoneración provisional mediante un plan de pagos podrá dejarla sin efecto, solicitando la exoneración con liquidación de la masa activa conforme a lo previsto en la subsección siguiente. Si se hubiera revocado la exoneración provisional o no procediera la exoneración definitiva con un plan de pagos, el deudor podrá igualmente solicitar la exoneración del pasivo insatisfecho con liquidación de la masa activa.
-Se añade por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_068` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:17324bc61f62 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:30bec7ebc9a2 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 501. Solicitud de exoneración tras la liquidación de la masa activa.
 1. En los casos de concurso sin masa en los que no se hubiera acordado la liquidación de la masa activa el concursado podrá presentar ante el juez del concurso solicitud de exoneración del pasivo insatisfecho dentro de los diez días siguientes a contar bien desde el vencimiento del plazo para que los acreedores legitimados puedan solicitar el nombramiento de administrador concursal sin que lo hubieran hecho, bien desde la emisión del informe por el administrador concursal nombrado si no apreciare indicios suficientes para la continuación del procedimiento.
 2. Las mismas reglas se aplicarán en los casos de insuficiencia sobrevenida de la masa activa para satisfacer todos los créditos contra la masa y en los que, liquidada la masa activa, el líquido obtenido fuera insuficiente para el pago de la totalidad de los créditos concursales reconocidos. El concursado podrá presentar ante el juez del concurso solicitud de exoneración del pasivo insatisfecho dentro del plazo de audiencia concedido a las partes para formular oposición a la solicitud de conclusión del concurso.
 3. En la solicitud el concursado deberá manifestar que no está incurso en ninguna de las causas establecidas en esta ley que impiden obtener la exoneración, y acompañar las declaraciones del impuesto sobre la renta de las personas físicas correspondientes a los tres últimos años anteriores a la fecha de la solicitud que se hubieran presentado o debido presentarse.
 4. El letrado de la Administración de Justicia dará traslado de la solicitud del deudor a la administración concursal y a los acreedores personados para que dentro del plazo de diez días aleguen cuanto estimen oportuno en relación a la concesión de la exoneración.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 502. Resolución sobre la solicitud.
 1. Si la administración concursal y los acreedores personados mostraran conformidad a la solicitud del deudor o no se opusieran a ella dentro del plazo legal, el juez del concurso, previa verificación de la concurrencia de los presupuestos y requisitos establecidos en esta ley, concederá la exoneración del pasivo insatisfecho en la resolución en la que declare la conclusión del concurso.
 2. La oposición solo podrá fundarse en la falta de alguno de los presupuestos y requisitos establecidos en esta ley. La oposición se sustanciará por el trámite del incidente concursal.
 3. No podrá dictarse auto de conclusión del concurso hasta que gane firmeza la resolución que recaiga en el incidente concediendo o denegando la exoneración solicitada.
-Se modifica por el art. único.130 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 503. Reapertura del concurso.
 En los casos en los que proceda, la reapertura del concurso será declarada por el mismo juzgado que hubiera conocido del procedimiento y se tramitará en los mismos autos.
@@ -2737,7 +2555,7 @@ Artículo 507. Inventario y lista de acreedores en caso de reapertura.
 4. La publicidad del informe de la administración concursal y de los documentos actualizados y la impugnación de estos se regirán por lo dispuesto en los capítulos I y II del título VI del libro I de esta ley. El juez rechazará de oficio y sin ulterior recurso aquellas pretensiones que no se refieran estrictamente a las cuestiones objeto de actualización.
 
 ## Ficha `sub_div_069` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:d8a8c2488e3a · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:a61c0843456a · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 508. Secciones.
 1. El procedimiento de concurso se dividirá en las siguientes secciones, ordenándose las actuaciones de cada una de ellas en cuantas piezas separadas sean necesarias o convenientes:
@@ -2748,16 +2566,13 @@ Artículo 508. Secciones.
 5.ª La sección quinta comprenderá en piezas separadas lo relativo al convenio y a la liquidación.
 6.ª La sección sexta comprenderá lo relativo a la calificación del concurso, a los efectos de la calificación y a la ejecución de la sentencia de calificación del concurso como culpable.
 2. En caso de concursos conexos, se abrirán tantas secciones como concursos se hubieran declarado conjuntamente o se hubieran acumulado, salvo las secciones tercera y cuarta que serán comunes cundo el juez hubiera acordado acumulación de masas.
-Se modifica por el art. único.131 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 508 bis. Duración del procedimiento.
 La duración del procedimiento de concurso, desde la apertura de la sección primera al cierre de la quinta previstas en el artículo anterior, no podrá ser superior a doce meses, si bien el juez podrá acordar una ampliación del plazo de duración del mismo si fuera necesario en atención a la complejidad del concurso o a las circunstancias justificadas que pudieran concurrir.
-Se añade por el art. único.132 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 509. Partes necesarias de las secciones.
 1. En las distintas secciones del concurso serán reconocidos como parte, sin necesidad de comparecencia en forma, el deudor que hubiera comparecido en el concurso de acreedores y la administración concursal.
 2. En la sección sexta solo serán partes necesarias la administración concursal y, si comparecen en ella, las personas que, según el informe de calificación, pudieran quedar afectadas por la calificación y los acreedores que hubieran propuesto en tiempo y forma la calificación del concurso como culpable.
-Se modifica por el art. único.133 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 510. Representación y defensa del deudor.
 El concursado actuará siempre representado por procurador y asistido de letrado.
@@ -2769,7 +2584,6 @@ Artículo 512. Representación y defensa de los acreedores y demás legitimados.
 1. Los acreedores y los demás legitimados para solicitar la declaración de concurso actuarán representados por procurador y asistidos por letrado para solicitar esa declaración y para comparecer en el procedimiento, así como para presentar solicitudes o demandas, actuar en los incidentes que se incoen o interponer recursos.
 2. Los acreedores podrán solicitar de la administración concursal en cualquier momento el examen de aquellos documentos o de aquellos informes que consten en autos sobre los créditos que hubieran comunicado.
 3. Cualesquiera otras personas que tengan interés legítimo en el concurso podrán comparecer siempre que lo hagan representados por procurador y asistidos de letrado.
-Se modifica por el art. único.134 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 513. Representación y defensa de las Administraciones públicas y de los trabajadores.
 1. Lo dispuesto en los artículos anteriores se entenderá sin perjuicio de lo establecido para las Administraciones públicas en la normativa procesal específica.
@@ -2835,7 +2649,7 @@ Artículo 538. Cuestiones procesales.
 Si en la contestación se plantearan cuestiones procesales o se suscitaran por el demandante a la vista de este escrito en el plazo de cinco días desde que se le hubiera dado traslado del mismo, el juez las resolverá dictando la resolución que proceda conforme a lo dispuesto en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, para la resolución escrita de este tipo de cuestiones conforme a lo previsto en la audiencia previa del juicio ordinario.
 
 ## Ficha `sub_div_071` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:a763e4e376e2 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:2f7bd0b823fe · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 539. Proposición de medios de prueba.
 1. En el incidente concursal, las pruebas se propondrán en los escritos de alegaciones, resolviéndose sobre la admisión mediante auto.
@@ -2871,18 +2685,15 @@ Los recursos contra las resoluciones dictadas por el juez en el concurso se sust
 
 Artículo 546. Recursos contra providencias y autos.
 Contra las providencias y autos que dicte el juez del concurso solo cabrá recurso de reposición, salvo que en esta ley se excluya todo recurso o, en el caso de los autos, se otorgue expresamente recurso de apelación.
-Se modifica por el art. único.136 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 547. Recursos contra sentencias.
 Contra las sentencias dictadas por el juez del concurso cabrá recurso de apelación.
-Se modifica por el art. único.137 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 548. Carácter preferente.
 Los recursos de apelación que se interpongan contra las sentencias y, en su caso, contra los autos dictadas por el juez del concurso se tramitarán con carácter preferente y deberán estar resueltos dentro de los dos meses siguientes a la recepción de las actuaciones por la Audiencia Provincial.
-Se modifica por el art. único.138 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_072` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:9906741d4f88 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:6c9ff4445167 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 549. Suspensión de actuaciones.
 1. Al admitir un recurso de apelación, el juez del concurso, de oficio o a instancia de parte, podrá acordar motivadamente la suspensión de aquellas actuaciones que puedan verse afectadas por su resolución.
@@ -2899,7 +2710,6 @@ Artículo 551. Recursos en materia laboral.
 
 Artículo 552. Publicidad por medios electrónicos.
 La publicidad de la declaración de concurso, la publicidad de aquellas otras resoluciones exigida por esta ley y las notificaciones y comunicaciones que procedan se realizará por medios electrónicos.
-Se modifica por el art. único.139 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 553. Edictos.
 1. El traslado de los oficios con los edictos se realizará preferentemente por vía telemática desde el juzgado a los medios de publicidad correspondientes.
@@ -2916,21 +2726,18 @@ Artículo 555. Mandamientos.
 Artículo 556. Traslado de los mandamientos.
 1. El traslado de los mandamientos y de la documentación necesaria para la práctica de los asientos se realizará preferentemente por medios electrónicos desde el juzgado a los registros correspondientes. Excepcionalmente, si no fuera posible, los mandamientos serán entregados al procurador del solicitante del concurso, para su presentación inmediata en los registros correspondientes.
 2. El traslado o la entrega se realizarán el mismo día de la notificación a las partes de la resolución judicial a la que se refieran. El procurador que reciba el mandamiento deberá presentarlo en el registro público correspondiente ese mismo día o el siguiente hábil, aunque no le hubiera sido facilitada provisión de fondos.
-Se modifica por el art. único.140 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 557. Resoluciones objeto de publicidad en los registros de personas.
 1. Serán objeto de anotación o de inscripción en el folio correspondiente al concursado en los registros de personas a que se refiere esta ley, las resoluciones relativas a la declaración y reapertura del concurso; las que se dicten en materia de intervención o suspensión de las facultades de administración y disposición del concursado sobre los bienes y derechos que integran la masa activa; las limitaciones que se establezcan en la sentencia de aprobación del convenio; la calificación del concurso como culpable; la conclusión del concurso, y cuantas resoluciones las modifiquen o las dejen sin efecto.
 2. La práctica de una inscripción del contenido de una resolución ya anotada será gratuita.
-Se modifica por el art. único.141 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_073` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:454b4cc5cd75 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:d15822af1d06 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 558. Resoluciones objeto de publicidad en los registros de bienes.
 1. Serán objeto de anotación o de inscripción en el folio correspondiente a cada uno de los bienes o derechos pertenecientes a la masa activa que figuren inscritos a nombre del concursado en los registros de bienes a que se refiere esta ley, las resoluciones relativas a la declaración y reapertura del concurso; las que se dicten en materia de intervención o suspensión de las facultades de administración y disposición del concursado sobre los bienes y derechos que integran la masa activa; las limitaciones que se establezcan en la sentencia de aprobación del convenio; la conclusión del concurso, y cuantas resoluciones las modifiquen o las dejen sin efecto.
 2. La práctica de una inscripción del contenido de una resolución ya anotada será gratuita.
 3. La anotación o la inscripción en los registros de personas y de bienes a que se refiere esta ley de las medidas de apoyo al concursado por razón de su discapacidad establecidas en el convenio no impedirá el acceso a los registros públicos de los actos que las infrinjan, pero perjudicará a cualquier titular registral la acción de ineficacia o de reintegración de la masa que, en su caso, se ejercite.
-Se modifica por el art. único.142 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 559. Coordinación entre registros públicos.
 Reglamentariamente podrán establecerse mecanismos de coordinación entre los diversos registros públicos en los que, conforme a lo establecido en esta ley, hayan de anotarse e inscribirse la declaración de concurso y aquellas otras resoluciones a que se refieren los artículos anteriores.
@@ -2939,7 +2746,6 @@ Artículo 560. El Registro público concursal.
 1. El Registro público concursal es un instrumento técnico de información, de acceso público, gratuito y permanente sobre las principales resoluciones que se dicten en los concursos de acreedores declarados en España o que hayan de producir efectos en España, sobre las comunicaciones de apertura de negociaciones, las homologaciones judiciales de los planes de reestructuración, así como de las personas naturales y jurídicas que puedan ser nombradas administradores concursales y de la información existente sobre liquidaciones y ventas de activos y unidades productivas.
 2. El Registro público concursal se llevará bajo la dependencia del Ministerio de Justicia.
 3. Reglamentariamente se desarrollarán la estructura, el contenido y el sistema de publicidad a través de este registro y los procedimientos de inserción y de acceso.
-Se modifica el apartado 1 por el art. único.143 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 561. Organización del registro.
 El Registro público concursal constará de cinco secciones:
@@ -2952,29 +2758,24 @@ En esta sección se insertarán igualmente, en la parte relativa a cada una de e
 Cuando un administrador concursal sea inhabilitado el letrado de la Administración de Justicia lo pondrá en conocimiento del Registro público concursal a fin de que se le dé de baja por el periodo de inhabilitación, sin perjuicio de que continúe actuando en aquellos concursos en los que hubiera sido nombrado antes de la firmeza de la resolución judicial que lo hubiera inhabilitado.
 5.ª En la sección quinta, de planes de reestructuración, se insertarán, ordenadas alfabéticamente por deudor, las comunicaciones de la apertura de las negociaciones con los acreedores, salvo que tuviera carácter reservado, así como la homologación judicial de los planes de reestructuración.
 En esa sección existirá una subsección, de expertos en reestructuraciones, en la que se insertarán, ordenadas alfabéticamente por experto, los nombramientos que hubieran tenido.
-Se modifica por el art. único.144 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_074` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:e80b50713527 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:7eccfdef0423 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 563. Solicitud de inscripción en la sección cuarta.
 1. En el caso de personas naturales, en la solicitud de inscripción en la sección cuarta, se indicará la identidad del solicitante, la dirección profesional postal y electrónica, el número de identificación fiscal, y el ámbito o ámbitos territoriales en los que se hubiera manifestado la disposición para ejercer, así como la identidad de todas las personas jurídicas inscritas en esta sección con las que se encuentre relacionada profesionalmente para el ejercicio de la actividad de administrador concursal. En la solicitud se indicarán igualmente los concursos previos en los que hubiera sido nombrado administrador concursal o auxiliar delegado con expresión del tribunal en que se hubiera tramitado y el número de autos, señalando la identidad del concursado y el sector de actividad.
 2. En el caso de las personas jurídicas, en la solicitud de inscripción en la sección cuarta se indicará la denominación, el domicilio, la forma jurídica, la dirección postal y electrónica, y el ámbito o ámbitos territoriales en los que se hubiera manifestado la disposición para ejercer, así como la identidad y la dirección de cada uno de los socios y de cualquier persona natural inscrita en esta sección que preste sus servicios para la persona jurídica. En la solicitud se indicarán igualmente los concursos previos en los que hubiera sido nombrada administradora concursal o auxiliar delegado con expresión del tribunal en que se hubiera tramitado y el número de autos, señalando la identidad del concursado y el sector de actividad, la identidad de la persona natural encargada de la dirección de los trabajos y de la representación de la persona jurídica en cada uno de ellos.
 3. En la sección cuarta del Registro público concursal, en la parte relativa a cada una de esas personas, se insertarán todos los datos a que se refieren los dos apartados anteriores.
-Se modifican los apartados 1 y 2 por el art. único.146 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 564. Libertad de acceso al Registro público concursal.
 1. El contenido del Registro público concursal será accesible por internet u otros medios equivalentes de consulta telemática.
 2. Por excepción a lo establecido en el apartado anterior, únicamente tendrán acceso a la sección segunda y sección tercera, aquellas personas que justifiquen la existencia de interés legítimo en averiguar la situación del deudor. La apreciación de la existencia de interés legítimo se realizará por quién esté a cargo del Registro público concursal. Se presumirá interés legítimo en las autoridades y empleados públicos en el ejercicio de sus funciones públicas.
-Se modifica por el art. único.147 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 565. Valor de la eficacia del Registro público concursal.
 La publicación de las resoluciones judiciales o sus extractos tendrá un valor meramente informativo salvo en aquellos casos en los que esta ley le atribuya otros efectos.
-Se modifica por el art. único.148 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 566. Control del inicio de la accesibilidad de la información.
 El Registro público concursal deberá contar con mecanismos de trazabilidad que permitan conocer y acreditar fehacientemente a solicitud de cualquier interesado el inicio de la difusión pública de las resoluciones y de la información que se incluya en el mismo.
-Se modifica por el art. único.149 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 567. Declaración de concurso de la herencia.
 El concurso de la herencia podrá declararse en tanto no haya sido aceptada pura y simplemente.
@@ -3027,7 +2828,7 @@ Artículo 577. Carácter gratuito del cargo.
 Si las personas propuestas por el FROB, el Consorcio de Compensación de Seguros o la Comisión Nacional del Mercado de Valores para el ejercicio del cargo de administrador concursal formaran parte de estos organismos, no tendrán derecho a retribución con cargo a la masa activa.
 
 ## Ficha `sub_div_076` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:b6f76a03ea86 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:5a299f5b8088 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 578. Régimen especial del concurso de acreedores.
 1. En los concursos de entidades de crédito o entidades legalmente asimiladas a ellas, empresas de servicios de inversión y entidades aseguradoras, así como de entidades miembros de mercados oficiales de valores y entidades participantes en los sistemas de compensación y liquidación de valores, se aplicarán las especialidades que para el concurso de acreedores se hallen establecidas en su legislación específica.
@@ -3050,12 +2851,10 @@ Artículo 578. Régimen especial del concurso de acreedores.
 16.º El Real Decreto 1082/2012, de 13 de julio, por el que se aprueba el Reglamento de desarrollo de la Ley 35/2003, de 4 de noviembre, de instituciones de inversión colectiva.
 17.º El Real Decreto-ley 24/2021, de 2 de noviembre, de transposición de directivas de la Unión Europea en las materias de bonos garantizados, distribución transfronteriza de organismos de inversión colectiva, datos abiertos y reutilización de la información del sector público, ejercicio de derechos de autor y derechos afines aplicables a determinadas transmisiones en línea y a las retransmisiones de programas de radio y televisión, exenciones temporales a determinadas importaciones y suministros, de personas consumidoras y para la promoción de vehículos de transporte por carretera limpios y energéticamente eficientes.
 3. Las normas legales enumeradas en el apartado anterior se aplicarán con el alcance subjetivo y objetivo previsto en las mismas a las operaciones o contratos que en ella se contemplan.
-Se modifica por el art. único.150 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au Se modifica por la disposición final 4.2 del Real Decreto-ley 24/2021, de 2 de noviembre. Ref. BOE-A-2021-17910#df-4 Téngase en cuenta que este apartado 7 entra en vigor el 8 de julio de 2022, según establece la disposición final 10.a) del citado Real Decreto-ley.
 
 Artículo 579. Concurso de concesionarias de obras y servicios públicos, de contratistas de las administraciones públicas y de titulares de concesiones sobre el dominio público.
 En los concursos de empresas concesionarias de obras y servicios públicos o contratistas de las administraciones públicas se aplicarán las especialidades establecidas en la legislación de contratos del sector público y en la legislación específica reguladora de cada tipo de contrato administrativo.
 Los efectos de la declaración de concurso o de las resoluciones adoptadas en el seno de dicho procedimiento en las concesiones sobre el dominio público que ostente el concursado se regularán por su normativa específica. En el caso de concesiones sobre el dominio público portuario de titularidad de personas jurídicas, la disolución o extinción de dichas entidades por resoluciones acordadas en el seno del concurso será causa automática de extinción de la concesión, sin que esta pueda ser objeto de enajenación o liquidación en el concurso desde que aquellas se dicten.
-Se modifica por el art. único.151 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_077` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
 <!-- hash:93c0ea5b4765 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
@@ -3072,7 +2871,7 @@ Artículo 582. Concurso de entidades deportivas.
 2. La declaración judicial de concurso de una entidad deportiva no interrumpirá la continuación de la actividad que viniera ejerciendo ni impedirá la aplicación de la normativa reguladora de la participación de esa entidad en la competición.
 
 ## Ficha `sub_div_078` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:6fd77ea91cbb · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:4c657b8bf4e6 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 583. Presupuesto subjetivo.
 1. Cualquier persona natural o jurídica que lleve a cabo una actividad empresarial o profesional podrá efectuar la comunicación de apertura de negociaciones con los acreedores o solicitar directamente la homologación de un plan de reestructuración de conformidad con lo previsto en este libro.
@@ -3085,23 +2884,19 @@ e) Depositarios centrales de valores, tal como se definen en el artículo 2, apa
 f) Otras entidades y entes financieros recogidos en el artículo 1, apartado 1, párrafo primero, de la Directiva 2014/59/UE del Parlamento Europeo y del Consejo, de 15 de mayo de 2014, por la que se establece un marco para la recuperación y la resolución de entidades de crédito y empresas de servicios de inversión, y por la que se modifican la Directiva 82/891/CEE del Consejo, y las Directivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE y 2013/36/UE, y los Reglamentos (UE) n° 1093/2010 y (UE) n° 648/2012 del Parlamento Europeo y del Consejo, incorporada a nuestro ordenamiento interno en la Ley 11/2015, de 18 de junio, de recuperación y resolución de entidades de créditos y empresas de servicios de inversión.
 3. Las entidades que integran la organización territorial del Estado, los organismos públicos y demás entes de derecho público no quedan comprendidas en el presupuesto subjetivo del apartado 1.
 4. Los deudores incluidos en el ámbito de aplicación del libro tercero se sujetarán exclusivamente a las disposiciones de ese libro.
-5. (Sin contenido)
-Téngase en cuenta que la supresión del apartado 5, establecida por la disposición final 9.1 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-9, entra en vigor el 25 de enero de 2027, según determina su disposición final 14.1. Redacción anterior: "5. Lo dispuesto en el libro segundo se entenderá sin perjuicio de los requisitos de garantía para la protección de los fondos recibidos de los usuarios de servicios de pago o recibidos a través de otro proveedor de servicios de pago para la ejecución de operaciones de pago, y de los fondos recibidos a cambio del dinero electrónico emitido o en relación con la prestación de servicios de pago no vinculados a dicha emisión aplicables a las entidades de pago y a las entidades de dinero electrónico que se exigen, respectivamente, en el Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera, y en la Ley 21/2011, de 26 de julio, de dinero electrónico."
-Se deja sin contenido el apartado 5, con efectos de 25 de enero de 2027, por la disposición final 9.1 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-9 Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
+5. Lo dispuesto en el libro segundo se entenderá sin perjuicio de los requisitos de garantía para la protección de los fondos recibidos de los usuarios de servicios de pago o recibidos a través de otro proveedor de servicios de pago para la ejecución de operaciones de pago, y de los fondos recibidos a cambio del dinero electrónico emitido o en relación con la prestación de servicios de pago no vinculados a dicha emisión aplicables a las entidades de pago y a las entidades de dinero electrónico que se exigen, respectivamente, en el Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera, y en la Ley 21/2011, de 26 de julio, de dinero electrónico.
 
 Artículo 584. Presupuesto objetivo.
 1. La comunicación de apertura de negociaciones o la homologación de un plan de reestructuración procederán cuando el deudor se encuentre en probabilidad de insolvencia, insolvencia inminente o insolvencia actual.
 2. Se considera que existe probabilidad de insolvencia cuando sea objetivamente previsible que, de no alcanzarse un plan de reestructuración, el deudor no podrá cumplir regularmente sus obligaciones que venzan en los próximos dos años.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_079` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:7553bf8ddf32 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:2e02daee9f80 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 585. Comunicación de la apertura de negociaciones.
 1. En caso de probabilidad de insolvencia o de insolvencia inminente, el deudor, sea persona natural o jurídica, podrá comunicar al juzgado competente para la declaración del concurso la existencia de negociaciones con sus acreedores, o la intención de iniciarlas de inmediato, para alcanzar un plan de reestructuración que permita superar la situación en que se encuentra.
 2. El deudor que se encuentre en estado de insolvencia actual podrá efectuar la comunicación a que se refiere el apartado anterior en tanto no se haya admitido a trámite solicitud de declaración de concurso necesario.
 3. En caso de persona jurídica, la competencia para presentar la comunicación corresponde al órgano de administración del deudor.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 586.Contenido de la comunicación.
 1. En la comunicación al juzgado, que deberá hacerse a través de la sede judicial electrónica o por medios telemáticos o electrónicos excepto en el caso de personas no obligadas a comunicarse con la Administración de Justicia por medios electrónicos, el deudor expresará:
@@ -3119,13 +2914,11 @@ En el caso de los créditos de derecho público, deberá figurar la fecha de dev
 2. Si el deudor fuera miembro de un grupo de sociedades, indicará las garantías otorgadas por otras sociedades del grupo que pretenda que queden afectadas por la comunicación.
 3. En cualquier momento, mientras estén en vigor los efectos de la comunicación, podrá comunicar el deudor al juzgado la ampliación o la reducción de los acreedores con los que mantiene las negociaciones y la modificación del importe individual o total de los créditos.
 4. Cuando en este título se establezca algún porcentaje del pasivo para el ejercicio de determinados derechos o facultades, se calculará sobre la base de los datos más recientes comunicados al juzgado, salvo que el interesado acredite otra cosa.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 587. Comunicación conjunta.
 1. Las personas que pueden solicitar la declaración conjunta de los respectivos concursos de acreedores podrán realizar una comunicación conjunta. En el caso de grupos de sociedades, podrá efectuarse la comunicación sin necesidad de incluir a la sociedad dominante ni a todas las sociedades del grupo.
 2. La información a que se refiere el artículo anterior se facilitará desglosada por cada una de las personas que efectúe conjuntamente la comunicación. En la comunicación se expresarán, además, las relaciones existentes entre todas y cada una de ellas, los créditos y las deudas recíprocos y las garantías de cualquier clase que se hubieran otorgado.
 3. La competencia para conocer de la comunicación conjunta corresponderá al juzgado del lugar donde tenga el centro de intereses principales el deudor con mayor pasivo y, si se trata de un grupo de sociedades, el de la sociedad dominante o, si no estuviera incluida en la comunicación, el de la sociedad de mayor pasivo.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 588. Resolución sobre la comunicación.
 1. En el plazo máximo de dos días, si el letrado de la Administración de Justicia estima que, con arreglo a las normas sobre competencia internacional o territorial, el juzgado es competente y comprueba que la comunicación no presenta defectos formales, la tendrá por efectuada por medio de decreto con efectos a la fecha en la que se hubiera presentado, con formación de los correspondientes autos.
@@ -3133,14 +2926,12 @@ Artículo 588. Resolución sobre la comunicación.
 En caso de falta de subsanación, el letrado de la Administración de Justicia dictará resolución teniéndola por no efectuada.
 3. La resolución teniendo por efectuada la comunicación se dictará sin necesidad de que el deudor acredite el estado en que se encuentre que hubiera alegado.
 4. Si a la fecha de la comunicación se hubiera admitido a trámite solicitud de declaración de concurso necesario del deudor, la comunicación no producirá ningún efecto hasta que se resuelva esta solicitud.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_080` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:87ab6f3e21bb · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:f18c42e20d57 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 589. Control de la competencia internacional y territorial.
 Cuando el letrado de la Administración de Justicia estime que, con arreglo a las normas sobre competencia internacional o territorial, el juzgado no es competente para conocer de la comunicación, dará cuenta de inmediato al juez, quien oirá al solicitante y al Ministerio Fiscal por el plazo común de cinco días, resolviendo al siguiente mediante auto. Contra el auto que declare la falta de competencia internacional o territorial se podrá interponer recurso de apelación.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 590. Contenido de la resolución.
 1. La resolución expresará la identidad del deudor o deudores que hubieran realizado la comunicación; los motivos en los que se funde la competencia internacional y territorial del juzgado al que se ha dirigido la comunicación y, en particular, si se basa en la localización del centro de los intereses principales o de un establecimiento del deudor; la fecha de la comunicación y de la resolución teniéndola por efectuada o no efectuada; el importe del pasivo total expresado en la comunicación, y si se hubiera nombrado a experto en la reestructuración, la identidad de este.
@@ -3150,93 +2941,76 @@ Artículo 590. Contenido de la resolución.
 2.º Que los bienes o derechos contra los que se siguen ejecuciones o frente a los que se pretende iniciarlas no son necesarios para la continuidad de la actividad empresarial o profesional del deudor; o
 3.º Que los efectos de la comunicación no deben extenderse a determinadas garantías otorgadas por terceros.
 El plazo para la interposición del recurso será de cinco días a contar desde la inscripción de la resolución en el Registro público concursal o, en el caso de ejecuciones en tramitación, desde la notificación de la resolución por la que la autoridad judicial que estuviera conociendo de la ejecución la suspenda.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 591. Publicidad de la resolución.
 La resolución que tenga por efectuada la comunicación se publicará en el Registro público concursal, salvo que en la propia comunicación el deudor hubiera solicitado que se mantuviera reservada. En cualquier momento el deudor podrá solicitar el levantamiento del carácter reservado de la comunicación.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 592. Declinatoria.
 1. Cualquier acreedor podrá formular declinatoria por falta de competencia internacional o territorial en el plazo de diez días a contar desde la publicación en el Registro público concursal de la resolución teniendo por formulada la comunicación o, en el caso de que tuviera carácter reservado, desde el momento en que hubiere tenido conocimiento de esa comunicación.
 2. La declinatoria ha de presentarse ante el juez, quien la tramitará y decidirá de conformidad con lo previsto en la legislación procesal civil.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 593. Carácter exclusivo y excluyente de la jurisdicción.
 El juzgado competente para conocer del concurso conocerá, con carácter exclusivo y excluyente, de la comunicación; de los efectos de la comunicación que requieran decisión judicial; de la prórroga de los efectos de la comunicación; y de las impugnaciones de las decisiones judiciales sobre esas materias.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 594. Regla general.
 1. La comunicación no tendrá efecto alguno sobre las facultades de administración y disposición sobre los bienes y derechos que integren el patrimonio del deudor.
 2. El nombramiento por el juez de un experto en la reestructuración, cuando proceda, tampoco tendrá efecto alguno sobre las facultades de administración y disposición sobre los bienes y derechos que integren el patrimonio del deudor.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 595. Efectos de la comunicación sobre los créditos a plazo.
 1. La comunicación por sí sola no producirá el vencimiento anticipado de los créditos.
 2. Serán ineficaces las cláusulas contractuales que prevean la modificación de los términos o condiciones del crédito, incluido su vencimiento anticipado, por esa sola causa, por la solicitud de suspensión general o singular de acciones y procedimientos ejecutivos o por otra circunstancia análoga o directamente relacionada con ellas.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 596. Garantía de terceros.
 1. La comunicación, por sí sola, no impedirá que el acreedor que disponga de garantía personal o real de un tercero para la satisfacción de su crédito pueda hacerla efectiva si el crédito garantizado hubiese vencido.
 2. Los garantes no podrán invocar la comunicación en perjuicio del acreedor, incluso aunque este participe en las negociaciones.
 3. Como excepción a lo establecido en el apartado 1, la comunicación suspenderá la ejecución de las garantías personales o reales prestadas por cualquier otra sociedad del grupo no incluida en la comunicación cuando así lo haya solicitado la sociedad deudora acreditando que la ejecución de la garantía pueda causar la insolvencia del garante y de la propia deudora.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_081` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:0954c85c677f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:8f7bef80c4ea · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 597. Principio general de vigencia de los contratos.
 La comunicación, por sí sola, no afectará a los contratos con obligaciones recíprocas pendientes de cumplimiento. En particular, se tendrán por no puestas las cláusulas contractuales que prevean la suspensión, modificación, resolución o terminación anticipada del contrato por el mero motivo de:
 1.º La presentación de la comunicación o su admisión a trámite.
 2.º La solicitud de suspensión general o singular de acciones y procedimientos ejecutivos.
 3.º Cualquier otra circunstancia análoga o directamente relacionada con las anteriores.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 598. Resolución de contratos con obligaciones recíprocas pendientes de cumplimiento.
 1. La comunicación no afectará a la facultad de suspensión, modificación, resolución o terminación anticipada de los contratos con obligaciones recíprocas pendientes de cumplimiento por circunstancias distintas de las mencionadas en el artículo anterior.
 2. Si se tratase de contratos necesarios para la continuidad de la actividad empresarial o profesional del deudor, las facultades de suspender el cumplimiento de las obligaciones de la contraparte o de modificar, resolver o terminar anticipadamente el contrato por incumplimientos anteriores a la comunicación no podrán ejercitarse mientras se mantengan los efectos de la comunicación sobre las acciones y los procedimientos ejecutivos. La contraparte afectada podrá interponer recurso de revisión si considera que su contrato no es necesario para la continuidad de la actividad empresarial o profesional del deudor.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 599. Especialidades para determinados acuerdos de compensación contractual.
 1. La comunicación no afectará a la facultad de vencimiento anticipado, resolución o terminación de los acuerdos de compensación contractual sujetos al Real Decreto-ley 5/2005, de 11 de marzo, de reformas urgentes para el impulso a la productividad y para la mejora de la contratación pública.
 2. El saldo resultante de la aplicación de una cláusula de vencimiento anticipado de los acuerdos a los que se refiere el apartado anterior quedará sujeto a las disposiciones de la sección 4.ª de este capítulo.
 3. En ningún caso se podrán vencer anticipadamente, resolver o terminar los contratos de suministro de bienes, servicios o energía necesarios para la continuidad de la actividad empresarial o profesional del deudor, a menos que tales contratos se hubieran negociado en mercados organizados de modo que puedan ser sustituidos en cualquier momento por su valor de mercado.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 600. Prohibición legal de iniciación de ejecuciones.
 Hasta que transcurran tres meses a contar desde la presentación de la comunicación, los acreedores no podrán iniciar ejecuciones judiciales o extrajudiciales sobre bienes o derechos necesarios para la continuidad de la actividad empresarial o profesional del deudor.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 601. Suspensión legal de las ejecuciones en tramitación.
 Desde que reciban la resolución del juzgado teniendo por efectuada la comunicación de inicio de negociaciones con los acreedores, las autoridades que estuvieren conociendo de las ejecuciones judiciales o extrajudiciales sobre los bienes o derechos necesarios para la continuidad de la actividad empresarial o profesional las suspenderán automáticamente hasta que transcurran tres meses a contar desde la comunicación efectuada por el deudor al juzgado competente, salvo que el deudor acredite haber solicitado la prórroga.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 602. Prohibición general o individual de iniciación o suspensión de ejecuciones por decisión judicial.
 1. A solicitud del deudor, presentada en cualquier momento, el juez podrá extender la prohibición de iniciación de ejecuciones, judiciales o extrajudiciales, o la suspensión de las ya iniciadas sobre todos o algunos de los demás bienes o derechos distintos de aquellos a los que se refiere el artículo anterior, contra uno o varios acreedores individuales o contra una o varias clases de acreedores, cuando resulte necesario para asegurar el buen fin de las negociaciones. La eficacia de esta medida se extenderá durante el plazo establecido en esta sección.
 2. Cuando se haya designado experto en la reestructuración, la solicitud deberá ir acompañada de informe favorable del experto. La suspensión general o individual deberá adoptarse con su opinión favorable.
 3. La resolución se adoptará mediante auto, separada de la resolución teniendo por efectuada la comunicación y, si es favorable a la solicitud, se publicará en el Registro público concursal. Contra esta resolución solo cabe interponer recurso de reposición.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 603. De la ejecución de garantías reales.
 1. No obstante la comunicación, los titulares de derechos reales de garantía, incluso por deuda ajena cuando el deudor de esta sea una sociedad del mismo grupo que la sociedad que haya hecho la comunicación, podrán iniciar ejecuciones judiciales o extrajudiciales sobre los bienes o derechos gravados. Si la garantía recayera sobre bienes o derechos necesarios para la continuidad de la actividad empresarial o profesional del deudor, una vez iniciado el procedimiento de ejecución, se suspenderá por el juez que esté conociendo del mismo hasta que transcurran tres meses a contar desde la comunicación. Cuando la ejecución sea extrajudicial, la suspensión la ordenará el juez ante el que se haya presentado la comunicación.
 2. La comunicación no impedirá la ejecución de la garantía financiera sujeta al Real Decreto-ley 5/2005, de 11 de marzo, de reformas urgentes para el impulso a la productividad y para la mejora de la contratación pública, ni afectará a la facultad de vencimiento anticipado de las obligaciones garantizadas, por la parte cubierta por esa garantía financiera.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_082` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:4c1b1a5cd728 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:9821f2b23332 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 604. Posibilidad de iniciar o reanudar las ejecuciones.
 1. Las ejecuciones no iniciadas o suspendidas podrán iniciarse o reanudarse si el juez, como consecuencia de la estimación del recurso de revisión contra el decreto del letrado de la Administración de Justicia teniendo por efectuada la comunicación, resolviera que los bienes o derechos no son necesarios para la continuidad de la actividad empresarial o profesional del deudor, salvo que los efectos de la comunicación se hubiesen extendido a estos bienes de conformidad con lo previsto en este capítulo.
 2. Las ejecuciones no iniciadas o suspendidas podrán iniciarse o reanudarse una vez transcurridos tres meses desde la comunicación, salvo que se prorroguen sus efectos de conformidad con lo previsto en este capítulo.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 605. Exclusión de acreedores públicos.
 Lo dispuesto en esta sección no será de aplicación a los procedimientos de ejecución de los acreedores públicos, al tratarse de una categoría de acreedores que no se verá afectada por la suspensión de ejecuciones singulares.
 Si la ejecución recayera sobre bienes o derechos necesarios para la continuidad de la actividad empresarial o profesional del deudor, una vez iniciado el procedimiento de ejecución, se podrá suspender exclusivamente en la fase de realización o enajenación por el juez que esté conociendo del mismo. Cuando la ejecución sea extrajudicial, la suspensión la podrá ordenar el juez ante el que se haya presentado la comunicación, exclusivamente en la fase de realización o enajenación. En ambos casos, la suspensión, en su caso, acordada decaerá perdiendo toda su eficacia una vez transcurridos tres meses desde el día de la comunicación, quedando sin efectos la suspensión, sin que sea preciso dictar resolución judicial alguna o, en su caso, acto alguno por el letrado de la Administración de Justicia.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 606. Acreedores no afectados.
 La prohibición del inicio de ejecuciones o la suspensión de las ya iniciadas en ningún caso serán de aplicación a las reclamaciones de créditos que legalmente no puedan quedar afectados por el plan de reestructuración.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 607. Prórroga de los efectos de la comunicación.
 1. Antes de que finalice el periodo de tres meses a contar desde la comunicación de apertura de negociaciones con los acreedores, el deudor o los acreedores que representen más del cincuenta por ciento del pasivo que, en el momento de la solicitud de la prórroga, pueda resultar afectado por el plan de reestructuración, deducido el importe de los créditos que, en caso de concurso tendrían la consideración de subordinados, podrán solicitar del juez la concesión de prórroga de los efectos de esa comunicación por un periodo de hasta otros tres meses sucesivos a la ya concedida. La solicitud de prórroga deberá ir acompañada de informe favorable del experto en reestructuración, si hubiera sido nombrado.
@@ -3244,7 +3018,6 @@ Artículo 607. Prórroga de los efectos de la comunicación.
 3. Una vez presentada la solicitud de prórroga, los efectos iniciales de la comunicación continuarán en vigor hasta el que juez adopte una decisión.
 4. La resolución concediendo o denegando la prórroga solicitada se adoptará en forma de auto dentro de los cinco días siguientes a aquel en que se hubiera presentado. En el mismo día de la resolución, el letrado de la Administración de Justicia la remitirá por medios electrónicos al Registro público concursal, así como a cada una de las autoridades judiciales o administrativas que esté conociendo de las ejecuciones a fin de que mantengan la suspensión hasta que finalice el periodo de prórroga. La prórroga será objeto de inscripción en el Registro público concursal, incluso si la comunicación hubiese sido hecha inicialmente con carácter reservado.
 5. La resolución denegatoria de la prórroga no será susceptible de recurso. La resolución que la conceda podrá ser impugnada mediante recurso de reposición.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 608. Levantamiento de la prórroga o de sus efectos frente a determinados acreedores.
 1. El juez deberá dejar sin efecto la prórroga:
@@ -3253,49 +3026,41 @@ Artículo 608. Levantamiento de la prórroga o de sus efectos frente a determina
 3.ª A solicitud de cualquier acreedor, en cuyo caso este deberá acreditar que la prórroga de los efectos de la comunicación ha dejado de cumplir el objetivo de favorecer las negociaciones del plan de reestructuración.
 2. Cualquier acreedor podrá solicitar ser excluido de los efectos de la prórroga si esta pudiera causarle un perjuicio injustificado, en particular, si pudiera provocar su insolvencia actual o una disminución significativa del valor de la garantía que tuviera el crédito de que fuera titular. También podrá solicitar ser excluido si la suspensión o paralización de las ejecuciones solo afectara a las que tuvieran por objeto bienes o derechos necesarios y, en el momento de solicitar su exclusión, los bienes objeto de ejecución hubieran perdido ese carácter.
 3. Las solicitudes previstas en los apartados anteriores se tramitarán conforme a las normas del recurso de reposición, que podrá interponerse en cualquier momento mientras esté vigente la prórroga.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_083` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:8f12f3607064 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:4cb191f209cd · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 609. Prohibición temporal de nuevas comunicaciones.
 Una vez formulada la comunicación, no podrá presentarse otra por el mismo deudor en el plazo de un año, a contar desde la presentación.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 610. Efectos de la comunicación sobre la solicitud de concurso a instancia de legitimados distintos del deudor.
 1. Las solicitudes de concurso presentadas después de la comunicación por otros legitimados distintos del deudor se repartirán al juzgado que hubiera tenido por efectuada la comunicación, pero no se admitirán a trámite mientras no transcurra el plazo de tres meses a contar desde la fecha de esa comunicación. Las presentadas antes de la comunicación aún no admitidas a trámite quedarán en suspenso.
 2. Lo previsto en el apartado anterior se extenderá durante la prórroga de los efectos de la comunicación.
 3. Las solicitudes suspendidas y las que se presenten con posterioridad a la expiración de los plazos anteriores solo se proveerán transcurrido un mes sin que el deudor hubiera solicitado la declaración de concurso, sin perjuicio de la adopción por el juez de las medidas cautelares que estime oportunas. Si el deudor solicita la declaración de concurso dentro de ese mes, esta se tramitará en primer lugar. Declarado el concurso a instancia del deudor, las solicitudes que se hubieran presentado antes y las que se presenten después de la del deudor se unirán a los autos, teniendo por comparecidos a los solicitantes.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 611. Exigibilidad del deber legal de solicitar el concurso.
 1. Transcurridos tres meses desde la comunicación, el deudor que no haya alcanzado un plan de reestructuración deberá solicitar la declaración de concurso dentro del mes siguiente, salvo que no se encontrara en estado de insolvencia actual.
 2. En caso de prórroga de los efectos de la comunicación, lo dispuesto en el apartado anterior se aplicará a partir de la fecha en que finalice esa prórroga.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 612. Suspensión de la solicitud de concurso voluntario.
 1. Mientras estén en vigor los efectos de la comunicación, la solicitud de concurso presentada por el deudor podrá ser suspendida por el juez a instancia del experto en la reestructuración, si hubiera sido nombrado, o de los acreedores que, en el momento de la solicitud, representen más del cincuenta por ciento del pasivo que pudiera quedar afectado por el plan de reestructuración. En la solicitud deberá acreditarse la presentación de un plan de reestructuración por parte de los acreedores que tenga probabilidad de ser aprobado.
 2. La suspensión se levantará transcurrido un mes desde la presentación de la solicitud de concurso por el deudor si los acreedores no hubieran presentado la solicitud de homologación del plan de reestructuración.
 3. Lo dispuesto en este artículo no será aplicable al deudor persona natural ni a las sociedades cuyos socios o algunos de ellos sean legalmente responsables de las deudas sociales.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 613. Suspensión de la causa de disolución por pérdidas cualificadas.
 En las sociedades de capital, mientras estén en vigor los efectos de la comunicación, quedará en suspenso el deber legal de acordar la disolución por existir pérdidas que dejen reducido el patrimonio neto a una cantidad inferior a la mitad del capital social.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 614. Concepto.
 Se considerarán planes de reestructuración los que tengan por objeto la modificación de la composición, de las condiciones o de la estructura del activo y del pasivo del deudor, o de sus fondos propios, incluidas las transmisiones de activos, unidades productivas o de la totalidad de la empresa en funcionamiento, así como cualquier cambio operativo necesario, o una combinación de estos elementos.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 615. Ámbito objetivo.
 1. Se someterán a este título los planes de reestructuración que prevean una extensión de sus efectos frente a:
 1.º Acreedores o clases de acreedores titulares de créditos afectados que no hayan votado a favor del plan.
 2.º Los socios de la persona jurídica cuando no hayan aprobado el plan.
 2. Con independencia de que se prevea o no una extensión de los efectos del plan de reestructuración, también se someterán a este título los planes de reestructuración cuando los interesados pretendan proteger la financiación interina y la nueva financiación que prevea el plan y los actos, operaciones o negocios realizados en el contexto de este frente al régimen general de las acciones rescisorias, y reconocer a esa financiación las preferencias de cobro previstas en el libro primero.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_084` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:a26078b9579b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c4dd76351d16 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 616. Créditos afectados.
 1. A los efectos de este título, se considerarán créditos afectados los créditos que en virtud del plan de reestructuración sufran una modificación de sus términos o condiciones, en particular, la modificación de la fecha de vencimiento, la modificación del principal o los intereses, la conversión en crédito participativo o subordinado, acciones o participaciones sociales, o en cualquier otro instrumento de características o rango distintos de aquellos que tuviese el crédito originario, la modificación o extinción de las garantías, personales o reales, que garanticen el crédito, el cambio en la persona del deudor o la modificación de la ley aplicable al crédito.
@@ -3306,8 +3071,6 @@ Los créditos de Derecho público podrán ser afectados, exclusivamente en la fo
 2.º Que los créditos tengan una antigüedad inferior a dos años, computados desde la fecha de su devengo de acuerdo con la normativa tributaria y de la Seguridad Social hasta la fecha de presentación en el juzgado de la comunicación de apertura de negociaciones.
 3. Los créditos por repetición, subrogación o regreso quedarán afectados en las mismas condiciones que el crédito principal si así se establece en el plan de reestructuración. Si el crédito de repetición o regreso gozase de garantía real, será tratado como crédito garantizado.
 4. En ningún caso el plan de reestructuración de un proveedor de servicios de pago podrá afectar a los créditos derivados de los fondos recibidos, bien directamente de los usuarios, bien a través de otro proveedor de servicios de pago, para la ejecución de operaciones de pago, ni a los créditos derivados de los fondos recibidos a cambio de dinero electrónico emitido en relación con la prestación de servicios de pago no vinculados con esa emisión, de conformidad con las garantías previstas en el Real Decreto-ley 19/2018, de 23 de noviembre, de servicios de pago y otras medidas urgentes en materia financiera, y en la Ley 21/2011, de 26 de julio, de dinero electrónico. Del mismo modo, en ningún caso el plan de reestructuración de un administrador de créditos podrá afectar a los fondos de los prestatarios recibidos y mantenidos con el fin de enviarlos a los compradores de créditos cuándo éste esté autorizado a realizar tal actividad de conformidad con el libro segundo del Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.
-Téngase en cuenta que el apartado 4, añadido por la disposición final 9.2 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-9, entra en vigor el 25 de enero de 2027, según determina su disposición final 14.1.
-Se añade el apartado 4, con efectos de 25 de enero de 2027, por la disposición final 9.2 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-9 Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 616 bis. Créditos de Derecho público.
 1. En ningún caso, el plan de reestructuración podrá suponer para los créditos de Derecho público la reducción de su importe; el cambio de la ley aplicable; el cambio de deudor, sin perjuicio de que un tercero asuma sin liberación de ese deudor la obligación de pago; la modificación o extinción de las garantías que tuvieren; o la conversión del crédito en acciones o participaciones sociales, en crédito o préstamo participativo o en un instrumento de características o de rango distintos de aquellos que tuviere el originario.
@@ -3315,10 +3078,9 @@ Artículo 616 bis. Créditos de Derecho público.
 1.º Doce meses a contar desde la fecha del auto de homologación del plan de reestructuración, con carácter general.
 2.º Seis meses a contar desde la fecha del auto de homologación del plan de reestructuración, en el caso de que sobre dichos créditos se hubiese concedido un aplazamiento o fraccionamiento previamente.
 En cualquier caso, todos los créditos de Derecho público deberán estar íntegramente satisfechos en un plazo máximo de dieciocho meses desde la fecha de comunicación de la apertura de negociaciones.
-Se añade por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_085` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:f1305cfb92cc · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:43bdff5aa7f4 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 617. Reglas de cómputo de créditos.
 1. A los efectos del voto de un plan de reestructuración, cada crédito se computará por el principal más los recargos e intereses vencidos hasta la fecha de formalización del plan en instrumento público. La misma regla se aplicará a los créditos sometidos a condición resolutoria.
@@ -3327,25 +3089,21 @@ Artículo 617. Reglas de cómputo de créditos.
 4. Los créditos contingentes, litigiosos o sometidos a condición suspensiva se computarán por su importe máximo, salvo que en el plan de reestructuración se hubieran incluido por una cantidad inferior. Si finalmente se materializaran, solo se verán afectados por la cuantía correspondiente al importe incluido en el plan.
 5. En el caso de créditos garantizados con garantía real, cuando el valor de la garantía sea inferior al de la obligación garantizada, el crédito por el exceso será tratado como no garantizado, conforme a la clase que le corresponda según esta ley. La parte del crédito cubierta por el valor de la garantía se considerará como crédito garantizado.
 Para determinar el valor de la garantía se estará a lo establecido en el título V del libro primero. Las certificaciones emitidas por el organismo rector del centro de negociación o del mercado secundario de que se trate, en caso de garantías sobre valores mobiliarios cotizados, o por una sociedad de tasación homologada e inscrita en el registro especial del Banco de España, en caso de bienes inmuebles, se unirán al instrumento público como anejo.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 618. Principio general de vigencia de los contratos.
 1. La homologación de un plan de reestructuración, por sí sola, no afectará a los contratos con obligaciones recíprocas pendientes de cumplimiento. En particular, se tendrán por no puestas las cláusulas contractuales que establezcan la facultad de la otra parte de suspender o de modificar las obligaciones o los efectos del contrato, así como la facultad de resolución o la de extinción del contrato por el mero motivo de la presentación de la solicitud de homologación o su admisión a trámite, la homologación judicial del plan o cualquier otra circunstancia análoga o directamente relacionada con las anteriores.
 2. Los contratos necesarios para la continuidad de la actividad empresarial o profesional del deudor no podrán suspenderse, modificarse, resolverse o terminarse anticipadamente por el mero hecho de que el plan de reestructuración conlleve un cambio de control del deudor.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 619. Especialidades para determinados acuerdos de compensación contractual.
 1. Lo previsto en el artículo anterior no será aplicable a los acuerdos de compensación contractual sujetos al Real Decreto-ley 5/2005, de 11 de marzo, de reformas urgentes para el impulso a la productividad y para la mejora de la contratación pública. El saldo resultante de la aplicación de una cláusula de vencimiento anticipado de estos acuerdos quedará sujeto a las disposiciones de este título.
 2. En ningún caso quedará afectada por un plan de reestructuración la garantía financiera sujeta al Real Decreto-ley 5/2005, de 11 de marzo, de reformas urgentes para el impulso a la productividad y para la mejora de la contratación pública, ni la facultad de vencimiento anticipado de las obligaciones garantizadas, por la parte cubierta por la garantía.
 3. En ningún caso se podrán vencer anticipadamente, resolver o terminar los contratos de suministro de bienes, servicios o energía necesarios para la continuidad de la actividad empresarial o profesional del deudor, a menos que tales contratos se hubieran negociado en mercados organizados de modo que puedan ser sustituidos en cualquier momento por su valor de mercado.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 620. Resolución de contratos con obligaciones recíprocas pendientes de cumplimiento en interés de la reestructuración.
 1. Durante la negociación de un plan de reestructuración, el deudor podrá solicitar a la otra parte contratante la modificación o resolución de los contratos con obligaciones recíprocas pendientes de cumplimiento cuando esa modificación o resolución resulte necesaria para el buen fin de la reestructuración y prevenir el concurso.
 2. Si las partes no llegasen a un acuerdo sobre los términos de la modificación o las consecuencias de la resolución, el plan de reestructuración podrá prever la resolución de esos contratos. El crédito indemnizatorio derivado de la resolución también podrá quedar afectado por el plan.
 3. Sin perjuicio de lo dispuesto en el artículo anterior, los contratos de derivados podrán terminarse o cancelarse anticipadamente cuando ello resulte necesario para el buen fin de la reestructuración y prevenir el concurso. El saldo resultante de la liquidación también podrá quedar afectado por el plan.
 4. Las controversias que se susciten sobre la necesidad de resolver o terminar el contrato o la cuantía que debe satisfacer el deudor se tramitarán por el cauce de la impugnación u oposición al plan.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 621. Contratos de alta dirección.
 1. Cuando resulte necesario para el buen fin de la reestructuración, el plan de reestructuración podrá prever la suspensión o extinción de los contratos con consejeros ejecutivos y con el personal de alta dirección.
@@ -3353,14 +3111,12 @@ Artículo 621. Contratos de alta dirección.
 3. En caso de suspensión del contrato, este se podrá extinguir por voluntad del consejero ejecutivo o del alto directivo, con preaviso de un mes, conservando el derecho a la indemnización en los términos del apartado anterior.
 4. Las controversias que se susciten se tramitarán por el incidente concursal ante el juez competente para la homologación.
 5. La sentencia que recaiga será recurrible en suplicación.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_086` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:ec0297366f18 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:2236bcb55d91 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 622. Clases de créditos.
 Los acreedores titulares de créditos afectados por el plan de reestructuración votarán agrupados por clases de créditos.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 623. Criterios generales de formación de clases.
 1. La formación de clases debe atender a la existencia de un interés común a los integrantes de cada clase determinado conforme a criterios objetivos.
@@ -3371,56 +3127,46 @@ Artículo 623. Criterios generales de formación de clases.
 2.º Los que sean titularidad de entidades financieras, estén o no sujetas a supervisión prudencial, y con independencia de cuál sea el origen del crédito, incluyendo entre esas entidades, en su caso, a las aseguradoras respecto al seguro de crédito o al seguro de caución.
 3.º Los derivados de contratos de naturaleza análoga como los arrendamientos financieros o las operaciones de financiación de bienes vendidos con reserva de dominio, aval o contra-aval, factoring y confirming.
 No se considerarán como créditos financieros los derivados de operaciones comerciales, aunque tuvieran aplazada su exigibilidad, salvo que hayan sido cedidos a una entidad financiera.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 624. Créditos con garantía real.
 Los créditos con garantía real sobre bienes del deudor constituirán una clase única, salvo que la heterogeneidad de los bienes o derechos gravados justifique su separación en dos o más clases.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 624. bis. Créditos de derecho público.
 Los créditos de derecho público constituirán una clase separada entre las clases de su mismo rango concursal.
-Se añade por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 625. Confirmación judicial facultativa de las clases de acreedores.
 El deudor y los acreedores que representen más del cincuenta por ciento del pasivo que vaya a quedar afectado por el plan de reestructuración estarán legitimados para solicitar la confirmación judicial de la correcta formación de las clases con carácter previo a la solicitud de homologación del plan de reestructuración.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 626. Procedimiento para la confirmación judicial de las clases.
 1. Cualquiera de los legitimados podrá solicitar la confirmación de una o varias clases al juez competente para conocer de la homologación del plan. A la solicitud deberá acompañarse la acreditación de la comunicación de la propuesta de formación de la clase o clases a las partes afectadas por la confirmación judicial, donde se les haya anunciado la presentación de esta solicitud.
 2. El juez, si considera que posee competencia internacional y territorial, dictará providencia admitiendo la solicitud a trámite. La providencia se publicará en el Registro público concursal.
 3. Los acreedores que puedan verse afectados por la formación de clases solicitada podrán presentar escrito de oposición dentro de los diez días siguientes a la publicación de la providencia. El juez resolverá por medio de sentencia dentro de los cinco días siguientes a la conclusión del plazo de oposición. La resolución judicial no será susceptible de recurso alguno.
 4. En el caso de que se hayan confirmado las clases propuestas por el solicitante, la formación de clases no podrá invocarse como motivo de impugnación u oposición a la homologación judicial del plan.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 627. Comunicación de la propuesta.
 1. La propuesta del plan de reestructuración deberá ser comunicada a todos los acreedores cuyos créditos pudieran quedar afectados.
 2. La comunicación deberá ser individual, por vía postal o electrónica; o, si no fuera posible por desconocerse su identidad o dirección, mediante anuncio en la página web de la sociedad, con indicación del lugar donde los acreedores que acrediten legitimación podrán examinar el contenido del plan. Si no fuera posible la comunicación por estos medios, el experto en la reestructuración, cuando haya sido nombrado, o en su defecto quienes vayan a pedir la homologación del plan, solicitarán al letrado de la Administración de Justicia del juzgado competente para conocer de la homologación que ordene la publicación de un edicto en el Registro público concursal, con indicación del lugar donde los acreedores que acrediten legitimación podrán examinar el contenido del plan.
 En el caso de los acreedores públicos, la comunicación se realizará, en todo caso, mediante el servicio establecido en la sede electrónica de cada entidad, y a través del cual se podrá aportar la información del correspondiente formulario normalizado.
 3. En el caso de acreedores vinculados por un pacto de sindicación, se aplicarán las reglas contractuales sobre comunicación del deudor con los acreedores, si las hubiera.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 628. Derecho de voto.
 1. Todos los acreedores cuyos créditos pudieran quedar afectados por el plan tienen derecho de voto.
 2. En el caso de los créditos con garantía personal o real de tercero, la legitimación para ejercitar el derecho de voto corresponde al acreedor principal. Las relaciones entre el acreedor y el garante se regirán por los pactos que sobre el particular hubiesen establecido y, en su defecto, por las normas aplicables a la obligación que hubieren contraído.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_087` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:3f3433a2d682 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:977557a775b5 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 628 bis. Derechos de información y consulta de las personas trabajadoras.
 Cualquier modificación o extinción de la relación laboral que tenga lugar en el contexto del plan de reestructuración, se llevará a cabo de acuerdo con la legislación laboral aplicable incluyendo, en particular, las normas de información y consulta de las personas trabajadoras.
-Se añade por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 629. Aprobación del plan de reestructuración por cada clase de créditos.
 1. El plan de reestructuración se considerará aprobado por una clase de créditos afectados si hubiera votado a favor más de los dos tercios del importe del pasivo correspondiente a esa clase.
 2. En el caso de que la clase estuviera formada por créditos con garantía real, el plan de reestructuración se considerará aprobado si hubieran votado a favor tres cuartos del importe del pasivo correspondiente a esta clase.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 630. Pactos de sindicación.
 1. Cuando el plan de reestructuración afecte a créditos vinculados por un pacto de sindicación, se respetarán los pactos contractuales sobre procedimiento y ejercicio del derecho de voto y se aplicarán las mayorías establecidas en el artículo anterior, salvo que el propio pacto de sindicación prevea una mayoría inferior para aprobar esos efectos.
 2. En ambos casos, y si vota a favor la mayoría necesaria, se entenderá que aceptan el plan de reestructuración la totalidad de los créditos sindicados. Si no se obtiene la mayoría necesaria, se computarán los votos individualmente, salvo que los créditos sindicados formen una única clase, en cuyo caso se considerará que el plan de reestructuración no ha sido aprobado por esa clase.
 3. Salvo que hayan quedado afectados en virtud de las cláusulas contractuales del propio pacto de sindicación, los acreedores que no hayan votado a favor del plan podrán oponerse o impugnarlo de conformidad con lo previsto en este título.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 631. Decisión de los socios sobre la aprobación del plan.
 1. Cuando el plan de reestructuración contenga medidas que requieran el acuerdo de los socios de la sociedad deudora, se estará a lo establecido para el tipo legal que corresponda.
@@ -3434,14 +3180,12 @@ Si la junta no hubiera sido convocada, no llegase a constituirse, o no aprobara 
 5.ª El acuerdo de la junta que apruebe el plan de reestructuración será impugnable exclusivamente por el cauce y en el plazo previstos para la impugnación u oposición a la homologación. En el caso de que la junta se haya celebrado con posterioridad a la solicitud de homologación del plan, el plazo de impugnación comenzará para los socios en el momento en que se hubiese celebrado la junta. Las impugnaciones del acuerdo de la junta se acumularán a la impugnación u oposición al plan por parte de los acreedores, si las hubiese, y se tramitarán como cuestión incidental de previo pronunciamiento.
 3. Salvo por lo que respecta a la formación de la voluntad social de conformidad con lo previsto en este Artículo, cualquier operación societaria que prevea el plan deberá ajustarse a la legislación societaria aplicable. En particular, en el caso de que el plan prevea una modificación estructural, los acreedores a los que afecte el plan no tendrán los derechos de tutela individual reconocidos en el libro primero del Real Decreto-ley 5/2023, de 28 de junio, por el que se adoptan y prorrogan determinadas medidas de respuesta a las consecuencias económicas y sociales de la Guerra de Ucrania, de apoyo a la reconstrucción de la isla de La Palma y a otras situaciones de vulnerabilidad; de transposición de Directivas de la Unión Europea en materia de modificaciones estructurales de sociedades mercantiles y conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores; y de ejecución y cumplimiento del Derecho de la Unión Europea.
 4. Cuando se solicite la homologación de un plan de reestructuración en estado de insolvencia actual o inminente de la sociedad deudora, los socios no tendrán derecho de preferencia en la suscripción de nuevas acciones o en la asunción de las nuevas participaciones, en particular cuando el plan prevea una reducción del capital social a cero o por debajo de la cifra mínima legal y simultáneamente el aumento del capital.
-Se modifica el apartado 3 por la disposición final 4.4 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#df-4 Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_088` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:b648a84fdd6d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:d923377d61cb · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 632. Régimen especial de la conversión en acciones o participaciones sociales.
 A los efectos de la conversión de créditos en acciones o participaciones sociales, con o sin prima, se entenderá que los créditos a compensar son líquidos, vencidos y exigibles.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 633. Contenido del plan de reestructuración.
 Los planes de reestructuración sometidos a este título contendrán, como mínimo, las siguientes menciones:
@@ -3457,33 +3201,28 @@ Los planes de reestructuración sometidos a este título contendrán, como míni
 10.ª La exposición de las condiciones necesarias para el éxito del plan de reestructuración y de las razones por las que ofrece una perspectiva razonable de garantizar la viabilidad de la empresa, en el corto y medio plazo, y evitar el concurso del deudor.
 11.ª Las medidas de información y consulta con los trabajadores que, de conformidad con la legislación laboral aplicable, se hayan adoptado o se vayan a adoptar, incluida la información de contenido económico relativa al plan de reestructuración, así como las previstas en los casos de adopción de las medidas de reestructuración operativas.
 12.ª En el caso de que se pretenda que el plan de reestructuración afecte al crédito público, se incluirá la acreditación de encontrarse al corriente en el cumplimiento de las obligaciones tributarias y frente a la Seguridad Social mediante la presentación de las correspondientes certificaciones emitidas por la Agencia Estatal de Administración Tributaria y la Tesorería General de la Seguridad Social.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 634. Formalización del plan de reestructuración.
 1. El plan de reestructuración deberá ser formalizado en instrumento público por quienes lo hayan suscrito, en el que se incluirá la certificación del experto en la reestructuración, si estuviera nombrado, y en otro caso de auditor, sobre la suficiencia de las mayorías que se exigen para aprobar el plan.
 2. El instrumento público en que se formalice el plan tendrá la consideración de documento sin cuantía a los efectos de determinación de los honorarios del notario que lo autorice.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 635. Homologación judicial.
 La homologación judicial del plan de reestructuración será necesaria en cualquiera de los siguientes casos:
 1.º Cuando se pretenda extender sus efectos a acreedores o clases de acreedores que no hubieran votado a favor del plan o a los socios del deudor persona jurídica;
 2.º Cuando se pretenda la resolución de contratos en interés de la reestructuración;
 3.º Cuando se pretenda proteger la financiación interina y la nueva financiación que prevea el plan, así como los actos, operaciones o negocios realizados en el contexto de este frente a acciones rescisorias en los términos previstos en este título, y reconocer a esa financiación las preferencias de cobro previstas en el libro primero.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 636. Presupuesto objetivo.
 1. La homologación judicial del plan de reestructuración aprobado de conformidad con lo previsto en este título se podrá solicitar cuando el deudor se encuentre en probabilidad de insolvencia o en estado de insolvencia inminente.
 2. Cuando el deudor se encuentre en estado de insolvencia actual, se podrá solicitar la homologación del plan siempre que no hubiera sido admitida a trámite solicitud de concurso necesario.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 637. Suspensión de la solicitud de concurso voluntario.
 1. Si se estuviera negociando un plan de reestructuración sin comunicación previa, la solicitud de concurso presentada por el deudor podrá ser suspendida por el juez a instancia del experto en la reestructuración, si hubiera sido nombrado, o de los acreedores que, en el momento de la solicitud, representen más del cincuenta por ciento del pasivo que pudiera quedar afectado por el plan de reestructuración. En la solicitud deberá acreditarse la presentación de un plan de reestructuración por parte de los acreedores que tenga probabilidad de ser aprobado.
 2. La suspensión se levantará transcurrido un mes si los acreedores no hubieran presentado la solicitud de homologación del plan de reestructuración.
 3. Lo dispuesto en este artículo no será aplicable cuando el deudor sea una persona natural o una sociedad cuyos socios o algunos de ellos sean legalmente responsables de las deudas sociales.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_089` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:6834ce109f68 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:d7a3c8d169b1 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 638. Requisitos para la homologación del plan de reestructuración aprobado por todas las clases de acreedores.
 El plan de reestructuración, para ser homologado, deberá reunir los siguientes requisitos:
@@ -3492,89 +3231,73 @@ El plan de reestructuración, para ser homologado, deberá reunir los siguientes
 3.º Que haya sido aprobado por todas las clases de créditos de conformidad con las previsiones de este título, por el deudor o, en su caso, por los socios.
 4.º Que los créditos dentro de la misma clase sean tratados de forma paritaria.
 5.º Que haya sido comunicado a todos los acreedores afectados conforme a lo establecido en esta ley.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 639. Requisitos para la homologación del plan de reestructuración no aprobado por todas las clases de acreedores.
 Como excepción a lo previsto en el ordinal 3.º del artículo anterior, también podrá ser homologado el plan de reestructuración que no haya sido aprobado por todas las clases de créditos si ha sido aprobado por:
 1.º Una mayoría simple de las clases, siempre que al menos una de ellas sea una clase de créditos que en el concurso habrían sido calificados como créditos con privilegio especial o general; o, en su defecto, por
 2.º Al menos una clase que, de acuerdo con la clasificación de créditos prevista por esta ley, pueda razonablemente presumirse que hubiese recibido algún pago tras una valoración de la deudora como empresa en funcionamiento. En este caso, la homologación del plan requerirá que la solicitud vaya acompañada de un informe del experto en la reestructuración sobre el valor de la deudora como empresa en funcionamiento.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 640. Aprobación por el deudor y, en su caso, los socios.
 1. Si el deudor fuera persona natural, la homologación del plan de reestructuración requerirá que haya sido aprobado por este.
 2. Si el deudor fuera una persona jurídica, la homologación del plan de reestructuración requerirá que haya sido aprobado por los socios legalmente responsables de las deudas sociales. En caso de que estos socios no existieran, y el plan contuviera medidas que requieran acuerdo de la junta de socios, el plan de reestructuración se podrá homologar aunque no haya sido aprobado por los socios si la sociedad se encuentra en situación de insolvencia actual o inminente.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 641. Competencia para la homologación.
 La competencia para conocer de la homologación de un plan de reestructuración corresponderá al juez de lo mercantil que fuera competente para la declaración del concurso del deudor. Si el deudor o deudores hubieran efectuado la comunicación de inicio de negociaciones con los acreedores, la competencia corresponderá al juez titular actual del juzgado que hubiera tenido por efectuada esa comunicación.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 642. Planes conjuntos de reestructuración.
 1. Los deudores que hubieran efectuado una comunicación conjunta podrán solicitar bien la homologación individual o conjunta de los respectivos planes de reestructuración o de alguno de ellos, bien la homologación de un plan conjunto de reestructuración.
 2. En el caso de solicitud de homologación conjunta de distintos planes de reestructuración o de homologación o de un plan conjunto de reestructuración, los requisitos para la homologación deberán cumplirse en relación con cada uno de los deudores.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 643. Solicitud de la homologación.
 1. La solicitud de homologación del plan de reestructuración podrá ser presentada por el deudor o por cualquier acreedor afectado que lo haya suscrito e irá firmada por procurador y abogado. En la solicitud se indicará el lugar donde el plan esté a disposición de los acreedores que acrediten su legitimación y, en su caso, del deudor, con posibilidad de acceder a su contenido por medios telemáticos.
 2. La competencia para solicitar la homologación del plan de reestructuración de una persona jurídica corresponde al órgano de administración.
 3. A la solicitud se acompañará copia íntegra del instrumento público en el que se haya formalizado el plan, incluida la certificación de auditor sobre la suficiencia de las mayorías que se exigen para que se homologue el plan, de acuerdo con lo previsto en esta ley, del informe que, en su caso, haya sido emitido por el experto en la reestructuración y, en el caso de que se pretenda que el plan de reestructuración afecte al crédito público de las certificaciones emitidas por la Agencia Estatal de Administración Tributaria y la Tesorería General de la Seguridad Social que acrediten el cumplimiento del requisito previsto en el artículo 616.2.1.º.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 644. Admisión a trámite.
 1. Una vez recibida la solicitud de homologación, el juez, de considerarse competente, dictará providencia admitiéndola a trámite. En la providencia expresará los motivos en los que se base su competencia, en particular si se basa en la localización del centro de los intereses principales o de un establecimiento del deudor en su territorio, y decretará la prohibición de iniciar ejecuciones judiciales o extrajudiciales sobre los bienes del deudor y la paralización de las ejecuciones ya iniciadas hasta que se resuelva sobre la homologación.
 2. Si considera que carece de competencia internacional o territorial, el juez, previa audiencia del solicitante y del Ministerio Fiscal por el plazo común de cinco días, resolverá al siguiente mediante auto. Contra el auto que declare la falta de competencia, el solicitante podrá interponer recurso de apelación.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_090` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:abca8e6a4b31 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c5be84aaa110 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 645. Publicación de la providencia.
 El letrado de la Administración de Justicia ordenará la publicación de la providencia en el Registro público concursal por medio de edicto que contendrá los datos que identifiquen el deudor, el órgano jurisdiccional competente y el fundamento de su competencia, el número del procedimiento judicial de homologación, la fecha del plan de reestructuración, con la indicación de que el plan está a disposición de los acreedores en el juzgado competente para conocer de la homologación, con posibilidad de acceder a su contenido por medios telemáticos o indicará el lugar donde el plan está a disposición de los acreedores que acrediten su legitimación y, en su caso, del deudor, con posibilidad de acceder a su contenido por medios telemáticos.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 646. Impugnación de la competencia.
 1. Cualquier acreedor, o el propio deudor si no hubiera solicitado la homologación del plan de reestructuración, podrá formular declinatoria por falta de competencia internacional o territorial en el plazo de diez días a contar desde la publicación de la providencia en el Registro público concursal.
 2. La declinatoria se tramitará y decidirá de conformidad con lo previsto en la legislación procesal civil.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 647. Auto de homologación.
 1. Salvo que de la documentación presentada se deduzca manifiestamente que no se cumplen los requisitos exigidos en la sección 1.ª de este capítulo, el juez homologará el plan de reestructuración.
 2. La homologación tendrá lugar mediante auto que se adoptará dentro de los quince días siguientes a la publicación de la providencia de admisión a trámite de la solicitud en el Registro público concursal. En el auto, se identificarán los acreedores con garantía real que hayan votado en contra del plan y que pertenezcan a una clase que no lo haya aprobado.
 3. El auto de homologación determinará el alzamiento de la suspensión de los procedimientos de ejecución de créditos no afectados por el plan de reestructuración, así como el sobreseimiento de los restantes procedimientos de ejecución.
 4. Si el propio plan de reestructuración conllevase alguna operación societaria, el control de legalidad lo realizará el juez y dejará constancia de ello en el auto.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 648. Publicidad del auto de homologación.
 El auto de homologación del plan se publicará de inmediato en el Registro público concursal.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 649. Eficacia del auto de homologación.
 Una vez homologado, los efectos del plan de reestructuración se extienden inmediatamente a todos los créditos afectados, al propio deudor y, si fuera sociedad, a sus socios, aunque el auto no sea firme.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 650. Actos de ejecución del plan.
 1. Los actos de ejecución del plan que sean inscribibles en los registros públicos se inscribirán en estos, conforme a la legislación que les sea aplicable.
 2. Cuando el plan contuviera medidas que requirieran acuerdo de junta o asamblea de socios y esta no las hubiera acordado, los administradores de la sociedad y, si no lo hicieren, quien designe el juez a propuesta de cualquier acreedor legitimado, tendrán las facultades precisas para llevar a cabo los actos necesarios para su ejecución, así como para las modificaciones estatutarias que sean precisas. En estos casos, el auto de homologación será título suficiente para la inscripción en el Registro mercantil de las modificaciones estatutarias contenidas en el plan de reestructuración.
 3. Cuando el plan contuviera medidas de reestructuración operativa, éstas deberán llevarse a cabo de acuerdo con las normas que les sean aplicables. Las controversias que se susciten en relación con las mismas se sustanciarán ante la jurisdicción competente.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 651. Titulares de derechos de garantía real.
 1. Los acreedores titulares de derechos de garantía real que hayan votado en contra del plan y pertenezcan a una clase en la que el voto favorable hubiera sido inferior al voto disidente, tendrán derecho a instar la realización de los bienes o derechos gravados en el plazo de un mes a contar desde la publicación del auto de homologación en el Registro público concursal. La ejecución podrá iniciarse sin testimonio del auto de homologación, pero deberá aportarse al procedimiento en cuanto se le facilite. El ejercicio de este derecho producirá el vencimiento del crédito originario garantizado.
 2. El plan podrá prever la sustitución de este derecho por la opción de cobrar en efectivo, en un plazo no superior a ciento veinte días, la parte del crédito cubierta por el valor de la garantía conforme a lo establecido en el título V del libro primero. En caso de falta de pago del crédito, el acreedor tendrá derecho a la ejecución de la garantía.
 3. Si la cantidad obtenida en la realización de los bienes o derechos gravados fuese menor que la deuda garantizada, pero mayor que el valor de la garantía recogido en el plan de reestructuración, el ejecutante hará suya toda la cantidad resultante de la ejecución. La diferencia entre esa cantidad y el valor de la garantía se deducirá de lo que, en su caso, hubiese recibido o deba recibir conforme al plan de reestructuración por la parte del crédito no garantizada. Si la cantidad obtenida fuese inferior al valor de la garantía, el acreedor hará suya toda la cantidad resultante de la ejecución, y la parte remanente quedará insatisfecha.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_091` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:d1ebc932a562 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:f2a7715d59a3 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 652. Garantías de terceros.
 1. Los acreedores afectados que no hubieran votado a favor del plan de reestructuración mantendrán sus derechos frente a terceros que hayan constituido garantía personal o real para la satisfacción de su crédito. Respecto de los acreedores que hayan votado a favor del plan, el mantenimiento de sus derechos frente a los terceros obligados dependerá de lo que hubiesen acordado en la respectiva relación jurídica y, en su defecto, de las normas aplicables a esta.
 2. Como excepción a lo establecido en el apartado anterior, los efectos del plan de reestructuración de una sociedad de un grupo se pueden extender también, en las condiciones previstas en este, a las garantías personales o reales prestadas por cualquier otra sociedad del mismo grupo no sometida al plan de reestructuración, cuando la ejecución de la garantía pueda causar la insolvencia de la garante y de la propia deudora.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 653. Impugnación de la homologación.
 El auto de homologación del plan de reestructuración podrá ser impugnado ante la Audiencia Provincial en los términos previstos en esta sección.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 654. Impugnación del auto de homologación del plan aprobado por todas las clases de créditos.
 Dentro de los quince días siguientes a la publicación del auto de homologación en el Registro público concursal, los titulares de créditos afectados que no hayan votado a favor del plan de reestructuración aprobado por todas las clases de créditos podrán impugnar el auto por los siguientes motivos:
@@ -3587,7 +3310,6 @@ Dentro de los quince días siguientes a la publicación del auto de homologació
 7.º Que el plan no supere la prueba del interés superior de los acreedores.
 Se considerará que el plan no supera esta prueba cuando sus créditos se vean perjudicados por el plan de reestructuración en comparación con su situación en caso de liquidación concursal de los bienes del deudor, individualmente o como unidad productiva. A los efectos de comprobar la satisfacción de esta prueba, se comparará el valor de lo que reciban conforme al plan de reestructuración con el valor de lo que pueda razonablemente presumirse que hubiesen recibido en caso de liquidación concursal. Para calcular este último valor, se considerará que el pago de la cuota de liquidación tiene lugar a los dos años de la formalización del plan.
 8.º Que el deudor haya incumplido la obligación de encontrarse al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 655. Impugnación del auto de homologación del plan no aprobado por todas las clases de crédito.
 1. El auto de homologación de un plan de reestructuración que no haya sido aprobado por todas las clases de créditos podrá ser impugnado por los motivos previstos en el artículo anterior por los acreedores que no hayan votado a favor del plan, con independencia de que pertenezcan o no a una clase que haya aprobado dicho plan.
@@ -3598,10 +3320,9 @@ Artículo 655. Impugnación del auto de homologación del plan no aprobado por t
 4.º Que la clase a la que pertenezca el acreedor o acreedores impugnantes vaya a mantener o recibir derechos, acciones o participaciones con un valor inferior al importe de sus créditos si una clase de rango inferior o los socios van a recibir cualquier pago o conservar cualquier derecho, acción o participación en el deudor en virtud del plan de reestructuración.
 5.º En caso de que el plan afecte al crédito público, que el deudor haya incumplido la obligación de encontrarse al corriente en el cumplimiento de sus obligaciones tributarias y frente a la Seguridad Social.
 3. Por excepción a lo establecido en el ordinal 4.º del apartado anterior, se podrá confirmar la homologación del plan de reestructuración, aunque no se cumpla esa condición, cuando sea imprescindible para asegurar la viabilidad de la empresa y los créditos de los acreedores afectados no se vean perjudicados injustificadamente.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_092` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:a435c8c29eaf · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c3f7fcf03105 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 656. Impugnación del auto de homologación del plan no aprobado por los socios.
 1. Cuando los socios de la sociedad deudora no hayan aprobado el plan de reestructuración, podrán impugnar el auto de homologación por cualquiera de los siguientes motivos:
@@ -3611,42 +3332,35 @@ Artículo 656. Impugnación del auto de homologación del plan no aprobado por l
 4.º Que el plan no ofrezca una perspectiva razonable de evitar el concurso y asegurar la viabilidad de la empresa en el corto y medio plazo.
 5.º Que una clase de acreedores afectados vaya a recibir, como consecuencia del cumplimiento del plan, derechos, acciones o participaciones, con un valor superior al importe de sus créditos.
 2. En el caso de que la aprobación del plan requiera acuerdo de los socios y estos no lo hayan aprobado, solo aquellos que hayan votado en contra tendrán legitimación para impugnarlo.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 657. Impugnación de la resolución de contratos.
 Cuando en el auto de homologación del plan de reestructuración se hubiera acordado la resolución de un contrato con obligaciones recíprocas pendientes de cumplimiento, la parte afectada podrá impugnar esa resolución por cualquiera de los siguientes motivos:
 1.º Que esa resolución del contrato no resulte necesaria para asegurar el buen fin de la reestructuración y prevenir el concurso.
 2.º Que no sea adecuada la indemnización prevista en el plan por la resolución anticipada del contrato.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 658. Tramitación de la impugnación.
 1. Todas las impugnaciones se tramitarán conjuntamente por los trámites del incidente concursal. En todo caso, al escrito de impugnación se acompañará copia del auto de homologación.
 2. La impugnación se interpondrá ante la Audiencia Provincial. Si la impugnación hubiera sido formulada dentro de plazo, el letrado de la Administración de Justicia acordará mediante decreto su admisión a trámite y lo comunicará al órgano jurisdiccional que hubiera dictado el auto impugnado a los efectos de que este remita las actuaciones a la Audiencia Provincial en el plazo de cinco días. En caso de que la impugnación fuera extemporánea, el letrado de la Administración de Justicia dará cuenta a la Sala, que declarará mediante auto la inadmisión de la impugnación. Contra este auto podrá interponerse recurso de queja, que se tramitará conforme a lo establecido en la legislación procesal civil.
 3. De las impugnaciones presentadas se dará traslado al deudor y a los acreedores adheridos al plan de reestructuración, para que puedan oponerse a la impugnación en un plazo de quince días.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 659. Sentencia.
 1. La sentencia que resuelva la impugnación deberá ser dictada dentro de los treinta días siguientes a aquel en que hubiera finalizado la tramitación del incidente.
 2. La sentencia que resuelva la impugnación tendrá la misma publicidad que el auto de homologación y sus efectos se producirán, sin posibilidad de suspensión o aplazamiento, el día siguiente al de su publicación en el Registro público concursal.
 3. La sentencia que resuelva la impugnación no será susceptible de recurso alguno.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 660. Efectos de la impugnación.
 La impugnación del auto de homologación del plan de reestructuración carecerá de efectos suspensivos.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 661. Efectos de la sentencia estimatoria de la impugnación.
 1. La sentencia estimatoria de la impugnación declarará la no extensión de los efectos del plan únicamente frente a quien hubiera instado la impugnación, subsistiendo los efectos de la homologación frente a los demás acreedores y socios. En este caso, si los efectos no se pueden revertir, el impugnante tendrá derecho a la indemnización de los daños y perjuicios por parte del deudor.
 2. Como excepción a lo previsto en el apartado anterior, cuando la estimación de la impugnación se haya basado en la falta de concurrencia de las mayorías necesarias o en la formación defectuosa de las clases, la sentencia declarará la ineficacia del plan.
 3. La sentencia no perjudicará los derechos adquiridos por terceros de buena fe de acuerdo con la legislación hipotecaria.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 662. Solicitud de homologación con fase de contradicción previa.
 En la solicitud de homologación, el solicitante podrá requerir que, con carácter previo a la homologación del plan de reestructuración, las partes afectadas puedan oponerse a esta.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_093` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:c32d48fb16f7 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:2ebcd725e026 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 663. Especialidades.
 La oposición de las partes afectadas se tramitará por los cauces del incidente concursal con las especialidades siguientes:
@@ -3654,19 +3368,15 @@ La oposición de las partes afectadas se tramitará por los cauces del incidente
 2.ª La legitimación y los motivos de la oposición se sujetarán a las normas previstas para la impugnación del plan en la sección 3.ª de este capítulo, incluyendo la falta de competencia internacional o territorial.
 3.ª Todas las oposiciones, incluidas las fundadas en la falta de competencia judicial, se tramitarán conjuntamente, y se dará traslado de todas ellas al solicitante de la homologación para que, en un plazo común de quince días conteste a la oposición.
 4.ª La sentencia que resuelva sobre el incidente se dictará en un plazo de un mes y no será susceptible de recurso.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 664. Prohibición temporal de nuevas solicitudes.
 Una vez homologado un plan de reestructuración, no podrá solicitarse otra solicitud de homologación respecto del mismo deudor hasta que transcurra un año a contar desde la fecha de solicitud de la homologación del plan anterior.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 665. Financiación interina.
 Se considera financiación interina la concedida por quien no fuera acreedor o por acreedor preexistente si en el momento de la concesión fuera razonable y necesaria inmediatamente, bien para asegurar la continuidad total o parcial de la actividad empresarial o profesional del deudor durante las negociaciones con los acreedores hasta la homologación de ese plan, bien para preservar o mejorar el valor que tuvieran a la fecha de inicio de esas negociaciones el conjunto de la empresa o una o varias unidades productivas.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 666. Nueva financiación.
 A los efectos de esta ley se considerará nueva financiación la concedida por quien no fuera acreedor o por acreedor preexistente que, estando prevista en el plan de reestructuración, resulte necesaria para el cumplimiento de ese plan.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 667. Protección frente a acciones rescisorias.
 1. En caso de concurso posterior, si los créditos afectados por un plan de reestructuración anterior que hubiera sido homologado representasen al menos el cincuenta y uno por ciento del pasivo total, no serán rescindibles, salvo prueba de que se realizaron en fraude de acreedores:
@@ -3679,19 +3389,16 @@ Artículo 667. Protección frente a acciones rescisorias.
 3.º El pago de los salarios de los trabajadores por trabajos ya realizados;
 4.º Cualquier otro pago y desembolso efectuados en el curso ordinario de la actividad empresarial o profesional del deudor.
 3. En caso de concurso posterior, si los créditos afectados por un plan de reestructuración anterior que hubiera sido homologado representasen una proporción inferior a la prevista en el apartado 1, la financiación interina, la nueva financiación y los actos, operaciones o negocios mencionados en ese apartado serán rescindibles conforme a lo establecido en el libro primero de esta ley, sin que sean de aplicación las presunciones relativas de perjuicio para la masa activa.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 668. Financiación de personas especialmente relacionadas con el deudor.
 1. En caso de concurso posterior, cuando la financiación interina o la nueva financiación hubieran sido concedidas por personas especialmente relacionadas con el deudor, solo gozarán de la protección prevista en el apartado 1 del artículo anterior si los créditos afectados, excluidos los créditos de que fueran titulares esas personas, representen más del sesenta por ciento del pasivo total.
 2. Si no concurriese esa mayoría, la financiación interina o la nueva financiación otorgadas por personas especialmente relacionadas con el deudor quedarán sometidas a las normas sobre acciones concursales de rescisión contenidas en el libro primero de esta ley.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 669. Control judicial.
 En el trámite de homologación, el juez verificará que concurren los requisitos y las mayorías previstas en los artículos anteriores y que la nueva financiación no perjudica injustamente los intereses de los acreedores.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_094` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:b3e553e33fdf · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:a6b2fd2a72b0 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 670. Motivos de impugnación u oposición de efecto limitado.
 1. Además de los motivos establecidos en el capítulo anterior, cualquier acreedor afectado que no hubiera votado a favor del plan de reestructuración podrá impugnar u oponerse a la homologación del plan por cualquiera de los siguientes:
@@ -3700,13 +3407,11 @@ Artículo 670. Motivos de impugnación u oposición de efecto limitado.
 3.º Que la financiación interina, la nueva financiación o los actos, negocios y operaciones previstos para la ejecución del plan perjudican injustamente los intereses de los acreedores.
 2. Cualquier acreedor no afectado por el plan de reestructuración podrá impugnar u oponerse a la homologación por los motivos a que se refiere el apartado anterior y, además, por el motivo de que el plan no resulte necesario para evitar el concurso y asegurar la viabilidad de la empresa en el corto y medio plazo.
 3. En los casos a que se refieren los dos apartados anteriores, la estimación de la impugnación o de la oposición tendrá como único efecto que, en caso de concurso de acreedores, la financiación interina, la nueva financiación y los actos, operaciones o negocios realizados en ejecución del plan quedarán sometidos a las normas sobre acciones concursales de rescisión contenidas en el libro primero y los créditos correspondientes serán clasificados conforme a lo establecido en ese libro.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 671. Incumplimiento del plan de reestructuración.
 1. Una vez homologado, no se podrá pedir la resolución del plan de reestructuración por incumplimiento, ni la desaparición de los efectos extintivos o novatorios de los créditos afectados, salvo que el propio plan previese otra cosa.
 No obstante, los acreedores de derecho público afectados por el plan de reestructuración podrán, en todo caso, instar la resolución de dicho plan en cuanto a los créditos de derecho público, en caso de incumplimiento. El plan de reestructuración se entenderá incumplido tanto por el impago de cualquiera de los plazos de amortización de la deuda por créditos de derecho público en las condiciones previstas en el artículo 616 bis, como por la generación de deuda por cuota corriente tributaria y de seguridad social durante la vigencia del mismo.
 2. Si el incumplimiento del plan tuviera como causa la insolvencia, cualquier persona legitimada podrá solicitar la declaración de concurso.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 672. Nombramiento obligatorio de experto.
 1. El nombramiento de experto en la reestructuración solo procederá en los siguientes casos:
@@ -3720,61 +3425,51 @@ Artículo 672. Nombramiento obligatorio de experto.
 3.º Copia de la póliza de seguro de responsabilidad civil o garantía equivalente que tuviera vigente para responder de posibles daños que el experto pudiera causar en el ejercicio de las funciones propias del cargo.
 3. El nombramiento del experto se realizará por el juez mediante auto, que dictará a la mayor brevedad posible y, en todo caso, dentro del plazo de dos días a contar desde la solicitud. La designación del experto y su identidad se harán constar en el Registro público concursal.
 4. En el caso de comunicación conjunta o de planes conjuntos de reestructuración, se podrá designar el mismo experto para todos los deudores afectados.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 673. Supuesto especial de nombramiento de experto.
 1. Si no hubiera sido nombrado experto en la reestructuración, los acreedores que representen, al menos, el treinta y cinco por ciento del pasivo que, en el momento de la solicitud, pudiera quedar afectado por el plan de reestructuración, podrán solicitar al juez el nombramiento de uno determinado, razonando en la solicitud las circunstancias concurrentes en el caso para que sea necesario ese nombramiento.
 2. En la solicitud, que deberá acompañarse de los documentos referidos en el artículo anterior, los acreedores solicitantes o algunos de ellos deberán asumir expresamente la obligación de satisfacer la retribución del experto. La asunción de la obligación de pago quedará sin efecto si en el plan de reestructuración homologado por el juez se previera expresamente que la retribución del experto fuera a cargo del deudor.
 3. El juez dará traslado al deudor de la solicitud de los acreedores por plazo de dos días, quien podrá oponerse al nombramiento razonando que no es necesario o que no reúne las condiciones para el ejercicio del cargo. Igualmente, podrán solicitar el nombramiento de un experto distinto, en cuyo caso deberá asumir expresamente la obligación de satisfacer la retribución del que proponga.
 4. El juez, mediante auto, determinará si, atendiendo a las circunstancias del caso, procede o no el nombramiento solicitado y, en caso afirmativo, procederá al nombramiento del experto propuesto por los acreedores.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_095` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:37bed8fa6819 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:324e5ed6abfd · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 674. Condiciones subjetivas.
 El nombramiento de experto deberá recaer en la persona natural o jurídica, española o extranjera, que tenga los conocimientos especializados, jurídicos, financieros y empresariales, así como experiencia en materia de reestructuraciones o que acredite cumplir los requisitos para ser administrador concursal conforme a esta ley. Cuando la reestructuración que se pretende conseguir tuviera particularidades, bien por el sector en el que opera el deudor, bien por las dimensiones o la complejidad del activo o del pasivo, bien por la existencia de elementos transfronterizos, estas particularidades deberán ser tenidas en cuenta para el nombramiento del experto.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 675. Incompatibilidades y prohibiciones.
 No podrán ser propuestos ni nombrados expertos en la reestructuración y, en caso de ser nombrados, no podrán aceptar las siguientes personas:
 1.º Quienes hayan prestado servicios profesionales relacionados con la reestructuración al deudor o a personas especialmente relacionadas con esta en los últimos dos años, salvo que se prestaran como consecuencia de haber sido nombrado experto en una reestructuración previa.
 2.º Quienes se encuentren en alguna de las situaciones de incompatibilidad previstas en la legislación en materia de auditoría de cuentas en relación con el deudor o las personas especialmente relacionadas con este.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 676. Nombramiento del experto por el juez.
 1. El nombramiento de experto deberá ser realizado por el juez y recaerá en la persona que, reuniendo las condiciones establecidas en esta ley, hubieran propuesto el deudor o los acreedores que hubieran formulado la solicitud.
 2. Si el juez considerase, y así lo razonara, que el propuesto no reúne las condiciones establecidas en esta ley para el ejercicio de las funciones propias del cargo, solicitará a quien lo hubiera propuesto que, en el plazo de dos días, presente terna de posibles expertos de entre los que efectuará el nombramiento, siempre que reúnan esas condiciones.
 3. En los casos en los que el nombramiento recaiga en alguno de los que figuren en la terna, el nombramiento del experto será comunicado por el juzgado al designado por el medio más rápido. Dentro de los dos días siguientes a la recepción de la comunicación, el experto deberá comparecer ante el juzgado para aceptar o rechazar el cargo, con copia del documento en el que conste la retribución pactada y de la póliza de seguro de responsabilidad civil o garantía equivalente que tuviere vigente para responder de posibles daños que pudiera causar en el ejercicio de las funciones propias del cargo. La aceptación es voluntaria. Si el nombrado no aceptara o no compareciera, el juez procederá de inmediato a nuevo nombramiento, sin que esta circunstancia tenga consecuencia alguna para el experto inicialmente designado.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 677. Impugnación del nombramiento.
 1. El nombramiento como experto de quien no reúna las condiciones establecidas en esta ley, incurra en alguna incompatibilidad o prohibición, o de quien no tenga cobertura o garantía adecuada podrá ser impugnado en cualquier momento por quien acredite interés legítimo.
 2. La impugnación se tramitará por los cauces del incidente concursal.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 678. Sustitución del experto.
 1. Los acreedores que representen más del cincuenta por ciento del pasivo que, en el momento de la solicitud, pudiera quedar afectado por el plan de reestructuración podrán pedir al juez la sustitución del experto nombrado a solicitud del deudor o, en su caso, de una minoría de acreedores.
 2. La solicitud deberá acompañarse de los documentos exigidos en este título y del compromiso expreso de los acreedores, o de algunos de ellos, de satisfacer la retribución del experto. La asunción de la obligación de pago quedará sin efecto si, en el plan de reestructuración homologado por el juez, se previera expresamente que la retribución del experto sustituto fuera a cargo del deudor.
 3. El juez acordará la sustitución mediante auto, que podrá impugnarse por los motivos y por el cauce previsto en el artículo anterior.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 679. Funciones del experto.
 El experto asistirá al deudor y a los acreedores en las negociaciones y en la elaboración del plan de reestructuración, y elaborará y presentará al juez los informes exigidos por esta ley y aquellos otros que el juez considere necesarios o convenientes.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 680. Deberes de diligencia, independencia e imparcialidad.
 El experto ejercerá las funciones propias del cargo con la diligencia propia de un profesional especializado en reestructuraciones y con independencia e imparcialidad tanto respecto del deudor como de los acreedores.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 681. Responsabilidad civil del experto.
 1. El experto responderá por los daños y perjuicios causados al deudor o a los acreedores por infracción de los deberes de diligencia, independencia e imparcialidad.
 2. El experto deberá tener suscrito un seguro de responsabilidad civil o garantía equivalente proporcional a la naturaleza y alcance del riesgo cubierto por cuya virtud el asegurador o entidad de crédito se obligue dentro de los límites pactados, a cubrir el riesgo del nacimiento a cargo del propio experto asegurado de la obligación de indemnizar por los daños y perjuicios causados en el ejercicio de su función. Cuando el experto sea una persona jurídica recaerá sobre esta la exigencia de suscripción del seguro de responsabilidad civil o garantía equivalente.
 3. La acción de responsabilidad se tramitará por los cauces del incidente concursal.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_096` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:19e2b706e1f1 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:9e27da4c663f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 682. Ámbito de aplicación.
 1. Las reglas especiales establecidas en este título serán de aplicación a las personas naturales o jurídicas que lleven a cabo una actividad empresarial o profesional, siempre que, de acuerdo con el balance del ejercicio anterior al que se haga la comunicación o se presente la solicitud de homologación, reúnan las circunstancias siguientes:
@@ -3782,20 +3477,17 @@ Artículo 682. Ámbito de aplicación.
 2.ª Que el volumen de negocios anual o balance general anual no supere los diez millones de euros.
 2. No serán aplicables las especialidades previstas en este título cuando la sociedad pertenezca a un grupo obligado a consolidar.
 3. Tampoco serán aplicables cuando el deudor tenga la condición de microempresa y deba quedar sujeto al procedimiento especial del libro tercero.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 683. Especialidades en materia de comunicación.
 1. En la comunicación de la existencia de negociaciones con sus acreedores, o la intención de iniciarlas de inmediato, para alcanzar un plan de reestructuración, deberá especificar el deudor que concurren las circunstancias a que se refiere el artículo anterior. Si se acreditara que. a pesar de concurrir, no se hubiera especificado en la comunicación, quedará esta sin efecto y la persona natural o jurídica que la hubiera realizado no podrá efectuar otra nueva hasta que transcurra un año de la anterior.
 2. Efectuada la comunicación, la tramitación de solicitud de declaración de concurso presentada por el deudor no se podrá suspender a instancia de los acreedores, ni del experto en la reestructuración.
 3. Los efectos de la comunicación de apertura de negociaciones a solicitud del deudor solo podrán prorrogarse por una sola vez. El deudor será el único legitimado para solicitar la prórroga de los efectos de la comunicación de apertura de negociaciones.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 684. Especialidades en materia de plan de reestructuración.
 1. El plan de reestructuración se podrá presentar en el modelo oficial, que estará disponible por medios electrónicos en la sede judicial electrónica, en las notarías u oficinas del registro mercantil y estará adaptado a las necesidades de las pequeñas empresas y se facilitará, además de en castellano, en las demás lenguas oficiales del Estado para, en su caso, su uso en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos. Incluirá directrices prácticas sobre la manera de redactar el plan de reestructuración de conformidad con la normativa. El instrumento público que se formalice tendrá la consideración de documento sin cuantía a los efectos de determinación de los honorarios del notario que lo autorice. Los folios de la matriz y de las primeras copias que se expidan no devengarán cantidad alguna.
 2. La homologación del plan de reestructuración solo podrá solicitarse si el deudor y, en su caso, los socios de la sociedad deudora lo hubieran aprobado.
 3. La confirmación facultativa de las clases de acreedores solo podrá ser solicitada por el deudor.
 4. Aunque no haya sido aprobado por todas las clases de acreedores, el plan de reestructuración podrá ser homologado si la clase o clases de acreedores que no lo hayan aprobado reciben un trato más favorable que cualquier otra clase de rango inferior.
-Se modifica por el art. único.152 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 685. Ámbito del procedimiento especial.
 1. El procedimiento especial para microempresas será aplicable a los deudores que sean personas naturales o jurídicas que lleven a cabo una actividad empresarial o profesional y que reúnan las siguientes características:
@@ -3805,17 +3497,15 @@ Artículo 685. Ámbito del procedimiento especial.
 3. El procedimiento especial afectará a la totalidad de los bienes y derechos integrados en el patrimonio del deudor en la fecha de apertura del procedimiento especial y los que se reintegren en el mismo o adquiera durante el procedimiento, con excepción, en su caso, de los bienes y derechos legalmente inembargables. Si el deudor estuviera casado, serán de aplicación los artículos relativos al régimen económico matrimonial del capítulo I del título IV del libro primero.
 4. El procedimiento afectará a todos los acreedores del deudor, con independencia del origen y naturaleza de la deuda.
 5. El procedimiento especial para microempresas podrá tramitarse como procedimiento de continuación o como procedimiento de liquidación con o sin transmisión de la empresa en funcionamiento.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 686. Presupuesto objetivo del procedimiento especial.
 1. El procedimiento especial será aplicable a aquellas microempresas que se encuentren en probabilidad de insolvencia, en estado de insolvencia inminente o en insolvencia actual.
 2. El deudor tendrá el deber legal de solicitar la apertura del procedimiento especial dentro de los dos meses siguientes a la fecha en que hubiere conocido o debido conocer el estado de insolvencia actual. Salvo prueba en contrario, se presumirá que el deudor ha conocido que se encuentra en estado de insolvencia actual cuando hubiera acaecido alguno de los hechos que pueden servir de fundamento a una solicitud de cualquier otro legitimado.
 3. El procedimiento especial de liquidación sin transmisión de la empresa en funcionamiento regulado en este libro requerirá la existencia de insolvencia actual o inminente, si lo solicita el deudor, o actual, si lo solicitan legitimados distintos del deudor.
 4. Si al menos el ochenta y cinco por ciento de los créditos correspondiesen a acreedores públicos, el procedimiento especial solo podrá tramitarse como procedimiento de liquidación.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_097` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:d2af686f5386 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:eec5f12f27ca · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 687. Forma de celebración y notificación de los actos procesales.
 1. Las comparecencias, declaraciones, vistas y, en general, todos los actos procesales del procedimiento especial se realizarán mediante presencia telemática.
@@ -3828,13 +3518,11 @@ La sentencia se documentará en un soporte audiovisual apto para la grabación y
 5. En aquellos casos en los que se permita recurso, el plazo para recurrir comenzará a contar desde que se notificase a la parte la resolución dictada mediante el traslado de copia de la grabación original o el acceso electrónico a la misma, junto con el testimonio del texto redactado referido en el apartado 3. El recurso no tendrá efectos suspensivos, sin perjuicio de la facultad del juez de acordar la suspensión de actuaciones que puedan ser afectadas por su resolución conforme a lo previsto en la legislación procesal civil.
 6. La participación del deudor en el procedimiento especial requerirá asistencia letrada y representación procesal mediante procurador.
 7. Los datos correspondientes a los formularios normalizados del libro tercero destinados a la Agencia Estatal de Administración Tributaria y a la Tesorería General de la Seguridad Social se deben trasladar de forma síncrona a través de servicios de interconexión e intercambio de datos desde la Administración de Justicia a la sede electrónica de dichos organismos.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 688. Presentación de información o documentación gravemente inexacta o falsa.
 1. El procedimiento especial se calificará como culpable, en todo caso, cuando el deudor hubiera cometido inexactitud grave en cualquiera de los formularios normalizados remitidos o en los documentos acompañados a los mismos presentados durante la tramitación del procedimiento especial, o hubiera acompañado o presentado documentos falsos.
 2. Si el juez, las partes o, en su caso, la administración concursal, apreciaran la posible existencia de un hecho que ofrezca apariencia de delito no perseguible únicamente a instancia de persona agraviada, se acordará poner a disposición del Ministerio Fiscal el expediente judicial electrónico, por si hubiere lugar al ejercicio de la acción penal.
 Se entenderá que se incurre en inexactitud grave cuando el importe total de un ejercicio, del pasivo o el del activo o el de los ingresos o el de los gastos fuese realmente superior o inferior al veinte por ciento del consignado en el formulario, siempre que suponga un importe de al menos 10.000 euros.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 689. Regulación supletoria.
 1. Se aplicará supletoriamente al procedimiento especial para microempresas lo establecido en los libros primero y segundo, con las adaptaciones que resulten precisas para acomodar los principios que presiden este procedimiento especial y las reglas que integran este libro tercero.
@@ -3842,7 +3530,7 @@ Artículo 689. Regulación supletoria.
 Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au Esta modificación entra en vigor el 1 de enero de 2023, salvo el apartado 2, que entrará en vigor cuando se apruebe el reglamento a que se refiere la disposición transitoria segunda de la Ley 17/2014, de 30 de septiembre, según establece la disposición final 19 de la citada Ley 16/2022. En tanto no entre en vigor el nuevo apartado 2 se aplicará el régimen transitorio previsto en la disposición transitoria tercera de la citada Ley.
 
 ## Ficha `sub_div_098` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:12bfe0376e4f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:1d85727fdc55 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 690. Comunicación de la apertura de negociaciones para microempresas.
 1. Cualquier microempresa podrá comunicar al juzgado competente para la declaración de concurso la apertura de negociaciones con los acreedores con la finalidad de acordar un plan de continuación o una liquidación con transmisión de empresa en funcionamiento en el marco de un procedimiento especial, siempre que se encuentre en probabilidad de insolvencia, insolvencia inminente o insolvencia actual.
@@ -3857,7 +3545,6 @@ Si la ejecución recayera sobre bienes o derechos necesarios para la continuidad
 6. Las solicitudes suspendidas y las que se presenten una vez transcurridos los tres meses del periodo de negociaciones se proveerán dentro de los cinco días hábiles siguientes a la expiración del plazo sin que el deudor hubiera solicitado la apertura del procedimiento especial.
 7. Transcurridos los tres meses del periodo de negociaciones, el deudor que se encuentre en situación de insolvencia actual deberá solicitar la apertura del procedimiento especial dentro de los cinco días hábiles siguientes.
 8. Mientras estén en vigor los efectos de la comunicación, quedará en suspenso el deber legal de acordar la disolución por existir pérdidas que dejen reducido el patrimonio neto a una cantidad inferior a la mitad del capital social.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 691. Solicitud de apertura del procedimiento especial por el deudor.
 1. El deudor, que deberá comparecer asistido por abogado, cuando se encuentre en probabilidad de insolvencia, insolvencia inminente o insolvencia actual, podrá solicitar la apertura del procedimiento especial mediante la presentación del formulario normalizado.
@@ -3876,19 +3563,17 @@ Las personas especialmente habilitadas deberán comprobar la identidad del solic
 4. En caso de deudor persona jurídica, la competencia para solicitar la apertura del procedimiento especial corresponderá al órgano de administración.
 5. El deudor deberá solicitar la apertura de este procedimiento especial en el plazo de un mes, una vez transcurridos los tres meses de incumplimiento en el pago a que se refiere el artículo 2.4.5.º. Esta solicitud se realizará por formulario normalizado y se presentará y tramitará electrónicamente bien a través de la sede judicial electrónica, bien en las notarías u oficinas del registro mercantil.
 De no solicitarse el procedimiento en el plazo anterior, las quitas y esperas que resulten de la aprobación del plan de continuación no afectarán a los créditos tributarios y de seguridad social.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_099` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:4bc1eccc5f63 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:6c6c63dfecd5 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 691 bis. Comunicación del plan de continuación a la Agencia Estatal de Administración Tributaria y a la Tesorería General de la Seguridad Social.
 1. El deudor comunicará en el plazo de setenta y dos horas a la Tesorería General de la Seguridad Social y a la Agencia Estatal de Administración Tributaria la presentación de solicitud de apertura de procedimiento especial de continuación sobre el que conste su condición de acreedora.
 2. La comunicación se efectuará a través del medio habilitado al efecto por la Tesorería General de la Seguridad Social y por la Agencia Estatal de Administración Tributaria y, en todo caso, se acompañará de un documento de reconocimiento de deuda actualizado a la fecha.
 3. El incumplimiento de la obligación de comunicación por el deudor a la Tesorería General de la Seguridad Social y a la Agencia Estatal de Administración Tributaria, en el plazo y el medio establecido, excluirá a los créditos de seguridad social y de la Agencia Tributaria de las quitas y esperas que resulten de la aprobación del plan de continuación.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_100` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:2db2702786d3 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:22ec4fa23b85 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 691 ter. Solicitud de apertura de un procedimiento especial por acreedores u otros legitimados.
 1. Los acreedores o los socios personalmente responsables de las deudas del deudor que se encuentre en estado de insolvencia actual podrán solicitar la apertura del procedimiento especial mediante la presentación del formulario normalizado en los términos establecidos en el artículo 691.
@@ -3898,17 +3583,15 @@ Artículo 691 ter. Solicitud de apertura de un procedimiento especial por acreed
 3.º Elección de un procedimiento de continuación o de un procedimiento de liquidación.
 4.º Elección de alguno de los módulos regulados en el capítulo IV del título II o en el capítulo II del título III de este libro tercero.
 3. El solicitante deberá entregar por medios electrónicos los documentos justificativos necesarios. Deberá asimismo estar en disposición de entregar las copias autenticadas u originales de los documentos, en caso de ser requerido al efecto, en los cinco días hábiles siguientes al requerimiento.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 691 quater. Tramitación de la solicitud.
 1. Será juez competente en el procedimiento especial el que correspondería en caso de concurso de acreedores. El juez tendrá igualmente competencia para conocer de cualquier incidente que se suscite en el procedimiento especial.
 2. La solicitud será repartida y remitida a la oficina judicial que corresponda el mismo día de la presentación o el siguiente día hábil.
 3. En el mismo día o, si no fuera posible, en el siguiente hábil al del reparto, el letrado de la Administración de Justicia examinará la solicitud y comprobará el cumplimiento de todos los requisitos legales. Cuando estime que la solicitud es completa, la tendrá por efectuada por decreto con efectos desde la fecha de presentación.
 4. Cuando la solicitud adoleciera de algún defecto, el letrado de la Administración de Justicia concederá al solicitante un plazo de tres días para su subsanación. Si el solicitante no procede a la subsanación requerida, el letrado de la Administración de Justicia dará cuenta al juez para que resuelva sobre la admisión. En caso contrario, una vez subsanado el defecto, el letrado de la Administración de Justicia tendrá la solicitud por efectuada de acuerdo con el apartado anterior.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_101` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:6876bed55772 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c4d9e6b2de92 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 691 quinquies. Especialidad en caso de solicitud por un acreedor.
 1. Si la solicitud ha sido presentada por un acreedor, o por el socio personalmente responsable de las deudas de la microempresa, el letrado de la Administración de Justicia notificará la solicitud al deudor en los términos de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil para que el deudor, en el plazo de cinco días hábiles desde la notificación, realice una de las siguientes actuaciones:
@@ -3918,17 +3601,15 @@ Artículo 691 quinquies. Especialidad en caso de solicitud por un acreedor.
 4.º En caso de no encontrarse en situación de insolvencia actual, se oponga a la apertura del procedimiento especial presentando el formulario normalizado, y alegando y probando la solvencia actual. En este supuesto, el deudor podrá solicitar una ampliación de plazo por otros cinco días hábiles.
 La oposición del deudor podrá fundarse en la falta de legitimación del solicitante, la inexistencia del hecho externo revelador del estado de insolvencia en que se fundamente la solicitud o que no se encontraba o ya no se encuentra en estado de insolvencia actual. No podrá formular oposición el deudor por esta causa si la solicitud presentada por el acreedor se fundara en la existencia de un título por el cual se hubiera despachado ejecución o apremio sin que del embargo hubieran resultado bienes libres conocidos bastantes para el pago; o en la existencia de embargos por ejecuciones pendientes que afecten de una manera general al patrimonio del deudor; o en la falta de pago de obligaciones tributarias exigibles durante los tres meses anteriores a la solicitud de apertura del procedimiento especial de liquidación, de pago de cuotas de la seguridad social y demás conceptos de reclamación conjunta durante el mismo periodo o de pago de salarios e indemnizaciones derivadas de las relaciones de trabajo correspondientes a las tres últimas mensualidades.
 2. En el plazo de tres días hábiles, el letrado de la Administración de Justicia examinará la solicitud del deudor y, una vez comprobado que dicha solicitud o, en su caso, la oposición, se han presentado en tiempo y forma, las tendrá por presentadas. Si la solicitud o la oposición no cumplen con los requisitos formales, el letrado de la Administración de Justicia lo notificará al solicitante, que tendrá un plazo de tres días hábiles para modificar la solicitud. En caso de oposición, el juez podrá convocar al deudor y al acreedor que ha instado el procedimiento a una vista, que se celebrará dentro de los cinco días siguientes, y resolverá al final de la misma o dentro del plazo máximo de tres días hábiles. Si no considera necesaria la celebración de la vista, la resolución deberá dictarse dentro de los diez días siguientes a la presentación de la solicitud.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_102` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:044d5ba38f21 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:21a7337461d2 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 692. Resolución de apertura del procedimiento especial.
 1. La apertura del procedimiento especial se realizará mediante auto dentro de los dos días hábiles siguientes a la admisión a trámite de la solicitud, o, en caso de oposición del deudor, en el auto que la resuelva en los términos previstos en el artículo anterior. El auto de apertura incluirá la identificación del deudor, el tipo de procedimiento especial, y, en su caso, mención de los distintos módulos seleccionados por el solicitante, de acuerdo con lo previsto en el capítulo IV del título II o en el capítulo II del título III de este libro. Además, deberá especificar si, conforme a la documentación e información facilitada en el formulario, el procedimiento especial se declara sobre la base de probabilidad de insolvencia, insolvencia inminente o insolvencia actual.
 2. En el auto, el juez indicará el fundamento de su competencia judicial internacional, indicando si es un procedimiento principal o territorial.
 3. El deudor o cualquier acreedor podrá impugnar la resolución de apertura por falta de competencia judicial internacional o territorial mediante declinatoria en el plazo de diez días a contar desde la publicación en el Registro público concursal de la resolución de apertura del procedimiento especial.
 4. El letrado de la Administración de Justicia notificará el auto al deudor y, en su caso, al acreedor solicitante, y lo remitirá al Registro público concursal.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 692 bis. Notificación a las partes y publicidad registral.
 1. El deudor dirigirá comunicación electrónica de apertura del procedimiento especial a los acreedores incluidos en su solicitud de cuya dirección electrónica tenga constancia, permitiéndoles el acceso a toda la documentación presentada en el juzgado. En caso de que el deudor sea persona casada, la comunicación se hará también al cónyuge.
@@ -3936,7 +3617,6 @@ Cuando el procedimiento especial hubiese sido declarado a solicitud de un acreed
 2. Cada comunicación se dirigirá simultáneamente al letrado de la Administración de Justicia.
 3. La apertura del procedimiento especial será publicada en el Registro público concursal. En caso de apertura a solicitud de los acreedores, la publicación en el Registro público concursal surtirá los efectos de notificación respecto del deudor y demás acreedores de cuya dirección electrónica no se tenga constancia.
 4. La apertura del procedimiento especial será inscrita en los registros de personas y bienes conforme a las reglas del libro primero.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 693. Elección y conversión del procedimiento especial.
 1. Tanto el deudor como los acreedores solicitantes podrán optar entre un procedimiento especial de liquidación o uno de continuación.
@@ -3946,17 +3626,15 @@ Artículo 693. Elección y conversión del procedimiento especial.
 5. El juez resolverá mediante auto sobre la conversión del procedimiento transcurridos los tres días sin que se haya producido oposición. Cuando el deudor o los acreedores se hayan opuesto, el juez, excepcionalmente, podrá convocar a las partes a una vista, que habrá de celebrarse dentro de los cinco días hábiles siguientes a la recepción de la oposición. Si se convoca la vista, el juez resolverá en el acto de la vista o en los tres días hábiles siguientes. Si no considera necesaria la vista, el juez resolverá dentro de los cinco días hábiles siguientes a la recepción de la oposición.
 6. El juez rechazará la conversión si no se han alcanzado las mayorías requeridas del pasivo o, en el caso del supuesto regulado en el apartado 3, si se acredita objetivamente la posibilidad de continuación de la actividad a corto y medio plazo, y, en ambos casos, cuando quede acreditado que el deudor no se encuentra en estado de insolvencia actual.
 7. La apertura del procedimiento especial de liquidación se realizará mediante auto.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_103` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:588bd96de338 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:1c7269e75196 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 694. Efectos generales de la apertura del procedimiento especial.
 1. Desde la apertura del procedimiento especial hasta su conclusión, el deudor mantendrá las facultades de administración y disposición sobre su patrimonio, aunque solo podrá realizar aquellos actos de disposición que tengan por objeto la continuación de la actividad empresarial o profesional, siempre que se ajusten a las condiciones normales de mercado.
 2. Las facultades de administración y disposición podrán ser sometidas a las limitaciones establecidas en el capítulo IV del título II o en el capítulo II del título III de este libro tercero.
 3. Salvo supuesto de fraude, no podrán ser rescindidas las compensaciones de créditos producidas en el marco de un contrato de cuenta corriente o de financiación del circulante, en el marco de la actividad empresarial o profesional ordinaria, en los tres meses anteriores al comienzo del procedimiento especial.
 4. La apertura del procedimiento especial supondrá la paralización de las ejecuciones judiciales o extrajudiciales sobre los bienes y derechos del deudor, con independencia de si la ejecución se había ya iniciado o no en el momento de la solicitud y de la condición del crédito o del acreedor, siendo de aplicación lo previsto en el capítulo II del título II del libro segundo, con las especialidades aquí previstas. La suspensión de las ejecuciones no afectará a los créditos con garantía real, sin perjuicio de que el deudor lo solicite de acuerdo con los supuestos que así lo permitan en este libro tercero. Tampoco se suspenderán las ejecuciones de los créditos que no se vean afectados por el plan de continuación. Así, en el supuesto de los créditos públicos, no se suspenderá la ejecución de los créditos que tengan la calificación de privilegiados de acuerdo con las reglas generales ni, en todo caso, de los porcentajes de las cuotas de la seguridad social cuyo abono corresponda a la empresa por contingencias comunes y contingencias profesionales ni a los porcentajes de la cuota del trabajador que se refieran a contingencias comunes o accidentes de trabajo y enfermedad profesional.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 694 bis. Efectos de la apertura del procedimiento de continuación y del procedimiento de liquidación con transmisión de la empresa en funcionamiento.
 1. En el procedimiento especial de continuación y en el procedimiento de liquidación con transmisión de la empresa en funcionamiento se aplicarán, con las especialidades establecidas en este libro, las reglas de la sección 1.ª del capítulo IV del título III del libro primero en relación con los efectos sobre los contratos pendientes de ejecución.
@@ -3966,17 +3644,15 @@ Artículo 694 bis. Efectos de la apertura del procedimiento de continuación y d
 3.º Cualquier otra circunstancia análoga o directamente relacionada con las anteriores.
 3. La apertura del procedimiento especial de continuación implicará la suspensión del deber legal de acordar la disolución por pérdidas cualificadas en tanto se tramita.
 4. La apertura de la liquidación no afectará a los contratos pendientes de ejecución por ambas partes, ni serán válidas las cláusulas que permitan la resolución anticipada en caso de liquidación, en tanto exista la posibilidad de transmisión de la empresa en funcionamiento y no se haya producido un incumplimiento del contrato, posterior o anterior al inicio del procedimiento especial de liquidación.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 694 ter. Efectos de la apertura del procedimiento de liquidación sin transmisión de la empresa en funcionamiento.
 1. Se entenderá que el procedimiento de liquidación se realiza sin transmisión de la empresa en funcionamiento cuando así lo determine el deudor en la solicitud de apertura de la liquidación, cuando así se desprenda del contenido del plan de liquidación o cuando así lo determine el juez tras las alegaciones realizadas al plan de liquidación por los acreedores.
 2. Desde el momento de la apertura de la liquidación, cuando así lo indique el deudor, se desprenda del plan de liquidación o lo determine el juez tras las alegaciones realizadas al plan de liquidación por los acreedores, se producirá el vencimiento anticipado de los créditos aplazados y la conversión en dinero de aquellos que consistan en otras prestaciones.
 3. La apertura de la liquidación supone la disolución de la sociedad. En caso de sustitución de la deudora por un administrador concursal, los administradores y liquidadores podrán desarrollar las funciones de representación de la deudora necesarias para defender sus derechos en el seno del procedimiento especial de liquidación.
 4. La apertura de la liquidación del deudor persona natural producirá los efectos específicos en relación con los alimentos y la disolución de la sociedad conyugal previstos en el libro primero.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_104` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:99be9c97e230 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:39c19c6ec438 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 695. Acciones rescisorias.
 1. Desde la comunicación de la apertura del procedimiento especial y durante los treinta días hábiles siguientes, los acreedores y los socios personalmente responsables de las deudas del deudor podrán comunicar cualquier información que pueda resultar relevante a los efectos del posible ejercicio de acciones rescisorias contra actos realizados por el deudor, de acuerdo con las reglas de la sección 1.ª del capítulo IV del título IV del libro primero.
@@ -3986,16 +3662,13 @@ Artículo 695. Acciones rescisorias.
 5. Esta acción no suspenderá el normal desarrollo procesal del procedimiento especial.
 6. La acción rescisoria solo podrá ser presentada en caso de insolvencia actual del deudor.
 7. La acción rescisoria puede ser objeto de cesión a un tercero y, en caso de procedimiento especial de continuación, su ejercicio puede incluirse en el plan de continuación.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 696. Acciones de responsabilidad.
 Las reglas del artículo anterior se aplicarán para el ejercicio de las acciones de responsabilidad contra los administradores, liquidadores o auditores de la sociedad deudora cuando se dirijan a exigir responsabilidad civil.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 697. Presentación del plan de continuación.
 1. El plan de continuación podrá ser presentado por el deudor o por los acreedores con la solicitud de apertura del procedimiento especial o en los diez días hábiles siguientes a la declaración de apertura del procedimiento especial.
 2. La falta de presentación del plan de continuación en el plazo señalado supone la automática conversión del procedimiento en uno de liquidación, salvo que el deudor no se encontrase en situación de insolvencia actual, en cuyo caso podrá plantear oposición conforme a lo dispuesto en los apartados 4 y 5 del artículo 693. La resolución del juez estimando la oposición del deudor supondrá la conclusión del procedimiento especial.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 697 bis. Tramitación de la presentación del plan.
 1. Recibida la propuesta de plan de continuación, el letrado de la Administración de Justicia comprobará el cumplimiento formal de los requisitos legales. Transcurridos tres días hábiles, si el letrado de la Administración de Justicia no advirtiese la existencia de defectos, la propuesta del plan de continuación se entenderá admitida a trámite.
@@ -4003,10 +3676,9 @@ Si el letrado de la Administración de Justicia apreciara la existencia de defec
 2. Admitida a trámite la propuesta del plan de continuación, el deudor la comunicará electrónicamente a los acreedores en el plazo de tres días hábiles desde la notificación del letrado de la Administración de Justicia confirmando la correcta realización de la propuesta o desde que hayan transcurrido los tres días sin notificación alguna por el letrado de la Administración de Justicia. El letrado de la Administración de Justicia recibirá en copia cada comunicación realizada por el deudor a los acreedores.
 3. La falta de comunicación o la comunicación extemporánea del deudor a los acreedores constituirá causa de conversión del procedimiento en uno de liquidación, que se declarará por el juez de oficio o a instancia del deudor o de los acreedores.
 4. En caso de que se haya presentado más de una propuesta, se tramitará en primer lugar la presentada por el deudor y, entre las presentadas por los acreedores, se atenderá al orden temporal de presentación.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_105` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:71133cc45d97 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:58576c4acc9d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 697 ter. Contenido del plan de continuación.
 1. El plan de continuación deberá contener, al menos:
@@ -4021,11 +3693,9 @@ Artículo 697 ter. Contenido del plan de continuación.
 9.º Una memoria que explique las condiciones necesarias para el éxito del plan de reestructuración y las razones por las que ofrece una perspectiva razonable de garantizar la viabilidad de la empresa en el medio plazo.
 10.º Las medidas de información y consulta con los trabajadores que, de conformidad con la ley aplicable, se hayan adoptado o se vayan a adoptar.
 2. Cuando el plan contuviera medidas de reestructuración operativa, éstas deberán llevarse a cabo de acuerdo con las normas que les sean aplicables. Las controversias que se susciten en relación con las mismas se sustanciarán ante la jurisdicción competente.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 697 quater. Derechos de información y consulta de los representantes legales de las personas trabajadoras.
 En los supuestos en los que el deudor sea empleador, los representantes legales de las personas trabajadoras tendrán derecho, cuando así lo prevea la legislación laboral, a ser informados y consultados sobre el contenido del plan de continuación con carácter previo a su aprobación u homologación, según corresponda conforme a dicha legislación.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 697 quinquies. Alegaciones y votación del plan de continuación.
 1. El procedimiento de aprobación, alegaciones y votación se realizará por escrito.
@@ -4037,19 +3707,17 @@ Artículo 697 quinquies. Alegaciones y votación del plan de continuación.
 7. Si se han presentado alegaciones sobre el contenido y tratamiento de los créditos, o se ha solicitado la inclusión de créditos no incluidos en la lista presentada por el deudor o en la propuesta de plan, el letrado de la Administración de Justicia dará traslado de las alegaciones al juez para que este, en el plazo máximo de quince días hábiles, decida mediante auto. Excepcionalmente, el juez podrá convocar una vista y resolverá mediante auto en los cinco días siguientes a su celebración.
 8. El plazo para la emisión del voto en relación con los créditos sobre los que se hayan realizado alegaciones o que hayan solicitado su inclusión comenzará a contar desde la resolución judicial sobre las mismas.
 9. Transcurrido el plazo de votación, el letrado de la Administración de Justicia certificará el resultado y lo notificará electrónicamente al deudor y los acreedores.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_106` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:60610ef8aab6 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:6f00665f312f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 697 sexies. Resultado del procedimiento con determinación de créditos pendiente.
 1. Transcurridos quince días hábiles sin que se hayan resuelto las alegaciones formuladas o la insinuación de nuevos créditos, y habiéndose alcanzado la mayoría suficiente, el letrado de la Administración de Justicia aprobará provisionalmente el plan de continuación.
 2. En caso de aprobación provisional del plan, continuará la tramitación de las actuaciones, pero no podrán realizarse aquellas que perjudiquen el derecho de los acreedores cuyas alegaciones estuviesen pendientes de resolución.
 3. Cuando, transcurridos los quince días hábiles, se constate que no será posible alcanzar la mayoría suficiente, el letrado de la Administración de Justicia certificará el rechazo del plan de continuación, con independencia de que se resuelvan las alegaciones pendientes de resolución.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_107` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:11e398ea51cd · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:df9fcfe29d3c · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 698. Aprobación del plan.
 1. Para su válida aprobación, el deudor y, en su caso, los socios de la sociedad deudora que sean legalmente responsables de las deudas sociales, deberán dar su consentimiento al plan propuesto por los acreedores. Cuando el plan contenga medidas que afecten a los derechos políticos o económicos de los socios de la sociedad deudora, se requerirá igualmente el acuerdo de estos, siendo de aplicación lo previsto en el libro segundo para la adopción del acuerdo.
@@ -4065,10 +3733,9 @@ Artículo 698. Aprobación del plan.
 1.º Una mayoría simple de las clases, siempre que al menos una de ellas sea una clase de créditos con privilegio especial o general; o, en su defecto, por
 2.º Una clase que, de acuerdo con la clasificación de créditos del concurso de acreedores, pueda razonablemente presumirse que hubiese recibido algún pago tras una valoración del deudor como empresa en funcionamiento.
 11. En caso de que el acreedor sea la Agencia Estatal de Administración Tributaria, se entenderá que ha votado a favor del plan de continuación que contenga una quita no superior al quince por ciento del importe de sus créditos ordinarios, salvo que se indique lo contrario de conformidad con lo previsto en el apartado 3 del artículo 10 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_108` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:eca5b7e87c07 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:81795c8d44ae · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 698. bis. Homologación judicial del plan.
 1. Una vez aprobado el plan por los acreedores, el deudor o los acreedores titulares de créditos afectados por el plan podrán solicitar que el juez se pronuncie sobre la homologación del plan dentro de los diez días hábiles siguientes a la notificación de la certificación del resultado favorable a la aprobación en el procedimiento escrito.
@@ -4084,28 +3751,23 @@ Artículo 698. bis. Homologación judicial del plan.
 5.º Que, en el caso de que el plan no haya sido aprobado por una clase de acreedores, el plan sea justo y equitativo. Como regla general se entenderá que el plan es justo y equitativo cuando la clase de acreedores que haya votado en contra reciba un trato más favorable que cualquier clase de rango inferior, el plan sea imprescindible para asegurar la viabilidad de la empresa y los créditos de los acreedores afectados no se vean perjudicados injustificadamente.
 6.º Cuando se haya concedido o se vaya a conceder financiación al deudor en virtud del plan de continuación, que dicha financiación sea necesaria para asegurar la viabilidad de la empresa y no perjudique injustificadamente los intereses de los acreedores.
 7.º Se hayan observado los requisitos y efectos previstos en este libro respecto de los acreedores públicos y el deudor se encuentre al corriente en el pago de las deudas tributarias y de seguridad social devengadas que hayan surgido con posterioridad a la solicitud de apertura del procedimiento especial de continuación.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 698 ter. Publicidad del auto de homologación.
 El auto de homologación del plan de continuación se publicará de inmediato en el Registro público concursal.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 698 quater. Impugnación del auto de homologación.
 1. El auto de homologación del plan de continuación podrá ser impugnado ante la Audiencia Provincial dentro de los quince días siguientes a la publicación del auto en el Registro público concursal, por los titulares de créditos afectados que hayan votado en contra del plan y por los acreedores públicos.
 2. La impugnación del auto de homologación del plan carecerá en todo caso de efectos suspensivos.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 698 quinquies. Protección de la financiación interina y de la nueva financiación.
 1. Los créditos derivados de la financiación interina otorgada desde el comienzo del periodo de negociación, y, en su ausencia, durante los tres meses anteriores a la declaración del procedimiento especial de continuación, o por nueva financiación, otorgada para la implementación de dicho plan, serán calificados conforme a lo establecido en el libro primero para los créditos por financiación interina o nueva en el concurso de acreedores.
 2. Para que la financiación concedida antes de la apertura del procedimiento especial se considere interina, será necesario que el plan de continuación haya sido aprobado o que se haya enajenado la unidad productiva.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 699. Cumplimiento del plan de continuación.
 El plan de continuación se considerará cumplido, sin necesidad de ulterior trámite, cuando, pasados treinta días naturales del plazo del último pago previsto, ningún acreedor hubiera solicitado la declaración de incumplimiento. El juez así lo declarará mediante auto, de oficio o a solicitud del deudor.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_109` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:9a9a870b4ccc · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:d79a9027ba58 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 699 bis. Frustración del plan de continuación.
 1. La falta de aprobación, el rechazo de la homologación por el juez, la estimación de la impugnación de la homologación o el incumplimiento del plan de continuación determinarán la apertura del procedimiento especial de liquidación, siempre que el deudor se encuentre en insolvencia actual.
@@ -4115,25 +3777,21 @@ Artículo 699 bis. Frustración del plan de continuación.
 5. Cuando, en el procedimiento especial de continuación, se hubiese nombrado a un experto en la reestructuración, la terminación del procedimiento de continuación implicará su cese automático.
 6. En los supuestos anteriores, el deudor podrá impugnar el auto de apertura de la liquidación alegando que no se encuentra en insolvencia actual. Para ello, tendrá un plazo de cinco días hábiles desde la publicidad del auto de apertura. La impugnación se realizará mediante presentación de formulario normalizado, que irá acompañado de la documentación probatoria que considere conveniente. El juez podrá convocar a una vista tanto al deudor como a los acreedores o al experto en la reestructuración, si hubiese sido nombrado, dentro de los diez días hábiles siguientes a la presentación del formulario normalizado y resolverá oralmente, al final de la misma o dentro de los cinco días hábiles siguientes, si procede la tramitación del procedimiento especial de liquidación o, por el contrario, su conclusión.
 7. La impugnación del auto de apertura de la liquidación no tendrá efectos suspensivos, sin perjuicio de las medidas cautelares que el juez considere oportunas.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 699 ter. Incumplimiento del plan de continuación.
 1. Cualquier acreedor que estime incumplido el plan de continuación en relación con su crédito podrá solicitar la declaración de incumplimiento durante el plazo de dos meses desde que se produjo.
 2. La solicitud se realizará mediante formulario normalizado. En todo caso, la falta de pago en tiempo y forma o el incumplimiento de cualquier obligación establecida en el plan en favor del acreedor solicitante de la declaración de incumplimiento será prueba de dicho incumplimiento.
 3. Recibida la solicitud, el juez podrá convocar al deudor y a los acreedores que considere a una vista, que deberá celebrarse dentro de los diez días hábiles siguientes a la presentación del formulario normalizado y resolverá oralmente al final de la misma o dentro de los cinco días hábiles siguientes, declarando incumplido el plan y abierto el procedimiento especial de liquidación o, en caso de que no se considere probado el incumplimiento, rechazando la solicitud.
 4. En caso de que se declare el incumplimiento del plan, resultarán de aplicación los artículos sobre los efectos de la declaración de incumplimiento y sobre los actos realizados en ejecución del convenio a que se refiere el libro primero.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 699 quater. Obligación de estar al corriente en el cumplimiento de obligaciones tributarias y frente a la Seguridad Social.
 También determinará la apertura del procedimiento especial de liquidación, en todo caso, que el deudor no se encuentre al corriente en el cumplimiento de las obligaciones tributarias o frente a la Seguridad Social impuestas por las disposiciones vigentes, siempre que su devengo sea posterior al auto de apertura del procedimiento especial.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 700. Exoneración del pasivo insatisfecho.
 En todos los casos de frustración del plan de continuación, si el deudor fuera persona física, podrá solicitar la exoneración del pasivo insatisfecho conforme a lo establecido en el libro primero.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_110` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:706cd3ab65ee · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:7892e0f1066e · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 701. Solicitud de suspensión de las ejecuciones.
 1. Con la solicitud de apertura del procedimiento especial de continuación o en cualquier momento posterior, el deudor podrá solicitar la suspensión de las ejecuciones judiciales o extrajudiciales sobre los bienes y derechos necesarios para la actividad empresarial o profesional que deriven del incumplimiento de un crédito con garantía real o de un crédito público, con independencia de si la ejecución se había ya iniciado o no en el momento de la solicitud y de la condición del crédito o del acreedor.
@@ -4141,7 +3799,6 @@ Artículo 701. Solicitud de suspensión de las ejecuciones.
 3. La suspensión de la ejecución se mantendrá hasta el momento en que se compruebe objetivamente que no se aprobará un plan de continuación, y, en todo caso, por un máximo de tres meses desde el decreto en que se tenga por efectuada la solicitud. Transcurridos esos tres meses, quedará sin efectos la suspensión, sin que sea preciso dictar acto alguno por el letrado de la Administración de Justicia.
 4. El acreedor podrá oponerse a la suspensión en caso de que no concurran los requisitos legales incluidos en este artículo. La oposición deberá interponerse en cinco días hábiles desde la notificación, mediante formulario normalizado presentado electrónicamente. El deudor tendrá tres días hábiles para formular alegaciones. Si lo considera necesario, el juez convocará a las partes a una vista, que deberá celebrarse dentro de los diez días siguientes a la finalización del plazo de alegaciones del deudor. El juez resolverá mediante auto dentro de los diez días siguientes a la expiración del plazo de alegaciones por el deudor, u oralmente al final de la vista o dentro de los dos días siguientes, en caso de celebración de una vista virtual.
 5. El trámite de oposición no tendrá efectos suspensivos y el auto que lo decida no será susceptible de recurso alguno.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 702. La solicitud de un procedimiento de mediación.
 1. El deudor o acreedores cuyos créditos representen al menos un veinte por ciento del total del pasivo podrán solicitar la designación de un mediador concursal en cualquier momento desde la apertura del procedimiento especial hasta el final del plazo de votación.
@@ -4149,7 +3806,6 @@ Artículo 702. La solicitud de un procedimiento de mediación.
 3. Como regla general, la mediación se realizará por medios electrónicos, por videoconferencia u otro medio análogo de transmisión de la voz o la imagen, siempre que quede garantizada la identidad de los intervinientes.
 4. El proceso de mediación tendrá una duración máxima de diez días hábiles. Si, en algún momento, el mediador entiende que no es posible alcanzar un acuerdo, cerrará formalmente de manera definitiva la mediación y lo notificará al juzgado.
 5. Si el mediador hubiera cerrado anticipadamente la mediación, el deudor o acreedores con un veinte por ciento del total del pasivo podrán solicitar la apertura del procedimiento especial de liquidación siempre que el deudor se encuentre en estado de insolvencia actual.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 703. Solicitud de limitación de las facultades de administración y disposición del deudor.
 1. El acreedor o acreedores cuyos créditos representen al menos el veinte por ciento del pasivo total podrán solicitar al juzgado la limitación de las facultades de administración y disposición del deudor que se encuentre en situación de insolvencia actual.
@@ -4157,10 +3813,9 @@ Artículo 703. Solicitud de limitación de las facultades de administración y d
 3. Dentro de los tres días hábiles siguientes a la presentación de la solicitud, el deudor podrá realizar las alegaciones que a su derecho convengan y el juez resolverá por medio de auto dentro de los tres días siguientes.
 4. El auto estimando o desestimando la solicitud será recurrible en reposición, que se resolverá, previa celebración de una vista, dentro del plazo de los tres días hábiles siguientes a la misma.
 5. El auto estimatorio se hará constar en el folio abierto a la sociedad en el Registro Mercantil, y en el Libro sobre administración y disposición de bienes inmuebles previsto en la legislación hipotecaria para su traslado al Índice Central Informatizado.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_111` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:4623419c4cc7 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:5fbd2687985d · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 704. Solicitud de nombramiento de un experto en la reestructuración.
 1. En cualquier momento del procedimiento, el deudor o acreedores cuyos créditos representen al menos el veinte por ciento del pasivo total podrán solicitar el nombramiento de un experto en la reestructuración con funciones de intervención de las facultades de administración y disposición del deudor, por medio del formulario normalizado habilitado al efecto.
@@ -4170,23 +3825,20 @@ Artículo 704. Solicitud de nombramiento de un experto en la reestructuración.
 5. El experto en la reestructuración tendrá facultades de propuesta del plan de continuación, podrá emitir opiniones técnicas sobre cualquiera de los extremos susceptibles de afectar a la formación de la voluntad de los acreedores en relación con el plan, y podrá mediar entre el deudor y sus acreedores. El experto en la reestructuración podrá realizar aquellas funciones que le son expresamente reconocidas en este Libro.
 6. El nombramiento del experto en la reestructuración recaerá en la persona que elijan de mutuo acuerdo el deudor y acreedores cuyos créditos representen más del cincuenta por ciento del pasivo total, acuerdo que será notificado por formulario normalizado oficial al juzgado junto con la solicitud de nombramiento o dentro de los cinco días siguientes. De no haber acuerdo, y en todo caso si no se recibe comunicación de la persona dentro del plazo, el nombramiento se realizará por el juez siguiendo el procedimiento previsto en el libro segundo para el nombramiento de experto por el juez.
 7. La retribución del experto correrá a cargo del solicitante, y se determinará de mutuo acuerdo entre el deudor y los acreedores que representen la mayoría del pasivo, salvo que la solicitud provenga de los acreedores y estos asuman voluntariamente el coste de la retribución, en cuyo caso les corresponderá la determinación de la cuantía. De no existir acuerdo o asunción voluntaria por los acreedores, la cuantía se fijará aplicando los aranceles establecidos para la retribución de administradores concursales.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 705. Apertura del procedimiento especial de liquidación.
 1. Se abrirá el procedimiento especial de liquidación cuando se haya solicitado por el propio deudor o por un acreedor. Se abrirá igualmente cuando no se haya aprobado un plan de continuación, no se haya homologado el plan aprobado o, habiendo sido homologado, haya sido incumplido por el deudor, siempre y cuando en estos tres casos el deudor se encuentre en insolvencia actual. En todo caso, se procederá a la apertura del procedimiento especial de liquidación cuando concurra la circunstancia recogida en el artículo 699 quater.
 2. Corresponderá al acreedor que hubiera solicitado el procedimiento especial de liquidación el privilegio concedido en el libro primero al acreedor instante del concurso de acreedores.
 3. La apertura del procedimiento especial de liquidación tras haberse iniciado un procedimiento especial de continuación se comunicará a los acreedores y será sometida a la misma publicidad registral que se establece para la apertura del procedimiento especial previsto en el artículo 692 bis.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_112` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:e015296a0470 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c3aa173fd897 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 706. Determinación de los créditos y del inventario.
 1. En los veinte días hábiles siguientes a la apertura del procedimiento especial de liquidación, cualquier acreedor podrá presentar por medios electrónicos, a través de formulario normalizado, alegaciones en relación con la cuantía, características y naturaleza de su crédito, o respecto del inventario de la masa activa. Transcurrido dicho plazo, se considerarán definitivos tanto los créditos sobre los que no se hayan realizado alegaciones como las partidas del inventario no impugnadas.
 2. Dentro del mismo plazo y de la misma forma, cualquier persona que tenga un crédito contra el deudor podrá solicitar la inclusión del mismo en el procedimiento especial de liquidación. La solicitud incluirá la identificación del acreedor, con la aportación de una dirección de correo electrónico, así como todos los datos relevantes relativos al crédito, incluyendo su concepto, cuantía, fechas de adquisición y vencimiento, características y clasificación que se pretenda. Si se invocare un privilegio especial, se indicarán los bienes o derechos a que afecte y, en su caso, los datos registrales. A la solicitud se acompañará copia del título o de los documentos relativos al crédito.
 3. En el plazo de cinco días hábiles desde la recepción de la solicitud, y tras comprobar el cumplimiento de los requisitos legales, el letrado de la Administración de Justicia tendrá por presentada la solicitud. El deudor y, en su caso, la administración concursal, podrán presentar alegaciones sobre modificación de crédito o del inventario o sobre insinuación de nuevo crédito mediante formulario normalizado dentro del plazo de cinco días.
 4. El juez podrá convocar una vista que habrá de celebrarse dentro de los diez días siguientes a la finalización del plazo para alegaciones del deudor o de la administración concursal. Cuando el deudor sea persona jurídica y no exista duda objetiva de que el activo no será suficiente para satisfacer, ni siquiera parcialmente, el crédito que se insinúa o cuya modificación se pretende, el juez no convocará vista ni realizará trámite ulterior alguno. En todo caso, el juez decidirá mediante auto sobre la solicitud de inclusión o modificación en el plazo de quince días hábiles desde que finalizó el plazo de alegaciones.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 707. Tramitación del plan de liquidación.
 1. En la solicitud de apertura del procedimiento especial de liquidación, el deudor deberá señalar su disposición para liquidar el activo o, por el contrario, solicitará el nombramiento de un administrador concursal.
@@ -4197,17 +3849,15 @@ Artículo 707. Tramitación del plan de liquidación.
 6. Si no se modificara el plan de liquidación, o si el deudor o los acreedores no estuvieran de acuerdo con las modificaciones propuestas, estos podrán impugnar el plan mediante la comunicación de formulario normalizado, dentro de los tres días hábiles siguientes. Si no se reciben impugnaciones, el juez declarará automáticamente aprobado el plan mediante auto, que será inmediatamente ejecutable.
 7. Recibidas las impugnaciones, el juez podrá convocar a las partes, en los cinco días hábiles siguientes, a una vista y resolverá al final de la misma o dentro de los tres días hábiles siguientes, confirmando el plan o modificándolo. El procedimiento de modificación del plan de liquidación no paralizará las actuaciones de liquidación salvo que el juez establezca cautelarmente lo contrario en relación con actuaciones concretas.
 8. Contra el auto de aprobación del plan de liquidación no cabrá recurso.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_113` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:f0adb30deadc · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:6e01401da140 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 707 bis. Modificación del plan de liquidación.
 1. El deudor o el administrador concursal podrá solicitar del juez en cualquier momento la modificación del plan aprobado si lo estima conveniente para la mayor y más rápida satisfacción de los acreedores. La solicitud especificará las concretas reglas del plan que deben ser modificadas y aquellas otras que deban ser suprimidas o introducidas, así como la justificación de los cambios propuestos.
 2. La propuesta de modificación se realizará mediante formulario normalizado y se notificará al deudor, si procede, y a los acreedores, que, en el plazo de diez días, podrán realizar las alegaciones que consideren oportunas.
 3. Si lo estima conveniente, el juez, mediante auto, podrá aprobar la modificación propuesta en los términos en que hubiera sido solicitada por el deudor o por el administrador concursal, introducir en ella las modificaciones que estime necesarias sobre la base de las alegaciones recibidas, o denegar la solicitud de modificación.
 4. Contra el auto los interesados no podrán interponer recurso.
-Se añade por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 708. Ejecución de las operaciones de liquidación.
 1. Dentro de los diez días siguientes a la presentación de alegaciones al plan de liquidación, el deudor o, en su caso, la administración concursal, podrán comenzar las operaciones de liquidación contenidas en el plan que no hayan sido impugnadas, sobre las que no se hayan realizado alegaciones o sobre las que se hayan realizado alegaciones cuyo contenido no comporte la necesidad de suspender la ejecución.
@@ -4216,12 +3866,10 @@ Artículo 708. Ejecución de las operaciones de liquidación.
 4. La ejecución de las operaciones de liquidación previstas en el plan no podrá durar más de tres meses, prorrogables a petición del deudor o de la administración concursal por un mes adicional.
 5. Cuando, debido a circunstancias extraordinarias ajenas al procedimiento especial, un bien o derecho no pueda ser objetivamente liquidado en el plazo regulado en el apartado anterior, el deudor persona física o, en su caso, su administrador concursal comunicarán dicho extremo al juez, junto con un plan para la realización del activo. El plan podrá incluir el uso de fondos de la masa activa para sufragar los costes de realización del bien o derecho, siempre que dichos gastos sean inferiores al previsible valor de realización de dicho bien o derecho. El resultado de la liquidación deberá ser distribuido entre los acreedores del procedimiento especial, siguiendo el orden de prelación previsto en el informe final de liquidación.
 6. A los efectos de acceso al registro de las operaciones de liquidación llevadas a cabo a través de la plataforma, se entenderá como título inscribible la certificación generada electrónicamente por el sistema.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 709. Informes de liquidación.
 1. Cada mes, a contar de la apertura de la liquidación, el deudor o la administración concursal, según corresponda, presentarán un informe sobre el estado de las operaciones de liquidación. A ese informe se acompañará una relación de los créditos contra la masa, en la que se detallarán y cuantificarán los devengados y pendientes de pago, con indicación de sus respectivos vencimientos.
 2. El informe mensual se comunicará electrónicamente mediante formulario normalizado a los acreedores y al deudor, en su caso, así como al letrado de la Administración de Justicia.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 710. Transmisión de la empresa o de sus unidades productivas.
 1. La transmisión de la empresa o de sus unidades productivas se llevará a cabo con sujeción a las reglas del libro primero de esta ley, con las siguientes especialidades:
@@ -4231,17 +3879,15 @@ Artículo 710. Transmisión de la empresa o de sus unidades productivas.
 4.ª El precio de adjudicación de la subasta no podrá, en ningún caso, ser inferior a la suma del valor de los bienes y derechos del deudor incluidos en el inventario.
 5.ª Cuando se reciba más de una oferta cuyos contenidos difieran, objetivamente, en el modo en que se garantiza la continuidad de la empresa o del establecimiento mercantil, el mantenimiento de los puestos de trabajo o la satisfacción de los créditos, el deudor o la administración concursal, oídos los representantes de los trabajadores, presentarán un informe al juez, con propuesta de resolución, para que este resuelva de acuerdo con el artículo que regula la regla de la preferencia establecida en el libro primero.
 2. También podrá presentarse una oferta de adquisición de empresa o de unidad productiva con la solicitud de procedimiento especial de liquidación de acuerdo con las reglas de los artículos 224 bis a 224 quater.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_114` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:bcf494f4770a · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:b9950b475aff · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 711. Créditos frente a terceros.
 1. Salvo que los créditos se transmitan como parte de la empresa en funcionamiento, el deudor o el administrador concursal del procedimiento especial dispondrán de un plazo máximo de tres meses desde la apertura de la liquidación para obtener el pago de los créditos frente a terceros existentes en la masa activa. En su caso, este plazo se extenderá hasta la finalización de la calificación.
 2. En cualquier momento, cuando esté debidamente justificado y siempre dentro de los tres meses siguientes a la apertura del procedimiento especial, el deudor o el administrador concursal deberán liquidar los créditos frente a terceros de la masa activa de alguna de las siguientes maneras:
 1.ª La transmisión de los créditos a un tercero. Si el descuento es mayor del treinta por ciento del valor nominal actualizado será necesario presentar al menos tres ofertas por el crédito, debiendo ser al menos una de ellas de entidades financieras o de entidades de reconocida trayectoria en el mercado secundario del crédito.
 2.ª El deudor o el administrador concursal del procedimiento especial podrán ceder el crédito o el conjunto de créditos que representen al menos el veinte por ciento del total del valor de la masa activa a un tercero, para que este gestione su cobro. La remuneración del cesionario consistirá en un porcentaje de la cantidad recuperada. Cuantos gastos y costas generen el recobro se entenderán incluidas en la remuneración del cesionario. La diferencia entre la cuantía cobrada y la retribución del cesionario se distribuirá entre los acreedores según quedara establecido en el procedimiento especial de liquidación. El pago lo realizará el cesionario, previa deducción de la comisión de cobro. Cada mes, el cesionario deberá informar a los acreedores del deudor con créditos aun insatisfechos del estado de la recuperación del crédito.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 712. Solicitud de suspensión de las ejecuciones.
 1. Desde la apertura del procedimiento especial de liquidación, y en tanto exista una posibilidad objetiva razonable de que la empresa o las unidades productivas puedan transmitirse en funcionamiento, el deudor podrá solicitar la suspensión de las ejecuciones judiciales o extrajudiciales sobre los bienes y derechos necesarios para la actividad empresarial o profesional que deriven del incumplimiento de un crédito con garantía real, con independencia de si la ejecución se había ya iniciado o no en el momento de la solicitud y de la condición del crédito o del acreedor. Se entenderá en todo caso que no existe posibilidad de transmisión de la empresa o de las unidades productivas cuando así lo haya señalado el deudor en la solicitud de apertura de la liquidación o cuando así se desprenda del plan de liquidación.
@@ -4249,10 +3895,9 @@ Artículo 712. Solicitud de suspensión de las ejecuciones.
 3. La suspensión de la ejecución se mantendrá hasta el momento en que se compruebe objetivamente que la empresa no se transmitirá en funcionamiento y en todo caso transcurridos tres meses desde el decreto en que se tenga por efectuada la solicitud. Transcurridos esos tres meses, la suspensión se levantará de manera automática.
 4. La tramitación de la solicitud de suspensión y la oposición a la misma se llevará a cabo en la forma establecida en el procedimiento especial de continuación.
 5. Cuando la apertura de la liquidación se produzca tras la frustración de un plan de continuación y se hubiera solicitado la suspensión durante la tramitación del plan, el plazo de tres meses seguirá contando desde que comenzó a surtir efecto, aunque, a solicitud del deudor, este plazo podrá prolongarse por un mes adicional, si el juez lo considera necesario y se dan todos los requisitos previstos en el apartado 1.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_115` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:e6f5a06f535b · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:c1c403263ce7 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 713. Solicitud de nombramiento de un administrador concursal.
 1. En cualquier momento del procedimiento especial de liquidación, el deudor o los acreedores cuyos créditos representen al menos el veinte por ciento del pasivo total podrán solicitar el nombramiento de un administrador concursal que sustituya al deudor en sus facultades de administración y disposición. El porcentaje anterior quedará reducido al diez por ciento en caso de paralización de la actividad empresarial o profesional del deudor.
@@ -4263,29 +3908,24 @@ Artículo 713. Solicitud de nombramiento de un administrador concursal.
 1.º El deudor haya provisto información insuficiente o inadecuada.
 2.º El juez haya observado un comportamiento que genere dudas razonables sobre la conveniencia de que el deudor realice directamente las operaciones de liquidación.
 3.º Concurran circunstancias objetivas que así lo aconsejen apreciadas por el juez en resolución motivada y no se hubiere solicitado su designación de conformidad con lo previsto en el apartado 1 de este artículo. En este supuesto, la retribución del administrador concursal correrá a cargo del deudor La designación del administrador concursal y su retribución se efectuará conforme a lo establecido en el capítulo II del título II del libro I de esta ley.
-Téngase en cuenta que esta última actualización de los apartados 4 y 5, establecida por la disposición final 28.3 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-28, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "4. La retribución del administrador concursal se determinará de mutuo acuerdo entre el deudor y los acreedores que representen la mayoría del pasivo, salvo que la solicitud provenga de los acreedores. De no existir acuerdo o asunción voluntaria por los acreedores, la cuantía se fijará aplicando los aranceles establecidos en el reglamento por el que se establezca el arancel de derechos de los administradores concursales. La retribución del administrador concursal correrá a cargo del solicitante. Si lo hubiera solicitado el deudor, el cobro se producirá tras la satisfacción del crédito público privilegiado. 5. El juez podrá nombrar administrador concursal a instancia de un único acreedor cuando el deudor: 1.º Haya provisto información insuficiente o inadecuada. 2.º Haya observado un comportamiento que genere dudas razonables sobre la conveniencia de que el deudor realice directamente las operaciones de liquidación. En estos supuestos, la retribución del administrador concursal correrá a cargo del deudor y el cobro se producirá tras la satisfacción del crédito público privilegiado."
-Se modifican los apartados 4 y 5, con efectos de 3 abril de 2025, por la disposición final 28.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-28 Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 714. Solicitud de nombramiento de un experto para la valoración de la empresa o de establecimientos mercantiles.
 1. El deudor, los acreedores o, excepcionalmente en casos de complejidad especial, el administrador concursal podrán solicitar el nombramiento de un experto a los solos efectos de la valoración de la empresa o de una o más de sus unidades productivas.
 2. El nombramiento y la retribución del experto se acordará por el deudor y los acreedores que representen la mayoría del pasivo. De no haber acuerdo, el nombramiento y en su caso la retribución se determinarán por el letrado de la Administración de Justicia de acuerdo con el sistema de nombramiento y retribución de peritos judiciales.
 3. La retribución será satisfecha por el solicitante. Si existe ya un administrador concursal nombrado en el procedimiento, el experto no podrá ser retribuido con cargo a la masa del procedimiento especial con independencia de quién solicite el nombramiento. Si lo hubiera solicitado el deudor, el cobro se producirá tras la satisfacción del crédito público privilegiado.
 4. La solicitud se comunicará por medio de formulario normalizado, e incluirá, en su caso, el nombre del experto y la retribución acordada entre el deudor y los acreedores, con identificación de estos.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 715. Exoneración del pasivo insatisfecho.
 En caso de deudor empresario o profesional persona física, una vez terminada la liquidación y distribuido el remanente, podrá el deudor que reúna los requisitos legales para ello solicitar la exoneración del pasivo insatisfecho conforme a lo establecido en el libro primero de esta ley.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_116` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:898c5a5bd65e · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:fd2f04a450bf · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 716. Apertura de la calificación abreviada.
 1. Dentro de los sesenta días naturales siguientes a la apertura de la liquidación, la administración concursal, en caso de que haya sido nombrada, acreedores que representen al menos el diez por ciento del pasivo y los socios personalmente responsables de las deudas podrán solicitar la apertura de la calificación abreviada de manera justificada.
 En el supuesto de que el deudor hubiera cometido inexactitud grave en cualquiera de los formularios normalizados remitidos o en los documentos que los acompañen, o cuando hubiera acompañado o presentado documentos falsos, la apertura de la calificación abreviada podrá ser instada por cualquier acreedor.
 2. La solicitud se comunicará por medio de formulario normalizado e incluirá una memoria expresando los motivos que considera podrían fundar la calificación como culpable, aportando los documentos probatorios que se consideren relevantes.
 3. Recibida la solicitud, el letrado de la Administración de Justicia, en el plazo de tres días hábiles, una vez comprobado el cumplimiento de los requisitos legales notificará a las partes la apertura de la calificación abreviada.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 717. Procedimiento de la calificación abreviada.
 1. La administración concursal, en el plazo de veinte días hábiles desde la apertura del procedimiento abreviado o desde el nombramiento expresamente realizado a estos efectos, presentará un informe razonado y documentado sobre los hechos relevantes para la calificación del procedimiento especial de liquidación, con propuesta de resolución.
@@ -4295,15 +3935,13 @@ En el mismo plazo, los acreedores que representen al menos el diez por ciento de
 4. En otro caso, si el informe de la administración concursal o el informe de alguno de los acreedores públicos calificaran el procedimiento especial de liquidación como culpable, se dará traslado del informe al deudor y a todas las demás personas que, según el informe, pudieran ser afectadas por la calificación o declaradas cómplices, a fin de que, en plazo de quince días hábiles, acepten o se opongan a la calificación como culpable. La oposición se realizará mediante escrito de impugnación del informe de la administración concursal, que será firmado por abogado.
 5. El juez podrá convocar a las partes a una vista, en un plazo no superior a cinco días, que excepcionalmente podrá ser una vista ordinaria cuando se considere necesario para la práctica de las pruebas propuestas. En el plazo de diez días hábiles tras la vista y en todo caso dentro de los veinte días siguientes a la presentación de los escritos de oposición, el juez dictará sentencia.
 6. Si no se hubiere formulado oposición, el juez dictará sentencia en el plazo de tres días hábiles.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 718. Régimen general aplicable a la calificación abreviada.
 1. Resultará aplicable la regulación del libro primero respecto de las disposiciones generales de la calificación del concurso y de la sentencia de calificación.
 2. Respecto a las presunciones de culpabilidad, se considerará además como presunción, sin admitir prueba en contrario, la provisión de información o documentación gravemente inexacta o falsa de acuerdo con el artículo 688.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 ## Ficha `sub_div_117` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:c30d8a2cbbbe · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:0217025a13d3 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 719. Informe final de liquidación.
 1. Dentro de los diez días hábiles siguientes a la conclusión de la liquidación de la masa activa y del pago a los acreedores, y en todo caso transcurridos tres meses desde su comienzo o cuatro meses si se concedió prórroga por el juez, el deudor o la administración concursal comunicará electrónicamente, por medio de formulario normalizado, el informe final de liquidación, solicitando la conclusión del procedimiento.
@@ -4311,7 +3949,6 @@ Si estuviera en tramitación la calificación, o una acción rescisoria o de res
 2. En el informe final de liquidación, el deudor o el administrador concursal, como información mínima, detallarán las operaciones de liquidación realizadas, incluyendo el momento de cada operación liquidativa y las cantidades obtenidas, así como el momento y las cuantías satisfechas a los acreedores.
 3. El informe final incluirá una lista de los créditos que quedan por satisfacer, así como una lista de los activos que aún no hayan podido ser liquidados a través de la plataforma de liquidación. Esta lista, que incluirá los detalles de pago de los acreedores con créditos aun insatisfechos, será entregada por medios electrónicos que dejen constancia de la entrega y recepción a la plataforma electrónica de liquidación.
 4. El deudor o los acreedores podrán formular oposición al informe final o a la conclusión del procedimiento especial de liquidación en el plazo de diez días hábiles desde la comunicación del informe. La oposición se formulará mediante formulario normalizado junto con las alegaciones y los documentos probatorios que se consideren pertinentes. El juez decidirá si convoca al deudor, a la administración concursal y a la parte oponente a una vista virtual, que se celebrará dentro de los cinco días siguientes. Al final de la vista, o en los tres días hábiles siguientes, resolverá la oposición mediante sentencia, contra la que no cabrá recurso.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 720. Conclusión del procedimiento especial.
 1. La conclusión del procedimiento especial con el archivo de las actuaciones procederá:
@@ -4321,7 +3958,6 @@ Artículo 720. Conclusión del procedimiento especial.
 4.º Cuando se compruebe el pago o consignación de la totalidad de los créditos reconocidos o la íntegra satisfacción de los acreedores por cualquier otro medio, o el desistimiento o la renuncia de la totalidad de los acreedores.
 2. En el auto de conclusión del procedimiento especial de liquidación del deudor persona jurídica, el juez ordenará la cancelación de la hoja abierta a esa persona jurídica en el registro público en el que figure inscrita, con cierre definitivo de la hoja.
 3. Tras la conclusión del procedimiento especial del deudor persona natural, cesarán las limitaciones sobre las facultades de administración y de disposición sobre aquel, salvo las que, en su caso, se contengan en la sentencia de calificación abreviada, y el deudor seguirá siendo responsable del pago de los créditos insatisfechos, salvo que obtenga la exoneración del pasivo insatisfecho.
-Se modifica por el art. único.153 de la Ley 16/2022, de 5 de septiembre, con efectos desde el 1 de enero de 2023, según establece su disposición final 19. Ref. BOE-A-2022-14580#au
 
 Artículo 721. De las relaciones entre ordenamientos.
 1. Las normas de este libro se aplicarán sin perjuicio de lo establecido en el Reglamento (UE) 2015/848, del Parlamento y del Consejo, de 20 de mayo de 2015, sobre procedimientos de insolvencia y demás normas de la Unión Europea o convencionales que regulen la materia.
@@ -4340,7 +3976,7 @@ Artículo 724. Derechos del deudor sometidos a registro.
 Los efectos de la declaración de concurso sobre derechos del deudor que recaigan en bienes inmuebles, buques o aeronaves sujetos a inscripción en registro público se acomodarán a lo dispuesto en la ley del Estado bajo cuya autoridad se lleve el registro.
 
 ## Ficha `sub_div_118` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:ed64d408d9d4 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:76557734c8fa · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 725. Terceros adquirentes.
 La validez de los actos de disposición a título oneroso del deudor sobre bienes inmuebles o sobre buques o aeronaves que estén sujetos a inscripción en registro público, realizados con posterioridad a la declaración de concurso, se regirán, respectivamente, por la ley del Estado en cuyo territorio se encuentre el bien inmueble o por la de aquel bajo cuya autoridad se lleve el Registro de buques o aeronaves.
@@ -4381,7 +4017,6 @@ Las limitaciones de los derechos de los acreedores derivadas de un convenio apro
 
 Artículo 735. bis. Compromiso con el fin de evitar procedimientos secundarios.
 A los efectos del artículo 36 apartado 5 del Reglamento (UE) 2015/848 del Parlamento Europeo y del Consejo, de 20 de mayo de 2015, sobre procedimientos de insolvencia, para el procedimiento de aprobación del compromiso se seguirá lo dispuesto en el libro segundo de esta ley y se requerirá el voto favorable de acreedores locales afectados que representen las mayorías previstas en ese libro.
-Se añade por el art. único.154 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 736. Publicidad y registro en el extranjero.
 1. El juez, de oficio o a instancia de interesado, podrá acordar que se publique el contenido esencial del auto de declaración del concurso en cualquier Estado extranjero donde convenga a los intereses del concurso, con arreglo a las modalidades de publicación previstas en dicho Estado para los procedimientos de insolvencia.
@@ -4442,7 +4077,7 @@ Artículo 744. Reconocimiento de otras resoluciones.
 Si el reconocimiento de la resolución extranjera se invocare como cuestión incidental en un proceso en curso, será competente para resolver la cuestión el juez o tribunal que conozca del fondo del asunto.
 
 ## Ficha `sub_div_120` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:f8ffbac45b41 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:cc01616785e3 · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 745. Efectos del reconocimiento.
 1. Salvo en los supuestos previstos en el capítulo I del título II de este libro las resoluciones extranjeras reconocidas producirán en España los efectos que les atribuya la ley del Estado de apertura del procedimiento.
@@ -4451,7 +4086,6 @@ Artículo 745. Efectos del reconocimiento.
 
 Artículo 745 bis. Contratos de trabajo sometidos a la ley española.
 En el caso de que se haya abierto un concurso principal en el extranjero y sus efectos sean reconocidos en España, con arreglo a esta ley o cualquier otra norma de la Unión Europea o convencional aplicables, los efectos del concurso sobre los contratos de trabajo y las relaciones laborales sometidas al derecho español se regirán exclusivamente por esta ley. Si, conforme a esta ley, la competencia en materia laboral hubiese correspondido al juez del concurso, el juez de lo mercantil que habría sido competente para abrir un procedimiento de insolvencia territorial será competente para aprobar la extinción o modificación de esos contratos, aunque no se haya incoado ningún procedimiento concursal en España.
-Se añade por el art. único.155 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 746. Ejecución.
 Las resoluciones extranjeras que tengan carácter ejecutorio según la ley del Estado de apertura del procedimiento en el que se hubieren dictado necesitarán previo exequátur para su ejecución en España.
@@ -4489,16 +4123,14 @@ Artículo 752. Excedente del activo del procedimiento territorial.
 A condición de reciprocidad, el activo remanente a la conclusión de un concurso o procedimiento territorial se pondrá a disposición del administrador o representante del procedimiento extranjero principal reconocido en España. La administración concursal del concurso principal declarado en España reclamará igual medida en cualquier otro procedimiento abierto en el extranjero.
 
 ## Ficha `sub_div_121` — Real Decreto Legislativo 1/2020, de 5 de mayo, por el que se aprueba el texto refundido de la Ley Concursal.
-<!-- hash:0504ba8373cd · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
+<!-- hash:7cb84c138d4f · fuente: BOE legislación consolidada BOE-A-2020-4859 · ingesta: 2026-12-13T23:56:20.476933 -->
 
 Artículo 753. Regla general.
 1. Las normas de Derecho internacional privado establecidas en esta ley se aplicarán, con las adaptaciones pertinentes, a la comunicación de la apertura de negociaciones con los acreedores y a los planes de reestructuración regulados en el libro segundo.
 2. Sin perjuicio de lo establecido en el artículo siguiente, los títulos III y IV se aplicarán a los procedimientos de reestructuración preventiva extranjeros siempre que estos procedimientos sean funcionalmente equivalentes a los regulados en esta ley. Se presumirá que existe equivalencia funcional cuando se trate de procedimientos colectivos, basados en la legislación en materia de insolvencia, y cuyo fin sea la reestructuración del deudor o de su empresa, para garantizar su viabilidad y evitar la insolvencia.
-Se añade por el art. único.156 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 754. Especialidades en materia de ley aplicable.
 Los efectos de la comunicación de apertura de negociaciones con los acreedores y de la homologación del plan de reestructuración reguladas en el libro segundo de esta ley se someterán a lo dispuesto en ese libro y tendrán alcance universal. En particular, no se aplicarán las reglas especiales previstas en los artículos 723 a 731, salvo la prevista el artículo 726 para los derechos sobre valores, sistemas de pagos y mercados financieros.
-Se añade por el art. único.156 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au
 
 Artículo 755. Competencia judicial internacional respecto de filiales extranjeras.
 Cuando los tribunales españoles sean competentes para conocer de los procedimientos que se regulan en el libro segundo en relación con la sociedad matriz de un grupo de sociedades, podrán extender su competencia en relación con sociedades filiales cuyo centro de intereses principales se localice fuera de España, si concurren los siguientes requisitos:
@@ -4506,4 +4138,3 @@ Cuando los tribunales españoles sean competentes para conocer de los procedimie
 2.º Que la comunicación o la homologación del plan de reestructuración se hayan solicitado como reservada en relación con las filiales, en cuyo caso ni la comunicación ni las resoluciones sobre la homologación del plan respecto de las filiales se publicarán en el Registro público concursal. Estas resoluciones se dictarán separadamente de las resoluciones relativas a la sociedad matriz.
 3.º Que la extensión de la competencia sobre las filiales resulte necesaria para garantizar el buen fin de las negociaciones de un plan de reestructuración o la adopción y cumplimiento del plan.
 En cualquier caso, la competencia solo alcanzará a los acreedores contractuales comunes a la sociedad matriz y a las filiales.
-Se añade por el art. único.156 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#au

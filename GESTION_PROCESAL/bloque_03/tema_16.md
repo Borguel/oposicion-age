@@ -454,7 +454,7 @@ La presente Instrucción entrará en vigor el día siguiente a su publicación e
 Este documento es de carácter informativo y no tiene valor jurídico.
 
 ## Ficha `sub_div_011` — Ley 20/2011, de 21 de julio, del Registro Civil.
-<!-- hash:bade7fa53d81 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:958979c13799 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Artículo 1. Objeto de la Ley.
 La presente Ley tiene por objeto la ordenación jurídica del Registro Civil.
@@ -489,8 +489,6 @@ Tienen acceso al Registro Civil los hechos y actos que se refieren a la identida
 14.º Las declaraciones de concurso de las personas físicas y la intervención o suspensión de sus facultades.
 15.º Las declaraciones de ausencia y fallecimiento.
 16.º La defunción.
-Téngase en cuenta que esta última actualización de los puntos 10 a 16 establecida por el art. 6.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "10.º La modificación judicial de la capacidad de las personas, así como la que derive de la declaración de concurso de las personas físicas. 11.º La tutela, la curatela y demás representaciones legales y sus modificaciones. 12.º Los actos relativos a la constitución y régimen del patrimonio protegido de las personas con discapacidad. 13.º La autotutela y los apoderamientos preventivos. 14.º Las declaraciones de ausencia y fallecimiento. 15.º La defunción."
-Se modifican los puntos 10 a 15 y se añade un 16, con efectos desde el 3 de septiembre de 2021, por el art. 6.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2
 
 Artículo 5. Registro individual.
 1. Cada persona tendrá un registro individual en el que constarán los hechos y actos relativos a la identidad, estado civil y demás circunstancias en los términos de la presente Ley.
@@ -499,17 +497,15 @@ Artículo 5. Registro individual.
 
 Artículo 6. Código personal.
 A cada registro individual abierto con el primer asiento que se practique se le asignará un código personal constituido por la secuencia alfanumérica generada por el Registro Civil, que será única e invariable en el tiempo.
-Se modifica por el art. único.1 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 7. Firma electrónica.
 1. Los Encargados del Registro Civil dispondrán de certificados electrónicos cualificados. Mediante dichos certificados electrónicos se firmarán los asientos del Registro Civil con firma electrónica avanzada. Las certificaciones de las inscripciones electrónicas, o las que se expidan por medios electrónicos, serán selladas directamente por el sistema, con sello electrónico avanzado basado en un certificado de sello electrónico cualificado, salvo en los supuestos en que esta opción no sea posible, en cuyo caso serán firmadas por el Encargado con firma electrónica avanzada mediante su certificado electrónico cualificado.
 Así mismo, el personal del Registro Civil que se determine reglamentariamente podrá disponer de certificado electrónico cualificado con firma electrónica avanzada.
 2. Se garantizará la verificabilidad de las firmas y sellos electrónicos de dichos asientos, incluso una vez haya caducado o se haya revocado el certificado con el cual se practicó el asiento, mediante la utilización de formatos o servicios que preserven la longevidad de firmas y sellos electrónicos durante el tiempo exigido por la legislación vigente.
 3. Las personas podrán identificarse electrónicamente ante el Registro Civil a través de cualquiera de los sistemas previstos en el artículo 9 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, así como en la normativa vigente en materia de identificación y firma electrónica.
-Se modifica por el art. único.2 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 ## Ficha `sub_div_012` — Ley 20/2011, de 21 de julio, del Registro Civil.
-<!-- hash:b3462ddb7ce4 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:5a4fa9791ffe · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Artículo 8. Comunicación entre las Oficinas del Registro Civil y con las Administraciones Públicas.
 1. Las Oficinas del Registro Civil se comunicarán entre sí a través de medios electrónicos.
@@ -522,7 +518,6 @@ Igualmente, se inscribirán los hechos y actos que hayan tenido lugar fuera de E
 Artículo 10. Reglas de competencia.
 1. La solicitud de inscripción y la práctica de la misma se podrán efectuar en cualquiera de las Oficinas Generales del Registro Civil con independencia del lugar en el que se produzcan los hechos o actos inscribibles. Si se producen en el extranjero, la inscripción se solicitará y, en su caso, se practicará en la Oficina Consular de la circunscripción correspondiente. En este último caso, la inscripción también se podrá solicitar y practicar en cualquiera de las Oficinas Generales.
 2. Los ciudadanos podrán solicitar en cualquiera de las Oficinas del Registro Civil o por medios electrónicos el acceso a la información contenida en el mismo a través de los medios de publicidad previstos en esta Ley.
-Se modifica el apartado 2 por el art. único.3 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 11. Derechos ante el Registro Civil.
 Son derechos de las personas ante el Registro Civil:
@@ -535,11 +530,9 @@ f) El derecho a acceder a los servicios del Registro Civil en cualquiera de las 
 g) El derecho a utilizar ante el Registro Civil cualquiera de las lenguas oficiales en el lugar donde radique la Oficina.
 h) El derecho a la igualdad de género y al pleno reconocimiento del principio de igualdad, en todas sus manifestaciones, en materia de Derecho del Registro Civil.
 i) El derecho a promover la inscripción de determinados hechos y actos dirigidos a la protección de los menores, las personas mayores y otras personas respecto de las cuales la inscripción registral supone una particular garantía de sus derechos.
-Téngase en cuenta que esta última actualización de la letra i) establecida por el art. 6.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "i) El derecho a promover la inscripción de determinados hechos y actos dirigidos a la protección de los menores, personas con capacidad modificada judicialmente, personas con discapacidad y personas mayores."
 j) El derecho a promover la rectificación o modificación de los asientos registrales en los casos legal o reglamentariamente previstos.
 k) El derecho a interponer recursos en los términos previstos en la presente Ley.
 l) El derecho a acceder a los servicios del Registro Civil con garantía de los principios de accesibilidad universal y diseño para todas las personas.
-Se modifica la letra i), con efectos desde el 3 de septiembre de 2021, por el art. 6.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-2
 
 Artículo 12. Deberes ante el Registro Civil.
 Son deberes de las personas ante el Registro Civil:
@@ -569,7 +562,7 @@ Artículo 16. Presunción de exactitud.
 3. Cuando se impugnen judicialmente los actos y hechos inscritos en el Registro Civil, deberá instarse la rectificación del asiento correspondiente.
 
 ## Ficha `sub_div_013` — Ley 20/2011, de 21 de julio, del Registro Civil.
-<!-- hash:24e1bc1c40c8 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:0aa2058f44e6 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Artículo 17. Eficacia probatoria de la inscripción.
 1. La inscripción en el Registro Civil constituye prueba plena de los hechos inscritos.
@@ -591,7 +584,6 @@ Artículo 20. Estructura del Registro Civil.
 2. Las inscripciones y demás asientos registrales serán practicados por los Encargados de las Oficinas del Registro Civil.
 Bajo su responsabilidad y en los términos y con los límites que reglamentariamente se determinen, el Encargado podrá delegar funciones en el personal al servicio de la Oficina del Registro Civil.
 3. Los ciudadanos podrán presentar la solicitud y la documentación requerida ante cualquier Oficina del Registro Civil o remitirla electrónicamente. Igualmente, podrán presentar en las Oficinas Colaboradoras la solicitud y la documentación necesaria para las actuaciones ante el Registro Civil.
-Se modifica por el art. único.4 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 21. Oficina Central del Registro Civil.
 1. El Ministerio de Justicia designará a los Encargados de la Oficina Central del Registro Civil.
@@ -601,7 +593,6 @@ Artículo 21. Oficina Central del Registro Civil.
 3.ª Practicar la inscripción de fallecimiento de las personas de nacionalidad extranjera al servicio de las Fuerzas Armadas y de las Fuerzas y Cuerpos de Seguridad, siempre que dicho fallecimiento hubiera ocurrido durante una misión u operación fuera de España y que el sistema registral del Estado donde se produjo el hecho no practicare la pertinente inscripción. Lo anterior será sin perjuicio de trasladar la inscripción realizada al Registro del Estado del cual fuere nacional la persona fallecida.
 4.ª También desempeñará todas aquellas funciones que le sean atribuidas por las leyes.
 3. La Oficina Central es la autoridad encargada en materia de cooperación internacional sobre Registro Civil en los términos previstos por los instrumentos internacionales aplicables en España y la presente Ley.
-Se modifica el apartado 2 por el art. único.5 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 22. Oficinas Generales del Registro Civil.
 1. Existirá una Oficina General del Registro Civil en todas las poblaciones que sean sede de la capital de un partido judicial.
@@ -613,7 +604,6 @@ c) Tramitar y resolver los expedientes de Registro Civil que les atribuya el ord
 d) Practicar las inscripciones y demás asientos de su competencia.
 e) Expedir certificaciones de los asientos registrales.
 f) Cualesquiera otras funciones que les atribuya la Dirección General de Seguridad Jurídica y Fe Pública.
-Se modifica por el art. único.6 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 23. Oficinas Consulares del Registro Civil.
 Las Oficinas Consulares del Registro Civil estarán a cargo de los Cónsules de España o, en su caso, de los funcionarios diplomáticos encargados de las Secciones consulares de la Misión Diplomática.
@@ -630,7 +620,7 @@ Artículo 25. La Dirección General de los Registros y del Notariado.
 La Dirección General de los Registros y del Notariado es el centro directivo y consultivo del Registro Civil de España.
 
 ## Ficha `sub_div_014` — Ley 20/2011, de 21 de julio, del Registro Civil.
-<!-- hash:bae78e1e97af · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:546e5f304eb3 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Artículo 26. Funciones de la Dirección General de los Registros y del Notariado en el Registro Civil.
 En materia de Registro Civil, son funciones de la Dirección General de los Registros y del Notariado las siguientes:
@@ -649,7 +639,6 @@ También es título suficiente para practicar la inscripción el documento extra
 2. Las resoluciones judiciales firmes son títulos suficientes para inscribir el hecho o acto que constituyen o declaran. Si contradicen hechos inscritos, debe practicarse la rectificación correspondiente.
 3. Los documentos a los que se refieren los dos apartados anteriores podrán presentarse en cualquier soporte, incluido el electrónico, siempre que cumplan los requisitos, formato y eficacia previstos en sus respectivas normas reguladoras.
 4. Los documentos presentados en las Oficinas del Registro Civil y en las Oficinas Colaboradoras se custodiarán y conservarán en los términos establecidos por la normativa reguladora de esta materia para las Administraciones Públicas.
-Se modifica el apartado 4 por el art. único.7 de la Ley 6/2021, de 28 de abril. Ref. BOE-A-2021-6945#au
 
 Artículo 28. Certificaciones de Registros extranjeros.
 Para practicar inscripciones sin expediente, en virtud de certificación de Registro extranjero, será necesario el cumplimiento de los requisitos establecidos en la normativa aplicable para que tenga eficacia en España.
@@ -659,11 +648,10 @@ Artículo 29. Declaraciones de las personas obligadas.
 2. La verificación de las declaraciones comprenderá la capacidad e identidad del declarante.
 
 ## Ficha `sub_div_015` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:c9b2baf32bdb · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:b150e0e0ac28 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 1.
 Los órganos del Registro Civil se comunicarán directamente entre sí de oficio. Por el mismo procedimiento se realizará la comunicación entre los Registros Consulares y los situados en España.
-Se modifica por el art. 1 del Real Decreto 510/1985, de 6 de marzo. Ref. BOE-A-1985-6285. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 2.
 Las Autoridades, funcionarios o particulares podrán formular peticiones ante el Registro Civil de su residencia o domicilio, cuando la oficina competente, a la que se dará inmediato traslado, radique en otro término o demarcación.
@@ -689,7 +677,6 @@ En las peticiones que promuevan expediente o que exijan una legitimación especi
 Deberá constar la identidad de los testigos en todo caso.
 Los particulares o los testigos que no fueren conocidos podrán ser identificados por dos testigos de conocimiento o mediante documento oficial de identificación.
 Cuando para la inscripción sea necesaria la identificación, se expresará por diligencia en acta separada o en el propio cuerpo del asiento.
-Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 8.
 La Oficina de presentación dará al peticionario, si éste lo pidiera, justificante de haberse formulado, verbal o por escrito, petición o declaración, o de la recepción de documentos, en su caso.
@@ -704,7 +691,6 @@ El blanco del impreso destinado a la circunstancia que no pueda acreditarse se l
 
 Art. 11.
 Los asientos, certificaciones y diligencias expresarán, en su caso, el carácter de sustituto del autorizante. Tratándose de Juez de Paz, no se hará mención de su calidad de delegado ni de circunstancia alguna del Juez Encargado.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 12.
 Las menciones de identidad consisten, a ser posible, en los nombres y apellidos, nombre de los padres, número del documento nacional de identidad, naturaleza, edad, estado, domicilio y nacionalidad.
@@ -722,12 +708,10 @@ Las diligencias serán fechadas y firmadas por el Encargado y por el Secretario,
 
 Art. 16.
 En las actuaciones y expedientes son de aplicación supletoria las normas de jurisdicción voluntaria.
-Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 17.
 El Encargado y, por su delegación, el Secretario son los únicos funcionarios que pueden certificar de los asientos del Registro. Están, además, obligados a informar a los interesados para facilitarles la publicidad registral.
 El interés en conocer los asientos se presume en quien solicita la certificación.
-Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 18.
 La manifestación y examen de los libros tendrá lugar a la hora más conveniente para el servicio y bajo la vigilancia del Encargado.
@@ -738,13 +722,12 @@ Interesada de oficio, certificación o nota simple, sobre más de un folio regis
 Redactado el párrafo segundo conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 ## Ficha `sub_div_016` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:44b21e6469fd · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:d9fceaa91f2b · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 20.
 Los Encargados comunicarán a los órganos oficiales, sin necesidad de petición especial, los datos exigidos por Ley, Real Decreto o por la Dirección General.
 Igualmente remitirán al Instituto Nacional de estadística, a través de sus Delegaciones, y a los servicios de Estadística Municipal los boletines sobre nacimientos, abortos, matrimonios, defunciones u otros hechos inscribibles.
 Los órganos competentes suministrarán, antes de que los hechos se hagan constar en el Registro, los impresos de boletines redactados de acuerdo con la Dirección General. Serán extendidas por el promotor o titular del asiento, Médico, Sanitario o Encargado, según prescriba el modelo y el Encargado consignará en ellos con el sello del Registro el tomo, página y fecha de la inscripción, y en los de abortos, los números del legajo correspondiente. No se consignarán en los boletines datos de identidad de los particulares afectados por los hechos, para cuya publicidad se requiere autorización especial.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto.Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm. 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429.
 
 Art. 21.
 No se dará publicidad sin autorización especial:
@@ -755,7 +738,6 @@ No se dará publicidad sin autorización especial:
 5.º Del legajo de abortos.
 6.º De los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artículo 208 de este Reglamento.
 La autorización se concederá por el Juez Encargado y sólo a quienes justifiquen interés legítimo y razón fundada para pedirla. La certificación expresará el nombre del solicitante, los solos efectos para que se libra y la autorización expresa del Encargado. Este, en el registro directamente a su cargo, expedirá por sí mismo la certificación.
-Se modifican los números 1º, 3º y se añade el 6º por el art. único.1 del Real Decreto 170/2007, de 9 de febrero. Ref. BOE-A-2007-4942. Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 22.
 No obstante, no requieren autorización especial para obtener certificación:
@@ -767,7 +749,6 @@ No obstante, no requieren autorización especial para obtener certificación:
 6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artícu­lo 208, únicamente la persona inscrita.
 Tampoco requieren autorización los que tienen bajo su guarda las personas antes referidas y los apoderados especialmente por aquéllos o estas. Aunque el apoderamientos escrito o la guarda no consten fehacientemente, el Encargado discrecionalmente podrá estimarlos acreditados.
 En la certificación se expresará, en todos los supuestos de este articulo, el nombre del solicitante.
-Se modifica el número 3º y se añade el 6º por el art. único.2 del Real Decreto 170/2007, de 9 de febrero. Ref. BOE-A-2007-4942. Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 23.
 Para obtener certificaciones no es necesaria solicitud por escrito, excepto:
@@ -788,10 +769,9 @@ Denegada la certificación, se expedirá nota simple o, si se hubiere solicitado
 Art. 26.
 Las certificaciones se extenderán sin dejar espacio para transcripciones marginales. Los asientos marginales se transcribirán a continuación del texto, antes de la fecha y firma.
 Cabe certificar sobre copias de los asientos, obtenidas por fotografía o procedimientos análogos del modo que autorice la Dirección General.
-Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 ## Ficha `sub_div_017` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:d1504b4b394f · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:76245dbb7e3d · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 27.
 En las certificaciones constarán:
@@ -801,7 +781,6 @@ En las certificaciones constarán:
 4.º Las demás circunstancias exigidas.
 5.º La fecha, el nombre y firma del Encargado o del Secretario que certifique, y sello de la oficina.
 Los defectos o lagunas del asiento se harán constar en caracteres destacados por el subrayado o diverso color o tipo de letra.
-Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 28.
 Las certificaciones pueden ser positivas o negativas, y de asientos o de documentos archivados.
@@ -815,11 +794,9 @@ Esta certificación declarará que sólo da fe del hecho, fecha y lugar del naci
 
 Art. 30.
 En la certificación literal de nacimiento se hará constar que se expide para los asuntos en los que sea necesario probar la filiación, sin que sea admisible a otros efectos.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 31.
 Las certificaciones no requieren legalización para surtir sus efectos ante cualquier órgano, sin perjuicio de las diligencias de comprobación que éste estime oportuno realizar en caso de duda fundada.
-Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745.
 
 Art. 32.
 Las certificaciones referirán, literalmente o en extracto, según su clase, las anotaciones del mismo folio, en cuanto se relacionan con el hecho de que se certifica.
@@ -840,20 +817,17 @@ El Libro de Familia se abre con la certificación del matrimonio no secreto y co
 También se entregará Libro de Familia al progenitor o progenitores de un hijo no matrimonial y a la persona o personas que adopten a un menor. Se hará constar, en su caso, el matrimonio que posteriormente contraigan entre sí los titulares del Libro.
 En el Libro se asentará con valor de certificaciones cualquier hecho que afecte a la patria potestad y la defunción de los hijos, si ocurre antes de la emancipación.
 Los asientos-certificaciones son en extracto, sin transcripción de notas y en los de nacimientos no se expresará la clase de filiación. Pueden rectificarse en virtud de ulterior asiento-certificación.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 37.
 El Libro de Familia se entregará a sus titulares, o a personas autorizadas por éstos, inmediatamente después de la inscripción del matrimonio en el Registro ordinario o, salvo que ya lo tuvieren, cuando se inscriba una filiación no matrimonial o una adopción.
 Cuando la entrega del Libro tenga lugar por consecuencia de la inscripción de una adopción, habrá de cancelarse el asiento de nacimiento que figure en el anterior Libro de Familia expedido, en su caso, al progenitor a progenitores por naturaleza. Si en este Libro anterior consta únicamente ese asiento de nacimiento, dicho Libro será anulado.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429.
 
 ## Ficha `sub_div_018` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:5f45eb9d6c08 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:5ebcccdc956a · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 38.
 La entrega del Libro, cualquiera que sea el tiempo en que tenga lugar, se hará constar siempre al margen de la correspondiente inscripción de matrimonio o, en defecto de éste, en cada una de las inscripciones de nacimiento.
 Los cónyuges o el titular o titulares de la patria potestad tendrán siempre el Libro correspondiente. En caso de pérdida o deterioro, obtendrán del mismo Registro un duplicado, en el que se extenderán las certificaciones oportunas. En el duplicado se expresará que sustituye al primitivo y de su expedición se tomará nota en las inscripciones correspondientes del Registro.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 39.
 El titular del Libro exigirá que en él se extiendan todas las certificaciones pertinentes inmediatamente de la inscripción. El Encargado del Registro velará, especialmente por el cumplimiento de esta obligación.
@@ -864,16 +838,13 @@ El Encargado facilitará gratuitamente, a los titulares del Libro, las hojas sup
 Art. 41.
 Dentro del Ministerio de Justicia, compete a la Dirección General de los Registros y del Notariado la dirección e inspección de los servicios del Registro Civil. En general, le corresponde cumplir y hacer cumplir la Ley, el Reglamento, preparar las propuestas de cuantas disposiciones en la materia hayan de revestir forma de Orden o Real Decreto e informar sobre las cuestiones propias del Registro Civil.
 Será oído el Ministerio de Asuntos Exteriores sobre las peculiaridades del servicio de libros e impresos en cuanto a los Registros Civiles en el extranjero.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429.
 
 Art. 42.
 La Dirección General comunicará a los órganos del Registro las resoluciones o instrucciones directamente o por conducto de los Presidentes de los Tribunales Superiores de Justicia o del Ministerio de Asuntos Exteriores.
 Los Encargados o Inspectores del Registro Civil no quedan obligados por órdenes o instrucciones emanadas de Organismos distintos de aquellos a quienes la Ley encomienda este servicio. En consecuencia, toda orden dirigida a esos funcionarios por otros superiores jerárquicos indicará su carácter de traslado.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 43.
 Los Encargados del Registro pueden elevar a la Dirección, previo informe del Ministerio Fiscal, propuestas para mejorar el servicio o resolver cuestiones de carácter general.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 44.
 En las poblaciones en que haya más de un Juzgado de Primera Instancia, el servicio del Registro Civil queda sujeto a las siguientes reglas:
@@ -887,14 +858,12 @@ Corresponde al Ministerio de Justicia, a propuesta de la Dirección General, la 
 3.ª El Secretario, por delegación del Encargado, podrá desempeñar por si solo: la función de certificar; todas las funciones registrales a que se refiere el párrafo segundo del artículo 46, y las relativas a las fes de vida o estado. Las mismas atribuciones tendrá el Oficial habilitado de la Administración de Justicia en quien el Secretario, a su vez, delegue, previa autorización del Encargado.
 4.ª En el ámbito de funciones referido en el párrafo segundo del artículo 46, las inscripciones que pueden practicarse en virtud de declaración pueden igualmente practicarse en virtud de acta que de tal declaración levante dicho Oficial o Secretario, siempre que se extienda el asiento antes de los veinte días de ocurrir el hecho inscribible.
 Para que el Juez pueda expedir la licencia de entierro se requiere que se haya levantado el acta y que conste el parte y comprobación de la muerte en los términos exigidos para la inscripción.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745. Redactado conforme a la corrección de errores publicada en BOE núm. 166, de 12 de julio de 1969. Ref. BOE-A-1969-868.
 
 Art. 45.
 La Dirección General podrá autorizar, cuando el servicio lo requiera, la apertura de varios tomos del Libro Diario, así como los tomos que en cada una de las Secciones de un Registro pueden estar simultáneamente abiertos.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 ## Ficha `sub_div_019` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:42d7578ea222 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:494451b63220 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 46.
 En los Registros Municipales, el Juez de Paz actúa por delegación del Encargado y con iguales facultades, salvo en los expedientes.
@@ -902,22 +871,18 @@ En su virtud, extenderá las inscripciones dentro del plazo de nacimiento de hij
 No deberá, sin embargo, extender ningún otro asiento, salvo en casos de urgente necesidad, sin recibir instrucción particular y por escrito del Encargado, solicitada y despachada inmediatamente, la cual será archivada con los demás antecedentes relativos al asiento, reservándose minuta el Encargado.
 En todo caso, cumplirá cuantos cometidos reciba del Encargado del Registro.
 Las certificaciones, siempre, se expedirán y firmarán conjuntamente por el Juez y el Secretario.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745. Redactado el último párrafo conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 Art. 47.
 Corresponde a los Jueces de Primera Instancia ilustrar y dirigir a los Jueces de Paz, aclarando sus dudas, corrigiendo sus errores, dándoles las instrucciones necesarias para el desempeño de su cometido y encareciéndoles la máxima diligencia y la consulta en los casos dudosos.
 Siempre que lo imponga el servicio y, al menos, una vez al año visitarán los Registros a su cargo para examinar minuciosamente todos los asientos, documentos archivados y diligencias posteriores a la última visita y proveer a lo necesario en orden a su buen funcionamiento. Si en el año o años anteriores no se hubieren efectuado estas visitas, darán cuenta de ello al Presidente del Tribunal Superior de Justicia.
 Del resultado levantarán por duplicado acta minuciosa, uno de cuyos ejemplares entregarán al Juez de Paz; la visita se diligenciará en el Libro de Personal y Oficina y en cada uno de los de inscripciones abiertos.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado el último párrafo conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 Art. 48.
 Los Jueces de Primera Instancia, en cuanto Encargados del Registro, serán sustituidos de acuerdo con lo prescrito para aquellos cargos.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 Art. 49.
 Juez y Secretario responden solidariamente de cuantos actos autoricen conjuntamente relativos al Registro.
 El Secretario se atendrá a lo ordenado por el Juez; pero si estimare que hay infracción, salvará su responsabilidad dando seguidamente cuenta al órgano inmediato superior.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 50.
 Habrá un Registro para cada demarcación consular; el Ministerio de Asuntos Exteriores comunicará al de Justicia los Consulados de España en el extranjero y su demarcación territorial.
@@ -926,24 +891,20 @@ Art. 51.
 Los Registros Consulares estarán a cargo de los Cónsules de España o, en su caso, de los funcionarios diplomáticos encargados de las Secciones consulares de la Misión Diplomática.
 Serán sustituidos por el funcionario de carrera que corresponda y, en su defecto, por el Canciller o persona que le sustituya, según su Reglamento.
 A falta del sustituto reglamentario, los hechos se inscribirán en el Registro Central.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 52.
 El Registro Civil Central estará a cargo de dos Magistrados, asistidos de otros tantos Secretarios Judiciales. Los Magistrados se sustituirán entre sí y, en su defecto, serán sustituidos por los encargados del Registro Civil de Madrid. La Dirección General de los Registros y del Notariado determinará las funciones que correspondan a cada Encargado.
-Se modifica por la disposición adicional 1 del Real Decreto 644/1990, de 18 de mayo. Ref. BOE-A-1990-11642. Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores del BOE núm. 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 53.
 Los Registros Consulares carecen de Secretario; los asientos, certificaciones y diligencias se autorizarán solo por el Encargado.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 54.
 Asumirá las funciones que, en orden a cada Registro se asignan al Presidente del Tribunal Superior de Justicia correspondiente, respecto del Central, el Presidente del de Madrid, y respecto de los Consulares, el propio Encargado o el sustituto legal de carrera.
 El Ministerio Fiscal estará representado en los expedientes relativos al Registro Central por quien corresponda, según el Registro ante quien se ventilen, y en todo lo demás relativo al Registro por el Fiscal que se le asigne entre los de Madrid. Respecto de los Consulares, por el Canciller del Consulado, y en defecto de sustituto reglamentario, por dos españoles capaces e instruidos, nombrados por el Jefe de la Oficina Consular o de la Misión Diplomática. El representante se atendrá a las normas que rigen el Ministerio Fiscal y actuará en este cometido con independencia de los Cónsules.
 No se puede actuar en el mismo asunto como Encargado y representante del Ministerio Fiscal.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 ## Ficha `sub_div_020` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:1af8aeda97cd · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:aeeba9576efb · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 55.
 Para cerrar un Registro en día señalado, el Encargado, a las cero horas, extenderá nota, con mención de la disposición, en el primer folio en blanco de cada libro. Los folios en blanco restantes serán inutilizados, trazando en toda su extensión un aspa e indicando al pie de cada uno su carácter de «Inutilizado», con la rúbrica del Secretario o Encargado, y sello de la oficina. En el último folio se pondrá nota de referencia a la de cierre.
@@ -951,7 +912,6 @@ Al ordenarse la segregación, división o extinción de un Registro se indicará
 
 Art. 56.
 La Dirección General ejerce la inspección superior por sus funcionarios del grupo A, Licenciados en Derecho, con la categoría de Subdirectores o Jefes de Servicio, que tienen carácter y atribuciones de Inspectores centrales, sin perjuicio de la superior facultad del Director General.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429.
 
 Art. 57.
 Los Inspectores se atendrán a las instrucciones que reciban de la Dirección General para corregir las deficiencias que perturben el servicio.
@@ -962,12 +922,10 @@ La inspección se hará personalmente y una vez al año, sin perjuicio de las vi
 La inspección recaerá:
 1.º Sobre el Registro directamente a cargo del Juez de Primera Instancia, examinando las actas de las visitas que el Encargado hubiere efectuado en los Registros a su cargo, así como instrucciones particulares que hubiere dado a los Jueces de Paz.
 2.º Sobre uno, al menos, por cada Juez de Primera Instancia de los Registros en que actúe por delegación el Juez de Paz, comprobando el cumplimiento de los deberes del respectivo Encargado.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de errores publicada en BOE núm. 239, de 6 de octubre de 1986. Ref. BOE-A-1986-26429. Redactado conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 Art. 59.
 La inspección ordinaria de los Registros Consulares se ejercerá, sin sujeción a periodos, por el Jefe de la Misión Diplomática. Puede delegar en otros funcionarios diplomáticos o consulares destinados en la misma, previa autorización del Ministerio de Asuntos Exteriores.
 La del Registro a cargo del propio Jefe de Misión se efectuará por funcionario designado por el Ministerio de Asuntos Exteriores.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 60.
 La inspección se referirá al tiempo posterior a la ultima según el Libro de Personal y Oficina.
@@ -976,17 +934,14 @@ Del resultado levantará, por duplicado, acta minuciosa, uno de cuyos ejemplares
 
 Art. 61.
 Los Inspectores ordinarios, en el mes de enero, darán a la Dirección General parte circunstanciado de las inspecciones designando nominalmente los Encargados en cuyos Registros no hubieran advertidos faltas y los que se encuentren en otro caso, con expresión de las observadas, medidas tomadas para corregirlas, si se ha procedido a la subsanación y las sanciones impuestas.
-Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo.Ref. BOE-A-1969-745.
 
 Art. 62.
 En los años terminados en cero o cinco, los Inspectores ordinarios enviarán, con el parte remitido a la Dirección General, una Memoria de las medidas aconsejables para el servicio, de cuya redacción encargarán, con un año de anticipación, a un Encargado de Registro, el cual utilizará los informes y propuestas de los demás, sujetos al mismo Inspector.
 La Dirección podrá señalar, con la debida antelación, el tema o temas a que debe ceñirse la Memoria.
 Un resumen de las Memorias, aprobado por la Dirección General, se incorporará al Anuario de este Centro.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Redactado conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 Art. 63.
 Los particulares, así como el Ministerio Fiscal o cualquier funcionario, pueden denunciar cualquier infracción, morosidad o negligencia en orden al Registro al Inspector ordinario o a la Dirección General.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 64.
 Los Inspectores que conozcan cualquier infracción en relación con el Registro están obligados:
@@ -1002,14 +957,13 @@ En ningún caso las multas serán inferiores de 50 pesetas; podrán imponerse, a
 Se impondrán previa citación del infractor, examinando las causas que excusen, atenúen o agraven la infracción y teniendo en cuenta su situación económica. Se harán efectivas en papel del Estado y, en su defecto, por la vía de apremio.
 
 ## Ficha `sub_div_021` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:71b9e5eb918a · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:c510b721f15d · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 66.
 En el Registro constarán los hechos que afecten a españoles, aunque determinen la pérdida de su condición de tales o hayan acaecido antes de adquirirla. También se inscribirán los que afecten mediatamente a su estado civil.
 La duda sobre la nacionalidad del sujeto no es obstáculo para la inscripción de hecho. Tampoco lo es el no estar matriculado en el Consulado.
 También constarán los acaecidos en el curso de un viaje a bordo de naves o aeronaves españolas.
 En las inscripciones de nacimiento que hayan de practicarse en los Registros Consulares o Central, sin que esté acreditada conforme a Ley la nacionalidad española del nacido, se hará constar expresamente esta circunstancia.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206.
 
 Art. 68.
 Los nacimientos, matrimonios y defunciones se inscribirán en el Registro Municipal o Consular del sitio en que acaecen, cualquiera que sea el domicilio de los afectados, la incardinación de la parroquia o el lugar de enterramiento.
@@ -1017,7 +971,6 @@ Cuando sea competente un Registro Consular, si el promotor está domiciliado en 
 A los efectos de la inscripción dentro de plazo de nacimiento en el Registro Civil del domicilio del progenitor o progenitores legalmente conocidos, habrán de conrurrir las condiciones establecidas por el artículo 16.2 de la Ley y la justificación del domicilio se realizará por exhibición de los documentos nacionales de identidad oportunos o, en su defecto, por certificación del padrón municipal.
 El solicitante o solicitantes de tal inscripción deberán manifestar, bajo su responsabilidad, que no han promovido la inscripción en el Registro Civil correspondiente al lugar del nacimiento y acompañarán una certificación acreditativa de que tampoco se ha promovido la inscripción por la Dirección del Centro hospitalario en el que tuvo lugar el alumbramiento.
 En estas inscripciones se hará constar expresamente, en la casilla destinada a observaciones, que se considera a todos los efectos legales que el lugar del nacimiento del inscrito es el municipio en que se ha practicado el asiento.
-Se añaden los párrafos tercero a quinto por el art. 1 del Real Decreto 1063/1991, de 5 de julio. Ref. BOE-A-1991-17679. Se modifica por el art. 1 del Real Decreto 3455/1977, de 1 de diciembre. Ref. BOE-A-1978-2206. Se modifica por el art. 1 del Decreto 1138/1969, de 22 de mayo. Ref. BOE-A-1969-745. Redactado conforme a la corrección de errores publicada en BOE núm 166, de 12 de julio de 1969. Ref. BOE-A-1969-868. Redactado conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 Art. 69.
 La inscripción de nacimiento o matrimonio ocurrido en el curso de un viaje se practica en el Registro del lugar en que se abandona el vehículo. Si el nacido o uno de los contrayentes falleciera antes de abandonarlo, dicha inscripción se practicará en el Registro en que se inscriba la defunción, y si fallecen ambos cónyuges, en aquel en que se inscriba el primer fallecimiento.
@@ -1035,14 +988,12 @@ El acta en cuya virtud puede practicarse la inscripción de nacimiento, matrimon
 5.º En los lugares desde los que no fuere posible durante más de un día el traslado a la oficina del Registro, por la autoridad gubernativa local.
 6.º En los núcleos de población distantes de la oficina del Registro y determinados por la Dirección General, por el Delegado del Registro Civil, nombrado por el Juez de Primera Instancia.
 7.º En los lugares en que sólo haya Agentes consulares honorarios de España, por éstos, aunque no sean de nacionalidad española.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 72.
 Las autoridades o funcionarios referidos en el artículo anterior tienen los mismos deberes y facultades del Encargado del Registro respecto a la comprobación de nacimiento, filiación defunción o aborto, y, salvo en los supuestos de los números cuarto séptimo, para la licencia de entierro, que sólo expedirán si hubiera inconveniente para conseguir la ordinaria antes de las veinticuatro horas.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 ## Ficha `sub_div_022` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:4a3bfacfb5aa · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:735b59c84f28 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 73.
 Los obligados a hacer la declaración lo están también a promover el acta y la inscripción.
@@ -1064,17 +1015,14 @@ Las actas levantadas en los supuestos especiales referidos en el artículo 71 po
 Art. 76.
 Pueden pedir el traslado de la inscripción de nacimiento, el nacido o sus representantes legales; de la de matrimonio, ambos cónyuges de común acuerdo, y de la de defunción, los herederos del difunto.
 Trasladada una inscripción de nacimiento o de matrimonio al Registro del domicilio, habrán de transcurrir veinticinco años para que pueda admitirse un posterior traslado al Registro del nuevo domicilio.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 77.
 La inscripción se traslada por medio de certificación literal remitida por vía oficial, sin desglose de documentos archivados; del tomo y página de la nueva inscripción se hará referencia en el índice del tomo abierto en la fecha del hecho inscrito; y en el asiento cancelatorio, además de estos datos, se consignará el del registro donde aquella se practique mediante la comunicación de haberse realizado el traslado.
 En caso de adopción, si los solicitantes del traslado así lo piden, en la nueva inscripción de nacimiento constarán solamente, además de los datos del nacimiento y del nacido, las circunstancias personales de los padres adoptivos y, en su caso, la oportuna referencia al matrimonio de estos.
 En las nuevas inscripciones a las que refiere este artículo se hará referencia a la antigua.
-Se modifica por el art. único.1 del Real Decreto 820/2005, de 8 de julio. Ref. BOE-A-2005-12704.
 
 Art. 78.
 Las inscripciones practicadas en los Registros Consulares y en el Central podrán ser trasladadas desde cualquiera de ellos al Registro del domicilio. En éste, si es municipal, se extenderán exclusivamente los posteriores asientos marginales.
-Se modifica por el art. 1 del Real Decreto 1917/1986, de 29 de agosto. Ref. BOE-A-1986-24861.
 
 Art. 79.
 Los funcionarios del Registro pueden actuar con tal carácter respecto de los hechos en que hayan intervenido como Juez o Fedatario. Pero no intervendrán en los asuntos en que los funcionarios o los parientes con los que son incompatibles hayan actuado como Abogado ni tampoco en las actuaciones motivadas por infracciones cometidas por unos o por otros.

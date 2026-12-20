@@ -1,7 +1,34 @@
 # Atención al público: acogida e información al ciudadano. Atención de personas con discapacidad.
 
 - Oposición: **AUXILIAR** · bloque: `bloque_02` (Actividad Administrativa y Ofimática) · tema: `tema_01`
-- Publicado: sí · fichas: 11
+- Publicado: sí · fichas: 12
+
+## Ficha `propia_carta_servicios_sgtac` — Carta de Servicios de Atención a la Ciudadanía (SGTAC) 2026-2029
+<!-- hash:d3220632cef4 · fuente: Contenido original de la plataforma (Carta de Servicios de Atención a la Ciudadanía de la SGTAC 2026-2029, administracion.gob.es) · ingesta: 2026-12-20T11:22:36.169162 -->
+
+Carta de Servicios de Atención a la Ciudadanía de la SGTAC (2026-2029)
+
+Qué es y quién la gestiona
+
+Una carta de servicios es el documento con el que una unidad informa a la ciudadanía de los servicios que presta, de los compromisos de calidad que asume (con indicadores para medirlos) y de cómo reclamar si no se cumplen. La Carta de Servicios de Atención a la Ciudadanía está publicada para el periodo 2026-2029 por la Subdirección General de Transparencia y Atención al Ciudadano (SGTAC), unidad de la Dirección General de Gobernanza Pública del Ministerio para la Transformación Digital y de la Función Pública, que es también la responsable de velar por su cumplimiento y de impulsar las mejoras.
+
+Recuerda: la responsable de la Carta es la SGTAC (Dirección General de Gobernanza Pública); vigencia 2026-2029.
+
+Canales de atención que recoge
+
+Portal de internet del Punto de Acceso General (PAGe); teléfono 060; WebChat 060; Oficina de Información y Atención a la Ciudadanía (calle Francisco Gervás, 7, 28071 Madrid); redes sociales (X @060gobes, Facebook @060PAG y YouTube @eAdministracionEs); y el buzón de atención del PAGe. A través de ellos se ofrece información, atención y asistencia de carácter institucional y administrativo sobre la Administración General del Estado. En la oficina presencial se atienden, entre otras cosas, los trámites del sistema Cl@ve, la información administrativa de carácter general y la asistencia en el uso de medios electrónicos.
+
+Compromisos de calidad (ejemplos)
+
+PAGe: publicar cada año en el BOE, antes del 31 de diciembre, la Resolución con el calendario de días inhábiles a efectos de cómputo de plazos en la AGE y la que establece el calendario de días laborales; publicar el boletín semanal de convocatorias de empleo público y el boletín quincenal de ayudas, subvenciones, becas y premios; publicar los organigramas de los ministerios en 20 días hábiles desde la publicación en el BOE de los reales decretos de estructura orgánica básica; y actualizar al menos cada semestre la información sobre la Pasarela Digital Única de la UE. Oficina presencial: tiempo de espera igual o inferior a quince minutos desde la llegada de la persona. Buzón de atención: contestar o reenviar la consulta a la unidad responsable en un máximo de 5 días hábiles desde el día siguiente a su recepción, informando de ello a la persona interesada.
+
+Recuerda: espera presencial máxima de 15 minutos; buzón del PAGe: 5 días hábiles; calendarios de días inhábiles y laborales en el BOE antes del 31 de diciembre.
+
+Quejas, sugerencias e incumplimientos
+
+Las quejas y sugerencias pueden presentarse presencialmente en las oficinas de asistencia en materia de registros (OAMR), por correo postal dirigido a la SGTAC (calle Mármol, 2, 28005 Madrid) o a través de la sede electrónica del PAGe. Quien considere que se ha incumplido un compromiso puede reclamar por cualquiera de los medios del artículo 16.4 de la Ley 39/2015, indicando el compromiso que considera incumplido y los hechos. Si se verifica el incumplimiento, la persona responsable de la Carta enviará una carta de disculpa con las causas y las medidas adoptadas para subsanarlo. Estas reclamaciones no dan lugar a responsabilidad patrimonial de la Administración (art. 67 de la Ley 39/2015 y arts. 32 y siguientes de la Ley 40/2015).
+
+Recuerda: el incumplimiento de la Carta da derecho a una carta de disculpa, no a indemnización por responsabilidad patrimonial.
 
 ## Ficha `sub_div_001` — La atención al público: concepto, principios y canales
 <!-- hash:090b5af38777 · fuente: Contenido original de la plataforma · ingesta: 2026-12-12T17:33:35.211019 -->
@@ -196,7 +223,7 @@ i) La información debe ser clara, sin demasiadas opciones en una misma pantalla
 j) Las pantallas táctiles tendrán un sistema alternativo de acceder a la información para todas las personas que lo precisen. Este sistema se basará en la verbalización de las distintas opciones de información y se activará mediante la pulsación de un área sensible al tacto situado en la parte inferior izquierda y etiquetado con la expresión «uso fácil» que una vez pulsada informará con breves instrucciones sobre cómo utilizar el sistema.
 
 ## Ficha `sub_div_008` — Real Decreto 366/2007, de 16 de marzo, por el que se establecen las condiciones de accesibilidad y no discriminación de
-<!-- hash:2b7299230841 · fuente: BOE legislación consolidada BOE-A-2007-6239 · ingesta: 2026-12-12T17:33:35.211019 -->
+<!-- hash:5d3a89897a4b · fuente: BOE legislación consolidada BOE-A-2007-6239 · ingesta: 2026-12-12T17:33:35.211019 -->
 
 Artículo 10. Elementos complementarios de accesibilidad en las Oficinas de Atención al Ciudadano.
 1. Las Oficinas de Atención deberán contar al menos con un área higiénico-sanitaria accesible, para cuya configuración se tendrán en cuenta las características y especificaciones técnicas a las que se refiere la disposición final segunda de este real decreto.
@@ -217,10 +244,8 @@ Artículo 12. Disponibilidad de documentos e impresos.
 Artículo 13. Accesibilidad del contenido y estructura de documentos e impresos.
 1. Los documentos, impresos y demás documentación deberán cumplir los requisitos establecidos en el artículo 10 del Reglamento de las condiciones básicas de accesibilidad cognitiva, aprobado por el Real Decreto 707/2026, de 2 de septiembre.
 2. En los impresos destinados a cumplimentación por la ciudadanía se reservarán espacios apropiados en tamaño para ser rellenados con comodidad y se evitará la utilización de fondos con dibujos y tintas que presenten poco contraste. Deberán ir acompañados de instrucciones claras y concisas.
-Téngase en cuenta que esta actualización establecida por la disposición final 1 del Real Decreto 707/2026, de 2 de septiembre, Ref. BOE-A-2026-18509#df, entra en vigor el 2 de enero de 2027, según determina su disposición final 8. Redacción anterior: "
 
 Artículo 13. Accesibilidad del contenido y estructura de documentos e impresos. 1. Los documentos e impresos estarán redactados con un lenguaje simple y directo, sin que se utilicen siglas o abreviaturas. Los documentos básicos de información de uso más habitual deberán contar con versiones simplificadas para personas con discapacidades intelectuales o problemas de comprensión escrita. 2. En los impresos destinados a cumplimentación por los ciudadanos se reservarán espacios apropiados en tamaño para ser rellenados con comodidad y se evitará la utilización de fondos con dibujos y tintas que presenten poco contraste. Deberán ir acompañados de instrucciones claras y concisas."
-Se modifica por la disposición final 1 del Real Decreto 707/2026, de 2 de septiembre. Ref. BOE-A-2026-18509#df Esta modificación entra en vigor el 2 de enero de 2027, según establece la disposición final 8 del citado Real Decreto.
 
 Artículo 14. Prestación de servicios de atención.
 1. En la prestación de servicios verbales de atención al ciudadano a través de interlocución personal presencial o por medio del canal telefónico o análogo, se seguirán las especificaciones técnicas de accesibilidad a los que se refiere la disposición final segunda de este real decreto.
@@ -274,7 +299,7 @@ o) Transversalidad de las políticas en materia de discapacidad: es el principio
 p) Capacitismo: proceso mental que valora y determina la admisión social de las personas por su capacidad funcional considerando como normalidad humana un determinado estándar de funcionamiento. El capacitismo provoca que las personas que no cumplen el patrón de normalidad sean vistas como personas menos valiosas por la sociedad y genera prejuicios que dan lugar a la discriminación, exclusión y opresión de las personas con discapacidad.
 
 ## Ficha `sub_div_011` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:5c87cc148e26 · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T17:33:35.211019 -->
+<!-- hash:f0e47eeb7a7a · fuente: BOE legislación consolidada BOE-A-2013-12632 · ingesta: 2026-12-12T17:33:35.211019 -->
 
 q) Desinstitucionalización: proceso de cambio social, político y cultural que prevé el tránsito del cuidado en entornos, identificados genéricamente como instituciones hacia modalidades de prestación de apoyo y cuidado de acuerdo con el enfoque de derechos humanos, centradas en la persona, que respeten sus elecciones, voluntad y preferencias y que promuevan la autonomía, la vida independiente, la emancipación, la participación social y la inclusión plena en la comunidad.
 
@@ -285,5 +310,3 @@ s) Urgencia vital: situación excepcional, extraordinaria y puntual, que requier
 t) Sordoceguera: discapacidad específica derivada de la concurrencia simultánea de una discapacidad visual y una discapacidad auditiva de carácter severo o profundo, que genera necesidades de apoyo extensas y continuadas en la comunicación, la orientación, la movilidad, el acceso a la información y la interacción con el entorno.
 
 La sordoceguera requiere intervenciones especializadas, apoyos individualizados y, cuando sea necesario, recursos específicos de atención integral que garanticen la accesibilidad comunicativa, sensorial y cognitiva, así como la participación plena en la vida social.
-
-Se modifican las letras h), j), k) y m), y se añaden las letras p), q), r), s) y t) por el art. 1.1 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#ap Se modifica la letra k) por el art. único.1 de la Ley 6/2022, de 31 de marzo de 2022. Ref. BOE-A-2022-5140#au

@@ -1,10 +1,10 @@
-# Organización territorial (I): las Comunidades Autónomas. Estatutos de Autonomía. Organización política y administrativa. Distribución de competencias entre el Estado y las Comunidades Autónomas.
+# Organización territorial (I): las Comunidades Autónomas. Los Estatutos de Autonomía. Organización política y administrativa. La delimitación de competencias entre el Estado y las Comunidades Autónomas en la Constitución y en los Estatutos de Autonomía.
 
 - Oposición: **GACE** · bloque: `bloque_01` (Organización del Estado y de la Administración Pública) · tema: `tema_10`
 - Publicado: sí · fichas: 5
 
 ## Ficha `sub_div_001` — Constitución Española
-<!-- hash:e528cc6af902 · fuente: - · ingesta: - -->
+<!-- hash:7a542fa5754d · fuente: - · ingesta: - -->
 
 Artículo 149.  
 1. El Estado tiene competencia exclusiva sobre las siguientes materias:
@@ -46,9 +46,7 @@ especialidades derivadas de la organización propia de las Comunidades Autónoma
 legislación sobre expropiación forzosa; legislación básica sobre contratos y concesiones 
 administrativas y el sistema de responsabilidad de todas las Administraciones públicas.
 19.ª Pesca marítima, sin perjuicio de las competencias que en la ordenación del sector 
-se atribuyan a las Comunidades Autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 38 –
+se atribuyan a las Comunidades Autónomas. 
 20.ª Marina mercante y abanderamiento de buques; iluminación de costas y señales 
 marítimas; puertos de interés general; aeropuertos de interés general; control del espacio 
 aéreo, tránsito y transporte aéreo, servicio meteorológico y matriculación de aeronaves.
@@ -94,7 +92,7 @@ Comunidades Autónomas en todo lo que no esté atribuido a la exclusiva competen
 Autónomas.
 
 ## Ficha `sub_div_002` — Constitución Española
-<!-- hash:1e78a65e745f · fuente: - · ingesta: - -->
+<!-- hash:33f8adc96e6f · fuente: - · ingesta: - -->
 
 Artículo 150.  
 1. Las Cortes Generales, en materias de competencia estatal, podrán atribuir a todas o a 
@@ -107,9 +105,7 @@ Comunidades Autónomas.
 orgánica, facultades correspondientes a materia de titularidad estatal que por su propia 
 naturaleza sean susceptibles de transferencia o delegación. La ley preverá en cada caso la 
 correspondiente transferencia de medios financieros, así como las formas de control que se 
-reserve el Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 39 –
+reserve el Estado. 
 3. El Estado podrá dictar leyes que establezcan los principios necesarios para armonizar 
 las disposiciones normativas de las Comunidades Autónomas, aun en el caso de materias 
 atribuidas a la competencia de éstas, cuando así lo exija el interés general. Corresponde a 
@@ -165,9 +161,7 @@ El Presidente y los miembros del Consejo de Gobierno serán políticamente respo
 ante la Asamblea.
 Un Tribunal Superior de Justicia, sin perjuicio de la jurisdicción que corresponde al 
 Tribunal Supremo, culminará la organización judicial en el ámbito territorial de la Comunidad 
-Autónoma. En los Estatutos de las Comunidades Autónomas podrán establecerse los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 40 –
+Autónoma. En los Estatutos de las Comunidades Autónomas podrán establecerse los 
 supuestos y las formas de participación de aquéllas en la organización de las demarcaciones 
 judiciales del territorio. Todo ello de conformidad con lo previsto en la ley orgánica del poder 
 judicial y dentro de la unidad e independencia de éste.
@@ -181,16 +175,14 @@ electores inscritos en los censos correspondientes.
 circunscripciones territoriales propias, que gozarán de plena personalidad jurídica.
 
 ## Ficha `sub_div_003` — Constitución Española
-<!-- hash:2991f8b290b3 · fuente: - · ingesta: - -->
+<!-- hash:8802c57ec67d · fuente: - · ingesta: - -->
 
 Artículo 139.  
 1. Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del 
 territorio del Estado.
 2. Ninguna autoridad podrá adoptar medidas que directa o indirectamente obstaculicen la 
 libertad de circulación y establecimiento de las personas y la libre circulación de bienes en 
-todo el territorio español.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 35 –
+todo el territorio español. 
 CAPÍTULO SEGUNDO
 De la Administración Local
 
@@ -241,9 +233,7 @@ supere el de una provincia y no reúna las condiciones del apartado 1 del artíc
 b) Autorizar o acordar, en su caso, un Estatuto de autonomía para territorios que no 
 estén integrados en la organización provincial.
 c) Sustituir la iniciativa de las Corporaciones locales a que se refiere el apartado 2 del 
-artículo 143.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 36 –
+artículo 143. 
 
 Artículo 145.  
 1. En ningún caso se admitirá la federación de Comunidades Autónomas.
@@ -274,7 +264,7 @@ bases para el traspaso de los servicios correspondientes a las mismas.
 requerirá, en todo caso, la aprobación por las Cortes Generales, mediante ley orgánica.
 
 ## Ficha `sub_div_004` — Constitución Española
-<!-- hash:8760faa4342e · fuente: - · ingesta: - -->
+<!-- hash:650a6f10103a · fuente: - · ingesta: - -->
 
 Artículo 148.  
 1. Las Comunidades Autónomas podrán asumir competencias en las siguientes 
@@ -301,9 +291,7 @@ canales y regadíos de interés de la Comunidad Autónoma; las aguas minerales y
 objetivos marcados por la política económica nacional.
 14.ª La artesanía.
 15.ª Museos, bibliotecas y conservatorios de música de interés para la Comunidad 
-Autónoma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 37 –
+Autónoma. 
 16.ª Patrimonio monumental de interés de la Comunidad Autónoma.
 17.ª El fomento de la cultura, de la investigación y, en su caso, de la enseñanza de la 
 lengua de la Comunidad Autónoma.
@@ -319,7 +307,7 @@ Autónomas podrán ampliar sucesivamente sus competencias dentro del marco estab
 en el artículo 149.
 
 ## Ficha `sub_div_005` — Constitución Española
-<!-- hash:d44c12b60c22 · fuente: - · ingesta: - -->
+<!-- hash:40ecf6e23200 · fuente: - · ingesta: - -->
 
 Artículo 153.  
 El control de la actividad de los órganos de las Comunidades Autónomas se ejercerá:
@@ -362,9 +350,7 @@ b) Sus propios impuestos, tasas y contribuciones especiales.
 c) Transferencias de un Fondo de Compensación interterritorial y otras asignaciones con 
 cargo a los Presupuestos Generales del Estado.
 d) Rendimientos procedentes de su patrimonio e ingresos de derecho privado.
-e) El producto de las operaciones de crédito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 41 –
+e) El producto de las operaciones de crédito. 
 2. Las Comunidades Autónomas no podrán en ningún caso adoptar medidas tributarias 
 sobre bienes situados fuera de su territorio o que supongan obstáculo para la libre 
 circulación de mercancías o servicios.
@@ -417,9 +403,7 @@ de ley. La declaración de inconstitucionalidad de una norma jurídica con rango
 interpretada por la jurisprudencia, afectará a ésta, si bien la sentencia o sentencias recaídas 
 no perderán el valor de cosa juzgada.
 b) Del recurso de amparo por violación de los derechos y libertades referidos en el 
-artículo 53, 2, de esta Constitución, en los casos y formas que la ley establezca.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 42 –
+artículo 53, 2, de esta Constitución, en los casos y formas que la ley establezca. 
 c) De los conflictos de competencia entre el Estado y las Comunidades Autónomas o de 
 los de éstas entre sí.
 d) De las demás materias que le atribuyan la Constitución o las leyes orgánicas.

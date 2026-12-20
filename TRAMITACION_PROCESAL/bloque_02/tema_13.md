@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 22
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:45930ae39d67 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:e061c425edab · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 149. Clases de actos de comunicación.
 Los actos procesales de comunicación serán:
@@ -14,14 +14,12 @@ Los actos procesales de comunicación serán:
 4.º Requerimientos para ordenar, conforme a la ley, una conducta o inactividad.
 5.º Mandamientos, para ordenar el libramiento de certificaciones o testimonios y la práctica de cualquier actuación cuya ejecución corresponda a los Registradores de la Propiedad, Mercantiles, de Buques, de ventas a plazos de bienes muebles, notarios, o funcionarios al servicio de la Administración de Justicia.
 6.º Oficios, para las comunicaciones con autoridades no judiciales y funcionarios distintos de los mencionados en el número anterior.
-Se modifica por el art. 15.79 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 150. Notificación de resoluciones y diligencias de ordenación.
 1. Las resoluciones procesales se notificarán a todos los que sean parte en el proceso.
 2. Por disposición del Tribunal, también se notificará la pendencia del proceso a las personas que, según los mismos autos, puedan verse afectadas por la resolución que ponga fin al procedimiento. Esta comunicación se llevará a cabo, con los mismos requisitos, cuando el Tribunal advierta indicios de que las partes están utilizando el proceso con fines fraudulentos.
 3. También se hará notificación a los terceros en los casos en que lo prevea la Ley.
 4. Cuando la notificación de la resolución contenga fijación de fecha para el lanzamiento de quienes ocupan una vivienda, se dará traslado a las Administraciones Públicas competentes en materia de vivienda, asistencia social, evaluación e información de situaciones de necesidad social y atención inmediata a personas en situación o riesgo de exclusión social, por si procediera su actuación.
-Se modifica el apartado 4 por la disposición final 5.1 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se añade el apartado 4 por el art. único.1 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifican los apartados 1 y 2 por el art. 15.80 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:d93c2fe99f88 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
@@ -92,7 +90,7 @@ Téngase en cuenta que esta actualización del apartado 2 y la adición del apar
 Se modifica el apartado 2 y se añade el 6 por el art. 103.23 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.17 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.81 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:cdebd06461b8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:30f5a8148294 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 153. Comunicación por medio de procurador.
 La comunicación con las partes personadas en el juicio se hará a través de su procurador cuando éste las represente. El procurador firmará las notificaciones, emplazamientos, citaciones y requerimientos de todas clases que deban hacerse a su poderdante en el curso del pleito, incluso las de sentencias y las que tengan por objeto alguna actuación que deba realizar personalmente el poderdante.
@@ -101,7 +99,6 @@ Artículo 154. Lugar de comunicación de los actos a los procuradores.
 1. Los actos de comunicación con los procuradores se realizarán en la sede del tribunal o en el servicio común de recepción organizado por el Colegio de Procuradores. El régimen interno de este servicio será competencia del Colegio de Procuradores, de conformidad con la ley.
 2. La remisión y recepción de los actos de comunicación con los procuradores en este servicio se realizará, salvo las excepciones establecidas en la ley, por los medios telemáticos o electrónicos y con el resguardo acreditativo de su recepción a que se refiere el artículo 162.
 Si hubiera de realizarse el acto en soporte papel, se remitirá al servicio, por duplicado, la copia de la resolución o la cédula, de las que el procurador recibirá un ejemplar y firmará otro, que será devuelto a la oficina judicial por el propio servicio.
-Se modifica el apartado 2 por el art. único.18 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica el apartado 2 por la disposición final 6.1.3 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:df3c154a4211 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
@@ -146,7 +143,7 @@ En la cédula de emplazamiento o citación, o en el acto de comunicación de que
 Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.24 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. único.19 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica el apartado 3 por el art. 2.4 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que los apartados 1 y 5 entran en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifican los apartados 1 y 5 por el art. 15.82 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el segundo párrafo del apartado 3 por la disposición final 3.3 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:de9047925334 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:6119c7e1c333 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 156. Averiguaciones del tribunal sobre el domicilio.
 1. En los casos en que el demandante manifestare que le es imposible designar un domicilio o residencia del demandado, y la averiguación del mismo fuere necesaria, se utilizarán por el letrado o la letrada de la Administración de Justicia los medios oportunos para averiguar esas circunstancias, pudiendo dirigirse, en su caso, a los Registros, organismos, Colegios profesionales, entidades y empresas a que se refiere el apartado 3 del artículo 155.
@@ -154,28 +151,23 @@ Al recibir estas comunicaciones, los Registros y organismos públicos procederá
 2. En ningún caso se considerará imposible la designación de domicilio a efectos de actos de comunicación si dicho domicilio constara en archivos o registros públicos, a los que pudiere tenerse acceso.
 3. Si de las averiguaciones a que se refiere el apartado 1 resultare el conocimiento de un domicilio o lugar de residencia, en los casos en que proceda de conformidad con el artículo 155 se practicará la comunicación de la forma establecida en el artículo 152.3.2.ª, siendo de aplicación, en su caso, lo previsto en el artículo 158.
 4. Si estas averiguaciones resultaren infructuosas, el Letrado de la Administración de Justicia ordenará que la comunicación se lleve a cabo mediante edictos.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.11 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 3 por el art. 103.25 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1, 3 y 4 por el art. 15.83 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 157. Registro Central de Rebeldes Civiles.
 1. Cuando las averiguaciones a las que se refiere el artículo anterior hubieren resultado infructuosas, el Letrado de la Administración de Justicia ordenará que se comunique el nombre del demandado y los demás datos de identidad al Registro Central de Rebeldes Civiles, que existirá con sede en el Ministerio de Justicia, con indicación de la fecha de la resolución de comunicación edictal del demandado para proceder a su inscripción.
 2. Cualquier Letrado de la Administración de Justicia que deba averiguar el domicilio de un demandado podrá dirigirse al Registro Central de Rebeldes Civiles para comprobar si el demandado consta en dicho registro y si los datos que en él aparecen son los mismos de que dispone. En tal caso, mediante diligencia de ordenación, podrá acordar directamente la comunicación edictal del demandado.
 3. Cualquier órgano judicial, a instancia del interesado o por iniciativa propia, que tuviera conocimiento del domicilio de una persona que figure inscrita en el Registro Central de Rebeldes Civiles deberá solicitar la cancelación de la inscripción comunicando el domicilio al que se le pueden dirigir las comunicaciones judiciales. El Registro remitirá a las Oficinas judiciales en que conste que existe proceso contra dicho demandado, el domicilio indicado por éste a efecto de comunicaciones, resultando válidas las practicadas a partir de ese momento en ese domicilio.
 4. Con independencia de lo anterior, cualquier Tribunal que necesite conocer el domicilio actual del demandado en un procedimiento, que se encuentre en ignorado paradero con posterioridad a la fase de personación, podrá dirigirse al Registro Central de Rebeldes Civiles para que se practique la oportuna anotación tendente a que le sea facilitado el domicilio donde puedan dirigírsele las comunicaciones judiciales si este dato llegara a conocimiento del citado Registro.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.84 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 158. Comunicación mediante entrega.
 Cuando el destinatario del acto de comunicación no venga obligado legal o contractualmente a relacionarse por medios electrónicos con la Administración de Justicia y no pudiera acreditarse que ha recibido una comunicación que tenga por finalidad su personación en juicio o la realización o intervención personal en determinadas actuaciones procesales, se procederá a su entrega en la forma establecida en el artículo 161.
-Téngase en cuenta que esta actualización, establecida por el art. 103.26 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Cuando, en los casos del apartado 1 del artículo 155, no pudiera acreditarse que el destinatario ha recibido una comunicación que tenga por finalidad la personación en juicio o la realización o intervención personal de las partes en determinadas actuaciones procesales, se procederá a su entrega en la forma establecida en el artículo 161."
-Se modifica por el art. 103.26 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1e9aae718f59 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:7a8b136e6edb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 159. Comunicaciones con testigos, peritos y otras personas que no sean parte en el juicio.
 1. Las comunicaciones que deban hacerse a testigos, peritos y otras personas que, sin ser parte en el juicio, deban intervenir en él, se remitirán a sus destinatarios con arreglo a lo dispuesto en el apartado 1 del artículo 160. La remisión se hará al domicilio que designe la parte interesada, pudiendo realizarse, en su caso, las averiguaciones a que se refiere el artículo 156. Estas comunicaciones serán diligenciadas por el procurador de la parte que las haya propuesto, si así lo hubiera solicitado.
 2. Cuando conste en autos el fracaso de la comunicación mediante remisión o las circunstancias del caso lo aconsejen, atendidos el objeto de la comunicación y la naturaleza de las actuaciones que de ella dependan, el Letrado de la Administración de Justicia ordenará que se proceda con arreglo a lo dispuesto en el artículo 161.
 3. Las personas a que se refiere este artículo deberán comunicar a la Oficina judicial cualquier cambio de domicilio que se produzca durante la sustanciación del proceso. En la primera comparecencia que efectúen se les informará de esta obligación.
-Se modifica el apartado 1 por el art. único.20 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.85 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 160. Remisión de las comunicaciones por correo, telegrama u otros medios semejantes.
 1. Cuando proceda la remisión de la copia de la resolución o de la cédula por correo certificado o telegrama con acuse de recibo, o por cualquier otro medio semejante que permita dejar en los autos constancia fehaciente de haberse recibido la notificación, de la fecha de la recepción, y de su contenido, el Letrado de la Administración de Justicia dará fe en los autos de la remisión y del contenido de lo remitido, y unirá a aquéllos, en su caso, el acuse de recibo o el medio a través del cual quede constancia de la recepción o la documentación aportada por el procurador que así lo acredite, de haber procedido éste a la comunicación.
@@ -184,16 +176,13 @@ Artículo 160. Remisión de las comunicaciones por correo, telegrama u otros med
 La cédula expresará con la debida precisión el objeto para el que se requiere la comparecencia del emplazado, indicando el procedimiento y el asunto a que se refiere, con la advertencia de que, si el emplazado no comparece, sin causa justificada, dentro del plazo señalado, se tendrá por hecha la comunicación de que se trate o por efectuado el traslado.
 4. Para la realización de actos de comunicación, a elección del ciudadano, podrán utilizarse los sistemas de identificación previstos en la Ley reguladora del uso de tecnologías en la administración de justicia.
 5. Con independencia del medio por el que se realice el acto de comunicación, los órganos de la Administración de Justicia enviarán un aviso al dispositivo electrónico de su destinatario o a la dirección de correo electrónico que les conste, informándole de la puesta a su disposición del acto de comunicación en la sede judicial electrónica o en la dirección electrónica habilitada única. La falta de práctica de este aviso no impedirá que el acto de comunicación sea considerado plenamente válido.
-Téngase en cuenta que esta actualización del apartado 3 y la adición de los apartados 4 y 5, establecidas por el art. 103.27 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entran en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "3. Cuando el destinatario tuviere su domicilio en el partido donde radique la sede del tribunal, y no se trate de comunicaciones de las que dependa la personación o la realización o intervención personal en las actuaciones, podrá remitirse, por cualquiera de los medios a que se refiere el apartado 1, cédula de emplazamiento para que el destinatario comparezca en dicha sede a efectos de ser notificado o requerido o de dársele traslado de algún escrito. La cédula expresará con la debida precisión el objeto para el que se requiere la comparecencia del emplazado, indicando el procedimiento y el asunto a que se refiere, con la advertencia de que, si el emplazado no comparece, sin causa justificada, dentro del plazo señalado, se tendrá por hecha la comunicación de que se trate o por efectuado el traslado."
-Se modifica el apartado 3 y se añaden los apartados 4 y 5 por el art. 103.27 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.86 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:26ef42c89ce4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:1cca2e085d87 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 161. Comunicación por medio de copia de la resolución o de cédula.
 1. La entrega al destinatario de la comunicación de la copia de la resolución o de la cédula se efectuará en la sede judicial electrónica, en la sede del tribunal o en el domicilio de la persona que deba ser notificada, requerida, citada o emplazada, sin perjuicio de lo previsto en el ámbito de la ejecución.
 La entrega domiciliaria se documentará por medio de diligencia que será firmada por el funcionario o por el procurador que la efectúe y por la persona a quien se haga, cuyos datos identificativos se harán constar.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.28 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. La entrega al destinatario de la comunicación de la copia de la resolución o de la cédula se efectuará en la sede del tribunal o en el domicilio de la persona que deba ser notificada, requerida, citada o emplazada, sin perjuicio de lo previsto en el ámbito de la ejecución. La entrega se documentará por medio de diligencia que será firmada por el funcionario o Procurador que la efectúe y por la persona a quien se haga, cuyo nombre se hará constar."
 2. Cuando el destinatario de la comunicación sea hallado en el domicilio y se niegue a recibir la copia de la resolución o la cédula o no quiera firmar la diligencia acreditativa de la entrega, el funcionario o procurador que asuma su práctica le hará saber que la copia de la resolución o la cédula queda a su disposición en la oficina judicial, produciéndose los efectos de la comunicación, de todo lo cual quedará constancia en la diligencia.
 3. Si el domicilio donde se pretende practicar la comunicación fuere el lugar en el que el destinatario tenga su domicilio según el padrón municipal, o a efectos fiscales, o según registro oficial o publicaciones de colegios profesionales, o fuere la vivienda o local arrendado al demandado, y no se encontrare allí dicho destinatario, podrá efectuarse la entrega, en sobre cerrado, a cualquier empleado, familiar o persona con la que conviva, mayor de catorce años, que se encuentre en ese lugar, o al conserje de la finca, si lo tuviere, advirtiendo al receptor que está obligado a entregar la copia de la resolución o la cédula al destinatario de ésta, o a darle aviso, si sabe su paradero, advirtiendo en todo caso al receptor de su responsabilidad en relación a la protección de los datos del destinatario.
 Si la comunicación se dirigiere al lugar de trabajo no ocasional del destinatario, en ausencia de éste, la entrega se efectuará a persona que manifieste conocer a aquél o, si existiere dependencia encargada de recibir documentos u objetos, a quien estuviere a cargo de ella, con las mismas advertencias del párrafo anterior.
@@ -201,7 +190,6 @@ En la diligencia se hará constar el nombre de la persona destinataria de la com
 4. En el caso de que no se halle a nadie en el domicilio al que se acuda para la práctica de un acto de comunicación, el Letrado de la Administración de Justicia, funcionario o procurador, procurará averiguar si vive allí su destinatario.
 Si ya no residiese o trabajase en el domicilio al que se acude y alguna de las personas consultadas conociese el actual, éste se consignará en la diligencia negativa de comunicación, procediéndose a la realización del acto de comunicación en el domicilio facilitado.
 Si no pudiera conocerse por este medio el domicilio del demandado y el demandante no hubiera designado otros posibles domicilios, se procederá de conformidad con lo establecido en el artículo 156.
-Se modifica el apartado 1 por el art. 103.28 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.21 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican el párrafo segundo del apartado 1, el apartado 2 y el párrafo primero del apartado 3 y se añade el apartado 5 por el art. 15.87 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el primer párrafo del apartado 3 por la disposición final 3.4 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:d9155e15f16a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
@@ -246,13 +234,12 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.30 del R
 Se modifica por el art. 103.30 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el primer párrafo por el art. único.23 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 2.2 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se añade un párrafo por el art. 2.5 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el párrafo primero entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el párrafo primero por el art. 15.90 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el tercer párrafo por la disposición final 2.2 de la Ley 54/2007, de 28 de diciembre. Ref. BOE-A-2007-22438
 
 ## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8ccf7f9985f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:35ae211b73e5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 165. Actos de comunicación mediante auxilio judicial.
 Cuando los actos de comunicación hayan de practicarse por tribunal distinto del que los hubiere ordenado, el despacho se remitirá por medio del sistema informático judicial salvo los supuestos en los que deba realizarse en soporte papel por ir el acto acompañado de elementos que no sean susceptibles de conversión en formato electrónico, y se acompañará la copia o cédula correspondiente y lo demás que en cada caso proceda.
 Estos actos de comunicación se cumplimentarán en un plazo no superior a veinte días, contados a partir de su recepción, debiendo ser devuelto conforme a lo dispuesto en el párrafo anterior. Cuando no se realicen en el tiempo indicado, a cuyo efecto se requerirá al letrado de la Administración de Justicia para su observancia, se habrán de expresar, en su caso, las causas de la dilación.
 Dichos actos podrán ser realizados, a instancia de parte, por procurador, encargándose de su cumplimiento en los mismos términos y plazos establecidos en el párrafo anterior.
-Se modifica por el art. único.24 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.91 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 166. Nulidad y subsanación de los actos de comunicación.
 1. Serán nulos los actos de comunicación que no se practicaren con arreglo a lo dispuesto en este capítulo y pudieren causar indefensión.
@@ -262,15 +249,13 @@ Artículo 167. Remisión de oficios y mandamientos.
 1. Los mandamientos y oficios se remitirán directamente por el letrado de la Administración de Justicia que los expida a la autoridad o funcionario a que vayan dirigidos, debiendo utilizarse los medios previstos en el artículo 162.
 No obstante, si así lo solicitaren, las partes podrán diligenciar personalmente los mandamientos y oficios.
 2. En todo caso, la parte a cuya instancia se libren los oficios y mandamientos a que se refiere este artículo habrá de satisfacer los gastos que requiera su cumplimiento.
-Se modifica el apartado 1 por el art. único.25 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.92 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 168. Responsabilidad de los funcionarios y profesionales intervinientes en la comunicación procesal.
 1. El Letrado de la Administración de Justicia o el funcionario de los Cuerpos al servicio de la Administración de Justicia que, en el desempeño de las funciones que por este capítulo se le asignan, diere lugar, por malicia o negligencia, a retrasos o dilaciones indebidas, será corregido disciplinariamente por la autoridad de quien dependa e incurrirá además en responsabilidad por los daños y perjuicios que ocasionara.
 2. El procurador que incurriere en dolo, negligencia o morosidad en los actos de comunicación cuya práctica haya asumido o no respetare alguna de las formalidades legales establecidas, causando perjuicio a tercero, será responsable de los daños y perjuicios ocasionados y podrá ser sancionado conforme a lo dispuesto en las normas legales o estatutarias.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.93 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_015` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:711c6eedd6b7 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:7a91151facd9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 166.
 Los actos de comunicación se realizarán bajo la dirección del Secretario judicial.
@@ -279,7 +264,6 @@ Las notificaciones, citaciones y emplazamientos se practicarán en la forma prev
 Las notificaciones, citaciones y emplazamientos por correo se entenderán practicados en la fecha en que el destinatario haga constar su recepción en el acuse de recibo.
 Los certificados enviados conforme a lo establecido en los párrafos precedentes gozarán de franquicia postal; su importe no se incluirá en la tasación de costas.
 Los que tuvieren lugar en los estrados, se practicarán leyendo íntegramente la resolución a la persona a quien se notifiquen, dándole en el acto copia de ella, aunque no la pidiere, y haciendo mérito de uno y otro en la diligencia que se extienda, que suscribirá el Secretario judicial o el funcionario que la realice.
-Se modifica por el art. 2.16 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 167.
 Para la práctica de las notificaciones, el Secretario que interviniere en la causa extenderá una cédula, que contendrá:
@@ -324,7 +308,6 @@ La cédula del emplazamiento contendrá los requisitos 1), 2) y 3) anteriormente
 1. El término dentro del cual ha de comparecer el emplazado.
 2. El lugar en que haya de comparecer y el Juez o Tribunal ante quien deba hacerlo.
 3. La prevención de que, si no compareciere, le pararán los perjuicios a que hubiere lugar en derecho.
-Se modifica por el art. 2.17 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica el ordinal 5.º del párrafo segundo por el art. 4.1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 Artículo 176.
 Cuando el citado no comparezca en el lugar, día y hora que se le hubiesen señalado, el que haya practicado la citación volverá a constituirse en el domicilio de quien hubiese recibido la copia de la cédula, haciendo constar por diligencia en la original, la causa de no haberse efectuado la comparecencia. Si esta causa no fuere legítima, se procederá inmediatamente por el Juez o Tribunal que hubiere acordado la citación, a llevar a efecto la prevención que corresponda, entre las establecidas en el número 5.º del artículo anterior.
@@ -334,11 +317,10 @@ Cuando las notificaciones, citaciones o emplazamientos hubieren de practicarse e
 Si hubiere de practicarse en el extranjero, se observarán para ello los trámites prescritos en los tratados, si los hubiese, y, en su defecto, se estará al principio de reciprocidad.
 
 ## Ficha `sub_div_016` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:1d20f85ac0bc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:54:36.404281 -->
+<!-- hash:131ed1912c49 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T22:54:36.404281 -->
 
 Artículo 178.
 Si el que haya de ser notificado, citado o emplazado no tuviere domicilio conocido, el Juez instructor ordenará lo conveniente para la averiguación del mismo. En este caso el Secretario judicial se dirigirá a la Policía Judicial, Registros oficiales, colegios profesionales, entidad o empresas en el que el interesado ejerza su actividad interesando dicha averiguación.
-Se modifica por el art. 2.18 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 179.
 Practicada la notificación, citación o emplazamiento o hecho constar el motivo que lo hubiese impedido, se unirá a los autos la cédula original o el suplicatorio, exhorto o mandamiento expedidos.

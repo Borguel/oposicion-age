@@ -99,7 +99,7 @@ Se reconoce la igualdad entre todos los funcionarios propios de las comunidades 
 4. Los funcionarios que reingresen al servicio activo en la Administración de origen, procedentes de la situación de servicio en otras Administraciones Públicas, obtendrán el reconocimiento profesional de los progresos alcanzados en el sistema de carrera profesional y sus efectos sobre la posición retributiva conforme al procedimiento previsto en los convenios de Conferencia Sectorial y demás instrumentos de colaboración que establecen medidas de movilidad interadministrativa, previstos en el artículo 84 del presente Estatuto. En defecto de tales convenios o instrumentos de colaboración, el reconocimiento se realizará por la Administración Pública en la que se produzca el reingreso.
 
 ## Ficha `sub_div_004` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:a4b7c8953a3e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:39.415731 -->
+<!-- hash:70384b01d75d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:39.415731 -->
 
 Artículo 89. Excedencia.
 1. La excedencia de los funcionarios de carrera podrá adoptar las siguientes modalidades:
@@ -127,7 +127,6 @@ Cuando las actuaciones judiciales lo exigieran se podrá prorrogar este periodo 
 Durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo.
 6. Los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista, así como los amenazados en los términos del artículo 5 de la Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo, previo reconocimiento del Ministerio del Interior o de sentencia judicial firme, tendrán derecho a disfrutar de un periodo de excedencia en las mismas condiciones que las víctimas de violencia de género o de violencia sexual.
 Dicha excedencia será autorizada y mantenida en el tiempo en tanto que resulte necesaria para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
-Se modifican los apartados 1.d), 5 y 6 por la disposición final 10.3 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se modifican los apartados 1 y 5 por la disposición final 16.8 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la letra d) del apartado 1 y el primer párrafo del apartado 5, con efectos desde el 7 de octubre de 2022, por la disposición final 15.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15
 
 ## Ficha `sub_div_005` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:87e64418dd25 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:39.415731 -->
@@ -250,7 +249,7 @@ El incumplimiento de estas obligaciones determinará el pase a la situación de 
 A los restantes efectos, incluido el régimen de incompatibilidades, esta situación se equipara a la de servicio activo.
 
 ## Ficha `sub_div_009` — Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcion
-<!-- hash:b5be2570a619 · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T18:47:39.415731 -->
+<!-- hash:b4a642b3bd09 · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T18:47:39.415731 -->
 
 Artículo 13. Excedencia forzosa
 1. La excedencia forzosa se produce por las siguientes causas:
@@ -278,7 +277,6 @@ Artículo 15. Excedencia voluntaria por prestación de servicios en el sector p�
 A efectos de lo previsto en el párrafo anterior, deben considerarse incluidas en el sector público aquellas empresas controladas por las Administraciones públicas por cualquiera de los medios previstos en la legislación mercantil, y en las que la participación directa o indirecta de las citadas Administraciones públicas sea igual o superior al porcentaje legalmente establecido.
 2. La declaración de excedencia voluntaria por prestación de servicios en el sector público procederá también en el caso de los funcionarios del Estado integrados en la función pública de las Comunidades Autónomas que ingresen voluntariamente en Cuerpos o Escalas de funcionarios propios de las mismas distintos a aquellos en que inicialmente se hubieran integrado.
 3. Los funcionarios podrán permanecer en esta situación en tanto se mantenga la relación de servicios que dio origen a la misma. Una vez producido el cese como funcionario de carrera o personal laboral fijo deberán solicitar el reingreso al servicio activo en el plazo máximo de un mes, declarándoseles, de no hacerlo, en la situación de excedencia voluntaria por interés particular.
-Se modifican los apartados 1 y 3 por el art. 2 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 ## Ficha `sub_div_010` — Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcion
 <!-- hash:d4db2438b71b · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T18:47:39.415731 -->

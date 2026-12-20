@@ -1,12 +1,10 @@
-# Los contratos del sector público (I): concepto, clases y elementos. Preparación, adjudicación, efectos, cumplimiento y extinción. Revisión de precios. Régimen de invalidez y recursos.
+# Los contratos del sector público (I): concepto, clases y elementos. Preparación, adjudicación, efectos, cumplimiento y extinción. La revisión de precios y otras alteraciones contractuales. Régimen de invalidez y recursos.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_04`
 - Publicado: sí · fichas: 204
 
 ## Ficha `sub_div_001` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:aa0436bdc131 · fuente: - · ingesta: - -->
-
-§ 41
+<!-- hash:071444433fce · fuente: - · ingesta: - -->
 
 Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por
 
@@ -77,8 +75,6 @@ económica de los fondos públicos.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1641 –
 
 Con este fin, aparecen las tres nuevas Directivas comunitarias, como son la
 
@@ -191,13 +187,9 @@ pública, dejando la transposición de la Directiva 2014/25/UE, de 26 de febrero
 relativa a la contratación por entidades que operan en los sectores del agua, la energía, los
 
 ## Ficha `sub_div_002` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:35171e545663 · fuente: - · ingesta: - -->
+<!-- hash:cd05492a1eba · fuente: - · ingesta: - -->
 
-transportes y los servicios postales a otra ley específica, que asimismo incorporará al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1642 –
+transportes y los servicios postales a otra ley específica, que asimismo incorporará al 
 
 ordenamiento jurídico español la parte de la Directiva 2014/23/UE que resulte de aplicación a
 
@@ -303,11 +295,7 @@ su articulado, si bien queda a salvo el régimen jurídico específico correspon
 
 de obras, al de suministro y al contrato de servicios, en cuyas disposiciones no se han
 
-incluido, salvo en cuestiones muy concretas, excesivas reformas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1643 –
+incluido, salvo en cuestiones muy concretas, excesivas reformas. 
 
 En el Título Preliminar, relativo a las disposiciones generales, se mantiene la existencia
 
@@ -370,7 +358,7 @@ que mediante este contrato, la Administración le encomendaba a un tercero, el e
 (normalmente, el concesionario), que gestionase un determinado servicio público. El que
 
 ## Ficha `sub_div_003` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:45caca6842f2 · fuente: - · ingesta: - -->
+<!-- hash:4019891c351e · fuente: - · ingesta: - -->
 
 gestionaba el servicio, por lo tanto, era el empresario o el concesionario, por lo que en todo
 
@@ -424,11 +412,7 @@ servicios ha sido asumido por la presente Ley. Por ello, determinados contratos 
 
 arreglo al régimen jurídico hasta ahora vigente se calificaban como de gestión de servicios
 
-públicos, pero en los que el empresario no asumía el riesgo operacional, pasan ahora a ser NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1644 –
+públicos, pero en los que el empresario no asumía el riesgo operacional, pasan ahora a ser 
 
 contratos de servicios. Ahora bien, este cambio de calificación no supone una variación en la
 
@@ -543,7 +527,7 @@ se ha pretendido establecer un esquema lógico y consecuente con las correspondi
 Directivas a efectos de la aplicación a aquellos bien de la presente Ley, o bien de la Ley de
 
 ## Ficha `sub_div_004` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:42f42babd2d8 · fuente: - · ingesta: - -->
+<!-- hash:7b37e23a5bb7 · fuente: - · ingesta: - -->
 
 En el Libro II, dentro de la parte correspondiente a la preparación de los contratos, se
 
@@ -609,11 +593,7 @@ solo sobre; no se exigirá la constitución de garantía provisional; resultará
 
 inscripción en el Registro de Licitadores; y la fiscalización del compromiso del gasto se
 
-realizará en un solo momento, antes de la adjudicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1647 –
+realizará en un solo momento, antes de la adjudicación. 
 
 Respecto del procedimiento negociado, se suprime la posibilidad del uso del
 
@@ -722,7 +702,7 @@ La misma deberá coordinar la supervisión en materia de contratación púbica d
 adjudicadores del conjunto del sector público con la finalidad de velar por la correcta
 
 ## Ficha `sub_div_005` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f9ae58b03990 · fuente: - · ingesta: - -->
+<!-- hash:60070ff54dde · fuente: - · ingesta: - -->
 
 aplicación de la legislación en esta materia, dado que las Comunidades Autónomas pueden
 
@@ -730,11 +710,7 @@ crear sus propias Oficinas de Supervisión. La Oficina está facultada para dar 
 
 Fiscalía u órganos judiciales o administrativos competentes de hechos de los que tenga
 
-conocimiento y que sean constitutivos de delito o infracción. Adicionalmente, es el órgano NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1648 –
+conocimiento y que sean constitutivos de delito o infracción. Adicionalmente, es el órgano 
 
 competente para la aprobación de la ya mencionada Estrategia Nacional, en cuya ejecución
 
@@ -846,11 +822,7 @@ aspectos sociales del proceso de producción y comercialización referidos a las
 
 suministros o servicios que hayan de facilitarse con arreglo al contrato de que se trate, y en
 
-especial podrá exigirse que dicho proceso cumpla los principios de comercio justo que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1649 –
+especial podrá exigirse que dicho proceso cumpla los principios de comercio justo que 
 
 establece la Resolución del Parlamento Europeo sobre comercio justo y desarrollo
 
@@ -899,13 +871,9 @@ este esquema responden los artículos de la Ley dedicados a la regulación de es
 procedimiento.
 
 ## Ficha `sub_div_006` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:45b8bddd1c34 · fuente: - · ingesta: - -->
+<!-- hash:3f63e2e8ac9a · fuente: - · ingesta: - -->
 
-procedimientos de contratación en los citados sectores. Así, todos los contratos que celebren NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1645 –
+procedimientos de contratación en los citados sectores. Así, todos los contratos que celebren 
 
 las entidades que tengan la consideración de Administraciones Públicas,
 
@@ -1019,11 +987,7 @@ corrupción y prevención de los conflictos de intereses, mediante la cual se im
 
 órganos de contratación la obligación de tomar las medidas adecuadas para luchar contra el
 
-fraude, el favoritismo y la corrupción, y prevenir, detectar y solucionar de modo efectivo los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1646 –
+fraude, el favoritismo y la corrupción, y prevenir, detectar y solucionar de modo efectivo los 
 
 conflictos de intereses que puedan surgir en los procedimientos de licitación. En línea con
 
@@ -1074,16 +1038,14 @@ sino en función de índices específicos, que operarán a través de fórmulas 
 componentes de coste de la prestación contratada.
 
 ## Ficha `sub_div_007` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:41e12f4cd7af · fuente: - · ingesta: - -->
+<!-- hash:2eb6e4997ded · fuente: - · ingesta: - -->
 
 Artículo 3.  Ámbito subjetivo.
 1. A los efectos de esta Ley, se considera que forman parte del sector público las 
 siguientes entidades:
 a) La Administración General del Estado, las Administraciones de las Comunidades 
 Autónomas, las Ciudades Autónomas de Ceuta y Melilla y las Entidades que integran la 
-Administración Local.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1653 –
+Administración Local. 
 b) Las Entidades Gestoras y los Servicios Comunes de la Seguridad Social.
 c) Los Organismos Autónomos, las Universidades Públicas y las autoridades 
 administrativas independientes.
@@ -1138,9 +1100,7 @@ b) Las fundaciones públicas.
 c) Las Mutuas colaboradoras con la Seguridad Social.
 d) Todas las demás entidades con personalidad jurídica propia distintas de las 
 expresadas en las letras anteriores que hayan sido creadas específicamente para satisfacer 
-necesidades de interés general que no tengan carácter industrial o mercantil, siempre que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1654 –
+necesidades de interés general que no tengan carácter industrial o mercantil, siempre que 
 uno o varios sujetos que deban considerarse poder adjudicador de acuerdo con los criterios 
 de este apartado 3, bien financien mayoritariamente su actividad; bien controlen su gestión; 
 o bien nombren a más de la mitad de los miembros de su órgano de administración, 
@@ -1167,7 +1127,7 @@ d) del presente artículo.
 Sección 2.ª Negocios y contratos excluidos
 
 ## Ficha `sub_div_008` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:83c6179e04d9 · fuente: - · ingesta: - -->
+<!-- hash:f1a743a023ab · fuente: - · ingesta: - -->
 
 Ley Reguladora de las Haciendas Locales, aprobado mediante Real Decreto Legislativo
 
@@ -1175,11 +1135,7 @@ Ley Reguladora de las Haciendas Locales, aprobado mediante Real Decreto Legislat
 
 13 de abril, del régimen jurídico de las tasas y los precios públicos añadiéndole una nueva
 
-letra c).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1651 –
+letra c). 
 
 Igualmente, es precisa la modificación de la Ley 37/1992, de 28 de diciembre, del
 
@@ -1277,11 +1233,7 @@ la Constitución Española, exige regular los requisitos básicos de este servic
 
 definiendo su función y el método para el cálculo de las modalidades de compensación con
 
-cargo a los Presupuestos Generales del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1652 –
+cargo a los Presupuestos Generales del Estado. 
 
 TÍTULO PRELIMINAR
 
@@ -1294,7 +1246,7 @@ Objeto y ámbito de aplicación de la Ley
 Sección 1.ª Objeto y ámbito de aplicación
 
 ## Ficha `sub_div_009` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1b4200cd9655 · fuente: - · ingesta: - -->
+<!-- hash:4ae878dc29cb · fuente: - · ingesta: - -->
 
 Con independencia de las normas llamadas a facilitar la lucha contra el fraude y la
 
@@ -1362,11 +1314,7 @@ anticipándose, por tanto, a los plazos previstos a nivel comunitario.
 
 Como medidas en beneficio de las PYMES, se incluyen en este texto legal las medidas
 
-que ya aparecían dentro de la Ley 14/2013, de 27 de septiembre, de apoyo a los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1650 –
+que ya aparecían dentro de la Ley 14/2013, de 27 de septiembre, de apoyo a los 
 
 emprendedores y su internacionalización, con lo que pasan a estar comprendidas dentro de
 
@@ -1471,7 +1419,7 @@ A estos efectos, se le da nueva redacción a la disposición adicional primera d
 Ley 58/2013, de 17 de diciembre, General Tributaria; al artículo 20 del texto refundido de la
 
 ## Ficha `sub_div_010` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:8d2a1f0b7be6 · fuente: - · ingesta: - -->
+<!-- hash:354cf3778ae9 · fuente: - · ingesta: - -->
 
 Artículo 6.  Convenios y encomiendas de gestión.
 1. Quedan excluidos del ámbito de la presente Ley los convenios, cuyo contenido no 
@@ -1501,9 +1449,7 @@ prestan de modo que se logren los objetivos que tienen en común.
 c) Que el desarrollo de la cooperación se guíe únicamente por consideraciones 
 relacionadas con el interés público.
 2. Estarán también excluidos del ámbito de la presente Ley los convenios que celebren 
-las entidades del sector público con personas físicas o jurídicas sujetas al derecho privado, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1656 –
+las entidades del sector público con personas físicas o jurídicas sujetas al derecho privado, 
 siempre que su contenido no esté comprendido en el de los contratos regulados en esta Ley 
 o en normas administrativas especiales.
 3. Asimismo, quedan excluidas del ámbito de la presente Ley las encomiendas de 
@@ -1555,9 +1501,7 @@ patrimonial. En estos contratos solo podrán incluirse prestaciones que sean pro
 contratos típicos regulados en la Sección 1.ª del Capítulo II del Título Preliminar, si el valor 
 estimado de las mismas no es superior al 50 por 100 del importe total del negocio y, a su 
 vez, mantienen con la prestación característica del contrato patrimonial relaciones de 
-vinculación y complementariedad en los términos previstos en el artículo 34.2.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1657 –
+vinculación y complementariedad en los términos previstos en el artículo 34.2.
 
 ## Ficha `sub_div_011` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:ceef6cee7fa2 · fuente: - · ingesta: - -->
@@ -1603,7 +1547,7 @@ de 2002, por el que se aprueba el Vocabulario común de contratos públicos (CPV
 normativa comunitaria que le sustituya.
 
 ## Ficha `sub_div_012` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:33aee804f468 · fuente: - · ingesta: - -->
+<!-- hash:43febe3fe21d · fuente: - · ingesta: - -->
 
 Artículo 4.  Régimen aplicable a los negocios jurídicos excluidos.
 Las relaciones jurídicas, negocios y contratos citados en esta sección quedan excluidos 
@@ -1632,9 +1576,7 @@ efectuar compras, incluidas las de carácter civil, cuando las Fuerzas Armadas e
 desplegadas fuera del territorio de la Unión y las necesidades operativas hagan necesario 
 que estos contratos se concluyan con empresarios situados en la zona de operaciones. A los 
 efectos de esta Ley, se entenderán incluidos en la zona de operaciones los territorios de 
-influencia de esta y las bases logísticas avanzadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1655 –
+influencia de esta y las bases logísticas avanzadas. 
 c) Las concesiones que se adjudiquen a otro Estado en relación con obras y servicios 
 directamente relacionados con el equipo militar sensible, u obras y servicios específicamente 
 con fines militares, u obras y servicios sensibles.
@@ -1662,7 +1604,7 @@ internacional o por una institución financiera internacional, cuando además lo
 se adjudiquen estén financiados íntegramente o en su mayor parte por esa institución.
 
 ## Ficha `sub_div_013` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c915184b4e95 · fuente: - · ingesta: - -->
+<!-- hash:c01ff44f5ab3 · fuente: - · ingesta: - -->
 
 Artículo 10.  Negocios y contratos excluidos en el ámbito financiero.
 Están excluidos del ámbito de la presente Ley los contratos relativos a servicios 
@@ -1713,9 +1655,7 @@ administrativo o de derecho privado que les sean de aplicación.
 Artículo 13.  Contrato de obras.
 1. Son contratos de obras aquellos que tienen por objeto uno de los siguientes:
 a) La ejecución de una obra, aislada o conjuntamente con la redacción del proyecto, o la 
-realización de alguno de los trabajos enumerados en el Anexo I.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1658 –
+realización de alguno de los trabajos enumerados en el Anexo I. 
 b) La realización, por cualquier medio, de una obra que cumpla los requisitos fijados por 
 la entidad del sector público contratante que ejerza una influencia decisiva en el tipo o el 
 proyecto de la obra.
@@ -1739,7 +1679,7 @@ responsabilidad de la obra completa corresponda a la Administración por tratars
 supuesto de ejecución de obras por la propia Administración Pública.
 
 ## Ficha `sub_div_014` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e7b7e604b793 · fuente: - · ingesta: - -->
+<!-- hash:d21c3b318ac8 · fuente: - · ingesta: - -->
 
 Artículo 14.  Contrato de concesión de obras.
 1. La concesión de obras es un contrato que tiene por objeto la realización por el 
@@ -1774,9 +1714,7 @@ servicios objeto del contrato, en particular el riesgo de que la prestación de 
 se ajuste a la demanda.
 Se considerará que el concesionario asume un riesgo operacional cuando no esté 
 garantizado que, en condiciones normales de funcionamiento, el mismo vaya a recuperar las 
-inversiones realizadas ni a cubrir los costes en que hubiera incurrido como consecuencia de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1659 –
+inversiones realizadas ni a cubrir los costes en que hubiera incurrido como consecuencia de 
 la explotación de las obras que sean objeto de la concesión. La parte de los riesgos 
 transferidos al concesionario debe suponer una exposición real a las incertidumbres del 
 mercado que implique que cualquier pérdida potencial estimada en que incurra el 
@@ -1823,7 +1761,7 @@ No podrán ser objeto de estos contratos los servicios que impliquen ejercicio d
 autoridad inherente a los poderes públicos.
 
 ## Ficha `sub_div_015` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:bf3af50abc99 · fuente: - · ingesta: - -->
+<!-- hash:e1d2a7f982d4 · fuente: - · ingesta: - -->
 
 Artículo 18.  Contratos mixtos.
 1. Se entenderá por contrato mixto aquel que contenga prestaciones correspondientes a 
@@ -1832,9 +1770,7 @@ otro u otros de distinta clase.
 artículo 34.2 de la presente Ley.
 El régimen jurídico de la preparación y adjudicación de los contratos mixtos se 
 determinará de conformidad con lo establecido en este artículo; y el de sus efectos, 
-cumplimiento y extinción se determinará de acuerdo con lo dispuesto en el artículo 122.2.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1660 –
+cumplimiento y extinción se determinará de acuerdo con lo dispuesto en el artículo 122.2. 
 Para la determinación de las normas que regirán la adjudicación de los contratos mixtos 
 cuyo objeto contenga prestaciones de varios contratos regulados en esta Ley, se estará a las 
 siguientes reglas:
@@ -1872,13 +1808,11 @@ previstos en los artículos 247, 248 y 285 de la presente Ley.
 Sección 2.ª Contratos sujetos a una regulación armonizada
 
 ## Ficha `sub_div_016` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e624adea00e3 · fuente: - · ingesta: - -->
+<!-- hash:48d72faa9598 · fuente: - · ingesta: - -->
 
 Artículo 25.  Contratos administrativos.
 1. Tendrán carácter administrativo los contratos siguientes, siempre que se celebren por 
-una Administración Pública:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1664 –
+una Administración Pública: 
 a) Los contratos de obra, concesión de obra, concesión de servicios, suministro y 
 servicios. No obstante, tendrán carácter privado los siguientes contratos:
 1.º Los contratos de servicios que tengan por objeto servicios financieros con número de 
@@ -1932,9 +1866,7 @@ En cuanto a sus efectos y extinción les serán aplicables las normas de derecho
 y aquellas normas a las que se refiere el párrafo primero del artículo 319 en materia 
 medioambiental, social o laboral, de condiciones especiales de ejecución, de modificación 
 del contrato, de cesión y subcontratación, de racionalización técnica de la contratación; y la 
-causa de resolución del contrato referida a la imposibilidad de ejecutar la prestación en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1665 –
+causa de resolución del contrato referida a la imposibilidad de ejecutar la prestación en los 
 términos inicialmente pactados, cuando no sea posible modificar el contrato conforme a los 
 artículos 204 y 205.
 4. Los contratos que celebren las Entidades del Sector Público que no posean la 
@@ -2004,7 +1936,7 @@ refieren los artículos 4 y 5 de la Ley 2/2015, de 30 de marzo, de desindexació
 economía española.
 
 ## Ficha `sub_div_018` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:beb24efd05b6 · fuente: - · ingesta: - -->
+<!-- hash:f08f1ec072c3 · fuente: - · ingesta: - -->
 
 Artículo 20.  Contratos de obras, de concesión de obras y de concesión de servicios sujetos 
 a una regulación armonizada: Umbral.
@@ -2036,9 +1968,7 @@ en que se divida el suministro iguale o supere las cantidades indicadas en el ap
 anterior, se aplicarán las normas de la regulación armonizada a la adjudicación de cada lote. 
 No obstante, los órganos de contratación podrán exceptuar de estas normas a los lotes cuyo 
 valor estimado sea inferior a 80.000 euros, siempre que el importe acumulado de los lotes 
-exceptuados no sobrepase el 20 por 100 del valor acumulado de la totalidad de los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1663 –
+exceptuados no sobrepase el 20 por 100 del valor acumulado de la totalidad de los mismos. 
 
 Artículo 22.  Contratos de servicios sujetos a una regulación armonizada: umbral.
 1. Están sujetos a regulación armonizada los contratos de servicios cuyo valor estimado 
@@ -2090,7 +2020,7 @@ Los contratos del sector público podrán estar sometidos a un régimen jurídic
 derecho administrativo o de derecho privado.
 
 ## Ficha `sub_div_019` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d9bc56fdf46f · fuente: - · ingesta: - -->
+<!-- hash:69f5339a451e · fuente: - · ingesta: - -->
 
 Artículo 30.  Ejecución directa de prestaciones por la Administración Pública con la 
 colaboración de empresarios particulares o a través de medios propios no personificados.
@@ -2106,9 +2036,7 @@ celeridad en su ejecución, justificándose, en este caso, las ventajas que se s
 misma.
 c) Que no haya habido ofertas de empresarios en la licitación previamente efectuada.
 d) Cuando se trate de un supuesto de emergencia, de acuerdo con lo previsto en el 
-artículo 120.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1669 –
+artículo 120. 
 e) Cuando, dada la naturaleza de la prestación, sea imposible la fijación previa de un 
 precio cierto o la de un presupuesto por unidades simples de trabajo.
 f) Cuando sea necesario relevar al contratista de realizar algunas unidades de obra por 
@@ -2164,9 +2092,7 @@ público, previa celebración de los correspondientes convenios, en las condicio
 límites que se establecen en el apartado 1 del artículo 6.
 2. A efectos de lo dispuesto en el apartado anterior, las entidades pertenecientes al 
 sector público podrán en todo caso, acordar la realización conjunta de contrataciones 
-específicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1670 –
+específicas. 
 3. Cuando un procedimiento de contratación se desarrolle en su totalidad de forma 
 conjunta en nombre y por cuenta de varias entidades, estas tendrán la responsabilidad 
 conjunta del cumplimiento de sus obligaciones. Ello se aplicará también en aquellos casos 
@@ -2179,7 +2105,7 @@ responsable del cumplimiento de sus obligaciones con respecto a las partes que l
 en su propio nombre y por cuenta propia.
 
 ## Ficha `sub_div_020` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:adfb5b76c9d0 · fuente: - · ingesta: - -->
+<!-- hash:3e67b006d238 · fuente: - · ingesta: - -->
 
 Artículo 27.  Jurisdicción competente.
 1. Serán competencia del orden jurisdiccional contencioso-administrativo las siguientes 
@@ -2217,9 +2143,7 @@ c) El conocimiento de las cuestiones litigiosas relativas a la financiación pri
 contrato de concesión de obra pública o de concesión de servicios, salvo en lo relativo a las 
 actuaciones en ejercicio de las obligaciones y potestades administrativas que, con arreglo a 
 lo dispuesto en esta Ley, se atribuyen a la Administración concedente, y en las que será 
-competente el orden jurisdiccional contencioso-administrativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1666 –
+competente el orden jurisdiccional contencioso-administrativo. 
 LIBRO PRIMERO
 Configuración general de la contratación del sector público y elementos 
 estructurales de los contratos
@@ -2254,7 +2178,7 @@ el artículo 134 que al menos recoja aquellos contratos que quedarán sujetos a 
 regulación armonizada.
 
 ## Ficha `sub_div_021` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:de7467b563fd · fuente: - · ingesta: - -->
+<!-- hash:fe8c1f5830bd · fuente: - · ingesta: - -->
 
 Artículo 29.  Plazo de duración de los contratos y de ejecución de la prestación.
 
@@ -2292,11 +2216,7 @@ contratista en los casos en que en el contrato se dé la causa de resolución es
 
 artículo 198.6 por haberse demorado la Administración en el abono del precio más de seis
 
-meses.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1667 –
+meses. 
 
 3. Cuando se produzca demora en la ejecución de la prestación por parte del
 
@@ -2408,11 +2328,7 @@ En cualquier caso, la duración de los contratos de concesión de obras o de con
 
 servicios a la que se refiere el segundo párrafo del presente apartado, no podrá exceder,
 
-incluyendo las posibles prórrogas, de:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1668 –
+incluyendo las posibles prórrogas, de: 
 
 a) Cuarenta años para los contratos de concesión de obras, y de concesión de servicios
 
@@ -2437,7 +2353,7 @@ circunstancias previstas en los artículos 270 y 290.
 No se tendrán en cuenta a efectos del cómputo del plazo de duración de la concesión y
 
 ## Ficha `sub_div_022` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2f11fbc2f7bf · fuente: - · ingesta: - -->
+<!-- hash:3fc04e0b2978 · fuente: - · ingesta: - -->
 
 Artículo 32.  Encargos de los poderes adjudicadores a medios propios personificados.
 
@@ -2527,11 +2443,7 @@ totalidad de los gastos en que haya incurrido el medio propio por razón de las 
 
 que haya realizado a cualquier entidad, u otro indicador alternativo de actividad que sea
 
-fiable, y todo ello referido a los tres ejercicios anteriores al de formalización del encargo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1671 –
+fiable, y todo ello referido a los tres ejercicios anteriores al de formalización del encargo. 
 
 Cuando debido a la fecha de creación o de inicio de actividad del poder adjudicador que
 
@@ -2626,7 +2538,7 @@ varios de estos últimos o a la totalidad de ellos.
 2.º Que estos últimos puedan ejercer directa y conjuntamente una influencia decisiva
 
 ## Ficha `sub_div_023` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f4149a9842a9 · fuente: - · ingesta: - -->
+<!-- hash:ed3f9130b3b5 · fuente: - · ingesta: - -->
 
 Artículo 33.  Encargos de entidades pertenecientes al sector público que no tengan la 
 consideración de poder adjudicador a medios propios personificados.
@@ -2664,9 +2576,7 @@ indirectamente por la anterior. En estos casos, la compensación a percibir por 
 reciba el encargo deberá ser aprobada por la entidad pública que controla a la entidad que 
 realiza el encargo y a la que lo recibe, debiendo adecuarse dicha compensación y las demás 
 condiciones del encargo a las generales del mercado de forma que no se distorsione la libre 
-competencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1674 –
+competencia. 
 La posibilidad que establece el párrafo anterior también podrá ser utilizada por las 
 Comunidades Autónomas y Ciudades Autónomas dentro de cada uno sus respectivos 
 sectores públicos.
@@ -2716,14 +2626,12 @@ aplicación.
 obligaciones para las partes distintos de los previstos en los pliegos, concretados, en su 
 caso, en la forma que resulte de la proposición del adjudicatario, o de los precisados en el 
 acto de adjudicación del contrato de acuerdo con lo actuado en el procedimiento, de no 
-existir aquellos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1675 –
+existir aquellos. 
 CAPÍTULO III
 Perfección y forma del contrato
 
 ## Ficha `sub_div_024` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ff13e70b311e · fuente: - · ingesta: - -->
+<!-- hash:b24c0f09bce8 · fuente: - · ingesta: - -->
 
 sobre los objetivos estratégicos y sobre las decisiones significativas del ente destinatario del
 
@@ -2741,11 +2649,7 @@ encargo realizadas por el medio propio directamente y, en la forma que reglament
 
 se determine, atendiendo al coste efectivo soportado por el medio propio para las
 
-actividades objeto del encargo que se subcontraten con empresarios particulares en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1672 –
+actividades objeto del encargo que se subcontraten con empresarios particulares en los 
 
 casos en que este coste sea inferior al resultante de aplicar las tarifas a las actividades
 
@@ -2855,11 +2759,7 @@ trate de suministros o servicios auxiliares o instrumentales que no constituyen 
 
 autónoma y diferenciable de la prestación principal, aunque sean parte del proceso
 
-necesario para producir dicha prestación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1673 –
+necesario para producir dicha prestación. 
 
 No será aplicable lo establecido en esta letra a los contratos de obras que celebren los
 
@@ -2898,7 +2798,7 @@ circunstancias se acompañará al documento de formalización del encargo y se p
 la Plataforma de Contratación correspondiente conjuntamente con éste.
 
 ## Ficha `sub_div_025` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f53ae9f4ca1e · fuente: - · ingesta: - -->
+<!-- hash:2b3cf48117b5 · fuente: - · ingesta: - -->
 
 Artículo 36.  Perfección de los contratos.
 1. Los contratos que celebren los poderes adjudicadores, a excepción de los contratos 
@@ -2947,9 +2847,7 @@ a) La falta de capacidad de obrar o de solvencia económica, financiera, técnic
 profesional; o la falta de habilitación empresarial o profesional cuando sea exigible para la 
 realización de la actividad o prestación que constituya el objeto del contrato; o la falta de 
 clasificación, cuando esta proceda, debidamente acreditada, del adjudicatario; o el estar este 
-incurso en alguna de las prohibiciones para contratar señaladas en el artículo 71.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1676 –
+incurso en alguna de las prohibiciones para contratar señaladas en el artículo 71. 
 b) La carencia o insuficiencia de crédito, de conformidad con lo establecido en la 
 Ley 47/2003, de 26 de noviembre, General Presupuestaria, o en las normas presupuestarias 
 de las restantes Administraciones Públicas sujetas a esta Ley, salvo los supuestos de 
@@ -2982,7 +2880,7 @@ h) La falta de mención en los pliegos de lo previsto en los párrafos tercero, 
 quinto del apartado 2 del artículo 122.
 
 ## Ficha `sub_div_026` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:6faae90ceb25 · fuente: - · ingesta: - -->
+<!-- hash:46dec32434d4 · fuente: - · ingesta: - -->
 
 Artículo 45.  Órgano competente para la resolución del recurso en la Administración General 
 del Estado.
@@ -3015,9 +2913,7 @@ artículo 76 de dicha Ley.
 Gobierno a propuesta conjunta del Ministro de Hacienda y Función Pública y del Ministro de 
 Justicia. Los designados tendrán carácter independiente e inamovible, y no podrán ser 
 removidos de sus puestos sino por las causas siguientes:
-a) Por expiración de su mandato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1680 –
+a) Por expiración de su mandato. 
 b) Por renuncia aceptada por el Gobierno.
 c) Por pérdida de la nacionalidad española.
 d) Por incumplimiento grave de sus obligaciones.
@@ -3042,7 +2938,7 @@ disposiciones relativas a órganos colegiados contenidas en la Ley 40/2015, de 1
 de Régimen Jurídico del Sector Público.
 
 ## Ficha `sub_div_027` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:8808c32852d4 · fuente: - · ingesta: - -->
+<!-- hash:8877cd8b6765 · fuente: - · ingesta: - -->
 
 Artículo 43.  Causas de invalidez de derecho civil.
 La invalidez de los contratos por causas reconocidas en el derecho civil, en cuanto 
@@ -3093,9 +2989,7 @@ e) La formalización de encargos a medios propios en los casos en que estos no c
 los requisitos legales.
 f) Los acuerdos de rescate de concesiones.
 3. Los defectos de tramitación que afecten a actos distintos de los contemplados en el 
-apartado 2 podrán ser puestos de manifiesto por los interesados al órgano al que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1679 –
+apartado 2 podrán ser puestos de manifiesto por los interesados al órgano al que 
 corresponda la instrucción del expediente o al órgano de contratación, a efectos de su 
 corrección con arreglo a derecho, y sin perjuicio de que las irregularidades que les afecten 
 puedan ser alegadas por los interesados al recurrir el acto de adjudicación.
@@ -3121,7 +3015,7 @@ mayoritaria.
 potestativo y será gratuito para los recurrentes.
 
 ## Ficha `sub_div_028` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:69a55cc41059 · fuente: - · ingesta: - -->
+<!-- hash:8c4c31808864 · fuente: - · ingesta: - -->
 
 Artículo 40.  Causas de anulabilidad de derecho administrativo.
 Son causas de anulabilidad de derecho administrativo las demás infracciones del 
@@ -3146,9 +3040,7 @@ contratos se efectuará de conformidad con lo establecido en el Capítulo I del 
 Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las 
 Administraciones Públicas.
 2. A los exclusivos efectos de la presente Ley, tendrán la consideración de actos 
-administrativos los actos preparatorios y los actos de adjudicación de los contratos de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1677 –
+administrativos los actos preparatorios y los actos de adjudicación de los contratos de las 
 entidades del sector público que no sean Administraciones Públicas, así como los actos 
 preparatorios y los actos de adjudicación de los contratos subvencionados a que se refiere el 
 artículo 23 de la presente Ley. La revisión de oficio de dichos actos se efectuará de 
@@ -3169,7 +3061,6 @@ Administración Pública. En el supuesto de concurrencia de subvenciones por par
 distintos sujetos del sector público, la competencia se determinará atendiendo a la 
 subvención de mayor cuantía y, a igualdad de importe, atendiendo a la subvención 
 primeramente concedida.
-Téngase en cuenta que se declara que el apartado 3 es conforme con el orden 
 constitucional de competencias, siempre que se interprete en los términos establecidos en el 
 fundamento jurídico 9 b), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-
 A-2021-6614
@@ -3200,14 +3091,12 @@ al servicio público, podrá disponerse en el mismo acuerdo la continuación de 
 aquel y bajo sus mismas cláusulas, hasta que se adopten las medidas urgentes para evitar 
 el perjuicio.
 4. Los efectos establecidos en los apartados anteriores podrán ser acordados por la 
-sentencia que ponga fin al recurso contencioso-administrativo interpuesto previa declaración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1678 –
+sentencia que ponga fin al recurso contencioso-administrativo interpuesto previa declaración 
 de lesividad, de conformidad con lo previsto en el artículo 71 de la Ley 29/1998, de 13 de 
 julio, reguladora de la Jurisdicción Contencioso-administrativa.
 
 ## Ficha `sub_div_029` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d88c3de4f777 · fuente: - · ingesta: - -->
+<!-- hash:bf6e91fa24cc · fuente: - · ingesta: - -->
 
 Artículo 46.  Órgano competente para la resolución del recurso en las Comunidades 
 Autónomas y Entidades Locales.
@@ -3237,10 +3126,7 @@ En el supuesto de que no exista previsión expresa en la legislación autonómic
 perjuicio de lo dispuesto en el párrafo siguiente, la competencia para resolver los recursos 
 corresponderá al mismo órgano al que las Comunidades Autónomas en cuyo territorio se 
 integran las Corporaciones Locales hayan atribuido la competencia para resolver los 
-recursos de su ámbito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1681 –
-Téngase en cuenta que se declara inconstitucional y nulo el párrafo segundo del apartado 4 
+recursos de su ámbito. 
 por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 En todo caso, los Ayuntamientos de los municipios de gran población a los que se refiere 
 el artículo 121 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, y 
@@ -3290,7 +3176,7 @@ se entenderá legitimada la organización empresarial sectorial representativa d
 afectados.
 
 ## Ficha `sub_div_030` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f79b0ddc9c90 · fuente: - · ingesta: - -->
+<!-- hash:a2336f339dcd · fuente: - · ingesta: - -->
 
 Artículo 51.  Forma y lugar de interposición del recurso especial.
 1. En el escrito de interposición se hará constar el acto recurrido, el motivo que 
@@ -3318,9 +3204,7 @@ para la resolución del recurso.
 3. El escrito de interposición podrá presentarse en los lugares establecidos en el artículo 
 16.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las 
 Administraciones Públicas. Asimismo, podrá presentarse en el registro del órgano de 
-contratación o en el del órgano competente para la resolución del recurso.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1684 –
+contratación o en el del órgano competente para la resolución del recurso. 
 Los escritos presentados en registros distintos de los dos citados específicamente en el 
 párrafo anterior, deberán comunicarse al Tribunal de manera inmediata y de la forma más 
 rápida posible.
@@ -3347,7 +3231,6 @@ con carácter previo al trámite de alegaciones, para que proceda a completar su
 este supuesto concederá un plazo de dos días hábiles  al órgano de contratación para que 
 emita el informe correspondiente y cinco días hábiles  a los restantes interesados para que 
 efectúen las alegaciones que tuvieran por conveniente.
-Téngase en cuenta que se declara que no son conformes con el orden constitucional de 
 competencias los incisos destacados del apartado 3 [fundamento jurídico 6 E) c)] por la 
 Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
@@ -3372,9 +3255,7 @@ b) La falta de legitimación del recurrente o de acreditación de la representac
 persona que interpone el recurso en nombre de otra, mediante poder que sea suficiente a tal 
 efecto.
 c) Haberse interpuesto el recurso contra actos no susceptibles de impugnación de 
-conformidad con lo dispuesto en el artículo 44.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1685 –
+conformidad con lo dispuesto en el artículo 44. 
 d) La interposición del recurso, una vez finalizado el plazo establecido para su 
 interposición.
 Si el órgano encargado de resolverlo apreciara que concurre alguno de ellos, sin 
@@ -3382,7 +3263,7 @@ perjuicio de lo previsto en el artículo 51.2, dictará resolución acordando la
 recurso.
 
 ## Ficha `sub_div_031` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f4bbe6824896 · fuente: - · ingesta: - -->
+<!-- hash:5acc17648038 · fuente: - · ingesta: - -->
 
 Artículo 56.  Tramitación del procedimiento.
 1. El procedimiento para tramitar los recursos especiales en materia de contratación se 
@@ -3433,9 +3314,7 @@ la confidencialidad y el derecho a la protección de los secretos comerciales en
 la información contenida en el expediente de contratación, sin perjuicio de que pueda 
 conocer y tomar en consideración dicha información a la hora de resolver. Corresponderá a 
 dicho órgano resolver acerca de cómo garantizar la confidencialidad y el secreto de la 
-información que obre en el expediente de contratación, sin que por ello, resulten NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1686 –
+información que obre en el expediente de contratación, sin que por ello, resulten 
 perjudicados los derechos de los demás interesados a la protección jurídica efectiva y al 
 derecho de defensa en el procedimiento.
 
@@ -3468,13 +3347,11 @@ que se haya notificado su resolución, el interesado podrá considerarlo desesti
 efectos de interponer recurso contencioso-administrativo.
 
 ## Ficha `sub_div_032` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:96530a122d2a · fuente: - · ingesta: - -->
+<!-- hash:c59236f578c6 · fuente: - · ingesta: - -->
 
 Artículo 49.  Solicitud de medidas cautelares.
 1. Antes de interponer el recurso especial, las personas legitimadas para ello podrán 
-solicitar ante el órgano competente para resolver el recurso la adopción de medidas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1682 –
+solicitar ante el órgano competente para resolver el recurso la adopción de medidas 
 cautelares. Tales medidas irán dirigidas a corregir infracciones de procedimiento o impedir 
 que se causen otros perjuicios a los intereses afectados, y podrán estar incluidas, entre 
 ellas, las destinadas a suspender o a hacer que se suspenda el procedimiento de 
@@ -3530,9 +3407,7 @@ contractuales que hayan de regir una contratación si el recurrente, con caráct
 interposición, hubiera presentado oferta o solicitud de participación en la licitación 
 correspondiente, sin perjuicio de lo previsto para los supuestos de nulidad de pleno derecho.
 c) Cuando se interponga contra actos de trámite adoptados en el procedimiento de 
-adjudicación o contra un acto resultante de la aplicación del procedimiento negociado sin NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1683 –
+adjudicación o contra un acto resultante de la aplicación del procedimiento negociado sin 
 publicidad, el cómputo se iniciará a partir del día siguiente a aquel en que se haya tenido 
 conocimiento de la posible infracción.
 d) Cuando se interponga contra la adjudicación del contrato el cómputo se iniciará a 
@@ -3562,7 +3437,7 @@ b) En los restantes casos, antes de que transcurran seis meses a contar desde la
 formalización del contrato.
 
 ## Ficha `sub_div_033` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:67b475ede73b · fuente: - · ingesta: - -->
+<!-- hash:85ca23183a35 · fuente: - · ingesta: - -->
 
 Artículo 58.  Indemnizaciones y multas.
 1. El órgano competente para la resolución del recurso, a solicitud del interesado, podrá 
@@ -3581,12 +3456,9 @@ restantes licitadores, así como del cálculo de los beneficios obtenidos.
 El importe de la multa impuesta se ingresará en todo caso en el Tesoro Público.
 Las cuantías indicadas en este apartado podrán ser actualizadas por Orden del Ministro 
 de Hacienda y Función Pública.
-Téngase en cuenta que se declara que el apartado 2 es conforme con el orden 
 constitucional de competencias, siempre que se interprete en los términos establecidos en el 
 fundamento jurídico 6 E) d), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-
-A-2021-6614NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1687 –
+A-2021-6614 
 
 Artículo 59.  Efectos de la resolución del recurso especial.
 1. Contra la resolución dictada en este procedimiento solo cabrá la interposición de 
@@ -3638,16 +3510,14 @@ de la prestación pactada, dentro del ámbito de facultades que aquellos le atri
 responsable del contrato podrá ser una persona física o jurídica, vinculada a la entidad 
 contratante o ajena a él.
 2. En los contratos de obras, las facultades del responsable del contrato serán ejercidas 
-por el Director Facultativo conforme con lo dispuesto en los artículos 237 a 246.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1688 –
+por el Director Facultativo conforme con lo dispuesto en los artículos 237 a 246. 
 3. En los casos de concesiones de obra pública y de concesiones de servicios, la 
 Administración designará una persona que actúe en defensa del interés general, para 
 obtener y para verificar el cumplimiento de las obligaciones del concesionario, especialmente 
 en lo que se refiere a la calidad en la prestación del servicio o de la obra.
 
 ## Ficha `sub_div_034` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:a3d54e2bf298 · fuente: - · ingesta: - -->
+<!-- hash:7837e1b2ac83 · fuente: - · ingesta: - -->
 
 Artículo 63.  Perfil de contratante.
 1. Los órganos de contratación difundirán exclusivamente a través de Internet su perfil de 
@@ -3699,9 +3569,7 @@ adjudicar o celebrar el contrato, el desistimiento del procedimiento de adjudica
 declaración de desierto, así como la interposición de recursos y la eventual suspensión de 
 los contratos con motivo de la interposición de recursos.
 4. La publicación de la información relativa a los contratos menores deberá realizarse al 
-menos trimestralmente. La información a publicar para este tipo de contratos será, al menos, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1689 –
+menos trimestralmente. La información a publicar para este tipo de contratos será, al menos, 
 su objeto, duración, el importe de adjudicación, incluido el Impuesto sobre el Valor Añadido, 
 y la identidad del adjudicatario, ordenándose los contratos por la identidad del adjudicatario.
 Quedan exceptuados de la publicación a la que se refiere el párrafo anterior, aquellos 
@@ -3733,7 +3601,7 @@ En todo caso, cada vez que el órgano de contratación decida excluir alguna inf
 de acuerdo con lo dispuesto en el párrafo anterior, deberá justificarlo en el expediente.
 
 ## Ficha `sub_div_035` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:71d1d7a6bf9f · fuente: - · ingesta: - -->
+<!-- hash:923e2a2f84a9 · fuente: - · ingesta: - -->
 
 Artículo 64.  Lucha contra la corrupción y prevención de los conflictos de intereses.
 1. Los órganos de contratación deberán tomar las medidas adecuadas para luchar contra 
@@ -3757,9 +3625,7 @@ Subsección 1.ª Normas generales y normas especiales sobre capacidad
 Artículo 65.  Condiciones de aptitud.
 1. Solo podrán contratar con el sector público las personas naturales o jurídicas, 
 españolas o extranjeras, que tengan plena capacidad de obrar, no estén incursas en alguna 
-prohibición de contratar, y acrediten su solvencia económica y financiera y técnica o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1690 –
+prohibición de contratar, y acrediten su solvencia económica y financiera y técnica o 
 profesional o, en los casos en que así lo exija esta Ley, se encuentren debidamente 
 clasificadas.
 Cuando, por así determinarlo la normativa aplicable, se le requirieran al contratista 
@@ -3812,14 +3678,12 @@ sucursal en España, con designación de apoderados o representantes para sus
 operaciones, y que estén inscritas en el Registro Mercantil.
 
 ## Ficha `sub_div_036` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:012bc6d72700 · fuente: - · ingesta: - -->
+<!-- hash:6d7b5de9bd22 · fuente: - · ingesta: - -->
 
 Artículo 69.  Uniones de empresarios.
 1. Podrán contratar con el sector público las uniones de empresarios que se constituyan 
 temporalmente al efecto, sin que sea necesaria la formalización de las mismas en escritura 
-pública hasta que se haya efectuado la adjudicación del contrato a su favor.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1691 –
+pública hasta que se haya efectuado la adjudicación del contrato a su favor. 
 2. Cuando en el ejercicio de sus funciones la mesa de contratación o, en su defecto, el 
 órgano de contratación apreciara posibles indicios de colusión entre empresas que 
 concurran agrupadas en una unión temporal, se aplicará el procedimiento establecido en el 
@@ -3876,9 +3740,7 @@ del número de empresas, la disminución del mismo, o la sustitución de una o v
 u otras, se necesitará la autorización previa y expresa del órgano de contratación, debiendo 
 haberse ejecutado el contrato al menos en un 20 por ciento de su importe o, cuando se trate 
 de un contrato de concesión de obras o concesión de servicios, que se haya efectuado su 
-explotación durante al menos la quinta parte del plazo de duración del contrato. En todo caso NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1692 –
+explotación durante al menos la quinta parte del plazo de duración del contrato. En todo caso 
 será necesario que se mantenga la solvencia o clasificación exigida y que en la nueva 
 configuración de la unión temporal las empresas que la integren tengan plena capacidad de 
 obrar y no estén incursas en prohibición de contratar.
@@ -3930,7 +3792,7 @@ anterior.
 Subsección 2.ª Prohibiciones de contratar
 
 ## Ficha `sub_div_038` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d450820487fc · fuente: - · ingesta: - -->
+<!-- hash:48c6959b767b · fuente: - · ingesta: - -->
 
 Artículo 72.  Apreciación de la prohibición de contratar. Competencia y procedimiento.
 
@@ -4012,8 +3874,6 @@ contratante estuviera vinculada a más de una Administración, será competente 
 
 correspondiente de la que ostente el control o participación mayoritaria.
 
-Téngase en cuenta que se declara que el apartado 4 no es conforme con el orden
-
 constitucional de competencias, en los términos del fundamento jurídico 6 G) c), por la
 
 Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
@@ -4022,11 +3882,7 @@ Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 sobre la concurrencia de la prohibición, el alcance y duración de esta se determinarán
 
-siguiendo el procedimiento que en las normas de desarrollo de esta Ley se establezca.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1696 –
+siguiendo el procedimiento que en las normas de desarrollo de esta Ley se establezca. 
 
 No procederá, sin embargo, declarar la prohibición de contratar cuando, en sede del
 
@@ -4103,7 +3959,7 @@ d) En los casos previstos en la letra a) del apartado 2 del artículo anterior, 
 en que se hubiese procedido a la adjudicación del contrato, si la causa es la retirada
 
 ## Ficha `sub_div_039` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:df3f4b33db03 · fuente: - · ingesta: - -->
+<!-- hash:4c0d9c53aced · fuente: - · ingesta: - -->
 
 Artículo 71.  Prohibiciones de contratar.
 
@@ -4117,11 +3973,7 @@ a) Haber sido condenadas mediante sentencia firme por delitos de terrorismo,
 
 constitución o integración de una organización o grupo criminal, asociación ilícita,
 
-financiación ilegal de los partidos políticos, trata de seres humanos, corrupción en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1693 –
+financiación ilegal de los partidos políticos, trata de seres humanos, corrupción en los 
 
 negocios, tráfico de influencias, cohecho, fraudes, delitos contra la Hacienda Pública y la
 
@@ -4233,11 +4085,7 @@ mediante certificación del órgano administrativo correspondiente, con vigencia
 
 seis meses, o bien mediante certificación del correspondiente Registro de Licitadores, en los
 
-casos en que dicha circunstancia figure inscrita en el mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1694 –
+casos en que dicha circunstancia figure inscrita en el mismo. 
 
 e) Haber incurrido en falsedad al efectuar la declaración responsable a que se refiere el
 
@@ -4274,7 +4122,7 @@ Autónomas, de la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Per
 Servicio de las Administraciones Públicas o tratarse de cualquiera de los cargos electivos
 
 ## Ficha `sub_div_040` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:73e4d8747d05 · fuente: - · ingesta: - -->
+<!-- hash:072001b13230 · fuente: - · ingesta: - -->
 
 regulados en la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General, en los
 
@@ -4350,11 +4198,7 @@ resolución firme de cualquier contrato celebrado con una entidad de las compren
 
 artículo 3 de la presente Ley. La prohibición alcanzará a las empresas cuyo contrato hubiere
 
-quedado resuelto por incumplimiento culpable del contratista de las obligaciones que los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1695 –
+quedado resuelto por incumplimiento culpable del contratista de las obligaciones que los 
 
 pliegos hubieren calificados como esenciales de acuerdo con lo previsto en el artículo
 
@@ -4369,7 +4213,7 @@ continuación o que derivan, por transformación, fusión o sucesión, de otras 
 que hubiesen concurrido aquellas.
 
 ## Ficha `sub_div_041` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b7031673be69 · fuente: - · ingesta: - -->
+<!-- hash:5c1bda4bc5f3 · fuente: - · ingesta: - -->
 
 Artículo 77.  Exigencia y efectos de la clasificación.
 1. La clasificación de los empresarios como contratistas de obras o como contratistas de 
@@ -4424,9 +4268,7 @@ que hubiese sido requerida al cedente.
 tipos de contratos de obras en los que este requisito sea exigible, debiendo motivarse dicha 
 excepción en las circunstancias especiales y excepcionales concurrentes en los mismos.
 4. Cuando no haya concurrido ninguna empresa clasificada en un procedimiento de 
-adjudicación de un contrato para el que se requiera clasificación, el órgano de contratación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1700 –
+adjudicación de un contrato para el que se requiera clasificación, el órgano de contratación 
 podrá excluir la necesidad de cumplir este requisito en el siguiente procedimiento que se 
 convoque para la adjudicación del mismo contrato, siempre y cuando no se alteren sus 
 condiciones, precisando en el pliego de cláusulas y en el anuncio, en su caso, los medios de 
@@ -4463,7 +4305,7 @@ condiciones especiales de ejecución del contrato en los casos previstos en la l
 apartado segundo del artículo 71.
 
 ## Ficha `sub_div_043` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3257db1023c6 · fuente: - · ingesta: - -->
+<!-- hash:00e510709047 · fuente: - · ingesta: - -->
 
 Artículo 79.  Criterios aplicables y condiciones para la clasificación.
 1. La clasificación de las empresas se hará en función de su solvencia, valorada 
@@ -4501,9 +4343,7 @@ establecidos como subgrupo y no presenten singularidades diferentes a las normal
 generales a su clase, se exigirá solamente la clasificación en el subgrupo genérico 
 correspondiente.
 Cuando en el caso anterior, las obras presenten singularidades no normales o generales 
-a las de su clase y sí, en cambio, asimilables a tipos de obra correspondientes a otros NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1701 –
+a las de su clase y sí, en cambio, asimilables a tipos de obra correspondientes a otros 
 subgrupos diferentes del principal, la exigencia de clasificación se extenderá también a estos 
 subgrupos con las limitaciones siguientes:
 a) El número de subgrupos exigibles, salvo casos excepcionales, no podrá ser superior a 
@@ -4514,7 +4354,7 @@ total del contrato, salvo casos excepcionales, que deberán acreditarse razonada
 pliegos.
 
 ## Ficha `sub_div_044` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:200863b9e63c · fuente: - · ingesta: - -->
+<!-- hash:8fa624b2f904 · fuente: - · ingesta: - -->
 
 Artículo 73.  Efectos de la declaración de la prohibición de contratar.
 1. En los supuestos en que se den las circunstancias establecidas en el apartado 
@@ -4527,9 +4367,7 @@ integre el órgano de contratación. En el caso del sector público estatal, la 
 efectos corresponderá al Ministro de Hacienda y Función Pública, previa propuesta de la 
 Junta Consultiva de Contratación Pública del Estado.
 En los supuestos en que, de conformidad con lo establecido en el primer párrafo del 
-apartado tercero del artículo anterior respecto a la letra e) del apartado primero del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1697 –
+apartado tercero del artículo anterior respecto a la letra e) del apartado primero del 
 artículo 71, la competencia para la declaración de la prohibición de contratar corresponda a 
 los órganos que resulten competentes en el ámbito de las Comunidades Autónomas, la 
 citada prohibición de contratar afectará a todos los órganos de contratación del 
@@ -4585,12 +4423,10 @@ de la clasificación, cuando esta sea exigible conforme a lo dispuesto en esta L
 2. Los requisitos mínimos de solvencia que deba reunir el empresario y la 
 documentación requerida para acreditar los mismos se indicarán en el anuncio de licitación y 
 se especificarán en el pliego del contrato, debiendo estar vinculados a su objeto y ser 
-proporcionales al mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1698 –
+proporcionales al mismo.
 
 ## Ficha `sub_div_045` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e9effa6f10ca · fuente: - · ingesta: - -->
+<!-- hash:de6690649d9a · fuente: - · ingesta: - -->
 
 Artículo 75.  Integración de la solvencia con medios externos.
 1. Para acreditar la solvencia necesaria para celebrar un contrato determinado, el 
@@ -4644,13 +4480,11 @@ los órganos contratación exigirán el compromiso a que se refiere el párrafo 
 3. La adscripción de los medios personales o materiales como requisitos de solvencia 
 adicionales a la clasificación del contratista deberá ser razonable, justificada y proporcional a 
 la entidad y características del contrato, de forma que no limite la participación de las 
-empresas en la licitación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1699 –
+empresas en la licitación. 
 Subsección 4.ª Clasificación de las empresas
 
 ## Ficha `sub_div_046` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:cd78d90c873a · fuente: - · ingesta: - -->
+<!-- hash:1e61b10913ce · fuente: - · ingesta: - -->
 
 Artículo 83.  Comprobación de los elementos de la clasificación.
 Los órganos competentes en materia de clasificación podrán solicitar en cualquier 
@@ -4666,9 +4500,7 @@ Artículo 84.  Acreditación de la capacidad de obrar.
 mediante la escritura o documento de constitución, los estatutos o el acta fundacional, en los 
 que consten las normas por las que se regula su actividad, debidamente inscritos, en su 
 caso, en el Registro público que corresponda, según el tipo de persona jurídica de que se 
-trate.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1703 –
+trate. 
 2. La capacidad de obrar de los empresarios no españoles que sean nacionales de 
 Estados miembros de la Unión Europea o de Estados signatarios del Acuerdo sobre el 
 Espacio Económico Europeo se acreditará por su inscripción en el registro procedente de 
@@ -4717,7 +4549,7 @@ párrafo anterior, no acreditaran su solvencia antes del inicio de la ejecución
 correspondiente fase, se resolverá el contrato por causas imputables al empresario.
 
 ## Ficha `sub_div_047` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:af0d52f2ecfe · fuente: - · ingesta: - -->
+<!-- hash:bbb8336bc53e · fuente: - · ingesta: - -->
 
 Artículo 80.  Acuerdos o decisiones de clasificación: competencia, eficacia, recurso y 
 clasificaciones divergentes.
@@ -4765,9 +4597,7 @@ de los contratistas en ellos inscrita.
 Artículo 81.  Inscripción registral de la clasificación.
 Los acuerdos relativos a la clasificación de las empresas adoptados por las Comisiones 
 Clasificadoras de la Junta Consultiva de Contratación Pública del Estado se inscribirán de 
-oficio en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1702 –
+oficio en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público. 
 Los acuerdos relativos a la clasificación de las empresas adoptados por los órganos 
 competentes de las Comunidades Autónomas que hayan asumido dicha competencia serán 
 inscritos de oficio en el Registro de Licitadores de la respectiva Comunidad Autónoma, si 
@@ -4790,7 +4620,6 @@ clasificación. La suspensión de las clasificaciones se levantará por la aport
 declaraciones o documentos, si aún no se ha comunicado al interesado el inicio del 
 expediente de revisión, o por el acuerdo de revisión de clasificación adoptado por el órgano 
 competente, en caso contrario.
-Téngase en cuenta que se declara que el apartado 2 es conforme con el orden 
 constitucional de competencias, siempre que se interprete en los términos establecidos en el 
 fundamento jurídico 6 G) g), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-
 A-2021-6614
@@ -4804,7 +4633,7 @@ misma. La omisión de esta comunicación hará incurrir al empresario en la proh
 contratar prevista en la letra e) del apartado 1 del artículo 71.
 
 ## Ficha `sub_div_048` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ae5ba2a48d6b · fuente: - · ingesta: - -->
+<!-- hash:3ffefacea8b8 · fuente: - · ingesta: - -->
 
 Artículo 87.  Acreditación de la solvencia económica y financiera.
 
@@ -4816,11 +4645,7 @@ a) Volumen anual de negocios, o bien volumen anual de negocios en el ámbito al 
 
 refiera el contrato, referido al mejor ejercicio dentro de los tres últimos disponibles en función
 
-de las fechas de constitución o de inicio de actividades del empresario y de presentación de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1704 –
+de las fechas de constitución o de inicio de actividades del empresario y de presentación de 
 
 las ofertas por importe igual o superior al exigido en el anuncio de licitación o en la invitación
 
@@ -4930,11 +4755,7 @@ a) El criterio para la acreditación de la solvencia económica y financiera ser
 
 anual de negocios del licitador o candidato, que referido al año de mayor volumen de
 
-negocio de los tres últimos concluidos deberá ser al menos una vez y media el valor NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1705 –
+negocio de los tres últimos concluidos deberá ser al menos una vez y media el valor 
 
 estimado del contrato cuando su duración no sea superior a un año, y al menos una vez y
 
@@ -4975,7 +4796,7 @@ que deberá hacer efectivo dentro del plazo de diez días hábiles al que se ref
 La acreditación de este requisito se efectuará por medio de certificado expedido por el
 
 ## Ficha `sub_div_049` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d3efa141fefa · fuente: - · ingesta: - -->
+<!-- hash:f8e818f58e23 · fuente: - · ingesta: - -->
 
 Artículo 88.  Solvencia técnica en los contratos de obras.
 1. En los contratos de obras, la solvencia técnica del empresario deberá ser acreditada 
@@ -5005,9 +4826,7 @@ obras tendrán la misma consideración que las directamente ejecutadas por el pr
 contratista, siempre que este último ostente directa o indirectamente el control de aquella en 
 los términos establecidos en el artículo 42 del Código de Comercio. Cuando se trate de 
 obras ejecutadas por una sociedad extranjera participada por el contratista sin que se 
-cumpla dicha condición, solo se reconocerá como experiencia atribuible al contratista la obra NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1706 –
+cumpla dicha condición, solo se reconocerá como experiencia atribuible al contratista la obra 
 ejecutada por la sociedad participada en la proporción de la participación de aquel en el 
 capital social de esta.
 b) Declaración indicando el personal técnico u organismos técnicos, estén o no 
@@ -5061,7 +4880,7 @@ contractual de conformidad con lo establecido en el artículo 74.2, no debiendo 
 caso suponer un obstáculo a la participación de las pequeñas y medianas empresas.
 
 ## Ficha `sub_div_051` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:5e942a4e4c6a · fuente: - · ingesta: - -->
+<!-- hash:83a403b92310 · fuente: - · ingesta: - -->
 
 Artículo 89.  Solvencia técnica en los contratos de suministro.
 1. En los contratos de suministro la solvencia técnica de los empresarios deberá 
@@ -5081,9 +4900,7 @@ realización de la prestación; en su caso estos certificados serán comunicados
 al órgano de contratación por la autoridad competente.
 Para determinar que un suministro es de igual o similar naturaleza al que constituye el 
 objeto del contrato, el pliego de cláusulas administrativas particulares podrá acudir además 
-de al CPV, a otros sistemas de clasificación de actividades o productos como el Código NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1707 –
+de al CPV, a otros sistemas de clasificación de actividades o productos como el Código 
 normalizado de productos y servicios de las Naciones Unidas (UNSPSC), a la Clasificación 
 central de productos (CPC) o a la Clasificación Nacional de Actividades Económicas 
 (CNAE), que en todo caso deberá garantizar la competencia efectiva para la adjudicación del 
@@ -5134,7 +4951,7 @@ cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior
 ciento de la anualidad media del contrato.
 
 ## Ficha `sub_div_052` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:48fe4a938257 · fuente: - · ingesta: - -->
+<!-- hash:4b4dcecdac78 · fuente: - · ingesta: - -->
 
 Artículo 99.  Objeto del contrato.
 1. El objeto de los contratos del sector público deberá ser determinado. El mismo se 
@@ -5147,9 +4964,7 @@ de los bienes, obras o servicios que se contraten.
 eludir así los requisitos de publicidad o los relativos al procedimiento de adjudicación que 
 correspondan.
 3. Siempre que la naturaleza o el objeto del contrato lo permitan, deberá preverse la 
-realización independiente de cada una de sus partes mediante su división en lotes, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1712 –
+realización independiente de cada una de sus partes mediante su división en lotes, 
 pudiéndose reservar lotes de conformidad con lo dispuesto en la disposición adicional 
 cuarta.
 No obstante lo anterior, el órgano de contratación podrá no dividir en lotes el objeto del 
@@ -5203,9 +5018,7 @@ cada una de ellas.
 b) Que se trate de supuestos en que existan varios criterios de adjudicación.
 c) Que previamente se lleve a cabo una evaluación comparativa para determinar si las 
 ofertas presentadas por un licitador concreto para una combinación particular de lotes 
-cumpliría mejor, en conjunto, los criterios de adjudicación establecidos en el pliego con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1713 –
+cumpliría mejor, en conjunto, los criterios de adjudicación establecidos en el pliego con 
 respecto a dichos lotes, que las ofertas presentadas para los lotes separados de que se 
 trate, considerados aisladamente.
 d) Que los empresarios acrediten la solvencia económica, financiera y técnica 
@@ -5220,7 +5033,7 @@ pliego que rija el contrato, cada lote constituirá un contrato, salvo en casos 
 presenten ofertas integradoras, en los que todas las ofertas constituirán un contrato.
 
 ## Ficha `sub_div_053` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:60e712362ae7 · fuente: - · ingesta: - -->
+<!-- hash:f75e4e92844a · fuente: - · ingesta: - -->
 
 Artículo 97.  Certificados comunitarios de empresarios autorizados para contratar.
 1. Los certificados de inscripción expedidos por los órganos competentes de la llevanza 
@@ -5231,9 +5044,7 @@ de selección cualitativa que en ellos figuren.
 2. Igual valor presuntivo surtirán, respecto de los extremos en ellos certificados, las 
 certificaciones emitidas por organismos de certificación competentes que respondan a las 
 normas europeas de certificación expedidas de conformidad con la legislación del Estado 
-miembro en que esté establecido el empresario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1711 –
+miembro en que esté establecido el empresario. 
 3. Los documentos a que se refiere el apartado anterior deberán indicar las referencias 
 que hayan permitido la inscripción del empresario en la lista o la expedición de la 
 certificación, así como la clasificación obtenida.
@@ -5272,7 +5083,7 @@ CAPÍTULO I
 Normas generales
 
 ## Ficha `sub_div_054` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:dc409c5ecbce · fuente: - · ingesta: - -->
+<!-- hash:a4d965d2919a · fuente: - · ingesta: - -->
 
 Artículo 90.  Solvencia técnica o profesional en los contratos de servicios.
 1. En los contratos de servicios, la solvencia técnica o profesional de los empresarios 
@@ -5280,9 +5091,7 @@ deberá apreciarse teniendo en cuenta sus conocimientos técnicos, eficacia, exp
 fiabilidad, lo que deberá acreditarse, según el objeto del contrato, por uno o varios de los 
 medios siguientes, a elección del órgano de contratación:
 a) Una relación de los principales servicios o trabajos realizados de igual o similar 
-naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1708 –
+naturaleza que los que constituyen el objeto del contrato en el curso de, como máximo los 
 tres últimos años, en la que se indique el importe, la fecha y el destinatario, público o privado 
 de los mismos; cuando sea necesario para garantizar un nivel adecuado de competencia los 
 poderes adjudicadores podrán indicar que se tendrán en cuenta las pruebas de los servicios 
@@ -5339,9 +5148,7 @@ adjudicación del contrato, con indicación expresa, en su caso, de los valores 
 exigidos para cada uno de ellos y, en los casos en que resulte de aplicación, con 
 especificación de las titulaciones académicas o profesionales, de los medios de estudio e 
 investigación, de los controles de calidad, de los certificados de capacidad técnica, de la 
-maquinaria, equipos e instalaciones, y de los certificados de gestión medioambiental NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1709 –
+maquinaria, equipos e instalaciones, y de los certificados de gestión medioambiental 
 exigidos. En su defecto, la acreditación de la solvencia técnica o profesional se efectuará 
 mediante la relación de los principales servicios efectuados en los tres últimos años, de igual 
 o similar naturaleza que los que constituyen el objeto del contrato, cuyo importe anual 
@@ -5364,7 +5171,7 @@ obras, servicios o suministro podrá realizarse por los documentos y medios que 
 en el artículo anterior.
 
 ## Ficha `sub_div_055` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b296551e94fd · fuente: - · ingesta: - -->
+<!-- hash:802369cace1a · fuente: - · ingesta: - -->
 
 Artículo 92.  Concreción de los requisitos y criterios de solvencia.
 La concreción de los requisitos mínimos de solvencia económica y financiera y de 
@@ -5400,9 +5207,7 @@ certificación.
 2. Los órganos de contratación reconocerán los certificados equivalentes expedidos por 
 organismos establecidos en cualquier Estado miembro de la Unión Europea, y también 
 aceptarán otras pruebas de medidas equivalentes de garantía de la calidad que presenten 
-los empresarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1710 –
+los empresarios. 
 
 Artículo 94.  Acreditación del cumplimiento de las normas de gestión medioambiental.
 1. En los contratos sujetos a una regulación armonizada, cuando los órganos de 
@@ -5507,7 +5312,7 @@ la asociación, y de los suministros, servicios u obras que esté previsto que s
 adquieran al final de la asociación prevista.
 
 ## Ficha `sub_div_058` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:0729c06321f8 · fuente: - · ingesta: - -->
+<!-- hash:718cac79aa92 · fuente: - · ingesta: - -->
 
 Artículo 101.  Valor estimado.
 
@@ -5557,11 +5362,7 @@ modificaciones al alza previstas.
 
 En los contratos de servicios y de concesión de servicios en los que sea relevante la
 
-mano de obra, en la aplicación de la normativa laboral vigente a que se refiere el párrafo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1714 –
+mano de obra, en la aplicación de la normativa laboral vigente a que se refiere el párrafo 
 
 anterior se tendrán especialmente en cuenta los costes laborales derivados de los convenios
 
@@ -5669,11 +5470,7 @@ a) El valor real total de los contratos sucesivos similares adjudicados durante 
 
 precedente o durante los doce meses previos, ajustado, cuando sea posible, en función de
 
-los cambios de cantidad o valor previstos para los doce meses posteriores al contrato inicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1715 –
+los cambios de cantidad o valor previstos para los doce meses posteriores al contrato inicial. 
 
 b) El valor estimado total de los contratos sucesivos adjudicados durante los doce meses
 
@@ -5702,7 +5499,7 @@ d) En los contratos de servicios en que no se especifique un precio total, si ti
 duración determinada igual o inferior a cuarenta y ocho meses, el valor total estimado
 
 ## Ficha `sub_div_059` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b93dc3ff2cdf · fuente: - · ingesta: - -->
+<!-- hash:e30859ee6ff1 · fuente: - · ingesta: - -->
 
 Artículo 102.  Precio.
 1. Los contratos del sector público tendrán siempre un precio cierto, que se abonará al 
@@ -5725,9 +5522,7 @@ En aquellos servicios en los que el coste económico principal sean los costes l
 deberán considerarse los términos económicos de los convenios colectivos sectoriales, 
 nacionales, autonómicos y provinciales aplicables en el lugar de prestación de los servicios.
 4. El precio del contrato podrá formularse tanto en términos de precios unitarios referidos 
-a los distintos componentes de la prestación o a las unidades de la misma que se entreguen NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1716 –
+a los distintos componentes de la prestación o a las unidades de la misma que se entreguen 
 o ejecuten, como en términos de precios aplicables a tanto alzado a la totalidad o a parte de 
 las prestaciones del contrato.
 5. Los precios fijados en los contratos del sector público podrán ser revisados en los 
@@ -5765,7 +5560,7 @@ CAPÍTULO II
 Revisión de precios en los contratos de las entidades del Sector Público
 
 ## Ficha `sub_div_060` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:70c793686496 · fuente: - · ingesta: - -->
+<!-- hash:82ff2a9959cb · fuente: - · ingesta: - -->
 
 Artículo 103.  Procedencia y límites.
 
@@ -5801,11 +5596,7 @@ dispuesto en el Real Decreto anteriormente citado.
 
 No se considerarán revisables en ningún caso los costes asociados a las
 
-amortizaciones, los costes financieros, los gastos generales o de estructura ni el beneficio NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1717 –
+amortizaciones, los costes financieros, los gastos generales o de estructura ni el beneficio 
 
 industrial. Los costes de mano de obra de los contratos distintos de los de obra, suministro
 
@@ -5915,11 +5706,7 @@ los componentes básicos de costes incluidos en las fórmulas tipo de revisión 
 
 los contratos, los cuales serán aprobados por Orden del Ministro de Hacienda y Función
 
-Pública, previo informe del Comité Superior de Precios de Contratos del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1718 –
+Pública, previo informe del Comité Superior de Precios de Contratos del Estado. 
 
 Los índices reflejarán, al alza o a la baja, las variaciones reales de los precios de la
 
@@ -5942,7 +5729,7 @@ contratos o la creación de nuevas fórmulas tipo de acuerdo con lo dispuesto en
 desarrollo.
 
 ## Ficha `sub_div_061` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d4ede40e142b · fuente: - · ingesta: - -->
+<!-- hash:97ef06d3ba38 · fuente: - · ingesta: - -->
 
 Artículo 104.  Revisión en casos de demora en la ejecución.
 Cuando la cláusula de revisión se aplique sobre períodos de tiempo en los que el 
@@ -5970,9 +5757,7 @@ Sección 1.ª Garantía provisional
 Artículo 106.  Exigencia y régimen de la garantía provisional.
 1. En el procedimiento de contratación no procederá la exigencia de garantía provisional, 
 salvo cuando de forma excepcional el órgano de contratación, por motivos de interés público, 
-lo considere necesario y lo justifique motivadamente en el expediente. En este último caso, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1719 –
+lo considere necesario y lo justifique motivadamente en el expediente. En este último caso, 
 se podrá exigir a los licitadores la constitución previa de una garantía que responda del 
 mantenimiento de sus ofertas hasta la perfección del contrato.
 2. En los casos en que el órgano de contratación haya acordado la exigencia de garantía 
@@ -6030,14 +5815,12 @@ de la economía española, se entenderá, en todo caso, sin perjuicio de la posi
 mantener el equilibrio económico en las circunstancias previstas en los artículos 270 y 290.
 
 ## Ficha `sub_div_063` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ce6d0b6ce1f1 · fuente: - · ingesta: - -->
+<!-- hash:66ffeb10cf44 · fuente: - · ingesta: - -->
 
 Artículo 109.  Constitución, reposición y reajuste de garantías.
 1. El licitador que hubiera presentado la mejor oferta de conformidad con lo dispuesto en 
 el artículo 145 deberá acreditar en el plazo señalado en el apartado 2 del artículo 150, la 
-constitución de la garantía definitiva. De no cumplir este requisito por causas a él imputables, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1721 –
+constitución de la garantía definitiva. De no cumplir este requisito por causas a él imputables, 
 la Administración no efectuará la adjudicación a su favor, siendo de aplicación lo dispuesto 
 en el penúltimo párrafo del apartado 2 del artículo 150.
 2. En caso de que se hagan efectivas sobre la garantía definitiva las penalidades o 
@@ -6093,9 +5876,7 @@ cancelación de la parte proporcional de la garantía cuando así se autorice ex
 el pliego de cláusulas administrativas particulares.
 4. En los casos de cesión de contratos no se procederá a la devolución o cancelación de 
 la garantía prestada por el cedente hasta que se halle formalmente constituida la del 
-cesionario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1722 –
+cesionario. 
 5. Transcurrido un año desde la fecha de terminación del contrato, y vencido el plazo de 
 garantía, sin que la recepción formal y la liquidación hubiesen tenido lugar por causas no 
 imputables al contratista, se procederá, sin más demora, a la devolución o cancelación de 
@@ -6112,7 +5893,7 @@ Sección 3.ª Garantías prestadas por terceros y preferencia en la ejecución d
 garantías
 
 ## Ficha `sub_div_064` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4233f5189e12 · fuente: - · ingesta: - -->
+<!-- hash:d17dc4f394f6 · fuente: - · ingesta: - -->
 
 Artículo 112.  Régimen de las garantías prestadas por terceros.
 1. Las personas o entidades distintas del contratista que presten garantías a favor de 
@@ -6150,9 +5931,7 @@ Artículo 114.  Supuestos y régimen.
 consideración de Administraciones Públicas, los órganos de contratación podrán exigir la 
 prestación de una garantía a los licitadores o candidatos, para responder del mantenimiento 
 de sus ofertas hasta la adjudicación y, en su caso, formalización del contrato o al 
-adjudicatario, para asegurar la correcta ejecución de la prestación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1723 –
+adjudicatario, para asegurar la correcta ejecución de la prestación. 
 2. El importe de la garantía, que podrá presentarse en alguna de las formas previstas en 
 el artículo 108, sin que resulte necesaria su constitución en la Caja General de Depósitos, 
 así como el régimen de su devolución o cancelación serán establecidos por el órgano de 
@@ -6168,7 +5947,7 @@ Sección 1.ª De la preparación de los contratos de las Administraciones
 Públicas
 
 ## Ficha `sub_div_065` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:28e29fc35e0a · fuente: - · ingesta: - -->
+<!-- hash:915717fac950 · fuente: - · ingesta: - -->
 
 Artículo 115.  Consultas preliminares del mercado.
 1. Los órganos de contratación podrán realizar estudios de mercado y dirigir consultas a 
@@ -6203,9 +5982,7 @@ formará parte del expediente de contratación, y estará sujeto a las mismas ob
 publicidad que los pliegos de condiciones, publicándose en todo caso en el perfil del 
 contratante del órgano de contratación.
 En ningún caso durante el proceso de consultas al que se refiere el presente artículo, el 
-órgano de contratación podrá revelar a los participantes en el mismo las soluciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1724 –
+órgano de contratación podrá revelar a los participantes en el mismo las soluciones 
 propuestas por los otros participantes, siendo las mismas solo conocidas íntegramente por 
 aquel.
 Con carácter general, el órgano de contratación al elaborar los pliegos deberá tener en 
@@ -6216,7 +5993,7 @@ contratación que en su caso se tramite.
 Subsección 1.ª Expediente de contratación
 
 ## Ficha `sub_div_066` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:7b0d2a76821d · fuente: - · ingesta: - -->
+<!-- hash:6c2b084de3a8 · fuente: - · ingesta: - -->
 
 Artículo 107.  Exigencia de la garantía definitiva.
 1. A salvo de lo dispuesto en los apartados 4 y 5, los licitadores que, en las licitaciones 
@@ -6243,9 +6020,7 @@ artículo 145, excluido el Impuesto sobre el Valor Añadido, pudiendo alcanzar l
 un 10 por 100 del citado precio.
 A estos efectos se considerará que constituyen casos especiales aquellos contratos en 
 los que, debido al riesgo que en virtud de ellos asume el órgano de contratación, por su 
-especial naturaleza, régimen de pagos o condiciones del cumplimiento del contrato, resulte NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1720 –
+especial naturaleza, régimen de pagos o condiciones del cumplimiento del contrato, resulte 
 aconsejable incrementar el porcentaje de la garantía definitiva ordinaria a que se refiere el 
 apartado anterior, lo que deberá acordarse mediante resolución motivada. En particular, se 
 podrá prever la presentación de esta garantía complementaria para los casos en que la 
@@ -6298,7 +6073,7 @@ particulares se fijará la forma y condiciones de la retención.
 medios electrónicos.
 
 ## Ficha `sub_div_067` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4cb28b28ff5c · fuente: - · ingesta: - -->
+<!-- hash:32cb1dfc175c · fuente: - · ingesta: - -->
 
 Artículo 116.  Expediente de contratación: iniciación y contenido.
 1. La celebración de contratos por parte de las Administraciones Públicas requerirá la 
@@ -6342,9 +6117,7 @@ g) La decisión de no dividir en lotes el objeto del contrato, en su caso.
 procedencia, aunque se trate de órganos de una misma Administración pública, se tramitará 
 un solo expediente por el órgano de contratación al que corresponda la adjudicación del 
 contrato, debiendo acreditarse en aquel la plena disponibilidad de todas las aportaciones y 
-determinarse el orden de su abono, con inclusión de una garantía para su efectividad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1725 –
+determinarse el orden de su abono, con inclusión de una garantía para su efectividad. 
 
 Artículo 117.  Aprobación del expediente.
 1. Completado el expediente de contratación, se dictará resolución motivada por el 
@@ -6384,7 +6157,7 @@ para realizar pagos menores, siempre y cuando el valor estimado del contrato no 
 6. Los contratos menores se publicarán en la forma prevista en el artículo 63.4.
 
 ## Ficha `sub_div_068` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e1c5dbb704ab · fuente: - · ingesta: - -->
+<!-- hash:63134cbd1037 · fuente: - · ingesta: - -->
 
 Artículo 119.  Tramitación urgente del expediente.
 1. Podrán ser objeto de tramitación urgente los expedientes correspondientes a los 
@@ -6403,9 +6176,7 @@ en conocimiento del órgano de contratación que hubiese declarado la urgencia. 
 el plazo quedará prorrogado hasta diez días.
 b) Acordada la apertura del procedimiento de adjudicación, los plazos establecidos en 
 esta Ley para la licitación, adjudicación y formalización del contrato se reducirán a la mitad, 
-salvo los siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1726 –
+salvo los siguientes: 
 1.º El plazo de quince días hábiles establecido en el apartado 3 del artículo 153, como 
 período de espera antes de la formalización del contrato.
 2.º El plazo de presentación de proposiciones en el procedimiento abierto en los 
@@ -6460,9 +6231,7 @@ dispuesto en esta Ley sobre cumplimiento de los contratos, recepción y liquidac
 prestación.
 En el supuesto de que el libramiento de los fondos necesarios se hubiera realizado a 
 justificar, transcurrido el plazo establecido en la letra c) anterior, se rendirá la cuenta 
-justificativa del mismo, con reintegro de los fondos no invertidos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1727 –
+justificativa del mismo, con reintegro de los fondos no invertidos. 
 2. Las restantes prestaciones que sean necesarias para completar la actuación 
 acometida por la Administración y que no tengan carácter de emergencia se contratarán con 
 arreglo a la tramitación ordinaria regulada en esta Ley.
@@ -6486,7 +6255,7 @@ específicas, previo dictamen del Consejo de Estado u órgano consultivo equival
 Comunidad Autónoma respectiva, si lo hubiera.
 
 ## Ficha `sub_div_070` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:fbc97d451e16 · fuente: - · ingesta: - -->
+<!-- hash:5098eb37a004 · fuente: - · ingesta: - -->
 
 Artículo 123.  Pliego de prescripciones técnicas generales.
 Previo informe de la Junta Consultiva de Contratación Pública del Estado, el Consejo de 
@@ -6498,9 +6267,7 @@ Públicas integrantes del sector público estatal.
 
 Artículo 124.  Pliego de prescripciones técnicas particulares.
 El órgano de contratación aprobará con anterioridad a la autorización del gasto o 
-conjuntamente con ella, y siempre antes de la licitación del contrato, o de no existir esta, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1729 –
+conjuntamente con ella, y siempre antes de la licitación del contrato, o de no existir esta, 
 antes de su adjudicación, los pliegos y documentos que contengan las prescripciones 
 técnicas particulares que hayan de regir la realización de la prestación y definan sus 
 calidades, sus condiciones sociales y ambientales, de conformidad con los requisitos que 
@@ -6538,7 +6305,6 @@ terminología, los símbolos, las pruebas y métodos de prueba, el envasado, mar
 etiquetado, las instrucciones de uso, los procesos y métodos de producción en cualquier 
 fase del ciclo de vida del suministro o servicio, así como los procedimientos de evaluación de 
 la conformidad.
-Téngase en cuenta que se declara que el apartado 1 no es conforme con el orden 
 constitucional de competencias, en los términos del fundamento jurídico 7 A) e), por la 
 Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 2. «Norma»: una especificación técnica aprobada por un organismo de normalización 
@@ -6551,9 +6317,7 @@ puesta a disposición del público.
 c) «Norma nacional»: Norma adoptada por un organismo nacional de normalización y 
 puesta a disposición del público.
 3. «Evaluación técnica europea»: La evaluación documentada de las prestaciones de un 
-producto de construcción en cuanto a sus características esenciales, con arreglo al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1730 –
+producto de construcción en cuanto a sus características esenciales, con arreglo al 
 correspondiente documento de evaluación europeo, tal como se define en el artículo 2, punto 
 12, del Reglamento (UE) n.º 305/2011, del Parlamento Europeo y del Consejo.
 4. «Especificación técnica común»: la especificación técnica en el ámbito de las TIC 
@@ -6563,7 +6327,7 @@ de normalización, distinto de las normas europeas, con arreglo a procedimientos
 a la evolución de las necesidades del mercado.
 
 ## Ficha `sub_div_071` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:401d402522ad · fuente: - · ingesta: - -->
+<!-- hash:3bf286157f30 · fuente: - · ingesta: - -->
 
 Artículo 122.  Pliegos de cláusulas administrativas particulares.
 1. Los pliegos de cláusulas administrativas particulares deberán aprobarse previamente 
@@ -6582,7 +6346,6 @@ trabajadores conforme al Convenio Colectivo sectorial de aplicación; y las dem�
 requeridas por esta Ley y sus normas de desarrollo. En el caso de contratos mixtos, se 
 detallará el régimen jurídico aplicable a sus efectos, cumplimiento y extinción, atendiendo a 
 las normas aplicables a las diferentes prestaciones fusionadas en ellos.
-Téngase en cuenta que se declara que el párrafo primero del apartado 2 no es conforme 
 con el orden constitucional de competencias, salvo los incisos relativos a la necesidad de incluir 
 «los pactos y condiciones definidores de los derechos y obligaciones de las partes del contrato» 
 y «En el caso de contratos mixtos, se detallará el régimen jurídico aplicable a sus efectos, 
@@ -6597,9 +6360,7 @@ respetar la normativa vigente en materia de protección de datos.
 Sin perjuicio de lo establecido en el artículo 28.2 del Reglamento (UE) 2016/679 del 
 Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las 
 personas físicas en lo que respecta al tratamiento de datos personales y la libre circulación 
-de estos datos y por el que se deroga la Directiva 95/46/CE, en aquellos contratos cuya NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1728 –
+de estos datos y por el que se deroga la Directiva 95/46/CE, en aquellos contratos cuya 
 ejecución requiera el tratamiento por el contratista de datos personales por cuenta del 
 responsable del tratamiento, adicionalmente en el pliego se hará constar:
 a) La finalidad para la cual se cederán dichos datos.
@@ -6646,7 +6407,7 @@ pliego de cláusulas administrativas particulares se ajuste a un modelo de plieg
 sido previamente objeto de este informe.
 
 ## Ficha `sub_div_072` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1a9790db3402 · fuente: - · ingesta: - -->
+<!-- hash:1a95ac8584e7 · fuente: - · ingesta: - -->
 
 Artículo 126.  Reglas para el establecimiento de prescripciones técnicas.
 1. Las prescripciones técnicas a que se refieren los artículos 123 y 124, proporcionarán a 
@@ -6693,9 +6454,7 @@ normas internacionales, a otros sistemas de referencias técnicas elaborados por
 organismos europeos de normalización o, en defecto de todos los anteriores, a normas 
 nacionales, a documentos de idoneidad técnica nacionales o a especificaciones técnicas 
 nacionales en materia de proyecto, cálculo y ejecución de obras y de uso de suministros; 
-acompañando cada referencia de la mención «o equivalente»;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1731 –
+acompañando cada referencia de la mención «o equivalente»; 
 c) En términos de rendimiento o de exigencias funcionales según lo mencionado en la 
 letra a), haciendo referencia, como medio de presunción de conformidad con estos requisitos 
 de rendimiento o exigencias funcionales, a las especificaciones contempladas en la letra b);
@@ -6731,7 +6490,7 @@ mencionados en el artículo 128, que las soluciones que propone cumplen de forma
 equivalente los requisitos exigidos en las correspondientes prescripciones técnicas.
 
 ## Ficha `sub_div_073` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:731d28123695 · fuente: - · ingesta: - -->
+<!-- hash:0c68d599546b · fuente: - · ingesta: - -->
 
 Artículo 129.  Información sobre las obligaciones relativas a la fiscalidad, protección del 
 medio ambiente, empleo y condiciones laborales y de contratar a un porcentaje específico de 
@@ -6740,9 +6499,7 @@ personas con discapacidad.
 que los candidatos o licitadores puedan obtener la información pertinente sobre las 
 obligaciones relativas a la fiscalidad, a la protección del medio ambiente, y a las 
 disposiciones vigentes en materia de protección del empleo, igualdad de género, 
-condiciones de trabajo y prevención de riesgos laborales e inserción sociolaboral de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1733 –
+condiciones de trabajo y prevención de riesgos laborales e inserción sociolaboral de las 
 personas con discapacidad, y a la obligación de contratar a un número o porcentaje 
 específico de personas con discapacidad que serán aplicables a los trabajos efectuados en 
 la obra o a los servicios prestados durante la ejecución del contrato.
@@ -6799,9 +6556,7 @@ siempre contemplará la obligación del contratista de responder de los salarios
 los trabajadores afectados por subrogación, así como de las cotizaciones a la Seguridad 
 social devengadas, aún en el supuesto de que se resuelva el contrato y aquellos sean 
 subrogados por el nuevo contratista, sin que en ningún caso dicha obligación corresponda a 
-este último. En este caso, la Administración, una vez acreditada la falta de pago de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1734 –
+este último. En este caso, la Administración, una vez acreditada la falta de pago de los 
 citados salarios, procederá a la retención de las cantidades debidas al contratista para 
 garantizar el pago de los citados salarios, y a la no devolución de la garantía definitiva en 
 tanto no se acredite el abono de éstos.
@@ -6810,7 +6565,7 @@ Públicas
 Subsección 1.ª Normas generales
 
 ## Ficha `sub_div_074` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ab6baf095f47 · fuente: - · ingesta: - -->
+<!-- hash:e06febf4d203 · fuente: - · ingesta: - -->
 
 Artículo 127.  Etiquetas.
 1. A los efectos de esta Ley, se entenderá por «etiqueta»: cualquier documento, 
@@ -6833,9 +6588,7 @@ verificables objetivamente y que no resulten discriminatorios.
 c) Que las etiquetas se adopten con arreglo a un procedimiento abierto y transparente en 
 el que puedan participar todas las partes concernidas, tales como organismos 
 gubernamentales, los consumidores, los interlocutores sociales, los fabricantes, los 
-distribuidores y las organizaciones no gubernamentales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1732 –
+distribuidores y las organizaciones no gubernamentales. 
 d) Que las etiquetas sean accesibles a todas las partes interesadas.
 e) Que los requisitos exigidos para la obtención de la etiqueta hayan sido fijados por un 
 tercero sobre el cual el empresario no pueda ejercer una influencia decisiva.
@@ -6885,7 +6638,7 @@ obras, suministros o servicios que proporcionará cumplen con las prescripciones
 los criterios de adjudicación o las condiciones de ejecución del contrato, según el caso.
 
 ## Ficha `sub_div_075` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c4bc830fb13c · fuente: - · ingesta: - -->
+<!-- hash:81ccd2108223 · fuente: - · ingesta: - -->
 
 Artículo 134.  Anuncio de información previa.
 1. Los órganos de contratación podrán publicar un anuncio de información previa con el 
@@ -6913,9 +6666,7 @@ obstante, podrá en todo caso publicarse a nivel nacional si los poderes adjudic
 recibido notificación de su publicación a las cuarenta y ocho horas de la confirmación de la 
 recepción del anuncio por parte de la Oficina de Publicaciones de la Unión Europea.
 5. En el caso de que la publicación del anuncio de información previa a que se refiere el 
-primer apartado se vaya a efectuar en el perfil de contratante del órgano de contratación, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1736 –
+primer apartado se vaya a efectuar en el perfil de contratante del órgano de contratación, 
 este último deberá enviar a la Oficina de Publicaciones de la Unión Europea el anuncio de la 
 publicación en su perfil.
 El anuncio de información previa no se publicará en el perfil de contratante antes de que 
@@ -6966,7 +6717,7 @@ licitación se realizará en todo caso mediante el anuncio de información previ
 refiere la Disposición adicional trigésima sexta.
 
 ## Ficha `sub_div_076` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4d662d39dd00 · fuente: - · ingesta: - -->
+<!-- hash:d9598fee6c94 · fuente: - · ingesta: - -->
 
 Artículo 140.  Presentación de la documentación acreditativa del cumplimiento de los 
 requisitos previos.
@@ -6981,9 +6732,7 @@ siguiente:
 puede presentarse a la licitación, así como que el firmante de la declaración ostenta la 
 debida representación para la presentación de la proposición y de aquella.
 2.º Que cuenta con la correspondiente clasificación, en su caso, o que cumple los 
-requisitos de solvencia económica, financiera y técnica o profesional exigidos, en las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1739 –
+requisitos de solvencia económica, financiera y técnica o profesional exigidos, en las 
 condiciones que establezca el pliego de conformidad con el formulario normalizado del 
 documento europeo único de contratación a que se refiere el artículo siguiente.
 3.º Que no está incursa en prohibición de contratar por sí misma ni por extensión como 
@@ -7039,9 +6788,7 @@ contrato.
 No obstante lo anterior, cuando el empresario esté inscrito en el Registro Oficial de 
 Licitadores y Empresas Clasificadas del Sector Público o figure en una base de datos 
 nacional de un Estado miembro de la Unión Europea, como un expediente virtual de la 
-empresa, un sistema de almacenamiento electrónico de documentos o un sistema de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1740 –
+empresa, un sistema de almacenamiento electrónico de documentos o un sistema de 
 precalificación, y estos sean accesibles de modo gratuito para los citados órganos, no estará 
 obligado a presentar los documentos justificativos u otra prueba documental de los datos 
 inscritos en los referidos lugares.
@@ -7062,7 +6809,7 @@ Cuando esta aprecie defectos subsanables, dará un plazo de tres días al empres
 para que los corrija.
 
 ## Ficha `sub_div_077` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:25e5fa82a9a7 · fuente: - · ingesta: - -->
+<!-- hash:f6580fc06735 · fuente: - · ingesta: - -->
 
 Artículo 131.  Procedimiento de adjudicación.
 1. Los contratos que celebren las Administraciones Públicas se adjudicarán con arreglo a 
@@ -7110,9 +6857,7 @@ ejercicio de sus funciones que puedan constituir infracción a la legislación d
 competencia. En particular, comunicarán cualquier indicio de acuerdo, decisión o 
 recomendación colectiva, o práctica concertada o conscientemente paralela entre los 
 licitadores, que tenga por objeto, produzca o pueda producir el efecto de impedir, restringir o 
-falsear la competencia en el proceso de contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1735 –
+falsear la competencia en el proceso de contratación. 
 
 Artículo 133.  Confidencialidad.
 1. Sin perjuicio de lo dispuesto en la legislación vigente en materia de acceso a la 
@@ -7169,7 +6914,7 @@ lugar a la no admisión de todas las propuestas por él suscritas.
 Impuesto sobre el Valor Añadido que deba ser repercutido.
 
 ## Ficha `sub_div_079` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c14b0ffa755f · fuente: - · ingesta: - -->
+<!-- hash:c550c3485133 · fuente: - · ingesta: - -->
 
 Artículo 136.  Plazos de presentación de las solicitudes de participación y de las 
 proposiciones.
@@ -7178,9 +6923,7 @@ solicitudes de participación teniendo en cuenta el tiempo que razonablemente pu
 necesario para preparar aquellas, atendida la complejidad del contrato, y respetando, en 
 todo caso, los plazos mínimos fijados en esta Ley.
 2. Los órganos de contratación deberán ampliar el plazo inicial de presentación de las 
-ofertas y solicitudes de participación, de forma que todos los posibles interesados en la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1737 –
+ofertas y solicitudes de participación, de forma que todos los posibles interesados en la 
 licitación puedan tener acceso a toda la información necesaria para elaborar estas, cuando 
 por cualquier razón los servicios dependientes del órgano de contratación no hubieran 
 atendido el requerimiento de información que el interesado hubiera formulado con la debida 
@@ -7234,9 +6977,7 @@ El acceso no electrónico a los pliegos y demás documentación complementaria d
 licitación estará justificado cuando concurra alguno de los siguientes supuestos:
 a) Cuando se den circunstancias técnicas que lo impidan, en los términos señalados en 
 la Disposición adicional decimoquinta.
-b) Por razones de confidencialidad, en aplicación de lo dispuesto en el artículo 133.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1738 –
+b) Por razones de confidencialidad, en aplicación de lo dispuesto en el artículo 133. 
 c) En el caso de las concesiones de obras y de servicios, por motivos de seguridad 
 excepcionales.
 3. Los órganos de contratación proporcionarán a todos los interesados en el 
@@ -7351,7 +7092,7 @@ Las mejoras propuestas por el adjudicatario pasarán a formar parte del contrato
 podrán ser objeto de modificación.
 
 ## Ficha `sub_div_082` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4e7e219fcb4c · fuente: - · ingesta: - -->
+<!-- hash:b949b6ea6c2a · fuente: - · ingesta: - -->
 
 Artículo 143.  Subasta electrónica.
 1. A efectos de la adjudicación del contrato podrá celebrarse una subasta electrónica, 
@@ -7371,9 +7112,7 @@ las subastas electrónicas de forma abusiva o de modo que se obstaculice, restri
 la competencia o que se vea modificado el objeto del contrato.
 3. La subasta electrónica se basará en uno de los siguientes criterios:
 a) únicamente en los precios, cuando el contrato se adjudique atendiendo 
-exclusivamente al precio;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1741 –
+exclusivamente al precio; 
 b) o bien en los precios y en nuevos valores de los elementos objetivos de la oferta que 
 sean cuantificables y susceptibles de ser expresados en cifras o en porcentajes, cuando el 
 contrato se adjudique basándose en varios criterios de adjudicación.
@@ -7427,9 +7166,7 @@ fase de la subasta, sin que en ningún caso pueda divulgarse su identidad.
 a) Mediante el señalamiento de una fecha y hora concretas, que deberán ser indicadas 
 en la invitación a participar en la subasta.
 b) Atendiendo a la falta de presentación de nuevos precios o de nuevos valores que 
-cumplan los requisitos establecidos en relación con la formulación de mejoras mínimas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1742 –
+cumplan los requisitos establecidos en relación con la formulación de mejoras mínimas. 
 De utilizarse esta referencia, en la invitación a participar en la subasta se especificará el 
 plazo que deberá transcurrir a partir de la recepción de la última puja antes de declarar su 
 cierre.
@@ -7456,7 +7193,7 @@ cláusulas administrativas particulares para poder participar en el procedimient
 adjudicación.
 
 ## Ficha `sub_div_084` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f8578dc5237b · fuente: - · ingesta: - -->
+<!-- hash:7705346407a8 · fuente: - · ingesta: - -->
 
 Artículo 145.  Requisitos y clases de criterios de adjudicación del contrato.
 
@@ -7522,11 +7259,7 @@ condiciones laborales y salariales; la estabilidad en el empleo; la contratació
 
 número de personas para la ejecución del contrato; la formación y la protección de la salud y
 
-la seguridad en el trabajo; la aplicación de criterios éticos y de responsabilidad social a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1743 –
+la seguridad en el trabajo; la aplicación de criterios éticos y de responsabilidad social a la 
 
 prestación contractual; o los criterios referidos al suministro o a la utilización de productos
 
@@ -7638,18 +7371,14 @@ arquitectura.
 
 En los contratos de servicios del Anexo IV, así como en los contratos que tengan por
 
-objeto prestaciones de carácter intelectual, los criterios relacionados con la calidad deberán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1744 –
+objeto prestaciones de carácter intelectual, los criterios relacionados con la calidad deberán 
 
 representar, al menos, el 51 por ciento de la puntuación asignable en la valoración de las
 
 ofertas, sin perjuicio de lo dispuesto en el apartado 2.a) del artículo 146.
 
 ## Ficha `sub_div_085` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:871901f8dabf · fuente: - · ingesta: - -->
+<!-- hash:be345f57fc34 · fuente: - · ingesta: - -->
 
 Artículo 147.  Criterios de desempate.
 1. Los órganos de contratación podrán establecer en los pliegos de cláusulas 
@@ -7673,9 +7402,7 @@ c) En la adjudicación de los contratos relativos a prestaciones de carácter so
 asistencial, las proposiciones presentadas por entidades sin ánimo de lucro, con 
 personalidad jurídica, siempre que su finalidad o actividad tenga relación directa con el 
 objeto del contrato, según resulte de sus respectivos estatutos o reglas fundacionales y 
-figuren inscritas en el correspondiente registro oficial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1746 –
+figuren inscritas en el correspondiente registro oficial. 
 d) Las ofertas de entidades reconocidas como Organizaciones de Comercio Justo para 
 la adjudicación de los contratos que tengan como objeto productos en los que exista 
 alternativa de Comercio Justo.
@@ -7728,9 +7455,7 @@ basado en el cálculo del coste del ciclo de vida, indicarán en los pliegos los
 facilitar los licitadores, así como el método que aquellos utilizarán para determinar los costes 
 de ciclo de vida sobre la base de dichos datos.
 El método utilizado para la evaluación de los costes imputados a externalidades 
-medioambientales cumplirá todas las condiciones siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1747 –
+medioambientales cumplirá todas las condiciones siguientes: 
 a) estar basado en criterios verificables objetivamente y no discriminatorios; en particular, 
 si no se ha establecido para una aplicación repetida o continuada, no favorecerá o 
 perjudicará indebidamente a empresas determinadas;
@@ -7743,7 +7468,7 @@ de algún otro Acuerdo Internacional que vincule a España o a la Unión Europea
 primero y segundo del artículo 145 atendiendo, preferentemente, al coste del ciclo de vida.
 
 ## Ficha `sub_div_086` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3478f24d94f2 · fuente: - · ingesta: - -->
+<!-- hash:8ce710c69b6f · fuente: - · ingesta: - -->
 
 Artículo 149.  Ofertas anormalmente bajas.
 
@@ -7831,11 +7556,7 @@ método de construcción.
 
 b) Las soluciones técnicas adoptadas y las condiciones excepcionalmente favorables de
 
-que disponga para suministrar los productos, prestar los servicios o ejecutar las obras,NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1748 –
+que disponga para suministrar los productos, prestar los servicios o ejecutar las obras, 
 
 c) La innovación y originalidad de las soluciones propuestas, para suministrar los
 
@@ -7924,7 +7645,7 @@ mismo, con el objetivo de garantizar la correcta ejecución del contrato sin que
 una merma en la calidad de los servicios, las obras o los suministros contratados.
 
 ## Ficha `sub_div_087` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:61424c090913 · fuente: - · ingesta: - -->
+<!-- hash:ce998cda55e4 · fuente: - · ingesta: - -->
 
 Artículo 146.  Aplicación de los criterios de adjudicación.
 1. Sin perjuicio de lo dispuesto en los apartados primero y tercero del artículo anterior, 
@@ -7942,9 +7663,7 @@ dependa de un juicio de valor corresponderá, en los casos en que proceda por te
 atribuida una ponderación mayor que la correspondiente a los criterios evaluables de forma 
 automática, a un comité formado por expertos con cualificación apropiada, que cuente con 
 un mínimo de tres miembros, que podrán pertenecer a los servicios dependientes del órgano 
-de contratación, pero en ningún caso podrán estar adscritos al órgano proponente del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1745 –
+de contratación, pero en ningún caso podrán estar adscritos al órgano proponente del 
 contrato, al que corresponderá realizar la evaluación de las ofertas; o encomendar esta a un 
 organismo técnico especializado, debidamente identificado en los pliegos.
 b) En los restantes supuestos, la valoración de los criterios cuya cuantificación dependa 
@@ -7979,7 +7698,7 @@ Cuando, por razones objetivas debidamente justificadas, no sea posible ponderar 
 criterios elegidos, estos se enumerarán por orden decreciente de importancia.
 
 ## Ficha `sub_div_088` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:bb0356fd78b9 · fuente: - · ingesta: - -->
+<!-- hash:9a9c90b39a89 · fuente: - · ingesta: - -->
 
 Artículo 151.  Resolución y notificación de la adjudicación.
 1. La resolución de adjudicación deberá ser motivada y se notificará a los candidatos y 
@@ -7999,9 +7718,7 @@ rendimiento o a las exigencias funcionales; y un desglose de las valoraciones as
 los distintos licitadores, incluyendo al adjudicatario.
 c) En todo caso, el nombre del adjudicatario, las características y ventajas de la 
 proposición del adjudicatario determinantes de que haya sido seleccionada la oferta de este 
-con preferencia respecto de las que hayan presentado los restantes licitadores cuyas ofertas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1751 –
+con preferencia respecto de las que hayan presentado los restantes licitadores cuyas ofertas 
 hayan sido admitidas; y, en su caso, el desarrollo de las negociaciones o el diálogo con los 
 licitadores.
 En la notificación se indicará el plazo en que debe procederse a la formalización del 
@@ -8039,7 +7756,7 @@ de no adjudicarlos o celebrarlo se realizará por el órgano de contratación de
 propuesta del organismo destinatario de la prestación.
 
 ## Ficha `sub_div_089` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2bf142a9b629 · fuente: - · ingesta: - -->
+<!-- hash:d3d7be12797b · fuente: - · ingesta: - -->
 
 Artículo 150.  Clasificación de las ofertas y adjudicación del contrato.
 
@@ -8063,11 +7780,7 @@ En los contratos sujetos a regulación armonizada que celebren cualquiera de las
 
 entidades sujetas a la presente ley, si se apreciasen indicios fundados de conductas
 
-colusorias en el procedimiento de contratación en tramitación, en el sentido definido en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1749 –
+colusorias en el procedimiento de contratación en tramitación, en el sentido definido en el 
 
 artículo 1 de la Ley 15/2007, de 3 de julio, de Defensa de la Competencia, el órgano de
 
@@ -8179,11 +7892,7 @@ vez dictada la resolución que acuerde la exclusión de algún licitador, podrá
 
 resolución si así lo considera procedente siempre que aún no se hubiera adjudicado el
 
-contrato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1750 –
+contrato. 
 
 El órgano de contratación comunicará la resolución de adjudicación del contrato a la
 
@@ -8210,7 +7919,7 @@ documentación justificativa de las circunstancias a las que se refieren las let
 apartado 1 del artículo 140 si no se hubiera aportado con anterioridad, tanto del licitador
 
 ## Ficha `sub_div_090` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3a1ce3645895 · fuente: - · ingesta: - -->
+<!-- hash:2d0d20c0746b · fuente: - · ingesta: - -->
 
 Artículo 157.  Examen de las proposiciones y propuesta de adjudicación.
 1. La Mesa de contratación calificará la documentación a que se refiere el artículo 140, 
@@ -8227,9 +7936,7 @@ criterios cuya ponderación depende de un juicio de valor, y el otro con la docu
 deba ser valorada conforme a criterios cuantificables mediante la mera aplicación de 
 fórmulas.
 3. En todo caso la apertura de las proposiciones deberá efectuarse en el plazo máximo 
-de veinte días contado desde la fecha de finalización del plazo para presentar las mismas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1755 –
+de veinte días contado desde la fecha de finalización del plazo para presentar las mismas. 
 Si la proposición se contuviera en más de un sobre o archivo electrónico, de tal forma 
 que estos deban abrirse en varios actos independientes, el plazo anterior se entenderá 
 cumplido cuando se haya abierto, dentro del mismo, el primero de los sobres o archivos 
@@ -8322,7 +8029,7 @@ a otro licitador, se concederá a este un plazo de diez días hábiles para que 
 trámites que resulten oportunos.
 
 ## Ficha `sub_div_092` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1b9e4ef918ad · fuente: - · ingesta: - -->
+<!-- hash:cf7450479bae · fuente: - · ingesta: - -->
 
 Artículo 159.  Procedimiento abierto simplificado.
 
@@ -8352,11 +8059,7 @@ no podrá superar el cuarenta y cinco por ciento del total.
 
 2. El anuncio de licitación del contrato únicamente precisará de publicación en el perfil de
 
-contratante del órgano de contratación. Toda la documentación necesaria para la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1756 –
+contratante del órgano de contratación. Toda la documentación necesaria para la 
 
 presentación de la oferta tiene que estar disponible por medios electrónicos desde el día de
 
@@ -8468,11 +8171,7 @@ pliego, evaluar y clasificar las ofertas.
 
 empresa está debidamente constituida, el firmante de la proposición tiene poder bastante
 
-para formular la oferta, ostenta la solvencia económica, financiera y técnica o, en su caso la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1757 –
+para formular la oferta, ostenta la solvencia económica, financiera y técnica o, en su caso la 
 
 clasificación correspondiente y no está incursa en ninguna prohibición para contratar. Si el
 
@@ -8505,7 +8204,7 @@ presuma que es anormalmente baja por darse los supuestos previstos en el artícu
 mesa, realizadas las actuaciones recogidas en los puntos 1.º y 2.º anteriores, seguirá el
 
 ## Ficha `sub_div_093` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9473ea287299 · fuente: - · ingesta: - -->
+<!-- hash:a679ed679ee6 · fuente: - · ingesta: - -->
 
 Artículo 154.  Anuncio de formalización de los contratos.
 1. La formalización de los contratos deberá publicarse, junto con el correspondiente 
@@ -8540,9 +8239,7 @@ anexo III.
 7. Podrán no publicarse determinados datos relativos a la celebración del contrato 
 cuando se considere, justificándose debidamente en el expediente, que la divulgación de esa 
 información puede obstaculizar la aplicación de una norma, resultar contraria al interés 
-público o perjudicar intereses comerciales legítimos de empresas públicas o privadas o la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1753 –
+público o perjudicar intereses comerciales legítimos de empresas públicas o privadas o la 
 competencia leal entre ellas, o cuando se trate de contratos declarados secretos o 
 reservados o cuya ejecución deba ir acompañada de medidas de seguridad especiales 
 conforme a la legislación vigente, o cuando lo exija la protección de los intereses esenciales 
@@ -8559,12 +8256,11 @@ No obstante lo anterior, no se requerirá dicho informe por el Consejo de Transp
 Buen Gobierno en caso de que con anterioridad se hubiese efectuado por el órgano de 
 contratación consulta sobre una materia idéntica o análoga, sin perjuicio de la justificación 
 debida de su exclusión en el expediente en los términos establecidos en este apartado.
-Téngase en cuenta que se declara que los párrafos segundo y tercero del apartado 7 no 
 son conformes con el orden constitucional de competencias, en los términos del fundamento 
 jurídico 7 B) e), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 ## Ficha `sub_div_094` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:0d3480b778e6 · fuente: - · ingesta: - -->
+<!-- hash:fe4aafbe4326 · fuente: - · ingesta: - -->
 
 Artículo 155.  Comunicación a los candidatos y a los licitadores.
 1. Los órganos de contratación informarán a cada candidato y licitador en el plazo más 
@@ -8592,9 +8288,7 @@ mencionados en los apartados 1 y 2, relativos a la adjudicación del contrato, l
 de acuerdos marco o la admisión a un sistema dinámico de adquisición, cuando su 
 divulgación pudiera obstaculizar la aplicación de la ley, ser contraria al interés público, 
 perjudicar los intereses comerciales legítimos de una determinada empresa, pública o 
-privada, o perjudicar la competencia leal entre empresarios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1754 –
+privada, o perjudicar la competencia leal entre empresarios. 
 Subsección 2.ª Procedimiento abierto
 
 Artículo 156.  Delimitación, plazos para la presentación de proposiciones y plazo de 
@@ -8636,7 +8330,7 @@ el perfil de contratante. En los contratos de obras y de concesión de obras y c
 servicios, el plazo será, como mínimo, de veintiséis días.
 
 ## Ficha `sub_div_095` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:06cbe58dd287 · fuente: - · ingesta: - -->
+<!-- hash:3b93f6de5d98 · fuente: - · ingesta: - -->
 
 Artículo 168.  Supuestos de aplicación del procedimiento negociado sin publicidad.
 Los órganos de contratación podrán adjudicar contratos utilizando el procedimiento 
@@ -8675,9 +8369,7 @@ artículo 119.
 2.º Cuando se dé la situación a que se refiere la letra e) del artículo 167, siempre y 
 cuando en la negociación se incluya a todos los licitadores que, en el procedimiento 
 antecedente, hubiesen presentado ofertas conformes con los requisitos formales del 
-procedimiento de contratación, y siempre que las condiciones iniciales del contrato no se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1762 –
+procedimiento de contratación, y siempre que las condiciones iniciales del contrato no se 
 modifiquen sustancialmente, sin que en ningún caso se pueda incrementar el precio de 
 licitación ni modificar el sistema de retribución.
 c) En los contratos de suministro, además, en los siguientes casos:
@@ -8719,7 +8411,7 @@ necesariamente el número de posibles obras o servicios adicionales, así como l
 condiciones en que serán adjudicados estos.
 
 ## Ficha `sub_div_096` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:bbe9bb6260ea · fuente: - · ingesta: - -->
+<!-- hash:7cf8a1e3e5a1 · fuente: - · ingesta: - -->
 
 procedimiento previsto en el citado artículo, si bien el plazo máximo para que justifique su
 
@@ -8801,11 +8493,7 @@ c) La oferta se entregará en un único sobre o archivo electrónico y se evalua
 
 caso, con arreglo a criterios de adjudicación cuantificables mediante la mera aplicación de
 
-fórmulas establecidas en los pliegos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1758 –
+fórmulas establecidas en los pliegos. 
 
 d) La valoración de las ofertas se podrá efectuar automáticamente mediante dispositivos
 
@@ -8838,7 +8526,7 @@ procedimiento abierto simplificado prevista en este artículo.
 Subsección 3.ª Procedimiento restringido
 
 ## Ficha `sub_div_097` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:30a850cf5767 · fuente: - · ingesta: - -->
+<!-- hash:f1fce9c88be8 · fuente: - · ingesta: - -->
 
 Artículo 160.  Caracterización.
 1. En el procedimiento restringido cualquier empresa interesada podrá presentar una 
@@ -8876,9 +8564,7 @@ presentación de solicitudes de participación será, como mínimo, de quince d�
 desde la publicación del anuncio de licitación.
 4. Las solicitudes de participación deberán ir acompañadas de la documentación a que 
 se refiere el artículo 140, con excepción del documento acreditativo de la constitución de la 
-garantía provisional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1759 –
+garantía provisional. 
 
 Artículo 162.  Selección de candidatos.
 1. Con carácter previo al anuncio de licitación, el órgano de contratación deberá haber 
@@ -8925,7 +8611,7 @@ de pago de la cantidad que, en su caso, haya de abonarse; los servicios competen
 remitirán dicha documentación sin demora a los interesados tras la recepción de su solicitud.
 
 ## Ficha `sub_div_098` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4a6edd5ded5c · fuente: - · ingesta: - -->
+<!-- hash:4a8d1843b1bf · fuente: - · ingesta: - -->
 
 Artículo 164.  Proposiciones.
 1. El plazo general de presentación de proposiciones en los procedimientos restringidos 
@@ -8937,9 +8623,7 @@ El plazo general previsto en el párrafo anterior podrá reducirse en los siguie
 a) Si se hubiese enviado el anuncio de información previa, el plazo general podrá 
 reducirse a diez días. Esta reducción del plazo solo será admisible cuando el anuncio de 
 información previa se hubiese enviado cumpliéndose los requisitos que establece la letra a) 
-del apartado 3 del artículo 156.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1760 –
+del apartado 3 del artículo 156. 
 b) Cuando el plazo general de presentación de proposiciones sea impracticable por 
 tratarse de una situación de urgencia, en los términos descritos en el artículo 119, el órgano 
 de contratación podrá fijar otro plazo que no será inferior a diez días contados desde la fecha 
@@ -8991,9 +8675,7 @@ innovadoras.
 c) Cuando el contrato no pueda adjudicarse sin negociaciones previas debido a 
 circunstancias específicas vinculadas a la naturaleza, la complejidad o la configuración 
 jurídica o financiera de la prestación que constituya su objeto, o por los riesgos inherentes a 
-la misma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1761 –
+la misma. 
 d) Cuando el órgano de contratación no pueda establecer con la suficiente precisión las 
 especificaciones técnicas por referencia a una norma, evaluación técnica europea, 
 especificación técnica común o referencia técnica, en los términos establecidos en esta Ley.
@@ -9012,7 +8694,7 @@ social, siempre que el objeto del contrato consista en dotar de continuidad en l
 las personas que ya eran beneficiarias de dicho servicio.
 
 ## Ficha `sub_div_099` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:caa852219e88 · fuente: - · ingesta: - -->
+<!-- hash:deb52073a629 · fuente: - · ingesta: - -->
 
 Artículo 169.  Tramitación del procedimiento de licitación con negociación.
 1. Cuando se acuda al procedimiento de licitación con negociación por concurrir las 
@@ -9029,9 +8711,7 @@ continuar el procedimiento con los que reúnen las condiciones exigidas, sin que
 invitarse a empresarios que no hayan solicitado participar en el mismo, o a candidatos que 
 no posean esas condiciones.
 3. Los órganos de contratación podrán articular el procedimiento regulado en el presente 
-artículo en fases sucesivas, a fin de reducir progresivamente el número de ofertas a negociar NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1763 –
+artículo en fases sucesivas, a fin de reducir progresivamente el número de ofertas a negociar 
 mediante la aplicación de los criterios de adjudicación señalados en el anuncio de licitación o 
 en el pliego de cláusulas administrativas particulares, indicándose en estos si se va a hacer 
 uso de esta facultad. El número de soluciones que lleguen hasta la fase final deberá ser lo 
@@ -9087,13 +8767,11 @@ comunicará lo antes posible y en todo caso dentro de los quince días siguiente
 recepción de la solicitud por escrito de aquel, el desarrollo de las negociaciones.
 No obstante lo anterior, la mesa o en su defecto, el órgano de contratación, podrá no 
 comunicar determinados datos amparándose en la excepción de confidencialidad contenida 
-en el apartado 3 del artículo 155.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1764 –
+en el apartado 3 del artículo 155. 
 Subsección 5.ª Diálogo competitivo
 
 ## Ficha `sub_div_100` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:0280d3f654b9 · fuente: - · ingesta: - -->
+<!-- hash:9c7c943e846f · fuente: - · ingesta: - -->
 
 Artículo 172.  Caracterización.
 1. En el diálogo competitivo, la mesa especial de diálogo competitivo dirige un diálogo 
@@ -9148,9 +8826,7 @@ La invitación a los candidatos contendrá las indicaciones pertinentes para per
 acceso por medios electrónicos al documento descriptivo y demás documentación 
 complementaria.
 Cuando, con arreglo a lo dispuesto en el apartado 2 del artículo 138, estuviera permitido 
-dar acceso por medios no electrónicos al documento descriptivo y demás documentación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1765 –
+dar acceso por medios no electrónicos al documento descriptivo y demás documentación 
 complementaria, la invitación indicará esta circunstancia y la forma en que la documentación 
 será puesta a disposición de los candidatos. En este caso, si además la citada 
 documentación obrase en poder de una entidad u órgano distinto del que tramita el 
@@ -9160,7 +8836,7 @@ de pago de la cantidad que, en su caso, haya de abonarse; los servicios competen
 remitirán dicha documentación sin demora a los interesados tras la recepción de su solicitud.
 
 ## Ficha `sub_div_101` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:25cc75661f94 · fuente: - · ingesta: - -->
+<!-- hash:bbaa59b7be28 · fuente: - · ingesta: - -->
 
 Artículo 175.  Diálogo con los candidatos.
 1. La mesa especial del diálogo competitivo desarrollará con los candidatos 
@@ -9210,9 +8886,7 @@ de adjudicación establecidos en el anuncio de licitación o en el documento des
 seleccionará la oferta que presente la mejor relación calidad precio de acuerdo con la letra b) 
 del apartado 3 del artículo 145.
 3. La mesa podrá llevar a cabo negociaciones con el licitador cuya oferta se considere 
-que presenta la mejor relación calidad-precio de acuerdo con la letra b) del apartado 3 del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1766 –
+que presenta la mejor relación calidad-precio de acuerdo con la letra b) del apartado 3 del 
 artículo 145 con el fin de confirmar compromisos financieros u otras condiciones contenidas 
 en la oferta, para lo cual se ultimarán las condiciones del contrato, siempre que con ello no 
 se modifiquen elementos sustanciales de la oferta o de la licitación pública, en particular las 
@@ -9245,7 +8919,6 @@ artículos 178 y 179 de esta Ley.
 a) En la fase de investigación y desarrollo, por las normas que se establezcan 
 reglamentariamente, así como por las prescripciones contenidas en los correspondientes 
 pliegos, y supletoriamente por las normas del contrato de servicios.
-Téngase en cuenta que se declara que el apartado 3.a) es conforme con el orden 
 constitucional de competencias, siempre que se interprete en los términos establecidos en el 
 fundamento jurídico 7 B) h), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-
 A-2021-6614
@@ -9254,7 +8927,7 @@ procedimiento, por las normas correspondientes al contrato relativo a la prestac
 trate.
 
 ## Ficha `sub_div_102` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:09c3dd793a0a · fuente: - · ingesta: - -->
+<!-- hash:4a1072298e91 · fuente: - · ingesta: - -->
 
 Artículo 187.  Jurado y decisión del concurso.
 1. Una vez finalizado el plazo de presentación de las propuestas de proyectos, se 
@@ -9284,9 +8957,7 @@ contratación.
 6. Deberá respetarse el anonimato hasta que el jurado emita su dictamen o decisión.
 7. De ser necesario, podrá invitarse a los participantes a que respondan a preguntas que 
 el jurado haya incluido en el acta para aclarar cualquier aspecto de los proyectos, debiendo 
-levantarse un acta completa del diálogo entre los miembros del jurado y los participantes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1771 –
+levantarse un acta completa del diálogo entre los miembros del jurado y los participantes. 
 8. Una vez que el jurado hubiere adoptado una decisión, dará traslado de la misma al 
 órgano de contratación para que este proceda a la adjudicación del concurso de proyectos al 
 participante indicado por el primero.
@@ -9301,7 +8972,6 @@ en caso contrario del procedimiento abierto, en todo aquello en que no resulten
 incompatibles y, también, por las disposiciones reguladoras de la contratación de servicios.
 11. Las normas relativas a los concursos de proyectos previstas en esta subsección 
 serán objeto de desarrollo reglamentario.
-Téngase en cuenta que se declara que el apartado 11 es conforme con el orden 
 constitucional de competencias, siempre que se interprete en los términos establecidos en el 
 fundamento jurídico 7 B) i), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-
 A-2021-6614
@@ -9334,14 +9004,12 @@ términos y con los límites establecidos en la presente Ley para cada tipo de c
 ningún caso dichas facultades de inspección podrán implicar un derecho general del órgano 
 de contratación a inspeccionar las instalaciones, oficinas y demás emplazamientos en los 
 que el contratista desarrolle sus actividades, salvo que tales emplazamientos y sus 
-condiciones técnicas sean determinantes para el desarrollo de las prestaciones objeto del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1772 –
+condiciones técnicas sean determinantes para el desarrollo de las prestaciones objeto del 
 contrato. En tal caso, el órgano de contratación deberá justificarlo de forma expresa y 
 detallada en el expediente administrativo.
 
 ## Ficha `sub_div_103` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:51191b0431be · fuente: - · ingesta: - -->
+<!-- hash:8498fd696098 · fuente: - · ingesta: - -->
 
 Artículo 178.  Selección de candidatos.
 1. En las asociaciones para la innovación, cualquier empresario podrá presentar una 
@@ -9353,9 +9021,7 @@ días a partir de la fecha de envío del anuncio de licitación, cuando el contr
 regulación armonizada. En otro caso, dicho plazo no podrá ser inferior a veinte días 
 contados desde la publicación del anuncio de licitación en el perfil de contratante.
 3. A los efectos de seleccionar a los candidatos, los órganos de contratación aplicarán, 
-en particular, criterios objetivos de solvencia relativos a la capacidad de los candidatos en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1767 –
+en particular, criterios objetivos de solvencia relativos a la capacidad de los candidatos en los 
 ámbitos de la investigación y del desarrollo, así como en la elaboración y aplicación de 
 soluciones innovadoras.
 Solo los empresarios a los que invite el órgano de contratación tras evaluar la 
@@ -9411,9 +9077,7 @@ condiciones en que puede hacerlo.
 En ningún caso, la resolución de la asociación para la innovación o la reducción del 
 número de candidatos participantes dará lugar a indemnización, sin perjuicio de la 
 contraprestación que, en las condiciones establecidas en el pliego, corresponda por los 
-trabajos realizados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1768 –
+trabajos realizados. 
 2. En el caso de las asociaciones para la innovación con varios socios, el órgano de 
 contratación no revelará a los otros socios las soluciones propuestas u otros datos 
 confidenciales que comunique un socio en el marco de la asociación sin el acuerdo de este 
@@ -9435,7 +9099,7 @@ periodo máximo de cuatro años a partir de la recepción de la resolución sobr
 de las obras, servicios o suministros a la que se refiere el apartado 1 del presente artículo.
 
 ## Ficha `sub_div_104` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:879703208a27 · fuente: - · ingesta: - -->
+<!-- hash:31633265cff4 · fuente: - · ingesta: - -->
 
 Artículo 185.  Participantes.
 1. El órgano de contratación podrá limitar el número de participantes en el concurso de 
@@ -9470,11 +9134,8 @@ garantizar una competencia real. El número mínimo de candidatos será de tres.
 En todo caso los participantes en el concurso de proyectos cuyas ideas hubieran 
 resultado seleccionadas y, por lo tanto, hubieren superado la primera sub-fase, tendrán 
 derecho a percibir la compensación económica por los gastos en que hubieran incurrido, a 
-que se refiere el apartado 2 del artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1770 –
+que se refiere el apartado 2 del artículo anterior. 
 En los pliegos, el órgano de contratación indicará si va a hacer uso de esta opción.
-Téngase en cuenta que se declara que los párrafos primero, segundo, tercero, quinto y 
 sexto del apartado 3 no son conformes con el orden constitucional de competencias, en los 
 términos del fundamento jurídico 7 B) i), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. 
 BOE-A-2021-6614
@@ -9498,7 +9159,7 @@ sería contraria al interés público, perjudique los intereses comerciales leg�
 públicas o privadas, o podría perjudicar la competencia leal entre proveedores de servicios.
 
 ## Ficha `sub_div_105` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b38d42cf023e · fuente: - · ingesta: - -->
+<!-- hash:8cfe883c345e · fuente: - · ingesta: - -->
 
 Artículo 198.  Pago del precio.
 1. El contratista tendrá derecho al abono del precio convenido por la prestación realizada 
@@ -9550,9 +9211,7 @@ los derechos que puedan derivarse de dicha suspensión, en los términos estable
 esta Ley.
 6. Si la demora de la Administración fuese superior a seis meses, el contratista tendrá 
 derecho, asimismo, a resolver el contrato y al resarcimiento de los perjuicios que como 
-consecuencia de ello se le originen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1775 –
+consecuencia de ello se le originen. 
 7. Sin perjuicio de lo establecido en las normas tributarias y de la Seguridad Social, los 
 abonos a cuenta que procedan por la ejecución del contrato, solo podrán ser embargados en 
 los siguientes supuestos:
@@ -9578,7 +9237,7 @@ esta última. La sentencia condenará en costas a la Administración demandada e
 estimación total de la pretensión de cobro.
 
 ## Ficha `sub_div_106` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3f8f5da6abf2 · fuente: - · ingesta: - -->
+<!-- hash:c075c218b286 · fuente: - · ingesta: - -->
 
 Artículo 195.  Resolución por demora y ampliación del plazo de ejecución de los contratos.
 1. En el supuesto a que se refiere el artículo 193, si la Administración optase por la 
@@ -9606,16 +9265,14 @@ hecho, al órgano de contratación para que este, oído el contratista, informe 
 las partes contratantes corresponde la responsabilidad de los daños. El ejercicio de esta 
 facultad interrumpe el plazo de prescripción de la acción.
 4. La reclamación de aquellos se formulará, en todo caso, conforme al procedimiento 
-establecido en la legislación aplicable a cada supuesto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1774 –
+establecido en la legislación aplicable a cada supuesto. 
 
 Artículo 197.  Principio de riesgo y ventura.
 La ejecución del contrato se realizará a riesgo y ventura del contratista, sin perjuicio de lo 
 establecido para el contrato de obras en el artículo 239.
 
 ## Ficha `sub_div_107` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:512d183fc6e8 · fuente: - · ingesta: - -->
+<!-- hash:ac9008450179 · fuente: - · ingesta: - -->
 
 Artículo 191.  Procedimiento de ejercicio.
 1. En los procedimientos que se instruyan para la adopción de acuerdos relativos a las 
@@ -9667,9 +9324,7 @@ sucesiva.
 2. La constitución en mora del contratista no precisará intimación previa por parte de la 
 Administración.
 3. Cuando el contratista, por causas imputables al mismo, hubiere incurrido en demora 
-respecto al cumplimiento del plazo total, la Administración podrá optar, atendidas las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1773 –
+respecto al cumplimiento del plazo total, la Administración podrá optar, atendidas las 
 circunstancias del caso, por la resolución del contrato o por la imposición de las penalidades 
 diarias en la proporción de 0,60 euros por cada 1.000 euros del precio del contrato, IVA 
 excluido.
@@ -9700,7 +9355,7 @@ sobre la garantía que, en su caso, se hubiese constituido, cuando no puedan ded
 los mencionados pagos.
 
 ## Ficha `sub_div_108` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:6854c842e96f · fuente: - · ingesta: - -->
+<!-- hash:6396576f31b4 · fuente: - · ingesta: - -->
 
 Artículo 153.  Formalización de los contratos.
 1. Los contratos que celebren las Administraciones Públicas deberán formalizarse en 
@@ -9721,9 +9376,7 @@ Las Comunidades Autónomas podrán incrementar este plazo, sin que exceda de un 
 Los servicios dependientes del órgano de contratación requerirán al adjudicatario para 
 que formalice el contrato en plazo no superior a cinco días a contar desde el siguiente a 
 aquel en que hubiera recibido el requerimiento, una vez transcurrido el plazo previsto en el 
-párrafo anterior sin que se hubiera interpuesto recurso que lleve aparejada la suspensión de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1752 –
+párrafo anterior sin que se hubiera interpuesto recurso que lleve aparejada la suspensión de 
 la formalización del contrato. De igual forma procederá cuando el órgano competente para la 
 resolución del recurso hubiera levantado la suspensión.
 En los restantes casos, la formalización del contrato deberá efectuarse no más tarde de 
@@ -9748,7 +9401,7 @@ el artículo 120, no podrá procederse a la ejecución del contrato con carácte
 formalización.
 
 ## Ficha `sub_div_109` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:a670fa722895 · fuente: - · ingesta: - -->
+<!-- hash:dce0d86792b4 · fuente: - · ingesta: - -->
 
 Artículo 200.  Transmisión de los derechos de cobro.
 1. Los contratistas que tengan derecho de cobro frente a la Administración, podrán ceder 
@@ -9767,26 +9420,16 @@ derecho de cobro no producirán efectos frente a la Administración. En todo cas
 Administración podrá oponer frente al cesionario todas las excepciones causales derivadas 
 de la relación contractual.
 
-Artículo 201.  Obligaciones en materia medioambiental, social o laboral.
-Los órganos de contratación tomarán las medidas pertinentes para garantizar que en la 
-ejecución de los contratos los contratistas cumplen las obligaciones aplicables en materia 
-medioambiental, social o laboral establecidas en el derecho de la Unión Europea, el derecho 
-nacional, los convenios colectivos o por las disposiciones de derecho internacional 
-medioambiental, social y laboral que vinculen al Estado y en particular las establecidas en el 
-anexo V.
-Lo indicado en el párrafo anterior se establece sin perjuicio de la potestad de los órganos 
-de contratación de tomar las oportunas medidas para comprobar, durante el procedimiento 
-de licitación, que los candidatos y licitadores cumplen las obligaciones a que se refiere el 
-citado párrafo.
-El incumplimiento de las obligaciones referidas en el primer párrafo y, en especial, los 
-incumplimientos o los retrasos reiterados en el pago de los salarios o la aplicación de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1776 –
-condiciones salariales inferiores a las derivadas de los convenios colectivos que sea grave y 
-dolosa, dará lugar a la imposición de las penalidades a que se refiere el artículo 192.
+Artículo 201. Obligaciones en materia medioambiental, social o laboral.
+Los órganos de contratación tomarán las medidas pertinentes para garantizar que en la ejecución de los contratos los contratistas cumplen las obligaciones aplicables en materia medioambiental, social o laboral establecidas en el derecho de la Unión Europea, el derecho nacional, los convenios colectivos o por las disposiciones de derecho internacional medioambiental, social y laboral que vinculen al Estado y en particular las establecidas en el anexo V.
+Lo indicado en el párrafo anterior se establece sin perjuicio de la potestad de los órganos de contratación de tomar las oportunas medidas para comprobar, durante el procedimiento de licitación, que los candidatos y licitadores cumplen las obligaciones a que se refiere el citado párrafo.
+El incumplimiento de las obligaciones referidas en el primer párrafo y, en especial, los incumplimientos o los retrasos reiterados en el pago de los salarios o la aplicación de condiciones salariales inferiores a las derivadas de los convenios colectivos que sea grave y dolosa, dará lugar a la imposición de las penalidades a que se refiere el artículo 192.
+En particular, los órganos de contratación garantizarán que, durante la ejecución de los contratos y concesiones públicos, los contratistas y subcontratistas cumplan las obligaciones relacionadas con el principio de igualdad de retribución entre mujeres y hombres por un mismo trabajo o un trabajo de igual valor, incluidas las obligaciones de transparencia retributiva que les resulten aplicables.
+A tal efecto, los pliegos de cláusulas administrativas particulares establecerán previsiones destinadas a garantizar el cumplimiento de dichas obligaciones y preverán penalidades proporcionadas a la naturaleza y gravedad de los incumplimientos, de conformidad con lo dispuesto en esta ley.
+Cuando los incumplimientos revistan especial gravedad o sean reiterados, podrá procederse a la resolución del contrato en los términos previstos en el artículo 211.1.
 
 ## Ficha `sub_div_110` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4fe3b81fd3b3 · fuente: - · ingesta: - -->
+<!-- hash:c29d658f4127 · fuente: - · ingesta: - -->
 
 Artículo 202.  Condiciones especiales de ejecución del contrato de carácter social, ético, 
 medioambiental o de otro orden.
@@ -9840,9 +9483,7 @@ Convenciones fundamentales de la Organización Internacional del Trabajo, inclui
 aquellas consideraciones que busquen favorecer a los pequeños productores de países en 
 desarrollo, con los que se mantienen relaciones comerciales que les son favorables tales 
 como el pago de un precio mínimo y una prima a los productores o una mayor transparencia 
-y trazabilidad de toda la cadena comercial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1777 –
+y trazabilidad de toda la cadena comercial. 
 3. Los pliegos podrán establecer penalidades, conforme a lo previsto en el apartado 1 del 
 artículo 192, para el caso de incumplimiento de estas condiciones especiales de ejecución, o 
 atribuirles el carácter de obligaciones contractuales esenciales a los efectos señalados en la 
@@ -9855,7 +9496,7 @@ exigidas igualmente a todos los subcontratistas que participen de la ejecución 
 Subsección 4.ª Modificación de los contratos
 
 ## Ficha `sub_div_111` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:81d5a50b5eb4 · fuente: - · ingesta: - -->
+<!-- hash:e8b6d95a8f4a · fuente: - · ingesta: - -->
 
 Artículo 205.  Modificaciones no previstas en el pliego de cláusulas administrativas 
 particulares: prestaciones adicionales, circunstancias imprevisibles y modificaciones no 
@@ -9901,9 +9542,7 @@ un contrato de naturaleza materialmente diferente al celebrado en un principio. 
 caso, una modificación se considerará sustancial cuando se cumpla una o varias de las 
 condiciones siguientes:
 1.º Que la modificación introduzca condiciones que, de haber figurado en el 
-procedimiento de contratación inicial, habrían permitido la selección de candidatos distintos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1779 –
+procedimiento de contratación inicial, habrían permitido la selección de candidatos distintos 
 de los seleccionados inicialmente o la aceptación de una oferta distinta a la aceptada 
 inicialmente o habrían atraído a más participantes en el procedimiento de contratación.
 En todo caso se considerará que se da el supuesto previsto en el párrafo anterior cuando 
@@ -9939,7 +9578,7 @@ previa conformidad por escrito del mismo, resolviéndose el contrato, en caso co
 conformidad con lo establecido en la letra g) del apartado 1 del artículo 211.
 
 ## Ficha `sub_div_112` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9e1b0f95996d · fuente: - · ingesta: - -->
+<!-- hash:c2fea40bce99 · fuente: - · ingesta: - -->
 
 Artículo 203.  Potestad de modificación del contrato.
 1. Sin perjuicio de los supuestos previstos en esta Ley respecto a la sucesión en la 
@@ -9982,9 +9621,7 @@ La formulación y contenido de la cláusula de modificación deberá ser tal que
 caso permita a los candidatos y licitadores comprender su alcance exacto e interpretarla de 
 la misma forma y que, por otra parte, permita al órgano de contratación comprobar 
 efectivamente el cumplimiento por parte de los primeros de las condiciones de aptitud 
-exigidas y valorar correctamente las ofertas presentadas por estos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1778 –
+exigidas y valorar correctamente las ofertas presentadas por estos. 
 2. En ningún caso los órganos de contratación podrán prever en el pliego de cláusulas 
 administrativas particulares modificaciones que puedan alterar la naturaleza global del 
 contrato inicial. En todo caso, se entenderá que se altera esta si se sustituyen las obras, los 
@@ -9993,7 +9630,7 @@ contrato. No se entenderá que se altera la naturaleza global del contrato cuand
 alguna unidad de obra, suministro o servicio puntual.
 
 ## Ficha `sub_div_113` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e9c85ef36f19 · fuente: - · ingesta: - -->
+<!-- hash:ce8cb0b5062d · fuente: - · ingesta: - -->
 
 Artículo 207.  Especialidades procedimentales.
 1. En el caso previsto en el artículo 204 las modificaciones contractuales se acordarán 
@@ -10016,9 +9653,7 @@ modificación en el perfil de contratante del órgano de contratación en el pla
 desde la aprobación de la misma, que deberá ir acompañado de las alegaciones del 
 contratista y de todos los informes que, en su caso, se hubieran recabado con carácter 
 previo a su aprobación, incluidos aquellos aportados por el adjudicatario o los emitidos por el 
-propio órgano de contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1780 –
+propio órgano de contratación. 
 4. Lo dispuesto en este artículo se entiende sin perjuicio de lo establecido en el artículo 
 191.
 Subsección 5.ª Suspensión y extinción de los contratos
@@ -10057,7 +9692,7 @@ Los contratos se extinguirán por su cumplimiento o por resolución, acordada de
 con lo regulado en esta Subsección 5.ª
 
 ## Ficha `sub_div_114` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:dcfe32856bc1 · fuente: - · ingesta: - -->
+<!-- hash:0995277488c6 · fuente: - · ingesta: - -->
 
 Artículo 210.  Cumplimiento de los contratos y recepción de la prestación.
 1. El contrato se entenderá cumplido por el contratista cuando este haya realizado, de 
@@ -10075,9 +9710,7 @@ supuestos en que se establezca otro plazo en esta Ley o en otras normas, quedar�
 extinguida la responsabilidad del contratista. Se exceptúan del plazo de garantía aquellos 
 contratos en que por su naturaleza o características no resulte necesario, lo que deberá 
 justificarse debidamente en el expediente de contratación, consignándolo expresamente en 
-el pliego.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1781 –
+el pliego. 
 4. Excepto en los contratos de obras, que se regirán por lo dispuesto en el artículo 243, 
 dentro del plazo de treinta días a contar desde la fecha del acta de recepción o conformidad, 
 deberá acordarse en su caso y cuando la naturaleza del contrato lo exija, y ser notificada al 
@@ -10091,49 +9724,29 @@ intereses de demora y la indemnización por los costes de cobro en los términos
 la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la 
 morosidad en las operaciones comerciales.
 
-Artículo 211.  Causas de resolución.
+Artículo 211. Causas de resolución.
 1. Son causas de resolución del contrato:
-a) La muerte o incapacidad sobrevenida del contratista individual o la extinción de la 
-personalidad jurídica de la sociedad contratista, sin perjuicio de lo previsto en el artículo 98 
-relativo a la sucesión del contratista.
-b) La declaración de concurso o la declaración de insolvencia en cualquier otro 
-procedimiento.
+a) La muerte o incapacidad sobrevenida del contratista individual o la extinción de la personalidad jurídica de la sociedad contratista, sin perjuicio de lo previsto en el artículo 98 relativo a la sucesión del contratista.
+b) La declaración de concurso o la declaración de insolvencia en cualquier otro procedimiento.
 c) El mutuo acuerdo entre la Administración y el contratista.
 d) La demora en el cumplimiento de los plazos por parte del contratista.
-En todo caso el retraso injustificado sobre el plan de trabajos establecido en el pliego o 
-en el contrato, en cualquier actividad, por un plazo superior a un tercio del plazo de duración 
-inicial del contrato, incluidas las posibles prórrogas.
-e) La demora en el pago por parte de la Administración por plazo superior al establecido 
-en el apartado 6 del artículo 198 o el inferior que se hubiese fijado al amparo de su apartado 
-8.
+En todo caso el retraso injustificado sobre el plan de trabajos establecido en el pliego o en el contrato, en cualquier actividad, por un plazo superior a un tercio del plazo de duración inicial del contrato, incluidas las posibles prórrogas.
+e) La demora en el pago por parte de la Administración por plazo superior al establecido en el apartado 6 del artículo 198 o el inferior que se hubiese fijado al amparo de su apartado 8.
 f) El incumplimiento de la obligación principal del contrato.
-Serán, asimismo causas de resolución del contrato, el incumplimiento de las restantes 
-obligaciones esenciales siempre que estas últimas hubiesen sido calificadas como tales en 
-los pliegos o en el correspondiente documento descriptivo, cuando concurran los dos 
-requisitos siguientes:
-1.º Que las mismas respeten los límites que el apartado 1 del artículo 34 establece para 
-la libertad de pactos.
-2.º Que figuren enumeradas de manera precisa, clara e inequívoca en los pliegos o en el 
-documento descriptivo, no siendo admisibles cláusulas de tipo general.
-g) La imposibilidad de ejecutar la prestación en los términos inicialmente pactados, 
-cuando no sea posible modificar el contrato conforme a los artículos 204 y 205; o cuando 
-dándose las circunstancias establecidas en el artículo 205, las modificaciones impliquen, 
-aislada o conjuntamente, alteraciones del precio del mismo, en cuantía superior, en más o en 
-menos, al 20 por ciento del precio inicial del contrato, con exclusión del Impuesto sobre el 
-Valor Añadido.
+Serán, asimismo causas de resolución del contrato, el incumplimiento de las restantes obligaciones esenciales siempre que estas últimas hubiesen sido calificadas como tales en los pliegos o en el correspondiente documento descriptivo, cuando concurran los dos requisitos siguientes:
+1.º Que las mismas respeten los límites que el apartado 1 del artículo 34 establece para la libertad de pactos.
+2.º Que figuren enumeradas de manera precisa, clara e inequívoca en los pliegos o en el documento descriptivo, no siendo admisibles cláusulas de tipo general.
+g) La imposibilidad de ejecutar la prestación en los términos inicialmente pactados, cuando no sea posible modificar el contrato conforme a los artículos 204 y 205; o cuando dándose las circunstancias establecidas en el artículo 205, las modificaciones impliquen, aislada o conjuntamente, alteraciones del precio del mismo, en cuantía superior, en más o en menos, al 20 por ciento del precio inicial del contrato, con exclusión del Impuesto sobre el Valor Añadido.
 h) Las que se señalen específicamente para cada categoría de contrato en esta Ley.
-i) El impago, durante la ejecución del contrato, de los salarios por parte del contratista a 
-los trabajadores que estuvieran participando en la misma, o el incumplimiento de las 
-condiciones establecidas en los Convenios colectivos en vigor para estos trabajadores 
-también durante la ejecución del contrato.
-2. En los casos en que concurran diversas causas de resolución del contrato con 
-diferentes efectos en cuanto a las consecuencias económicas de la extinción, deberá 
-atenderse a la que haya aparecido con prioridad en el tiempo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1782 –
+i) El impago, durante la ejecución del contrato, de los salarios por parte del contratista a los trabajadores que estuvieran participando en la misma, o el incumplimiento de las condiciones establecidas en los Convenios colectivos en vigor para estos trabajadores también durante la ejecución del contrato.
+j) El incumplimiento grave de las obligaciones relacionadas con el principio de igualdad de retribución entre mujeres y hombres por un mismo trabajo o un trabajo de igual valor, durante la ejecución del contrato, cuando concurra alguna de las siguientes circunstancias:
+a) Que se haya acreditado, mediante resolución administrativa o judicial firme, la existencia de discriminación retributiva por razón de sexo que afecte a las personas trabajadoras que participen en la ejecución del contrato.
+b) Que se haya producido un incumplimiento reiterado de las obligaciones de transparencia retributiva exigibles al contratista, previamente constatado y requerido de subsanación por el órgano de contratación, sin que se haya procedido a su cumplimiento en el plazo establecido.
+La resolución del contrato exigirá, en todo caso, la previa audiencia del contratista y la valoración de la gravedad del incumplimiento, su persistencia, el número de personas trabajadoras afectadas y las medidas adoptadas para corregirlo.
+2. En los casos en que concurran diversas causas de resolución del contrato con diferentes efectos en cuanto a las consecuencias económicas de la extinción, deberá atenderse a la que haya aparecido con prioridad en el tiempo.
 
 ## Ficha `sub_div_115` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c7ffe476eb86 · fuente: - · ingesta: - -->
+<!-- hash:8dd66ae13632 · fuente: - · ingesta: - -->
 
 Artículo 214.  Cesión de los contratos.
 1. Al margen de los supuestos de sucesión del contratista del artículo 98 y sin perjuicio 
@@ -10157,9 +9770,7 @@ cambio de control sobre el contratista, esa cesión de participaciones deba ser 
 una cesión contractual a los efectos de su autorización de acuerdo con lo previsto en el 
 presente artículo. Los pliegos podrán prever mecanismos de control de la cesión de 
 participaciones que no impliquen un cambio de control en supuestos que estén 
-suficientemente justificados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1784 –
+suficientemente justificados. 
 2. Para que los contratistas puedan ceder sus derechos y obligaciones a terceros, los 
 pliegos deberán contemplar, como mínimo, la exigencia de los siguientes requisitos:
 a) Que el órgano de contratación autorice, de forma previa y expresa, la cesión. Dicha 
@@ -10189,60 +9800,28 @@ d) Que la cesión se formalice, entre el adjudicatario y el cesionario, en escri
 corresponderían al cedente.
 
 ## Ficha `sub_div_116` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:43fac77ddf10 · fuente: - · ingesta: - -->
+<!-- hash:3a4961ec9f2a · fuente: - · ingesta: - -->
 
-Artículo 212.  Aplicación de las causas de resolución.
-1. La resolución del contrato se acordará por el órgano de contratación, de oficio o a 
-instancia del contratista, en su caso, siguiendo el procedimiento que en las normas de 
-desarrollo de esta Ley se establezca.
-No obstante lo anterior, la resolución del contrato por la causa a que se refiere la letra i) 
-del artículo 211.1 solo se acordará, con carácter general, a instancia de los representantes 
-de los trabajadores en la empresa contratista; excepto cuando los trabajadores afectados por 
-el impago de salarios sean trabajadores en los que procediera la subrogación de 
-conformidad con el artículo 130 y el importe de los salarios adeudados por la empresa 
-contratista supere el 5 por ciento del precio de adjudicación del contrato, en cuyo caso la 
-resolución podrá ser acordada directamente por el órgano de contratación de oficio.
-2. La declaración de insolvencia en cualquier procedimiento y las modificaciones del 
-contrato en los casos en que no se den las circunstancias establecidas en los artículos 204 y 
-205, darán siempre lugar a la resolución del contrato.
-Serán potestativas para la Administración y para el contratista las restantes 
-modificaciones no previstas en el contrato cuando impliquen, aislada o conjuntamente, una 
-alteración en cuantía que exceda del 20 por ciento del precio inicial del contrato, IVA 
-excluido.
-En los restantes casos, la resolución podrá instarse por aquella parte a la que no le sea 
-imputable la circunstancia que diera lugar a la misma.
-3. Cuando la causa de resolución sea la muerte o incapacidad sobrevenida del 
-contratista individual la Administración podrá acordar la continuación del contrato con sus 
-herederos o sucesores.
-4. La resolución por mutuo acuerdo solo podrá tener lugar cuando no concurra otra 
-causa de resolución que sea imputable al contratista, y siempre que razones de interés 
-público hagan innecesaria o inconveniente la permanencia del contrato.
-5. En caso de declaración en concurso la Administración potestativamente continuará el 
-contrato si razones de interés público así lo aconsejan, siempre y cuando el contratista 
-prestare las garantías adicionales suficientes para su ejecución.
+Artículo 212. Aplicación de las causas de resolución.
+1. La resolución del contrato se acordará por el órgano de contratación, de oficio o a instancia del contratista, en su caso, siguiendo el procedimiento que en las normas de desarrollo de esta Ley se establezca.
+No obstante lo anterior, la resolución del contrato por la causa a que se refiere la letra i) del artículo 211.1 solo se acordará, con carácter general, a instancia de los representantes de los trabajadores en la empresa contratista; excepto cuando los trabajadores afectados por el impago de salarios sean trabajadores en los que procediera la subrogación de conformidad con el artículo 130 y el importe de los salarios adeudados por la empresa contratista supere el 5 por ciento del precio de adjudicación del contrato, en cuyo caso la resolución podrá ser acordada directamente por el órgano de contratación de oficio.
+En los supuestos previstos en la letra j) del artículo 211.1, el procedimiento de resolución del contrato podrá iniciarse de oficio por el órgano de contratación o a instancia de la representación legal de las personas trabajadoras de la empresa contratista. En todo caso, deberá darse audiencia a dicha representación con carácter previo a la adopción de la resolución correspondiente.
+2. La declaración de insolvencia en cualquier procedimiento y las modificaciones del contrato en los casos en que no se den las circunstancias establecidas en los artículos 204 y 205, darán siempre lugar a la resolución del contrato.
+Serán potestativas para la Administración y para el contratista las restantes modificaciones no previstas en el contrato cuando impliquen, aislada o conjuntamente, una alteración en cuantía que exceda del 20 por ciento del precio inicial del contrato, IVA excluido.
+En los restantes casos, la resolución podrá instarse por aquella parte a la que no le sea imputable la circunstancia que diera lugar a la misma.
+3. Cuando la causa de resolución sea la muerte o incapacidad sobrevenida del contratista individual la Administración podrá acordar la continuación del contrato con sus herederos o sucesores.
+4. La resolución por mutuo acuerdo solo podrá tener lugar cuando no concurra otra causa de resolución que sea imputable al contratista, y siempre que razones de interés público hagan innecesaria o inconveniente la permanencia del contrato.
+5. En caso de declaración en concurso la Administración potestativamente continuará el contrato si razones de interés público así lo aconsejan, siempre y cuando el contratista prestare las garantías adicionales suficientes para su ejecución.
 En todo caso se entenderá que son garantías suficientes:
-a) Una garantía complementaria de al menos un 5 por 100 del precio del contrato, que 
-deberá prestarse en cualquiera de las formas contempladas en el artículo 108.
-b) El depósito de una cantidad en concepto de fianza, que se realizará de conformidad 
-con lo establecido en el artículo 108.1, letra a), y que quedará constituida como cláusula 
-penal para el caso de incumplimiento por parte del contratista.
-6. En el supuesto de demora a que se refiere la letra d) del apartado primero del artículo 
-anterior, si las penalidades a que diere lugar la demora en el cumplimiento del plazo 
-alcanzasen un múltiplo del 5 por ciento del precio del contrato, IVA excluido, se estará a lo 
-dispuesto en el apartado 4 del artículo 193.
-7. El incumplimiento de las obligaciones derivadas del contrato por parte de la 
-Administración originará la resolución de aquel solo en los casos previstos en esta Ley.
-8. Los expedientes de resolución contractual deberán ser instruidos y resueltos en el 
-plazo máximo de ocho meses.
-Téngase en cuenta que se declara que el apartado 8 no es conforme con el orden 
-constitucional de competencias, en los términos del fundamento jurídico 7 C) c), por la 
-Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
+a) Una garantía complementaria de al menos un 5 por 100 del precio del contrato, que deberá prestarse en cualquiera de las formas contempladas en el artículo 108.
+b) El depósito de una cantidad en concepto de fianza, que se realizará de conformidad con lo establecido en el artículo 108.1, letra a), y que quedará constituida como cláusula penal para el caso de incumplimiento por parte del contratista.
+6. En el supuesto de demora a que se refiere la letra d) del apartado primero del artículo anterior, si las penalidades a que diere lugar la demora en el cumplimiento del plazo alcanzasen un múltiplo del 5 por ciento del precio del contrato, IVA excluido, se estará a lo dispuesto en el apartado 4 del artículo 193.
+7. El incumplimiento de las obligaciones derivadas del contrato por parte de la Administración originará la resolución de aquel solo en los casos previstos en esta Ley.
+8. Los expedientes de resolución contractual deberán ser instruidos y resueltos en el plazo máximo de ocho meses.
 
 Artículo 213.  Efectos de la resolución.
 1. Cuando la resolución se produzca por mutuo acuerdo, los derechos de las partes se 
-acomodarán a lo válidamente estipulado por ellas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1783 –
+acomodarán a lo válidamente estipulado por ellas. 
 2. El incumplimiento por parte de la Administración de las obligaciones del contrato 
 determinará para aquella, con carácter general, el pago de los daños y perjuicios que por tal 
 causa se irroguen al contratista.
@@ -10276,7 +9855,7 @@ medidas bien con sus propios medios, bien a través de un contrato con un tercer
 Subsección 6.ª Cesión de los contratos y subcontratación
 
 ## Ficha `sub_div_117` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4bbd427803eb · fuente: - · ingesta: - -->
+<!-- hash:6e967a6fd67b · fuente: - · ingesta: - -->
 
 Artículo 215.  Subcontratación.
 
@@ -10330,11 +9909,7 @@ El contratista principal deberá notificar por escrito al órgano de contrataci�
 
 modificación que sufra esta información durante la ejecución del contrato principal, y toda la
 
-información necesaria sobre los nuevos subcontratistas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1785 –
+información necesaria sobre los nuevos subcontratistas. 
 
 En el caso que el subcontratista tuviera la clasificación adecuada para realizar la parte
 
@@ -10446,11 +10021,7 @@ alterarán la responsabilidad exclusiva del contratista principal.
 
 con personas inhabilitadas para contratar de acuerdo con el ordenamiento jurídico o
 
-comprendidas en alguno de los supuestos del artículo 71.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1786 –
+comprendidas en alguno de los supuestos del artículo 71. 
 
 6. El contratista deberá informar a los representantes de los trabajadores de la
 
@@ -10472,7 +10043,7 @@ obligaciones contraídas con ellos por el contratista como consecuencia de la ej
 contrato principal y de los subcontratos.
 
 ## Ficha `sub_div_119` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:93870511bc39 · fuente: - · ingesta: - -->
+<!-- hash:87b73058be76 · fuente: - · ingesta: - -->
 
 Artículo 216.  Pagos a subcontratistas y suministradores.
 1. El contratista está obligado a abonar a los subcontratistas o suministradores el precio 
@@ -10518,12 +10089,10 @@ La cuantía de 5.000 euros se podrá modificar mediante Orden del Ministro de Ha
 Función Pública.
 6. Los subcontratistas no podrán renunciar válidamente, antes o después de su 
 adquisición, a los derechos que tengan reconocidos por este artículo, sin que sea de 
-aplicación a este respecto el artículo 1110 del Código Civil.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1787 –
+aplicación a este respecto el artículo 1110 del Código Civil.
 
 ## Ficha `sub_div_120` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:983646b3b1ca · fuente: - · ingesta: - -->
+<!-- hash:7504198f002b · fuente: - · ingesta: - -->
 
 Artículo 220.  Procedimiento de celebración de acuerdos marco.
 1. Para la celebración de un acuerdo marco se seguirán las normas de procedimiento 
@@ -10550,9 +10119,7 @@ en los apartados 3, 4 y 5 de este artículo.
 3. Cuando el acuerdo marco se hubiese concluido con una única empresa, los contratos 
 basados en aquel se adjudicarán con arreglo a los términos en él establecidos. Los órganos 
 de contratación podrán consultar por escrito al empresario, pidiéndole, si fuere necesario, 
-que complete su oferta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1789 –
+que complete su oferta. 
 4. Cuando el acuerdo marco se hubiese concluido con varias empresas, la adjudicación 
 de los contratos en él basados se realizará:
 a) Cuando el acuerdo marco establezca todos los términos, bien sin nueva licitación, 
@@ -10606,15 +10173,13 @@ adjudicación del contrato basado conforme a lo establecido en el artículo 143 
 Ley, siempre que así se hubiera previsto en los pliegos reguladores del acuerdo marco.
 e) El contrato se adjudicará al licitador que haya presentado la mejor oferta de 
 conformidad con lo dispuesto en el artículo 145, valorada según los criterios fijados en el 
-acuerdo marco.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1790 –
+acuerdo marco. 
 f) La notificación a las empresas no adjudicatarias de la adjudicación de los contratos 
 basados en un acuerdo marco, podrá sustituirse por una publicación en el medio 
 determinado en los pliegos reguladores del acuerdo marco.
 
 ## Ficha `sub_div_121` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c260b2ec7562 · fuente: - · ingesta: - -->
+<!-- hash:4f655e42dd64 · fuente: - · ingesta: - -->
 
 Artículo 217.  Comprobación de los pagos a los subcontratistas o suministradores.
 1. Las Administraciones Públicas y demás entes públicos contratantes podrán comprobar 
@@ -10668,9 +10233,7 @@ Sección 1.ª Normas generales
 Artículo 218.  Sistemas para la racionalización de la contratación de las Administraciones 
 Públicas.
 Para racionalizar y ordenar la adjudicación de contratos las Administraciones Públicas 
-podrán concluir acuerdos marco, articular sistemas dinámicos, o centralizar la contratación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1788 –
+podrán concluir acuerdos marco, articular sistemas dinámicos, o centralizar la contratación 
 de obras, servicios y suministros en servicios especializados, conforme a las normas de este 
 capítulo.
 Sección 2.ª Acuerdos marco
@@ -10701,7 +10264,7 @@ b) En el caso de contratos basados cuya adjudicación no requiera la celebració
 licitación, la fecha relevante será la de la adjudicación del contrato basado.
 
 ## Ficha `sub_div_122` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4bc74de4df3e · fuente: - · ingesta: - -->
+<!-- hash:d36b56c6c353 · fuente: - · ingesta: - -->
 
 Artículo 222.  Modificación de los acuerdos marco y de los contratos basados en un acuerdo 
 marco.
@@ -10751,9 +10314,7 @@ se establecen en esta Sección.
 selección, sin que pueda limitarse el número de candidatos admisibles en el sistema.
 3. Cuando los órganos de contratación hayan dividido el sistema en categorías de 
 productos, obras o servicios conforme a lo dispuesto en el artículo anterior, especificarán los 
-criterios de selección que se apliquen a cada categoría.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1791 –
+criterios de selección que se apliquen a cada categoría. 
 4. Todas las comunicaciones que se realicen en el contexto de un sistema dinámico de 
 adquisición se harán utilizando únicamente medios electrónicos, de conformidad con lo 
 dispuesto en esta Ley.
@@ -10803,7 +10364,7 @@ Subsección 2.ª Contratación centralizada en el ámbito estatal. Sistema estat
 contratación centralizada
 
 ## Ficha `sub_div_124` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1dddb030f881 · fuente: - · ingesta: - -->
+<!-- hash:9bd78b8e42aa · fuente: - · ingesta: - -->
 
 Artículo 225.  Incorporación de empresas al sistema.
 1. Durante todo el período de vigencia del sistema dinámico de adquisición, cualquier 
@@ -10835,9 +10396,7 @@ selección mediante la presentación de la declaración responsable a que se ref
 del período de vigencia del sistema dinámico de adquisición que presenten una nueva 
 declaración responsable renovada y actualizada. La misma deberá ser aportada por el 
 candidato dentro del plazo de cinco días hábiles contados a partir de la fecha en que este 
-fue requerido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1792 –
+fue requerido. 
 Durante todo el período de vigencia del sistema dinámico de adquisición será de 
 aplicación el apartado 3 del artículo 140.
 
@@ -10886,12 +10445,10 @@ presente Ley y sus normas de desarrollo.
 basados entre las empresas y entes del sector público parte del acuerdo marco, así como 
 por otros entes del sector público, siempre que dichos entes, entidades u organismos se 
 hubieran identificado en el pliego regulador del acuerdo marco, y se hubiera hecho constar 
-esta circunstancia en la convocatoria de licitación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1793 –
+esta circunstancia en la convocatoria de licitación.
 
 ## Ficha `sub_div_125` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:fb62ad55ec24 · fuente: - · ingesta: - -->
+<!-- hash:803fb0b58698 · fuente: - · ingesta: - -->
 
 Artículo 230.  Adquisición centralizada de equipos y sistemas para el tratamiento de la 
 información.
@@ -10905,9 +10462,7 @@ organismos interesados en la compra en cuanto sus necesidades.
 los bienes a que se refiere este artículo a otros órganos de la Administración General del 
 Estado, sus Organismos Autónomos, Entidades Gestoras y Servicios Comunes de la 
 Seguridad Social y Entidades públicas estatales, cuando circunstancias especiales o el 
-volumen de adquisiciones que realicen así lo aconsejen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1795 –
+volumen de adquisiciones que realicen así lo aconsejen. 
 TÍTULO II
 De los distintos tipos de contratos de las Administraciones Públicas
 CAPÍTULO I
@@ -10952,7 +10507,7 @@ funcionalidad que sea compatible con los elementos y valores originales del inmu
 bien inmueble.
 
 ## Ficha `sub_div_126` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:8f727753e655 · fuente: - · ingesta: - -->
+<!-- hash:7e1f5a66d9e9 · fuente: - · ingesta: - -->
 
 Artículo 229.  Régimen general.
 1. El Ministro de Hacienda y Función Pública podrá declarar de contratación centralizada 
@@ -10988,9 +10543,7 @@ contratación centralizada y ejercerá el resto de funciones que le atribuya el 
 jurídico.
 6. El órgano de contratación para la adjudicación de los contratos basados en un 
 acuerdo marco o de los contratos adjudicados en el marco de un sistema dinámico de 
-adquisición cuyo destinatario fuera una Administración, organismo o entidad adherida, será NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1794 –
+adquisición cuyo destinatario fuera una Administración, organismo o entidad adherida, será 
 el previsto en las normas generales aplicables a dichas Administraciones, organismos o 
 entidades.
 La adhesión a un acuerdo marco o sistema dinámico de adquisición implicará el 
@@ -11033,7 +10586,7 @@ peticionarios de los mismos en los contratos basados en un acuerdo marco y en lo
 contratos específicos adjudicados en el marco de un sistema dinámico de adquisición.
 
 ## Ficha `sub_div_127` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c22f40ca8d1d · fuente: - · ingesta: - -->
+<!-- hash:9188813164fc · fuente: - · ingesta: - -->
 
 Artículo 238.  Ejecución de las obras y responsabilidad del contratista.
 1. Las obras se ejecutarán con estricta sujeción a las estipulaciones contenidas en el 
@@ -11077,9 +10630,7 @@ referidos pagos mediante la prestación de garantía.
 Artículo 241.  Obras a tanto alzado y obras con precio cerrado.
 1. Cuando la naturaleza de la obra lo permita, se podrá establecer el sistema de 
 retribución a tanto alzado, sin existencia de precios unitarios, de acuerdo con lo establecido 
-en los apartados siguientes cuando el criterio de retribución se configure como de precio NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1799 –
+en los apartados siguientes cuando el criterio de retribución se configure como de precio 
 cerrado o en las circunstancias y condiciones que se determinen en las normas de desarrollo 
 de esta Ley para el resto de los casos.
 2. El sistema de retribución a tanto alzado podrá, en su caso, configurarse como de 
@@ -11114,7 +10665,7 @@ consecuencia de la aprobación de este proyecto.
 Sección 3.ª Modificación del contrato de obras
 
 ## Ficha `sub_div_128` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:38a18f89ec6e · fuente: - · ingesta: - -->
+<!-- hash:62dcc5ac5cb1 · fuente: - · ingesta: - -->
 
 Artículo 233.  Contenido de los proyectos y responsabilidad derivada de su elaboración.
 1. Los proyectos de obras deberán comprender, al menos:
@@ -11123,9 +10674,7 @@ antecedentes y situación previa a las mismas, las necesidades a satisfacer y la
 de la solución adoptada, detallándose los factores de todo orden a tener en cuenta.
 b) Los planos de conjunto y de detalle necesarios para que la obra quede perfectamente 
 definida, así como los que delimiten la ocupación de terrenos y la restitución de 
-servidumbres y demás derechos reales, en su caso, y servicios afectados por su ejecución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1796 –
+servidumbres y demás derechos reales, en su caso, y servicios afectados por su ejecución. 
 c) El pliego de prescripciones técnicas particulares, donde se hará la descripción de las 
 obras y se regulará su ejecución, con expresión de la forma en que esta se llevará a cabo, 
 las obligaciones de orden técnico que correspondan al contratista, y la manera en que se 
@@ -11170,7 +10719,7 @@ deberá ir acompañado del valor actual neto de las inversiones, costes e ingres
 por la Administración que vaya a explotar la obra.
 
 ## Ficha `sub_div_129` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:71f79b7a6cf4 · fuente: - · ingesta: - -->
+<!-- hash:f16efadc781c · fuente: - · ingesta: - -->
 
 Artículo 234.  Presentación del proyecto por el empresario.
 1. La contratación conjunta de la elaboración del proyecto y la ejecución de las obras 
@@ -11183,9 +10732,7 @@ b) Cuando se trate de obras cuya dimensión excepcional o dificultades técnicas
 singulares, requieran soluciones aportadas con medios y capacidad técnica propias de las 
 empresas.
 2. En todo caso, la licitación de este tipo de contrato requerirá la redacción previa por la 
-Administración o entidad contratante del correspondiente anteproyecto o documento similar y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1797 –
+Administración o entidad contratante del correspondiente anteproyecto o documento similar y 
 solo, cuando por causas justificadas fuera conveniente al interés público, podrá limitarse a 
 redactar las bases técnicas a que el proyecto deba ajustarse.
 3. El contratista presentará el proyecto al órgano de contratación para su supervisión, 
@@ -11242,9 +10789,7 @@ Forzosa.
 para acreditar la disponibilidad de los terrenos, la aportación de los acuerdos de cesión y 
 aceptación por los órganos competentes.
 4. Una vez realizado el replanteo se incorporará el proyecto al expediente de 
-contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1798 –
+contratación. 
 Sección 2.ª Ejecución del contrato de obras
 
 Artículo 237.  Comprobación del replanteo.
@@ -11257,7 +10802,7 @@ extendiéndose acta del resultado que será firmada por ambas partes interesadas
 remitiéndose un ejemplar de la misma al órgano que celebró el contrato.
 
 ## Ficha `sub_div_130` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b6bc7a073adf · fuente: - · ingesta: - -->
+<!-- hash:a389420ce42a · fuente: - · ingesta: - -->
 
 Artículo 242.  Modificación del contrato de obras.
 1. Serán obligatorias para el contratista las modificaciones del contrato de obras que se 
@@ -11277,10 +10822,7 @@ comunicarse a la Intervención de la Administración correspondiente, con una an
 mínima de cinco días , para que, si lo considera oportuno, pueda acudir a dicho acto en sus 
 funciones de comprobación material de la inversión, y ello, sin perjuicio de, una vez 
 terminadas las obras, efectuar la recepción, de conformidad con lo dispuesto en el apartado 
-1 del artículo 243, en relación con el apartado 2 del artículo 210.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1800 –
-Téngase en cuenta que se declara que no es conforme con el orden constitucional de 
+1 del artículo 243, en relación con el apartado 2 del artículo 210. 
 competencias el inciso destacado del apartado 3 [fundamento jurídico 7 C) e)] por la Sentencia 
 del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 4. Cuando el Director facultativo de la obra considere necesaria una modificación del 
@@ -11330,9 +10872,7 @@ de obra previstas, aquellas partes que no hayan de quedar posterior y definitiva
 ocultas.
 La autorización del Ministro para iniciar provisionalmente las obras, que, en su caso, 
 únicamente podrá ser objeto de delegación en los Secretarios de Estado del Departamento 
-Ministerial, implicará en el ámbito de la Administración General del Estado la aprobación del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1801 –
+Ministerial, implicará en el ámbito de la Administración General del Estado la aprobación del 
 gasto, sin perjuicio de los ajustes que deban efectuarse en el momento de la aprobación de 
 la modificación del contrato.
 Las obras ejecutadas dentro del plazo de ocho meses, serán objeto de certificación y 
@@ -11347,7 +10887,7 @@ recepción de las obras que comprenden.
 Sección 4.ª Cumplimiento del contrato de obras
 
 ## Ficha `sub_div_131` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f24c34d383b2 · fuente: - · ingesta: - -->
+<!-- hash:c4e525bf5af1 · fuente: - · ingesta: - -->
 
 Artículo 243.  Recepción y plazo de garantía.
 1. A la recepción de las obras a su terminación y a los efectos establecidos en esta Ley, 
@@ -11389,9 +10929,7 @@ alguna por ampliación del plazo de garantía.
 4. No obstante, en aquellas obras cuya perduración no tenga finalidad práctica como las 
 de sondeos y prospecciones que hayan resultado infructuosas o que por su naturaleza exijan 
 trabajos que excedan el concepto de mera conservación como los de dragados no se exigirá 
-plazo de garantía.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1802 –
+plazo de garantía. 
 5. Podrán ser objeto de recepción parcial aquellas partes de obra susceptibles de ser 
 ejecutadas por fases que puedan ser entregadas al uso público, según lo establecido en el 
 contrato.
@@ -11432,7 +10970,7 @@ Administración.
 d) El desistimiento.
 
 ## Ficha `sub_div_132` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:a34b1dae86a3 · fuente: - · ingesta: - -->
+<!-- hash:91dd13c30fb6 · fuente: - · ingesta: - -->
 
 Artículo 247.  Estudio de viabilidad.
 1. Con carácter previo a la decisión de construir y explotar en régimen de concesión 
@@ -11473,9 +11011,7 @@ por el plazo de un mes, prorrogable por idéntico plazo en razón de la compleji
 y dará traslado del mismo para informe a los órganos de la Administración General del 
 Estado, las Comunidades Autónomas y Entidades Locales afectados cuando la obra no 
 figure en el correspondiente planeamiento urbanístico, que deberán emitirlo en el plazo de 
-un mes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1804 –
+un mes. 
 4. El trámite de información pública previsto en el apartado anterior servirá también para 
 cumplimentar el concerniente al estudio de impacto ambiental, en los casos en que la 
 declaración de impacto ambiental resulte preceptiva.
@@ -11507,7 +11043,7 @@ de viabilidad o, en su caso, adoptar la decisión de sustitución mencionada en 
 anterior, y publicar estas decisiones en el correspondiente perfil del contratante.
 
 ## Ficha `sub_div_133` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3822411a769e · fuente: - · ingesta: - -->
+<!-- hash:77aeb109cb0c · fuente: - · ingesta: - -->
 
 Artículo 246.  Efectos de la resolución.
 1. La resolución del contrato dará lugar a la comprobación, medición y liquidación de las 
@@ -11524,9 +11060,7 @@ del 3 por cien del precio de adjudicación, IVA excluido.
 4. En caso de desistimiento una vez iniciada la ejecución de las obras, o de suspensión 
 de las obras iniciadas por plazo superior a ocho meses, el contratista tendrá derecho por 
 todos los conceptos al 6 por cien del precio de adjudicación del contrato de las obras 
-dejadas de realizar en concepto de beneficio industrial, IVA excluido, entendiéndose por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1803 –
+dejadas de realizar en concepto de beneficio industrial, IVA excluido, entendiéndose por 
 obras dejadas de realizar las que resulten de la diferencia entre las reflejadas en el contrato 
 primitivo y sus modificaciones aprobadas y las que hasta la fecha de notificación del 
 desistimiento o de la suspensión se hubieran ejecutado.
@@ -11541,7 +11075,7 @@ Del contrato de concesión de obras
 Sección 1.ª Actuaciones preparatorias del contrato de concesión de obras
 
 ## Ficha `sub_div_134` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:5004a0b2a809 · fuente: - · ingesta: - -->
+<!-- hash:7532d5996454 · fuente: - · ingesta: - -->
 
 Artículo 250.  Pliegos de cláusulas administrativas particulares.
 1. Los pliegos de cláusulas administrativas particulares de los contratos de concesión de 
@@ -11570,9 +11104,7 @@ siguientes extremos:
 estuviera prevista su constitución, y características de la misma tanto jurídicas como 
 financieras.
 2.º Plan de realización de las obras con indicación de las fechas previstas para su inicio, 
-terminación y apertura al uso al que se destinen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1806 –
+terminación y apertura al uso al que se destinen. 
 3.º Plazo de duración de la concesión vinculado al sistema de financiación de la 
 concesión.
 4.º Plan económico-financiero de la concesión que incluirá, entre los aspectos que le son 
@@ -11625,13 +11157,11 @@ contratación podrá incluir en el pliego, en función de la naturaleza y comple
 plazo para que los licitadores puedan solicitar las aclaraciones que estimen pertinentes 
 sobre su contenido. Este plazo, como mínimo, deberá respetar lo establecido en el apartado 
 3 del artículo 138. Las respuestas tendrán carácter vinculante y deberán hacerse públicas en 
-términos que garanticen la igualdad y concurrencia en el proceso de licitación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1807 –
+términos que garanticen la igualdad y concurrencia en el proceso de licitación. 
 Sección 2.ª Efectos, cumplimiento y extinción de las concesiones
 
 ## Ficha `sub_div_135` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:70ea2a0744ed · fuente: - · ingesta: - -->
+<!-- hash:77fae1e7033e · fuente: - · ingesta: - -->
 
 Artículo 248.  Anteproyecto de construcción y explotación de las obras.
 1. En función de la complejidad de las obras y del grado de definición de sus 
@@ -11658,9 +11188,7 @@ a la zona de explotación comercial.
 por idéntico plazo en razón de su complejidad, para que puedan formularse cuantas 
 observaciones se consideren oportunas sobre la ubicación y características de las obras, así 
 como cualquier otra circunstancia referente a su declaración de utilidad pública, y dará 
-traslado de este para informe a los órganos de la Administración General del Estado, las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1805 –
+traslado de este para informe a los órganos de la Administración General del Estado, las 
 Comunidades Autónomas y Entidades Locales afectados. Este trámite de información 
 pública servirá también para cumplimentar el concerniente al estudio de impacto ambiental, 
 en los casos en que la declaración de impacto ambiental resulte preceptiva y no se hubiera 
@@ -11690,7 +11218,7 @@ cuando, según los términos de la concesión, le corresponda su presentación o
 introducido mejoras en el propuesto por la Administración.
 
 ## Ficha `sub_div_136` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3cbf6951ed10 · fuente: - · ingesta: - -->
+<!-- hash:2f8a5aeea327 · fuente: - · ingesta: - -->
 
 Artículo 251.  Efectos, cumplimiento y extinción.
 Los efectos, cumplimiento y extinción de los contratos de concesión de obras se 
@@ -11742,9 +11270,7 @@ Artículo 255.  Modificación del proyecto.
 Una vez perfeccionado el contrato, el órgano de contratación solo podrá introducir 
 modificaciones en el proyecto de acuerdo con lo establecido en la Subsección 4.ª, 
 Sección 3.ª, Capítulo I, Título I, del Libro Segundo de esta Ley y en la letra b) del apartado 1 
-del artículo 261. El plan económico-financiero de la concesión deberá recoger en todo caso, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1808 –
+del artículo 261. El plan económico-financiero de la concesión deberá recoger en todo caso, 
 mediante los oportunos ajustes, los efectos derivados del incremento o disminución de los 
 costes.
 
@@ -11771,7 +11297,7 @@ Administración concedente
 Subsección 1.ª Derechos y obligaciones del concesionario
 
 ## Ficha `sub_div_137` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f8b396326ac2 · fuente: - · ingesta: - -->
+<!-- hash:7e11097a6608 · fuente: - · ingesta: - -->
 
 Artículo 261.  Prerrogativas y derechos de la Administración.
 1. Dentro de los límites y con sujeción a los requisitos y con los efectos señalados en 
@@ -11825,9 +11351,7 @@ explotación directa de la obra pública y la percepción de la contraprestació
 pudiendo utilizar el mismo personal y material del concesionario. El órgano de contratación 
 designará uno o varios interventores que sustituirán plena o parcialmente al personal 
 directivo de la empresa concesionaria. La explotación de la obra objeto de secuestro o 
-intervención se efectuará por cuenta y riesgo del concesionario, a quien se devolverá, al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1811 –
+intervención se efectuará por cuenta y riesgo del concesionario, a quien se devolverá, al 
 finalizar aquel, con el saldo que resulte después de satisfacer todos los gastos, incluidos los 
 honorarios de los interventores, y deducir, en su caso la cuantía de las penalidades 
 impuestas.
@@ -11841,7 +11365,7 @@ sin que el concesionario haya garantizado la asunción completa de sus obligacio
 órgano de contratación resolverá el contrato de concesión.
 
 ## Ficha `sub_div_138` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4db7a8bdc351 · fuente: - · ingesta: - -->
+<!-- hash:16dcf486ba69 · fuente: - · ingesta: - -->
 
 Artículo 257.  Derechos del concesionario.
 Los concesionarios tendrán los siguientes derechos:
@@ -11870,9 +11394,7 @@ g) Cualesquiera otros que le sean reconocidos por esta u otras Leyes o por los p
 de condiciones.
 
 Artículo 258.  Obligaciones del concesionario.
-Serán obligaciones generales del concesionario:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1809 –
+Serán obligaciones generales del concesionario: 
 a) Ejecutar las obras con arreglo a lo dispuesto en el contrato.
 b) Explotar las obras, asumiendo el riesgo operacional de su gestión con la continuidad y 
 en los términos establecidos en el contrato u ordenados posteriormente por el órgano de 
@@ -11927,13 +11449,11 @@ determinado en la legislación o el planeamiento urbanístico que resulte de apl
 3. Las correspondientes zonas o espacios quedarán sujetos al principio de unidad de 
 gestión y control de la Administración Pública concedente y serán explotados conjuntamente 
 con las obras por el concesionario, directamente o a través de terceros, en los términos 
-establecidos en el oportuno pliego de la concesión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1810 –
+establecidos en el oportuno pliego de la concesión. 
 Subsección 2.ª Prerrogativas y derechos de la Administración
 
 ## Ficha `sub_div_139` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1632f720c997 · fuente: - · ingesta: - -->
+<!-- hash:dfa68b67034d · fuente: - · ingesta: - -->
 
 Artículo 267.  Retribución por la utilización de las obras.
 1. El concesionario tendrá derecho a percibir de los usuarios o de la Administración una 
@@ -11959,9 +11479,7 @@ explotación de la zona comercial directamente vinculada a la concesión, en el 
 esta, según lo establecido en el pliego de cláusulas administrativas particulares.
 6. El concesionario deberá separar contablemente los ingresos provenientes de las 
 aportaciones públicas y aquellos otros procedentes de las tarifas abonadas por los usuarios 
-de las obras y, en su caso, los procedentes de la explotación de la zona comercial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1813 –
+de las obras y, en su caso, los procedentes de la explotación de la zona comercial. 
 
 Artículo 268.  Aportaciones públicas a la explotación.
 Las Administraciones Públicas podrán otorgar al concesionario las siguientes 
@@ -11994,7 +11512,7 @@ contemple ambas partes de las obras.
 obras objeto de concesión se tendrá en cuenta el importe total de las obras realizadas.
 
 ## Ficha `sub_div_140` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:76ebd5a2b4c3 · fuente: - · ingesta: - -->
+<!-- hash:be4df7980d27 · fuente: - · ingesta: - -->
 
 Artículo 270.  Mantenimiento del equilibrio económico del contrato.
 1. El contrato de concesión de obras deberá mantener su equilibrio económico en los 
@@ -12020,9 +11538,7 @@ procedan. Estas medidas podrán consistir en la modificación de las tarifas est
 la utilización de las obras, la modificación en la retribución a abonar por la Administración 
 concedente, la reducción del plazo concesional, y, en general, en cualquier modificación de 
 las cláusulas de contenido económico incluidas en el contrato. Asimismo, en los casos 
-previstos en la letra b) y en el último párrafo del apartado 2 anterior, y siempre que la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1814 –
+previstos en la letra b) y en el último párrafo del apartado 2 anterior, y siempre que la 
 retribución del concesionario proviniere en más de un 50 por ciento de tarifas abonadas por 
 los usuarios, podrá prorrogarse el plazo de la concesión por un período que no exceda de un 
 15 por ciento de su duración inicial.
@@ -12073,12 +11589,10 @@ Real Decreto Legislativo 4/2015, de 23 de octubre.
 Valores y el riesgo financiero correspondiente a los valores ha sido evaluado positivamente 
 por una entidad calificadora reconocida por dicha entidad supervisora, no será de aplicación 
 el límite del importe previsto en el artículo 401 del texto refundido de la Ley de Sociedades 
-de Capital, aprobado mediante Real Decreto Legislativo 1/2010, de 2 de julio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1815 –
+de Capital, aprobado mediante Real Decreto Legislativo 1/2010, de 2 de julio.
 
 ## Ficha `sub_div_141` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f3c2ce155aa1 · fuente: - · ingesta: - -->
+<!-- hash:5f3c7d42d578 · fuente: - · ingesta: - -->
 
 Artículo 264.  Penalidades por incumplimiento del concesionario.
 1. Los pliegos de cláusulas administrativas particulares establecerán un catálogo de 
@@ -12123,9 +11637,7 @@ exigencias derivadas del fin público o interés general de las obras objeto de 
 Administración podrá también aportar recursos públicos para su financiación, que adoptará 
 la forma de financiación conjunta de la obra, mediante subvenciones o préstamos 
 reintegrables, con o sin interés, de acuerdo con lo establecido en el artículo 252 y en esta 
-Sección, y de conformidad con las previsiones del correspondiente pliego de cláusulas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1812 –
+Sección, y de conformidad con las previsiones del correspondiente pliego de cláusulas 
 administrativas particulares, debiendo respetarse en todo caso el principio de asunción del 
 riesgo operacional por el concesionario.
 3. La construcción de las obras objeto de concesión podrá asimismo ser financiada con 
@@ -12155,16 +11667,14 @@ garantía, avales y otras medidas de apoyo a la financiación del concesionario 
 caso, tendrán que estar previstas en los pliegos.
 
 ## Ficha `sub_div_142` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:a3305bd35005 · fuente: - · ingesta: - -->
+<!-- hash:e8e1d5480928 · fuente: - · ingesta: - -->
 
 Artículo 277.  Créditos participativos.
 1. Se admiten los créditos participativos para la financiación de la construcción y 
 explotación, o solo la explotación, de las obras objeto de concesión. En dichos supuestos la 
 participación del prestamista se producirá sobre los ingresos del concesionario.
 2. El concesionario podrá amortizar anticipadamente el capital prestado en las 
-condiciones pactadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1818 –
+condiciones pactadas. 
 3. Excepcionalmente, las Administraciones Públicas podrán contribuir a la financiación 
 de la obra mediante el otorgamiento de créditos participativos. En tales casos, y salvo 
 estipulación expresa en contrario, el concesionario no podrá amortizar anticipadamente el 
@@ -12212,7 +11722,7 @@ conformidad con el apartado 3 del artículo 263, sin que el contratista haya gar
 asunción completa de sus obligaciones.
 
 ## Ficha `sub_div_143` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b059fdeb7498 · fuente: - · ingesta: - -->
+<!-- hash:2e40cb24d79c · fuente: - · ingesta: - -->
 
 Artículo 280.  Efectos de la resolución.
 1. En los supuestos de resolución por causa imputable a la Administración, esta abonará 
@@ -12221,9 +11731,7 @@ expropiación de terrenos, ejecución de obras de construcción y adquisición d
 sean necesarios para la explotación de la obra objeto de la concesión, atendiendo a su 
 grado de amortización. Al efecto, se aplicará un criterio de amortización lineal. La cantidad 
 resultante se fijará dentro del plazo de tres meses, salvo que se estableciera otro en el pliego 
-de cláusulas administrativas particulares.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1819 –
+de cláusulas administrativas particulares. 
 En los casos en que la resolución se produzca por causas no imputables a la 
 Administración, el importe a abonar al concesionario por cualquiera de las causas posibles 
 será el que resulte de la valoración de la concesión, determinado conforme lo dispuesto en el 
@@ -12272,7 +11780,7 @@ entrega y hasta la liquidación de la indemnización resultante de la resolució
 los daños y perjuicios sufridos.
 
 ## Ficha `sub_div_144` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:bc7815799d72 · fuente: - · ingesta: - -->
+<!-- hash:88f036803cc5 · fuente: - · ingesta: - -->
 
 Artículo 274.  Derechos del acreedor hipotecario.
 1. Cuando el valor de la concesión hipotecada sufriera grave deterioro por causa 
@@ -12304,9 +11812,7 @@ de tiempo de todas o de parte de las zonas complementarias de explotación comer
 caso de que estas zonas estuvieran siendo explotadas por un tercero en virtud de una 
 relación jurídico-privada con el concesionario, la medida contemplada por este apartado 
 deberá serle notificada a dicho tercero con la indicación de que queda obligado a efectuar al 
-acreedor hipotecario los pagos que debiera hacer al concesionario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1817 –
+acreedor hipotecario los pagos que debiera hacer al concesionario. 
 
 Artículo 275.  Ejecución de la hipoteca.
 1. El adjudicatario en el procedimiento de ejecución hipotecaria quedará subrogado en la 
@@ -12357,7 +11863,7 @@ debiera abonar conforme a lo previsto en el artículo 280.
 Subsección 3.ª Otras fuentes de financiación
 
 ## Ficha `sub_div_145` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:266470c7e17f · fuente: - · ingesta: - -->
+<!-- hash:a396ebae2851 · fuente: - · ingesta: - -->
 
 Artículo 272.  Incorporación a títulos negociables de los derechos de crédito del 
 concesionario.
@@ -12413,9 +11919,7 @@ concesión acordando con el representante de los acreedores la cuantía de la de
 condiciones en que deberá ser amortizada. A falta de acuerdo, la Administración quedará 
 liberada con la puesta a disposición de la diferencia entre el valor nominal de su inversión y 
 las cantidades percibidas hasta el momento de resolución de la concesión tanto en concepto 
-de intereses como de amortizaciones parciales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1816 –
+de intereses como de amortizaciones parciales. 
 5. Quedará siempre a salvo la facultad de acordar la licitación de una nueva concesión 
 una vez resuelta la anterior.
 6. Las solicitudes referentes a las autorizaciones administrativas previstas en este 
@@ -12441,7 +11945,7 @@ contratación, que deberá publicarse en el «Boletín Oficial del Estado» o en
 correspondiente boletín oficial autonómico o local.
 
 ## Ficha `sub_div_146` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b0708076bdbb · fuente: - · ingesta: - -->
+<!-- hash:6bad14213d6f · fuente: - · ingesta: - -->
 
 Artículo 281.  Nuevo proceso de adjudicación en concesión de obras en los casos en los 
 que la resolución obedezca a causas no imputables a la Administración.
@@ -12450,9 +11954,7 @@ de contratación deberá licitar nuevamente la concesión, siendo el tipo de lic
 resulte del artículo siguiente. La licitación se realizará mediante subasta al alza siendo el 
 único criterio de adjudicación el precio.
 En el caso que quedara desierta la primera licitación, se convocará una nueva licitación 
-en el plazo máximo de un mes, siendo el tipo de licitación el 50 por ciento de la primera.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1820 –
+en el plazo máximo de un mes, siendo el tipo de licitación el 50 por ciento de la primera. 
 El adjudicatario de la licitación deberá abonar el importe de esta en el plazo de dos 
 meses desde que se haya adjudicado la concesión. En el supuesto de que no se abone el 
 citado importe en el indicado plazo, la adjudicación quedará sin efecto, adjudicándose al 
@@ -12508,9 +12010,7 @@ el Estado de Flujos de Efectivo como Flujos de Efectivo de las Actividades de Ex
 computar en ningún caso los pagos y cobros de intereses, los cobros de dividendos y los 
 cobros o pagos por impuesto sobre beneficios.
 e) Si la resolución del contrato se produjera antes de la terminación de la construcción de 
-la infraestructura, el tipo de la licitación será el 70 por cien del importe equivalente a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1821 –
+la infraestructura, el tipo de la licitación será el 70 por cien del importe equivalente a la 
 inversión ejecutada. A estos efectos se entenderá por inversión ejecutada el importe que 
 figure en las últimas cuentas anuales aprobadas incrementadas en la cantidad resultante de 
 las certificaciones cursadas desde el cierre del ejercicio de las últimas cuentas aprobadas 
@@ -12518,7 +12018,7 @@ hasta el momento de la resolución. De dicho importe se deducirá el correspondi
 subvenciones de capital percibidas por el beneficiario, cuya finalidad no se haya cumplido.
 
 ## Ficha `sub_div_147` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:7e2165ab2f18 · fuente: - · ingesta: - -->
+<!-- hash:748d14436074 · fuente: - · ingesta: - -->
 
 Artículo 290.  Modificación del contrato y mantenimiento de su equilibrio económico.
 1. La Administración podrá modificar las características del servicio contratado y las 
@@ -12528,9 +12028,7 @@ Capítulo I del Título I del Libro Segundo de la presente Ley.
 2. Cuando las modificaciones afecten al régimen financiero del contrato, se deberá 
 compensar a la parte correspondiente de manera que se mantenga el equilibrio de los 
 supuestos económicos que fueron considerados como básicos en la adjudicación del 
-contrato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1824 –
+contrato. 
 3. En el caso de que los acuerdos que dicte la Administración respecto al desarrollo del 
 servicio carezcan de trascendencia económica, el concesionario no tendrá derecho a 
 indemnización por razón de los mismos.
@@ -12582,9 +12080,7 @@ Sección 5.ª Cumplimiento y efectos del contrato de concesión de servicios
 Artículo 291.  Reversión.
 1. Finalizado el plazo de la concesión, el servicio revertirá a la Administración, debiendo 
 el contratista entregar las obras e instalaciones a que esté obligado con arreglo al contrato y 
-en el estado de conservación y funcionamiento adecuados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1825 –
+en el estado de conservación y funcionamiento adecuados. 
 2. Durante un período prudencial anterior a la reversión, que deberá fijarse en el pliego, 
 el órgano competente de la Administración adoptará las disposiciones encaminadas a que la 
 entrega de los bienes se verifique en las condiciones convenidas.
@@ -12612,7 +12108,7 @@ naturaleza de la concesión de servicios.
 Sección 6.ª Resolución del contrato de concesión de servicios
 
 ## Ficha `sub_div_148` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:66d1f4a0b5b4 · fuente: - · ingesta: - -->
+<!-- hash:b4b0043ea791 · fuente: - · ingesta: - -->
 
 Artículo 307.  Efectos de la resolución.
 1. La resolución del contrato dará lugar a la recíproca devolución de los bienes y del 
@@ -12621,9 +12117,7 @@ Administración, habrá de abonar esta el precio de los efectivamente entregados
 de conformidad.
 2. En los supuestos establecidos en la letra a) del artículo anterior, solo tendrá derecho el 
 contratista a percibir, por todos los conceptos, una indemnización del 3 por ciento del precio 
-de la adjudicación del contrato, IVA excluido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1829 –
+de la adjudicación del contrato, IVA excluido. 
 3. En los supuestos contemplados en la letra b) del artículo anterior, el contratista tendrá 
 derecho a percibir, por todos los conceptos, el 6 por ciento del precio de adjudicación del 
 contrato de los suministros dejados de realizar en concepto de beneficio industrial, IVA 
@@ -12677,9 +12171,7 @@ Artículo 309.  Determinación del precio.
 precio de los contratos de servicios, que podrá estar referido a componentes de la 
 prestación, unidades de ejecución o unidades de tiempo, o fijarse en un tanto alzado cuando 
 no sea posible o conveniente su descomposición, o resultar de la aplicación de honorarios 
-por tarifas o de una combinación de varias de estas modalidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1830 –
+por tarifas o de una combinación de varias de estas modalidades. 
 En los casos en que la determinación del precio se realice mediante unidades de 
 ejecución, no tendrán la consideración de modificaciones, siempre que así se haya 
 establecido en el pliego de cláusulas administrativas particulares, la variación que durante la 
@@ -12707,7 +12199,7 @@ designación o nombramiento por autoridad competente.
 Sección 2.ª Ejecución de los contratos de servicios
 
 ## Ficha `sub_div_149` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c9e64ded2d3f · fuente: - · ingesta: - -->
+<!-- hash:2eed3d619b0a · fuente: - · ingesta: - -->
 
 Artículo 294.  Causas de resolución.
 Son causas de resolución del contrato de concesión de servicios, además de las 
@@ -12736,9 +12228,7 @@ expropiación de terrenos, ejecución de obras de construcción y adquisición d
 sean necesarios para la explotación de los servicios objeto de concesión, atendiendo a su 
 grado de amortización. Al efecto, se aplicara un criterio de amortización lineal de la inversión.
 Cuando la resolución obedezca a causas no imputables a la Administración, el importe a 
-abonar al concesionario por razón de la expropiación de terrenos, ejecución de obras y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1826 –
+abonar al concesionario por razón de la expropiación de terrenos, ejecución de obras y 
 adquisición de bienes que deban revertir a la Administración será el que resulte de la 
 valoración de la concesión, determinado conforme lo dispuesto en el artículo 281.
 En todo caso, se entenderá que no es imputable a la Administración la resolución del 
@@ -12787,9 +12277,7 @@ A los contratos de fabricación se les aplicarán directamente las normas genera
 especiales del contrato de obras que el órgano de contratación determine en el 
 correspondiente pliego de cláusulas administrativas particulares, salvo las relativas a su 
 publicidad y procedimiento de adjudicación que se acomodarán, en todo caso, al contrato de 
-suministro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1827 –
+suministro. 
 Sección 2.ª Ejecución del contrato de suministro
 
 Artículo 300.  Entrega y recepción.
@@ -12807,7 +12295,7 @@ perecederos, será esta responsable de su gestión, uso o caducidad, sin perjuic
 responsabilidad del suministrador por los vicios o defectos ocultos de los mismos.
 
 ## Ficha `sub_div_150` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9afbd5acb310 · fuente: - · ingesta: - -->
+<!-- hash:2bbffd9f9002 · fuente: - · ingesta: - -->
 
 Artículo 311.  Ejecución, responsabilidad del contratista y cumplimiento de los contratos de 
 servicios.
@@ -12837,9 +12325,7 @@ contratos que tengan por objeto la elaboración de proyectos de obras.
 6. Los contratos de mera actividad o de medios se extinguirán por el cumplimiento del 
 plazo inicialmente previsto o las prórrogas acordadas, sin perjuicio de la prerrogativa de la 
 Administración de depurar la responsabilidad del contratista por cualquier eventual 
-incumplimiento detectado con posterioridad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1831 –
+incumplimiento detectado con posterioridad. 
 7. El contratista tendrá derecho a conocer y ser oído sobre las observaciones que se 
 formulen en relación con el cumplimiento de la prestación contratada.
 
@@ -12885,7 +12371,7 @@ señaladas en las letras c), d), y f) del artículo 294.
 Sección 3.ª Resolución de los contratos de servicios
 
 ## Ficha `sub_div_151` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9e4069afd2d8 · fuente: - · ingesta: - -->
+<!-- hash:8933436c92f4 · fuente: - · ingesta: - -->
 
 Artículo 286.  Efectos, cumplimiento y extinción.
 Los efectos, cumplimiento y extinción de los contratos de concesión de servicios se 
@@ -12898,9 +12384,7 @@ Artículo 287.  Ejecución del contrato de concesión de servicios.
 1. El concesionario está obligado a organizar y prestar el servicio con estricta sujeción a 
 las características establecidas en el contrato y dentro de los plazos señalados en el mismo, 
 y, en su caso, a la ejecución de las obras conforme al proyecto aprobado por el órgano de 
-contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1823 –
+contratación. 
 2. En el caso de que la concesión recaiga sobre un servicio público, la Administración 
 conservará los poderes de policía necesarios para asegurar la buena marcha de los 
 servicios de que se trate.
@@ -12948,7 +12432,7 @@ restante documentación contractual.
 Sección 4.ª Modificación del contrato de concesión de servicios
 
 ## Ficha `sub_div_152` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:260e9caa5ff9 · fuente: - · ingesta: - -->
+<!-- hash:691ac9d8e20c · fuente: - · ingesta: - -->
 
 Artículo 313.  Causas y efectos de la resolución.
 1. Son causas de resolución de los contratos de servicios, además de las generales, las 
@@ -12959,9 +12443,7 @@ meses a partir de la fecha señalada en el mismo para su comienzo, salvo que en 
 señale otro menor.
 b) El desistimiento una vez iniciada la prestación del servicio o la suspensión del contrato 
 por plazo superior a ocho meses acordada por el órgano de contratación, salvo que en el 
-pliego se señale otro menor.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1832 –
+pliego se señale otro menor. 
 c) Los contratos complementarios quedarán resueltos, en todo caso, cuando se resuelva 
 el contrato principal.
 2. La resolución del contrato dará derecho al contratista, en todo caso, a percibir el 
@@ -13015,9 +12497,7 @@ ciento, la indemnización correspondiente será del 30 por ciento del precio de 
 del contrato, IVA excluido.
 b) En el supuesto de que la desviación sea de más del 30 por ciento y menos del 40 por 
 ciento, la indemnización correspondiente será del 40 por ciento del precio de adjudicación 
-del contrato, IVA excluido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1833 –
+del contrato, IVA excluido. 
 c) En el supuesto de que la desviación sea de más del 40 por ciento, la indemnización 
 correspondiente será del 50 por ciento del precio de adjudicación del contrato, IVA excluido.
 El contratista deberá abonar el importe de dicha indemnización en el plazo de un mes a 
@@ -13045,7 +12525,7 @@ Los contratos de los poderes adjudicadores que no tengan la condición de
 Administraciones Públicas se regirán por las normas del presente Título.
 
 ## Ficha `sub_div_153` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:6cabb4b3f5a3 · fuente: - · ingesta: - -->
+<!-- hash:8cd8e605d142 · fuente: - · ingesta: - -->
 
 Artículo 301.  Pago del precio.
 1. El adjudicatario tendrá derecho al abono del precio de los suministros efectivamente 
@@ -13084,9 +12564,7 @@ de mantenimiento de estos sistemas, suministros de equipos y terminales y adapta
 necesarias como cableado, canalizaciones y otras análogas, siempre que vayan asociadas a 
 la prestación de estos servicios y se contraten conjuntamente con ellos, entendiéndose que 
 los bienes a entregar, en su caso, por la Administración han de ser bienes y equipos 
-informáticos y de telecomunicaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1828 –
+informáticos y de telecomunicaciones. 
 
 Artículo 303.  Facultades de la Administración en el proceso de fabricación.
 La Administración tiene la facultad de inspeccionar y de ser informada del proceso de 
@@ -13133,7 +12611,7 @@ suministro por un plazo superior a ocho meses acordada por la Administración, s
 el pliego se señale otro menor.
 
 ## Ficha `sub_div_154` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d54213d9362c · fuente: - · ingesta: - -->
+<!-- hash:b80f6de81f7d · fuente: - · ingesta: - -->
 
 Artículo 317.  Preparación y adjudicación de los contratos sujetos a regulación armonizada.
 La preparación y adjudicación de los contratos sujetos a regulación armonizada que 
@@ -13155,9 +12633,7 @@ servicios y suministros de valor estimado superior a 15.000 euros e inferior a 2
 se podrán adjudicar por cualquiera de los procedimientos previstos en la Sección 2.ª del 
 Capítulo I del Título I del Libro Segundo de la presente Ley, con excepción del procedimiento 
 negociado sin publicidad, que únicamente se podrá utilizar en los casos previstos en el 
-artículo 168.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1834 –
+artículo 168. 
 
 Artículo 319.  Efectos y extinción.
 1. Los efectos y extinción de los contratos celebrados por los poderes adjudicadores que 
@@ -13195,7 +12671,7 @@ Contratos de las entidades del sector público que no tengan el carácter de
 poderes adjudicadores
 
 ## Ficha `sub_div_155` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e12fa7a06534 · fuente: - · ingesta: - -->
+<!-- hash:ede3d45e8d5d · fuente: - · ingesta: - -->
 
 Artículo 322.  Efectos, modificación y extinción de los contratos. Responsabilidad del 
 contratista por defectos o errores del proyecto.
@@ -13241,9 +12717,7 @@ b) Contratos de suministro que se refieran a bienes consumibles o de fácil dete
 el uso, salvo los relativos a bienes declarados de adquisición centralizada.
 c) Contratos de servicios no declarados de contratación centralizada.
 d) Contratos de suministro y de servicios, distintos de los atribuidos a la competencia de 
-la Junta con arreglo a las dos letras anteriores que afecten a más de un órgano de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1837 –
+la Junta con arreglo a las dos letras anteriores que afecten a más de un órgano de 
 contratación, exceptuando los que tengan por objeto bienes o servicios de contratación 
 centralizada.
 La composición de las Juntas de Contratación se fijará reglamentariamente, debiendo 
@@ -13278,7 +12752,7 @@ fundaciones del sector público estatal se regirá por lo dispuesto en los estat
 entidades y por las normas de derecho privado que sean en cada caso de aplicación.
 
 ## Ficha `sub_div_156` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9cd6988c4831 · fuente: - · ingesta: - -->
+<!-- hash:d385019c7dfd · fuente: - · ingesta: - -->
 
 Artículo 321.  Adjudicación de contratos de las entidades del sector público que no tengan el 
 carácter de poderes adjudicadores.
@@ -13296,9 +12770,7 @@ En el ámbito del sector público estatal, la aprobación de las instrucciones r
 informe previo del órgano al que corresponda el asesoramiento jurídico de la entidad.
 2. No obstante lo indicado en el apartado anterior, los órganos competentes de las 
 entidades a que se refiere este artículo podrán adjudicar contratos sin aplicar las 
-instrucciones aprobadas por ellos con sujeción a las siguientes reglas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1835 –
+instrucciones aprobadas por ellos con sujeción a las siguientes reglas: 
 a) Los contratos de valor estimado inferior a 40.000 euros, cuando se trate de contratos 
 de obras, o a 15.000 euros, cuando se trate de contratos de servicios y suministros, podrán 
 adjudicarse directamente a cualquier empresario con capacidad de obrar y que cuente con la 
@@ -13352,14 +12824,12 @@ c) Que los contratos no distorsionen la libre competencia en el mercado.
 A los efectos de lo establecido en el párrafo anterior el Departamento ministerial u 
 organismo al que corresponda la tutela de la sociedad contratante solicitará un informe 
 previo de la Comisión Nacional de los Mercados y de la Competencia o, en su caso, de la 
-autoridad de competencia autonómica correspondiente que analice los contratos concretos o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1836 –
+autoridad de competencia autonómica correspondiente que analice los contratos concretos o 
 categorías generales de contratos de similares características que las sociedades prevean 
 suscribir. El informe será evacuado en el plazo máximo de veinte días hábiles.
 
 ## Ficha `sub_div_157` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:0475cae0f65d · fuente: - · ingesta: - -->
+<!-- hash:b419e6450be2 · fuente: - · ingesta: - -->
 
 Artículo 324.  Autorización para contratar.
 1. Los órganos de contratación de las entidades del sector público estatal que tengan la 
@@ -13380,9 +12850,7 @@ en dichos acuerdos marco y sistemas dinámicos de adquisición, respectivamente.
 obtenerse antes de la aprobación del expediente. A efectos de obtener la citada autorización, 
 los órganos de contratación deberán remitir al menos los siguientes documentos:
 a) Justificación sobre la necesidad e idoneidad del contrato a que se refiere el artículo 28 
-de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1838 –
+de esta Ley. 
 b) Certificado de existencia de crédito o, en el caso de entidades del sector público 
 estatal con presupuesto estimativo, documento equivalente que acredite la existencia de 
 financiación.
@@ -13439,14 +12907,12 @@ anticipos, el informe del Ministerio de Hacienda y Función Pública al que hace
 párrafo primero y segundo del presente apartado, será único.
 Por otro lado, los informes citados en el primer y segundo párrafo del presente apartado 
 se solicitarán por el órgano de contratación con carácter previo a la tramitación de la 
-autorización del Consejo de Ministros a la que se refiere el apartado primero del presente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1839 –
+autorización del Consejo de Ministros a la que se refiere el apartado primero del presente 
 artículo en los supuestos en que la misma sea preceptiva, y en todo caso, con carácter 
 previo a la aprobación del expediente de contratación y a la aprobación del gasto.
 
 ## Ficha `sub_div_158` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e0f246bf6abc · fuente: - · ingesta: - -->
+<!-- hash:974320495610 · fuente: - · ingesta: - -->
 
 Artículo 325.  Desconcentración.
 1. Las competencias en materia de contratación podrán ser desconcentradas por Real 
@@ -13497,9 +12963,7 @@ necesariamente un funcionario de entre quienes tengan atribuido legal o reglamen
 el asesoramiento jurídico del órgano de contratación y un interventor, o, a falta de éstos, una 
 persona al servicio del órgano de contratación que tenga atribuidas las funciones 
 correspondientes a su asesoramiento jurídico, y otra que tenga atribuidas las relativas a su 
-control económico-presupuestario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1840 –
+control económico-presupuestario. 
 Por resolución del titular de la Intervención General correspondiente podrá acordarse los 
 supuestos en que, en sustitución del Interventor, podrán formar parte de las mesas de 
 contratación funcionarios del citado Centro específicamente habilitados para ello.
@@ -13538,7 +13002,7 @@ CAPÍTULO III
 Órganos consultivos
 
 ## Ficha `sub_div_159` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:96c26a1d3922 · fuente: - · ingesta: - -->
+<!-- hash:984be7242e40 · fuente: - · ingesta: - -->
 
 Artículo 328.  Junta Consultiva de Contratación Pública del Estado.
 1. La Junta Consultiva de Contratación Pública del Estado es el órgano específico de 
@@ -13555,9 +13019,7 @@ Contratación y un representante de la Comisión Nacional de los Mercados y la C
 formarán parte de la misma como vocales natos, con voz pero sin voto.
 3. La Junta Consultiva de la Contratación Pública del Estado tiene las funciones que le 
 atribuyen esta Ley y su desarrollo reglamentario, y, en todo caso, las que se señalan a 
-continuación:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1841 –
+continuación: 
 a) Promover la adopción de las normas o medidas de carácter general que considere 
 procedentes para la mejora del sistema de contratación en sus aspectos administrativos, 
 técnicos y económicos.
@@ -13609,7 +13071,7 @@ cuestiones que se establecen en la normativa comunitaria, garantizando su confid
 económicos y humanos suficientes y adecuados para el cumplimiento de sus funciones.
 
 ## Ficha `sub_div_160` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:97c11e1c5b66 · fuente: - · ingesta: - -->
+<!-- hash:c9a3a86ba5b1 · fuente: - · ingesta: - -->
 
 Artículo 329.  Comité de cooperación en materia de contratación pública.
 
@@ -13619,11 +13081,7 @@ Comité de cooperación en materia de contratación pública para asumir, en eje
 
 competencias, compromisos específicos en áreas de acción común de las distintas
 
-Administraciones Públicas, conforme a los principios del artículo 140 de la Ley 40/2015, de 1 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1842 –
+Administraciones Públicas, conforme a los principios del artículo 140 de la Ley 40/2015, de 1 
 
 de octubre, de Régimen Jurídico del Sector Público. En particular, entre otros, la cooperación
 
@@ -13731,11 +13189,7 @@ Sin perjuicio de la composición establecida anteriormente, en función de los a
 
 tratar, podrán asistir a las reuniones del Pleno los expertos o representantes de otros
 
-Ministerios, entidades u organismos que fueran convocados al efecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1843 –
+Ministerios, entidades u organismos que fueran convocados al efecto. 
 
 Asimismo, participarán en las sesiones del Comité de Cooperación y sus Secciones,
 
@@ -13790,7 +13244,7 @@ por el Vicepresidente del Comité de Cooperación en materia de contratación p�
 Cada una de las restantes Secciones del Comité estará presidida por el Subdirector
 
 ## Ficha `sub_div_161` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2e495714bbe8 · fuente: - · ingesta: - -->
+<!-- hash:126e63121a74 · fuente: - · ingesta: - -->
 
 Artículo 332.  Oficina Independiente de Regulación y Supervisión de la Contratación.
 
@@ -13804,11 +13258,7 @@ legislación y, en particular, promover la concurrencia y combatir las ilegalida
 
 con la contratación pública. La Oficina actuará en el desarrollo de su actividad y el
 
-cumplimiento de sus fines con plena independencia orgánica y funcional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1845 –
+cumplimiento de sus fines con plena independencia orgánica y funcional. 
 
 Estará integrada por un presidente y cuatro vocales que no podrán solicitar ni aceptar
 
@@ -13918,11 +13368,7 @@ materia de supervisión, en relación con la Oficina Nacional de Evaluación y d
 
 formación. En el ejercicio de estas funciones participaran en las sesiones del Comité de
 
-Cooperación en materia de contratación pública y sus Secciones, con voz pero sin voto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1846 –
+Cooperación en materia de contratación pública y sus Secciones, con voz pero sin voto. 
 
 5. Como órgano de apoyo y asesoramiento a la Presidencia de la Oficina Independiente
 
@@ -14007,7 +13453,7 @@ de contratante en el servicio de información que a tal efecto hubiera estableci
 Comunidad Autónoma de su ámbito territorial.
 
 ## Ficha `sub_div_163` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ea692c51d488 · fuente: - · ingesta: - -->
+<!-- hash:b7db932b2b3b · fuente: - · ingesta: - -->
 
 General de la Dirección General del Patrimonio del Estado del Ministerio de Hacienda y
 
@@ -14067,11 +13513,7 @@ correspondiente convenio para la utilización de los servicios que ofrece la Pla
 
 Contratación del Sector Público y los dos restantes representarán al resto de las
 
-Comunidades Autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1844 –
+Comunidades Autónomas. 
 
 e) En el caso de la Sección que tiene por objeto la supervisión del funcionamiento del
 
@@ -14110,7 +13552,7 @@ atendido con los medios personales, técnicos y presupuestarios asignados a la J
 Consultiva de Contratación Pública del Estado.
 
 ## Ficha `sub_div_164` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:5cce33feb4ba · fuente: - · ingesta: - -->
+<!-- hash:59c2fdecd1d6 · fuente: - · ingesta: - -->
 
 Artículo 333.  La Oficina Nacional de Evaluación.
 
@@ -14136,11 +13578,7 @@ Subdirector General o equivalente de la Intervención General de la Administraci
 
 Estado, de la Dirección General del Patrimonio del Estado, y de la Dirección General de
 
-Fondos Comunitarios del Ministerio de Hacienda y Función Pública. Asimismo, formará parte NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1848 –
+Fondos Comunitarios del Ministerio de Hacienda y Función Pública. Asimismo, formará parte 
 
 de la misma, dos vocales, uno nombrado a propuesta de las organizaciones empresariales
 
@@ -14252,11 +13690,7 @@ criterios suficientemente homogéneos.
 
 obtenida en función del valor de la inversión, las ayudas otorgadas, los flujos de caja
 
-esperados y la tasa de descuento establecida, es razonable en atención al riesgo de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1849 –
+esperados y la tasa de descuento establecida, es razonable en atención al riesgo de 
 
 demanda que asuma el concesionario. En dicha evaluación se tendrá en cuenta la mitigación
 
@@ -14330,7 +13764,7 @@ CAPÍTULO IV
 Elaboración y remisión de información
 
 ## Ficha `sub_div_166` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:60473eb93ca9 · fuente: - · ingesta: - -->
+<!-- hash:7f1d99c471dc · fuente: - · ingesta: - -->
 
 Artículo 334.  Estrategia Nacional de Contratación Pública.
 
@@ -14378,11 +13812,7 @@ Independiente de Regulación y Supervisión de la Contratación sus propuestas e
 
 contratación pública que afecten a la competencia, para su posible inclusión en la Estrategia
 
-Nacional de Contratación Pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1850 –
+Nacional de Contratación Pública. 
 
 b) La mejora de la supervisión de la contratación pública, coordinando criterios y
 
@@ -14494,11 +13924,7 @@ Estrategia aprobada por la Oficina Independiente de Regulación y Supervisión d
 
 Contratación se hará público su contenido en la Plataforma de Contratación del Sector
 
-Público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1851 –
+Público. 
 
 5. El Comité de cooperación en materia de contratación pública, transcurridos los dos
 
@@ -14521,7 +13947,7 @@ de contratación pública elaborará un informe sobre los resultados de la aplic
 misma. El informe se comunicará a la Oficina Independiente de Regulación y Supervisión de
 
 ## Ficha `sub_div_167` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:76f9d47691e7 · fuente: - · ingesta: - -->
+<!-- hash:9d40e1eb03ce · fuente: - · ingesta: - -->
 
 a) Aprobará, a propuesta del Comité de Cooperación en materia de contratación pública,
 
@@ -14581,11 +14007,7 @@ a) Una relación de los principales incumplimientos detectados por los órganos,
 
 instituciones y poderes con competencia supervisora o jurisdiccional en materia de
 
-contratación pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1847 –
+contratación pública. 
 
 b) Información sobre las fuentes más frecuentes de aplicación incorrecta de la legislación
 
@@ -14705,7 +14127,7 @@ través de la central de información económico-financiera de las Administracio
 7. La Oficina publicará anualmente una memoria de actividad.
 
 ## Ficha `sub_div_169` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:094238bdd401 · fuente: - · ingesta: - -->
+<!-- hash:1cfa63cc3ad4 · fuente: - · ingesta: - -->
 
 Artículo 335.  Remisión de contratos al Tribunal de Cuentas.
 1. Dentro de los tres meses siguientes a la formalización del contrato, para el ejercicio de 
@@ -14730,9 +14152,7 @@ su cuantía. Dichas relaciones se ordenarán por adjudicatario. Esta remisión p
 directamente por vía electrónica por la Plataforma de Contratación donde tenga ubicado su 
 perfil del contratante el correspondiente órgano de contratación.
 2. Igualmente se comunicarán al Tribunal de Cuentas u órgano externo de fiscalización 
-de la Comunidad Autónoma las modificaciones, prórrogas o variaciones de plazos, las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1852 –
+de la Comunidad Autónoma las modificaciones, prórrogas o variaciones de plazos, las 
 variaciones de precio y el importe final, la nulidad y la extinción normal o anormal de los 
 contratos indicados.
 3. Lo dispuesto en los dos apartados anteriores se entenderá sin perjuicio de las 
@@ -14787,9 +14207,7 @@ marco, cuando estos se hayan celebrado con arreglo a los apartados 3 y 4.a) del
 artículo 221.
 En la medida en que el anuncio de formalización del contrato contenga la información 
 requerida en el presente apartado, los poderes adjudicadores podrán hacer referencia a 
-dicho anuncio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1853 –
+dicho anuncio. 
 2. El informe, o sus elementos principales, se remitirán a la Comisión Europea o al 
 Comité de cooperación en materia de contratación pública regulado en el artículo 329, 
 cuando lo soliciten.
@@ -14799,7 +14217,7 @@ CAPÍTULO I
 Registros Oficiales de Licitadores y Empresas Clasificadas
 
 ## Ficha `sub_div_170` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2365b94a8a8f · fuente: - · ingesta: - -->
+<!-- hash:2cbad0eccf51 · fuente: - · ingesta: - -->
 
 Artículo 337.  Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público.
 1. El Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público tiene por 
@@ -14843,9 +14261,7 @@ que se refiere el apartado 2 del artículo 73.
 3. A efectos de poder dar cumplimiento a lo establecido en el apartado anterior, el órgano 
 del que emane la sentencia o resolución que impone la prohibición de contratar deberá 
 remitir de oficio testimonio de aquella o copia de esta a la Junta Consultiva de Contratación 
-Pública del Estado, sin perjuicio de que por parte de este órgano, de tener conocimiento de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1854 –
+Pública del Estado, sin perjuicio de que por parte de este órgano, de tener conocimiento de 
 su existencia y no habiendo recibido el citado testimonio de la sentencia o copia de la 
 resolución pueda solicitarlos al órgano del que emanaron.
 4. Las prohibiciones de contratar que, en función de su ámbito y del órgano que las haya 
@@ -14872,7 +14288,7 @@ reglamentariamente.
 de dichos datos y circunstancias.
 
 ## Ficha `sub_div_171` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:893d256a3732 · fuente: - · ingesta: - -->
+<!-- hash:15d64b9664d7 · fuente: - · ingesta: - -->
 
 Artículo 347.  Plataforma de Contratación del Sector Público.
 
@@ -14956,13 +14372,7 @@ por alojar la publicación de sus perfiles de contratante en el servicio de info
 
 efecto estableciera la Comunidad Autónoma de su ámbito territorial, o bien por alojarlos en la
 
-Plataforma de Contratación del Sector Público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1858 –
-
-Téngase en cuenta que se declara inconstitucional y nulo el inciso destacado del párrafo 5
+Plataforma de Contratación del Sector Público. 
 
 del apartado 3 por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
@@ -15055,7 +14465,7 @@ d) Sin perjuicio de lo establecido para los contratos menores, los contratos pod
 adjudicarse por procedimiento negociado, debiendo conseguirse, siempre que sea posible, al
 
 ## Ficha `sub_div_172` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1579bd3a48e4 · fuente: - · ingesta: - -->
+<!-- hash:c5532e02375f · fuente: - · ingesta: - -->
 
 Artículo 345.  Colaboración entre Registros.
 El Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público y los 
@@ -15110,9 +14520,7 @@ del Sector Público y los demás Registros de Contratos.
 Administraciones y entidades comunicantes asignarán a cada uno de ellos un código 
 identificador, que será único en su ámbito de competencias. El Ministerio de Hacienda y 
 Función Pública determinará las reglas de asignación de dichos identificadores únicos que 
-resulten necesarios para asegurar la identificación unívoca de cada contrato dentro del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1857 –
+resulten necesarios para asegurar la identificación unívoca de cada contrato dentro del 
 Registro de Contratos del Sector Público, así como para su coordinación con los demás 
 Registros de Contratos.
 8. El Gobierno elevará anualmente a las Cortes Generales un informe sobre la 
@@ -15126,7 +14534,7 @@ Gestión de la publicidad contractual por medios electrónicos, informáticos y
 telemáticos
 
 ## Ficha `sub_div_173` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b22f7e79abe6 · fuente: - · ingesta: - -->
+<!-- hash:ef08363a2f19 · fuente: - · ingesta: - -->
 
 menos tres ofertas de empresas capaces de cumplir los mismos.
 
@@ -15136,11 +14544,7 @@ datos de estos contratos al Ministerio de Hacienda y Función Pública a los efe
 
 en el artículo 346 relativo al Registro de Contratos del Sector Público, sin perjuicio de la
 
-obligación de remisión al Tribunal de Cuentas prevista en el artículo 335. En cuanto a los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1859 –
+obligación de remisión al Tribunal de Cuentas prevista en el artículo 335. En cuanto a los 
 
 contratos menores se estará a lo dispuesto con carácter general para los mismos en esta
 
@@ -15254,11 +14658,7 @@ intervención de este sea absolutamente indispensable para la ejecución del pro
 
 programa, por requerirlo así las condiciones de participación en los programas o proyectos
 
-de cooperación, y así se acredite en el expediente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1860 –
+de cooperación, y así se acredite en el expediente. 
 
 6. Los documentos contractuales y toda la documentación necesaria para la preparación,
 
@@ -15309,7 +14709,7 @@ servicios y los contratos administrativos especiales, cuando su valor estimado n
 10 por ciento de los recursos ordinarios del presupuesto ni, en cualquier caso, la cuantía de
 
 ## Ficha `sub_div_174` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:fe154bc6e11e · fuente: - · ingesta: - -->
+<!-- hash:8f457a03ed3d · fuente: - · ingesta: - -->
 
 Artículo 340.  Competencia para la inscripción en el Registro Oficial de Licitadores y 
 Empresas Clasificadas del Sector Público.
@@ -15339,9 +14739,7 @@ Autónomas.
 empresas clasificadas, en los que inscribirán las clasificaciones a las que se refiere el 
 segundo párrafo del artículo 81 y, en todo caso, las prohibiciones de contratar que sean 
 declaradas por sus órganos competentes, por los de las entidades locales de su ámbito 
-territorial, o por los de los organismos y entidades dependientes de una u otras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1855 –
+territorial, o por los de los organismos y entidades dependientes de una u otras. 
 A efectos de poder dar cumplimiento a lo establecido en el párrafo anterior, el órgano del 
 que emane la resolución que impone la prohibición de contratar deberá remitir de oficio copia 
 de esta al órgano competente de la llevanza del registro, sin perjuicio de que por parte de 
@@ -15394,12 +14792,10 @@ la persona que accede. Además contará con un buscador que facilite su uso.
 de los asientos del Registro, pudiéndose excluir mediante Orden del Ministerio de Hacienda 
 y Función Pública la publicidad de las empresas clasificadas en los casos en que el número 
 de empresas clasificadas en determinados grupos, subgrupos y categorías sea lo 
-suficientemente reducido para dar lugar a un riesgo de colusión entre ellas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 41  Ley de Contratos del Sector Público
-– 1856 –
+suficientemente reducido para dar lugar a un riesgo de colusión entre ellas.
 
 ## Ficha `sub_div_175` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:385996513456 · fuente: - · ingesta: - -->
+<!-- hash:4e95f16e0ae1 · fuente: - · ingesta: - -->
 
 legislación vigente sobre procedimientos de contratación en los sectores del agua, la
 
@@ -15417,11 +14813,7 @@ español diversas directivas de la Unión Europea en el ámbito de la contrataci
 
 determinados sectores; de seguros privados; de planes y fondos de pensiones; del ámbito
 
-tributario y de litigios fiscales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1865 –
+tributario y de litigios fiscales. 
 
 2. La adjudicación por las entidades del sector público que no tengan el carácter de
 
@@ -15527,11 +14919,7 @@ Las cifras que, en lo sucesivo, se fijen por la Comisión Europea sustituirán a
 
 figuran en el texto de esta Ley. El Ministerio de Hacienda y Función Pública adoptará las
 
-medidas pertinentes para asegurar su publicidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1866 –
+medidas pertinentes para asegurar su publicidad. 
 
 Disposición adicional duodécima.  Cómputo de plazos.
 
@@ -15576,7 +14964,7 @@ Los plazos a contar desde la notificación se computarán desde la fecha de env�
 misma o del aviso de notificación, si fuera mediante comparecencia electrónica, siempre que
 
 ## Ficha `sub_div_176` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:5405277e2067 · fuente: - · ingesta: - -->
+<!-- hash:881dcf07186d · fuente: - · ingesta: - -->
 
 seis millones de euros, incluidos los de carácter plurianual cuando su duración no sea
 
@@ -15640,11 +15028,7 @@ titular del órgano que tenga atribuida la función de asesoramiento jurídico d
 
 y el Interventor de la misma. Los límites cuantitativos, que podrán ser inferiores a los
 
-señalados en el párrafo anterior, o los referentes a las características de los contratos en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1861 –
+señalados en el párrafo anterior, o los referentes a las características de los contratos en los 
 
 que intervendrá la Junta de Contratación como órgano de contratación, se determinarán, en
 
@@ -15747,7 +15131,7 @@ patrimonio cuando no estén atribuidas al Alcalde o al Presidente, y de los bien
 de valor histórico o artístico cualquiera que sea su valor.
 
 ## Ficha `sub_div_177` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:30ef24955785 · fuente: - · ingesta: - -->
+<!-- hash:52cbffcad45e · fuente: - · ingesta: - -->
 
 11. En los municipios de gran población a que se refiere el artículo 121 de la Ley 7/1985,
 
@@ -15759,11 +15143,7 @@ cualquiera que sea el importe del contrato o la duración del mismo.
 
 12. Las referencias a las Diputaciones provinciales contenidas en esta Ley también se
 
-entenderán efectuadas a los entes locales supramunicipales previstos en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1862 –
+entenderán efectuadas a los entes locales supramunicipales previstos en los 
 
 correspondientes Estatutos de Autonomía con competencias en materia de asistencia y de
 
@@ -15875,11 +15255,7 @@ Acceso a la Información Pública y Buen Gobierno.
 
 Conforme a lo dispuesto en la letra e) de la disposición adicional octava de la
 
-Ley 7/1985, de 2 de abril, Reguladoras de las Bases del Régimen Local, en los municipios NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1863 –
+Ley 7/1985, de 2 de abril, Reguladoras de las Bases del Régimen Local, en los municipios 
 
 acogidos al régimen regulado en su Título X, corresponderá al titular de la asesoría jurídica
 
@@ -15914,7 +15290,7 @@ asociaciones de entidades locales a que se refiere la disposición adicional qui
 7/1985, de 2 de abril, así como a las creadas por la Administración General del Estado.
 
 ## Ficha `sub_div_178` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:25c3770525e2 · fuente: - · ingesta: - -->
+<!-- hash:7dddf532df0e · fuente: - · ingesta: - -->
 
 electrónicos, así como sus características técnicas, serán no discriminatorios, estarán
 
@@ -16014,11 +15390,7 @@ incorporarse al expediente, deberán cumplir con lo establecido a tal efecto en 
 
 vigente en materia de procedimiento administrativo común, surtiendo los efectos
 
-establecidos en la misma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1869 –
+establecidos en la misma. 
 
 i) Los licitadores o candidatos que presenten sus documentos de forma electrónica
 
@@ -16105,7 +15477,7 @@ d) En las diferentes fases del procedimiento de contratación o del concurso de 
 solo las personas autorizadas puedan acceder a la totalidad o a parte de los datos y
 
 ## Ficha `sub_div_179` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4449e03a666d · fuente: - · ingesta: - -->
+<!-- hash:2b2ba2559801 · fuente: - · ingesta: - -->
 
 11. Los Municipios de población inferior a 20.000 habitantes podrán licitar contratos no
 
@@ -16185,11 +15557,7 @@ Asimismo, el pliego deberá prever que, en el caso de no haberse presentado ning
 
 admisible, el órgano de contratación, tras declarar el contrato desierto, publicará un nuevo
 
-anuncio de licitación y se abrirá un nuevo plazo de presentación de ofertas de igual duración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1864 –
+anuncio de licitación y se abrirá un nuevo plazo de presentación de ofertas de igual duración 
 
 al inicial, en el que no será exigible para participar tener la condición de centro especial de
 
@@ -16276,7 +15644,7 @@ energía, de los transportes y de los servicios postales.
 objeto alguna de las actividades enumeradas en el ámbito de aplicación objetiva de la
 
 ## Ficha `sub_div_180` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9b6e4cc11a0d · fuente: - · ingesta: - -->
+<!-- hash:599627f3e78c · fuente: - · ingesta: - -->
 
 el acto objeto de notificación se haya publicado el mismo día en el Perfil de contratante del
 
@@ -16338,11 +15706,7 @@ b) Cuando las aplicaciones que soportan formatos de archivo adecuados para la
 
 descripción de las ofertas utilizan formatos de archivo que no pueden ser procesados por
 
-otros programas abiertos o generalmente disponibles o están sujetas a un régimen de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1867 –
+otros programas abiertos o generalmente disponibles o están sujetas a un régimen de 
 
 licencias de uso privativo y el órgano de contratación no pueda ofrecerlas para su descarga
 
@@ -16450,11 +15814,7 @@ c) admitan un canal alternativo para la presentación electrónica de ofertas.
 
 además, los requisitos establecidos en la Disposición adicional decimosexta de la presente
 
-Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1868 –
+Ley. 
 
 Disposición adicional decimosexta.  Uso de medios electrónicos, informáticos y
 
@@ -16467,7 +15827,7 @@ contemplados en esta Ley se ajustará a las normas siguientes:
 a) Las herramientas y dispositivos que deban utilizarse para la comunicación por medios
 
 ## Ficha `sub_div_181` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:20a7318fe821 · fuente: - · ingesta: - -->
+<!-- hash:0c170543096a · fuente: - · ingesta: - -->
 
 documentos presentados.
 
@@ -16491,11 +15851,7 @@ discapacidad.
 
 En el ámbito de la contratación pública, la determinación de los medios de comunicación
 
-admisibles, el diseño de los elementos instrumentales y la implantación de los trámites NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1870 –
+admisibles, el diseño de los elementos instrumentales y la implantación de los trámites 
 
 procedimentales, deberán realizarse teniendo en cuenta criterios de accesibilidad universal y
 
@@ -16599,11 +15955,7 @@ Capítulo I del Título I del Libro Segundo, relativa a la modificación de los 
 
 2. En el caso en que la sociedad de economía mixta pretendiera acceder como
 
-concesionaria a otros contratos distintos de los referidos en el apartado 1 anterior, deberá NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1871 –
+concesionaria a otros contratos distintos de los referidos en el apartado 1 anterior, deberá 
 
 concurrir al correspondiente procedimiento de licitación de conformidad con lo establecido en
 
@@ -16652,7 +16004,7 @@ Transformación Agraria, S. A., S. M. E., M. P.» (TRAGSA), y de su filial «Tec
 Servicios Agrarios, S. A., S. M. E., M. P.» (TRAGSATEC).
 
 ## Ficha `sub_div_182` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:70b667887f80 · fuente: - · ingesta: - -->
+<!-- hash:cd95abe5109d · fuente: - · ingesta: - -->
 
 1. La «Empresa de Transformación Agraria, S. A., S. M. E., M. P.» (TRAGSA), y su filial
 
@@ -16714,11 +16066,7 @@ tengan la consideración de poder adjudicador y podrán recibir sus encargos, si
 
 cuando se cumplan los requisitos que establece el artículo 33.
 
-3. El capital social de TRAGSA será íntegramente de titularidad pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1872 –
+3. El capital social de TRAGSA será íntegramente de titularidad pública. 
 
 Las Comunidades Autónomas, las Ciudades Autónomas de Ceuta y Melilla, los Cabildos
 
@@ -16829,7 +16177,7 @@ aplicación de la experiencia y conocimientos desarrollados en dichos ámbitos a
 sectores de la actividad administrativa.
 
 ## Ficha `sub_div_183` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:5ba7f0aaf91c · fuente: - · ingesta: - -->
+<!-- hash:4897ef825c0e · fuente: - · ingesta: - -->
 
 explotación de obras públicas o la prestación de servicios públicos, de forma directa
 
@@ -16923,11 +16271,7 @@ sanitario o educativo del anexo IV.
 
 Sin perjuicio de la aplicación de las disposiciones de esta Ley y, entre otras, de las
 
-relativas al establecimiento de las prescripciones técnicas, de las condiciones mínimas de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1879 –
+relativas al establecimiento de las prescripciones técnicas, de las condiciones mínimas de 
 
 solvencia, de los criterios de adjudicación y de las condiciones especiales de ejecución, en
 
@@ -17000,15 +16344,11 @@ exijan la participación activa de los empleados, los usuarios o las partes inte
 d) Que el poder adjudicador de que se trate no haya adjudicado a la organización un
 
 ## Ficha `sub_div_184` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ef7583d5b670 · fuente: - · ingesta: - -->
+<!-- hash:ec8231509f2f · fuente: - · ingesta: - -->
 
 Asimismo, TRAGSA y su filial TRAGSATEC estarán obligadas a participar y actuar, por
 
-encargo de las entidades del sector público de las que son medios propios personificados, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1873 –
+encargo de las entidades del sector público de las que son medios propios personificados, 
 
 en tareas de emergencia y protección civil de todo tipo, en especial, la intervención en
 
@@ -17112,11 +16452,7 @@ c) Que el contratista encargado del tratamiento y el tercero formalicen el contr
 
 términos previstos en el artículo 12.2 de la Ley Orgánica 15/1999, de 13 de diciembre.
 
-En estos casos, el tercero tendrá también la consideración de encargado del tratamiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1874 –
+En estos casos, el tercero tendrá también la consideración de encargado del tratamiento. 
 
 Disposición adicional vigésima sexta.  Agrupaciones europeas de cooperación territorial.
 
@@ -17183,7 +16519,7 @@ período determinado, siempre que el recurso a estos instrumentos no se efectúe
 abusiva o de modo que la competencia se vea obstaculizada, restringida o falseada.
 
 ## Ficha `sub_div_185` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:764e2bd8a095 · fuente: - · ingesta: - -->
+<!-- hash:3990736420bd · fuente: - · ingesta: - -->
 
 y demás entidades del sector público con presupuesto limitativo, en los cuales el empresario
 
@@ -17255,11 +16591,7 @@ Los órganos de contratación que celebren contratos de concesiones de servicios
 
 especiales del anexo IV utilizarán como medio de convocatoria de licitación un anuncio de
 
-información previa que deberá tener el contenido establecido en el anexo III. B. Sección 3.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1877 –
+información previa que deberá tener el contenido establecido en el anexo III. B. Sección 3. 
 
 Estos anuncios se publicarán en el «Diario Oficial de la Unión Europea» y en el perfil de
 
@@ -17282,8 +16614,6 @@ retribuciones, ni de otros gastos de personal salvo los gastos derivados de las 
 atribuidas en esta Ley a la Junta Consultiva de Contratación Pública del Estado y a la Oficina
 
 Independiente de Regulación y Supervisión de la Contratación.
-
-Téngase en cuenta que esta disposición se declara conforme con el orden constitucional de
 
 competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico
 
@@ -17349,11 +16679,7 @@ Arte Reina Sofía, estas entidades seguirán aplicando las normas previstas para
 
 de poderes adjudicadores que no tengan la naturaleza de Administraciones Públicas. Estos
 
-contratos no tendrán carácter de contratos administrativos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1878 –
+contratos no tendrán carácter de contratos administrativos. 
 
 Disposición adicional cuadragésima tercera.  Naturaleza jurídica de las
 
@@ -17364,7 +16690,7 @@ servicios públicos en régimen de Derecho privado.
 Las contraprestaciones económicas establecidas coactivamente que se perciban por la
 
 ## Ficha `sub_div_186` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:508ad789cb9c · fuente: - · ingesta: - -->
+<!-- hash:015680e5e7ea · fuente: - · ingesta: - -->
 
 3. A los efectos previstos en esta disposición adicional, el Ministerio de Sanidad,
 
@@ -17406,11 +16732,7 @@ Público, así como en la normativa reglamentaria de desarrollo de la misma.
 
 parte del personal al servicio de las Administraciones Públicas dará lugar a responsabilidad
 
-disciplinaria, que se exigirá conforme a la normativa específica en la materia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1875 –
+disciplinaria, que se exigirá conforme a la normativa específica en la materia. 
 
 Disposición adicional vigésima novena.  Régimen de los órganos competentes para
 
@@ -17514,11 +16836,7 @@ registro administrativo e identificación de órganos.
 
 1. El contratista tendrá la obligación de presentar la factura que haya expedido por los
 
-servicios prestados o bienes entregados ante el correspondiente registro administrativo a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1876 –
+servicios prestados o bienes entregados ante el correspondiente registro administrativo a 
 
 efectos de su remisión al órgano administrativo o unidad a quien corresponda la tramitación
 
@@ -17553,7 +16871,7 @@ de las necesidades.
 En los contratos de suministros y de servicios que tramiten las Administraciones Públicas
 
 ## Ficha `sub_div_187` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:8adad4393b9c · fuente: - · ingesta: - -->
+<!-- hash:0dd58ca3d574 · fuente: - · ingesta: - -->
 
 Administraciones Públicas». Por su parte, los restantes artículos de la presente Ley
 
@@ -17564,8 +16882,6 @@ materia de legislación básica sobre contratos y concesiones administrativas y,
 consecuencia, son de aplicación general a todas las Administraciones Públicas y organismos
 
 y entidades dependientes de ellas.
-
-Téngase en cuenta que se declara que el párrafo primero del apartado 3 es conforme con el
 
 orden constitucional de competencias, siempre que se interprete en los términos establecidos
 
@@ -17647,11 +16963,7 @@ competencias exclusivas y compartidas, en materia de función pública y de auto
 
 organización, en cada caso resulten de aplicación en virtud de lo dispuesto en la
 
-Constitución Española y en los Estatutos de Autonomía.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1887 –
+Constitución Española y en los Estatutos de Autonomía. 
 
 Disposición final segunda.  Comunidad Foral de Navarra.
 
@@ -17708,7 +17020,7 @@ octubre, de Régimen Jurídico del Sector Público.
 Disposición final quinta.  Incorporación de derecho comunitario.
 
 ## Ficha `sub_div_188` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:31e65ce82f55 · fuente: - · ingesta: - -->
+<!-- hash:27e9962ab1cb · fuente: - · ingesta: - -->
 
 ministeriales respecto de las entidades que tengan la consideración de poder adjudicador y
 
@@ -17766,11 +17078,7 @@ Disposición transitoria sexta.  Clasificación de contratistas.
 
 1. Las empresas que a la fecha de entrada en vigor de esta norma ostenten clasificación
 
-como Contratista de Obras o como Contratista de Servicios otorgada por las Comisiones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1885 –
+como Contratista de Obras o como Contratista de Servicios otorgada por las Comisiones 
 
 Clasificadoras de la Junta Consultiva de Contratación Pública del Estado y por una o más
 
@@ -17878,11 +17186,7 @@ sustantivo de las Comunidades Autónomas».
 
 2. Los artículos que se indican a continuación se dictan al amparo de las competencias
 
-exclusivas que corresponden al Estado para dictar la legislación civil y mercantil en virtud de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1886 –
+exclusivas que corresponden al Estado para dictar la legislación civil y mercantil en virtud de 
 
 lo dispuesto en el artículo 149.1.6.ª y 8.ª de la Constitución, artículo 271.1, artículo 272.1 y 2,
 
@@ -17893,7 +17197,7 @@ artículo 273.1, artículo 274, artículo 275 y artículo 276.
 artículo 149.1.18 de la Constitución en materia de «bases del régimen jurídico de las
 
 ## Ficha `sub_div_189` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:88b358333f11 · fuente: - · ingesta: - -->
+<!-- hash:960f1c698637 · fuente: - · ingesta: - -->
 
 supuestos y con el alcance subjetivo que determine, podrá realizarle encargos de forma
 
@@ -17907,11 +17211,7 @@ de la Ley 36/2014, de 26 de diciembre, de Presupuestos Generales del Estado para
 
 en la disposición adicional vigésimo tercera de la Ley 47/2003, de 26 de noviembre, General
 
-Presupuestaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1883 –
+Presupuestaria. 
 
 Disposición adicional quincuagésimo séptima.  Revisión de actos en los procedimientos
 
@@ -18017,11 +17317,7 @@ regirán por la normativa anterior. A estos efectos se entenderá que los expedi
 
 contratación han sido iniciados si se hubiera publicado la correspondiente convocatoria del
 
-procedimiento de adjudicación del contrato. En el caso de procedimientos negociados sin NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1884 –
+procedimiento de adjudicación del contrato. En el caso de procedimientos negociados sin 
 
 publicidad, para determinar el momento de iniciación se tomará en cuenta la fecha de
 
@@ -18066,7 +17362,7 @@ un plazo de seis meses para su adaptación a lo previsto en el apartado 2 del ar
 Disposición transitoria segunda.  Determinación de cuantías por los departamentos
 
 ## Ficha `sub_div_190` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:27ec3c299f46 · fuente: - · ingesta: - -->
+<!-- hash:579d4993f623 · fuente: - · ingesta: - -->
 
 contrato para los servicios en cuestión con arreglo al presente artículo en los tres años
 
@@ -18100,11 +17396,7 @@ Disposición adicional quincuagésima.  Paraísos Fiscales.
 
 de paraíso fiscal de conformidad con lo señalado en la disposición adicional primera de la
 
-Ley 36/2006, de 29 de noviembre, de medidas para la prevención del fraude fiscal. Dicha NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1880 –
+Ley 36/2006, de 29 de noviembre, de medidas para la prevención del fraude fiscal. Dicha 
 
 actualización se realizará una vez que se hayan publicado las listas de jurisdicciones no
 
@@ -18210,11 +17502,7 @@ prestación de servicios informativos a la Administración del Estado; la difusi
 
 de España y de su diversidad cultural y el intercambio informativo entre España y el resto del
 
-mundo, con especial atención a los ámbitos prioritarios para la acción exterior española.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1881 –
+mundo, con especial atención a los ámbitos prioritarios para la acción exterior española. 
 
 3. La compensación anual por el cumplimiento de las obligaciones de servicio público se
 
@@ -18253,7 +17541,7 @@ contratos de suministro o de servicios de valor estimado inferior o igual a 50.0
 se celebren por los agentes públicos del Sistema Español de Ciencia, Tecnología e
 
 ## Ficha `sub_div_191` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e971e3b1341c · fuente: - · ingesta: - -->
+<!-- hash:ac61cee27019 · fuente: - · ingesta: - -->
 
 Innovación, siempre que no vayan destinados a servicios generales y de infraestructura del
 
@@ -18327,11 +17615,7 @@ establece el artículo 33 de la Ley 9/2017, de 8 de noviembre.
 
 2. El capital social de HUNOSA y de sus filiales será íntegramente de titularidad pública.
 
-Las entidades del sector público estatal y las Comunidades Autónomas deberán participar en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1882 –
+Las entidades del sector público estatal y las Comunidades Autónomas deberán participar en 
 
 el capital de HUNOSA mediante la adquisición de acciones, y solo podrán enajenar las
 
@@ -18422,7 +17706,7 @@ Local particular.
 Adicionalmente, la persona titular del Ministerio de Hacienda y Función Pública, en los
 
 ## Ficha `sub_div_192` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e8592f48b65e · fuente: - · ingesta: - -->
+<!-- hash:27c933537b4b · fuente: - · ingesta: - -->
 
 Mediante la presente Ley se incorpora al ordenamiento jurídico la Directiva 2014/24/UE,
 
@@ -18456,19 +17740,13 @@ especificaciones técnicas de las comunicaciones de datos que deban efectuarse e
 
 cumplimiento de la presente Ley y establecerá los modelos que deban utilizarse.
 
-Téngase en cuenta que se declara que el apartado 2 no es conforme con el orden
-
 constitucional de competencias, en los términos del fundamento jurídico 8 F), por la Sentencia
 
 del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 3. El Consejo de Ministros, a propuesta de los Ministros de Hacienda y Función Pública y
 
-de Energía, Turismo y Agenda Digital, adoptará las medidas necesarias para facilitar la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1888 –
+de Energía, Turismo y Agenda Digital, adoptará las medidas necesarias para facilitar la 
 
 emisión de facturas electrónicas por las personas y entidades que contraten con el sector
 
@@ -18572,11 +17850,7 @@ Esta clase no comprende:
 
 inmuebles y obras de
 
-ingeniería civil.45200000NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1889 –
+ingeniería civil.45200000 
 
 NACE Rev.2 (1)
 
@@ -18637,7 +17911,7 @@ Excepto:
 45,22Construcción de cubiertas
 
 ## Ficha `sub_div_193` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:422d4dddb768 · fuente: - · ingesta: - -->
+<!-- hash:cb2b0fffdb73 · fuente: - · ingesta: - -->
 
 y estructuras de
 
@@ -18799,11 +18073,7 @@ obras.45400000
 
 – la aplicación, en edificios y otras obras de construcción, de yeso y estuco interior y exterior, incluidos los
 
-materiales de listado correspondientes.45410000NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1890 –
+materiales de listado correspondientes.45410000 
 
 NACE Rev.2 (1)
 
@@ -18902,9 +18172,7 @@ Capítulo 25: Sal, azufre; tierras y piedras; yesos, cales y cementos.
 Capítulo 26: Minerales, escorias y cenizas.
 
 ## Ficha `sub_div_194` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1bd9eb884334 · fuente: - · ingesta: - -->
-
-– 1894 –
+<!-- hash:35b5af7bfba0 · fuente: - · ingesta: - -->
 
 6. Código NUTS del emplazamiento principal de las obras, en el caso de los contratos de
 
@@ -19012,11 +18280,7 @@ asociación para la innovación, se indicará, si procede, que se recurrirá a u
 
 que se desarrollará en fases sucesivas con el fin de reducir progresivamente el número de
 
-ofertas que haya que negociar o de soluciones que deban examinarse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1895 –
+ofertas que haya que negociar o de soluciones que deban examinarse. 
 
 17. Si procede, condiciones particulares a las que está sometida la ejecución del
 
@@ -19107,7 +18371,7 @@ suministro y de servicios.
 la nomenclatura CPV.
 
 ## Ficha `sub_div_195` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:c7e9dfb2bec6 · fuente: - · ingesta: - -->
+<!-- hash:0abe30a96c5f · fuente: - · ingesta: - -->
 
 Capítulo 27:Combustibles minerales, aceites minerales y productos de su destilación; materias bituminosas, ceras minerales.
 
@@ -19137,11 +18401,7 @@ ex ex 28.50: productos toxicológicos.
 
 ex ex 28.51: productos toxicológicos.
 
-ex ex 28.54: explosivos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1891 –
+ex ex 28.54: explosivos. 
 
 Capítulo 29:Productos químicos orgánicos.
 
@@ -19293,11 +18553,7 @@ excepto:
 
 ex ex 85.13: telecomunicaciones.
 
-ex ex 85.15: aparatos de transmisión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1892 –
+ex ex 85.15: aparatos de transmisión. 
 
 Capítulo 86:Vehículos y material para vías férreas, aparatos de señalización no eléctricos para vías de comunicación.
 
@@ -19336,7 +18592,7 @@ excepto:.
 ex ex 89.01A: barcos de guerra.
 
 ## Ficha `sub_div_196` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:271f18aeba20 · fuente: - · ingesta: - -->
+<!-- hash:70cb744e01e5 · fuente: - · ingesta: - -->
 
 Capítulo 90:Instrumentos y aparatos de óptica, fotografía o cinematografía, de medida, control o de precisión; instrumentos y aparatos medicoquirúrgicos.
 
@@ -19424,11 +18680,7 @@ diferente, del servicio del que pueda obtenerse información complementaria.
 
 2. Dirección electrónica o de internet en la que estarán disponibles los pliegos de la
 
-contratación para un acceso libre, directo, completo y gratuito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1893 –
+contratación para un acceso libre, directo, completo y gratuito. 
 
 Cuando no se disponga de un acceso libre, directo, completo y gratuito por los motivos
 
@@ -19536,12 +18788,12 @@ de que se va a utilizar alguna otra forma de contratación conjunta.
 
 5. Códigos CPV cuando la concesión esté dividida en lotes, esta información se facilitará
 
-para cada lote.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+para cada lote. 
 
 § 41  Ley de Contratos del Sector Público
 
 ## Ficha `sub_div_197` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:46a983c5b4a1 · fuente: - · ingesta: - -->
+<!-- hash:44029db8b457 · fuente: - · ingesta: - -->
 
 13. Indicación de si la decisión del jurado es vinculante para el poder adjudicador.
 
@@ -19575,11 +18827,7 @@ si se va a utilizar alguna otra forma de contratación conjunta.
 
 5. Descripción de las principales características del proyecto.
 
-6. Importe de los premios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1898 –
+6. Importe de los premios. 
 
 7. Tipo de concurso (abierto o restringido).
 
@@ -19687,11 +18935,7 @@ servicio del que pueda obtenerse información complementaria.
 
 donde pueden consultarse con un acceso directo, completo, gratuito y sin restricciones, los
 
-documentos de concesión. Cuando no se disponga de un acceso directo, completo, gratuito NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1899 –
+documentos de concesión. Cuando no se disponga de un acceso directo, completo, gratuito 
 
 y sin restricciones en los casos contemplados en el artículo 138, una indicación sobre el
 
@@ -19746,7 +18990,7 @@ otros documentos relativos a la concesión.
 procede, de mediación. Indicación precisa del plazo de presentación de recursos o, en caso
 
 ## Ficha `sub_div_198` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:984aee235a94 · fuente: - · ingesta: - -->
+<!-- hash:62e8a00b8cbf · fuente: - · ingesta: - -->
 
 necesario, el nombre, dirección, números de teléfono y de fax y dirección electrónica del
 
@@ -19804,11 +19048,7 @@ publicación previa, justificación de la misma.
 
 concesión o concesiones.
 
-8. Fecha de la decisión o decisiones de adjudicación de las concesiones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1900 –
+8. Fecha de la decisión o decisiones de adjudicación de las concesiones. 
 
 9. Número de ofertas recibidas para cada adjudicación, especificando:
 
@@ -19914,11 +19154,7 @@ dirección (incluido el código NUTS), número de teléfono y de fax, y direcci�
 
 internet del poder adjudicador o de la entidad adjudicadora y, en caso de ser diferente, del
 
-servicio del que pueda obtenerse información complementaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1901 –
+servicio del que pueda obtenerse información complementaria. 
 
 2. Códigos CPV.
 
@@ -19959,7 +19195,7 @@ servicio del que pueda obtenerse dicha información.
 11. Fechas y referencias de anteriores publicaciones en el «Diario Oficial de la Unión
 
 ## Ficha `sub_div_199` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:e04d739834b5 · fuente: - · ingesta: - -->
+<!-- hash:140cf7f202f2 · fuente: - · ingesta: - -->
 
 4. Condiciones para la participación, y, en concreto:
 
@@ -19977,11 +19213,7 @@ administrativas, se reserva la prestación del servicio a una determinada profes
 
 6. Breve descripción de las características principales del procedimiento de adjudicación
 
-que se va a aplicar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1896 –
+que se va a aplicar. 
 
 Sección 6. Información que debe figurar en los anuncios de formalización de contratos
 
@@ -20087,11 +19319,7 @@ Europea» relevantes para el contrato o los contratos que se den a conocer en el
 
 Sección 7. Información que debe figurar en el anuncio de formalización de los contratos
 
-de servicios sociales y otros servicios específicos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1897 –
+de servicios sociales y otros servicios específicos: 
 
 1. Nombre, número de identificación (cuando esté previsto en la legislación nacional),
 
@@ -20170,7 +19398,7 @@ específica.
 12. Criterios que se aplicarán para valorar los proyectos.
 
 ## Ficha `sub_div_200` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d8abf7418f51 · fuente: - · ingesta: - -->
+<!-- hash:bb1eff98515b · fuente: - · ingesta: - -->
 
 Europea» que guarden relación con la concesión o concesiones objeto del anuncio.
 
@@ -20248,11 +19476,7 @@ sanitarios y culturales.
 
 obligatoria.
 
-75310000-2, 75311000-9, 75312000-6, 75313000-3, 75313100-4, 75314000-0, 75320000-5, 75330000-8, 75340000-1. Servicios de prestaciones sociales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1902 –
+75310000-2, 75311000-9, 75312000-6, 75313000-3, 75313100-4, 75314000-0, 75320000-5, 75330000-8, 75340000-1. Servicios de prestaciones sociales. 
 
 Código CPV Descripción
 
@@ -20319,7 +19543,7 @@ postales], 64111000-7 [Servicios postales relacionados con periódicos y revista
 cartas], 64113000-1 [Servicios postales relacionados con paquetes], 64114000-8 [Servicios de ventanilla de correos], 64115000-5
 
 ## Ficha `sub_div_201` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:581f047765e9 · fuente: - · ingesta: - -->
+<!-- hash:211369670d2e · fuente: - · ingesta: - -->
 
 [Alquiler de apartados de correos], 64116000-2 [Servicios de lista de correos], 64122000-7 [Servicios de correo interno].Servicios de correos.
 
@@ -20377,11 +19601,7 @@ Servicios de limpieza:
 
 90610000-6, 90611000-3, 77211500-7, 77310000-6, 77311000-3, 77313000-7,
 
-77314000-4, 90917000-8, 77211400-6, 90910000-9, 90911300-9, 90919200-4, 90690000-0.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1903 –
+77314000-4, 90917000-8, 77211400-6, 90910000-9, 90911300-9, 90919200-4, 90690000-0. 
 
 Servicio de recogida y reciclaje:
 
@@ -20463,11 +19683,7 @@ Producción y venta de mobiliario de carpintería:
 
 39100000-3, 03419100-1, 37800000-6, 37810000-9.
 
-Venta y distribución:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1904 –
+Venta y distribución: 
 
 30199000-0, 39000000-2.
 
@@ -20479,14 +19695,10 @@ Regalos y obsequios de empresa:
 
 39516000-2, 39295500-1, 39561140-5, 39200000-4, 39290000-1, 39170000-4,
 
-44111300-4, 39298900-6, 44812400-9.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 41  Ley de Contratos del Sector Público
-
-– 1905 –
+44111300-4, 39298900-6, 44812400-9.
 
 ## Ficha `sub_div_202` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:cbedf6bf743d · fuente: - · ingesta: - -->
+<!-- hash:088b5e1cfdc3 · fuente: - · ingesta: - -->
 
 Artículo 55.  Estructura de la Administración General del Estado.
 1. La organización de la Administración General del Estado responde a los principios de 
@@ -20531,9 +19743,7 @@ experiencia, en la forma establecida en esta Ley, siendo de aplicación al desem
 funciones:
 a) La responsabilidad profesional, personal y directa por la gestión desarrollada.
 b) La sujeción al control y evaluación de la gestión por el órgano superior o directivo 
-competente, sin perjuicio del control establecido por la Ley General Presupuestaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2086 –
+competente, sin perjuicio del control establecido por la Ley General Presupuestaria. 
 
 Artículo 55 bis.  Presencia equilibrada de mujeres y hombres en los órganos superiores y 
 directivos de la Administración General del Estado.
@@ -20585,7 +19795,7 @@ anterior, podrán adscribirse directamente Subdirecciones Generales a otros órg
 directivos de mayor nivel o a órganos superiores del Ministerio.
 
 ## Ficha `sub_div_203` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:7914523b94ff · fuente: - · ingesta: - -->
+<!-- hash:b1f2143092a0 · fuente: - · ingesta: - -->
 
 Artículo 52.  Efectos de la resolución de los convenios.
 1. El cumplimiento y la resolución de los convenios dará lugar a la liquidación de los 
@@ -20601,9 +19811,7 @@ convenio para financiar dicha ejecución, aquella deberá reintegrar a estas el 
 corresponda a cada una, en el plazo máximo de un mes desde que se hubiera aprobado 
 la liquidación.
 Transcurrido el plazo máximo de un mes, mencionado en el párrafo anterior , sin 
-que se haya producido el reintegro, se deberá abonar a dichas partes, también en el plazo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2084 –
+que se haya producido el reintegro, se deberá abonar a dichas partes, también en el plazo 
 de un mes a contar desde ese momento , el interés de demora aplicable al citado 
 reintegro, que será en todo caso el que resulte de las disposiciones de carácter general 
 reguladoras del gasto público y de la actividad económico-financiera del sector público.
@@ -20613,7 +19821,6 @@ corresponda a cada una de ellas, con el límite máximo de las cantidades que ca
 ellas se hubiera comprometido a aportar en virtud del convenio. En ningún caso las partes 
 del convenio tendrán derecho a exigir al resto cuantía alguna que supere los citados límites 
 máximos.
-Téngase en cuenta que se declaran contrarios al orden constitucional de competencias, en 
 los términos del fundamento jurídico 8.b), los incisos destacados del apartado 2, por Sentencia 
 del TC 132/2018, de 13 de diciembre. Ref. BOE-A-2019-457
 3. No obstante lo anterior, si cuando concurra cualquiera de las causas de resolución del 
@@ -20651,16 +19858,14 @@ desconcentración funcional y territorial.
 Asimismo, garantizará el principio de presencia equilibrada de mujeres y hombres en los 
 nombramientos y designaciones de las personas titulares de los órganos superiores y 
 directivos y en el personal de alta dirección de las entidades del sector público institucional 
-estatal, de acuerdo con lo establecido en los artículos 55 bis y 84 bis.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2085 –
+estatal, de acuerdo con lo establecido en los artículos 55 bis y 84 bis. 
 2. Las competencias en materia de organización administrativa, régimen de personal, 
 procedimientos e inspección de servicios, no atribuidas específicamente conforme a una Ley 
 a ningún otro órgano de la Administración General del Estado, ni al Gobierno, 
 corresponderán al Ministerio de Hacienda y Administraciones Públicas.
 
 ## Ficha `sub_div_204` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:27f7f5f889d1 · fuente: - · ingesta: - -->
+<!-- hash:9308d89a96d5 · fuente: - · ingesta: - -->
 
 Artículo 106.  Régimen jurídico del personal y de contratación.
 1. El personal de las entidades públicas empresariales se rige por el Derecho laboral, 
@@ -20710,9 +19915,7 @@ entidades públicas.
 c) Las donaciones, legados, patrocinios y otras aportaciones de entidades privadas y de 
 particulares.
 3. Las entidades público empresariales se financiarán mayoritariamente con ingresos de 
-mercado, a excepción de aquellas que tengan la condición o reúnan los requisitos para ser NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2109 –
+mercado, a excepción de aquellas que tengan la condición o reúnan los requisitos para ser 
 declaradas medio propio personificado de conformidad con la Ley de Contratos del Sector 
 Público. Se entiende que se financian mayoritariamente con ingresos de mercado cuando 
 tengan la consideración de productor de mercado de conformidad con el Sistema Europeo 

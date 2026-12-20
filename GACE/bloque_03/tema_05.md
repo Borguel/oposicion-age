@@ -1,10 +1,10 @@
-# Evolución del empleo en España. Servicios públicos de empleo. Régimen de prestaciones y políticas de empleo.
+# La evolución del empleo en España. Los servicios públicos de empleo: régimen de prestaciones y políticas de empleo.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_05`
 - Publicado: sí · fichas: 61
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:b99562e7ae53 · fuente: - · ingesta: - -->
+<!-- hash:2446427ef58a · fuente: - · ingesta: - -->
 
 trabajadoras, en el modelo establecido al efecto en la página web o sede electrónica del
 
@@ -116,11 +116,7 @@ En el caso de reducción de jornada, se entenderá como tiempo de percepción de
 
 prestación el que resulte de convertir a día a jornada completa el número de horas no
 
-trabajadas en el periodo temporal de referencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 22  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 905 –
+trabajadas en el periodo temporal de referencia. 
 
 9. La prestación se suspenderá cuando la relación laboral se suspenda por una causa
 
@@ -197,15 +193,11 @@ trabajo y reducción temporal de jornada de trabajo de los trabajadores afectado
 expediente de regulación temporal de empleo.
 
 ## Ficha `sub_div_002` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:dd466465fd44 · fuente: - · ingesta: - -->
+<!-- hash:b6404b417451 · fuente: - · ingesta: - -->
 
 clase, en condiciones de igualdad de oportunidades, con garantía de regularidad y
 
-continuidad y adaptada progresivamente a los cambios sociales. El servicio público de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 914 –
+continuidad y adaptada progresivamente a los cambios sociales. El servicio público de la 
 
 educación puede ser prestado por los poderes públicos y por la iniciativa social, como
 
@@ -319,11 +311,7 @@ Tres son los principios fundamentales que presiden esta Ley. El primero consiste
 
 exigencia de proporcionar una educación de calidad a todos los ciudadanos de ambos
 
-sexos, en todos los niveles del sistema educativo. Ya se ha aludido al desafío que esa NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 915 –
+sexos, en todos los niveles del sistema educativo. Ya se ha aludido al desafío que esa 
 
 exigencia implica para los sistemas educativos actuales y en concreto para el español. Tras
 
@@ -374,7 +362,7 @@ El principio del esfuerzo, que resulta indispensable para lograr una educación 
 debe aplicarse a todos los miembros de la comunidad educativa. Cada uno de ellos tendrá
 
 ## Ficha `sub_div_003` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:58508312c3ce · fuente: - · ingesta: - -->
+<!-- hash:f413b979ec31 · fuente: - · ingesta: - -->
 
 Artículo 5 bis.  La educación no formal.
 La educación no formal en el marco de una cultura del aprendizaje a lo largo de la vida, 
@@ -412,9 +400,7 @@ Comunidades Autónomas que tengan lengua cooficial y el 60 por ciento para aquel
 no la tengan.
 5. Las Administraciones educativas establecerán el currículo de las distintas enseñanzas 
 reguladas en la presente Ley, del que formarán parte los aspectos básicos señalados en 
-apartados anteriores. Los centros docentes desarrollarán y completarán, en su caso, el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 928 –
+apartados anteriores. Los centros docentes desarrollarán y completarán, en su caso, el 
 currículo de las diferentes etapas y ciclos en el uso de su autonomía y tal como se recoge en 
 el capítulo II del título V de la presente Ley. Las Administraciones educativas determinarán el 
 porcentaje de los horarios escolares de que dispondrán los centros docentes para garantizar 
@@ -468,12 +454,10 @@ Artículo 7.  Concertación de políticas educativas.
 Las Administraciones educativas podrán concertar el establecimiento de criterios y 
 objetivos comunes con el fin de mejorar la calidad del sistema educativo y garantizar la 
 equidad. La Conferencia Sectorial de Educación promoverá este tipo de acuerdos y será 
-informada de todos los que se adopten.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 929 –
+informada de todos los que se adopten.
 
 ## Ficha `sub_div_004` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:7a092621d821 · fuente: - · ingesta: - -->
+<!-- hash:a0125e0a5f45 · fuente: - · ingesta: - -->
 
 Artículo 29.  Evaluación de diagnóstico.
 En el segundo curso de educación secundaria obligatoria todos los centros realizarán 
@@ -499,9 +483,7 @@ básico irán dirigidos preferentemente a quienes presenten mayores posibilidade
 aprendizaje y de alcanzar las competencias de educación secundaria obligatoria en un 
 entorno vinculado al mundo profesional, velando para evitar la segregación del alumnado por 
 razones socioeconómicas o de otra naturaleza, con el objetivo de prepararlos para la 
-continuación de su formación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 941 –
+continuación de su formación. 
 2. Los ciclos formativos de grado básico facilitarán la adquisición de las competencias de 
 educación secundaria obligatoria a través de enseñanzas organizadas en los siguientes 
 ámbitos:
@@ -557,9 +539,7 @@ deportivas de grado medio; asimismo permitirá el acceso al mundo laboral.
 3. Todo el alumnado recibirá un consejo orientador individualizado que incluirá una 
 propuesta sobre la opción u opciones académicas, formativas o profesionales más 
 convenientes. Este consejo orientador garantizará que todo el alumnado encuentre una 
-opción adecuada para su futuro formativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 942 –
+opción adecuada para su futuro formativo. 
 4. Las Administraciones educativas, al organizar las pruebas libres para la obtención del 
 título de Graduado en Educación Secundaria Obligatoria, determinarán las partes de la 
 prueba que tiene superadas cada uno de los aspirantes de acuerdo con su historia 
@@ -568,7 +548,7 @@ CAPÍTULO IV
 Bachillerato
 
 ## Ficha `sub_div_005` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:7df42006760d · fuente: - · ingesta: - -->
+<!-- hash:48ff8c5258d3 · fuente: - · ingesta: - -->
 
 Artículo 42.  Contenido y organización de la oferta.
 1. Corresponde a las Administraciones educativas, en el ámbito de sus competencias, 
@@ -576,9 +556,7 @@ programar la oferta de las enseñanzas de formación profesional.
 Los estudios de formación profesional contemplados en esta Ley podrán realizarse en 
 los centros educativos que en ella se regulan, así como en los centros integrados de 
 formación profesional a los que se refiere el artículo 11 de la Ley Orgánica 5/2002, de 19 de 
-junio, de las Cualificaciones y de la Formación Profesional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 949 –
+junio, de las Cualificaciones y de la Formación Profesional. 
 El Gobierno, previa consulta al Consejo General de la Formación Profesional, 
 establecerá los requisitos básicos que deberán reunir los centros que impartan ofertas de 
 formación profesional conducentes a la obtención de títulos de formación profesional.
@@ -634,9 +612,7 @@ cuando concurran circunstancias de historia escolar que lo aconsejen.
 6 bis. Las Administraciones educativas podrán organizar programas formativos de 
 actualización profesional que respondan a las necesidades emergentes del sistema 
 productivo, que tendrán validez en su ámbito territorial hasta su inclusión en el Catálogo de 
-titulaciones y acreditaciones de Formación Profesional aprobadas por el Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 950 –
+titulaciones y acreditaciones de Formación Profesional aprobadas por el Gobierno. 
 7. En el marco de lo establecido en los aspectos básicos del currículo de cada título y de 
 la organización modular de los ciclos formativos y cursos de especialización de formación 
 profesional, las Administraciones educativas promoverán la flexibilidad y la especialización 
@@ -659,7 +635,7 @@ y requisitos básicos que permitan el desarrollo por las Administraciones educat
 Formación Profesional dual en el ámbito del sistema educativo
 
 ## Ficha `sub_div_006` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:98c46cb158f8 · fuente: - · ingesta: - -->
+<!-- hash:2d99a5a5c20c · fuente: - · ingesta: - -->
 
 Artículo 39.  Principios generales.
 1. La formación profesional comprende el conjunto de acciones formativas que capacitan 
@@ -703,9 +679,7 @@ normativa básica, de los títulos de la formación profesional que requieran re
 actualización podrán ser modificados por el Ministerio de Educación y Formación 
 Profesional, previo informe del Consejo General de la Formación Profesional y del Consejo 
 Escolar del Estado, manteniendo en todo caso el carácter básico del currículo resultante de 
-dicha actualización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 947 –
+dicha actualización. 
 Las Comunidades Autónomas establecerán los procedimientos de detección de las 
 necesidades de formación profesional en los sectores productivos existentes en sus 
 respectivos ámbitos territoriales, que serán tenidos en cuenta con el fin de que el Gobierno 
@@ -748,7 +722,7 @@ permita al alumnado el aprendizaje a lo largo de la vida, a progresar en el sist
 y a incorporarse a la vida activa con responsabilidad y autonomía.
 
 ## Ficha `sub_div_007` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:1b57d9687b89 · fuente: - · ingesta: - -->
+<!-- hash:6ebb29b97a9a · fuente: - · ingesta: - -->
 
 Artículo 41.  Condiciones de acceso y admisión.
 1. El acceso a los ciclos formativos de grado básico requerirá el cumplimiento simultáneo 
@@ -761,9 +735,7 @@ incorporación del alumno o alumna a un ciclo formativo de grado básico, de con
 lo indicado en el artículo 30.
 2. El acceso a ciclos formativos de grado medio requerirá una de las siguientes 
 condiciones:
-a) Estar en posesión del título de Graduado en Educación Secundaria Obligatoria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 948 –
+a) Estar en posesión del título de Graduado en Educación Secundaria Obligatoria. 
 b) Haber superado un curso de formación específico preparatorio para el acceso a ciclos 
 de grado medio en centros públicos o privados autorizados por la administración educativa.
 c) Haber superado una prueba de acceso.
@@ -811,7 +783,7 @@ en posesión de un título de Técnico o de Técnico Superior asociados al mismo
 requisitos que para cada curso de especialización se determinen.
 
 ## Ficha `sub_div_008` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:2d9e67c4c6fd · fuente: - · ingesta: - -->
+<!-- hash:cbbf6bc4407d · fuente: - · ingesta: - -->
 
 Artículo 43.  Evaluación.
 1. La evaluación del aprendizaje del alumnado en los ciclos formativos se realizará por 
@@ -847,9 +819,7 @@ la Formación Profesional. Esta certificación dará derecho, a quienes lo solic
 expedición por la Administración competente del certificado o acreditaciones profesionales 
 correspondientes.
 5. El Gobierno regulará el régimen de convalidaciones y equivalencias entre los ciclos 
-formativos de grado medio y superior de la formación profesional y el resto de enseñanzas y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 951 –
+formativos de grado medio y superior de la formación profesional y el resto de enseñanzas y 
 estudios oficiales, oídos los correspondientes órganos colegiados. En todo caso, se 
 respetará lo establecido en la Ley Orgánica 4/2011, de 11 de marzo, complementaria de la 
 Ley de Economía Sostenible, por la que se modifican las Leyes Orgánicas 5/2002, de 19 de 
@@ -901,7 +871,7 @@ Consejo Superior de Enseñanzas Artísticas y del Consejo Escolar del Estado, ma
 en todo caso el carácter básico del currículo resultante de dicha actualización.
 
 ## Ficha `sub_div_009` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:71a7b883a222 · fuente: - · ingesta: - -->
+<!-- hash:4e9311f69ac9 · fuente: - · ingesta: - -->
 
 Artículo 66.  Objetivos y principios.
 1. La educación de personas adultas tiene la finalidad de ofrecer a todos los mayores de 
@@ -918,9 +888,7 @@ educativo.
 b) Mejorar su cualificación profesional o adquirir una preparación para el ejercicio de 
 otras profesiones.
 c) Desarrollar sus capacidades personales, en los ámbitos expresivos, comunicativo, de 
-relación interpersonal y de construcción del conocimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 957 –
+relación interpersonal y de construcción del conocimiento. 
 d) Desarrollar su capacidad de participación en la vida social, cultural, política y 
 económica y hacer efectivo su derecho a la ciudadanía democrática.
 e) Desarrollar programas que corrijan los riesgos de exclusión social, especialmente de 
@@ -975,9 +943,7 @@ flexible y abierta, de modo que respondan a sus capacidades, necesidades e inter
 8. Las Administraciones educativas estimularán la realización de investigaciones y la 
 difusión de prácticas innovadoras en el campo de la educación de las personas adultas, con 
 objeto de permitir el desarrollo de nuevos modelos educativos y la mejora continua de los 
-existentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 958 –
+existentes. 
 9. En atención a sus especiales circunstancias, por vía reglamentaria se podrán 
 establecer currículos específicos para la educación de personas adultas que conduzcan a la 
 obtención de uno de los títulos establecidos en la presente Ley.
@@ -987,7 +953,7 @@ fomenten el aprendizaje a lo largo de la vida y la mejora de la cualificación d
 adultas, garantizando las ofertas de formación necesarias.
 
 ## Ficha `sub_div_010` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:30b8e6a4ce1c · fuente: - · ingesta: - -->
+<!-- hash:0d88ddd2cbe2 · fuente: - · ingesta: - -->
 
 Artículo 63.  Principios generales.
 1. Las enseñanzas deportivas tienen como finalidad preparar a los alumnos para la 
@@ -1034,9 +1000,7 @@ del título de Técnico Deportivo de la correspondiente modalidad o especialidad
 Las pruebas a las que se refiere el párrafo anterior deberán permitir acreditar para el 
 grado medio los conocimientos y habilidades suficientes y para el grado superior la madurez 
 en relación con los objetivos del bachillerato, para cursar con aprovechamiento dichas 
-enseñanzas, de acuerdo con los criterios que establezca el Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 956 –
+enseñanzas, de acuerdo con los criterios que establezca el Gobierno. 
 3. En el caso de determinadas modalidades o especialidades deportivas, podrá 
 requerirse además la superación de una prueba específica realizada por las 
 Administraciones educativas, acreditar méritos deportivos, experiencia profesional o 
@@ -1075,7 +1039,7 @@ CAPÍTULO IX
 Educación de personas adultas
 
 ## Ficha `sub_div_011` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:a360a5c373c0 · fuente: - · ingesta: - -->
+<!-- hash:9d177b16f62d · fuente: - · ingesta: - -->
 
 Artículo 95.  Profesorado de formación profesional.
 1. Para impartir enseñanzas de formación profesional se exigirán los mismos requisitos 
@@ -1121,9 +1085,7 @@ incorporación se realizará en régimen laboral o administrativo, de acuerdo co
 que resulte de aplicación y deberá cumplirse el contenido de los artículos 9.5 y 36 de la Ley 
 Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España 
 y su integración social, salvo en el caso de nacionales de los Estados miembros de la Unión 
-Europea o de aquellos a quienes sea de aplicación el régimen comunitario de extranjería.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 970 –
+Europea o de aquellos a quienes sea de aplicación el régimen comunitario de extranjería. 
 
 Artículo 98.  Profesorado de enseñanzas deportivas.
 1. Para ejercer la docencia en las enseñanzas deportivas será necesario estar en 
@@ -1174,14 +1136,12 @@ compartirán la responsabilidad sobre la programación de las enseñanzas de los
 este último.
 
 ## Ficha `sub_div_012` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:00abceac6428 · fuente: - · ingesta: - -->
+<!-- hash:b02825f762f5 · fuente: - · ingesta: - -->
 
 Artículo 102.  Formación permanente.
 1. La formación permanente constituye un derecho y una obligación de todo el 
 profesorado y una responsabilidad de las Administraciones educativas y de los propios 
-centros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 971 –
+centros. 
 2. Los programas de formación permanente deberán contemplar la adecuación de los 
 conocimientos y métodos a la evolución de las ciencias y de las didácticas específicas, así 
 como todos aquellos aspectos de coordinación, orientación, tutoría, educación inclusiva, 
@@ -1235,9 +1195,7 @@ de los centros educativos facilitarán al profesorado la acreditación correspon
 
 Artículo 105.  Medidas para el profesorado de centros públicos.
 1. Corresponde a las Administraciones educativas, respecto del profesorado de los 
-centros públicos, adoptar las medidas oportunas para garantizar la debida protección y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 972 –
+centros públicos, adoptar las medidas oportunas para garantizar la debida protección y 
 asistencia jurídica, así como la cobertura de la responsabilidad civil, en relación con los 
 hechos que se deriven de su ejercicio profesional.
 2. Las Administraciones educativas, respecto al profesorado de los centros públicos, 
@@ -1277,7 +1235,7 @@ CAPÍTULO I
 Principios generales
 
 ## Ficha `sub_div_013` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:39d4857952b8 · fuente: - · ingesta: - -->
+<!-- hash:a40adc2e8c59 · fuente: - · ingesta: - -->
 
 Artículo 107.  Régimen jurídico.
 1. Los centros docentes que ofrezcan enseñanzas reguladas en esta Ley se regirán por 
@@ -1290,9 +1248,7 @@ profesional se estará a lo dispuesto en la Ley Orgánica 5/2002, de 19 de junio
 Cualificaciones y de la Formación Profesional y en las normas que la desarrollen.
 3. Corresponde a las Comunidades Autónomas regular la organización de los centros 
 que ofrezcan algunas de las enseñanzas artísticas superiores definidas como tales en el 
-artículo 45 de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 973 –
+artículo 45 de esta Ley. 
 4. Corresponde al Gobierno la regulación y la gestión de los centros docentes públicos 
 españoles en el exterior, a cuyos efectos podrá dictar normas singulares en la aplicación de 
 esta Ley a dichos centros en atención a sus especiales circunstancias.
@@ -1347,9 +1303,7 @@ escolares en la red de centros de titularidad pública.
 
 Artículo 110.  Accesibilidad, sostenibilidad y relaciones con el entorno.
 1. Los centros educativos existentes que no reúnan las condiciones de accesibilidad 
-exigidas por la legislación vigente en la materia, deberán adecuarse en los plazos y con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 974 –
+exigidas por la legislación vigente en la materia, deberán adecuarse en los plazos y con 
 arreglo a los criterios establecidos por la Ley 51/2003, de 2 de diciembre, de igualdad de 
 oportunidades, no discriminación y accesibilidad universal, y en sus normas de desarrollo.
 2. Las Administraciones educativas promoverán programas para adecuar las condiciones 
@@ -1373,7 +1327,7 @@ CAPÍTULO II
 Centros públicos
 
 ## Ficha `sub_div_014` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:228d0d9df0e2 · fuente: - · ingesta: - -->
+<!-- hash:df1f14062522 · fuente: - · ingesta: - -->
 
 Artículo 116.  Conciertos.
 1. Los centros privados que ofrezcan enseñanzas declaradas gratuitas en esta Ley y 
@@ -1412,13 +1366,11 @@ titular.
 6. Las Administraciones educativas podrán concertar, con carácter preferente, las 
 enseñanzas de ciclos formativos de grado básico que, conforme a lo previsto en la presente 
 Ley, los centros privados concertados de educación secundaria obligatoria impartan a su 
-alumnado. Dichos conciertos tendrán carácter general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 978 –
+alumnado. Dichos conciertos tendrán carácter general. 
 7. El concierto para las enseñanzas postobligatorias tendrá carácter singular.
 
 ## Ficha `sub_div_015` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:22ceff2093cc · fuente: - · ingesta: - -->
+<!-- hash:6e6b5ea82913 · fuente: - · ingesta: - -->
 
 Artículo 128.  Composición.
 1. El Claustro de profesores es el órgano propio de participación de los profesores en el 
@@ -1459,9 +1411,7 @@ impartan clase en el mismo curso, así como la colaboración y el trabajo en equ
 profesores que impartan clase a un mismo grupo de alumnos.
 2. En los institutos de educación secundaria existirán, entre los órganos de coordinación 
 docente, departamentos de coordinación didáctica que se encargarán de la organización y 
-desarrollo de las enseñanzas propias de las materias o módulos que se les encomienden.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 986 –
+desarrollo de las enseñanzas propias de las materias o módulos que se les encomienden. 
 CAPÍTULO IV
 Dirección de los centros públicos
 
@@ -1488,7 +1438,7 @@ los equipos directivos en relación con el personal y los recursos materiales y 
 organización de programas y cursos de formación.
 
 ## Ficha `sub_div_016` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:2f5c9385703c · fuente: - · ingesta: - -->
+<!-- hash:da4d5b95a3f6 · fuente: - · ingesta: - -->
 
 Artículo 151.  Funciones de la inspección educativa.
 Las funciones de la inspección educativa son las siguientes:
@@ -1502,9 +1452,7 @@ demás disposiciones vigentes que afecten al sistema educativo.
 e) Velar por el cumplimiento y aplicación de los principios y valores recogidos en esta 
 Ley, incluidos los destinados a fomentar la igualdad real entre hombres y mujeres.
 f) Asesorar, orientar e informar a los distintos sectores de la comunidad educativa en el 
-ejercicio de sus derechos y en el cumplimiento de sus obligaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 993 –
+ejercicio de sus derechos y en el cumplimiento de sus obligaciones. 
 g) Emitir los informes solicitados por las Administraciones educativas respectivas o que 
 se deriven del conocimiento de la realidad propio de la inspección educativa, a través de los 
 cauces reglamentarios.
@@ -1558,9 +1506,7 @@ Artículo 154.  Organización de la inspección educativa.
 2. La estructura a la que se refiere el apartado anterior podrá organizarse sobre la base 
 de los perfiles profesionales de los inspectores, entendidos en función de los criterios 
 siguientes: titulaciones universitarias, cursos de formación en el ejercicio de la inspección, 
-experiencia profesional en la docencia y experiencia en la propia inspección educativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 994 –
+experiencia profesional en la docencia y experiencia en la propia inspección educativa. 
 3. En los procedimientos para la provisión de puestos de trabajo en la inspección 
 educativa podrán tenerse en consideración las necesidades de las respectivas 
 Administraciones educativas y podrá ser valorada como mérito la especialización de los 
@@ -1582,7 +1528,7 @@ El Gobierno, en el informe anual al que hace referencia el artículo 147 de esta
 incluirá los datos relativos al gasto público en educación.
 
 ## Ficha `sub_div_017` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:c3334a5369d2 · fuente: - · ingesta: - -->
+<!-- hash:d1a8991ef0eb · fuente: - · ingesta: - -->
 
 Artículo 157.  Recursos para la mejora de los aprendizajes y apoyo al profesorado.
 1. Corresponde a las Administraciones educativas proveer los recursos necesarios para 
@@ -1611,9 +1557,7 @@ en vigor de la misma. En dicho calendario se establecerá la implantación de lo
 las enseñanzas correspondientes.
 Disposición adicional segunda.  Enseñanza de la Religión.
 1. La enseñanza de la religión católica se ajustará a lo establecido en el Acuerdo sobre 
-Enseñanza y Asuntos Culturales suscrito entre la Santa Sede y el Estado español.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 995 –
+Enseñanza y Asuntos Culturales suscrito entre la Santa Sede y el Estado español. 
 A tal fin, y de conformidad con lo que disponga dicho Acuerdo, se incluirá la religión 
 católica como área o materia en los niveles educativos que corresponda, que será de oferta 
 obligatoria para los centros y de carácter voluntario para los alumnos y alumnas.
@@ -1665,9 +1609,7 @@ Disposición adicional sexta.  Bases del régimen estatutario de la función pú
 1. Son bases del régimen estatutario de los funcionarios públicos docentes, además de 
 las recogidas, con tal carácter, en la Ley 30/1984, de 2 de agosto, de Medidas para la 
 Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, las reguladas 
-por esta Ley y la normativa que la desarrolle, para el ingreso, la movilidad entre los cuerpos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 996 –
+por esta Ley y la normativa que la desarrolle, para el ingreso, la movilidad entre los cuerpos 
 docentes, la reordenación de los cuerpos y escalas, y la provisión de plazas mediante 
 concursos de traslados de ámbito estatal. El Gobierno desarrollará reglamentariamente 
 dichas bases en aquellos aspectos básicos que sean necesarios para garantizar el marco 
@@ -1681,12 +1623,10 @@ determinen en los centros docentes de enseñanza dependientes de aquéllas, así
 garantizar la posible concurrencia de los funcionarios de su ámbito d
 
 ## Ficha `sub_div_018` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:bf5425c8ab9f · fuente: - · ingesta: - -->
+<!-- hash:960fc83cf2f7 · fuente: - · ingesta: - -->
 
 e Catedráticos de Música y Artes Escénicas y de Artes Plásticas y 
-Diseño, realizarán las funciones que se les encomiendan en esta ley y las que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 998 –
+Diseño, realizarán las funciones que se les encomiendan en esta ley y las que 
 reglamentariamente se determinen. Los funcionarios de los Cuerpos de Catedráticos y 
 Catedráticas de Enseñanzas Artísticas Superiores realizarán las funciones que se dispongan 
 en su normativa específica.
@@ -1740,9 +1680,7 @@ Ingeniero o Ingeniera y Arquitecto o Arquitecta, correspondiente u otros título
 Superior de Formación Profesional declarados equivalentes, a efectos de docencia, además 
 de la formación pedagógica y didáctica a la que se refiere el artículo 100.2 de esta ley, o la 
 establecida para la capacitación pedagógica y didáctica de Técnicos Superiores o 
-equivalente, así como superar el correspondiente proceso selectivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 999 –
+equivalente, así como superar el correspondiente proceso selectivo. 
 3. Para el ingreso en el Cuerpo de Profesores y Profesoras de Enseñanzas Artísticas 
 Profesionales será necesario estar en posesión del título de Grado o titulación equivalente a 
 efectos de docencia, además de la formación pedagógica y didáctica a la que se refiere el 
@@ -1781,7 +1719,7 @@ correspondiente proceso selectivo.
 3. Para acceder al cuerpo de cat
 
 ## Ficha `sub_div_019` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:9316c1f4cb22 · fuente: - · ingesta: - -->
+<!-- hash:b7e9c65260e8 · fuente: - · ingesta: - -->
 
 edráticos de escuelas oficiales de idiomas, será 
 necesario pertenecer al cuerpo de profesores de escuelas oficiales de idiomas y estar en 
@@ -1801,9 +1739,7 @@ enseñanza primaria mantendrá los efectos que le otorga la legislación vigente
 2. Las referencias establecidas en esta Ley en relación con las distintas titulaciones 
 universitarias, lo son sin perjuicio de las normas que por el Gobierno se dicten para el 
 establecimiento, reforma o adaptación de las modalidades cíclicas de cada enseñanza y de 
-los títulos correspondientes, en virtud de la autorización otorgada al mismo por el artículo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1000 –
+los títulos correspondientes, en virtud de la autorización otorgada al mismo por el artículo 
 88.2 de la Ley Orgánica 6/2001, de 21 de diciembre, de Universidades, con el fin de cumplir 
 las líneas generales que emanen del Espacio Europeo de enseñanza superior.
 Disposición adicional duodécima.  Ingreso y promoción interna.
@@ -1859,9 +1795,7 @@ ocupando, con carácter definitivo en el ámbito de la Administración pública 
 plazas del cuerpo y especialidad a las que acceden, podrán optar, en las condiciones que se 
 establezcan en las respectivas convocatorias, por permanecer en las mismas.
 4. El acceso al cuerpo de Inspectores de educación se realizará mediante concurso- 
-oposición. Los aspirantes deberán contar con una antigüedad mínima de ocho años en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1001 –
+oposición. Los aspirantes deberán contar con una antigüedad mínima de ocho años en 
 alguno de los cuerpos que integran la función pública docente y una experiencia docente de 
 igual duración. Las Administraciones educativas convocarán el concurso-oposición 
 correspondiente con sujeción a los siguientes criterios:
@@ -1875,7 +1809,7 @@ aspirantes, así como los conocimientos pedagógicos, de administración y legis
 educativa para el de
 
 ## Ficha `sub_div_020` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:3db91f10e940 · fuente: - · ingesta: - -->
+<!-- hash:a0c81390a20f · fuente: - · ingesta: - -->
 
 sempeño de la misma.
 c) En las convocatorias de acceso al cuerpo de inspectores, las Administraciones 
@@ -1919,9 +1853,7 @@ Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, 
 hubieran accedido al cuerpo de Inspectores de educación a la entrada en vigor de esta Ley, 
 podrán continuar desempeñando la función inspectora con carácter definitivo y hasta su 
 jubilación como funcionarios, de conformidad con las disposiciones por las que accedieron al 
-mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1002 –
+mismo. 
 Disposición adicional decimocuarta.  Centros autorizados para impartir la modalidad de 
 ciencias de la naturaleza y de la salud y la modalidad de tecnología en bachillerato.
 Los centros docentes privados de bachillerato que a la entrada en vigor de la presente 
@@ -1965,15 +1897,11 @@ de la programación de las actividades de dichos centros.
 7. Las Administraciones educativas, deportivas y municipales, colaborarán para el 
 establecimiento de procedimientos que permitan el doble uso de las instalaciones deportivas 
 pertenecientes a los centros docentes o a los municipios.
-Disposición adicional decimosexta.  Denominación de las etapas educativas.
-Las referencias, contenidas en la Ley Orgánica 8/1985, de 3 de julio, Reguladora del 
-Derecho a la Educación, a los niveles educativos se entienden sustituidas por las 
-den
+Disposición adicional decimosexta. Denominación de las etapas educativas.
+Las referencias, contenidas en la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, a los niveles educativos se entienden sustituidas por las denominaciones que, para los distintos niveles y etapas educativas y para los respectivos centros, se establecen en esta Ley.
 
 ## Ficha `sub_div_021` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:113d76c47b80 · fuente: - · ingesta: - -->
-
-§ 24
+<!-- hash:92e1cae36d81 · fuente: - · ingesta: - -->
 
 Ley 3/2023, de 28 de febrero, de Empleo
 
@@ -2048,8 +1976,6 @@ tiene como reto y objetivo impulsar, en el marco del diálogo social, la reforma
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1018 –
 
 laboral español para adecuarlo a la realidad y necesidades actuales y de manera que
 
@@ -2162,13 +2088,9 @@ otros indicadores objetivos que permitan ir cerrando la brecha relativa que exis
 España y los países de la UE-8 o la creación de un sistema de evaluación y monitorización
 
 ## Ficha `sub_div_022` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:cfa44118c895 · fuente: - · ingesta: - -->
+<!-- hash:e96aeb98e1a3 · fuente: - · ingesta: - -->
 
-de las políticas activas eficaz mediante una sistematización de toda la información y la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1019 –
+de las políticas activas eficaz mediante una sistematización de toda la información y la 
 
 inclusión de criterios clave como el éxito de inserción laboral o la calidad del empleo
 
@@ -2280,11 +2202,7 @@ términos de los Reglamentos (UE) 2016/589, de 13 abril 2016, 2018/1724, de 2 oc
 
 y 2019/1149, de 20 junio 2019, y demás normativa concordante de la Unión Europea y del
 
-Espacio Económico Europeo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1020 –
+Espacio Económico Europeo. 
 
 El Título II se refiere a la ordenación básica de los servicios públicos de empleo de las
 
@@ -2343,7 +2261,7 @@ que deben actuar en coordinación o colaboración con los servicios públicos de
 correspondientes niveles territoriales y competenciales. La prestación de estos servicios
 
 ## Ficha `sub_div_023` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:a2b3032a16aa · fuente: - · ingesta: - -->
+<!-- hash:7706b25d9c48 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto y finalidad de la Ley.
 La presente ley establece el marco de ordenación de las políticas públicas de empleo y 
@@ -2390,9 +2308,7 @@ c) Intermediación laboral: Conjunto de acciones destinadas a proporcionar a las
 personas trabajadoras un empleo adecuado a sus características y facilitar a las entidades 
 empleadoras las personas trabajadoras más apropiadas a sus requerimientos y necesidades 
 desde un enfoque integral. Incluye actividades de prospección y captación de ofertas de 
-empleo, puesta en contacto y colocación, recolocación y selección de personas trabajadoras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1026 –
+empleo, puesta en contacto y colocación, recolocación y selección de personas trabajadoras. 
 En cualquier caso, para que se considere intermediación o colocación laboral, el 
 conjunto de acciones descritas no debe llevarse a cabo exclusivamente por medios 
 automatizados.
@@ -2433,7 +2349,7 @@ colocación, centros y entidades de formación y demás organizaciones que asuma
 papel.
 
 ## Ficha `sub_div_024` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:019d4e15745f · fuente: - · ingesta: - -->
+<!-- hash:ee3662fc4d60 · fuente: - · ingesta: - -->
 
 recursos sino también a su aplicación a las políticas activas y a su suficiencia, de acuerdo
 
@@ -2489,11 +2405,7 @@ adoptar criterios de distribución de carácter plurianual con los límites fija
 
 47.2 de Ley 47/2003, de 26 de noviembre, siempre que se autorice por el Consejo de
 
-Ministros, previo informe del Ministerio de Hacienda y Función Pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1024 –
+Ministros, previo informe del Ministerio de Hacienda y Función Pública. 
 
 La aplicación de esta especialidad se incluirá en el Acuerdo del Consejo de Ministros que
 
@@ -2599,11 +2511,7 @@ Por último, esta ley cumple con el principio de eficiencia, dado que su aplicac
 
 impone cargas administrativas innecesarias o accesorias y permite una gestión eficiente de
 
-los recursos públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1025 –
+los recursos públicos. 
 
 TÍTULO I
 
@@ -2614,7 +2522,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_025` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:9643a9572067 · fuente: - · ingesta: - -->
+<!-- hash:51e091cedb82 · fuente: - · ingesta: - -->
 
 tiene naturaleza de servicio público, con independencia de la entidad que la realice, por lo
 
@@ -2672,11 +2580,7 @@ cuando así se considere adecuado para alcanzar los objetivos más arriba referi
 
 cualquier caso, para dotar a las políticas activas de empleo de mayor transparencia,
 
-favorecer el intercambio de buenas prácticas y mejorar la eficacia y eficiencia del gasto, tales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1021 –
+favorecer el intercambio de buenas prácticas y mejorar la eficacia y eficiencia del gasto, tales 
 
 políticas serán objeto de balances o memorias anuales, en que se expresarán gastos y
 
@@ -2791,13 +2695,9 @@ y promueve el acceso a los incentivos de empleo a aquellas empresas que, enmarca
 sectores con una diferencia entre el porcentaje de empleo masculino y femenino superior a
 
 ## Ficha `sub_div_026` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:f82aef7ef0c6 · fuente: - · ingesta: - -->
+<!-- hash:369b5597f619 · fuente: - · ingesta: - -->
 
-la media, en el último ejercicio hayan incrementado la proporción de trabajadoras. Y la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1022 –
+la media, en el último ejercicio hayan incrementado la proporción de trabajadoras. Y la 
 
 norma posibilita, así mismo, el desarrollo de medidas de impulso a la incorporación de
 
@@ -2911,11 +2811,7 @@ presentadas a los servicios públicos de empleo, la información y asesoramiento
 
 contratación y las medidas de apoyo a la misma o la información y asesoramiento sobre la
 
-difusión de ofertas en el ámbito de la Unión Europea a través de la Red EURES.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1023 –
+difusión de ofertas en el ámbito de la Unión Europea a través de la Red EURES. 
 
 Por último, también se incluye un catálogo de compromisos a asumir por las personas
 
@@ -2974,7 +2870,7 @@ presupuestarios para mejorar la eficacia y eficiencia de las políticas activas.
 El enfoque presupuestario debe abordarse atendiendo no solo a la procedencia de los
 
 ## Ficha `sub_div_027` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:73a75043ace7 · fuente: - · ingesta: - -->
+<!-- hash:112ecbf93f44 · fuente: - · ingesta: - -->
 
 Artículo 9.  Conferencia Sectorial de Empleo y Asuntos Laborales.
 1. La Conferencia Sectorial de Empleo y Asuntos Laborales es el órgano de colaboración 
@@ -3009,9 +2905,7 @@ Comunidades Autónomas, así como a gestionar por la Agencia Española de Empleo
 servicios y programas señalados en el artículo 22 h) y deliberar sobre los programas 
 desarrollados con cargo a esos créditos, según lo establecido en el artículo 62.
 e) Acordar la asignación de recursos financieros para el sistema de formación en el 
-trabajo en el ámbito de las Comunidades Autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1031 –
+trabajo en el ámbito de las Comunidades Autónomas. 
 f) Identificar los colectivos prioritarios para la política de empleo en el ámbito estatal, así 
 como los objetivos cualitativos y cuantitativos que deberán cumplirse en relación con los 
 mismos y analizar las causas de abandono de la condición de persona demandante de 
@@ -3039,7 +2933,7 @@ autonómicos la concreción del alcance de las medidas a adoptar, en función de
 respectivas competencias.
 
 ## Ficha `sub_div_028` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:4cccb24bb42d · fuente: - · ingesta: - -->
+<!-- hash:ce83832b2827 · fuente: - · ingesta: - -->
 
 Artículo 8.  Sistema Nacional de Empleo.
 1. Integran el Sistema Nacional de Empleo todas las estructuras administrativas, 
@@ -3073,9 +2967,7 @@ Conferencia Sectorial de Empleo y Asuntos Laborales.
 d) Informar, proponer y recomendar a las Administraciones públicas sobre cuestiones 
 relacionadas con las políticas activas de empleo y de intermediación para el empleo.
 e) Analizar el mercado laboral en los distintos sectores de actividad y ámbitos territoriales 
-con el fin de adecuar las políticas activas de empleo y de intermediación para el empleo a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1030 –
+con el fin de adecuar las políticas activas de empleo y de intermediación para el empleo a 
 sus necesidades, así como para determinar la situación nacional de empleo que contribuya a 
 la determinación de la necesidad de contratar personas trabajadoras extranjeras en el 
 exterior, de acuerdo con la normativa derivada de la política migratoria.
@@ -3098,7 +2990,7 @@ empleo de las Comunidades Autónomas en la Red Europea de Servicios Públicos de
 Empleo (PES Network).
 
 ## Ficha `sub_div_029` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:b2718dc652e8 · fuente: - · ingesta: - -->
+<!-- hash:592609c9d90b · fuente: - · ingesta: - -->
 
 Artículo 10.  Consejo General del Sistema Nacional de Empleo.
 1. El Consejo General del Sistema Nacional de Empleo es el órgano consultivo y de 
@@ -3129,9 +3021,7 @@ trabajo, todas aquellas funciones que le correspondan en el ámbito de competenc
 formación en el trabajo. Para el desarrollo de estas funciones se creará la Comisión Estatal 
 de Formación en el trabajo.
 e) Cualesquiera otras funciones que legal o reglamentariamente se le atribuyan o que 
-favorezcan la necesaria consulta y participación en la política de empleo de interlocutores NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1032 –
+favorezcan la necesaria consulta y participación en la política de empleo de interlocutores 
 sociales, Administraciones competentes en materia de empleo y sectores de la economía 
 social y del trabajo autónomo.
 CAPÍTULO III
@@ -3163,7 +3053,7 @@ b) El Plan Anual para el Fomento del Empleo Digno.
 c) El Sistema Público Integrado de Información de los Servicios de Empleo.
 
 ## Ficha `sub_div_030` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:87a484d232d0 · fuente: - · ingesta: - -->
+<!-- hash:67bbd1656927 · fuente: - · ingesta: - -->
 
 Artículo 4.  Objetivos de la política de empleo.
 Son objetivos de la política de empleo:
@@ -3180,9 +3070,7 @@ individuales y familiares.
 c) El mantenimiento del empleo y la progresión profesional de las personas ocupadas, 
 mediante la mejora y la actualización preventivas y activas de sus cualificaciones a través de 
 la formación en el trabajo, así como la difusión de nuevos yacimientos de empleo, 
-especialmente en el caso de sectores, enclaves o empresas en proceso de reconversión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1027 –
+especialmente en el caso de sectores, enclaves o empresas en proceso de reconversión. 
 d) La ampliación y mejora de las cualificaciones, competencias, habilidades y 
 empleabilidad de personas desempleadas y ocupadas, señaladamente mediante la 
 detección y atención de sus necesidades e intereses formativos y de readaptación 
@@ -3220,48 +3108,19 @@ de actuaciones a medio y largo plazo.
 ñ) La atención y asesoramiento a las personas, empresas y demás entidades 
 empleadoras, así como la prospección de necesidades del tejido productivo.
 
-Artículo 5.  Principios rectores de la política de empleo.
+Artículo 5. Principios rectores de la política de empleo.
 Son principios rectores de la política de empleo:
-a) Los principios de igualdad y no discriminación en el acceso y consolidación del 
-empleo y desarrollo profesional por motivo de edad, sexo, discapacidad, salud, orientación 
-sexual, identidad de género, expresión de género, características sexuales, nacionalidad, 
-origen racial o étnico, religión o creencias, opinión política, afiliación sindical, así como por 
-razón de lengua, dentro del Estado español o cualquier otra condición o circunstancia 
-personal, familiar o social favoreciendo de esta manera la cohesión social. Tales principios 
-regirán, en particular, el diseño y ejecución de las políticas de empleo, la garantía y 
-cumplimiento de los servicios garantizados y compromisos reconocidos en esta ley, así como 
-el acceso a los servicios de empleo, básicos y complementarios, y otros programas o 
-actuaciones orientados a la inserción, permanencia o progresión en el mercado de trabajo.
-b) El principio de transparencia en el funcionamiento del mercado de trabajo, a cuyos 
-efectos deberán difundirse, a través del Sistema Público Integrado de Información de los 
-Servicios de Empleo, las políticas de empleo diseñadas, en los diferentes niveles, por las 
-Administraciones competentes en la materia, los servicios de empleo, básicos y 
-complementarios, prestados, así como las ofertas y demandas de empleo gestionadas.
-c) Los principios de colaboración institucional y coordinación entre la Agencia Española 
-de Empleo, los Servicios Públicos de Empleo Autonómicos y las demás Administraciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1028 –
-públicas con competencias en la materia, en el marco de la Estrategia Española de Apoyo 
-Activo al Empleo y la Estrategia coordinada para el empleo de la Unión Europea, 
-promoviendo la cohesión y el equilibrio territorial y garantizando la igualdad de acceso a las 
-políticas activas de empleo a cualquier persona en todo el Estado.
-d) Los principios de adaptación, acompañamiento y activación, a fin de promover una 
-atención personalizada adecuada a las necesidades de las personas y empresas usuarias 
-de los servicios públicos de empleo, así como la activación laboral de la población en edad 
-de trabajar.
-e) Los principios de eficacia y eficiencia en el diseño y ejecución de las políticas de 
-empleo, así como en la prestación de los servicios de empleo, básicos y complementarios, a 
-las personas demandantes y personas, empresas u otras entidades empleadoras usuarias, a 
-cuyos efectos se establecerán las correspondientes herramientas de seguimiento y control 
-de calidad.
-f) El principio de adecuación a las características del territorio, teniendo en cuenta la 
-realidad del mercado de trabajo, las peculiaridades locales y sectoriales y los actores 
-socioeconómicos.
-Estos principios informarán, a su vez, todas las actuaciones de las entidades 
-colaboradoras de los servicios públicos de empleo.
+a) Los principios de igualdad y no discriminación en el acceso y consolidación del empleo y desarrollo profesional por motivo de edad, sexo, discapacidad, salud, orientación sexual, identidad de género, expresión de género, características sexuales, nacionalidad, origen racial o étnico, religión o creencias, opinión política, afiliación sindical, así como por razón de lengua, dentro del Estado español o cualquier otra condición o circunstancia personal, familiar o social favoreciendo de esta manera la cohesión social. Tales principios regirán, en particular, el diseño y ejecución de las políticas de empleo, la garantía y cumplimiento de los servicios garantizados y compromisos reconocidos en esta ley, así como el acceso a los servicios de empleo, básicos y complementarios, y otros programas o actuaciones orientados a la inserción, permanencia o progresión en el mercado de trabajo.
+b) El principio de transparencia en el funcionamiento del mercado de trabajo, a cuyos efectos deberán difundirse, a través del Sistema Público Integrado de Información de los Servicios de Empleo, las políticas de empleo diseñadas, en los diferentes niveles, por las Administraciones competentes en la materia, los servicios de empleo, básicos y complementarios, prestados, así como las ofertas y demandas de empleo gestionadas.
+c) Los principios de colaboración institucional y coordinación entre la Agencia Española de Empleo, los Servicios Públicos de Empleo Autonómicos y las demás Administraciones públicas con competencias en la materia, en el marco de la Estrategia Española de Apoyo Activo al Empleo y la Estrategia coordinada para el empleo de la Unión Europea, promoviendo la cohesión y el equilibrio territorial y garantizando la igualdad de acceso a las políticas activas de empleo a cualquier persona en todo el Estado.
+d) Los principios de adaptación, acompañamiento y activación, a fin de promover una atención personalizada adecuada a las necesidades de las personas y empresas usuarias de los servicios públicos de empleo, así como la activación laboral de la población en edad de trabajar.
+e) Los principios de eficacia y eficiencia en el diseño y ejecución de las políticas de empleo, así como en la prestación de los servicios de empleo, básicos y complementarios, a las personas demandantes y personas, empresas u otras entidades empleadoras usuarias, a cuyos efectos se establecerán las correspondientes herramientas de seguimiento y control de calidad.
+f) El principio de adecuación a las características del territorio, teniendo en cuenta la realidad del mercado de trabajo, las peculiaridades locales y sectoriales y los actores socioeconómicos.
+g) El principio de transparencia retributiva previa al empleo. En base a dicho principio las ofertas de empleo deberán incluir la retribución inicial del puesto, basada en criterios objetivos y neutros con respecto al género, y el convenio colectivo que resulte de aplicación. Además, las empresas y los agentes públicos o privados que intervengan en cualquier proceso de intermediación o colocación no podrán hacer a las personas solicitantes preguntas sobre su historial retributivo en sus relaciones laborales actuales o anteriores. En todo caso, los anuncios de las vacantes de trabajo y las denominaciones de los puestos de trabajo deben ser neutros con respecto al género, para asegurar el derecho a la igualdad de retribución por un mismo trabajo o un trabajo de igual valor, y facilitarse en un formato accesible para las personas con discapacidad, atendiendo a sus necesidades específicas. Asimismo, tanto las empresas como los agentes públicos o privados que intervengan en los procesos de selección y contratación, incluidos aquellos en los que utilicen procedimientos automáticos o sistemas algorítmicos, deberán garantizar durante su desarrollo el cumplimiento de los principios de igualdad de trato y no discriminación.
+Estos principios informarán, a su vez, todas las actuaciones de las entidades colaboradoras de los servicios públicos de empleo.
 
 ## Ficha `sub_div_031` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:fde396ee3b1b · fuente: - · ingesta: - -->
+<!-- hash:cb106232efd3 · fuente: - · ingesta: - -->
 
 Artículo 6.  Planificación de la política de empleo.
 1. La política de empleo se desarrollará, dentro de la planificación de la política 
@@ -3298,9 +3157,7 @@ con la Constitución y sus respectivos Estatutos de Autonomía, el desarrollo de
 empleo, el fomento del empleo y la ejecución de la legislación laboral y de los programas y 
 medidas que les hayan sido transferidos, así como de los programas comunes que se 
 establezcan, conjuntamente con el desarrollo y diseño de los programas propios adaptados 
-a las características territoriales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1029 –
+a las características territoriales. 
 3. Corresponde a las Corporaciones Locales, en el marco de sus competencias, la 
 colaboración y cooperación con las demás administraciones para el logro de los objetivos del 
 artículo 4 y demás contenidos en la legislación de referencia, siendo de especial relevancia 
@@ -3323,7 +3180,7 @@ CAPÍTULO II
 Gobernanza
 
 ## Ficha `sub_div_032` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:d26d93ae77a7 · fuente: - · ingesta: - -->
+<!-- hash:96dbbf952f3b · fuente: - · ingesta: - -->
 
 Artículo 12.  La Estrategia Española de Apoyo Activo al Empleo.
 1. El Gobierno, a propuesta del Ministerio de Trabajo y Economía Social, aprobará 
@@ -3348,9 +3205,7 @@ acompañamiento y asesoramiento de las personas y entidades usuarias de las ofic
 servicios de empleo y para garantizar un sistema de gestión que facilite la identificación de 
 perfiles, las necesidades formativas, la erradicación de sesgos y estereotipos de cualquier 
 índole, especialmente de género, edad y discapacidad, y la casación de ofertas y demandas 
-laborales. En particular, se evaluará el procesamiento y pertinencia de los datos incluidos en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1033 –
+laborales. En particular, se evaluará el procesamiento y pertinencia de los datos incluidos en 
 el Sistema Público Integrado de Información de los Servicios de Empleo, en orden a la 
 satisfacción de la demanda de empleo.
 d) El seguimiento y evaluación de los resultados a través de un sistema de indicadores 
@@ -3405,14 +3260,12 @@ empresarial, el trabajo autónomo y la economía social, así como las encaminad
 generación de empleo, actividad empresarial y dinamización e impulso del desarrollo 
 económico local.
 g) Eje 7. Mejora del marco institucional. Este Eje tiene carácter transversal, por lo que 
-afecta a todos los restantes. Recoge las acciones, medidas y actuaciones que van dirigidas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1034 –
+afecta a todos los restantes. Recoge las acciones, medidas y actuaciones que van dirigidas 
 a la mejora de la gestión, colaboración, coordinación y comunicación dentro del Sistema 
 Nacional de Empleo y el impulso a su modernización.
 
 ## Ficha `sub_div_033` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:308073a75823 · fuente: - · ingesta: - -->
+<!-- hash:99c72f48d931 · fuente: - · ingesta: - -->
 
 Artículo 13.  El Plan Anual para el Fomento del Empleo Digno.
 1. El Plan Anual concretará, con carácter anual, las directrices necesarias para alcanzar 
@@ -3466,14 +3319,12 @@ empresarial, el trabajo autónomo y la economía social, así como las encaminad
 generación de empleo, actividad empresarial y dinamización e impulso del desarrollo 
 económico local.
 f) Eje 6. Mejora del marco institucional. Este Eje tiene carácter transversal, por lo que 
-afecta a todos los restantes. Recoge las acciones, medidas y actuaciones que van dirigidas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1035 –
+afecta a todos los restantes. Recoge las acciones, medidas y actuaciones que van dirigidas 
 a la mejora de la gestión, colaboración, coordinación y comunicación dentro del Sistema 
 Nacional de Empleo y el impulso a su modernización.
 
 ## Ficha `sub_div_034` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:97cd91720db9 · fuente: - · ingesta: - -->
+<!-- hash:d8f996c69161 · fuente: - · ingesta: - -->
 
 Artículo 14.  El Sistema Público Integrado de Información de los Servicios de Empleo.
 El Sistema Público Integrado de Información de los Servicios Públicos de Empleo es el 
@@ -3527,9 +3378,7 @@ información relativa a las vacantes actuales y previsibles que existen o van a 
 empresas y servirá a la adecuada cobertura de las necesidades presentes y futuras de 
 estas, así como a la prospección de las mismas. El Sistema Público Integrado de 
 Información debe orientarse a una mejora continua en la calidad, eficacia y eficiencia de los 
-datos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1036 –
+datos. 
 El Sistema Nacional de Empleo dedicará medios personales, económicos y materiales 
 adecuados para la optimización continua en la obtención, gestión y procesamiento de los 
 datos que afectan al empleo y a la empleabilidad de las personas demandantes de los 
@@ -3548,7 +3397,7 @@ abiertos de toda información no sujeta a consideraciones de privacidad o someti
 propiedad intelectual o industrial.
 
 ## Ficha `sub_div_035` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:c90232990836 · fuente: - · ingesta: - -->
+<!-- hash:66b2e06d178e · fuente: - · ingesta: - -->
 
 Artículo 22.  Competencias.
 La Agencia Española de Empleo tendrá las siguientes competencias:
@@ -3592,9 +3441,7 @@ Comunidades Autónomas en las que vayan a ejecutarse los citados programas.
 3.º Servicios y programas dirigidos tanto a las personas demandantes de empleo como a 
 las personas ocupadas, para la mejora de su ocupación mediante la colaboración de la 
 Agencia Española de Empleo con órganos de la Administración General del Estado, 
-organismos públicos y las instituciones que forman el sector público estatal, para la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1040 –
+organismos públicos y las instituciones que forman el sector público estatal, para la 
 realización de acciones formativas, entre otras, aquellas que tengan como objetivo la 
 generación de empleo de calidad y la mejora de oportunidades de las personas trabajadoras, 
 en particular cuando se desarrollen en el marco de planes, estrategias o programas de 
@@ -3638,7 +3485,7 @@ CAPÍTULO II
 Los servicios públicos de empleo de las Comunidades Autónomas
 
 ## Ficha `sub_div_036` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:e6560e692848 · fuente: - · ingesta: - -->
+<!-- hash:ec85c8802994 · fuente: - · ingesta: - -->
 
 Artículo 17.  Toma de decisiones fundamentada en el análisis de datos, las evidencias 
 estadísticas y el análisis del mercado de trabajo.
@@ -3659,9 +3506,7 @@ necesarias para un tratamiento igualitario y no discriminatorio de cada individu
 de los servicios de empleo.
 3. Las decisiones y recomendaciones basadas en el análisis de datos, desagregados por 
 sexo, y en las evidencias estadísticas siempre podrán ser revisadas o modificadas por el 
-personal responsable de la tutorización y seguimiento individualizado de cada persona NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1038 –
+personal responsable de la tutorización y seguimiento individualizado de cada persona 
 demandante de servicios. La persona usuaria interesada o persona, empresa o entidad 
 empleadora usuaria tendrá acceso al contenido íntegro de dichas decisiones y 
 recomendaciones.
@@ -3709,9 +3554,7 @@ de evaluar y verificar el grado de cumplimiento de los objetivos y resultados ma
 adecuada utilización de los recursos asignados para alcanzarlos. También se someterá a la 
 supervisión continua de la Intervención General de la Administración del Estado, que 
 ejercerá, además, el control interno de la gestión económico-financiera. El control externo 
-corresponderá al Tribunal de Cuentas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1039 –
+corresponderá al Tribunal de Cuentas. 
 
 Artículo 21.  Estructura organizativa.
 La determinación de la estructura organizativa de la Agencia Española de Empleo se 
@@ -3727,7 +3570,7 @@ General del Estado y de los interlocutores sociales que garanticen un adecuado
 cumplimiento de sus competencias.
 
 ## Ficha `sub_div_037` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:20a231f64706 · fuente: - · ingesta: - -->
+<!-- hash:12f09509f096 · fuente: - · ingesta: - -->
 
 Artículo 39.  No discriminación.
 Sin perjuicio de la atención que debe observarse para combatir cualquier causa de 
@@ -3739,9 +3582,7 @@ otra circunstancia personal, familiar o social, así como la toma de cualquier d
 pueda implicar un sesgo o estereotipo negativo de las personas por estos motivos.
 Además, se evitará el establecimiento de criterios que presupongan que las personas 
 destinatarias son suficientemente mayores, suficientemente jóvenes o referentes al sexo o a 
-la discapacidad de estas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1047 –
+la discapacidad de estas. 
 CAPÍTULO III
 Intermediación
 
@@ -3795,12 +3636,10 @@ activas de empleo aprobados por los servicios públicos de empleo, podrán reali
 manera complementaria actuaciones de intermediación dirigidas a la inserción laboral de las 
 personas participantes en los mismos, en los términos establecidos en la normativa 
 reguladora correspondiente. En este supuesto, las citadas entidades no precisarán 
-constituirse como agencias de colocación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1048 –
+constituirse como agencias de colocación.
 
 ## Ficha `sub_div_038` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:b4f48791111c · fuente: - · ingesta: - -->
+<!-- hash:69be9b53130b · fuente: - · ingesta: - -->
 
 Artículo 34.  Concepto.
 Se entiende por empleabilidad, de acuerdo con el artículo 3, el conjunto de competencias 
@@ -3854,9 +3693,7 @@ y análisis deberán permitir identificar a los colectivos desprotegidos.
 Las tres tasas se harán públicas, se actualizarán de manera periódica y se mostrarán 
 desagregadas por sexo y edad.
 2. El análisis de la evolución de la tasa de empleabilidad y las evidencias estadísticas 
-ofrecidas por los patrones de atención relacionados con su mejora, tendrán como finalidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1046 –
+ofrecidas por los patrones de atención relacionados con su mejora, tendrán como finalidad 
 complementaria prestar apoyo y fiabilidad a la labor de orientación hacia las personas en 
 cuanto a su situación real ante el mercado de trabajo.
 3. El uso de herramientas de apoyo a la toma de decisiones basadas en el análisis de 
@@ -3896,7 +3733,7 @@ desarrollo de las carreras profesionales debe constituir una competencia transve
 programación de todas las actividades de empleabilidad.
 
 ## Ficha `sub_div_039` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:2c35ae29d7ab · fuente: - · ingesta: - -->
+<!-- hash:d26815ad731e · fuente: - · ingesta: - -->
 
 Artículo 23.  Definición y competencias.
 1. Son servicios públicos de empleo de las Comunidades Autónomas aquellos órganos o 
@@ -3909,9 +3746,7 @@ empleo, comunes y complementarios, a Corporaciones Locales o a otras entidades, 
 o privadas, que colaboren con los mismos. A tal efecto, las normativas autonómicas podrán 
 desarrollar la cartera complementaria de servicios de empleo, así como la implantación y 
 desarrollo de sus propios programas de empleo y de fomento de la actividad económica en 
-su ámbito territorial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1041 –
+su ámbito territorial. 
 3. En los términos previstos por la respectiva normativa autonómica, los servicios 
 públicos de empleo de las Comunidades Autónomas elaborarán los instrumentos de diseño, 
 planificación y coordinación de la política autonómica de empleo, elaborados en coordinación 
@@ -3964,9 +3799,7 @@ Autónomas podrán suscribir con entidades privadas, ya actúen estas individual
 mancomunadamente, acuerdos marco de vigencia máxima cuatrienal, en los términos de los 
 artículos 219 y siguientes de la Ley 9/2017, de 8 noviembre, de Contratos del Sector Público, 
 por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento 
-Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1042 –
+Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. 
 Tanto los acuerdos marco como los contratos basados en servicios se someterán a la 
 regulación contenida en la Ley 9/2017, de 8 noviembre y demás normativa de desarrollo.
 CAPÍTULO IV
@@ -3992,7 +3825,7 @@ permitidos por las sucesivas Leyes de Presupuestos Generales del Estado, para la
 eficaz y eficiente del Sistema Público Integrado de Información de los Servicios de Empleo.
 
 ## Ficha `sub_div_040` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:9af6b94a4b4a · fuente: - · ingesta: - -->
+<!-- hash:fac109b32046 · fuente: - · ingesta: - -->
 
 Artículo 43.  Agencias de colocación.
 1. Son agencias de colocación aquellas entidades, públicas o privadas, con o sin ánimo 
@@ -4039,9 +3872,7 @@ trabajadoras se hallasen en condiciones de aptitud para desempeñar el trabajo o
 que se trate.
 4. El falseamiento de la declaración responsable prevista en el apartado 2, así como el 
 incumplimiento de las obligaciones relacionadas en el apartado 3, serán causas de baja en 
-la condición de agencia de colocación, sin perjuicio de la aplicación del régimen sancionador NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1050 –
+la condición de agencia de colocación, sin perjuicio de la aplicación del régimen sancionador 
 correspondiente. La agencia de colocación que cause baja por estos motivos, no podrá 
 volver a tener dicha condición, aunque se ampare en nombre o razón social distintos, 
 durante los dos años siguientes a la fecha de baja.
@@ -4088,7 +3919,7 @@ CAPÍTULO IV
 Coordinación de políticas activas y de protección frente al desempleo
 
 ## Ficha `sub_div_041` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:13f41afaeeac · fuente: - · ingesta: - -->
+<!-- hash:d002a3fff8d3 · fuente: - · ingesta: - -->
 
 Artículo 42.  El servicio público de intermediación laboral.
 1. La intermediación laboral tiene la consideración de servicio de carácter público, con 
@@ -4146,9 +3977,7 @@ Sistema Público Integrado de Información de los Servicios de Empleo, así como
 requeridos por los servicios públicos de empleo para evaluar el resultado cualitativo y 
 cuantitativo de su intermediación.
 8. Toda actividad de intermediación, tanto respecto de la labor de prospección y 
-captación de ofertas de trabajo como de la casación de la oferta y demanda de empleo o la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1049 –
+captación de ofertas de trabajo como de la casación de la oferta y demanda de empleo o la 
 colocación, recolocación o selección de personal, se desarrollará atendiendo al cumplimiento 
 de los objetivos de la política de empleo y de los principios rectores de la misma.
 En particular, se respetará la igualdad real y efectiva de las personas oferentes y 
@@ -4160,7 +3989,7 @@ los datos personales de las personas demandantes de empleo por los agentes de
 intermediación.
 
 ## Ficha `sub_div_042` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:e258857c4e09 · fuente: - · ingesta: - -->
+<!-- hash:7929fcee50f0 · fuente: - · ingesta: - -->
 
 Artículo 32.  Desarrollo de las políticas activas de empleo.
 1. Las políticas definidas en el artículo anterior deberán desarrollarse en todo el Estado, 
@@ -4195,9 +4024,7 @@ fomento del empleo digno, así como plantear las mejoras necesarias.
 Comunidades Autónomas podrán celebrar contratos-programa para la ejecución de políticas 
 activas de empleo con otras entidades del sector público, singularmente con entidades 
 locales y universidades públicas, así como con las cámaras de comercio, industria, servicios 
-y, en su caso, navegación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1044 –
+y, en su caso, navegación. 
 Estos contratos-programa gozarán de naturaleza administrativa, quedando excluidos del 
 ámbito de aplicación de la Ley 9/2017, de 8 de noviembre, siempre que no tengan la 
 consideración de contratos públicos de acuerdo con la misma.
@@ -4250,14 +4077,12 @@ social y territorial, así como la igualdad de género.
 j) Impulsar la formación programada por las empresas, con la participación de la 
 representación legal de las personas trabajadoras, como vía ágil y flexible de responder a las 
 necesidades específicas de formación más inmediatas y cercanas a empresas y personas 
-trabajadoras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1045 –
+trabajadoras. 
 CAPÍTULO II
 Empleabilidad
 
 ## Ficha `sub_div_043` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:e1bbf0d3eb64 · fuente: - · ingesta: - -->
+<!-- hash:f35e49323905 · fuente: - · ingesta: - -->
 
 Artículo 30.  Especialización y profesionalización del personal de los servicios públicos de 
 empleo y las entidades colaboradoras.
@@ -4277,9 +4102,7 @@ autismo.
 como en la evaluación de las mismas, se procurará la adecuación de sus plantillas a los 
 fines de las actividades integrantes de las políticas activas de empleo.
 En particular, deberá ponderarse la profesionalización de las mismas a través de los 
-indicadores que sean pertinentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1043 –
+indicadores que sean pertinentes. 
 TÍTULO III
 Políticas activas de empleo
 CAPÍTULO I
@@ -4301,7 +4124,7 @@ empleo, la prestación de los servicios especializados para facilitar su inserci
 su caso, el mantenimiento del empleo y la promoción profesional.
 
 ## Ficha `sub_div_044` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:6ae590147c2e · fuente: - · ingesta: - -->
+<!-- hash:173593d32bc2 · fuente: - · ingesta: - -->
 
 Artículo 47.  Solicitantes y perceptores de prestaciones, subsidios u otras rentas orientadas 
 a la protección económica frente a la situación de desempleo.
@@ -4310,9 +4133,7 @@ por cese de actividad deberán adquirir la condición de personas demandantes de
 de empleo, siendo titulares de los servicios garantizados y del acuerdo de actividad previstos 
 en esta ley. Así mismo, serán personas usuarias de los servicios públicos de empleo quienes 
 perciban otras rentas orientadas a la protección económica frente a la situación de 
-desempleo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1051 –
+desempleo. 
 La Agencia Española de Empleo, el Instituto Social de la Marina cuando sea competente 
 y los servicios públicos de empleo acordarán el procedimiento para la adquisición de la 
 condición de persona demandante de servicios de empleo por parte de las personas que 
@@ -4368,13 +4189,11 @@ acuerdos que se adopten en la Conferencia Sectorial de Empleo y Asuntos Laborale
 los convenios que se alcancen.
 
 ## Ficha `sub_div_045` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:b7570d17e2b4 · fuente: - · ingesta: - -->
+<!-- hash:1816783dd7dd · fuente: - · ingesta: - -->
 
 Artículo 49.  Programas y medidas de apoyo activo al empleo.
 1. Con objeto de favorecer el acceso o retorno al mercado de trabajo, la movilidad 
-funcional y geográfica, así como evitar la desprofesionalización y exclusión social de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1052 –
+funcional y geográfica, así como evitar la desprofesionalización y exclusión social de las 
 personas perceptoras de prestaciones, subsidios u otras rentas orientadas a la protección 
 económica frente a la situación de desempleo o cese de actividad se articularán programas 
 de fomento del empleo que permitan la compatibilización, al menos parcial, de tales 
@@ -4406,7 +4225,7 @@ CAPÍTULO V
 Colectivos de atención prioritaria para la política de empleo
 
 ## Ficha `sub_div_046` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:9d93645ff97b · fuente: - · ingesta: - -->
+<!-- hash:a8a1d29e6fa3 · fuente: - · ingesta: - -->
 
 Artículo 57.  Catálogo de servicios garantizados a personas, empresas y demás entidades 
 empleadoras.
@@ -4416,9 +4235,7 @@ agentes públicos y privados y con los interlocutores sociales y otras entidades
 colaboradoras, deben garantizar en todo el territorio nacional los servicios que se relacionan 
 a continuación a las personas, empresas y demás entidades empleadoras demandantes de 
 servicios de empleo, con objeto de facilitar su acceso a una información de calidad sobre las 
-modalidades de contratación y las ayudas a las mismas, así como procesos eficaces de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1058 –
+modalidades de contratación y las ayudas a las mismas, así como procesos eficaces de 
 difusión de sus necesidades de personas trabajadoras y procesos de captación de personas 
 candidatas.
 2. Los servicios garantizados serán los siguientes:
@@ -4472,9 +4289,7 @@ Artículo 59.  Compromisos de las personas, empresas y demás entidades empleado
 usuarias de los servicios de empleo.
 Las personas, empresas y demás entidades empleadoras usuarias de los servicios de 
 empleo, para poder acceder a los servicios garantizados regulados en el artículo 57.2, están 
-sujetas a los siguientes compromisos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1059 –
+sujetas a los siguientes compromisos: 
 a) Colaborar activamente con los servicios públicos de empleo en la planificación de las 
 actividades formativas.
 b) Comunicar los puestos vacantes con los que cuenten, en los términos que 
@@ -4490,7 +4305,7 @@ b) Las personas, empresas y demás entidades empleadoras, cualquiera que sea su
 forma jurídica.
 
 ## Ficha `sub_div_047` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:219e968253b6 · fuente: - · ingesta: - -->
+<!-- hash:d0d3c8e7af9c · fuente: - · ingesta: - -->
 
 Artículo 52.  Políticas de empleo para mayores de cuarenta y cinco años.
 Se considerarán colectivos prioritarios de las políticas de empleo las personas 
@@ -4543,9 +4358,7 @@ de las Personas con discapacidad y de su inclusión social, los servicios públi
 diseñarán y pondrán en marcha acciones positivas dirigidas a las personas con 
 discapacidad. Las medidas más adecuadas del catálogo de instrumentos de empleabilidad, 
 a la vista del perfil de las personas demandantes de servicios de empleo, serán objeto de las 
-adaptaciones necesarias para su plena efectividad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1055 –
+adaptaciones necesarias para su plena efectividad. 
 4. La Agencia Española de Empleo y los servicios públicos de empleo autonómicos, así 
 como las entidades privadas y colaboradoras que se determinen reglamentariamente, 
 podrán cooperar en el diseño, organización, puesta en marcha y ejecución de los servicios 
@@ -4571,7 +4384,7 @@ evidencias estadísticas que muestren su impacto y efectividad en esa mejora.
 3. El contenido y alcance de los mismos se determinarán reglamentariamente.
 
 ## Ficha `sub_div_048` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:8a25550f08b0 · fuente: - · ingesta: - -->
+<!-- hash:d99a64f11c8a · fuente: - · ingesta: - -->
 
 Artículo 50.  Colectivos de atención prioritaria para la política de empleo.
 1. El Gobierno y las Comunidades Autónomas adoptarán, de acuerdo con los preceptos 
@@ -4597,9 +4410,7 @@ públicas, personas descendientes en primer grado de las mujeres víctimas de vi
 género y personas adultas con menores de dieciséis años o mayores dependientes a cargo, 
 especialmente si constituyen familias monomarentales y monoparentales, entre otros 
 colectivos de especial vulnerabilidad, que son de atención prioritaria en las políticas activas 
-de empleo, u otros que se puedan determinar en el marco del Sistema Nacional de Empleo. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1053 –
+de empleo, u otros que se puedan determinar en el marco del Sistema Nacional de Empleo. 
 Asimismo, los programas específicos y las medidas de acción positiva se reforzarán en los 
 supuestos en que se produzcan situaciones de interseccionalidad.
 Respecto al colectivo de personas con discapacidad, se reconocerá como personas con 
@@ -4655,14 +4466,12 @@ segregación ocupacional.
 4. Los servicios de empleo pondrán en marcha acciones de empleabilidad dedicadas 
 exclusivamente a mujeres demandantes de servicios de empleo en aquellos ámbitos con 
 mayor infrarrepresentación femenina. En particular, se organizarán iniciativas de este tipo 
-destinadas a la promoción hacia los grupos profesionales superiores. A estos fines, se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1054 –
+destinadas a la promoción hacia los grupos profesionales superiores. A estos fines, se 
 desarrollarán algunas de las acciones consideradas más eficientes de entre las incluidas en 
 el catálogo de instrumentos de empleabilidad.
 
 ## Ficha `sub_div_049` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:8757836f06f3 · fuente: - · ingesta: - -->
+<!-- hash:d94161cabae5 · fuente: - · ingesta: - -->
 
 Artículo 61.  Cartera común de servicios del Sistema Nacional de Empleo y carteras 
 propias.
@@ -4695,14 +4504,12 @@ de un asistente virtual y requerirá el establecimiento de un sistema electróni
 identificación individual de personas y empresas usuarias de los servicios. El asistente virtual 
 facilitará la accesibilidad e inmediatez en la atención.
 Se asegurará, en todo caso, la autonomía de definición y gestión por parte de los 
-servicios públicos de empleo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1060 –
+servicios públicos de empleo. 
 TÍTULO V
 Financiación
 
 ## Ficha `sub_div_050` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:12489b6d93b8 · fuente: - · ingesta: - -->
+<!-- hash:03f946bc45d9 · fuente: - · ingesta: - -->
 
 Artículo 62.  Régimen presupuestario de fondos de empleo de ámbito nacional.
 1. El Estado tiene las competencias en materia de fondos de empleo de ámbito nacional, 
@@ -4754,9 +4561,7 @@ esta situación la necesidad de subsanar el incumplimiento detectado.
 5. Del total de los fondos de empleo de ámbito nacional se establecerá una reserva de 
 crédito, no sujeta a la distribución a que se hace referencia en los apartados anteriores para 
 gestionar por el órgano competente de la Administración General del Estado, en la ejecución 
-de los servicios y programas señalados en el artículo 22 h).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1061 –
+de los servicios y programas señalados en el artículo 22 h). 
 
 Artículo 63.  Políticas activas de empleo cofinanciadas por los fondos de la Unión Europea.
 1. En la distribución de los fondos a gestionar por las Comunidades Autónomas se 
@@ -4857,7 +4662,7 @@ efectuará a través de la Cartera Común de Servicios del Sistema Nacional de E
 se refiere el artículo 61.
 
 ## Ficha `sub_div_052` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:e096a2ff06d3 · fuente: - · ingesta: - -->
+<!-- hash:fa23bf7a28df · fuente: - · ingesta: - -->
 
 Artículo 56.  Catálogo de servicios garantizados a personas demandantes de servicios de
 
@@ -4913,11 +4718,7 @@ maternidad y el cuidado de personas menores o mayores.
 
 La tutorización permitirá identificar a la persona que acompañará a la persona
 
-demandante de los servicios de empleo, una vez evaluado en función de su empleabilidad, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1056 –
+demandante de los servicios de empleo, una vez evaluado en función de su empleabilidad, 
 
 en la ejecución de su itinerario personalizado para el empleo y en su revisión y actualización,
 
@@ -5029,11 +4830,7 @@ e) Asesoramiento para el autoempleo y el emprendimiento con garantías, con apoy
 
 integral y acompañamiento a la activación de proyectos viables, incluida la realización de
 
-una auditoría de viabilidad, y prestará especial atención a las necesidades específicas de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1057 –
+una auditoría de viabilidad, y prestará especial atención a las necesidades específicas de las 
 
 mujeres. Se prestará especial soporte a iniciativas generadoras de trabajo autónomo,
 
@@ -5054,7 +4851,7 @@ Para facilitar la inmediatez en la atención y la adaptación a las necesidades 
 personas usuarias, debe facilitarse la accesibilidad a las actividades y servicios y el
 
 ## Ficha `sub_div_053` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:2a8070c709af · fuente: - · ingesta: - -->
+<!-- hash:1b5ea9ee927c · fuente: - · ingesta: - -->
 
 Artículo 70.  Otras iniciativas de evaluación.
 
@@ -5090,11 +4887,7 @@ Agencia Española de Empleo de forma universal en sus derechos y obligaciones.
 
 3. El personal funcionario que preste sus servicios en el Servicio Público de Empleo
 
-Estatal, O.A., pasará a depender de la Agencia Española de Empleo en la situación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1063 –
+Estatal, O.A., pasará a depender de la Agencia Española de Empleo en la situación 
 
 administrativa que estuviera a la entrada en vigor de esta norma en su cuerpo o escala de
 
@@ -5200,11 +4993,7 @@ humanos para dotar de forma estructural con personal con funciones de orientaci�
 
 prospección del mercado de trabajo a las unidades responsables de la gestión de las
 
-políticas de empleo en las Comunidades Autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1064 –
+políticas de empleo en las Comunidades Autónomas. 
 
 4. Las actuaciones derivadas de la aplicación y desarrollo de esta ley que incidan en el
 
@@ -5233,7 +5022,7 @@ empleo y su incidencia sobre el mercado de trabajo y el sistema económico, soci
 Seguridad Social, así como la elaboración, publicación y divulgación de documentos
 
 ## Ficha `sub_div_054` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:b7df3ebdcfce · fuente: - · ingesta: - -->
+<!-- hash:12c554e1f701 · fuente: - · ingesta: - -->
 
 analíticos y programáticos en torno al empleo y la ocupación y la confección de datos y
 
@@ -5307,11 +5096,7 @@ reserva de crédito establecida en su presupuesto de gastos para gestionar servi
 
 programas, y que será independiente de la asignación de los fondos de empleo de ámbito
 
-nacional que le correspondan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1065 –
+nacional que le correspondan. 
 
 Disposición adicional quinta.  Libro Blanco de Empleo y Discapacidad.
 
@@ -5405,14 +5190,11 @@ estos contratos con el personal técnico necesario para la ejecución de los pro
 
 en el apartado anterior.
 
-Disposición adicional décima.  Financiación de la formación en el trabajo.
-
-La formación en el trabajo contemplada en el artículo 33, se financiará, entre otros
-
-fondos, con los provenientes de la cuota de formación profesional, en los términos que
+Disposición adicional décima. Financiación de la formación en el trabajo.
+La formación en el trabajo contemplada en el artículo 33, se financiará, entre otros fondos, con los provenientes de la cuota de formación profesional, en los términos que establezca su regulación específica, considerando en todo caso la distribución de competencias entre el Ministerio de Trabajo y Economía Social y el Ministerio de Educación y Formación Profesional.
 
 ## Ficha `sub_div_055` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:866814a32b92 · fuente: - · ingesta: - -->
+<!-- hash:21bf0591b54d · fuente: - · ingesta: - -->
 
 Artículo 65.  Remanentes generados con la cuota de formación profesional.
 1. Los remanentes de crédito destinados al sistema de formación en el trabajo que 
@@ -5443,9 +5225,7 @@ incluirán recomendaciones que se incorporarán con claridad al proceso de toma 
 decisiones.
 
 Artículo 67.  Prioridades.
-La evaluación de la política de empleo tendrá como prioridades:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1062 –
+La evaluación de la política de empleo tendrá como prioridades: 
 a) La medición del retorno social y económico de las inversiones en materia de política 
 de empleo.
 b) La valoración de la eficacia de las medidas de protección a las personas y a las 
@@ -5483,13 +5263,9 @@ presentación de los resultados. Al igual que estos, dichas recomendaciones tend
 público.
 
 ## Ficha `sub_div_056` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:a979a27fd939 · fuente: - · ingesta: - -->
+<!-- hash:158c4a9632f4 · fuente: - · ingesta: - -->
 
-establezca su regulación específica, considerando en todo caso la distribución de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1066 –
+establezca su regulación específica, considerando en todo caso la distribución de 
 
 competencias entre el Ministerio de Trabajo y Economía Social y el Ministerio de Educación
 
@@ -5587,11 +5363,7 @@ Nacional de Empleo en los términos vigentes a la entrada en vigor de esta ley, 
 
 produzca la revisión del marco normativo de la citada Cartera Común conforme a lo
 
-dispuesto en el artículo 61.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1067 –
+dispuesto en el artículo 61. 
 
 Disposición transitoria cuarta.  Entidades que colaboran en la gestión del empleo.
 
@@ -5666,9 +5438,8 @@ herramientas tecnológicas que podrán especificarse en cada momento mediante de
 reglamentarios.
 
 ## Ficha `sub_div_057` — Real Decreto Legislativo 3/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley de Empleo. [Inclus
-<!-- hash:a527ee197575 · fuente: - · ingesta: - -->
+<!-- hash:31b7e0a87035 · fuente: - · ingesta: - -->
 
-§ 25
 Real Decreto Legislativo 3/2015, de 23 de octubre, por el que se 
 aprueba el texto refundido de la Ley de Empleo. [Inclusión parcial]
 Ministerio de Empleo y Seguridad Social
@@ -5703,7 +5474,6 @@ Administración General del Estado, la Ley 30/1992, de 26 de noviembre, de Régi
 Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, la Ley 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 1070 –
 47/2003, de 26 de noviembre, General Presupuestaria y por las demás disposiciones de 
 aplicación a los organismos autónomos de la Administración General del Estado.
 
@@ -5717,7 +5487,7 @@ ejecutiva, cuya composición y funciones se establecerán reglamentariamente, de
 con las competencias atribuidas al Servicio Público de Empleo Estatal.
 
 ## Ficha `sub_div_058` — Real Decreto Legislativo 3/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley de Empleo. [Inclus
-<!-- hash:d92ceb28f7cd · fuente: - · ingesta: - -->
+<!-- hash:6c35014120c8 · fuente: - · ingesta: - -->
 
 Artículo 18.  Competencias.
 El Servicio Público de Empleo Estatal tendrá las siguientes competencias:
@@ -5762,9 +5532,7 @@ estrategias o programas de ámbito estatal, y ejecución de obras y servicios de
 general y social relativos a competencias exclusivas del Estado.
 4.º Servicios y programas de intermediación y políticas activas de empleo cuyo objetivo 
 sea la integración laboral de trabajadores inmigrantes, realizadas en sus países de origen, 
-facilitando la ordenación de los flujos migratorios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 25  Texto refundido de la Ley de Empleo [parcial]
-– 1071 –
+facilitando la ordenación de los flujos migratorios. 
 5.º Programas que se establezcan con carácter excepcional y duración determinada, 
 cuya ejecución afecte a todo el territorio nacional, siendo imprescindible su gestión 
 centralizada a los efectos de garantizar la efectividad de las mismas, así como idénticas 
@@ -5790,12 +5558,10 @@ competencias.
 k) Coordinar e impulsar acciones de movilidad en el ámbito estatal y europeo, así como 
 ostentar la representación del Estado español en la red Eures.
 l) Cualesquiera otras competencias que legal o reglamentariamente se le atribuyan.
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 25  Texto refundido de la Ley de Empleo [parcial]
-– 1072 –
+[ . . . ]
 
 ## Ficha `sub_div_059` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:e9505198b1bb · fuente: - · ingesta: - -->
+<!-- hash:5077bd805495 · fuente: - · ingesta: - -->
 
 La colaboración y cooperación se articulará mediante convenios u otros instrumentos
 
@@ -5819,11 +5585,7 @@ Mantiene su rango de real decreto el artículo 88 del Real Decreto 818/2021, de 
 
 septiembre, modificado por la disposición final sexta. En consecuencia, podrá ser modificado
 
-por una norma de ese mismo rango.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1068 –
+por una norma de ese mismo rango. 
 
 Disposición final decimocuarta.  Títulos competenciales.
 
@@ -5863,14 +5625,10 @@ Disposición final decimosexta.  Entrada en vigor.
 
 La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial
 
-del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 24  Ley de Empleo
-
-– 1069 –
+del Estado».
 
 ## Ficha `sub_div_060` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:de7a0b5c377e · fuente: - · ingesta: - -->
+<!-- hash:53931de22e03 · fuente: - · ingesta: - -->
 
 Artículo 59.  Procedimiento para la determinación de la cuantía de las subvenciones para la 
 financiación de costes operativos.
@@ -5899,9 +5657,7 @@ población u otras características básicas, o para atender situaciones especia
 debidamente justificadas.
 c) Coeficientes correctores territoriales (CCT), que serán los indicadores de ajuste del 
 importe de referencia correspondiente a cada parámetro de referencia, cuando sea 
-necesario tener en cuenta condiciones de tipo territorial o de población que puedan tener NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1525 –
+necesario tener en cuenta condiciones de tipo territorial o de población que puedan tener 
 incidencia en los costes operativos del transporte o en la generación de ingresos tarifarios y 
 comerciales en condiciones eficientes, como pueden ser, entre otros:
 1.º La población total receptora del servicio.
@@ -5944,9 +5700,7 @@ concurrencia competitiva.
 2. Mediante Orden del Ministerio de Transportes y Movilidad Sostenible se aprobarán las 
 bases reguladoras de estas subvenciones, que tendrán en cuenta los principios y objetivos 
 de esta ley. Las ayudas se tramitarán por el procedimiento ordinario establecido en la Ley 
-38/2003, de 17 de noviembre, General de Subvenciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1526 –
+38/2003, de 17 de noviembre, General de Subvenciones. 
 TÍTULO V
 Innovación, digitalización y formación en el transporte y la movilidad
 CAPÍTULO I
@@ -5967,7 +5721,7 @@ los principios de transparencia y rendición de cuentas, así como los derechos 
 intelectual del resultado del proyecto en favor del promotor y realizador del mismo.
 
 ## Ficha `sub_div_061` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:d3feed40ee32 · fuente: - · ingesta: - -->
+<!-- hash:90b2c010d168 · fuente: - · ingesta: - -->
 
 Artículo 93.  Prospección y detección de necesidades formativas del sistema productivo en 
 el ámbito de la movilidad y el transporte.
@@ -6002,9 +5756,7 @@ d) La elaboración de un informe bienal que recogerá, al menos, la identificaci
 ocupaciones con mejores perspectivas de empleo, las necesidades formativas de las 
 personas trabajadoras y autónomos y las recomendaciones concretas, que podrán ser 
 referentes de la programación de la oferta formativa dirigida a las personas trabajadoras 
-ocupadas y desempleadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1540 –
+ocupadas y desempleadas. 
 e) El fomento de la adopción de medidas que ayuden a promover un cambio en la cultura 
 empresarial para favorecer una participación más equilibrada de hombres y mujeres en el 
 sector del transporte, como introducir obligaciones en materia de igualdad en las empresas, 
@@ -6055,6 +5807,4 @@ selección y conversión, en su caso, de aparcamientos de vialidad invernal gest
 Ministerio de Transportes y Movilidad Sostenible para que sirvan como aparcamientos 
 seguros, en la medida en que los usos sean compatibles.
 3. Se establecerán las directrices para la explotación viable de estos estacionamientos 
-en la red de Interés General (fórmulas público y/o privadas).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1541 –
+en la red de Interés General (fórmulas público y/o privadas).

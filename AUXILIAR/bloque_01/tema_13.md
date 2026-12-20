@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 37
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:21ff057e6c7d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:d459f422f24f · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 1. Objeto.
 1. El presente Estatuto tiene por objeto establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación.
@@ -34,7 +34,6 @@ e) Las Universidades Públicas.
 3. El personal docente y el personal estatutario de los Servicios de Salud se regirán por la legislación específica dictada por el Estado y por las comunidades autónomas en el ámbito de sus respectivas competencias y por lo previsto en el presente Estatuto, excepto el capítulo II del título III, salvo el artículo 20, y los artículos 22.3, 24 y 84.
 4. Cada vez que este Estatuto haga mención al personal funcionario de carrera se entenderá comprendido el personal estatutario de los Servicios de Salud.
 5. El presente Estatuto tiene carácter supletorio para todo el personal de las Administraciones Públicas no incluido en su ámbito de aplicación.
-Se modifica el apartado 2 por la disposición final 3 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#df-3
 
 Artículo 3. Personal funcionario de las Entidades Locales.
 1. El personal funcionario de las entidades locales se rige por la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local.
@@ -61,7 +60,6 @@ En desarrollo de este Estatuto, las Cortes Generales y las asambleas legislativa
 Artículo 7. Normativa aplicable al personal laboral.
 El personal laboral al servicio de las Administraciones públicas se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan.
 No obstante, en materia de permisos de nacimiento, adopción, del progenitor diferente de la madre biológica, de lactancia y parental, el personal laboral al servicio de las Administraciones públicas se regirá por lo previsto en el presente Estatuto, no siendo de aplicación a este personal, por tanto, las previsiones del texto refundido de la Ley del Estatuto de los Trabajadores sobre las suspensiones de los contratos de trabajo que, en su caso, corresponderían por los mismos supuestos de hecho.
-Se modifica el párrafo segundo por el art. 2.1 del Real Decreto-ley 9/2025, de 29 de julio. Ref. BOE-A-2025-15741 Se modifica por el art. 3.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3
 
 Artículo 8. Concepto y clases de empleados públicos.
 1. Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales.
@@ -76,7 +74,7 @@ Artículo 9. Funcionarios de carrera.
 2. En todo caso, el ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas corresponden exclusivamente a los funcionarios públicos, en los términos que en la ley de desarrollo de cada Administración Pública se establezca.
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:b6be2a9c2570 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:ef8582ce5afc · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 10. Funcionarios interinos.
 1. Son funcionarios interinos los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera, cuando se dé alguna de las siguientes circunstancias:
@@ -94,13 +92,11 @@ d) Por la finalización de la causa que dio lugar a su nombramiento.
 No obstante, transcurridos tres años desde el nombramiento del personal funcionario interino se producirá el fin de la relación de interinidad, y la vacante solo podrá ser ocupada por personal funcionario de carrera, salvo que el correspondiente proceso selectivo quede desierto, en cuyo caso se podrá efectuar otro nombramiento de personal funcionario interino.
 Excepcionalmente, el personal funcionario interino podrá permanecer en la plaza que ocupe temporalmente, siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha del nombramiento del funcionario interino y sea resuelta conforme a los plazos establecidos en el artículo 70 del TREBEP. En este supuesto podrá permanecer hasta la resolución de la convocatoria, sin que su cese dé lugar a compensación económica.
 5. Al personal funcionario interino le será aplicable el régimen general del personal funcionario de carrera en cuanto sea adecuado a la naturaleza de su condición temporal y al carácter extraordinario y urgente de su nombramiento, salvo aquellos derechos inherentes a la condición de funcionario de carrera.
-Se modifica por el art. 1.1 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se modifica por el art. 1.1 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 Artículo 11. Personal laboral.
 1. Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
 2. Las leyes de Función Pública que se dicten en desarrollo de este Estatuto establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral, respetando en todo caso lo establecido en el artículo 9.2.
 3. Los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito y capacidad. En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad, teniendo por finalidad atender razones expresamente justificadas de necesidad y urgencia.
-Se añade el apartado 3 por el art. 1.2 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Téngase en cuenta que este apartado 3 ya fue añadido por el Real Decreto-ley 14/2021, de 6 de julio. Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se añade el apartado 3 por el art. 1.2 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 Artículo 12. Personal eventual.
 1. Es personal eventual el que, en virtud de nombramiento y con carácter no permanente, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial, siendo retribuido con cargo a los créditos presupuestarios consignados para este fin.
@@ -297,7 +293,7 @@ Artículo 80. Libre designación con convocatoria pública del personal funciona
 4. Los titulares de los puestos de trabajo provistos por el procedimiento de libre designación con convocatoria pública podrán ser cesados discrecionalmente. En caso de cese, se les deberá asignar un puesto de trabajo conforme al sistema de carrera profesional propio de cada Administración Pública y con las garantías inherentes de dicho sistema.
 
 ## Ficha `sub_div_007` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:1fe9d43b53dd · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:5c6ff5eb5357 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 81. Movilidad del personal funcionario de carrera.
 1. Cada Administración Pública, en el marco de la planificación general de sus recursos humanos, y sin perjuicio del derecho de los funcionarios a la movilidad podrá establecer reglas para la ordenación de la movilidad voluntaria de los funcionarios públicos cuando considere que existen sectores prioritarios de la actividad pública con necesidades específicas de efectivos.
@@ -312,7 +308,6 @@ En las actuaciones y procedimientos relacionados con la violencia de género o c
 Este traslado tendrá la consideración de traslado forzoso.
 En todo caso este derecho podrá ser ejercitado en tanto resulte necesario para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
 En las actuaciones y procedimientos relacionados con la violencia terrorista se protegerá la intimidad de las víctimas, en especial, sus datos personales, los de sus descendientes y los de cualquier persona que esté bajo su guarda o custodia.
-Se modifica el apartado 1 por la disposición final 10.2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se modifica el apartado 1 por la disposición final 16.7 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la rúbrica y el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 15.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15
 
 Artículo 83. Provisión de puestos y movilidad del personal laboral.
 La provisión de puestos y movilidad del personal laboral se realizará de conformidad con lo que establezcan los convenios colectivos que sean de aplicación y, en su defecto por el sistema de provisión de puestos y movilidad del personal funcionario de carrera.
@@ -378,7 +373,7 @@ Se reconoce la igualdad entre todos los funcionarios propios de las comunidades 
 4. Los funcionarios que reingresen al servicio activo en la Administración de origen, procedentes de la situación de servicio en otras Administraciones Públicas, obtendrán el reconocimiento profesional de los progresos alcanzados en el sistema de carrera profesional y sus efectos sobre la posición retributiva conforme al procedimiento previsto en los convenios de Conferencia Sectorial y demás instrumentos de colaboración que establecen medidas de movilidad interadministrativa, previstos en el artículo 84 del presente Estatuto. En defecto de tales convenios o instrumentos de colaboración, el reconocimiento se realizará por la Administración Pública en la que se produzca el reingreso.
 
 ## Ficha `sub_div_011` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:a4b7c8953a3e · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:70384b01d75d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 89. Excedencia.
 1. La excedencia de los funcionarios de carrera podrá adoptar las siguientes modalidades:
@@ -406,7 +401,6 @@ Cuando las actuaciones judiciales lo exigieran se podrá prorrogar este periodo 
 Durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo.
 6. Los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista, así como los amenazados en los términos del artículo 5 de la Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo, previo reconocimiento del Ministerio del Interior o de sentencia judicial firme, tendrán derecho a disfrutar de un periodo de excedencia en las mismas condiciones que las víctimas de violencia de género o de violencia sexual.
 Dicha excedencia será autorizada y mantenida en el tiempo en tanto que resulte necesaria para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
-Se modifican los apartados 1.d), 5 y 6 por la disposición final 10.3 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se modifican los apartados 1 y 5 por la disposición final 16.8 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la letra d) del apartado 1 y el primer párrafo del apartado 5, con efectos desde el 7 de octubre de 2022, por la disposición final 15.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15
 
 ## Ficha `sub_div_012` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:87e64418dd25 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:11.132443 -->
@@ -557,13 +551,12 @@ Artículo 25. Nombramientos.
 2. Los nombramientos deberán publicarse en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_016` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:0a46ca4443ba · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:0f9cb71a789d · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 26. Asignación inicial de puestos de trabajo.
 1. La adjudicación de puestos de trabajo a los funcionarios de nuevo ingreso se efectuará de acuerdo con las peticiones de los interesados entre los puestos ofertados a los mismos, según el orden obtenido en el proceso selectivo, siempre que reúnan los requisitos objetivos determinados para cada puesto en las relaciones de puestos de trabajo.
 Estos destinos tendrán carácter definitivo, equivalente a todos los efectos a los obtenidos por concurso.
 2. (Derogado)
-Se deroga el apartado 2 por la disposición derogatoria única del Real Decreto 2271/2004, de 3 de diciembre. Ref. BOE-A-2004-21221
 
 Artículo 27. Selección y nombramiento.
 1. El nombramiento del personal funcionario interino se efectuará, con arreglo a los principios de mérito y capacidad, por el Subsecretario del Departamento al que figuren adscritos los correspondientes Cuerpos y Escalas o por el Director general de la Función Pública, cuando se trate de Cuerpos y Escalas dependientes de la Secretaría de Estado para la Administración Pública.
@@ -634,7 +627,7 @@ Artículo 42. Presentación de solicitudes de participación.
 2. El plazo de presentación de instancias será de quince días hábiles, contados a partir del siguiente al de la publicación de la convocatoria en el «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_018` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:1123777a7eca · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:0a7e217a4225 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 44. Méritos.
 1. En los concursos deberán valorarse los méritos adecuados a las características de los puestos ofrecidos, así como la posesión de un determinado grado personal, la valoración del trabajo desarrollado, los cursos de formación y perfeccionamiento superados y la antigüedad, de acuerdo con los siguientes criterios:
@@ -651,7 +644,6 @@ c) El cuidado de un familiar, hasta el segundo grado inclusive de consaguinidad 
 4. En caso de empate en la puntuación se acudirá para dirimirlo a la otorgada a los méritos enunciados en el apartado 1 del presente artículo, por el orden expresado. De persistir el empate se acudirá a la fecha de ingreso como funcionario de carrera en el Cuerpo o Escala desde el que se concursa y, en su defecto, al número obtenido en el proceso selectivo.
 5. Los méritos se valorarán con referencia a la fecha del cierre del plazo de presentación de instancias y se acreditarán documentalmente con la solicitud de participación. En los procesos de valoración podrán recabarse de los interesados las aclaraciones o, en su caso, la documentación adicional que se estimen necesarias para la comprobación de los méritos alegados.
 6. En las convocatorias deberá fijarse una puntuación mínima para la adjudicación de destino.
-Se modifican los apartados 1.c) y 2 por el art. 1.1 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 45. Concursos específicos.
 1. Cuando, en atención a la naturaleza de los puestos a cubrir, así se determine en las convocatorias, los concursos podrán constar de dos fases. En la primera se valorarán los méritos enunciados en los párrafos b), c), d) y e) del apartado 1 del artículo anterior conforme a los criterios establecidos en el mismo. La segunda fase consistirá en la comprobación y valoración de los méritos específicos adecuados a las características de cada puesto. A tal fin podrá establecerse la elaboración de memorias o la celebración de entrevistas, que deberán especificarse necesariamente en la convocatoria.
@@ -780,7 +772,7 @@ b) Supresión del puesto de trabajo, con arreglo a lo dispuesto en el artículo 
 c) Reingreso al servicio activo de los funcionarios sin reserva de puesto de trabajo, con arreglo a lo dispuesto en el artículo 62.2 de este Reglamento.
 
 ## Ficha `sub_div_022` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:497e5c817d38 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:34d3fe24a18c · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 64. Comisiones de servicios.
 1. Cuando un puesto de trabajo quede vacante podrá ser cubierto, en caso de urgente e inaplazable necesidad, en comisión de servicios de carácter voluntario, con un funcionario que reúna los requisitos establecidos para su desempeño en la relación de puestos de trabajo.
@@ -808,10 +800,9 @@ Artículo 66 bis. Movilidad por razones de salud o de rehabilitación.
 La adscripción tendrá carácter definitivo cuando el funcionario ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en el nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia del funcionario, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.2 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 ## Ficha `sub_div_023` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:38000786c260 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:db6ab94fb227 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 66 ter. Movilidad de la funcionaria víctima de violencia de género.
 1. La funcionaria víctima de violencia de género que, para hacer efectiva su protección o el derecho a la asistencia social integral, se vea obligada a abandonar el puesto de trabajo donde venía prestando sus servicios podrá solicitar el traslado a un puesto de trabajo en distinta unidad administrativa, en la misma o en otra localidad.
@@ -820,7 +811,6 @@ En dicha solicitud se indicará la localidad o localidades a las que solicita el
 La adscripción tendrá carácter definitivo cuando la funcionaria ocupara con tal carácter su puesto de origen y, en este supuesto, deberá permanecer un mínimo de dos años en su nuevo puesto, salvo en los supuestos previstos en el artículo 41.2 de este reglamento o en el caso de que la funcionaria se vea obligada a abandonar el puesto de trabajo por ser víctima de nuevo de violencia de género y así se acredite en la forma señalada en el párrafo segundo del apartado 1 de este artículo o si así se requiere para recibir la asistencia social integral. Estos traslados, cuando impliquen cambio de residencia, tendrán la consideración de forzosos.
 El cese en el puesto de origen y la toma de posesión en el nuevo puesto de trabajo deberán producirse en el plazo de tres días hábiles si no implica cambio de residencia de la funcionaria, o de un mes si comporta cambio de residencia.
 3. Serán competentes para resolver los órganos contemplados en el artículo 64.3 de este reglamento.
-Se añade por el art. 1.3 del Real Decreto 255/2006, de 3 de marzo de 2006. Ref. BOE-A-1995-8729
 
 Artículo 67. Convocatorias de Comunidades Autónomas.
 Los funcionarios de la Administración General del Estado podrán obtener destino en las Administraciones de las Comunidades Autónomas mediante la participación en concursos para la provisión de puestos de trabajo o por el sistema de libre designación.
@@ -836,7 +826,7 @@ Artículo 69. Comisiones de servicios.
 A petición de las Administraciones de las Comunidades Autónomas, los Departamentos ministeriales podrán autorizar comisiones de servicios con carácter voluntario de hasta dos años de duración a los funcionarios que presten servicio en aquéllos. A estas comisiones de servicios no será de aplicación lo dispuesto en el artículo 64, apartado 5, de este Reglamento.
 
 ## Ficha `sub_div_024` — Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio d
-<!-- hash:12546d0a6976 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:d175cf6e3389 · fuente: BOE legislación consolidada BOE-A-1995-8729 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 70. Grado personal.
 1. Los puestos de trabajo se clasifican en 30 niveles.
@@ -859,7 +849,6 @@ El grado reconocido por los órganos competentes de otra Administración públic
 Los servicios prestados en otra Administración pública que no lleguen a completar el tiempo necesario para consolidar el grado personal serán tenidos en cuenta a efectos de consolidación del grado, cuando el funcionario reingrese o se reintegre a la Administración General del Estado, en el mismo cuerpo o escala en el que estuviera dicho grado en proceso de consolidación y siempre dentro de los intervalos de niveles previstos en el artículo 71 de este Reglamento.
 Lo dispuesto en el párrafo anterior se realizará de conformidad con las previsiones que, para la consolidación de grado personal, se establecen en este reglamento.
 12. El grado personal comporta el derecho a la percepción como mínimo del complemento de destino de los puestos del nivel correspondiente al mismo.
-Se modifican los apartados 6 y 11 por el art. 1.4 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 Artículo 71. Intervalos de niveles.
 1. Los intervalos de los niveles de puestos de trabajo que corresponden a cada Cuerpo o Escala, de acuerdo con el Grupo en el que figuren clasificados, son los siguientes:
@@ -1016,7 +1005,7 @@ El incumplimiento de estas obligaciones determinará el pase a la situación de 
 A los restantes efectos, incluido el régimen de incompatibilidades, esta situación se equipara a la de servicio activo.
 
 ## Ficha `sub_div_029` — Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcion
-<!-- hash:b5be2570a619 · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T18:15:11.132443 -->
+<!-- hash:b4a642b3bd09 · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T18:15:11.132443 -->
 
 Artículo 13. Excedencia forzosa
 1. La excedencia forzosa se produce por las siguientes causas:
@@ -1044,7 +1033,6 @@ Artículo 15. Excedencia voluntaria por prestación de servicios en el sector p�
 A efectos de lo previsto en el párrafo anterior, deben considerarse incluidas en el sector público aquellas empresas controladas por las Administraciones públicas por cualquiera de los medios previstos en la legislación mercantil, y en las que la participación directa o indirecta de las citadas Administraciones públicas sea igual o superior al porcentaje legalmente establecido.
 2. La declaración de excedencia voluntaria por prestación de servicios en el sector público procederá también en el caso de los funcionarios del Estado integrados en la función pública de las Comunidades Autónomas que ingresen voluntariamente en Cuerpos o Escalas de funcionarios propios de las mismas distintos a aquellos en que inicialmente se hubieran integrado.
 3. Los funcionarios podrán permanecer en esta situación en tanto se mantenga la relación de servicios que dio origen a la misma. Una vez producido el cese como funcionario de carrera o personal laboral fijo deberán solicitar el reingreso al servicio activo en el plazo máximo de un mes, declarándoseles, de no hacerlo, en la situación de excedencia voluntaria por interés particular.
-Se modifican los apartados 1 y 3 por el art. 2 del Real Decreto 255/2006, de 3 de marzo. Ref. BOE-A-2006-3875
 
 ## Ficha `sub_div_030` — Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcion
 <!-- hash:d4db2438b71b · fuente: BOE legislación consolidada BOE-A-1995-8730 · ingesta: 2026-12-12T18:15:11.132443 -->

@@ -4,14 +4,13 @@
 - Publicado: sí · fichas: 6
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5fc1311d6576 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:c32a0992360e · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 622.
 Practicadas las diligencias decretadas de oficio o a instancia de parte por el Juez instructor, si éste considerase terminado el sumario, lo declarará así, mandando remitir los autos y las piezas de convicción al Tribunal competente para conocer del delito.
 Cuando no haya acusador privado y el Ministerio fiscal considere que en el sumario se han reunido los suficientes elementos para hacer la calificación de los hechos y poder entrar en los trámites del juicio oral, lo hará presente al Juez de instrucción para que, sin más dilaciones, se remita lo actuado al Tribunal competente.
 La sustanciación de los recursos de apelación admitidos sólo en un efecto no impedirá nunca la terminación del sumario, después de haber el Juez instructor cumplido lo que preceptúa el artículo 227 de esta Ley, y habérsele participado por el Tribunal superior el recibo del testimonio correspondiente.
 En tales casos, al hacer el Secretario judicial la remisión del sumario a la Audiencia, cuidará de expresar los recursos de apelación en un efecto que haya pendientes. En la Audiencia quedará en suspenso la aplicación de los artículos 627 y siguientes hasta que sean resueltas las apelaciones pendientes. Si éstas fueran desestimadas, en cuanto la resolución en que así se acuerde sea firme, continuará la sustanciación de la causa conforme a los artículos citados; y si se diera lugar a alguna apelación, se revocará sin más trámite el auto del Juez declarando concluso el sumario y el Secretario judicial le devolverá éste con testimonio del auto resolutorio de la apelación, para la práctica de las diligencias que sean consecuencia de tal resolución.
-Se modifica el párrafo cuarto por el art. 2.71 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 623.
 Tanto en uno como en otro caso se notificará el auto de conclusión del sumario al querellante particular, si lo hubiere, aun cuando sólo tenga el carácter de actor civil, al procesado y a las demás personas contra quienes resulte responsabilidad civil, emplazándoles para que comparezcan ante la respectiva Audiencia en el término de diez días, o en el de quince si el emplazamiento fuese ante el Supremo. A la vez se pondrá en conocimiento del Ministerio fiscal cuando la causa verse sobre delito en que tenga intervención por razón de su cargo.
@@ -27,22 +26,18 @@ Artículo 626.
 Recibidos en el Tribunal los autos y piezas de convicción, el Secretario judicial designará al Magistrado ponente que por turno corresponda.
 Fuera de los casos previstos en los dos artículos anteriores, y durante el tiempo que falte para cumplir el término del emplazamiento, el Magistrado ponente abrirá los pliegos y demás objetos cerrados y sellados que hubiere remitido el Juez de instrucción.
 De la apertura se extenderá acta por el Secretario judicial, en la cual se hará constar el estado en que se hallaren.
-Se modifica por el art. 2.72 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 627.
 Transcurrido dicho término, el Secretario judicial pasará los autos para instrucción por otro, que no bajará de tres días ni excederá de diez, según el volumen del proceso, al Ministerio Fiscal, si la causa versa sobre delito en que deba tener intervención, después al Procurador del querellante, si se hubiere personado, y por último a la defensa del procesado o procesados.
 Si la causa excediere de mil folios, el Secretario judicial podrá prorrogar el término, sin que en ningún caso pueda exceder la prórroga de otro tanto más.
 Al ser devuelta, se acompañará escrito conformándose con el auto del inferior que haya declarado terminado el sumario, o pidiendo la práctica de nuevas diligencias.
 En el mismo escrito, si la opinión fuera de conformidad con el auto de terminación del sumario, se solicitará por el Ministerio Fiscal, cuando intervenga, por el Procurador del querellante, si lo hubiere, y por la defensa del procesado o procesados, lo que estimen conveniente a su derecho, respecto a la apertura del juicio oral o sobreseimiento de cualquier clase.
-Se modifica por el art. 2.73 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 628.
 Devuelta la causa o recogida de poder del último que la hubiere recibido, el Secretario judicial la pasará inmediatamente al ponente, con los escritos presentados, por término de tres días.
-Se modifica por el art. 2.74 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 629.
 El Secretario judicial, al entregar la causa, dispondrá lo que considere conveniente para que el Fiscal, el querellante y el procesado o procesados en su caso puedan examinar la correspondencia, libros, papeles y demás piezas de convicción sin peligro de alteración en su estado.
-Se modifica por el art. 2.75 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 630.
 Transcurrido el plazo del artículo 628, el Tribunal dictará auto, confirmando o revocando el del Juez de instrucción.
@@ -63,7 +58,7 @@ Si fuere el sobreseimiento parcial, se mandará abrir el juicio oral respecto de
 Si fuere total, se mandará que se archiven la causa y piezas de convicción que no tengan dueño conocido, después de haberse practicado las diligencias necesarias para la ejecución de lo mandado.
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:79fca2ed586a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:f1c805c6bc7a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 635.
 Las piezas de convicción cuyo dueño fuere conocido continuarán retenidas si un tercero lo solicitare, hasta que se resuelva la acción civil que se propusiere entablar.
@@ -79,7 +74,6 @@ En los casos de muerte o desaparición ocasionada por un delito, el auto de sobr
 Excepcionalmente, en el caso de ciudadanos residentes fuera de la Unión Europea, si no se dispusiera de una dirección de correo electrónico o postal en la que realizar la comunicación, se remitirá a la oficina diplomática o consular española en el país de residencia para que la publique.
 Transcurridos cinco días desde la comunicación, se entenderá que ha sido efectuada válidamente y desplegará todos sus efectos, iniciándose el cómputo del plazo de interposición del recurso. Se exceptuarán de este régimen aquellos supuestos en los que la víctima acredite justa causa de la imposibilidad de acceso al contenido de la comunicación.
 Las víctimas podrán recurrir el auto de sobreseimiento dentro del plazo de veinte días aunque no se hubieran mostrado como parte en la causa.
-Se modifica por la disposición final 1.15 de la Ley 4/2015, de 27 de abril. Ref. BOE-A-2015-4606#dfprimera.
 
 Artículo 637.
 Procederá el sobreseimiento libre:
@@ -110,11 +104,9 @@ Si no comparecieren en el término fijado, el Tribunal acordará el sobreseimien
 Artículo 643.
 Cuando en el caso a que se refiere el artículo anterior fuere desconocido el paradero de los interesados en el ejercicio de la acción penal, se les llamará por edictos que se publicarán en el Tablón Edictal Judicial Único.
 Transcurrido el término de emplazamiento sin comparecer los interesados, se procederá como previene el artículo anterior.
-Téngase en cuenta que esta actualización, establecida por el art. 101.8 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-13, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "Cuando en el caso a que se refiere el artículo anterior fuere desconocido el paradero de los interesados en el ejercicio de la acción penal, se les llamará por edictos que se publicarán a las puertas del Tribunal mismo, en los periódicos de la localidad o en los de la capital de la provincia, y podrán publicarse también en la Gaceta de Madrid. Transcurrido el término de emplazamiento sin comparecer los interesados, se procederá como previene el artículo anterior."
-Se modifica por el art. 101.8 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-13 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:6f205148f974 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:5eb9175de064 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 644.
 Cuando el Tribunal conceptúe improcedente la petición del Ministerio fiscal relativa al sobreseimiento y no hubiere querellante particular que sostenga la acción, antes de acceder al sobreseimiento podrá determinar que se remita la causa al Fiscal de la Audiencia Territorial respectiva si se sigue en una Audiencia de lo criminal, o al del Supremo si se sustancia ante una Audiencia territorial, para que, con conocimiento de su resultado, resuelvan uno u otro funcionario si procede o no sostener la acusación. El Fiscal consultado pondrá la resolución en conocimiento del Tribunal consultante, con devolución de la causa.
@@ -125,21 +117,17 @@ En cualquier otro caso no podrá prescindir de la apertura del juicio.
 
 Artículo 646.
 Además de los testimonios de adelantos de las causas que el Secretario judicial está obligado a dirigir al Fiscal de la respectiva Audiencia, deberá remitirle también testimonio especial de todas las providencias o autos apelables, o que se refieran a diligencias periciales o de reconocimiento que le interese conocer para el ejercicio de su derecho como parte acusadora, cuando no pueda notificárselos directamente, sin que por esto se suspenda la práctica de dichas diligencias, a no ser que el Fiscal se hubiese reservado anticipadamente el derecho de intervenir en ellas, y no se irrogase perjuicio de la suspensión.
-Se modifica por el art. 2.76 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 647.
 El término de la apelación para el Fiscal que no esté en el mismo lugar que el Juez instructor empezará a contarse desde el siguiente día al en que reciba el testimonio de la providencia o auto apelables. El recurso se interpondrá por medio de escrito dirigido al Juez con atenta comunicación.
 De todos modos acusará recibo de los testimonios de esta clase en el mismo día que los recibiere.
-Se modifica el párrafo segundo por el art. 2.77 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 648.
 Los Fiscales llevarán un registro para anotar los partes de formación de causa que reciban, los testimonios de adelantos más notables que se les remitan por los Secretarios judiciales, especialmente los que expresa el artículo 646, y las contestaciones que a su vez emitan, o recursos que interpongan.
-Se modifica por el art. 2.78 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 649.
 Cuando se mande abrir el juicio oral, el Secretario judicial comunicará la causa al Fiscal, o al acusador privado si versa sobre delito que no pueda ser perseguido de oficio, para que en el término de cinco días califiquen por escrito los hechos.
 Dictada que sea esta resolución, serán públicos todos los actos del proceso.
-Se modifica por el art. 2.79 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 650.
 El escrito de calificación se limitará a determinar en conclusiones precisas y numeradas:
@@ -155,22 +143,19 @@ El acusador privado, en su caso, y el Ministerio Fiscal cuando sostenga la acci�
 Artículo 651.
 Devuelta la causa por el Fiscal, el Secretario judicial la pasará por igual término y con el mismo objeto al acusador particular, si lo hubiere, quien presentará el escrito de calificación, firmado por su Abogado y Procurador en la forma anteriormente indicada.
 Si hubiere actor civil se le pasará la causa en cuanto sea devuelta por el Fiscal o acusador particular para que, a su vez, en término igual al fijado en los artículos anteriores y con idéntica formalidad, presente conclusiones numeradas acerca de los dos últimos puntos del artículo precedente.
-Se modifica el párrafo primero por el art. 2.80 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 652.
 Seguidamente el Secretario judicial comunicará la causa a los procesados y a las terceras personas civilmente responsables, para que en igual término y por su orden manifiesten también, por conclusiones numeradas y correlativas a las de la calificación que a ellos se refiera, si están o no conformes con cada una, o en otro caso consignen los puntos de divergencia.
 Por el Secretario judicial se interesará la designación al efecto de Abogado y Procurador, si no los tuviesen.
-Se modifica por el art. 2.81 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 653.
 Las partes podrán presentar, sobre cada uno de los pun­tos que han de ser objeto de la calificación, dos o más conclusiones en forma alternativa, para que si no resultare del juicio la procedencia de la primera, pueda estimarse cualquiera de las demás en la sentencia.
 
 Artículo 654.
 El Secretario judicial, al dar traslado de la causa a las partes en cumplimiento de lo dispuesto en los artículos anteriores, dispondrá lo que considere conveniente para que éstas puedan examinar la correspondencia, libros, papeles y demás piezas de convicción, sin peligro de alteración en su estado.
-Se modifica por el art. 2.82 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5c542f5c393c · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:6c1d3b848fda · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 655.
 1. Al evacuar la representación del procesado el traslado de calificación, podrá manifestar su conformidad absoluta con aquella que más gravemente hubiere calificado, si hubiere más de una, y con la pena que se le pida; expresándose además por la asistencia letrada si esto, no obstante, conceptúa necesaria la continuación del juicio.
@@ -186,15 +171,13 @@ Si el letrado o la letrada del procesado no conceptúa necesaria la continuació
 Si ésta no fuese la procedente según dicha calificación, sino otra mayor, acordará el Tribunal la continuación del juicio.
 También continuará el juicio si fuesen varios los procesados y no todos manifestaren igual conformidad.
 Cuando el procesado o procesados disintiesen únicamente respecto de la responsabilidad civil, se limitará el juicio a la prueba y discusión de los puntos relativos a dicha responsabilidad.
-Téngase en cuenta que esta actualización, establecida por el art. 20.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "Si la pena pedida por las partes acusadoras fuese de carácter correccional, al evacuar la representación del procesado el traslado de calificación podrá manifestar su conformidad absoluta con aquella que más gravemente hubiere calificado, si hubiere más de una, y con la pena que se le pida; expresándose además por el Letrado defensor si, esto no obstante, conceptúa necesaria la continuación del juicio. Si no la conceptúa necesaria, el Tribunal, previa ratificación del procesado, dictará sin más trámites la sentencia que proceda según la calificación mutuamente aceptada, sin que pueda imponer pena mayor que la solicitada. Si ésta no fuese la procedente según dicha calificación, sino otra mayor, acordará el Tribunal la continuación del juicio. También continuará el juicio si fuesen varios los procesados y no todos manifestaren igual conformidad. Cuando el procesado o procesados disintiesen únicamente respecto de la responsabilidad civil, se limitará el juicio a la prueba y discusión de los puntos relativos a dicha responsabilidad."
-Se modifica, con efectos de 3 de abril de 2025, por el art. 20.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2
 
 Artículo 656.
 El Ministerio Fiscal y las partes manifestarán en sus respectivos escritos de calificación las pruebas de que intenten valerse, presentando listas de peritos y testigos que hayan de declarar a su instancia.
 En las listas de peritos y testigos se expresarán sus nombres y apellidos, el apodo, si por él fueren conocidos, y su domicilio o residencia; manifestando además la parte que los presente si los peritos y testigos han de ser citados judicialmente o si se encarga de hacerles concurrir.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:48ff7ed60d37 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:98bc79dedd1f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 657.
 Cada parte presentará tantas copias de las listas de peritos y testigos cuantas sean las demás personadas en la causa, a cada una de las cuales se entregará una de dichas copias en el mismo día en que fueren presentadas.
@@ -203,7 +186,6 @@ Podrán pedir además las partes que se practiquen desde luego aquellas diligenc
 
 Artículo 658.
 Presentados los escritos de calificación, o recogida la causa de poder de quien la tuviere después de transcurrido el término señalado en el artículo 649, el Secretario judicial dictará diligencia teniendo por hecha la calificación, y acordará pasar la causa al ponente, por término de tercer día, para el examen de las pruebas propuestas.
-Se modifica por el art. 2.83 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 659.
 Devuelta que sea la causa por el Ponente, el Tribunal examinará las pruebas propuestas e inmediatamente dictará auto, admitiendo las que considere pertinentes y rechazando las demás.
@@ -218,19 +200,16 @@ Los criterios generales y las concretas y específicas instrucciones que fijen l
 4.º La prioridad de otras causas;
 5.º La complejidad de la prueba propuesta o cualquier circunstancia modificativa, según hayan podido determinar una vez estudiado el asunto o pleito de que se trate.
 En todo caso, aunque no sea parte en el proceso ni deba intervenir, el Secretario judicial deberá informar a la víctima por escrito de la fecha y lugar de celebración del juicio.
-Se modifica el párrafo quinto y se añaden los párrafos sexto y séptimo por el art. 2.84 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 660.
 El Secretario judicial expedirá los exhortos o mandamientos necesarios para la citación de los peritos y testigos que la parte hubiese designado con este objeto.
 Los exhortos o mandamientos serán remitidos de oficio para su cumplimiento, a no ser que la parte pida que se le entreguen.
 En este caso, el Secretario judicial señalará un plazo dentro del cual habrá de devolverlos cumplimentados.
-Se modifica por el art. 2.85 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 661.
 Las citaciones de peritos y testigos se practicarán en la forma establecida en el título VII del libro I.
 Los peritos y testigos citados que no comparezcan, sin causa legítima que se lo impida, incurrirán en la multa señalada en el número 5.º del artículo 175.
 Si vueltos a citar dejaren también de comparecer, serán procesados por el delito de obstrucción a la justicia, tipificado en el artículo 463.1 del Código Penal.
-Se modifica el párrafo tercero por el art. 5.2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 Artículo 662.
 Las partes podrán recusar a los peritos expresados en las listas por cualquiera de las causas mencionadas en el artículo 468.
@@ -239,7 +218,6 @@ Alegada la recusación, el Secretario judicial dará traslado del escrito por ig
 Transcurrido el término y devueltos o recogidos los autos, se recibirán a prueba por seis días, durante los cuales cada una de las partes practicará la que le convenga.
 Transcurrido el término de prueba, el Secretario judicial señalará día para la vista, a la que podrán asistir las partes y sus defensores, y dentro del término legal el Tribunal resolverá el incidente.
 Contra el auto no se dará recurso alguno.
-Se modifican los párrafos tercero y quinto por el art. 2.86 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 663.
 El perito que no sea recusado en el término fijado en el artículo anterior no podrá serlo después, a no ser que incurriera con posterioridad en alguna de las causas de recusación.
@@ -247,7 +225,6 @@ El perito que no sea recusado en el término fijado en el artículo anterior no 
 Artículo 664.
 El Tribunal dispondrá también que los procesados que se hallen presos sean inmediatamente conducidos a la cárcel de la población en que haya de continuarse el juicio, citándoles el Secretario judicial para el mismo, así como a los que estuvieren en libertad provisional para que se presenten en el día señalado, e igualmente notificará el auto a los fiadores o dueños de los bienes dados en fianza, expidiéndose para todo ello los exhortos y mandamientos necesarios.
 La falta de la citación expresada en el párrafo anterior será motivo de casación, si la parte que no hubiere sido citada no comparece en el juicio.
-Se modifica el párrafo primero por el art. 2.87 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 665.
 Cuando presentados los escritos de calificación y examinadas las pruebas propuestas entendiere el Presidente de la Audiencia o Sala de lo Criminal que procede constituir una sección en determinada localidad para la celebración del juicio, lo acordará así, poniéndolo en conocimiento del Ministerio de Gracia y Justicia.
@@ -261,7 +238,7 @@ Serán tan sólo objeto de artículos de previo pronunciamiento las cuestiones o
 5.ª La falta de autorización administrativa para procesar en los casos en que sea necesaria, con arreglo a la Constitución y a Leyes especiales.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:56a5ac4493db · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:5bc2ecf2b044 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 667.
 Las cuestiones expresadas en el artículo anterior podrán proponerse en el término de tres días, a contar desde el de la entrega de los autos para la calificación de los hechos.
@@ -287,7 +264,6 @@ En los artículos de previo pronunciamiento no se admitirá prueba testifical.
 
 Artículo 673.
 Transcurrido el término de prueba, el Secretario judicial señalará inmediatamente día para la vista, en la que podrán informar lo que convenga a su derecho los defensores de las partes si éstas lo pidiesen.
-Se modifica por el art. 2.88 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 674.
 En el día siguiente al de la vista, el Tribunal dictará auto resolviendo sobre las cuestiones propuestas.

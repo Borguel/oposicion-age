@@ -23,7 +23,7 @@ Artículo 134
 7. La Ley de Presupuestos no puede crear tributos. Podrá modificarlos cuando una ley tributaria sustantiva así lo prevea.
 
 ## Ficha `sub_div_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:f598c6468ca9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:93b62b9af23f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 1. Objeto.
 Esta ley tiene por objeto la regulación del régimen presupuestario, económico-financiero, de contabilidad, intervención y de control financiero del sector público estatal.
@@ -47,7 +47,6 @@ h) Las entidades gestoras, servicios comunes y las mutuas colaboradoras con la S
 i) Cualesquiera organismos y entidades de derecho público vinculados o dependientes de la Administración General del Estado.
 3. Los órganos con dotación diferenciada en los Presupuestos Generales del Estado que, careciendo de personalidad jurídica, no están integrados en la Administración General del Estado, forman parte del sector público estatal, regulándose su régimen económico-financiero por esta Ley, sin perjuicio de las especialidades que se establezcan en sus normas de creación, organización y funcionamiento. No obstante, su régimen de contabilidad y de control quedará sometido en todo caso a lo establecido en dichas normas, sin que les sea aplicable en dichas materias lo establecido en esta Ley.
 Sin perjuicio de lo anterior, esta Ley no será de aplicación a las Cortes Generales, que gozan de autonomía presupuestaria de acuerdo con lo establecido en el artículo 72 de la Constitución; no obstante, se mantendrá la coordinación necesaria para la elaboración del Proyecto de Ley de Presupuestos Generales del Estado.
-Se añade el ordinal 3º a la letra a) del apartado 2 por la disposición final 17.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 8.1 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dfoctava. Se modifica el apartado 1.h) por la disposición final 8.1 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se modifica el apartado 1.d) por la disposición final 10.1 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 3. Sector público administrativo, empresarial y fundacional.
 A los efectos de esta Ley, el sector público estatal se divide en los siguientes:
@@ -61,11 +60,9 @@ a) Las entidades públicas empresariales.
 b) Las sociedades mercantiles estatales.
 c) Cualesquiera organismos y entidades de derecho público vinculados o dependientes de la Administración General del Estado, los consorcios y los fondos sin personalidad jurídica no incluidos en el sector público administrativo.
 3. El sector público fundacional, integrado por las fundaciones del sector público estatal.
-Téngase en cuenta que esta actualización, establecida por la disposición final 8.2 de la Ley 40/2015, de 1 de octubre Ref. BOE-A-2015-10566#dfoctava. entra en vigor el 2 de octubre de 2016, según determina su disposición final 18. Redacción anterior: "A los efectos de esta ley, el sector público estatal se divide en los siguientes: 1. El sector público administrativo, integrado por: a) Los sujetos mencionados en los párrafos a), b) y d) del apartado 1 y en el apartado 3 del artículo anterior. b) Las entidades mencionadas en los párrafos g) y h) del apartado 1 del artículo anterior, que cumplan alguna de las dos características siguientes: 1.ª Que su actividad principal no consista en la producción en régimen de mercado de bienes y servicios destinados al consumo individual o colectivo, o que efectúen operaciones de redistribución de la renta y de la riqueza nacional, en todo caso sin ánimo de lucro. 2.ª Que no se financien mayoritariamente con ingresos comerciales, entendiéndose como tales a los efectos de esta ley, los ingresos, cualquiera que sea su naturaleza, obtenidos como contrapartida de la entregas de bienes o prestaciones de servicios. 2. El sector público empresarial, integrado por: a) Las entidades públicas empresariales. b) Las sociedades mercantiles estatales. c) Las entidades mencionadas en los párrafos g) y h) del apartado 1 del artículo anterior no incluidas en el sector público administrativo. 3. El sector público fundacional, integrado por las fundaciones del sector público estatal."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 8.2 de la Ley 40/2015, de 1 de octubre Ref. BOE-A-2015-10566#dfoctava.
 
 ## Ficha `sub_div_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:fd5a53a56e56 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:c6144391c3fa · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 4. Régimen jurídico aplicable.
 1. El régimen económico y financiero del sector público estatal se regula en esta ley, sin perjuicio de las especialidades contenidas en otras normas especiales y lo establecido en la normativa comunitaria.
@@ -83,7 +80,6 @@ h) El régimen de contracción de obligaciones financieras y de realización de 
 Artículo 26. Principios y reglas de programación presupuestaria.
 1. La programación presupuestaria se regirá por los principios de estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia en la asignación y utilización de los recursos públicos, responsabilidad y lealtad institucional, conforme a lo dispuesto en la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
 2. Las disposiciones legales y reglamentarias, en fase de elaboración y aprobación, los actos administrativos, los contratos y los convenios de colaboración y cualquier otra actuación de los sujetos que componen el sector público estatal que afecte a los gastos públicos, deben valorar sus repercusiones y efectos, y supeditarse de forma estricta a las disponibilidades presupuestarias y a los límites de los escenarios presupuestarios plurianuales.
-Se modifica el apartado 1 por la disposición final 5.1 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 27. Principios y reglas de gestión presupuestaria.
 1. La gestión del sector público estatal está sometida al régimen de presupuesto anual aprobado por las Cortes Generales y enmarcado en los límites de un escenario plurianual.
@@ -94,12 +90,10 @@ El carácter limitativo y vinculante de dichos créditos será el correspondient
 Se exceptúan de la anterior disposición las devoluciones de ingresos que se declaren indebidos por el tribunal o autoridad competentes y las previstas en la normativa reguladora de dichos ingresos, el reembolso del coste de las garantías aportadas por los administrados para obtener la suspensión cautelar del pago de los ingresos presupuestarios, en cuanto adquiera firmeza la declaración de su improcedencia, y las participaciones en la recaudación de los tributos cuando así esté previsto legalmente.
 Los importes por impagados, retrocesiones o reintegros de pagos indebidos de prestaciones económicas del Sistema de la Seguridad Social y los correspondientes a los reintegros de transferencias corrientes efectuadas entre entidades del Sistema de la Seguridad Social se imputarán al presupuesto de gastos corrientes en el ejercicio en que se reintegren, como minoración de las obligaciones satisfechas en cualquier caso.
 A los efectos de este apartado se entenderá por importe íntegro el resultante después de aplicar las exenciones y bonificaciones que sean procedentes.
-Téngase en cuenta que la modificación de este apartado 4, establecida por la disposición final 6 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. entra en vigor el 1 de enero de 2016. Redacción anterior: "4. Los derechos liquidados y las obligaciones reconocidas se aplicarán a los presupuestos por su importe íntegro, sin que puedan atenderse obligaciones mediante minoración de los derechos a liquidar o ya ingresados, salvo que la ley lo autorice de modo expreso. Se exceptúan de la anterior disposición las devoluciones de ingresos que se declaren indebidos por el tribunal o autoridad competentes y las previstas en la normativa reguladora de dichos ingresos, el reembolso del coste de las garantías aportadas por los administrados para obtener la suspensión cautelar del pago de los ingresos presupuestarios, en cuanto adquiera firmeza la declaración de su improcedencia, y las participaciones en la recaudación de los tributos cuando así esté previsto legalmente. A los efectos de este apartado se entenderá por importe íntegro el resultante después de aplicar las exenciones y bonificaciones que sean procedentes."
 5. El presupuesto y sus modificaciones contendrán información suficiente y adecuada para permitir la verificación del cumplimiento de los principios y reglas que los rigen y de los objetivos que se proponga alcanzar.
-Se modifica el apartado 4, con efectos de 1 de enero de 2016, por la disposición final 6 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644.
 
 ## Ficha `sub_div_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:006033ddb96d · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:e830e0f492f8 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 28. Escenarios presupuestarios plurianuales y objetivo de estabilidad.
 1. Los escenarios presupuestarios plurianuales en los que se enmarcarán anualmente los Presupuestos Generales del Estado, constituyen la programación de la actividad del sector público estatal con presupuesto limitativo en la que se definirán los equilibrios presupuestarios básicos, la previsible evolución de los ingresos y los recursos a asignar a las políticas de gasto, en función de sus correspondientes objetivos estratégicos y los compromisos de gasto ya asumidos. Los escenarios presupuestarios plurianuales determinarán los límites, referidos a los tres ejercicios siguientes, que la acción de gobierno debe respetar en los casos en que sus decisiones tengan incidencia presupuestaria.
@@ -108,7 +102,6 @@ Artículo 28. Escenarios presupuestarios plurianuales y objetivo de estabilidad.
 4. Los escenarios presupuestarios plurianuales estarán integrados por un escenario de ingresos y un escenario de gastos.
 El escenario de ingresos tendrá en cuenta los efectos tendenciales de la economía, los coyunturales que puedan estimarse y los derivados de cambios previstos en la normativa que los regula.
 El escenario de gastos asignará los recursos disponibles de conformidad con las prioridades establecidas para la realización de las distintas políticas de gasto, teniendo en cuenta en todo caso las obligaciones derivadas de la actividad del sector público que tengan su vencimiento en el período a considerar y los compromisos de gasto existentes en el momento de su elaboración que puedan generar obligaciones con vencimiento en el período que comprenda.
-Se modifica el apartado 2 por la disposición final 5.2 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 29. Programas plurianuales ministeriales.
 1. Los escenarios presupuestarios plurianuales contendrán la distribución orgánica de los recursos disponibles y se desarrollarán en programas plurianuales, referidos a los tres ejercicios siguientes, y ajustados a sus previsiones y límites, en los que por centros gestores se establecerán los objetivos a conseguir y las acciones necesarias para alcanzarlos así como las dotaciones de los programas presupuestarios.
@@ -137,7 +130,7 @@ Artículo 32. Definición.
 Los Presupuestos Generales del Estado constituyen la expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por cada uno de los órganos y entidades que forman parte del sector público estatal.
 
 ## Ficha `sub_div_005` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:ef138111956f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:1b70c55e43e9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 33. Alcance subjetivo y contenido.
 1. Los Presupuestos Generales del Estado estarán integrados por:
@@ -149,7 +142,6 @@ b) Los derechos a reconocer durante el correspondiente ejercicio por los entes m
 c) Las operaciones no financieras y financieras a realizar por las entidades contempladas en el párrafo b) del apartado anterior.
 d) Los objetivos a alcanzar en el ejercicio por cada uno de los gestores responsables de los programas con los recursos que el respectivo presupuesto les asigna.
 e) La estimación de los beneficios fiscales que afecten a los tributos del Estado.
-Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.1 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
 
 Artículo 34. Ámbito temporal.
 1. El ejercicio presupuestario coincidirá con el año natural, y a él se imputarán:
@@ -160,7 +152,6 @@ b) Las obligaciones económicas reconocidas hasta el fin del mes de diciembre, s
 Asimismo, podrán atenderse con cargo a créditos del presupuesto del ejercicio corriente obligaciones pendientes de ejercicios anteriores, en los casos en que figure dotado un crédito específico destinado a dar cobertura a dichas obligaciones, con independencia de la existencia de saldo de crédito anulado en el ejercicio de procedencia.
 4. En el caso de obligaciones de ejercicios anteriores que fuera necesario imputar a presupuesto y no se hallen comprendidas en los supuestos previstos en los apartados anteriores, la imputación requerirá norma con rango de ley que la autorice.
 5. Los créditos iniciales dotados en los Presupuestos Generales del Estado para atender obligaciones de ejercicios anteriores solo podrán modificarse mediante el procedimiento previsto en los artículos 55, 56 y 57 de esta ley.
-Se modifican los apartados 3 y 5 por la disposición final 8.2 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Redactado conforme a la corrección de errores publicada en BOE núm. 71, de 24 de marzo de 2015. Ref. BOE-A-2015-3106. Se modifica el apartado 3 y se añade el apartado 5 por la disposición final 15.1 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 35. Los créditos y programas presupuestarios.
 1. Son créditos presupuestarios cada una de las asignaciones individualizadas de gasto, que figuran en los presupuestos de los órganos y entidades a que se refiere el artículo 33.1.ª) de esta ley, puestas a disposición de los centros gestores para la cobertura de las necesidades para las que hayan sido aprobados. Su especificación vendrá determinada, de acuerdo con la agrupación orgánica, por programas y económica que en cada caso proceda, conforme a lo establecido en los artículos 40, 43 y 44 de esta ley, sin perjuicio de los desgloses necesarios a efectos de la adecuada contabilización de su ejecución.
@@ -174,7 +165,7 @@ Los mismos constituyen la concreción anual de los programas presupuestarios de 
 La comprobación del grado de cumplimiento de un programa presupuestario se efectuará en función de los resultados cuando éstos sean mensurables e identificables. Cuando los resultados no sean mensurables la efectividad del programa se hará mediante indicadores que permitan su medición indirecta.
 
 ## Ficha `sub_div_006` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:8d1951862517 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:78cdec7cda30 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 36. Procedimiento de elaboración.
 1. La fijación anual del límite de gasto no financiero que debe respetar el presupuesto del Estado se efectuará con la extensión y de la forma prevista en el artículo 30 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
@@ -194,7 +185,6 @@ Cuarta. En el marco de este procedimiento, por orden del Ministro de Trabajo y A
 3. El presupuesto de ingresos de la Administración General del Estado será elaborado por el Ministerio de Hacienda, de forma que se ajuste a la distribución de recursos de la programación plurianual prevista en el artículo 29 y al cumplimiento de los objetivos de política económica establecidos por el Gobierno para el ejercicio.
 4. Las propuestas y demás documentación necesaria para la elaboración de los Presupuestos Generales del Estado se formularán y tramitarán sirviéndose de los medios informáticos que establezca al efecto el Ministerio de Hacienda quien asimismo fijará los plazos para su presentación en la orden que establezca el procedimiento de elaboración del anteproyecto.
 5. Corresponderá al Ministro de Hacienda elevar al acuerdo del Gobierno el anteproyecto de la Ley de Presupuestos Generales del Estado.
-Se modifica el apartado 1 por la disposición final 5.3 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 37. Remisión a las Cortes Generales.
 1. El proyecto de Ley de Presupuestos Generales del Estado, integrado por el articulado con sus anexos y los estados de ingresos y de gastos, con el nivel de especificación de créditos establecido en los artículos 40 y 41 de esta ley, será remitido a las Cortes Generales antes del día 1 de octubre del año anterior al que se refiera.
@@ -210,17 +200,15 @@ h) Las cuentas y balances de la Seguridad Social del año anterior.
 i) Los estados consolidados de los presupuestos.
 j) Un informe económico y financiero, que incluirá una explicación de los contenidos de cada presupuesto, con especificación de las principales modificaciones que presenten en relación con los vigentes.
 k) Una memoria de los beneficios fiscales.
-Se modifica el apartado 2 por la disposición final 17.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
 
 ## Ficha `sub_div_007` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:664939b0602e · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:8f45f2d104eb · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 38. Prórroga de los Presupuestos Generales del Estado.
 1. Si la Ley de Presupuestos Generales del Estado no se aprobara antes del primer día del ejercicio económico correspondiente, se considerarán automáticamente prorrogados los presupuestos iniciales del ejercicio anterior hasta la aprobación y publicación de los nuevos en el ‘‘Boletín Oficial del Estado’’.
 2. La prórroga no afectará a los créditos para gastos correspondientes a programas o actuaciones que terminen en el ejercicio cuyos presupuestos se prorrogan o para obligaciones que se extingan en el mismo.
 3. La estructura orgánica del presupuesto prorrogado se adaptará, sin alteración de la cuantía total, a la organización administrativa en vigor en el ejercicio en que el presupuesto deba ejecutarse.
 4. El Consejo de Ministros, a propuesta del Ministerio de Hacienda, acordará los criterios para instrumentar la aplicación de los apartados anteriores.
-Se modifica por la disposición final 17.3 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
 
 Artículo 39. Estructura de los presupuestos del sector público estatal.
 La estructura de los Presupuestos Generales del Estado y de sus anexos se determinará, de acuerdo con lo establecido en esta ley, por el Ministerio de Hacienda teniendo en cuenta la organización del sector público estatal, la naturaleza económica de los ingresos y de los gastos y las finalidades y objetivos que se pretenda conseguir.
@@ -236,7 +224,6 @@ El Fondo de Contingencia recogerá la dotación para atender necesidades imprevi
 En los créditos para operaciones financieras se distinguirán las de activos financieros y las de pasivos financieros.
 Los capítulos se desglosarán en artículos y estos, a su vez, en conceptos que podrán dividirse en subconceptos.
 2. Con independencia de la estructura presupuestaria, los créditos se identificarán funcionalmente de acuerdo con su finalidad, deducida del programa en que aparezcan o, excepcionalmente, de su propia naturaleza, al objeto de disponer de una clasificación funcional del gasto.
-Se modifica el apartado 1.c) por la disposición final 5.4 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 41. Estructura de los estados de ingresos.
 Los estados de ingresos de los presupuestos a que se refiere el artículo 33.1.ª) de esta ley se estructurarán siguiendo las clasificaciones orgánica y económica:
@@ -248,7 +235,7 @@ En las operaciones financieras se distinguirán: activos financieros y pasivos f
 Los capítulos se desglosarán en artículos y éstos, a su vez, en conceptos que podrán dividirse en subconceptos.
 
 ## Ficha `sub_div_008` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:285325ad01b9 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:a7eaa4453b7f · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 1. Objeto.
 Constituye el objeto de la presente Ley el establecimiento de los principios rectores, que vinculan a todos los poderes públicos, a los que deberá adecuarse la política presupuestaria del sector público orientada a la estabilidad presupuestaria y la sostenibilidad financiera, como garantía del crecimiento económico sostenido y la creación de empleo, en desarrollo del artículo 135 de la Constitución Española.
@@ -273,7 +260,6 @@ Artículo 4. Principio de sostenibilidad financiera.
 2. Se entenderá por sostenibilidad financiera la capacidad para financiar compromisos de gasto presentes y futuros dentro de los límites de déficit, deuda pública y morosidad de deuda comercial conforme a lo establecido en esta Ley, la normativa sobre morosidad y en la normativa europea.
 Se entiende que existe sostenibilidad de la deuda comercial, cuando el periodo medio de pago a los proveedores no supere el plazo máximo previsto en la normativa sobre morosidad.
 3. Para el cumplimiento del principio de sostenibilidad financiera las operaciones financieras se someterán al principio de prudencia financiera.
-Se añade el apartado 3 por el art. 2.1 por la Ley Orgánica 6/2015, de 12 de junio. Ref. BOE-A-2015-6517. Se modifica por el art. 1.1 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 Artículo 5. Principio de plurianualidad.
 La elaboración de los Presupuestos de las Administraciones Públicas y demás sujetos comprendidos en el ámbito de aplicación de esta Ley se encuadrará en un marco presupuestario a medio plazo, compatible con el principio de anualidad por el que se rigen la aprobación y ejecución de los Presupuestos, de conformidad con la normativa europea.
@@ -290,14 +276,13 @@ Artículo 7. Principio de eficiencia en la asignación y utilización de los rec
 3. Las disposiciones legales y reglamentarias, en su fase de elaboración y aprobación, los actos administrativos, los contratos y los convenios de colaboración, así como cualquier otra actuación de los sujetos incluidos en el ámbito de aplicación de esta Ley que afecten a los gastos o ingresos públicos presentes o futuros, deberán valorar sus repercusiones y efectos, y supeditarse de forma estricta al cumplimiento de las exigencias de los principios de estabilidad presupuestaria y sostenibilidad financiera.
 
 ## Ficha `sub_div_009` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:d9ffe22146e7 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:8b2016d1aec0 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 8. Principio de responsabilidad.
 1. Las Administraciones Públicas que incumplan las obligaciones contenidas en esta Ley, así como las que provoquen o contribuyan a producir el incumplimiento de los compromisos asumidos por España de acuerdo con la normativa europea o las disposiciones contenidas en tratados o convenios internacionales de los que España sea parte, asumirán en la parte que les sea imputable las responsabilidades que de tal incumplimiento se hubiesen derivado.
 En el proceso de asunción de responsabilidad a que se refiere el párrafo anterior se garantizará, en todo caso, la audiencia de la administración o entidad afectada.
 2. El Estado no asumirá ni responderá de los compromisos de las Comunidades Autónomas, de las Corporaciones Locales y de los entes previstos en el artículo 2.2 de esta Ley vinculados o dependientes de aquellas, sin perjuicio de las garantías financieras mutuas para la realización conjunta de proyectos específicos.
 Las Comunidades Autónomas no asumirán ni responderán de los compromisos de las Corporaciones Locales ni de los entes vinculados o dependientes de estas, sin perjuicio de las garantías financieras mutuas para la realización conjunta de proyectos específicos.
-Se modifica el apartado 1 por el art. 1.2 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 Artículo 9. Principio de lealtad institucional.
 Las Administraciones Públicas se adecuarán en sus actuaciones al principio de lealtad institucional. Cada Administración deberá:
@@ -323,7 +308,7 @@ En estos casos deberá aprobarse un plan de reequilibrio que permita la correcci
 6. Para el cálculo del déficit estructural se aplicará la metodología utilizada por la Comisión Europea en el marco de la normativa de estabilidad presupuestaria.
 
 ## Ficha `sub_div_010` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:aefd2fcf3f07 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:6065a3b35a1c · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 12. Regla de gasto.
 1. La variación del gasto computable de la Administración Central, de las Comunidades Autónomas y de las Corporaciones Locales, no podrá superar la tasa de referencia de crecimiento del Producto Interior Bruto de medio plazo de la economía española.
@@ -348,14 +333,13 @@ La autorización del Estado a las Comunidades Autónomas para realizar operacion
 Cuando el período medio de pago de una Administración Pública, de acuerdo con los datos publicados, supere el plazo máximo previsto en la normativa sobre morosidad, la Administración deberá incluir, en la actualización de su plan de tesorería inmediatamente posterior a la mencionada publicación, como parte de dicho plan lo siguiente:
 a) El importe de los recursos que va a dedicar mensualmente al pago a proveedores para poder reducir su periodo medio de pago hasta el plazo máximo que fija la normativa sobre morosidad.
 b) El compromiso de adoptar las medidas cuantificadas de reducción de gastos, incremento de ingresos u otras medidas de gestión de cobros y pagos, que le permita generar la tesorería necesaria para la reducción de su periodo medio de pago a proveedores hasta el plazo máximo que fija la normativa sobre morosidad.
-Se añade el apartado 6 por el art. 1.3 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 Artículo 14. Prioridad absoluta de pago de la deuda pública.
 Los créditos presupuestarios para satisfacer los intereses y el capital de la deuda pública de las Administraciones se entenderán siempre incluidos en el estado de gastos de sus Presupuestos y no podrán ser objeto de enmienda o modificación mientras se ajusten a las condiciones de la Ley de emisión.
 El pago de los intereses y el capital de la deuda pública de las Administraciones Públicas gozará de prioridad absoluta frente a cualquier otro gasto.
 
 ## Ficha `sub_div_011` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:f455b46f77ca · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:761327a190f0 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 15. Establecimiento de los objetivos de estabilidad presupuestaria y de deuda pública para el conjunto de Administraciones Públicas.
 1. En el primer semestre de cada año, el Gobierno, mediante acuerdo del Consejo de Ministros, a propuesta del Ministro de Hacienda y Administraciones Públicas y previo informe del Consejo de Política Fiscal y Financiera de las Comunidades Autónomas y de la Comisión Nacional de Administración Local en cuanto al ámbito de las mismas, fijará los objetivos de estabilidad presupuestaria, en términos de capacidad o necesidad de financiación de acuerdo con la definición contenida en el Sistema Europeo de Cuentas Nacionales y Regionales, y el objetivo de deuda pública referidos a los tres ejercicios siguientes, tanto para el conjunto de Administraciones Públicas como para cada uno de sus subsectores. Dichos objetivos estarán expresados en términos porcentuales del Producto Interior Bruto nacional nominal.
@@ -372,15 +356,13 @@ Si aprobados los objetivos de estabilidad presupuestaria y de deuda pública por
 Si son rechazados, el Gobierno, en el plazo máximo de un mes, remitirá un nuevo acuerdo que se someterá al mismo procedimiento.
 7. Aprobados los objetivos de estabilidad presupuestaria y de deuda pública por las Cortes Generales, la elaboración de los proyectos de Presupuesto de las Administraciones Públicas habrán de acomodarse a dichos objetivos.
 8. El informe del Consejo de Política Fiscal y Financiera al que se refiere el apartado 1 del presente artículo, así como los acuerdos del mismo que se dicten para la aplicación de los objetivos de estabilidad presupuestaria y de deuda pública, se publicarán para general conocimiento.
-Se modifica el apartado 6 por la disposición final 4 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-4 Téngase en cuenta que esta modificación será de inmediata y directa aplicación en la tramitación parlamentaria que esté en curso en el momento de su entrada en vigor, según establece la disposición transitoria 3 de la citada Ley Orgánica.
 
 Artículo 16. Establecimiento de los objetivos individuales para las Comunidades Autónomas.
 Aprobados por el Gobierno los objetivos de estabilidad presupuestaria y de deuda pública en las condiciones establecidas en el artículo 15 de esta Ley, el Ministerio de Hacienda y Administraciones Públicas, previo informe de la Autoridad Independiente de Responsabilidad Fiscal, formulará una propuesta de objetivos de estabilidad presupuestaria y de deuda pública para cada una de las Comunidades Autónomas.
 A partir de la mencionada propuesta, el Gobierno previo informe de Consejo de Política Fiscal y Financiera que deberá pronunciarse en el plazo improrrogable de quince días desde la recepción de la propuesta en la Secretaría del Consejo de Política Fiscal y Financiera de las Comunidades Autónomas, fijará los objetivos de estabilidad presupuestaria y de deuda pública para cada una de ellas.
-Se modifica por la disposición final 1.1 de la Ley Orgánica 6/2013, de 14 de noviembre. Ref. BOE-A-2013-11935.
 
 ## Ficha `sub_div_012` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:399cc18fe4e1 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:2fef5ad5454b · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 17. Informes sobre cumplimiento de los objetivos de estabilidad presupuestaria, de deuda pública y de la regla de gasto.
 1. Antes del 15 de octubre la Autoridad Independiente de Responsabilidad Fiscal hará público, para general conocimiento, el informe elaborado sobre la adecuación a los objetivos de estabilidad, de deuda y a la regla de gasto del proyecto de Presupuestos Generales del Estado y de la información a la que se refiere el artículo 27, que podrá incluir recomendaciones en caso de apreciarse alguna desviación. El Ministerio de Hacienda y Administraciones Públicas podrá formular las recomendaciones adicionales que considere.
@@ -390,10 +372,9 @@ Artículo 17. Informes sobre cumplimiento de los objetivos de estabilidad presup
 Dicho informe incluirá también una previsión sobre el grado de cumplimiento en el ejercicio corriente, coherente con la información que se remita a la Comisión Europea de acuerdo con la normativa europea.
 5. El Ministro de Hacienda y Administraciones Públicas informará al Consejo de Política Fiscal y Financiera de las Comunidades Autónomas y a la Comisión Nacional de Administración Local, en sus ámbitos respectivos de competencia, sobre el grado de cumplimiento de los objetivos de estabilidad presupuestaria, de deuda pública y de la regla de gasto.
 Los informes a los que se refiere este artículo se publicarán para general conocimiento.
-Se modifican los apartados 3, 4 y 5 por el art. 1.4 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425. Se modifican los apartados 1 y 2 por la disposición final 1.2 de la Ley Orgánica 6/2013, de 14 de noviembre. Ref. BOE-A-2013-11935.
 
 ## Ficha `sub_div_013` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:5233d30946a0 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:5f1b85b7665f · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 18. Medidas automáticas de prevención.
 1. Las Administraciones Públicas harán un seguimiento de los datos de ejecución presupuestaria y ajustarán el gasto público para garantizar que al cierre del ejercicio no se incumple el objetivo de estabilidad presupuestaria.
@@ -406,14 +387,13 @@ Una vez que el Ministerio de Hacienda y Administraciones Públicas realice la co
 5. El órgano interventor de la Corporación Local realizará el seguimiento del cumplimiento del periodo medio de pago a proveedores.
 En el caso de las Corporaciones Locales incluidas en el ámbito subjetivo definido en los artículos 111 y 135 del Texto Refundido de la Ley Reguladora de las Haciendas Locales, cuando el órgano interventor detecte que el período medio de pago de la Corporación Local supera en más de 30 días el plazo máximo de pago previsto en la normativa de morosidad durante dos meses consecutivos a contar desde la actualización de su plan de tesorería de acuerdo con lo previsto en el artículo 13.6, formulará una comunicación de alerta, en el plazo de quince días desde que lo detectara, a la Administración que tenga atribuida la tutela financiera de las Corporaciones Locales y a la junta de gobierno de la Corporación Local. La Administración que tenga atribuida la tutela financiera podrá establecer medidas cuantificadas de reducción de gastos, incremento de ingresos u otras medidas de gestión de cobros y pagos, que la Corporación Local deberá adoptar de forma que le permita generar la tesorería necesaria para la reducción de su periodo medio de pago a proveedores. Cuando sea la Comunidad Autónoma quien tenga atribuida la citada tutela financiera deberá informar de aquellas actuaciones al Ministerio de Hacienda y Administraciones Públicas.
 Si aplicadas las medidas anteriores persiste la superación en más de 30 días el plazo máximo de pago previsto en la normativa de morosidad se podrá proceder por el órgano competente de la Administración General del Estado, previa comunicación de la Comunidad Autónoma en el caso de que ésta ostente la tutela financiera de la Corporación Local, a la retención de recursos derivados de la participación en tributos del Estado para satisfacer las obligaciones pendientes de pago que las Corporaciones Locales tengan con sus proveedores. Para ello, se recabará de la Corporación Local la información necesaria para cuantificar y determinar la parte de la deuda comercial que se va a pagar con cargo a los mencionados recursos.
-Se modifican los apartados 1 y 4 por el art. 2.2 de la Ley Orgánica 6/2015, de 12 de junio. Ref. BOE-A-2015-6517. Se modifica por el art. 1.5 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 Artículo 19. Advertencia de riesgo de incumplimiento.
 1. En caso de apreciar un riesgo de incumplimiento del objetivo de estabilidad presupuestaria, del objetivo de deuda pública o de la regla de gasto de las Comunidades Autónomas o de las Corporaciones Locales, el Gobierno, a propuesta del Ministro de Hacienda y Administraciones Públicas, formulará una advertencia motivada a la Administración responsable previa audiencia a la misma. Formulada la advertencia el Gobierno dará cuenta de la misma para su conocimiento al Consejo de Política Fiscal y Financiera, si la advertida es una Comunidad Autónoma, y a la Comisión Nacional de Administración Local, si es una Corporación Local. Dicha advertencia se hará pública para general conocimiento.
 2. La Administración advertida tendrá el plazo de un mes para adoptar las medidas necesarias para evitar el riesgo, que serán comunicadas al Ministerio de Hacienda y Administraciones Públicas. Si no se adoptasen las medidas o el Ministro de Hacienda y Administraciones Públicas aprecia que son insuficientes para corregir el riesgo, se aplicarán las medidas correctivas previstas en los artículos 20 y 21 y 25, apartado 1.a).
 
 ## Ficha `sub_div_014` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:4378f7b83087 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:a0c613172766 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 20. Medidas automáticas de corrección.
 1. En el supuesto en que el Gobierno, de acuerdo con los informes a que se refiere el artículo 17 de esta Ley, constate que existe incumplimiento del objetivo de estabilidad presupuestaria, de deuda pública o de la regla de gasto, todas las operaciones de endeudamiento de la Comunidad Autónoma incumplidora precisarán de autorización del Estado en tanto persista el citado incumplimiento. Esta autorización podrá realizarse de forma gradual por tramos y será preceptiva hasta que el Ministerio de Hacienda y Administraciones Públicas constate que ha cumplido con los objetivos de estabilidad presupuestaria, de deuda pública y regla de gasto.
@@ -429,10 +409,9 @@ b) Todas sus operaciones de endeudamiento a largo plazo precisarán de autorizac
 c) La Comunidad Autónoma deberá incluir en la actualización de su plan de tesorería inmediatamente posterior nuevas medidas para cumplir con el plazo máximo de pago previsto en la normativa de morosidad.
 6. Si aplicadas las medidas previstas en el apartado 5 anterior, el periodo medio de pago a los proveedores de la Comunidad Autónoma supere en más de 30 días el plazo máximo de la normativa de morosidad durante dos meses consecutivos a contar desde la actualización de su plan de tesorería referida en la letra c) del apartado 5 anterior, el Ministerio de Hacienda y Administraciones Públicas iniciará el procedimiento de retención de los importes a satisfacer por los recursos de los regímenes de financiación para pagar directamente a los proveedores. Para ello, se recabará de la Comunidad Autónoma la información necesaria para cuantificar y determinar la parte de la deuda comercial que se va a pagar con cargo a los mencionados recursos y se comunicará al Consejo de Política Fiscal y Financiera para su conocimiento.
 7. Las medidas previstas en los apartados 5 y 6 anteriores, se mantendrán hasta que la Comunidad Autónoma cumpla con el plazo máximo de pago previsto en la normativa de morosidad durante seis meses consecutivos.
-Se modifica el apartado 1 por el art. 2.3 de la Ley Orgánica 6/2015, de 12 de junio. Ref. BOE-A-2015-6517. Se modifica por el art. 1.6 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 ## Ficha `sub_div_015` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:090693e4a617 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:12239d0e298d · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 21. Plan económico-financiero.
 1. En caso de incumplimiento del objetivo de estabilidad presupuestaria, del objetivo de deuda pública o de la regla de gasto, la Administración incumplidora formulará un plan económico-financiero que permita en el año en curso y el siguiente el cumplimiento de los objetivos o de la regla de gasto, con el contenido y alcance previstos en este artículo.
@@ -443,7 +422,6 @@ c) La descripción, cuantificación y el calendario de aplicación de las medida
 d) Las previsiones de las variables económicas y presupuestarias de las que parte el plan, así como los supuestos sobre los que se basan estas previsiones, en consonancia con lo contemplado en el informe al que se hace referencia en el apartado 5 del artículo 15.
 e) Un análisis de sensibilidad considerando escenarios económicos alternativos.
 3. En caso de estar incursos en Procedimiento de Déficit Excesivo de la Unión Europea o de otros mecanismos de supervisión europeos, el plan deberá incluir cualquier otra información adicional exigida.
-Se modifica el apartado 1 por el art. 1.7 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 Artículo 22. Plan de reequilibrio.
 1. La administración que hubiera incurrido en los supuestos previstos en el artículo 11.3 de esta Ley, presentará un plan de reequilibrio que, además de incluir lo dispuesto en el apartado 2 del artículo 21, recogerá la senda prevista para alcanzar el objetivo de estabilidad presupuestaria, desagregando la evolución de los ingresos y los gastos, y de sus principales partidas, que permiten cumplir dicha senda.
@@ -463,10 +441,9 @@ Si la Comunidad Autónoma no presenta el nuevo plan en el plazo requerido o el C
 En este último supuesto el plan será remitido a la correspondiente Comunidad Autónoma, la cual será la responsable de su aprobación y seguimiento. La Comunidad Autónoma deberá remitir información al Ministerio de Hacienda y Administraciones Públicas de dichos planes y de los resultados del seguimiento que efectúe sobre los mismos.
 Los planes económico-financieros se remitirán para su conocimiento a la Comisión Nacional de Administración Local. Se dará a estos planes la misma publicidad que la establecida por las leyes para los Presupuestos de la entidad.
 5. El Ministerio de Hacienda y Administraciones Públicas dará publicidad a los planes económico-financieros, a los planes de reequilibrio y a la adopción efectiva de las medidas aprobadas con un seguimiento del impacto efectivamente observado de las mismas.
-Se modifica el apartado 1 por la disposición final 1.3 de la Ley Orgánica 6/2013, de 14 de noviembre. Ref. BOE-A-2013-11935.
 
 ## Ficha `sub_div_016` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:c81bf4452b4c · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:6fee6b2d045b · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 24. Informes de seguimiento de los planes económico-financieros y de los planes de reequilibrio.
 1. El Ministerio de Hacienda y Administraciones Públicas, elaborará, trimestralmente, un informe de seguimiento de la aplicación de las medidas contenidas en los planes económico-financieros y los planes de reequilibrio en vigor, para lo cual recabará la información necesaria.
@@ -483,10 +460,9 @@ a) Aprobar, en el plazo de 15 días desde que se produzca el incumplimiento, la 
 b) Constituir, cuando se solicite por el Ministerio de Hacienda y Administraciones Públicas, un depósito con intereses en el Banco de España equivalente al 0,2 % de su Producto Interior Bruto nominal. El depósito será cancelado en el momento en que se apliquen las medidas que garanticen el cumplimiento de los objetivos.
 Si en el plazo de 3 meses desde la constitución del depósito no se hubiera presentado o aprobado el plan, o no se hubieran aplicado las medidas, el depósito no devengará intereses. Si transcurrido un nuevo plazo de 3 meses persistiera el incumplimiento podrá acordar que el depósito se convertirá en multa coercitiva.
 2. De no adoptarse alguna de las medidas previstas en el apartado a) anterior o en caso de resultar éstas insuficientes el Gobierno podrá acordar el envío, bajo la dirección del Ministerio de Hacienda y Administraciones Públicas, de una comisión de expertos para valorar la situación económico-presupuestaria de la administración afectada. Esta comisión podrá solicitar, y la administración correspondiente estará obligada a facilitar, cualquier dato, información o antecedente respecto a las partidas de ingresos o gastos. La comisión deberá presentar una propuesta de medidas y sus conclusiones se harán públicas en una semana. Las medidas propuestas serán de obligado cumplimiento para la administración incumplidora.
-Se modifica por el art. 1.8 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 ## Ficha `sub_div_017` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:36767e30c809 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:e36f3096c63a · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 26. Medidas de cumplimiento forzoso.
 1. En el supuesto de que una Comunidad Autónoma no adoptase el acuerdo de no disponibilidad de créditos previsto en el artículo 25.1.a), no constituyese el depósito obligatorio establecido en el artículo 25.1.b) o no implementase las medidas propuestas por la comisión de expertos prevista en el artículo 25.2, el Gobierno, de conformidad con lo dispuesto en el artículo 155 de la Constitución Española, requerirá al Presidente de la Comunidad Autónoma para que lleve a cabo, en el plazo que se indique al efecto, la adopción de un acuerdo de no disponibilidad, la constitución del depósito obligatorio establecido en el artículo 25.1.b) o la ejecución de las medidas propuestas por la comisión de expertos.
@@ -510,10 +486,9 @@ f) Cualquier otra información necesaria para calcular la ejecución presupuesta
 5. Con el fin de dar cumplimiento al principio de transparencia y a las obligaciones de publicidad derivadas de las disposiciones de la Ley, el Ministerio de Hacienda y Administraciones Públicas podrá publicar información económico-financiera de las Administraciones Públicas con el alcance, metodología y periodicidad que se determine conforme a los acuerdos y normas nacionales y las disposiciones comunitarias.
 6. Las Administraciones Públicas y todas sus entidades y organismos vinculados o dependientes harán público su periodo medio de pago a los proveedores en los términos que se establezcan por Orden del Ministro de Hacienda y Administraciones Públicas.
 7. El incumplimiento de las obligaciones de transparencia y de suministro de información, tanto en lo referido a los plazos establecidos, el correcto contenido e idoneidad de los datos o el modo de envío derivadas de las disposiciones de esta Ley podrá llevar aparejada la imposición de las medidas previstas en el artículo 20.
-Se modifica por el art. 1.9 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 ## Ficha `sub_div_018` — Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-<!-- hash:bb9d7f394810 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
+<!-- hash:a952f840e812 · fuente: BOE legislación consolidada BOE-A-2012-5730 · ingesta: 2026-12-12T19:37:25.697799 -->
 
 Artículo 28. Central de información.
 1. El Ministerio de Hacienda y Administraciones Públicas mantendrá una central de información, de carácter público, que provea de información sobre la actividad económico-financiera de las distintas Administraciones Públicas.
@@ -531,7 +506,6 @@ c) Los principales supuestos en los que se basan dichas proyecciones de ingresos
 d) Una evaluación de cómo las medidas previstas pueden afectar a la sostenibilidad a largo plazo de las finanzas públicas.
 3. Las proyecciones adoptadas en el plan presupuestario a medio plazo se basarán en previsiones macroeconómicas y presupuestarias elaboradas conforme a las metodologías y procedimientos establecidos en el proceso presupuestario anual.
 4. Toda modificación del plan presupuestario a medio plazo o desviación respecto al mismo deberá ser explicada.
-Se modifica por el art. 1.10 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.
 
 Artículo 30. Límite de gasto no financiero.
 1. El Estado, las Comunidades Autónomas y las Corporaciones Locales aprobarán, en sus respectivos ámbitos, un límite máximo de gasto no financiero, coherente con el objetivo de estabilidad presupuestaria y la regla de gasto, que marcará el techo de asignación de recursos de sus Presupuestos.
@@ -547,4 +521,3 @@ Artículo 32. Destino del superávit presupuestario.
 1. En el supuesto de que la liquidación presupuestaria se sitúe en superávit, este se destinará, en el caso del Estado, Comunidades Autónomas, y Corporaciones Locales, a reducir el nivel de endeudamiento neto siempre con el límite del volumen de endeudamiento si éste fuera inferior al importe del superávit a destinar a la reducción de deuda.
 2. En el caso de la Seguridad Social, el superávit se aplicará prioritariamente al Fondo de Reserva, con la finalidad de atender a las necesidades futuras del sistema.
 3. A efectos de lo previsto en este artículo se entiende por superávit la capacidad de financiación según el sistema europeo de cuentas y por endeudamiento la deuda pública a efectos del procedimiento de déficit excesivo tal y como se define en la normativa europea.
-Se modifica por el art. 1.11 de la Ley Orgánica 9/2013, de 20 de diciembre. Ref. BOE-A-2013-13425.

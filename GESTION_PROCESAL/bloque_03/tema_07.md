@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 40
 
 ## Ficha `sub_div_001` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:97766aebf6f9 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:56670f214cbb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 1. Objeto y ámbito de aplicación.
 1. La presente Ley tiene por objeto la regulación de los expedientes de jurisdicción voluntaria que se tramitan ante los órganos jurisdiccionales.
@@ -15,7 +15,6 @@ Artículo 2. Competencia en materia de jurisdicción voluntaria.
 2. En los expedientes de jurisdicción voluntaria la competencia territorial vendrá fijada por el precepto correspondiente en cada caso, sin que quepa modificarla por sumisión expresa o tácita.
 3. El impulso y la dirección de los expedientes corresponderá a los Secretarios judiciales, atribuyéndose al Juez o al Secretario judicial, según el caso, la decisión de fondo que recaiga sobre aquellos y las demás resoluciones que expresamente se indiquen por esta Ley.
 Cuando no venga atribuida la competencia expresamente a ninguno de ellos, el Juez decidirá los expedientes que afecten al interés público, al estado civil de las personas, los que precisen la tutela de normas sustantivas o puedan deparar actos de disposición, reconocimiento, creación o extinción de derechos subjetivos, así como cuando afecten a los derechos de menores o personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica. El resto de expedientes serán resueltos por el Secretario judicial.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 3, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 3. Legitimación y postulación.
@@ -25,16 +24,14 @@ En todo caso, será necesaria la actuación de Abogado y Procurador para la pres
 
 Artículo 4. Intervención del Ministerio Fiscal.
 El Ministerio Fiscal intervendrá en los expedientes de jurisdicción voluntaria cuando afecten al estado civil o condición de la persona o esté comprometido el interés de un menor o una persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, y en aquellos otros casos en que la ley expresamente así lo declare.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 5. Prueba.
 El Juez o el Secretario judicial, según quien sea el competente para el conocimiento del expediente, decidirá sobre la admisión de los medios de prueba que se le propongan, pudiendo ordenar prueba de oficio en los casos en que exista un interés público, se afecte a menores o personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, lo estime conveniente para clarificar algún elemento relevante y determinante de la cuestión o expresamente lo prevea la ley.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", con efectos desde el 3 de septiembre de 2021, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_002` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:2e1d59f6d2c6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:14d66bd01c9c · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 6. Tramitación simultánea o posterior de expedientes o procesos.
 1. Cuando se tramiten simultáneamente dos o más expedientes con idéntico objeto, proseguirá la tramitación del que primero se hubiera iniciado y se acordará el archivo de los expedientes posteriormente incoados.
@@ -54,8 +51,6 @@ a) Todas las comunicaciones con las personas con discapacidad, orales o escritas
 b) Se facilitará a la persona con discapacidad la asistencia o apoyos necesarios para que pueda hacerse entender, lo que incluirá la interpretación en las lenguas de signos reconocidas legalmente y los medios de apoyo a la comunicación oral de personas sordas, con discapacidad auditiva y sordociegas.
 c) Se permitirá la participación de un profesional experto que a modo de facilitador realice tareas de adaptación y ajuste necesarias para que la persona con discapacidad pueda entender y ser entendida.
 d) La persona con discapacidad podrá estar acompañada de una persona de su elección desde el primer contacto con las autoridades y funcionarios.
-Téngase en cuenta que este artículo añadido por el art. 7.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 8. Carácter supletorio de la Ley de Enjuiciamiento Civil.
 Las disposiciones de la Ley de Enjuiciamiento Civil serán de aplicación supletoria a los expedientes de jurisdicción voluntaria en todo lo no regulado por la presente Ley.
@@ -76,7 +71,7 @@ b) Por el Encargado del registro correspondiente, siempre que verifique la concu
 3. El régimen jurídico contemplado en el presente artículo para las resoluciones dictadas por los órganos judiciales extranjeros será aplicable a las resoluciones pronunciadas por autoridades no pertenecientes a órganos judiciales extranjeros en materia de jurisdicción voluntaria cuya competencia corresponda, según esta Ley, al conocimiento de órganos judiciales.
 
 ## Ficha `sub_div_003` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:3e997d23bd28 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:2fb22d98fc6e · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 12. Efectos en España de los expedientes y actos de jurisdicción voluntaria acordados por autoridades extranjeras.
 1. Los actos de jurisdicción voluntaria acordados por las autoridades extranjeras que sean firmes surtirán efectos en España y accederán a los registros públicos españoles previa superación de su reconocimiento conforme a lo dispuesto en la legislación vigente.
@@ -96,10 +91,8 @@ Se expondrá a continuación con claridad y precisión lo que se pida, así como
 2. En la solicitud se consignarán los datos y circunstancias de identificación de las personas que puedan estar interesados en el expediente, así como el domicilio o domicilios en que puedan ser citados o cualquier otro dato que permita la identificación de los mismos.
 3. Cuando por ley no sea preceptiva la intervención de Abogado y Procurador, se facilitará al interesado en la Oficina judicial o a través de sede electrónica un impreso normalizado o formulario para llevar a cabo la solicitud, no siendo en este caso necesario que se concrete la fundamentación jurídica de lo solicitado.
 La solicitud podrá presentarse por cualquier medio, incluyendo los previstos en la normativa de acceso electrónico de los ciudadanos a la Administración de Justicia. De presentarse en papel, habrán de acompañarse tantas copias cuantos sean los interesados.
-Téngase en cuenta que esta actualización del artículo, establecida por la disposición final 4.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4, entra en vigor el 20 de marzo de 2024, según determina su disposición final 4.1. Redacción anterior: "
 
 Artículo 14. Iniciación del expediente. 1. Los expedientes se iniciarán de oficio, a instancia del Ministerio Fiscal o por solicitud formulada por persona legitimada, en la que se consignarán los datos y circunstancias de identificación del solicitante, con indicación de un domicilio a efectos de notificaciones. Se expondrá a continuación con claridad y precisión lo que se pida, así como una exposición de los hechos y fundamentos jurídicos en que fundamenta su pretensión. También se acompañarán, en su caso, los documentos y dictámenes que el solicitante considere de interés para el expediente, y tantas copias cuantos sean los interesados. 2. En la solicitud se consignarán los datos y circunstancias de identificación de las personas que puedan estar interesados en el expediente, así como el domicilio o domicilios en que puedan ser citados o cualquier otro dato que permita la identificación de los mismos. 3. Cuando por ley no sea preceptiva la intervención de Abogado y Procurador, en la Oficina Judicial se facilitará al interesado un impreso normalizado para formular la solicitud, no siendo en este caso necesario que se concrete la fundamentación jurídica de lo solicitado. La solicitud podrá presentarse por cualquier medio, incluyendo los previstos en la normativa de acceso electrónico de los ciudadanos a la Administración de Justicia."
-Se modifica por la disposición final 4.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 15. Acumulación de expedientes.
 1. El Juez o el Secretario judicial, según quien sea competente para conocer el expediente, acordará de oficio o a instancia del interesado o del Ministerio Fiscal, la acumulación de expedientes cuando la resolución de uno pueda afectar a otro, o exista tal conexión entre ellos que pudiera dar lugar a resoluciones contradictorias.
@@ -130,9 +123,9 @@ Si sólo hubiera que oír al Ministerio Fiscal y no fuera necesaria la realizaci
 Si alguno de los interesados fuera a formular oposición, deberá hacerlo en los 5 días siguientes a su citación, y no se hará contencioso el expediente, ni impedirá que continúe su tramitación hasta que sea resuelto, salvo que la ley expresamente lo prevea. Del escrito de oposición se dará traslado a la parte solicitante inmediatamente.
 
 ## Ficha `sub_div_005` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:6d37c4be84cc · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:5db984899db7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
-Artículo 18. Celebración de la comparecencia.
+Artículo 18. Celebración de la comparecencia.
 1. La comparecencia se celebrará ante el Juez o el propio Secretario judicial, según quien tenga competencia para conocer del expediente, dentro de los treinta días siguientes a la admisión de la solicitud.
 2. La comparecencia se sustanciará por los trámites previstos en la Ley de Enjuiciamiento Civil para la vista del juicio verbal con las siguientes especialidades:
 1.ª Si el solicitante no asistiere a la comparecencia, el Juez o el Secretario judicial, dependiendo de a quién corresponda la resolución del expediente, acordará el archivo del expediente, teniéndole por desistido del mismo. Si no asistiese alguno de los demás citados, se celebrará el acto y continuará el expediente, sin más citaciones ni notificaciones que las que la ley disponga.
@@ -145,19 +138,17 @@ Tanto el Ministerio Fiscal en su informe como la autoridad judicial en la resolu
 En lo no previsto en este precepto, se aplicará lo dispuesto en la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.
 5.ª En la celebración de la comparecencia, una vez practicadas las pruebas, se permitirá a los interesados formular oralmente sus conclusiones.
 6.ª El desarrollo de la comparecencia se registrará en soporte apto para la grabación y reproducción del sonido y de la imagen, de conformidad con lo dispuesto en la Ley de Enjuiciamiento Civil.
-Se modifica el apartado 2.4 por la disposición final 15 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-15 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2.4, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 19. Decisión del expediente.
 1. El expediente se resolverá por medio de auto o decreto, según corresponda la competencia al Juez o al Secretario judicial, en el plazo de cinco días a contar desde la terminación de la comparecencia o, si esta no se hubiera celebrado, desde la última diligencia practicada.
 2. Cuando el expediente afecte a los intereses de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, la decisión se podrá fundar en cualesquiera hechos de los que se hubiese tenido conocimiento como consecuencia de las alegaciones de los interesados, las pruebas o la celebración de la comparecencia, aunque no hubieran sido invocados por el solicitante ni por otros interesados.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 3. Resuelto un expediente de jurisdicción voluntaria y una vez firme la resolución, no podrá iniciarse otro sobre idéntico objeto, salvo que cambien las circunstancias que dieron lugar a aquél. Lo allí decidido vinculará a cualquier otra actuación o expediente posterior que resulten conexos a aquél.
 Esto será de aplicación también respecto a los expedientes tramitados por Notarios y Registradores en aquellas materias cuyo conocimiento sea concurrente con el de los Secretarios judiciales.
 4. La resolución de un expediente de jurisdicción voluntaria no impedirá la incoación de un proceso jurisdiccional posterior con el mismo objeto que aquél, debiendo pronunciarse la resolución que se dicte sobre la confirmación, modificación o revocación de lo acordado en el expediente de jurisdicción voluntaria.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_006` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:49966b116971 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:cb0653a8df57 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 20. Recursos.
 1. Contra las resoluciones interlocutorias dictadas en los expedientes de jurisdicción voluntaria cabrá recurso de reposición, en los términos previstos en la Ley de Enjuiciamiento Civil. Si la resolución impugnada se hubiera acordado durante la celebración de la comparecencia, el recurso se tramitará y resolverá oralmente en ese mismo momento.
@@ -182,7 +173,6 @@ a) Por quien no pueda contraer matrimonio por razón de edad.
 b) Por quien no tenga el consentimiento expreso de su representante legal o la asistencia del curador del reconocido ni del progenitor legalmente conocido, siempre que no hubiera sido reconocido en testamento o dentro del plazo establecido para practicar la inscripción del nacimiento.
 c) Por el padre, cuando el reconocimiento se hubiera realizado dentro del plazo establecido para practicar la inscripción del nacimiento y cuando ésta se hubiera suspendido a petición de la madre.
 4. También se instará la aprobación judicial para la validez del reconocimiento no matrimonial por una persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 4, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 4, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 24. Competencia, legitimación y postulación.
@@ -194,28 +184,25 @@ Artículo 25. Tramitación.
 Admitida a trámite la solicitud por el Secretario judicial, éste citará a comparecencia al solicitante y, según proceda, al progenitor conocido, al representante legal o curador del reconocido y a éste si tuviera suficiente madurez, y en todo caso si fuera mayor de 12 años, así como a sus descendientes si hubiere fallecido y los hubiere, y a las personas que se estime oportuno, así como al Ministerio Fiscal.
 
 ## Ficha `sub_div_007` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:5e9f96b5293f · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:ce17b18edc07 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 26. Resolución.
 1. El Juez resolverá lo que proceda sobre el reconocimiento de que se trate, atendiendo para ello al discernimiento del progenitor, la veracidad o autenticidad de su acto, la verosimilitud de la relación de procreación, sin necesidad de una prueba plena de la misma, y el interés del reconocido cuando sea menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica
 2. Cuando se trate del reconocimiento de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica otorgado por quien fuere hermano o pariente consanguíneo en línea recta del otro progenitor, el Juez sólo autorizará la determinación de la filiación cuando sea en interés del menor o de la persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica. El Juez invalidará dicha determinación si se presentara un documento público en el que conste la manifestación del reconocido al respecto, realizada una vez alcanzada la plena capacidad.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 y 2, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 3. El testimonio de dicha resolución se remitirá al Registro Civil competente para proceder a su inscripción.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 y 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 26 bis. Ámbito de aplicación.
 Se aplicarán las disposiciones de este Capítulo para recabar aprobación judicial para la modificación de la mención registral del sexo por personas mayores de doce años y menores de catorce.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_008` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e96492607740 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:7907c83814bb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 26 ter. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del domicilio de la persona cuya mención registral pretenda rectificarse o, si no lo tuviera en territorio nacional, el de su residencia en dicho territorio.
 2. Podrán promover este expediente las personas mayores de doce años y menores de catorce, asistidas por sus representantes legales. En el supuesto de desacuerdo de los progenitores o representante legal, entre sí o con la persona menor de edad, se procederá al nombramiento de un defensor judicial de conformidad con lo previsto en los artículos 235 y 236 del Código Civil.
 3. Si el expediente se insta por una persona menor con discapacidad, deberán disponerse en su favor las medidas de apoyo que pueda precisar.
 4. En la tramitación del presente expediente no será preceptiva la intervención de abogado ni procurador.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 quater. Tramitación.
 1. El expediente, que será de tramitación preferente, se iniciará mediante solicitud en la que la persona legitimada manifieste su disconformidad con el sexo mencionado en su inscripción de nacimiento y solicite autorización judicial para que se proceda a la correspondiente rectificación registral de la mención al sexo y, en su caso, al nombre que aparece en la inscripción.
@@ -224,40 +211,34 @@ Admitida a trámite la solicitud, el Juez citará a comparecer al solicitante y,
 3. El Juez podrá solicitar la práctica de las pruebas que considere necesarias para acreditar la madurez necesaria del menor y la estabilidad de su voluntad de rectificar registralmente la mención a su sexo, tendrá en consideración en todo momento el interés superior de la persona menor de edad y le facilitará la información sobre las consecuencias jurídicas de la rectificación solicitada y toda la información complementaria que proceda, en un lenguaje claro, accesible y adaptado a sus necesidades.
 Deberá informarle asimismo de la existencia de las medidas de asistencia e información que estén a disposición de la persona solicitante en los ámbitos sanitario, social, laboral, educativo y administrativo, incluyendo medidas de protección contra la discriminación, promoción del respeto y fomento de la igualdad de trato. Igualmente, pondrá en conocimiento de la persona menor de edad legitimada la existencia de asociaciones y otras organizaciones de protección de los derechos en este ámbito a las que puede acudir.
 4. Para su intervención como testigos serán idóneas todas las personas mayores de edad aun cuando estén ligadas a la persona solicitante por parentesco, por consanguinidad o afinidad en cualquier grado, vínculos de adopción, tutela o análogos, o relación de amistad.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 quinquies. Resolución.
 1. Previa audiencia de la persona menor, el Juez resolverá sobre la concesión o denegación de la aprobación judicial, considerando en todo caso el interés superior del menor de edad y previa comprobación de su voluntad estable de modificar la inscripción registral y de su madurez suficiente para comprender y evaluar de forma razonable e independiente las consecuencias de su decisión.
 La concesión no podrá estar condicionada a la previa exhibición de informe médico o psicológico relativo a la identidad sexual, ni a la previa modificación de la apariencia o función corporal de la persona a través de procedimientos médicos, quirúrgicos o de otra índole.
 2. El testimonio de dicha resolución se remitirá al Registro Civil competente para proceder, en su caso, a la inscripción de la rectificación aprobada judicialmente.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 sexies. Ámbito de aplicación.
 Se aplicarán las disposiciones de este Capítulo para recabar aprobación judicial para la modificación de la mención registral relativa al sexo cuando respecto de la misma persona ya se haya realizado una rectificación de la inscripción registral relativa al sexo y una reversión de dicha modificación, de conformidad con lo dispuesto en el artículo 47, párrafo segundo, de la Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 septies. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del domicilio de la persona cuya mención registral pretenda rectificarse o, si no lo tuviera en territorio nacional, el de su residencia en dicho territorio.
 2. Podrá promover este expediente cualquiera de las personas que estén legitimadas para instar la rectificación de la mención registral del sexo.
 3. En la tramitación del presente expediente no será preceptiva la intervención de abogado ni procurador.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 octies. Tramitación.
 1. El expediente, que será de tramitación preferente, comenzará con la presentación de una solicitud en la que la persona interesada manifieste su voluntad de revertir la rectificación registral anteriormente producida. Deberá ir acompañada de los medios de prueba que desee utilizar.
 2. Admitida a trámite la solicitud, el Juez citará a comparecencia al solicitante y, en su caso, a sus representantes legales, a las demás personas que estime oportuno, así como al Ministerio Fiscal.
 3. El Juez podrá solicitar la práctica de cualesquiera otras pruebas que considere oportunas.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_009` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:3e0ee5e12fd3 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:49b5f9e25267 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 26 nonies. Resolución.
 1. El Juez resolverá sobre la concesión o denegación de la aprobación judicial, considerando en todo caso, si el solicitante fuera persona menor de edad, el interés superior del menor.
 2. El testimonio de dicha resolución se remitirá al Registro Civil competente para proceder, en su caso, a la inscripción de la rectificación aprobada judicialmente.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_010` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:ab07411f9f75 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:7e040a0a2795 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 27. Ámbito de aplicación.
 1. Se aplicarán las disposiciones de este capítulo en los casos en que proceda conforme a la ley el nombramiento de un defensor judicial de menores o personas con discapacidad.
@@ -266,30 +247,25 @@ a) Hallarse los progenitores, tutor o persona designada para ejercer el apoyo au
 b) Negarse ambos progenitores, tutor o persona designada para ejercer el apoyo a representar o asistir en juicio al menor o persona con discapacidad.
 c) Hallarse los progenitores, tutor o persona designada para ejercer el apoyo en una situación de imposibilidad de hecho para la representación o asistencia en juicio.
 3. No obstante lo dispuesto en el apartado anterior, se nombrará defensor judicial al menor o persona con discapacidad, sin necesidad de habilitación previa, para litigar contra sus progenitores, tutor o curador, o para instar expedientes de jurisdicción voluntaria, o cuando se hallare legitimado para ello cuando se inste por el Ministerio Fiscal un procedimiento para la adopción de medidas de apoyo respecto de la persona con discapacidad. No procederá la solicitud si el otro progenitor o tutor, si lo hubiere, no tuviera un interés opuesto al menor o persona con discapacidad.
-Téngase en cuenta que esta última actualización establecida por el art. 7.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 27. Ámbito de aplicación. 1. Se aplicarán las disposiciones de este capítulo en los casos en que proceda conforme a la ley el nombramiento de un defensor judicial de menores o personas con capacidad modificada judicialmente o por modificar y, en todo caso, se solicitará: a) Cuando en algún asunto exista conflicto de intereses entre los menores o personas con capacidad modificada judicialmente y sus representantes legales o su curador, salvo que con el otro progenitor o tutor, si hubiere patria potestad o tutela conjunta, no haya tal conflicto. b) Cuando por cualquier causa, el tutor o el curador no desempeñare sus funciones hasta que cese la causa determinante o se designe otra persona para desempeñar el cargo. c) Cuando se tenga conocimiento de que una persona respecto a la que debe constituirse la tutela o curatela, precise la adopción de medidas para la administración de sus bienes, hasta que recaiga resolución judicial que ponga fin al procedimiento. 2. También se aplicarán las disposiciones de este capítulo en los casos en que proceda la habilitación y ulterior nombramiento de defensor judicial. Se instará la habilitación cuando el menor no emancipado o la persona con capacidad modificada judicialmente, siendo demandado o siguiéndosele gran perjuicio de no promover la demanda, se encuentre en alguno de los casos siguientes: a) Hallarse los progenitores, tutor o curador ausentes ignorándose su paradero, sin que haya motivo racional bastante para creer próximo su regreso. b) Negarse ambos progenitores, tutor o curador a representar o asistir en juicio al menor o persona con capacidad modificada judicialmente. c) Hallarse los progenitores, tutor o curador en una situación de imposibilidad de hecho para la representación o asistencia en juicio. 3. No obstante lo dispuesto en el apartado anterior, se nombrará defensor judicial al menor o persona con capacidad modificada judicialmente, sin necesidad de habilitación previa, para litigar contra sus progenitores, tutor o curador, o para instar expedientes de jurisdicción voluntaria, cuando se hallare legitimado para ello o para representarle cuando se inste por el Ministerio Fiscal el procedimiento para modificar judicialmente su capacidad. No procederá la solicitud si el otro progenitor o tutor, si lo hubiere, no tuviera un interés opuesto al menor o persona con capacidad modificada judicialmente."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 28. Competencia, legitimación y postulación.
 1. Será competente para el conocimiento de este expediente el Secretario judicial del Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad o, en su caso, aquél correspondiente al Juzgado de Primera Instancia que esté conociendo del asunto que exija el nombramiento de defensor judicial.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. El expediente se iniciará de oficio, a petición del Ministerio Fiscal, o por iniciativa del menor o persona con capacidad modificada judicialmente o cualquier otra persona que actúe en interés de éste.
 3. En la tramitación del presente expediente no será preceptiva la intervención de Abogado ni Procurador.
 Se sustituye la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, con efectos desde el desde el 3 de septiembre de 2021, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_011` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:8ff4a2a2c890 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:399c69c3b726 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 29. Efectos de la solicitud.
 Desde que se solicite la habilitación y hasta que acepte su cargo el defensor judicial o se archive el expediente por resolución firme, quedará suspendido el transcurso de los plazos de prescripción o de caducidad que afecten a la acción de cuyo ejercicio se trate.
 En el caso de que el menor o persona con discapacidad haya de comparecer como demandado o haya quedado sin representación procesal durante el procedimiento, el Ministerio Fiscal asumirá su representación y defensa hasta que se produzca el nombramiento de defensor judicial.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del párrafo segundo, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del párrafo segundo, con efectos desde el desde el 3 de septiembre de 2021, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 30. Comparecencia y resolución.
 1. El Secretario judicial convocará a comparecencia al solicitante, a los interesados que consten como tales en el expediente, a quienes estime pertinente su presencia, al menor o persona con discapacidad si tuvieren suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. En la resolución en que se acceda a lo solicitado se nombrará defensor judicial a quien el Secretario judicial estime más idóneo para el cargo, con determinación de las atribuciones que le confiera.
 3. El testimonio de la resolución de nombramiento de defensor judicial en el caso previsto en la letra c) del apartado 1 del artículo 27 se remitirá al Registro Civil competente para proceder a su inscripción.
 Se sustituye la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, con efectos desde el desde el 3 de septiembre de 2021, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
@@ -321,7 +297,7 @@ Artículo 36. Consentimiento.
 En el expediente, el Secretario judicial citará, para manifestar su consentimiento en presencia del Juez, al adoptante o adoptantes y al adoptando si fuere mayor de 12 años.
 
 ## Ficha `sub_div_012` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:86bcc2435552 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:cd34d61ef33a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 37. Asentimiento y audiencia.
 1. También deberán ser citados, para prestar el asentimiento a la adopción ante el Juez, las personas indicadas en el apartado 2 del artículo 177 del Código Civil.
@@ -346,7 +322,6 @@ Artículo 39. Tramitación.
 Artículo 40. Procedimiento para la exclusión de funciones tutelares del adoptante y extinción de la adopción.
 1. Las actuaciones judiciales a que se refieren los artículos 179 y 180 del Código Civil, se sustanciarán por los trámites del juicio que corresponda con arreglo a lo establecido en la Ley de Enjuiciamiento Civil y sus resoluciones serán remitidas al Registro Civil para su inscripción.
 2. Durante la sustanciación del procedimiento, el Juez adoptará, incluso de oficio, y previa audiencia del Ministerio Fiscal, las medidas de protección oportunas sobre la persona y bienes del adoptado menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 3. Si el adoptado fuera mayor de edad, la extinción de la adopción requerirá su consentimiento expreso.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
@@ -354,7 +329,7 @@ Artículo 41. Adopción internacional.
 En los casos de adopción internacional se estará a lo previsto en el artículo 9.5 del Código Civil y en la Ley 54/2007, de 28 de diciembre, de Adopción Internacional, así como a lo establecido al respecto en los Tratados y Convenios internacionales en que España sea parte y, en especial, en el Convenio de La Haya de 29 de mayo de 1993, relativo a la protección del niño y a la cooperación en materia de adopción internacional.
 
 ## Ficha `sub_div_013` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e6ab435e1f99 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:ef361d87caa1 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 42. Conversión de adopción simple o no plena en plena.
 1. El adoptante de adopción simple o no plena constituida por autoridad extranjera competente podrá instar ante los Tribunales españoles su conversión en una adopción regulada por el derecho español cuando concurra uno de los siguientes supuestos:
@@ -375,11 +350,9 @@ Si antes de la celebración de la comparecencia se produjera un cambio de la res
 Cualquier persona está facultada para poner en conocimiento del Ministerio Fiscal los hechos que puedan ser determinantes de una situación que requiera la adopción judicial de medidas de apoyo. Las autoridades y funcionarios públicos que, por razón de sus cargos, conocieran la existencia de dichos hechos respecto de cualquier persona, deberán ponerlo en conocimiento del Ministerio Fiscal. En ambos casos, este iniciará el presente expediente.
 4. La persona con discapacidad podrá actuar con su propia defensa y representación. Si no fuera previsible que proceda a realizar por sí misma tal designación, con la solicitud se pedirá que se le nombre un defensor judicial, quien actuará por medio de Abogado y Procurador.
 5. El letrado de la Administración de Justicia realizará las adaptaciones y los ajustes necesarios para que la persona con discapacidad comprenda el objeto, la finalidad y los trámites del expediente que le afecta, conforme a lo previsto en el artículo 7 bis de esta Ley.
-Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_014` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:c99decc4e55d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:7cfc6bd3a297 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 42 bis b). Procedimiento.
 1. A la solicitud se acompañarán los documentos que acrediten la necesidad de la adopción de medidas de apoyo, así como un dictamen pericial de los profesionales especializados de los ámbitos social y sanitario, que aconsejen las medidas de apoyo que resulten idóneas en cada caso. Asimismo, se propondrán aquellas pruebas que se considere necesario practicar en la comparecencia.
@@ -391,8 +364,6 @@ Asimismo, se practicarán aquellas pruebas que hubieren sido propuestas y result
 4. Si, tras la información ofrecida por la autoridad judicial, la persona con discapacidad opta por una medida alternativa de apoyo, se pondrá fin al expediente.
 5. La oposición de la persona con discapacidad a cualquier tipo de apoyo, la oposición del Ministerio Fiscal o la oposición de cualquiera de los interesados en la adopción de las medidas de apoyo solicitadas pondrá fin al expediente, sin perjuicio de que la autoridad judicial pueda adoptar provisionalmente las medidas de apoyo de aquella o de su patrimonio que considere convenientes. Dichas medidas podrán mantenerse por un plazo máximo de treinta días, siempre que con anterioridad no se haya presentado la correspondiente demanda de adopción de medidas de apoyo en juicio contencioso.
 No se considerará oposición a los efectos señalados en el párrafo anterior la relativa únicamente a la designación como curador de una persona concreta.
-Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 42 bis c). Auto y posterior revisión de las medidas judicialmente acordadas.
 1. Las medidas que se adopten en el auto que ponga fin al expediente deberán ser conformes a lo dispuesto en la legislación civil aplicable sobre esta cuestión. Tales medidas serán objeto de revisión periódica en el plazo y la forma en que disponga el auto que las hubiera acordado, debiendo seguirse el trámite contemplado en este artículo.
@@ -400,31 +371,25 @@ Cualquiera de las personas mencionadas en el apartado 3 del artículo 42 bis a),
 2. El Juzgado que dictó las medidas será también competente para conocer de la citada revisión, siempre que la persona con discapacidad permanezca residiendo en la misma circunscripción. En caso contrario, el Juzgado de la nueva residencia habrá de pedir un testimonio completo del expediente al Juzgado que anteriormente conoció del mismo, que lo remitirá en los diez días siguientes a la solicitud.
 3. En la revisión de las medidas, la autoridad judicial recabará un dictamen pericial cuando así lo considere necesario atendiendo a las circunstancias del caso, se entrevistará con la persona con discapacidad y ordenará aquellas otras actuaciones que considere necesarias. A estos efectos, la autoridad judicial podrá recabar informe de las entidades a las que se refiere el apartado 2 del artículo 42 bis b). Del resultado de dichas actuaciones se dará traslado a la persona con discapacidad, a quien ejerza las funciones de apoyo, al Ministerio Fiscal y a los interesados personados en el expediente previo, a fin de que puedan alegar lo que consideren pertinente en el plazo de diez días, así como aportar la prueba que estimen oportuna. Si alguno de los mencionados formulara oposición, se pondrá fin al expediente y se podrá instar la revisión de las medidas conforme a lo previsto en la Ley de Enjuiciamiento Civil.
 4. Recibidas las alegaciones y practicada la prueba, la autoridad judicial dictará nuevo auto con el contenido que proceda atendiendo a las circunstancias concurrentes.
-Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_015` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f84c2ff1f01e · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:94e1e07c1522 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 43. Competencia y postulación.
 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad.
 2. El órgano judicial que haya conocido de un expediente sobre tutela, curatela o guarda de hecho, será competente para conocer de todas las incidencias, trámites y adopción de medidas o revisiones posteriores, siempre que el menor o persona con discapacidad resida en la misma circunscripción. En caso contrario, para conocer de alguna de esas incidencias, será preciso que se pida testimonio completo del expediente al Juzgado que anteriormente conoció del mismo, el cual lo remitirá en los diez días siguientes a la solicitud.
 3. En estos expedientes no será preceptiva la intervención de abogado y procurador, salvo en los relativos a la remoción del tutor o curador y a la extinción de poderes preventivos, en los que será necesaria la intervención de abogado.
-Téngase en cuenta que esta última actualización establecida por el art. 7.4 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 43. Competencia y postulación. 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con capacidad modificada judicialmente. 2. El órgano judicial que haya conocido de un expediente sobre tutela, curatela o guarda de hecho, será competente para conocer de todas las incidencias, trámites y adopción de medidas posteriores, siempre que el menor o persona con capacidad modificada judicialmente resida en la misma circunscripción. En caso contrario, para conocer de alguna de esas incidencias, será preciso que se pida testimonio completo del expediente al Juzgado que anteriormente conoció del mismo, el cual lo remitirá en los diez días siguientes a la solicitud. 3. En estos expedientes no será preceptiva la intervención de Abogado ni Procurador, salvo en el relativo a la remoción del tutor o curador en el que será necesaria la intervención de Abogado."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.4 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 44. Ámbito de aplicación.
 1. Se aplicará lo dispuesto en esta sección para la tramitación de los expedientes relativos a la tutela y la curatela.
 2. El expediente al que se refiere el artículo siguiente solamente será aplicable a la curatela cuando, tras la tramitación de un proceso sobre la adopción de medidas judiciales de apoyo a una persona con discapacidad, sea procedente el nombramiento de un nuevo curador, en sustitución de otro removido o fallecido.
-Téngase en cuenta que esta última actualización establecida por el art. 7.5 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 44. Ámbito de aplicación. Se aplicará lo dispuesto en esta Sección para la constitución de la tutela y de la curatela, siempre que no se solicite dicha constitución en un proceso judicial para modificar la capacidad de una persona."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.5 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_016` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f668df0e7816 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:0875731c13be · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 45. Tramitación, resolución y recurso.
 
@@ -448,15 +413,13 @@ También podrá con posterioridad, de oficio o a instancia de parte interesada, 
 
 Durante la sustanciación del recurso, e incluso si se instara un proceso ordinario posterior sobre el mismo objeto, quedará a cargo del tutor o curador electo, en su caso, el cuidado del menor o persona con discapacidad y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez.
 
-Téngase en cuenta que esta última actualización de los apartados 1, 2, 4, 5 y 6 establecida por el art. 7.6 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. El expediente se iniciará mediante solicitud en la que deberá expresarse el hecho que dé lugar a la tutela o curatela, acompañando los documentos acreditativos de la legitimación para promover el expediente e indicando los parientes más próximos de la persona respecto a la que deba constituirse la tutela o curatela y sus domicilios. Igualmente deberá acompañarse certificado de nacimiento de éste y, en su caso, el certificado de últimas voluntades de los progenitores, el testamento o documento público notarial otorgado por éstos en los que se disponga sobre la tutela o curatela de sus hijos menores o con la capacidad modificada judicialmente, o el documento público notarial otorgado por el propio afectado en el que se hubiera dispuesto en previsión sobre su propia tutela o curatela. 2. (...) Tanto el Juez como el Ministerio Fiscal actuarán de oficio en interés del menor o persona con capacidad modificada judicialmente, adoptando y proponiendo las medidas, diligencias, informes periciales y pruebas que estimen oportunas. 4. (...) En defecto de previsiones o cuando las mismas no fueran establecidas en interés del afectado, de oficio o a instancia del Ministerio Fiscal o del solicitante, en la resolución por la que se constituya la tutela o curatela u otra posterior, el Juez podrá acordar las medidas de vigilancia y control oportunas, en interés del constituido en tutela o curatela, así como exigir al tutor o curador informe sobre la situación personal del menor o persona con capacidad modificada judicialmente y el estado de la administración de sus bienes. Si se adoptaren en resolución posterior, se oirá previamente al tutor o curador, a la persona afectada si tuviere suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal. 5. El Juez, en la resolución por la que constituya la tutela o curatela o en otra posterior, podrá exigir al tutor o curador la constitución de fianza que asegure el cumplimiento de sus obligaciones, debiendo determinar, en tal caso, la modalidad y cuantía de la misma. También podrá con posterioridad, de oficio o a instancia de parte interesada, dejar sin efecto o modificar en todo o en parte la fianza que se hubiera prestado, tras haber oído al tutor o curador, a la persona afectada si tuviera suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal. 6. (...) Durante la sustanciación del recurso, quedará a cargo del tutor o curador electo, en su caso, el cuidado del menor o persona con capacidad modificada judicialmente y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez."
-
 ## Ficha `sub_div_017` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:b262ced8bd50 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Se modifican los apartados 1, 2, 4, 5 y 6, con efectos desde el 3 de septiembre de 2021, por el art. 7.6 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_018` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:44507935a70d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:4dfa70f27b52 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 46. Prestación de fianza, aceptación y posesión del cargo.
 1. Una vez firme la resolución por la que se constituya la tutela o curatela, se citará al designado para que comparezca en el plazo de quince días a fin de prestar la fianza establecida para garantizar el caudal del afectado, en su caso, y acepte el cargo o formule excusa.
@@ -465,7 +428,6 @@ Artículo 46. Prestación de fianza, aceptación y posesión del cargo.
 4. Cuando el nombrado lo fuera para el cargo de tutor o administrador de los bienes, le requerirá para que presente el inventario de los bienes de la persona afectada en el plazo de los sesenta días siguientes. Hasta que se apruebe el inventario de bienes, en su caso, la persona nombrada quedará a cargo del cuidado del menor o persona con discapacidad y de la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez.
 Téngase en cuenta que esta última actualización de los apartados 2, 3 y 4 establecida por el art. 7.7 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "2. Prestada la fianza, si se hubiera exigido, el Juez la declarará suficiente y acordará en la misma resolución las inscripciones, depósitos, medidas o diligencias que considere conveniente para la eficacia de la fianza y conservación de los bienes del menor o persona con capacidad modificada judicialmente. 3. Practicadas todas las diligencias acordadas, el designado aceptará en acta otorgada ante el Secretario judicial la obligación de cumplir los deberes de su cargo conforme a las leyes, y éste acordará dar posesión del cargo, le conferirá las facultades establecidas en la resolución judicial que acordó su nombramiento y le entregará certificación de ésta. 4. Cuando el designado lo fuera para el cargo del tutor o administrador de los bienes, le requerirá para que presente el inventario de los bienes del afectado en el plazo de los sesenta días siguientes. Hasta que se apruebe el inventario de bienes, en su caso, la persona designada quedará a cargo del cuidado del menor o persona con capacidad modificada judicialmente y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez."
 5. El Juzgado que haya acordado la tutela o curatela remitirá testimonio al Registro Civil correspondiente tanto de la resolución dictada como del acta de la posesión del cargo, a los efectos oportunos.
-Se modifican los apartados 2, 3 y 4, con efectos desde el 3 de septiembre de 2021, por el art. 7.7 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 47. Formación de inventario.
 1. El designado al que se hubiera nombrado administrador del caudal presentará, dentro del plazo otorgado, el inventario de bienes, que contendrá la relación de los bienes del afectado, así como las escrituras, documentos y papeles de importancia que se encuentren. A continuación, el Secretario judicial fijará día y hora para su formación y citará a los interesados, a las personas afectadas si tuvieran suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal.
@@ -474,22 +436,19 @@ La sentencia que se pronuncie sobre la inclusión o exclusión de bienes en el i
 3. Si no hubiera oposición o resuelta ésta, el Secretario judicial aprobará el inventario, debiendo la persona designada proceder a su administración en los términos establecidos en la resolución judicial.
 
 ## Ficha `sub_div_019` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:29d7b8fd9a3b · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:c76481f0eff6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 48. Retribución del cargo.
 1. Una vez firme la resolución por la que se constituya la tutela o se haya dictado sentencia en el procedimiento de provisión de apoyos, si el tutor o curador solicitare la retribución a que tienen derecho, el Juez la acordará, fijando su importe y el modo de percibirla tomando en consideración la complejidad y la extensión de las funciones encomendadas y el valor y la rentabilidad de los bienes del interesado. La decisión se adoptará después de oír al solicitante, a la persona con discapacidad, al menor si tuviera suficiente madurez y, en todo caso, si fuera mayor de doce años, al Ministerio Fiscal y a cuantas personas considere oportuno. Tanto el Juez como los interesados o el Ministerio Fiscal podrán proponer las diligencias, informes periciales y pruebas que estimen oportunas.
 El auto a que se refiere este artículo se ejecutará sin perjuicio del recurso de apelación, que no producirá efectos suspensivos.
 Téngase en cuenta que esta última actualización del apartado 1 establecida por el art. 7.8 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. Si se solicitare por el tutor o curador el establecimiento de una retribución y no estuviera fijada en la resolución que hubiera efectuado su nombramiento, el Juez la acordará siempre que el patrimonio del tutelado o asistido lo permita, fijará su importe y el modo de percibirla, atendiendo al trabajo a realizar y al valor y la rentabilidad de los bienes, después de oír al solicitante, al tutelado o asistido si tuviera suficiente madurez y, en todo caso, al menor si fuera mayor de 12 años, al Ministerio Fiscal y a cuantas personas considere oportuno. Tanto el Juez como las partes o el Ministerio Fiscal podrán proponer las diligencias, informes periciales y pruebas que estimen oportunas. El auto a que se refiere este artículo se ejecutará sin perjuicio del recurso de apelación, que no producirá efectos suspensivos."
 2. El mismo procedimiento se seguirá para modificar o extinguir dicha retribución.
-Se modifica el apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 7.8 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 49. Remoción.
 1. En los casos previstos por la legislación civil aplicable, de oficio, a solicitud del Ministerio Fiscal, del tutelado, del sujeto a curatela o de otra persona interesada, se podrá acordar la remoción del tutor o del curador, previa celebración de comparecencia. En esta se oirá al tutor o curador, a las personas que puedan sustituirle en el cargo, a la persona con discapacidad, al menor si tuviere suficiente madurez y, en todo caso, si fuera mayor de doce años, y al Ministerio Fiscal.
 Si se suscitare oposición, el expediente se hará contencioso y el Secretario judicial citará a los interesados a una vista, continuando la tramitación con arreglo a lo previsto para el juicio verbal.
-Téngase en cuenta que esta última actualización del párrafo primero del apartado 1 establecida por el art. 7.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. En los casos previstos por el Código Civil, de oficio, a solicitud del Ministerio Fiscal, del tutelado, del sujeto a curatela o de otra persona interesada, se podrá acordar la remoción del tutor o del curador, previa celebración de comparecencia, en la que se oirá también al tutor o curador, a la persona que le vaya a sustituir en el cargo y al afectado si tuviere suficiente madurez y, en todo caso, al menor si tuviere más de doce años y al Ministerio Fiscal. (...)"
 2. Durante la tramitación del expediente de remoción, el Juez podrá suspender al tutor o curador en sus funciones y el Secretario judicial nombrará al tutelado o sujeto a curatela un defensor judicial.
 3. El Juez acordará lo procedente, nombrando un nuevo tutor o curador conforme a la legislación civil, debiendo remitir la correspondiente comunicación al Registro Civil.
-Se modifica el párrafo primero del apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 7.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 50. Excusa.
 1. Si concurriera alguna de las causas previstas por el Código Civil para excusarse del ejercicio del cargo tutelar o de la curatela, el tutor o curador deberá alegarla dentro del plazo de quince días a contar desde que tenga conocimiento del nombramiento. Si el motivo de la excusa le sobreviniere durante su ejercicio, podrá alegarlo en cualquier momento, salvo las personas jurídicas, siempre que hubiera persona de parecidas condiciones para sustituirle.
@@ -498,33 +457,27 @@ Artículo 50. Excusa.
 4. Admitida la excusa se procederá al nombramiento de nuevo tutor o curador, debiendo remitir, en su caso, la correspondiente comunicación al Registro Civil.
 
 ## Ficha `sub_div_020` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e4e3069c7c10 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:1b6df70f52b6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 51. Rendición de cuentas.
 1. De acuerdo con la legislación civil aplicable o con la resolución judicial correspondiente, el tutor o curador presentará, en su caso, informes sobre la situación personal del menor o persona con discapacidad, o de rendiciones de cuentas.
 2. Presentados los informes, el letrado de la Administración de Justicia los trasladará a la persona con discapacidad, al menor si tuviera suficiente madurez y, en todo caso, si fuere mayor de doce años, a aquellos que aparecieran como interesados en el expediente y al Ministerio Fiscal. Si alguno de los anteriormente mencionados lo solicitara en el plazo de diez días, se citará a todos ellos a una comparecencia, pudiéndose proponer de oficio o a instancia de parte las diligencias y pruebas que se estimen oportunas.
 También podrá ordenar el Juez de oficio, a costa del patrimonio del tutelado o asistido, una prueba pericial contable o de auditoría aun cuando nadie haya solicitado la comparecencia, si en el informe se describieran operaciones complejas o que requieran una justificación técnica.
 3. Celebrada o no la comparecencia, el juez resolverá por medio de auto sobre los informes y la rendición de cuentas.
-Téngase en cuenta que esta última actualización de los apartado 1, 2 y 3 establecida por el art. 7.10 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. Anualmente, desde la aceptación del cargo, el tutor o curador deberá presentar dentro de los veinte días siguientes de cumplirse el plazo un informe sobre la situación personal del menor o persona con capacidad modificada judicialmente y una rendición de cuentas de la administración de sus bienes, si procediera. 2. Presentados los informes, el Secretario judicial citará a comparecencia ante el Juez al titular del cargo, al tutelado o asistido si tuviera suficiente madurez y, en todo caso, al menor si tuviere más de 12 años, a aquellos que estuvieran interesados y al Ministerio Fiscal, pudiéndose proponer de oficio o a instancia de parte las diligencias y pruebas que se estimen oportunas. 3. Tras ello, hubiera o no oposición, el Juez resolverá sobre los informes anuales y la rendición de cuentas."
 4. Estas disposiciones serán de aplicación en los supuestos de rendición final de cuentas por extinción de la tutela o curatela, debiendo ser presentada, en su caso, en el plazo de tres meses desde el cese del cargo, prorrogables por el tiempo que fuere necesario si concurre justa causa. En estos casos también se oirá, si procediera, al nuevo tutor o curador y a los herederos del tutelado o asistido, en su caso.
 5. En todo caso, la aprobación judicial de las cuentas presentadas no impedirá el ejercicio de las acciones que recíprocamente puedan asistir al tutor o curador y al tutelado o sujeto a curatela o a sus causahabientes por razón de la tutela o curatela.
-Se modifican los apartados 1, 2 y 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.10 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 51 bis. Extinción de los poderes preventivos.
 1. Cualquier persona legitimada para instar el procedimiento de provisión de apoyos y el curador, si lo hubiere, podrán instar la extinción de los poderes preventivos otorgados por la persona con discapacidad, si en el apoderado concurre alguna de las causas previstas para la remoción del curador.
 2. Admitida la solicitud, se citará a la comparecencia al solicitante, al apoderado, a la persona con discapacidad que precise apoyo y al Ministerio Fiscal. Si se suscitare oposición, el expediente se hará contencioso y el letrado de la Administración de Justicia citará a los interesados a una vista, continuando la tramitación con arreglo a lo previsto en el juicio verbal.
-Téngase en cuenta que este artículo añadido por el art. 7.11 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.11 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_021` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:a15ee2cf7219 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:c90c50710c46 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 52. Requerimiento y medidas de control.
 1. A instancia del Ministerio Fiscal, de la persona que precise medidas de apoyo o de cualquiera que tenga un interés legítimo, la autoridad judicial que tenga conocimiento de la existencia de un guardador de hecho podrá requerirle para que informe de la situación de la persona y bienes del menor o de la persona con discapacidad y de su actuación en relación con los mismos.
 2. El Juez podrá establecer las medidas de control y de vigilancia que estime oportunas, sin perjuicio de promover expediente para la constitución de la tutela en el caso de los menores, si procediera. Tales medidas se adoptarán, previa comparecencia, citando a la persona a quien afecte la guarda de hecho, al guardador y al Ministerio Fiscal.
 3. En los casos en que, de acuerdo con la legislación civil aplicable, el guardador de hecho de una persona con discapacidad deba solicitar autorización judicial, antes de tomar una decisión, la autoridad judicial entrevistará por sí misma a la persona con discapacidad y podrá solicitar un informe pericial para acreditar la situación de esta. También podrá citar a la comparecencia a cuantas personas considere necesario oír en función del acto cuya autorización se solicite.
-Téngase en cuenta que esta última actualización establecida por el art. 7.12 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. A instancia del Ministerio Fiscal, del sometido a guarda o de cualquiera que tenga un interés legítimo, el Juez que tenga conocimiento de la existencia de un guardador de hecho, podrá requerirle para que informe de la situación de la persona y bienes del menor, de la persona con capacidad modificada judicialmente o de la que hubiera de estarlo, y de su actuación en relación con los mismos. 2. El Juez podrá establecer las medidas de control y de vigilancia que estime oportunas, sin perjuicio de promover expediente para la constitución de la tutela o curatela. Tales medidas se adoptarán, previa comparecencia, citando a la persona a quien afecte la guarda de hecho, al guardador y al Ministerio Fiscal."
-Se modifican los apartados 1 y 2 y se añade el 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.12 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 53. Competencia, legitimación y postulación.
 1. El Juez de Primera Instancia del domicilio del menor será competente para conocer de la solicitud de emancipación que inste el mayor de 16 años sujeto a patria potestad, por encontrarse en alguno de los supuestos previstos en el artículo 320 del Código Civil; en concreto:
@@ -556,7 +509,7 @@ Artículo 57. Competencia, legitimación y postulación.
 3. Los interesados no precisarán de Abogado ni Procurador para intervenir en el expediente.
 
 ## Ficha `sub_div_022` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:146a4043b220 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:11a810cab44c · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 58. Solicitud, tramitación y resolución del expediente.
 1. El expediente se iniciará mediante solicitud por escrito del Ministerio Fiscal en la que se consignarán los datos y circunstancias de identificación de la persona con discapacidad, de sus representantes o su curador, según proceda y de los demás interesados en el asunto, así como el domicilio o los domicilios en que pueden ser citados, y los hechos y demás alegaciones que procedan.
@@ -571,7 +524,6 @@ Artículo 59. Ámbito de aplicación, competencia, legitimación y postulación.
 1. Se aplicarán las disposiciones de este Capítulo para la obtención de autorización judicial del consentimiento a las intromisiones legítimas en el ámbito de protección delimitado por el artículo 3 de la Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen, cuando el Ministerio Fiscal se hubiera opuesto al consentimiento otorgado por el representante legal de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
 2. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
 3. Para promover este expediente está legitimado el representante legal del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, sin que sea preceptiva la intervención de Abogado ni Procurador.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 a 3, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 a 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 60. Tramitación y resolución.
@@ -580,18 +532,15 @@ Artículo 60. Tramitación y resolución.
 3. El Juez dictará resolución al término de la comparecencia o, si la complejidad del asunto lo justificare, dentro de los cinco días siguientes, en atención al interés superior del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
 4. Contra esta resolución cabrá recurso de apelación, con efectos suspensivos, que se resolverá con carácter preferente.
 5. Si los representantes legales del menor o de la persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica quisieran que se revocara el consentimiento otorgado judicialmente, lo pondrán en conocimiento del Juez, quien dictará resolución dejándolo sin efecto.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente"y "persona con la capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 5, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" y "persona con la capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 5, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_023` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f0af01f2da72 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:7258b80acdec · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 61. Ámbito de aplicación.
 Se aplicarán las disposiciones de este Capítulo en todos los casos en que el representante legal del menor o la persona que preste apoyo a la persona con discapacidad o el administrador de un patrimonio protegido necesite autorización o aprobación judicial para la validez de actos de disposición, gravamen u otros que se refieran a sus bienes o derechos o al patrimonio protegido, salvo que hubiera establecida una tramitación específica.
-Téngase en cuenta que esta última actualización establecida por el art. 7.13 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 61. Ámbito de aplicación. Se aplicarán las disposiciones de este Capítulo en todos los casos en que, conforme al Código Civil o la Ley 41/2003, de 18 de noviembre, de protección patrimonial de las personas con discapacidad, el representante legal del menor o persona con capacidad modificada judicialmente o el administrador de un patrimonio protegido necesite autorización o aprobación judicial para la validez de actos de disposición, gravamen u otros que se refieran a sus bienes o derechos o al patrimonio protegido, salvo que hubiera establecida una tramitación específica."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.13 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 62. Competencia, legitimación y postulación.
 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia de la residencia del menor o persona con discapacidad. Si antes de la celebración de la comparecencia se produjera un cambio de la residencia habitual de la persona a que se refiera el expediente, se remitirán las actuaciones al Juzgado correspondiente en el estado en que se hallen.
@@ -599,10 +548,8 @@ Artículo 62. Competencia, legitimación y postulación.
 Cuando se trate de la administración de bienes o derechos determinados, con facultades concretas sobre los mismos, conferida por su transmitente a título gratuito a favor de quien no ostente la representación legal, o cuando se ejerzan separadamente la tutela o curatela de la persona y la de los bienes deberá solicitar la autorización, si fuere precisa, el administrador designado por el transmitente o el tutor de los bienes.
 Si el acto fuera respecto a los bienes del patrimonio protegido, el legitimado será su administrador.
 3. No será preceptiva la intervención de abogado ni procurador siempre que el valor del acto para el que se inste el expediente no supere los 6.000 euros. Cuando lo supere, la solicitud inicial podrá realizarse sin necesidad de ambos profesionales, sin perjuicio de que el Juez pueda ordenar la actuación de todos los interesados por medio de abogado cuando la complejidad de la operación así lo requiera o comparezcan sujetos con intereses enfrentados.
-Téngase en cuenta que esta última actualización establecida por el art. 7.14 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 62. Competencia, legitimación y postulación. 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con capacidad modificada judicialmente. 2. Podrán promover este expediente quienes ostenten la representación legal del menor o persona con capacidad modificada judicialmente a los fines de realizar el acto jurídico de que se trate, el curador o el defensor judicial en su caso, así como el constituido en tutela o curatela, si no le hubiese sido prohibido. Cuando se trate de la administración de bienes o derechos determinados, con facultades concretas sobre los mismos, conferida por su transmitente a título gratuito a favor de quien no ostente la representación legal de un menor o persona con capacidad modificada judicialmente, o cuando se ejerzan separadamente la tutela de la persona y la de los bienes deberá solicitar la autorización, si fuere precisa, el administrador designado por el transmitente o el tutor de los bienes. Si el acto fuera respecto a los bienes del patrimonio protegido, el legitimado será su administrador. 3. No será preceptiva la intervención de Abogado ni Procurador siempre que el valor del acto para el que se inste el expediente no supere los 6.000 euros, siendo necesaria su actuación en otro caso."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.14 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 63. Solicitud.
 1. En la solicitud deberá expresarse el motivo del acto o negocio de que se trate, y se razonará la necesidad, utilidad o conveniencia del mismo; se identificará con precisión el bien o derecho a que se refiera; y se expondrá, en su caso, la finalidad a que deba aplicarse la suma que se obtenga.
@@ -611,24 +558,19 @@ Con la petición que se deduzca se presentarán los documentos y antecedentes ne
 3. Si la solicitud fuera para la realización de un acto de disposición podrá también incluirse en la solicitud la petición de que la autorización se extienda a la celebración de venta directa, sin necesidad de subasta ni intervención de persona o entidad especializada. En este caso, deberá acompañarse de dictamen pericial de valoración del precio de mercado del bien o derecho de que se trate y especificarse las demás condiciones del acto de disposición que se pretenda realizar.
 
 ## Ficha `sub_div_024` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:8fd73ced6e6a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:ce18268fbded · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 64. Tramitación.
 1. Admitida a trámite la solicitud por el letrado de la Administración de Justicia, este citará a comparecencia al Ministerio Fiscal, así como a todas las personas que, según los distintos casos, exijan las leyes y, en todo caso, a la persona con discapacidad y al menor que tenga suficiente madurez y, en todo caso, cuando sea mayor de doce años.
 2. Cuando proceda dictamen pericial, se acordará de oficio o a instancia de parte, y se emitirá antes de celebrarse la comparecencia, debiendo citarse a ella al perito o peritos que lo hubiesen emitido, si así se acordara, para responder a las cuestiones que le planteen tanto los intervinientes como el Juez.
-Téngase en cuenta que esta última actualización establecida por el art. 7.15 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 64. Tramitación. 1. Admitida a trámite la solicitud por el Secretario judicial, éste citará a comparecencia al Ministerio Fiscal, así como a todas las personas que, según los distintos casos, exijan las leyes y, en todo caso, al afectado que tuviera suficiente madurez y al menor mayor de 12 años. 2. Cuando proceda dictamen pericial se emitirá antes de celebrarse la comparecencia, debiendo citarse a ella al perito o peritos que lo hubiesen emitido, si así se acordara, para responder a las cuestiones que le planteen tanto los intervinientes como el Juez."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.15 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 65. Resolución.
 1. El Juez, teniendo en cuenta la justificación ofrecida y valorando su conveniencia a los intereses del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, resolverá concediendo o denegando la autorización o aprobación solicitada.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. (Suprimido).
-Téngase en cuenta que el apartado 2 queda suprimido por el art. 7.16 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, a partir del 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "2. La autorización para la venta de bienes o derechos se concederá bajo la condición de efectuarse en pública subasta previo dictamen pericial de valoración de los mismos, salvo que se hubiera instado la autorización por venta directa o por persona o entidad especializada, sin necesidad de subasta y el Juez así lo autorice. Se exceptúa el caso de que se trate de acciones, obligaciones u otros títulos admitidos a negociación en mercado secundario, en que se acordará que se enajenen con arreglo a las leyes que rigen estos mercados."
 3. En el caso de autorización solicitada para transigir, si fuera concedida por el Juez, determinará la expedición de testimonio que se entregará al solicitante para el uso que corresponda.
 4. Si se autorizare la realización de algún acto de gravamen sobre bienes o derechos que pertenezcan al menor o persona con discapacidad o la extinción de derechos reales a ellos pertenecientes, se ordenará seguir las mismas formalidades establecidas para la venta, con exclusión de la subasta.
-Téngase en cuenta que esta última actualización del apartado 4 establecida por el art. 7.16 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "4. Si se autorizare la realización de algún acto de gravamen sobre bienes o derechos que pertenezcan al menor o persona con capacidad modificada judicialmente, o la extinción de derechos reales a ellos pertenecientes, se ordenará seguir las mismas formalidades establecidas para la venta, con exclusión de la subasta."
 5. La resolución será recurrible en apelación con efectos suspensivos.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, se suprime el apartado 2 y se modifica el apartado 4, con efectos desde el 3 de septiembre de 2021, por el art. 7.16 y 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
@@ -639,7 +581,7 @@ Artículo 67. Ámbito de aplicación.
 Se aplicarán las normas de este Capítulo a las actuaciones judiciales previstas en el Título VIII del Libro I del Código Civil relativas a la desaparición y a las declaraciones de ausencia y fallecimiento de una persona.
 
 ## Ficha `sub_div_025` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:603079b64990 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:92c4a9af96dd · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 68. Competencia, legitimación y postulación.
 1. En la declaración de ausencia y fallecimiento, será competente el Juzgado de Primera Instancia del último domicilio de la persona de cuya declaración de ausencia o fallecimiento se trate, o, en su defecto, el de su última residencia.
@@ -655,10 +597,8 @@ Artículo 69. Defensor judicial en caso de desaparición.
 Artículo 70. Declaración de ausencia.
 1. La declaración de ausencia legal a que se refieren los artículos 182 a 184 del Código Civil, con el consiguiente nombramiento de representante del ausente, se instará por parte interesada o por el Ministerio Fiscal, aportando las pruebas precisas que acrediten la concurrencia en el caso de cuantos requisitos exige el mencionado Código para tal declaración.
 2. El letrado o letrada de la Administración de Justicia admitirá la solicitud y señalará día y hora para la comparecencia, que tendrá lugar en el plazo máximo de un mes, a la que citará al solicitante y al Ministerio fiscal, así como a los parientes indicados en la solicitud inicial y a quienes consten en el expediente como interesados, y ordenará publicar dos veces la resolución de admisión mediante edictos, con intervalo mínimo de ocho días, en la forma establecida en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en el Tablón Judicial Edictal Único y en el tablón del Ayuntamiento de la localidad en la que el ausente hubiere tenido su último domicilio. En el edicto se hará constar que podrá intervenir en la comparecencia cualquiera que pudiera tener interés en la declaración de ausencia.
-Téngase en cuenta que esta actualización del apartado 2, establecida por la disposición final 4.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4, entra en vigor el 20 de marzo de 2024, según determina su disposición final 4.1. Redacción anterior: "2. El Secretario judicial admitirá la solicitud y señalará día y hora para la comparecencia, que tendrá lugar en el plazo máximo de un mes, a la que citará al solicitante y al Ministerio Fiscal, así como a los parientes indicados en la solicitud inicial y a quienes consten en el expediente como interesados, y ordenará publicar dos veces la resolución de admisión mediante edictos, con intervalo mínimo de ocho días, en la forma establecida en la Ley de Enjuiciamiento Civil, en el «Boletín Oficial del Estado» y en el tablón del Ayuntamiento de la localidad en la que el ausente hubiere tenido su último domicilio. En el edicto se hará constar que podrá intervenir en la comparecencia cualquiera que pudiera tener interés en la declaración de ausencia."
 3. En estos expedientes, el Secretario judicial podrá adoptar de oficio o a instancia de interesado, con intervención del Ministerio Fiscal, cuantas medidas de averiguación e investigación considere procedentes, así como todas las de protección que juzgue útiles al desaparecido o ausente.
 4. Si en la comparecencia se propusiere la práctica de algún medio probatorio o actuación útil para la averiguación del paradero de la persona de que se trate en el expediente, el Secretario judicial podrá acordar su práctica posterior a la comparecencia.
-Se modifica el apartado 2 por la disposición final 4.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_026` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:cb153e7468e4 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
@@ -700,7 +640,7 @@ Artículo 78. Ámbito de aplicación y competencia.
 2. Será competente para conocer de estos expedientes el Juez de Primera Instancia de la localidad donde haya de realizarse la extracción o el trasplante, a elección del solicitante.
 
 ## Ficha `sub_div_027` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:edd56706bb00 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:0f4fc3b0a1a6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 79. Solicitud y tramitación del expediente.
 1. El expediente se iniciará mediante solicitud del donante o comunicación del Director del Centro sanitario en que vaya a efectuarse la extracción o persona en quien delegue, que expresará las circunstancias personales y familiares del donante, el objeto de la donación, el centro sanitario en que ha de efectuarse la extracción, la identidad del médico responsable del trasplante o extracción o en el que se delegue y se acompañará el certificado médico sobre la salud mental y física del donante, emitido de conformidad con lo dispuesto en la normativa correspondiente.
@@ -722,10 +662,9 @@ b) Que exista un principio de prueba de los hechos sobre los que se interesa la 
 c) Que de los hechos sobre los que se interesa la información no resulte perjuicio para una persona cierta y determinada.
 d) Que los hechos sobre los que se interesa la información no sean objeto de un procedimiento judicial en trámite.
 e) Que no exista otro procedimiento judicial legalmente indicado para la demostración de los hechos sobre los que se interesa la información.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3
 
 ## Ficha `sub_div_028` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:64e830b075d6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:bdbf74acc569 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 80 ter. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del lugar donde acaecieron los hechos a los que se refiere la declaración judicial interesada y, si fueran varios lugares, el de cualquiera de ellos a elección del solicitante.
@@ -734,7 +673,6 @@ En su defecto, será competente el Juzgado de Primera Instancia que corresponda 
 Asimismo, ostenta legitimación activa el Ministerio Fiscal, quien actuará de oficio o a solicitud de cualquier persona.
 3. No es preceptiva la defensa de Letrado ni la representación por Procurador para la promoción e intervención en este expediente. En la Oficina Judicial existirán, a disposición de los interesados, impresos normalizados para formular la solicitud.
 4. El Ministerio Fiscal será siempre parte en este expediente.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3
 
 Artículo 80 quater. Tramitación y resolución.
 1. El expediente se iniciará a solicitud de la persona interesada o del Ministerio Fiscal. La solicitud expresará con claridad el contenido de la declaración judicial que se interesa y contendrá un relato de las circunstancias relevantes a los efectos de la solicitud, el principio de prueba y la identificación de las personas que puedan estar interesadas.
@@ -748,12 +686,10 @@ Si accediere a la solicitud, el Juez realizará en la parte dispositiva del auto
 6. En cualquier momento durante la tramitación del expediente, los interesados o afectados por los hechos objeto del mismo podrán formular su oposición a la emisión de la declaración judicial interesada.
 En tal caso, si estimare justificada la oposición, el Juez acordará por auto el sobreseimiento del expediente, con reserva a las partes de su derecho a ejercitar la acción correspondiente.
 Si el Juez no estimare justificada la oposición, mandará por auto la continuación del expediente hasta su resolución.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3 Redactado el apartado 2 conforme a la corrección de errores publicada en el BOE núm. 32, de 7 de febrero de 2023. Ref. BOE-A-2023-3123
 
 Artículo 80 quinquies. Recursos.
 1. Las resoluciones interlocutorias dictadas durante la tramitación del expediente son susceptibles de recurso de reposición, en los términos previstos en la Ley de Enjuiciamiento Civil.
 2. La resolución definitiva dictada según lo previsto en los apartados segundo, quinto o sexto del artículo anterior es susceptible de recurso de apelación, en los términos previstos en la Ley de Enjuiciamiento Civil.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3
 
 Artículo 81. Competencia, legitimación y postulación.
 1. El Juez de Primera Instancia del domicilio o, en su defecto, de la residencia de cualquiera de los contrayentes será competente para conocer de la solicitud de dispensa de los impedimentos de muerte dolosa del cónyuge o persona con la que hubiera estado unida por análoga relación de afectividad a la conyugal y de parentesco para contraer matrimonio del grado tercero entre colaterales, previstos en el artículo 48 del Código Civil.
@@ -764,7 +700,7 @@ Artículo 82. Solicitud.
 El expediente se iniciará mediante solicitud dirigida al Juzgado que expresará los motivos de índole particular, familiar o social en la que se basa, y a la que se acompañarán los documentos y antecedentes necesarios que acrediten la concurrencia de la justa causa exigida por el Código Civil para que proceda la dispensa y, en su caso, la proposición de prueba, cuya práctica se acordará por el Juez. Si se tratara del impedimento de parentesco, en la solicitud se expresará, con claridad el árbol genealógico de los contrayentes.
 
 ## Ficha `sub_div_029` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:c4de803e47cb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:4cf9d7a5d944 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 83. Tramitación y resolución.
 1. Admitida a trámite por el Secretario judicial la solicitud, citará a la comparecencia a los contrayentes y a aquellos que pudieran estar interesados, quienes serán oídos. Para la dispensa del impedimento de muerte dolosa del cónyuge anterior deberá citarse, además, al Ministerio Fiscal. En la comparecencia se practicarán las pruebas que hubieren sido propuestas y acordadas.
@@ -775,7 +711,6 @@ En el caso de concesión de la dispensa para el matrimonio, el Secretario judici
 
 Artículo 85. Tramitación.
 1. En los expedientes a que se refiere este Capítulo, una vez admitida la solicitud por el Secretario judicial, éste citará a la comparecencia al solicitante, al Ministerio Fiscal, a los progenitores, guardadores o tutores cuando proceda, a la persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, en su caso o al menor si tuviere suficiente madurez y, en todo caso, si fuere mayor de 12 años. Si el titular de la patria potestad fuese un menor no emancipado, se citará también a sus progenitores y, a falta de éstos, a su tutor. Se podrá también acordar la citación de otros interesados.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. El Juez podrá acordar, de oficio o a instancia del solicitante, de los demás interesados o del Ministerio Fiscal, la práctica durante la comparecencia de las diligencias que considere oportunas. Si estas actuaciones tuvieran lugar después de la comparecencia, se dará traslado del acta correspondiente a los interesados para que puedan efectuar alegaciones en el plazo de cinco días.
 3. No será preceptiva la intervención de Abogado ni de Procurador para promover y actuar en estos expedientes.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
@@ -796,30 +731,24 @@ e) Para la adopción de las medidas necesarias para asegurar y proteger los bien
 a) Si el ejercicio conjunto de la patria potestad por los progenitores o la atribución de la guarda y custodia de los hijos hubiera sido establecido por resolución judicial, así como cuando estuvieran sujetos a tutela.
 b) Cuando la medida de apoyo de la persona con discapacidad hubiera sido provista judicialmente.
 3. Las medidas a que se refiere este Capítulo se adoptarán de oficio o a instancia del propio menor o persona con discapacidad, de cualquier pariente o del Ministerio Fiscal. Cuando se soliciten respecto de una persona con discapacidad, podrán adoptarse asimismo a instancia de cualquier interesado.
-Téngase en cuenta que esta última actualización establecida por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 ## Ficha `sub_div_030` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e5c88b0c1c41 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:3308c7f544db · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 87. Ámbito de aplicación, competencia y legitimación. 1. Se aplicarán las disposiciones de esta Sección para adoptar medidas en relación al ejercicio inadecuado de la potestad de guarda de menores o personas con capacidad modificada judicialmente o a la administración de sus bienes en los casos a que se refieren los artículos 158, 164, 165, 167 y 216 del Código Civil. Y en concreto: a) Para la adopción de las medidas de protección de los menores y de las personas con capacidad modificada judicialmente establecidas en el artículo 158 del Código Civil. b) Para el nombramiento de un administrador judicial para la administración de los bienes adquiridos por el hijo por sucesión en la que el padre, la madre o ambos hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, y no se hubiera designado por el causante persona para ello, ni pudiera tampoco desempeñar dicha función el otro progenitor. c) Para atribuir a los progenitores que carecieren de medios la parte de los frutos que en equidad proceda de los bienes adquiridos por el hijo por título gratuito cuando el disponente hubiere ordenado de manera expresa que no fueran para los mismos, así como de los adquiridos por sucesión en que el padre, la madre o ambos hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, y de aquellos donados o dejados a los hijos especialmente para su educación o carrera. d) Para la adopción de las medidas necesarias para asegurar y proteger los bienes de los hijos, exigir caución o fianza para continuar los progenitores con su administración o incluso nombrar un Administrador cuando la administración de los progenitores ponga en peligro el patrimonio del hijo. 2. Será competente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con capacidad modificada judicialmente. No obstante, si el ejercicio conjunto de la patria potestad por los progenitores o la atribución de la guarda y custodia de los hijos hubiera sido establecido por resolución judicial, así como cuando estuvieran sujetos a tutela será competente para conocer del expediente el Juzgado de Primera Instancia que hubiera conocido del inicial. 3. Las medidas a que se refiere este Capítulo se adoptarán de oficio o a instancia del propio afectado, de cualquier pariente o del Ministerio Fiscal. Cuando se soliciten respecto de una persona con capacidad modificada judicialmente, podrán adoptarse asimismo a instancia de cualquier interesado."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 88. Resolución.
 Si el Juez estimare procedente la adopción de medidas, resolverá lo que corresponda designando persona o institución que, en su caso, haya de encargarse de la custodia del menor o del apoyo a la persona con discapacidad, adoptará las medidas procedentes en el caso conforme a lo establecido en la legislación civil aplicable y podrá nombrar, si procediere, un defensor judicial.
-Téngase en cuenta que esta última actualización establecida por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 88. Resolución. Si el Juez estimare procedente la adopción de medidas, resolverá lo que corresponda designando persona o institución que, en su caso, haya de encargarse de la custodia del menor o persona con capacidad modificada judicialmente, adoptará las medidas procedentes en el caso conforme a lo establecido en los artículos 158 y 167 del Código Civil, y podrá nombrar, si procediere, un defensor judicial o un administrador."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 89. Actuación en casos de tutela y curatela.
 En los casos de tutela del menor o curatela de la persona con discapacidad, el Juez que haya conocido del expediente remitirá testimonio de la resolución definitiva al que hubiese conocido del nombramiento de tutor o del curador, respectivamente, cuando sea uno distinto.
-Téngase en cuenta que esta última actualización establecida por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 89. Actuación en casos de tutela. En los casos de tutela del menor o persona con capacidad modificada judicialmente, el Juez que haya conocido del expediente remitirá testimonio de la resolución definitiva al que hubiese conocido del nombramiento de tutor."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_031` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:ce7a678629db · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:b892d5956d90 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 90. Ámbito de aplicación, competencia, postulación y tramitación.
 1. Se seguirán los trámites regulados en las normas comunes de esta Ley cuando los cónyuges, individual o conjuntamente, soliciten la intervención o autorización judicial para:
@@ -833,7 +762,6 @@ e) Realizar actos de disposición sobre inmuebles, establecimientos mercantiles,
 No será preceptiva la intervención de Abogado ni de Procurador para promover y actuar en estos expedientes, salvo que la intervención judicial fuera para la realización de un acto de carácter patrimonial con un valor superior a 6.000 euros, en cuyo caso será necesario.
 4. El Juez oirá en la comparecencia al solicitante, al cónyuge no solicitante, en su caso, y a los demás interesados, sin perjuicio de la práctica de las demás diligencias de prueba que estime pertinentes.
 5. En estos expedientes se dará audiencia al Ministerio Fiscal cuando estén comprometidos los intereses de los menores o personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 5, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 5, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 91. Ámbito de aplicación, competencia, postulación y tramitación.
@@ -855,29 +783,25 @@ c) Para la aprobación de la partición realizada por el contador-partidor cuand
 3. La tramitación y decisión de estos expedientes, que se ajustará a las normas comunes de esta Ley y a lo dispuesto en el Código Civil, corresponderá al Secretario judicial del Juzgado de Primera Instancia del último domicilio o residencia habitual del causante, o de donde estuviere la mayor parte de su patrimonio, con independencia de su naturaleza de conformidad con la ley aplicable, o el del lugar en que hubiera fallecido, siempre que estuvieran en España, a elección del solicitante. En defecto de todos ellos, será competente el Juzgado de Primera Instancia del lugar del domicilio del solicitante.
 
 ## Ficha `sub_div_032` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:9467876a9feb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:26d0e8877b63 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 93. Ámbito de aplicación.
 1. Se aplicarán las disposiciones de este Capítulo en todos los casos en que, conforme a la ley, la validez de la aceptación o repudiación de la herencia necesite autorización o aprobación judicial.
 2. En todo caso, precisarán autorización judicial:
 a) Los progenitores que ejerzan la patria potestad para repudiar la herencia o legados en nombre de sus hijos menores de 16 años, o si aun siendo mayores de esa edad, sin llegar a la mayoría, no prestaren su consentimiento.
 b) Los tutores, los curadores representativos y, en su caso, los defensores judiciales, para aceptar sin beneficio de inventario cualquier herencia o legado o para repudiar los mismos.
-Téngase en cuenta que esta última actualización de la letra b) del apartado 2 establecida por el art. 7.18 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "b) Los tutores, y en su caso, los defensores judiciales, para aceptar sin beneficio de inventario cualquier herencia o legado o para repudiar los mismos."
 c) Los acreedores del heredero que hubiere repudiado la herencia a la que hubiere sido llamado en perjuicio de aquellos, para aceptar la herencia en su nombre.
 3. Asimismo, será necesaria la aprobación judicial para la eficacia de la repudiación de la herencia realizada por los legítimos representantes de las asociaciones, corporaciones y fundaciones capaces de adquirir.
-Se modifica la letra b) del apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.18 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 94. Competencia, legitimación y postulación.
 1. Será competente para conocer de estos expedientes, cuya tramitación se ajustará a las normas comunes de esta ley, el Juzgado de Primera Instancia del último domicilio o, en su defecto, de la última residencia del causante y, si lo hubiere tenido en país extranjero, el del lugar de su último domicilio en España o donde estuviere la mayor parte de sus bienes, a elección del solicitante.
 Cuando sea llamado a la herencia un menor o persona con medidas judiciales de apoyo de personas con discapacidad, será competente para su conocimiento el Juzgado de Primera Instancia del lugar en que estos residan.
-Téngase en cuenta que este apartado 1, modificado por la disposición final 24 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-24, entra en vigor el 3 de abril de 2025 según establece su disposición final 38.1. Redacción anterior: "1. Será competente para conocer de estos expedientes, cuya tramitación se ajustará a las normas comunes de esta Ley, el Juzgado de Primera Instancia del último domicilio o, en su defecto, de la última residencia del causante y, si lo hubiere tenido en país extranjero, el del lugar de su último domicilio en España o donde estuviere la mayor parte de sus bienes, a elección del solicitante."
 2. Podrán promover este expediente los llamados a la herencia y los acreedores del heredero que hubiera repudiado la herencia.
 Si los llamados fueran menores, podrán promoverlo quienes ostenten su representación y, en su defecto, el Ministerio Fiscal.
 Si se tratara de personas con discapacidad provistas de medidas de apoyo representativo para este tipo de actos podrán promoverlo los que ejerzan el apoyo.
 Asimismo, podrá promoverlo el defensor judicial si no se le hubiera dado la autorización en el nombramiento.
 3. Será necesaria la intervención del Ministerio Fiscal en los casos establecidos en las letras a) y b) del apartado 2 del artículo 93.
 4. Para la actuación en estos expedientes no será preceptiva la intervención de Abogado ni Procurador cuando la cuantía del haber hereditario sea inferior a 6.000 euros.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por la disposición final 24 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-24 Se modifica el apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.19 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 95. Resolución.
 1. El Juez, teniendo en cuenta la justificación ofrecida y valorando su conveniencia a los intereses de los llamados a la herencia, resolverá concediendo o denegando la autorización o aprobación solicitada.
@@ -1061,7 +985,7 @@ Artículo 126. Competencia, legitimación y postulación.
 3. En la tramitación de estos expedientes será preceptiva la intervención de Abogado y Procurador.
 
 ## Ficha `sub_div_037` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e6f0590b45b7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:9dd05ee41b1a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 127. Tramitación.
 1. El expediente se iniciará mediante escrito en que se hará constar la concurrencia de los requisitos exigidos legalmente para proceder a la disolución judicial de la sociedad, acompañando los documentos en que se apoye la solicitud.
@@ -1098,10 +1022,8 @@ Artículo 133. Competencia, legitimación y postulación.
 Artículo 134. Denuncia del hecho en el caso de valores admitidos a negociación en mercados secundarios oficiales.
 1. Podrá el legitimado según el artículo anterior, si su valor estuviere admitido a negociación en alguna Bolsa u otro mercado secundario oficial, dirigirse a la Sociedad Rectora del mercado secundario oficial correspondiente al domicilio de la entidad emisora para denunciar el robo, hurto, destrucción o extravío del título.
 2. La Sociedad Rectora del mercado secundario oficial correspondiente lo comunicará a las restantes Sociedades Rectoras, que lo publicarán en el tablón de anuncios para impedir la transmisión del título o títulos afectados. Igualmente, se publicará la denuncia en el Tablón Judicial Edictal Único y, si lo solicitara el denunciante, en un periódico de gran circulación a su elección.
-Téngase en cuenta que esta actualización del apartado 2, establecida por la disposición final 4.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4, entra en vigor el 20 de marzo de 2024, según determina su disposición final 4.1. Redacción anterior: "2. La Sociedad Rectora del mercado secundario oficial correspondiente lo comunicará a las restantes Sociedades Rectoras, que lo publicarán en el tablón de anuncios para impedir la transmisión del título o títulos afectados. Igualmente, se publicará la denuncia en el «Boletín Oficial del Estado» y, si lo solicitara el denunciante, en un periódico de gran circulación a su elección."
 3. El denunciante deberá solicitar la iniciación del expediente regulado en este Capítulo en el plazo máximo de nueve días a contar desde la formalización de la denuncia.
 4. Si no se notificase a la Sociedad Rectora del mercado secundario oficial la incoación del expediente, levantará la interdicción de los valores, lo comunicará a las Sociedades Rectoras de las restantes Bolsas o mercados oficiales y lo hará público mediante su fijación en el tablón de anuncios.
-Se modifica el apartado 2 por la disposición final 4.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_038` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:5c95966d827d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
@@ -1134,14 +1056,13 @@ Artículo 138. Tramitación.
 4. Aceptado el cargo, se le proveerá del consiguiente nombramiento, debiendo emitir el dictamen en el plazo de treinta días, el cual se incorporará al expediente, dándose por finalizado el mismo.
 
 ## Ficha `sub_div_039` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:192e8a944906 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
+<!-- hash:4a680ff9944d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
 
 Artículo 139. Procedencia de la conciliación.
 1. Se podrá intentar la conciliación con arreglo a las previsiones de este Título para alcanzar un acuerdo con el fin de evitar un pleito.
 La utilización de este expediente para finalidades distintas de la prevista en el párrafo anterior y que suponga un manifiesto abuso de derecho o entrañe fraude de ley o procesal tendrá como consecuencia la inadmisión de plano de la petición.
 2. No se admitirán a trámite las peticiones de conciliación que se formulen en relación con:
 1.º Los juicios en que estén interesados los menores y las personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente para la libre administración de sus bienes" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2.1, por el art. 7.20.4 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2.º Los juicios en que estén interesados el Estado, las Comunidades Autónomas y las demás Administraciones públicas, Corporaciones o Instituciones de igual naturaleza.
 3.º El proceso de reclamación de responsabilidad civil contra Jueces y Magistrados.
 4.º En general, los que se promuevan sobre materias no susceptibles de transacción ni compromiso.

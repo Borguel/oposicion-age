@@ -1,10 +1,10 @@
-# Protección de datos personales y su régimen jurídico: principios, derechos, responsable y encargado del tratamiento, delegado y autoridades de protección de datos. Derechos digitales.
+# La protección de datos personales y su régimen jurídico: principios, derechos, responsable y encargado del tratamiento, delegado y autoridades de protección de datos. Derechos digitales.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_08`
 - Publicado: sí · fichas: 112
 
 ## Ficha `sub_div_001` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:a19ec0223efe · fuente: - · ingesta: - -->
+<!-- hash:9d5b84b154fa · fuente: - · ingesta: - -->
 
 Artículo 60.  Protección de los datos de carácter personal.
 1. Los operadores que suministren redes públicas de comunicaciones electrónicas o que 
@@ -60,9 +60,7 @@ en este apartado. Mediante real decreto podrá establecerse el formato y conteni
 inventario.
 A los efectos establecidos en este artículo, se entenderá como violación de los datos 
 personales la violación de la seguridad que provoque la destrucción, accidental o ilícita, la 
-pérdida, la alteración, la revelación o el acceso no autorizados, de datos personales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 711 –
+pérdida, la alteración, la revelación o el acceso no autorizados, de datos personales 
 transmitidos, almacenados o tratados de otro modo en relación con la prestación de un 
 servicio de comunicaciones electrónicas de acceso público.
 La Agencia Española de Protección de Datos podrá adoptar directrices y, en caso 
@@ -88,7 +86,7 @@ octubre, de conservación de datos relativos a las comunicaciones electrónicas 
 públicas de comunicaciones.
 
 ## Ficha `sub_div_002` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:b7f55f872f74 · fuente: - · ingesta: - -->
+<!-- hash:2f9c4cff8c6c · fuente: - · ingesta: - -->
 
 Artículo 66.  Derecho a la protección de datos personales y la privacidad en relación con las 
 comunicaciones no solicitadas, con los datos de tráfico y de localización y con las guías de 
@@ -111,9 +109,7 @@ de tráfico y los datos de localización distintos de los datos de tráfico, los
 los servicios de comunicaciones interpersonales disponibles al público basados en la 
 numeración tendrán los siguientes derechos:
 a) a que se hagan anónimos o se cancelen sus datos de tráfico cuando ya no sean 
-necesarios a los efectos de la transmisión de una comunicación. Los datos de tráfico NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 20  Ley General de Telecomunicaciones
-– 717 –
+necesarios a los efectos de la transmisión de una comunicación. Los datos de tráfico 
 necesarios a efectos de la facturación de los abonados y los pagos de las interconexiones 
 podrán ser tratados únicamente hasta que haya expirado el plazo para la impugnación de la 
 factura del servicio, para la devolución del cargo efectuado por el operador, para el pago de 
@@ -158,7 +154,7 @@ derechos digitales, y su normativa de desarrollo, y, en particular, de la aplica
 concepto de consentimiento que figura en la misma.
 
 ## Ficha `sub_div_003` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:b03a92453841 · fuente: - · ingesta: - -->
+<!-- hash:156ddefb845b · fuente: - · ingesta: - -->
 
 Artículo 16.  Tratamiento de datos.
 1. Los tratamientos de datos personales regulados en la presente ley se llevarán a cabo 
@@ -198,9 +194,7 @@ del responsable del tratamiento en virtud de lo establecido en artículo 28 del 
 6. La base jurídica principal del tratamiento de acuerdo con el objetivo y finalidad de la 
 presente ley es el ejercicio de poderes públicos en el cumplimiento de una misión realizada 
 en interés público, así como para el cumplimiento de una obligación legal, de acuerdo con lo 
-dispuesto en los artículos 6.1.c) y 6.1.e) del Reglamento (UE) 2016/679.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 24  Ley de Empleo
-– 1037 –
+dispuesto en los artículos 6.1.c) y 6.1.e) del Reglamento (UE) 2016/679. 
 En cuanto al tratamiento de categorías especiales de datos será de aplicación lo previsto 
 en el artículo 9.2.b) del Reglamento (UE) 2016/679, al ser necesario para el cumplimiento de 
 obligaciones y el ejercicio de derechos específicos del responsable del tratamiento o del 
@@ -239,7 +233,7 @@ solicitudes de tales derechos por el responsable del tratamiento en los término
 en la legislación vigente.
 
 ## Ficha `sub_div_004` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:780873429e1d · fuente: - · ingesta: - -->
+<!-- hash:7d2dc4849dcc · fuente: - · ingesta: - -->
 
 estructura sistemática del texto. A continuación, la ley orgánica contempla los derechos de
 
@@ -249,11 +243,7 @@ a la portabilidad.
 
 En el Título IV se recogen «Disposiciones aplicables a tratamientos concretos»,
 
-incorporando una serie de supuestos que en ningún caso debe considerarse exhaustiva de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1175 –
+incorporando una serie de supuestos que en ningún caso debe considerarse exhaustiva de 
 
 todos los tratamientos lícitos. Dentro de ellos cabe apreciar, en primer lugar, aquellos
 
@@ -367,11 +357,7 @@ complejo, evolucionando hacia un modelo de «ventanilla única» en el que exist
 
 autoridad de control principal y otras autoridades interesadas. También se establece un
 
-procedimiento de cooperación entre autoridades de los Estados miembros y, en caso de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1176 –
+procedimiento de cooperación entre autoridades de los Estados miembros y, en caso de 
 
 discrepancia, se prevé la decisión vinculante del Comité Europeo de Protección de Datos. En
 
@@ -406,9 +392,7 @@ amplio margen de apreciación. En este marco, la ley orgánica procede a describ
 conductas típicas, estableciendo la distinción entre infracciones muy graves, graves y leves,
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:769b9ff16df4 · fuente: - · ingesta: - -->
-
-§ 29
+<!-- hash:f477f0f8fb79 · fuente: - · ingesta: - -->
 
 Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos
 
@@ -483,8 +467,6 @@ las personas físicas en relación con el tratamiento de datos personales tuvo l
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1171 –
 
 orígenes mediante la aprobación de la Ley Orgánica 5/1992, de 29 de octubre, reguladora
 
@@ -593,7 +575,7 @@ hecho que los datos personales sean el recurso fundamental de la sociedad de la
 información. El carácter central de la información personal tiene aspectos positivos, porque
 
 ## Ficha `sub_div_006` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:ea4761a19a7e · fuente: - · ingesta: - -->
+<!-- hash:76ab5118eddb · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de la ley.
 La presente ley orgánica tiene por objeto:
@@ -618,9 +600,7 @@ protección de datos por su artículo 2.2, sin perjuicio de lo dispuesto en los 
 este artículo.
 b) A los tratamientos de datos de personas fallecidas, sin perjuicio de lo establecido en el 
 artículo 3.
-c) A los tratamientos sometidos a la normativa sobre protección de materias clasificadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1178 –
+c) A los tratamientos sometidos a la normativa sobre protección de materias clasificadas. 
 3. Los tratamientos a los que no sea directamente aplicable el Reglamento (UE) 
 2016/679 por afectar a actividades no comprendidas en el ámbito de aplicación del Derecho 
 de la Unión Europea, se regirán por lo dispuesto en su legislación específica si la hubiere y 
@@ -666,13 +646,9 @@ TÍTULO II
 Principios de protección de datos
 
 ## Ficha `sub_div_007` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:86ebb58f7eb3 · fuente: - · ingesta: - -->
+<!-- hash:c009d1548be6 · fuente: - · ingesta: - -->
 
-permite nuevos y mejores servicios, productos o hallazgos científicos. Pero tiene también NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1172 –
+permite nuevos y mejores servicios, productos o hallazgos científicos. Pero tiene también 
 
 riesgos, pues las informaciones sobre los individuos se multiplican exponencialmente, son
 
@@ -784,11 +760,7 @@ hagan efectivos los derechos de la ciudadanía en Internet promoviendo la iguald
 
 ciudadanos y de los grupos en los que se integran para hacer posible el pleno ejercicio de
 
-los derechos fundamentales en la realidad digital. La transformación digital de nuestra NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1173 –
+los derechos fundamentales en la realidad digital. La transformación digital de nuestra 
 
 sociedad es ya una realidad en nuestro desarrollo presente y futuro tanto a nivel social como
 
@@ -843,7 +815,7 @@ esta ley orgánica. Las comunidades autónomas ostentan competencias de desarrol
 normativo y ejecución del derecho fundamental a la protección de datos personales en su
 
 ## Ficha `sub_div_008` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:476fe472aa15 · fuente: - · ingesta: - -->
+<!-- hash:79d8c54135c6 · fuente: - · ingesta: - -->
 
 ámbito de actividad y a las autoridades autonómicas de protección de datos que se creen les
 
@@ -901,11 +873,7 @@ consentimiento del afectado para una pluralidad de finalidades será preciso que
 
 manera específica e inequívoca que se otorga para todas ellas, y se mantiene en catorce
 
-años la edad a partir de la cual el menor puede prestar su consentimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1174 –
+años la edad a partir de la cual el menor puede prestar su consentimiento. 
 
 Se regulan asimismo las posibles habilitaciones legales para el tratamiento fundadas en
 
@@ -1012,7 +980,7 @@ Se hace uso en este Título de la habilitación permitida por el considerando 8 
 Reglamento (UE) 2016/679 para complementar su régimen, garantizando la adecuada
 
 ## Ficha `sub_div_009` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:9c673549687a · fuente: - · ingesta: - -->
+<!-- hash:155ae37cceef · fuente: - · ingesta: - -->
 
 Artículo 4.  Exactitud de los datos.
 1. Conforme al artículo 5.1.d) del Reglamento (UE) 2016/679 los datos serán exactos y, 
@@ -1022,9 +990,7 @@ imputable al responsable del tratamiento, siempre que este haya adoptado todas l
 medidas razonables para que se supriman o rectifiquen sin dilación, la inexactitud de los 
 datos personales, con respecto a los fines para los que se tratan, cuando los datos 
 inexactos:
-a) Hubiesen sido obtenidos por el responsable directamente del afectado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1179 –
+a) Hubiesen sido obtenidos por el responsable directamente del afectado. 
 b) Hubiesen sido obtenidos por el responsable de un mediador o intermediario en caso 
 de que las normas aplicables al sector de actividad al que pertenezca el responsable del 
 tratamiento establecieran la posibilidad de intervención de un intermediario o mediador que 
@@ -1080,9 +1046,7 @@ igualmente imponer condiciones especiales al tratamiento, tales como la adopció
 medidas adicionales de seguridad u otras establecidas en el capítulo IV del Reglamento (UE) 
 2016/679.
 2. El tratamiento de datos personales solo podrá considerarse fundado en el 
-cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1180 –
+cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos 
 conferidos al responsable, en los términos previstos en el artículo 6.1 e) del Reglamento 
 (UE) 2016/679, cuando derive de una competencia atribuida por una norma con rango de 
 ley.
@@ -1105,7 +1069,7 @@ social, pública y privada, o la ejecución de un contrato de seguro del que el 
 parte.
 
 ## Ficha `sub_div_010` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:2ad8aee123ff · fuente: - · ingesta: - -->
+<!-- hash:f5b3c6daaef0 · fuente: - · ingesta: - -->
 
 tomando en consideración la diferenciación que el Reglamento general de protección de
 
@@ -1187,11 +1151,7 @@ que en ella se contienen hasta que se produzca su reforma o abrogación, si bien
 
 los derechos tal y como se regulan en el Reglamento (UE) 2016/679 y en esta ley orgánica.
 
-Así, por ejemplo, en virtud de la referida disposición adicional, las Administraciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1177 –
+Así, por ejemplo, en virtud de la referida disposición adicional, las Administraciones 
 
 tributarias responsables de los ficheros de datos con trascendencia tributaria a que se refiere
 
@@ -1248,7 +1208,7 @@ TÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_011` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:5f133928f874 · fuente: - · ingesta: - -->
+<!-- hash:cc3ce40f5d9e · fuente: - · ingesta: - -->
 
 Artículo 10.  Tratamiento de datos de naturaleza penal.
 1. El tratamiento de datos personales relativos a condenas e infracciones penales, así 
@@ -1279,9 +1239,7 @@ Reglamento (UE) 2016/679 facilitando al afectado la información básica a la qu
 apartado siguiente e indicándole una dirección electrónica u otro medio que permita acceder 
 de forma sencilla e inmediata a la restante información.
 2. La información básica a la que se refiere el apartado anterior deberá contener, al 
-menos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1181 –
+menos: 
 a) La identidad del responsable del tratamiento y de su representante, en su caso.
 b) La finalidad del tratamiento.
 c) La posibilidad de ejercer los derechos establecidos en los artículos 15 a 22 del 
@@ -1328,7 +1286,7 @@ los artículos 12.5 y 15.3 del Reglamento (UE) 2016/679 y en los apartados 3 y 4
 13 de esta ley orgánica.
 
 ## Ficha `sub_div_012` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:e6aab1eb8fbc · fuente: - · ingesta: - -->
+<!-- hash:5af739ae229b · fuente: - · ingesta: - -->
 
 Artículo 22.  Tratamientos con fines de videovigilancia.
 1. Las personas físicas o jurídicas, públicas o privadas, podrán llevar a cabo el 
@@ -1368,9 +1326,7 @@ penitenciarios y para el control, regulación, vigilancia y disciplina del tráf
 legislación de transposición de la Directiva (UE) 2016/680, cuando el tratamiento tenga fines 
 de prevención, investigación, detección o enjuiciamiento de infracciones penales o de 
 ejecución de sanciones penales, incluidas la protección y la prevención frente a las 
-amenazas contra la seguridad pública. Fuera de estos supuestos, dicho tratamiento se regirá NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1185 –
+amenazas contra la seguridad pública. Fuera de estos supuestos, dicho tratamiento se regirá 
 por su legislación específica y supletoriamente por el Reglamento (UE) 2016/679 y la 
 presente ley orgánica.
 7. Lo regulado en el presente artículo se entiende sin perjuicio de lo previsto en la Ley 
@@ -1417,7 +1373,7 @@ afectado hubiera prestado, conforme a lo dispuesto en esta ley orgánica, su con
 para recibir la comunicación a quien pretenda realizarla.
 
 ## Ficha `sub_div_013` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:5e117e54c060 · fuente: - · ingesta: - -->
+<!-- hash:85c645c78a82 · fuente: - · ingesta: - -->
 
 Artículo 13.  Derecho de acceso.
 1. El derecho de acceso del afectado se ejercitará de acuerdo con lo establecido en el 
@@ -1427,9 +1383,7 @@ ejercite su derecho de acceso sin especificar si se refiere a todos o a una part
 el responsable podrá solicitarle, antes de facilitar la información, que el afectado especifique 
 los datos o actividades de tratamiento a los que se refiere la solicitud.
 2. El derecho de acceso se entenderá otorgado si el responsable del tratamiento 
-facilitara al afectado un sistema de acceso remoto, directo y seguro a los datos personales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1182 –
+facilitara al afectado un sistema de acceso remoto, directo y seguro a los datos personales 
 que garantice, de modo permanente, el acceso a su totalidad. A tales efectos, la 
 comunicación por el responsable al afectado del modo en que este podrá acceder a dicho 
 sistema bastará para tener por atendida la solicitud de ejercicio del derecho.
@@ -1480,9 +1434,7 @@ profesionales liberales.
 1. Salvo prueba en contrario, se presumirá amparado en lo dispuesto en el artículo 6.1.f) 
 del Reglamento (UE) 2016/679 el tratamiento de los datos de contacto y en su caso los 
 relativos a la función o puesto desempeñado de las personas físicas que presten servicios 
-en una persona jurídica siempre que se cumplan los siguientes requisitos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1183 –
+en una persona jurídica siempre que se cumplan los siguientes requisitos: 
 a) Que el tratamiento se refiera únicamente a los datos necesarios para su localización 
 profesional.
 b) Que la finalidad del tratamiento sea únicamente mantener relaciones de cualquier 
@@ -1497,7 +1449,7 @@ anteriores cuando ello se derive de una obligación legal o sea necesario para e
 sus competencias.
 
 ## Ficha `sub_div_014` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:7f57c7169cda · fuente: - · ingesta: - -->
+<!-- hash:2a9599cba94a · fuente: - · ingesta: - -->
 
 Artículo 20.  Sistemas de información crediticia.
 1. Salvo prueba en contrario, se presumirá lícito el tratamiento de datos personales 
@@ -1540,9 +1492,7 @@ los datos referidos a sus deudores, tendrán la condición de corresponsables de
 de los datos, siendo de aplicación lo establecido por el artículo 26 del Reglamento (UE) 
 2016/679.
 Corresponderá al acreedor garantizar que concurren los requisitos exigidos para la 
-inclusión en el sistema de la deuda, respondiendo de su inexistencia o inexactitud.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1184 –
+inclusión en el sistema de la deuda, respondiendo de su inexistencia o inexactitud. 
 3. La presunción a la que se refiere el apartado 1 de este artículo no ampara los 
 supuestos en que la información crediticia fuese asociada por la entidad que mantuviera el 
 sistema a informaciones adicionales a las contempladas en dicho apartado, relacionadas con 
@@ -1562,7 +1512,7 @@ proceder con carácter inmediato a la supresión de los datos, sin que sea de ap
 obligación de bloqueo prevista en esta ley orgánica.
 
 ## Ficha `sub_div_015` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:f7098ae388b4 · fuente: - · ingesta: - -->
+<!-- hash:f144d4f393f0 · fuente: - · ingesta: - -->
 
 Artículo 34.  Designación de un delegado de protección de datos.
 1. Los responsables y encargados del tratamiento deberán designar un delegado de 
@@ -1584,9 +1534,7 @@ g) Las entidades aseguradoras y reaseguradoras.
 h) Las empresas de servicios de inversión, reguladas por la legislación del Mercado de 
 Valores.
 i) Los distribuidores y comercializadores de energía eléctrica y los distribuidores y 
-comercializadores de gas natural.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1190 –
+comercializadores de gas natural. 
 j) Las entidades responsables de ficheros comunes para la evaluación de la solvencia 
 patrimonial y crédito o de los ficheros comunes para la gestión y prevención del fraude, 
 incluyendo a los responsables de los ficheros regulados por la legislación de prevención del 
@@ -1641,9 +1589,7 @@ recomendaciones en el ámbito de sus competencias.
 2. Cuando se trate de una persona física integrada en la organización del responsable o 
 encargado del tratamiento, el delegado de protección de datos no podrá ser removido ni 
 sancionado por el responsable o el encargado por desempeñar sus funciones salvo que 
-incurriera en dolo o negligencia grave en su ejercicio. Se garantizará la independencia del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1191 –
+incurriera en dolo o negligencia grave en su ejercicio. Se garantizará la independencia del 
 delegado de protección de datos dentro de la organización, debiendo evitarse cualquier 
 conflicto de intereses.
 3. En el ejercicio de sus funciones el delegado de protección de datos tendrá acceso a 
@@ -1655,7 +1601,7 @@ relevante en materia de protección de datos lo documentará y lo comunicará in
 a los órganos de administración y dirección del responsable o el encargado del tratamiento.
 
 ## Ficha `sub_div_016` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:762293e3f95a · fuente: - · ingesta: - -->
+<!-- hash:ac3470a02446 · fuente: - · ingesta: - -->
 
 Artículo 24.  Tratamiento de datos para la protección de las personas que informen sobre 
 infracciones normativas.
@@ -1664,9 +1610,7 @@ protección de las personas que informen sobre infracciones normativas.
 Dichos tratamientos se regirán por lo dispuesto en el Reglamento (UE) 2016/679, del 
 Parlamento Europeo y del Consejo, de 27 de abril de 2016, en esta ley orgánica y en la Ley 
 reguladora de la protección de las personas que informen sobre infracciones normativas y de 
-lucha contra la corrupción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1186 –
+lucha contra la corrupción. 
 
 Artículo 25.  Tratamiento de datos en el ámbito de la función estadística pública.
 1. El tratamiento de datos personales llevado a cabo por los organismos que tengan 
@@ -1714,16 +1658,14 @@ afectados.
 3. Fuera de los supuestos señalados en los apartados anteriores, los tratamientos de 
 datos referidos a infracciones y sanciones administrativas solo serán posibles cuando sean 
 llevados a cabo por abogados y procuradores y tengan por objeto recoger la información 
-facilitada por sus clientes para el ejercicio de sus funciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1187 –
+facilitada por sus clientes para el ejercicio de sus funciones. 
 TÍTULO V
 Responsable y encargado del tratamiento
 CAPÍTULO I
 Disposiciones generales. Medidas de responsabilidad activa
 
 ## Ficha `sub_div_017` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:f4fb4b8e8827 · fuente: - · ingesta: - -->
+<!-- hash:5dcd4d25e127 · fuente: - · ingesta: - -->
 
 Artículo 32.  Bloqueo de los datos.
 1. El responsable del tratamiento estará obligado a bloquear los datos cuando proceda a 
@@ -1749,9 +1691,7 @@ que, atendida la naturaleza de los datos o el hecho de que se refieran a un núm
 particularmente elevado de afectados, su mera conservación, incluso bloqueados, pudiera 
 generar un riesgo elevado para los derechos de los afectados, así como en aquellos casos 
 en los que la conservación de los datos bloqueados pudiera implicar un coste 
-desproporcionado para el responsable del tratamiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1189 –
+desproporcionado para el responsable del tratamiento. 
 CAPÍTULO II
 Encargado del tratamiento
 
@@ -1786,7 +1726,7 @@ CAPÍTULO III
 Delegado de protección de datos
 
 ## Ficha `sub_div_018` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:5e27702655f6 · fuente: - · ingesta: - -->
+<!-- hash:c154a1aeec6d · fuente: - · ingesta: - -->
 
 Artículo 28.  Obligaciones generales del responsable y encargado del tratamiento.
 1. Los responsables y encargados, teniendo en cuenta los elementos enumerados en los 
@@ -1835,9 +1775,7 @@ Artículo 30.  Representantes de los responsables o encargados del tratamiento n
 establecidos en la Unión Europea.
 1. En los supuestos en que el Reglamento (UE) 2016/679 sea aplicable a un responsable 
 o encargado del tratamiento no establecido en la Unión Europea en virtud de lo dispuesto en 
-su artículo 3.2 y el tratamiento se refiera a afectados que se hallen en España, la Agencia NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1188 –
+su artículo 3.2 y el tratamiento se refiera a afectados que se hallen en España, la Agencia 
 Española de Protección de Datos o, en su caso, las autoridades autonómicas de protección 
 de datos podrán imponer al representante, solidariamente con el responsable o encargado 
 del tratamiento, las medidas establecidas en el Reglamento (UE) 2016/679.
@@ -1865,7 +1803,7 @@ constará la información establecida en el artículo 30 del Reglamento (UE) 201
 base legal.
 
 ## Ficha `sub_div_019` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:2281ff9fcfcc · fuente: - · ingesta: - -->
+<!-- hash:af5e9abbf366 · fuente: - · ingesta: - -->
 
 Artículo 52.  Deber de colaboración.
 1. Las Administraciones Públicas, incluidas las tributarias y de la Seguridad Social, y los 
@@ -1879,9 +1817,7 @@ realizar la identificación por otros medios, la Agencia Española de Protecció
 recabar de las Administraciones Públicas, incluidas las tributarias y de la Seguridad Social, 
 las informaciones y datos que resulten imprescindibles con la exclusiva finalidad de lograr la 
 identificación de los responsables de las conductas que pudieran ser constitutivas de 
-infracción del Reglamento (UE) 2016/679 y de la presente ley orgánica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1198 –
+infracción del Reglamento (UE) 2016/679 y de la presente ley orgánica. 
 En el supuesto de las Administraciones tributarias y de la Seguridad Social, la 
 información se limitará a la que resulte necesaria para poder identificar inequívocamente 
 contra quién debe dirigirse la actuación de la Agencia Española de Protección de Datos en 
@@ -1935,9 +1871,7 @@ precisas para el cumplimiento de sus funciones, realizar inspecciones, requerir 
 o el envío de los documentos y datos necesarios, examinarlos en el lugar en que se 
 encuentren depositados o en donde se lleven a cabo los tratamientos, obtener copia de 
 ellos, inspeccionar los equipos físicos y lógicos y requerir la ejecución de tratamientos y 
-programas o procedimientos de gestión y soporte del tratamiento sujetos a investigación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1199 –
+programas o procedimientos de gestión y soporte del tratamiento sujetos a investigación. 
 2. Cuando fuese necesario el acceso por el personal que desarrolla la actividad de 
 investigación al domicilio constitucionalmente protegido del inspeccionado, será preciso 
 contar con su consentimiento o haber obtenido la correspondiente autorización judicial.
@@ -1957,7 +1891,7 @@ la conformidad del inspeccionado en relación con su uso y con la fecha y hora d
 desarrollo.
 
 ## Ficha `sub_div_020` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:7b96c02099b1 · fuente: - · ingesta: - -->
+<!-- hash:16abb649ac87 · fuente: - · ingesta: - -->
 
 Artículo 37.  Intervención del delegado de protección de datos en caso de reclamación ante 
 las autoridades de protección de datos.
@@ -2003,9 +1937,7 @@ reclamación, sin perjuicio de lo dispuesto en el artículo 37 de esta ley orgá
 menoscabo de las competencias atribuidas por el Reglamento (UE) 2016/679 a las 
 autoridades de protección de datos, podrán voluntariamente y antes de llevar a cabo el 
 tratamiento, someter al citado organismo o entidad de supervisión la verificación de la 
-conformidad del mismo con las materias sujetas al código de conducta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1192 –
+conformidad del mismo con las materias sujetas al código de conducta. 
 En caso de que el organismo o entidad de supervisión rechace o desestime la 
 reclamación, o si el responsable o encargado del tratamiento no somete la reclamación a su 
 decisión, el afectado podrá formularla ante la Agencia Española de Protección de Datos o, 
@@ -2045,7 +1977,7 @@ TÍTULO VI
 Transferencias internacionales de datos
 
 ## Ficha `sub_div_021` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:6d1452ae1588 · fuente: - · ingesta: - -->
+<!-- hash:80cd8de16fcc · fuente: - · ingesta: - -->
 
 Artículo 40.  Régimen de las transferencias internacionales de datos.
 Las transferencias internacionales de datos se regirán por lo dispuesto en el Reglamento 
@@ -2062,9 +1994,7 @@ Artículo 41.  Supuestos de adopción por la Agencia Española de Protección de
 protección de datos podrán adoptar, conforme a lo dispuesto en el artículo 46.2.c) del 
 Reglamento (UE) 2016/679, cláusulas contractuales tipo para la realización de transferencias 
 internacionales de datos, que se someterán previamente al dictamen del Comité Europeo de 
-Protección de Datos previsto en el artículo 64 del citado reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1193 –
+Protección de Datos previsto en el artículo 64 del citado reglamento. 
 2. La Agencia Española de Protección de Datos y las autoridades autonómicas de 
 protección de datos podrán aprobar normas corporativas vinculantes de acuerdo con lo 
 previsto en el artículo 47 del Reglamento (UE) 2016/679.
@@ -2112,9 +2042,7 @@ Esta información deberá facilitarse con carácter previo a la realización de 
 transferencia.
 Lo dispuesto en este artículo no será de aplicación a las actividades llevadas a cabo por 
 las autoridades públicas en el ejercicio de sus poderes públicos, de acuerdo con el artículo 
-49.3 del Reglamento (UE) 2016/679.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1194 –
+49.3 del Reglamento (UE) 2016/679. 
 TÍTULO VII
 Autoridades de protección de datos
 CAPÍTULO I
@@ -2141,7 +2069,7 @@ atribuye en materia de protección de datos personales en el ámbito de la Admin
 Justicia.
 
 ## Ficha `sub_div_022` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:a53d37f4fb3e · fuente: - · ingesta: - -->
+<!-- hash:ca6f4da56a8d · fuente: - · ingesta: - -->
 
 Artículo 45.  Régimen jurídico.
 1. La Agencia Española de Protección de Datos se rige por lo dispuesto en el 
@@ -2168,9 +2096,7 @@ Gobierno.
 fines con las asignaciones que se establezcan con cargo a los Presupuestos Generales del 
 Estado, los bienes y valores que constituyan su patrimonio y los ingresos, ordinarios y 
 extraordinarios derivados del ejercicio de sus actividades, incluidos los derivados del 
-ejercicio de las potestades establecidos en el artículo 58 del Reglamento (UE) 2016/679.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1195 –
+ejercicio de las potestades establecidos en el artículo 58 del Reglamento (UE) 2016/679. 
 4. El resultado positivo de sus ingresos se destinará por la Agencia Española de 
 Protección de Datos a la dotación de sus reservas con el fin de garantizar su plena 
 independencia.
@@ -2202,7 +2128,7 @@ las funciones y potestades que le atribuyan otras leyes o normas de Derecho de l
 Europea.
 
 ## Ficha `sub_div_023` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:6518c62d00d4 · fuente: - · ingesta: - -->
+<!-- hash:c23c03127504 · fuente: - · ingesta: - -->
 
 Artículo 49.  Consejo Consultivo de la Agencia Española de Protección de Datos.
 1. La Presidencia de la Agencia Española de Protección de Datos estará asesorada por 
@@ -2231,9 +2157,7 @@ colegiadas, propuesto por el Ministro de Justicia.
 m) Un representante de los profesionales de la seguridad de la información, propuesto 
 por la asociación de ámbito estatal con mayor número de asociados.
 n) Un experto en transparencia y acceso a la información pública propuesto por el 
-Consejo de Transparencia y Buen Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1197 –
+Consejo de Transparencia y Buen Gobierno. 
 ñ) Dos expertos propuestos por las organizaciones sindicales más representativas.
 2. A los efectos del apartado anterior, la condición de experto requerirá acreditar 
 conocimientos especializados en el Derecho y la práctica en materia de protección de datos 
@@ -2276,7 +2200,7 @@ secreto sobre las informaciones que conozcan con ocasión de dicho ejercicio, in
 después de haber cesado en él.
 
 ## Ficha `sub_div_024` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:9c58e947328f · fuente: - · ingesta: - -->
+<!-- hash:d1a8b30d9733 · fuente: - · ingesta: - -->
 
 Artículo 54.  Planes de auditoría.
 1. La Presidencia de la Agencia Española de Protección de Datos podrá acordar la 
@@ -2314,9 +2238,7 @@ datos.
 Asimismo a las comunidades autónomas, a través de las autoridades autonómicas de 
 protección de datos, les compete ejercitar las funciones como sujetos de la acción exterior 
 en el marco de sus competencias de conformidad con lo dispuesto en la Ley 2/2014, de 25 
-de marzo, de la Acción y del Servicio Exterior del Estado, así como celebrar acuerdos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1200 –
+de marzo, de la Acción y del Servicio Exterior del Estado, así como celebrar acuerdos 
 internacionales administrativos en ejecución y concreción de un tratado internacional y 
 acuerdos no normativos con los órganos análogos de otros sujetos de derecho internacional, 
 no vinculantes jurídicamente para quienes los suscriben, sobre materias de su competencia 
@@ -2365,12 +2287,10 @@ respectivos Estatutos de Autonomía.
 2. Las autoridades autonómicas de protección de datos podrán dictar, en relación con los 
 tratamientos sometidos a su competencia, circulares con el alcance y los efectos 
 establecidos para la Agencia Española de Protección de Datos en el artículo 55 de esta ley 
-orgánica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1201 –
+orgánica.
 
 ## Ficha `sub_div_025` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:451dd1f509bb · fuente: - · ingesta: - -->
+<!-- hash:12f7ae020d1c · fuente: - · ingesta: - -->
 
 Artículo 48.  La Presidencia de la Agencia Española de Protección de Datos.
 1. La Presidencia de la Agencia Española de Protección de Datos la dirige, ostenta su 
@@ -2398,9 +2318,7 @@ defecto, por las personas titulares de los órganos directivos con nivel de subd
 general, por el orden establecido en el Estatuto.
 3. La Presidencia de la Agencia Española de Protección de Datos y su Adjunto serán 
 nombrados por el Gobierno, a propuesta del Ministerio de Justicia, entre personas de 
-reconocida competencia profesional, en particular en materia de protección de datos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1196 –
+reconocida competencia profesional, en particular en materia de protección de datos. 
 Dos meses antes de producirse la expiración del mandato o, en el resto de las causas de 
 cese, cuando se haya producido éste, el Ministerio de Justicia ordenará la publicación en el 
 Boletín Oficial del Estado de la convocatoria pública de candidatos.
@@ -2430,7 +2348,7 @@ Protección de Datos ponen fin a la vía administrativa, siendo recurribles, dir
 la Sala de lo Contencioso-administrativo de la Audiencia Nacional.
 
 ## Ficha `sub_div_026` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:e635f998553a · fuente: - · ingesta: - -->
+<!-- hash:62c984ee3320 · fuente: - · ingesta: - -->
 
 Artículo 58.  Cooperación institucional.
 La Presidencia de la Agencia Española de Protección de Datos convocará, por iniciativa 
@@ -2485,9 +2403,7 @@ autonómicas de protección de datos cuando estas, como autoridades principales,
 solicitar del citado Comité la emisión de una decisión vinculante según lo previsto en el 
 artículo 65 del Reglamento (UE) 2016/679.
 2. Las autoridades autonómicas de protección de datos que tengan la condición de 
-autoridad interesada no principal en un procedimiento de los previstos en el artículo 65 del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1202 –
+autoridad interesada no principal en un procedimiento de los previstos en el artículo 65 del 
 Reglamento (UE) 2016/679 informarán a la Agencia Española de Protección de Datos 
 cuando el asunto sea remitido al Comité Europeo de Protección de Datos, facilitándole la 
 documentación e información necesarias para su tramitación.
@@ -2513,7 +2429,7 @@ Española de Protección de Datos al amparo de este Título, asegurando en todo 
 derechos de defensa y audiencia de los interesados.
 
 ## Ficha `sub_div_027` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:f1d6df168f49 · fuente: - · ingesta: - -->
+<!-- hash:dea095486ea4 · fuente: - · ingesta: - -->
 
 Artículo 65.  Admisión a trámite de las reclamaciones.
 1. Cuando se presentase ante la Agencia Española de Protección de Datos una 
@@ -2544,9 +2460,7 @@ protección de datos ni estuviera adherido a mecanismos de resolución extrajudi
 conflictos, en cuyo caso el responsable o encargado deberá dar respuesta a la reclamación 
 en el plazo de un mes.
 Si como consecuencia de dichas actuaciones de remisión, el responsable o encargado 
-del tratamiento demuestra haber adoptado medidas para el cumplimiento de la normativa NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1204 –
+del tratamiento demuestra haber adoptado medidas para el cumplimiento de la normativa 
 aplicable, la Agencia Española de Protección de Datos podrá inadmitir a trámite la 
 reclamación.
 5. La decisión sobre la admisión o inadmisión a trámite, así como la que determine, en 
@@ -2594,7 +2508,7 @@ Española de Protección de Datos se dicte, en caso de que así proceda, la reso
 que se refiere el apartado 8 del artículo 60 del Reglamento (UE) 2016/679.
 
 ## Ficha `sub_div_028` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:28ec2278a156 · fuente: - · ingesta: - -->
+<!-- hash:41d3f068825c · fuente: - · ingesta: - -->
 
 Artículo 72.  Infracciones consideradas muy graves.
 1. En función de lo que establece el artículo 83.5 del Reglamento (UE) 2016/679 se 
@@ -2646,12 +2560,10 @@ protección de datos competente.
 p) La reversión deliberada de un procedimiento de anonimización a fin de permitir la 
 reidentificación de los afectados.
 2. Tendrán la misma consideración y también prescribirán a los tres años las infracciones 
-a las que se refiere el artículo 83.6 del Reglamento (UE) 2016/679.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1207 –
+a las que se refiere el artículo 83.6 del Reglamento (UE) 2016/679.
 
 ## Ficha `sub_div_029` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:9520a1f3b55d · fuente: - · ingesta: - -->
+<!-- hash:2c19ed80cc1b · fuente: - · ingesta: - -->
 
 Artículo 64.  Forma de iniciación del procedimiento y duración.
 1. Cuando el procedimiento se refiera exclusivamente a la falta de atención de una 
@@ -2682,9 +2594,7 @@ debidamente en cuenta los criterios establecidos en el artículo 83.2 del Reglam
 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, la Agencia 
 Española de Protección de Datos, previa audiencia al responsable o encargado del 
 tratamiento, podrá dirigir un apercibimiento, así como ordenar al responsable o encargado 
-del tratamiento que adopten las medidas correctivas encaminadas a poner fin al posible NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1203 –
+del tratamiento que adopten las medidas correctivas encaminadas a poner fin al posible 
 incumplimiento de la legislación de protección de datos de una determinada manera y dentro 
 del plazo especificado.
 El procedimiento tendrá una duración máxima de seis meses a contar desde la fecha del 
@@ -2712,7 +2622,7 @@ podrá suspender, mediante resolución motivada, cuando resulte indispensable re
 información de un órgano jurisdiccional.
 
 ## Ficha `sub_div_030` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:f0b42cbcb895 · fuente: - · ingesta: - -->
+<!-- hash:5e8759266019 · fuente: - · ingesta: - -->
 
 Artículo 67.  Actuaciones previas de investigación.
 1. Antes de la adopción del acuerdo de inicio de procedimiento, y una vez admitida a 
@@ -2723,9 +2633,7 @@ La Agencia Española de Protección de Datos actuará en todo caso cuando sea pr
 la investigación de tratamientos que implique un tráfico masivo de datos personales.
 2. Las actuaciones previas de investigación se someterán a lo dispuesto en la sección 2.ª 
 del capítulo I del título VII de esta ley orgánica y no podrán tener una duración superior a 
-dieciocho meses a contar desde la fecha del acuerdo de admisión a trámite o de la fecha del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1205 –
+dieciocho meses a contar desde la fecha del acuerdo de admisión a trámite o de la fecha del 
 acuerdo por el que se decida su iniciación cuando la Agencia Española de Protección de 
 Datos actúe por propia iniciativa.
 
@@ -2776,9 +2684,7 @@ establecidos en el territorio de la Unión Europea.
 d) Las entidades de certificación.
 e) Las entidades acreditadas de supervisión de los códigos de conducta.
 2. No será de aplicación al delegado de protección de datos el régimen sancionador 
-establecido en este Título.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1206 –
+establecido en este Título. 
 
 Artículo 71.  Infracciones.
 Constituyen infracciones los actos y conductas a las que se refieren los apartados 4, 5 y 
@@ -2786,7 +2692,7 @@ Constituyen infracciones los actos y conductas a las que se refieren los apartad
 presente ley orgánica.
 
 ## Ficha `sub_div_031` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:862c1fa9bc1d · fuente: - · ingesta: - -->
+<!-- hash:8ff59874657c · fuente: - · ingesta: - -->
 
 Artículo 73.  Infracciones consideradas graves.
 
@@ -2898,11 +2804,7 @@ supuestos no previstos en el artículo 72 de esta ley orgánica.
 
 p) El tratamiento de datos personales sin llevar a cabo una previa valoración de los
 
-elementos mencionados en el artículo 28 de esta ley orgánica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1208 –
+elementos mencionados en el artículo 28 de esta ley orgánica. 
 
 q) El incumplimiento del deber del encargado del tratamiento de notificar al responsable
 
@@ -2990,7 +2892,7 @@ producido una infracción del código, conforme exige el artículo 41.4 del Regl
 2016/679.
 
 ## Ficha `sub_div_033` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:9a1288efb852 · fuente: - · ingesta: - -->
+<!-- hash:ddad9fe511ca · fuente: - · ingesta: - -->
 
 Artículo 76.  Sanciones y medidas correctivas.
 1. Las sanciones previstas en los apartados 4, 5 y 6 del artículo 83 del Reglamento (UE) 
@@ -3033,9 +2935,7 @@ autónomas y las entidades que integran la Administración Local.
 d) Los organismos públicos y entidades de Derecho público vinculadas o dependientes 
 de las Administraciones Públicas.
 e) Las autoridades administrativas independientes.
-f) El Banco de España.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1211 –
+f) El Banco de España. 
 g) Las corporaciones de Derecho público cuando las finalidades del tratamiento se 
 relacionen con el ejercicio de potestades de derecho público.
 h) Las fundaciones del sector público.
@@ -3078,7 +2978,7 @@ se estará, en cuanto a la publicidad de estas resoluciones, a lo que disponga s
 específica.
 
 ## Ficha `sub_div_034` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:596884b4c657 · fuente: - · ingesta: - -->
+<!-- hash:57a3f9dfa5d0 · fuente: - · ingesta: - -->
 
 Artículo 74.  Infracciones consideradas leves.
 Se consideran leves y prescribirán al año las restantes infracciones de carácter 
@@ -3091,9 +2991,7 @@ b) La exigencia del pago de un canon para facilitar al afectado la información 
 los artículos 13 y 14 del Reglamento (UE) 2016/679 o por atender las solicitudes de ejercicio 
 de derechos de los afectados previstos en los artículos 15 a 22 del Reglamento (UE) 
 2016/679, cuando así lo permita su artículo 12.5, si su cuantía excediese el importe de los 
-costes afrontados para facilitar la información o realizar la actuación solicitada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1209 –
+costes afrontados para facilitar la información o realizar la actuación solicitada. 
 c) No atender las solicitudes de ejercicio de los derechos establecidos en los artículos 15 
 a 22 del Reglamento (UE) 2016/679, salvo que resultase de aplicación lo dispuesto en el 
 artículo 72.1.k) de esta ley orgánica.
@@ -3150,9 +3048,7 @@ q) El incumplimiento por los organismos de certificación de la obligación de i
 autoridad de protección de datos de la expedición, renovación o retirada de una certificación, 
 conforme a lo exigido por los apartados 1 y 5 del artículo 43 del Reglamento (UE) 2016/679.
 r) El incumplimiento por parte de los organismos acreditados de supervisión de un código 
-de conducta de la obligación de informar a las autoridades de protección de datos acerca de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1210 –
+de conducta de la obligación de informar a las autoridades de protección de datos acerca de 
 las medidas que resulten oportunas en caso de infracción del código, conforme exige el 
 artículo 41.4 del Reglamento (UE) 2016/679.
 
@@ -3167,7 +3063,7 @@ Reglamento (UE) 2016/679 interrumpirá la prescripción el conocimiento formal p
 interesado del acuerdo de inicio.
 
 ## Ficha `sub_div_035` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:62dedf302078 · fuente: - · ingesta: - -->
+<!-- hash:7b8e2df09b2a · fuente: - · ingesta: - -->
 
 Artículo 97.  Políticas de impulso de los derechos digitales.
 
@@ -3183,11 +3079,7 @@ económicamente desfavorecidos mediante, entre otras medidas, un bono social de 
 
 Internet;
 
-b) impulsar la existencia de espacios de conexión de acceso público; yNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1217 –
+b) impulsar la existencia de espacios de conexión de acceso público; y 
 
 c) fomentar medidas educativas que promuevan la formación en competencias y
 
@@ -3285,11 +3177,7 @@ expira el último día del mes.
 
 d) Cuando el último día del plazo sea inhábil, se entenderá prorrogado al primer día hábil
 
-siguiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1218 –
+siguiente. 
 
 Disposición adicional cuarta.  Procedimiento en relación con las competencias atribuidas a
 
@@ -3345,16 +3233,12 @@ Tratado de Funcionamiento de la Unión Europea, la decisión de la Comisión Eur
 
 cuestionada fuera declarada inválida por el Tribunal de Justicia de la Unión Europea.
 
-Disposición adicional sexta.  Incorporación de deudas a sistemas de información crediticia.
-
-No se incorporarán a los sistemas de información crediticia a los que se refiere el artículo
-
-20.1 de esta ley orgánica deudas en que la cuantía del principal sea inferior a cincuenta
-
-euros.
+Disposición adicional sexta. Incorporación de deudas a sistemas de información crediticia.
+No se incorporarán a los sistemas de información crediticia a los que se refiere el artículo 20.1 de esta ley orgánica deudas en que la cuantía del principal sea inferior a cincuenta euros.
+El Gobierno, mediante real decreto, podrá actualizar esta cuantía.
 
 ## Ficha `sub_div_036` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:856ef8c33709 · fuente: - · ingesta: - -->
+<!-- hash:7cf0e8896f99 · fuente: - · ingesta: - -->
 
 Artículo 78.  Prescripción de las sanciones.
 1. Las sanciones impuestas en aplicación del Reglamento (UE) 2016/679 y de esta ley 
@@ -3369,9 +3253,7 @@ a aquel en que sea ejecutable la resolución por la que se impone la sanción o 
 transcurrido el plazo para recurrirla.
 3. La prescripción se interrumpirá por la iniciación, con conocimiento del interesado, del 
 procedimiento de ejecución, volviendo a transcurrir el plazo si el mismo está paralizado 
-durante más de seis meses por causa no imputable al infractor.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1212 –
+durante más de seis meses por causa no imputable al infractor. 
 TÍTULO X
 Garantía de los derechos digitales
 
@@ -3426,9 +3308,7 @@ Internet.
 4. Las Administraciones Públicas incorporarán a los temarios de las pruebas de acceso a 
 los cuerpos superiores y a aquéllos en que habitualmente se desempeñen funciones que 
 impliquen el acceso a datos personales materias relacionadas con la garantía de los 
-derechos digitales y en particular el de protección de datos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1213 –
+derechos digitales y en particular el de protección de datos. 
 
 Artículo 84.  Protección de los menores en Internet.
 1. Los padres, madres, tutores, curadores o representantes legales procurarán que los 
@@ -3455,7 +3335,7 @@ aviso aclaratorio que ponga de manifiesto que la noticia original no refleja la 
 del individuo. Dicho aviso deberá aparecer en lugar visible junto con la información original.
 
 ## Ficha `sub_div_037` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:d7234031c8f0 · fuente: - · ingesta: - -->
+<!-- hash:5349ce31d1f8 · fuente: - · ingesta: - -->
 
 Artículo 86.  Derecho a la actualización de informaciones en medios de comunicación 
 digitales.
@@ -3485,9 +3365,7 @@ usos autorizados y se establezcan garantías para preservar la intimidad de los 
 tales como, en su caso, la determinación de los períodos en que los dispositivos podrán 
 utilizarse para fines privados.
 Los trabajadores deberán ser informados de los criterios de utilización a los que se 
-refiere este apartado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1214 –
+refiere este apartado. 
 
 Artículo 88.  Derecho a la desconexión digital en el ámbito laboral.
 1. Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a 
@@ -3541,9 +3419,7 @@ dentro de su marco legal y con los límites inherentes al mismo.
 inequívoca a los trabajadores o los empleados públicos y, en su caso, a sus representantes, 
 acerca de la existencia y características de estos dispositivos. Igualmente deberán 
 informarles acerca del posible ejercicio de los derechos de acceso, rectificación, limitación 
-del tratamiento y supresión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1215 –
+del tratamiento y supresión. 
 
 Artículo 91.  Derechos digitales en la negociación colectiva.
 Los convenios colectivos podrán establecer garantías adicionales de los derechos y 
@@ -3551,7 +3427,7 @@ libertades relacionados con el tratamiento de los datos personales de los trabaj
 salvaguarda de derechos digitales en el ámbito laboral.
 
 ## Ficha `sub_div_038` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:5e2e518c5ed2 · fuente: - · ingesta: - -->
+<!-- hash:13b3236dc562 · fuente: - · ingesta: - -->
 
 Artículo 92.  Protección de datos de los menores en Internet.
 Los centros educativos y cualesquiera personas físicas o jurídicas que desarrollen 
@@ -3600,9 +3476,7 @@ por personas físicas en el ejercicio de actividades personales o domésticas.
 3. En caso de que el derecho se ejercitase por un afectado respecto de datos que 
 hubiesen sido facilitados al servicio, por él o por terceros, durante su minoría de edad, el 
 prestador deberá proceder sin dilación a su supresión por su simple solicitud, sin necesidad 
-de que concurran las circunstancias mencionadas en el apartado 2.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-– 1216 –
+de que concurran las circunstancias mencionadas en el apartado 2. 
 
 Artículo 95.  Derecho de portabilidad en servicios de redes sociales y servicios equivalentes.
 Los usuarios de servicios de redes sociales y servicios de la sociedad de la información 
@@ -3651,7 +3525,7 @@ comunidades autónomas con derecho civil, foral o especial, propio se regirá po
 establecido por estas dentro de su ámbito de aplicación.
 
 ## Ficha `sub_div_039` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:99629c146ecb · fuente: - · ingesta: - -->
+<!-- hash:5cdcabb6339d · fuente: - · ingesta: - -->
 
 El Gobierno, mediante real decreto, podrá actualizar esta cuantía.
 
@@ -3691,11 +3565,7 @@ pasaporte o documento equivalente.
 
 2. A fin de prevenir riesgos para víctimas de violencia de género, el Gobierno impulsará
 
-la elaboración de un protocolo de colaboración que defina procedimientos seguros de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1219 –
+la elaboración de un protocolo de colaboración que defina procedimientos seguros de 
 
 publicación y notificación de actos administrativos, con la participación de los órganos con
 
@@ -3793,11 +3663,7 @@ entidades internacionales o supranacionales, se regularán por los términos y c
 
 establecidos en la normativa sobre asistencia mutua entre los Estados de la Unión Europea,
 
-o en el marco de los convenios para evitar la doble imposición o de otros convenios NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1220 –
+o en el marco de los convenios para evitar la doble imposición o de otros convenios 
 
 internacionales, así como por las normas sobre la asistencia mutua establecidas en el
 
@@ -3836,7 +3702,7 @@ servicios de comunicaciones electrónicas disponibles al público y de los prest
 servicios de la sociedad de la información, los datos que obren en su poder relativos a la
 
 ## Ficha `sub_div_040` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:7d5e04cb9c43 · fuente: - · ingesta: - -->
+<!-- hash:222445bfe6f6 · fuente: - · ingesta: - -->
 
 excepcionarse los derechos de los afectados previstos en los artículos 15, 16, 18 y 21 del
 
@@ -3936,11 +3802,7 @@ garantizar los derechos de los menores ante el impacto de Internet, con el fin d
 
 su seguridad y luchar contra la discriminación y la violencia que sobre los mismos es ejercida
 
-mediante las nuevas tecnologías.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1223 –
+mediante las nuevas tecnologías. 
 
 Disposición adicional vigésima.  Especialidades del régimen jurídico de la Agencia
 
@@ -4017,17 +3879,13 @@ de Carácter Personal.
 Los promotores de los códigos tipo inscritos en el registro de la Agencia Española de
 
 ## Ficha `sub_div_041` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:4ba4623a2e53 · fuente: - · ingesta: - -->
+<!-- hash:5562e459772c · fuente: - · ingesta: - -->
 
 y libertades fundamentales de las personas físicas en relación con el tratamiento de datos de
 
 carácter personal sea coherente y homogénea. En lo que respecta al tratamiento de datos
 
-personales para el cumplimiento de una obligación legal, para el cumplimiento de una misión NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1228 –
+personales para el cumplimiento de una obligación legal, para el cumplimiento de una misión 
 
 realizada en interés público o en el ejercicio de poderes públicos conferidos al responsable
 
@@ -4141,11 +3999,7 @@ entrar en el ámbito de aplicación del presente Reglamento.
 
 (16) El presente Reglamento no se aplica a cuestiones de protección de los derechos y
 
-las libertades fundamentales o la libre circulación de datos personales relacionadas con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1229 –
+las libertades fundamentales o la libre circulación de datos personales relacionadas con 
 
 actividades excluidas del ámbito de del Derecho de la Unión, como las actividades relativas
 
@@ -4196,7 +4050,7 @@ carácter personal por parte de las autoridades competentes a efectos de la prev
 investigación, detección o enjuiciamiento de infracciones penales o de la ejecución de
 
 ## Ficha `sub_div_042` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:15dd1ca899ce · fuente: - · ingesta: - -->
+<!-- hash:697ff402dd29 · fuente: - · ingesta: - -->
 
 comunicación electrónica o servicio de la sociedad de la información proporcionados por
 
@@ -4262,11 +4116,7 @@ estén regulados en las siguientes leyes y sus disposiciones de desarrollo:
 
 a) La Ley 14/1986, de 25 de abril, General de Sanidad.
 
-b) La Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1221 –
+b) La Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales. 
 
 c) La Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente
 
@@ -4376,14 +4226,10 @@ sanitaria.
 
 e) Cuando se traten datos personales con fines de investigación en salud, y en particular
 
-la biomédica, a los efectos del artículo 89.2 del Reglamento (UE) 2016/679, podrán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1222 –
+la biomédica, a los efectos del artículo 89.2 del Reglamento (UE) 2016/679, podrán
 
 ## Ficha `sub_div_043` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales
-<!-- hash:b9aa59d18c63 · fuente: - · ingesta: - -->
+<!-- hash:dd0669c0d7c3 · fuente: - · ingesta: - -->
 
 Protección de Datos o en las autoridades autonómicas de protección de datos deberán
 
@@ -4405,11 +4251,7 @@ para el interesado.
 
 2. Lo dispuesto en el apartado anterior será asimismo de aplicación a los procedimientos
 
-respecto de los cuales ya se hubieren iniciado las actuaciones previas a las que se refiere la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1224 –
+respecto de los cuales ya se hubieren iniciado las actuaciones previas a las que se refiere la 
 
 Sección 2.ª del Capítulo III del Título IX del Reglamento de desarrollo de la Ley Orgánica
 
@@ -4436,8 +4278,6 @@ Orgánica 15/1999, de 13 de diciembre, y en particular el artículo 22, y sus di
 desarrollo, en tanto no entre en vigor la norma que trasponga al Derecho español lo
 
 dispuesto en la citada directiva.
-
-Téngase en cuenta que la Directiva (UE) 2016/680 del Parlamento Europeo y del Consejo,
 
 de 27 de abril de 2016, ha sido transpuesta por la Ley Orgánica 7/2021, de 26 de mayo. Ref.
 
@@ -4501,11 +4341,7 @@ protección de datos.
 
 contradigan, se opongan, o resulten incompatibles con lo dispuesto en el Reglamento (UE)
 
-2016/679 y en la presente ley orgánica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 29  Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales
-
-– 1225 –
+2016/679 y en la presente ley orgánica. 
 
 Disposición final primera.  Naturaleza de la presente ley.
 
@@ -4589,9 +4425,7 @@ Boletín Oficial del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE L
 – 1226 –
 
 ## Ficha `sub_div_045` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:d8dd2a9573fd · fuente: - · ingesta: - -->
-
-§ 30
+<!-- hash:399f3f936757 · fuente: - · ingesta: - -->
 
 Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo,
 
@@ -4666,8 +4500,6 @@ El derecho a la protección de los datos personales no es un derecho absoluto si
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1227 –
 
 considerarse en relación con su función en la sociedad y mantener el equilibrio con otros
 
@@ -4778,7 +4610,7 @@ tratamiento de dichos datos debe ser equivalente en todos los Estados miembros. 
 garantizarse en toda la Unión que la aplicación de las normas de protección de los derechos
 
 ## Ficha `sub_div_046` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:b5a53fc79e92 · fuente: - · ingesta: - -->
+<!-- hash:59705d6f4642 · fuente: - · ingesta: - -->
 
 una enfermedad, una discapacidad, el riesgo de padecer enfermedades, el historial médico,
 
@@ -4838,11 +4670,7 @@ grupo empresarial, el establecimiento principal de la empresa que ejerce el cont
 
 considerarse el establecimiento principal del grupo empresarial, excepto cuando los fines y
 
-medios del tratamiento los determine otra empresa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1233 –
+medios del tratamiento los determine otra empresa. 
 
 (37) Un grupo empresarial debe estar constituido por una empresa que ejerce el control y
 
@@ -4956,10 +4784,10 @@ Justicia») y del Tribunal Europeo de Derechos Humanos.
 
 responsable del tratamiento debe ser capaz de demostrar que aquel ha dado su
 
-consentimiento a la operación de tratamiento. En particular en el contexto de una declaración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+consentimiento a la operación de tratamiento. En particular en el contexto de una declaración
 
 ## Ficha `sub_div_047` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:259d72f281f1 · fuente: - · ingesta: - -->
+<!-- hash:dcd61d7c1f89 · fuente: - · ingesta: - -->
 
 sanciones penales, incluida la protección frente a las amenazas contra la seguridad pública y
 
@@ -5025,11 +4853,7 @@ actividades de los laboratorios de policía científica.
 
 (20) Aunque el presente Reglamento se aplica, entre otras, a las actividades de los
 
-tribunales y otras autoridades judiciales, en virtud del Derecho de la Unión o de los Estados NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1230 –
+tribunales y otras autoridades judiciales, en virtud del Derecho de la Unión o de los Estados 
 
 miembros pueden especificarse las operaciones de tratamiento y los procedimientos de
 
@@ -5142,11 +4966,7 @@ oficina consular de un Estado miembro.
 (26) Los principios de la protección de datos deben aplicarse a toda la información
 
 ## Ficha `sub_div_048` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:2fdedf1b3e2f · fuente: - · ingesta: - -->
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1234 –
+<!-- hash:7950946e4ac9 · fuente: - · ingesta: - -->
 
 por escrito efectuada sobre otro asunto, debe haber garantías de que el interesado es
 
@@ -5260,11 +5080,7 @@ jurídica para el tratamiento, siempre que no prevalezcan los intereses o los de
 
 libertades del interesado, teniendo en cuenta las expectativas razonables de los interesados
 
-basadas en su relación con el responsable. Tal interés legítimo podría darse, por ejemplo, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1235 –
+basadas en su relación con el responsable. Tal interés legítimo podría darse, por ejemplo, 
 
 cuando existe una relación pertinente y apropiada entre el interesado y el responsable, como
 
@@ -5327,7 +5143,7 @@ estos sistemas y redes, por parte de autoridades públicas, equipos de respuesta
 emergencias informáticas (CERT), equipos de respuesta a incidentes de seguridad
 
 ## Ficha `sub_div_049` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:05c74babe5c6 · fuente: - · ingesta: - -->
+<!-- hash:c6b558ef78da · fuente: - · ingesta: - -->
 
 informática (CSIRT), proveedores de redes y servicios de comunicaciones electrónicas y
 
@@ -5379,11 +5195,7 @@ a su uso posterior, la naturaleza de los datos personales, las consecuencias par
 
 interesados del tratamiento ulterior previsto y la existencia de garantías adecuadas tanto en
 
-la operación de tratamiento original como en la operación de tratamiento ulterior prevista.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1236 –
+la operación de tratamiento original como en la operación de tratamiento ulterior prevista. 
 
 Si el interesado dio su consentimiento o el tratamiento se basa en el Derecho de la Unión
 
@@ -5497,26 +5309,18 @@ extrajudicial.
 
 (53) Las categorías especiales de datos personales que merecen mayor protección
 
-únicamente deben tratarse con fines relacionados con la salud cuando sea necesario para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1237 –
+únicamente deben tratarse con fines relacionados con la salud cuando sea necesario para 
 
 lograr dichos fines en beneficio de las personas físicas y de la sociedad en su conjunto, en
 
 particular en el contexto de la gestión de los servicios y sistemas sanitarios o de protección
 
 ## Ficha `sub_div_050` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:faa43146246a · fuente: - · ingesta: - -->
+<!-- hash:78464a369133 · fuente: - · ingesta: - -->
 
 relativa a una persona física identificada o identificable. Los datos personales
 
-seudonimizados, que cabría atribuir a una persona física mediante la utilización de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1231 –
+seudonimizados, que cabría atribuir a una persona física mediante la utilización de 
 
 información adicional, deben considerarse información sobre una persona física identificable.
 
@@ -5630,11 +5434,7 @@ o conducta que indique claramente en este contexto que el interesado acepta la p
 
 de tratamiento de sus datos personales. Por tanto, el silencio, las casillas ya marcadas o la
 
-inacción no deben constituir consentimiento. El consentimiento debe darse para todas las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1232 –
+inacción no deben constituir consentimiento. El consentimiento debe darse para todas las 
 
 actividades de tratamiento realizadas con el mismo o los mismos fines. Cuando el
 
@@ -5691,7 +5491,7 @@ exámenes de una parte del cuerpo o de una sustancia corporal, incluida la proce
 datos genéticos y muestras biológicas, y cualquier información relativa, a título de ejemplo, a
 
 ## Ficha `sub_div_051` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:7bd4fae60d5f · fuente: - · ingesta: - -->
+<!-- hash:45a8374daded · fuente: - · ingesta: - -->
 
 social, incluido el tratamiento de esos datos por las autoridades gestoras de la sanidad y las
 
@@ -5801,11 +5601,7 @@ especialmente pertinente en situaciones en las que la proliferación de agentes 
 
 complejidad tecnológica de la práctica hagan que sea difícil para el interesado saber y
 
-comprender si se están recogiendo, por quién y con qué finalidad, datos personales que le NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1238 –
+comprender si se están recogiendo, por quién y con qué finalidad, datos personales que le 
 
 conciernen, como es en el caso de la publicidad en línea. Dado que los niños merecen una
 
@@ -5868,7 +5664,7 @@ en el momento en que se comunican al destinatario por primera vez. El responsabl
 tratamiento que proyecte tratar los datos para un fin que no sea aquel para el que se
 
 ## Ficha `sub_div_052` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:79e8e0fc961d · fuente: - · ingesta: - -->
+<!-- hash:f6b2cfb742e3 · fuente: - · ingesta: - -->
 
 recogieron debe proporcionar al interesado, antes de dicho tratamiento ulterior, información
 
@@ -5922,11 +5718,7 @@ debe afectar negativamente a los derechos y libertades de terceros, incluidos lo
 
 comerciales o la propiedad intelectual y, en particular, los derechos de propiedad intelectual
 
-que protegen programas informáticos. No obstante, estas consideraciones no deben tener NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1239 –
+que protegen programas informáticos. No obstante, estas consideraciones no deben tener 
 
 como resultado la negativa a prestar toda la información al interesado. Si trata una gran
 
@@ -6040,11 +5832,7 @@ públicas. Por lo tanto, no debe aplicarse, cuando el tratamiento de los datos p
 
 necesario para cumplir una obligación legal aplicable al responsable o para el cumplimiento
 
-de una misión realizada en interés público o en el ejercicio de poderes públicos conferidos al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1240 –
+de una misión realizada en interés público o en el ejercicio de poderes públicos conferidos al 
 
 responsable. El derecho del interesado a transmitir o recibir datos personales que lo
 
@@ -6053,7 +5841,7 @@ conciernan no debe obligar al responsable a adoptar o mantener sistemas de trata
 que sean técnicamente compatibles. Cuando un conjunto de datos personales determinado
 
 ## Ficha `sub_div_053` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:4f8af412348c · fuente: - · ingesta: - -->
+<!-- hash:23391c219b04 · fuente: - · ingesta: - -->
 
 cualquier tratamiento de datos personales realizado por él mismo o por su cuenta. En
 
@@ -6101,11 +5889,7 @@ utilizar perfiles personales; en los casos en los que se traten datos personales
 
 vulnerables, en particular niños; o en los casos en los que el tratamiento implique una gran
 
-cantidad de datos personales y afecte a un gran número de interesados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1242 –
+cantidad de datos personales y afecte a un gran número de interesados. 
 
 (76) La probabilidad y la gravedad del riesgo para los derechos y libertades del
 
@@ -6219,11 +6003,7 @@ nombre con respecto a las obligaciones que les incumben en virtud del presente
 
 Reglamento. La designación de dicho representante no afecta a la responsabilidad del
 
-responsable o del encargado en virtud del presente Reglamento. Dicho representante debe NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1243 –
+responsable o del encargado en virtud del presente Reglamento. Dicho representante debe 
 
 desempeñar sus funciones conforme al mandato recibido del responsable o del encargado,
 
@@ -6232,7 +6012,7 @@ incluida la cooperación con las autoridades de control competentes en relación
 medida que se tome para garantizar el cumplimiento del presente Reglamento. El
 
 ## Ficha `sub_div_054` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:c726be5cf611 · fuente: - · ingesta: - -->
+<!-- hash:af83d4038a8b · fuente: - · ingesta: - -->
 
 para el interesado. Dicha notificación puede resultar en una intervención de la autoridad de
 
@@ -6282,11 +6062,7 @@ tratamiento inicial.
 
 (90) En tales casos, el responsable debe llevar a cabo, antes del tratamiento, una
 
-evaluación de impacto relativa a la protección de datos con el fin de valorar la particular NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1245 –
+evaluación de impacto relativa a la protección de datos con el fin de valorar la particular 
 
 gravedad y probabilidad del alto riesgo, teniendo en cuenta la naturaleza, ámbito, contexto y
 
@@ -6398,11 +6174,7 @@ libertades de las personas físicas.
 
 (95) El encargado del tratamiento debe asistir al responsable cuando sea necesario y a
 
-petición suya, a fin de asegurar que se cumplen las obligaciones que se derivan de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1246 –
+petición suya, a fin de asegurar que se cumplen las obligaciones que se derivan de la 
 
 realización de las evaluaciones de impacto relativas a la protección de datos y de la consulta
 
@@ -6411,7 +6183,7 @@ previa a la autoridad de control.
 (96) Deben llevarse también a cabo consultas con la autoridad de control en el curso de
 
 ## Ficha `sub_div_055` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:deac22d9d928 · fuente: - · ingesta: - -->
+<!-- hash:3d5c8f6b2e68 · fuente: - · ingesta: - -->
 
 concierna a más de un interesado, el derecho a recibir tales datos se debe entender sin
 
@@ -6519,11 +6291,7 @@ organizativas apropiadas para garantizar, en particular, que se corrigen los fac
 
 introducen inexactitudes en los datos personales y se reduce al máximo el riesgo de error,
 
-asegurar los datos personales de forma que se tengan en cuenta los posibles riesgos para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1241 –
+asegurar los datos personales de forma que se tengan en cuenta los posibles riesgos para 
 
 los intereses y derechos del interesado e impedir, entre otras cosas, efectos discriminatorios
 
@@ -6590,7 +6358,7 @@ para la Protección de los Derechos Humanos y de las Libertades Fundamentales.
 (74) Debe quedar establecida la responsabilidad del responsable del tratamiento por
 
 ## Ficha `sub_div_056` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:c2776dab7602 · fuente: - · ingesta: - -->
+<!-- hash:bd337187f748 · fuente: - · ingesta: - -->
 
 la tramitación de una medida legislativa o reglamentaria que establezca el tratamiento de
 
@@ -6696,11 +6464,7 @@ disposiciones del presente Reglamento, el responsable o encargado cumple las
 
 disposiciones del presente Reglamento relativas a la transferencia de datos personales a
 
-terceros países u organizaciones internacionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1247 –
+terceros países u organizaciones internacionales. 
 
 (102) El presente Reglamento se entiende sin perjuicio de los acuerdos internacionales
 
@@ -6775,7 +6539,7 @@ la participación del tercer país u organización internacional en sistemas mul
 regionales, en particular en relación con la protección de los datos personales, y el
 
 ## Ficha `sub_div_057` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:825d97d61646 · fuente: - · ingesta: - -->
+<!-- hash:a375418ac3b1 · fuente: - · ingesta: - -->
 
 representante designado debe estar sujeto a medidas coercitivas en caso de incumplimiento
 
@@ -6883,11 +6647,7 @@ tratamiento.
 
 datos personales pueden entrañar daños y perjuicios físicos, materiales o inmateriales para
 
-las personas físicas, como pérdida de control sobre sus datos personales o restricción de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1244 –
+las personas físicas, como pérdida de control sobre sus datos personales o restricción de 
 
 sus derechos, discriminación, usurpación de identidad, pérdidas financieras, reversión no
 
@@ -6954,7 +6714,7 @@ sin dilación indebida teniendo en cuenta, en particular, la naturaleza y graved
 violación de la seguridad de los datos personales y sus consecuencias y efectos adversos
 
 ## Ficha `sub_div_058` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:ec73fdd14d93 · fuente: - · ingesta: - -->
+<!-- hash:3db8b231d594 · fuente: - · ingesta: - -->
 
 servicios competentes en materia de seguridad social o de sanidad pública, por ejemplo en
 
@@ -7056,11 +6816,7 @@ Estados miembros aplicable al responsable del tratamiento.
 
 (116) Cuando los datos personales circulan a través de las fronteras hacia el exterior de
 
-la Unión se puede poner en mayor riesgo la capacidad de las personas físicas para ejercer NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1250 –
+la Unión se puede poner en mayor riesgo la capacidad de las personas físicas para ejercer 
 
 los derechos de protección de datos, en particular con el fin de protegerse contra la
 
@@ -7137,7 +6893,7 @@ Estado o de otro ámbito nacional.
 (121) Las condiciones generales aplicables al miembro o los miembros de la autoridad
 
 ## Ficha `sub_div_059` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:1de0894c8f59 · fuente: - · ingesta: - -->
+<!-- hash:ee7752148460 · fuente: - · ingesta: - -->
 
 cumplimiento de esas obligaciones. En particular, debe tenerse en cuenta la adhesión del
 
@@ -7179,11 +6935,7 @@ Consejo (12), establece el presente Reglamento, y al Parlamento Europeo y el Con
 
 (107) La Comisión puede reconocer que un tercer país, un territorio o sector específico
 
-en un tercer país, o una organización internacional ya no garantiza un nivel de protección de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1248 –
+en un tercer país, o una organización internacional ya no garantiza un nivel de protección de 
 
 datos adecuado. En consecuencia, debe prohibirse la transferencia de datos personales a
 
@@ -7297,11 +7049,7 @@ no debe afectar a la totalidad de los datos personales o de las categorías de d
 
 en el registro y, cuando el registro esté destinado a su consulta por personas que tengan un
 
-interés legítimo, la transferencia solo debe efectuarse a petición de dichas personas o, si NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1249 –
+interés legítimo, la transferencia solo debe efectuarse a petición de dichas personas o, si 
 
 estas van a ser las destinatarias, teniendo plenamente en cuenta los intereses y los
 
@@ -7316,7 +7064,7 @@ intercambios internacionales de datos entre autoridades en el ámbito de la comp
 administraciones fiscales o aduaneras, entre autoridades de supervisión financiera, entre
 
 ## Ficha `sub_div_060` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:5b42629b0f7b · fuente: - · ingesta: - -->
+<!-- hash:09a7931260a7 · fuente: - · ingesta: - -->
 
 de control deben establecerse por ley en cada Estado miembro y disponer, en particular, que
 
@@ -7356,11 +7104,7 @@ el tratamiento que afecte a interesados en su territorio, o el tratamiento reali
 
 responsable o un encargado que no esté establecido en la Unión cuando sus destinatarios
 
-sean interesados residentes en su territorio. Debe incluirse el examen de reclamaciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1251 –
+sean interesados residentes en su territorio. Debe incluirse el examen de reclamaciones 
 
 presentadas por un interesado, la realización de investigaciones sobre la aplicación del
 
@@ -7474,11 +7218,7 @@ considerar si existe un establecimiento del responsable o del encargado en el Es
 
 miembro de la autoridad de control que le haya informado, con el fin de garantizar la
 
-ejecución efectiva de la decisión respecto del responsable o encargado del tratamiento. Si la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1252 –
+ejecución efectiva de la decisión respecto del responsable o encargado del tratamiento. Si la 
 
 autoridad de control principal decide tratar el asunto, se debe ofrecer a la autoridad de
 
@@ -7497,7 +7237,7 @@ organismos privados en interés público. En tales casos, la única autoridad de
 competente para ejercer los poderes conferidos con arreglo al presente Reglamento debe
 
 ## Ficha `sub_div_061` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:1ca737f5a791 · fuente: - · ingesta: - -->
+<!-- hash:dc017e13c5be · fuente: - · ingesta: - -->
 
 ser la autoridad de control del Estado miembro en el que estén establecidos la autoridad
 
@@ -7595,11 +7335,7 @@ conlleven posibles infracciones del presente Reglamento o reciba de otra manera
 
 información sobre estas debe tratar de llegar a un arreglo amistoso con el responsable del
 
-tratamiento y, si no prospera, ejercer todos sus poderes. En lo anterior se debe incluir el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1253 –
+tratamiento y, si no prospera, ejercer todos sus poderes. En lo anterior se debe incluir el 
 
 tratamiento específico realizado en el territorio del Estado miembro de la autoridad de control
 
@@ -7680,7 +7416,7 @@ control interesadas sobre el fondo del asunto, especialmente en caso de infracci
 presente Reglamento.
 
 ## Ficha `sub_div_062` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:418119ca0301 · fuente: - · ingesta: - -->
+<!-- hash:af80f39686e6 · fuente: - · ingesta: - -->
 
 (137) La necesidad urgente de actuar puede obedecer a la necesidad de proteger los
 
@@ -7716,11 +7452,7 @@ Comité debe sustituir al Grupo de protección de las personas en lo que respect
 
 tratamiento de datos personales creado por la Directiva 95/46/CE. Debe estar compuesto por
 
-el director de una autoridad de control de cada Estado miembro y el Supervisor Europeo de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1254 –
+el director de una autoridad de control de cada Estado miembro y el Supervisor Europeo de 
 
 Protección de Datos, o por sus respectivos representantes. La Comisión debe participar en
 
@@ -7834,11 +7566,7 @@ la autoridad de control o a la desestimación o rechazo de reclamaciones. No obs
 
 derecho a la tutela judicial efectiva no incluye medidas adoptadas por las autoridades de
 
-control que no sean jurídicamente vinculantes, como los dictámenes publicados o el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1255 –
+control que no sean jurídicamente vinculantes, como los dictámenes publicados o el 
 
 asesoramiento facilitado por ellas. Las acciones contra una autoridad de control deben
 
@@ -7859,7 +7587,7 @@ acciones judiciales relacionadas con la aplicación del presente Reglamento, los
 nacionales que estimen necesaria una decisión al respecto para poder emitir su fallo pueden,
 
 ## Ficha `sub_div_063` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:1c684c6bf7f0 · fuente: - · ingesta: - -->
+<!-- hash:9651f1a14ef5 · fuente: - · ingesta: - -->
 
 o en el caso establecido en el artículo 267 del TFUE, deben solicitar al Tribunal de Justicia
 
@@ -7955,11 +7683,7 @@ obstante, si se acumulan en la misma causa de conformidad con el Derecho de los 
 
 miembros, la indemnización puede prorratearse en función de la responsabilidad de cada
 
-responsable o encargado por los daños y perjuicios causados por el tratamiento, siempre NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1256 –
+responsable o encargado por los daños y perjuicios causados por el tratamiento, siempre 
 
 que se garantice la indemnización total y efectiva del interesado que sufrió los daños y
 
@@ -8125,7 +7849,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_065` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:dccf8f9bba59 · fuente: - · ingesta: - -->
+<!-- hash:c81f2dfdcf97 · fuente: - · ingesta: - -->
 
 ejercicio y disfrute, sea individual o colectivo, de derechos y prestaciones relacionados con el
 
@@ -8233,11 +7957,7 @@ Holocausto, o los crímenes de guerra.
 
 que se realice con fines de investigación científica. El tratamiento de datos personales con
 
-fines de investigación científica debe interpretarse, a efectos del presente Reglamento, de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1259 –
+fines de investigación científica debe interpretarse, a efectos del presente Reglamento, de 
 
 manera amplia, que incluya, por ejemplo, el desarrollo tecnológico y la demostración, la
 
@@ -8308,7 +8028,7 @@ Unión y nacionales recojan para la elaboración de las estadísticas oficiales 
 nacionales. Las estadísticas europeas deben desarrollarse, elaborarse y difundirse con
 
 ## Ficha `sub_div_066` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:126d6b4e944e · fuente: - · ingesta: - -->
+<!-- hash:03920a8c4c88 · fuente: - · ingesta: - -->
 
 arreglo a los principios estadísticos fijados en el artículo 338, apartado 2, del TFUE, mientras
 
@@ -8354,11 +8074,7 @@ conformidad con el artículo 290 del TFUE. En particular, deben adoptarse actos 
 
 en relación con los criterios y requisitos para los mecanismos de certificación, la información
 
-que debe presentarse mediante iconos normalizados y los procedimientos para proporcionar NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1260 –
+que debe presentarse mediante iconos normalizados y los procedimientos para proporcionar 
 
 dichos iconos. Reviste especial importancia que la Comisión lleve a cabo las consultas
 
@@ -8464,11 +8180,7 @@ ser modificada en consecuencia. Una vez que se adopte el presente Reglamento, de
 
 revisarse la Directiva 2002/58/CE, en particular con objeto de garantizar la coherencia con el
 
-presente Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1261 –
+presente Reglamento. 
 
 HAN ADOPTADO EL PRESENTE REGLAMENTO
 
@@ -8483,7 +8195,7 @@ posición del Consejo en primera lectura de 8 de abril de 2016 (pendiente de pub
 Posición del Parlamento Europeo de 14 de abril de 2016.
 
 ## Ficha `sub_div_067` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:faa713858682 · fuente: - · ingesta: - -->
+<!-- hash:01831ef3ba31 · fuente: - · ingesta: - -->
 
 máximo y los criterios para fijar las correspondientes multas administrativas, que la autoridad
 
@@ -8527,11 +8239,7 @@ por los tribunales nacionales competentes en cuanto sanción penal, y en Estonia
 
 manera que la multa sea impuesta por la autoridad de control en el marco de un juicio de
 
-faltas, siempre que tal aplicación de las normas en dichos Estados miembros tenga un efecto NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1257 –
+faltas, siempre que tal aplicación de las normas en dichos Estados miembros tenga un efecto 
 
 equivalente a las multas administrativas impuestas por las autoridades de control. Por lo
 
@@ -8645,11 +8353,7 @@ datos personales de los trabajadores en el ámbito laboral, en particular en rel
 
 condiciones en las que los datos personales en el contexto laboral pueden ser objeto de
 
-tratamiento sobre la base del consentimiento del trabajador, los fines de la contratación, la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1258 –
+tratamiento sobre la base del consentimiento del trabajador, los fines de la contratación, la 
 
 ejecución del contrato laboral, incluido el cumplimiento de las obligaciones establecidas por
 
@@ -8658,7 +8362,7 @@ la ley o por convenio colectivo, la gestión, planificación y organización del
 y seguridad en el lugar de trabajo, la salud y seguridad en el trabajo, así como a los fines del
 
 ## Ficha `sub_div_068` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:35081d40aef8 · fuente: - · ingesta: - -->
+<!-- hash:00e0cb12e4c4 · fuente: - · ingesta: - -->
 
 Artículo 5.  Principios relativos al tratamiento.
 1. Los datos personales serán:
@@ -8702,9 +8406,7 @@ persona física;
 e) el tratamiento es necesario para el cumplimiento de una misión realizada en interés 
 público o en el ejercicio de poderes públicos conferidos al responsable del tratamiento;
 f) el tratamiento es necesario para la satisfacción de intereses legítimos perseguidos por 
-el responsable del tratamiento o por un tercero, siempre que sobre dichos intereses no NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1266 –
+el responsable del tratamiento o por un tercero, siempre que sobre dichos intereses no 
 prevalezcan los intereses o los derechos y libertades fundamentales del interesado que 
 requieran la protección de datos personales, en particular cuando el interesado sea un niño.
 Lo dispuesto en la letra f) del párrafo primero no será de aplicación al tratamiento 
@@ -8751,7 +8453,7 @@ e) la existencia de garantías adecuadas, que podrán incluir el cifrado o la
 seudonimización.
 
 ## Ficha `sub_div_069` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:4649730a2d2f · fuente: - · ingesta: - -->
+<!-- hash:5c43a055a366 · fuente: - · ingesta: - -->
 
 Artículo 4.  Definiciones.
 
@@ -8775,11 +8477,7 @@ personales o conjuntos de datos personales, ya sea por procedimientos automatiza
 
 como la recogida, registro, organización, estructuración, conservación, adaptación o
 
-modificación, extracción, consulta, utilización, comunicación por transmisión, difusión o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1263 –
+modificación, extracción, consulta, utilización, comunicación por transmisión, difusión o 
 
 cualquier otra forma de habilitación de acceso, cotejo o interconexión, limitación, supresión o
 
@@ -8893,11 +8591,7 @@ información sobre su estado de salud;
 
 a) en lo que se refiere a un responsable del tratamiento con establecimientos en más de
 
-un Estado miembro, el lugar de su administración central en la Unión, salvo que las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1264 –
+un Estado miembro, el lugar de su administración central en la Unión, salvo que las 
 
 decisiones sobre los fines y los medios del tratamiento se tomen en otro establecimiento del
 
@@ -8946,7 +8640,7 @@ Estado miembro para transferencias o un conjunto de transferencias de datos pers
 un responsable o encargado en uno o más países terceros, dentro de un grupo empresarial
 
 ## Ficha `sub_div_070` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:03130fd4f2e2 · fuente: - · ingesta: - -->
+<!-- hash:cf4fb831f8ff · fuente: - · ingesta: - -->
 
 o una unión de empresas dedicadas a una actividad económica conjunta;
 
@@ -9004,11 +8698,7 @@ su caso, para la libre circulación de datos personales dentro de la Unión;
 
 artículo 1, apartado 1, letra b), de la Directiva (UE) 2015/1535 del Parlamento Europeo y del
 
-Consejo (19);NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1265 –
+Consejo (19); 
 
 26) «organización internacional»: una organización internacional y sus entes
 
@@ -9027,16 +8717,14 @@ CAPÍTULO II
 Principios
 
 ## Ficha `sub_div_071` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:d2be9aa288aa · fuente: - · ingesta: - -->
+<!-- hash:e353eb563de5 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 1. El presente Reglamento establece las normas relativas a la protección de las 
 personas físicas en lo que respecta al tratamiento de los datos personales y las normas 
 relativas a la libre circulación de tales datos.
 2. El presente Reglamento protege los derechos y libertades fundamentales de las 
-personas físicas y, en particular, su derecho a la protección de los datos personales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1262 –
+personas físicas y, en particular, su derecho a la protección de los datos personales. 
 3. La libre circulación de los datos personales en la Unión no podrá ser restringida ni 
 prohibida por motivos relacionados con la protección de las personas físicas en lo que 
 respecta al tratamiento de datos personales.
@@ -9079,7 +8767,7 @@ responsable que no esté establecido en la Unión sino en un lugar en que el Der
 Estados miembros sea de aplicación en virtud del Derecho internacional público.
 
 ## Ficha `sub_div_072` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:845df5e338cc · fuente: - · ingesta: - -->
+<!-- hash:1d28624f2123 · fuente: - · ingesta: - -->
 
 Artículo 9.  Tratamiento de categorías especiales de datos personales.
 1. Quedan prohibidos el tratamiento de datos personales que revelen el origen étnico o 
@@ -9112,9 +8800,7 @@ interesados;
 e) el tratamiento se refiere a datos personales que el interesado ha hecho 
 manifiestamente públicos;
 f) el tratamiento es necesario para la formulación, el ejercicio o la defensa de 
-reclamaciones o cuando los tribunales actúen en ejercicio de su función judicial;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1268 –
+reclamaciones o cuando los tribunales actúen en ejercicio de su función judicial; 
 g) el tratamiento es necesario por razones de un interés público esencial, sobre la base 
 del Derecho de la Unión o de los Estados miembros, que debe ser proporcional al objetivo 
 perseguido, respetar en lo esencial el derecho a la protección de datos y establecer medidas 
@@ -9166,15 +8852,13 @@ mantener, obtener o tratar información adicional con vistas a identificar al in
 responsable sea capaz de demostrar que no está en condiciones de identificar al interesado, 
 le informará en consecuencia, de ser posible. En tales casos no se aplicarán los artículos 15 
 a 20, excepto cuando el interesado, a efectos del ejercicio de sus derechos en virtud de 
-dichos artículos, facilite información adicional que permita su identificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1269 –
+dichos artículos, facilite información adicional que permita su identificación. 
 CAPÍTULO III
 Derechos del interesado
 Sección 1. Transparencia y modalidades
 
 ## Ficha `sub_div_073` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:f6da011878c8 · fuente: - · ingesta: - -->
+<!-- hash:82a0f844dc21 · fuente: - · ingesta: - -->
 
 Artículo 12.  Transparencia de la información, comunicación y modalidades de ejercicio de 
 los derechos del interesado.
@@ -9224,9 +8908,7 @@ tratamiento previsto. Los iconos que se presenten en formato electrónico serán
 mecánicamente.
 8. La Comisión estará facultada para adoptar actos delegados de conformidad con el 
 artículo 92 a fin de especificar la información que se ha de presentar a través de iconos y los 
-procedimientos para proporcionar iconos normalizados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1270 –
+procedimientos para proporcionar iconos normalizados. 
 Sección 2. Información y acceso a los datos personales
 
 ## Ficha `sub_div_074` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
@@ -9279,7 +8961,7 @@ cualquier información adicional pertinente a tenor del apartado 2.
 en que el interesado ya disponga de la información.
 
 ## Ficha `sub_div_075` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:7d1f88b086ff · fuente: - · ingesta: - -->
+<!-- hash:0fae0ba9abc2 · fuente: - · ingesta: - -->
 
 Artículo 7.  Condiciones para el consentimiento.
 1. Cuando el tratamiento se base en el consentimiento del interesado, el responsable 
@@ -9290,9 +8972,7 @@ forma que se distinga claramente de los demás asuntos, de forma inteligible y d
 acceso y utilizando un lenguaje claro y sencillo. No será vinculante ninguna parte de la 
 declaración que constituya infracción del presente Reglamento.
 3. El interesado tendrá derecho a retirar su consentimiento en cualquier momento. La 
-retirada del consentimiento no afectará a la licitud del tratamiento basada en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1267 –
+retirada del consentimiento no afectará a la licitud del tratamiento basada en el 
 consentimiento previo a su retirada. Antes de dar su consentimiento, el interesado será 
 informado de ello. Será tan fácil retirar el consentimiento como darlo.
 4. Al evaluar si el consentimiento se ha dado libremente, se tendrá en cuenta en la 
@@ -9318,7 +8998,7 @@ Estados miembros, como las normas relativas a la validez, formación o efectos d
 contratos en relación con un niño.
 
 ## Ficha `sub_div_076` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:a832f849dbf7 · fuente: - · ingesta: - -->
+<!-- hash:f08ecd344dad · fuente: - · ingesta: - -->
 
 Artículo 22.  Decisiones individuales automatizadas, incluida la elaboración de perfiles.
 1. Todo interesado tendrá derecho a no ser objeto de una decisión basada únicamente 
@@ -9372,9 +9052,7 @@ mínimo, en su caso, disposiciones específicas relativas a:
 a) la finalidad del tratamiento o de las categorías de tratamiento;
 b) las categorías de datos personales de que se trate;
 c) el alcance de las limitaciones establecidas;
-d) las garantías para evitar accesos o transferencias ilícitos o abusivos;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1276 –
+d) las garantías para evitar accesos o transferencias ilícitos o abusivos; 
 e) la determinación del responsable o de categorías de responsables;
 f) los plazos de conservación y las garantías aplicables habida cuenta de la naturaleza, 
 alcance y objetivos del tratamiento o las categorías de tratamiento;
@@ -9421,7 +9099,7 @@ como elemento que acredite el cumplimiento de las obligaciones establecidas en l
 apartados 1 y 2 del presente artículo.
 
 ## Ficha `sub_div_077` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:4ef316ac0f70 · fuente: - · ingesta: - -->
+<!-- hash:67e2dc908cc4 · fuente: - · ingesta: - -->
 
 Artículo 15.  Derecho de acceso del interesado.
 1. El interesado tendrá derecho a obtener del responsable del tratamiento confirmación 
@@ -9468,9 +9146,7 @@ tratamiento la supresión de los datos personales que le conciernan, el cual est
 suprimir sin dilación indebida los datos personales cuando concurra alguna de las 
 circunstancias siguientes:
 a) los datos personales ya no sean necesarios en relación con los fines para los que 
-fueron recogidos o tratados de otro modo;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1273 –
+fueron recogidos o tratados de otro modo; 
 b) el interesado retire el consentimiento en que se basa el tratamiento de conformidad 
 con el artículo 6, apartado 1, letra a), o el artículo 9, apartado 2, letra a), y este no se base 
 en otro fundamento jurídico;
@@ -9504,16 +9180,14 @@ logro de los objetivos de dicho tratamiento, o
 e) para la formulación, el ejercicio o la defensa de reclamaciones.
 
 ## Ficha `sub_div_078` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:3f5786bc8779 · fuente: - · ingesta: - -->
+<!-- hash:4c85c67e20ae · fuente: - · ingesta: - -->
 
 Artículo 14.  Información que deberá facilitarse cuando los datos personales no se hayan 
 obtenido del interesado.
 1. Cuando los datos personales no se hayan obtenidos del interesado, el responsable del 
 tratamiento le facilitará la siguiente información:
 a) la identidad y los datos de contacto del responsable y, en su caso, de su 
-representante;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1271 –
+representante; 
 b) los datos de contacto del delegado de protección de datos, en su caso;
 c) los fines del tratamiento a que se destinan los datos personales, así como la base 
 jurídica del tratamiento;
@@ -9568,9 +9242,7 @@ y garantías indicadas en el artículo 89, apartado 1, o en la medida en que la 
 mencionada en el apartado 1 del presente artículo pueda imposibilitar u obstaculizar 
 gravemente el logro de los objetivos de tal tratamiento. En tales casos, el responsable 
 adoptará medidas adecuadas para proteger los derechos, libertades e intereses legítimos del 
-interesado, inclusive haciendo pública la información;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1272 –
+interesado, inclusive haciendo pública la información; 
 c) la obtención o la comunicación esté expresamente establecida por el Derecho de la 
 Unión o de los Estados miembros que se aplique al responsable del tratamiento y que 
 establezca medidas adecuadas para proteger los intereses legítimos del interesado, o
@@ -9579,7 +9251,7 @@ base de una obligación de secreto profesional regulada por el Derecho de la Uni
 Estados miembros, incluida una obligación de secreto de naturaleza legal.
 
 ## Ficha `sub_div_079` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:c197419b48f7 · fuente: - · ingesta: - -->
+<!-- hash:b04c11282ad7 · fuente: - · ingesta: - -->
 
 Artículo 28.  Encargado del tratamiento.
 1. Cuando se vaya a realizar un tratamiento por cuenta de un responsable del 
@@ -9602,9 +9274,7 @@ responsable, inclusive con respecto a las transferencias de datos personales a u
 o una organización internacional, salvo que esté obligado a ello en virtud del Derecho de la 
 Unión o de los Estados miembros que se aplique al encargado; en tal caso, el encargado 
 informará al responsable de esa exigencia legal previa al tratamiento, salvo que tal Derecho 
-lo prohíba por razones importantes de interés público;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1278 –
+lo prohíba por razones importantes de interés público; 
 b) garantizará que las personas autorizadas para tratar datos personales se hayan 
 comprometido a respetar la confidencialidad o estén sujetas a una obligación de 
 confidencialidad de naturaleza legal;
@@ -9661,9 +9331,7 @@ coherencia a que se refiere el artículo 63.
 escrito, inclusive en formato electrónico.
 10. Sin perjuicio de lo dispuesto en los artículos 82, 83 y 84, si un encargado del 
 tratamiento infringe el presente Reglamento al determinar los fines y medios del tratamiento, 
-será considerado responsable del tratamiento con respecto a dicho tratamiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1279 –
+será considerado responsable del tratamiento con respecto a dicho tratamiento. 
 
 Artículo 29.  Tratamiento bajo la autoridad del responsable o del encargado del tratamiento.
 El encargado del tratamiento y cualquier persona que actúe bajo la autoridad del 
@@ -9672,7 +9340,7 @@ datos siguiendo instrucciones del responsable, a no ser que estén obligados a e
 del Derecho de la Unión o de los Estados miembros.
 
 ## Ficha `sub_div_080` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:f3ddd02caec4 · fuente: - · ingesta: - -->
+<!-- hash:cbb5ab9b5d01 · fuente: - · ingesta: - -->
 
 Artículo 18.  Derecho a la limitación del tratamiento.
 1. El interesado tendrá derecho a obtener del responsable del tratamiento la limitación 
@@ -9692,9 +9360,7 @@ el consentimiento del interesado o para la formulación, el ejercicio o la defen
 reclamaciones, o con miras a la protección de los derechos de otra persona física o jurídica o 
 por razones de interés público importante de la Unión o de un determinado Estado miembro.
 3. Todo interesado que haya obtenido la limitación del tratamiento con arreglo al 
-apartado 1 será informado por el responsable antes del levantamiento de dicha limitación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1274 –
+apartado 1 será informado por el responsable antes del levantamiento de dicha limitación. 
 
 Artículo 19.  Obligación de notificación relativa a la rectificación o supresión de datos 
 personales o la limitación del tratamiento.
@@ -9748,12 +9414,10 @@ oponerse por medios automatizados que apliquen especificaciones técnicas.
 o fines estadísticos de conformidad con el artículo 89, apartado 1, el interesado tendrá 
 derecho, por motivos relacionados con su situación particular, a oponerse al tratamiento de 
 datos personales que le conciernan, salvo que sea necesario para el cumplimiento de una 
-misión realizada por razones de interés público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1275 –
+misión realizada por razones de interés público.
 
 ## Ficha `sub_div_081` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:bbe59a8c76a7 · fuente: - · ingesta: - -->
+<!-- hash:d7f7a39037fc · fuente: - · ingesta: - -->
 
 Artículo 26.  Corresponsables del tratamiento.
 1. Cuando dos o más responsables determinen conjuntamente los objetivos y los medios 
@@ -9762,9 +9426,7 @@ determinarán de modo transparente y de mutuo acuerdo sus responsabilidades resp
 en el cumplimiento de las obligaciones impuestas por el presente Reglamento, en particular 
 en cuanto al ejercicio de los derechos del interesado y a sus respectivas obligaciones de 
 suministro de información a que se refieren los artículos 13 y 14, salvo, y en la medida en 
-que, sus responsabilidades respectivas se rijan por el Derecho de la Unión o de los Estados NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1277 –
+que, sus responsabilidades respectivas se rijan por el Derecho de la Unión o de los Estados 
 miembros que se les aplique a ellos. Dicho acuerdo podrá designar un punto de contacto 
 para los interesados.
 2. El acuerdo indicado en el apartado 1 reflejará debidamente las funciones y relaciones 
@@ -9797,7 +9459,7 @@ se entenderá sin perjuicio de las acciones que pudieran emprenderse contra el p
 responsable o encargado.
 
 ## Ficha `sub_div_082` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:6641e187130a · fuente: - · ingesta: - -->
+<!-- hash:942f17f9ac79 · fuente: - · ingesta: - -->
 
 Artículo 33.  Notificación de una violación de la seguridad de los datos personales a la 
 autoridad de control.
@@ -9822,9 +9484,7 @@ c) describir las posibles consecuencias de la violación de la seguridad de los 
 personales;
 d) describir las medidas adoptadas o propuestas por el responsable del tratamiento para 
 poner remedio a la violación de la seguridad de los datos personales, incluyendo, si procede, 
-las medidas adoptadas para mitigar los posibles efectos negativos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1281 –
+las medidas adoptadas para mitigar los posibles efectos negativos. 
 4. Si no fuera posible facilitar la información simultáneamente, y en la medida en que no 
 lo sea, la información se facilitará de manera gradual sin dilación indebida.
 5. El responsable del tratamiento documentará cualquier violación de la seguridad de los 
@@ -9862,7 +9522,7 @@ Sección 3. Evaluación de impacto relativa a la protección de datos y consulta
 previa
 
 ## Ficha `sub_div_083` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:7d1fa863c105 · fuente: - · ingesta: - -->
+<!-- hash:6f63deea9b4e · fuente: - · ingesta: - -->
 
 Artículo 30.  Registro de las actividades de tratamiento.
 1. Cada responsable y, en su caso, su representante llevarán un registro de las 
@@ -9910,9 +9570,7 @@ el artículo 10.
 
 Artículo 31.  Cooperación con la autoridad de control.
 El responsable y el encargado del tratamiento y, en su caso, sus representantes 
-cooperarán con la autoridad de control que lo solicite en el desempeño de sus funciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1280 –
+cooperarán con la autoridad de control que lo solicite en el desempeño de sus funciones. 
 Sección 2. Seguridad de los datos personales
 
 Artículo 32.  Seguridad del tratamiento.
@@ -9944,7 +9602,7 @@ responsable, salvo que esté obligada a ello en virtud del Derecho de la Unión 
 Estados miembros.
 
 ## Ficha `sub_div_084` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:e287eede7663 · fuente: - · ingesta: - -->
+<!-- hash:b50c2cea8b8c · fuente: - · ingesta: - -->
 
 Artículo 35.  Evaluación de impacto relativa a la protección de datos.
 1. Cuando sea probable que un tipo de tratamiento, en particular si utiliza nuevas 
@@ -9961,9 +9619,7 @@ apartado 1 se requerirá en particular en caso de:
 a) evaluación sistemática y exhaustiva de aspectos personales de personas físicas que 
 se base en un tratamiento automatizado, como la elaboración de perfiles, y sobre cuya base 
 se tomen decisiones que produzcan efectos jurídicos para las personas físicas o que les 
-afecten significativamente de modo similar;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1282 –
+afecten significativamente de modo similar; 
 b) tratamiento a gran escala de las categorías especiales de datos a que se refiere el 
 artículo 9, apartado 1, o de los datos personales relativos a condenas e infracciones penales 
 a que se refiere el artículo 10, o
@@ -10014,7 +9670,7 @@ evaluación de impacto relativa a la protección de datos, al menos cuando exist
 del riesgo que representen las operaciones de tratamiento.
 
 ## Ficha `sub_div_085` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:e1496a1b39e2 · fuente: - · ingesta: - -->
+<!-- hash:151a38d20958 · fuente: - · ingesta: - -->
 
 Artículo 36.  Consulta previa.
 1. El responsable consultará a la autoridad de control antes de proceder al tratamiento 
@@ -10022,9 +9678,7 @@ cuando una evaluación de impacto relativa a la protección de los datos en virt
 35 muestre que el tratamiento entrañaría un alto riesgo si el responsable no toma medidas 
 para mitigarlo.
 2. Cuando la autoridad de control considere que el tratamiento previsto a que se refiere 
-el apartado 1 podría infringir el presente Reglamento, en particular cuando el responsable no NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1283 –
+el apartado 1 podría infringir el presente Reglamento, en particular cuando el responsable no 
 haya identificado o mitigado suficientemente el riesgo, la autoridad de control deberá, en un 
 plazo de ocho semanas desde la solicitud de la consulta, asesorar por escrito al 
 responsable, y en su caso al encargado, y podrá utilizar cualquiera de sus poderes 
@@ -10078,9 +9732,7 @@ encargado del tratamiento o las asociaciones y otros organismos que representen 
 categorías de responsables o encargados podrán designar un delegado de protección de 
 datos o deberán designarlo si así lo exige el Derecho de la Unión o de los Estados 
 miembros. El delegado de protección de datos podrá actuar por cuenta de estas 
-asociaciones y otros organismos que representen a responsables o encargados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1284 –
+asociaciones y otros organismos que representen a responsables o encargados. 
 5. El delegado de protección de datos será designado atendiendo a sus cualidades 
 profesionales y, en particular, a sus conocimientos especializados del Derecho y la práctica 
 en materia de protección de datos y a su capacidad para desempeñar las funciones 
@@ -10092,7 +9744,7 @@ servicios.
 delegado de protección de datos y los comunicarán a la autoridad de control.
 
 ## Ficha `sub_div_086` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:ea15faf4b868 · fuente: - · ingesta: - -->
+<!-- hash:ab35855cf90c · fuente: - · ingesta: - -->
 
 Artículo 43.  Organismo de certificación.
 1. Sin perjuicio de las funciones y poderes de la autoridad de control competente en 
@@ -10106,9 +9758,7 @@ a) la autoridad de control que sea competente en virtud del artículo 55 o 56;
 b) el organismo nacional de acreditación designado de conformidad con el Reglamento 
 (CE) n.o 765/2008 del Parlamento Europeo y del Consejo (20) con arreglo a la norma EN 
 ISO/IEC 17065/2012 y a los requisitos adicionales establecidos por la autoridad de control 
-que sea competente en virtud del artículo 55 o 56.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1288 –
+que sea competente en virtud del artículo 55 o 56. 
 2. Los organismos de certificación mencionados en el apartado 1 únicamente serán 
 acreditados de conformidad con dicho apartado si:
 a) han demostrado, a satisfacción de la autoridad de control competente, su 
@@ -10160,9 +9810,7 @@ actos de ejecución se adoptarán con arreglo al procedimiento de examen a que s
 artículo 93, apartado 2.
 (20) Reglamento (CE) n.o 765/2008 del Parlamento Europeo y del Consejo, de 9 de julio de 2008, por el que se 
 establecen los requisitos de acreditación y vigilancia del mercado relativos a la comercialización de los productos y 
-por el que se deroga el Reglamento (CEE) n.o 339/93 (DO L 218 de 13.8.2008, p. 30).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1289 –
+por el que se deroga el Reglamento (CEE) n.o 339/93 (DO L 218 de 13.8.2008, p. 30). 
 CAPÍTULO V
 Transferencias de datos personales a terceros países u organizaciones 
 internacionales
@@ -10178,7 +9826,7 @@ disposiciones del presente capítulo se aplicarán a fin de asegurar que el nive
 de las personas físicas garantizado por el presente Reglamento no se vea menoscabado.
 
 ## Ficha `sub_div_087` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:89532e54c839 · fuente: - · ingesta: - -->
+<!-- hash:f9e01621b863 · fuente: - · ingesta: - -->
 
 Artículo 40.  Códigos de conducta.
 1. Los Estados miembros, las autoridades de control, el Comité y la Comisión 
@@ -10233,9 +9881,7 @@ el proyecto de código o la modificación o ampliación es conforme con el prese
 Reglamento y aprobará dicho proyecto de código, modificación o ampliación si considera 
 suficientes las garantías adecuadas ofrecidas.
 6. Si el proyecto de código o la modificación o ampliación es aprobado de conformidad 
-con el apartado 5 y el código de conducta de que se trate no se refiere a actividades de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1286 –
+con el apartado 5 y el código de conducta de que se trate no se refiere a actividades de 
 tratamiento en varios Estados miembros, la autoridad de control registrará y publicará el 
 código.
 7. Si un proyecto de código de conducta guarda relación con actividades de tratamiento 
@@ -10259,7 +9905,7 @@ ampliaciones que se aprueben, y los pondrá a disposición pública por cualquie
 apropiado.
 
 ## Ficha `sub_div_088` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:0bc73dd52f80 · fuente: - · ingesta: - -->
+<!-- hash:129b4dab4249 · fuente: - · ingesta: - -->
 
 Artículo 38.  Posición del delegado de protección de datos.
 1. El responsable y el encargado del tratamiento garantizarán que el delegado de 
@@ -10304,13 +9950,11 @@ tratamiento, incluida la consulta previa a que se refiere el artículo 36, y rea
 su caso, sobre cualquier otro asunto.
 2. El delegado de protección de datos desempeñará sus funciones prestando la debida 
 atención a los riesgos asociados a las operaciones de tratamiento, teniendo en cuenta la 
-naturaleza, el alcance, el contexto y fines del tratamiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1285 –
+naturaleza, el alcance, el contexto y fines del tratamiento. 
 Sección 5. Códigos de conducta y certificación
 
 ## Ficha `sub_div_089` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:1a6764598407 · fuente: - · ingesta: - -->
+<!-- hash:3394645f71c4 · fuente: - · ingesta: - -->
 
 Artículo 41.  Supervisión de códigos de conducta aprobados.
 1. Sin perjuicio de las funciones y los poderes de la autoridad de control competente en 
@@ -10344,9 +9988,7 @@ autoridad de control competente.
 del apartado 1 si los requisitos de acreditación no se cumplen o han dejado de cumplirse, o 
 si la actuación de dicho organismo infringe el presente Reglamento.
 6. El presente artículo no se aplicará al tratamiento realizado por autoridades y 
-organismos públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1287 –
+organismos públicos. 
 
 Artículo 42.  Certificación.
 1. Los Estados miembros, las autoridades de control, el Comité y la Comisión 
@@ -10392,7 +10034,7 @@ marcas de protección de datos y los pondrá a disposición pública por cualqui
 apropiado.
 
 ## Ficha `sub_div_090` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:ecf4f1b06a1d · fuente: - · ingesta: - -->
+<!-- hash:3af89d9ecea3 · fuente: - · ingesta: - -->
 
 Artículo 45.  Transferencias basadas en una decisión de adecuación.
 1. Podrá realizarse una transferencia de datos personales a un tercer país u 
@@ -10433,9 +10075,7 @@ territorial y sectorial, y, en su caso, determinará la autoridad o autoridades 
 se refiere el apartado 2, letra b), del presente artículo. El acto de ejecución se adoptará con 
 arreglo al procedimiento de examen a que se refiere el artículo 93, apartado 2.
 4. La Comisión supervisará de manera continuada los acontecimientos en países 
-terceros y organizaciones internacionales que puedan afectar a la efectiva aplicación de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1290 –
+terceros y organizaciones internacionales que puedan afectar a la efectiva aplicación de las 
 decisiones adoptadas con arreglo al apartado 3 del presente artículo y de las decisiones 
 adoptadas sobre la base del artículo 25, apartado 6, de la Directiva 95/46/CE.
 5. Cuando la información disponible, en particular tras la revisión a que se refiere el 
@@ -10466,7 +10106,7 @@ derogadas por una decisión de la Comisión adoptada de conformidad con los apar
 5 del presente artículo.
 
 ## Ficha `sub_div_091` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:ad81b1ff2117 · fuente: - · ingesta: - -->
+<!-- hash:d520f8639e8c · fuente: - · ingesta: - -->
 
 Artículo 47.  Normas corporativas vinculantes.
 1. La autoridad de control competente aprobará normas corporativas vinculantes de 
@@ -10505,9 +10145,7 @@ en el territorio de un Estado miembro de la responsabilidad por cualquier violac
 normas corporativas vinculantes por parte de cualquier miembro de que se trate no 
 establecido en la Unión; el responsable o el encargado solo será exonerado, total o 
 parcialmente, de dicha responsabilidad si demuestra que el acto que originó los daños y 
-perjuicios no es imputable a dicho miembro;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1292 –
+perjuicios no es imputable a dicho miembro; 
 g) la forma en que se facilita a los interesados la información sobre las normas 
 corporativas vinculantes, en particular en lo que respecta a las disposiciones contempladas 
 en las letras d), e) y f) del presente apartado, además de los artículos 13 y 14;
@@ -10555,7 +10193,7 @@ jurídica mutua, vigente entre el país tercero requirente y la Unión o un Esta
 perjuicio de otros motivos para la transferencia al amparo del presente capítulo.
 
 ## Ficha `sub_div_092` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:9ec9bb36aa06 · fuente: - · ingesta: - -->
+<!-- hash:edce6adcfeba · fuente: - · ingesta: - -->
 
 Artículo 49.  Excepciones para situaciones específicas.
 1. En ausencia de una decisión de adecuación de conformidad con el artículo 45, 
@@ -10565,9 +10203,7 @@ personales a un tercer país u organización internacional únicamente se realiz
 cumple alguna de las condiciones siguientes:
 a) el interesado haya dado explícitamente su consentimiento a la transferencia 
 propuesta, tras haber sido informado de los posibles riesgos para él de dichas transferencias 
-debido a la ausencia de una decisión de adecuación y de garantías adecuadas;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1293 –
+debido a la ausencia de una decisión de adecuación y de garantías adecuadas; 
 b) la transferencia sea necesaria para la ejecución de un contrato entre el interesado y el 
 responsable del tratamiento o para la ejecución de medidas precontractuales adoptadas a 
 solicitud del interesado;
@@ -10622,9 +10258,7 @@ Artículo 50.  Cooperación internacional en el ámbito de la protección de dat
 En relación con los terceros países y las organizaciones internacionales, la Comisión y 
 las autoridades de control tomarán medidas apropiadas para:
 a) crear mecanismos de cooperación internacional que faciliten la aplicación eficaz de la 
-legislación relativa a la protección de datos personales;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1294 –
+legislación relativa a la protección de datos personales; 
 b) prestarse mutuamente asistencia a escala internacional en la aplicación de la 
 legislación relativa a la protección de datos personales, en particular mediante la notificación, 
 la remisión de reclamaciones, la asistencia en las investigaciones y el intercambio de 
@@ -10641,7 +10275,7 @@ Autoridades de control independientes
 Sección 1. Independencia
 
 ## Ficha `sub_div_093` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:46addf98feea · fuente: - · ingesta: - -->
+<!-- hash:7850431475dc · fuente: - · ingesta: - -->
 
 Artículo 46.  Transferencias mediante garantías adecuadas.
 1. A falta de decisión con arreglo al artículo 45, apartado 3, el responsable o el 
@@ -10667,9 +10301,7 @@ tercer país de aplicar garantías adecuadas, incluidas la relativas a los derec
 interesados.
 3. Siempre que exista autorización de la autoridad de control competente, las garantías 
 adecuadas contempladas en el apartado 1 podrán igualmente ser aportadas, en particular, 
-mediante:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1291 –
+mediante: 
 a) cláusulas contractuales entre el responsable o el encargado y el responsable, 
 encargado o destinatario de los datos personales en el tercer país u organización 
 internacional, o
@@ -10686,7 +10318,7 @@ sustituidas o derogadas, en caso necesario, por una decisión de la Comisión ad
 conformidad con el apartado 2 del presente artículo.
 
 ## Ficha `sub_div_094` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:0ea514dc4b7e · fuente: - · ingesta: - -->
+<!-- hash:bab537453695 · fuente: - · ingesta: - -->
 
 Artículo 51.  Autoridad de control.
 1. Cada Estado miembro establecerá que sea responsabilidad de una o varias 
@@ -10726,9 +10358,7 @@ autoridad de control interesada.
 6. Cada Estado miembro garantizará que cada autoridad de control esté sujeta a un 
 control financiero que no afecte a su independencia y que disponga de un presupuesto 
 anual, público e independiente, que podrá formar parte del presupuesto general del Estado o 
-de otro ámbito nacional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1295 –
+de otro ámbito nacional. 
 
 Artículo 53.  Condiciones generales aplicables a los miembros de la autoridad de control.
 1. Los Estados miembros dispondrán que cada miembro de sus autoridades de control 
@@ -10781,9 +10411,7 @@ Reglamento en el territorio de su Estado miembro.
 2. Cuando el tratamiento sea efectuado por autoridades públicas o por organismos 
 privados que actúen con arreglo al artículo 6, apartado 1, letras c) o e), será competente la 
 autoridad de control del Estado miembro de que se trate. No será aplicable en tales casos el 
-artículo 56.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1296 –
+artículo 56. 
 3. Las autoridades de control no serán competentes para controlar las operaciones de 
 tratamiento efectuadas por los tribunales en el ejercicio de su función judicial.
 
@@ -10819,7 +10447,7 @@ encargado en relación con el tratamiento transfronterizo realizado por dicho re
 encargado.
 
 ## Ficha `sub_div_096` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:a2d4b7941839 · fuente: - · ingesta: - -->
+<!-- hash:af1e4172b5bd · fuente: - · ingesta: - -->
 
 Artículo 58.  Poderes.
 1. Cada autoridad de control dispondrá de todos los poderes de investigación indicados a 
@@ -10829,9 +10457,7 @@ del responsable o del encargado, que faciliten cualquier información que requie
 desempeño de sus funciones;
 b) llevar a cabo investigaciones en forma de auditorías de protección de datos;
 c) llevar a cabo una revisión de las certificaciones expedidas en virtud del artículo 42, 
-apartado 7;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1298 –
+apartado 7; 
 d) notificar al responsable o al encargado del tratamiento las presuntas infracciones del 
 presente Reglamento;
 e) obtener del responsable y del encargado del tratamiento el acceso a todos los datos 
@@ -10886,9 +10512,7 @@ g) adoptar las cláusulas tipo de protección de datos contempladas en el artíc
 apartado 8, y el artículo 46, apartado 2, letra d);
 h) autorizar las cláusulas contractuales indicadas en el artículo 46, apartado 3, letra a);
 i) autorizar los acuerdos administrativos contemplados en el artículo 46, apartado 3, letra 
-b);NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1299 –
+b); 
 j) aprobar normas corporativas vinculantes de conformidad con lo dispuesto en el artículo 
 47.
 4. El ejercicio de los poderes conferidos a la autoridad de control en virtud del presente 
@@ -10914,7 +10538,7 @@ Cooperación y coherencia
 Sección 1. Cooperación y coherencia
 
 ## Ficha `sub_div_097` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:2712094fc48d · fuente: - · ingesta: - -->
+<!-- hash:8207bebce4d2 · fuente: - · ingesta: - -->
 
 Artículo 60.  Cooperación entre la autoridad de control principal y las demás autoridades de 
 control interesadas.
@@ -10943,9 +10567,7 @@ control interesadas un proyecto de decisión revisado. Dicho proyecto de decisi�
 someterá al procedimiento indicado en el apartado 4 en un plazo de dos semanas.
 6. En caso de que ninguna otra autoridad de control interesada haya presentado 
 objeciones al proyecto de decisión transmitido por la autoridad de control principal en el 
-plazo indicado en los apartados 4 y 5, se considerará que la autoridad de control principal y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1300 –
+plazo indicado en los apartados 4 y 5, se considerará que la autoridad de control principal y 
 las autoridades de control interesadas están de acuerdo con dicho proyecto de decisión y 
 estarán vinculadas por este.
 7. La autoridad de control principal adoptará y notificará la decisión al establecimiento 
@@ -10981,7 +10603,7 @@ facilitarán recíprocamente la información requerida en el marco del presente 
 medios electrónicos, utilizando un formulario normalizado.
 
 ## Ficha `sub_div_098` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:bb905a889dc1 · fuente: - · ingesta: - -->
+<!-- hash:4e43b511d4e8 · fuente: - · ingesta: - -->
 
 Artículo 57.  Funciones.
 1. Sin perjuicio de otras funciones en virtud del presente Reglamento, incumbirá a cada 
@@ -11006,9 +10628,7 @@ de la investigación en un plazo razonable, en particular si fueran necesarias n
 investigaciones o una coordinación más estrecha con otra autoridad de control;
 g) cooperar, en particular compartiendo información, con otras autoridades de control y 
 prestar asistencia mutua con el fin de garantizar la coherencia en la aplicación y ejecución 
-del presente Reglamento;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1297 –
+del presente Reglamento; 
 h) llevar a cabo investigaciones sobre la aplicación del presente Reglamento, en 
 particular basándose en información recibida de otra autoridad de control u otra autoridad 
 pública;
@@ -11056,7 +10676,7 @@ demostrar el carácter manifiestamente infundado o excesivo de la solicitud reca
 autoridad de control.
 
 ## Ficha `sub_div_099` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:e9e2055a7127 · fuente: - · ingesta: - -->
+<!-- hash:21151fd25820 · fuente: - · ingesta: - -->
 
 Artículo 62.  Operaciones conjuntas de las autoridades de control.
 1. Las autoridades de control realizarán, en su caso, operaciones conjuntas, incluidas 
@@ -11090,9 +10710,7 @@ haya causado dicho personal en el transcurso de las mismas.
 reparación en las condiciones aplicables a los daños y perjuicios causados por su propio 
 personal. El Estado miembro de la autoridad de control de origen cuyo personal haya 
 causado daños y perjuicios a cualquier persona en el territorio de otro Estado miembro le 
-restituirá íntegramente los importes que este último haya abonado a los derechohabientes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1302 –
+restituirá íntegramente los importes que este último haya abonado a los derechohabientes. 
 6. Sin perjuicio del ejercicio de sus derechos frente a terceros y habida cuenta de la 
 excepción establecida en el apartado 5, los Estados miembros renunciarán, en el caso 
 contemplado en el apartado 1, a solicitar de otro Estado miembro el reembolso del importe 
@@ -11112,7 +10730,7 @@ las autoridades de control cooperarán entre sí y, en su caso, con la Comisión
 del mecanismo de coherencia establecido en la presente sección.
 
 ## Ficha `sub_div_100` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:5fdab953a457 · fuente: - · ingesta: - -->
+<!-- hash:46faf9243046 · fuente: - · ingesta: - -->
 
 Artículo 61.  Asistencia mutua.
 1. Las autoridades de control se facilitarán información útil y se prestarán asistencia 
@@ -11135,9 +10753,7 @@ b) el hecho de responder a la solicitud infringiría el presente Reglamento o el
 la Unión o de los Estados miembros que se aplique a la autoridad de control a la que se 
 dirigió la solicitud.
 5. La autoridad de control requerida informará a la autoridad de control requirente de los 
-resultados obtenidos o, en su caso, de los progresos registrados o de las medidas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1301 –
+resultados obtenidos o, en su caso, de los progresos registrados o de las medidas 
 adoptadas para responder a su solicitud. La autoridad de control requerida explicará los 
 motivos de su negativa a responder a una solicitud al amparo del apartado 4.
 6. Como norma general, las autoridades de control requeridas facilitarán la información 
@@ -11171,7 +10787,7 @@ oportunidad de presentar sus comentarios en un plazo razonable. Sin perjuicio de
 dispuesto en el artículo 76, el Comité publicará los resultados del procedimiento de consulta.
 
 ## Ficha `sub_div_102` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:379482e55210 · fuente: - · ingesta: - -->
+<!-- hash:2c6e49f24042 · fuente: - · ingesta: - -->
 
 Artículo 79.  Derecho a la tutela judicial efectiva contra un responsable o encargado del 
 tratamiento.
@@ -11190,9 +10806,7 @@ ejercicio de sus poderes públicos.
 Artículo 80.  Representación de los interesados.
 1. El interesado tendrá derecho a dar mandato a una entidad, organización o asociación 
 sin ánimo de lucro que haya sido correctamente constituida con arreglo al Derecho de un 
-Estado miembro, cuyos objetivos estatutarios sean de interés público y que actúe en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1309 –
+Estado miembro, cuyos objetivos estatutarios sean de interés público y que actúe en el 
 ámbito de la protección de los derechos y libertades de los interesados en materia de 
 protección de sus datos personales, para que presente en su nombre la reclamación, y 
 ejerza en su nombre los derechos contemplados en los artículos 77, 78 y 79, y el derecho a 
@@ -11247,12 +10861,10 @@ indemnización correspondiente a su parte de responsabilidad por los daños y pe
 causados, de conformidad con las condiciones fijadas en el apartado 2.
 6. Las acciones judiciales en ejercicio del derecho a indemnización se presentarán ante 
 los tribunales competentes con arreglo al Derecho del Estado miembro que se indica en el 
-artículo 79, apartado 2.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1310 –
+artículo 79, apartado 2.
 
 ## Ficha `sub_div_103` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:b5daef9f69b1 · fuente: - · ingesta: - -->
+<!-- hash:fe610fd74c3c · fuente: - · ingesta: - -->
 
 Artículo 64.  Dictamen del Comité.
 1. El Comité emitirá un dictamen siempre que una autoridad de control competente 
@@ -11290,9 +10902,7 @@ presidente se considerará conforme con el proyecto de decisión.
 4. Las autoridades de control y la Comisión comunicarán sin dilación por vía electrónica 
 al Comité, utilizando un formato normalizado, toda información útil, en particular, cuando 
 proceda, un resumen de los hechos, el proyecto de decisión, los motivos por los que es 
-necesaria tal medida, y las opiniones de otras autoridades de control interesadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1303 –
+necesaria tal medida, y las opiniones de otras autoridades de control interesadas. 
 5. La Presidencia del Comité informará sin dilación indebida por medios electrónicos:
 a) a los miembros del Comité y a la Comisión de cualquier información pertinente que le 
 haya sido comunicada, utilizando un formato normalizado. La secretaría del Comité facilitará, 
@@ -11312,15 +10922,13 @@ no prevé seguir el dictamen del Comité, en todo o en parte, alegando los motiv
 correspondientes, se aplicará el artículo 65, apartado 1.
 
 ## Ficha `sub_div_104` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:d88b2d7233c1 · fuente: - · ingesta: - -->
+<!-- hash:5ce260f80f86 · fuente: - · ingesta: - -->
 
 Artículo 71.  Informes.
 1. El Comité elaborará un informe anual en materia de protección de las personas físicas 
 en lo que respecta al tratamiento en la Unión y, si procede, en terceros países y 
 organizaciones internacionales. El informe se hará público y se transmitirá al Parlamento 
-Europeo, al Consejo y a la Comisión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1307 –
+Europeo, al Consejo y a la Comisión. 
 2. El informe anual incluirá un examen de la aplicación práctica de las directrices, 
 recomendaciones y buenas prácticas indicadas en el artículo 70, apartado 1, letra l), así 
 como de las decisiones vinculantes indicadas en el artículo 65.
@@ -11374,9 +10982,7 @@ de diferencias entre autoridades de control y otros textos adoptados por el Comi
 
 Artículo 76.  Confidencialidad.
 1. Los debates del Comité serán confidenciales cuando el mismo lo considere necesario, 
-tal como establezca su reglamento interno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1308 –
+tal como establezca su reglamento interno. 
 2. El acceso a los documentos presentados a los miembros del Comité, los expertos y 
 los representantes de terceras partes se regirá por el Reglamento (CE) n.o 1049/2001 del 
 Parlamento Europeo y del Consejo (21).
@@ -11412,7 +11018,7 @@ haya sido precedida de un dictamen o una decisión del Comité en el marco del m
 de coherencia, la autoridad de control remitirá al tribunal dicho dictamen o decisión.
 
 ## Ficha `sub_div_105` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:f1660b2abd3d · fuente: - · ingesta: - -->
+<!-- hash:b40fce5e711d · fuente: - · ingesta: - -->
 
 Artículo 65.  Resolución de conflictos por el Comité.
 1. Con el fin de garantizar una aplicación correcta y coherente del presente Reglamento 
@@ -11450,9 +11056,7 @@ presentó la reclamación adoptará su decisión definitiva sobre la base de la 
 contemplada en el apartado 1 del presente artículo, sin dilación indebida y a más tardar un 
 mes tras la notificación de la decisión del Comité. La autoridad de control principal o, en su 
 caso, la autoridad de control ante la que se presentó la reclamación informará al Comité de 
-la fecha de notificación de su decisión definitiva al responsable o al encargado del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1304 –
+la fecha de notificación de su decisión definitiva al responsable o al encargado del 
 tratamiento y al interesado, respectivamente. La decisión definitiva de las autoridades de 
 control interesadas será adoptada en los términos establecidos en el artículo 60, apartados 
 7, 8 y 9. La decisión definitiva hará referencia a la decisión contemplada en el apartado 1 del 
@@ -11493,7 +11097,7 @@ se refiere el artículo 93, apartado 2.
 Sección 3. Comité europeo de protección de datos
 
 ## Ficha `sub_div_106` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:8b61ba0cb688 · fuente: - · ingesta: - -->
+<!-- hash:02d64096ae35 · fuente: - · ingesta: - -->
 
 Artículo 68.  Comité Europeo de Protección de Datos.
 1. Se crea el Comité Europeo de Protección de Datos («Comité»), como organismo de la 
@@ -11509,9 +11113,7 @@ representante común de conformidad con el Derecho de ese Estado miembro.
 derecho a voto. La Comisión designará un representante. El presidente del Comité 
 comunicará a la Comisión las actividades del Comité.
 6. En los casos a que se refiere el artículo 65, el Supervisor Europeo de Protección de 
-Datos sólo tendrá derecho a voto en las decisiones relativas a los principios y normas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1305 –
+Datos sólo tendrá derecho a voto en las decisiones relativas a los principios y normas 
 aplicables a las instituciones, órganos y organismos de la Unión que correspondan en cuanto 
 al fondo a las contempladas en el presente Reglamento.
 
@@ -11523,7 +11125,7 @@ apartados 1 y 2, el Comité no solicitará ni admitirá instrucciones de nadie e
 de sus funciones o el ejercicio de sus competencias.
 
 ## Ficha `sub_div_107` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:8270e2a4669a · fuente: - · ingesta: - -->
+<!-- hash:8dc9571979e1 · fuente: - · ingesta: - -->
 
 Artículo 70.  Funciones del Comité.
 
@@ -11615,11 +11217,7 @@ administrativas de conformidad con el artículo 83;
 
 l) examinará la aplicación práctica de las directrices, recomendaciones y buenas
 
-prácticas;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-
-– 1306 –
+prácticas; 
 
 m) emitirá directrices, recomendaciones y buenas prácticas con arreglo a la letra e) del
 
@@ -11712,7 +11310,7 @@ teniendo en cuenta la urgencia del asunto.
 prácticas a la Comisión y al Comité contemplado en el artículo 93, y los hará públicos.
 
 ## Ficha `sub_div_108` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:052798fb764e · fuente: - · ingesta: - -->
+<!-- hash:9c33157e31c8 · fuente: - · ingesta: - -->
 
 Artículo 83.  Condiciones generales para la imposición de multas administrativas.
 1. Cada autoridad de control garantizará que la imposición de las multas administrativas 
@@ -11768,9 +11366,7 @@ b) los derechos de los interesados a tenor de los artículos 12 a 22;
 c) las transferencias de datos personales a un destinatario en un tercer país o una 
 organización internacional a tenor de los artículos 44 a 49;
 d) toda obligación en virtud del Derecho de los Estados miembros que se adopte con 
-arreglo al capítulo IX;NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1311 –
+arreglo al capítulo IX; 
 e) el incumplimiento de una resolución o de una limitación temporal o definitiva del 
 tratamiento o la suspensión de los flujos de datos por parte de la autoridad de control con 
 arreglo al artículo 58, apartado 2, o el no facilitar acceso en incumplimiento del artículo 58, 
@@ -11800,7 +11396,7 @@ mayo de 2018 y, sin dilación, cualquier ley de modificación o modificación po
 sea aplicable.
 
 ## Ficha `sub_div_109` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:b01af0956da2 · fuente: - · ingesta: - -->
+<!-- hash:ce19a6450c91 · fuente: - · ingesta: - -->
 
 Artículo 84.  Sanciones.
 1. Los Estados miembros establecerán las normas en materia de otras sanciones 
@@ -11826,9 +11422,7 @@ excepciones de lo dispuesto en los capítulos II (principios), III (derechos del
 países u organizaciones internacionales), VI (autoridades de control independientes), VII 
 (cooperación y coherencia) y IX (disposiciones relativas a situaciones específicas de 
 tratamiento de datos), si son necesarias para conciliar el derecho a la protección de los datos 
-personales con la libertad de expresión e información.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1312 –
+personales con la libertad de expresión e información. 
 3. Cada Estado miembro notificará a la Comisión las disposiciones legislativas que 
 adopte de conformidad con el apartado 2 y, sin dilación, cualquier modificación posterior, 
 legislativa u otra, de las mismas.
@@ -11869,7 +11463,7 @@ de conformidad con el apartado 1 a más tardar el 25 de mayo de 2018 y, sin dila
 cualquier modificación posterior de las mismas.
 
 ## Ficha `sub_div_110` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:14f43d83b5fe · fuente: - · ingesta: - -->
+<!-- hash:da8fad1eb6fe · fuente: - · ingesta: - -->
 
 Artículo 89.  Garantías y excepciones aplicables al tratamiento con fines de archivo en 
 interés público, fines de investigación científica o histórica o fines estadísticos.
@@ -11887,9 +11481,7 @@ estadísticos el Derecho de la Unión o de los Estados miembros podrá establece
 excepciones a los derechos contemplados en los artículos 15, 16, 18 y 21, sujetas a las 
 condiciones y garantías indicadas en el apartado 1 del presente artículo, siempre y cuando 
 sea probable que esos derechos imposibiliten u obstaculicen gravemente el logro de los 
-fines científicos y cuando esas excepciones sean necesarias para alcanzar esos fines.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1313 –
+fines científicos y cuando esas excepciones sean necesarias para alcanzar esos fines. 
 3. Cuando se traten datos personales con fines de archivo en interés público, el Derecho 
 de le Unión o de los Estados miembros podrá prever excepciones a los derechos 
 contemplados en los artículos 15, 16, 18, 19, 20 y 21, sujetas a las condiciones y garantías 
@@ -11943,9 +11535,7 @@ validez de los actos delegados que ya estén en vigor.
 4. Tan pronto como la Comisión adopte un acto delegado lo notificará simultáneamente 
 al Parlamento Europeo y al Consejo.
 5. Los actos delegados adoptados en virtud del artículo 12, apartado 8, y el artículo 43, 
-apartado 8, entrarán en vigor únicamente si, en un plazo de tres meses desde su notificación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1314 –
+apartado 8, entrarán en vigor únicamente si, en un plazo de tres meses desde su notificación 
 al Parlamento Europeo y al Consejo, ni el Parlamento Europeo ni el Consejo formulan 
 objeciones o si, antes del vencimiento de dicho plazo, tanto el uno como el otro informan a la 
 Comisión de que no las formularán. El plazo se ampliará en tres meses a iniciativa del 
@@ -11962,7 +11552,7 @@ CAPÍTULO XI
 Disposiciones finales
 
 ## Ficha `sub_div_111` — Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las p
-<!-- hash:264a6f49eb17 · fuente: - · ingesta: - -->
+<!-- hash:a39967a77c00 · fuente: - · ingesta: - -->
 
 Artículo 94.  Derogación de la Directiva 95/46/CE.
 1. Queda derogada la Directiva 95/46/CE con efecto a partir del 25 de mayo de 2018.
@@ -12000,9 +11590,7 @@ b) el capítulo VII sobre cooperación y coherencia.
 miembros y a las autoridades de control.
 4. Al llevar a cabo las evaluaciones y revisiones indicadas en los apartados 1 y 2, la 
 Comisión tendrá en cuenta las posiciones y conclusiones del Parlamento Europeo, el 
-Consejo y los demás órganos o fuentes pertinentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1315 –
+Consejo y los demás órganos o fuentes pertinentes. 
 5. La Comisión presentará, en caso necesario, las propuestas oportunas para modificar 
 el presente Reglamento, en particular teniendo en cuenta la evolución de las tecnologías de 
 la información y a la vista de los progresos en la sociedad de la información.
@@ -12021,12 +11609,10 @@ Artículo 99.  Entrada en vigor y aplicación.
 Diario Oficial de la Unión Europea.
 2. Será aplicable a partir del 25 de mayo de 2018.
 El presente Reglamento será obligatorio en todos sus elementos y directamente 
-aplicable en cada Estado miembro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 30  Reglamento Europeo relativo a protección en el tratamiento de datos personales
-– 1316 –
+aplicable en cada Estado miembro.
 
 ## Ficha `sub_div_112` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:da2baefcf4d2 · fuente: - · ingesta: - -->
+<!-- hash:76b91db4391c · fuente: - · ingesta: - -->
 
 Artículo 70.  Consentimiento informado y protección de datos.
 1. Todo participante en una prueba de un proyecto piloto autorizado de conformidad con 
@@ -12079,9 +11665,7 @@ del mismo, o por el causante del daño, en otro caso.
 Cuando la responsabilidad no pueda imputarse al promotor ni al causante del daño se 
 presumirá la existencia de una concurrencia de culpas entre el promotor, la autoridad o 
 autoridades de supervisión involucradas y, en su caso, el causante del daño. En este caso, 
-la responsabilidad será solidaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1532 –
+la responsabilidad será solidaria. 
 4. En ningún caso podrá el protocolo prever que el promotor sea resarcido por la 
 Administración de los daños o pérdidas patrimoniales resultantes de su participación en el 
 espacio controlado de pruebas.

@@ -1,10 +1,10 @@
-# Políticas de igualdad y contra la violencia de género. Igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia.
+# Políticas de igualdad y contra la violencia de género: régimen jurídico. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_09`
 - Publicado: sí · fichas: 109
 
 ## Ficha `sub_div_001` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:3cb48e393ee4 · fuente: - · ingesta: - -->
+<!-- hash:ca7191eed9a5 · fuente: - · ingesta: - -->
 
 que realizar una contribución específica. Las familias habrán de colaborar estrechamente y
 
@@ -70,11 +70,7 @@ El tercer principio que inspira esta Ley consiste en un compromiso decidido con 
 
 objetivos educativos planteados por la Unión Europea para los próximos años. El proceso de
 
-construcción europea está llevando a una cierta convergencia de los sistemas de educación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 916 –
+construcción europea está llevando a una cierta convergencia de los sistemas de educación 
 
 y formación, que se ha traducido en el establecimiento de unos objetivos educativos
 
@@ -177,7 +173,7 @@ Para permitir el tránsito de la formación al trabajo y viceversa, o de éstas 
 actividades, es necesario incrementar la flexibilidad del sistema educativo. Aunque el
 
 ## Ficha `sub_div_002` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:9c349f0a9b88 · fuente: - · ingesta: - -->
+<!-- hash:fc493fe45991 · fuente: - · ingesta: - -->
 
 actos de violencia de género, al régimen de los datos personales de los alumnos, a la
 
@@ -195,11 +191,7 @@ en los centros docentes públicos, la formación pedagógica y didáctica, la ad
 
 centros para impartir la educación infantil, la modificación de los conciertos y el acceso de
 
-las enseñanzas de idiomas a menores de dieciséis años.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 923 –
+las enseñanzas de idiomas a menores de dieciséis años. 
 
 Se recoge una disposición derogatoria única. Las disposiciones finales abordan, entre
 
@@ -218,7 +210,7 @@ CAPÍTULO I
 Principios y fines de la educación
 
 ## Ficha `sub_div_003` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:cc4cc8404a00 · fuente: - · ingesta: - -->
+<!-- hash:fc973cb5fccb · fuente: - · ingesta: - -->
 
 proporcionará información sobre la situación del alumnado, de los centros y del propio
 
@@ -238,11 +230,7 @@ con la atención a la diversidad del alumnado, permitiendo a los centros la adop
 
 medidas organizativas y curriculares que resulten más adecuadas a las características de su
 
-alumnado, de manera flexible y en uso de su autonomía pedagógica. Para lograr estos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 920 –
+alumnado, de manera flexible y en uso de su autonomía pedagógica. Para lograr estos 
 
 objetivos, se propone una concepción de las enseñanzas de carácter más común en los tres
 
@@ -354,11 +342,7 @@ música y danza, las enseñanzas de arte dramático, las enseñanzas de conserva
 
 restauración de bienes culturales y los estudios superiores de artes plásticas y diseño. Estas
 
-últimas enseñanzas tienen carácter de educación superior y su organización se adecua a las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 921 –
+últimas enseñanzas tienen carácter de educación superior y su organización se adecua a las 
 
 exigencias correspondientes, lo que implica algunas peculiaridades en lo que se refiere al
 
@@ -397,7 +381,7 @@ tratamiento educativo de las alumnas y alumnos que requieren determinados apoyos
 atenciones específicas derivadas de circunstancias sociales, de discapacidad física, psíquica
 
 ## Ficha `sub_div_004` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:4c18591a8830 · fuente: - · ingesta: - -->
+<!-- hash:1af4aaffc533 · fuente: - · ingesta: - -->
 
 Artículo 1.  Principios.
 El sistema educativo español, configurado de acuerdo con los valores de la Constitución 
@@ -442,9 +426,7 @@ Comunidades Autónomas, a las corporaciones locales y a los centros educativos.
 j) La participación de la comunidad educativa en la organización, gobierno y 
 funcionamiento de los centros docentes.
 k) La educación para la convivencia, el respeto, la prevención de conflictos y la 
-resolución pacífica de los mismos, así como para la no violencia en todos los ámbitos de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 924 –
+resolución pacífica de los mismos, así como para la no violencia en todos los ámbitos de la 
 vida personal, familiar y social, y en especial en el del acoso escolar y ciberacoso con el fin 
 de ayudar al alumnado a reconocer toda forma de maltrato, abuso sexual, violencia o 
 discriminación y reaccionar frente a ella.
@@ -470,7 +452,7 @@ r) La educación para la transición ecológica con criterios de justicia social
 contribución a la sostenibilidad ambiental, social y económica.
 
 ## Ficha `sub_div_005` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:e0e10325b0af · fuente: - · ingesta: - -->
+<!-- hash:d1f77cb1a739 · fuente: - · ingesta: - -->
 
 reformas educativas deben ser continuas y paulatinas y que el papel de los legisladores y de
 
@@ -546,11 +528,7 @@ habilidades, aptitudes y competencias para su desarrollo personal y profesional.
 
 concede al aprendizaje permanente tal importancia que le dedica, junto a la organización de
 
-las enseñanzas, un capítulo específico del título Preliminar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 919 –
+las enseñanzas, un capítulo específico del título Preliminar. 
 
 En ese mismo capítulo se establece la estructura de las enseñanzas, recuperando la
 
@@ -647,7 +625,7 @@ evaluación de diagnóstico de las competencias básicas alcanzadas por el alumn
 finalizar el segundo ciclo de esta etapa, que tendrá carácter formativo y orientador,
 
 ## Ficha `sub_div_006` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:3cedcabb4424 · fuente: - · ingesta: - -->
+<!-- hash:cef456fa289c · fuente: - · ingesta: - -->
 
 o sensorial o que manifiesten trastornos graves de conducta. El sistema educativo español
 
@@ -725,11 +703,7 @@ educativas garantizarán la participación de la comunidad educativa en la organ
 
 gobierno, el funcionamiento y la evaluación de los centros educativos, tal como establece el
 
-título V. Se presta particular atención a la autonomía de los centros docentes, tanto en lo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 23  Ley Orgánica de Educación
-
-– 922 –
+título V. Se presta particular atención a la autonomía de los centros docentes, tanto en lo 
 
 pedagógico, a través de la elaboración de sus proyectos educativos, como en lo que
 
@@ -828,7 +802,7 @@ aspectos relativos a los centros concertados.
 Finalmente, se hace referencia al alumnado extranjero, a las víctimas del terrorismo y de
 
 ## Ficha `sub_div_007` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:4f47118e03ec · fuente: - · ingesta: - -->
+<!-- hash:72b39ea26ebe · fuente: - · ingesta: - -->
 
 Artículo 2.  Fines.
 1. El sistema educativo español se orientará a la consecución de los siguientes fines:
@@ -861,9 +835,7 @@ una o más lenguas extranjeras.
 k) La preparación para el ejercicio de la ciudadanía, para la inserción en la sociedad que 
 le rodea y para la participación activa en la vida económica, social y cultural, con actitud 
 crítica y responsable y con capacidad de adaptación a las situaciones cambiantes de la 
-sociedad del conocimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 925 –
+sociedad del conocimiento. 
 l) La capacitación para garantizar la plena inserción del alumnado en la sociedad digital y 
 el aprendizaje de un uso seguro de los medios digitales y respetuoso con la dignidad 
 humana, los valores constitucionales, los derechos fundamentales y, particularmente, con el 
@@ -897,7 +869,7 @@ CAPÍTULO II
 La organización de las enseñanzas y el aprendizaje a lo largo de la vida
 
 ## Ficha `sub_div_008` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:4aa1311930d8 · fuente: - · ingesta: - -->
+<!-- hash:38dc3dff3c89 · fuente: - · ingesta: - -->
 
 Artículo 19.  Principios pedagógicos.
 1. En esta etapa se pondrá especial énfasis en garantizar la inclusión educativa; en la 
@@ -914,9 +886,7 @@ para la salud, incluida la afectivo- sexual. Asimismo, se pondrá especial atenc
 educación emocional y en valores y a la potenciación del aprendizaje significativo para el 
 desarrollo de las competencias transversales que promuevan la autonomía y la reflexión.
 3. A fin de fomentar el hábito y el dominio de la lectura todos los centros educativos 
-dedicarán un tiempo diario a la misma, en los términos recogidos en su proyecto educativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 934 –
+dedicarán un tiempo diario a la misma, en los términos recogidos en su proyecto educativo. 
 Con objeto de facilitar dicha práctica, las Administraciones educativas promoverán 
 planes de fomento de la lectura y de alfabetización en diversos medios, tecnologías y 
 lenguajes. Para ello se contará, en su caso, con la colaboración de las familias y del 
@@ -970,9 +940,7 @@ En esta etapa se pondrá especial énfasis en la atención individualizada a los
 en la realización de diagnósticos precoces y en el establecimiento de mecanismos de apoyo 
 y refuerzo para evitar la repetición escolar, particularmente en entornos socialmente 
 desfavorecidos. En dichos entornos las Administraciones procederán a un ajuste de las 
-ratios alumno/unidad como elemento favorecedor de estas estrategias pedagógicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 935 –
+ratios alumno/unidad como elemento favorecedor de estas estrategias pedagógicas. 
 
 Artículo 21.  Evaluación de diagnóstico.
 En el cuarto curso de educación primaria todos los centros realizarán una evaluación de 
@@ -990,7 +958,7 @@ CAPÍTULO III
 Educación secundaria obligatoria
 
 ## Ficha `sub_div_009` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:fdf6c687896e · fuente: - · ingesta: - -->
+<!-- hash:5f9ffc8a4e67 · fuente: - · ingesta: - -->
 
 Artículo 32.  Principios generales.
 1. El bachillerato tiene como finalidad proporcionar formación, madurez intelectual y 
@@ -1038,9 +1006,7 @@ d) Afianzar los hábitos de lectura, estudio y disciplina, como condiciones nece
 el eficaz aprovechamiento del aprendizaje, y como medio de desarrollo personal.
 e) Dominar, tanto en su expresión oral como escrita, la lengua castellana y, en su caso, 
 la lengua cooficial de su Comunidad Autónoma.
-f) Expresarse con fluidez y corrección en una o más lenguas extranjeras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 943 –
+f) Expresarse con fluidez y corrección en una o más lenguas extranjeras. 
 g) Utilizar con solvencia y responsabilidad las tecnologías de la información y la 
 comunicación.
 h) Conocer y valorar críticamente las realidades del mundo contemporáneo, sus 
@@ -1065,7 +1031,7 @@ o) Fomentar una actitud responsable y comprometida en la lucha contra el cambio
 climático y en la defensa del desarrollo sostenible.
 
 ## Ficha `sub_div_010` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:f4f1afd0751f · fuente: - · ingesta: - -->
+<!-- hash:1639e1b7a4d6 · fuente: - · ingesta: - -->
 
 Artículo 68.  Enseñanzas obligatorias.
 1. Las personas adultas que quieran adquirir las competencias y los conocimientos 
@@ -1112,9 +1078,7 @@ específica.
 Artículo 70.  Centros.
 Cuando la educación de las personas adultas conduzca a la obtención de uno de los 
 títulos establecidos en la presente Ley, será impartida en centros docentes ordinarios o 
-específicos, debidamente autorizados por la Administración educativa competente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 959 –
+específicos, debidamente autorizados por la Administración educativa competente. 
 
 Artículo 70 bis.  Tecnologías digitales y formación de adultos.
 1. Con el fin de lograr, en las enseñanzas de adultos, una mejor adaptación a las 
@@ -1155,7 +1119,7 @@ asesoramiento individualizado, así como la información necesaria que les ayude
 educación de sus hijos.
 
 ## Ficha `sub_div_011` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:985c7ceb6106 · fuente: - · ingesta: - -->
+<!-- hash:a8b60dbeda18 · fuente: - · ingesta: - -->
 
 Artículo 82.  Igualdad de oportunidades en el ámbito rural.
 1. Las Administraciones educativas prestarán especial atención a los centros educativos 
@@ -1210,9 +1174,7 @@ Las Comunidades Autónomas, de acuerdo con lo previsto en sus estatutos de
 autonomía, podrán regular su propio sistema de becas y ayudas al estudio, cuando se 
 desarrollen con cargo a su propio presupuesto en ejercicio de sus competencias.
 3. A estos efectos, el Gobierno regulará de forma básica con carácter de mínimos, las 
-modalidades y cuantías de las becas y ayudas al estudio a las que se refiere el apartado NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 964 –
+modalidades y cuantías de las becas y ayudas al estudio a las que se refiere el apartado 
 anterior, las condiciones económicas y académicas que hayan de reunir los beneficiarios, así 
 como los supuestos de incompatibilidad, revocación, reintegro y cuantos requisitos sean 
 precisos para asegurar la igualdad en el acceso a las citadas becas y ayudas, preservando 
@@ -1235,7 +1197,7 @@ CAPÍTULO III
 Escolarización en centros públicos y privados concertados
 
 ## Ficha `sub_div_012` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:e42276c49fc2 · fuente: - · ingesta: - -->
+<!-- hash:a3603a3aa6f5 · fuente: - · ingesta: - -->
 
 Artículo 72.  Recursos.
 1. Para alcanzar los fines señalados en el artículo anterior, las Administraciones 
@@ -1250,9 +1212,7 @@ y diversificaciones curriculares precisas para facilitar a todo el alumnado la c
 los fines establecidos.
 4. Las Administraciones educativas promoverán la formación del profesorado y de otros 
 profesionales relacionada con el tratamiento del alumnado con necesidad específica de 
-apoyo educativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 960 –
+apoyo educativo. 
 5. Las Administraciones educativas podrán colaborar con otras Administraciones o 
 entidades públicas o privadas, instituciones o asociaciones, para facilitar la escolarización, 
 una mejor incorporación de este alumnado al centro educativo, la promoción del éxito 
@@ -1305,9 +1265,7 @@ adecuada en todos los niveles educativos pre y postobligatorios; adaptar las con
 realización de las pruebas establecidas en esta Ley para aquellas personas con 
 discapacidad que así lo requieran; proporcionar los recursos y apoyos complementarios 
 necesarios y proporcionar las atenciones educativas específicas derivadas de discapacidad 
-o trastornos de algún tipo durante el curso escolar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 961 –
+o trastornos de algún tipo durante el curso escolar. 
 
 Artículo 75.  Inclusión educativa, social y laboral.
 1. Cuando las circunstancias personales del alumno o alumna con necesidades 
@@ -1339,7 +1297,7 @@ Sección tercera. Alumnos con integración tardía en el sistema educativo
 español
 
 ## Ficha `sub_div_013` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:231f0ae937b9 · fuente: - · ingesta: - -->
+<!-- hash:57d515d2bf01 · fuente: - · ingesta: - -->
 
 Artículo 84.  Admisión de alumnos.
 1. Las Administraciones educativas regularán la admisión de alumnos y alumnas en 
@@ -1374,9 +1332,7 @@ admisión del alumnado establecidos en la presente Ley. Asimismo, en los centros
 que ofrezcan varias etapas educativas el procedimiento inicial de admisión se realizará al 
 comienzo de la que corresponda a la menor edad.
 6. En los procedimientos de admisión de alumnos y alumnas en centros públicos que 
-impartan educación primaria, educación secundaria obligatoria o bachillerato, cuando no NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 965 –
+impartan educación primaria, educación secundaria obligatoria o bachillerato, cuando no 
 existan plazas suficientes, tendrán prioridad quienes procedan de los centros de educación 
 infantil, educación primaria o educación secundaria obligatoria, respectivamente, que tengan 
 adscritos. En el caso de los centros privados concertados se seguirá un procedimiento 
@@ -1416,7 +1372,7 @@ Vasco y la Comunidad Foral de Navarra, suministren la información a la Administ
 educativa.
 
 ## Ficha `sub_div_014` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:004b60784710 · fuente: - · ingesta: - -->
+<!-- hash:5f28194971e0 · fuente: - · ingesta: - -->
 
 Artículo 85.  Condiciones específicas de admisión de alumnos en etapas postobligatorias.
 1. Para las enseñanzas de bachillerato, además de a los criterios establecidos en el 
@@ -1435,9 +1391,7 @@ relación con las situaciones personales y laborales de las personas adultas.
 Artículo 86.  Igualdad en la aplicación de las normas de admisión.
 1. Las Administraciones educativas garantizarán la igualdad en la aplicación de las 
 normas de admisión, lo que incluye el establecimiento de las mismas áreas de 
-escolarización o influencia para los centros públicos y privados concertados, de un mismo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 966 –
+escolarización o influencia para los centros públicos y privados concertados, de un mismo 
 municipio o ámbito territorial, en función de las enseñanzas que imparten y de los puestos 
 escolares autorizados.
 Las áreas de influencia se determinarán, oídas las administraciones locales, de modo 
@@ -1493,9 +1447,7 @@ atender necesidades inmediatas de escolarización del alumnado de incorporación
 bien por necesidades que vengan motivadas por traslado de la unidad familiar en período de 
 escolarización extraordinaria debido a la movilidad forzosa de cualquiera de los padres, 
 madres o tutores legales, o debido al inicio de una medida de acogimiento familiar en el 
-alumno o la alumna.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 967 –
+alumno o la alumna. 
 3. Las Administraciones educativas adoptarán las medidas de escolarización previstas 
 en los apartados anteriores atendiendo a las condiciones socioeconómicas y demográficas 
 del área respectiva, así como a las de índole personal o familiar del alumnado que supongan 
@@ -1506,7 +1458,7 @@ de centro producido por voluntad familiar o por aplicación de alguno de los sup
 previstos en la normativa sobre derechos y deberes de los alumnos.
 
 ## Ficha `sub_div_015` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:c145744bb51a · fuente: - · ingesta: - -->
+<!-- hash:7a92afdb00cb · fuente: - · ingesta: - -->
 
 Artículo 88.  Garantías de gratuidad.
 1. Para garantizar la posibilidad de escolarizar a todos los alumnos sin discriminación por 
@@ -1548,9 +1500,7 @@ CAPÍTULO I
 Funciones del profesorado
 
 Artículo 91.  Funciones del profesorado.
-1. Las funciones del profesorado son, entre otras, las siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 968 –
+1. Las funciones del profesorado son, entre otras, las siguientes: 
 a) La programación y la enseñanza de las áreas, materias, módulos o ámbitos 
 curriculares que tengan encomendados.
 b) La evaluación del proceso de aprendizaje del alumnado, así como la evaluación de los 
@@ -1602,9 +1552,7 @@ el Gobierno para determinadas áreas, previa consulta a las Comunidades Autónom
 las áreas de este nivel. La enseñanza de la música, de la educación física, de los idiomas 
 extranjeros o de aquellas otras enseñanzas que determine el Gobierno, previa consulta a las 
 Comunidades Autónomas, serán impartidas por maestros con la especialización o 
-cualificación correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 969 –
+cualificación correspondiente. 
 
 Artículo 94.  Profesorado de educación secundaria obligatoria y de bachillerato.
 Para impartir las enseñanzas de educación secundaria obligatoria y de bachillerato será 
@@ -1615,7 +1563,7 @@ efectos de docencia pudiera establecer el Gobierno para determinadas áreas, pre
 consulta a las Comunidades Autónomas.
 
 ## Ficha `sub_div_016` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:89118db4674d · fuente: - · ingesta: - -->
+<!-- hash:6d0ca960a2f7 · fuente: - · ingesta: - -->
 
 Artículo 121.  Proyecto educativo.
 1. El proyecto educativo del centro recogerá los valores, los fines y las prioridades de 
@@ -1646,9 +1594,7 @@ Las Administraciones educativas adoptarán las iniciativas necesarias para facil
 centros la aplicación de dichas medidas.»
 2 ter. El proyecto educativo incorporará un plan de mejora, que se revisará 
 periódicamente, en el que, a partir del análisis de los diferentes procesos de evaluación del 
-alumnado y del propio centro, se planteen las estrategias y actuaciones necesarias para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 981 –
+alumnado y del propio centro, se planteen las estrategias y actuaciones necesarias para 
 mejorar los resultados educativos y los procedimientos de coordinación y de relación con las 
 familias y el entorno.»
 3. En el marco de lo establecido por las Administraciones educativas, los centros 
@@ -1702,12 +1648,9 @@ para lograr los resultados esperados, así como el marco temporal y la programac
 actividades.
 La realización de las acciones de calidad educativa estará sometida a rendición de 
 cuentas por el centro docente.
- NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 982 –
 
 ## Ficha `sub_div_017` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:ecc284e3219d · fuente: - · ingesta: - -->
+<!-- hash:f957f18591fd · fuente: - · ingesta: - -->
 
 Artículo 126.  Composición del Consejo Escolar.
 1. El Consejo Escolar de los centros públicos estará compuesto por los siguientes 
@@ -1736,9 +1679,7 @@ empresariales o instituciones laborales presentes en el ámbito de acción del c
 de educación secundaria obligatoria. No obstante, los alumnos y las alumnas de los dos 
 primeros cursos de educación secundaria obligatoria no podrán participar en la selección o el 
 cese de quien ejerza la dirección. El alumnado de educación primaria participará en el 
-Consejo Escolar del centro en los términos que establezcan las Administraciones educativas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 984 –
+Consejo Escolar del centro en los términos que establezcan las Administraciones educativas. 
 6. Corresponde a las Administraciones educativas determinar el número total de 
 miembros del Consejo Escolar y regular el proceso de elección.
 7. En los centros específicos de educación infantil, en los incompletos de educación 
@@ -1792,9 +1733,7 @@ j) Fijar las directrices para la colaboración, con fines educativos y culturale
 Administraciones locales y con otros centros, entidades y organismos.
 k) Analizar y valorar el funcionamiento general del centro, la evolución del rendimiento 
 escolar y los resultados de las evaluaciones internas y externas en las que participe el 
-centro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 985 –
+centro. 
 l) Elaborar propuestas e informes, a iniciativa propia o a petición de la Administración 
 competente, sobre el funcionamiento del centro y la mejora de la calidad de la gestión, así 
 como sobre aquellos otros aspectos relacionados con la calidad de la misma.
@@ -1803,7 +1742,7 @@ n) Cualesquiera otras que le sean atribuidas por la Administración educativa.
 Sección segunda. Claustro de profesores
 
 ## Ficha `sub_div_018` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:0ffd24a24908 · fuente: - · ingesta: - -->
+<!-- hash:7c617049d5c5 · fuente: - · ingesta: - -->
 
 Artículo 135.  Procedimiento de selección.
 1. Para la selección de los directores o directoras en los centros públicos, a excepción de 
@@ -1819,9 +1758,7 @@ representantes de la Administración educativa y del centro correspondiente.
 de las comisiones. Al menos un tercio de los miembros de la comisión será profesorado 
 elegido por el claustro y otro tercio será elegido por y entre los miembros del consejo escolar 
 que no son docentes. Además, entre los miembros de la comisión deberá haber, al menos, 
-un director o directora en activo en centros que impartan las mismas enseñanzas que aquel NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 988 –
+un director o directora en activo en centros que impartan las mismas enseñanzas que aquel 
 en que se desarrolla el procedimiento de selección, con uno o más periodos de ejercicio con 
 evaluación positiva del trabajo desarrollado.
 4. La selección del director o directora, que tendrá en cuenta la valoración objetiva de los 
@@ -1877,9 +1814,7 @@ d) Revocación motivada, por la Administración educativa competente, a iniciati
 o a propuesta motivada del Consejo Escolar, por incumplimiento grave de las funciones 
 inherentes al cargo de director. En todo caso, la resolución de revocación se emitirá tras la 
 instrucción de un expediente contradictorio, previa audiencia al interesado y oído el Consejo 
-Escolar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 989 –
+Escolar. 
 
 Artículo 139.  Reconocimiento de la función directiva.
 1. El ejercicio de cargos directivos, y en especial del cargo de director, será retribuido de 
@@ -1901,16 +1836,14 @@ TÍTULO VI
 Evaluación del sistema educativo
 
 ## Ficha `sub_div_019` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:df8bb24c78c9 · fuente: - · ingesta: - -->
+<!-- hash:2ef057c4b745 · fuente: - · ingesta: - -->
 
 ominaciones que, para los distintos niveles y etapas educativas y para los respectivos 
 centros, se establecen en esta Ley.
 Disposición adicional decimoséptima.  Claustro de profesores de los centros privados 
 concertados.
 El claustro de profesores de los centros privados concertados tendrá funciones análogas 
-a las previstas en el artículo 129 de esta Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1003 –
+a las previstas en el artículo 129 de esta Ley. 
 Disposición adicional decimoctava.  Procedimientos de consulta.
 Las referencias en el articulado de esta Ley a las consultas previas a las Comunidades 
 Autónomas se entienden realizadas en el seno de la Conferencia Sectorial.
@@ -1959,9 +1892,7 @@ afecten al honor e intimidad de los menores o sus familias quedará sujeto al de
 4. La cesión de los datos, incluidos los de carácter reservado, necesarios para el sistema 
 educativo, se realizará preferentemente por vía telemática y estará sujeta a la legislación en 
 materia de protección de datos de carácter personal. En el caso de la cesión de datos entre 
-Comunidades Autónomas o entre éstas y el Estado, las condiciones mínimas serán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1004 –
+Comunidades Autónomas o entre éstas y el Estado, las condiciones mínimas serán 
 acordadas por el Gobierno con las Comunidades Autónomas, en el seno de la Conferencia 
 Sectorial de Educación.
 Disposición adicional vigesimocuarta.  Incorporación de créditos en los Presupuestos 
@@ -1997,11 +1928,11 @@ demás materiales educativos fomenten el igual valor de mujeres y hombres y no c
 estereotipos sexistas o discriminatorios.
 Asimismo, incluirán estos contenidos en los programas de formación inicial del 
 profesorado.
-Disposición adicional vigesimosexta.  Denominación específica para el Consejo Escolar 
-de los centros educati
+Disposición adicional vigesimosexta. Denominación específica para el Consejo Escolar de los centros educativos.
+Las Administraciones educativas podrán establecer una denominación específica para referirse al Consejo Escolar de los centros educativos.
 
 ## Ficha `sub_div_020` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:e79c5f06c45b · fuente: - · ingesta: - -->
+<!-- hash:d82fcc596187 · fuente: - · ingesta: - -->
 
 Disposición adicional trigésima novena.  Centros dependientes de otras Administraciones 
 públicas.
@@ -2019,9 +1950,7 @@ necesidades y los requisitos precisos, todo ello encaminado al cumplimiento del 
 los títulos de formación profesional.
 3. El Gobierno determinará las condiciones de experiencia y formación pedagógica para 
 que el personal de la Escala de Suboficiales de las Fuerzas Armadas pueda impartir 
-enseñanzas de formación profesional como Profesor Técnico para determinados ciclos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1009 –
+enseñanzas de formación profesional como Profesor Técnico para determinados ciclos 
 formativos relacionados con su especialidad, exclusivamente dentro del ámbito del Ministerio 
 de Defensa en los Centros Docentes Militares.
 Disposición adicional cuadragésima.  Sistema de ayudas y préstamo de libros de texto y 
@@ -2070,9 +1999,7 @@ artículo 136 de esta Ley.
 Disposición adicional cuadragésima quinta.  Pruebas de acceso a la universidad 
 establecidas en normativas anteriores.
 Quienes hayan superado las pruebas de acceso a la universidad establecidas en 
-normativas anteriores mantendrán la calificación obtenida en su momento según los criterios NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1010 –
+normativas anteriores mantendrán la calificación obtenida en su momento según los criterios 
 y condiciones que establezca el Gobierno, si bien podrán presentarse a los procedimientos 
 de admisión fijados por las universidades para elevar dicha calificación.
 Disposición adicional cuadragésima sexta.  Promoción de la actividad física y la 
@@ -2101,7 +2028,7 @@ removidos de su puesto de trabajo y realizar otras tareas que no requieran atenc
 con el alumnado. La remoción ha de ser consecue
 
 ## Ficha `sub_div_021` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:40be5d7fd6e9 · fuente: - · ingesta: - -->
+<!-- hash:b690fa75bc65 · fuente: - · ingesta: - -->
 
 ncia de un expediente contradictorio que 
 finalice con una evaluación negativa realizada por la inspección educativa.
@@ -2124,78 +2051,27 @@ Ley, podrán permanecer en su mismo destino en los términos que se establezcan.
 2. Los maestros que, en aplicación a la disposición transitoria octava de la Ley Orgánica 
 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, vengan impartiendo 
 los dos primeros cursos de la educación secundaria obligatoria en centros docentes 
-privados, podrán continuar realizando la misma función en los puestos que vienen ocupando.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1011 –
-Disposición transitoria segunda.  Jubilación voluntaria anticipada.
-1. Los funcionarios de carrera de los cuerpos docentes a los que se refiere la disposición 
-adicional séptima de la presente Ley, así como los funcionarios de los cuerpos a extinguir a 
-que se refiere la disposición transitoria quinta de la Ley 31/1991, de Presupuestos Generales 
-del Estado para el año 1992, incluidos en el ámbito de aplicación del régimen de clases 
-pasivas del Estado, podrán optar a un régimen de jubilación voluntaria hasta la fecha en que 
-finalice el proceso de implantación de la presente Ley establecido en la disposición adicional 
-primera, siempre que reúnan todos y cada uno de los requisitos siguientes:
-a) Haber permanecido en activo ininterrumpidamente en los quince años anteriores a la 
-presentación de la solicitud en puestos pertenecientes a las correspondientes plantillas de 
-centros docentes, o que durante una parte de ese periodo hayan permanecido en la 
-situación de servicios especiales o hayan ocupado un puesto de trabajo que dependa 
-funcional u orgánicamente de las Administraciones educativas, o bien les haya sido 
-concedida excedencia por alguno de los supuestos contemplados en el artículo 29, apartado 
-4 de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, 
-modificado por la Ley 39/1999, de 5 de noviembre, y por la Ley 51/2003, de 2 de diciembre.
+privados, podrán continuar realizando la misma función en los puestos que vienen ocupando. 
+Disposición transitoria segunda. Jubilación voluntaria anticipada.
+1. Los funcionarios de carrera de los cuerpos docentes a los que se refiere la disposición adicional séptima de la presente Ley, así como los funcionarios de los cuerpos a extinguir a que se refiere la disposición transitoria quinta de la Ley 31/1991, de Presupuestos Generales del Estado para el año 1992, incluidos en el ámbito de aplicación del régimen de clases pasivas del Estado, podrán optar a un régimen de jubilación voluntaria hasta la fecha en que finalice el proceso de implantación de la presente Ley establecido en la disposición adicional primera, siempre que reúnan todos y cada uno de los requisitos siguientes:
+a) Haber permanecido en activo ininterrumpidamente en los quince años anteriores a la presentación de la solicitud en puestos pertenecientes a las correspondientes plantillas de centros docentes, o que durante una parte de ese periodo hayan permanecido en la situación de servicios especiales o hayan ocupado un puesto de trabajo que dependa funcional u orgánicamente de las Administraciones educativas, o bien les haya sido concedida excedencia por alguno de los supuestos contemplados en el artículo 29, apartado 4 de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, modificado por la Ley 39/1999, de 5 de noviembre, y por la Ley 51/2003, de 2 de diciembre.
 b) Tener cumplidos sesenta años de edad.
 c) Tener acreditados quince años de servicios efectivos al Estado.
-Los requisitos de edad y periodo de carencia exigidos en las letras b) y c) anteriores, 
-deberán haberse cumplido en la fecha del hecho causante de la pensión de jubilación, que 
-será a este efecto el 31 de agosto del año en que se solicite. A tal fin deberá formularse la 
-solicitud, ante el órgano de jubilación correspondiente, dentro de los dos primeros meses del 
-año en que se pretenda acceder a la jubilación voluntaria.
-Igualmente, podrán optar a dicho régimen de jubilación los funcionarios de los cuerpos 
-de inspectores de educación, de inspectores al servicio de la Administración educativa y de 
-directores escolares de enseñanza primaria, así como los funcionarios docentes adscritos a 
-la función inspectora a que se refiere la disposición adicional decimoquinta de la Ley 
-30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública modificada por 
-la Ley 23/1988, de 28 de julio, siempre que en todos los casos reúnan los requisitos 
-anteriores, salvo en lo que se refiere a la adscripción a puestos pertenecientes a las 
-plantillas de los centros docentes.
-2. La cuantía de la pensión de jubilación será la que resulte de aplicar, a los haberes 
-reguladores que en cada caso procedan, el porcentaje de cálculo correspondiente a la suma 
-de los años de servicios efectivos prestados al Estado que, de acuerdo con la legislación de 
-Clases Pasivas, tenga acreditados el funcionario al momento de la jubilación voluntaria y del 
-período de tiempo que le falte hasta el cumplimiento de la edad de sesenta y cinco años.
-Lo dispuesto en el párrafo anterior se entiende sin perjuicio de lo establecido en cada 
-momento, en materia de límite máximo de percepción de pensiones públicas.
-3. Dado el carácter voluntario de la jubilación regulada en esta disposición transitoria, no 
-será de aplicación a la misma lo establecido en la disposición transitoria primera del vigente 
-texto refundido de la Ley de Clases Pasivas del Estado.
-4. Los funcionarios que se jubilen voluntariamente de acuerdo con lo dispuesto en la 
-presente norma, que tengan acreditados en el momento de la jubilación al menos 28 años de 
-servicios efectivos al Estado, podrán percibir, por una sola vez, conjuntamente con su última 
-mensualidad de activo, una gratificación extraordinaria en el importe y condiciones que 
-establezca el Gobierno a propuesta del Ministro de Economía y Hacienda, por iniciativa del 
-Ministro de Educación y Ciencia, atendiendo a la edad del funcionario, a los años de 
-servicios prestados y a las retribuciones complementarias establecidas con carácter general 
-para el cuerpo de pertenencia. La cuantía de la gratificación extraordinaria no podrá, en 
-ningún caso, ser superior a un importe equivalente a 25 mensualidades del Indicador Público 
-de Renta de Efectos Múltiples.
-5. Los funcionarios de carrera de los cuerpos docentes a que se refiere esta norma, 
-acogidos a regímenes de Seguridad Social o de previsión distintos del de Clases Pasivas, 
-siempre que acrediten todos los requisitos establecidos en el apartado 1, podrán optar al 
-momento de la solicitud de la jubilación voluntaria por incorporarse al Régimen de Clases 
-Pasivas del Estado, a efectos del derecho a los beneficios contemplados en la presente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1012 –
-disposición, así como a su integración en el Régimen Especial de Funcionarios Civiles del 
-Estado.
-La Comisión prevista en la disposición adicional sexta del Real Decreto 691/1991, de 12 
-de abril, sobre cómputo recíproco de cuotas entre regímenes de Seguridad Social, 
-determinará la compensación económica que deba realizar la Seguridad Social respecto del 
-personal de cuerpos docentes que opte por su incorporaci
+Los requisitos de edad y periodo de carencia exigidos en las letras b) y c) anteriores, deberán haberse cumplido en la fecha del hecho causante de la pensión de jubilación, que será a este efecto el 31 de agosto del año en que se solicite. A tal fin deberá formularse la solicitud, ante el órgano de jubilación correspondiente, dentro de los dos primeros meses del año en que se pretenda acceder a la jubilación voluntaria.
+Igualmente, podrán optar a dicho régimen de jubilación los funcionarios de los cuerpos de inspectores de educación, de inspectores al servicio de la Administración educativa y de directores escolares de enseñanza primaria, así como los funcionarios docentes adscritos a la función inspectora a que se refiere la disposición adicional decimoquinta de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública modificada por la Ley 23/1988, de 28 de julio, siempre que en todos los casos reúnan los requisitos anteriores, salvo en lo que se refiere a la adscripción a puestos pertenecientes a las plantillas de los centros docentes.
+2. La cuantía de la pensión de jubilación será la que resulte de aplicar, a los haberes reguladores que en cada caso procedan, el porcentaje de cálculo correspondiente a la suma de los años de servicios efectivos prestados al Estado que, de acuerdo con la legislación de Clases Pasivas, tenga acreditados el funcionario al momento de la jubilación voluntaria y del período de tiempo que le falte hasta el cumplimiento de la edad de sesenta y cinco años.
+Lo dispuesto en el párrafo anterior se entiende sin perjuicio de lo establecido en cada momento, en materia de límite máximo de percepción de pensiones públicas.
+3. Dado el carácter voluntario de la jubilación regulada en esta disposición transitoria, no será de aplicación a la misma lo establecido en la disposición transitoria primera del vigente texto refundido de la Ley de Clases Pasivas del Estado.
+4. Los funcionarios que se jubilen voluntariamente de acuerdo con lo dispuesto en la presente norma, que tengan acreditados en el momento de la jubilación al menos 28 años de servicios efectivos al Estado, podrán percibir, por una sola vez, conjuntamente con su última mensualidad de activo, una gratificación extraordinaria en el importe y condiciones que establezca el Gobierno a propuesta del Ministro de Economía y Hacienda, por iniciativa del Ministro de Educación y Ciencia, atendiendo a la edad del funcionario, a los años de servicios prestados y a las retribuciones complementarias establecidas con carácter general para el cuerpo de pertenencia. La cuantía de la gratificación extraordinaria no podrá, en ningún caso, ser superior a un importe equivalente a 25 mensualidades del Indicador Público de Renta de Efectos Múltiples.
+5. Los funcionarios de carrera de los cuerpos docentes a que se refiere esta norma, acogidos a regímenes de Seguridad Social o de previsión distintos del de Clases Pasivas, siempre que acrediten todos los requisitos establecidos en el apartado 1, podrán optar al momento de la solicitud de la jubilación voluntaria por incorporarse al Régimen de Clases Pasivas del Estado, a efectos del derecho a los beneficios contemplados en la presente disposición, así como a su integración en el Régimen Especial de Funcionarios Civiles del Estado.
+La Comisión prevista en la disposición adicional sexta del Real Decreto 691/1991, de 12 de abril, sobre cómputo recíproco de cuotas entre regímenes de Seguridad Social, determinará la compensación económica que deba realizar la Seguridad Social respecto del personal de cuerpos docentes que opte por su incorporación al Régimen de Clases Pasivas del Estado, en función de los años cotizados a los demás regímenes de la Seguridad Social.
+6. Los funcionarios de carrera de los cuerpos docentes a los que se refiere el apartado 1 de esta disposición, acogidos a regímenes de Seguridad Social o de previsión distintos del de Clases Pasivas, que no ejerciten la opción establecida en el apartado anterior, podrán igualmente percibir las gratificaciones extraordinarias que se establezcan, de acuerdo con lo previsto en el apartado 4 de esta disposición transitoria, siempre que causen baja definitiva en su prestación de servicios al Estado por jubilación voluntaria o por renuncia a su condición de funcionario, y reúnan los requisitos exigidos en los números 1 y 4 de la misma, excepto el de pertenencia al Régimen de Clases Pasivas del Estado. En este supuesto, la cuantía de la gratificación extraordinaria no podrá, en ningún caso, ser superior a un importe equivalente a 50 mensualidades del Indicador Público de Renta de Efectos Múltiples.
+La jubilación o renuncia de los funcionarios a que se refiere el párrafo anterior no implicará modificación alguna en las normas que les sean de aplicación, a efectos de prestaciones, conforme al régimen en el que estén comprendidos.
+7. Se faculta a la Dirección General de Costes de Personal y Pensiones Públicas del Ministerio de Economía y Hacienda para dictar las instrucciones que, en relación con las pensiones de clases pasivas, pudieran ser necesarias a fin de ejecutar lo dispuesto en la presente norma y en las que se dicten en su desarrollo.
+8. Antes de la finalización, del periodo de implantación de la presente Ley, establecido en la disposición adicional primera, el Gobierno, previa consulta a las Comunidades Autónomas, procederá a la revisión del tiempo referido al régimen de jubilación voluntaria así como de los requisitos exigidos.
 
 ## Ficha `sub_div_022` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:e524d229d0cf · fuente: - · ingesta: - -->
-
-§ 31
+<!-- hash:1efd340e6f0c · fuente: - · ingesta: - -->
 
 Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de
 
@@ -2268,8 +2144,6 @@ formación y a la promoción profesionales, y a las condiciones de trabajo; y la
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1317 –
 
 2004/113/CE, sobre aplicación del principio de igualdad de trato entre hombres y mujeres en
 
@@ -2377,11 +2251,7 @@ del Estado, un Plan Estratégico de Igualdad de Oportunidades, la creación de u
 
 Interministerial de Igualdad con responsabilidades de coordinación, los informes de impacto
 
-de género, cuya obligatoriedad se amplía desde las normas legales a los planes de especial NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1318 –
+de género, cuya obligatoriedad se amplía desde las normas legales a los planes de especial 
 
 relevancia económica y social, y los informes o evaluaciones periódicos sobre la efectividad
 
@@ -2390,7 +2260,7 @@ del principio de igualdad.
 Merece, asimismo, destacarse que la Ley prevea, con el fin de alcanzar esa igualdad
 
 ## Ficha `sub_div_023` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:f9f9e612b054 · fuente: - · ingesta: - -->
+<!-- hash:06d60946a7fa · fuente: - · ingesta: - -->
 
 Artículo 20.  Adecuación de las estadísticas y estudios.
 Al objeto de hacer efectivas las disposiciones contenidas en esta Ley y que se garantice 
@@ -2419,9 +2289,7 @@ especificadas.
 
 Artículo 21.  Colaboración entre las Administraciones públicas.
 1. La Administración General del Estado y las Administraciones de las Comunidades 
-Autónomas cooperarán para integrar el derecho de igualdad entre mujeres y hombres en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1325 –
+Autónomas cooperarán para integrar el derecho de igualdad entre mujeres y hombres en el 
 ejercicio de sus respectivas competencias y, en especial, en sus actuaciones de 
 planificación. En el seno de la Conferencia Sectorial de la Mujer podrán adoptarse planes y 
 programas conjuntos de actuación con esta finalidad.
@@ -2474,14 +2342,12 @@ sus respectivas competencias fomentarán la enseñanza y la investigación sobre
 significado y alcance de la igualdad entre mujeres y hombres.
 2. En particular, y con tal finalidad, las Administraciones públicas promoverán:
 a) La inclusión, en los planes de estudio en que proceda, de enseñanzas en materia de 
-igualdad entre mujeres y hombres.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1326 –
+igualdad entre mujeres y hombres. 
 b) La creación de postgrados específicos.
 c) La realización de estudios e investigaciones especializadas en la materia.
 
 ## Ficha `sub_div_024` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:d163b1390b86 · fuente: - · ingesta: - -->
+<!-- hash:d7188424b8c6 · fuente: - · ingesta: - -->
 
 Artículo 11.  Acciones positivas.
 1. Con el fin de hacer efectivo el derecho constitucional de la igualdad, los Poderes 
@@ -2502,9 +2368,7 @@ contencioso-administrativos que versen sobre la defensa de este derecho correspo
 las personas físicas y jurídicas con interés legítimo, determinadas en las Leyes reguladoras 
 de estos procesos.
 3. La persona acosada será la única legitimada en los litigios sobre acoso sexual y acoso 
-por razón de sexo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1323 –
+por razón de sexo. 
 
 Artículo 13.  Prueba.
 1. De acuerdo con las Leyes procesales, en aquellos procedimientos en los que las 
@@ -2556,9 +2420,7 @@ manera en la política española de cooperación internacional para el desarroll
 
 Artículo 15.  Transversalidad del principio de igualdad de trato entre mujeres y hombres.
 El principio de igualdad de trato y oportunidades entre mujeres y hombres informará, con 
-carácter transversal, la actuación de todos los Poderes Públicos. Las Administraciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1324 –
+carácter transversal, la actuación de todos los Poderes Públicos. Las Administraciones 
 públicas lo integrarán, de forma activa, en la adopción y ejecución de sus disposiciones 
 normativas, en la definición y presupuestación de políticas públicas en todos los ámbitos y 
 en el desarrollo del conjunto de todas sus actividades.
@@ -2586,7 +2448,7 @@ económica, social, cultural y artística que se sometan a la aprobación del Co
 Ministros deberán incorporar un informe sobre su impacto por razón de género.
 
 ## Ficha `sub_div_025` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:2efb814303fa · fuente: - · ingesta: - -->
+<!-- hash:595ec3f35ea6 · fuente: - · ingesta: - -->
 
 real efectiva entre mujeres y hombres, un marco general para la adopción de las llamadas
 
@@ -2692,11 +2554,7 @@ de los poderes públicos en relación con la igualdad, se define el principio de
 
 y los instrumentos para su integración en la elaboración, ejecución y aplicación de las
 
-normas. También se consagra el principio de presencia equilibrada de mujeres y hombres en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1319 –
+normas. También se consagra el principio de presencia equilibrada de mujeres y hombres en 
 
 las listas electorales y en los nombramientos realizados por los poderes públicos, con las
 
@@ -2765,7 +2623,7 @@ múltiple en dos días más por cada hijo o hija a partir del segundo. Se trata 
 individual y exclusivo del padre, que se reconoce tanto en los supuestos de paternidad
 
 ## Ficha `sub_div_026` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:64db6b4948ee · fuente: - · ingesta: - -->
+<!-- hash:17941d2174cd · fuente: - · ingesta: - -->
 
 biológica como en los de adopción y acogimiento. También se introducen mejoras en el
 
@@ -2811,11 +2669,7 @@ previa para el acceso a la prestación de maternidad, el reconocimiento de un nu
 
 por la misma causa para trabajadoras que no acrediten dichos requisitos o la creación de la
 
-prestación económica por paternidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1320 –
+prestación económica por paternidad. 
 
 El Título V, en su Capítulo I regula el principio de igualdad en el empleo público,
 
@@ -2918,14 +2772,12 @@ TÍTULO PRELIMINAR
 Objeto y ámbito de la Ley
 
 ## Ficha `sub_div_027` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:2b46de5baacb · fuente: - · ingesta: - -->
+<!-- hash:c6a830a3df56 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de la Ley.
 1. Las mujeres y los hombres son iguales en dignidad humana, e iguales en derechos y 
 deberes. Esta Ley tiene por objeto hacer efectivo el derecho de igualdad de trato y de 
-oportunidades entre mujeres y hombres, en particular mediante la eliminación de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1321 –
+oportunidades entre mujeres y hombres, en particular mediante la eliminación de la 
 discriminación de la mujer, sea cual fuere su circunstancia o condición, en cualesquiera de 
 los ámbitos de la vida y, singularmente, en las esferas política, civil, laboral, económica, 
 social y cultural para, en el desarrollo de los artículos 9.2 y 14 de la Constitución, alcanzar 
@@ -2978,9 +2830,7 @@ manera menos favorable que otra en situación comparable.
 disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en 
 desventaja particular con respecto a personas del otro, salvo que dicha disposición, criterio o 
 práctica puedan justificarse objetivamente en atención a una finalidad legítima y que los 
-medios para alcanzar dicha finalidad sean necesarios y adecuados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1322 –
+medios para alcanzar dicha finalidad sean necesarios y adecuados. 
 3. En cualquier caso, se considera discriminatoria toda orden de discriminar, directa o 
 indirectamente, por razón de sexo.
 
@@ -3017,7 +2867,7 @@ efectivas y proporcionadas al perjuicio sufrido, así como, en su caso, a travé
 eficaz y disuasorio de sanciones que prevenga la realización de conductas discriminatorias.
 
 ## Ficha `sub_div_028` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:88573cf3381b · fuente: - · ingesta: - -->
+<!-- hash:6045dbe1da96 · fuente: - · ingesta: - -->
 
 Artículo 26.  La igualdad en el ámbito de la creación y producción artística e intelectual.
 1. Las autoridades públicas, en el ámbito de sus competencias, velarán por hacer 
@@ -3070,9 +2920,7 @@ e) La presencia equilibrada de mujeres y hombres en los puestos directivos y de
 responsabilidad profesional del conjunto del Sistema Nacional de Salud.
 f) La obtención y el tratamiento desagregados por sexo, siempre que sea posible, de los 
 datos contenidos en registros, encuestas, estadísticas u otros sistemas de información 
-médica y sanitaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1327 –
+médica y sanitaria. 
 
 Artículo 28.  Sociedad de la Información.
 1. Todos los programas públicos de desarrollo de la Sociedad de la Información 
@@ -3117,7 +2965,7 @@ dirigidas a la mujer rural, y la aplicación de soluciones alternativas tecnoló
 extensión de estas tecnologías no sea posible.
 
 ## Ficha `sub_div_029` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:9d6ef02f48b5 · fuente: - · ingesta: - -->
+<!-- hash:d33a00271751 · fuente: - · ingesta: - -->
 
 Artículo 31.  Políticas urbanas, de ordenación territorial y vivienda.
 1. Las políticas y planes de las Administraciones públicas en materia de acceso a la 
@@ -3132,9 +2980,7 @@ las mujeres en situación de necesidad o en riesgo de exclusión, y de las que h
 víctimas de la violencia de género, en especial cuando, en ambos casos, tengan hijos 
 menores exclusivamente a su cargo.
 3. Las Administraciones públicas tendrán en cuenta en el diseño de la ciudad, en las 
-políticas urbanas, en la definición y ejecución del planeamiento urbanístico, la perspectiva de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1328 –
+políticas urbanas, en la definición y ejecución del planeamiento urbanístico, la perspectiva de 
 género, utilizando para ello, especialmente, mecanismos e instrumentos que fomenten y 
 favorezcan la participación ciudadana y la transparencia.
 
@@ -3190,9 +3036,7 @@ Las Administraciones públicas, en los planes estratégicos de subvenciones que 
 en el ejercicio de sus competencias, determinarán los ámbitos en que, por razón de la 
 existencia de una situación de desigualdad de oportunidades entre mujeres y hombres, las 
 bases reguladoras de las correspondientes subvenciones puedan incluir la valoración de 
-actuaciones de efectiva consecución de la igualdad por parte de las entidades solicitantes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1329 –
+actuaciones de efectiva consecución de la igualdad por parte de las entidades solicitantes. 
 A estos efectos podrán valorarse, entre otras, las medidas de conciliación de la vida 
 personal, laboral y familiar, de responsabilidad social de la empresa, o la obtención del 
 distintivo empresarial en materia de igualdad regulado en el Capítulo IV del Título IV de la 
@@ -3221,7 +3065,7 @@ grupos de mujeres para identificar sus necesidades e intereses en el ámbito de 
 comunicación.
 
 ## Ficha `sub_div_030` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:89e9317c471d · fuente: - · ingesta: - -->
+<!-- hash:5e588d22b15b · fuente: - · ingesta: - -->
 
 Artículo 46.  Concepto y contenido de los planes de igualdad de las empresas.
 1. Los planes de igualdad de las empresas son un conjunto ordenado de medidas, 
@@ -3252,9 +3096,7 @@ este apartado, así como los datos del Registro regulados en el artículo 28, ap
 Estatuto de los Trabajadores.
 3. Los planes de igualdad incluirán la totalidad de una empresa, sin perjuicio del 
 establecimiento de acciones especiales adecuadas respecto a determinados centros de 
-trabajo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1332 –
+trabajo. 
 4. Se crea un Registro de Planes de Igualdad de las Empresas, como parte de los 
 Registros de convenios y acuerdos colectivos de trabajo dependientes de la Dirección 
 General de Trabajo del Ministerio de Trabajo, Migraciones y Seguridad Social y de las 
@@ -3308,9 +3150,7 @@ los productos y servicios prestados.
 3. Reglamentariamente, se determinarán la denominación de este distintivo, el 
 procedimiento y las condiciones para su concesión, las facultades derivadas de su obtención 
 y las condiciones de difusión institucional de las empresas que lo obtengan y de las políticas 
-de igualdad aplicadas por ellas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1333 –
+de igualdad aplicadas por ellas. 
 4. Para la concesión de este distintivo se tendrán en cuenta, entre otros criterios, la 
 presencia equilibrada de mujeres y hombres en los órganos de dirección y en los distintos 
 grupos y categorías profesionales de la empresa, la adopción de planes de igualdad u otras 
@@ -3326,7 +3166,7 @@ CAPÍTULO I
 Criterios de actuación de las Administraciones públicas
 
 ## Ficha `sub_div_031` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:3b2e6fab6b51 · fuente: - · ingesta: - -->
+<!-- hash:21cd57de79c1 · fuente: - · ingesta: - -->
 
 Artículo 51.  Criterios de actuación de las Administraciones públicas.
 Las Administraciones públicas, en el ámbito de sus respectivas competencias y en 
@@ -3362,9 +3202,7 @@ del Estado y de los organismos públicos vinculados o dependientes de ella respo
 principio de presencia equilibrada de mujeres y hombres, salvo por razones fundadas y 
 objetivas, debidamente motivadas.
 Asimismo, la representación de la Administración General del Estado y de los 
-organismos públicos vinculados o dependientes de ella en las comisiones de valoración de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1334 –
+organismos públicos vinculados o dependientes de ella en las comisiones de valoración de 
 méritos para la provisión de puestos de trabajo se ajustará al principio de composición 
 equilibrada de ambos sexos.
 
@@ -3417,16 +3255,14 @@ Artículo 59.  Vacaciones.
 Sin perjuicio de las mejoras que pudieran derivarse de acuerdos suscritos entre la 
 Administración General del Estado o los organismos públicos vinculados o dependientes de 
 ella con la representación de los empleados y empleadas al servicio de la Administración 
-Pública, cuando el periodo de vacaciones coincida con una incapacidad temporal derivada NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1335 –
+Pública, cuando el periodo de vacaciones coincida con una incapacidad temporal derivada 
 del embarazo, parto o lactancia natural, o con el permiso de maternidad, o con su ampliación 
 por lactancia, la empleada pública tendrá derecho a disfrutar las vacaciones en fecha 
 distinta, aunque haya terminado el año natural al que correspondan.
 Gozarán de este mismo derecho quienes estén disfrutando de permiso de paternidad.
 
 ## Ficha `sub_div_032` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:41019db8b062 · fuente: - · ingesta: - -->
+<!-- hash:e0925ac28a17 · fuente: - · ingesta: - -->
 
 Artículo 38.  Agencia EFE.
 1. En el ejercicio de sus actividades, la Agencia EFE velará por el respeto del principio 
@@ -3450,9 +3286,7 @@ evitando cualquier forma de discriminación.
 2. Las Administraciones públicas promoverán la adopción por parte de los medios de 
 comunicación de acuerdos de autorregulación que contribuyan al cumplimiento de la 
 legislación en materia de igualdad entre mujeres y hombres, incluyendo las actividades de 
-venta y publicidad que en aquellos se desarrollen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1330 –
+venta y publicidad que en aquellos se desarrollen. 
 
 Artículo 40.  Autoridad audiovisual.
 Las Autoridades a las que corresponda velar por que los medios audiovisuales cumplan 
@@ -3496,9 +3330,7 @@ responsabilidades familiares, evitando toda discriminación basada en su ejercic
 la normativa laboral y de Seguridad Social.
 3. Para contribuir a un reparto más equilibrado de las responsabilidades familiares, se 
 reconoce a los padres el derecho a un permiso y una prestación por paternidad, en los 
-términos previstos en la normativa laboral y de Seguridad Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1331 –
+términos previstos en la normativa laboral y de Seguridad Social. 
 CAPÍTULO III
 Los planes de igualdad de las empresas y otras medidas de promoción de la 
 igualdad
@@ -3525,7 +3357,7 @@ que se fijen en el indicado acuerdo.
 empresas, previa consulta a la representación legal de los trabajadores y trabajadoras.
 
 ## Ficha `sub_div_033` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:2f2b88c64eaa · fuente: - · ingesta: - -->
+<!-- hash:4e05046acfde · fuente: - · ingesta: - -->
 
 Artículo 60.  Acciones positivas en las actividades de formación.
 1. Con el objeto de actualizar los conocimientos de los empleados y empleadas públicas, 
@@ -3576,9 +3408,7 @@ y retribuciones promediadas de su personal.
 Artículo 64.  Plan de Igualdad en la Administración General del Estado y en los organismos 
 públicos vinculados o dependientes de ella.
 El Gobierno aprobará, al inicio de cada legislatura, un Plan para la Igualdad entre 
-mujeres y hombres en la Administración General del Estado y en los organismos públicos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1336 –
+mujeres y hombres en la Administración General del Estado y en los organismos públicos 
 vinculados o dependientes de ella. El Plan establecerá los objetivos a alcanzar en materia de 
 promoción de la igualdad de trato y oportunidades en el empleo público, así como las 
 estrategias o medidas a adoptar para su consecución. El Plan será objeto de negociación, y 
@@ -3620,7 +3450,7 @@ TÍTULO VI
 Igualdad de trato en el acceso a bienes y servicios y su suministro
 
 ## Ficha `sub_div_034` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:6a85b01e3fd0 · fuente: - · ingesta: - -->
+<!-- hash:7a6f8715991a · fuente: - · ingesta: - -->
 
 seis meses desde la publicación del Real Decreto, unas directrices sobre evaluación del
 
@@ -3672,11 +3502,7 @@ La aplicación del protocolo de actuación sobre medidas relativas al acoso sexu
 
 razón de sexo regulado en el artículo 62 de esta Ley tendrá lugar en el plazo de seis meses
 
-desde la entrada en vigor del Real Decreto que lo apruebe.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1343 –
+desde la entrada en vigor del Real Decreto que lo apruebe. 
 
 Disposición final séptima.  Medidas para posibilitar los permisos de maternidad y
 
@@ -3694,14 +3520,10 @@ La presente Ley entrará en vigor el día siguiente al de su publicación en el 
 
 del Estado, con excepción de lo previsto en el artículo 71.2, que lo hará el 31 de diciembre
 
-de 2008.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1344 –
+de 2008.
 
 ## Ficha `sub_div_035` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:6f24407dafb9 · fuente: - · ingesta: - -->
+<!-- hash:08330639856d · fuente: - · ingesta: - -->
 
 Artículo 69.  Igualdad de trato en el acceso a bienes y servicios.
 1. Todas las personas físicas o jurídicas que, en el sector público o en el privado, 
@@ -3711,9 +3533,7 @@ consiguientes, al cumplimiento del principio de igualdad de trato entre mujeres 
 evitando discriminaciones, directas o indirectas, por razón de sexo.
 2. Lo previsto en el apartado anterior no afecta a la libertad de contratación, incluida la 
 libertad de la persona de elegir a la otra parte contratante, siempre y cuando dicha elección 
-no venga determinada por su sexo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1337 –
+no venga determinada por su sexo. 
 3. No obstante lo dispuesto en los apartados anteriores, serán admisibles las diferencias 
 de trato en el acceso a bienes y servicios cuando estén justificadas por un propósito legítimo 
 y los medios para lograrlo sean adecuados y necesarios.
@@ -3763,9 +3583,7 @@ materia de igualdad, de acuerdo con las condiciones establecidas en la legislaci
 de publicidad.
 El Instituto de la Mujer, u órganos equivalentes de las Comunidades Autónomas, estarán 
 legitimados para ejercer la acción de cesación cuando consideren que pudiera haberse 
-incurrido en supuestos de publicidad engañosa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-– 1338 –
+incurrido en supuestos de publicidad engañosa. 
 
 Artículo 75.  Participación de las mujeres en los Consejos de administración de las 
 sociedades mercantiles.
@@ -3802,7 +3620,7 @@ e) Velar por el cumplimiento de esta Ley y por la aplicación efectiva del princ
 igualdad.
 
 ## Ficha `sub_div_036` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:3a76329d6106 · fuente: - · ingesta: - -->
+<!-- hash:956aa4e2c7ed · fuente: - · ingesta: - -->
 
 Artículo 78.  Consejo de Participación de la Mujer.
 
@@ -3830,11 +3648,7 @@ mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de
 
 no superen el sesenta por ciento ni sean menos del cuarenta por ciento.
 
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1339 –
+[ . . . ] 
 
 Disposición adicional décima.  Fondo en materia de Sociedad de la información.
 
@@ -3928,11 +3742,7 @@ en materia de igualdad regulado en el capítulo IV del título IV de esta Ley, l
 
 convalidación de las calificaciones atribuidas a las empresas conforme a la normativa
 
-anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1340 –
+anterior. 
 
 Disposición transitoria tercera.  Régimen transitorio de procedimientos.
 
@@ -3942,15 +3752,8 @@ entrada en vigor de esta Ley no les será de aplicación la misma, rigiéndose p
 
 anterior.
 
-Disposición transitoria cuarta.  Régimen de aplicación del deber de negociar en materia
-
-de igualdad.
-
-Lo dispuesto en el artículo 85 del Estatuto de los Trabajadores en materia de igualdad,
-
-según la redacción dada por esta Ley, será de aplicación en la negociación subsiguiente a la
-
-primera denuncia del convenio que se produzca a partir de la entrada en vigor de la misma.
+Disposición transitoria cuarta. Régimen de aplicación del deber de negociar en materia de igualdad.
+Lo dispuesto en el artículo 85 del Estatuto de los Trabajadores en materia de igualdad, según la redacción dada por esta Ley, será de aplicación en la negociación subsiguiente a la primera denuncia del convenio que se produzca a partir de la entrada en vigor de la misma.
 
 Disposición transitoria quinta.  Tablas de mortalidad y supervivencia.
 
@@ -3991,9 +3794,7 @@ artículo 124 y la disposición adicional cuadragésimo cuarta del texto refundi
 General de la Seguridad Social, aprobado por Real Decreto Legislativo 1/1994, de 20 de
 
 ## Ficha `sub_div_037` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:f4e6f3d07ac1 · fuente: - · ingesta: - -->
-
-§ 32
+<!-- hash:56764c255159 · fuente: - · ingesta: - -->
 
 Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección
 
@@ -4066,8 +3867,6 @@ existiendo hoy una mayor conciencia que en épocas anteriores sobre ésta, graci
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1345 –
 
 buena medida, al esfuerzo realizado por las organizaciones de mujeres en su lucha contra
 
@@ -4176,7 +3975,7 @@ civiles, incluyendo la debida formación de los operadores sanitarios, policiale
 responsables de la obtención de pruebas y de la aplicación de la ley.
 
 ## Ficha `sub_div_038` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:0b7b9904bee0 · fuente: - · ingesta: - -->
+<!-- hash:1a3532567427 · fuente: - · ingesta: - -->
 
 junio, será de aplicación para las prestaciones que se causen a partir de la entrada en vigor
 
@@ -4208,11 +4007,7 @@ El Gobierno, en el presente año 2007, desarrollará reglamentariamente la Ley d
 
 Impacto de Género con la precisión de los indicadores que deben tenerse en cuenta para la
 
-elaboración de dicho informe.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1341 –
+elaboración de dicho informe. 
 
 Disposición transitoria décima primera.
 
@@ -4316,11 +4111,7 @@ Las disposiciones adicionales tercera a séptima y décima tercera se dictan en 
 
 de las competencias sobre legislación procesal, de acuerdo con el artículo 149.1.6.ª de la
 
-Constitución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 31  Ley Orgánica para la igualdad efectiva de mujeres y hombres
-
-– 1342 –
+Constitución. 
 
 4. El resto de los preceptos de esta Ley son de aplicación a la Administración General
 
@@ -4359,7 +4150,7 @@ seguridad y salud en el trabajo de la trabajadora embarazada, que haya dado a lu
 período de lactancia. El Ministerio de Trabajo y Asuntos Sociales elaborará, en el plazo de
 
 ## Ficha `sub_div_039` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:e40d0be12350 · fuente: - · ingesta: - -->
+<!-- hash:54924a75d9b8 · fuente: - · ingesta: - -->
 
 sanción penal cuando la lesión se produzca contra quien sea o haya sido la esposa del
 
@@ -4423,11 +4214,7 @@ penales por parte de los Jueces Civiles. Estos Juzgados conocerán de la instruc
 
 su caso, del fallo de las causas penales en materia de violencia sobre la mujer, así como de
 
-aquellas causas civiles relacionadas, de forma que unas y otras en la primera instancia sean NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1348 –
+aquellas causas civiles relacionadas, de forma que unas y otras en la primera instancia sean 
 
 objeto de tratamiento procesal ante la misma sede. Con ello se asegura la mediación
 
@@ -4522,17 +4309,13 @@ necesarias para el desarrollo normativo de sus preceptos.
 TÍTULO PRELIMINAR
 
 ## Ficha `sub_div_040` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:618af84328f3 · fuente: - · ingesta: - -->
+<!-- hash:a1bb77d4c6ae · fuente: - · ingesta: - -->
 
 Se establecen igualmente medidas de sensibilización e intervención en el ámbito
 
 sanitario para optimizar la detección precoz y la atención física y psicológica de las víctimas,
 
-en coordinación con otras medidas de apoyo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1346 –
+en coordinación con otras medidas de apoyo. 
 
 Las situaciones de violencia sobre la mujer afectan también a los menores que se
 
@@ -4644,11 +4427,7 @@ Se regulan, igualmente, medidas de apoyo económico, modificando el Real Decreto
 
 Legislativo 1/1994, de 20 de junio, por el que se aprueba el texto refundido de la Ley General
 
-de la Seguridad Social, para que las víctimas de la violencia de género generen derecho a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1347 –
+de la Seguridad Social, para que las víctimas de la violencia de género generen derecho a la 
 
 situación legal de desempleo cuando resuelvan o suspendan voluntariamente su contrato de
 
@@ -4701,7 +4480,7 @@ En su título IV la Ley introduce normas de naturaleza penal, mediante las que s
 pretende incluir, dentro de los tipos agravados de lesiones, uno específico que incremente la
 
 ## Ficha `sub_div_041` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:7ae68e577638 · fuente: - · ingesta: - -->
+<!-- hash:361eaf45ca07 · fuente: - · ingesta: - -->
 
 Artículo 19.  Derecho a la atención integral.
 1. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de 
@@ -4758,23 +4537,19 @@ víctimas de violencia vicaria.
 el respeto, en todo caso, a las decisiones que ellas tomen en relación a su atención 
 sanitaria.
 3. Asimismo, se establecerán medidas específicas para la detección, intervención y 
-asistencia en situaciones de violencia contra mujeres con discapacidad, mujeres con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1355 –
+asistencia en situaciones de violencia contra mujeres con discapacidad, mujeres con 
 problemas de salud mental, adicciones u otras problemáticas u otros casos de adicciones 
 derivadas o añadidas a la violencia.
 
 ## Ficha `sub_div_042` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:d9b9f4201b45 · fuente: - · ingesta: - -->
+<!-- hash:3031b86c8221 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de la Ley.
 1. La presente Ley tiene por objeto actuar contra la violencia que, como manifestación de 
 la discriminación, la situación de desigualdad y las relaciones de poder de los hombres sobre 
 las mujeres, se ejerce sobre éstas por parte de quienes sean o hayan sido sus cónyuges o 
 de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun 
-sin convivencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1349 –
+sin convivencia. 
 2. Por esta ley se establecen medidas de protección integral cuya finalidad es prevenir, 
 sancionar y erradicar esta violencia y prestar asistencia a las mujeres, a sus hijos menores y 
 a los menores sujetos a su tutela, o guarda y custodia, víctimas de esta violencia.
@@ -4827,9 +4602,7 @@ Artículo 3.  Planes de sensibilización.
 1. Desde la responsabilidad del Gobierno del Estado y de manera inmediata a la entrada 
 en vigor de esta ley, con la consiguiente dotación presupuestaria, se pondrá en marcha un 
 Plan Estatal de Sensibilización y Prevención de la Violencia de Género con carácter 
-permanente que como mínimo recoja los siguientes elementos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1350 –
+permanente que como mínimo recoja los siguientes elementos: 
 a) Que introduzca en el escenario social las nuevas escalas de valores basadas en el 
 respeto de los derechos y libertades fundamentales y de la igualdad entre hombres y 
 mujeres, así como en el ejercicio de la tolerancia y de la libertad dentro de los principios 
@@ -4855,7 +4628,7 @@ CAPÍTULO I
 En el ámbito educativo
 
 ## Ficha `sub_div_043` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:c5a4d8be12c8 · fuente: - · ingesta: - -->
+<!-- hash:d258b3d7b19c · fuente: - · ingesta: - -->
 
 Artículo 4.  Principios y valores del sistema educativo.
 1. El sistema educativo español incluirá entre sus fines la formación en el respeto de los 
@@ -4882,9 +4655,7 @@ actividades en la resolución pacífica de conflictos y fomentar el respeto a la
 personas y a la igualdad entre hombres y mujeres.
 7. Las Universidades incluirán y fomentarán en todos los ámbitos académicos la 
 formación, docencia e investigación en igualdad de género y no discriminación de forma 
-transversal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1351 –
+transversal. 
 
 Artículo 5.  Escolarización inmediata en caso de violencia de género.
 Las Administraciones competentes deberán prever la escolarización inmediata de los 
@@ -4936,9 +4707,7 @@ Artículo 11.
 El Ente público al que corresponda velar para que los medios audiovisuales cumplan sus 
 obligaciones adoptará las medidas que procedan para asegurar un tratamiento de la mujer 
 conforme con los principios y valores constitucionales, sin perjuicio de las posibles 
-actuaciones por parte de otras entidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1352 –
+actuaciones por parte de otras entidades. 
 
 Artículo 12.  Titulares de la acción de cesación y rectificación.
 La Delegación Especial del Gobierno contra la Violencia sobre la Mujer , el Instituto de la 
@@ -4958,7 +4727,7 @@ mecanismos de control preventivo y de resolución extrajudicial de controversias
 contribuyan al cumplimiento de la legislación publicitaria.
 
 ## Ficha `sub_div_044` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:d12498b60eb5 · fuente: - · ingesta: - -->
+<!-- hash:4ef39c13af46 · fuente: - · ingesta: - -->
 
 Artículo 14.  
 Los medios de comunicación fomentarán la protección y salvaguarda de la igualdad 
@@ -4993,9 +4762,7 @@ plazo de un año desde la entrada en vigor de la presente Ley, una Comisión con
 Violencia de Género que apoye técnicamente y oriente la planificación de las medidas 
 sanitarias contempladas en este capítulo, evalúe y proponga las necesarias para la 
 aplicación del protocolo sanitario y cualesquiera otras medidas que se estimen precisas para 
-que el sector sanitario contribuya a la erradicación de esta forma de violencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1353 –
+que el sector sanitario contribuya a la erradicación de esta forma de violencia. 
 La Comisión contra la Violencia de Género del Consejo Interterritorial del Sistema 
 Nacional de Salud estará compuesta por representantes de todas las Comunidades 
 Autónomas con competencia en la materia.
@@ -5046,12 +4813,10 @@ aumentativos.
 violencia de género que por sus circunstancias personales y sociales puedan tener una 
 mayor dificultad para el acceso integral a la información, tengan garantizado el ejercicio 
 efectivo de este derecho. La información deberá ser accesible para las mujeres que 
-desconozcan el castellano o, en su caso, la otra lengua oficial de su territorio de residencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1354 –
+desconozcan el castellano o, en su caso, la otra lengua oficial de su territorio de residencia.
 
 ## Ficha `sub_div_045` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:b76684383318 · fuente: - · ingesta: - -->
+<!-- hash:845025ecbb31 · fuente: - · ingesta: - -->
 
 Artículo 20.  Asistencia jurídica.
 1. Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico 
@@ -5104,9 +4869,7 @@ Social y de desempleo.
 3. Las empresas que formalicen contratos de interinidad, para sustituir a trabajadoras 
 víctimas de violencia de género que hayan suspendido su contrato de trabajo o ejercitado su 
 derecho a la movilidad geográfica o al cambio de centro de trabajo, tendrán derecho a una 
-bonificación del 100 por 100 de las cuotas empresariales a la Seguridad Social por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1356 –
+bonificación del 100 por 100 de las cuotas empresariales a la Seguridad Social por 
 contingencias comunes, durante todo el período de suspensión de la trabajadora sustituida o 
 durante seis meses en los supuestos de movilidad geográfica o cambio de centro de trabajo. 
 Cuando se produzca la reincorporación, ésta se realizará en las mismas condiciones 
@@ -5138,7 +4901,7 @@ Este programa incluirá medidas para favorecer el inicio de una nueva actividad 
 cuenta propia.
 
 ## Ficha `sub_div_046` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:00fcf45c382a · fuente: - · ingesta: - -->
+<!-- hash:3c2b48460ab8 · fuente: - · ingesta: - -->
 
 Artículo 69.  Mantenimiento de las medidas de protección y seguridad.
 
@@ -5178,11 +4941,7 @@ afectividad, aun sin convivencia, no le será abonable, en ningún caso, la pens
 
 orfandad de la que pudieran ser beneficiarios sus hijos dentro del Sistema Público de
 
-Pensiones, salvo que, en su caso, hubiera mediado reconciliación entre aquellos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1363 –
+Pensiones, salvo que, en su caso, hubiera mediado reconciliación entre aquellos. 
 
 3. No tendrá la consideración de beneficiario, a título de víctima indirecta, de las ayudas
 
@@ -5276,11 +5035,7 @@ repercusiones económicas de la aplicación de esta Ley. Dichos informes serán 
 
 al Ministerio de Economía y Hacienda que los trasladará al Consejo de Política Fiscal y
 
-Financiera.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1364 –
+Financiera. 
 
 Disposición adicional decimoquinta.  Convenios en materia de vivienda.
 
@@ -5319,7 +5074,7 @@ En el marco de la protección contra la violencia económica en los términos pr
 esta ley, el Estado garantizará el pago de alimentos reconocidos e impagados a favor de los
 
 ## Ficha `sub_div_047` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:4f927f5c5592 · fuente: - · ingesta: - -->
+<!-- hash:7604fde85d7a · fuente: - · ingesta: - -->
 
 Artículo 31.  Fuerzas y Cuerpos de Seguridad.
 1. El Gobierno establecerá, en las Fuerzas y Cuerpos de Seguridad del Estado, unidades 
@@ -5349,9 +5104,7 @@ las Fuerzas y Cuerpos de Seguridad y los servicios sociales y organismos de igua
 2. En desarrollo de dichos planes, se articularán protocolos de actuación que determinen 
 los procedimientos que aseguren una actuación global e integral de las distintas 
 administraciones y servicios implicados, y que garanticen la actividad probatoria en los 
-procesos que se sigan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1360 –
+procesos que se sigan. 
 3. Las administraciones con competencias sanitarias promoverán la aplicación, 
 permanente actualización y difusión de protocolos que contengan pautas uniformes de 
 actuación sanitaria, tanto en el ámbito público como privado, y en especial, del Protocolo 
@@ -5393,9 +5146,7 @@ formación de Jueces y Magistrados, Fiscales, Secretarios Judiciales, Fuerzas y 
 Seguridad y Médicos Forenses. En todo caso, en los cursos de formación anteriores se 
 introducirá el enfoque de la discapacidad de las víctimas y se tendrá en cuenta la violencia 
 vicaria.
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1361 –
+[ . . . ] 
 CAPÍTULO IV
 Medidas judiciales de protección y de seguridad de las víctimas
 
@@ -5418,7 +5169,7 @@ la Mujer y, en su caso, el Juez de Guardia, actuarán de conformidad con lo disp
 artículo 544 ter de la Ley de Enjuiciamiento Criminal.
 
 ## Ficha `sub_div_048` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:28cf9e139c69 · fuente: - · ingesta: - -->
+<!-- hash:38e9aae75e73 · fuente: - · ingesta: - -->
 
 Artículo 28 ter.  Medidas para garantizar el derecho a la reparación.
 1. Las víctimas de violencia de género tienen derecho a la reparación, lo que comprende 
@@ -5465,9 +5216,7 @@ Macroencuesta de Violencia contra las Mujeres. Asimismo, coordinará e impulsar�
 acciones se realicen en dicha materia, trabajando en colaboración y coordinación con las 
 administraciones con competencia en la materia.
 2. La persona titular de la Delegación del Gobierno contra la Violencia de Género estará 
-legitimada ante los órganos jurisdiccionales para intervenir en defensa de los derechos y de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1359 –
+legitimada ante los órganos jurisdiccionales para intervenir en defensa de los derechos y de 
 los intereses tutelados en esta ley en colaboración y coordinación con las administraciones 
 con competencias en la materia.
 3. Reglamentariamente se determinará el rango y las funciones concretas de la persona 
@@ -5496,7 +5245,7 @@ usuarios, y las organizaciones de mujeres con implantación en todo el territori
 así como de las organizaciones empresariales y sindicales más representativas.
 
 ## Ficha `sub_div_049` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:24f88125f300 · fuente: - · ingesta: - -->
+<!-- hash:f5cfe29787a7 · fuente: - · ingesta: - -->
 
 Artículo 23.  Acreditación de situaciones de violencia de género.
 Las situaciones de violencia de género que dan lugar al reconocimiento de los derechos 
@@ -5521,9 +5270,7 @@ Derechos de las funcionarias públicas
 Artículo 24.  Ámbito de los derechos.
 La funcionaria víctima de violencia de género tendrá derecho a la reducción o a la 
 reordenación de su tiempo de trabajo, a la movilidad geográfica de centro de trabajo y a la 
-excedencia en los términos que se determinen en su legislación específica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1357 –
+excedencia en los términos que se determinen en su legislación específica. 
 
 Artículo 25.  Justificación de las faltas de asistencia.
 Las ausencias totales o parciales al trabajo motivadas por la situación física o psicológica 
@@ -5573,9 +5320,7 @@ Las mujeres víctimas de violencia de género serán consideradas colectivos pri
 en el acceso a viviendas protegidas y residencias públicas para mayores, en los términos 
 que determine la legislación aplicable.
 CAPÍTULO V
-Derecho a la reparaciónNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1358 –
+Derecho a la reparación 
 
 Artículo 28 bis.  Alcance y garantía del derecho.
 Las víctimas de violencia de género tienen derecho a la reparación, lo que comprende la 
@@ -5584,7 +5329,7 @@ necesarias para su completa recuperación física, psíquica y social, las accio
 reparación simbólica y las garantías de no repetición.
 
 ## Ficha `sub_div_050` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:10b9b2a35b75 · fuente: - · ingesta: - -->
+<!-- hash:40fb09218bb4 · fuente: - · ingesta: - -->
 
 Artículo 63.  De la protección de datos y las limitaciones a la publicidad.
 1. En las actuaciones y procedimientos relacionados con la violencia de género se 
@@ -5616,9 +5361,7 @@ lugar.
 5. El Juez podrá prohibir al inculpado toda clase de comunicación con la persona o 
 personas que se indique, bajo apercibimiento de incurrir en responsabilidad penal.
 6. Las medidas a que se refieren los apartados anteriores podrán acordarse acumulada 
-o separadamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-– 1362 –
+o separadamente. 
 
 Artículo 65.  De las medidas de suspensión de la patria potestad o la custodia de menores.
 El Juez podrá suspender para el inculpado por violencia de género el ejercicio de la 
@@ -5654,11 +5397,7 @@ caso, con intervención del Ministerio Fiscal y respeto de los principios de con
 audiencia y defensa.
 
 ## Ficha `sub_div_051` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:df7587b2d292 · fuente: - · ingesta: - -->
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1367 –
+<!-- hash:3fb9da9a1210 · fuente: - · ingesta: - -->
 
 Provincia Partido judicial número Exclusivos Compatibles Categoría del titular
 
@@ -5798,11 +5537,7 @@ Asturias.
 
 13 – 1
 
-14 – 1  NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1368 –
+14 – 1 
 
 Provincia Partido judicial número Exclusivos Compatibles Categoría del titular
 
@@ -5942,11 +5677,7 @@ León.
 
 1 – 1
 
-2 – 1  NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1369 –
+2 – 1 
 
 Provincia Partido judicial número Exclusivos Compatibles Categoría del titular
 
@@ -6086,11 +5817,7 @@ ra.
 
 3 – 1
 
-Toledo.     NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1370 –
+Toledo. 
 
 Provincia Partido judicial número Exclusivos Compatibles Categoría del titular
 
@@ -6230,11 +5957,7 @@ a
 
 Alicante/
 
-Alacant.    NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1371 –
+Alacant. 
 
 Provincia Partido judicial número Exclusivos Compatibles Categoría del titular
 
@@ -6642,7 +6365,7 @@ nacional 14 421»  NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINIS
 – 1374 –
 
 ## Ficha `sub_div_053` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:c046d0e3e928 · fuente: - · ingesta: - -->
+<!-- hash:996b6e8d7e9a · fuente: - · ingesta: - -->
 
 hijos e hijas menores de edad en convenio judicialmente aprobado o en resolución judicial, a
 
@@ -6694,11 +6417,7 @@ Disposición derogatoria única.
 
 Quedan derogadas cuantas normas, de igual o inferior rango, se opongan a lo
 
-establecido en la presente Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1365 –
+establecido en la presente Ley. 
 
 Disposición final primera.  Referencias normativas.
 
@@ -6782,11 +6501,7 @@ La presente Ley Orgánica entrará en vigor a los treinta días de su publicaci�
 
 «Boletín Oficial del Estado», salvo lo dispuesto en los títulos IV y V, que lo hará a los seis
 
-meses.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 32  Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género
-
-– 1366 –
+meses. 
 
 ANEXO
 
@@ -6916,12 +6631,10 @@ Jaén.
 
 4 – 1
 
-5 – 1  NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+5 – 1
 
 ## Ficha `sub_div_054` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:e7b97e37049b · fuente: - · ingesta: - -->
-
-§ 33
+<!-- hash:6c7452eb3640 · fuente: - · ingesta: - -->
 
 Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no
 
@@ -6994,8 +6707,6 @@ Eliminación de todas las Formas de Discriminación Racial de 1965, la Declaraci
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1375 –
 
 Eliminación de todas las Formas de Intolerancia y Discriminación fundadas en la Religión o
 
@@ -7102,7 +6813,7 @@ importante corpus normativo de protección frente a la discriminación: la Direc
 independientemente de su origen racial o étnico, la Directiva 2000/78/CE, relativa al
 
 ## Ficha `sub_div_055` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:7eac47ca6a8e · fuente: - · ingesta: - -->
+<!-- hash:9430eef3806c · fuente: - · ingesta: - -->
 
 con éxito un proceso de apertura y respeto de la diversidad y pluralidad, que ha conllevado
 
@@ -7176,11 +6887,7 @@ III. Principios, objetivos, medios y estructura
 
 Son principios inspiradores de esta ley el establecimiento de un marco legal adecuado
 
-para la prevención, atención y eliminación de todas las formas de discriminación, el impulso NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1378 –
+para la prevención, atención y eliminación de todas las formas de discriminación, el impulso 
 
 de la aplicación transversal de la igualdad de trato en la formulación, ejecución y evaluación
 
@@ -7277,7 +6984,7 @@ Discapacidad, ratificada por España, junto con su Protocolo Facultativo, en nov
 2007 y en vigor en el Estado español desde el 3 de mayo de 2008.
 
 ## Ficha `sub_div_056` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:28941fd22e7d · fuente: - · ingesta: - -->
+<!-- hash:80e2ffa4fa39 · fuente: - · ingesta: - -->
 
 Igualmente, la Ley 13/2005, de 1 de julio, que modifica el Código Civil en materia de
 
@@ -7297,11 +7004,7 @@ discriminación por cualquier motivo y en todos los ámbitos previstos en la ley
 
 Por último, la ley se caracteriza por ser integral respecto de los motivos de
 
-discriminación, tal y como se refleja en su Título Preliminar, que establece los ámbitos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1379 –
+discriminación, tal y como se refleja en su Título Preliminar, que establece los ámbitos 
 
 objetivo y subjetivo de aplicación. Por lo que respecta al ámbito subjetivo, toma como
 
@@ -7415,11 +7118,7 @@ inteligencia artificial y mecanismos de toma de decisión automatizados.
 
 El Título II fija en su Capítulo I las garantías del derecho a la igualdad de trato y no
 
-discriminación definiendo qué medidas de protección comprende, ofreciendo como NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1380 –
+discriminación definiendo qué medidas de protección comprende, ofreciendo como 
 
 pretensiones posibles de la acción, la declaración de nulidad, cese, reparación, prevención,
 
@@ -7440,7 +7139,7 @@ campo, por la dificultad de su obtención. Por otro lado, prevé el fomento de l
 especializada en esta materia de los miembros del Ministerio Fiscal. En su Capítulo II,
 
 ## Ficha `sub_div_057` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:f8035c46cd80 · fuente: - · ingesta: - -->
+<!-- hash:9fa33d76565a · fuente: - · ingesta: - -->
 
 establecimiento de un marco general para la igualdad de trato en el empleo y la ocupación,
 
@@ -7450,11 +7149,7 @@ igualdad de trato entre hombres y mujeres en asuntos de empleo y ocupación, que
 
 refundir el amplio corpus normativo desarrollado en el ámbito de la igualdad entre mujeres y
 
-hombres en el ámbito del empleo, la Directiva 2010/41/UE, sobre la aplicación del principio NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1376 –
+hombres en el ámbito del empleo, la Directiva 2010/41/UE, sobre la aplicación del principio 
 
 de igualdad de trato entre hombres y mujeres que ejercen una actividad autónoma, y por la
 
@@ -7568,11 +7263,7 @@ han ido desarrollando una serie de estrategias y documentos políticos que conte
 
 sus objetivos la aplicación práctica del principio de igualdad de trato y no discriminación,
 
-entre las que cabe destacar, el compromiso estratégico para la igualdad de género, la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1377 –
+entre las que cabe destacar, el compromiso estratégico para la igualdad de género, la 
 
 Estrategia Europea sobre los derechos de las personas con discapacidad 2021-2030, la
 
@@ -7609,7 +7300,7 @@ para abordar los retos que tiene por delante en materia de inclusión, ciudadan�
 derechos humanos y libertades fundamentales, sin discriminación. En España hemos vivido
 
 ## Ficha `sub_div_058` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:d659cc3ce015 · fuente: - · ingesta: - -->
+<!-- hash:49845c8e6144 · fuente: - · ingesta: - -->
 
 recoge el mandato a los poderes públicos de promoción del derecho a la igualdad de trato y
 
@@ -7697,16 +7388,12 @@ utilizadas para la comisión de los delitos discriminatorios, por lo que se faci
 
 judicial de medidas cautelares que permitan el cese inmediato y definitivo de la difusión de
 
-comportamientos discriminatorios, contrarios a la igualdad y a la dignidad de las personas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1381 –
+comportamientos discriminatorios, contrarios a la igualdad y a la dignidad de las personas. 
 
 TÍTULO PRELIMINAR
 
 ## Ficha `sub_div_059` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:d4029b97925f · fuente: - · ingesta: - -->
+<!-- hash:470bca2b5633 · fuente: - · ingesta: - -->
 
 Artículo 9.  Derecho a la igualdad de trato y no discriminación en el empleo por cuenta 
 ajena.
@@ -7759,9 +7446,7 @@ pudieran acordarse en el marco de la negociación colectiva, podrán establecers
 conjuntamente por las empresas y la representación legal de los trabajadores, objetivos y 
 mecanismos de información y evaluación periódica.
 3. La representación legal de los trabajadores y la propia empresa velarán por el 
-cumplimiento del derecho a la igualdad de trato y no discriminación en la empresa por las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1386 –
+cumplimiento del derecho a la igualdad de trato y no discriminación en la empresa por las 
 causas previstas en esta ley y, en particular, en materia de medidas de acción positiva y de 
 la consecución de sus objetivos.
 
@@ -7781,7 +7466,7 @@ discriminación por las causas previstas en esta ley en el ámbito del trabajo p
 propia.
 
 ## Ficha `sub_div_060` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:70b1adedc756 · fuente: - · ingesta: - -->
+<!-- hash:48d85dbf98f4 · fuente: - · ingesta: - -->
 
 Artículo 6.  Definiciones.
 1. Discriminación directa e indirecta.
@@ -7813,9 +7498,7 @@ b) Se produce discriminación interseccional cuando concurren o interactúan div
 causas de las previstas en esta ley, generando una forma específica de discriminación.
 c) En supuestos de discriminación múltiple e interseccional la motivación de la diferencia 
 de trato, en los términos del apartado segundo del artículo 4, debe darse en relación con 
-cada uno de los motivos de discriminación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1384 –
+cada uno de los motivos de discriminación. 
 d) Igualmente, en supuestos de discriminación múltiple e interseccional las medidas de 
 acción positiva contempladas en el apartado 7 de este artículo deberán atender a la 
 concurrencia de las diferentes causas de discriminación.
@@ -7866,15 +7549,13 @@ discriminación.
 Artículo 8.  Inducción, orden o instrucción de discriminar o de cometer una acción de 
 intolerancia.
 Es discriminatoria toda inducción, orden o instrucción de discriminar o de cometer una 
-acción de intolerancia por cualquiera de las causas establecidas en esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1385 –
+acción de intolerancia por cualquiera de las causas establecidas en esta ley. 
 CAPÍTULO II
 El derecho a la igualdad de trato y no discriminación en determinados ámbitos 
 de la vida política, económica, cultural y social
 
 ## Ficha `sub_div_061` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:9f60a82fb9ab · fuente: - · ingesta: - -->
+<!-- hash:ae1d4c9482ca · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de la ley.
 1. La presente ley tiene por objeto garantizar y promover el derecho a la igualdad de 
@@ -7928,9 +7609,7 @@ condiciones de trabajo, incluidas las retributivas y las de despido, la promoci�
 la formación para el empleo.
 b) Acceso, promoción, condiciones de trabajo y formación en el empleo público.
 c) Afiliación y participación en organizaciones políticas, sindicales, empresariales, 
-profesionales y de interés social o económico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1382 –
+profesionales y de interés social o económico. 
 d) Educación.
 e) Sanidad.
 f) Transporte.
@@ -7957,7 +7636,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_062` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:e26f87d9ab85 · fuente: - · ingesta: - -->
+<!-- hash:b971cca19c14 · fuente: - · ingesta: - -->
 
 Artículo 4.  El derecho a la igualdad de trato y no discriminación.
 1. El derecho protegido por la presente ley implica la ausencia de toda discriminación por 
@@ -7984,9 +7663,7 @@ derecho a una vida libre de violencias, entre otros.
 Artículo 5.  Derechos a la información y al asesoramiento de las personas víctimas de 
 discriminación.
 1. Todas las personas víctimas de discriminación, con independencia de su origen, 
-religión, edad, o cualquier otra condición o circunstancia personal o social, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1383 –
+religión, edad, o cualquier otra condición o circunstancia personal o social, 
 independientemente de su situación administrativa en el Estado español, tienen garantizados 
 los derechos reconocidos en esta ley.
 2. Las personas víctimas de discriminación tienen derecho a recibir información completa 
@@ -8011,7 +7688,7 @@ en la lengua cooficial que elija. Además, se debe garantizar la prevención y p
 cualquier revictimización.
 
 ## Ficha `sub_div_063` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:ce5e62963a17 · fuente: - · ingesta: - -->
+<!-- hash:90d85477e4f0 · fuente: - · ingesta: - -->
 
 Artículo 15.  Derecho a la igualdad de trato y no discriminación en la atención sanitaria.
 1. Las administraciones sanitarias, en el ámbito de sus competencias, garantizarán la 
@@ -8038,9 +7715,7 @@ especial énfasis en las necesidades en materia de salud específicas de las muj
 salud sexual y reproductiva, entre otras.
 6. Nadie podrá ser apartado o suspendido de su turno de atención sanitaria básica o 
 especializada en condiciones de igualdad, ni ser excluido de un tratamiento sanitario por 
-ausencia de acreditación documental o de tiempo mínimo de estancia demostrable.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1388 –
+ausencia de acreditación documental o de tiempo mínimo de estancia demostrable. 
 
 Artículo 16.  Derecho a la igualdad de trato y no discriminación en la prestación de los 
 servicios sociales.
@@ -8091,7 +7766,7 @@ la administración de justicia por razón de las causas previstas en esta ley.
 de los grupos especialmente vulnerables según las causas establecidas en esta ley.
 
 ## Ficha `sub_div_064` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:9b7869c22ec5 · fuente: - · ingesta: - -->
+<!-- hash:1cff652b2cf0 · fuente: - · ingesta: - -->
 
 Artículo 20.  Derecho a la igualdad de trato y no discriminación en el acceso a la vivienda.
 1. Las administraciones públicas, en el ámbito de sus competencias, garantizarán que 
@@ -8099,9 +7774,7 @@ las políticas de urbanismo y vivienda respeten el derecho a la igualdad de trat
 la discriminación, incluida la segregación residencial, y cualquier forma de exclusión por 
 cualquiera de las causas previstas en la presente ley. De manera específica, se tendrán en 
 cuenta las necesidades de las personas sin hogar y de las que se encuentren en situación 
-de mayor vulnerabilidad o sean más susceptibles de sufrir alguna forma de discriminación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1389 –
+de mayor vulnerabilidad o sean más susceptibles de sufrir alguna forma de discriminación. 
 Asimismo, tendrán en cuenta, en su elaboración, las necesidades de los grupos con 
 mayores dificultades para el acceso y permanencia en la vivienda por razón de las 
 expresadas causas, promoviendo políticas que garanticen la autonomía y la vida 
@@ -8157,9 +7830,7 @@ población, incluyendo las actividades de venta y publicidad que en aquellos se 
 instando a un lenguaje y mensajes contrarios a la discriminación y a la intolerancia.
 Asimismo, promoverán la adopción de acuerdos con las empresas y plataformas de 
 servicios de internet que mejoren la efectividad en la prevención y eliminación de contenidos 
-que atenten contra el derecho a la igualdad en este ámbito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1390 –
+que atenten contra el derecho a la igualdad en este ámbito. 
 3. Se considera publicidad ilícita la comunicación publicitaria comercial o institucional que 
 contenga elementos de discriminación por razón de las causas previstas en esta ley.
 
@@ -8183,7 +7854,7 @@ especialmente las recomendaciones de la Unión Europea en este sentido.
 4. Se promoverá un sello de calidad de los algoritmos.
 
 ## Ficha `sub_div_065` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:cbadd1773247 · fuente: - · ingesta: - -->
+<!-- hash:370219ba6565 · fuente: - · ingesta: - -->
 
 Artículo 24.  Actividades culturales y deportivas.
 1. En el desarrollo de cualquier actividad cultural o deportiva se respetarán el derecho a 
@@ -8213,9 +7884,7 @@ pública.
 Artículo 26.  Nulidad de pleno derecho.
 Son nulos de pleno derecho las disposiciones, actos o cláusulas de los negocios 
 jurídicos que constituyan o causen discriminación por razón de alguno de los motivos 
-previstos en el apartado primero del artículo 2 de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1391 –
+previstos en el apartado primero del artículo 2 de esta ley. 
 
 Artículo 27.  Atribución de responsabilidad patrimonial y reparación del daño.
 1. La persona física o jurídica que cause discriminación por alguno de los motivos 
@@ -8270,16 +7939,14 @@ quien se impute la situación discriminatoria la aportación de una justificaci�
 razonable, suficientemente probada, de las medidas adoptadas y de su proporcionalidad.
 2. A los efectos de lo dispuesto en el párrafo primero, el órgano judicial o administrativo, 
 de oficio o a instancia de parte, podrá recabar informe de los organismos públicos 
-competentes en materia de igualdad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1392 –
+competentes en materia de igualdad. 
 3. Lo establecido en el apartado primero no será de aplicación a los procesos penales ni 
 a los procedimientos administrativos sancionadores, ni a las medidas adoptadas y los 
 procedimientos tramitados al amparo de las normas de organización, convivencia y disciplina 
 de los centros docentes.
 
 ## Ficha `sub_div_066` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:c8b1b96a3f98 · fuente: - · ingesta: - -->
+<!-- hash:cc542f6d40c7 · fuente: - · ingesta: - -->
 
 Artículo 12.  Derecho a la igualdad de trato, a la no discriminación e intolerancia en 
 organizaciones políticas, sindicales, empresariales, profesionales y de interés social o 
@@ -8317,9 +7984,7 @@ establecidas en esta ley, podrán acogerse a cualquier forma de financiación p�
 razón de alguna de las causas expresadas en esta ley o por encontrarse en situación 
 desfavorable debido a discapacidad, razones socioeconómicas, culturales, por 
 desconocimiento grave de la lengua de aprendizaje o de otra índole, presenten necesidades 
-específicas de apoyo educativo o se desvele que el grupo al que pertenecen sufre NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1387 –
+específicas de apoyo educativo o se desvele que el grupo al que pertenecen sufre 
 porcentajes más elevados de absentismo o abandono escolar. Se atenderá especialmente a 
 la situación de las niñas y adolescentes.
 4. Las administraciones públicas y los centros educativos pondrán en marcha medidas 
@@ -8350,7 +8015,7 @@ igualdad, libertad, solidaridad, justicia, tolerancia, no violencia, pluralismo 
 intercultural.
 
 ## Ficha `sub_div_067` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:7bb93224e449 · fuente: - · ingesta: - -->
+<!-- hash:07636c1aab70 · fuente: - · ingesta: - -->
 
 Artículo 31.  Actuación administrativa contra la discriminación.
 1. Cuando una autoridad pública, con ocasión del ejercicio de sus competencias, tenga 
@@ -8399,9 +8064,7 @@ seno de las empresas o en su entorno social. En todo caso, se informará a los
 representantes de los trabajadores de las acciones adoptadas.
 La realización de estas acciones podrá ser concertada con la representación de los 
 trabajadores, así como con las organizaciones cuyo fin primordial sea la defensa y 
-promoción de la igualdad de trato y no discriminación y los organismos de igualdad de trato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1393 –
+promoción de la igualdad de trato y no discriminación y los organismos de igualdad de trato. 
 Las empresas podrán hacer uso publicitario de sus acciones de responsabilidad en 
 materia de igualdad, de acuerdo con las condiciones establecidas en la legislación general 
 de publicidad.
@@ -8419,7 +8082,7 @@ de la dignidad intrínseca de las personas, la igualdad, la libertad, la solidar
 tolerancia, la no violencia, el pluralismo y la interculturalidad.
 
 ## Ficha `sub_div_068` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:ef1d6eeb3a5f · fuente: - · ingesta: - -->
+<!-- hash:d1e89b22d000 · fuente: - · ingesta: - -->
 
 Artículo 34.  Estrategia Estatal para la Igualdad de Trato y la No Discriminación.
 1. La Estrategia Estatal para la Igualdad de Trato y la No Discriminación es el 
@@ -8458,9 +8121,7 @@ c) Prestará especial atención a las discriminaciones interseccionales o múlti
 su propia naturaleza suponen un ataque más grave al derecho a la igualdad de trato y no 
 discriminación.
 d) Medidas dirigidas a la información, sensibilización y formación en igualdad de trato y 
-no discriminación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1394 –
+no discriminación. 
 5. El Ministerio competente en materia de igualdad coordinará, en colaboración con los 
 departamentos ministeriales afectados por la materia, los planes que en el marco de esta 
 Estrategia seguirá el Gobierno en el ámbito de sus competencias.
@@ -8508,7 +8169,7 @@ objeto de comunicación a terceros salvo en los casos expresamente establecidos 
 legislación de protección de datos de carácter personal.
 
 ## Ficha `sub_div_069` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:8b4e07fcf3cc · fuente: - · ingesta: - -->
+<!-- hash:811e0ead9ce6 · fuente: - · ingesta: - -->
 
 Artículo 37.  Subvenciones públicas y contratación.
 1. Las administraciones públicas, en los planes estratégicos de subvenciones que 
@@ -8519,9 +8180,7 @@ solicitantes.
 2. Las administraciones públicas, en el ámbito de sus respectivas competencias, a través 
 de sus órganos de contratación y en relación con la ejecución de los contratos que celebren, 
 podrán establecer condiciones especiales con el fin de promover la igualdad de trato y no 
-discriminación y fomentarán la inclusión de criterios cualitativos en la contratación pública NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1395 –
+discriminación y fomentarán la inclusión de criterios cualitativos en la contratación pública 
 que faciliten la participación de miembros de grupos vulnerables entre las personas 
 asignadas a la ejecución del contrato, de acuerdo con lo establecido en la legislación de 
 contratos del sector público.
@@ -8557,7 +8216,7 @@ TÍTULO III
 La Autoridad Independiente para la Igualdad de Trato y la No Discriminación
 
 ## Ficha `sub_div_070` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:c20ccd2b29cf · fuente: - · ingesta: - -->
+<!-- hash:80b4b7020777 · fuente: - · ingesta: - -->
 
 Artículo 40.  Creación y funciones.
 Se crea, en el ámbito de la Administración del Estado, la Autoridad Independiente para la 
@@ -8577,9 +8236,7 @@ de trato y el trabajo con grupos de población tradicionalmente afectados por la
 discriminación.
 b) Constituirse, con el consentimiento expreso de las partes, en órgano de mediación o 
 conciliación entre ellas en relación con violaciones del derecho a la igualdad de trato y no 
-discriminación, excepción hecha de las que tengan contenido penal o laboral.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1396 –
+discriminación, excepción hecha de las que tengan contenido penal o laboral. 
 La mediación o la conciliación de la Autoridad Independiente para la Igualdad de Trato y 
 la No Discriminación, sustituirá al recurso de alzada y, en su caso, al de reposición en 
 relación con las resoluciones y actos de trámite susceptibles de impugnación, a efectos de lo 
@@ -8634,20 +8291,16 @@ p) Participar en la Comisión Laboral Tripartita de Inmigración, en los términ
 en la legislación.
 q) Participar en el Consejo para la Promoción de la Igualdad de Trato y No 
 Discriminación de las Personas por el Origen Racial o Étnico.
-r) Cualquier otra que le sea atribuida por ley o reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1397 –
+r) Cualquier otra que le sea atribuida por ley o reglamentariamente.
 
 ## Ficha `sub_div_071` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:b6fcef2052b1 · fuente: - · ingesta: - -->
+<!-- hash:3379a0ea230a · fuente: - · ingesta: - -->
 
 Artículo 42.  Personal y recursos económicos.
 1. El personal al servicio de la Autoridad Independiente será, con carácter general, 
 funcionario de carrera de las administraciones públicas o, en su caso, personal laboral 
 procedente de organismos nacionales o internacionales con funciones en materia de 
-igualdad de trato y no discriminación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1398 –
+igualdad de trato y no discriminación. 
 El personal funcionario se regirá por las normas reguladoras de la función pública 
 aplicables al personal funcionario de la Administración General del Estado.
 La provisión de puestos de trabajo del personal funcionario se llevará a cabo de 
@@ -8700,9 +8353,7 @@ actividades de las organizaciones representativas de los intereses sociales afec
 ellas, las organizaciones sindicales y empresariales más representativas, así como del 
 conjunto de las administraciones públicas y de las asociaciones y organizaciones de ámbito 
 estatal legalmente constituidas cuya actividad esté relacionada con la promoción o la 
-defensa de la igualdad de trato y la no discriminación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1399 –
+defensa de la igualdad de trato y la no discriminación. 
 
 Artículo 44.  Deber de colaboración.
 1. La Autoridad Independiente para la Igualdad de Trato y la No Discriminación prestará 
@@ -8783,7 +8434,7 @@ conflictos de intereses y de incompatibilidades previstos en la legislación vig
 Altos Cargos de la Administración General del Estado.
 
 ## Ficha `sub_div_073` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:3af4bc405019 · fuente: - · ingesta: - -->
+<!-- hash:315456ecc17f · fuente: - · ingesta: - -->
 
 Artículo 45.  Relación con el Defensor del Pueblo.
 1. La Autoridad Independiente para la Igualdad de Trato y la No Discriminación ejercerá 
@@ -8813,9 +8464,7 @@ previsto en el Texto Refundido de la Ley General de derechos de las personas con
 discapacidad y de su inclusión social, aprobado por Real Decreto Legislativo 1/2013, de 29 
 de noviembre. En el orden social, el régimen aplicable será el regulado por la Ley de 
 Infracciones y Sanciones en el Orden Social, texto refundido aprobado por Real Decreto 
-Legislativo 5/2000, de 4 de agosto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1400 –
+Legislativo 5/2000, de 4 de agosto. 
 3. No podrán sancionarse los hechos que hayan sido sancionados penal o 
 administrativamente, en los casos en que se aprecie identidad de sujeto, de hecho y de 
 fundamento. En los supuestos en que las infracciones pudieran ser constitutivas de ilícito 
@@ -8867,12 +8516,10 @@ o empleado público, en el ejercicio de las potestades administrativas para la e
 medidas previstas en la presente ley, y en sus normas de desarrollo.
 d) La comisión de una tercera o más infracción grave, siempre que en el plazo de los dos 
 años anteriores el presunto infractor hubiera sido ya sancionado por dos infracciones graves 
-mediante resolución administrativa firme.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1401 –
+mediante resolución administrativa firme.
 
 ## Ficha `sub_div_074` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:55bd4e78816e · fuente: - · ingesta: - -->
+<!-- hash:a63e0c0fec77 · fuente: - · ingesta: - -->
 
 Artículo 48.  Sanciones.
 1. Las infracciones establecidas en la presente ley serán sancionadas con multas que 
@@ -8926,9 +8573,7 @@ Artículo 50.  Sanciones accesorias y sustitución de sanciones.
 1. Cuando las infracciones sean muy graves el órgano que resuelva el expediente 
 sancionador, mediante resolución motivada, podrá imponer como sanción accesoria, además 
 de la multa que proceda, la supresión, cancelación o suspensión total o parcial de ayudas 
-oficiales que la persona sancionada tuviese reconocidos o hubiera solicitado en el sector de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1402 –
+oficiales que la persona sancionada tuviese reconocidos o hubiera solicitado en el sector de 
 actividad en cuyo ámbito se produce la infracción, el cierre del establecimiento en que se 
 haya producido la discriminación o el cese en la actividad económica o profesional 
 desarrollada por la persona infractora por un término máximo de cinco años.
@@ -8951,7 +8596,7 @@ infracciones graves a los cuatro años y las impuestas por infracciones muy grav
 cinco años.
 
 ## Ficha `sub_div_075` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:28527f028ead · fuente: - · ingesta: - -->
+<!-- hash:a6bc03f12a28 · fuente: - · ingesta: - -->
 
 Artículo 54.  Campañas y apoyo a las organizaciones de víctimas y a las entidades
 
@@ -9021,11 +8666,7 @@ juicio, de la Autoridad Independiente para la Igualdad de Trato y la No Discrimi
 
 llevará a cabo de conformidad con la Ley 52/1997, de 27 de noviembre, de Asistencia
 
-Jurídica al Estado e Instituciones Públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1404 –
+Jurídica al Estado e Instituciones Públicas. 
 
 Disposición adicional tercera.  Designación de la Autoridad Independiente para la Igualdad
 
@@ -9123,14 +8764,10 @@ del crédito, banca y seguros de acuerdo con el artículo 149.1.11.ª de la Cons
 
 5. El artículo 20.2 se dicta en ejercicio de las competencias sobre legislación mercantil,
 
-de acuerdo con el artículo 149.1.6.ª de la Constitución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1405 –
+de acuerdo con el artículo 149.1.6.ª de la Constitución.
 
 ## Ficha `sub_div_076` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:a8479c6988c2 · fuente: - · ingesta: - -->
+<!-- hash:4826b740238d · fuente: - · ingesta: - -->
 
 identidad sexual, expresión de género y características sexuales y de la diversidad familiar,
 
@@ -9200,11 +8837,7 @@ igualdad de trato y no discriminación de las personas LGTBI.
 
 La disposición adicional primera se refiere a la actualización de la cuantía de las
 
-sanciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-
-– 1410 –
+sanciones. 
 
 La disposición adicional segunda se refiere a la igualdad de trato y no discriminación en
 
@@ -9309,17 +8942,13 @@ la igualdad de trato y no discriminación por razón de orientación e identidad
 expresión de género o características sexuales.
 
 ## Ficha `sub_div_077` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:87ecca7f770a · fuente: - · ingesta: - -->
+<!-- hash:9969d424cb58 · fuente: - · ingesta: - -->
 
 de transexualidad».
 
 Por su parte, también en nuestro país, el Tribunal Supremo, en su sentencia número
 
-685/2019, de 17 de diciembre de 2019, se ha pronunciado en el mismo sentido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-
-– 1408 –
+685/2019, de 17 de diciembre de 2019, se ha pronunciado en el mismo sentido. 
 
 La inclusión de la igualdad y la prohibición de discriminación en la Constitución propició
 
@@ -9433,11 +9062,7 @@ laboral, la discriminación es especialmente elevada: El 34 % asegura haber si
 
 discriminadas en este ámbito. También preocupa la discriminación en ámbitos como el
 
-acceso a la salud y los servicios sociales (el 39 % explica que han sido discriminadas por el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-
-– 1409 –
+acceso a la salud y los servicios sociales (el 39 % explica que han sido discriminadas por el 
 
 personal sanitario o de los servicios sociales) o el educativo (el 37 % afirma que ha sufrido
 
@@ -9482,9 +9107,7 @@ los servicios públicos para reconocer y garantizar la igualdad de trato de las 
 LGTBI, el reconocimiento y apoyo institucional de la diversidad en materia de orientación e
 
 ## Ficha `sub_div_078` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:37e5ed52df7a · fuente: - · ingesta: - -->
-
-§ 34
+<!-- hash:410d39ee08a3 · fuente: - · ingesta: - -->
 
 Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las
 
@@ -9559,8 +9182,6 @@ cualquier otra condición.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1407 –
 
 En el ámbito de la Organización de Naciones Unidas, se han adoptado diferentes
 
@@ -9671,7 +9292,7 @@ de las personas, en la medida en que no incluye entre los legitimados a las pers
 menores de edad con «suficiente madurez» y que se encuentren en una «situación estable
 
 ## Ficha `sub_div_079` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:83f4f45012b6 · fuente: - · ingesta: - -->
+<!-- hash:71b6c86a2286 · fuente: - · ingesta: - -->
 
 6. El artículo 22 tiene carácter básico, de acuerdo con el artículo 149.1.27.ª de la
 
@@ -9727,14 +9348,10 @@ Disposición final décima.  Entrada en vigor.
 
 La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial
 
-del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-
-– 1406 –
+del Estado».
 
 ## Ficha `sub_div_080` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:7d6a19e11696 · fuente: - · ingesta: - -->
+<!-- hash:050ef0d2a476 · fuente: - · ingesta: - -->
 
 Artículo 52.  Autoridades competentes y procedimiento.
 1. La incoación e instrucción de los expedientes sancionadores, así como la imposición 
@@ -9769,9 +9386,7 @@ En estos casos, el procedimiento se iniciará siempre de oficio, y el órgano co
 para resolver el procedimiento será la persona titular del Ministerio competente por razón de 
 la materia en el ámbito objetivo de aplicación de la ley en el que se haya cometido la 
 conducta infractora, si bien cuando se trate de infracciones muy graves, y el importe de la 
-sanción impuesta exceda los 300.000 euros, se requerirá acuerdo del Consejo de Ministros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 33  Ley integral para la igualdad de trato y la no discriminación
-– 1403 –
+sanción impuesta exceda los 300.000 euros, se requerirá acuerdo del Consejo de Ministros. 
 TÍTULO V
 Atención, apoyo e información a las víctimas de la discriminación e 
 intolerancia
@@ -9791,7 +9406,7 @@ o acciones que inciten al odio, la discriminación e intolerancia se hayan reali
 las nuevas tecnologías o a través de las redes sociales.
 
 ## Ficha `sub_div_081` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:ee37b377a26c · fuente: - · ingesta: - -->
+<!-- hash:b7d71c4fbe58 · fuente: - · ingesta: - -->
 
 Artículo 3.  Definiciones.
 A los efectos de esta ley, se entiende por:
@@ -9840,9 +9455,7 @@ patrón cromosómico que no se corresponden con las nociones socialmente estable
 los cuerpos masculinos o femeninos.
 h) Orientación sexual: Atracción física, sexual o afectiva hacia una persona.
 La orientación sexual puede ser heterosexual, cuando se siente atracción física, sexual o 
-afectiva únicamente hacia personas de distinto sexo; homosexual, cuando se siente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1414 –
+afectiva únicamente hacia personas de distinto sexo; homosexual, cuando se siente 
 atracción física, sexual o afectiva únicamente hacia personas del mismo sexo; o bisexual, 
 cuando se siente atracción física, sexual o afectiva hacia personas de diferentes sexos, no 
 necesariamente al mismo tiempo, de la misma manera, en el mismo grado ni con la misma 
@@ -9888,7 +9501,7 @@ discriminación por razón de orientación e identidad sexual, expresión de gé
 características sexuales de las personas LGTBI y sus familias.
 
 ## Ficha `sub_div_082` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:c7a7b099813c · fuente: - · ingesta: - -->
+<!-- hash:8cda14ce5ba5 · fuente: - · ingesta: - -->
 
 La disposición final sexta modifica el texto refundido de la Ley sobre Infracciones y
 
@@ -9898,11 +9511,7 @@ agosto, procediendo a sancionar conductas discriminatorias y el acoso por razón
 
 orientación sexual, identidad sexual, expresión de género y características sexuales, así
 
-como la solicitud, en el marco de procesos de selección, de datos personales al respecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-
-– 1411 –
+como la solicitud, en el marco de procesos de selección, de datos personales al respecto. 
 
 La disposición final séptima modifica la Ley 55/2003, de 16 de diciembre, del Estatuto
 
@@ -10014,11 +9623,7 @@ entidades que hayan sido sancionadas con carácter firme por infracción grave o
 
 en materia de igualdad de trato y no discriminación por razón de orientación e identidad
 
-sexual, expresión de género o características sexuales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-
-– 1412 –
+sexual, expresión de género o características sexuales. 
 
 La disposición final decimoctava recoge los títulos competenciales a cuyo amparo se
 
@@ -10057,7 +9662,7 @@ identificado convenientemente. Asimismo, la ley desarrolla el contenido del art�
 Constitución, por lo que, en coherencia con el artículo 53.1 de la misma, ha de tener rango
 
 ## Ficha `sub_div_083` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:1acd26e93e3f · fuente: - · ingesta: - -->
+<!-- hash:04e38e0f9977 · fuente: - · ingesta: - -->
 
 Artículo 10.  Estrategia estatal para la igualdad de trato y no discriminación de las personas 
 LGTBI.
@@ -10106,9 +9711,7 @@ Las Administraciones públicas, en el ámbito de sus competencias, garantizarán
 derechos reconocidos en esta ley para el conjunto del personal a su servicio, e implantarán 
 medidas para la promoción y defensa de la igualdad de trato y no discriminación de las 
 personas LGTBI en el acceso al empleo público y carrera profesional, previa negociación 
-con las organizaciones sindicales de conformidad con la normativa aplicable.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1417 –
+con las organizaciones sindicales de conformidad con la normativa aplicable. 
 
 Artículo 12.  Formación del personal al servicio de las Administraciones públicas.
 1. Las Administraciones públicas, en el ámbito de sus competencias, continuarán 
@@ -10132,7 +9735,7 @@ características sexuales y a la diversidad familiar.
 Sección 3.ª Medidas en el ámbito laboral
 
 ## Ficha `sub_div_084` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:13e917a826ab · fuente: - · ingesta: - -->
+<!-- hash:b319f3bc4859 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 1. Esta Ley tiene por finalidad garantizar y promover el derecho a la igualdad real y 
@@ -10146,9 +9749,7 @@ participación de las personas LGTBI en todos los ámbitos de la vida social y a
 de los estereotipos que afectan negativamente a la percepción social de estas personas.
 3. Asimismo, la Ley regula el procedimiento y requisitos para la rectificación registral 
 relativa al sexo y, en su caso, nombre de las personas, así como sus efectos, y prevé 
-medidas específicas derivadas de dicha rectificación en los ámbitos público y privado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1413 –
+medidas específicas derivadas de dicha rectificación en los ámbitos público y privado. 
 
 Artículo 2.  Ámbito de aplicación.
 Esta Ley será de aplicación a toda persona física o jurídica, de carácter público o 
@@ -10158,7 +9759,7 @@ situación administrativa, en los términos y con el alcance que se contemplan e
 el resto del ordenamiento jurídico.
 
 ## Ficha `sub_div_085` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:25d6953c0fcd · fuente: - · ingesta: - -->
+<!-- hash:2f0750349f7a · fuente: - · ingesta: - -->
 
 Artículo 5.  Reconocimiento y apoyo institucional.
 1. Los poderes públicos adoptarán las medidas necesarias para poner en valor la 
@@ -10166,9 +9767,7 @@ diversidad en materia de orientación sexual, identidad sexual, expresión de g�
 características sexuales y la diversidad familiar, contribuyendo a la visibilidad, la igualdad, la 
 no discriminación y la participación, en todos los ámbitos de la vida, de las personas LGTBI.
 2. Los poderes públicos fomentarán el reconocimiento institucional y la participación en 
-los actos conmemorativos de la lucha por la igualdad real y efectiva de las personas LGTBI.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1415 –
+los actos conmemorativos de la lucha por la igualdad real y efectiva de las personas LGTBI. 
 
 Artículo 6.  Divulgación y sensibilización.
 Los poderes públicos, en el ámbito de sus competencias, promoverán campañas de 
@@ -10225,16 +9824,14 @@ El Consejo presentará una memoria con carácter semestral, detallando su activi
 reuniones y actuaciones conforme a la Ley 19/2013, de 9 de diciembre, de transparencia, 
 acceso a la información pública y buen gobierno. La presidenta del Consejo remitirá esta 
 memoria a las Cortes Generales para su examen por parte de las Comisiones de Igualdad 
-del Congreso de los Diputados y del Senado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1416 –
+del Congreso de los Diputados y del Senado. 
 CAPÍTULO II
 Políticas públicas para promover la igualdad efectiva de las personas LGTBI
 Sección 1.ª Estrategia estatal para la igualdad de trato y no discriminación de 
 las personas LGTBI
 
 ## Ficha `sub_div_086` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:111d12b9f80a · fuente: - · ingesta: - -->
+<!-- hash:3f8608ff1dd8 · fuente: - · ingesta: - -->
 
 Artículo 18.  Educación sexual y reproductiva.
 1. Las campañas de educación sexual y reproductiva, y de prevención y detección 
@@ -10290,9 +9887,7 @@ contenidos en los proyectos de dirección que se presenten en los concursos de m
 la selección del personal director de los centros públicos.
 3. Las administraciones educativas competentes y las universidades impulsarán la 
 introducción, en los planes de estudio conducentes a la obtención de los títulos universitarios 
-y de formación profesional oficiales que habilitan para el ejercicio de profesiones docentes, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1420 –
+y de formación profesional oficiales que habilitan para el ejercicio de profesiones docentes, 
 sanitarias y jurídicas, de contenidos dirigidos a la capacitación necesaria para abordar la 
 diversidad sexual, de género y familiar.
 4. Asimismo, las administraciones educativas competentes y las universidades 
@@ -10315,7 +9910,7 @@ diversidad sexual, de género y familiar de las personas LGTBI.
 principios y valores recogidos en esta ley.
 
 ## Ficha `sub_div_087` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:2c80f3e4040d · fuente: - · ingesta: - -->
+<!-- hash:6c4ef1e523aa · fuente: - · ingesta: - -->
 
 Artículo 14.  Igualdad de trato y de oportunidades de las personas LGTBI en el ámbito 
 laboral.
@@ -10349,9 +9944,7 @@ f) Velar por el cumplimiento efectivo de los derechos a la igualdad de trato y n
 discriminación por razón de orientación e identidad sexual, expresión de género o 
 características sexuales de las personas trabajadoras LGTBI, en el ámbito laboral, a través 
 de la Inspección de Trabajo y Seguridad Social y otros órganos competentes. Para ello, se 
-fomentará la formación especializada para el personal de inspección.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1418 –
+fomentará la formación especializada para el personal de inspección. 
 g) Promocionar medidas para la igualdad de trato y de oportunidades de las personas 
 LGTBI en las convocatorias de subvenciones de fomento del empleo.
 h) Impulsar la elaboración de códigos éticos y protocolos en las Administraciones 
@@ -10404,12 +9997,10 @@ Artículo 17.  Prohibición de terapias de conversión.
 Se prohíbe la práctica de métodos, programas y terapias de aversión, conversión o 
 contracondicionamiento, en cualquier forma, destinados a modificar la orientación o identidad 
 sexual o la expresión de género de las personas, incluso si cuentan con el consentimiento de 
-la persona interesada o de su representante legal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1419 –
+la persona interesada o de su representante legal.
 
 ## Ficha `sub_div_088` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:c9dd13f334ae · fuente: - · ingesta: - -->
+<!-- hash:c73a1f7c4dae · fuente: - · ingesta: - -->
 
 Artículo 26.  Deporte, actividad física y educación deportiva.
 1. Las Administraciones públicas, en el ámbito de sus competencias, y en el marco de lo 
@@ -10441,9 +10032,7 @@ los valores de inclusión y de respeto a la diversidad en materia de orientació
 identidad sexual, expresión de género y características sexuales en el ámbito del deporte.
 3. En las prácticas, eventos y competiciones deportivas en el ámbito del deporte 
 federado, se estará a lo dispuesto en la normativa específica aplicable, nacional, autonómica 
-e internacional, incluidas las normas de lucha contra el dopaje, que, de modo justificado y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1422 –
+e internacional, incluidas las normas de lucha contra el dopaje, que, de modo justificado y 
 proporcionado, tengan por objeto evitar ventajas competitivas que puedan ser contrarias al 
 principio de igualdad.
 Sección 7.ª Medidas en el ámbito de los medios de comunicación social e 
@@ -10489,7 +10078,7 @@ orientación sexual, identidad sexual, expresión de género, características s
 diversidad familiar de las personas LGTBI.
 
 ## Ficha `sub_div_089` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:9ed61773b36b · fuente: - · ingesta: - -->
+<!-- hash:6cb8f075f497 · fuente: - · ingesta: - -->
 
 Artículo 31.  Personas menores de edad en familias LGTBI.
 1. Se fomentará el respeto y la protección, así como la no discriminación, de las 
@@ -10499,9 +10088,7 @@ Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modific
 del Código Civil y de la Ley de Enjuiciamiento Civil.
 2. Las Administraciones públicas competentes en materia de protección de personas 
 menores de edad garantizarán, teniendo en cuenta la heterogeneidad y diversidad familiar y 
-de acuerdo con la normativa vigente, la ausencia de discriminación por orientación sexual, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1423 –
+de acuerdo con la normativa vigente, la ausencia de discriminación por orientación sexual, 
 identidad sexual, expresión de género y características sexuales, en la valoración de la 
 idoneidad o adecuación en los procesos de adopción y acogimiento, teniendo siempre en 
 cuenta la protección del interés superior del menor.
@@ -10554,9 +10141,7 @@ defensa de la igualdad de trato, la lucha contra la violencia LGTBIfóbica y con
 discriminación de las personas LGTBI en los foros, organismos e instituciones 
 internacionales competentes por razón de la materia.
 2. El Gobierno de España impulsará y promoverá líneas de trabajo, acciones y proyectos 
-que defiendan el derecho a la vida, la igualdad, la libertad, la intimidad personal y familiar y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1424 –
+que defiendan el derecho a la vida, la igualdad, la libertad, la intimidad personal y familiar y 
 la no discriminación de las personas LGTBI en aquellos países en los que estos derechos 
 humanos sean negados o dificultados, legal o socialmente.
 3. Las oficinas consulares de España en el extranjero proporcionarán ayuda y asistencia 
@@ -10586,7 +10171,7 @@ forma permanente, temporal u ocasional, o sus familiares, sea víctima de ningú
 LGTBIfóbico, dentro de los límites que establece el ordenamiento jurídico español.
 
 ## Ficha `sub_div_090` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:5d9badfeb608 · fuente: - · ingesta: - -->
+<!-- hash:4e2d77c33c3d · fuente: - · ingesta: - -->
 
 Artículo 22.  Formación en el ámbito docente y educativo.
 El Gobierno y las Administraciones educativas, en el ejercicio de sus respectivas 
@@ -10618,9 +10203,7 @@ aplicación de programas de información dirigidos al alumnado, a sus familias y
 de centros educativos con el objetivo de divulgar las distintas realidades sexo-afectivas y 
 familiares y combatir la discriminación de las personas LGTBI y sus familias por las causas 
 previstas en esta ley, con especial atención a la realidad de las personas trans e 
-intersexuales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1421 –
+intersexuales. 
 Se fomentará que estos programas se realicen en colaboración con las organizaciones 
 representativas de los intereses de las personas LGTBI, así como con la Comunidad 
 Educativa.
@@ -10645,7 +10228,7 @@ respeto por la diversidad en materia de orientación sexual, identidad sexual, e
 género y características sexuales y por la diversidad familiar.
 
 ## Ficha `sub_div_091` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:130b1cc6aead · fuente: - · ingesta: - -->
+<!-- hash:5b424caed5b0 · fuente: - · ingesta: - -->
 
 Artículo 38.  Protección internacional.
 1. A fin de proporcionar una adecuada tramitación de las solicitudes de protección 
@@ -10674,9 +10257,7 @@ de la acogida.
 6. El Ministerio del Interior publicará con una periodicidad anual el número de personas 
 respecto al total que han solicitado protección internacional y que han sido reconocidas 
 como refugiadas en España por motivo de orientación sexual, identidad sexual, expresión de 
-género y características sexuales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1425 –
+género y características sexuales. 
 Sección 10.ª Medidas en el medio rural
 
 Artículo 39.  Igualdad de derechos y oportunidades de las personas LGTBI en el medio 
@@ -10724,9 +10305,7 @@ especial énfasis en el medio rural.
 orientado al público LGTBI y a sus familiares.
 3. Incluirán el turismo LGTBI dentro de los planes y proyectos de planificación, 
 promoción y fomento del turismo, tanto en los planes parciales como en sus programas de 
-actuación estratégicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1426 –
+actuación estratégicos. 
 TÍTULO II
 Medidas para la igualdad real y efectiva de las personas trans
 CAPÍTULO I
@@ -10748,15 +10327,13 @@ autorización judicial para la modificación de la mención registral del sexo e
 capítulo I bis del título II de la Ley 15/2015, de 2 de julio, de Jurisdicción Voluntaria.
 
 ## Ficha `sub_div_092` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:617fd5dc3201 · fuente: - · ingesta: - -->
+<!-- hash:e807f6459c31 · fuente: - · ingesta: - -->
 
 Artículo 47.  Reversibilidad de la rectificación de la mención registral relativa al sexo de las 
 personas.
 Transcurridos seis meses desde la inscripción en el Registro Civil de la rectificación de la 
 mención registral relativa al sexo, las personas que hubieran promovido dicha rectificación 
-podrán recuperar la mención registral del sexo que figuraba previamente a dicha rectificación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1428 –
+podrán recuperar la mención registral del sexo que figuraba previamente a dicha rectificación 
 en el Registro Civil, siguiendo el mismo procedimiento establecido en este Capítulo para la 
 rectificación registral.
 En el caso de que, tras haberse rectificado la modificación inicial, se quisiese proceder a 
@@ -10810,9 +10387,7 @@ de un mes.
 2. Las Administraciones públicas, en el ámbito de sus respectivas competencias, habrán 
 de habilitar procedimientos de adecuación de los documentos expedidos a los extranjeros 
 que se encuentren en situación administrativa regular en España, que hayan procedido a 
-realizar la rectificación registral correspondiente en su país de origen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1429 –
+realizar la rectificación registral correspondiente en su país de origen. 
 
 Artículo 51.  Adecuación de documentos al cambio de nombre en el Registro Civil de 
 personas menores de edad y principio de no discriminación.
@@ -10839,7 +10414,7 @@ Sección 1.ª Líneas generales de actuación de los poderes públicos para
 promover la igualdad real y efectiva de las personas trans
 
 ## Ficha `sub_div_093` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:78db26e7bdc2 · fuente: - · ingesta: - -->
+<!-- hash:3388da92f0ea · fuente: - · ingesta: - -->
 
 Artículo 52.  Estrategia estatal para la inclusión social de las personas trans.
 1. La Estrategia estatal para la inclusión social de las personas trans será el instrumento 
@@ -10869,9 +10444,7 @@ Las Administraciones públicas, en el ámbito de sus competencias, adoptarán me
 encaminadas a:
 a) Fomentar la participación de las personas trans en el diseño e implementación de las 
 políticas que les afecten, a través de las organizaciones sociales que incluyan entre sus 
-objetivos la defensa de sus derechos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1430 –
+objetivos la defensa de sus derechos. 
 b) Apoyar a las organizaciones sociales que incluyan entre sus objetivos la defensa de 
 los derechos de las personas trans.
 Sección 2.ª Medidas en el ámbito laboral para promover la igualdad real y 
@@ -10922,15 +10495,13 @@ sanitario, que tenga en cuenta las necesidades específicas de las personas tran
 especial atención a los problemas de salud asociados a las prácticas quirúrgicas a las que 
 se someten, tratamientos hormonales y su salud sexual y reproductiva.
 b) Fomentarán la investigación en el campo de las ciencias de la salud, así como la 
-innovación tecnológica, en relación con la atención sanitaria a las personas trans.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1431 –
+innovación tecnológica, en relación con la atención sanitaria a las personas trans. 
 c) Establecerán indicadores que permitan hacer un seguimiento sobre los tratamientos, 
 terapias e intervenciones a las personas trans, así como procedimientos de evaluación de la 
 calidad asistencial durante todo el proceso de atención.
 
 ## Ficha `sub_div_094` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:c8aba343e25f · fuente: - · ingesta: - -->
+<!-- hash:fe4a0f52036a · fuente: - · ingesta: - -->
 
 Artículo 59.  Protocolos de actuación en el ámbito de la salud y servicios especializados.
 1. Las Administraciones públicas, en el ámbito de sus competencias, elaborarán y 
@@ -10977,9 +10548,7 @@ situaciones, y articularán medidas adecuadas para su cese inmediato.
 3. Las personas empleadoras o prestadoras de bienes y servicios deberán adoptar 
 métodos o instrumentos suficientes para la prevención y detección de las situaciones de 
 discriminación por razón de las causas previstas en esta ley, así como articular medidas 
-adecuadas para su cese inmediato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1432 –
+adecuadas para su cese inmediato. 
 4. En la protección frente a la discriminación y la violencia por LGTIfobia podrá intervenir 
 en todo caso la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, 
 con las competencias y funciones establecidas en la Ley 15/2022, de 12 julio, integral para la 
@@ -11030,7 +10599,7 @@ autorización expresa, y para demandar en juicio la defensa de los intereses dif
 las personas afectadas sean una pluralidad indeterminada o de difícil determinación.
 
 ## Ficha `sub_div_095` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:11faa8e318d6 · fuente: - · ingesta: - -->
+<!-- hash:7004a5c26800 · fuente: - · ingesta: - -->
 
 Artículo 44.  Procedimiento para la rectificación registral de la mención relativa al sexo.
 1. La rectificación de la mención registral del sexo se tramitará y acordará con sujeción a 
@@ -11065,9 +10634,7 @@ Igualmente, pondrá en conocimiento de la persona legitimada la existencia de as
 otras organizaciones de protección de los derechos en este ámbito a las que puede acudir.
 6. De tratarse de personas menores de dieciocho años y mayores de catorce, todos los 
 intervinientes en el procedimiento tendrán en consideración en todo momento el interés 
-superior de la persona menor, a quien se dará audiencia en los casos del artículo 43.2 de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1427 –
+superior de la persona menor, a quien se dará audiencia en los casos del artículo 43.2 de 
 esta ley. La persona encargada del Registro Civil le facilitará la información sobre las 
 consecuencias jurídicas de la rectificación solicitada y toda la información complementaria 
 que proceda en un lenguaje claro, accesible y adaptado a sus necesidades.
@@ -11119,16 +10686,14 @@ momento del nacimiento, la persona conservará, en su caso, los derechos inheren
 mismo en los términos establecidos en la legislación sectorial.
 
 ## Ficha `sub_div_096` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:ef3924bdd26b · fuente: - · ingesta: - -->
+<!-- hash:3725620b97eb · fuente: - · ingesta: - -->
 
 Artículo 66.  Reglas relativas a la carga de la prueba.
 1. De acuerdo con lo previsto en las leyes procesales y reguladoras de los 
 procedimientos administrativos, cuando la parte actora o la persona interesada alegue 
 discriminación por razón de orientación e identidad sexual, expresión de género o 
 características sexuales y aporte indicios fundados sobre su existencia, corresponderá a la 
-parte demandada o a quien se impute la situación discriminatoria la aportación de una NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1433 –
+parte demandada o a quien se impute la situación discriminatoria la aportación de una 
 justificación objetiva y razonable, suficientemente probada, de las medidas adoptadas y de 
 su proporcionalidad.
 2. A los efectos de lo dispuesto en el apartado anterior, el órgano judicial o 
@@ -11175,9 +10740,7 @@ residencia derivado de estos actos de violencia.
 de protección o cualquier otra resolución judicial que acuerde una medida cautelar en favor 
 de la víctima, esta podrá solicitar la reordenación de su tiempo de trabajo, la movilidad 
 geográfica y el cambio de centro de trabajo a sus empleadores, que deberán atender la 
-solicitud en la medida de sus posibilidades organizativas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1434 –
+solicitud en la medida de sus posibilidades organizativas. 
 CAPÍTULO III
 Protección de los derechos de personas LGTBI en situaciones especiales
 
@@ -11213,7 +10776,7 @@ valorar una situación de riesgo, de acuerdo con lo dispuesto en el artículo 17
 Orgánica 1/1996, de 15 de enero.
 
 ## Ficha `sub_div_097` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:0be6ada2f31f · fuente: - · ingesta: - -->
+<!-- hash:0c80a2b36e3b · fuente: - · ingesta: - -->
 
 Artículo 76.  Objeto y ámbito de aplicación de este título.
 1. El presente Título tiene por objeto establecer el régimen de infracciones y sanciones 
@@ -11253,9 +10816,7 @@ pública en el ámbito de sus competencias, y a la Administración General del E
 el ámbito territorial de la conducta infractora sea superior al de una comunidad autónoma. 
 Cuando una comunidad autónoma observe que la potestad sancionadora corresponde a otra 
 comunidad autónoma o a varias, lo pondrá en conocimiento de la Administración pública 
-competente, dando traslado del expediente completo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1437 –
+competente, dando traslado del expediente completo. 
 En los casos en los que la Administración General del Estado incoe expediente 
 sancionador por corresponder la conducta infractora al ámbito territorial superior al de una 
 comunidad autónoma, deberá recabar informe de las comunidades autónomas afectadas en 
@@ -11273,7 +10834,7 @@ El plazo máximo en que deberá notificarse la resolución del procedimiento san
 será de seis meses.
 
 ## Ficha `sub_div_098` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:423ae2be7a48 · fuente: - · ingesta: - -->
+<!-- hash:a1ea804c13fd · fuente: - · ingesta: - -->
 
 Artículo 79.  Infracciones.
 1. Las infracciones en materia de igualdad de trato y no discriminación por razón de 
@@ -11311,9 +10872,7 @@ destinado a impedir su discriminación por razón de orientación e identidad se
 de género o características sexuales y a exigir el cumplimiento efectivo del principio de 
 igualdad.
 c) La negativa a atender o asistir a quienes hayan sufrido cualquier tipo de discriminación 
-por razón de orientación e identidad sexual, expresión de género o características sexuales, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1438 –
+por razón de orientación e identidad sexual, expresión de género o características sexuales, 
 por quien, por su condición o puesto, tenga obligación de atender a la víctima, cuando no 
 constituya infracción penal.
 d) La promoción o la práctica de métodos, programas o terapias de aversión, conversión 
@@ -11340,7 +10899,7 @@ Administraciones públicas de las obligaciones de atención previstas en esta le
 lugar a un nuevo daño psicológico para la víctima.
 
 ## Ficha `sub_div_099` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:34a576473954 · fuente: - · ingesta: - -->
+<!-- hash:78f6e42703a6 · fuente: - · ingesta: - -->
 
 Artículo 71.  Personas LGTBI con discapacidad o en situación de dependencia.
 Las Administraciones públicas, en el ámbito de sus competencias:
@@ -11359,9 +10918,7 @@ atiendan a personas LGTBI con discapacidad o en situación de dependencia.
 d) Promoverán la elaboración de materiales de sensibilización y formación sobre 
 temática LGTBI adaptados a personas con discapacidad, así como la participación de las 
 personas con discapacidad o en situación de dependencia en las acciones dirigidas a las 
-personas LGTBI enmarcadas en esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1435 –
+personas LGTBI enmarcadas en esta ley. 
 
 Artículo 72.  Personas extranjeras LGTBI.
 Las Administraciones públicas, en el ámbito de sus competencias, garantizarán a las 
@@ -11415,9 +10972,7 @@ especial atención a aquellas más jóvenes. Para ello, promoverán la cooperaci
 ministerios y administraciones competentes para la búsqueda de soluciones y para la 
 detección precoz del sinhogarismo en personas LGTBI.
 2. Las Administraciones públicas, en el ámbito de sus competencias, impulsarán 
-acciones tales como:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1436 –
+acciones tales como: 
 a) Realización de investigaciones y estudios focalizados en los factores que llevan a las 
 personas LGTBI a una situación de sinhogarismo, así como la realidad y necesidades 
 específicas de estas.
@@ -11434,7 +10989,7 @@ TÍTULO IV
 Infracciones y sanciones
 
 ## Ficha `sub_div_100` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:a742b0d04f3d · fuente: - · ingesta: - -->
+<!-- hash:68af7849f1cd · fuente: - · ingesta: - -->
 
 Artículo 82.  Prohibición de ayudas a asociaciones que cometan, inciten o promocionen
 
@@ -11454,11 +11009,7 @@ Las cuantías de las sanciones podrán ser actualizadas periódicamente por el G
 
 mediante real decreto, a propuesta del Ministerio de Igualdad, teniendo en cuenta la
 
-evolución del Índice de Precios de Consumo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-
-– 1440 –
+evolución del Índice de Precios de Consumo. 
 
 Disposición adicional segunda.  Igualdad de trato y no discriminación en el acceso a la
 
@@ -11554,11 +11105,7 @@ los españoles en el ejercicio de los derechos y en el cumplimiento de los deber
 
 constitucionales; extranjería; relaciones internacionales; Administración de Justicia;
 
-legislación penal, penitenciaria y procesal, sin perjuicio de las necesarias especialidades que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-
-– 1441 –
+legislación penal, penitenciaria y procesal, sin perjuicio de las necesarias especialidades que 
 
 en este orden se deriven de las particularidades del derecho sustantivo de las comunidades
 
@@ -11622,7 +11169,7 @@ del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACI�
 – 1442 –
 
 ## Ficha `sub_div_102` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:a42856b6a55c · fuente: - · ingesta: - -->
+<!-- hash:1ebc5a022ec1 · fuente: - · ingesta: - -->
 
 Artículo 80.  Sanciones y criterios de graduación.
 1. Las infracciones leves serán sancionadas con apercibimiento o con multa de 200 a 
@@ -11652,9 +11199,7 @@ d) El cierre del establecimiento en que se haya producido la discriminación por
 término máximo de tres años, cuando la persona infractora sea la responsable del 
 establecimiento.
 e) El cese en la actividad económica o profesional desarrollada por la persona infractora 
-por un término máximo de tres años.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 34  Ley para igualdad real y efectiva de personas trans y derechos de personas LGTBI
-– 1439 –
+por un término máximo de tres años. 
 4. La multa y la sanción accesoria, en su caso, impuesta por el órgano administrativo 
 sancionador deberá guardar la debida adecuación y proporcionalidad con la gravedad del 
 hecho constitutivo de la infracción, y el importe de la multa deberá fijarse de modo que a la 
@@ -11697,7 +11242,7 @@ las leves a los nueve meses.
 graves al año y las leves a los seis meses.
 
 ## Ficha `sub_div_103` — Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualda
-<!-- hash:6a04feacb5e6 · fuente: - · ingesta: - -->
+<!-- hash:7358a2f25946 · fuente: - · ingesta: - -->
 
 tramitación administrativa urgente prevista en el artículo 27.1.b) de la Ley 50/1997, de 27 de
 
@@ -11721,11 +11266,7 @@ personas trabajadoras de la empresa.
 
 El capítulo II fija los elementos esenciales de la negociación de las medidas planificadas:
 
-el instrumento en el que se insertarán –que será distinto en función tanto de la existencia, o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-
-– 1444 –
+el instrumento en el que se insertarán –que será distinto en función tanto de la existencia, o 
 
 no, de convenio colectivo aplicable, como de su ámbito–, el plazo para llevar a cabo la
 
@@ -11833,11 +11374,7 @@ el ejercicio de los derechos y en el cumplimiento de los deberes constitucionale
 
 legislación laboral, sin perjuicio de su ejecución por los órganos de las comunidades
 
-autónomas, respectivamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-
-– 1445 –
+autónomas, respectivamente. 
 
 En su virtud, a propuesta de la Ministra de Trabajo y Economía Social, de acuerdo con el
 
@@ -11852,9 +11389,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_104` — Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualda
-<!-- hash:9f2c7f9e9651 · fuente: - · ingesta: - -->
-
-§ 35
+<!-- hash:ac248fede8cf · fuente: - · ingesta: - -->
 
 Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el
 
@@ -11937,8 +11472,6 @@ políticas públicas para promover la igualdad efectiva de las personas LGTBI, i
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 1443 –
 
 medidas para eliminar la discriminación existente que afectan a distintos ámbitos, entre ellos,
 
@@ -12029,7 +11562,7 @@ Por la necesidad de dar soporte, a la mayor brevedad posible, a todo lo anterior
 Consejo de Ministros adoptó, el 4 de junio de 2024, el Acuerdo por el que se autoriza la
 
 ## Ficha `sub_div_105` — Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualda
-<!-- hash:50cdbba9d33c · fuente: - · ingesta: - -->
+<!-- hash:e16ff4b6a664 · fuente: - · ingesta: - -->
 
 no tolerar en el seno de la empresa ningún tipo de práctica discriminatoria considerada como
 
@@ -12113,11 +11646,7 @@ En caso de que la denuncia no sea presentada directamente por la persona afectad
 
 debe incluir su consentimiento expreso e informado para iniciar las actuaciones del
 
-protocolo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-
-– 1451 –
+protocolo. 
 
 Tras la recepción de la queja o denuncia y, una vez constatada la situación de acoso se
 
@@ -12157,14 +11686,10 @@ correctoras, y, si procede, se continuarán aplicando las medidas de protección
 
 Si no hay evidencias de la existencia de una situación de acoso se procederá a archivar la
 
-denuncia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-
-– 1452 –
+denuncia.
 
 ## Ficha `sub_div_106` — Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualda
-<!-- hash:e1ace0754a29 · fuente: - · ingesta: - -->
+<!-- hash:a48caa818865 · fuente: - · ingesta: - -->
 
 Artículo 6.  Procedimiento de negociación de las medidas planificadas.
 1. La legitimación para negociar en convenio colectivo las medidas planificadas será la 
@@ -12172,9 +11697,7 @@ prevista en el artículo 87 del texto refundido de la Ley del Estatuto de los Tr
 2. En las empresas que carezcan de convenio colectivo de aplicación y no cuenten con 
 representación legal de las personas trabajadoras, la negociación de las medidas 
 planificadas se llevará a cabo a través de las comisiones negociadoras reguladas en el 
-apartado 4.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-– 1447 –
+apartado 4. 
 3. En las empresas con varios centros de trabajo, negociará el comité intercentros, si 
 existe y tiene establecidas competencias para la negociación.
 4. En las empresas donde no existan las representaciones referidas en los apartados 
@@ -12227,9 +11750,7 @@ c) Procedimiento para solventar las posibles discrepancias que pudieran surgir e
 aplicación e interpretación de las medidas planificadas acordadas.
 2. En las empresas que cuenten con convenio colectivo de ámbito superior al de 
 empresa, el ámbito personal, territorial y temporal será el establecido en el propio convenio 
-colectivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-– 1448 –
+colectivo. 
 3. En todos los casos, sin perjuicio de la libertad de las partes para determinar el 
 contenido de las medidas planificadas, los convenios colectivos o acuerdos de empresa 
 deberán contemplar, al menos, las medidas planificadas que se disponen en el anexo I.
@@ -12242,7 +11763,7 @@ general frente al acoso y violencia que prevea medidas para las personas LGTBI o
 amplíe específicamente para incluirlas.
 
 ## Ficha `sub_div_107` — Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualda
-<!-- hash:0588fb515565 · fuente: - · ingesta: - -->
+<!-- hash:dc117553e226 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 Este real decreto tiene por objeto el desarrollo reglamentario de la obligación empresarial 
@@ -12288,9 +11809,7 @@ el último día de los meses de junio y diciembre de cada año.
 negociadora, el cómputo previsto en el apartado 1 será el efectuado el día de la constitución 
 de dicha comisión y se mantendrá inalterado hasta que concluya el período de vigencia de 
 las medidas planificadas, aun cuando el número de personas trabajadoras se sitúe por 
-debajo de cincuenta y uno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-– 1446 –
+debajo de cincuenta y uno. 
 CAPÍTULO II
 Procedimiento de negociación de las medidas planificadas
 
@@ -12339,7 +11858,7 @@ Dichas medidas se continuarán aplicando hasta que entren en vigor las que poste
 se puedan acordar mediante convenios colectivos o acuerdos de empresa.
 
 ## Ficha `sub_div_108` — Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualda
-<!-- hash:bf2876face95 · fuente: - · ingesta: - -->
+<!-- hash:b63e4eba7164 · fuente: - · ingesta: - -->
 
 Artículo 9.  Vigencia, seguimiento, evaluación y revisión de las medidas planificadas.
 
@@ -12409,11 +11928,7 @@ diversidad y a avanzar en la erradicación de la discriminación de las personas
 
 referencia expresa no solo a la orientación e identidad sexual sino también a la expresión de
 
-género o características sexuales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-
-– 1449 –
+género o características sexuales. 
 
 Segundo.  Acceso al empleo.
 
@@ -12513,11 +12028,7 @@ condiciones de igualdad de los permisos que, en su caso, establezcan los conveni
 
 acuerdos colectivos para la asistencia a consultas médicas o trámites legales, con especial
 
-atención a las personas trans.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 35  Medidas para la igualdad y no discriminación de las personas LGTBI en las empresas
-
-– 1450 –
+atención a las personas trans. 
 
 Séptimo.  Régimen disciplinario.
 
@@ -12542,16 +12053,14 @@ apartados:
 a) Declaración de principios en la que se manifieste el compromiso explícito y firme de
 
 ## Ficha `sub_div_109` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:b77c8991d232 · fuente: - · ingesta: - -->
+<!-- hash:de4ba38a0880 · fuente: - · ingesta: - -->
 
 Artículo 30.  Movilidad inclusiva para personas con discapacidad o movilidad reducida.
 Las Administraciones públicas, en el ámbito de sus respectivas competencias:
 a) Adoptarán políticas de movilidad inclusiva como herramienta imprescindible para 
 lograr el objetivo de cohesión social, promoviendo la accesibilidad universal a las 
 infraestructuras y los modos de transportes en condiciones de igualdad para todos los 
-ciudadanos y las ciudadanas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1508 –
+ciudadanos y las ciudadanas. 
 b) Priorizarán sus inversiones en movilidad inclusiva teniendo en cuenta la situación de 
 los distintos modos y medios de transporte en cuanto a accesibilidad y su nivel de utilización.
 c) Adoptarán medidas para facilitar la movilidad de las personas con discapacidad o 
@@ -12606,6 +12115,4 @@ c) El establecimiento de puntos de recarga eléctricos en carreteras, mediante s
 instalación en gasolineras o el establecimiento de estaciones de recarga eléctrica rápida y 
 ultrarrápida –electrolineras– suficientes y necesarios para que la electromovilidad, 
 especialmente en larga distancia y transporte de mercancías, se desarrolle con normalidad 
-en todo el territorio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1509 –
+en todo el territorio.

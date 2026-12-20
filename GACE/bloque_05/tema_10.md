@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 46
 
 ## Ficha `sub_div_001` — Orden HFP/688/2017, de 20 de julio, por la que se establecen las bases comunes que regirán los procesos selectivos para
-<!-- hash:30e02f3c8660 · fuente: - · ingesta: - -->
+<!-- hash:6ac34c98bf08 · fuente: - · ingesta: - -->
 
 personas con discapacidad, sea el general o el intelectual, únicamente podrán presentarse
 
@@ -22,11 +22,7 @@ adaptación, deberán adjuntar el Dictamen Técnico Facultativo emitido por el �
 
 de calificación del grado de discapacidad, acreditando de forma fehaciente las deficiencias
 
-permanentes que han dado origen al grado de discapacidad reconocido, a efectos de que el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2217 –
+permanentes que han dado origen al grado de discapacidad reconocido, a efectos de que el 
 
 órgano de selección pueda valorar la procedencia o no de la concesión de la adaptación
 
@@ -132,11 +128,7 @@ cuenta corriente que determine cada convocatoria.
 
 Las solicitudes se dirigirán, como órganos convocantes, a la Subsecretaría del Ministerio
 
-al que esté adscrito el Cuerpo o Escala, o a la Secretaría de Estado de Función Pública para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 47  Bases comunes de los procesos selectivos para el ingreso en cuerpos o escalas de la AGE
-
-– 2218 –
+al que esté adscrito el Cuerpo o Escala, o a la Secretaría de Estado de Función Pública para 
 
 los Cuerpos que están adscritos al Ministerio de Hacienda y Función Pública a través de
 
@@ -195,7 +187,7 @@ No será necesario presentar este certificado cuando la condición de discapacid
 sido reconocida en alguna de las Comunidades Autónomas que figuran en la dirección http://
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:63b9208d92c2 · fuente: - · ingesta: - -->
+<!-- hash:fba4958fc7c4 · fuente: - · ingesta: - -->
 
 Artículo 57.  Acceso al empleo público de nacionales de otros Estados.
 1. Los nacionales de los Estados miembros de la Unión Europea podrán acceder, como 
@@ -220,9 +212,7 @@ extranjeros con residencia legal en España podrán acceder a las Administracion
 como personal laboral, en igualdad de condiciones que los españoles.
 5. Sólo por ley de las Cortes Generales o de las asambleas legislativas de las 
 comunidades autónomas podrá eximirse del requisito de la nacionalidad por razones de 
-interés general para el acceso a la condición de personal funcionario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 48  Texto refundido de la Ley del Estatuto Básico del Empleado Público
-– 2252 –
+interés general para el acceso a la condición de personal funcionario. 
 
 Artículo 58.  Acceso al empleo público de funcionarios españoles de Organismos 
 Internacionales.
@@ -261,13 +251,9 @@ personal eventual no podrán formar parte de los órganos de selección.
 pudiendo ostentarse ésta en representación o por cuenta de nadie.
 
 ## Ficha `sub_div_003` — Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública
-<!-- hash:b9dc0a1f1eeb · fuente: - · ingesta: - -->
+<!-- hash:a47b4a74cff7 · fuente: - · ingesta: - -->
 
-Minusválidos Físicos y Psíquicos, aprobado por Orden ministerial de 5 de abril de 1974.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 49  Ley de medidas para la reforma de la Función Pública
-
-– 2337 –
+Minusválidos Físicos y Psíquicos, aprobado por Orden ministerial de 5 de abril de 1974. 
 
 – Estatuto de Personal del suprimido Instituto de Estudios de Sanidad y Seguridad
 
@@ -375,11 +361,7 @@ trabajo de Letrados, así clasificados en la estructura orgánica.
 
 – Escala única del Cuerpo de Letrados referida en la Orden ministerial de 4 de julio de
 
-1981.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 49  Ley de medidas para la reforma de la Función Pública
-
-– 2338 –
+1981. 
 
 – Cuerpo de Letrados a extinguir de la Obra Sindical «18 de Julio», integrada en el
 
@@ -442,9 +424,8 @@ Seguridad Social. Se intregran en él los funcionarios de la Administración de 
 Social que, ostentando a la fecha de entrada en vigor de la presente Ley, titulación de
 
 ## Ficha `sub_div_004` — Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de
-<!-- hash:93e65c5f96d6 · fuente: - · ingesta: - -->
+<!-- hash:c3509698d6ec · fuente: - · ingesta: - -->
 
-§ 52
 Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el 
 acceso al empleo público y la provisión de puestos de trabajo de las 
 personas con discapacidad
@@ -486,7 +467,6 @@ destino a los aspirantes con discapacidad, siempre que se justifique por razones
 de dependencia personal o análogas. Se evitará así que la inadecuación de un destino a los 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 2385 –
 condicionamientos que la discapacidad provoca tenga como resultado la no incorporación 
 del candidato que haya superado las pruebas a un puesto de trabajo.
 Se prevé la obligación que tiene la Administración de proceder a la adaptación de los 
@@ -527,9 +507,7 @@ CAPÍTULO II
 Reserva de plazas para personas con discapacidad
 
 ## Ficha `sub_div_005` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:5db172ad9d49 · fuente: - · ingesta: - -->
-
-§ 53
+<!-- hash:5966a4fd3ae7 · fuente: - · ingesta: - -->
 
 Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se
 
@@ -610,8 +588,6 @@ discapacidad, fue la primera ley aprobada en España dirigida a regular la atenc
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2391 –
 
 apoyos a las personas con discapacidad y sus familias, en el marco de los artículos 9, 10, 14
 
@@ -712,7 +688,7 @@ En la elaboración de este texto refundido han sido consultadas las comunidades
 autónomas y las ciudades de Ceuta y Melilla, y se ha sometido al informe previo y preceptivo
 
 ## Ficha `sub_div_006` — Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de
-<!-- hash:d87df2f616d1 · fuente: - · ingesta: - -->
+<!-- hash:85edb05e88f8 · fuente: - · ingesta: - -->
 
 Artículo 2.  Reserva de plazas para personas con discapacidad en las ofertas de empleo 
 público.
@@ -725,9 +701,7 @@ discapacidad requerido, acreditado mediante certificado expedido al efecto por l
 competentes del Ministerio de Trabajo y Asuntos Sociales o, en su caso, de la comunidad 
 autónoma competente.
 2. Las plazas reservadas para personas con discapacidad podrán incluirse dentro de las 
-convocatorias de plazas de ingreso ordinario o convocarse en un turno independienteNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 52  Acceso al empleo público y provisión de puestos de las personas con discapacidad
-– 2386 –
+convocatorias de plazas de ingreso ordinario o convocarse en un turno independiente 
 3. En el ámbito de la Administración General del Estado, el Ministerio de 
 Administraciones Públicas determinará el tipo de convocatoria en cada proceso selectivo.
 
@@ -783,9 +757,7 @@ promoción interna. Será de aplicación lo establecido en el artículo 3.3.
 
 Artículo 6.  Reserva de plazas en las convocatorias de personal temporal.
 1. En las convocatorias para la cobertura de plazas por personal temporal que incluyan 
-fase de oposición y en las que se convoquen 20 plazas o más en un mismo ámbito de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 52  Acceso al empleo público y provisión de puestos de las personas con discapacidad
-– 2387 –
+fase de oposición y en las que se convoquen 20 plazas o más en un mismo ámbito de 
 participación, se reservará un cupo no inferior al cinco por ciento de las plazas en dichos 
 ámbitos para ser cubiertas entre personas con discapacidad cuyo grado de minusvalía sea 
 igual o superior a 33 por ciento. Las plazas del cupo reservado que queden vacantes se 
@@ -802,7 +774,7 @@ Administración General del Estado, las personas con discapacidad serán admitid
 igualdad de condiciones que los demás aspirantes.
 
 ## Ficha `sub_div_007` — Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de
-<!-- hash:9f7f2d1b96c7 · fuente: - · ingesta: - -->
+<!-- hash:dedf2a0bdb8a · fuente: - · ingesta: - -->
 
 Artículo 8.  Adaptaciones y ajustes razonables.
 1. En las pruebas selectivas, incluyendo los cursos de formación o períodos de prácticas, 
@@ -840,9 +812,7 @@ hayan sido admitidos en la convocatoria ordinaria con plazas reservadas para per
 discapacidad podrán solicitar al órgano convocante la alteración del orden de prelación para 
 la elección de las plazas dentro del ámbito territorial que se determine en la convocatoria, 
 por motivos de dependencia personal, dificultades de desplazamiento u otras análogas, que 
-deberán ser debidamente acreditados. El órgano convocante decidirá dicha alteración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 52  Acceso al empleo público y provisión de puestos de las personas con discapacidad
-– 2388 –
+deberán ser debidamente acreditados. El órgano convocante decidirá dicha alteración 
 cuando se encuentre debidamente justificado, y deberá limitarse a realizar la mínima 
 modificación en el orden de prelación necesaria para posibilitar el acceso al puesto de la 
 persona discapacitada.
@@ -918,7 +888,7 @@ El presente real decreto entrará en vigor el día siguiente al de su publicaci�
 – 2390 –
 
 ## Ficha `sub_div_009` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:0a0b06933538 · fuente: - · ingesta: - -->
+<!-- hash:07d865e63d47 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto de esta ley.
 Esta ley tiene por objeto:
@@ -932,12 +902,10 @@ Internacional sobre los Derechos de las Personas con Discapacidad y los tratados
 acuerdos internacionales ratificados por España.
 b) Establecer el régimen de infracciones y sanciones que garantizan las condiciones 
 básicas en materia de igualdad de oportunidades, no discriminación y accesibilidad universal 
-de las personas con discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2393 –
+de las personas con discapacidad.
 
 ## Ficha `sub_div_010` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:a5daed7c40cc · fuente: - · ingesta: - -->
+<!-- hash:2c6cabb761ff · fuente: - · ingesta: - -->
 
 del Consejo Nacional de la Discapacidad. Se ha dado audiencia a los sectores afectados y
 
@@ -953,11 +921,7 @@ En su virtud, a propuesta de la Ministra de Sanidad, Servicios Sociales e Iguald
 
 acuerdo con el Consejo de Estado y previa deliberación del Consejo de Ministros en su
 
-reunión del día 29 de noviembre de 2013,NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-
-– 2392 –
+reunión del día 29 de noviembre de 2013, 
 
 DISPONGO:
 
@@ -1020,93 +984,34 @@ CAPÍTULO I
 Objeto, definiciones y principios
 
 ## Ficha `sub_div_011` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:b8cc59ccad2b · fuente: - · ingesta: - -->
+<!-- hash:1ecf4c36e795 · fuente: - · ingesta: - -->
 
-Artículo 2.  Definiciones.
+Artículo 2. Definiciones.
 A efectos de esta ley se entiende por:
-a) Discapacidad: es una situación que resulta de la interacción entre las personas con 
-deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan 
-su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.
-b) Igualdad de oportunidades: es la ausencia de toda discriminación, directa o indirecta, 
-por motivo de o por razón de discapacidad, incluida cualquier distinción, exclusión o 
-restricción que tenga el propósito o el efecto de obstaculizar o dejar sin efecto el 
-reconocimiento, goce o ejercicio en igualdad de condiciones por las personas con 
-discapacidad, de todos los derechos humanos y libertades fundamentales en los ámbitos 
-político, económico, social, laboral, cultural, civil o de otro tipo. Asimismo, se entiende por 
-igualdad de oportunidades la adopción de medidas de acción positiva.
-c) Discriminación directa: es la situación en que se encuentra una persona con 
-discapacidad cuando es tratada de manera menos favorable que otra en situación análoga 
-por motivo de o por razón de su discapacidad.
-d) Discriminación indirecta: existe cuando una disposición legal o reglamentaria, una 
-cláusula convencional o contractual, un pacto individual, una decisión unilateral o un criterio 
-o práctica, o bien un entorno, producto o servicio, aparentemente neutros, puedan ocasionar 
-una desventaja particular a una persona respecto de otras por motivo de o por razón de 
-discapacidad, siempre que objetivamente no respondan a una finalidad legítima y que los 
-medios para la consecución de esta finalidad no sean adecuados y necesarios.
-e) Discriminación por asociación: existe cuando una persona o grupo en que se integra 
-es objeto de un trato discriminatorio debido a su relación con otra por motivo o por razón de 
-discapacidad.
-f) Acoso: es toda conducta no deseada relacionada con la discapacidad de una persona, 
-que tenga como objetivo o consecuencia atentar contra su dignidad o crear un entorno 
-intimidatorio, hostil, degradante, humillante u ofensivo.
-g) Medidas de acción positiva: son aquellas de carácter específico consistentes en evitar 
-o compensar las desventajas derivadas de la discapacidad y destinadas a acelerar o lograr 
-la igualdad de hecho de las personas con discapacidad y su participación plena en los 
-ámbitos de la vida política, económica, social, educativa, laboral y cultural, atendiendo a los 
-diferentes tipos y grados de discapacidad.
-h) Vida independiente: es la situación en la que la persona con discapacidad ejerce el 
-poder de decisión sobre su propia existencia y participa activamente en la vida de su 
-comunidad, conforme al derecho al libre desarrollo de la personalidad.
-i) Normalización: es el principio en virtud del cual las personas con discapacidad deben 
-poder llevar una vida en igualdad de condiciones, accediendo a los mismos lugares, ámbitos, 
-bienes y servicios que están a disposición de cualquier otra persona.
-j) Inclusión social: es el principio en virtud del cual la sociedad promueve valores 
-compartidos orientados al bien común y a la cohesión social, permitiendo que todas las 
-personas con discapacidad tengan las oportunidades y recursos necesarios para participar 
-plenamente en la vida política, económica, social, educativa, laboral y cultural, y para 
-disfrutar de unas condiciones de vida en igualdad con los demás.
-k) Accesibilidad universal: es la condición que deben cumplir los entornos, procesos, 
-bienes, productos y servicios, así como los objetos, instrumentos, herramientas y 
-dispositivos para ser comprensibles, utilizables y practicables por todas las personas en 
-condiciones de seguridad y comodidad y de la forma más autónoma y natural posible. En la 
-accesibilidad universal está incluida la accesibilidad cognitiva para permitir la fácil 
-comprensión, la comunicación e interacción a todas las personas. La accesibilidad cognitiva 
-se despliega y hace efectiva a través de la lectura fácil, sistemas alternativos y aumentativos 
-de comunicación, pictogramas y otros medios humanos y tecnológicos disponibles para tal 
-fin. Presupone la estrategia de «diseño universal o diseño para todas las personas», y se 
-entiende sin perjuicio de los ajustes razonables que deban adoptarse.
-l) Diseño universal o diseño para todas las personas: es la actividad por la que se 
-conciben o proyectan desde el origen, y siempre que ello sea posible, entornos, procesos, 
-bienes, productos, servicios, objetos, instrumentos, programas, dispositivos o herramientas, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2394 –
-de tal forma que puedan ser utilizados por todas las personas, en la mayor extensión 
-posible, sin necesidad de adaptación ni diseño especializado. El «diseño universal o diseño 
-para todas las personas» no excluirá los productos de apoyo para grupos particulares de 
-personas con discapacidad, cuando lo necesiten.
-m) Ajustes razonables: son las modificaciones y adaptaciones necesarias y adecuadas 
-del ambiente físico, social y actitudinal a las necesidades específicas de las personas con 
-discapacidad que no impongan una carga desproporcionada o indebida, cuando se 
-requieran en un caso particular de manera eficaz y práctica, para facilitar la accesibilidad y la 
-participación y para garantizar a las personas con discapacidad el goce o ejercicio, en 
-igualdad de condiciones con las demás, de todos los derechos.
-n) Diálogo civil: es el principio en virtud del cual las organizaciones representativas de 
-personas con discapacidad y de sus familias participan, en los términos que establecen las 
-leyes y demás disposiciones normativas, en la elaboración, ejecución, seguimiento y 
-evaluación de las políticas oficiales que se desarrollan en la esfera de las personas con 
-discapacidad, las cuales garantizarán, en todo caso, el derecho de los niños y las niñas con 
-discapacidad a expresar su opinión libremente sobre todas las cuestiones que les afecten y 
-a recibir asistencia apropiada con arreglo a su discapacidad y edad para poder ejercer ese 
-derecho.
-o) Transversalidad de las políticas en materia de discapacidad: es el principio en virtud 
-del cual las actuaciones que desarrollan las Administraciones Públicas no se limitan 
-únicamente a planes, programas y acciones específicos, pensados exclusivamente para 
-estas personas, sino que comprenden las políticas y líneas de acción de carácter general en 
-cualquiera de los ámbitos de actuación pública, en donde se tendrán en cuenta las 
-necesidades y demandas de las personas con discapacidad.
+a) Discapacidad: es una situación que resulta de la interacción entre las personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.
+b) Igualdad de oportunidades: es la ausencia de toda discriminación, directa o indirecta, por motivo de o por razón de discapacidad, incluida cualquier distinción, exclusión o restricción que tenga el propósito o el efecto de obstaculizar o dejar sin efecto el reconocimiento, goce o ejercicio en igualdad de condiciones por las personas con discapacidad, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, laboral, cultural, civil o de otro tipo. Asimismo, se entiende por igualdad de oportunidades la adopción de medidas de acción positiva.
+c) Discriminación directa: es la situación en que se encuentra una persona con discapacidad cuando es tratada de manera menos favorable que otra en situación análoga por motivo de o por razón de su discapacidad.
+d) Discriminación indirecta: existe cuando una disposición legal o reglamentaria, una cláusula convencional o contractual, un pacto individual, una decisión unilateral o un criterio o práctica, o bien un entorno, producto o servicio, aparentemente neutros, puedan ocasionar una desventaja particular a una persona respecto de otras por motivo de o por razón de discapacidad, siempre que objetivamente no respondan a una finalidad legítima y que los medios para la consecución de esta finalidad no sean adecuados y necesarios.
+e) Discriminación por asociación: existe cuando una persona o grupo en que se integra es objeto de un trato discriminatorio debido a su relación con otra por motivo o por razón de discapacidad.
+f) Acoso: es toda conducta no deseada relacionada con la discapacidad de una persona, que tenga como objetivo o consecuencia atentar contra su dignidad o crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo.
+g) Medidas de acción positiva: son aquellas de carácter específico consistentes en evitar o compensar las desventajas derivadas de la discapacidad y destinadas a acelerar o lograr la igualdad de hecho de las personas con discapacidad y su participación plena en los ámbitos de la vida política, económica, social, educativa, laboral y cultural, atendiendo a los diferentes tipos y grados de discapacidad.
+h) Vida independiente: derecho fundamentado en la autodeterminación, la igualdad de oportunidades y el control sobre la propia vida, que garantiza a las personas con discapacidad la libertad real de decidir cómo, dónde y con quién vivir, en igualdad de condiciones con las demás personas, contando con los apoyos necesarios, personalizados y flexibles para el ejercicio efectivo de dicha elección y su plena inclusión en la comunidad.
+i) Normalización: es el principio en virtud del cual las personas con discapacidad deben poder llevar una vida en igualdad de condiciones, accediendo a los mismos lugares, ámbitos, bienes y servicios que están a disposición de cualquier otra persona.
+j) Inclusión: proceso o estado irrenunciable que asegura, desde la valoración positiva de la diversidad humana, la presencia, participación y progreso plenos de todas las personas en las diferentes esferas de la vida, y como un presupuesto irrenunciable para hacer efectivos los derechos humanos. La inclusión es incompatible con cualquier forma de segregación, discriminación o exclusión.
+k) Accesibilidad universal: es la condición que deben cumplir los entornos, procesos, bienes, productos y servicios, así como los objetos, instrumentos, herramientas y dispositivos para ser comprensibles, utilizables y practicables por todas las personas en condiciones de seguridad y comodidad y de la forma más autónoma y natural posible. Presupone la estrategia de “diseño universal o diseño para todas las personas” y se entiende sin perjuicio de los ajustes razonables que deban adoptarse. La accesibilidad cognitiva se despliega y hace efectiva a través de la lectura fácil, sistemas alternativos y aumentativos de comunicación, pictogramas y otros medios humanos y tecnológicos disponibles para tal fin. Incluye, también, la accesibilidad auditiva, a la información y la comunicación para las personas sordas, con discapacidad auditiva y sordociegas.
+l) Diseño universal o diseño para todas las personas: es la actividad por la que se conciben o proyectan desde el origen, y siempre que ello sea posible, entornos, procesos, bienes, productos, servicios, objetos, instrumentos, programas, dispositivos o herramientas, de tal forma que puedan ser utilizados por todas las personas, en la mayor extensión posible, sin necesidad de adaptación ni diseño especializado. El «diseño universal o diseño para todas las personas» no excluirá los productos de apoyo para grupos particulares de personas con discapacidad, cuando lo necesiten.
+m) Ajustes razonables: son las modificaciones y adaptaciones necesarias y adecuadas del entorno físico, cognitivo, comunicativo, social y actitudinal a las realidades o situaciones concretas de una persona con discapacidad y que no impongan una carga desproporcionada o indebida para los derechos de las personas, cuando se requieran en un caso particular de manera eficaz y práctica, para facilitar la accesibilidad y la participación, garantizando a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones con las demás, de todos sus derechos. La no realización de un ajuste razonable supone una discriminación por razón de discapacidad y la violación del derecho a la no discriminación. En este sentido, en la denegación de los ajustes entran en juego las disposiciones en materia de no discriminación y, también, las relativas a la protección de los derechos.
+n) Diálogo civil: es el principio en virtud del cual las organizaciones representativas de personas con discapacidad y de sus familias participan, en los términos que establecen las leyes y demás disposiciones normativas, en la elaboración, ejecución, seguimiento y evaluación de las políticas oficiales que se desarrollan en la esfera de las personas con discapacidad, las cuales garantizarán, en todo caso, el derecho de los niños y las niñas con discapacidad a expresar su opinión libremente sobre todas las cuestiones que les afecten y a recibir asistencia apropiada con arreglo a su discapacidad y edad para poder ejercer ese derecho.
+o) Transversalidad de las políticas en materia de discapacidad: es el principio en virtud del cual las actuaciones que desarrollan las Administraciones Públicas no se limitan únicamente a planes, programas y acciones específicos, pensados exclusivamente para estas personas, sino que comprenden las políticas y líneas de acción de carácter general en cualquiera de los ámbitos de actuación pública, en donde se tendrán en cuenta las necesidades y demandas de las personas con discapacidad.
+p) Capacitismo: proceso mental que valora y determina la admisión social de las personas por su capacidad funcional considerando como normalidad humana un determinado estándar de funcionamiento. El capacitismo provoca que las personas que no cumplen el patrón de normalidad sean vistas como personas menos valiosas por la sociedad y genera prejuicios que dan lugar a la discriminación, exclusión y opresión de las personas con discapacidad.
+q) Desinstitucionalización: proceso de cambio social, político y cultural que prevé el tránsito del cuidado en entornos, identificados genéricamente como instituciones hacia modalidades de prestación de apoyo y cuidado de acuerdo con el enfoque de derechos humanos, centradas en la persona, que respeten sus elecciones, voluntad y preferencias y que promuevan la autonomía, la vida independiente, la emancipación, la participación social y la inclusión plena en la comunidad.
+r) Interseccionalidad: es la situación por la cual una misma persona puede sufrir discriminación como consecuencia de múltiples categorías sociales que convergen en ella simultáneamente, como el género, la clase socioeconómica, alguna discapacidad, o su lugar de origen, entre otros factores.
+s) Urgencia vital: situación excepcional, extraordinaria y puntual, que requiere una intervención inmediata, por la existencia de un riesgo inminente para la vida o la integridad de la persona o de terceras personas, cuando no es posible obtener su consentimiento libre e informado por ningún medio o formato adecuado, habiendo resultado totalmente ineficaces los sistemas de apoyo.
+t) Sordoceguera: discapacidad específica derivada de la concurrencia simultánea de una discapacidad visual y una discapacidad auditiva de carácter severo o profundo, que genera necesidades de apoyo extensas y continuadas en la comunicación, la orientación, la movilidad, el acceso a la información y la interacción con el entorno.
+La sordoceguera requiere intervenciones especializadas, apoyos individualizados y, cuando sea necesario, recursos específicos de atención integral que garanticen la accesibilidad comunicativa, sensorial y cognitiva, así como la participación plena en la vida social.
 
 ## Ficha `sub_div_012` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:990e9693f18b · fuente: - · ingesta: - -->
+<!-- hash:f113efb3ce20 · fuente: - · ingesta: - -->
 
 Artículo 3.  Principios.
 Los principios de esta ley serán:
@@ -1129,45 +1034,18 @@ m) La transversalidad de las políticas en materia de discapacidad.
 CAPÍTULO II
 Ámbito de aplicación
 
-Artículo 4.  Titulares de los derechos.
-1. Son personas con discapacidad aquellas que presentan deficiencias físicas, mentales, 
-intelectuales o sensoriales, previsiblemente permanentes que, al interactuar con diversas 
-barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de 
-condiciones con los demás.
-Las disposiciones normativas de los poderes y las Administraciones públicas, las 
-resoluciones, actos, comunicaciones y manifestaciones de estas y de sus autoridades y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2395 –
-agentes, cuando actúen en calidad de tales, utilizarán los términos “persona con 
-discapacidad” o “personas con discapacidad” para denominarlas.
-2. Además de lo establecido en el apartado anterior, a los efectos de esta ley, tendrán la 
-consideración de personas con discapacidad aquellas a quienes se les haya reconocido un 
-grado de discapacidad igual o superior al 33 por ciento.
-Sin perjuicio de lo anterior, a los efectos de la sección 1.ª del capítulo V y del capítulo VIII 
-del título I, así como del título II, se considerará que presentan una discapacidad en grado 
-igual o superior al 33 por ciento las personas pensionistas de la Seguridad Social que tengan 
-reconocida una pensión de incapacidad permanente en el grado de total, absoluta o gran 
-invalidez y las personas pensionistas de clases pasivas que tengan reconocida una pensión 
-de jubilación o de retiro por incapacidad permanente para el servicio o inutilidad.
-3. El reconocimiento del grado de discapacidad deberá ser efectuado por el órgano 
-competente en los términos desarrollados reglamentariamente.
-La acreditación del grado de discapacidad se realizará en los términos establecidos 
-reglamentariamente y tendrá validez en todo el territorio nacional.
-4. A efectos del reconocimiento del derecho a los servicios de prevención de deficiencias 
-y de intensificación de discapacidades se asimilan a dicha situación los estados previos, 
-entendidos como procesos en evolución que puedan llegar a ocasionar una limitación en la 
-actividad.
-5. Los servicios, prestaciones y demás beneficios previstos en esta ley se otorgarán a los 
-extranjeros de conformidad con lo previsto en la Ley Orgánica 4/2000, de 11 de enero, sobre 
-derechos y libertades de los extranjeros en España y su integración social, en los tratados 
-internacionales y en los convenios que se establezcan con el país de origen. Para los 
-menores extranjeros se estará además a lo dispuesto en las leyes de protección de los 
-derechos de los menores vigentes, tanto en el ámbito estatal como en el autonómico, así 
-como en los tratados internacionales.
-6. El Gobierno extenderá la aplicación de las prestaciones económicas previstas en esta 
-ley a los españoles residentes en el extranjero, siempre que carezcan de protección 
-equiparable en el país de residencia, en la forma y con los requisitos que 
-reglamentariamente se determinen.
+Artículo 4. Titulares de los derechos.
+1. Son personas con discapacidad aquellas que presentan deficiencias físicas, mentales, intelectuales o sensoriales, previsiblemente permanentes que, al interactuar con diversas barreras, puedan impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con los demás.
+Las disposiciones normativas de los poderes y las Administraciones públicas, las resoluciones, actos, comunicaciones y manifestaciones de estas y de sus autoridades y agentes, cuando actúen en calidad de tales, utilizarán los términos “persona con discapacidad” o “personas con discapacidad” para denominarlas.
+2. Además de lo establecido en el apartado anterior, a los efectos de esta ley, tendrán la consideración de personas con discapacidad aquellas a quienes se les haya reconocido un grado de discapacidad igual o superior al 33 por ciento.
+Se considerará también, a los efectos de esta ley, que presentan una discapacidad del 33 por ciento las personas a las que se les haya reconocido oficialmente una situación de dependencia en grado I, así como una discapacidad del 65 por ciento a las personas a las que se les haya reconocido oficialmente una situación de dependencia en grado II y III. Esta asimilación provocará efectos exclusivamente en los ámbitos previstos por ley o por otras normas que expresamente la contemplen, no siendo de aplicación en el ámbito tributario.
+Sin perjuicio de lo anterior, a los efectos de la sección 1.ª del capítulo V y del capítulo VIII del título I, así como del título II, se considerará que presentan una discapacidad en grado igual o superior al 33 por ciento las personas pensionistas de la Seguridad Social que tengan reconocida una pensión de incapacidad permanente en el grado de total, absoluta o gran invalidez y a las personas pensionistas de clases pasivas que tengan reconocida una pensión de jubilación o de retiro por incapacidad permanente para el servicio.
+Independientemente de lo expresado anteriormente, la persona podrá solicitar la valoración con base en su discapacidad real.
+3. El reconocimiento del grado de discapacidad deberá ser efectuado por el órgano competente en los términos desarrollados reglamentariamente.
+La acreditación del grado de discapacidad se realizará en los términos establecidos reglamentariamente y tendrá validez en todo el territorio nacional.
+4. A efectos del reconocimiento del derecho a los servicios de prevención de deficiencias y de intensificación de discapacidades se asimilan a dicha situación los estados previos, entendidos como procesos en evolución que puedan llegar a ocasionar una limitación en la actividad.
+5. Los servicios, prestaciones y demás beneficios previstos en esta ley se otorgarán a los extranjeros de conformidad con lo previsto en la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social, en los tratados internacionales y en los convenios que se establezcan con el país de origen. Para los menores extranjeros se estará además a lo dispuesto en las leyes de protección de los derechos de los menores vigentes, tanto en el ámbito estatal como en el autonómico, así como en los tratados internacionales.
+6. El Gobierno extenderá la aplicación de las prestaciones económicas previstas en esta ley a los españoles residentes en el extranjero, siempre que carezcan de protección equiparable en el país de residencia, en la forma y con los requisitos que reglamentariamente se determinen.
 
 Artículo 5.  Ámbito de aplicación en materia de igualdad de oportunidades, no 
 discriminación y accesibilidad universal.
@@ -1189,43 +1067,31 @@ i) Empleo.
 CAPÍTULO III
 Autonomía de las personas con discapacidad
 
-Artículo 6.  Respeto a la autonomía de las personas con discapacidad.
-1. El ejercicio de los derechos de las personas con discapacidad se realizará de acuerdo 
-con el principio de libertad en la toma de decisiones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2396 –
-2. Las personas con discapacidad tienen derecho a la libre toma de decisiones, para lo 
-cual la información y el consentimiento deberán efectuarse en formatos adecuados y de 
-acuerdo con las circunstancias personales, siguiendo las reglas marcadas por el principio de 
-diseño universal o diseño para todas las personas, de manera que les resulten accesibles y 
-comprensibles.
-En todo caso, se deberá tener en cuenta las circunstancias personales del individuo, su 
-capacidad para tomar el tipo de decisión en concreto y asegurar la prestación de apoyo para 
-la toma de decisiones.
+Artículo 6. Respeto a la autonomía de las personas con discapacidad.
+1. El ejercicio de los derechos de las personas con discapacidad se realizará respetando el principio de libertad en la toma de decisiones, debiendo los poderes públicos proveer de los medios y apoyos, tanto materiales como personales, que aseguren el acceso y la comprensión de la información como presupuesto para un consentimiento informado con todas las garantías para la libertad y preferencias de las personas con discapacidad.
+2. Las personas con discapacidad tienen derecho a la vida independiente y a la inclusión en la comunidad, con opciones iguales a las de las demás personas. Para facilitar el goce pleno de este derecho los poderes públicos generarán las condiciones y promoverán las oportunidades, ofreciéndoles los apoyos necesarios a cada caso, para asegurar que las personas con discapacidad puedan elegir su lugar de residencia, y dónde, con quién y cómo vivir en igualdad de condiciones con las demás, sin verse obligadas a vivir con arreglo a un sistema de vida específico.
+3. Asimismo, las distintas Administraciones públicas competentes deben promover que las personas con discapacidad dispongan de una variedad de servicios de asistencia domiciliaria, residencial y otros de apoyo de la comunidad, incluida la asistencia personal y, en su caso, la asistencia animal, que sea necesaria para facilitar el desarrollo de proyectos de vida independiente y su inclusión en la comunidad, y para evitar su aislamiento o separación de ésta. El acceso a dichos servicios debe darse sin discriminación de ningún tipo, paro lo que se habilitarán cuantas medidas sean necesarias para la eliminación de las barreras administrativas, lingüísticas, culturales o territoriales que puedan afectar a grupos poblacionales en especial situación de vulnerabilidad.
+4. Los poderes públicos asegurarán que las instalaciones y los servicios comunitarios para la población en general estén a disposición, en igualdad de condiciones, de las personas con discapacidad y tengan en cuenta sus necesidades, incluido el acceso a viviendas dignas y adecuadas, con especial consideración en los programas y parques públicos de vivienda y otras políticas públicas de vivienda.
+5. Los poderes públicos impulsarán planes de desinstitucionalización que promuevan la vida independiente y la inclusión en la comunidad de las personas con discapacidad y en situación de dependencia.
+6. En todo caso, se deberán tener en cuenta las circunstancias y la voluntad, los deseos y las preferencias de la persona con discapacidad y asegurarle apoyos que garanticen su libertad en la toma de decisiones.
+7. Las distintas Administraciones públicas, dentro de su ámbito de competencia, elaborarán planes en materia de accesibilidad e inclusión que faciliten el acceso de las personas con discapacidad a los servicios comunitarios.
+
 TÍTULO I
 Derechos y obligaciones
 
 ## Ficha `sub_div_013` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:300379825264 · fuente: - · ingesta: - -->
+<!-- hash:0785398ca9e8 · fuente: - · ingesta: - -->
 
-Artículo 7.  Derecho a la igualdad.
-1. Las personas con discapacidad tienen los mismos derechos que los demás 
-ciudadanos conforme a nuestro ordenamiento jurídico.
-2. Para hacer efectivo este derecho a la igualdad, las administraciones públicas 
-promoverán las medidas necesarias para que el ejercicio en igualdad de condiciones de los 
-derechos de las personas con discapacidad sea real y efectivo en todos los ámbitos de la 
-vida.
-3. Las administraciones públicas protegerán de forma especialmente intensa los 
-derechos de las personas con discapacidad en materia de igualdad entre mujeres y 
-hombres, salud, empleo, protección social, educación, tutela judicial efectiva,  movilidad, 
-comunicación, información y acceso a la cultura, al deporte, al ocio así como de participación 
-en los asuntos públicos, en los términos previstos en este Título y demás normativa que sea 
-de aplicación.
-4. Asimismo, las administraciones públicas protegerán de manera singularmente intensa 
-a aquellas personas o grupo de personas especialmente vulnerables a la discriminación 
-múltiple como las niñas, niños y mujeres con discapacidad, mayores con discapacidad, 
-mujeres con discapacidad víctimas de violencia de género, personas con pluridiscapacidad u 
-otras personas con discapacidad integrantes de minorías.
+Artículo 7. Derecho a la igualdad.
+1. Las personas con discapacidad tienen los mismos derechos que el resto de la ciudadanía conforme a nuestro ordenamiento jurídico.
+2. Para garantizar este derecho a la igualdad, las Administraciones públicas promoverán las medidas necesarias para que el ejercicio en igualdad de condiciones de los derechos de las personas con discapacidad sea real y efectivo en todos los ámbitos de la vida.
+3. Las Administraciones públicas protegerán de forma especialmente intensa los derechos de las personas con discapacidad en materia de igualdad entre mujeres y hombres, salud, empleo, protección social, educación, tutela judicial efectiva, movilidad, comunicación, información y acceso a la cultura, al deporte, al ocio, así como de participación en los asuntos públicos, en los términos previstos en este título y demás normativa que sea de aplicación.
+4. Asimismo, las Administraciones públicas protegerán de manera singularmente intensa a aquellas personas o grupo de personas especialmente vulnerables expuestas a la discriminación múltiple e interseccional como las niñas, niños y mujeres, personas mayores víctimas de violencia de género o de violencias sexuales, personas con pluridiscapacidad, personas con discapacidad residentes en el medio rural y personas con discapacidad con extensas y continuadas necesidades de apoyo, personas de etnia gitana, LGTBI o integrantes de otras minorías. Esta protección también alcanzará a las personas con discapacidad solicitantes y beneficiarias de protección internacional que se vean afectadas por barreras añadidas que agraven su exclusión y discriminación.
+5. Las políticas, estrategias, programas y acciones de los poderes públicos tomarán en consideración la situación y necesidades de las personas con discapacidad sobrevenida, adaptando las estructuras, dispositivos, recursos e intervenciones oficiales a las particularidades derivadas de la adquisición imprevista de la discapacidad.
+6. Las personas con discapacidad tienen derecho a utilizar los productos de apoyo y las ayudas técnicas que necesiten para el ejercicio de su autonomía personal y su participación plena en la vida en la comunidad.
+En ningún caso podrán ser obligadas a prescindir de dichos productos o a desactivarlos, especialmente en sus relaciones con las administraciones públicas y en el uso de bienes, productos y servicios puestos a disposición del público.
+Ello se entenderá sin perjuicio de la acreditación de su necesidad para la participación en los procesos selectivos de acceso al empleo público o a la formación especializada.
+
 CAPÍTULO I
 Sistema de prestaciones sociales y económicas
 
@@ -1243,9 +1109,7 @@ farmacéutica previstas en la letra a) del apartado anterior tendrán la extensi
 condiciones que se prevean reglamentariamente.
 3. Las personas beneficiarias de los subsidios de garantía de ingresos mínimos y por 
 ayuda de tercera persona, continuarán con el derecho a la percepción de los mismos de 
-acuerdo con lo establecido en la disposición transitoria única.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2397 –
+acuerdo con lo establecido en la disposición transitoria única. 
 
 Artículo 9.  Prestación farmacéutica del sistema especial de prestaciones sociales y 
 económicas para las personas con discapacidad.
@@ -1255,42 +1119,20 @@ farmacéuticas.
 CAPÍTULO II
 Derecho a la protección de la salud
 
-Artículo 10.  Derecho a la protección de la salud.
-1. Las personas con discapacidad tienen derecho a la protección de la salud, incluyendo 
-la prevención de la enfermedad y la protección, promoción y recuperación de la salud, sin 
-discriminación por motivo o por razón de discapacidad, prestando especial atención a la 
-salud mental y a la salud sexual y reproductiva.
-2. Las actuaciones de las administraciones públicas y de los sujetos privados prestarán 
-atención específica a las necesidades de las personas con discapacidad, conforme a la 
-legislación sanitaria general y sectorial vigente.
-3. Las administraciones públicas desarrollarán las actuaciones necesarias para la 
-coordinación de la atención de carácter social y de carácter sanitario, de forma efectiva y 
-eficiente, dirigida a las personas que por problemas de salud asociados a su discapacidad 
-tienen necesidad simultánea o sucesiva de ambos sistemas de atención, y promoverán las 
-medidas necesarias para favorecer el acceso de las personas con discapacidad a los 
-servicios y prestaciones relacionadas con su salud en condiciones de igualdad con el resto 
-de ciudadanos.
+Artículo 10. Derecho a la protección de la salud.
+1. Las personas con discapacidad tienen derecho a la protección de la salud, incluyendo la prevención de la enfermedad y la protección, promoción y recuperación de la salud, sin discriminación por motivo o por razón de discapacidad, prestando especial atención a la salud mental y a la salud sexual y reproductiva.
+2. Las actuaciones de las Administraciones públicas y de los sujetos privados prestarán atención específica a las necesidades de las personas con discapacidad, conforme a la legislación sanitaria general y sectorial vigente. En particular se tendrán en cuenta las obligaciones en materia de accesibilidad en el ámbito sanitario. A tal efecto, garantizarán también la eliminación de las barreras lingüísticas o culturales que dificulten el acceso efectivo a la atención sanitaria de las personas con discapacidad en situación de vulnerabilidad, incluyendo a las personas solicitantes y beneficiarias de protección internacional.
+3. Las administraciones públicas desarrollarán las actuaciones necesarias para la coordinación de la atención de carácter social y de carácter sanitario, de forma efectiva y eficiente, dirigida a las personas que por problemas de salud asociados a su discapacidad tienen necesidad simultánea o sucesiva de ambos sistemas de atención, y promoverán las medidas necesarias para favorecer el acceso de las personas con discapacidad a los servicios y prestaciones relacionadas con su salud en condiciones de igualdad con el resto de ciudadanos.
+4. Los poderes públicos adoptarán las medidas precisas para asegurar la accesibilidad universal en el ámbito del Sistema Nacional de Salud.
 
-Artículo 11.  Prevención de deficiencias y de intensificación de discapacidades.
-1. La prevención de deficiencias y de intensificación de discapacidades constituye un 
-derecho y un deber de todo ciudadano y de la sociedad en su conjunto y formará parte de 
-las obligaciones prioritarias del Estado en el campo de la salud pública y de los servicios 
-sociales. La prevención de deficiencias y de intensificación de discapacidades atenderá a la 
-diversidad de las personas con discapacidad, dando un tratamiento diferenciado según las 
-necesidades específicas de cada persona.
-2. Las administraciones públicas competentes promoverán planes de prevención de 
-deficiencias y de intensificación de discapacidades, teniendo asimismo en cuenta lo previsto 
-en el artículo 21 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía 
-Personal y Atención a las personas en situación de dependencia.
-3. En dichos planes se concederá especial importancia a los servicios de orientación y 
-planificación familiar, consejo genético, atención prenatal y perinatal, detección y diagnóstico 
-precoz y asistencia pediátrica, incluida la salud mental infanto-juvenil, asistencia geriátrica, 
-así como a la seguridad y salud en el trabajo, a la seguridad en el tráfico vial, al control 
-higiénico y sanitario de los alimentos y a la contaminación ambiental.
+Artículo 11. Prevención de deficiencias y de intensificación de discapacidades.
+1. La prevención de deficiencias y de intensificación de discapacidades constituye un derecho y un deber de la ciudadanía y de la sociedad en su conjunto y formará parte de las obligaciones prioritarias del Estado en el campo de la salud pública y de los servicios sociales. La prevención de deficiencias y de intensificación de discapacidades atenderá a la diversidad de las personas con discapacidad, dándoles un tratamiento diferenciado según las necesidades específicas de cada persona y con base en la evidencia científica actualizada.
+2. Las Administraciones públicas competentes promoverán planes de prevención de deficiencias y de intensificación de discapacidades, teniendo asimismo en cuenta lo previsto en el artículo 21 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.
+3. En dichos planes se concederá especial importancia a los servicios de atención temprana, orientación y planificación familiar, consejo genético, atención prenatal y perinatal, detección y diagnóstico precoz y asistencia pediátrica, incluida la salud mental infantojuvenil, asistencia geriátrica, así como a la seguridad y salud en el trabajo, a la seguridad en el tráfico vial, al control higiénico y sanitario de los alimentos y a la contaminación ambiental.
 Se contemplarán de modo específico las acciones destinadas a las zonas rurales.
 
 ## Ficha `sub_div_014` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:82fbc69bef9f · fuente: - · ingesta: - -->
+<!-- hash:5cd513cdfb4e · fuente: - · ingesta: - -->
 
 Artículo 12.  Equipos multiprofesionales de atención a la discapacidad.
 1. Los equipos multiprofesionales de atención a la discapacidad de cada ámbito sectorial 
@@ -1302,9 +1144,7 @@ sociedad en igualdad de condiciones con los demás.
 discapacidad son los órganos encargados de valorar y calificar las situaciones de 
 discapacidad, para su reconocimiento oficial por el órgano administrativo competente.
 3. Son funciones de los equipos multiprofesionales de calificación y reconocimiento del 
-grado de discapacidad:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2398 –
+grado de discapacidad: 
 a) Emitir un dictamen técnico normalizado sobre las deficiencias, las limitaciones para 
 realizar actividades y las barreras en la participación social, recogiendo las capacidades y 
 habilidades para las que la persona necesita apoyos.
@@ -1350,109 +1190,43 @@ el fin de garantizar a las personas con discapacidad una oferta de servicios y p
 próxima, en el entorno en el que se desarrolle su vida, suficiente y diversificada, tanto en 
 zonas rurales como urbanas.
 
-Artículo 14.  Habilitación o rehabilitación médico-funcional.
-1. La habilitación o rehabilitación médico-funcional tiene como objetivo conseguir la 
-máxima funcionalidad de las capacidades físicas, sensoriales, mentales o intelectuales. Este 
-proceso se inicia con la detección e identificación de las deficiencias y necesidades 
-psicosociales de cada persona y continuará hasta la consecución y mantenimiento del 
-máximo desarrollo y autonomía personal posible.
-2. A estos efectos, toda persona que presente alguna deficiencia en sus estructuras o 
-funciones corporales o psicosociales, de la que se derive o pueda derivarse una limitación en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2399 –
-la actividad calificada como discapacidad según lo dispuesto en esta ley, tendrá derecho a 
-beneficiarse de los procesos de habilitación o rehabilitación médico - funcional necesarios 
-para mejorar y alcanzar la máxima autonomía personal posible y poder lograr con los apoyos 
-necesarios su desarrollo personal y participación plena y efectiva en la sociedad en igualdad 
-de condiciones con las demás.
-3. El proceso habilitador o rehabilitador que se inicie en servicios específicos se 
-desarrollará en intima conexión con los centros de intervención en donde deba continuarse y 
-proseguirá, si fuera necesario, como tratamiento domiciliario o bien en el entorno en el que la 
-persona con discapacidad desarrolla su vida, con los recursos comunitarios existentes.
-4. Los programas de habilitación y rehabilitación se complementarán con el suministro, la 
-adaptación, conservación y renovación de tecnologías de apoyo, prótesis y órtesis, 
-dispositivos, vehículos, y otros elementos auxiliares para las personas con discapacidad 
-cuyas circunstancias personales lo aconsejen.
+Artículo 14. Habilitación y rehabilitación.
+1. Los poderes públicos impulsarán medidas efectivas y pertinentes para que las personas con discapacidad puedan lograr y mantener la máxima autonomía, inclusión y participación plena en todos los aspectos de la vida, a través de la habilitación y la rehabilitación.
+2. Las Administraciones competentes promoverán programas de habilitación y rehabilitación con el objetivo de conseguir la máxima funcionalidad de las capacidades físicas, sensoriales, mentales e intelectuales, así como para la detección e identificación de las deficiencias y necesidades psicosociales de cada persona hasta asegurar la consecución y mantenimiento del máximo desarrollo y autonomía personal posible.
 
-Artículo 15.  Atención, tratamiento y orientación psicológica.
-1. La atención, el tratamiento y la orientación psicológica estarán presentes durante las 
-distintas fases del proceso interdisciplinar habilitador o  rehabilitador e irán encaminadas a 
-lograr de la persona con discapacidad la máxima autonomía y el pleno desarrollo de su 
-personalidad, así como el apoyo a su entorno familiar más inmediato.
-2. La atención, el tratamiento y orientación psicológica se basarán en las características 
-personales de la persona con discapacidad, sus motivaciones e intereses así como los 
-factores familiares y sociales que puedan condicionarle, y estarán dirigidos a potenciar al 
-máximo el uso de sus capacidades y su autonomía personal, teniendo en cuenta su proyecto 
-singular de vida.
-3. La atención, el tratamiento y la orientación psicológica formarán parte de los apoyos a 
-la autonomía personal y deberán estar coordinados con el resto de los tratamientos 
-funcionales y , en todo caso, se facilitarán desde la detección de la deficiencia, o desde el 
-momento en que se inicie un proceso patológico o concurra una circunstancia sobrevenida 
-que pueda desembocar en una limitación en la actividad.
+Artículo 15. Atención, tratamiento y orientación psicológica.
+1. La atención, el tratamiento y la orientación psicológica estarán presentes durante las distintas fases del proceso interdisciplinar habilitador o rehabilitador e irán encaminadas a lograr de la persona con discapacidad su bienestar, la máxima autonomía y el pleno desarrollo de su personalidad, así como el apoyo a su entorno familiar más inmediato.
+2. La atención, el tratamiento y orientación psicológica se basarán en las características personales de la persona con discapacidad, sus motivaciones e intereses, así como los factores familiares y sociales que puedan condicionarle, y estarán dirigidos a potenciar al máximo su bienestar, el uso de sus capacidades y su autonomía personal, teniendo en cuenta su proyecto singular de vida.
+3. La atención, el tratamiento y la orientación psicológica formarán parte de los apoyos a la autonomía personal, tanto para la persona con discapacidad como sus familiares, y deberán estar coordinados con el resto de los tratamientos funcionales y, en todo caso, se facilitarán desde la detección de la deficiencia, o desde el momento en que se inicie un proceso patológico o concurra una circunstancia sobrevenida que pueda desembocar en una limitación en la actividad.
 
 ## Ficha `sub_div_015` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:798fc81eed38 · fuente: - · ingesta: - -->
+<!-- hash:d551956fa883 · fuente: - · ingesta: - -->
 
 Artículo 16.  Educación.
 La educación inclusiva formará parte del proceso de atención integral de las personas 
 con discapacidad y será impartida mediante los apoyos y ajustes que se reconocen en el 
 capítulo IV de este título y en la Ley Orgánica 2/2006, de 3 de mayo, de Educación.
 
-Artículo 17.  Apoyo para la actividad profesional.
-1. Las personas con discapacidad en edad laboral tendrán derecho a beneficiarse de 
-programas de rehabilitación vocacional y profesional, mantenimiento del empleo y 
-reincorporación al trabajo.
-2. Los procesos de apoyo para la actividad profesional comprenderán, entre otras, las 
-siguientes prestaciones:
+Artículo 17. Apoyo para la actividad profesional.
+1. Las personas con discapacidad en edad laboral tendrán derecho a beneficiarse de programas de rehabilitación vocacional y profesional, mantenimiento del empleo y reincorporación al trabajo.
+2. Los procesos de apoyo para la actividad profesional comprenderán, entre otras, las siguientes prestaciones:
 a) Los procesos de habilitación o rehabilitación médico-funcional.
 b) La orientación profesional.
 c) La formación, readaptación o recualificación profesional.
-3. En los procesos de apoyo para la actividad profesional, la habilitación o rehabilitación 
-médico-funcional, regulada en el artículo 14, comprenderá tanto el desarrollo de las 
-capacidades como la utilización de productos y tecnologías de apoyo y dispositivos 
-necesarios para el mejor desempeño de un puesto de trabajo en igualdad de condiciones 
-con los demás.
-4. La orientación profesional será prestada por los correspondientes servicios, teniendo 
-en cuenta las capacidades reales de la persona con discapacidad, determinadas conforme a 
-los informes de los equipos multiprofesionales de calificación y reconocimiento del grado de 
-discapacidad. Asimismo se tomará en consideración la formación efectivamente recibida y 
-por recibir, y las posibilidades de empleo existentes en cada caso, así como la atención a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2400 –
-sus motivaciones, aptitudes y preferencias profesionales. Comprenderá asimismo los apoyos 
-necesarios para la búsqueda, obtención, mantenimiento del empleo y retorno al mismo.
-5. La formación, readaptación o recualificación profesional que podrá comprender en su 
-caso, una preformación general básica, promoverá la adquisición de experiencia laboral en 
-el mercado de trabajo y se impartirá de acuerdo con el itinerario personal y la orientación 
-profesional prestada con anterioridad, conforme a la decisión tomada por la persona con 
-discapacidad, y siguiendo los criterios establecidos en el artículo 15.
-6. Las actividades formativas podrán impartirse, además de en los centros de formación 
-dedicados a ello, en las empresas, siendo necesario en este último supuesto, la 
-formalización de un contrato para la formación y el aprendizaje, cuyo contenido básico se 
-ajustará a lo dispuesto en el artículo 11 del Texto Refundido de la Ley del Estatuto de los 
-Trabajadores, aprobado por Real Decreto Legislativo 2/2015, de 23 de octubre, y sus normas 
-de desarrollo.
-7. Los procesos de apoyo para la actividad profesional a que se refiere este artículo 
-podrán ser complementados, en su caso, con otras medidas adicionales que faciliten al 
-beneficiario el logro del máximo nivel de desarrollo personal y favorezcan su plena inclusión 
-y participación en la vida social.
+3. En los procesos de apoyo para la actividad profesional, la habilitación o rehabilitación médico-funcional, regulada en el artículo 14, comprenderá tanto el desarrollo de las capacidades como la utilización de productos y tecnologías de apoyo y dispositivos necesarios para el mejor desempeño de un puesto de trabajo en igualdad de condiciones con los demás.
+4. La orientación profesional será prestada por los correspondientes servicios, teniendo en cuenta las capacidades reales de la persona con discapacidad, determinadas conforme a los informes de los equipos multiprofesionales de calificación y reconocimiento del grado de discapacidad. Asimismo se tomará en consideración la formación efectivamente recibida y por recibir, y las posibilidades de empleo existentes en cada caso, así como la atención a sus motivaciones, aptitudes y preferencias profesionales. Comprenderá asimismo los apoyos necesarios para la búsqueda, obtención, mantenimiento del empleo y retorno al mismo.
+5. La formación, readaptación o recualificación profesional que podrá comprender en su caso, una preformación general básica, promoverá la adquisición de experiencia laboral en el mercado de trabajo y se impartirá de acuerdo con el itinerario personal y la orientación profesional prestada con anterioridad, conforme a la decisión tomada por la persona con discapacidad, y siguiendo los criterios establecidos en el artículo 15.
+6. Las actividades formativas podrán impartirse tanto en los centros de formación dedicados a ello, como en las empresas, siendo necesario, en este último supuesto, la formalización de un contrato de formación en alternancia, cuyo contenido básico se ajustará a lo dispuesto en el artículo 11 del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y sus normas de desarrollo.
+7. Los procesos de apoyo para la actividad profesional a que se refiere este artículo podrán ser complementados, en su caso, con otras medidas adicionales que faciliten al beneficiario el logro del máximo nivel de desarrollo personal y favorezcan su plena inclusión y participación en la vida social.
+
 CAPÍTULO IV
 Derecho a la educación
 
-Artículo 18.  Contenido del derecho.
-1. Las personas con discapacidad tienen derecho a una educación inclusiva, de calidad y 
-gratuita, en igualdad de condiciones con las demás.
-2. Corresponde a las administraciones educativas asegurar un sistema educativo 
-inclusivo en todos los niveles educativos así como la enseñanza a lo largo de la vida y 
-garantizar un puesto escolar a los alumnos con discapacidad en la educación básica, 
-prestando atención a la diversidad de necesidades educativas del alumnado con 
-discapacidad, mediante la regulación de apoyos y ajustes razonables para la atención de 
-quienes precisen una atención especial de aprendizaje o de inclusión.
-3. La escolarización de este alumnado en centros de educación especial o unidades 
-sustitutorias de los mismos sólo se llevará a cabo cuando excepcionalmente sus 
-necesidades no puedan ser atendidas en el marco de las medidas de atención a la 
-diversidad de los centros ordinarios y tomando en consideración la opinión de los padres o 
-tutores legales.
+Artículo 18. Contenido del derecho.
+1. Las personas con discapacidad tienen derecho a una educación inclusiva y universalmente accesible, de calidad y gratuita, en los mismos espacios y con los apoyos necesarios para garantizar su presencia, participación y progreso en igualdad de condiciones con las demás.
+2. Corresponde a las Administraciones educativas asegurar un sistema educativo inclusivo en todos los niveles educativos, así como la enseñanza a lo largo de la vida y garantizar un puesto escolar, la presencia, progreso y participación del alumnado con discapacidad en la educación y en la educación superior, dando respuesta a la diversidad de necesidades educativas del alumnado con discapacidad y sus familias, mediante la regulación de apoyos y ajustes razonables individualizados que aseguren el derecho a la educación sobre la base de la inclusión y conforme a los principios de diseño para todos y accesibilidad universal, que favorecen a quienes precisen una atención especial de aprendizaje o de inclusión.
+3. La escolarización de este alumnado en centros de educación especial o unidades educativas sustitutorias de los mismos, sólo se llevará a cabo cuando, excepcionalmente, sus necesidades no puedan ser atendidas en el marco de las medidas de atención a la diversidad de los centros ordinarios, teniendo siempre en cuenta la opinión de las madres, padres o representantes legales y escuchando al alumnado con discapacidad, para lo cual dispondrá de los medios y apoyos de accesibilidad que aseguren su participación en este proceso. La excepcionalidad de proporcionar la atención al alumnado con discapacidad en centros de educación especial deberá ser debidamente motivada y acreditada por la Administración educativa, teniendo en cuenta el interés superior del menor y la voluntad de las familias que muestren su preferencia por el régimen más inclusivo.
+Los poderes públicos, en el ámbito de sus respectivas competencias, garantizarán la dotación suficiente de recursos materiales, económicos y de personal necesarios para asegurar una educación inclusiva, de calidad y universalmente accesible para todas las personas con discapacidad.
 
 Artículo 19.  Gratuidad de la enseñanza.
 Las personas con discapacidad, en su etapa educativa, tendrán derecho a la gratuidad 
@@ -1471,9 +1245,7 @@ permanentes, ya sean de titularidad pública o privada que regularmente ocupen a
 mitad de sus camas con pacientes cuya estancia y atención sanitaria sean financiadas con 
 cargo a recursos públicos, deberán contar con una sección pedagógica para prevenir y evitar 
 la marginación del proceso educativo de los alumnos de edad escolar ingresados en dichos 
-hospitales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2401 –
+hospitales. 
 c) Las personas que cursen estudios universitarios, cuya discapacidad les dificulte 
 gravemente la adaptación al régimen de convocatorias establecido con carácter general, 
 podrán solicitar y las universidades habrán de conceder, de acuerdo con lo que dispongan 
@@ -1489,35 +1261,15 @@ discapacidad, de modo que puedan contar con los conocimientos y herramientas nec
 para ello.
 
 ## Ficha `sub_div_016` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:e48e393a97fe · fuente: - · ingesta: - -->
+<!-- hash:51b5c7c6c673 · fuente: - · ingesta: - -->
 
-Artículo 32.  Reserva de viviendas para personas con discapacidad y condiciones de 
-accesibilidad.
-1. En los proyectos de viviendas protegidas, se programará un mínimo de un cuatro por 
-ciento con las características constructivas y de diseño adecuadas que garanticen el acceso 
-y desenvolvimiento cómodo y seguro de las personas con discapacidad.
-Las viviendas objeto de la reserva prevista en este artículo destinadas al alquiler, podrán 
-adjudicarse a personas con discapacidad individualmente consideradas, unidades familiares 
-con alguna persona con discapacidad o a entidades sin ánimo de lucro del sector de la 
-discapacidad, siempre que en este último supuesto se destinen por esas entidades a la 
-promoción de la inclusión social de las personas con discapacidad y de la vida autónoma, 
-como viviendas asistidas, viviendas compartidas, viviendas de apoyo o a proyectos de vida 
-independiente de personas con discapacidad.
-2. La obligación establecida en el apartado anterior alcanzará, igualmente, a los 
-proyectos de viviendas de cualquier otro carácter que se construyan, promuevan o 
-subvencionen por las administraciones públicas y demás entidades dependientes o 
-vinculadas al sector público. Las administraciones públicas competentes dictarán las 
-disposiciones reglamentarias para garantizar la instalación de ascensores con capacidad 
-para transportar simultáneamente una silla de ruedas de tipo normalizado y una persona sin 
-discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2405 –
-3. Las administraciones públicas, dictarán las normas técnicas básicas necesarias para 
-dar cumplimiento a lo dispuesto en los dos apartados anteriores.
-4. Cuando el proyecto se refiera a un conjunto de edificios e instalaciones que 
-constituyan un complejo arquitectónico, éste se proyectará y construirá en condiciones que 
-permitan, en todo caso, la accesibilidad de las personas con discapacidad a los diferentes 
-inmuebles e instalaciones complementarias.
+Artículo 32. Reserva de viviendas para personas con discapacidad y condiciones de accesibilidad.
+1. En los proyectos de viviendas protegidas, se programará un mínimo de un cuatro por ciento de viviendas con las características constructivas y de diseño adecuadas que garanticen el respeto al criterio de accesibilidad universal y el acceso y desarrollo cómodo y seguro de las personas con discapacidad con el objetivo de facilitar la desinstitucionalización y la vida independiente.
+Las Administraciones públicas competentes podrán incrementar este porcentaje en función de las necesidades territoriales.
+Las viviendas objeto de la reserva prevista en este artículo destinadas al alquiler, podrán adjudicarse a personas con discapacidad individualmente consideradas, unidades familiares con alguna persona con discapacidad o a entidades sin ánimo de lucro del sector de la discapacidad, siempre que en este último supuesto se destinen por esas entidades a la promoción de la inclusión social de las personas con discapacidad y de la vida autónoma, como viviendas asistidas, viviendas compartidas, viviendas de apoyo o a proyectos de vida independiente de personas con discapacidad.
+2. La obligación establecida en el apartado anterior alcanzará, igualmente, a los proyectos de viviendas de cualquier otro carácter que se construyan, promuevan o subvencionen por las Administraciones públicas y demás entidades dependientes o vinculadas al sector público. Las Administraciones públicas competentes dictarán las disposiciones reglamentarias para garantizar la accesibilidad universal de las viviendas.
+3. Las administraciones públicas, dictarán las normas técnicas básicas necesarias para dar cumplimiento a lo dispuesto en los dos apartados anteriores.
+4. Cuando el proyecto se refiera a un conjunto de edificios e instalaciones que constituyan un complejo arquitectónico, éste se proyectará y construirá en condiciones que permitan, en todo caso, la accesibilidad de las personas con discapacidad a los diferentes inmuebles e instalaciones complementarias.
 
 Artículo 33.  Concepto de rehabilitación de la vivienda.
 Se considerará rehabilitación de la vivienda, a efectos de la obtención de subvenciones y 
@@ -1540,53 +1292,21 @@ CAPÍTULO VI
 Derecho al trabajo
 Sección 1.ª Disposiciones generales
 
-Artículo 35.  Garantías del derecho al trabajo.
-1. Las personas con discapacidad tienen derecho al trabajo, en condiciones que 
-garanticen la aplicación de los principios de igualdad de trato y no discriminación.
-Sin perjuicio de lo dispuesto en el artículo 4, a los efectos del presente capítulo VI y del 
-ejercicio del derecho al trabajo de las personas con discapacidad, tendrán la consideración 
-de personas con discapacidad las personas pensionistas de la Seguridad Social que tengan 
-reconocida una pensión de incapacidad permanente en el grado de total, absoluta o gran 
-invalidez, y las personas pensionistas de clases pasivas que tengan reconocida una pensión 
-de jubilación o de retiro por incapacidad permanente para el servicio o inutilidad.
-2. La garantía y efectividad de los derechos a la igualdad de trato y de oportunidades de 
-las personas con discapacidad se regirá por lo establecido en este capítulo y en su 
-normativa específica en el acceso al empleo, así como en el acceso a la actividad por cuenta 
-propia y al ejercicio profesional, en las condiciones de trabajo, incluidas las retributivas y de 
-despido, en la promoción profesional, la formación profesional ocupacional y continua, la 
-formación para el empleo, y en la afiliación y la participación en las organizaciones sindicales 
-y empresariales o la incorporación y participación en cualquier organización cuyos miembros 
-desempeñen una profesión concreta.
-3. Existirá discriminación directa cuando una persona con discapacidad sea tratada de 
-manera menos favorable que otra en situación análoga por motivo de su discapacidad.
-4. Existirá discriminación indirecta cuando una disposición legal o reglamentaria, una 
-cláusula convencional o contractual, un pacto individual o una decisión unilateral del 
-empresario, aparentemente neutros, puedan ocasionar una desventaja particular a las 
-personas con discapacidad respecto de otras personas, siempre que objetivamente no 
-respondan a una finalidad legítima y que los medios para la consecución de esta finalidad no 
-sean adecuados y necesarios, o salvo que el empresario venga obligado a adoptar medidas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2406 –
-adecuadas, en función de las necesidades de cada situación concreta y de acuerdo con el 
-artículo 40, para eliminar las desventajas que supone esa disposición, cláusula, pacto o 
-decisión.
-5. Se entenderán nulos y sin efecto los preceptos reglamentarios, las cláusulas de los 
-convenios colectivos, los pactos individuales y las decisiones unilaterales del empresario que 
-den lugar a situaciones de discriminación directa o indirecta desfavorables por razón de 
-discapacidad, en los ámbitos del empleo, en materia de retribuciones, jornada y demás 
-condiciones de trabajo.
-6. El acoso por razón de discapacidad, en los términos definidos en la letra f) del artículo 
-2, se considera en todo caso acto discriminatorio.
-7. Se considerará igualmente discriminación toda orden de discriminar a personas por 
-motivo o por razón de su discapacidad.
+Artículo 35. Garantías del derecho al trabajo.
+1. Las personas con discapacidad tienen derecho al trabajo, en condiciones que garanticen la aplicación de los principios de igualdad de trato y no discriminación.
+Sin perjuicio de lo dispuesto en el artículo 4, a los efectos del presente capítulo VI y del ejercicio del derecho al trabajo de las personas con discapacidad, tendrán la consideración de personas con discapacidad las personas pensionistas de la Seguridad Social que tengan reconocida una pensión de incapacidad permanente en el grado de total, absoluta o gran invalidez, y las personas pensionistas de clases pasivas que tengan reconocida una pensión de jubilación o de retiro por incapacidad permanente para el servicio o inutilidad.
+2. La garantía y efectividad de los derechos a la igualdad de trato y de oportunidades de las personas con discapacidad se regirá por lo establecido en este capítulo y en su normativa específica en el acceso al empleo. Se incluirán las medidas dirigidas a lograr el acceso al empleo de las personas con mayores dificultades de acceso al mercado de trabajo, en el acceso a la actividad por cuenta propia y al ejercicio profesional, en las condiciones de trabajo, incluidas las retributivas y de despido, en la promoción profesional, en la formación profesional ocupacional y continua, en la formación para el empleo y en la afiliación y la participación en las organizaciones sindicales y empresariales o en cualquier organización cuyos miembros desempeñen una profesión concreta.
+3. Existirá discriminación directa cuando una persona con discapacidad sea tratada de manera menos favorable que otra en situación análoga por motivo de su discapacidad.
+4. Existirá discriminación indirecta cuando una disposición legal o reglamentaria, una cláusula convencional o contractual, un pacto individual o una decisión unilateral del empresario, aparentemente neutros, puedan ocasionar una desventaja particular a las personas con discapacidad respecto de otras personas, siempre que objetivamente no respondan a una finalidad legítima y que los medios para la consecución de esta finalidad no sean adecuados y necesarios, o salvo que el empresario venga obligado a adoptar medidas adecuadas, en función de las necesidades de cada situación concreta y de acuerdo con el artículo 40, para eliminar las desventajas que supone esa disposición, cláusula, pacto o decisión.
+5. Se entenderán nulos y sin efecto los preceptos reglamentarios, las cláusulas de los convenios colectivos, los pactos individuales y las decisiones unilaterales del empresario que den lugar a situaciones de discriminación directa o indirecta desfavorables por razón de discapacidad, en los ámbitos del empleo, en materia de retribuciones, jornada y demás condiciones de trabajo.
+6. El acoso por razón de discapacidad, en los términos definidos en la letra f) del artículo 2, se considera en todo caso acto discriminatorio.
+7. Se considerará igualmente discriminación toda orden de discriminar a personas por motivo o por razón de su discapacidad.
 
-Artículo 36.  Igualdad de trato.
-Se entiende por igualdad de trato la ausencia de toda discriminación directa o indirecta 
-por motivo o por razón de discapacidad, en el empleo, en la formación y la promoción 
-profesionales y en las condiciones de trabajo.
+Artículo 36. Igualdad de trato.
+Se entiende por igualdad de trato la ausencia de toda discriminación directa, indirecta o por asociación por motivo o por razón de discapacidad, en el empleo, en la formación y la promoción profesionales y en las condiciones de trabajo.
 
 ## Ficha `sub_div_017` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:ffab66bec173 · fuente: - · ingesta: - -->
+<!-- hash:860628fc377b · fuente: - · ingesta: - -->
 
 Artículo 26.  Normativa técnica de edificación.
 1. Las normas técnicas sobre edificación incluirán previsiones relativas a las condiciones 
@@ -1597,18 +1317,12 @@ básicos, de ejecución y parciales, denegándose los visados oficiales correspo
 de colegios profesionales o de oficinas de supervisión de las administraciones públicas 
 competentes, a aquellos que no las cumplan.
 
-Artículo 27.  Condiciones básicas de accesibilidad y no discriminación en el ámbito de los 
-medios de transporte.
-1. Las condiciones básicas de accesibilidad y no discriminación de las personas con 
-discapacidad para el acceso y utilización de los medios de transporte serán exigibles en los 
-plazos y términos establecidos reglamentariamente.
-No obstante, las condiciones previstas en el párrafo anterior serán exigibles para todas 
-las infraestructuras y material de transporte, de acuerdo con las condiciones y plazos 
-máximos previstos en la disposición adicional tercera.1.
-2. En el plazo de dos años desde la entrada en vigor de esta ley, el Gobierno deberá 
-realizar los estudios integrales sobre la accesibilidad a los diferentes medios de transporte, 
-en lo que se considere más relevante desde el punto de vista de la no discriminación y de la 
-accesibilidad universal.
+Artículo 27. Condiciones básicas de accesibilidad y no discriminación en el ámbito de los medios de transporte e infraestructuras.
+1. Las condiciones básicas de accesibilidad y no discriminación de las personas con discapacidad para el acceso y utilización de los medios de transporte serán exigibles en los plazos y términos establecidos reglamentariamente.
+No obstante, las condiciones previstas en el párrafo anterior serán exigibles para todas las infraestructuras y material de transporte, de acuerdo con las condiciones y plazos máximos previstos en la disposición adicional tercera.1.
+2. En el plazo de dos años desde la entrada en vigor de esta ley, el Gobierno deberá realizar los estudios integrales sobre la accesibilidad a los diferentes medios de transporte, en lo que se considere más relevante desde el punto de vista de la no discriminación y de la accesibilidad universal.
+3. Las instituciones públicas garantizarán que las infraestructuras de transporte tales como estaciones de autobuses, estaciones ferroviarias, aeropuertos, puertos y demás instalaciones de transporte de uso público, estén equipadas con baños adaptados para personas con ostomía, con los recursos y el espacio necesario para que puedan realizar sus cuidados con privacidad y comodidad.
+Lo dispuesto en el párrafo anterior será de aplicación en las obras de nueva construcción, reforma o rehabilitación de especial entidad, a partir de la entrada en vigor de la presente ley.
 
 Artículo 28.  Condiciones básicas de accesibilidad y no discriminación en el ámbito de las 
 relaciones con las administraciones públicas.
@@ -1642,9 +1356,7 @@ de trato en el acceso a bienes y servicios cuando estén justificadas por un pro
 y los medios para lograrlo sean adecuados, proporcionados y necesarios.
 4. Las condiciones básicas de accesibilidad y no discriminación para el acceso y 
 utilización de los bienes y servicios a disposición del público por las personas con 
-discapacidad serán exigibles en los plazos y términos establecidos reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2404 –
+discapacidad serán exigibles en los plazos y términos establecidos reglamentariamente. 
 No obstante, las condiciones previstas en el párrafo anterior serán exigibles para todos 
 los bienes y servicios, de acuerdo con las condiciones y plazos máximos previstos en la 
 disposición adicional tercera.2.
@@ -1681,33 +1393,20 @@ un subsidio de movilidad y compensación por gastos de transporte, cuya cuantía
 anualmente en la Ley de Presupuestos Generales del Estado.
 
 ## Ficha `sub_div_018` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:ffb094334de2 · fuente: - · ingesta: - -->
+<!-- hash:7faae5cc06df · fuente: - · ingesta: - -->
 
-Artículo 21.  Valoración de las necesidades educativas.
-1. Son funciones específicas de los servicios de orientación educativa apoyar a los 
-centros docentes en el proceso hacia la inclusión y, especialmente, en las funciones de 
-orientación, evaluación e intervención educativa, contribuyendo a la dinamización 
-pedagógica, a la calidad y la innovación educativa.
-2. A efectos de la participación en el control y gestión de los centros docentes previsto en 
-la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, y en la Ley 
-Orgánica 2/2006, de 3 de mayo, de educación, se tendrá en cuenta la especialidad de esta 
-ley en lo que se refiere a los servicios de orientación educativa.
+Artículo 21. Valoración de las necesidades educativas.
+1. Son funciones específicas de los servicios de orientación educativa apoyar a los centros docentes en el proceso hacia la inclusión y, especialmente, en las funciones de orientación, evaluación e intervención educativa. Para ello, deben adoptar un enfoque basado en el desarrollo integral de la persona, explorando las posibilidades de inclusión del alumnado en los centros de educación ordinaria. Este enfoque implica identificar las barreras que dificultan su plena participación y proponer medidas para eliminarlas, asegurando que la respuesta educativa se ajuste a las necesidades individuales del alumnado.
+Los servicios de orientación educativa deben contribuir a la dinamización pedagógica, a la calidad y la innovación educativa. Asimismo, es su responsabilidad garantizar que las familias sean escuchadas y tengan un papel activo en el proceso de valoración de las necesidades educativas del alumnado con discapacidad.
+2. A efectos de la participación en el control y gestión de los centros docentes previsto en la Ley Orgánica 8/1985, de 3 de julio, reguladora del derecho a la educación, y en la Ley Orgánica 2/2006, de 3 de mayo, de educación, se tendrá en cuenta la especialidad de esta ley en lo que se refiere a los servicios de orientación educativa.
+
 CAPÍTULO V
 Derecho a la vida independiente
 Sección 1.ª Disposiciones generales
 
-Artículo 22.  Accesibilidad.
-1. Las personas con discapacidad tienen derecho a vivir de forma independiente y a 
-participar plenamente en todos los aspectos de la vida. Para ello, los poderes públicos 
-adoptarán las medidas pertinentes para asegurar la accesibilidad universal, en igualdad de 
-condiciones con las demás personas, en los entornos, procesos, bienes, productos y 
-servicios, el transporte, la información y las comunicaciones, incluidos los sistemas y las 
-tecnologías de la información y las comunicaciones, así como los medios de comunicación 
-social y en otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas 
-urbanas como rurales.
-2. En el ámbito del empleo, las condiciones básicas de accesibilidad y no discriminación 
-a las que se refiere este capítulo serán de aplicación con carácter supletorio respecto a lo 
-previsto en la legislación laboral.
+Artículo 22. Derecho a la Accesibilidad Universal.
+1. Las personas con discapacidad tienen derecho a vivir de forma independiente y a participar plenamente en todos los aspectos de la vida. La accesibilidad universal se erige como un derecho que asegura igualdad, la vida independiente, la inclusión y participación social plenas de todas las personas. Para ello, los poderes públicos adoptarán las medidas pertinentes para asegurar la accesibilidad universal, en igualdad de condiciones con las demás personas, en los entornos, procesos, bienes, productos y servicios, el transporte, la cultura, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información y las comunicaciones, así como los medios de comunicación social y en otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales.
+2. En el ámbito del empleo, las condiciones básicas de accesibilidad y no discriminación a las que se refiere este capítulo serán de aplicación con carácter supletorio respecto a lo previsto en la legislación laboral.
 
 Artículo 23.  Condiciones básicas de accesibilidad y no discriminación.
 1. El Gobierno, sin perjuicio de las competencias atribuidas a las comunidades 
@@ -1720,9 +1419,7 @@ Dicha regulación será gradual en el tiempo y en el alcance y contenido de las
 obligaciones impuestas, y abarcará todos los ámbitos y áreas de las enumeradas en el 
 artículo 5.
 2. Las condiciones básicas de accesibilidad y no discriminación establecerán, para cada 
-ámbito o área, medidas concretas para prevenir o suprimir discriminaciones, y para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2402 –
+ámbito o área, medidas concretas para prevenir o suprimir discriminaciones, y para 
 compensar desventajas o dificultades. Se incluirán disposiciones sobre, al menos, los 
 siguientes aspectos:
 a) Exigencias de accesibilidad de los edificios y entornos, de los instrumentos, equipos y 
@@ -1776,25 +1473,15 @@ máximos previstos en la disposición adicional tercera.1.
 2. En el plazo de dos años desde la entrada en vigor de esta ley, el Gobierno deberá 
 realizar los estudios integrales sobre la accesibilidad a los espacios públicos urbanizados y 
 edificaciones, en lo que se considere más relevante desde el punto de vista de la no 
-discriminación y de la accesibilidad universal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2403 –
+discriminación y de la accesibilidad universal.
 
 ## Ficha `sub_div_019` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:3f4d89f45565 · fuente: - · ingesta: - -->
+<!-- hash:3103328e082e · fuente: - · ingesta: - -->
 
-Artículo 45.  Creación de centros especiales de empleo para la inclusión laboral de las 
-personas con discapacidad.
-1. Los centros especiales de empleo podrán ser creados tanto por organismos públicos y 
-privados como por las empresas, siempre con sujeción a las normas legales, reglamentarias 
-y convencionales que regulen las condiciones de trabajo.
-2. Las administraciones públicas, dentro del ámbito de sus competencias y a través del 
-estudio de necesidades sectoriales, promoverán la creación y puesta en marcha de centros 
-especiales de empleo, sea directamente o en colaboración con otros organismos o 
-entidades, a la vez que fomentarán la creación de puestos de trabajo para personas con 
-discapacidad mediante la adopción de las medidas necesarias para la consecución de tales 
-finalidades. Asimismo, vigilarán, de forma periódica y rigurosa, que las personas con 
-discapacidad sean empleadas en condiciones de trabajo adecuadas.
+Artículo 45. Creación de empresas para la inclusión laboral de las personas con discapacidad.
+1. Las empresas para la inclusión laboral de las personas con discapacidad podrán ser creadas tanto por organismos públicos y privados como por las empresas, siempre con sujeción a las normas legales, reglamentarias y convencionales que regulen las condiciones de trabajo.
+2. Las Administraciones públicas, dentro del ámbito de sus competencias y a través del estudio de necesidades sectoriales, promoverán la creación y puesta en marcha de empresas para la inclusión laboral de las personas con discapacidad, sea directamente o en colaboración con otros organismos o entidades, de conformidad con la Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público. A través de estas acciones las Administraciones públicas fomentarán la creación de puestos de trabajo para personas con discapacidad mediante la adopción de las medidas necesarias para la consecución de tales finalidades, y vigilarán, de forma periódica y rigurosa, que las personas con discapacidad sean empleadas en condiciones de trabajo adecuadas y, en todo caso, realizando las adaptaciones que cada caso requiera.
+3. Los requisitos para la constitución de las empresas de inclusión laboral de las personas con discapacidad incluirán la determinación adecuada de los servicios de apoyo personal y social y la adopción de planes personalizados de apoyo con especial atención a la formación y al desarrollo profesional de las personas trabajadoras con discapacidad.
 
 Artículo 46.  Enclaves laborales.
 Para facilitar la transición al empleo ordinario de las personas trabajadoras con 
@@ -1827,9 +1514,7 @@ efectiva y eficiente, conforme a lo establecido en el artículo 10.
 personas con discapacidad en su medio familiar y en su entorno geográfico, teniendo en 
 cuenta las barreras específicas de quienes habiten en zonas rurales.
 3. Se promoverá la participación de las propias personas con discapacidad en las tareas 
-comunes de convivencia, de dirección y de control de los servicios sociales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2410 –
+comunes de convivencia, de dirección y de control de los servicios sociales. 
 
 Artículo 50.  Contenido del derecho a la protección social.
 1. Las personas con discapacidad y sus familias tienen derecho a los servicios sociales 
@@ -1843,7 +1528,7 @@ personas con discapacidad y sus familias que se encuentren en situación de nece
 que carezcan de los recursos indispensables para hacer frente a la misma.
 
 ## Ficha `sub_div_020` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:605df773b0f0 · fuente: - · ingesta: - -->
+<!-- hash:850dd622a170 · fuente: - · ingesta: - -->
 
 Artículo 42.  Cuota de reserva de puestos de trabajo para personas con discapacidad.
 1. Las empresas públicas y privadas que empleen a un número de 50 o más 
@@ -1860,87 +1545,34 @@ esta obligación, de forma parcial o total, bien a través de acuerdos recogidos
 negociación colectiva sectorial de ámbito estatal y, en su defecto, de ámbito inferior, a tenor 
 de lo dispuesto en el artículo 83. 2 y 3, del Texto Refundido de la Ley del Estatuto de los 
 Trabajadores, aprobado por Real Decreto Legislativo 2/2015, de 23 de octubre, bien por 
-opción voluntaria del empresario, debidamente comunicada a la autoridad laboral, y siempre NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2408 –
+opción voluntaria del empresario, debidamente comunicada a la autoridad laboral, y siempre 
 que en ambos supuestos se apliquen las medidas alternativas que se determinen 
 reglamentariamente.
 2. En las ofertas de empleo público se reservará un cupo para ser cubierto por personas 
 con discapacidad, en los términos establecidos en la normativa reguladora de la materia.
 Sección 3.ª Empleo protegido
 
-Artículo 43.  Centros especiales de empleo para la inclusión laboral de las personas con 
-discapacidad.
-1. Los centros especiales de empleo son aquellos cuyo objetivo principal es el de realizar 
-una actividad productiva de bienes o de servicios, participando regularmente en las 
-operaciones del mercado, y tienen como finalidad el asegurar un empleo remunerado para 
-las personas con discapacidad; a la vez que son un medio de inclusión del mayor número de 
-estas personas en el régimen de empleo ordinario. Igualmente, los centros especiales de 
-empleo deberán prestar, a través de las unidades de apoyo, los servicios de ajuste personal 
-y social que requieran las personas trabajadoras con discapacidad, según sus circunstancias 
-y conforme a lo que se determine reglamentariamente.
-2. La plantilla de los centros especiales de empleo estará constituida por el mayor 
-número de personas trabajadoras con discapacidad que permita la naturaleza del proceso 
-productivo y, en todo caso, por el 70 por 100 de aquélla. A estos efectos no se contemplará 
-el personal sin discapacidad dedicado a la prestación de servicios de ajuste personal y 
-social.
-Se entenderán por servicios de ajuste personal y social los que permitan ayudar a 
-superar las barreras, obstáculos o dificultades que las personas trabajadoras con 
-discapacidad de los centros especiales de empleo tengan en el proceso de incorporación a 
-un puesto de trabajo, así como en la permanencia y progresión en el mismo. Igualmente se 
-encontrarán comprendidos aquellos dirigidos a la inclusión social, cultural y deportiva.
-3. La relación laboral de los trabajadores con discapacidad que presten sus servicios en 
-los centros especiales de empleo es de carácter especial, conforme al artículo 2.1.g) de 
-Texto Refundido de la Ley del Estatuto de los Trabajadores, aprobado por Real Decreto 
-Legislativo 2/2015, de 23 de octubre, y se rige por su normativa específica.
-4. Tendrán la consideración de Centros Especiales de Empleo de iniciativa social 
-aquellos que cumpliendo los requisitos que se establecen en los apartados 1.º y 2.º de este 
-artículo son promovidos y participados en más de un 50 por ciento, directa o indirectamente, 
-por una o varias entidades, ya sean públicas o privadas, que no tengan ánimo de lucro o que 
-tengan reconocido su carácter social en sus Estatutos, ya sean asociaciones, fundaciones, 
-corporaciones de derecho público, cooperativas de iniciativa social u otras entidades de la 
-economía social, así como también aquellos cuya titularidad corresponde a sociedades 
-mercantiles en las que la mayoría de su capital social sea propiedad de alguna de las 
-entidades señaladas anteriormente, ya sea de forma directa o bien indirecta a través del 
-concepto de sociedad dominante regulado en el artículo 42 del Código de Comercio, y 
-siempre que en todos los casos en sus Estatutos o en acuerdo social se obliguen a la 
-reinversión íntegra de sus beneficios para creación de oportunidades de empleo para 
-personas con discapacidad y la mejora continua de su competitividad y de su actividad de 
-economía social, teniendo en todo caso la facultad de optar por reinvertirlos en el propio 
-centro especial de empleo o en otros centros especiales de empleo de iniciativa social.
+Artículo 43. Empresas para la inclusión laboral de las personas con discapacidad.
+1. Las empresas para la inclusión laboral de las personas con discapacidad (EIDIS) son aquellas cuyo objetivo principal es el de realizar una actividad productiva de bienes o de servicios, participando regularmente en las operaciones del mercado, y que tienen como finalidad el asegurar un empleo remunerado y digno para las personas con discapacidad, a la vez que son un medio de inclusión del mayor número de estas personas en el régimen de empleo ordinario. Las empresas para la inclusión laboral se regirán en su organización y funcionamiento por los siguientes principios: autonomía e independencia; apoyos en la toma de decisiones; igualdad y no discriminación; accesibilidad universal y ajustes razonables; y calidad en el empleo y en las condiciones de trabajo. Igualmente, deberán prestar, a través de las unidades de apoyo, los servicios de ajuste personal y social que requieran las personas trabajadoras con discapacidad, según sus circunstancias y conforme a lo que se determine reglamentariamente.
+2. La plantilla de las empresas para la inclusión laboral de las personas con discapacidad estará constituida por el mayor número de personas trabajadoras con discapacidad que permita la naturaleza del proceso productivo y, en todo caso, por el 70 por ciento de aquélla. A estos efectos no se contemplará el personal sin discapacidad dedicado a la prestación de servicios de ajuste personal y social.
+Se entenderán por servicios de ajuste personal y social los que permitan ayudar a superar las barreras, obstáculos o dificultades que las personas trabajadoras con discapacidad de las empresas para la inclusión laboral tengan en el proceso de incorporación a un puesto de trabajo, así como en la permanencia y progresión en el mismo y acompañamiento en el proceso de preparación para la jubilación, para poder compatibilizar el empleo con otras actividades de preparación a la jubilación. Igualmente se encontrarán comprendidos aquellos dirigidos a la inclusión social, cultural y deportiva.
+3. Se garantizará que las personas trabajadoras con discapacidad de las empresas para la inclusión social disfrutan de unas condiciones de trabajo justas y favorables, y en particular de igualdad de oportunidades y de remuneración por trabajo de igual valor. Asimismo, se asegurará el ejercicio efectivo de sus derechos laborales y sindicales en igualdad de condiciones con los apoyos necesarios.
+4. Tendrán la consideración de empresas de iniciativa social para la inclusión laboral de las personas con discapacidad aquellas que, cumpliendo los requisitos que se establecen en los apartados 1 y 2 de este artículo, sean promovidas y participadas en más de un 50 por ciento, directa o indirectamente, por una o varias entidades, ya sean públicas o privadas, que no tengan ánimo de lucro o que tengan reconocido su carácter social en sus Estatutos, ya sean asociaciones, fundaciones, corporaciones de derecho público, cooperativas de iniciativa social u otras entidades de la economía social, así como también aquellos cuya titularidad corresponde a sociedades mercantiles en las que la mayoría de su capital social sea propiedad de alguna de las entidades señaladas anteriormente, ya sea de forma directa o bien indirecta a través del concepto de sociedad dominante regulado en el artículo 42 del Código de Comercio, y siempre que en todos los casos en los Estatutos o en acuerdo social de la empresa de iniciativa social se obliguen a la reinversión íntegra de sus beneficios para creación de oportunidades de empleo para personas con discapacidad y la mejora continua de su competitividad y de su actividad de economía social, teniendo en todo caso la facultad de optar por reinvertirlos en la propia empresa de iniciativa social para la inclusión laboral de las personas con discapacidad, o en otras empresas de iniciativa social para la inclusión laboral de las personas con discapacidad del grupo de sociedades al que pertenece.
 
-Artículo 44.  Compensación económica para los centros especiales de empleo para la 
-inclusión laboral de las personas con discapacidad.
-1. En atención a las especiales características que concurren en los centros especiales 
-de empleo y para que éstos puedan cumplir la función social requerida, las administraciones 
-públicas podrán, en la forma que reglamentariamente se determine, establecer 
-compensaciones económicas, destinadas a los centros, para ayudar a la viabilidad de los 
-mismos, estableciendo para ello, además, los mecanismos de control que se estimen 
-pertinentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2409 –
-2. Los criterios para establecer dichas compensaciones económicas serán que estos 
-centros especiales de empleo reúnan las condiciones de utilidad pública y de 
-imprescindibilidad y que carezcan de ánimo de lucro.
+Artículo 44. Compensación económica para las empresas para la inclusión laboral de las personas con discapacidad.
+1. En atención a las especiales características que concurren en las empresas para la inclusión laboral de las personas con discapacidad y para que éstas puedan cumplir la función social requerida, las Administraciones públicas podrán, en la forma que reglamentariamente se determine, establecer compensaciones económicas destinadas a las mismas, para ayudar a su viabilidad, estableciendo, para ello, mecanismos de control.
+2. Los criterios para establecer dichas compensaciones económicas serán que estas empresas reúnan las condiciones de utilidad pública y de imprescindibilidad y que carezcan de ánimo de lucro.
 
 ## Ficha `sub_div_021` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:485565b4c609 · fuente: - · ingesta: - -->
+<!-- hash:92ef51a8779b · fuente: - · ingesta: - -->
 
-Artículo 37.  Tipos de empleo de las personas con discapacidad.
-1. Será finalidad de la política de empleo aumentar las tasas de actividad y de ocupación 
-e inserción laboral de las personas con discapacidad, así como mejorar la calidad del 
-empleo y dignificar sus condiciones de trabajo, combatiendo activamente su discriminación. 
-Para ello, las administraciones públicas competentes fomentarán sus oportunidades de 
-empleo y promoción profesional en el mercado laboral, y promoverán los apoyos necesarios 
-para la búsqueda, obtención, mantenimiento del empleo y retorno al mismo.
-2. Las personas con discapacidad pueden ejercer su derecho al trabajo a través de los 
-siguientes tipos de empleo:
-a) Empleo ordinario, en las empresas y en las administraciones públicas, incluido los 
-servicios de empleo con apoyo.
-b) Empleo protegido, en centros especiales de empleo y en enclaves laborales.
+Artículo 37. Tipos de empleo de las personas con discapacidad.
+1. La finalidad primordial de la política de empleo de las personas trabajadoras con discapacidad es eliminar la brecha que sufren en las tasas de actividad y de ocupación e inserción laboral mediante su inclusión en un mercado y en un entorno laborales que sean abiertos, inclusivos y accesibles, así como mejorar la calidad del empleo y dignificar sus condiciones de trabajo, combatiendo activamente su discriminación. Para ello, las Administraciones públicas competentes fomentarán sus oportunidades de empleo y promoción profesional en el mercado laboral, y promoverán los apoyos necesarios para la búsqueda, obtención, mantenimiento del empleo y retorno al mismo.
+2. Las personas con discapacidad pueden ejercer su derecho al trabajo a través de los siguientes tipos de empleo:
+a) Empleo ordinario, en las empresas y en las Administraciones públicas, incluidos los servicios de empleo con apoyo y de empleo personalizado.
+b) Empleo protegido, en empresas para la inclusión laboral de las personas con discapacidad y en enclaves laborales.
 c) Empleo autónomo.
-3. El acceso al empleo público se regirá por lo dispuesto en la normativa reguladora de la 
-materia.
+3. El acceso al empleo público se regirá por lo dispuesto en la normativa reguladora de la materia.
 
 Artículo 38.  Orientación, colocación y registro de trabajadores con discapacidad para su 
 inclusión laboral.
@@ -1961,9 +1593,7 @@ personales y a la libre circulación de estos datos y por el que se deroga la Di
 3. Para garantizar la eficaz aplicación de lo dispuesto en los dos apartados anteriores y 
 lograr la adecuación entre las condiciones personales de la persona con discapacidad y las 
 características del puesto de trabajo, se establecerá, reglamentariamente, la coordinación 
-entre los servicios públicos de empleo y las agencias de colocación debidamente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2407 –
+entre los servicios públicos de empleo y las agencias de colocación debidamente 
 autorizadas y los equipos multiprofesionales de calificación y reconocimiento del grado de 
 discapacidad previstos en esta ley.
 
@@ -1979,79 +1609,30 @@ personas con discapacidad, especialmente la promoción de cooperativas y otras e
 de la economía social.
 Sección 2.ª Empleo ordinario
 
-Artículo 40.  Adopción de medidas para prevenir o compensar las desventajas ocasionadas 
-por la discapacidad como garantía de la plena igualdad en el trabajo.
-1. Para garantizar la plena igualdad en el trabajo, el principio de igualdad de trato no 
-impedirá que se mantengan o adopten medidas específicas destinadas a prevenir o 
-compensar las desventajas ocasionadas por motivo de o por razón de discapacidad.
-2. Los empresarios están obligados a adoptar las medidas adecuadas para la adaptación 
-del puesto de trabajo y la accesibilidad de la empresa, en función de las necesidades de 
-cada situación concreta, con el fin de permitir a las personas con discapacidad acceder al 
-empleo, desempeñar su trabajo, progresar profesionalmente y acceder a la formación, salvo 
-que esas medidas supongan una carga excesiva para el empresario.
-Para determinar si una carga es excesiva se tendrá en cuenta si es paliada en grado 
-suficiente mediante las medidas, ayudas o subvenciones públicas para personas con 
-discapacidad, así como los costes financieros y de otro tipo que las medidas impliquen y el 
-tamaño y el volumen de negocios total de la organización o empresa.
+Artículo 40. Adopción de medidas para prevenir o compensar las desventajas ocasionadas por la discapacidad como garantía de la plena igualdad en el trabajo.
+1. Para garantizar la plena igualdad en el trabajo, el principio de igualdad de trato no impedirá que se mantengan o adopten medidas específicas destinadas a prevenir o compensar las desventajas ocasionadas por motivo de o por razón de discapacidad.
+2. Las empresas están obligadas a adoptar las medidas adecuadas para la adaptación del puesto de trabajo y la accesibilidad de la empresa, en función de las necesidades de cada situación concreta, con el fin de permitir a las personas con discapacidad, a sus cónyuges o sus parejas de hecho y a sus familiares hasta el segundo grado por consanguinidad que realicen labores de cuidado acceder al empleo, desempeñar su trabajo, progresar profesionalmente y acceder a la formación, salvo que esas medidas supongan una carga excesiva para el empresario.
+Para determinar si una carga es excesiva se tendrá en cuenta si es paliada en grado suficiente mediante las medidas, ayudas o subvenciones públicas para personas con discapacidad, así como los costes financieros y de otro tipo que las medidas impliquen y el tamaño y el volumen de negocios total de la organización o empresa.
 
-Artículo 41.  Servicios de empleo con apoyo.
-Los servicios de empleo con apoyo son el conjunto de acciones de orientación y 
-acompañamiento individualizado en el puesto de trabajo, que tienen por objeto facilitar la 
-adaptación social y laboral de personas trabajadoras con discapacidad con especiales 
-dificultades de inclusión laboral en empresas del mercado ordinario de trabajo en 
-condiciones similares al resto de los trabajadores que desempeñan puestos equivalentes. 
-Los servicios de empleo con apoyo se regularán por su normativa reglamentaria.
+Artículo 41. Servicios de empleo con apoyo y empleo personalizado.
+Los servicios de empleo con apoyo son el conjunto de acciones de orientación y acompañamiento individualizado en el puesto de trabajo, que tienen por objeto facilitar la adaptación social y laboral de personas trabajadoras con discapacidad con especiales dificultades de inclusión laboral en empresas del mercado ordinario de trabajo en condiciones similares al resto de las personas trabajadoras que desempeñan puestos equivalentes. En el caso de las personas con discapacidad y mayores dificultades en el acceso al empleo, se valorará la aplicación de la metodología de empleo personalizado. Los servicios de empleo con apoyo y empleo personalizado se regularán por su normativa reglamentaria.
 
 ## Ficha `sub_div_022` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:ee8543489bc1 · fuente: - · ingesta: - -->
+<!-- hash:05cfbdbadc17 · fuente: - · ingesta: - -->
 
-Artículo 51.  Clases de servicios sociales.
-1. El servicio de apoyo familiar tendrá como objetivo la orientación e información a las 
-familias, el apoyo emocional, su capacitación y formación para atender a la estimulación, 
-maduración y desarrollo físico, psíquico e intelectual de los niños y niñas con discapacidad, y 
-a las personas con discapacidad y para la adecuación del entorno familiar y próximo a las 
-necesidades de todos ellos.
-2. Los servicios de orientación e información deben facilitar a las personas con 
-discapacidad y a sus familias el conocimiento de las prestaciones y servicios a su alcance, 
-así como las condiciones de acceso a los mismos.
-3. Los servicios de prevención de deficiencias y de intensificación de discapacidades y 
-promoción de la autonomía personal tienen como finalidad prevenir la aparición o la 
-intensificación de discapacidades y de sus consecuencias, mediante actuaciones de 
-promoción de condiciones de vida saludables, apoyo en el entorno y programas específicos 
-de carácter preventivo.
-4. Los servicios de atención domiciliaria tendrán como cometido la prestación de 
-atenciones de carácter personal y doméstico, así como la prestación habilitadora o 
-rehabilitadora tal y como ya dispone el artículo 14, todo ello sólo para aquellas personas con 
-discapacidad cuyas situaciones lo requieran.
-5. Los servicios de vivienda, ya sean servicios de atención residencial, viviendas 
-tuteladas, u otros alojamientos de apoyo para la inclusión, tienen como objetivo promover la 
-autonomía y la vida independiente de las personas con discapacidad a través de la 
-convivencia, así como favorecer su inclusión social.
-Asimismo, deberán atender a las necesidades básicas de aquellas personas con 
-discapacidad que se encuentren en una situación de especial vulnerabilidad, como en los 
-casos en que carezcan de hogar o familia, o cuando existan graves problemas para 
-garantizar una adecuada convivencia familiar.
-6. Los servicios de centro de día y de noche ofrecen una atención integral durante el 
-periodo diurno o nocturno a las personas con discapacidad, con el objetivo de mejorar o 
-mantener el mejor nivel posible de autonomía personal y apoyar a las familias.
-7. Los servicios de residencias, centros de día y de noche,  y viviendas tuteladas podrán 
-ser promovidos por las administraciones públicas, por las propias personas con discapacidad 
-y por sus familias, así como por sus organizaciones representativas. En la promoción de 
-residencias, centros de día y viviendas tuteladas, realizados por las propias personas con 
-discapacidad y por sus familias, así como por sus organizaciones representativas, éstas 
-gozarán de la protección prioritaria por parte de las administraciones públicas.
-La planificación de estos servicios atenderá a la proximidad al entorno en el que 
-desarrollan su vida las personas con discapacidad.
-8. Las actividades deportivas, culturales, de ocio y tiempo libre se desarrollarán, siempre 
-que sea posible, de acuerdo con el principio de accesibilidad universal en las instalaciones y 
-con los medios ordinarios puestos al servicio de la ciudadanía. Sólo cuando la especificidad 
-y la necesidad de apoyos lo requieran, podrá establecerse, de forma subsidiaria o 
-complementaria, servicios y actividades específicas.
-9. Sin perjuicio de la aplicación de las medidas previstas con carácter general en esta 
-ley, cuando la especificidad y la necesidad de apoyos lo hicieran necesario, la persona con 
-discapacidad tendrá derecho a residir o ser atendida en un establecimiento especializado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2411 –
+Artículo 51. Clases de servicios sociales.
+1. El servicio de apoyo familiar tendrá como objetivo la orientación e información a las familias, el apoyo emocional, su capacitación y formación para atender a la estimulación, maduración y desarrollo físico, psíquico e intelectual de los niños y niñas con discapacidad, y a las personas con discapacidad y para la adecuación del entorno familiar y próximo a las necesidades de todos ellos.
+2. Los servicios de orientación e información deben facilitar a las personas con discapacidad y a sus familias el conocimiento de las prestaciones y servicios a su alcance, así como las condiciones de acceso a los mismos.
+3. Los servicios de prevención de deficiencias y de intensificación de discapacidades y promoción de la autonomía personal tienen como finalidad prevenir la aparición o la intensificación de discapacidades y de sus consecuencias, mediante actuaciones de promoción de condiciones de vida saludables, apoyo en el entorno y programas específicos de carácter preventivo.
+4. Los servicios de atención domiciliaria tendrán como cometido la prestación de atenciones de carácter personal y doméstico, así como la prestación habilitadora o rehabilitadora tal y como ya dispone el artículo 14, todo ello sólo para aquellas personas con discapacidad cuyas situaciones lo requieran.
+5. Los servicios de vivienda, ya sean servicios de atención residencial, viviendas tuteladas, u otros alojamientos de apoyo para la inclusión, tienen como objetivo promover la autonomía y la vida independiente de las personas con discapacidad a través de la convivencia, así como favorecer su inclusión social.
+Asimismo, deberán atender a las necesidades básicas de aquellas personas con discapacidad que se encuentren en una situación de especial vulnerabilidad, como en los casos en que carezcan de hogar o familia, o cuando existan graves problemas para garantizar una adecuada convivencia familiar.
+6. Los servicios de centro de día y de noche ofrecen una atención integral durante el periodo diurno o nocturno a las personas con discapacidad, con el objetivo de mejorar o mantener el mejor nivel posible de autonomía personal y apoyar a las familias.
+7. Los servicios de residencias, centros de día y de noche, y viviendas tuteladas podrán ser promovidos por las administraciones públicas, por las propias personas con discapacidad y por sus familias, así como por sus organizaciones representativas. En la promoción de residencias, centros de día y viviendas tuteladas, realizados por las propias personas con discapacidad y por sus familias, así como por sus organizaciones representativas, éstas gozarán de la protección prioritaria por parte de las administraciones públicas.
+La planificación de estos servicios atenderá a la proximidad al entorno en el que desarrollan su vida las personas con discapacidad.
+8. Las actividades deportivas, culturales, de ocio y tiempo libre se desarrollarán, siempre que sea posible, de acuerdo con el principio de accesibilidad universal en las instalaciones y con los medios ordinarios puestos al servicio de la ciudadanía. Sólo cuando la especificidad y la necesidad de apoyos lo requieran, podrá establecerse, de forma subsidiaria o complementaria, servicios y actividades específicas.
+9. Sin perjuicio de la aplicación de las medidas previstas con carácter general en esta ley, cuando la especificidad y la necesidad de apoyos lo hicieran necesario, la persona con discapacidad tendrá derecho a residir o ser atendida en un establecimiento especializado.
+10. Los servicios de apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica, cuya finalidad será permitir el desarrollo pleno de su personalidad y su participación en la vida jurídica en condiciones de igualdad.
 
 Artículo 52.  Centros ocupacionales.
 1. Los centros ocupacionales tienen como finalidad asegurar los servicios de terapia 
@@ -2098,40 +1679,20 @@ familias. Asimismo, ofrecerán apoyo financiero y técnico para el desarrollo de
 actividades y podrán establecer convenios para el desarrollo de programas de interés social.
 
 ## Ficha `sub_div_023` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:6179404cf85d · fuente: - · ingesta: - -->
+<!-- hash:4ee7c992289e · fuente: - · ingesta: - -->
 
-Artículo 73.  Observatorio Estatal de la Discapacidad.
-1. Se considera al Observatorio Estatal de la Discapacidad como un instrumento técnico 
-de la Administración General del Estado que, a través de la Dirección General de Derechos 
-de las Personas con Discapacidad del Ministerio de Derechos Sociales y Agenda 2030, se 
-encarga de la recopilación, sistematización, actualización, generación de información y 
-difusión relacionada con el ámbito de la discapacidad.
-2. Con carácter anual, el Observatorio Estatal de la Discapacidad confeccionará un 
-informe amplio e integral sobre la situación y evolución de la discapacidad en España 
-elaborado de acuerdo con datos estadísticos recopilados, con especial atención al género, 
-que se elevará al Consejo Nacional de la Discapacidad, para conocimiento y debate.
-3. El Observatorio Estatal de la Discapacidad se configura asimismo como instrumento 
-de promoción y orientación de las políticas públicas de conformidad con la Convención 
-Internacional sobre los derechos de las personas con discapacidad.
-4. El cumplimiento de las funciones dirigidas al desarrollo de los objetivos generales del 
-Observatorio Estatal de la Discapacidad no supondrá incremento del gasto público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2416 –
+Artículo 73. Observatorio Estatal de la Discapacidad.
+1. El Observatorio Estatal de la Discapacidad será el encargado de la recopilación, sistematización, actualización, generación y difusión de conocimiento e información relacionados con el ámbito de la discapacidad, teniendo en cuenta la heterogeneidad del colectivo, así como de apoyar técnicamente al seguimiento de las estrategias y planes vinculados con la discapacidad y la accesibilidad universal. Dicho Observatorio tendrá la consideración de centro asesor del Organismo Autónomo Real Patronato sobre Discapacidad.
+2. Con carácter anual, el Observatorio Estatal de la Discapacidad confeccionará un informe amplio e integral sobre la situación y evolución de la discapacidad en España elaborado de acuerdo con datos estadísticos recopilados, con especial atención al género, que se elevará al Consejo Nacional de la Discapacidad, para conocimiento y debate.
+3. El Observatorio Estatal de la Discapacidad se configura asimismo como instrumento de promoción y orientación de las políticas públicas de conformidad con la Convención Internacional sobre los derechos de las personas con discapacidad.
+4. El cumplimiento de las funciones dirigidas al desarrollo de los objetivos generales del Observatorio Estatal de la Discapacidad no supondrá incremento del gasto público.
+
 Sección 2.ª Medidas de defensa
 
-Artículo 74.  Arbitraje.
-1. Previa audiencia de los sectores interesados y de las organizaciones representativas 
-de las personas con discapacidad y sus familias, el Gobierno establecerá un sistema arbitral 
-que, sin formalidades especiales, atienda y resuelva con carácter vinculante y ejecutivo para 
-ambas partes, las quejas o reclamaciones de las personas con discapacidad en materia de 
-igualdad de oportunidades y no discriminación, siempre que no existan indicios racionales de 
-delito, todo ello sin perjuicio de la protección administrativa y judicial que en cada caso 
-proceda.
-2. El sometimiento de las partes al sistema arbitral será voluntario y deberá constar 
-expresamente por escrito.
-3. Los órganos de arbitraje estarán integrados por representantes de los sectores 
-interesados, de las organizaciones representativas de las personas con discapacidad y sus 
-familias y de las administraciones públicas dentro del ámbito de sus competencias.
+Artículo 74. Arbitraje.
+1. Las reclamaciones de las personas consumidoras y usuarias con discapacidad en materia de igualdad de oportunidades y no discriminación en el ámbito de consumo podrán someterse voluntariamente al Sistema Arbitral de Consumo en los términos previstos en el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias, aprobado por Real Decreto Legislativo 1/2007, de 16 de noviembre.
+2. Se garantizará la accesibilidad universal a sus procedimientos, trámites y oficinas y servicios de información y atención, utilizando medios y soportes que sigan los principios del diseño universal o, en su caso, implementando medios alternativos de adecuación efectiva para el acceso a ellos por parte de personas con discapacidad.
+3. Las organizaciones representativas de las personas con discapacidad y sus familias podrán asesorar a los órganos arbitrales de consumo a petición de estos.
 
 Artículo 75.  Tutela judicial y protección contra las represalias.
 1. La tutela judicial del derecho a la igualdad de oportunidades de las personas con 
@@ -2165,22 +1726,17 @@ Cuando en el proceso jurisdiccional se haya suscitado una cuestión de discrimin
 por motivo de o por razón de discapacidad, el Juez o Tribunal, a instancia de parte, podrá 
 recabar informe o dictamen de los organismos públicos competentes.
 2. Lo establecido en el apartado anterior no es de aplicación a los procesos penales ni a 
-los contencioso-administrativos interpuestos contra resoluciones sancionadoras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2417 –
+los contencioso-administrativos interpuestos contra resoluciones sancionadoras. 
 TÍTULO III
 Infracciones y sanciones en materia de igualdad de oportunidades, no 
 discriminación y accesibilidad universal de las personas con discapacidad
 CAPÍTULO I
 Régimen común de infracciones y sanciones
 
-Artículo 78.  Ámbito.
-El régimen de infracciones y sanciones que se establece en este título será común en 
-todo el territorio del Estado y será objeto de tipificación por el legislador autonómico, sin 
-perjuicio de aquellas otras infracciones y sanciones que pueda establecer en el ejercicio de 
-sus competencias.
-Las comunidades autónomas establecerán un régimen de infracciones que garantice la 
-plena protección de las personas con discapacidad, ajustándose a lo dispuesto en esta ley.
+Artículo 78. Ámbito.
+El régimen de infracciones y sanciones que se establece en este título tiene carácter básico. Las comunidades autónomas desarrollarán y tipificarán, en el ejercicio de sus competencias, las infracciones y sanciones en esta materia, sin perjuicio de aquellas otras que puedan establecer de conformidad con sus Estatutos de Autonomía.
+Las comunidades autónomas establecerán un régimen de infracciones que garantice la plena protección de las personas con discapacidad, ajustándose a lo dispuesto en esta ley.
+En tanto las comunidades autónomas no dispongan de régimen legal propio en esta materia, se aplicará supletoriamente el común del Estado.
 
 Artículo 79.  Sujetos.
 1. Esta ley se aplicará a los responsables de la infracción, personas físicas o jurídicas, 
@@ -2204,7 +1760,7 @@ las medidas de acción positiva legalmente establecidas, especialmente cuando se
 beneficios económicos para la persona infractora.
 
 ## Ficha `sub_div_024` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:d1791fac5501 · fuente: - · ingesta: - -->
+<!-- hash:7524dd0723c1 · fuente: - · ingesta: - -->
 
 Artículo 55.  Consejo Nacional de la Discapacidad.
 El Consejo Nacional de la Discapacidad es el órgano colegiado interministerial, de 
@@ -2214,9 +1770,7 @@ definición y coordinación de las políticas públicas que garanticen los derec
 personas con discapacidad. Su composición y funciones se establecerán 
 reglamentariamente.
 En particular, corresponderá al Consejo Nacional de la Discapacidad la promoción de la 
-igualdad de oportunidades y no discriminación de las personas con discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2412 –
+igualdad de oportunidades y no discriminación de las personas con discapacidad. 
 
 Artículo 56.  Oficina de Atención a la Discapacidad.
 La Oficina de Atención a la Discapacidad es el órgano del Consejo Nacional de la 
@@ -2246,17 +1800,10 @@ los de las comunidades autónomas y entidades locales, de acuerdo con las compet
 que les correspondan respectivamente. En dichos presupuestos deberán consignarse las 
 dotaciones correspondientes conforme a la legislación vigente.
 
-Artículo 59.  Toma de conciencia social.
-1. Los poderes públicos desarrollarán y promoverán actividades de información, 
-campañas de toma de conciencia, acciones formativas y cuantas otras sean necesarias para 
-la promoción de la igualdad de oportunidades y la no discriminación, en colaboración con las 
-organizaciones representativas de las personas con discapacidad y sus familias.
-2. En concreto, los poderes públicos promoverán la puesta en marcha y el 
-mantenimiento de campañas para la toma de conciencia de la sociedad, accesibles para las 
-personas con discapacidad, especialmente en los ámbitos socio-sanitario, educativo y 
-profesional, fomentando el reconocimiento y respeto de los derechos y la dignidad de las 
-personas con discapacidad, para que ésta en su conjunto, colabore en su plena inclusión en 
-la vida social.
+Artículo 59. Toma de conciencia social.
+1. Los poderes públicos desarrollarán y promoverán actividades de información, campañas de toma de conciencia, acciones formativas y cuantas otras sean necesarias para la promoción de la igualdad de oportunidades y la no discriminación, en colaboración con las organizaciones representativas de las personas con discapacidad y sus familias. Se prestará especial atención a la inclusión de modelos positivos de mujeres o niñas con discapacidad en estas actividades.
+2. En concreto, los poderes públicos promoverán una imagen social positiva de las personas con discapacidad, desde un enfoque de derechos humanos y apreciando la contribución de valor que realizan a la sociedad. Con este propósito, desplegarán medidas de toma de conciencia social dirigidas a eliminar sesgos, estereotipos, discursos de odio y prejuicios basados en enfoques capacitistas, que las ofenden, las desconsideran, las someten a trato denigrante o las desprecian, perjudicando su inclusión y participación sociales.
+
 Sección 2.ª Del personal de los distintos servicios de atención a las personas 
 con discapacidad
 
@@ -2266,20 +1813,11 @@ en su proceso de desarrollo personal e inclusión deberán estar orientadas, dir
 realizadas por personal especializado.
 2. Este proceso, por la variedad, amplitud y complejidad de las funciones que abarca 
 exige el concurso de especialistas de distintos ámbitos que deberán actuar conjuntamente 
-como equipo multiprofesional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2413 –
+como equipo multiprofesional. 
 
-Artículo 61.  Formación del personal.
-1. Las administraciones públicas promoverán la formación de los profesionales y el 
-personal que trabajan con personas con discapacidad para atender adecuadamente los 
-diversos servicios que las personas con discapacidad requieren, tanto en el nivel de 
-detección, diagnóstico y valoración como educativo y de servicios sociales.
-2. Las administraciones públicas establecerán programas permanentes de 
-especialización y actualización, de carácter general y de aplicación especial para las 
-diferentes discapacidades, así como sobre modos específicos de atención para conseguir el 
-máximo desarrollo personal, según el ámbito de las diversas profesiones, de acuerdo con las 
-distintas competencias profesionales.
+Artículo 61. Formación del personal.
+1. Las Administraciones públicas podrán promover la formación de los profesionales y el personal que trabajan con personas con discapacidad, incluyendo los ámbitos sanitario, laboral, educativo, social y cualquier otro que implique un contacto habitual con este colectivo, para atender adecuadamente los diversos servicios que las personas con discapacidad requieren, tanto en el nivel de detección, diagnóstico y valoración como en la prestación de apoyo y atención especializada, educativo y de servicios sociales.
+2. Las Administraciones públicas establecerán programas permanentes de especialización y actualización, de carácter general y de aplicación especial para las diferentes discapacidades, incluyendo formación específica sobre trastornos del espectro autista y otras condiciones, así como sobre modos específicos de atención para conseguir el máximo desarrollo personal y la inclusión social, de acuerdo con las distintas competencias profesionales.
 
 Artículo 62.  Voluntariado.
 1. Las administraciones públicas promoverán y fomentarán la colaboración del 
@@ -2316,15 +1854,13 @@ discapacidad previstas en este título, tendrán carácter supletorio respecto a
 legislación laboral.
 
 ## Ficha `sub_div_025` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:75e04b18fb96 · fuente: - · ingesta: - -->
+<!-- hash:cee3c9e334a8 · fuente: - · ingesta: - -->
 
 Artículo 65.  Medidas contra la discriminación.
 Se consideran medidas contra la discriminación aquellas que tengan como finalidad 
 prevenir o corregir que una persona sea tratada de una manera directa o indirecta menos 
 favorable que otra que no lo sea, en una situación análoga o comparable, por motivo de o 
-por razón de discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2414 –
+por razón de discapacidad. 
 
 Artículo 66.  Contenido de las medidas contra la discriminación.
 1. Las medidas contra la discriminación podrán consistir en prohibición de conductas 
@@ -2346,16 +1882,11 @@ Las discrepancias entre el solicitante del ajuste razonable y el sujeto obligado
 resueltas a través del sistema de arbitraje previsto en el artículo 74, sin perjuicio de la 
 protección administrativa o judicial que en cada caso proceda.
 
-Artículo 67.  Medidas de acción positiva.
-1. Los poderes públicos adoptarán medidas de acción positiva en beneficio de aquellas 
-personas con discapacidad susceptibles de ser objeto de un mayor grado de discriminación, 
-incluida la discriminación múltiple, o de un menor grado de igualdad de oportunidades, como 
-son las mujeres, los niños y niñas, quienes precisan de mayor apoyo para el ejercicio de su 
-autonomía o para la toma libre de decisiones y las que padecen una más acusada exclusión 
-social, así como las personas con discapacidad que viven habitualmente en el medio rural.
-2. Asimismo, en el marco de la política oficial de protección a la familia, los poderes 
-públicos adoptarán medidas de acción positiva respecto de las familias cuando alguno de 
-sus miembros sea una persona con discapacidad.
+Artículo 67. Medidas de acción positiva.
+1. Los poderes públicos adoptarán medidas de acción positiva en beneficio de aquellas personas con discapacidad susceptibles de ser objeto de un mayor grado de discriminación, incluida la discriminación múltiple e interseccional, o de un menor grado de igualdad de oportunidades, como son las mujeres, los niños y niñas, quienes precisan de mayor apoyo para el ejercicio de su autonomía o para la toma libre de decisiones y las que padecen una más acusada exclusión social, así como las personas con discapacidad que viven habitualmente en el medio rural.
+2. Las Administraciones públicas adoptarán las medidas adecuadas para evitar o compensar las desventajas derivadas de la discapacidad cuando concurren otras circunstancias, como el género, que colocan a esas personas en una situación de especial vulnerabilidad o discriminación. En especial, se adoptarán medidas destinadas a combatir la brecha digital que sufren las personas con discapacidad.
+3. Asimismo, en el marco de la política oficial de protección a la familia, los poderes públicos adoptarán medidas de acción positiva respecto de las familias cuando alguno de sus miembros sea una persona con discapacidad.
+4. Los poderes públicos promoverán la protección de los colectivos sociales en medios rurales, entendiendo medio rural conforme a lo establecido en la Ley 45/2007, de 13 de diciembre, para el desarrollo sostenible del medio rural, cuando dicha implantación territorial contribuya de manera acreditada a la inclusión laboral de las personas con discapacidad o al mantenimiento de servicios de proximidad.
 
 Artículo 68.  Contenido de las medidas de acción positiva y medidas de igualdad de 
 oportunidades.
@@ -2378,9 +1909,7 @@ facilitarán el desarrollo de medidas de fomento y de instrumentos y mecanismos 
 protección jurídica para llevar a cabo una política de igualdad de oportunidades, mediante la 
 adopción de las medidas necesarias para que se supriman las disposiciones normativas y 
 las prácticas contrarias a la igualdad de oportunidades y el establecimiento de medidas para 
-evitar cualquier forma de discriminación por motivo o por razón de discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2415 –
+evitar cualquier forma de discriminación por motivo o por razón de discapacidad. 
 Sección 1.ª Medidas de fomento
 
 Artículo 70.  Medidas para fomentar la calidad.
@@ -2417,7 +1946,7 @@ al servicio de los centros sin perjuicio de las facultades que correspondan a lo
 públicos.
 
 ## Ficha `sub_div_026` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:5a8bc0d67867 · fuente: - · ingesta: - -->
+<!-- hash:e67a827da4a3 · fuente: - · ingesta: - -->
 
 Artículo 89.  Legitimación.
 1. Las personas con discapacidad, sus familias y las organizaciones representativas y 
@@ -2438,9 +1967,7 @@ Artículo 90.  Garantía de accesibilidad de los procedimientos.
 Los procedimientos sancionadores que se incoen con arreglo a lo establecido en esta 
 ley, deberán estar documentados en soportes que sean accesibles para las personas con 
 discapacidad, siendo obligación de la autoridad administrativa facilitar a las personas con 
-discapacidad el pleno ejercicio de los derechos previstos en dichos procedimientos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2420 –
+discapacidad el pleno ejercicio de los derechos previstos en dichos procedimientos. 
 
 Artículo 91.  Instrucción.
 1. Las infracciones no podrán ser objeto de sanción sin previa instrucción del oportuno 
@@ -2451,15 +1978,8 @@ considere que la potestad sancionadora en relación con la presunta conducta inf
 corresponde a otra administración pública, lo pondrá en conocimiento de ésta en unión del 
 correspondiente expediente.
 
-Artículo 92.  Publicidad de las resoluciones sancionadoras.
-La resolución firme en vía administrativa de los expedientes sancionadores por faltas 
-graves y muy graves será hecha pública, cuando así lo acuerde la autoridad administrativa 
-que la haya adoptado, una vez notificada a los interesados, tras resolver en su caso sobre 
-los aspectos confidenciales de su contenido y previa disociación de los datos de carácter 
-personal a los que se refiere el artículo 3.a) de la Ley Orgánica 15/1999, de 13 de diciembre, 
-de Protección de Datos de Carácter Personal, salvo en lo que se refiere al nombre de los 
-infractores. Con este fin, se recabará con carácter previo el oportuno informe de la Agencia 
-Española de Protección de Datos o la autoridad autonómica que corresponda.
+Artículo 92. Publicidad de las resoluciones sancionadoras.
+La resolución firme en vía administrativa de los expedientes sancionadores por faltas graves y muy graves será hecha pública, cuando así lo acuerde la autoridad administrativa que la haya adoptado, una vez notificada a los interesados, tras resolver en su caso sobre los aspectos confidenciales de su contenido y previa disociación de los datos personales a los que se refiere el artículo 4.1 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE, salvo en lo que se refiere al nombre de los infractores. Con este fin, se recabará con carácter previo el oportuno informe de la Agencia Española de Protección de Datos o la autoridad autonómica que corresponda.
 
 Artículo 93.  Deber de colaboración.
 Todas las personas físicas y jurídicas tienen el deber de facilitar la labor de los órganos y 
@@ -2479,7 +1999,7 @@ proyecten en un ámbito territorial superior al de una comunidad autónoma.
 Sección 1.ª Infracciones y sanciones
 
 ## Ficha `sub_div_027` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:df2bd7c03395 · fuente: - · ingesta: - -->
+<!-- hash:aac45eb388d1 · fuente: - · ingesta: - -->
 
 Artículo 105.  Autoridades competentes.
 
@@ -2527,13 +2047,8 @@ comunidades autónomas en materia de asistencia social en sus respectivos Estatu
 
 Autonomía.
 
-Disposición adicional segunda.  Tratamiento de la información.
-
-En las actuaciones previstas en esta ley que tengan relación con la recogida y
-
-tratamiento de datos de carácter personal se estará a lo previsto en la Ley Orgánica
-
-15/1999, de 13 de diciembre, y su normativa de desarrollo.
+Disposición adicional segunda. Tratamiento de la información.
+Todos los tratamientos de datos de carácter personal derivados de la aplicación de esta ley se realizarán con estricta sujeción a lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, y en la Ley Orgánica 3/2018, de 5 de diciembre, garantizando el derecho fundamental a la protección de los datos de carácter personal.
 
 Disposición adicional tercera.  Exigibilidad de las condiciones básicas de accesibilidad y
 
@@ -2541,11 +2056,7 @@ no discriminación.
 
 1. Los supuestos y plazos máximos de exigibilidad de las condiciones básicas de
 
-accesibilidad y no discriminación, en todo caso, son los siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-
-– 2424 –
+accesibilidad y no discriminación, en todo caso, son los siguientes: 
 
 a) Para el acceso y utilización de las tecnologías, productos y servicios relacionados con
 
@@ -2649,11 +2160,7 @@ materia de accesibilidad y no discriminación.
 
 plan nacional de accesibilidad para un periodo de nueve años. El plan se desarrollará a
 
-través de fases de actuación trienal. En su diseño, aplicación y seguimiento participarán las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-
-– 2425 –
+través de fases de actuación trienal. En su diseño, aplicación y seguimiento participarán las 
 
 asociaciones de utilidad pública más representativas en el ámbito estatal de las personas
 
@@ -2674,7 +2181,7 @@ las soluciones técnicas necesarias para garantizar la accesibilidad universal y
 discriminación a todos los ciudadanos con discapacidad.
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:e3b1c30dac3f · fuente: - · ingesta: - -->
+<!-- hash:a6665873b433 · fuente: - · ingesta: - -->
 
 Artículo 95.  Infracciones.
 1. Sin perjuicio de lo establecido en el artículo 82, se tipifican en el ámbito de 
@@ -2689,9 +2196,7 @@ internas en las empresas, centros de trabajo u oficinas públicas, orientadas a 
 estimular la eliminación de desventajas o situaciones generales de discriminación a las 
 personas con discapacidad , siempre que no constituyan infracciones graves o muy graves.
 c) Obstaculizar la acción de los servicios de inspección.
-3. Son infracciones graves:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2421 –
+3. Son infracciones graves: 
 a) Los actos discriminatorios u omisiones que supongan directa o indirectamente un trato 
 menos favorable a la persona con discapacidad en relación con otra persona que se 
 encuentre en situación análoga o comparable.
@@ -2746,9 +2251,7 @@ infracciones graves en el plazo de un año; así como las que reciban expresamen
 calificación en las disposiciones normativas especiales aplicables en cada caso.
 
 Artículo 96.  Sanciones.
-Las infracciones se sancionarán del siguiente modo:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2422 –
+Las infracciones se sancionarán del siguiente modo: 
 a) Las infracciones leves, en su grado mínimo, con multas de 301 a 6.000 euros; en su 
 grado medio, de 6.001 a 18.000 euros; y en su grado máximo, de 18.001 a 30.000 euros.
 b) Las infracciones graves con multas, en su grado mínimo, de 30.001 a 60.000 euros; 
@@ -2767,7 +2270,7 @@ cómputo del plazo si el expediente sancionador permanece paralizado durante sei
 por causa no imputable a aquellos contra quienes se dirija.
 
 ## Ficha `sub_div_029` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:79e6d68094f4 · fuente: - · ingesta: - -->
+<!-- hash:57b7a887f05d · fuente: - · ingesta: - -->
 
 Artículo 98.  Cómputo del plazo de prescripción de las sanciones.
 El cómputo del plazo de prescripción de las sanciones comenzará a contarse desde el 
@@ -2793,9 +2296,9 @@ a) Órganos competentes de las comunidades autónomas en cuyo territorio se hubi
 producido las conductas o hechos que pudieran constituir infracción.
 b) La Oficina de Atención a la Discapacidad.
 
-Artículo 101.  Iniciación.
-El procedimiento se iniciará siempre de oficio, bien por propia iniciativa o como 
-consecuencia de orden superior, petición razonada de otros órganos o denuncia.
+Artículo 101. Iniciación y plazo de resolución.
+1. El procedimiento se iniciará siempre de oficio, bien por propia iniciativa o como consecuencia de orden superior, petición razonada de otros órganos o denuncia.
+2. La resolución del procedimiento sancionador y su notificación deberán realizarse en el plazo máximo de un año desde la fecha en que se dicte el acuerdo de iniciación.
 
 Artículo 102.  Medidas cautelares.
 En el supuesto de infracciones muy graves que supongan un grave riesgo para la salud 
@@ -2803,9 +2306,7 @@ física o psíquica o para la libertad de las personas con discapacidad, el órg
 atribuida la competencia, en la materia que se trate, podrá acordar como medida cautelar, y 
 por razones de urgencia inaplazables, el cierre temporal del centro o establecimiento o la 
 suspensión del servicio, hasta tanto se subsanen por su titular las deficiencias detectadas en 
-el mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2423 –
+el mismo. 
 
 Artículo 103.  Efectividad de la sanción.
 1. La autoridad que impone la sanción señalará el plazo para su cumplimiento sin que 
@@ -2813,20 +2314,16 @@ pueda ser inferior a quince ni superior a treinta días.
 2. Si la sanción no fuera satisfecha en el plazo fijado en la resolución administrativa firme 
 se seguirá el procedimiento previsto en el Reglamento General de Recaudación.
 
-Artículo 104.  Información a otros órganos.
-La resolución definitiva, en unión de todo el expediente, se remitirá a efectos informativos 
-a los siguientes órganos:
-a) A los órganos competentes de las comunidades autónomas en cuyo territorio se 
-cometieron las conductas u omisiones susceptibles de constituir infracción administrativa.
+Artículo 104. Información a otros órganos.
+La resolución definitiva, en unión de todo el expediente, se remitirá a efectos informativos a los siguientes órganos:
+a) A los órganos competentes de las comunidades autónomas en cuyo territorio se cometieron las conductas u omisiones susceptibles de constituir infracción administrativa.
 b) A la Oficina de Atención a la Discapacidad.
-Estas actuaciones se realizarán en todo caso de conformidad con lo establecido en la 
-legislación de protección de datos personales, para lo cual los citados órganos únicamente 
-podrán tratar los datos en los términos previstos en el artículo 4.2 de la Ley Orgánica 
-15/1999, de 13 de diciembre.
+Estas actuaciones se realizarán en todo caso de conformidad con lo establecido en la legislación de protección de datos personales, para lo cual los citados órganos únicamente podrán tratar los datos en los términos previstos en el artículo 13.3. del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, y en los artículos 25 y 26, en el apartado 2 de la disposición adicional decimoséptima y en la disposición transitoria sexta de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
+
 Sección 3.ª Órganos competentes
 
 ## Ficha `sub_div_030` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:d99004bd4244 · fuente: - · ingesta: - -->
+<!-- hash:13c2cd09a9b9 · fuente: - · ingesta: - -->
 
 Sin perjuicio de lo señalado en el párrafo anterior, cuando a la vista de las características
 
@@ -2900,11 +2397,7 @@ sanciones previsto en esta ley, en el que dé cuenta, al menos, de:
 
 4. Las infracciones cometidas y las sanciones impuestas en aplicación de la presente ley,
 
-con especificación del rendimiento económico producido por éstas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-
-– 2426 –
+con especificación del rendimiento económico producido por éstas. 
 
 Disposición adicional undécima.  Oficina de Atención a la Discapacidad.
 
@@ -3004,51 +2497,28 @@ la Constitución.
 
 3. El capítulo II del título III sólo será de aplicación a la Administración General del
 
-Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+Estado. 
 
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-
-– 2427 –
-
-Disposición final segunda.  Formación en diseño universal o diseño para todas las
-
-personas.
+Disposición final segunda. Formación en diseño universal o diseño para todas las personas.
+En el diseño de las titulaciones de Formación Profesional y en el desarrollo de los correspondientes currículos se incluirá la formación en «diseño para todas las personas».
+Asimismo, en el caso de las enseñanzas universitarias, el Gobierno fomentará que las universidades contemplen medidas semejantes en el diseño de sus titulaciones.
 
 ## Ficha `sub_div_031` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:b896c60ad7a6 · fuente: - · ingesta: - -->
+<!-- hash:2a827e2331b8 · fuente: - · ingesta: - -->
 
-Artículo 81.  Infracciones.
+Artículo 81. Infracciones.
 1. Las infracciones se clasificarán en leves, graves o muy graves.
-2. En todo caso, y sin perjuicio de lo que se establezca en la legislación autonómica, 
-tendrán la consideración de infracciones leves, las conductas que incurran en cualquier 
-incumplimiento que afecte a obligaciones meramente formales de lo establecido en esta ley 
-y en sus normas de desarrollo.
-3. En todo caso, y sin perjuicio de lo que se establezca en la legislación autonómica, 
-tendrán la consideración de infracciones graves:
-a) Los actos discriminatorios u omisiones que supongan directa o indirectamente un trato 
-menos favorable a la persona con discapacidad en relación con otra persona que se 
-encuentre en situación análoga o comparable.
-b) El incumplimiento de las exigencias de accesibilidad, así como la negativa a adoptar 
-las medidas de ajuste razonable, a que se refiere el artículo 66 así como en sus normas de 
-desarrollo.
-c) El incumplimiento de un requerimiento administrativo específico que formulen los 
-órganos competentes para el ejercicio de las competencias necesarias para dar 
-cumplimiento a las previsiones de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2418 –
-d) Cualquier forma de presión ejercida sobre la persona con discapacidad o sobre otras 
-personas físicas o jurídicas, que hayan entablado o pretendan entablar cualquier clase de 
-acción legal.
-4. En todo caso, y sin perjuicio de lo que se establezca en la legislación autonómica, 
-tendrán la consideración de infracciones muy graves:
-a) Toda conducta de acoso relacionada con la discapacidad en los términos del artículo 
-66 y en sus normas de desarrollo.
-b) El incumplimiento reiterado de los requerimientos administrativos específicos que 
-formulen los órganos competentes para el ejercicio de las competencias necesarias para dar 
-cumplimiento a las previsiones de esta ley, y en sus normas de desarrollo.
-c) Cualquier forma de presión ejercida sobre las autoridades en el ejercicio de las 
-potestades administrativas que se ejerzan para la ejecución de las medidas previstas en esta 
-ley, y en sus normas de desarrollo.
+2. En todo caso, y sin perjuicio de lo que se establezca en la legislación autonómica, tendrán la consideración de infracciones leves, las conductas que incurran en cualquier incumplimiento que afecte a obligaciones meramente formales de lo establecido en esta ley y en sus normas de desarrollo.
+3. En todo caso, y sin perjuicio de lo que se establezca en la legislación autonómica, tendrán la consideración de infracciones graves:
+a) Los actos discriminatorios u omisiones que supongan directa o indirectamente un trato menos favorable a la persona con discapacidad en relación con otra persona que se encuentre en situación análoga o comparable.
+b) El incumplimiento de las exigencias de accesibilidad, así como la negativa a adoptar las medidas de ajuste razonable, a que se refiere el artículo 66 así como en sus normas de desarrollo.
+c) El incumplimiento de un requerimiento administrativo específico que formulen los órganos competentes para el ejercicio de las competencias necesarias para dar cumplimiento a las previsiones de esta ley.
+d) Cualquier forma de presión ejercida sobre la persona con discapacidad o sobre otras personas físicas o jurídicas, que hayan entablado o pretendan entablar cualquier clase de acción legal.
+e) La exposición pública de una persona en atención a su discapacidad ya sea en espectáculos, ferias, locales abiertos al público, entornos digitales o cualquier otro medio, para suscitar la burla, la mofa o la irrisión del público, de modo contrario al respeto debido a la dignidad humana, cuando no constituya infracción penal.
+4. En todo caso, y sin perjuicio de lo que se establezca en la legislación autonómica, tendrán la consideración de infracciones muy graves:
+a) Toda conducta de acoso relacionada con la discapacidad en los términos del artículo 66 y en sus normas de desarrollo.
+b) El incumplimiento reiterado de los requerimientos administrativos específicos que formulen los órganos competentes para el ejercicio de las competencias necesarias para dar cumplimiento a las previsiones de esta ley, y en sus normas de desarrollo.
+c) Cualquier forma de presión ejercida sobre las autoridades en el ejercicio de las potestades administrativas que se ejerzan para la ejecución de las medidas previstas en esta ley, y en sus normas de desarrollo.
 
 Artículo 82.  Prescripción de las infracciones.
 Las infracciones a que se refiere este Título calificadas como leves prescribirán al año, 
@@ -3088,9 +2558,7 @@ otras, se impondrá la sanción correspondiente a la infracción más grave.
 
 Artículo 85.  Sanciones accesorias.
 1. Cuando las infracciones sean graves o muy graves, los órganos competentes 
-propondrán, además de la sanción que proceda, la prohibición de concurrir en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-– 2419 –
+propondrán, además de la sanción que proceda, la prohibición de concurrir en 
 procedimientos de otorgamiento de ayudas oficiales, consistentes en subvenciones o 
 cualesquiera otras ayudas en el sector de actividad, en cuyo ámbito se produce la infracción, 
 por un período máximo de un año, en el caso de las graves, y de dos, en el caso de las muy 
@@ -3122,7 +2590,7 @@ sea de aplicación.
 Sección 3.ª Garantías del régimen sancionador
 
 ## Ficha `sub_div_032` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:7577d9949efc · fuente: - · ingesta: - -->
+<!-- hash:79b9eb46a4da · fuente: - · ingesta: - -->
 
 En el diseño de las titulaciones de Formación Profesional y en el desarrollo de los
 
@@ -3146,11 +2614,7 @@ unas condiciones básicas de accesibilidad y no discriminación, según lo previ
 
 artículo 29, para el acceso y utilización de los bienes y servicios a disposición del público por
 
-las personas con discapacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 53  Texto Refundido de la Ley General de derechos de las personas con discapacidad
-
-– 2428 –
+las personas con discapacidad.
 
 ## Ficha `sub_div_033` — Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recup
 <!-- hash:1d04df6552d4 · fuente: - · ingesta: - -->
@@ -3202,7 +2666,7 @@ de accesibilidad, ajustes razonables y otros apoyos, en los puestos de trabajo p
 personas con discapacidad puedan desempeñar adecuadamente sus tareas profesionales.
 
 ## Ficha `sub_div_034` — Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recup
-<!-- hash:87544ade3d4a · fuente: - · ingesta: - -->
+<!-- hash:ce3786111f90 · fuente: - · ingesta: - -->
 
 1. Las entidades del sector público institucional estatal que no dispongan de relaciones
 
@@ -3212,11 +2676,7 @@ organización mediante la elaboración de un catálogo de puestos de trabajo que
 
 En este catálogo se identificarán los puestos, funciones o categorías que, de acuerdo con
 
-sus estructuras salariales, perciban complemento que retribuya el factor de incompatibilidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 65  Real Decreto-Ley de medidas en materia servicio público de justicia, función pública [parcial]
-
-– 2735 –
+sus estructuras salariales, perciban complemento que retribuya el factor de incompatibilidad. 
 
 2. El catálogo de puestos de trabajo se elaborará en el plazo de un año desde la entrada
 
@@ -3314,11 +2774,7 @@ Disposición transitoria séptima.  Régimen transitorio de retribuciones.
 
 Hasta tanto se implemente la evaluación del desempeño prevista en el título III del libro
 
-segundo de este real decreto-ley, el complemento de desempeño se regirá con arreglo a los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 65  Real Decreto-Ley de medidas en materia servicio público de justicia, función pública [parcial]
-
-– 2736 –
+segundo de este real decreto-ley, el complemento de desempeño se regirá con arreglo a los 
 
 mismos modelos, criterios o baremos que se encuentren autorizados y en vigor para la
 
@@ -3386,26 +2842,14 @@ efectuará por las administraciones competentes en materia de medios personales 
 
 materiales.
 
-Disposición final séptima.  Títulos competenciales.
-
-1. El libro primero, las disposiciones adicionales primera, segunda, tercera, cuarta,
-
-quinta, sexta, séptima, octava y novena, las disposiciones transitorias primera, segunda y
-
-tercera, y las disposiciones finales primera y sexta del presente real decreto-ley se dictan al
-
-amparo de lo dispuesto en el artículo 149.1.1.ª de la Constitución, que atribuye al Estado la
-
-competencia exclusiva para la regulación de las condiciones básicas que garanticen la
-
-igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los
-
-deberes constitucionales; en el artículo 149.1.5.ª de la Constitución, que atribuye al Estado la
+Disposición final séptima. Títulos competenciales.
+1. El libro primero, las disposiciones adicionales primera, segunda, tercera, cuarta, quinta, sexta, séptima, octava y novena, las disposiciones transitorias primera, segunda y tercera, y las disposiciones finales primera y sexta del presente real decreto-ley se dictan al amparo de lo dispuesto en el artículo 149.1.1.ª de la Constitución, que atribuye al Estado la competencia exclusiva para la regulación de las condiciones básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos y en el cumplimiento de los deberes constitucionales; en el artículo 149.1.5.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de Administración de Justicia; y en el artículo 149.1.6.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de legislación procesal.
+2. El libro segundo, las disposiciones adicionales décima, undécima, duodécima, decimotercera, decimocuarta y decimoquinta, y las disposiciones transitorias cuarta, quinta, sexta, séptima y octava del presente real decreto-ley no tienen carácter básico, aplicándose exclusivamente a la Administración del Estado como norma de desarrollo del texto refundido de la Ley del Estatuto Básico del Empleado Público.
+3. El libro tercero y las disposiciones transitorias novena, décima y undécima del presente real decreto-ley se dictan al amparo de lo contemplado en el artículo 149.1.18.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre las bases régimen jurídico de las Administraciones Públicas.
+4. El libro cuarto y la disposición adicional decimosexta del presente real decreto-ley se dictan al amparo de lo contemplado en el artículo 149.1.14.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre Hacienda general y Deuda del Estado.
 
 ## Ficha `sub_div_035` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:55e223b45c49 · fuente: - · ingesta: - -->
-
-§ 67
+<!-- hash:536f675f4cab · fuente: - · ingesta: - -->
 
 Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de
 
@@ -3480,8 +2924,6 @@ muscular hasta dejar al paciente totalmente inmóvil, sin poder comer, hablar o 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2747 –
 
 con las facultades mentales y cognitivas intactas, siendo plenamente consciente de su
 
@@ -3594,7 +3036,7 @@ disposiciones finales.
 El artículo 1 expone la finalidad y objeto de la norma que es mejorar la calidad de vida y
 
 ## Ficha `sub_div_036` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:c0c2c11a5227 · fuente: - · ingesta: - -->
+<!-- hash:5be649fd1887 · fuente: - · ingesta: - -->
 
 Artículo 5.  Procedimiento para la calificación y revisión del grado de dependencia y del
 
@@ -3612,11 +3054,7 @@ diciembre, de Promoción de la Autonomía Personal y Atención a las personas en
 
 de dependencia en el ámbito de aplicación de esta norma, otorgará un Grado I desde el
 
-diagnóstico de la enfermedad o proceso correspondiente. La resolución de calificación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 67  Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica
-
-– 2750 –
+diagnóstico de la enfermedad o proceso correspondiente. La resolución de calificación 
 
 deberá producirse en el plazo máximo de tres meses desde la solicitud, en el supuesto de
 
@@ -3718,11 +3156,7 @@ alojamiento de los pacientes, y en su caso los acompañantes, que sean derivados
 
 recibir asistencia sanitaria a un centro o servicio del Sistema Nacional de Salud de otra
 
-comunidad autónoma distinta a la de su lugar de residencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 67  Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica
-
-– 2751 –
+comunidad autónoma distinta a la de su lugar de residencia. 
 
 b) Actualizará la cartera de servicios del Sistema Nacional de Salud en el ámbito de la
 
@@ -3771,13 +3205,9 @@ Estrategia en Enfermedades Neurodegenerativas del Sistema Nacional de Salud, par
 incorporar nuevos hitos y acciones en la atención de las personas con ELA en el Sistema
 
 ## Ficha `sub_div_037` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:6a5eaf89dade · fuente: - · ingesta: - -->
+<!-- hash:e1d09c3f134b · fuente: - · ingesta: - -->
 
-el acceso a servicios especializados de aquellas personas que padecen ELA y otras NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 67  Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica
-
-– 2748 –
+el acceso a servicios especializados de aquellas personas que padecen ELA y otras 
 
 enfermedades o procesos de alta complejidad y curso irreversible, y el artículo 2 se refiere al
 
@@ -3866,7 +3296,7 @@ habilitación reglamentaria, al desarrollo reglamentario para la determinación 
 aplicación de la ley y a su entrada en vigor.
 
 ## Ficha `sub_div_038` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:ae2159b1656b · fuente: - · ingesta: - -->
+<!-- hash:3b7b8e3fe655 · fuente: - · ingesta: - -->
 
 Artículo 1.  Finalidad y objeto de la norma.
 1. La presente norma tiene como finalidad mejorar la calidad de vida y el acceso a 
@@ -3880,9 +3310,7 @@ en su ámbito de aplicación, así como sus familias, teniendo en cuenta, partic
 reducidos rangos temporales de supervivencia en el caso de la ELA y otras enfermedades 
 similares.
 3. Sin perjuicio de lo anterior, resultarán aplicables a las personas a las que se refiere el 
-artículo 2 cualesquiera derechos, ventajas o servicios más beneficiosos que se hayan NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 67  Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica
-– 2749 –
+artículo 2 cualesquiera derechos, ventajas o servicios más beneficiosos que se hayan 
 establecido o puedan reconocerse en las normas generales de cualquier ámbito del 
 ordenamiento jurídico en relación con la finalidad y objeto definidos en los apartados 
 anteriores.
@@ -3929,7 +3357,7 @@ instancia de la persona interesada incluida en el ámbito de aplicación de esta
 tres meses para la resolución de la revisión del grado de discapacidad.
 
 ## Ficha `sub_div_039` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:014af01e618a · fuente: - · ingesta: - -->
+<!-- hash:4d27a32a96df · fuente: - · ingesta: - -->
 
 Nacional de Salud, con especial atención en el desarrollo de un plan de cuidados específico
 
@@ -3993,11 +3421,7 @@ sanitarios en enfermedades o procesos de alta complejidad y curso irreversible c
 
 El Gobierno desarrollará las acciones que resulten preceptivas para mejorar la
 
-capacitación y desarrollar la especialización de los profesionales sanitarios y de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 67  Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica
-
-– 2752 –
+capacitación y desarrollar la especialización de los profesionales sanitarios y de los 
 
 especialistas en Ciencias de la Salud, en el abordaje integral y multidisciplinar de las
 
@@ -4087,11 +3511,7 @@ Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan,
 
 contradigan o resulten incompatibles con lo dispuesto en esta ley.
 
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 67  Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica
-
-– 2753 –
+[ . . . ] 
 
 Disposición final cuarta.  Baremo de Evaluación de las Capacidades/Limitaciones en la
 
@@ -4116,7 +3536,7 @@ respiratorio, por patologías respiratorias graves o por sufrir insuficiencia ca
 Disposición final quinta.  Título competencial.
 
 ## Ficha `sub_div_040` — Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos
-<!-- hash:a9733dac70aa · fuente: - · ingesta: - -->
+<!-- hash:ba7e2750adda · fuente: - · ingesta: - -->
 
 Real Decreto 2271/2004, a través de la aplicación del concepto de «ajustes razonables»,
 
@@ -4136,11 +3556,7 @@ intervención posible en el ordenamiento jurídico. En este sentido, se regula u
 
 ya desarrollaba la Orden PRE/1822/2006, de 9 de junio, por la que se establecen criterios
 
-generales para la adaptación de tiempos adicionales en los procesos selectivos para el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 68  Adaptación de medios y tiempos en procesos selectivos para personas con discapacidad
-
-– 2756 –
+generales para la adaptación de tiempos adicionales en los procesos selectivos para el 
 
 acceso al empleo público de personas con discapacidad, que necesita ser actualizada y
 
@@ -4191,7 +3607,7 @@ Transformación Digital y de la Función Pública, y del Ministro de Derechos So
 Consumo y Agenda 2030, dispongo:
 
 ## Ficha `sub_div_041` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:dab64707b07a · fuente: - · ingesta: - -->
+<!-- hash:12c667b0857e · fuente: - · ingesta: - -->
 
 La presente ley se dicta en virtud de los artículos 149.1.1.ª, 13.ª, 16.ª, 17.ª y 25.ª de la
 
@@ -4239,16 +3655,10 @@ Disposición final novena.  Entrada en vigor.
 
 La presente ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial
 
-del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 67  Ley para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica
-
-– 2754 –
+del Estado».
 
 ## Ficha `sub_div_042` — Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos
-<!-- hash:2ee318a13e9c · fuente: - · ingesta: - -->
-
-§ 68
+<!-- hash:31b75463dd15 · fuente: - · ingesta: - -->
 
 Orden PJC/804/2025, de 23 de julio, por la que se establecen
 
@@ -4329,8 +3739,6 @@ grado de discapacidad igual o superior al 33 por ciento que lo soliciten las ada
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2755 –
 
 ajustes razonables necesarios de tiempo y medios para su realización, para asegurar que las
 
@@ -4425,7 +3833,7 @@ cumple, como refleja la filosofía subyacente en el tratamiento de la discapacid
 estos procesos selectivos, que ya había sido anunciada terminológicamente por el propio
 
 ## Ficha `sub_div_043` — Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos
-<!-- hash:ebd184e81b80 · fuente: - · ingesta: - -->
+<!-- hash:93cd3114b7c3 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 El objeto de esta orden es establecer los criterios generales para determinar las 
@@ -4456,9 +3864,7 @@ medios y tiempos.
 
 Artículo 3.  Ámbito de aplicación.
 La presente orden se aplicará en los procedimientos de acceso al empleo público al 
-personal civil de la Administración del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 68  Adaptación de medios y tiempos en procesos selectivos para personas con discapacidad 
-– 2757 –
+personal civil de la Administración del Estado. 
 
 Artículo 4.  Personas beneficiarias de las medidas de adaptación de medios y tiempos, y de 
 otros ajustes razonables en los procesos selectivos.
@@ -4513,9 +3919,7 @@ En tal caso y, a los solos efectos de que el órgano de selección pueda valorar
 procedencia o no de la concesión de lo solicitado, la persona candidata deberá adjuntar el 
 Dictamen Técnico Facultativo emitido por el órgano técnico de calificación del grado de 
 discapacidad competente, acreditando de forma fehaciente las deficiencias permanentes 
-causantes del grado de discapacidad reconocido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 68  Adaptación de medios y tiempos en procesos selectivos para personas con discapacidad 
-– 2758 –
+causantes del grado de discapacidad reconocido. 
 En ausencia de la documentación prevista en el apartado anterior, las personas 
 aspirantes podrán solicitar las adaptaciones de medios y otros ajustes razonables 
 necesarios, acreditando formalmente su situación mediante alguno de los medios admitidos 
@@ -4523,7 +3927,7 @@ en Derecho. En estos casos, será necesaria una resolución expresa del órgano 
 correspondiente.
 
 ## Ficha `sub_div_044` — Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos
-<!-- hash:f268f74c5eda · fuente: - · ingesta: - -->
+<!-- hash:13ff4638f311 · fuente: - · ingesta: - -->
 
 c) Deficiencias por trastornos del lenguaje, la voz y el habla.
 
@@ -4537,11 +3941,7 @@ en la convocatoria correspondiente. Procederá, en su caso, la adaptación de ti
 
 medios u otros ajustes razonables relacionados con otras discapacidades que puedan
 
-presentar las personas aspirantes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 68  Adaptación de medios y tiempos en procesos selectivos para personas con discapacidad
-
-– 2760 –
+presentar las personas aspirantes. 
 
 ANEXO II
 
@@ -4669,11 +4069,7 @@ Deficiencia en la comunicación debido a afasia o disfasia. 15’ 30’ 45’ 60
 
 Deficiencia de la voz y el habla. 15’ – – –
 
-Dominio 4. Funciones y estructuras de los sistemas cardiovascular, hematológico, inmunológico y respiratorio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 68  Adaptación de medios y tiempos en procesos selectivos para personas con discapacidad
-
-– 2761 –
+Dominio 4. Funciones y estructuras de los sistemas cardiovascular, hematológico, inmunológico y respiratorio. 
 
 25 %-37 % 38 %-49 % 50 %-65 % ≥66 %
 
@@ -4694,7 +4090,7 @@ Deficiencia de las extremidades inferiores secundaria a enfermedad vascular peri
 Capítulo 9: Sistema hematológico e inmunológico
 
 ## Ficha `sub_div_045` — Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos
-<!-- hash:9205741639cc · fuente: - · ingesta: - -->
+<!-- hash:dd6b4bd29130 · fuente: - · ingesta: - -->
 
 Deficiencias permanentes del sistema hematológico. – 10’ 15’ 30’
 
@@ -4780,14 +4176,10 @@ normativa previa relacionada con la valoración del grado de discapacidad, así 
 
 graduación de la clase moderada del problema de funcionamiento, y su correspondencia con los intervalos de gravedad establecidos para la clase de deficiencia con limitación moderada
 
-las tablas del Anexo III, Baremo de evaluación de las funciones y estructuras corporales / Deficiencia Global de la Persona (BDGP). NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 68  Adaptación de medios y tiempos en procesos selectivos para personas con discapacidad
-
-– 2762 –
+las tablas del Anexo III, Baremo de evaluación de las funciones y estructuras corporales / Deficiencia Global de la Persona (BDGP).
 
 ## Ficha `sub_div_046` — Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos
-<!-- hash:34d7ba3f3744 · fuente: - · ingesta: - -->
+<!-- hash:402b59af47f6 · fuente: - · ingesta: - -->
 
 Artículo 8.  Criterios y procesos aplicables para la concesión de adaptación de medios y
 
@@ -4885,11 +4277,7 @@ Función Pública aprobará un Manual general de adaptaciones de medios, tiempos
 
 ajustes razonables en las pruebas selectivas para personas con discapacidad, a propuesta
 
-del Ministerio con competencias en esta materia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 68  Adaptación de medios y tiempos en procesos selectivos para personas con discapacidad
-
-– 2759 –
+del Ministerio con competencias en esta materia. 
 
 Este manual ofrecerá pautas, información y asesoramiento y recomendaciones
 

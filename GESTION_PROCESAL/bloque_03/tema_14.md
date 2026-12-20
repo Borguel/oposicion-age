@@ -4,14 +4,12 @@
 - Publicado: sí · fichas: 6
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d1c65368b55e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
+<!-- hash:1b0b418f8e0b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 721. Necesaria instancia de parte.
 1. Bajo su responsabilidad, todo actor, principal o reconvencional, podrá solicitar del tribunal, conforme a lo dispuesto en este Título, la adopción de las medidas cautelares que considere necesarias para asegurar la efectividad de la tutela judicial que pudiera otorgarse en la sentencia estimatoria que se dictare.
 2. Las medidas cautelares previstas en este Título no podrán ser acordadas de oficio por el tribunal, sin perjuicio de lo que se disponga para los procesos especiales o para lo previsto en el apartado 3. Tampoco podrá éste acordar medidas más gravosas que las solicitadas.
 3. Si, en aplicación de lo previsto en el artículo 43, el tribunal acordase la suspensión del proceso en que se ejercita la acción individual de un consumidor dirigida a obtener que se declare el carácter abusivo de una cláusula contractual, podrá acordar de oficio, sin necesidad de prestar caución, las medidas cautelares que considere necesarias para asegurar la eficacia de un eventual pronunciamiento estimatorio.
-Téngase en cuenta que esta actualización del apartado 2 y la adición del apartado 3, establecidas por el art. 103.116 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entran en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Las medidas cautelares previstas en este Título no podrán en ningún caso ser acordadas de oficio por el tribunal, sin perjuicio de lo que se disponga para los procesos especiales. Tampoco podrá éste acordar medidas más gravosas que las solicitadas."
-Se modifica el apartado 2 y se añade un apartado 3 por el art. 103.116 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 722. Medidas cautelares en procedimiento arbitral y litigios extranjeros.
 Podrá pedir al Tribunal medidas cautelares quien acredite ser parte de convenio arbitral con anterioridad a las actuaciones arbitrales. También podrá pedirlas quien acredite ser parte de un proceso arbitral pendiente en España; o, en su caso, haber pedido la formalización judicial a que se refiere el artículo 15 de la Ley 60/2003, de 23 de diciembre, de Arbitraje; o en el supuesto de un arbitraje institucional, haber presentado la debida solicitud o encargo a la institución correspondiente según su Reglamento.
@@ -21,8 +19,6 @@ Se modica el párrafo primero por la disposición final 2 de la Ley 11/2011, de 
 Artículo 723. Competencia.
 1. Será tribunal competente para conocer de las solicitudes sobre medidas cautelares el que esté conociendo del asunto en primera instancia o, si el proceso no se hubiese iniciado, el que sea competente para conocer de la demanda principal.
 2. Para conocer de las solicitudes relativas a medidas cautelares que se formulen durante la sustanciación de la segunda instancia o de un recurso de casación, será competente el tribunal que conozca de la segunda instancia o de dicho recurso.
-Téngase en cuenta que esta actualización del apartado 2, establecida por el art. 103.117 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Para conocer de las solicitudes relativas a medidas cautelares que se formulen durante la sustanciación de la segunda instancia o de un recurso extraordinario por infracción procesal o de casación, será competente el tribunal que conozca de la segunda instancia o de dichos recursos."
-Se modifica el apartado 2 por el art. 103.117 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 724. Competencia en casos especiales.
 Cuando las medidas cautelares se soliciten estando pendiente un proceso arbitral o la formalización judicial del arbitraje, será tribunal competente el del lugar en que el laudo deba ser ejecutado, y, en su defecto, el del lugar donde las medidas deban producir su eficacia.
@@ -33,7 +29,7 @@ Artículo 725. Examen de oficio de la competencia. Medidas cautelares en prevenc
 2. En los casos a que se refiere el apartado anterior, si el tribunal se considerara territorialmente incompetente, podrá, no obstante, cuando las circunstancias del caso lo aconsejaren, ordenar en prevención aquellas medidas cautelares que resulten más urgentes, remitiendo posteriormente los autos al tribunal que resulte competente.
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:66c289867e24 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
+<!-- hash:728ee01185b1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 726. Características de las medidas cautelares.
 1. El tribunal podrá acordar como medida cautelar, respecto de los bienes y derechos del demandado, cualquier actuación, directa o indirecta, que reúna las siguientes características:
@@ -55,10 +51,9 @@ Fuera de los casos del párrafo anterior, también será procedente el embargo p
 9.ª El depósito temporal de ejemplares de las obras u objetos que se reputen producidos con infracción de las normas sobre propiedad intelectual e industrial, así como el depósito del material empleado para su producción.
 10.ª La suspensión de acuerdos sociales impugnados, cuando el demandante o demandantes representen, al menos, el 1 o el 5 por 100 del capital social, según que la sociedad demandada hubiere o no emitido valores que, en el momento de la impugnación, estuvieren admitidos a negociación en mercado secundario oficial.
 11.ª Aquellas otras medidas que, para la protección de ciertos derechos, prevean expresamente las leyes, o que se estimen necesarias para asegurar la efectividad de la tutela judicial que pudiere otorgarse en la sentencia estimatoria que recayere en el juicio.
-Se modifica la medida 5ª, con efectos de 3 de abril de 2025, por el art. 22.78 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:ec976cfb4501 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
+<!-- hash:4cf4394756ec · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 728. Peligro por la mora procesal. Apariencia de buen derecho. Caución.
 1. Sólo podrán acordarse medidas cautelares si quien las solicita justifica, que, en el caso de que se trate, podrían producirse durante la pendencia del proceso, de no adoptarse las medidas solicitadas, situaciones que impidieren o dificultaren la efectividad de la tutela que pudiere otorgarse en una eventual sentencia estimatoria.
@@ -69,15 +64,13 @@ El tribunal determinará la caución atendiendo a la naturaleza y contenido de l
 La caución a que se refiere el párrafo anterior podrá otorgarse en cualquiera de las formas previstas en el párrafo segundo del apartado 3 del artículo 529.
 En los procedimientos en los que se ejercite una acción de cesación en defensa de los intereses colectivos y de los intereses difusos de los consumidores y usuarios, el Tribunal podrá dispensar al solicitante de la medida cautelar del deber de prestar caución, atendidas las circunstancias del caso, así como la entidad económica y la repercusión social de los distintos intereses afectados.
 En los mismos términos previstos en el párrafo anterior, el Tribunal podrá dispensarle total o parcialmente del deber de prestar caución al solicitante que inste la suspensión de las obligaciones de pago de un contrato de crédito vinculado, conforme a lo previsto en el artículo 40 del Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.
-Téngase en cuenta que la actualización del apartado 3, establecida por la disposición final 2.2 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-2, entra en vigor el 25 de enero de 2027, según determina su disposición final 14.1. Redacción anterior: "3. Salvo que expresamente se disponga otra cosa, el solicitante de la medida cautelar deberá prestar caución suficiente para responder, de manera rápida y efectiva, de los daños y perjuicios que la adopción de la medida cautelar pudiera causar al patrimonio del demandado. El tribunal determinará la caución atendiendo a la naturaleza y contenido de la pretensión y a la valoración que realice, según el apartado anterior, sobre el fundamento de la solicitud de la medida. La caución a que se refiere el párrafo anterior podrá otorgarse en cualquiera de las formas previstas en el párrafo segundo del apartado 3 del artículo 529. En los procedimientos en los que se ejercite una acción de cesación en defensa de los intereses colectivos y de los intereses difusos de los consumidores y usuarios, el Tribunal podrá dispensar al solicitante de la medida cautelar del deber de prestar caución, atendidas las circunstancias del caso, así como la entidad económica y la repercusión social de los distintos intereses afectados."
-Se modifica el apartado 3, con efectos de 25 de enero de 2027, por la disposición final 2.2 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-2 Téngase en cuenta para el régimen de aplicación de esta modificación, la disposición transitoria 12.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. 15.330 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade un párrafo al apartado 3 por el art. 1.9 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855
 
 Artículo 729. Tercerías en casos de embargo preventivo.
 En el embargo preventivo, podrá interponerse tercería de dominio, pero no se admitirá la tercería de mejor derecho, salvo que la interponga quien en otro proceso demande al mismo deudor la entrega de una cantidad de dinero.
 La competencia para conocer de las tercerías a que se refiere el párrafo anterior corresponderá al tribunal que hubiese acordado el embargo preventivo.
 
 ## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:12eef870f0bf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
+<!-- hash:089fe7bdbd82 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 730. Momentos para solicitar las medidas cautelares.
 1. Las medidas cautelares se solicitarán, de ordinario, junto con la demanda principal.
@@ -88,7 +81,6 @@ Las partes podrán solicitar el alzamiento de las medidas cautelares ante el tri
 3. El requisito temporal a que se refiere el apartado anterior no regirá en los casos de formalización judicial del arbitraje o de arbitraje institucional. En ellos, para que la medida cautelar se mantenga, será suficiente con que la parte beneficiada por ésta lleve a cabo todas las actuaciones tendentes a poner en marcha el procedimiento arbitral.
 4. Con posterioridad a la presentación de la demanda o pendiente recurso sólo podrá solicitarse la adopción de medidas cautelares cuando la petición se base en hechos y circunstancias que justifiquen la solicitud en esos momentos.
 Esta solicitud se sustanciará conforme a lo prevenido en el presente capítulo.
-Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.79 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo del apartado 2 por el art. 15.331 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 731. Accesoriedad de las medidas cautelares. Ejecución provisional y medidas cautelares.
 1. No se mantendrá una medida cautelar cuando el proceso principal haya terminado, por cualquier causa salvo que se trate de sentencia condenatoria o auto equivalente, en cuyo caso deberán mantenerse las medidas acordadas hasta que transcurra el plazo a que se refiere el artículo 548 de la presente Ley. Transcurrido dicho plazo, si no se solicitare la ejecución, se alzarán las medidas que estuvieren adoptadas.
@@ -106,17 +98,15 @@ Artículo 733. Audiencia al demandado. Excepciones.
 1. Como regla general, el tribunal proveerá a la petición de medidas cautelares previa audiencia del demandado.
 2. No obstante lo dispuesto en el apartado anterior, cuando el solicitante así lo pida y acredite que concurren razones de urgencia o que la audiencia previa puede comprometer el buen fin de la medida cautelar, el tribunal podrá acordarla sin más trámites mediante auto, en el plazo de cinco días, en el que razonará por separado sobre la concurrencia de los requisitos de la medida cautelar y las razones que han aconsejado acordarla sin oír al demandado.
 Contra el auto que acuerde medidas cautelares sin previa audiencia del demandado no cabrá recurso alguno y se estará a lo dispuesto en el capítulo III de este título. El auto será notificado a las partes sin dilación y, de no ser posible antes, inmediatamente después de la ejecución de las medidas.
-Se modifica el apartado 2 por el art. 1.9 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:9a0a753efde3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
+<!-- hash:333b346176e5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 734. Vista para la audiencia de las partes.
 1. Recibida la solicitud, el Letrado de la Administración de Justicia, mediante diligencia, salvo los casos del párrafo segundo del artículo anterior, en el plazo de cinco días, contados desde la notificación de aquélla al demandado convocará a las partes a una vista, que se celebrará dentro de los diez días siguientes sin necesidad de seguir el orden de los asuntos pendientes cuando así lo exija la efectividad de la medida cautelar.
 2. En la vista, actor y demandado podrán exponer lo que convenga a su derecho, sirviéndose de cuantas pruebas dispongan, que se admitirán y practicarán si fueran pertinentes en razón de los presupuestos de las medidas cautelares. También podrán pedir, cuando sea necesario para acreditar extremos relevantes, que se practique reconocimiento judicial, que, si se considerare pertinente y no pudiere practicarse en el acto de la vista, se llevará a cabo en el plazo de cinco días.
 Asimismo, se podrán formular alegaciones relativas al tipo y cuantía de la caución. Y quien debiere sufrir la medida cautelar podrá pedir al tribunal que, en sustitución de ésta, acuerde aceptar caución sustitutoria, conforme a lo previsto en el artículo 746 de esta Ley.
 3. Contra las resoluciones del tribunal sobre el desarrollo de la comparecencia, su contenido y la prueba propuesta no cabrá recurso alguno, sin perjuicio de que, previa la oportuna protesta, en su caso, puedan alegarse las infracciones que se hubieran producido en la comparecencia en el recurso contra el auto que resuelva sobre las medidas cautelares.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.332 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 735. Auto acordando medidas cautelares.
 1. Terminada la vista, el tribunal, en el plazo de cinco días, decidirá mediante auto sobre la solicitud de medidas cautelares.
@@ -137,7 +127,6 @@ Artículo 738. Ejecución de la medida cautelar.
 Si lo acordado fuera la administración judicial se procederá conforme a los artículos 630 y siguientes.
 Si se tratare de la anotación preventiva se procederá conforme a las normas del Registro correspondiente.
 3. Los depositarios, administradores judiciales o responsables de los bienes o derechos sobre los que ha recaído una medida cautelar sólo podrán enajenarlos, previa autorización por medio de providencia del tribunal y si concurren circunstancias tan excepcionales que resulte más gravosa para el patrimonio del demandado la conservación que la enajenación.
-Se modifican los párrafos primero y segundo del apartado 2 por el art. 15.333 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 739. Oposición a la medida cautelar.
 En los casos en que la medida cautelar se hubiera adoptado sin previa audiencia del demandado, podrá éste formular oposición en el plazo de veinte días, contados desde la notificación del auto que acuerda las medidas cautelares.
@@ -152,10 +141,9 @@ Artículo 741. Traslado de la oposición al solicitante, comparecencia en vista 
 Si mantuviere las medidas cautelares acordadas condenará al opositor a las costas de la oposición.
 Si alzare las medidas cautelares, condenará al actor a las costas y al pago de los daños y perjuicios que éstas hayan producido.
 3. El auto en que se decida sobre la oposición será apelable sin efecto suspensivo.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.334 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a400ceab1cf6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
+<!-- hash:234eca75e16c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:21.136099 -->
 
 Artículo 742. Exacción de daños y perjuicios.
 Una vez firme el auto que estime la oposición, se procederá, a petición del demandado y por los trámites previstos en los artículos 712 y siguientes, a la determinación de los daños y perjuicios que, en su caso, hubiera producido la medida cautelar revocada; y, una vez determinados, se requerirá de pago al solicitante de la medida, procediéndose de inmediato, si no los pagare, a su exacción forzosa.
@@ -167,12 +155,10 @@ La solicitud de modificación será sustanciada y resuelta conforme a lo previst
 Artículo 744. Alzamiento de la medida tras sentencia no firme.
 1. Absuelto el demandado en primera o segunda instancia, el Letrado de la Administración de Justicia ordenará el alzamiento de las medidas cautelares adoptadas, si el recurrente no solicitase su mantenimiento o la adopción de alguna medida cautelar distinta en el momento de interponer recurso contra la sentencia. En este caso se dará cuenta al tribunal, que oída la parte contraria y con anterioridad a remitir los autos al órgano competente para resolver el recurso contra la sentencia, resolverá lo procedente sobre la solicitud, atendiendo a la subsistencia de los presupuestos y circunstancias que justificasen el mantenimiento o la adopción de dichas medidas.
 2. Si la estimación de la demanda fuere parcial, el tribunal, con audiencia de la parte contraria, decidirá mediante auto sobre el mantenimiento, alzamiento o modificación de las medidas cautelares acordadas.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 4.34 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 1 por el art. 15.335 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 745. Alzamiento de las medidas tras sentencia absolutoria firme.
 Firme una sentencia absolutoria, sea en el fondo o en la instancia, se alzarán de oficio por el Letrado de la Administración de Justicia todas las medidas cautelares adoptadas y se procederá conforme a lo dispuesto en el artículo 742 respecto de los daños y perjuicios que hubiere podido sufrir el demandado.
 Lo mismo se ordenará en los casos de renuncia a la acción o desistimiento de la instancia.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero por el art. 15.336 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 746. Caución sustitutoria.
 1. Aquél frente a quien se hubieren solicitado o acordado medidas cautelares podrá pedir al tribunal que acepte, en sustitución de las medidas, la prestación por su parte de una caución suficiente, a juicio del tribunal, para asegurar el efectivo cumplimiento de la sentencia estimatoria que se dictare.
@@ -183,4 +169,3 @@ Artículo 747. Solicitud de caución sustitutoria.
 Previo traslado del escrito al solicitante de la medida cautelar, por cinco días, el Letrado de la Administración de Justicia convocará a las partes a una vista sobre la solicitud de caución sustitutoria, conforme a lo dispuesto en el artículo 734. Celebrada la vista, resolverá el Tribunal mediante auto lo que estime procedente, en el plazo de otros cinco días.
 2. Contra el auto que resuelva aceptar o rechazar caución sustitutoria no cabrá recurso alguno.
 3. La caución sustitutoria de medida cautelar podrá otorgarse en cualquiera de las formas previstas en el párrafo segundo del apartado 3 del artículo 529.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo del apartado 1 por el art. 15.337 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493

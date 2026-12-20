@@ -4,12 +4,11 @@
 - Publicado: sí · fichas: 43
 
 ## Ficha `sub_div_001` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:5cfad07b8bc5 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:727e3b6d4f60 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 1. Declaración general.
 1. Esta Ley se aplicará para exigir la responsabilidad de las personas mayores de catorce años y menores de dieciocho por la comisión de hechos tipificados como delitos o faltas en el Código Penal o las leyes penales especiales.
 2. Las personas a las que se aplique la presente Ley gozarán de todos los derechos reconocidos en la Constitución y en el ordenamiento jurídico, particularmente en la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, así como en la Convención sobre los Derechos del Niño de 20 de noviembre de 1989 y en todas aquellas normas sobre protección de menores contenidas en los Tratados válidamente celebrados por España.
-Se suprime los apartados 2 y 4 y se renumera el 3 como 2 por el art. único.1 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 2. Competencia de los Jueces de Menores.
 1. Los Jueces de Menores serán competentes para conocer de los hechos cometidos por las personas mencionadas en el artículo 1 de esta Ley, así como para hacer ejecutar las sentencias, sin perjuicio de las facultades atribuidas por esta Ley a las Comunidades Autónomas respecto a la protección y reforma de menores.
@@ -18,7 +17,6 @@ Artículo 2. Competencia de los Jueces de Menores.
 4. La competencia para conocer de los delitos previstos en los artículos 571 a 580 del Código Penal corresponderá al Juzgado Central de Menores de la Audiencia Nacional.
 Corresponderá igualmente al Juzgado Central de Menores de la Audiencia Nacional la competencia para conocer de los delitos cometidos por menores en el extranjero cuando conforme al artículo 23 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial y a los Tratados Internacionales corresponda su conocimiento a la jurisdicción española.
 La referencia del último inciso del apartado 4 del artículo 17 y cuantas otras se contienen en la presente Ley al Juez de Menores se entenderán hechas al Juez Central de Menores en lo que afecta a los menores imputados por cualquiera de los delitos a que se refieren los dos párrafos anteriores.
-Se modifica el apartado 4 por la disposición adicional 2 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica el apartado 1 y se añade el 4 por el art. único.2 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 3. Régimen de los menores de catorce años.
 Cuando el autor de los hechos mencionados en los artículos anteriores sea menor de catorce años, no se le exigirá responsabilidad con arreglo a la presente Ley, sino que se le aplicará lo dispuesto en las normas sobre protección de menores previstas en el Código Civil y demás disposiciones vigentes. El Ministerio Fiscal deberá remitir a la entidad pública de protección de menores testimonio de los particulares que considere precisos respecto al menor, a fin de valorar su situación, y dicha entidad habrá de promover las medidas de protección adecuadas a las circunstancias de aquél conforme a lo dispuesto en la Ley Orgánica 1/1996, de 15 de enero.
@@ -29,13 +27,11 @@ De manera inmediata se les instruirá de las medidas de asistencia a las víctim
 Las víctimas y las personas perjudicadas tendrán derecho a personarse y ser parte en el expediente que se incoe al efecto, para lo cual el Letrado de la Administración de Justicia les informará en los términos previstos en los artículos 109 y 110 de la Ley de Enjuiciamiento Criminal, instruyéndoles de su derecho a nombrar dirección letrada o instar su nombramiento de oficio en caso de ser titulares del derecho a la asistencia jurídica gratuita. Asimismo, les informará de que, de no personarse en el expediente y no hacer renuncia ni reserva de acciones civiles, el Ministerio Fiscal las ejercitará si correspondiere.
 Se garantizará especialmente que las declaraciones o interrogatorios de las partes acusadoras, testigos o peritos se realicen de forma telemática en los siguientes supuestos, salvo que el Juez, Tribunal o Ministerio Fiscal, mediante resolución motivada, en atención a las circunstancias del caso concreto, estime necesaria su presencia física:
 Cuando sean víctimas de violencia de género, de violencia sexual, de trata de seres humanos o cuando sean víctimas menores de edad o con discapacidad. Todas ellas podrán intervenir desde los lugares donde se encuentren recibiendo oficialmente asistencia, atención, asesoramiento o protección, o desde cualquier otro lugar, siempre que dispongan de medios suficientes para asegurar su identidad y las adecuadas condiciones de la intervención.
-Téngase en cuenta que este artículo, modificado por el art. 23.1 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#a2-5, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "
 
 ## Ficha `sub_div_002` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:24097c5d1dac · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:5176ac0f15dc · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 4. Derechos de las víctimas y de las personas perjudicadas. El Ministerio Fiscal y el Juez de Menores velarán en todo momento por la protección de los derechos de las víctimas y de las personas perjudicadas por las infracciones cometidas por las personas menores de edad. De manera inmediata se les instruirá de las medidas de asistencia a las víctimas que prevé la legislación vigente, debiendo el Letrado de la Administración de Justicia derivar a la víctima de violencia a la Oficina de Atención a la Víctima competente. Las víctimas y las personas perjudicadas tendrán derecho a personarse y ser parte en el expediente que se incoe al efecto, para lo cual el Letrado de la Administración de Justicia les informará en los términos previstos en los artículos 109 y 110 de la Ley de Enjuiciamiento Criminal, instruyéndoles de su derecho a nombrar dirección letrada o instar su nombramiento de oficio en caso de ser titulares del derecho a la asistencia jurídica gratuita. Asimismo, les informará de que, de no personarse en el expediente y no hacer renuncia ni reserva de acciones civiles, el Ministerio Fiscal las ejercitará si correspondiere. Quienes se personaren podrán desde entonces tomar conocimiento de lo actuado e instar la práctica de diligencias y cuanto a su derecho convenga. Sin perjuicio de lo anterior, el Letrado de la Administración de Justicia deberá comunicar a las víctimas y a las personas perjudicadas, se hayan o no personado, todas aquellas resoluciones que se adopten tanto por el Ministerio Fiscal como por el Juez de Menores, que puedan afectar a sus intereses. En especial, cuando el Ministerio Fiscal, en aplicación de lo dispuesto en el artículo 18 de esta Ley, desista de la incoación del expediente deberá inmediatamente ponerlo en conocimiento de las víctimas y las personas perjudicadas haciéndoles saber su derecho a ejercitar las acciones civiles que les asisten ante la jurisdicción civil. Del mismo modo, el Letrado de la Administración de Justicia notificará por escrito la sentencia que se dicte a las víctimas y las personas perjudicadas por la infracción penal, aunque no se hayan mostrado parte en el expediente. Cuando la víctima lo sea de un delito de violencia de género, tiene derecho a que le sean notificadas por escrito, mediante testimonio íntegro, las medidas cautelares de protección adoptadas. Asimismo, tales medidas cautelares serán comunicadas a las administraciones públicas competentes para la adopción de medidas de protección, sean estas de seguridad o de asistencia social, jurídica, sanitaria, psicológica o de cualquier otra índole. La víctima de un delito violento tiene derecho a ser informada permanentemente de la situación procesal del presunto agresor. En particular, en el caso de una medida, cautelar o definitiva, de internamiento, la víctima será informada en todo momento de los permisos y salidas del centro del presunto agresor, salvo en aquellos casos en los que manifieste su deseo de no recibir notificaciones."
-Se modifica, con efectos desde el 3 de abril de 2025, por el art. 23.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-5 Se modifica por la disposición final 11.1 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-11 Se modifica por el art. único.3 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Se suspende este art. y sus concordantes, hasta el el 1 de enero de 2007, por la disposición transitoria única de la Ley Orgánica 9/2002, de 10 de diciembre. Ref. BOE-A-2002-24044. Se suspende este art. y sus concordantes, durante 2 años, por la disposición transitoria única de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661.
 
 Artículo 5. Bases de la responsabilidad de los menores.
 1. Los menores serán responsables con arreglo a esta Ley cuando hayan cometido los hechos a los que se refiere el artículo 1 y no concurra en ellos ninguna de las causas de exención o extinción de la responsabilidad criminal previstas en el vigente Código Penal.
@@ -89,7 +85,7 @@ j) Convivencia con otra persona, familia o grupo educativo. La persona sometida 
 k) Prestaciones en beneficio de la comunidad. La persona sometida a esta medida, que no podrá imponerse sin su consentimiento, ha de realizar las actividades no retribuidas que se le indiquen, de interés social o en beneficio de personas en situación de precariedad.
 
 ## Ficha `sub_div_004` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:3764280addb3 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:6e705166d5eb · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 l) Realización de tareas socio-educativas. La persona sometida a esta medida ha de realizar, sin internamiento ni libertad vigilada, actividades específicas de contenido educativo encaminadas a facilitarle el desarrollo de su competencia social.
 
@@ -107,15 +103,12 @@ n) Privación del permiso de conducir ciclomotores y vehículos a motor, o del d
 
 5. Cuando la medida impuesta lo sea por la comisión de un delito de los previstos en los Capítulos I y II del Título VIII del Código Penal, el Juez impondrá de forma accesoria, en todo caso, la obligación de someterse a programas formativos de educación sexual y de educación en igualdad.
 
-Se añade el apartado 5, con efectos desde el 7 de octubre de 2022, por la disposición final 7.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-7 Se modifica por el art. único.4 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Se añade la letra n) al apartado 1 por el art. 2.1 de la Ley Orgánica 7/2000, de 22 de diciembre. Ref. BOE-A-2000-23659.
-
 ## Ficha `sub_div_005` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:28b83e84e592 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:3011dec01c28 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 8. Principio acusatorio.
 El Juez de Menores no podrá imponer una medida que suponga una mayor restricción de derechos ni por un tiempo superior a la medida solicitada por el Ministerio Fiscal o por el acusador particular.
 Tampoco podrá exceder la duración de las medidas privativas de libertad contempladas en el artículo 7.1.ª), b), c), d) y g), en ningún caso, del tiempo que hubiera durado la pena privativa de libertad que se le hubiere impuesto por el mismo hecho, si el sujeto, de haber sido mayor de edad, hubiera sido declarado responsable, de acuerdo con el Código Penal.
-Se modifica el párrafo 1 por la disposición final 2.1 de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538.
 
 Artículo 9. Régimen general de aplicación y duración de las medidas.
 No obstante lo establecido en los apartados 3 y 4 del artículo 7, la aplicación de las medidas se atendrá a las siguientes reglas:
@@ -127,10 +120,9 @@ c) Los hechos tipificados como delito se cometan en grupo o el menor pertenecier
 3. La duración de las medidas no podrá exceder de dos años, computándose, en su caso, a estos efectos el tiempo ya cumplido por el menor en medida cautelar, conforme a lo dispuesto en el artículo 28.5 de la presente Ley. La medida de prestaciones en beneficio de la comunidad no podrá superar las cien horas. La medida de permanencia de fin de semana no podrá superar los ocho fines de semana.
 4. Las acciones u omisiones imprudentes no podrán ser sancionadas con medidas de internamiento en régimen cerrado.
 5. Cuando en la postulación del Ministerio Fiscal o en la resolución dictada en el procedimiento se aprecien algunas de las circunstancias a las que se refiere el artículo 5.2 de esta Ley, sólo podrán aplicarse las medidas terapéuticas descritas en el artículo 7.1, letras d) y e) de la misma.
-Se modifica por el art. único.5 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Se modifica el primer y tercer párrafo de la regla 5ª por el art. 2.2 de la Ley Orgánica 7/2000, de 22 de diciembre. Ref. BOE-A-2000-23659.
 
 ## Ficha `sub_div_006` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:8cb994296786 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:fe4b4d9f5cc6 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 10. Reglas especiales de aplicación y duración de las medidas
 1. Cuando se trate de los hechos previstos en el apartado 2 del artículo anterior, el Juez, oído el Ministerio Fiscal, las partes personadas y el equipo técnico, actuará conforme a las reglas siguientes:
@@ -141,26 +133,22 @@ a) Si al tiempo de cometer los hechos el menor tuviere catorce o quince años de
 b) Si al tiempo de cometer los hechos el menor tuviere dieciséis o diecisiete años de edad, una medida de internamiento en régimen cerrado de uno a ocho años de duración, complementada en su caso por otra de libertad vigilada con asistencia educativa de hasta cinco años. En este supuesto solo podrá hacerse uso de las facultades de modificación, suspensión o sustitución de la medida impuesta a las que se refieren los artículos 13, 40 y 51.1 de esta ley orgánica, cuando haya trascurrido, al menos, la mitad de la duración de la medida de internamiento impuesta.
 3. En el caso de que el delito cometido sea alguno de los comprendidos en los artículos 571 a 580 del Código Penal, el Juez, sin perjuicio de las demás medidas que correspondan con arreglo a esta Ley, también impondrá al menor una medida de inhabilitación absoluta por un tiempo superior entre cuatro y quince años al de la duración de la medida de internamiento en régimen cerrado impuesta, atendiendo proporcionalmente a la gravedad del delito, el número de los cometidos y a las circunstancias que concurran en el menor.
 4. Las medidas de libertad vigilada previstas en este artículo deberán ser ratificadas mediante auto motivado, previa audiencia del Ministerio Fiscal, del letrado del menor y del representante de la entidad pública de protección o reforma de menores al finalizar el internamiento, y se llevará a cabo por las instituciones públicas encargadas del cumplimiento de las penas.
-Se modifica el apartado 2 por la disposición final 2 de la Ley Orgánica 4/2023, de 27 de abril. Ref. BOE-A-2023-10213#df-2 Se modifica el apartado 2, con efectos desde el 7 de octubre de 2022, por la disposición final 7.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-7 Se modifica por el art. único.6 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 11. Pluralidad de infracciones.
 1. Los límites máximos establecidos en el artículo 9 y en el apartado 1 del artículo 10 serán aplicables, con arreglo a los criterios establecidos en el artículo 7, apartados 3 y 4, aunque el menor fuere responsable de dos o más infracciones, en el caso de que éstas sean conexas o se trate de una infracción continuada, así como cuando un sólo hecho constituya dos o más infracciones. No obstante, en estos casos, el Juez, para determinar la medida o medidas a imponer, así como su duración, deberá tener en cuenta, además del interés del menor, la naturaleza y el número de las infracciones, tomando como referencia la más grave de todas ellas. Si pese a lo dispuesto en el artículo 20.1 de esta Ley dichas infracciones hubiesen sido objeto de diferentes procedimientos, el último Juez sentenciador señalará la medida o medidas que debe cumplir el menor por el conjunto de los hechos, dentro de los límites y con arreglo a los criterios expresados en el párrafo anterior.
 2. Cuando alguno o algunos de los hechos a los que se refiere el apartado anterior fueren de los mencionados en el artículo 10.2 de esta Ley, la medida de internamiento en régimen cerrado podrá alcanzar una duración máxima de diez años para los mayores de dieciséis años y de seis años para los menores de esa edad, sin perjuicio de la medida de libertad vigilada que, de forma complementaria, corresponda imponer con arreglo a dicho artículo.
 3. Cuando el menor hubiere cometido dos o más infracciones no comprendidas en el apartado 1 de este artículo será de aplicación lo dispuesto en el artículo 47 de la presente Ley.
-Se modifica por el art. único.7 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_007` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:8703dec3c7a4 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:362567c0b6be · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 12. Procedimiento de aplicación de medidas en supuestos de pluralidad de infracciones.
 1. A los fines previstos en el artículo anterior, en cuanto el Juez sentenciador tenga conocimiento de la existencia de otras medidas firmes en ejecución, pendientes de ejecución o suspendidas condicionalmente, impuestas al mismo menor por otros jueces de menores en anteriores sentencias, y una vez que la medida o medidas por él impuestas sean firmes, ordenará al secretario judicial que dé traslado del testimonio de su sentencia, por el medio más rápido posible, al Juez que haya dictado la primera sentencia firme, el cual será el competente para la ejecución de todas, asumiendo las funciones previstas en el apartado 2 de este artículo.
 2. El Juez competente para la ejecución procederá a la refundición y a ordenar la ejecución de todas las medidas impuestas conforme establece el artículo 47 de esta Ley. Desde ese momento, pasará a ser competente a todos los efectos con exclusión de los órganos judiciales que hubieran dictado las posteriores resoluciones.
-Se modifica por el art. único.8 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 13. Modificación de la medida impuesta.
 1. El Juez competente para la ejecución, de oficio o a instancia del Ministerio Fiscal o del letrado del menor, previa audiencia de estos e informe del equipo técnico y, en su caso, de la entidad pública de protección o reforma de menores, podrá en cualquier momento dejar sin efecto la medida impuesta, reducir su duración o sustituirla por otra, siempre que la modificación redunde en el interés del menor y se exprese suficientemente a este el reproche merecido por su conducta. Cuando el delito cometido esté tipificado en los Capítulos I y II del Título VIII del Código Penal, sólo podrá dejarse sin efecto la medida si se acredita que la persona sometida a la misma ha cumplido la obligación prevista en el apartado 5 del artículo 7.
 2. En los casos anteriores, el Juez resolverá por auto motivado, contra el cual se podrán interponer los recursos previstos en la presente Ley.
-Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 7.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-7 Se modifica por el art. único.9 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Su anterior numeración era el art. 14.
 
 Artículo 14. Mayoría de edad del condenado.
 1. Cuando el menor a quien se le hubiere impuesto una medida de las establecidas en esta Ley alcanzase la mayoría de edad, continuará el cumplimiento de la medida hasta alcanzar los objetivos propuestos en la sentencia en que se le impuso conforme a los criterios expresados en los artículos anteriores.
@@ -168,7 +156,6 @@ Artículo 14. Mayoría de edad del condenado.
 3. No obstante lo señalado en los apartados anteriores, cuando las medidas de internamiento en régimen cerrado sean impuestas a quien haya cumplido veintiún años de edad o, habiendo sido impuestas con anterioridad, no hayan finalizado su cumplimiento al alcanzar la persona dicha edad, el Juez de Menores, oídos el Ministerio Fiscal, el letrado del menor, el equipo técnico y la entidad pública de protección o reforma de menores, ordenará su cumplimiento en centro penitenciario conforme al régimen general previsto en la Ley Orgánica General Penitenciaria, salvo que, excepcionalmente, entienda en consideración a las circunstancias concurrentes que procede la utilización de las medidas previstas en los artículos 13 y 51 de la presente Ley o su permanencia en el centro en cumplimiento de tal medida cuando el menor responda a los objetivos propuestos en la sentencia.
 4. Cuando el menor pase a cumplir la medida de internamiento en un centro penitenciario, quedarán sin efecto el resto de medidas impuestas por el Juez de Menores que estuvieren pendientes de cumplimiento sucesivo o que estuviera cumpliendo simultáneamente con la de internamiento, si éstas no fueren compatible con el régimen penitenciario, todo ello sin perjuicio de que excepcionalmente proceda la aplicación de los artículos 13 y 51 de esta Ley.
 5. La medida de internamiento en régimen cerrado que imponga el Juez de Menores con arreglo a la presente Ley se cumplirá en un centro penitenciario conforme al régimen general previsto en la Ley Orgánica General Penitenciaria siempre que, con anterioridad al inicio de la ejecución de dicha medida, el responsable hubiera cumplido ya, total o parcialmente, bien una pena de prisión impuesta con arreglo al Código Penal, o bien una medida de internamiento ejecutada en un centro penitenciario conforme a los apartados 2 y 3 de este artículo.
-Se modifica por el art. único.10 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 15. De la prescripción.
 1. Los hechos delictivos cometidos por los menores prescriben:
@@ -177,10 +164,9 @@ Artículo 15. De la prescripción.
 3.º A los tres años, cuando se trate de cualquier otro delito grave.
 4.º Al año, cuando se trate de un delito menos grave. 5.º A los tres meses, cuando se trate de una falta.
 2. Las medidas que tengan una duración superior a los dos años prescribirán a los tres años. Las restantes medidas prescribirán a los dos años, excepto la amonestación, las prestaciones en beneficio de la comunidad y la permanencia de fin de semana, que prescribirán al año.
-Se modifica por el art. único.11 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_008` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:2310d442dcaf · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:2245fb508d10 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 16. Incoación del expediente.
 1. Corresponde al Ministerio Fiscal la instrucción de los procedimientos por los hechos a los que se refiere el artículo 1 de esta Ley.
@@ -188,7 +174,6 @@ Artículo 16. Incoación del expediente.
 3. Una vez efectuadas las actuaciones indicadas en el apartado anterior, el Ministerio Fiscal dará cuenta de la incoación del expediente al Juez de Menores, quien iniciará las diligencias de trámite correspondientes.
 4. El Juez de Menores ordenará al propio tiempo la apertura de la pieza separada de responsabilidad civil, que se tramitará conforme a lo establecido en las reglas del artículo 64 de esta Ley.
 5. Cuando los hechos mencionados en el artículo 1 hubiesen sido cometidos conjuntamente por mayores de edad penal y por personas de las edades indicadas en el mismo artículo 1, el Juez de Instrucción competente para el conocimiento de la causa, tan pronto como compruebe la edad de los imputados, adoptará las medidas necesarias para asegurar el éxito de la actividad investigadora respecto de los mayores de edad y ordenará remitir testimonio de los particulares precisos al Ministerio Fiscal, a los efectos prevenidos en el apartado 2 de este artículo.
-Se modifica los apartados 4 y 5 por el art. único.12 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 17. Detención de los menores.
 1. Las autoridades y funcionarios que intervengan en la detención de un menor deberán practicarla en la forma que menos perjudique a éste y estarán obligados a informarle, en un lenguaje claro y comprensible y de forma inmediata, de los hechos que se le imputan, de las razones de su detención y de los derechos que le asisten, especialmente los reconocidos en el artículo 520 de la Ley de Enjuiciamiento Criminal, así como a garantizar el respeto de los mismos. También deberán notificar inmediatamente el hecho de la detención y el lugar de la custodia a los representantes legales del menor y al Ministerio Fiscal. Si el menor detenido fuera extranjero, el hecho de la detención se notificará a las correspondientes autoridades consulares cuando el menor tuviera su residencia habitual fuera de España o cuando así lo solicitaran el propio menor o sus representantes legales.
@@ -198,15 +183,13 @@ El menor detenido tendrá derecho a la entrevista reservada con su abogado con a
 4. La detención de un menor por funcionarios de policía no podrá durar más tiempo del estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y, en todo caso, dentro del plazo máximo de veinticuatro horas, el menor detenido deberá ser puesto en libertad o a disposición del Ministerio Fiscal. Se aplicará, en su caso, lo dispuesto en el artículo 520 bis de la Ley de Enjuiciamiento Criminal, atribuyendo la competencia para las resoluciones judiciales previstas en dicho precepto al Juez de Menores.
 5. Cuando el detenido sea puesto a disposición del Ministerio Fiscal, éste habrá de resolver, dentro de las cuarenta y ocho horas a partir de la detención, sobre la puesta en libertad del menor, sobre el desistimiento al que se refiere el artículo siguiente, o sobre la incoación del expediente, poniendo a aquél a disposición del Juez de Menores competente e instando del mismo las oportunas medidas cautelares, con arreglo a lo establecido en el artículo 28.
 6. El Juez competente para el procedimiento de hábeas corpus en relación a un menor será el Juez de Instrucción del lugar en el que se encuentre el menor privado de libertad; si no constare, el del lugar donde se produjo la detención, y, en defecto de los anteriores, el del lugar donde se hayan tenido las últimas noticias sobre el paradero del menor detenido. Cuando el procedimiento de hábeas corpus sea instado por el propio menor, la fuerza pública responsable de la detención lo notificará inmediatamente al Ministerio Fiscal, además de dar curso al procedimiento conforme a la ley orgánica reguladora.
-Se añade el segundo párrafo al apartado 2 por el art. único.13 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 18. Desistimiento de la incoación del expediente por corrección en el ámbito educativo y familiar.
 El Ministerio Fiscal podrá desistir de la incoación del expediente cuando los hechos denunciados constituyan delitos menos graves sin violencia o intimidación en las personas o faltas, tipificados en el Código Penal o en las leyes penales especiales. En tal caso, el Ministerio Fiscal dará traslado de lo actuado a la entidad pública de protección de menores para la aplicación de lo establecido en el artículo 3 de la presente Ley. Asimismo, el Ministerio Fiscal comunicará a los ofendidos o perjudicados conocidos el desistimiento acordado.
 No obstante, cuando conste que el menor ha cometido con anterioridad otros hechos de la misma naturaleza, el Ministerio Fiscal deberá incoar el expediente y, en su caso, actuar conforme autoriza el artículo 27.4 de la presente Ley.
-Se modifica el párrafo 1 por el art. único.14 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_009` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:603d48d64dbe · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:13cf042eef40 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 19. Sobreseimiento del expediente por conciliación o reparación entre el menor y la víctima.
 1. También podrá el Ministerio Fiscal desistir de la continuación del expediente, atendiendo a la gravedad y circunstancias de los hechos y del menor, de modo particular a la falta de violencia o intimidación graves en la comisión de los hechos, y a la circunstancia de que además el menor se haya conciliado con la víctima o haya asumido el compromiso de reparar el daño causado a la víctima o al perjudicado por el delito, o se haya comprometido a cumplir la actividad educativa propuesta por el equipo técnico en su informe.
@@ -217,14 +200,12 @@ Cuando la medida sea consecuencia de la comisión de alguno de los delitos tipif
 4. Una vez producida la conciliación o cumplidos los compromisos de reparación asumidos con la víctima o perjudicado por el delito o falta cometido, o cuando una u otros no pudieran llevarse a efecto por causas ajenas a la voluntad del menor, el Ministerio Fiscal dará por concluida la instrucción y solicitará del Juez el sobreseimiento y archivo de las actuaciones, con remisión de lo actuado.
 5. En el caso de que el menor no cumpliera la reparación o la actividad educativa acordada, el Ministerio Fiscal continuará la tramitación del expediente.
 6. En los casos en los que la víctima del delito o falta fuere menor de edad o incapaz, el compromiso al que se refiere el presente artículo habrá de ser asumido por el representante legal de la misma, con la aprobación del Juez de Menores.
-Se modifica el apartado 2, con efectos desde el 7 de octubre de 2022, por la disposición final 7.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-7 Se modifica el apartado 2 por el art. único.15 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 20. Unidad de expediente.
 1. El Ministerio Fiscal incoará un procedimiento por cada hecho delictivo, salvo cuando se trate de hechos delictivos conexos.
 2. Todos los procedimientos tramitados a un mismo menor se archivarán en el expediente personal que del mismo se haya abierto en la Fiscalía. De igual modo se archivarán las diligencias en el Juzgado de Menores respectivo.
 3. En los casos en los que los delitos atribuidos al menor expedientado hubieran sido cometidos en diferentes territorios, la determinación del órgano judicial competente para el enjuiciamiento de todos ellos en unidad de expediente, así como de las entidades públicas competentes para la ejecución de las medidas que se apliquen, se hará teniendo en cuenta el lugar del domicilio del menor y, subsidiariamente, los criterios expresados en el artículo 18 de la Ley de Enjuiciamiento Criminal.
 4. Los procedimientos de la competencia de la Audiencia Nacional no podrán ser objeto de acumulación con otros procedimientos instruidos en el ámbito de la jurisdicción de menores, sean o no los mismos los sujetos imputados.
-Se modifica por el art. único.16 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 21. Remisión al órgano competente.
 Cuando el conocimiento de los hechos no corresponda a la competencia de los Juzgados de Menores, el Fiscal acordará la remisión de lo actuado al órgano legalmente competente.
@@ -239,10 +220,9 @@ e) La asistencia afectiva y psicológica en cualquier estado y grado del procedi
 f) La asistencia de los servicios del equipo técnico adscrito al Juzgado de Menores.
 2. El expediente será notificado al menor desde el momento mismo de su incoación, a salvo lo dispuesto en el artículo 24. A tal fin, el Fiscal requerirá al menor y a sus representantes legales para que designen letrado en el plazo de tres días, advirtiéndoles que, de no hacerlo, se le nombrará de oficio de entre los integrantes del turno de especialistas del correspondiente Colegio de Abogados. Una vez producida dicha designación, el Fiscal la comunicará al Juez de Menores.
 3. Igualmente, el Ministerio Fiscal notificará a quien aparezca como perjudicado, desde el momento en que así conste en la instrucción del expediente, la posibilidad de ejercer las acciones civiles que le puedan corresponder, personándose ante el Juez de Menores en la pieza de responsabilidad civil que se tramitará por el mismo.
-Se modifica el apartado 2 por el art. único.17 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_010` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:740aa9e2077c · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:628353cc5645 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 23. Actuación instructora del Ministerio Fiscal.
 1. La actuación instructora del Ministerio Fiscal tendrá como objeto, tanto valorar la participación del menor en los hechos para expresarle el reproche que merece su conducta, como proponer las concretas medidas de contenido educativo y sancionador adecuadas a las circunstancias del hecho y de su autor y, sobre todo, al interés del propio menor valorado en la causa.
@@ -251,12 +231,9 @@ Artículo 23. Actuación instructora del Ministerio Fiscal.
 4. El Ministerio Fiscal, de oficio o a petición de cualquiera de las partes personadas, instará al Juzgado de menores, la práctica de la declaración de la víctima o de un cualquier otro testigo, con las garantías de la prueba preconstituida, de conformidad con lo dispuesto en la Ley de Enjuiciamiento Criminal, asegurando en todo caso el principio de contradicción cuando concurran alguno de los supuestos siguientes:
 a) Cuando exista riesgo de imposibilidad de concurrir al juicio oral.
 b) Cuando se trate de una persona especialmente vulnerable. En todo caso, tendrá esa consideración toda persona menor de catorce años o persona con discapacidad necesitada de especial protección.
-Téngase en cuenta que este apartado 4, añadido por el art. 23.2 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#a2-5, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1.
-Se añade el apartado 4, con efectos desde el 3 de abril de 2025, por el art. 23.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-5 Se modifica el apartado 2 por el art. único.18 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 24. Secreto del expediente.
 El Juez de Menores, a solicitud del Ministerio Fiscal, del menor o de su familia, o de quien ejercite la acción penal, podrá decretar mediante auto motivado el secreto del expediente, en su totalidad o parcialmente, durante toda la instrucción o durante un período limitado de ésta. No obstante, el letrado del menor y quien ejercite la acción penal deberán, en todo caso, conocer en su integridad el expediente al evacuar el trámite de alegaciones. Este incidente se tramitará por el Juzgado en pieza separada.
-Se modifica por el art. único.19 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 25. De la acusación particular.
 Podrán personarse en el procedimiento como acusadores particulares, a salvo de las acciones previstas por el artículo 61 de esta ley, las personas directamente ofendidas por el delito, sus padres, sus herederos o sus representantes legales si fueran menores de edad o incapaces, con las facultades y derechos que derivan de ser parte en el procedimiento, entre los que están, entre otros, los siguientes:
@@ -270,16 +247,14 @@ g) Ser oído en caso de modificación o de sustitución de medidas impuestas al 
 h) Participar en las vistas o audiencias que se celebren.
 i) Formular los recursos procedentes de acuerdo con esta ley.
 Una vez admitida por el Juez de Menores la personación del acusador particular, se le dará traslado de todas las actuaciones sustanciadas de conformidad con esta ley y se le permitirá intervenir en todos los trámites en defensa de sus intereses.
-Se modifica por la disposición final 2.2 de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538.
 
 Artículo 26. Diligencias propuestas por las partes.
 1. Las partes podrán solicitar del Ministerio Fiscal la práctica de cuantas diligencias consideren necesarias. El Ministerio Fiscal decidirá sobre su admisión, mediante resolución motivada que notificará al letrado del menor y a quien en su caso ejercite la acción penal y que pondrá en conocimiento del Juez de Menores. Las partes podrán, en cualquier momento, reproducir ante el Juzgado de Menores la petición de las diligencias no practicadas.
 2. No obstante lo dispuesto en el apartado anterior, cuando alguna de las partes proponga que se lleve a efecto la declaración del menor, el Ministerio Fiscal deberá recibirla en el expediente, salvo que ya hubiese concluido la instrucción y el expediente hubiese sido elevado al Juzgado de Menores.
 3. Si las diligencias propuestas por alguna de las partes afectaren a derechos fundamentales del menor o de otras personas, el Ministerio Fiscal, de estimar pertinente la solicitud, se dirigirá al Juez de Menores conforme a lo dispuesto en el artículo 23.3, sin perjuicio de la facultad de quien haya propuesto la diligencia de reproducir su solicitud ante el Juez de Menores conforme a lo dispuesto en el apartado 1 de este artículo.
-Se modifica por el art. único.20 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_011` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:3c22036c35db · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:5e3f1bd10a2b · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 27. Informe del equipo técnico.
 1. Durante la instrucción del expediente, el Ministerio Fiscal requerirá del equipo técnico, que a estos efectos dependerá funcionalmente de aquél sea cual fuere su dependencia orgánica, la elaboración de un informe o actualización de los anteriormente emitidos, que deberá serle entregado en el plazo máximo de diez días, prorrogable por un período no superior a un mes en casos de gran complejidad, sobre la situación psicológica, educativa y familiar del menor, así como sobre su entorno social, y en general sobre cualquier otra circunstancia relevante a los efectos de la adopción de alguna de las medidas previstas en la presente Ley.
@@ -295,30 +270,26 @@ Artículo 28. Reglas generales.
 3. El tiempo máximo de la medida cautelar de internamiento será de seis meses, y podrá prorrogarse, a instancia del Ministerio Fiscal, previa audiencia del letrado del menor y mediante auto motivado, por otros tres meses como máximo.
 4. Las medidas cautelares se documentarán en el Juzgado de Menores en pieza separada del expediente.
 5. El tiempo de cumplimiento de las medidas cautelares se abonará en su integridad para el cumplimiento de las medidas que se puedan imponer en la misma causa o, en su defecto, en otras causas que hayan tenido por objeto hechos anteriores a la adopción de aquéllas. El Juez, a propuesta del Ministerio Fiscal y oídos el letrado del menor y el equipo técnico que informó la medida cautelar, ordenará que se tenga por ejecutada la medida impuesta en aquella parte que estime razonablemente compensada por la medida cautelar.
-Se modifica los apartados 1, 2 y 3 por el art. único.21 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 29. Medidas cautelares en los casos de exención de la responsabilidad.
 Si en el transcurso de la instrucción que realice el Ministerio Fiscal quedara suficientemente acreditado que el menor se encuentra en situación de enajenación mental o en cualquiera otra de las circunstancias previstas en los apartados 1.º, 2.º ó 3.º del artículo 20 del Código Penal vigente, se adoptarán las medidas cautelares precisas para la protección y custodia del menor conforme a los preceptos civiles aplicables, instando en su caso las actuaciones para la incapacitación del menor y la constitución de los organismos tutelares conforme a derecho, sin perjuicio todo ello de concluir la instrucción y de efectuar las alegaciones previstas en esta Ley conforme a lo que establecen sus artículos 5.2 y 9, y de solicitar, por los trámites de la misma, en su caso, alguna medida terapéutica adecuada al interés del menor de entre las previstas en esta Ley.
 
 ## Ficha `sub_div_012` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:d710164790da · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:e27572bc89b5 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 30. Remisión del expediente al Juez de Menores.
 1. Acabada la instrucción, el Ministerio Fiscal resolverá la conclusión del expediente, notificándosela a las partes personadas, y remitirá al Juzgado de Menores el expediente, junto con las piezas de convicción y demás efectos que pudieran existir, con un escrito de alegaciones en el que constará la descripción de los hechos, la valoración jurídica de los mismos, el grado de participación del menor, una breve reseña de las circunstancias personales y sociales de éste, la proposición de alguna medida de las previstas en esta Ley con exposición razonada de los fundamentos jurídicos y educativos que la aconsejen, y, en su caso, la exigencia de responsabilidad civil.
 2. En el mismo acto propondrá el Ministerio Fiscal la prueba de que intente valerse para la defensa de su pretensión procesal.
 3. Asimismo, podrá proponer el Ministerio Fiscal la participación en el acto de la audiencia de aquellas personas o representantes de instituciones públicas y privadas que puedan aportar al proceso elementos valorativos del interés del menor y de la conveniencia o no de las medidas solicitadas. En todo caso serán llamadas al acto de audiencia las personas o instituciones perjudicadas civilmente por el delito, así como los responsables civiles.
 4. El Ministerio Fiscal podrá también solicitar del Juez de Menores el sobreseimiento de las actuaciones por alguno de los motivos previstos en la Ley de Enjuiciamiento Criminal, así como la remisión de los particulares necesarios a la entidad pública de protección de menores en su caso.
-Se modifica los apartados 1 y 3 por el art. único.22 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 31. Apertura de la fase de audiencia.
 Recibido el escrito de alegaciones con el expediente, las piezas de convicción, los efectos y demás elementos relevantes para el proceso remitidos por el Ministerio Fiscal, el secretario del Juzgado de Menores los incorporará a las diligencias, y el Juez de Menores procederá a abrir el trámite de audiencia, para lo cual el secretario judicial dará traslado simultáneamente a quienes ejerciten la acción penal y la civil para que en un plazo común de cinco días hábiles formulen sus respectivos escritos de alegaciones y propongan las pruebas que consideren pertinentes. Evacuado este trámite, el secretario judicial dará traslado de todo lo actuado al letrado del menor y, en su caso, a los responsables civiles, para que en un plazo de cinco días hábiles formule a su vez escrito de alegaciones y proponga la prueba que considere pertinente.
-Se modifica por el art. único.23 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 32. Sentencia de conformidad.
 Si el escrito de alegaciones de la acusación solicitara la imposición de alguna o algunas de las medidas previstas en las letras e) a ñ) del apartado 1 del artículo 7, y hubiere conformidad del menor y de su letrado, así como de los responsables civiles, la cual se expresará en comparecencia ante el Juez de Menores en los términos del artículo 36, éste dictará sentencia sin más trámite.
 Cuando el menor y su letrado disintiesen únicamente respecto de la responsabilidad civil, se limitará la audiencia a la prueba y discusión de los puntos relativos a dicha responsabilidad.
 Cuando la persona o personas contra quienes se dirija la acción civil no estuvieren conformes con la responsabilidad civil solicitada, se sustanciará el trámite de la audiencia sólo en lo relativo a este último extremo, practicándose la prueba propuesta a fin de determinar el alcance de aquella.
-Se modifica por el art. único.24 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 33. Otras decisiones del Juez de Menores.
 En los casos no previstos en el artículo anterior, a la vista de la petición del Ministerio Fiscal y de los escritos de alegaciones de las partes, el Juez adoptará alguna de las siguientes decisiones:
@@ -328,47 +299,40 @@ c) El archivo por sobreseimiento de las actuaciones con remisión de particulare
 d) La remisión de las actuaciones al Juez competente, cuando el Juez de Menores considere que no le corresponde el conocimiento del asunto.
 e) Practicar por sí las pruebas propuestas por las partes y que hubieran sido denegadas por el Fiscal durante la instrucción, conforme a lo dispuesto en el artículo 26.1 de la presente Ley, y que no puedan celebrarse en el transcurso de la audiencia, siempre que considere que son relevantes a los efectos del proceso. Una vez practicadas, dará traslado de los resultados al Ministerio Fiscal y a las partes personadas, antes de iniciar las sesiones de la audiencia.
 Contra las precedentes resoluciones cabrán los recursos previstos en esta Ley.
-Se modifica por el art. único.25 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 34. Pertinencia de pruebas y señalamiento de la audiencia.
 El Juez de Menores, dentro del plazo de cinco días desde la presentación del escrito de alegaciones del letrado del menor y, en su caso, de los responsables civiles, o una vez transcurrido el plazo para la presentación sin que ésta se hubiere efectuado, acordará, en su caso, lo procedente sobre la pertinencia de las pruebas propuestas, mediante auto de apertura de la audiencia, y el secretario judicial señalará el día y hora en que deba comenzar ésta dentro de los diez días siguientes.
-Se modifica por el art. único.26 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_013` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:4758098cf67c · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:fd72947906f8 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 35. Asistentes y no publicidad de la audiencia.
 1. La audiencia se celebrará con asistencia del Ministerio Fiscal, de las partes personadas, del letrado del menor, de un representante del equipo técnico que haya evacuado el informe previsto en el artículo 27 de esta Ley, y del propio menor, el cual podrá estar acompañado de sus representantes legales, salvo que el Juez, oídos los citados Ministerio Fiscal, letrado del menor y representante del equipo técnico, acuerde lo contrario. También podrá asistir el representante de la entidad pública de protección o reforma de menores que haya intervenido en las actuaciones de la instrucción, cuando se hubiesen ejecutado medidas cautelares o definitivas impuestas al menor con anterioridad. Igualmente, deberán comparecer la persona o personas a quienes se exija responsabilidad civil; aunque su inasistencia injustificada no será por sí misma causa de suspensión de la audiencia.
 2. El Juez podrá acordar, en interés de la persona imputada o de la víctima, que las sesiones no sean públicas y en ningún caso se permitirá que los medios de comunicación social obtengan o difundan imágenes del menor ni datos que permitan su identificación.
 3. Quienes ejerciten la acción penal en el procedimiento regulado en la presente Ley, habrán de respetar rigurosamente el derecho del menor a la confidencialidad y a la no difusión de sus datos personales o de los datos que obren en el expediente instruido, en los términos que establezca el Juez de Menores. Quien infrinja esta regla será acreedor de las responsabilidades civiles y penales a que haya lugar.
-Se modifica el apartado 1 y se añade el 3 por el art. único.27 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 36. Conformidad del menor.
 1. El secretario judicial informará al menor expedientado, en un lenguaje comprensible y adaptado a su edad, de las medidas y responsabilidad civil solicitadas por el Ministerio Fiscal y, en su caso, la acusación particular y el actor civil, en sus escritos de alegaciones, así como de los hechos y de la causa en que se funden.
 2. El Juez seguidamente preguntará al menor si se declara autor de los hechos y si está de acuerdo con las medidas solicitadas y con la responsabilidad civil. Si mostrase su conformidad con dichos extremos, oídos el letrado del menor y la persona o personas contra quienes se dirija la acción civil, el Juez podrá dictar resolución de conformidad. Si el letrado no estuviese de acuerdo con la conformidad prestada por el propio menor, el Juez resolverá sobre la continuación o no de la audiencia, razonando esta decisión en la sentencia.
 3. Si el menor estuviere conforme con los hechos pero no con la medida solicitada, se sustanciará el trámite de la audiencia sólo en lo relativo a este último extremo, practicándose la prueba propuesta a fin de determinar la aplicación de dicha medida o su sustitución por otra más adecuada al interés del menor y que haya sido propuesta por alguna de las partes.
 4. Cuando el menor o la persona o personas contra quienes se dirija la acción civil no estuvieren conformes con la responsabilidad civil solicitada, se sustanciará el trámite de la audiencia sólo en lo relativo a este último extremo, practicándose la prueba propuesta a fin de determinar el alcance de aquélla.
-Se modifica por el art. único. 28 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 37. Celebración de la audiencia.
 1. Cuando proceda la celebración de la audiencia, el Juez invitará al Ministerio Fiscal, a quienes hayan ejercitado, en su caso, la acción penal, al letrado del menor, y eventualmente y respecto de las cuestiones que estrictamente tengan que ver con la responsabilidad civil al actor civil y terceros responsables civilmente, a que manifiesten lo que tengan por conveniente sobre la práctica de nuevas pruebas o sobre la vulneración de algún derecho fundamental en la tramitación del procedimiento, o, en su caso, les pondrá de manifiesto la posibilidad de aplicar una distinta calificación o una distinta medida de las que hubieran solicitado. Seguidamente, el Juez acordará la continuación de la audiencia o la subsanación del derecho vulnerado, si así procediere. Si acordara la continuación de la audiencia, el Juez resolverá en la sentencia sobre los extremos planteados.
 2. Seguidamente se iniciará la práctica de la prueba propuesta y admitida y la que, previa declaración de pertinencia, ofrezcan las partes para su práctica en el acto, oyéndose, asimismo, al equipo técnico sobre las circunstancias del menor. A continuación, el Juez oirá al Ministerio Fiscal, a quien haya ejercitado en su caso la acción penal, al letrado del menor y al actor civil y terceros responsables civilmente respecto de los derechos que le asisten, sobre la valoración de la prueba, su calificación jurídica y la procedencia de las medidas propuestas; sobre este último punto, se oirá también al equipo técnico y, en su caso, a la entidad pública de protección o reforma de menores. Por último, el Juez oirá al menor, dejando el expediente visto para sentencia.
 3. En su caso, en este procedimiento se aplicará lo dispuesto en la legislación relativa a la protección de testigos y peritos en causas penales.
 4. Si en el transcurso de la audiencia el Juez considerara, de oficio o a solicitud de las partes, que el interés del menor aconseja que éste abandone la sala, podrá acordarlo así motivadamente, ordenando que continúen las actuaciones hasta que el menor pueda retornar a aquélla.
-Se modifica los apartados 1 y 2 por el art. único.29 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 38. Plazo para dictar sentencia.
 Finalizada la audiencia, el Juez de Menores dictará sentencia en un plazo máximo de cinco días.
-Se modifica por el art. único.30 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_014` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:64186aa4236a · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:0c851af0f2e3 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 39. Contenido y registro de la sentencia.
 1. La sentencia contendrá todos los requisitos previstos en la vigente Ley Orgánica del Poder Judicial y en ella, valorando las pruebas practicadas, las razones expuestas por el Ministerio Fiscal, por las partes personadas y por el letrado del menor, lo manifestado en su caso por éste, tomando en consideración las circunstancias y gravedad de los hechos, así como todos los datos debatidos sobre la personalidad, situación, necesidades y entorno familiar y social del menor, la edad de éste en el momento de dictar la sentencia, y la circunstancia de que el menor hubiera cometido o no con anterioridad otros hechos de la misma naturaleza, resolverá sobre la medida o medidas propuestas, con indicación expresa de su contenido, duración y objetivos a alcanzar con las mismas. La sentencia será motivada, consignando expresamente los hechos que se declaren probados y los medios probatorios de los que resulte la convicción judicial. En la misma sentencia se resolverá sobre la responsabilidad civil derivada del delito o falta, con el contenido indicado en el artículo 115 del Código Penal. También podrá ser anticipado oralmente el fallo al término de las sesiones de la audiencia, sin perjuicio de su documentación con arreglo al artículo 248.3 de la citada Ley Orgánica del Poder Judicial.
 2. El Juez, al redactar la sentencia, procurará expresar sus razonamientos en un lenguaje claro y comprensible para la edad del menor.
 3. Cada Juzgado de Menores llevará un registro de sentencias en el que se incluirán firmadas todas las definitivas. La llevanza y custodia de dicho registro es responsabilidad del secretario judicial.
-Se modifica los apartados 1 y 3 por el art. único.31 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 40. Suspensión de la ejecución del fallo.
 1. El Juez competente para la ejecución, de oficio o a instancia del Ministerio Fiscal o del letrado del menor, y oídos en todo caso éstos, así como el representante del equipo técnico y de la entidad pública de protección o reforma de menores, podrá acordar motivadamente la suspensión de la ejecución del fallo contenido en la sentencia, cuando la medida impuesta no sea superior a dos años de duración, durante un tiempo determinado y hasta un máximo de dos años. Dicha suspensión se acordará en la propia sentencia o por auto motivado del Juez competente para la ejecución cuando aquélla sea firme, debiendo expresar, en todo caso, las condiciones de la misma. Se exceptúa de la suspensión el pronunciamiento sobre la responsabilidad civil derivada del delito o falta.
@@ -377,7 +341,6 @@ a) No ser condenado en sentencia firme por delito cometido durante el tiempo que
 b) Que el menor asuma el compromiso de mostrar una actitud y disposición de reintegrarse a la sociedad, no incurriendo en nuevas infracciones.
 c) Además, el Juez puede establecer la aplicación de un régimen de libertad vigilada durante el plazo de suspensión o la obligación de realizar una actividad socio-educativa, recomendada por el equipo técnico o la entidad pública de protección o reforma de menores en el precedente trámite de audiencia, incluso con compromiso de participación de los padres, tutores o guardadores del menor, expresando la naturaleza y el plazo en que aquella actividad deberá llevarse a cabo.
 3. Si las condiciones expresadas en el apartado anterior no se cumplieran, el Juez alzará la suspensión y se procederá a ejecutar la sentencia en todos sus extremos. Contra la resolución que así lo acuerde se podrán interponer los recursos previstos en esta Ley.
-Se modifica el apartado 1 por el art. único.32 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 41. Recursos procedentes y tramitación.
 1. Contra la sentencia dictada por el Juez de Menores en el procedimiento regulado en esta Ley cabe recurso de apelación ante la correspondiente Audiencia Provincial, que se interpondrá ante el Juez que dictó aquélla en el plazo de cinco días a contar desde su notificación, y se resolverá previa celebración de vista pública, salvo que en interés de la persona imputada o de la víctima, el Juez acuerde que se celebre a puerta cerrada. A la vista deberán asistir las partes y, si el Tribunal lo considera oportuno, el representante del equipo técnico y el representante de la entidad pública de protección o reforma de menores que hayan intervenido en el caso concreto. El recurrente podrá solicitar del Tribunal la práctica de la prueba que, propuesta y admitida en la instancia, no se hubiera celebrado, conforme a las reglas de la Ley de Enjuiciamiento Criminal.
@@ -385,10 +348,9 @@ Artículo 41. Recursos procedentes y tramitación.
 3. Contra los autos que pongan fin al procedimiento o resuelvan el incidente de los artículos 13, 28, 29 y 40 de esta Ley, cabe recurso de apelación ante la Audiencia Provincial por los trámites que regula la Ley de Enjuiciamiento Criminal para el procedimiento abreviado.
 4. Contra los autos y sentencias dictados por el Juzgado Central de Menores de la Audiencia Nacional cabe recurso de apelación ante la Sala de lo Penal de la Audiencia Nacional.
 5. Contra las resoluciones dictadas por los secretarios judiciales caben los mismos recursos que los expresados en la Ley de Enjuiciamiento Criminal, que se sustanciarán en la forma que en ella se determina.
-Se modifica el apartado 3 y la rúbrica y se añade los apartados 4 y 5 por el art. único.33 y 34 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236. Se modifica los apartados 1 y 3 por el art. 6 de la Ley Orgánica 9/2000, de 22 de diciembre. Ref. BOE-A-2000-23661.
 
 ## Ficha `sub_div_015` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:254105fc4d51 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:1eb134013f66 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 42. Recurso de casación para unificación de doctrina.
 1. Son recurribles en casación, ante la Sala Segunda del Tribunal Supremo, las sentencias dictadas en apelación por la Audiencia Nacional y por las Audiencias Provinciales cuando se hubiere impuesto una de las medidas a las que se refiere el artículo 10.
@@ -396,7 +358,6 @@ Artículo 42. Recurso de casación para unificación de doctrina.
 3. El recurso podrá prepararlo el Ministerio Fiscal o cualquiera de las partes que pretenda la indicada unificación de doctrina dentro de los diez días siguientes a la notificación de la sentencia de la Audiencia Nacional o Provincial, en escrito dirigido a la misma. El escrito de preparación deberá contener una relación precisa y circunstanciada de la contradicción alegada, con designación de las sentencias aludidas y de los informes en que se funde el interés del menor valorado en sentencia.
 4. Si la Audiencia Nacional o Provincial ante quien se haya preparado el recurso estimara acreditados los requisitos a los que se refiere el apartado anterior, el secretario judicial requerirá testimonio de las sentencias citadas a los Tribunales que las dictaron, y en un plazo de diez días remitirá la documentación a la Sala Segunda del Tribunal Supremo, emplazando al recurrente y al Ministerio Fiscal, si no lo fuera, ante dicha Sala.
 5. El recurso de casación se interpondrá ante la Sala Segunda del Tribunal Supremo, siendo de aplicación en la interposición, sustanciación y resolución del recurso lo dispuesto en la Ley de Enjuiciamiento Criminal, en cuanto resulte aplicable.
-Se modifica por el art. único.35 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 43. Principio de legalidad.
 1. No podrá ejecutarse ninguna de las medidas establecidas en esta Ley sino en virtud de sentencia firme dictada de acuerdo con el procedimiento regulado en la misma.
@@ -415,7 +376,6 @@ g) Realizar regularmente visitas a los centros y entrevistas con los menores.
 h) Formular a la entidad pública de protección o reforma de menores correspondiente las propuestas y recomendaciones que considere oportunas en relación con la organización y el régimen de ejecución de las medidas.
 i) Adoptar las resoluciones que, en relación con el régimen disciplinario, les atribuye el artículo 60 de esta Ley.
 3. Cuando, por aplicación de lo dispuesto en el artículo 14 de esta Ley, la medida de internamiento se cumpla en un establecimiento penitenciario, el Juez de Menores competente para la ejecución conservará la competencia para decidir sobre la pervivencia, modificación o sustitución de la medida en los términos previstos en esta Ley, asumiendo el Juez de Vigilancia Penitenciaria el control de las incidencias de la ejecución de la misma en todas las cuestiones y materias a que se refiere la legislación penitenciaria.
-Se modifica los apartados 1 y 2.b) y se añade el 3 por el art. único.36.1 a 3 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 45. Competencia administrativa.
 1. La ejecución de las medidas adoptadas por los Jueces de Menores en sus sentencias firmes es competencia de las Comunidades Autónomas y de las Ciudades de Ceuta y Melilla, con arreglo a la disposición final vigésima segunda de la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor. Dichas entidades públicas llevarán a cabo, de acuerdo con sus respectivas normas de organización, la creación, dirección, organización y gestión de los servicios, instituciones y programas adecuados para garantizar la correcta ejecución de las medidas previstas en esta Ley.
@@ -423,13 +383,12 @@ Artículo 45. Competencia administrativa.
 3. Las Comunidades Autónomas y las Ciudades de Ceuta y Melilla podrán establecer los convenios o acuerdos de colaboración necesarios con otras entidades, bien sean públicas, de la Administración del Estado, Local o de otras Comunidades Autónomas, o privadas sin ánimo de lucro, para la ejecución de las medidas de su competencia, bajo su directa supervisión, sin que ello suponga en ningún caso la cesión de la titularidad y responsabilidad derivada de dicha ejecución.
 
 ## Ficha `sub_div_016` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:3ac3fb423f2d · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:3157f508ef6b · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 46. Liquidación de la medida y traslado del menor a un centro.
 1. Una vez firme la sentencia y aprobado el programa de ejecución de la medida impuesta, el secretario del Juzgado de Menores competente para la ejecución de la medida practicará la liquidación de dicha medida, indicando las fechas de inicio y de terminación de la misma, con abono en su caso del tiempo cumplido por las medidas cautelares impuestas al interesado, teniendo en cuenta lo dispuesto en el artículo 28.5. Al propio tiempo, abrirá un expediente de ejecución en el que se harán constar las incidencias que se produzcan en el desarrollo de aquélla conforme a lo establecido en la presente Ley.
 2. De la liquidación mencionada en el apartado anterior y del testimonio de particulares que el Juez considere necesario y que deberá incluir los informes técnicos que obren en la causa, el secretario judicial dará traslado a la entidad pública de protección o reforma de menores competente para el cumplimiento de las medidas acordadas en la sentencia firme. También notificará al Ministerio Fiscal el inicio de la ejecución, y al letrado del menor si así lo solicitara del Juez de Menores.
 3. Recibidos por la entidad pública el testimonio y la liquidación de la medida indicados en el apartado anterior, aquélla designará de forma inmediata un profesional que se responsabilizará de la ejecución de la medida impuesta, y, si ésta fuera de internamiento, designará el centro más adecuado para su ejecución de entre los más cercanos al domicilio del menor en los que existan plazas disponibles para la ejecución por la entidad pública competente en cada caso. El traslado a otro centro distinto de los anteriores sólo se podrá fundamentar en el interés del menor de ser alejado de su entorno familiar y social y requerirá en todo caso la aprobación del Juzgado de Menores competente para la ejecución de la medida. En todo caso los menores pertenecientes a una banda, organización o asociación no podrán cumplir la medida impuesta en el mismo centro, debiendo designárseles uno distinto aunque la elección del mismo suponga alejamiento del entorno familiar o social.
-Se modifica por el art. único.37 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 47. Refundición de medidas impuestas.
 1. Si se hubieran impuesto al menor varias medidas en la misma resolución judicial, y no fuere posible su cumplimiento simultáneo, el Juez competente para la ejecución ordenará su cumplimiento sucesivo conforme a las reglas establecidas en el apartado 5 de este artículo.
@@ -447,10 +406,9 @@ e) En atención al interés del menor, el Juez podrá, previo informe del Minist
 6. Lo dispuesto en este artículo se entiende sin perjuicio de las previsiones del artículo 14 para el caso de que el menor pasare a cumplir una medida de internamiento en centro penitenciario al alcanzar la mayoría de edad.
 7. Cuando una persona que se encuentre cumpliendo una o varias medidas impuestas con arreglo a esta Ley sea condenada a una pena o medida de seguridad prevista en el Código Penal o en leyes penales especiales, se ejecutarán simultáneamente aquéllas y éstas si fuere materialmente posible, atendida la naturaleza de ambas, su forma de cumplimiento o la eventual suspensión de la pena impuesta, cuando proceda.
 No siendo posible la ejecución simultánea, se cumplirá la sanción penal, quedando sin efecto la medida o medidas impuestas en aplicación de la presente Ley, salvo que se trate de una medida de internamiento y la pena impuesta sea de prisión y deba efectivamente ejecutarse. En este último caso, a no ser que el Juez de Menores adopte alguna de las resoluciones previstas en el artículo 13 de esta Ley, la medida de internamiento terminará de cumplirse en el centro penitenciario en los términos previstos en el artículo 14, y una vez cumplida se ejecutará la pena.
-Se modifica por el art. único.38 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_017` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:b132b681a3bf · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:9b73053a2149 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 48. Expediente personal de la persona sometida a la ejecución de una medida.
 1. La entidad pública abrirá un expediente personal único a cada menor respecto del cual tenga encomendada la ejecución de una medida, en el que se recogerán los informes relativos a aquél, las resoluciones judiciales que le afecten y el resto de la documentación generada durante la ejecución.
@@ -460,35 +418,30 @@ Artículo 48. Expediente personal de la persona sometida a la ejecución de una 
 Artículo 49. Informes sobre la ejecución.
 1. La entidad pública remitirá al Juez de Menores y al Ministerio Fiscal, con la periodicidad que se establezca reglamentariamente en cada caso y siempre que fuese requerida para ello o la misma entidad lo considerase necesario, informes sobre la ejecución de la medida y sus incidencias, y sobre la evolución personal de los menores sometidos a las mismas. Dichos informes se remitirán también al letrado del menor si así lo solicitare a la entidad pública competente.
 2. En los indicados informes la entidad pública podrá solicitar del Ministerio Fiscal, cuando así lo estime procedente, la revisión judicial de las medidas en el sentido propugnado por el artículo 13.1 de la presente Ley.
-Se modifica el apartado 2 por el art. único.39 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 50. Quebrantamiento de la ejecución.
 1. Cuando el menor quebrantare una medida privativa de libertad, se procederá a su reingreso en el mismo centro del que se hubiera evadido o en otro adecuado a sus condiciones, o, en caso de permanencia de fin de semana, en su domicilio, a fin de cumplir de manera ininterrumpida el tiempo pendiente.
 2. Si la medida quebrantada no fuere privativa de libertad, el Ministerio Fiscal podrá instar del Juez de Menores la sustitución de aquélla por otra de la misma naturaleza. Excepcionalmente, y a propuesta del Ministerio Fiscal, oídos el letrado y el representante legal del menor, así como el equipo técnico, el Juez de Menores podrá sustituir la medida por otra de internamiento en centro semiabierto, por el tiempo que reste para su cumplimiento.
 3. Asimismo, el Juez de Menores acordará que el secretario judicial remita testimonio de los particulares relativos al quebrantamiento de la medida al Ministerio Fiscal, por si el hecho fuese constitutivo de alguna de las infracciones a que se refiere el artículo 1 de la presente Ley Orgánica y merecedora de reproche sancionador.
-Se modifica el apartado 3 por el art. único. 40 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 51. Sustitución de las medidas.
 1. Durante la ejecución de las medidas el Juez de Menores competente para la ejecución podrá, de oficio o a instancia del Ministerio Fiscal, del letrado del menor o de la Administración competente, y oídas las partes, así como el equipo técnico y la representación de la entidad pública de protección o reforma de menores, dejar sin efecto aquellas o sustituirlas por otras que se estimen más adecuadas de entre las previstas en esta Ley, por tiempo igual o inferior al que reste para su cumplimiento, siempre que la nueva medida pudiera haber sido impuesta inicialmente atendiendo a la infracción cometida. Todo ello sin perjuicio de lo dispuesto en el apartado 2 del artículo anterior y de acuerdo con el artículo 13 de la presente Ley
 2. Cuando el Juez de Menores haya sustituido la medida de internamiento en régimen cerrado por la de internamiento en régimen semiabierto o abierto, y el menor evolucione desfavorablemente, previa audiencia del letrado del menor, podrá dejar sin efecto la sustitución, volviéndose a aplicar la medida sustituida de internamiento en régimen cerrado. Igualmente, si la medida impuesta es la de internamiento en régimen semiabierto y el menor evoluciona desfavorablemente, el Juez de Menores podrá sustituirla por la de internamiento en régimen cerrado, cuando el hecho delictivo por la que se impuso sea alguno de los previstos en el artículo 9.2 de esta Ley.
 3. La conciliación del menor con la víctima, en cualquier momento en que se produzca el acuerdo entre ambos a que se refiere el artículo 19 de la presente Ley, podrá dejar sin efecto la medida impuesta cuando el Juez, a propuesta del Ministerio Fiscal o del letrado del menor y oídos el equipo técnico y la representación de la entidad pública de protección o reforma de menores, juzgue que dicho acto y el tiempo de duración de la medida ya cumplido expresan suficientemente el reproche que merecen los hechos cometidos por el menor.
 4. En todos los casos anteriores, el Juez resolverá por auto motivado, contra el cual se podrán interponer los recursos previstos en la presente Ley.
-Se modifica el apartado 1, se reenumera el 2 y 3, como 3 y 4, y se añade el 2 por el art. único. 41 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_018` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:755eea259a39 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:5162e58b3fc7 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 52. Presentación de recursos.
 1. Cuando el menor pretenda interponer ante el Juez de Menores recurso contra cualquier resolución adoptada durante la ejecución de las medidas que le hayan sido impuestas, lo presentará de forma escrita ante el Juez o Director del centro de internamiento, quien lo pondrá en conocimiento de aquél dentro del siguiente día hábil.
 El menor también podrá presentar un recurso ante el Juez de forma verbal, o manifestar de forma verbal su intención de recurrir al Director del centro, quien dará traslado de esta manifestación al Juez de Menores en el plazo indicado. En este último caso, el Juez de Menores adoptará las medidas que resulten procedentes a fin de oír la alegación del menor.
 El letrado del menor también podrá interponer los recursos, en forma escrita, ante las autoridades indicadas en el párrafo primero.
 2. Si el Juez de Menores admitiese a trámite el recurso, el secretario judicial recabará informe del Ministerio Fiscal y, previa audiencia del letrado del menor, aquél resolverá el recurso en el plazo de dos días, mediante auto motivado. Contra este auto cabrá recurso de apelación ante la correspondiente Audiencia Provincial, conforme a lo dispuesto en el artículo 41 de la presente Ley.
-Se modifica el apartado 2 por el art. único.42 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236,
 
 Artículo 53. Cumplimiento de la medida.
 1. Una vez cumplida la medida, la entidad pública remitirá a los destinatarios designados en el artículo 49.1 un informe final, y el Juez de Menores dictará auto acordando lo que proceda respecto al archivo de la causa. Dicho auto será notificado por el secretario judicial al Ministerio Fiscal, al letrado del menor, a la entidad pública y a la víctima.
 2. El Juez, de oficio o a instancia del Ministerio Fiscal o del letrado del menor, podrá instar de la correspondiente entidad pública de protección o reforma de menores, una vez cumplida la medida impuesta, que se arbitren los mecanismos de protección del menor conforme a las normas del Código Civil, cuando el interés de aquél así lo requiera.
-Se modifica el apartado 1 por el art. único.43 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 54. Centros para la ejecución de las medidas privativas de libertad.
 1. Las medidas privativas de libertad, la detención y las medidas cautelares de internamiento que se impongan de conformidad con esta Ley se ejecutarán en centros específicos para menores infractores, diferentes de los previstos en la legislación penitenciaria para la ejecución de las condenas penales y medidas cautelares privativas de libertad impuestas a los mayores de edad penal.
@@ -496,7 +449,6 @@ La ejecución de la detención preventiva, de las medidas cautelares de internam
 La ejecución de las medidas impuestas por el Juez Central de Menores o por la Sala correspondiente de la Audiencia Nacional será preferente sobre las impuestas, en su caso, por otros Jueces o Salas de Menores.
 2. No obstante lo dispuesto en el apartado anterior, las medidas de internamiento también podrán ejecutarse en centros socio-sanitarios cuando la medida impuesta así lo requiera. En todo caso se requerirá la previa autorización del Juez de Menores.
 3. Los centros estarán divididos en módulos adecuados a la edad, madurez, necesidades y habilidades sociales de los menores internados y se regirán por una normativa de funcionamiento interno cuyo cumplimiento tendrá como finalidad la consecución de una convivencia ordenada, que permita la ejecución de los diferentes programas de intervención educativa y las funciones de custodia de los menores internados.
-Se modifica el apartado 1 por el art. único.44 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 Artículo 55. Principio de resocialización.
 1. Toda la actividad de los centros en los que se ejecuten medidas de internamiento estará inspirada por el principio de que el menor internado es sujeto de derecho y continúa formando parte de la sociedad.
@@ -540,7 +492,7 @@ Artículo 58. Información y reclamaciones.
 2. Todos los internados podrán formular, verbalmente o por escrito, en sobre abierto o cerrado, peticiones y quejas a la entidad pública sobre cuestiones referentes a su situación de internamiento. Dichas peticiones o quejas también podrán ser presentadas al Director del centro, el cual las atenderá si son de su competencia o las pondrá en conocimiento de la entidad pública o autoridades competentes, en caso contrario.
 
 ## Ficha `sub_div_020` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:7d31f45ceb82 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:c58dc9eb0126 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 59. Medidas de vigilancia y seguridad.
 1. Las actuaciones de vigilancia y seguridad interior en los centros podrán suponer, en la forma y con la periodicidad que se establezca reglamentariamente, inspecciones de los locales y dependencias, así como registros de personas, ropas y enseres de los menores internados.
@@ -549,7 +501,6 @@ Solo será admisible, con carácter excepcional, la sujeción de las muñecas de
 3. Se prohíbe la contención mecánica consistente en la sujeción de una persona a una cama articulada o a un objeto fijo o anclado a las instalaciones o a objetos muebles.
 4. La aplicación de medidas de contención requerirá en todos los casos en que se hiciera uso de la fuerza, la exploración física del interno por facultativo médico en el plazo máximo de 48 horas, extendiéndose el correspondiente parte médico.
 5. Las medidas de contención aplicadas en los centros deberán ser comunicadas con carácter inmediato al Juzgado de Menores y al Ministerio Fiscal. Asimismo, se anotarán en el Libro Registro de Incidencias, que será supervisado por parte de la dirección del centro y en el expediente individualizado del menor, que debe mantenerse actualizado.
-Se modifica por la disposición final 11.2 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-11
 
 Artículo 60. Régimen disciplinario.
 1. Los menores internados podrán ser corregidos disciplinariamente en los casos y de acuerdo con el procedimiento que se establezca reglamentariamente, de acuerdo con los principios de la Constitución, de esta Ley y del Título IX de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, respetando en todo momento la dignidad de aquéllos y sin que en ningún caso se les pueda privar de sus derechos de alimentación, enseñanza obligatoria y comunicaciones y visitas, previstos en esta Ley y disposiciones que la desarrollen.
@@ -578,7 +529,7 @@ Artículo 62. Extensión de la responsabilidad civil.
 La responsabilidad civil a la que se refiere el artículo anterior se regulará, en cuanto a su extensión, por lo dispuesto en el capítulo I del Título V del Libro I del Código Penal vigente.
 
 ## Ficha `sub_div_021` — Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores.
-<!-- hash:97c2092d04bb · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:2ccfa47dbab3 · fuente: BOE legislación consolidada BOE-A-2000-641 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 63. Responsabilidad civil de los aseguradores.
 Los aseguradores que hubiesen asumido el riesgo de las responsabilidades pecuniarias derivadas de los actos de los menores a los que se refiere la presente Ley serán responsables civiles directos hasta el límite de la indemnización legalmente establecida o convencionalmente pactada, sin perjuicio de su derecho de repetición contra quien corresponda.
@@ -590,7 +541,6 @@ Los trámites para la exigencia de la responsabilidad civil aludida en los artí
 3.ª El secretario judicial notificará al menor y a sus representantes legales, en su caso, su condición de posibles responsables civiles.
 4.ª Una vez personados los presuntos perjudicados y responsables civiles, el Juez de Menores resolverá sobre su condición de partes, continuándose el procedimiento por las reglas generales.
 5.ª La intervención en el proceso a los efectos de exigencia de responsabilidad civil se realizará en las condiciones que el Juez de Menores señale con el fin de preservar la intimidad del menor y que el conocimiento de los documentos obrantes en los autos se refiera exclusivamente a aquellos que tengan una conexión directa con la acción ejercitada por los mismos.
-Se modifica por el art. único.45 de la Ley Orgánica 8/2006, de 4 de diciembre. Ref. BOE-A-2006-21236.
 
 ## Ficha `sub_div_022` — Real Decreto 1774/2004, de 30 de julio, por el que se aprueba el Reglamento de la Ley Orgánica 5/2000, de 12 de enero, r
 <!-- hash:cd38caa6a98f · fuente: BOE legislación consolidada BOE-A-2004-15601 · ingesta: 2026-12-13T23:55:26.605395 -->
@@ -1264,7 +1214,7 @@ d) Por denuncia de persona identificada.
 3. Para el debido esclarecimiento de los hechos que pudieran ser determinantes de responsabilidad disciplinaria, el órgano competente podrá acordar la apertura de una información previa, que se practicará por el órgano administrativo o la persona que aquel determine.
 
 ## Ficha `sub_div_042` — Real Decreto 1774/2004, de 30 de julio, por el que se aprueba el Reglamento de la Ley Orgánica 5/2000, de 12 de enero, r
-<!-- hash:17bf684adcaa · fuente: BOE legislación consolidada BOE-A-2004-15601 · ingesta: 2026-12-13T23:55:26.605395 -->
+<!-- hash:9f7545c9a355 · fuente: BOE legislación consolidada BOE-A-2004-15601 · ingesta: 2026-12-13T23:55:26.605395 -->
 
 Artículo 72. Instrucción y pliego de cargos.
 1. El instructor, a la vista de los indicios de responsabilidad que existan, formulará pliego de cargos dirigido al menor, en un lenguaje claro, y en el plazo máximo de 48 horas desde su designación, el cual se incorporará, en su caso, al expediente, con el contenido siguiente:
@@ -1308,7 +1258,6 @@ En la resolución se adoptarán, en su caso, las disposiciones cautelares precis
 Artículo 76. Notificación de la resolución
 1. La notificación al menor del acuerdo sancionador deberá hacerse el mismo día o en el plazo máximo de 24 horas de ser adoptado, dando lectura íntegra de aquel y entregándole una copia.
 2. Asimismo, el acuerdo sancionador se notificará en todo caso y en igual plazo al Ministerio Fiscal y a la defensa letrada del menor.
-Se modifica el apartado 2 por el art. único del Real Decreto 535/2021, de 13 de julio. Ref. BOE-A-2021-11915
 
 Artículo 77. Caducidad.
 Transcurrido el plazo máximo de un mes desde la iniciación del procedimiento disciplinario sin que la resolución se hubiera notificado al menor expedientado, se entenderá caducado el procedimiento disciplinario y se procederá al archivo de las actuaciones, siempre que la demora no fuera imputable al interesado.

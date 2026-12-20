@@ -1,16 +1,14 @@
-# La Administración General del Estado: principios de organización y funcionamiento. Órganos centrales. Órganos superiores y órganos directivos. Servicios comunes de los ministerios. Órganos territoriales. La Administración del Estado en el exterior.
+# La Administración General del Estado. Principios de organización y funcionamiento. Órganos centrales. Órganos superiores y órganos directivos: creación, nombramiento, cese y funciones. Los servicios comunes de los ministerios. Órganos territoriales. La Administración del Estado en el Exterior.
 
 - Oposición: **GACE** · bloque: `bloque_01` (Organización del Estado y de la Administración Pública) · tema: `tema_08`
 - Publicado: sí · fichas: 34
 
 ## Ficha `sub_div_001` — Constitución Española
-<!-- hash:0f2d5b9d7e66 · fuente: - · ingesta: - -->
+<!-- hash:26c7752b99f8 · fuente: - · ingesta: - -->
 
 Artículo 133.  
 1. La potestad originaria para establecer los tributos corresponde exclusivamente al 
-Estado, mediante ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 33 –
+Estado, mediante ley. 
 2. Las Comunidades Autónomas y las Corporaciones locales podrán establecer y exigir 
 tributos, de acuerdo con la Constitución y las leyes.
 3. Todo beneficio fiscal que afecte a los tributos del Estado deberá establecerse en virtud 
@@ -66,9 +64,7 @@ entre las Administraciones Públicas en materia de política fiscal y financiera
 regulará:
 a) La distribución de los límites de déficit y de deuda entre las distintas Administraciones 
 Públicas, los supuestos excepcionales de superación de los mismos y la forma y plazo de 
-corrección de las desviaciones que sobre uno y otro pudieran producirse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 34 –
+corrección de las desviaciones que sobre uno y otro pudieran producirse. 
 b) La metodología y el procedimiento para el cálculo del déficit estructural.
 c) La responsabilidad de cada Administración Pública en caso de incumplimiento de los 
 objetivos de estabilidad presupuestaria.
@@ -109,9 +105,8 @@ las circunstancias del hecho insular.
 podrán implicar, en ningún caso, privilegios económicos o sociales.
 
 ## Ficha `sub_div_015` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:6ec2495885ed · fuente: - · ingesta: - -->
+<!-- hash:4315a054b544 · fuente: - · ingesta: - -->
 
-§ 7
 Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector 
 Público. [Inclusión parcial]
 Jefatura del Estado
@@ -149,7 +144,6 @@ b) La Organización Territorial.
 c) La Administración General del Estado en el exterior.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 343 –
 3. En la organización central son órganos superiores y órganos directivos:
 a) Órganos superiores:
 1.º Los Ministros.
@@ -197,9 +191,7 @@ unidades menores.
 funcionamiento de la unidad y de la adecuada ejecución de las tareas asignadas a la misma.
 3. Las unidades administrativas se establecen mediante las relaciones de puestos de 
 trabajo, que se aprobarán de acuerdo con su regulación específica, y se integran en un 
-determinado órgano.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 344 –
+determinado órgano. 
 CAPÍTULO II
 Los Ministerios y su estructura interna
 
@@ -301,13 +293,11 @@ efecto y siempre que los referidos actos no sean competencia del Consejo de Mini
 k) Cualesquiera otras competencias que les atribuya la legislación en vigor.
 
 ## Ficha `sub_div_018` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:f47c967ba51f · fuente: - · ingesta: - -->
+<!-- hash:7993ebaaf9de · fuente: - · ingesta: - -->
 
 Artículo 61.  Los Ministros.
 Los Ministros, como titulares del departamento sobre el que ejercen su competencia, 
-dirigen los sectores de actividad administrativa integrados en su Ministerio, y asumen la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 345 –
+dirigen los sectores de actividad administrativa integrados en su Ministerio, y asumen la 
 responsabilidad inherente a dicha dirección. A tal fin, les corresponden las siguientes 
 funciones:
 a) Ejercer la potestad reglamentaria en las materias propias de su Departamento.
@@ -364,14 +354,12 @@ Departamento y de los organismos públicos de él dependientes.
 r) Modificar las Relaciones de Puestos de Trabajo en los casos en que esa competencia 
 esté delegada en el propio departamento o proponer al Ministerio de Hacienda y 
 Administraciones Públicas las que sean de competencia de este último.
-s) Imponer la sanción de separación del servicio por faltas muy graves.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 346 –
+s) Imponer la sanción de separación del servicio por faltas muy graves. 
 t) Ejercer cuantas otras competencias les atribuyan las leyes, las normas de 
 organización y funcionamiento del Gobierno y cualesquiera otras disposiciones.
 
 ## Ficha `sub_div_019` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:431178cb62d4 · fuente: - · ingesta: - -->
+<!-- hash:564b3c7b54fb · fuente: - · ingesta: - -->
 
 Artículo 65.  Los Secretarios generales técnicos.
 1. Los Secretarios generales técnicos, bajo la inmediata dependencia del Subsecretario, 
@@ -412,9 +400,7 @@ Público, aprobada por Real Decreto legislativo 5/2015, de 30 de octubre, o entr
 que hubieran perdido tal condición como consecuencia de su jubilación, salvo que el Real 
 Decreto de estructura permita que, en atención a las características específicas de las 
 funciones de la Dirección General, su titular no reúna dicha condición de funcionario, 
-debiendo motivarse mediante memoria razonada la concurrencia de las especiales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 349 –
+debiendo motivarse mediante memoria razonada la concurrencia de las especiales 
 características que justifiquen esa circunstancia excepcional. En todo caso, habrán de reunir 
 los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del 
 ejercicio del alto cargo de la Administración General del Estado.
@@ -462,16 +448,14 @@ CAPÍTULO III
 Sección 1.ª La organización territorial de la Administración General del Estado
 
 ## Ficha `sub_div_020` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:ef218dbc8046 · fuente: - · ingesta: - -->
+<!-- hash:6801c43990f4 · fuente: - · ingesta: - -->
 
 Artículo 69.  Las Delegaciones y las Subdelegaciones del Gobierno.
 1. Existirá una Delegación del Gobierno en cada una de las Comunidades Autónomas.
 2. Las Delegaciones del Gobierno tendrán su sede en la localidad donde radique el 
 Consejo de Gobierno de la Comunidad Autónoma, salvo que el Consejo de Ministros 
 acuerde ubicarla en otra distinta y sin perjuicio de lo que disponga expresamente el Estatuto 
-de Autonomía.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 350 –
+de Autonomía. 
 3. Las Delegaciones del Gobierno están adscritas orgánicamente al Ministerio de 
 Hacienda y Administraciones Públicas.
 4. En cada una de las provincias de las Comunidades Autónomas pluriprovinciales, 
@@ -525,9 +509,7 @@ internamente y cuando proceda, con la administración propia de cada una de ella
 de las Entidades Locales radicadas en la Comunidad.
 3. Los Delegados del Gobierno son órganos directivos con rango de Subsecretario que 
 dependen orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio 
-competente por razón de la materia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 351 –
+competente por razón de la materia. 
 4. Los Delegados del Gobierno serán nombrados y separados por Real Decreto del 
 Consejo de Ministros, a propuesta del Presidente del Gobierno. Su nombramiento atenderá a 
 criterios de competencia profesional y experiencia. En todo caso, deberá reunir los requisitos 
@@ -539,7 +521,7 @@ de la provincia en que tenga su sede. En las Comunidades Autónomas uniprovincia
 que no exista Subdelegado la suplencia corresponderá al Secretario General.
 
 ## Ficha `sub_div_021` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:a26d2aeff9a6 · fuente: - · ingesta: - -->
+<!-- hash:aa12f153308e · fuente: - · ingesta: - -->
 
 Artículo 63.  Los Subsecretarios.
 1. Los Subsecretarios ostentan la representación ordinaria del Ministerio, dirigen los 
@@ -550,9 +532,7 @@ través del correspondiente asesoramiento técnico.
 b) Asistir al Ministro en el control de eficacia del Ministerio y sus Organismos públicos.
 c) Establecer los programas de inspección de los servicios del Ministerio, así como 
 determinar las actuaciones precisas para la mejora de los sistemas de planificación, 
-dirección y organización y para la racionalización y simplificación de los procedimientos y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 347 –
+dirección y organización y para la racionalización y simplificación de los procedimientos y 
 métodos de trabajo, en el marco definido por el Ministerio de Hacienda y Administraciones 
 Públicas.
 d) Proponer las medidas de organización del Ministerio y dirigir el funcionamiento de los 
@@ -608,9 +588,7 @@ que se refiere el artículo 76 del texto refundido de la Ley del Estatuto Básic
 Público, aprobado por Real Decreto legislativo 5/2015, de 30 de octubre, o entre personas 
 que hubieran perdido tal condición como consecuencia de su jubilación. En todo caso, 
 habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, 
-reguladora del ejercicio del alto cargo de la Administración General del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 348 –
+reguladora del ejercicio del alto cargo de la Administración General del Estado. 
 
 Artículo 64.  Los Secretarios generales.
 1. Cuando las normas que regulan la estructura de un Ministerio prevean la existencia de 
@@ -628,7 +606,7 @@ caso, habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/201
 marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
 
 ## Ficha `sub_div_022` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:747c8290b49e · fuente: - · ingesta: - -->
+<!-- hash:4bc5d50087d3 · fuente: - · ingesta: - -->
 
 Artículo 73.  Competencias de los Delegados del Gobierno en las Comunidades
 
@@ -712,11 +690,7 @@ de cooperación, así como en otros órganos de cooperación de naturaleza simil
 
 determine.
 
-d) Control de legalidad:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-
-– 352 –
+d) Control de legalidad: 
 
 1.º Resolver los recursos en vía administrativa interpuestos contra las resoluciones y
 
@@ -818,7 +792,7 @@ humanos, inventarios de bienes muebles e inmuebles o a cualquier otra materia o 
 
 que consideren oportuno al objeto de garantizar una gestión coordinada y eficaz de los
 
-servicios estatales en el territorio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+servicios estatales en el territorio.
 
 ## Ficha `sub_div_023` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
 <!-- hash:4d67f454f9cc · fuente: - · ingesta: - -->
@@ -830,7 +804,7 @@ servicios estatales en el territorio.NORMATIVA PARA INGRESO EN EL CUERPO DE GEST
 Sección 3.ª Los Subdelegados del Gobierno en las provincias
 
 ## Ficha `sub_div_024` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:c4115b4c48ce · fuente: - · ingesta: - -->
+<!-- hash:0883e4f2c593 · fuente: - · ingesta: - -->
 
 Artículo 79.  Los órganos colegiados de asistencia al Delegado y al Subdelegado del 
 Gobierno.
@@ -863,9 +837,7 @@ anterior.
 Subdelegado del Gobierno presidida por él mismo e integrada por el Secretario General y los 
 titulares de los órganos y servicios territoriales, tanto integrados como no integrados, que el 
 Subdelegado del Gobierno considere oportuno, con las funciones señaladas en el apartado 
-primero, referidas al ámbito provincial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 355 –
+primero, referidas al ámbito provincial. 
 CAPÍTULO IV
 De la Administración General del Estado en el exterior
 
@@ -890,12 +862,10 @@ Plataforma.
 Plataforma que, en cualquier caso, se adaptará a los criterios y directrices que 
 sucesivamente establezca la Conferencia Sectorial de Administración Pública o, en su caso, 
 la Comisión Sectorial de Administración Electrónica como órgano dependiente de aquélla.
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 356 –
+[ . . . ]
 
 ## Ficha `sub_div_025` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:1fd16a47c3aa · fuente: - · ingesta: - -->
+<!-- hash:4a4f53f1ca2e · fuente: - · ingesta: - -->
 
 Artículo 74.  Los Subdelegados del Gobierno en las provincias.
 En cada provincia y bajo la inmediata dependencia del Delegado del Gobierno en la 
@@ -944,9 +914,7 @@ otros servicios y unidades que se determine en la relación de puestos de trabaj
 territoriales ya integrados en las Delegaciones del Gobierno, se llevará a cabo mediante Real 
 Decreto de Consejo de Ministros, a propuesta del Ministerio de Hacienda y Administraciones 
 Públicas, en razón de la dependencia orgánica de las Delegaciones del Gobierno, y del 
-Ministerio competente del área de actividad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 7  Ley de Régimen Jurídico del Sector Público [parcial]
-– 354 –
+Ministerio competente del área de actividad. 
 
 Artículo 77.  Asistencia jurídica y control económico financiero de las Delegaciones y 
 Subdelegaciones del Gobierno.
@@ -966,7 +934,7 @@ distintos Departamentos ministeriales.
 3. Mediante Real Decreto se regularán sus atribuciones, composición y funcionamiento.
 
 ## Ficha `sub_div_026` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:f12d4a07c0df · fuente: - · ingesta: - -->
+<!-- hash:b1d9ed542e6d · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto y definiciones.
 1. Esta ley tiene por objeto regular la Acción Exterior del Estado, enumerar sus principios 
@@ -974,9 +942,7 @@ rectores, identificar los sujetos y ámbitos de la misma, establecer los instrum
 planificación, seguimiento y coordinación y ordenar el Servicio Exterior del Estado, para 
 asegurar la coordinación y coherencia del conjunto de actuaciones que la constituyen y su 
 adecuación a las directrices, fines y objetivos de la Política Exterior.
-2. A los efectos de esta ley se entiende por:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 360 –
+2. A los efectos de esta ley se entiende por: 
 a) Política Exterior: el conjunto de decisiones y acciones del Gobierno en sus relaciones 
 con otros actores de la escena internacional, con objeto de definir, promover, desarrollar y 
 defender los valores e intereses de España en el exterior.
@@ -1031,9 +997,7 @@ defensa de los intereses de España.
 b) Lealtad institucional, coordinación y cooperación. La actividad realizada en el exterior 
 por los sujetos de la Acción Exterior del Estado se desenvolverá con respeto a la 
 competencia exclusiva del Estado en materia de relaciones internacionales y a las 
-directrices, fines y objetivos de la Política Exterior del Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 361 –
+directrices, fines y objetivos de la Política Exterior del Gobierno. 
 c) Planificación. Las prioridades, objetivos y actuaciones de la Acción Exterior del Estado 
 se establecerán en los instrumentos de planificación que se aprueben de conformidad con 
 los procedimientos que se establecen en esta ley.
@@ -1067,9 +1031,7 @@ representantes permanentes ante organizaciones internacionales y recibirá las c
 de los representantes diplomáticos extranjeros.
 
 ## Ficha `sub_div_027` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:837bab0d5d78 · fuente: - · ingesta: - -->
-
-§ 8
+<!-- hash:b33321b354d5 · fuente: - · ingesta: - -->
 
 Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del
 
@@ -1142,8 +1104,6 @@ reconocimiento a diversos sujetos, entre ellos las Comunidades Autónomas a trav
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 357 –
 
 respectivos Estatutos de Autonomía, de competencias en materia de Acción Exterior, tanto
 
@@ -1251,11 +1211,7 @@ preliminar en el que se recogen las disposiciones generales sobre el objeto y de
 
 la ley y los principios que la inspiran, con clara diferencia entre Política Exterior y Acción
 
-Exterior del Estado. Se persigue dotar a esta última de unidad y coherencia interna, más allá NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 358 –
+Exterior del Estado. Se persigue dotar a esta última de unidad y coherencia interna, más allá 
 
 de la suma de las acciones sectoriales; planificarla, garantizar su eficacia y eficiencia,
 
@@ -1289,7 +1245,7 @@ adaptado a los nuevos imperativos de la globalización.
 TÍTULO PRELIMINAR
 
 ## Ficha `sub_div_029` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:22efdf2c9824 · fuente: - · ingesta: - -->
+<!-- hash:cfdd8c037fc0 · fuente: - · ingesta: - -->
 
 disposiciones parten del reconocimiento de la existencia de una multiplicidad de sujetos que,
 
@@ -1393,11 +1349,7 @@ atribuye a los Embajadores y Representantes Permanentes en su condición de órg
 
 directivos en el exterior, a la vez que reconoce la necesidad e importancia de la
 
-incorporación del conocimiento especializado a la Acción Exterior del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 359 –
+incorporación del conocimiento especializado a la Acción Exterior del Estado. 
 
 Como novedad, la ley establece las bases para que el Consejo Ejecutivo de Política
 
@@ -1470,7 +1422,7 @@ rumbos y tareas. Y es legítimo traer a colación este ingente y valioso legado,
 medida, los condicionantes y las categorías, las personas, los recursos y los objetivos de la
 
 ## Ficha `sub_div_030` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:d8aacf75ad69 · fuente: - · ingesta: - -->
+<!-- hash:1b2bad1d372b · fuente: - · ingesta: - -->
 
 Artículo 5.  Sujetos de la Acción Exterior del Estado.
 1. Son sujetos de la Acción Exterior del Estado, los órganos constitucionales, las 
@@ -1490,9 +1442,7 @@ de los miembros de sus Consejos de Gobierno y no será de aplicación cuando se 
 actuaciones en el ámbito de la Unión Europea y de viajes o visitas a sus instituciones.
 El Ministerio de Asuntos Exteriores y de Cooperación comunicará al de Hacienda y 
 Administraciones Públicas la información recibida de las Comunidades Autónomas y 
-entidades que integran la Administración Local.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 362 –
+entidades que integran la Administración Local. 
 3. El Ministerio de Asuntos Exteriores y de Cooperación prestará a los órganos 
 constitucionales, a las Administraciones públicas y a los organismos, entidades e 
 instituciones mencionados en el apartado anterior, información y apoyo para su proyección 
@@ -1549,9 +1499,7 @@ Asambleas Parlamentarias y los Parlamentos de otros Estados, de acuerdo con los
 principios recogidos en esta ley.
 2. El Gobierno podrá solicitar la colaboración de las Cortes Generales para la realización 
 de misiones de carácter parlamentario y para la participación en reuniones parlamentarias 
-internacionales, cuando resulte aconsejable para la defensa de los intereses del Estado en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 363 –
+internacionales, cuando resulte aconsejable para la defensa de los intereses del Estado en el 
 exterior, en el marco de la Acción Exterior del Estado, o para el mejor cumplimiento de las 
 directrices, fines y objetivos de la Política Exterior.
 3. El Defensor del Pueblo, en su calidad de institución española para la promoción y 
@@ -1563,7 +1511,7 @@ El Gobierno podrá recabar la colaboración del Defensor del Pueblo para la real
 misiones ante los foros internacionales de derechos humanos.
 
 ## Ficha `sub_div_031` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:5b5aff06bc6d · fuente: - · ingesta: - -->
+<!-- hash:264c507b1ca2 · fuente: - · ingesta: - -->
 
 Artículo 8.  Las Fuerzas Armadas.
 1. Las Fuerzas Armadas son un pilar básico en la Acción Exterior del Estado, garantizan 
@@ -1609,9 +1557,7 @@ sus facultades de coordinación en este ámbito, cuando definan directrices de a
 propias de la Política Exterior del Estado o se inserten en el ámbito de las relaciones 
 internacionales de España.
 Las entidades que integran la Administración Local estarán sujetas a los instrumentos de 
-planificación de la acción exterior que determinen sus respectivas Comunidades Autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 364 –
+planificación de la acción exterior que determinen sus respectivas Comunidades Autónomas. 
 3. Las actuaciones que se lleven a cabo en el ejercicio de la Acción Exterior no podrán 
 comportar, en ningún caso, la asunción de la representación del Estado en el exterior, la 
 celebración de tratados internacionales con otros Estados u organizaciones internacionales, 
@@ -1653,7 +1599,7 @@ especialmente la recogida en las Convenciones de Viena sobre relaciones diplomá
 consulares.
 
 ## Ficha `sub_div_032` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:fa798aa97a19 · fuente: - · ingesta: - -->
+<!-- hash:a469263ed56c · fuente: - · ingesta: - -->
 
 Artículo 20.  Acción Exterior en materia económica, comercial, financiera y de apoyo a la 
 internacionalización de la economía española.
@@ -1682,9 +1628,7 @@ en el exterior.
 presente las iniciativas y medidas que se impulsen en el marco de la Unión Europea y desde 
 la Organización Internacional del Trabajo y otras organizaciones internacionales y 
 comprenderá de forma específica los intercambios en estas materias y la movilidad de 
-expertos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 367 –
+expertos. 
 
 Artículo 23.  Acción Exterior en materia de emigración e inmigración.
 1. La Acción Exterior en materia de emigración velará especialmente por la salvaguardia 
@@ -1739,9 +1683,7 @@ intercambio educativo y de movilidad de profesores y alumnos se incluirán en la
 de la acción educativa exterior de forma específica.
 
 Artículo 27.  Acción Exterior en materia de deporte.
-1. La Acción Exterior en materia deportiva se orientará especialmente a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 368 –
+1. La Acción Exterior en materia deportiva se orientará especialmente a: 
 a) Fomentar los intercambios institucionales, el patrocinio y mecenazgo deportivo, la 
 investigación y el desarrollo tecnológico aplicado al deporte y la internacionalización de 
 nuestra industria del deporte.
@@ -1753,7 +1695,7 @@ c) Cooperar en el mantenimiento de la seguridad en los espectáculos deportivos.
 difusión de los ideales olímpicos.
 
 ## Ficha `sub_div_033` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:a6d7bf69e4a1 · fuente: - · ingesta: - -->
+<!-- hash:af3c84bfcc37 · fuente: - · ingesta: - -->
 
 Artículo 13.  Los organismos públicos, las sociedades estatales, fundaciones y entidades 
 consorciadas.
@@ -1769,9 +1711,7 @@ Administración General del Estado, proporcionarán información al departamento
 del que dependan o al que estén adscritas, sobre sus actuaciones en el exterior, fines y 
 objetivos de las mismas, adecuación a las directrices y documentos de planificación y 
 resultados obtenidos, que se incorporarán a los informes que periódicamente se elaboren 
-sobre Acción Exterior del Estado, de conformidad con la normativa vigente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 365 –
+sobre Acción Exterior del Estado, de conformidad con la normativa vigente. 
 CAPÍTULO II
 Ámbitos de la Acción Exterior del Estado
 
@@ -1826,9 +1766,7 @@ instrumentos de cooperación que permitan la asistencia mutua en materia fiscal 
 ámbitos.
 2. El fortalecimiento de la cooperación internacional en la lucha contra la evasión y el 
 fraude fiscal constituirá igualmente un principio específico en materia tributaria de la acción 
-exterior, participando activamente en las instituciones y foros internacionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 366 –
+exterior, participando activamente en las instituciones y foros internacionales. 
 3. Asimismo se promoverá la asistencia técnica y la formación especializada, mediante 
 acuerdos específicos con otros Estados y organizaciones internacionales, y se perseguirá 
 alcanzar una presencia adecuada en estas últimas.
@@ -1856,7 +1794,7 @@ las organizaciones internacionales, sin perjuicio de las competencias atribuidas
 sujetos de la Acción Exterior del Estado y, en su caso, en coordinación con ellos.
 
 ## Ficha `sub_div_034` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:a7926d6caafe · fuente: - · ingesta: - -->
+<!-- hash:92eeef2e774d · fuente: - · ingesta: - -->
 
 Artículo 28.  Acción Exterior en materia de turismo.
 1. La Acción Exterior en materia de turismo se orientará a la promoción de la imagen de 
@@ -1902,9 +1840,7 @@ promoción de la salud de los ciudadanos y a la cooperación en investigación e
 materia sanitaria y de formación.
 2. La planificación de la Acción Exterior en materia de salud tendrá en cuenta las 
 iniciativas y compromisos que se deriven de las estrategias que se impulsen en el marco de 
-la Unión Europea y desde la Organización Mundial de la Salud y otras organizaciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 369 –
+la Unión Europea y desde la Organización Mundial de la Salud y otras organizaciones 
 internacionales y promoverá la presencia española en los foros sanitarios de estas 
 instituciones, así como el fomento de tratados internacionales, y las actividades de 
 cooperación internacional y de movilidad de expertos.
@@ -1946,7 +1882,7 @@ previstos en el artículo siguiente, los órganos constitucionales, las Administ
 y los organismos y entidades e instituciones de ellas dependientes, que actúen en el exterior.
 
 ## Ficha `sub_div_035` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:a116e73f8b9e · fuente: - · ingesta: - -->
+<!-- hash:aabd3a0298ad · fuente: - · ingesta: - -->
 
 Artículo 35.  La Estrategia de Acción Exterior.
 1. La Estrategia de Acción Exterior contendrá la expresión ordenada, sectorial y 
@@ -1960,9 +1896,7 @@ directrices, fines y objetivos de la Política Exterior fijada por el Gobierno.
 3. Asimismo, el Ministerio de Asuntos Exteriores y de Cooperación recabará e integrará, 
 en su caso, las propuestas de actuación exterior de los órganos constitucionales, de las 
 Comunidades y Ciudades Autónomas y de las Entidades Locales. La no integración de las 
-propuestas de los órganos y entes mencionados en el párrafo anterior deberá ser motivada y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 370 –
+propuestas de los órganos y entes mencionados en el párrafo anterior deberá ser motivada y 
 fundarse en la adecuación a las directrices, fines y objetivos de la Política Exterior fijados por 
 el Gobierno.
 4. La Estrategia de Acción Exterior se aprueba por acuerdo del Consejo de Ministros, a 
@@ -2018,9 +1952,7 @@ el contexto internacional.
 3. El Informe Anual de Acción Exterior será aprobado por Acuerdo del Consejo de 
 Ministros y publicado en el «Boletín Oficial del Estado», a propuesta del Ministro de Asuntos 
 Exteriores y de Cooperación, previo informe del Consejo de Política Exterior. Asimismo, se 
-remitirá a las Cortes Generales, para su conocimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 371 –
+remitirá a las Cortes Generales, para su conocimiento. 
 
 Artículo 38.  El Consejo de Política Exterior.
 1. El Consejo de Política Exterior es el órgano colegiado de apoyo y asesoramiento al 
@@ -2037,7 +1969,7 @@ Política Exterior asesorará al Presidente del Gobierno sobre la ordenación de
 Servicio Exterior del Estado.
 
 ## Ficha `sub_div_036` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:e29f1a354912 · fuente: - · ingesta: - -->
+<!-- hash:850a01577696 · fuente: - · ingesta: - -->
 
 Artículo 39.  El Consejo Ejecutivo de Política Exterior.
 1. El Consejo Ejecutivo de Política Exterior es el órgano colegiado constituido en el seno 
@@ -2077,9 +2009,7 @@ presupuestarios del Estado, podrá exigir el reembolso de la totalidad o parte d
 quienes se hayan expuesto voluntariamente a riesgos sobre los que el Ministerio de Asuntos 
 Exteriores y de Cooperación informa en sus recomendaciones de viaje, publicadas y 
 actualizadas puntualmente, en relación con las condiciones de seguridad en los distintos 
-Estados y regiones del mundo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 372 –
+Estados y regiones del mundo. 
 TÍTULO III
 De la Administración General del Estado en el exterior: El Servicio Exterior del 
 Estado
@@ -2111,7 +2041,7 @@ CAPÍTULO I
 Organización del Servicio Exterior del Estado
 
 ## Ficha `sub_div_037` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:b0df00be47aa · fuente: - · ingesta: - -->
+<!-- hash:ee06d652af1e · fuente: - · ingesta: - -->
 
 Artículo 42.  De las Misiones Diplomáticas Permanentes y la Representación Permanente 
 ante la Unión Europea y otras organizaciones internacionales.
@@ -2135,9 +2065,7 @@ Oficinas Consulares, o existan en ciudades diferentes de donde radica la Misión
 las funciones consulares serán ejercidas por ésta, a través de su sección consular.
 c) Negociar con el Gobierno del Estado receptor.
 d) Informarse de las condiciones y de la evolución de los acontecimientos en el Estado 
-receptor y trasladar dicha información al Gobierno español.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 373 –
+receptor y trasladar dicha información al Gobierno español. 
 e) Fomentar las relaciones amistosas y desarrollar las relaciones con el Estado receptor 
 en todos los ámbitos de la Acción Exterior.
 f) Cooperar con las instancias de representación exterior de la Unión Europea en la 
@@ -2173,7 +2101,7 @@ Cooperación, sin perjuicio de lo dispuesto en el artículo 45.5 respecto de los
 técnicos especializados.
 
 ## Ficha `sub_div_038` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:eb8c8dbed71e · fuente: - · ingesta: - -->
+<!-- hash:3766e3cab261 · fuente: - · ingesta: - -->
 
 Artículo 49.  Incorporación a delegaciones de la Unión Europea, Misiones Diplomáticas 
 Conjuntas y órganos técnicos especializados conjuntos.
@@ -2209,9 +2137,7 @@ Europea la creación de Oficinas Consulares conjuntas en terceros Estados, así 
 compartir servicios comunes con las Oficinas Consulares de otros Estados de la Unión, en 
 particular en materia de visados Schengen.
 2. En los acuerdos que se formalicen con las autoridades competentes se concretarán 
-las condiciones que regirán estas oficinas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 378 –
+las condiciones que regirán estas oficinas. 
 
 Artículo 51.  Promoción profesional en la Unión Europea y en organizaciones 
 internacionales.
@@ -2266,12 +2192,10 @@ organización internacional o intergubernamental.
 Administraciones Públicas actuará, de acuerdo a su ámbito registral, como instrumento de 
 información para la ordenación de los recursos humanos de la Administración General del 
 Estado destinados a la Acción Exterior del Estado, poniendo a disposición del Consejo 
-Ejecutivo de Política Exterior, la información necesaria obrante en el mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 379 –
+Ejecutivo de Política Exterior, la información necesaria obrante en el mismo.
 
 ## Ficha `sub_div_039` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:882daff1bb2a · fuente: - · ingesta: - -->
+<!-- hash:57f256afba16 · fuente: - · ingesta: - -->
 
 Artículo 45.  Organización de la Misión Diplomática o Representación Permanente.
 1. La Misión Diplomática o Representación Permanente se integra por:
@@ -2284,9 +2208,7 @@ d) En su caso, la Sección de Servicios Comunes.
 2. La Cancillería Diplomática desarrolla las funciones diplomáticas, consulares, de 
 cooperación, así como las de naturaleza política y las de representación.
 Contribuye al desarrollo de los restantes ámbitos de la Acción Exterior, especialmente 
-donde no actúen órganos técnicos especializados de los previstos en el apartado siguiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 375 –
+donde no actúen órganos técnicos especializados de los previstos en el apartado siguiente. 
 La Jefatura de la Cancillería Diplomática será ejercida, bajo la dirección del Embajador o 
 Representante Permanente, por el funcionario de la Carrera Diplomática que desempeñe la 
 Segunda Jefatura de la Misión Diplomática o de la Representación Permanente ante 
@@ -2341,12 +2263,10 @@ Exteriores y de Cooperación. Cuando la delegación deba ser presidida por el ti
 Ministerio de Asuntos Exteriores y de Cooperación, cuando se trate de ostentar la 
 representación del Estado ante otro Estado, o por el Ministro de Asuntos Exteriores y de 
 Cooperación, mediante la correspondiente plenipotencia, para la representación del Estado 
-ante órganos de organizaciones internacionales o en conferencias internacionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 376 –
+ante órganos de organizaciones internacionales o en conferencias internacionales.
 
 ## Ficha `sub_div_040` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:2ceda2afe2d9 · fuente: - · ingesta: - -->
+<!-- hash:c27fca6c27ba · fuente: - · ingesta: - -->
 
 Artículo 47.  De las Oficinas Consulares.
 1. Las Oficinas Consulares son los órganos de la Administración General del Estado 
@@ -2403,9 +2323,7 @@ servicios que se determinen, de conformidad con lo dispuesto en esta ley.
 carrera, creadas en localidades distintas de aquella en que se ubica la Oficina de la que 
 dependen, con la finalidad de descentralizar su gestión, y estarán a cargo de un funcionario 
 de la Carrera Diplomática. Dichas agencias dependerán del Consulado general o del 
-Consulado en cuya demarcación estén ubicadas y sus funciones se fijarán de común NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 377 –
+Consulado en cuya demarcación estén ubicadas y sus funciones se fijarán de común 
 acuerdo entre España y las autoridades competentes del Estado receptor, dentro de los 
 límites y previsiones legales de la normativa internacional aplicable.
 6. Los Jefes de la Oficina Consular de Carrera ajustarán su actuación a las instrucciones 
@@ -2422,7 +2340,7 @@ Del Servicio Exterior del Estado en el marco de la Unión Europea y de la
 Comunidad Iberoamericana de Naciones
 
 ## Ficha `sub_div_041` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:43817aafdb11 · fuente: - · ingesta: - -->
+<!-- hash:844ffe3c2da8 · fuente: - · ingesta: - -->
 
 Artículo 44.  Jefatura de la Misión.
 1. La Jefatura de la Misión Diplomática Permanente será ejercida por un Embajador 
@@ -2445,9 +2363,7 @@ internacionales de los que España es parte.
 Diplomática o Representación Permanente, así como la coordinación de la Acción Exterior y 
 del Servicio Exterior del Estado en el Estado u organización de acreditación, en 
 cumplimiento de las directrices, fines y objetivos fijados por el Gobierno para la Política 
-Exterior, y de acuerdo con el principio de unidad de acción en el exterior y los demás NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 374 –
+Exterior, y de acuerdo con el principio de unidad de acción en el exterior y los demás 
 principios que se recogen en el artículo 3 de la ley. En el ejercicio de estas funciones, 
 propondrá al Gobierno, a través del Ministerio de Asuntos Exteriores y de Cooperación, los 
 ámbitos de Acción Exterior que considere más pertinentes o adecuados para el cumplimiento 
@@ -2493,7 +2409,7 @@ Cancillería Diplomática y tenga mayor categoría administrativa o, a igual cat
 mayor antigüedad.
 
 ## Ficha `sub_div_042` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:c191bfdb346a · fuente: - · ingesta: - -->
+<!-- hash:6eb9cb657504 · fuente: - · ingesta: - -->
 
 Artículo 55.  De los cuerpos que integran el servicio exterior con funciones atribuidas en 
 exclusiva.
@@ -2550,9 +2466,7 @@ funcionarios de la Carrera Diplomática, y en la forma en que se determine
 reglamentariamente, impartirá los cursos y materias necesarias para facilitar la formación 
 continua necesaria para la promoción profesional de dichos funcionarios, en particular, en las 
 áreas de relaciones exteriores, diplomáticas, consulares y de cooperación que impartirá en 
-colaboración con la Agencia Española de Cooperación Internacional para el Desarrollo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-– 380 –
+colaboración con la Agencia Española de Cooperación Internacional para el Desarrollo. 
 4. La Escuela Diplomática establecerá, a través de los oportunos convenios de 
 colaboración o instrumentos previstos en la legislación, los mecanismos para colaborar con 
 otros centros formativos, públicos y privados, españoles y extranjeros, que permita articular 
@@ -2590,7 +2504,7 @@ pertenencia al régimen del mutualismo administrativo, la asistencia sanitaria e
 se hará conforme a lo dispuesto en la normativa reguladora específica.
 
 ## Ficha `sub_div_043` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:8bfbfdd74aa2 · fuente: - · ingesta: - -->
+<!-- hash:e6ad36ee89af · fuente: - · ingesta: - -->
 
 Disposición adicional séptima.  Régimen de las Fuerzas Armadas.
 
@@ -2638,11 +2552,7 @@ Permanente de España ante la Unión Europea.
 
 El nombramiento y el cese del personal de la Representación Permanente de España
 
-ante la Unión Europea se llevará a cabo de conformidad con lo establecido en el artículo 4 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 383 –
+ante la Unión Europea se llevará a cabo de conformidad con lo establecido en el artículo 4 
 
 del Real Decreto 260/1986, de 17 de enero, por el que se crea la Representación
 
@@ -2740,11 +2650,7 @@ Reglamentariamente se determinarán los requisitos para que las traducciones e
 
 interpretaciones de una lengua extranjera al castellano y viceversa tengan carácter oficial.
 
-En todo caso, tendrán este carácter las certificadas por la Oficina de Interpretación de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 384 –
+En todo caso, tendrán este carácter las certificadas por la Oficina de Interpretación de 
 
 Lenguas del Ministerio de Asuntos Exteriores y de Cooperación, así como las realizadas por
 
@@ -2777,7 +2683,7 @@ documento público del mismo.
 El carácter oficial de una traducción o interpretación implica que ésta pueda ser aportada
 
 ## Ficha `sub_div_044` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:f09d6acf0b50 · fuente: - · ingesta: - -->
+<!-- hash:ef206ce7a30d · fuente: - · ingesta: - -->
 
 Artículo 60.  Trabajo de los familiares en el exterior.
 
@@ -2807,11 +2713,7 @@ sus organismos dependientes en el exterior. En el caso de puestos de trabajo cub
 
 mediante contrato laboral, la duración de este contrato quedará supeditada a la permanencia
 
-del cónyuge o pareja de hecho en su destino en el exterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 381 –
+del cónyuge o pareja de hecho en su destino en el exterior. 
 
 Disposición adicional primera.  Estrategia de Acción Exterior del Estado.
 
@@ -2909,11 +2811,7 @@ se promueva por el Consejo Ejecutivo como el informe sobre el despliegue del ser
 
 exterior a los que se refiere el artículo 39 de esta ley deberán orientarse y responder a los
 
-mencionados principios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 382 –
+mencionados principios. 
 
 2. La gestión de los edificios administrativos del Estado en el exterior se efectuará
 
@@ -2968,7 +2866,7 @@ gasto en el exterior a través de cualesquiera de los mecanismos y procedimiento
 en la legislación vigente.
 
 ## Ficha `sub_div_045` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:819f320290b1 · fuente: - · ingesta: - -->
+<!-- hash:310b86433b6b · fuente: - · ingesta: - -->
 
 ante órganos judiciales y administrativos en los términos que se determine
 
@@ -3044,11 +2942,7 @@ España podrá solicitar el ejercicio directo de la protección consular de los 
 
 españoles que hayan solicitado protección en un país no representado donde no haya
 
-Misión Diplomática u Oficina Consular. Esta solicitud se cursará al Estado miembro que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 385 –
+Misión Diplomática u Oficina Consular. Esta solicitud se cursará al Estado miembro que 
 
 hubiera recibido la solicitud o se estuviera ocupando de la protección consular del ciudadano
 
@@ -3146,11 +3040,7 @@ Las modificaciones que, a partir de la entrada en vigor de esta ley, puedan real
 
 previsto en la disposición final segunda, podrán efectuarse reglamentariamente, con arreglo
 
-a la normativa específica de aplicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 8  Ley de la Acción y del Servicio Exterior del Estado
-
-– 386 –
+a la normativa específica de aplicación. 
 
 Disposición final sexta.  Entrada en vigor.
 

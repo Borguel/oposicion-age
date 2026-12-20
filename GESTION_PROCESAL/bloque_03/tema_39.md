@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 7
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:07931ee19398 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
+<!-- hash:bb0909409335 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 114.
 1. El procedimiento de amparo judicial de las libertades y derechos, previsto en el artículo 53.2 de la Constitución española, se regirá, en el orden contencioso-administrativo, por lo dispuesto en este capítulo y, en lo no previsto en él, por las normas generales de la presente Ley.
@@ -21,26 +21,20 @@ Artículo 116.
 3. La Administración, con el envío del expediente, y los demás demandados, al comparecer, podrán solicitar razonadamente la inadmisión del recurso y la celebración de la comparecencia a que se refiere el artículo 117.2.
 4. La falta de envío del expediente administrativo dentro del plazo previsto en el apartado anterior no suspenderá el curso de los autos.
 5. Cuando el expediente administrativo se recibiese en el juzgado o Sala una vez transcurrido el plazo establecido en el apartado 1, el letrado o letrada de la Administración de Justicia lo entregará a las partes por plazo de cuarenta y ocho horas, en el que podrán hacer alegaciones, y sin alteración del curso del procedimiento.
-Téngase en cuenta que la modificación de los apartados 1 y 5, establecida por el art. 102.26 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2.Redacción anterior:"1. En el mismo día de la presentación del recurso o en el siguiente, el Secretario judicial requerirá con carácter urgente al órgano administrativo correspondiente, acompañando copia del escrito de interposición, para que en el plazo máximo de cinco días a contar desde la recepción del requerimiento remita el expediente acompañado de los informes y datos que estime procedentes, con apercibimiento de cuanto se establece en el artículo 48." ... "5. Cuando el expediente administrativo se recibiese en el Juzgado o Sala una vez transcurrido el plazo establecido en el apartado 1 de este artículo, el Secretario judicial lo pondrá de manifiesto a las partes por plazo de cuarenta y ocho horas, en el que podrán hacer alegaciones, y sin alteración del curso del procedimiento."
-Se modifican los apartados 1 y 5 por el art. 102.26 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 1 y 5 por el art. 14.52 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 117.
 1. Recibido el expediente o transcurrido el plazo para su remisión y, en su caso, el del emplazamiento a los demás interesados, el Secretario judicial, dentro del siguiente día, dictará decreto mandando seguir las actuaciones. Si estima que no procede la admisión, dará cuenta al Tribunal quien, en su caso, comunicará a las partes el motivo en que pudiera fundarse la inadmisión del procedimiento.
 2. En el supuesto de posibles motivos de inadmisión del procedimiento, el Secretario judicial convocará a las partes y al Ministerio Fiscal a una comparecencia, que habrá de tener lugar antes de transcurrir cinco días, en la que se les oirá sobre la procedencia de dar al recurso la tramitación prevista en este capítulo.
 3. En el siguiente día, el órgano jurisdiccional dictará auto mandando proseguir las actuaciones por este trámite o acordando su inadmisión por inadecuación del procedimiento.
-Se modifican los apartados 1 y 2 por el art. 14.53 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 118.
 Acordada la prosecución del procedimiento especial de este capítulo, el Secretario judicial pondrá de manifiesto al recurrente el expediente y demás actuaciones para que en el plazo improrrogable de ocho días pueda formalizar la demanda y acompañar los documentos.
-Se modifica por el art. 14.54 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:4a7409d288a1 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
+<!-- hash:eeb08cdd2598 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 119.
 Formalizada la demanda, el letrado o letrada de la Administración de Justicia dará traslado de la misma, con entrega del expediente administrativo, al Ministerio Fiscal y a las partes demandadas para que presenten sus alegaciones en el plazo común e improrrogable de ocho días y acompañen los documentos que estimen oportunos.
-Téngase en cuenta que esta última modificación, establecida por el art. 102.27 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "Formalizada la demanda, el Secretario judicial dará traslado de la misma al Ministerio Fiscal y a las partes demandadas para que, a la vista del expediente, presenten sus alegaciones en el plazo común e improrrogable de ocho días y acompañen los documentos que estimen oportunos."
-Se modifica por el art. 102.27 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 14.55 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 120.
 Evacuado el trámite de alegaciones o transcurrido el plazo para efectuarlas, el órgano jurisdiccional decidirá en el siguiente día sobre el recibimiento a prueba, con arreglo a las normas generales establecidas en la presente Ley, y sin perjuicio de lo dispuesto en el artículo 57. El período probatorio no será en ningún caso superior a veinte días comunes para su proposición y práctica.
@@ -54,12 +48,10 @@ Artículo 122.
 1. En el caso de prohibición o de propuesta de modificación de reuniones previstas en la Ley Orgánica Reguladora del Derecho de Reunión que no sean aceptadas por los promotores, éstos podrán interponer recurso contencioso-administrativo ante el Tribunal competente. El recurso se interpondrá dentro de las cuarenta y ocho horas siguientes a la notificación de la prohibición o modificación, trasladándose por los promotores copia debidamente registrada del escrito del recurso a la autoridad gubernativa, con el objeto de que ésta remita inmediatamente el expediente.
 2. El letrado o letrada de la Administración de Justicia, en el plazo improrrogable de cuatro días, y haciendo entrega del expediente si se hubiera recibido, convocará al representante legal de la Administración, al Ministerio Fiscal y a los recurrentes o a la persona que éstos designen como representante a una audiencia en la que el tribunal, de manera contradictoria, oirá a todos los personados y resolverá sin ulterior recurso.
 En cuanto se refiere a la grabación de la audiencia y a su documentación, serán aplicables las disposiciones contenidas en el artículo 63.
-Téngase en cuenta que esta última modificación, establecida por el art. 102.28 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "2. El Secretario judicial, en el plazo improrrogable de cuatro días, y poniendo de manifiesto el expediente si se hubiera recibido, convocará al representante legal de la Administración, al Ministerio Fiscal y a los recurrentes o a la persona que éstos designen como representante a una audiencia en la que el Tribunal, de manera contradictoria, oirá a todos los personados y resolverá sin ulterior recurso. En cuanto se refiere a la grabación de la audiencia y a su documentación, serán aplicables las disposiciones contenidas en el artículo 63."
 3. La decisión que se adopte únicamente podrá mantener o revocar la prohibición o las modificaciones propuestas.
-Se modifica el apartado 2 por el art. 102.28 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. 14.56 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:19c555b0a51e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
+<!-- hash:70111c38f59e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 122 bis.
 1. El procedimiento para obtener la autorización judicial a que se refiere el artículo 8.2 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico, se iniciará con la solicitud de los órganos competentes en la que se expondrán las razones que justifican la petición acompañada de los documentos que sean procedentes a estos efectos. El Juzgado, en el plazo de 24 horas siguientes a la petición y, previa audiencia del Ministerio Fiscal, dictará resolución autorizando la solicitud efectuada siempre que no resulte afectado el artículo 18 apartados 1 y 3 de la Constitución.
@@ -67,10 +59,9 @@ Artículo 122 bis.
 Acordada la medida por la Comisión, solicitará del Juzgado competente la autorización para su ejecución, referida a la posible afectación a los derechos y libertades garantizados en el artículo 20 de la Constitución. La solicitud habrá de ir acompañada del expediente administrativo.
 En el plazo improrrogable de dos días siguientes a la recepción de la notificación de la resolución de la Comisión y poniendo de manifiesto el expediente, el Juzgado dará traslado de la resolución de la Comisión al representante legal de la Administración, al del Ministerio Fiscal y a los titulares de los derechos y libertades afectados o a la persona que éstos designen como representante para que puedan efectuar alegaciones escritas por plazo común de cinco días.
 Si de las alegaciones escritas efectuadas resultaran nuevos hechos de trascendencia para la resolución, el Juez, atendida la índole del asunto, podrá acordar la celebración de vista oral o, en caso contrario, si de las alegaciones escritas efectuadas no resultaran nuevos hechos de trascendencia para la resolución, el Juez resolverá en el plazo improrrogable de dos días mediante auto. La decisión que se adopte únicamente podrá autorizar o denegar la ejecución de la medida.
-Se modifica el apartado 2 por la disposición final 10 del Real Decreto-ley 17/2020, de 5 de mayo. Ref. BOE-A-2020-4832, en la redacción dada por el art. 11.9 de la Ley 14/2021, de 11 de octubre. Ref. BOE-A-2021-16477#ad-2 Se añade por la disposición final 43.7 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117.
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:ac7fadcc0f3d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
+<!-- hash:c3ddd261c9af · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 122 ter. Procedimiento de autorización judicial de conformidad de una decisión de la Comisión Europea en materia de transferencia internacional de datos.
 1. El procedimiento para obtener la autorización judicial a que se refiere la disposición adicional quinta de la Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, se iniciará con la solicitud de la autoridad de protección de datos dirigida al Tribunal competente para que se pronuncie acerca de la conformidad de una decisión de la Comisión Europea en materia de transferencia internacional de datos con el Derecho de la Unión Europea. La solicitud irá acompañada de copia del expediente que se encontrase pendiente de resolución ante la autoridad de protección de datos.
@@ -84,12 +75,9 @@ a) Si considerase que la decisión de la Comisión Europea es conforme al Derech
 b) En caso de considerar que la decisión es contraria al Derecho de la Unión Europea, dictará auto de planteamiento de cuestión prejudicial de validez de la citada decisión ante el Tribunal de Justicia de la Unión Europea, en los términos del artículo 267 del Tratado de Funcionamiento de la Unión Europea.
 La autorización solamente podrá ser concedida si la decisión de la Comisión Europea cuestionada fuera declarada inválida por el Tribunal de Justicia de la Unión Europea.
 8. El régimen de recursos será el previsto en esta ley.
-Se añade por la disposición final 6.4 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-6
 
 Artículo 122 quater. Autorización o ratificación judicial de las medidas que las autoridades sanitarias consideren urgentes y necesarias para la salud pública e impliquen limitación o restricción de derechos fundamentales.
 En la tramitación de las autorizaciones o ratificaciones a que se refieren los artículos 8.6, segundo párrafo, 10.8 y 11.1.i) de la presente ley será parte el Ministerio fiscal. Esta tramitación tendrá siempre carácter preferente y deberá resolverse por auto en un plazo máximo de tres días naturales.
-Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado en negrita, en la redacción dada por la disposición final 2.4 de la Ley 3/2020, de 18 de septiembre, por la Sentencia del TC 70/2022, de 2 de junio. Ref. BOE-A-2022-11086
-Se declara la inconstitucionalidad y nulidad del inciso destacado en negrita, en la redacción dada por la disposición final 2.4 de la Ley 3/2020, de 18 de septiembre, por la Sentencia del TC 70/2022, de 2 de junio. Ref. BOE-A-2022-11086 Se modifica por el art. 15.4 del Real Decreto-ley 8/2021, de 4 de mayo. Ref. BOE-A-2021-7351#a1-7 Se añade por la disposición final 2.4 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-2
 
 Artículo 123.
 1. El Juez o Tribunal planteará, mediante auto, la cuestión de ilegalidad prevista en el artículo 27.1 dentro de los cinco días siguientes a que conste en las actuaciones la firmeza de la sentencia. La cuestión habrá de ceñirse exclusivamente a aquel o aquellos preceptos reglamentarios cuya declaración de ilegalidad haya servido de base para la estimación de la demanda. Contra el auto de planteamiento no se dará recurso alguno.
@@ -98,16 +86,14 @@ Artículo 123.
 Artículo 124.
 1. Planteada la cuestión, el Secretario judicial remitirá urgentemente, junto con la certificación del auto de planteamiento, copia testimoniada de los autos principales y del expediente administrativo.
 2. Acordará igualmente la publicación del auto de planteamiento de la cuestión en el mismo periódico oficial en que lo hubiera sido la disposición cuestionada.
-Se modifica por el art. 14.57 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 125.
 1. Con el escrito de personación y alegaciones podrá acompañarse la documentación que se estime oportuna para enjuiciar la legalidad de la disposición cuestionada.
 2. Terminado el plazo de personación y alegaciones, el Secretario judicial declarará concluso el procedimiento. La sentencia se dictará en los diez días siguientes a dicha declaración. No obstante, podrá el Tribunal rechazar, en trámite de admisión, mediante auto y sin necesidad de audiencia de las partes, la cuestión de ilegalidad cuando faltaren las condiciones procesales.
 3. El plazo para dictar sentencia quedará interrumpido si, para mejor proveer, el Tribunal acordara reclamar el expediente de elaboración de la disposición cuestionada o practicar alguna prueba de oficio. En estos casos el Secretario judicial acordará oír a las partes por plazo común de cinco días sobre el expediente o el resultado de la prueba.
-Se modifican los apartados 2 y 3 por el art. 14.58 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:5017849b442e · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
+<!-- hash:72d99b478e6b · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 126.
 1. La sentencia estimará o desestimará parcial o totalmente la cuestión, salvo que faltare algún requisito procesal insubsanable, caso en que la declarará inadmisible.
@@ -116,25 +102,21 @@ Se publicarán también las sentencias firmes que desestimen la cuestión.
 3. Firme la sentencia que resuelva la cuestión de ilegalidad, por el Secretario judicial se comunicará al Juez o Tribunal que la planteó.
 4. Cuando la cuestión de ilegalidad sea de especial trascendencia para el desarrollo de otros procedimientos, será objeto de tramitación y resolución preferente.
 5. La sentencia que resuelva la cuestión de ilegalidad no afectará a la situación jurídica concreta derivada de la sentencia dictada por el Juez o Tribunal que planteó aquélla.
-Se modifica el apartado 3 por el art. 14.59 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 127.
 1. En los casos en que, conforme a las Leyes, la suspensión administrativa de actos o acuerdos de Corporaciones o Entidades públicas deba ir seguida de la impugnación o traslado de aquéllos ante la Jurisdicción Contencioso-administrativa, se procederá conforme a lo dispuesto en este precepto.
 2. En el plazo de los diez días siguientes a la fecha en que se hubiera dictado el acto de suspensión o en el que la Ley establezca, deberá interponerse el recurso contencioso-administrativo mediante escrito fundado, o darse traslado directo del acuerdo suspendido al órgano jurisdiccional, según proceda, acompañando en todo caso copia del citado acto de suspensión.
 3. Interpuesto el recurso o trasladado el acuerdo suspendido, el letrado o letrada de la Administración de Justicia requerirá a la corporación o entidad que lo hubiera dictado para que en el plazo de diez días remita el expediente administrativo en soporte electrónico, alegue lo que estime conveniente en defensa de aquél y notifique a cuantos tuvieran interés legítimo en su mantenimiento o anulación la existencia del procedimiento, a efectos de su comparecencia ante el órgano jurisdiccional en el plazo de diez días.
 4. Recibido el expediente administrativo, el letrado o letrada de la Administración de Justicia lo entregará junto con las actuaciones a los comparecidos en el procedimiento, convocándolos para la celebración de la vista, que se celebrará como mínimo a los diez días de la entrega del expediente.
-Téngase en cuenta que esta modificación de los apartados 3 y 4, establecida por el art. 102.29 del Real Decreto-ley 6/2023, de 19 de diciembre Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: 3. Interpuesto el recurso o trasladado el acuerdo suspendido, el Secretario judicial requerirá a la corporación o entidad que lo hubiera dictado para que en el plazo de diez días remita el expediente administrativo, alegue lo que estime conveniente en defensa de aquél y notifique a cuantos tuvieran interés legítimo en su mantenimiento o anulación la existencia del procedimiento, a efectos de su comparecencia ante el órgano jurisdiccional en el plazo de diez días. 4. Recibido el expediente administrativo, el Secretario judicial lo pondrá de manifiesto junto con las actuaciones a los comparecidos en el procedimiento, convocándolos para la celebración de la vista, que se celebrará como mínimo a los diez días de la puesta de manifiesto del expediente.
 5. El órgano jurisdiccional podrá, motivadamente, sustituir el trámite de vista por el de alegaciones escritas, que se presentarán en el plazo común de los diez días siguientes a la notificación del auto en que así se acuerde. Podrá también abrir un período de prueba, para mejor proveer, por plazo no superior a quince días.
 6. Celebrada la vista o deducidas las alegaciones a que se refieren los apartados anteriores, se dictará sentencia por la que se anule o confirme el acto o acuerdo objeto del recurso, disponiendo lo que proceda en cuanto a la suspensión.
-Se modifican los apartados 3 y 4 por el art. 102.29 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 3 y 4 por el art. 14.60 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 127 bis.
 1. Cuando la Comisión Nacional de los Mercados y la Competencia considere que una disposición, acto, actuación, inactividad o vía de hecho procedente de cualquier Administración pública sea contraria a la libertad de establecimiento o de circulación en los términos previstos en la Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado, podrá presentar el recurso contencioso-administrativo regulado en este Capítulo.
 2. El plazo para interponer el recurso contencioso-administrativo para la garantía de la unidad de mercado será de dos meses conforme a lo previsto en los apartados 1 a 3 del artículo 46. Cuando el recurso se interponga a solicitud de un operador económico el plazo de dos meses se computará desde la presentación de la solicitud ante la Comisión Nacional de los Mercados y la Competencia.
-Se añade por la disposición final 1.3 de la Ley 20/2013, de 9 de diciembre. Ref. BOE-A-2013-12888. Redactado conforme a la corrección de errores publicada en BOE núm. 85, de 8 de abril de 2014. Ref. BOE-A-2014-3716.
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d4f585de7202 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
+<!-- hash:a4163c19e334 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 127 ter.
 1. En el mismo día de la interposición del recurso por la Comisión Nacional de los Mercados y la Competencia en garantía de la unidad de mercado o en el siguiente, el Secretario judicial requerirá con carácter urgente al órgano administrativo correspondiente, acompañando copia del escrito de interposición, para que en el plazo máximo de cinco días a contar desde la recepción del requerimiento remita el expediente acompañado de los informes y datos que se soliciten en el recurso, con apercibimiento de cuanto se establece en el artículo 48.
@@ -156,16 +138,14 @@ El interviniente podrá utilizar los recursos que procedan contra las resolucion
 8. La Sala de lo Contencioso-Administrativo de la Audiencia Nacional acordará la acumulación al promovido por la Comisión Nacional de los Mercados y la Competencia de todo procedimiento que, iniciado por un operador económico ante el mismo u otro órgano jurisdiccional, se dirija frente a la misma disposición o actuación y se funde en la vulneración de la libertad de establecimiento o de circulación conforme a lo previsto en esta Ley.
 9. A todos los efectos, la tramitación de estos recursos tendrá carácter preferente.
 10. El procedimiento para la garantía de la unidad de mercado, en lo no dispuesto en este Capítulo, se regirá por las normas generales de la presente Ley.
-Se modifica el apartado 6 por el art. 7.1 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a7 Se añade por la disposición final 1.3 de la Ley 20/2013, de 9 de diciembre. Ref. BOE-A-2013-12888.
 
 Artículo 127 quáter.
 1. La Comisión Nacional de los Mercados y la Competencia podrá solicitar en su escrito de interposición la suspensión de la disposición, acto o resolución impugnados, así como cualquier otra medida cautelar que asegure la efectividad de la sentencia. La solicitud de esta suspensión tendrá carácter excepcional y solo será solicitada en caso de entender que es imprescindible por la especial relevancia del supuesto para la libertad de establecimiento y circulación.
 2. Solicitada la suspensión de la disposición, acto o resolución impugnados, la misma se tramitará en la forma prevista en el capítulo II del título VI, una vez admitido el recurso y sin exigencia de afianzamiento de los posibles perjuicios de cualquiera naturaleza que pudieran derivarse. La Administración cuya actuación se haya recurrido podrá solicitar el levantamiento de la suspensión durante el plazo de tres meses desde su adopción, siempre que acredite que de su mantenimiento pudiera seguirse una perturbación grave de los intereses generales o de tercero que el tribunal ponderará en forma circunstanciada.
 3. La solicitud de cualquier otra medida cautelar se tramitará en la forma prevista en el Capítulo II del Título VI.
-Se modifican los apartados 1 y 2 por el art. 7.2 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a7 Se declara inconstitucional y nulo el apartado 2, únicamente en su aplicación a actos o disposiciones de las Comunidades Autónomas, por Sentencia del TC 79/2017, de 22 de junio de 2017. Ref. BOE-A-2017-8464 Se añade por la disposición final 1.3 de la Ley 20/2013, de 9 de diciembre. Ref. BOE-A-2013-12888.
 
 ## Ficha `sub_div_007` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:afa8db3b709c · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
+<!-- hash:7f9dd194fce4 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:55.175561 -->
 
 Artículo 127 quinquies.
 1. El procedimiento para la declaración judicial de extinción de un partido político se regirá por lo dispuesto en el artículo 78, con las siguientes especialidades:
@@ -173,4 +153,3 @@ a) En la demanda, deberá especificarse en cuál o cuáles de los motivos recogi
 b) El plazo de dos meses para la presentación de la demanda se contará a partir del día siguiente al vencimiento del plazo señalado en el artículo 12 bis.2 de la misma ley.
 c) Cuando la sentencia declare la extinción del partido, será notificada al registro para que éste proceda a la cancelación de la inscripción.
 2. El Ministerio Fiscal será parte del proceso.
-Se añade por la disposición final 2.2 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.

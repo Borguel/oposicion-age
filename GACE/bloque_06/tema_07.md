@@ -4,14 +4,12 @@
 - Publicado: sí · fichas: 46
 
 ## Ficha `sub_div_005` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:a1988d9eb9af · fuente: - · ingesta: - -->
+<!-- hash:7c56658c4334 · fuente: - · ingesta: - -->
 
 n hay que resaltar, como cambio respecto al PGCP´94, la necesidad de actualizar 
 la valoración de los créditos y partidas a cobrar. No obstante, se ha establecido que los 
 créditos y partidas a cobrar a corto plazo que no tengan un tipo de interés contractual se 
-valorarán por su valor nominal. Las partidas a cobrar a largo plazo que no tengan un tipo de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2878 –
+valorarán por su valor nominal. Las partidas a cobrar a largo plazo que no tengan un tipo de 
 interés contractual se podrán valorar por el nominal y los préstamos concedidos a largo 
 plazo con intereses subvencionados se podrán valorar por el importe entregado, cuando el 
 efecto de la no actualización globalmente considerado sea poco significativo en las cuentas 
@@ -68,9 +66,7 @@ Contabilidad Pública, y mediante una operación de cobertura uno o varios instr
 financieros denominados de cobertura, son designados para cubrir un riesgo 
 específicamente identificado que puede tener impacto en la cuenta del resultado o en el 
 estado de cambios en el patrimonio neto, como consecuencia de variaciones en el valor 
-razonable o en los flujos de efectivo de una o varias partidas cubiertas. La norma recoge los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2879 –
+razonable o en los flujos de efectivo de una o varias partidas cubiertas. La norma recoge los 
 elementos patrimoniales que pueden designarse como instrumentos de cobertura y como 
 partidas cubiertas, así como los requisitos que deben cumplirse para que una cobertura 
 pueda calificarse como cobertura contable, la valoración del instrumento de cobertura y de la 
@@ -95,7 +91,7 @@ estimados con suficiente grado de fiabilidad, los ingresos se reconocerán en el
 ejercicio en base al grado de avance o realización d
 
 ## Ficha `sub_div_006` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:a8ceec66d8dc · fuente: - · ingesta: - -->
+<!-- hash:e191ec4a1850 · fuente: - · ingesta: - -->
 
 l que se den las siguientes 
 condiciones:
@@ -106,9 +102,7 @@ determinado bien o servicio, y
 además, reflejan transacciones de mercado reales y actuales y producidas con regularidad.
 En aquellos elementos para los que no exista un mercado activo, el valor razonable se 
 obtendrá mediante la aplicación de modelos y técnicas de valoración. Entre los modelos y 
-técnicas de valoración se incluye el empleo de transacciones recientes en condiciones de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2891 –
+técnicas de valoración se incluye el empleo de transacciones recientes en condiciones de 
 independencia mutua entre partes interesadas y debidamente informadas, si estuviesen 
 disponibles, referencias al valor razonable de otros activos que son sustancialmente iguales, 
 descuentos de flujos de efectivo, coste de reposición depreciado y modelos generalmente 
@@ -162,9 +156,7 @@ el valor actual del activo manteniendo su potencial del servicio. Se determinar�
 de reposición depreciado.
 7) Costes de venta.
 Son los gastos directamente atribuibles a la venta de un activo en los que la entidad no 
-habría incurrido de no haber tomado la decisión de vender, excluidos los gastos financieros. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2892 –
+habría incurrido de no haber tomado la decisión de vender, excluidos los gastos financieros. 
 Se incluyen los gastos legales necesarios para transferir la propiedad del activo y las 
 comisiones de venta.
 8) Importe recuperable.
@@ -196,14 +188,12 @@ incurrido si la entidad no hubiera realizado la transacción. Entre ellos se inc
 comisiones pagadas a intermediarios, ta
 
 ## Ficha `sub_div_007` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:859b44bcb09e · fuente: - · ingesta: - -->
+<!-- hash:5842d6f5b02f · fuente: - · ingesta: - -->
 
 zo con intereses subvencionados se 
 valorarán por su valor razonable que será igual al valor actual de los flujos de efectivo a 
 pagar, aplicando la tasa de interés a la que la entidad deba liquidar los intereses por 
-aplazamiento o demora en el pago.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2916 –
+aplazamiento o demora en el pago. 
 No obstante, las partidas a pagar a largo plazo sin tipo de interés contractual se podrán 
 valorar por el nominal y los préstamos recibidos a largo plazo con intereses subvencionados 
 se podrán valorar por el importe recibido, cuando el efecto de la no actualización, 
@@ -254,9 +244,7 @@ La entidad dará de baja un pasivo financiero cuando se haya extinguido, esto es
 la obligación que dio origen a dicho pasivo se haya cumplido o cancelado.
 La compra de un pasivo financiero propio implica su baja en cuentas aunque se vaya a 
 recolocar de nuevo, excepto en el caso previsto en el punto 6.3 siguiente.
-6.2 Resultados en la cancelación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2917 –
+6.2 Resultados en la cancelación. 
 La diferencia entre el valor contable del pasivo financiero, o de la parte del mismo, que 
 se haya cancelado o cedido a un tercero y la contraprestación entregada a dicho tercero, en 
 la que se incluirá cualquier activo cedido diferente del efectivo o pasivo asumido, se 
@@ -301,7 +289,7 @@ financiero original, actualizados ambos al tipo de interés efectivo original.
 Se considerará que se ha producido una modificación
 
 ## Ficha `sub_div_008` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:3be4c2d5b01b · fuente: - · ingesta: - -->
+<!-- hash:6e34e7619089 · fuente: - · ingesta: - -->
 
 e cuando el 
 resultado de una transacción puede ser estimado con fiabilidad, considerando el grado de 
@@ -309,9 +297,7 @@ avance o realización de la prestación a la fecha de las cuentas anuales. El re
 transacción puede ser estimado con fiabilidad cuando además de los requisitos generales 
 para el reconocimiento de ingresos se cumplan todos y cada uno de los siguientes:
 a) El grado de avance o realización de la prestación, en la fecha de las cuentas anuales 
-pueda ser medido con fiabilidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2927 –
+pueda ser medido con fiabilidad. 
 b) Los costes ya incurridos en la prestación, así como los que quedan por incurrir hasta 
 completarla, pueden ser medidos con fiabilidad.
 Cuando los servicios se presten a través de un número indeterminado de actos, en un 
@@ -363,9 +349,7 @@ cobrarlas.
 El nacimiento del derecho de cobro se producirá cuando el ente impositor cuente con un 
 título legal ejecutivo con que hacer efectivo dicho derecho de cobro.
 La existencia de tal título ejecutivo, en el caso de multas y sanciones pecuniarias se 
-produce, en cualquiera de los casos siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2928 –
+produce, en cualquiera de los casos siguientes: 
 1. Cuando la legislación reguladora de las mismas establezca la ejecutividad del acto de 
 imposición en el momento de su emisión.
 2. Cuando la legislación reguladora de las mismas establezca la ejecutividad del acto de 
@@ -410,7 +394,7 @@ b) es probable que la entidad tenga que desprenderse de recursos que incorporen
 rendimientos económicos o potencial de servicio para cancelar
 
 ## Ficha `sub_div_009` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:ef05ab3a9eef · fuente: - · ingesta: - -->
+<!-- hash:7802fa441091 · fuente: - · ingesta: - -->
 
 Se imputarán como ingresos del ejercicio en el que se produzca su 
 enajenación, corrección valorativa por deterioro o baja en balance.
@@ -430,9 +414,7 @@ Las transferencias y subvenciones de carácter no monetario o en especie se valo
 por el valor contable de los elementos entregados, en el caso del ente concedente, y por su 
 valor razonable en el momento del reconocimiento, en el caso del ente beneficiario, salvo 
 que, de acuerdo con otra norma de reconocimiento y valoración, se deduzca otra valoración 
-del elemento patrimonial en que se materialice la transferencia o subvención.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2933 –
+del elemento patrimonial en que se materialice la transferencia o subvención. 
 Las subvenciones recibidas por asunción de deudas se valorarán por el valor contable 
 de la deuda en el momento en el que esta es asumida.
 Las subvenciones concedidas por asunción de deudas se valorarán por el valor 
@@ -486,9 +468,7 @@ valor un gasto por subvención.
 En aquellas cesiones de uso a título gratuito en las que la cesión se pacte por un periodo 
 de un año renovable por periodos iguales o no se establezca la duración de la cesión y se 
 reserve el cedente la facultad de revocarla al cierre de cada ejercicio, así como en aquellos 
-casos en los que no exista un instrumento jurídico que regule la cesión o éste no establezca NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2934 –
+casos en los que no exista un instrumento jurídico que regule la cesión o éste no establezca 
 con precisión los términos de la misma, la entidad cesionaria no reconocerá ningún activo y 
 reconocerá, al menos anualmente, un gasto de acuerdo con su naturaleza y un ingreso por 
 subvención en la cuenta de resultados por la mejor estimación del derecho cedido de cada 
@@ -506,7 +486,7 @@ asunción de nuevas competencias por parte de la citada entidad. Por lo que la e
 entidades adscribientes no registrarán u
 
 ## Ficha `sub_div_010` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9b433ba59c18 · fuente: - · ingesta: - -->
+<!-- hash:2e2957ee4664 · fuente: - · ingesta: - -->
 
 , (6933),
 7931, 7932, 7933,b) Deterioro de valor de mercaderías, materias primas y otros aprovisionamientos    
@@ -553,9 +533,7 @@ a) De participaciones en instrumentos de patrimonio
 (6966), (6971)b) Otros    
  III. Resultado de las operaciones financieras (15+16+17+18+19+20)    
  IV. Resultado (Ahorro o desahorro) neto del ejercicio (II+III)    
-* Su signo puede ser positivo o negativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2949 –
+* Su signo puede ser positivo o negativo. 
 1. Estado total de cambios del patrimonio neto
  Notas en 
 memoriaI. Patrimonio 
@@ -617,9 +595,7 @@ Estado de flujos de efectivo
  Notas en 
 memoriaEJ. N EJ. N-1
 I. FLUJOS DE EFECTIVO DE LAS ACTIVIDADES DE GESTIÓN    
-A) Cobros:    NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2950 –
+A) Cobros: 
  Notas en 
 memoriaEJ. N EJ. N-1
 1. Ingresos tributarios y cotizaciones sociales    
@@ -670,7 +646,7 @@ V. EFECTO DE LAS VARIACIONES DE LOS TIPOS DE CAMBIO
 V
 
 ## Ficha `sub_div_011` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:a943466ff16d · fuente: - · ingesta: - -->
+<!-- hash:e04997e6f5a1 · fuente: - · ingesta: - -->
 
 TOTAL        
 b) De los derechos cancelados, con expresión del importe total de las cancelaciones que 
@@ -678,9 +654,7 @@ se hubiesen producido durante el ejercicio, desglosando las mismas según los si
 motivos de cancelación:
 – Cancelaciones por cobros en especie.
 – Cancelaciones por insolvencias.
-– Cancelaciones por prescripción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2964 –
+– Cancelaciones por prescripción. 
 – Cancelaciones por otras causas.
 1. Gestión de los recursos administrados:
 b) De los derechos cancelados.
@@ -739,9 +713,7 @@ reflejar contablemente las operaciones de entregas a cuenta y liquidación de lo
 gestionados, se indicarán:
 – Saldo a 1 de enero, diferenciando el mismo según sea deudor o acreedor.
 – Pagos.
-– Cobros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2965 –
+– Cobros. 
 – Saldo a 31 de diciembre, distinguiendo el mismo según sea deudor o acreedor.
 4. Cuentas corrientes en efectivo:
 CONCEPTO DESCRIPCIÓNSALDO A 1 DE ENEROPAGOS COBROSSALDO A 31 DE DICIEMBRE
@@ -791,9 +763,7 @@ b) De los pagos pendientes de aplicación, expresando:
 – Pagos pendientes de aplicación a 1 de enero.
 – Modificaciones al saldo inicial.
 – Pagos realizados durante el ejercicio.
-– Total pagos pendientes de aplicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2966 –
+– Total pagos pendientes de aplicación. 
 – Pagos aplicados durante el ejercicio.
 – Pagos pendientes de aplicación a 31 de diciembre.
 1. Estado de deudores no presupuestarios:
@@ -815,13 +785,11 @@ EN EL EJERCICIOACREEDORES PENDIENTES
 PAGO A 31 DICIEMBRE
 
 ## Ficha `sub_div_012` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:0694c19d6dc5 · fuente: - · ingesta: - -->
+<!-- hash:efab2c6fd468 · fuente: - · ingesta: - -->
 
 b) Reclasificación.
 Si, de conformidad con lo establecido en el apartado 9 de la norma de reconocimiento y 
-valoración n.º 8, «Activos Financieros», la entidad hubiese reclasificado durante el ejercicio NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2958 –
+valoración n.º 8, «Activos Financieros», la entidad hubiese reclasificado durante el ejercicio 
 un activo financiero, de forma que este pase a valorarse al coste o al coste amortizado en 
 lugar de a valor razonable, o viceversa, informará sobre:
 – Importe reclasificado de cada una de estas categorías; y
@@ -872,9 +840,7 @@ distribución entre activos a tipo de interés fijo y a tipo variable, en térmi
 porcentuales, según el siguiente formato:
 Clases de activos financierosTipo de interés
 A tipo interés fijo A tipo interés variable Total
-Valores representativos de la deuda    NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2959 –
+Valores representativos de la deuda 
 Clases de activos financierosTipo de interés
 A tipo interés fijo A tipo interés variable Total
 Otros activos financieros    
@@ -974,25 +940,21 @@ Deudas a coste
 amortizado              
 Deudas a valor 
 razonable              
-Total               NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2960 –
+Total 
 2. Líneas de crédito. Para cada línea de crédito se informará del importe disponible, 
 indicando también el límite concedido, la parte dispuesta, y la comisión, en porcentaje, sobre 
 la parte no dispuesta, según el siguiente formato:
 IDENTIFICACIÓN LÍMITE CONCEDIDO DISPUESTO DISPONIBLE COMISIÓN S/NO DISPUESTO
 
 ## Ficha `sub_div_013` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:8ff3696d449f · fuente: - · ingesta: - -->
+<!-- hash:007688a40f6c · fuente: - · ingesta: - -->
 
 b) Devoluciones de ingresos.
 Información sobre:
 – Devoluciones pendientes de pago a 1 de enero.
 – Modificaciones al saldo inicial y anulaciones de devoluciones acordadas en ejercicios 
 anteriores.
-– Devoluciones reconocidas durante el ejercicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2969 –
+– Devoluciones reconocidas durante el ejercicio. 
 – Total de devoluciones.
 – Prescripciones.
 – Pagos realizados en el ejercicio.
@@ -1055,9 +1017,7 @@ c) Derechos cancelados con indicación de:
 d) Antigüedad de los derechos presupuestarios pendientes de cobro.
 Información sobre la antigüedad de los derechos de presupuestos cerrados que estén 
 pendientes de cobro a fin de ejercicio, indicando para cada aplicación presupuestaria:
-– Código y descripción de la aplicación presupuestaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2970 –
+– Código y descripción de la aplicación presupuestaria. 
 – Importe pendiente de cobro de los derechos reconocidos en cada uno de los cinco 
 ejercicios anteriores al que se refieren las cuentas anuales.
 – Importe pendiente de cobro de los derechos reconocidos en los restantes ejercicios.
@@ -1110,9 +1070,7 @@ c) ACTIVOS FINANCIEROS
 d) PASIVOS FINANCIEROS    
 2. TOTAL VARIACIÓN OPERACIONES FINANCIERAS (c+d)    
 TOTAL (1+2)    
-23.3 Compromisos de gasto con cargo a presupuestos de ejercicios posteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2971 –
+23.3 Compromisos de gasto con cargo a presupuestos de ejercicios posteriores. 
 1. Información sobre los compromisos de gasto adquiridos durante el ejercicio, así como 
 en los precedentes, imputables a presupuestos de ejercicios sucesivos, con indicación de su 
 descripción, importe y año al que se refieran.
@@ -1136,7 +1094,7 @@ PENDIENTES
 DE COBRO SOLICITADO CONCEDIDO
 
 ## Ficha `sub_div_015` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9ef1be22f03b · fuente: - · ingesta: - -->
+<!-- hash:1615748fffe8 · fuente: - · ingesta: - -->
 
 ientes de liquidar.
  454. Devolución de ingresos por recursos de otros entes públicos.
@@ -1174,9 +1132,7 @@ ientes de liquidar.
   4769. Otros organismos de Previsión Social, acreedores.
  477. Hacienda Pública, IVA repercutido.
   4770. IVA repercutido.
-  4777. IGIC repercutido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2987 –
+  4777. IGIC repercutido. 
 48.AJUSTES POR PERIODIFICACIÓN.
  480. Gastos anticipados.
  485. Ingresos anticipados.
@@ -1235,9 +1191,7 @@ ASOCIADAS.
  530. Participaciones a corto plazo en entidades del grupo, multigrupo y asociadas. 
   5301. Participaciones a corto plazo en sociedades del grupo.
   5302. Participaciones a corto plazo en sociedades controladas conjuntamente.
-  5303. Participaciones a corto plazo en sociedades asociadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2988 –
+  5303. Participaciones a corto plazo en sociedades asociadas. 
  531. Valores representativos de deuda a corto plazo de entidades del grupo, multigrupo y asociadas.
   5310. Valores representativos de deuda a corto plazo de entidades del grupo, multigrupo y asociadas 
 mantenidos a vencimiento.
@@ -1267,7 +1221,7 @@ multigrupo y asociadas.
  543. Activos por derivados financieros a corto plazo
 
 ## Ficha `sub_div_016` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:37800be1db5e · fuente: - · ingesta: - -->
+<!-- hash:cd176a495c39 · fuente: - · ingesta: - -->
 
 DOS O ADQUIRIDOS PARA OTRAS ENTIDADES.
  700. Ventas de mercaderías.
@@ -1288,9 +1242,7 @@ DOS O ADQUIRIDOS PARA OTRAS ENTIDADES.
  708. Devoluciones de ventas y operaciones similares.
   7080. Devoluciones de ventas de mercaderías.
   7081. Devoluciones de ventas de productos terminados.
-  7082. Devoluciones de ventas de productos semiterminados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2993 –
+  7082. Devoluciones de ventas de productos semiterminados. 
   7083. Devoluciones de ventas de subproductos y residuos.
   7084. Devoluciones de ventas de envases y embalajes.
  709. «Rappels» sobre ventas.
@@ -1351,9 +1303,7 @@ imputadas al resultado del ejercicio por enajenación o baja.
   75310. De la entidad o entidades propietarias.
   75311. Del resto de entidades.
  754. Subvenciones para activos corrientes y gastos imputadas al ejercicio.
-  7540. De la entidad o entidades propietarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2994 –
+  7540. De la entidad o entidades propietarias. 
   7541. Del resto de entidades.
  755. Subvenciones para gastos financieros del ejercicio.
   7550. De la entidad o entidades propietarias.
@@ -1398,7 +1348,7 @@ amortizado.
 OR
 
 ## Ficha `sub_div_017` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:3f47f9381f5e · fuente: - · ingesta: - -->
+<!-- hash:025cd5182123 · fuente: - · ingesta: - -->
 
 DINARIA E INGRESOS EXCEPCIONALES.
  770. Beneficios procedentes del inmovilizado intangible.
@@ -1421,9 +1371,7 @@ DINARIA E INGRESOS EXCEPCIONALES.
 79. EXCESOS Y APLICACIONES DE PROVISIONES Y DE PÉRDIDAS POR DETERIORO.
  790. Reversión del deterioro del inmovilizado intangible.
   7903. Reversión del deterioro de propiedad industrial e intelectual.
-  7906. Reversión del deterioro de aplicaciones informáticas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2995 –
+  7906. Reversión del deterioro de aplicaciones informáticas. 
   7907. Reversión del deterioro de inversiones sobre activos utilizados en régimen de arrendamiento o 
 cedidos.
   7909. Reversión del deterioro de otro inmovilizado intangible.
@@ -1483,9 +1431,7 @@ bajas.
  823 . Imputación de beneficios en la valoración del inmovilizado no financiero.
 84. IMPUTACIÓN DE SUBVENCIONES.
  840. Imputación de subvenciones para la financiación del inmovilizado no financiero y de activos en 
-estado de venta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2996 –
+estado de venta. 
   8400. De la entidad o entidades propietarias.
   8401. Del resto de entidades.
  841. Imputación de subvenciones para la financiación de activos corrientes y gastos.
@@ -1526,7 +1472,7 @@ estado de venta.
   942
 
 ## Ficha `sub_div_018` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:27237eda152e · fuente: - · ingesta: - -->
+<!-- hash:c44051079e28 · fuente: - · ingesta: - -->
 
 0. De la entidad o entidades propietarias.
   9421. Del resto de entidades.
@@ -1537,9 +1483,7 @@ Y ASOCIADAS CON AJUSTES VALORATIVOS NEGATIVOS PREVIOS.
  991. Recuperación de ajustes valorativos negativos previos, entidades del 
 grupo, multigrupo y asociadas.
  993. Imputación por deterioro de ajustes valorativos negativos previos, 
-entidades del grupo, multigrupo y asociadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2997 –
+entidades del grupo, multigrupo y asociadas. 
 GRUPO 0
 Cuentas de control presupuestario
 00. DE CONTROL PRESUPUESTARIO. EJERCICIO CORRIENTE.
@@ -1591,9 +1535,7 @@ a un año.
    1005. Otras devoluciones.
 100. Patrimonio.
 Cuenta representativa del valor de los bienes y derechos aportados por la entidad o 
-entidades propietarias de la entidad contable, ya sea como aportación patrimonial inicial NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2998 –
+entidades propietarias de la entidad contable, ya sea como aportación patrimonial inicial 
 directa, así como consecuencia de posteriores ampliaciones de la misma por la asunción de 
 nuevas competencias. Se incluyen también en esta cuenta las adscripciones de bienes al 
 sujeto contable para su explotación o utilización, procedentes, de la entidad o entidades 
@@ -1642,9 +1584,7 @@ b) Se cargará:
 b.1) Con abono a la cuenta 129, «Resultado del ejercicio», por los resultados negativos.
 b.2) Con abono a la cuenta 418, «Acreedores por devolución de ingresos y otras 
 minoraciones», por los acuerdos de devolución de ingresos presupuestarios de ejercicios 
-anteriores que sean consecuencia de errores en las liquidaciones practicadas de ingresos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2999 –
+anteriores que sean consecuencia de errores en las liquidaciones practicadas de ingresos 
 económicos de importe significativo; los acuerdos de devolución anteriores cuyo importe sea 
 poco significativo se podrán imputar a la cuenta que corresponda por naturaleza.
 b.3) Con abono a la cuenta 434, «Derechos anulados de presupuestos cerrados», por 
@@ -1655,7 +1595,7 @@ significativo la anulación podrá imputarse a la cuenta que corresponda por nat
 b.4) Con abono a la cuenta 401, «A
 
 ## Ficha `sub_div_019` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:d1b7fc3cd011 · fuente: - · ingesta: - -->
+<!-- hash:b7694f6a62da · fuente: - · ingesta: - -->
 
 derechos por cobros en especie.
 a.2) La cuenta 667, «Pérdidas de créditos incobrables», en el caso de cancelación por 
@@ -1693,9 +1633,7 @@ a cobrar».
 Su movimiento es el siguiente:
 a) Se cargará con abono a:
 a.1) La cuenta 477, «Hacienda Pública, IVA repercutido», a través de sus divisionarias, 
-por el importe del IVA repercutido en la entrega de bienes o prestación de servicios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3049 –
+por el importe del IVA repercutido en la entrega de bienes o prestación de servicios. 
 a.2) La cuenta 477, «Hacienda Pública, IVA repercutido», a través de sus divisionarias, 
 en asiento de signo negativo, por el importe del IVA repercutido correspondiente a 
 operaciones anuladas.
@@ -1746,9 +1684,7 @@ derechos, de acuerdo con lo establecido en las normas de elaboración de las cue
 anuales.
 Figurará en el activo corriente del balance, en el epígrafe III, «Deudores y otras cuentas 
 a cobrar», salvo la subcuenta 4432, «Inversiones financieras en entidades del grupo, 
-multigrupo y asociadas» que figurará en el epígrafe IV, «Inversiones financieras a corto plazo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3050 –
+multigrupo y asociadas» que figurará en el epígrafe IV, «Inversiones financieras a corto plazo 
 en entidades del grupo, multigrupo y asociadas», y la subcuenta 4433, «Otras inversiones 
 financieras», que figurará en el epígrafe V, «Inversiones financieras a corto plazo».
 Su movimiento es el siguiente:
@@ -1776,7 +1712,7 @@ correspondiente de los subgrupos 72, «Impuestos directos y cotizaciones sociale
 b) Se
 
 ## Ficha `sub_div_020` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:e9711fa824b9 · fuente: - · ingesta: - -->
+<!-- hash:e4e6f65dca51 · fuente: - · ingesta: - -->
 
 enta 454, «Devolución de ingresos por recursos de otros entes públicos», por 
 la anulación de derechos por devolución de ingresos a través de su divisionaria 4519, 
@@ -1797,9 +1733,7 @@ Es la contrapartida de la cuenta 450, «Deudores por derechos reconocidos de rec
 de otros entes públicos».
 Figurará en el pasivo corriente del balance, en el epígrafe IV, «Acreedores y otras 
 cuentas a pagar».
-Su movimiento es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3053 –
+Su movimiento es el siguiente: 
 a) Se abonará con cargo a la cuenta 450, «Deudores por derechos reconocidos de 
 recursos de otros entes públicos», por el reconocimiento de los derechos a cobrar.
 b) Se cargará con abono a:
@@ -1850,9 +1784,7 @@ a) Se cargará con abono a la subcuenta 4519, «Derechos anulados por recursos d
 otros entes públicos. Por devolución de ingresos», por la anulación de derechos reconocidos 
 por devolución de ingresos. Este asiento es simultáneo al de la realización del pago.
 b) Se abonará con cargo a idéntica contrapartida, por su saldo, a la regularización en fin 
-de ejercicio de las devoluciones de ingresos realizadas durante el mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3054 –
+de ejercicio de las devoluciones de ingresos realizadas durante el mismo. 
 Su saldo deudor, antes de la regularización, recogerá las devoluciones de ingresos 
 efectuadas durante el ejercicio.
 455. Entes públicos, por devolución de ingresos pendientes de pago.
@@ -1887,7 +1819,7 @@ b.1) La cuenta 453, «Entes públicos, por ingresos pendientes de liquidar», po
 de la recaudación anual obtenida, es decir, el saldo que en fin de eje
 
 ## Ficha `sub_div_021` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:c244bdf74832 · fuente: - · ingesta: - -->
+<!-- hash:8b6247df97bf · fuente: - · ingesta: - -->
 
 rcicio presente dicha 
 cuenta 453, para los recursos correspondientes a entes públicos a los que se efectúan 
@@ -1908,9 +1840,7 @@ pendientes de pago», cuando se dicte el acuerdo de devolución de ingresos.
 b) Se cargará con abono a cuentas del subgrupo 57, «Efectivo y activos líquidos 
 equivalentes», por las devoluciones pagadas.
 La suma de su haber indicará el total de obligaciones reconocidas por devoluciones de 
-recursos de otros entes públicos, es decir, el total de acuerdos de devolución dictados en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3055 –
+recursos de otros entes públicos, es decir, el total de acuerdos de devolución dictados en el 
 ejercicio más aquellos que, dictados en ejercicios anteriores, se encontraban pendientes de 
 pago al comienzo del mismo. La de su debe, las devoluciones efectuadas.
 Su saldo, acreedor, recogerá el importe de las obligaciones pendientes por devolución de 
@@ -1958,9 +1888,7 @@ recursos de otros entes públicos.
 477. Hacienda Pública, IVA repercutido.
 4770. IVA repercutido.
 4777. IGIC repercutido.
-470. Hacienda Pública, deudor por diversos conceptos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3056 –
+470. Hacienda Pública, deudor por diversos conceptos. 
 Cuenta que presenta la posición deudora de la Hacienda Pública frente a la entidad, 
 como consecuencia de la liquidación de IVA u otras causas.
 Figurará en el activo corriente del balance, en el epígrafe III, «Deudores y otras cuentas 
@@ -2011,14 +1939,13 @@ aplicación», según proceda.
 IVA devengado con motivo de la adquisición de bienes y servicios y de otras operaciones 
 comprendidas en los correspondientes textos legales, que tenga carácter deducible.
 Figurará en el activo corriente del balance, en el epígrafe III, «Deudores y otras cuentas 
-a cobrar».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+a cobrar». 
 § 71  Plan General de Contabilidad Públi
 
 ## Ficha `sub_div_022` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:0a717ec42af2 · fuente: - · ingesta: - -->
+<!-- hash:3539695db063 · fuente: - · ingesta: - -->
 
 ca
-– 3057 –
 Funcionará a través de sus divisionarias.
 El contenido y movimiento de las subcuentas que comprende es el siguiente:
 4720. IVA soportado.
@@ -2068,9 +1995,7 @@ cargo a la subcuenta 4770, «IVA repercutido».
 b) Se cargará, cuando se efectúe el pago, con abono a cuentas del subgrupo 57, 
 «Efectivo y activos líquidos equivalentes».
 Su saldo, acreedor, recogerá el importe de las liquidaciones positivas pendientes de 
-ingreso en la Hacienda Pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3058 –
+ingreso en la Hacienda Pública. 
 4751. Hacienda Pública, acreedor por retenciones practicadas.
 Importe de las retenciones tributarias efectuadas pendientes de pago a la Hacienda 
 Pública.
@@ -2119,9 +2044,7 @@ Funcionará a través de sus divisionarias.
 El contenido y movimiento de las subcuentas que comprende es el siguiente:
 4770. IVA repercutido.
 IVA devengado con motivo de la entrega de bienes o de la prestación de servicios y de 
-otras operaciones comprendidas en el texto legal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3059 –
+otras operaciones comprendidas en el texto legal. 
 a) Se abonará con cargo a:
 a.1) La cuenta 440, «Deudores por IVA repercutido», por el importe del IVA repercutido 
 cuando se devengue el impuesto.
@@ -2137,7 +2060,7 @@ del mismo se abonará a la subcuenta 4750, «Hacienda Pública, acreedor por IVA
 4777. IGIC reper
 
 ## Ficha `sub_div_023` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:163ce6501c35 · fuente: - · ingesta: - -->
+<!-- hash:ffd42f566f65 · fuente: - · ingesta: - -->
 
 olución de ingresos y otras 
 minoraciones», en el momento en el que se dicte el acuerdo de devolución.
@@ -2181,9 +2104,7 @@ Se abonarán, por el importe de la transacción, con cargo a cuentas del subgrup
 Recoge los ingresos derivados de la prestación de servicios en régimen de derecho 
 privado, excluyéndose, por tanto, aquellos cuya contraprestación esté constituida por una 
 tasa o un precio público, que figurarán en el subgrupo 74, «Tasas, precios públicos y 
-contribuciones especiales».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3104 –
+contribuciones especiales». 
 Su movimiento es análogo al señalado para la cuenta 700, «Ventas de mercaderías».
 706. Descuentos sobre ventas por pronto pago.
 Descuentos y asimilados que conceda la entidad a sus deudores por pronto pago, no 
@@ -2234,9 +2155,7 @@ similares concedidos, con abono a la cuenta 435, «Deudores por operaciones come
 Presupuesto corriente», o en su caso, a la cuenta 436, «Deudores por operaciones 
 comerciales. Presupuestos cerrados». Si las ventas devueltas hubieran sido cobradas, se 
 cargará esta cuenta con abono, generalmente, a la cuenta 405, «Acreedores por 
-operaciones comerciales. Presupuesto corriente».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3105 –
+operaciones comerciales. Presupuesto corriente». 
 b) Se abonará, por su saldo, al cierre del ejercicio, con cargo a la cuenta 129, 
 «Resultado del ejercicio».
 709. «Rappels» sobre ventas.
@@ -2259,7 +2178,7 @@ Variación de existencias de…
 Cuentas destinadas a registrar, al cierre de ejercicio, las variaci
 
 ## Ficha `sub_div_024` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:cf73c88651c1 · fuente: - · ingesta: - -->
+<!-- hash:5ec781072233 · fuente: - · ingesta: - -->
 
 ereses de valores representativos de deuda de entidades que no sean del grupo, 
 multigrupo y asociadas, devengados a favor de la entidad en el ejercicio, incluidos los 
@@ -2307,9 +2226,7 @@ El contenido y movimiento de las subcuentas que comprende es el siguiente:
 7640. Beneficios en activos financieros a valor razonable con cambios en resultados.
 Se abonará por el aumento en el valor razonable de los activos financieros con cargo a 
 la subcuenta 5401, «Inversiones en instrumentos de patrimonio a valor razonable con 
-cambios en resultados».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3111 –
+cambios en resultados». 
 Asimismo, en el caso previsto en el primer párrafo del apartado 5.2.1. de la norma de 
 reconocimiento y valoración 10.ª «Coberturas contables», se abonará por el aumento en el 
 valor razonable de los activos cubiertos con cargo a la cuenta representativa de dichos 
@@ -2362,7 +2279,7 @@ préstamos recibidos y otros conceptos», y 54, «Inversiones financieras a cort
 asociadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN
 
 ## Ficha `sub_div_025` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:872df54c0ea8 · fuente: - · ingesta: - -->
+<!-- hash:d0b29778790e · fuente: - · ingesta: - -->
 
 ones entre las existencias 
 finales y las iniciales, correspondientes a los subgrupos 33, «Producción en curso», 34, 
@@ -2394,9 +2311,7 @@ El movimiento de las cuentas de este subgrupo es el siguiente:
 a) Se abonarán, por el importe de los impuestos liquidados o las cotizaciones sociales 
 liquidadas, con cargo a la cuenta 430 «Deudores por derechos reconocidos. Presupuesto de 
 ingresos corriente», y por las devengadas, en su caso, a la cuenta 445, «Impuestos 
-devengados pendientes de liquidar».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3106 –
+devengados pendientes de liquidar». 
 b) Se cargarán con abono a la cuenta 585, «Provisión a corto plazo para devolución de 
 ingresos», al cierre del ejercicio, por las devoluciones previstas no reconocidas.
 720 /…/ 727.
@@ -2442,9 +2357,7 @@ El movimiento de las cuentas de este subgrupo es el siguiente:
 Se abonarán, por el importe de la tasa, precio público o contribución especial, según 
 proceda, con cargo a la cuenta 430, «Deudores por derechos reconocidos. Presupuesto de 
 ingresos corriente».
-740. Tasas por prestación de servicios o realización de actividades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3107 –
+740. Tasas por prestación de servicios o realización de actividades. 
 Ingresos de derecho público y de carácter tributario que se exigen como consecuencia 
 de la prestación de servicios o realización de actividades por la entidad.
 741. Precios públicos por prestación de servicios o realización de actividades.
@@ -2487,7 +2400,7 @@ estado de venta imputadas al resultado del ejercicio por enajenación o baja.
 7551. Del resto de entidad
 
 ## Ficha `sub_div_026` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:4241fb182fb8 · fuente: - · ingesta: - -->
+<!-- hash:43ea00967474 · fuente: - · ingesta: - -->
 
 00. Alquiler de viviendas
 
@@ -2509,11 +2422,7 @@ estado de venta imputadas al resultado del ejercicio por enajenación o baja.
 
 559. Otras concesiones y aprovechamientos
 
-59. Otros ingresos patrimonialesNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3294 –
+59. Otros ingresos patrimoniales 
 
 591. Beneficios por realización de inversiones financieras
 
@@ -2603,11 +2512,7 @@ Sector Público
 
 801. Enajenación de deuda del Sector Público a largo plazo
 
-81. Enajenación de obligaciones y bonos de fuera del Sector PúblicoNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3295 –
+81. Enajenación de obligaciones y bonos de fuera del Sector Público 
 
 810. Enajenación de obligaciones y bonos de fuera del Sector Público a corto plazo
 
@@ -2693,11 +2598,7 @@ Público
 
 95. Beneficio por acuñación de moneda
 
-950. Beneficio por acuñación de monedaNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3296 –
+950. Beneficio por acuñación de moneda 
 
 ANEXO II
 
@@ -2792,7 +2693,7 @@ Clasificación económica del presupuesto de gastos
 03. Otros complementos
 
 ## Ficha `sub_div_027` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:eb3623f8f408 · fuente: - · ingesta: - -->
+<!-- hash:05eb0589e5e7 · fuente: - · ingesta: - -->
 
 01. Sobre cerveza
 
@@ -2844,11 +2745,7 @@ extranjeros
 
 304. Tasas de expedición D.N.I. y Pasaportes
 
-01. D.N.I.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3291 –
+01. D.N.I. 
 
 02. Pasaportes
 
@@ -2948,11 +2845,7 @@ Unión Europea
 
 392. Diferencias de cambio
 
-393. Diferencias entre los valores de reembolso y emisiónNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3292 –
+393. Diferencias entre los valores de reembolso y emisión 
 
 394. Reintegros de cantidades abonadas a los trabajadores por cuenta de las empresas
 
@@ -3046,11 +2939,7 @@ Sector Público
 
 504. De sociedades, Entidades Públicas Empresariales, Fundaciones y resto de entes
 
-del Sector PúblicoNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 78  Códigos que definen la clasificación económica
-
-– 3293 –
+del Sector Público 
 
 505. De Comunidades Autónomas
 
@@ -3127,7 +3016,7 @@ del Sector Público
 540. Alquiler y productos de inmuebles
 
 ## Ficha `sub_div_028` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:2134d3e3c4ea · fuente: - · ingesta: - -->
+<!-- hash:b9b898321bc4 · fuente: - · ingesta: - -->
 
 Artículo 13.  Sobre la producción y almacenamiento de energía eléctrica y combustible.
 Recoge los ingresos derivados de los impuestos que gravan la realización de actividades 
@@ -3175,9 +3064,7 @@ adquisiciones intracomunitarias de bienes y las importaciones de bienes.
 • Subconcepto 00. IVA sobre importaciones.
 Ingresos de esta naturaleza derivados de importaciones de bienes, así como de 
 operaciones asimiladas a la importación.
-• Subconcepto 01. IVA sobre operaciones interiores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3306 –
+• Subconcepto 01. IVA sobre operaciones interiores. 
 Ingresos de esta naturaleza derivados de operaciones interiores y de las adquisiciones 
 intracomunitarias de bienes.
 Comprende, entre otros, los ingresos y devoluciones realizados por:
@@ -3220,7 +3107,7 @@ alcoholes obtenidos por destilación o fermentación.
 • Subconcepto 99. Otros.
 
 ## Ficha `sub_div_029` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:addec537a6d1 · fuente: - · ingesta: - -->
+<!-- hash:6c9b243aaece · fuente: - · ingesta: - -->
 
 Artículo 10.  Sobre la renta.
 Se incluyen los ingresos derivados de impuestos que gravan la renta, así como los que 
@@ -3265,9 +3152,7 @@ Recoge los ingresos derivados de impuestos que gravan la renta obtenida en terri
 español por las personas físicas y entidades no residentes en el mismo.
 • Subconcepto 00. Impuesto sobre la Renta de no residentes.
 Recoge los ingresos derivados del Impuesto sobre la Renta de no residentes.
-Comprende, entre otros, los derivados de:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3304 –
+Comprende, entre otros, los derivados de: 
 – Retenciones de capital mobiliario, netas de las devoluciones por retenciones sobre 
 intereses de la Deuda Pública abonados a no residentes.
 – Retenciones por arrendamientos de inmuebles urbanos.
@@ -3313,12 +3198,10 @@ Ingresos derivados de las aportaciones por la contingencia de desempleo.
 Ingresos derivados de las aportaciones para formación profesional.
 • Subconcepto 02. Cuotas empresariales al Fondo de Garantía Salarial.
 Ingresos derivados de las aportaciones de los empleadores al Fondo de Garantía 
-Salarial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3305 –
+Salarial.
 
 ## Ficha `sub_div_030` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:d3b672df2ec2 · fuente: - · ingesta: - -->
+<!-- hash:fb700418c7d0 · fuente: - · ingesta: - -->
 
 Artículo 23.  Sobre tráfico exterior.
 Ingresos derivados de impuestos que se perciben con ocasión del tráfico exterior de 
@@ -3327,9 +3210,7 @@ bien para equiparar las extranjeras a las nacionales en cuanto a la imposición 
 indirecta que éstas soportan.
 Concepto 230. Derechos de aduana y exacciones de efecto equivalente establecidos 
 para la importación o exportación de mercancías.
-En esta rúbrica se recogen los ingresos derivados de:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3307 –
+En esta rúbrica se recogen los ingresos derivados de: 
 – La aplicación de derechos de importación y exportación o exacciones de efecto 
 equivalente contenidas en el Arancel Aduanero Común distinto de los contemplados en el 
 concepto 231 «Exacciones reguladoras y otros gravámenes agrícolas».
@@ -3379,9 +3260,7 @@ promocionales, de ámbito estatal.
 Concepto 289. Otros impuestos indirectos.
 Se aplicarán a este concepto:
 – La recaudación correspondiente a los impuestos indirectos no incluidos en los 
-conceptos anteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3308 –
+conceptos anteriores. 
 – Actas de inspección.
 – Sanciones, intereses de demora y recargos asociados al principal de la deuda tributaria 
 en los casos en que sean procedentes.
@@ -3404,7 +3283,7 @@ corrientes; diferencias de cambio producidas al amortizar la deuda emitida en mo
 extranjera; diferencias entre los valores de reembolso y de emisión, y otros.
 
 ## Ficha `sub_div_031` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:8dd7dcc8b915 · fuente: - · ingesta: - -->
+<!-- hash:f753437f10fc · fuente: - · ingesta: - -->
 
 Artículo 45.  De comunidades autónomas.
 Transferencias corrientes a recibir de comunidades autónomas.
@@ -3420,9 +3299,7 @@ Concepto 459. Otras transferencias corrientes.
 Transferencias corrientes no incluidas en los conceptos anteriores.
 
 Artículo 46.  De entidades locales.
-Transferencias corrientes a percibir de las entidades locales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3313 –
+Transferencias corrientes a percibir de las entidades locales. 
 Concepto 460. De ayuntamientos.
 Transferencias corrientes provenientes de ayuntamientos.
 Concepto 461. De diputaciones y cabildos insulares.
@@ -3468,9 +3345,7 @@ entes del sector público.
 Comprende los ingresos por intereses de títulos y valores emitidos por sociedades 
 mercantiles, entidades públicas empresariales, fundaciones y resto de entes del sector 
 público estatal.
-Concepto 505. De comunidades autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3314 –
+Concepto 505. De comunidades autónomas. 
 Comprende los ingresos por intereses de títulos y valores emitidos por comunidades 
 autónomas.
 Concepto 506. De entidades locales.
@@ -3513,9 +3388,7 @@ Intereses a percibir por anticipos y préstamos concedidos al exterior.
 
 Artículo 52.  Intereses de depósitos.
 Intereses que devenguen los depósitos efectuados por los diversos agentes.
-Concepto 520. Intereses de cuentas bancarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3315 –
+Concepto 520. Intereses de cuentas bancarias. 
 Intereses a percibir procedentes de depósitos en cuentas bancarias.
 • Subconcepto 00. Intereses de las consignaciones judiciales.
 • Subconcepto 09.–Intereses de la cuenta del Tesoro en el Banco de España.
@@ -3525,7 +3398,7 @@ Concepto 529. Intereses de otros depósitos.
 Intereses a percibir procedentes de otros depósitos distintos de los anteriores.
 
 ## Ficha `sub_div_032` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:bef0506023a1 · fuente: - · ingesta: - -->
+<!-- hash:d1efc59a3d2e · fuente: - · ingesta: - -->
 
 Artículo 30.  Tasas.
 Ingresos de las tasas exigidas por el Estado y resto de entes públicos, como 
@@ -3558,9 +3431,7 @@ navegación aérea.
 • Subconcepto 06. Tasa de Regularización Catastral
 • Subconcepto 07. Control sanidad exterior carnes y productos de origen animal de 
 países no comunitarios.
-• Subconcepto 08. Derechos de examen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3309 –
+• Subconcepto 08. Derechos de examen. 
 • Subconcepto 11. Tasa por la gestión administrativa del juego (D.T. 1.ª de la 
 Ley 13/2011)
 • Subconcepto 99. Otras.
@@ -3606,9 +3477,7 @@ Ingresos derivados de la venta de folletos, libros, revistas, anuncios, etc.
 Concepto 332. Venta de fotocopias y otros productos de reprografía.
 Ingresos derivados del precio pagado por los trabajos de reprografía realizados para 
 terceros (fotocopias, encuadernación, reproducción, etc.).
-Concepto 333. Venta de medicamentos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3310 –
+Concepto 333. Venta de medicamentos. 
 Ingresos derivados de la venta de medicamentos debidamente registrados de acuerdo 
 con la normativa legal vigente en cada momento, suministrados por un proveedor y 
 destinados a su aplicación a los pacientes sin transformación alguna del producto.
@@ -3626,7 +3495,7 @@ Se incluyen en este concepto los ingresos derivados de la venta de géneros aban
 en las aduanas.
 
 ## Ficha `sub_div_033` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:1eca8b22dcc7 · fuente: - · ingesta: - -->
+<!-- hash:dc12374ca5f6 · fuente: - · ingesta: - -->
 
 Artículo 53.  Dividendos y participaciones en beneficios.
 Recursos procedentes de dividendos y participaciones en beneficios derivados de 
@@ -3666,9 +3535,7 @@ Todos aquellos ingresos derivados de inmuebles no comprendidos en los subconcept
 anteriores.
 Concepto 541. Arrendamientos de fincas rústicas.
 Ingresos de esta naturaleza derivados del arrendamiento de fincas rústicas.
-Concepto 549. Otras rentas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3316 –
+Concepto 549. Otras rentas. 
 Incluye aquellas rentas obtenidas de bienes inmuebles que no puedan aplicarse a los 
 conceptos anteriores.
 
@@ -3713,9 +3580,7 @@ clasificación económica.
 Artículo 60.  De terrenos.
 Comprende los ingresos derivados de la venta de solares, fincas rústicas y otros 
 terrenos.
-Concepto 600. Venta de solares.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3317 –
+Concepto 600. Venta de solares. 
 Ingresos derivados de la venta de solares sin edificar.
 Concepto 601. Venta de fincas rústicas.
 Ingresos derivados de la venta de fincas rústicas.
@@ -3728,7 +3593,7 @@ Ingresos derivados de la enajenación de inversiones reales no comprendidas en e
 artículo anterior.
 
 ## Ficha `sub_div_034` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:6a63debd9a7f · fuente: - · ingesta: - -->
+<!-- hash:b83c7e61d5d6 · fuente: - · ingesta: - -->
 
 Artículo 80.  Enajenación de deuda del sector público.
 Comprende los ingresos procedentes de la venta de todo tipo de deuda del sector 
@@ -3752,9 +3617,7 @@ con vencimiento no superior a 12 meses.
 Concepto 811. Enajenación de obligaciones y bonos de fuera del sector público a largo 
 plazo.
 Comprende los ingresos obtenidos por enajenación de deuda fuera del sector público, 
-con vencimiento superior a 12 meses.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3320 –
+con vencimiento superior a 12 meses. 
 
 Artículo 82.  Reintegros de préstamos concedidos al sector público.
 Comprende los recursos obtenidos por reintegro de préstamos o anticipos, concedidos al 
@@ -3802,9 +3665,7 @@ Concepto 851. Devolución de acciones y aportaciones realizadas a instituciones
 financieras internacionales.
 Recoge los ingresos procedentes de devolución de las acciones y participaciones 
 realizadas a organismos internacionales.
-Concepto 852. Otras enajenaciones o devoluciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3321 –
+Concepto 852. Otras enajenaciones o devoluciones. 
 
 Artículo 86.  Enajenación de acciones y participaciones de fuera del sector público.
 Recoge lo ingresos procedentes de la venta de los títulos representativos de la 
@@ -3839,15 +3700,13 @@ caso, por las diferencias negativas que se aplican al capítulo 3.
 – Los depósitos y las fianzas recibidas.
 
 ## Ficha `sub_div_035` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:1578912692df · fuente: - · ingesta: - -->
+<!-- hash:447410d0219d · fuente: - · ingesta: - -->
 
 Artículo 95.  Beneficio por acuñación de moneda.
 Concepto 950. Beneficio por acuñación de moneda.
 Recoge los ingresos derivados de la emisión de moneda metálica por la diferencia entre 
 el valor facial y el coste de acuñación de la moneda puesta en circulación durante el ejercicio 
-y expresada en términos netos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3323 –
+y expresada en términos netos. 
 ANEXO IV
 Código de la clasificación económica de los gastos del Presupuesto del 
 Estado, Organismos Autónomos, Agencias Estatales y otros organismos 
@@ -3899,9 +3758,7 @@ Se aplicarán a este capítulo los gastos siguientes:
 pensiones, a satisfacer por el Estado, organismos autónomos, agencias estatales y otros 
 organismos públicos a todo su personal por razón del trabajo realizado por éste y, en su 
 caso, del lugar de residencia obligada del mismo.
-– Cotizaciones obligatorias a satisfacer por los sujetos indicados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3324 –
+– Cotizaciones obligatorias a satisfacer por los sujetos indicados. 
 – No se incluyen en este capítulo las indemnizaciones por razón del servicio.
 
 Artículo 10.  Altos cargos.
@@ -3925,7 +3782,7 @@ Con cargo a este concepto se recogen las contribuciones al plan de pensiones de 
 empleados de la Administración General del Estado correspondiente a altos cargos.
 
 ## Ficha `sub_div_036` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:388f02d3fb92 · fuente: - · ingesta: - -->
+<!-- hash:ab89f0fb0b53 · fuente: - · ingesta: - -->
 
 Artículo 90.  Emisión de deuda pública en moneda nacional.
 Concepto 900. Emisión de deuda pública en moneda nacional a corto plazo.
@@ -3941,9 +3798,7 @@ Artículo 91.  Préstamos recibidos en moneda nacional.
 Recoge los ingresos derivados de los préstamos recibidos en moneda nacional a corto y 
 largo plazo, tanto los recibidos de entes del sector público, como los recibidos de agentes del 
 sector privado.
-Concepto 910. Préstamos recibidos a corto plazo de entes del sector público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3322 –
+Concepto 910. Préstamos recibidos a corto plazo de entes del sector público. 
 Recoge los ingresos obtenidos por préstamos en moneda nacional recibidos de entes del 
 sector público, a corto plazo.
 Concepto 911. Préstamos recibidos a largo plazo de entes del sector público.
@@ -3982,12 +3837,10 @@ Concepto 940. Depósitos recibidos.
 Concepto 941. Fianzas recibidas.
 
 ## Ficha `sub_div_037` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:b27c82ccad56 · fuente: - · ingesta: - -->
+<!-- hash:f67c794dd3fa · fuente: - · ingesta: - -->
 
 Artículo 40.  A la Administración del Estado.
-Transferencias que los distintos agentes prevean efectuar al Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3341 –
+Transferencias que los distintos agentes prevean efectuar al Estado. 
 
 Artículo 41.  A organismos autónomos.
 Transferencias que los distintos agentes prevean otorgar a organismos autónomos de la 
@@ -4041,9 +3894,7 @@ público: fundaciones, instituciones, entidades benéficas o deportivas y famili
 Cantidades satisfechas en concepto de pensiones no contributivas, pensiones 
 extraordinarias por actos de terrorismo, indemnizaciones o ayudas por jubilaciones 
 anticipadas, ajuste de plantillas, premios en metálico a internos en centros penitenciarios y 
-otras indemnizaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 78  Códigos que definen la clasificación económica
-– 3342 –
+otras indemnizaciones. 
 Pensiones que, con arreglo a la legislación correspondiente, causen en su favor o en el 
 de sus familiares los funcionarios civiles o militares, entre las que se incluyen las siguientes:
 Pensiones a funcionarios de carácter civil y militar, entre las que se encuentran las de 
@@ -4062,7 +3913,7 @@ en programas de formación. Se atenderán por capítulo 4 o 7 en función de la 
 económica de la beca.
 
 ## Ficha `sub_n_001` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:8c6d38fb6d68 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:eb58eac1f1f0 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 1. Objeto y ámbito de aplicación.
 1. Esta ley establece los principios y las normas jurídicas generales del sistema tributario español y será de aplicación a todas las Administraciones tributarias en virtud y con el alcance que se deriva del artículo 149.1.1.ª, 8.ª, 14.ª y 18.ª de la Constitución.
@@ -4070,7 +3921,6 @@ Lo establecido en esta ley se entenderá sin perjuicio de lo dispuesto en las le
 2. Esta ley establece, asimismo, los principios y las normas jurídicas generales que regulan las actuaciones de la Administración tributaria por aplicación en España de la normativa sobre asistencia mutua entre los Estados miembros de la Unión Europea o en el marco de los convenios para evitar la doble imposición o de otros convenios internacionales.
 A los efectos de esta ley, se entenderá por asistencia mutua el conjunto de acciones de asistencia, colaboración, cooperación y otras de naturaleza análoga que el Estado español preste, reciba o desarrolle con la Unión Europea y otras entidades internacionales o supranacionales, y con otros Estados en virtud de la normativa sobre asistencia mutua entre los Estados miembros de la Unión Europea o en el marco de los convenios para evitar la doble imposición o de otros convenios internacionales. La asistencia mutua podrá comprender la realización de actuaciones ante obligados tributarios.
 La asistencia mutua a la que se refiere este apartado participa de la naturaleza jurídica de las relaciones internacionales a las que se refiere el artículo 149.1.3.ª de la Constitución.
-Se modifica, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.1 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
 
 Artículo 2. Concepto, fines y clases de los tributos.
 1. Los tributos son los ingresos públicos que consisten en prestaciones pecuniarias exigidas por una Administración pública como consecuencia de la realización del supuesto de hecho al que la ley vincula el deber de contribuir, con el fin primordial de obtener los ingresos necesarios para el sostenimiento de los gastos públicos.
@@ -4079,13 +3929,11 @@ Los tributos, además de ser medios para obtener los recursos necesarios para el
 a) Tasas son los tributos cuyo hecho imponible consiste en la utilización privativa o el aprovechamiento especial del dominio público, la prestación de servicios o la realización de actividades en régimen de derecho público que se refieran, afecten o beneficien de modo particular al obligado tributario, cuando los servicios o actividades no sean de solicitud o recepción voluntaria para los obligados tributarios o no se presten o realicen por el sector privado.
 b) Contribuciones especiales son los tributos cuyo hecho imponible consiste en la obtención por el obligado tributario de un beneficio o de un aumento de valor de sus bienes como consecuencia de la realización de obras públicas o del establecimiento o ampliación de servicios públicos.
 c) Impuestos son los tributos exigidos sin contraprestación cuyo hecho imponible está constituido por negocios, actos o hechos que ponen de manifiesto la capacidad económica del contribuyente.
-Se modifica la letra a) del apartado 2 por la disposición final 58 de la Ley 2/2011, de 4 de marzo.Ref. BOE-A-2011-4117.
 
 Artículo 3. Principios de la ordenación y aplicación del sistema tributario.
 1. La ordenación del sistema tributario se basa en la capacidad económica de las personas obligadas a satisfacer los tributos y en los principios de justicia, generalidad, igualdad, progresividad, equitativa distribución de la carga tributaria y no confiscatoriedad.
 A estos efectos, se prohíbe el establecimiento de cualquier instrumento extraordinario de regularización fiscal que pueda suponer una minoración de la deuda tributaria devengada de acuerdo con la normativa vigente.
 2. La aplicación del sistema tributario se basará en los principios de proporcionalidad, eficacia y limitación de costes indirectos derivados del cumplimiento de obligaciones formales y asegurará el respeto de los derechos y garantías de los obligados tributarios.
-Se modifica el apartado 1 por el art. 13.1 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3
 
 Artículo 4. Potestad tributaria.
 1. La potestad originaria para establecer tributos corresponde exclusivamente al Estado, mediante ley.
@@ -4093,7 +3941,7 @@ Artículo 4. Potestad tributaria.
 3. Las demás entidades de derecho público podrán exigir tributos cuando una ley así lo determine.
 
 ## Ficha `sub_n_002` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:d1f9fc9bb471 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:155c11b4a6dc · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 5. La Administración tributaria.
 1. A los efectos de esta Ley, la Administración Tributaria estará integrada por los órganos y entidades de derecho público que desarrollen las funciones reguladas en sus títulos III, IV, V, VI y VII.
@@ -4103,7 +3951,6 @@ En los términos previstos en su Ley de creación, dichas competencias correspon
 Corresponden a la Agencia Estatal de Administración Tributaria las competencias en materia de aplicación de los tributos derivadas o atribuidas por la normativa sobre asistencia mutua.
 4. El Estado y las Comunidades Autónomas y las Ciudades con Estatuto de Autonomía podrán suscribir acuerdos de colaboración para la aplicación de los tributos y para el ejercicio de las funciones de revisión en vía administrativa.
 5. Asimismo, podrán establecerse fórmulas de colaboración para la aplicación de los tributos entre las entidades locales, así como entre éstas y el Estado o las Comunidades Autónomas.
-Se modifica el apartado 1 por el art. único.1 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico. Se modifica el apartado 3, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.2 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638. Se modifica por la disposición final 3.1 de la Ley 22/2009, de 18 de diciembre. Ref. BOE-A-2009-20375
 
 Artículo 6. Impugnabilidad de los actos de aplicación de los tributos y de imposición de sanciones.
 El ejercicio de la potestad reglamentaria y los actos de aplicación de los tributos y de imposición de sanciones tienen carácter reglado y son impugnables en vía administrativa y jurisdiccional en los términos establecidos en las leyes.
@@ -4139,7 +3986,7 @@ Artículo 9. Identificación y derogación expresa de las normas tributarias.
 2. Las leyes y los reglamentos que modifiquen normas tributarias contendrán una relación completa de las normas derogadas y la nueva redacción de las que resulten modificadas.
 
 ## Ficha `sub_n_003` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:97f93e6225fd · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:ea4f8a566c16 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 10. Ámbito temporal de las normas tributarias.
 1. Las normas tributarias entrarán en vigor a los veinte días naturales de su completa publicación en el boletín oficial que corresponda, si en ellas no se dispone otra cosa, y se aplicarán por plazo indefinido, salvo que se fije un plazo determinado.
@@ -4157,7 +4004,6 @@ Las disposiciones interpretativas o aclaratorias dictadas por el Ministro serán
 Las disposiciones interpretativas o aclaratorias dictadas por los órganos de la Administración Tributaria a los que se refiere el artículo 88.5 de esta Ley tendrán efectos vinculantes para los órganos y entidades de la Administración Tributaria encargados de la aplicación de los tributos.
 Las disposiciones interpretativas o aclaratorias previstas en este apartado se publicarán en el boletín oficial que corresponda.
 Con carácter previo al dictado de las resoluciones a las que se refiere este apartado, y una vez elaborado su texto, cuando la naturaleza de las mismas lo aconseje, podrán ser sometidas a información pública.
-Se modifica el apartado 3 por el art. único.2 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico.
 
 Artículo 13. Calificación.
 Las obligaciones tributarias se exigirán con arreglo a la naturaleza jurídica del hecho, acto o negocio realizado, cualquiera que sea la forma o denominación que los interesados le hubieran dado, y prescindiendo de los defectos que pudieran afectar a su validez.
@@ -4171,7 +4017,6 @@ a) Que, individualmente considerados o en su conjunto, sean notoriamente artific
 b) Que de su utilización no resulten efectos jurídicos o económicos relevantes, distintos del ahorro fiscal y de los efectos que se hubieran obtenido con los actos o negocios usuales o propios.
 2. Para que la Administración tributaria pueda declarar el conflicto en la aplicación de la norma tributaria será necesario el previo informe favorable de la Comisión consultiva a que se refiere el artículo 159 de esta ley.
 3. En las liquidaciones que se realicen como resultado de lo dispuesto en este artículo se exigirá el tributo aplicando la norma que hubiera correspondido a los actos o negocios usuales o propios o eliminando las ventajas fiscales obtenidas, y se liquidarán intereses de demora.
-Se modifica el apartado 3 por el art. único.3 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico. Téngase en cuenta para su aplicación la disposición transitoria única.1 de la citada Ley.
 
 Artículo 16. Simulación.
 1. En los actos o negocios en los que exista simulación, el hecho imponible gravado será el efectivamente realizado por las partes.
@@ -4184,7 +4029,6 @@ Artículo 17. La relación jurídico-tributaria.
 3. Son obligaciones tributarias materiales las de carácter principal, las de realizar pagos a cuenta, las establecidas entre particulares resultantes del tributo y las accesorias. Son obligaciones tributarias formales las definidas en el apartado 1 del artículo 29 de esta ley.
 4. En el marco de la asistencia mutua podrán establecerse obligaciones tributarias a los obligados tributarios, cualquiera que sea su objeto, de acuerdo con lo establecido en el artículo 29 bis de esta Ley.
 5. Los elementos de la obligación tributaria no podrán ser alterados por actos o convenios de los particulares, que no producirán efectos ante la Administración, sin perjuicio de sus consecuencias jurídico-privadas.
-Se renumera el apartado 4 como 5 y se añade el apartado 4, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.3 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
 
 Artículo 18. Indisponibilidad del crédito tributario.
 El crédito tributario es indisponible salvo que la ley establezca otra cosa.
@@ -4222,7 +4066,7 @@ Tienen la naturaleza de obligaciones tributarias accesorias las obligaciones de 
 2. Las sanciones tributarias no tienen la consideración de obligaciones accesorias.
 
 ## Ficha `sub_n_005` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:db8ccf9c0c45 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:232db1fe43b4 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 26. Interés de demora.
 1. El interés de demora es una prestación accesoria que se exigirá a los obligados tributarios y a los sujetos infractores como consecuencia de la realización de un pago fuera de plazo o de la presentación de una autoliquidación o declaración de la que resulte una cantidad a ingresar una vez finalizado el plazo establecido al efecto en la normativa tributaria, del cobro de una devolución improcedente o en el resto de casos previstos en la normativa tributaria.
@@ -4239,12 +4083,11 @@ f) Cuando el obligado tributario haya obtenido una devolución improcedente, sal
 Lo dispuesto en este apartado no se aplicará al incumplimiento del plazo para resolver las solicitudes de aplazamiento o fraccionamiento del pago.
 5. En los casos en que resulte necesaria la práctica de una nueva liquidación como consecuencia de haber sido anulada otra liquidación por una resolución administrativa o judicial, se conservarán íntegramente los actos y trámites no afectados por la causa de anulación, con mantenimiento íntegro de su contenido, y exigencia del interés de demora sobre el importe de la nueva liquidación. En estos casos, la fecha de inicio del cómputo del interés de demora será la misma que, de acuerdo con lo establecido en el apartado 2 de este artículo, hubiera correspondido a la liquidación anulada y el interés se devengará hasta el momento en que se haya dictado la nueva liquidación, sin que el final del cómputo pueda ser posterior al plazo máximo para ejecutar la resolución.
 6. El interés de demora será el interés legal del dinero vigente a lo largo del período en el que aquél resulte exigible, incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.
-Téngase en cuenta que el interés de demora a que se refiere el apartado 6 será el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.2 de la Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023. Ref. BOE-A-2022-22128#da-42
 No obstante, en los supuestos de aplazamiento, fraccionamiento o suspensión de deudas garantizadas en su totalidad mediante aval solidario de entidad de crédito o sociedad de garantía recíproca o mediante certificado de seguro de caución, el interés de demora exigible será el interés legal.
 El interés de demora a que se refiere el apartado 6 será el el 4,0625 por ciento hasta el 31 de diciembre de 2023, según establece la disposición adicional 42.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-42 El interés de demora a que se refiere el apartado 6 será el 3,75 por ciento hasta el 31 de diciembre de 2022, según establece la disposición adicional 46 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#da-46 Se modifica la letra f) del apartado 2 por el art. 13.2 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3 Se reordena el párrafo e) como f) y se añade el párrafo e) del apartado 2, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.4 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
 
 ## Ficha `sub_n_006` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:0998e8924265 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:8b16a8a314a9 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 27. Recargos por declaración extemporánea sin requerimiento previo.
 1. Los recargos por declaración extemporánea son prestaciones accesorias que deben satisfacer los obligados tributarios como consecuencia de la presentación de autoliquidaciones o declaraciones fuera de plazo sin requerimiento previo de la Administración tributaria.
@@ -4264,10 +4107,9 @@ Lo dispuesto en los párrafos anteriores no impedirá el inicio de un procedimie
 4. Para que pueda ser aplicable lo dispuesto en este artículo, las autoliquidaciones extemporáneas deberán identificar expresamente el período impositivo de liquidación al que se refieren y deberán contener únicamente los datos relativos a dicho período.
 5. El importe de los recargos a que se refiere el apartado 2 anterior se reducirá en el 25 por ciento siempre que se realice el ingreso total del importe restante del recargo en el plazo del apartado 2 del artículo 62 de esta Ley abierto con la notificación de la liquidación de dicho recargo y siempre que se realice el ingreso total del importe de la deuda resultante de la autoliquidación extemporánea o de la liquidación practicada por la Administración derivada de la declaración extemporánea, al tiempo de su presentación o en el plazo del apartado 2 del artículo 62 de esta Ley, respectivamente, o siempre que se realice el ingreso en el plazo o plazos fijados en el acuerdo de aplazamiento o fraccionamiento de dicha deuda que la Administración tributaria hubiera concedido con garantía de aval o certificado de seguro de caución y que el obligado al pago hubiera solicitado al tiempo de presentar la autoliquidación extemporánea o con anterioridad a la finalización del plazo del apartado 2 del artículo 62 de esta Ley abierto con la notificación de la liquidación resultante de la declaración extemporánea.
 El importe de la reducción practicada de acuerdo con lo dispuesto en este apartado se exigirá sin más requisito que la notificación al interesado, cuando no se hayan realizado los ingresos a que se refiere el párrafo anterior en los plazos previstos incluidos los correspondientes al acuerdo de aplazamiento o fraccionamiento.
-Se modifica el apartado 2 por el art. 13.3 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3 Téngase en cuenta, para su aplicación, la disposición transitoria primera.1 de la citada Ley. Se añade el apartado 5 por el art. 5.1 de la Ley 36/2006, de 29 de noviembre. Ref. BOE-A-2006-20843
 
 ## Ficha `sub_n_007` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:5ee4ca7f5258 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:51cb1fd0ff2b · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 28. Recargos del período ejecutivo.
 1. Los recargos del período ejecutivo se devengan con el inicio de dicho período, de acuerdo con lo establecido en el artículo 161 de esta ley.
@@ -4278,7 +4120,6 @@ Dichos recargos son incompatibles entre sí y se calculan sobre la totalidad de 
 4. El recargo de apremio ordinario será del 20 por ciento y será aplicable cuando no concurran las circunstancias a las que se refieren los apartados 2 y 3 de este artículo.
 5. El recargo de apremio ordinario es compatible con los intereses de demora. Cuando resulte exigible el recargo ejecutivo o el recargo de apremio reducido no se exigirán los intereses de demora devengados desde el inicio del período ejecutivo.
 6. No se devengarán los recargos del periodo ejecutivo en el caso de deudas de titularidad de otros Estados o de entidades internacionales o supranacionales cuya actuación recaudatoria se realice en el marco de la asistencia mutua, salvo que la normativa sobre dicha asistencia establezca otra cosa.
-Se añade el apartado 6, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.5 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
 
 Artículo 29. Obligaciones tributarias formales.
 1. Son obligaciones tributarias formales las que, sin tener carácter pecuniario, son impuestas por la normativa tributaria o aduanera a los obligados tributarios, deudores o no del tributo, y cuyo cumplimiento está relacionado con el desarrollo de actuaciones o procedimientos tributarios o aduaneros.
@@ -4294,17 +4135,14 @@ g) La obligación de facilitar la práctica de inspecciones y comprobaciones adm
 h) La obligación de entregar un certificado de las retenciones o ingresos a cuenta practicados a los obligados tributarios perceptores de las rentas sujetas a retención o ingreso a cuenta.
 i) Las obligaciones de esta naturaleza que establezca la normativa aduanera.
 j) La obligación, por parte de los productores, comercializadores y usuarios, de que los sistemas y programas informáticos o electrónicos que soporten los procesos contables, de facturación o de gestión de quienes desarrollen actividades económicas, garanticen la integridad, conservación, accesibilidad, legibilidad, trazabilidad e inalterabilidad de los registros, sin interpolaciones, omisiones o alteraciones de las que no quede la debida anotación en los sistemas mismos. Reglamentariamente se podrán establecer especificaciones técnicas que deban reunir dichos sistemas y programas, así como la obligación de que los mismos estén debidamente certificados y utilicen formatos estándar para su legibilidad.
-Téngase en cuenta que la letra j) del apartado 2, añadida por el art. 13.4 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3, entra en vigor el 11 de octubre de 2021, según establece la disposición final 7.a) de la citada Ley.
 3. En desarrollo de lo dispuesto en este artículo, las disposiciones reglamentarias podrán regular las circunstancias relativas al cumplimiento de las obligaciones tributarias formales.
 En particular, se determinarán los casos en los que la aportación o llevanza de los libros registro se deba efectuar de forma periódica y por medios telemáticos.
-Se añade la letra j) al apartado 2 por el art. 13.4 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3 Esta modificación entra en vigor el 11 de octubre de 2021, transcurridos tres meses desde la entrada en vigor de la citada Ley, según establece su disposición final 7.a). Se modifica el apartado 3 por el art. único.4 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#aunico. Se modifica el apartado 3 por el art. 5.2 de la Ley 36/2006, de 29 de noviembre. Ref. BOE-A-2006-20843
 
 ## Ficha `sub_n_008` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:58c8aa21c006 · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:7694f96e136d · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 29 bis. Obligaciones tributarias en el marco de la asistencia mutua.
 Son obligaciones tributarias aquellas que deriven de la normativa sobre asistencia mutua. En el caso de su incumplimiento por los obligados tributarios, podrán imponerse las sanciones tributarias establecidas en la ley.
-Se añade, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.6 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
 
 Artículo 30. Obligaciones y deberes de la Administración tributaria.
 1. La Administración tributaria está sujeta al cumplimiento de las obligaciones de contenido económico establecidas en esta ley. Tienen esta naturaleza la obligación de realizar las devoluciones derivadas de la normativa de cada tributo, la de devolución de ingresos indebidos, la de reembolso de los costes de las garantías y la de satisfacer intereses de demora.
@@ -4315,14 +4153,12 @@ Artículo 31. Devoluciones derivadas de la normativa de cada tributo.
 Son devoluciones derivadas de la normativa de cada tributo las correspondientes a cantidades ingresadas o soportadas debidamente como consecuencia de la aplicación del tributo.
 2. Transcurrido el plazo fijado en las normas reguladoras de cada tributo y, en todo caso, el plazo de seis meses, sin que se hubiera ordenado el pago de la devolución por causa imputable a la Administración Tributaria, ésta abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado lo solicite. A estos efectos, el interés de demora se devengará desde la finalización de dicho plazo hasta la fecha en que se ordene el pago de la devolución.
 A efectos del cálculo de los intereses a que se refiere el párrafo anterior, no se computarán las dilaciones en el procedimiento por causa no imputable a la Administración. En el caso en que se acuerde la devolución en un procedimiento de inspección, a efectos del cálculo de intereses no se computarán los días a los que se refiere el apartado 4 del artículo 150 de esta Ley, ni los periodos de extensión a los que se refiere el apartado 5 de dicho artículo.
-Se modifica el apartado 2 por el art. 13.5 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3
 
 Artículo 32. Devolución de ingresos indebidos.
 1. La Administración tributaria devolverá a los obligados tributarios, a los sujetos infractores o a los sucesores de unos y otros, los ingresos que indebidamente se hubieran realizado en el Tesoro Público con ocasión del cumplimiento de sus obligaciones tributarias o del pago de sanciones, conforme a lo establecido en el artículo 221 de esta ley.
 2. Con la devolución de ingresos indebidos la Administración Tributaria abonará el interés de demora regulado en el artículo 26 de esta Ley, sin necesidad de que el obligado tributario lo solicite. A estos efectos, el interés de demora se devengará desde la fecha en que se hubiese realizado el ingreso indebido hasta la fecha en que se ordene el pago de la devolución.
 A efectos del cálculo de los intereses a que se refiere el párrafo anterior, no se computarán las dilaciones en el procedimiento por causa no imputable a la Administración. En el caso en que se acuerde la devolución en un procedimiento de inspección, a efectos del cálculo de los intereses, no se computarán los días a los que se refiere el apartado 4 del artículo 150 de esta Ley, ni los periodos de extensión a los que se refiere el apartado 5 de dicho artículo.
 3. Cuando se proceda a la devolución de un ingreso indebido derivado de una autoliquidación ingresada en varios plazos, se entenderá que la cantidad devuelta se ingresó en el último plazo y, de no resultar cantidad suficiente, la diferencia se considerará satisfecha en los plazos inmediatamente anteriores.
-Se modifica el apartado 2 por el art. 13.6 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-3
 
 Artículo 33. Reembolso de los costes de las garantías.
 1. La Administración tributaria reembolsará, previa acreditación de su importe, el coste de las garantías aportadas para suspender la ejecución de un acto o para aplazar o fraccionar el pago de una deuda si dicho acto o deuda es declarado improcedente por sentencia o resolución administrativa firme. Cuando el acto o la deuda se declare parcialmente improcedente, el reembolso alcanzará a la parte correspondiente del coste de las garantías.
@@ -4359,7 +4195,7 @@ Este derecho podrá ejercitarse en cualquier momento en el procedimiento de apre
 2. Integrado en el Ministerio de Hacienda, el Consejo para la Defensa del Contribuyente velará por la efectividad de los derechos de los obligados tributarios, atenderá las quejas que se produzcan por la aplicación del sistema tributario que realizan los órganos del Estado y efectuará las sugerencias y propuestas pertinentes, en la forma y con los efectos que reglamentariamente se determinen.
 
 ## Ficha `sub_n_010` — Ley 58/2003, de 17 de diciembre, General Tributaria.
-<!-- hash:0ba68796721f · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:938813f9f0de · fuente: BOE legislación consolidada BOE-A-2003-23186 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 35. Obligados tributarios.
 1. Son obligados tributarios las personas físicas o jurídicas y las entidades a las que la normativa tributaria impone el cumplimiento de obligaciones tributarias.
@@ -4382,10 +4218,9 @@ k) Los beneficiarios de supuestos de exención, devolución o bonificaciones tri
 7. La concurrencia de varios obligados tributarios en un mismo presupuesto de una obligación determinará que queden solidariamente obligados frente a la Administración tributaria al cumplimiento de todas las prestaciones, salvo que por ley se disponga expresamente otra cosa.
 Las leyes podrán establecer otros supuestos de solidaridad distintos del previsto en el párrafo anterior.
 Cuando la Administración sólo conozca la identidad de un titular practicará y notificará las liquidaciones tributarias a nombre del mismo, quien vendrá obligado a satisfacerlas si no solicita su división. A tal efecto, para que proceda la división será indispensable que el solicitante facilite los datos personales y el domicilio de los restantes obligados al pago, así como la proporción en que cada uno de ellos participe en el dominio o derecho trasmitido.
-Se renumera el apartado 6 como 7 y se añade el apartado 6, con efectos desde el 1 de enero de 2012, por la disposición final 1.uno.7 del Real Decreto-ley 20/2011, de 30 de diciembre. Ref. BOE-A-2011-20638.
 
 ## Ficha `sub_n_011` — Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos.
-<!-- hash:a017cb4a1a3f · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:d31940974267 · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 1. Objeto.
 La presente Ley tiene por objeto la regulación del régimen jurídico de los siguientes recursos de Derecho público.
@@ -4398,8 +4233,6 @@ a) Las cotizaciones al sistema de la Seguridad Social y las de naturaleza idént
 b) La contraprestación por las actividades que realicen y los servicios que presten las Entidades u Organismos públicos que actúen según normas de derecho privado.
 c) Los recursos de las Cámaras de Comercio, Industria y Navegación, que continuarán regulándose por su legislación específica.
 c) [Sic] Las tarifas que abonen los usuarios por la utilización de la obra o por la prestación del servicio a los concesionarios de obras y de servicios conforme a la legislación de contratos del sector público, que son prestaciones patrimoniales de carácter público no tributarias.
-Téngase en cuenta que la letra c) [Sic] añadida por la disposición final 9 de la Ley 9/2017, de 8 de noviembre. Ref. BOE-A-2017-12902#df-9 entra en vigor el 9 de marzo de 2018, según determina su disposición final 16.
-Se añade una letra c) [Sic], con efectos de 9 de marzo de 2018, por la disposición final 9 de la Ley 9/2017, de 8 de noviembre. Ref. BOE-A-2017-12902#df-9
 
 Artículo 3. Medidas Presupuestarias.
 1. Los recursos regulados en esta Ley correspondientes al Estado y sus Organismos autónomos, se ingresarán en las cajas del Tesoro Público o en cuentas bancarias autorizadas por el Ministerio de Economía y Hacienda.
@@ -4413,7 +4246,6 @@ Cuando adopten en la misma forma resoluciones o realicen actos que infrinjan la 
 
 Artículo 6. Concepto.
 Tasas son los tributos cuyo hecho imponible consiste en la utilización privativa o el aprovechamiento especial del dominio público, la prestación de servicios o la realización de actividades en régimen de derecho público que se refieran, afecten o beneficien de modo particular al obligado tributario, cuando los servicios o actividades no sean de solicitud o recepción voluntaria para los obligados tributarios o no se presten o realicen por el sector privado.
-Se modifica por la disposición final 1 de la Ley 58/2003, de 17 de diciembre. Ref. BOE-A-2003-23186 Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 7. Principio de equivalencia.
 Las tasas tenderán a cubrir el coste del servicio o de la actividad que constituya su hecho imponible.
@@ -4433,7 +4265,6 @@ Artículo 10. Establecimiento y regulación.
 1. El establecimiento de las tasas, así como la regulación de los elementos esenciales de cada una de ellas, deberá realizarse con arreglo a Ley.
 2. Son elementos esenciales de las tasas los determinados por la presente Ley en el capítulo siguiente.
 3. Cuando se autorice por Ley, con subordinación a los criterios o elementos de cuantificación que determine la misma, se podrán concretar mediante norma reglamentaria las cuantías exigibles para cada tasa.
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 11. Previsión presupuestaria.
 La exacción de las tasas ha de estar prevista en los Presupuestos de los Entes públicos.
@@ -4442,7 +4273,7 @@ Artículo 12. Devolución.
 Procederá la devolución de las tasas que se hubieran exigido, cuando no se realice su hecho imponible por causas no imputables al sujeto pasivo.
 
 ## Ficha `sub_n_012` — Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos.
-<!-- hash:6628f7b1098d · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:fefe3d9f1e6b · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 13. Hecho imponible.
 Podrán establecerse tasas por la prestación de servicios o realización de actividades en régimen de Derecho público consistentes en:
@@ -4460,7 +4291,6 @@ k) Actividades o servicios relacionados con los controles aduaneros.
 l) La participación como aspirantes en oposiciones, concursos o pruebas selectivas de acceso a la Administración Pública, así como en pruebas de aptitud que organice la Administración como requisito previo para el ejercicio de profesiones reguladas de la Unión Europea.
 m) Por el ejercicio de la potestad jurisdiccional en los órdenes civil, contencioso-administrativo y social.
 n) Servicios o actividades en general que se refieran, afecten o beneficien a personas determinadas o que hayan sido motivados por éstas, directa o indirectamente.
-Se modifica la letra m) por la disposición final 1 de la Ley 10/2012, de 20 de noviembre. Ref. BOE-A-2012-14301. Se reordena la letra m) como n) y se añade una nueva letra m) por el art. 36 de la Ley 53/2002, de 30 de diciembre. Ref. BOE-A-2002-25412 Se reordena la letra l) como m) y se añade una nueva letra l) por el art. 43.1 y 2 de la Ley 13/1996, de 30 de diciembre. Ref. BOE-A-1996-29117
 
 Artículo 14. Aplicación territorial.
 Las tasas por servicios o actividades públicos se exigirán por el hecho de la prestación o realización de los mismos, sin que tenga relevancia a estos efectos que el lugar donde se preste el servicio o se realice la actividad se encuentre fuera del territorio nacional.
@@ -4470,12 +4300,10 @@ Artículo 15. Devengo.
 a) Cuando se conceda la utilización privativa o el aprovechamiento especial o cuando se inicie la prestación del servicio o la realización de la actividad, sin perjuicio de la posibilidad de exigir su depósito previo.
 b) Cuando se presente la solicitud que inicie la actuación o el expediente, que no se realizará o tramitará sin que se haya efectuado el pago correspondiente.
 2. Cuando las tasas se devenguen periódicamente, una vez notificada la liquidación correspondiente al alta en el respectivo registro, padrón o matrícula, podrán notificarse colectivamente las sucesivas liquidaciones mediante anuncios en el "Boletín Oficial del Estado".
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 16. Sujeto pasivo.
 1. Serán sujetos pasivos de las tasas, las personas físicas o jurídicas beneficiarias de la utilización privativa o aprovechamiento especial del dominio público o a quienes afecten o beneficien, personalmente o en sus bienes, los servicios o actividades públicos que constituyen su hecho imponible.
 2. En su caso, tendrán la consideración de sujetos pasivos las herencias yacentes, comunidades de bienes y demás entidades que, carentes de personalidad jurídica, constituyan una unidad económica o un patrimonio separado susceptible de imposición.
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 17. Responsables.
 1. Sin perjuicio de lo previsto en la Ley General Tributaria en materia de responsabilidad y garantías de la deuda tributaria, responderán solidariamente de las tasas, las Entidades o Sociedades aseguradoras de riesgos que motiven actuaciones o servicios administrativos que constituyan el hecho imponible de una tasa.
@@ -4490,16 +4318,14 @@ Artículo 19. Elementos cuantitativos de la tasa.
 3. Para la determinación de dicho importe se tomarán en consideración los costes directos e indirectos, inclusive los de carácter financiero, amortización del inmovilizado y, en su caso, los necesarios para garantizar el mantenimiento y un desarrollo razonable del servicio o actividad por cuya prestación o realización se exige la tasa, todo ello con independencia del presupuesto con cargo al cual se satisfagan.
 4. La cuota tributaria podrá consistir en una cantidad fija señalada al efecto, determinarse en función de un tipo de gravamen aplicable sobre elementos cuantitativos que sirvan de base imponible o establecerse conjuntamente por ambos procedimientos.
 5. Las Leyes de Presupuestos Generales del Estado podrán modificar la cuantía de las tasas.
-Se añade el apartado 5 por el art. 14 de la Ley 4/2004, de 29 de diciembre. Ref. BOE-A-2004-21831 Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 ## Ficha `sub_n_013` — Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos.
-<!-- hash:d0d1fca9381d · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
+<!-- hash:6408bf624402 · fuente: BOE legislación consolidada BOE-A-1989-8508 · ingesta: 2026-12-12T19:40:13.260745 -->
 
 Artículo 20. Memoria económico-financiera.
 1. Toda propuesta de establecimiento de una nueva tasa o de modificación específica de las cuantías de una preexistente deberá incluir, entre los antecedentes y estudios previos para su elaboración, una memoria económico-financiera sobre el coste o valor del recurso o actividad de que se trate y sobre la justificación de la cuantía de la tasa propuesta.
 La falta de este requisito determinará la nulidad de pleno derecho de las disposiciones reglamentarias que determinen las cuantías de las tasas.
 2. Cuando la utilización privativa o aprovechamiento especial del dominio público lleve aparejada una destrucción o deterioro del mismo no prevista en la memoria económico-financiera a que se refiere el apartado anterior, el sujeto pasivo de la tasa, sin perjuicio del pago de la misma, estará obligado al reintegro del coste total de los respectivos gastos de reconstrucción o reparación. Si los daños fuesen irreparables, la indemnización consistirá en una cuantía igual al valor de los bienes destruidos o al importe del deterioro de los dañados.
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 21. Pago.
 El pago de las tasas podrá hacerse en efectivo o mediante el empleo de efectos timbrados, según se disponga reglamentariamente.
@@ -4514,19 +4340,16 @@ Los sujetos pasivos de las tasas estarán obligados a practicar operaciones de a
 
 Artículo 24. Concepto.
 Tendrán la consideración de precios públicos las contraprestaciones pecuniarias que se satisfagan por la prestación de servicios o la realización de actividades efectuadas en régimen de Derecho público cuando, prestándose también tales servicios o actividades por el sector privado, sean de solicitud voluntaria por parte de los administrados.
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 25. Cuantía.
 1. Los precios públicos se determinarán a un nivel que cubra, como mínimo, los costes económicos originados por la realización de las actividades o la prestación de los servicios o a un nivel que resulte equivalente a la utilidad derivada de los mismos.
 2. Cuando existan razones sociales, benéficas, culturales o de interés público que así lo aconsejen, podrán señalarse precios públicos que resulten inferiores a los parámetros previstos en el apartado anterior, previa adopción de las previsiones presupuestarias oportunas para la cobertura de la parte del precio subvencionada.
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 26. Establecimiento y modificación.
 1. El establecimiento o modificación de la cuantía de los precios públicos se hará:
 a) Por Orden del Departamento ministerial del que dependa el órgano que ha de percibirlos y a propuesta de éste.
 b) Directamente por los organismos públicos, previa autorización del Departamento ministerial del que dependan.
 2. Toda propuesta de establecimiento o modificación de la cuantía de precios públicos deberá ir acompañada de una memoria económico-financiera que justificará el importe de los mismos que se proponga y el grado de cobertura financiera de los costes correspondientes.
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714
 
 Artículo 27. Administración y cobro de los precios públicos.
 1. La administración y cobro de los precios públicos se realizará por los Departamentos y organismos públicos que hayan de percibirlos.
@@ -4536,4 +4359,3 @@ Artículo 27. Administración y cobro de los precios públicos.
 5. Cuando por causas no imputables al obligado al pago del precio público no se preste el servicio o no se realice la actividad, procederá la devolución del importe que corresponda o, tratándose de espectáculos, el canje de las entradas cuando ello fuera posible.
 6. Las deudas por precios públicos podrán exigirse mediante el procedimiento administrativo de apremio, conforme a la normativa vigente.
 7. En lo no previsto expresamente en la presente Ley, la administración y cobro de los precios públicos se realizará de conformidad con lo previsto en la Ley General Presupuestaria y demás normas que resulten de aplicación a los mismos.
-Se modifica por el art. 2 de la Ley 25/1998, de 13 de julio. Ref. BOE-A-1998-16714

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 9
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:21ff057e6c7d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:24.281268 -->
+<!-- hash:d459f422f24f · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:24.281268 -->
 
 Artículo 1. Objeto.
 1. El presente Estatuto tiene por objeto establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación.
@@ -34,7 +34,6 @@ e) Las Universidades Públicas.
 3. El personal docente y el personal estatutario de los Servicios de Salud se regirán por la legislación específica dictada por el Estado y por las comunidades autónomas en el ámbito de sus respectivas competencias y por lo previsto en el presente Estatuto, excepto el capítulo II del título III, salvo el artículo 20, y los artículos 22.3, 24 y 84.
 4. Cada vez que este Estatuto haga mención al personal funcionario de carrera se entenderá comprendido el personal estatutario de los Servicios de Salud.
 5. El presente Estatuto tiene carácter supletorio para todo el personal de las Administraciones Públicas no incluido en su ámbito de aplicación.
-Se modifica el apartado 2 por la disposición final 3 de la Ley 17/2022, de 5 de septiembre. Ref. BOE-A-2022-14581#df-3
 
 Artículo 3. Personal funcionario de las Entidades Locales.
 1. El personal funcionario de las entidades locales se rige por la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local.
@@ -61,7 +60,6 @@ En desarrollo de este Estatuto, las Cortes Generales y las asambleas legislativa
 Artículo 7. Normativa aplicable al personal laboral.
 El personal laboral al servicio de las Administraciones públicas se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan.
 No obstante, en materia de permisos de nacimiento, adopción, del progenitor diferente de la madre biológica, de lactancia y parental, el personal laboral al servicio de las Administraciones públicas se regirá por lo previsto en el presente Estatuto, no siendo de aplicación a este personal, por tanto, las previsiones del texto refundido de la Ley del Estatuto de los Trabajadores sobre las suspensiones de los contratos de trabajo que, en su caso, corresponderían por los mismos supuestos de hecho.
-Se modifica el párrafo segundo por el art. 2.1 del Real Decreto-ley 9/2025, de 29 de julio. Ref. BOE-A-2025-15741 Se modifica por el art. 3.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3
 
 Artículo 8. Concepto y clases de empleados públicos.
 1. Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales.
@@ -76,7 +74,7 @@ Artículo 9. Funcionarios de carrera.
 2. En todo caso, el ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas corresponden exclusivamente a los funcionarios públicos, en los términos que en la ley de desarrollo de cada Administración Pública se establezca.
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:b6be2a9c2570 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:24.281268 -->
+<!-- hash:ef8582ce5afc · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:24.281268 -->
 
 Artículo 10. Funcionarios interinos.
 1. Son funcionarios interinos los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera, cuando se dé alguna de las siguientes circunstancias:
@@ -94,13 +92,11 @@ d) Por la finalización de la causa que dio lugar a su nombramiento.
 No obstante, transcurridos tres años desde el nombramiento del personal funcionario interino se producirá el fin de la relación de interinidad, y la vacante solo podrá ser ocupada por personal funcionario de carrera, salvo que el correspondiente proceso selectivo quede desierto, en cuyo caso se podrá efectuar otro nombramiento de personal funcionario interino.
 Excepcionalmente, el personal funcionario interino podrá permanecer en la plaza que ocupe temporalmente, siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha del nombramiento del funcionario interino y sea resuelta conforme a los plazos establecidos en el artículo 70 del TREBEP. En este supuesto podrá permanecer hasta la resolución de la convocatoria, sin que su cese dé lugar a compensación económica.
 5. Al personal funcionario interino le será aplicable el régimen general del personal funcionario de carrera en cuanto sea adecuado a la naturaleza de su condición temporal y al carácter extraordinario y urgente de su nombramiento, salvo aquellos derechos inherentes a la condición de funcionario de carrera.
-Se modifica por el art. 1.1 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se modifica por el art. 1.1 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 Artículo 11. Personal laboral.
 1. Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
 2. Las leyes de Función Pública que se dicten en desarrollo de este Estatuto establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral, respetando en todo caso lo establecido en el artículo 9.2.
 3. Los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito y capacidad. En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad, teniendo por finalidad atender razones expresamente justificadas de necesidad y urgencia.
-Se añade el apartado 3 por el art. 1.2 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Téngase en cuenta que este apartado 3 ya fue añadido por el Real Decreto-ley 14/2021, de 6 de julio. Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se añade el apartado 3 por el art. 1.2 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 Artículo 12. Personal eventual.
 1. Es personal eventual el que, en virtud de nombramiento y con carácter no permanente, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial, siendo retribuido con cargo a los créditos presupuestarios consignados para este fin.

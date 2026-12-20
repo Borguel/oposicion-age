@@ -48,7 +48,7 @@ A estos efectos, se entenderá acreditada la representación realizada mediante 
 7. Las Administraciones Públicas podrán habilitar con carácter general o específico a personas físicas o jurídicas autorizadas para la realización de determinadas transacciones electrónicas en representación de los interesados. Dicha habilitación deberá especificar las condiciones y obligaciones a las que se comprometen los que así adquieran la condición de representantes, y determinará la presunción de validez de la representación salvo que la normativa de aplicación prevea otra cosa. Las Administraciones Públicas podrán requerir, en cualquier momento, la acreditación de dicha representación. No obstante, siempre podrá comparecer el interesado por sí mismo en el procedimiento.
 
 ## Ficha `sub_div_002` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:c5fcd8f38e83 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:149d7f0b960c · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 6. Registros electrónicos de apoderamientos.
 1. La Administración General del Estado, las Comunidades Autónomas y las Entidades Locales dispondrán de un registro electrónico general de apoderamientos, en el que deberán inscribirse, al menos, los de carácter general otorgados apud acta, presencial o electrónicamente, por quien ostente la condición de interesado en un procedimiento administrativo a favor de representante, para actuar en su nombre ante las Administraciones Públicas. También deberá constar el bastanteo realizado del poder.
@@ -72,7 +72,6 @@ Cada Comunidad Autónoma aprobará los modelos de poderes inscribibles en el reg
 5. El apoderamiento «apud acta» se otorgará mediante comparecencia electrónica en la correspondiente sede electrónica haciendo uso de los sistemas de firma electrónica previstos en esta Ley, o bien mediante comparecencia personal en las oficinas de asistencia en materia de registros.
 6. Los poderes inscritos en el registro tendrán una validez determinada máxima de cinco años a contar desde la fecha de inscripción. En todo caso, en cualquier momento antes de la finalización de dicho plazo el poderdante podrá revocar o prorrogar el poder. Las prórrogas otorgadas por el poderdante al registro tendrán una validez determinada máxima de cinco años a contar desde la fecha de inscripción.
 7. Las solicitudes de inscripción del poder, de revocación, de prórroga o de denuncia del mismo podrán dirigirse a cualquier registro, debiendo quedar inscrita esta circunstancia en el registro de la Administración u Organismo ante la que tenga efectos el poder y surtiendo efectos desde la fecha en la que se produzca dicha inscripción.
-Se declara inconstitucional y nulo el segundo párrafo del apartado 4 por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 Artículo 7. Pluralidad de interesados.
 Cuando en una solicitud, escrito o comunicación figuren varios interesados, las actuaciones a que den lugar se efectuarán con el representante o el interesado que expresamente hayan señalado, y, en su defecto, con el que figure en primer término.
@@ -81,7 +80,7 @@ Artículo 8. Nuevos interesados en el procedimiento.
 Si durante la instrucción de un procedimiento que no haya tenido publicidad, se advierte la existencia de personas que sean titulares de derechos o intereses legítimos y directos cuya identificación resulte del expediente y que puedan resultar afectados por la resolución que se dicte, se comunicará a dichas personas la tramitación del procedimiento.
 
 ## Ficha `sub_div_003` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:aa78f7a1dd2a · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:c693fdb7cf20 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 9. Sistemas de identificación de los interesados en el procedimiento.
 1. Las Administraciones Públicas están obligadas a verificar la identidad de los interesados en el procedimiento administrativo, mediante la comprobación de su nombre y apellidos o denominación o razón social, según corresponda, que consten en el Documento Nacional de Identidad o documento identificativo equivalente.
@@ -93,10 +92,9 @@ Las Administraciones Públicas deberán garantizar que la utilización de uno de
 3. En relación con los sistemas de identificación previstos en la letra c) del apartado anterior, se establece la obligatoriedad de que los recursos técnicos necesarios para la recogida, almacenamiento, tratamiento y gestión de dichos sistemas se encuentren situados en territorio de la Unión Europea, y en caso de tratarse de categorías especiales de datos a los que se refiere el artículo 9 del Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE, en territorio español. En cualquier caso, los datos se encontrarán disponibles para su acceso por parte de las autoridades judiciales y administrativas competentes.
 Los datos a que se refiere el párrafo anterior no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales asumidas por el Reino de España.
 4. En todo caso, la aceptación de alguno de estos sistemas por la Administración General del Estado servirá para acreditar frente a todas las Administraciones Públicas, salvo prueba en contrario, la identificación electrónica de los interesados en el procedimiento administrativo.
-Se modifica la letra c) del apartado 2 por la disposición final 1.1 de la Ley 11/2022, de 28 de junio. Ref. BOE-A-2022-10757#df Se modifica por el art. 3.1 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a3 Téngase en cuenta para su aplicación la disposición transitoria 1 del citado Real Decreto-Ley.
 
 ## Ficha `sub_div_004` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:0d559f7a75f6 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:5284f6560ba9 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 10. Sistemas de firma admitidos por las Administraciones Públicas.
 1. Los interesados podrán firmar a través de cualquier medio que permita acreditar la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inalterabilidad del documento.
@@ -109,7 +107,6 @@ Las Administraciones Públicas deberán garantizar que la utilización de uno de
 Los datos a que se refiere el párrafo anterior no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales asumidas por el Reino de España.
 4. Cuando así lo disponga expresamente la normativa reguladora aplicable, las Administraciones Públicas podrán admitir los sistemas de identificación contemplados en esta Ley como sistema de firma cuando permitan acreditar la autenticidad de la expresión de la voluntad y consentimiento de los interesados.
 5. Cuando los interesados utilicen un sistema de firma de los previstos en este artículo, su identidad se entenderá ya acreditada mediante el propio acto de la firma.
-Se modifica la letra c) del apartado 2 por la disposición final 1.2 de la Ley 11/2022, de 28 de junio. Ref. BOE-A-2022-10757#df Se modifica por el art. 3.2 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a3 Téngase en cuenta para su aplicación la disposición transitoria 1 del citado Real Decreto-Ley.
 
 Artículo 11. Uso de medios de identificación y firma en el procedimiento administrativo.
 1. Con carácter general, para realizar cualquier actuación prevista en el procedimiento administrativo, será suficiente con que los interesados acrediten previamente su identidad a través de cualquiera de los medios de identificación previstos en esta Ley.
@@ -294,7 +291,7 @@ Asimismo, las Administraciones Públicas estarán obligadas a expedir copias aut
 6. La expedición de copias auténticas de documentos públicos notariales, registrales y judiciales, así como de los diarios oficiales, se regirá por su legislación específica.
 
 ## Ficha `sub_div_011` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:361db7cb0244 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:44164077bfc6 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 28. Documentos aportados por los interesados al procedimiento administrativo.
 1. Los interesados deberán aportar al procedimiento administrativo los datos y documentos exigidos por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable. Asimismo, los interesados podrán aportar cualquier otro documento que estimen conveniente.
@@ -307,7 +304,6 @@ Asimismo, las Administraciones Públicas no requerirán a los interesados datos 
 5. Excepcionalmente, cuando la relevancia del documento en el procedimiento lo exija o existan dudas derivadas de la calidad de la copia, las Administraciones podrán solicitar de manera motivada el cotejo de las copias aportadas por el interesado, para lo que podrán requerir la exhibición del documento o de la información original.
 6. Las copias que aporten los interesados al procedimiento administrativo tendrán eficacia, exclusivamente en el ámbito de la actividad de las Administraciones Públicas.
 7. Los interesados se responsabilizarán de la veracidad de los documentos que presenten.
-Se modifican los apartados 2 y 3 por la disposición final 12 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-12
 
 Artículo 29. Obligatoriedad de términos y plazos.
 Los términos y plazos establecidos en ésta u otras leyes obligan a las autoridades y personal al servicio de las Administraciones Públicas competentes para la tramitación de los asuntos, así como a los interesados en los mismos.
@@ -327,7 +323,7 @@ Dicho calendario deberá publicarse antes del comienzo de cada año en el diario
 8. La declaración de un día como hábil o inhábil a efectos de cómputo de plazos no determina por sí sola el funcionamiento de los centros de trabajo de las Administraciones Públicas, la organización del tiempo de trabajo o el régimen de jornada y horarios de las mismas.
 
 ## Ficha `sub_div_012` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:492dc7517f05 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:39e5c3acba82 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 31. Cómputo de plazos en los registros.
 1. Cada Administración Pública publicará los días y el horario en el que deban permanecer abiertas las oficinas que prestarán asistencia para la presentación electrónica de documentos, garantizando el derecho de los interesados a ser asistidos en el uso de medios electrónicos.
@@ -345,7 +341,6 @@ Artículo 32. Ampliación.
 3. Tanto la petición de los interesados como la decisión sobre la ampliación deberán producirse, en todo caso, antes del vencimiento del plazo de que se trate. En ningún caso podrá ser objeto de ampliación un plazo ya vencido. Los acuerdos sobre ampliación de plazos o sobre su denegación no serán susceptibles de recurso, sin perjuicio del procedente contra la resolución que ponga fin al procedimiento.
 4. Cuando una incidencia técnica haya imposibilitado el funcionamiento ordinario del sistema o aplicación que corresponda, y hasta que se solucione el problema, la Administración podrá determinar una ampliación de los plazos no vencidos, debiendo publicar en la sede electrónica tanto la incidencia técnica acontecida como la ampliación concreta del plazo no vencido.
 5. Cuando como consecuencia de un ciberincidente se hayan visto gravemente afectados los servicios y sistemas utilizados para la tramitación de los procedimientos y el ejercicio de los derechos de los interesados que prevé la normativa vigente, la Administración podrá acordar la ampliación general de plazos de los procedimientos administrativos.
-Se añade el apartado 5 por la disposición final 21 del Real Decreto-ley 6/2022, de 29 de marzo. Ref. BOE-A-2022-4972#df-21
 
 Artículo 33. Tramitación de urgencia.
 1. Cuando razones de interés público lo aconsejen, se podrá acordar, de oficio o a petición del interesado, la aplicación al procedimiento de la tramitación de urgencia, por la cual se reducirán a la mitad los plazos establecidos para el procedimiento ordinario, salvo los relativos a la presentación de solicitudes y recursos.
@@ -669,7 +664,7 @@ Unos y otros serán tenidos en cuenta por el órgano competente al redactar la c
 2. En todo momento podrán los interesados alegar los defectos de tramitación y, en especial, los que supongan paralización, infracción de los plazos preceptivamente señalados o la omisión de trámites que pueden ser subsanados antes de la resolución definitiva del asunto. Dichas alegaciones podrán dar lugar, si hubiere razones para ello, a la exigencia de la correspondiente responsabilidad disciplinaria.
 
 ## Ficha `sub_div_021` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:d926a885d2a5 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:4a077edc35b4 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 77. Medios y período de prueba.
 1. Los hechos relevantes para la decisión de un procedimiento podrán acreditarse por cualquier medio de prueba admisible en Derecho, cuya valoración se realizará de acuerdo con los criterios establecidos en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
@@ -681,7 +676,6 @@ A los efectos de lo dispuesto en el párrafo anterior, el órgano administrativo
 5. Los documentos formalizados por los funcionarios a los que se reconoce la condición de autoridad y en los que, observándose los requisitos legales correspondientes se recojan los hechos constatados por aquéllos harán prueba de éstos salvo que se acredite lo contrario.
 6. Cuando la prueba consista en la emisión de un informe de un órgano administrativo, organismo público o Entidad de derecho público, se entenderá que éste tiene carácter preceptivo.
 7. Cuando la valoración de las pruebas practicadas pueda constituir el fundamento básico de la decisión que se adopte en el procedimiento, por ser pieza imprescindible para la correcta evaluación de los hechos, deberá incluirse en la propuesta de resolución.
-Se añade el apartado 3 bis por la disposición final 4 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-4
 
 Artículo 78. Práctica de prueba.
 1. La Administración comunicará a los interesados, con antelación suficiente, el inicio de las actuaciones necesarias para la realización de las pruebas que hayan sido admitidas.
@@ -1057,7 +1051,7 @@ Artículo 128. Potestad reglamentaria.
 3. Las disposiciones administrativas se ajustarán al orden de jerarquía que establezcan las leyes. Ninguna disposición administrativa podrá vulnerar los preceptos de otra de rango superior.
 
 ## Ficha `sub_div_031` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:03a31d4a67b9 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:5220c2759bda · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 129. Principios de buena regulación.
 1. En el ejercicio de la iniciativa legislativa y la potestad reglamentaria, las Administraciones Públicas actuarán de acuerdo con los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia, y eficiencia. En la exposición de motivos o en el preámbulo, según se trate, respectivamente, de anteproyectos de ley o de proyectos de reglamento, quedará suficientemente justificada su adecuación a dichos principios.
@@ -1070,15 +1064,11 @@ Las leyes podrán habilitar directamente a Autoridades Independientes u otros or
 5. En aplicación del principio de transparencia, las Administraciones Públicas posibilitarán el acceso sencillo, universal y actualizado a la normativa en vigor y los documentos propios de su proceso de elaboración, en los términos establecidos en el artículo 7 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno; definirán claramente los objetivos de las iniciativas normativas y su justificación en el preámbulo o exposición de motivos; y posibilitarán que los potenciales destinatarios tengan una participación activa en la elaboración de las normas.
 6. En aplicación del principio de eficiencia, la iniciativa normativa debe evitar cargas administrativas innecesarias o accesorias y racionalizar, en su aplicación, la gestión de los recursos públicos.
 7. Cuando la iniciativa normativa afecte a los gastos o ingresos públicos presentes o futuros, se deberán cuantificar y valorar sus repercusiones y efectos, y supeditarse al cumplimiento de los principios de estabilidad presupuestaria y sostenibilidad financiera.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b), salvo los párrafos segundo y tercero del apartado 4, y la inconstitucionalidad y nulidad de los incisos destacados en negrita del párrafo tercero del apartado 4, por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b), salvo los párrafos segundo y tercero del apartado 4, y la inconstitucionalidad y nulidad de los incisos destacados en negrita del párrafo tercero del apartado 4, por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 Artículo 130. Evaluación normativa y adaptación de la normativa vigente a los principios de buena regulación.
 1. Las Administraciones Públicas revisarán periódicamente su normativa vigente para adaptarla a los principios de buena regulación y para comprobar la medida en que las normas en vigor han conseguido los objetivos previstos y si estaba justificado y correctamente cuantificado el coste y las cargas impuestas en ellas.
 El resultado de la evaluación se plasmará en un informe que se hará público, con el detalle, periodicidad y por el órgano que determine la normativa reguladora de la Administración correspondiente.
 2. Las Administraciones Públicas promoverán la aplicación de los principios de buena regulación y cooperarán para promocionar el análisis económico en la elaboración de las normas y, en particular, para evitar la introducción de restricciones injustificadas o desproporcionadas a la actividad económica.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 Artículo 131. Publicidad de las normas.
 Las normas con rango de ley, los reglamentos y disposiciones administrativas habrán de publicarse en el diario oficial correspondiente para que entren en vigor y produzcan efectos jurídicos. Adicionalmente, y de manera facultativa, las Administraciones Públicas podrán establecer otros medios de publicidad complementarios.
@@ -1086,13 +1076,11 @@ La publicación de los diarios o boletines oficiales en las sedes electrónicas 
 La publicación del «Boletín Oficial del Estado» en la sede electrónica del Organismo competente tendrá carácter oficial y auténtico en las condiciones y con las garantías que se determinen reglamentariamente, derivándose de dicha publicación los efectos previstos en el título preliminar del Código Civil y en las restantes normas aplicables.
 
 ## Ficha `sub_div_032` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:7e36973bb182 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:66f053bfee97 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 132. Planificación normativa.
 1. Anualmente, las Administraciones Públicas harán público un Plan Normativo que contendrá las iniciativas legales o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.
 2. Una vez aprobado, el Plan Anual Normativo se publicará en el Portal de la Transparencia de la Administración Pública correspondiente.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b) y 7 c) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b) y 7 c) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 Artículo 133. Participación de los ciudadanos en el procedimiento de elaboración de normas con rango de Ley y reglamentos.
 1. Con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará una consulta pública, a través del portal web de la Administración competente en la que se recabará la opinión de los sujetos y de las organizaciones más representativas potencialmente afectados por la futura norma acerca de:
@@ -1104,8 +1092,6 @@ d) Las posibles soluciones alternativas regulatorias y no regulatorias.
 3. La consulta, audiencia e información públicas reguladas en este artículo deberán realizarse de forma tal que los potenciales destinatarios de la norma y quienes realicen aportaciones sobre ella tengan la posibilidad de emitir su opinión, para lo cual deberán ponerse a su disposición los documentos necesarios, que serán claros, concisos y reunir toda la información precisa para poder pronunciarse sobre la materia.
 4. Podrá prescindirse de los trámites de consulta, audiencia e información públicas previstos en este artículo en el caso de normas presupuestarias u organizativas de la Administración General del Estado, la Administración autonómica, la Administración local o de las organizaciones dependientes o vinculadas a éstas, o cuando concurran razones graves de interés público que lo justifiquen.
 Cuando la propuesta normativa no tenga un impacto significativo en la actividad económica, no imponga obligaciones relevantes a los destinatarios o regule aspectos parciales de una materia, podrá omitirse la consulta pública regulada en el apartado primero. Si la normativa reguladora del ejercicio de la iniciativa legislativa o de la potestad reglamentaria por una Administración prevé la tramitación urgente de estos procedimientos, la eventual excepción del trámite por esta circunstancia se ajustará a lo previsto en aquella.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b) y, salvo el inciso de su apartado primero «Con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará una consulta pública» y el primer párrafo de su apartado 4, en los términos del fundamento jurídico 7 c), por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b) y, salvo el inciso de su apartado primero «Con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará una consulta pública» y el primer párrafo de su apartado 4, en los términos del f.j. 7 c), por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 ## Ficha `sub_div_033` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
 <!-- hash:7337681a1f89 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
@@ -1505,7 +1491,7 @@ Artículo 45. Aseguramiento e interoperabilidad de la firma electrónica.
 2. Con el fin de favorecer la interoperabilidad y posibilitar la verificación automática de la firma electrónica de los documentos electrónicos, cuando una Administración utilice sistemas de firma electrónica distintos de aquellos basados en certificado electrónico reconocido o cualificado, para remitir o poner a disposición de otros órganos, organismos públicos, entidades de Derecho Público o Administraciones la documentación firmada electrónicamente, podrá superponer un sello electrónico basado en un certificado electrónico reconocido o cualificado.
 
 ## Ficha `sub_div_044` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:3a019bad5eee · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:0892cf9165d5 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 46. Archivo electrónico de documentos.
 1. Todos los documentos utilizados en las actuaciones administrativas se almacenarán por medios electrónicos, salvo cuando no sea posible.
@@ -1515,7 +1501,6 @@ Artículo 46. Archivo electrónico de documentos.
 Artículo 46 bis. Ubicación de los sistemas de información y comunicaciones para el registro de datos.
 Los sistemas de información y comunicaciones para la recogida, almacenamiento, procesamiento y gestión del censo electoral, los padrones municipales de habitantes y otros registros de población, datos fiscales relacionados con tributos propios o cedidos y datos de los usuarios del sistema nacional de salud, así como los correspondientes tratamientos de datos personales, deberán ubicarse y prestarse dentro del territorio de la Unión Europea.
 Los datos a que se refiere el apartado anterior no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales asumidas por el Reino de España.
-Se añade por el art. 4.1 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a4 Téngase en cuenta para su aplicación la disposición transitoria segunda del citado Real Decreto-ley.
 
 Artículo 47. Definición y tipos de convenios.
 1. Son convenios los acuerdos con efectos jurídicos adoptados por las Administraciones Públicas, los organismos públicos y entidades de derecho público vinculados o dependientes o las Universidades públicas entre sí o con sujetos de derecho privado para un fin común.
@@ -1529,7 +1514,7 @@ c) Convenios firmados entre una Administración Pública u organismo o entidad d
 d) Convenios no constitutivos ni de Tratado internacional, ni de Acuerdo internacional administrativo, ni de Acuerdo internacional no normativo, firmados entre las Administraciones Públicas y los órganos, organismos públicos o entes de un sujeto de Derecho internacional, que estarán sometidos al ordenamiento jurídico interno que determinen las partes.
 
 ## Ficha `sub_div_045` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:775ad6fe9230 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:a4c571a6e611 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 48. Requisitos de validez y eficacia de los convenios.
 1. Las Administraciones Públicas, sus organismos públicos y entidades de derecho público vinculados o dependientes y las Universidades públicas, en el ámbito de sus respectivas competencias, podrán suscribir convenios con sujetos de derecho público y privado, sin que ello pueda suponer cesión de la titularidad de la competencia.
@@ -1543,7 +1528,6 @@ Asimismo, cuando el convenio tenga por objeto la delegación de competencias en 
 8. Los convenios se perfeccionan por la prestación del consentimiento de las partes.
 Los convenios suscritos por la Administración General del Estado o alguno de sus organismos públicos o entidades de derecho público vinculados o dependientes resultarán eficaces una vez inscritos, en el plazo de 5 días hábiles desde su formalización, en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal, al que se refiere la disposición adicional séptima. Asimismo, serán publicados en el plazo de 10 días hábiles desde su formalización en el «Boletín Oficial del Estado», sin perjuicio de su publicación facultativa en el boletín oficial de la comunidad autónoma o de la provincia que corresponda a la otra administración firmante.
 9. Las normas del presente Capítulo no serán de aplicación a las encomiendas de gestión y los acuerdos de terminación convencional de los procedimientos administrativos.
-Se modifica el apartado 8 por la disposición final 2.1 del Real Decreto-ley 36/2020, de 30 de diciembre. Ref. BOE-A-2020-17340#df-2
 
 Artículo 49. Contenido de los convenios.
 Los convenios a los que se refiere el apartado 1 del artículo anterior deberán incluir, al menos, las siguientes materias:
@@ -1561,7 +1545,7 @@ En el caso de convenios suscritos por la Administración General del Estado o al
 Redactado la letra g) conforme a la corrección de errores publicada en BOE núm. 306, de 23 de diciembre de 2015. Ref. BOE-A-2015-14020
 
 ## Ficha `sub_div_046` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:88f345925136 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:3346a460e747 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 50. Trámites preceptivos para la suscripción de convenios y sus efectos.
 1. Sin perjuicio de las especialidades que la legislación autonómica pueda prever, será necesario que el convenio se acompañe de una memoria justificativa donde se analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad en cuestión, así como el cumplimiento de lo previsto en esta Ley.
@@ -1575,7 +1559,6 @@ No obstante, en todo caso, será preceptivo el informe del Ministerio de Políti
 2. Convenios que tengan por objeto la creación de consorcios previstos en el artículo 123 de esta ley.
 d) Cuando los convenios plurianuales suscritos entre Administraciones Públicas incluyan aportaciones de fondos por parte del Estado para financiar actuaciones a ejecutar exclusivamente por parte de otra Administración Pública y el Estado asuma, en el ámbito de sus competencias, los compromisos frente a terceros, la aportación del Estado de anualidades futuras estará condicionada a la existencia de crédito en los correspondientes presupuestos.
 e) Los convenios interadministrativos suscritos con las Comunidades Autónomas serán remitidos al Senado por el Ministerio de Política Territorial.
-Se modifica el apartado 2 por la disposición final 27.1 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-27 Se modifica el apartado 2 por la disposición final 2.2 del Real Decreto-ley 36/2020, de 30 de diciembre. Ref. BOE-A-2020-17340#df-2
 
 Artículo 51. Extinción de los convenios.
 1. Los convenios se extinguen por el cumplimiento de las actuaciones que constituyen su objeto o por incurrir en causa de resolución.
@@ -1589,7 +1572,7 @@ d) Por decisión judicial declaratoria de la nulidad del convenio.
 e) Por cualquier otra causa distinta de las anteriores prevista en el convenio o en otras leyes.
 
 ## Ficha `sub_div_047` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:6b21e160a604 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:4f0ea1448d4c · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 52. Efectos de la resolución de los convenios.
 1. El cumplimiento y la resolución de los convenios dará lugar a la liquidación de los mismos con el objeto de determinar las obligaciones y compromisos de cada una de las partes.
@@ -1597,7 +1580,6 @@ Artículo 52. Efectos de la resolución de los convenios.
 a) Si de la liquidación resultara que el importe de las actuaciones ejecutadas por alguna de las partes fuera inferior a los fondos que la misma hubiera recibido del resto de partes del convenio para financiar dicha ejecución, aquella deberá reintegrar a estas el exceso que corresponda a cada una, en el plazo máximo de un mes desde que se hubiera aprobado la liquidación.
 Transcurrido el plazo máximo de un mes, mencionado en el párrafo anterior, sin que se haya producido el reintegro, se deberá abonar a dichas partes, también en el plazo de un mes a contar desde ese momento, el interés de demora aplicable al citado reintegro, que será en todo caso el que resulte de las disposiciones de carácter general reguladoras del gasto público y de la actividad económico-financiera del sector público.
 b) Si fuera superior, el resto de partes del convenio, en el plazo de un mes desde la aprobación de la liquidación, deberá abonar a la parte de que se trate la diferencia que corresponda a cada una de ellas, con el límite máximo de las cantidades que cada una de ellas se hubiera comprometido a aportar en virtud del convenio. En ningún caso las partes del convenio tendrán derecho a exigir al resto cuantía alguna que supere los citados límites máximos.
-Téngase en cuenta que se declaran contrarios al orden constitucional de competencias, en los términos del fundamento jurídico 8.b), los incisos destacados del apartado 2, por Sentencia del TC 132/2018, de 13 de diciembre. Ref. BOE-A-2019-457
 3. No obstante lo anterior, si cuando concurra cualquiera de las causas de resolución del convenio existen actuaciones en curso de ejecución, las partes, a propuesta de la comisión de seguimiento, vigilancia y control del convenio o, en su defecto, del responsable del mecanismo a que hace referencia la letra f) del artículo 49, podrán acordar la continuación y finalización de las actuaciones en curso que consideren oportunas, estableciendo un plazo improrrogable para su finalización, transcurrido el cual deberá realizarse la liquidación de las mismas en los términos establecidos en el apartado anterior.
 Se declaran contrarios al orden constitucional de competencias, en los términos del fundamento jurídico 8.b), los incisos destacados del apartado 2, por Sentencia del TC 132/2018, de 13 de diciembre. Ref. BOE-A-2019-457
 
@@ -1607,7 +1589,7 @@ Artículo 53. Remisión de convenios al Tribunal de Cuentas.
 3. Lo dispuesto en los apartados anteriores se entenderá sin perjuicio de las facultades del Tribunal de Cuentas o, en su caso, de los correspondientes órganos de fiscalización externos de las Comunidades Autónomas, para reclamar cuantos datos, documentos y antecedentes estime pertinentes con relación a los contratos de cualquier naturaleza y cuantía.
 
 ## Ficha `sub_div_048` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:631ad78170f9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:41b67a21507a · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 1.
 1. Los Juzgados y Tribunales del orden contencioso-administrativo conocerán de las pretensiones que se deduzcan en relación con la actuación de las Administraciones públicas sujeta al Derecho Administrativo, con las disposiciones generales de rango inferior a la Ley y con los Decretos legislativos cuando excedan los límites de la delegación.
@@ -1629,7 +1611,6 @@ c) Los actos y disposiciones de las Corporaciones de Derecho público, adoptados
 d) Los actos administrativos de control o fiscalización dictados por la Administración concedente, respecto de los dictados por los concesionarios de los servicios públicos que impliquen el ejercicio de potestades administrativas conferidas a los mismos, así como los actos de los propios concesionarios cuando puedan ser recurridos directamente ante este orden jurisdiccional de conformidad con la legislación sectorial correspondiente.
 e) La responsabilidad patrimonial de las Administraciones públicas, cualquiera que sea la naturaleza de la actividad o el tipo de relación de que derive, no pudiendo ser demandadas aquellas por este motivo ante los órdenes jurisdiccionales civil o social, aun cuando en la producción del daño concurran con particulares o cuenten con un seguro de responsabilidad.
 f) Las restantes materias que le atribuya expresamente una Ley.
-Se modifica la letra e) por la disposición adicional 14.1 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
 Artículo 3.
 No corresponden al orden jurisdiccional contencioso-administrativo:
@@ -1637,7 +1618,6 @@ a) Las cuestiones expresamente atribuidas a los órdenes jurisdiccionales civil,
 b) El recurso contencioso-disciplinario militar.
 c) Los conflictos de jurisdicción entre los Juzgados y Tribunales y la Administración pública y los conflictos de atribuciones entre órganos de una misma Administración.
 d) Los recursos directos o indirectos que se interpongan contra las Normas Forales fiscales de las Juntas Generales de los Territorios Históricos de Álava, Guipúzcoa y Vizcaya, que corresponderán, en exclusiva, al Tribunal Constitucional en los términos establecidos por la disposición adicional quinta de su Ley Orgánica.
-Se añade la letra d) por la disposición adicional única de la Ley Orgánica 1/2010, de 19 de febrero. Ref. BOE-A-2010-2739.
 
 Artículo 4.
 1. La competencia del orden jurisdiccional contencioso-administrativo se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden administrativo, directamente relacionadas con un recurso contencioso-administrativo, salvo las de carácter constitucional y penal y lo dispuesto en los Tratados internacionales.
@@ -1647,8 +1627,6 @@ Artículo 5.
 1. La Jurisdicción Contencioso-administrativa es improrrogable.
 2. Los órganos de este orden jurisdiccional apreciarán de oficio la falta de jurisdicción y resolverán sobre la misma, previa audiencia de las partes y del Ministerio Fiscal por plazo común de diez días.
 3. En el supuesto previsto en el apartado anterior, si la nueva demanda que se formule ante el juzgado o tribunal competente del orden jurisdiccional indicado en la referida resolución se presenta en el plazo de un mes desde que fuera notificada, se entenderá presentada en la fecha en que se inició el plazo para interponer el recurso contencioso-administrativo, si se hubiere formulado éste siguiendo las indicaciones de la notificación del acto o ésta fuese defectuosa. Al objeto de acreditar tales extremos la parte interesada podrá solicitar testimonio de los particulares necesarios al órgano judicial que haya dictado la resolución a que se refiere el apartado anterior.
-Téngase en cuenta que la modificación de este apartado 3, establecida por el art. 102.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "3. En todo caso, esta declaración será fundada y se efectuará indicando siempre el concreto orden jurisdiccional que se estime competente. Si la parte demandante se personare ante el mismo en el plazo de un mes desde la notificación de la resolución que declare la falta de jurisdicción, se entenderá haberlo efectuado en la fecha en que se inició el plazo para interponer el recurso contencioso-administrativo, si hubiere formulado éste siguiendo las indicaciones de la notificación del acto o ésta fuese defectuosa."
-Se modifica el apartado 3 por el art. 102.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_049` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
 <!-- hash:f40e88f9b8fe · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
@@ -1658,7 +1636,7 @@ Tienen capacidad procesal ante el orden jurisdiccional contencioso-administrativ
 Los grupos de afectados, uniones sin personalidad o patrimonios independientes o autónomos, entidades todas ellas aptas para ser titulares de derechos y obligaciones al margen de su integración en las estructuras formales de las personas jurídicas, también tendrán capacidad procesal ante el orden jurisdiccional contencioso-administrativo cuando la Ley así lo declare expresamente.
 
 ## Ficha `sub_div_050` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:86e5a396b67f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:e4b1b712b976 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 19.
 
@@ -1694,7 +1672,6 @@ La persona acosada será la única legitimada en los litigios sobre acoso discri
 
 k) Los sindicatos estarán también legitimados para actuar, en nombre interés del personal funcionario y estatutario afiliado a ellos que así lo autorice, en defensa de sus derechos individuales, recayendo sobre dichos afiliados los efectos de aquella actuación.
 
-Téngase en cuenta que la letra k), añadida al apartado 1 por el art. 21.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1.
 
 2. La Administración autora de un acto está legitimada para impugnarlo ante este orden jurisdiccional, previa su declaración de lesividad para el interés público en los términos establecidos por la Ley.
 
@@ -1710,7 +1687,7 @@ Téngase en cuenta que la letra k), añadida al apartado 1 por el art. 21.2 de l
 Se añade la letra k) al apartado 1, con efectos desde el 3 de abril de 2025, por el art. 21.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3 Se añade la letra j) del apartado 1 por la disposición final 4.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-4 Se modifica la letra i) del apartado 1 por la disposición final 3.1 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-3 Se añade el apartado 5 por la disposición final 5 de la Ley Orgánica 3/2013, de 20 de junio. Ref. BOE-A-2013-6732. Se añade el apartado 4 por el art. 3.3 de la Ley 34/2010, de 5 de agosto. Ref. BOE-A-2010-12765. Se añade la letra i) al apartado 1 por la disposición adicional 6.1 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115.
 
 ## Ficha `sub_div_052` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:368c8aa39a69 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:09edd26a6ce5 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 20.
 No pueden interponer recurso contencioso-administrativo contra la actividad de una Administración pública:
@@ -1728,7 +1705,6 @@ a) El Organismo o Corporación autores del acto o disposición fiscalizados, si 
 b) La que ejerza la fiscalización, si mediante ella no se aprueba íntegramente el acto o disposición.
 3. En los recursos contra las decisiones adoptadas por los órganos administrativos a los que corresponde resolver los recursos especiales y las reclamaciones en materia de contratación a que se refiere la legislación de Contratos del Sector Público los citados órganos no tendrán la consideración de parte demandada, siéndolo las personas o Administraciones favorecidas por el acto objeto del recurso, o que se personen en tal concepto, conforme a lo dispuesto en el artículo 49.
 4. Si el demandante fundara sus pretensiones en la ilegalidad de una disposición general, se considerará también parte demandada a la Administración autora de la misma, aunque no proceda de ella la actuación recurrida.
-Se renumera el apartado 3 como 4 y se añade un nuevo apartado 3 por el art. 3.4 de la Ley 34/2010, de 5 de agosto. Ref. BOE-A-2010-12765. Se modifica el apartado 1 por la disposición adicional 14.4 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
 Artículo 22.
 Si la legitimación de las partes derivare de alguna relación jurídica transmisible, el causahabiente podrá suceder en cualquier estado del proceso a la persona que inicialmente hubiere actuado como parte.
@@ -1740,8 +1716,6 @@ Cuando las partes confieran su representación al Abogado, será a éste a quien
 3. Podrán, no obstante, comparecer por sí mismos los funcionarios públicos en defensa de sus derechos estatutarios, cuando se refieran a cuestiones de personal que no impliquen separación de empleados públicos inamovibles.
 En este caso, estarán obligados al empleo de los sistemas electrónicos existentes, tanto para la remisión de escritos, iniciadores o no, y demás documentos, como para la recepción de notificaciones, de forma tal que esté garantizada su autenticidad y quede constancia fehaciente de la remisión y la recepción íntegras, así como de la fecha en que éstas se hicieren.
 4. En todo caso, la representación prevista en este artículo podrá conferirse electrónicamente a través de los medios establecidos para ello.
-Téngase en cuenta que la modificación de este apartado 3 y el apartado 4, añadido por el art. 102.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "3. Podrán, no obstante, comparecer por sí mismos los funcionarios públicos en defensa de sus derechos estatutarios, cuando se refieran a cuestiones de personal que no impliquen separación de empleados públicos inamovibles."
-Se modifica el apartado 3 y se añade el 4 por el art. 102.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 3 por la disposición final 4 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfcuaa. Se deroga el apartado 3 por la disposición final 2 de la Ley 10/2012, de 20 de noviembre. Ref. BOE-A-2012-14301.
 
 Artículo 24.
 La representación y defensa de las Administraciones públicas y de los órganos constitucionales se rige por lo dispuesto en la Ley Orgánica del Poder Judicial y en la Ley de Asistencia Jurídica al Estado e Instituciones Públicas, así como en las normas que sobre la materia y en el marco de sus competencias hayan dictado las Comunidades Autónomas.
@@ -1755,7 +1729,7 @@ Artículo 26.
 2. La falta de impugnación directa de una disposición general o la desestimación del recurso que frente a ella se hubiera interpuesto no impiden la impugnación de los actos de aplicación con fundamento en lo dispuesto en el apartado anterior.
 
 ## Ficha `sub_div_053` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:4f3d737d7347 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
+<!-- hash:b27f1ff6e702 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->
 
 Artículo 27.
 1. Cuando un Juez o Tribunal de lo Contencioso-administrativo hubiere dictado sentencia firme estimatoria por considerar ilegal el contenido de la disposición general aplicada, deberá plantear la cuestión de ilegalidad ante el Tribunal competente para conocer del recurso directo contra la disposición, salvo lo dispuesto en los dos apartados siguientes.
@@ -1780,11 +1754,9 @@ b) El documento o documentos que acrediten la legitimación del actor cuando la 
 c) La copia o traslado de la disposición o del acto expreso que se recurran, o indicación del expediente en que haya recaído el acto o el periódico oficial en que la disposición se haya publicado. Si el objeto del recurso fuera la inactividad de la Administración o una vía de hecho, se mencionará el órgano o dependencia al que se atribuya una u otra, en su caso, el expediente en que tuvieran origen, o cualesquiera otros datos que sirvan para identificar suficientemente el objeto del recurso.
 d) El documento o documentos que acrediten el cumplimiento de los requisitos exigidos para entablar acciones las personas jurídicas con arreglo a las normas o estatutos que les sean de aplicación, salvo que se hubieran incorporado o insertado en lo pertinente dentro del cuerpo del documento mencionado en la letra a) de este mismo apartado.
 e) En los casos en que el recurso se haya interpuesto por un sindicato que actúe en nombre e interés del personal funcionario y estatutario conforme dispone la letra k) del artículo 19.1, el documento o documentos que acrediten la afiliación de dicho personal y la existencia de comunicación por el sindicato al afiliado de la voluntad de iniciar el proceso, así como la autorización expresa del afiliado al sindicato para dicha iniciación.
-Téngase en cuenta que la letra e), añadida al apartado 2 por el art. 21.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1.
 3. El Secretario judicial examinará de oficio la validez de la comparecencia tan pronto como se haya presentado el escrito de interposición. Si estima que es válida, admitirá a trámite el recurso. Si con el escrito de interposición no se acompañan los documentos expresados en el apartado anterior o los presentados son incompletos y, en general, siempre que el Secretario judicial estime que no concurren los requisitos exigidos por esta Ley para la validez de la comparecencia, requerirá inmediatamente la subsanación de los mismos, señalando un plazo de diez días para que el recurrente pueda llevarla a efecto y, si no lo hiciere, el Juez o Tribunal se pronunciará sobre el archivo de las actuaciones.
 4. El recurso de lesividad se iniciará por demanda formulada con arreglo al artículo 56.1, que fijará con precisión la persona o personas demandadas y su sede o domicilio si constara. A esta demanda se acompañarán en todo caso la declaración de lesividad, el expediente administrativo y, si procede, los documentos de las letras a) y d) del apartado 2 de este artículo.
 5. El recurso dirigido contra una disposición general, acto, inactividad o vía de hecho en que no existan terceros interesados podrá iniciarse también mediante demanda en que se concretará la disposición, acto o conducta impugnados y se razonará su disconformidad a Derecho. Con la demanda se acompañarán los documentos que procedan de los previstos en el apartado 2 de este artículo.
-Se añade la letra e) al apartado 2, con efectos desde el 3 de abril de 2025, por el art. 21.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3 Se modifica el apartado 3 por el art. 14.8 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 ## Ficha `sub_div_054` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
 <!-- hash:37a1aca24fee · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T19:05:36.825043 -->

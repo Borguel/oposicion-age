@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 3
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:af63f613004f · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:49.531369 -->
+<!-- hash:0b65430d3a23 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:49.531369 -->
 
 Artículo 78.
 
@@ -26,7 +26,6 @@ El auto que rechace la celebración de vista dispondrá, además, que se contest
 
 4. Recibido el expediente administrativo, el letrado o la letrada de la Administración de Justicia lo entregarán al actor y a las personas interesadas que se hubieren personado para que puedan hacer alegaciones en el acto de la vista.
 
-Téngase en cuenta que esta última actualización de los apartados 3 y 4, establecida por el art. 21.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "3. Presentada la demanda, el Secretario judicial, apreciada la jurisdicción y competencia objetiva del Tribunal, admitirá la demanda. En otro caso, dará cuenta a éste para que resuelva lo que proceda. Admitida la demanda, el Secretario judicial acordará su traslado al demandado, citando a las partes para la celebración de vista, con indicación de día y hora, y requerirá a la Administración demandada que remita el expediente administrativo con al menos quince días de antelación del término señalado para la vista. En el señalamiento de las vistas atenderá a los criterios establecidos en el artículo 182 de la Ley de Enjuiciamiento Civil. No obstante, si el actor pide por otrosí en su demanda que el recurso se falle sin necesidad de recibimiento a prueba ni tampoco de vista, el Secretario judicial dará traslado de la misma a las partes demandadas para que la contesten en el plazo de veinte días, con el apercibimiento a que se refiere el apartado primero del artículo 54. Las partes demandadas podrán, dentro de los diez primeros días del plazo para contestar a la demanda, solicitar la celebración de la vista. En dicho caso el Secretario judicial citará a las partes al acto conforme a lo previsto en el párrafo anterior. En caso contrario, el Secretario judicial procederá de acuerdo con lo dispuesto en el artículo 57, declarando concluso el pleito sin más trámite una vez contestada la demanda, salvo que el Juez haga uso de la facultad que le atribuye el artículo 61. 4. Recibido el expediente administrativo, el Secretario judicial lo remitirá al actor y a los interesados que se hubieren personado para que puedan hacer alegaciones en el acto de la vista."
 
 5. Comparecidas las partes, o alguna de ellas, el Juez declarará abierta la vista.
 
@@ -37,7 +36,7 @@ Si las partes no comparecieren o lo hiciere sólo el demandado, el Juez o Tribun
 7. Acto seguido, el demandado podrá formular las alegaciones que a su derecho convengan, comenzando, en su caso, por las cuestiones relativas a la jurisdicción, a la competencia objetiva y territorial y a cualquier otro hecho o circunstancia que pueda obstar a la válida prosecución y término del proceso mediante sentencia sobre el fondo.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d8da661e78e7 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:49.531369 -->
+<!-- hash:b5f43a63cecb · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:49.531369 -->
 
 8. Oído el demandante sobre estas cuestiones, el Juez resolverá lo que proceda, y si mandase proseguir el juicio, el demandado podrá pedir que conste en acta su disconformidad. Lo mismo podrá hacer el demandante si el Juez, al resolver sobre alguna de dichas cuestiones, declinara el conocimiento del asunto en favor de otro Juzgado o Tribunal o entendiese que debe declarar la inadmisibilidad del recurso.
 
@@ -63,13 +62,11 @@ Formulada oposición, el Juez resolverá estimándola, en cuyo caso proseguirá 
 
 18. Si el juez o la jueza estimase que alguna prueba relevante no puede practicarse en la vista, sin mala fe por parte de quien tuviera la carga de aportarla, la suspenderá, señalando el letrado o la letrada de la Administración de Justicia competente, en el acto y sin necesidad de nueva notificación, el lugar, día y hora en que deba reanudarse. Si no hubiera asistido a la vista, el letrado o la letrada de la Administración de Justicia efectuarán nuevo señalamiento en el día hábil siguiente a aquel en que se hubiera acordado la suspensión.
 
-Téngase en cuenta que esta última actualización del apartado 18, establecida por el art. 21.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "18. Si el Juez estimase que alguna prueba relevante no puede practicarse en la vista, sin mala fe por parte de quien tuviera la carga de aportarla, la suspenderá, señalando el Secretario judicial competente, en el acto y sin necesidad de nueva notificación, el lugar, día y hora en que deba reanudarse."
 
 19. Tras la práctica de la prueba, si la hubiere, y, en su caso, de las conclusiones, oídos los Letrados, las personas que sean parte en los asuntos podrán, con la venia del Juez, exponer de palabra lo que crean oportuno para su defensa a la conclusión de la vista, antes de darla por terminada.
 
 20. El juez o la jueza dictarán sentencia en el plazo de diez días desde la celebración de la vista. No obstante, la sentencia se podrá dictar oralmente al concluir dicho acto con los requisitos de forma y consecuencias previstas en los apartados 3 y 4 del artículo 210 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, y pronunciando su fallo de acuerdo con lo dispuesto en los artículos 68 a 71 de la presente ley.
 
-Téngase en cuenta que esta última actualización del apartado 20, establecida por el art. 21.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "20. El Juez dictará sentencia en el plazo de diez días desde la celebración de la vista."
 
 21. La vista se documentará en la forma establecida en los apartados 3 y 4 del artículo 63.
 

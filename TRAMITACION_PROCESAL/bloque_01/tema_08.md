@@ -149,7 +149,7 @@ Artículo 32.
 Los Jueces de Paz están sujetos a responsabilidad disciplinaria en los casos y con las garantías establecidas en la Ley Orgánica del Poder Judicial, en lo que les sea aplicable.
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2af9af1979c4 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:df27cd79808d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 26.
 Los Tribunales a los que se atribuye el ejercicio de la potestad jurisdiccional son los siguientes:
@@ -160,17 +160,14 @@ d) Tribunales Superiores de Justicia.
 e) Tribunal Central de Instancia.
 f) Audiencia Nacional.
 g) Tribunal Supremo.
-Se modifica por el art. 1.9 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el párrafo segundo por la disposición adicional 10.1 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica por el art. 2.1 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el inciso segundo por el art. 1.1 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 Artículo 27.
 1. Cuando las Salas de los Tribunales se dividan en Secciones y hubiere dos o más, se designarán por numeración ordinal.
 2. Las plazas judiciales que integran los Tribunales de Instancia y el Tribunal Central de Instancia se designarán por numeración cardinal dentro de la misma Sección.
-Se modifica por el art. 1.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 29.
 1. La planta de los tribunales se establecerá por ley. Será revisada con base en la evolución de las cargas de trabajo, población y otros parámetros que se consideren relevantes, al menos, cada cinco años, previo informe del Consejo General del Poder Judicial, para adaptarla a las nuevas necesidades.
 2. La revisión de la planta de los tribunales podrá ser instada por las comunidades autónomas con competencia en materia de Justicia para adaptarla a las necesidades de su ámbito territorial.
-Se modifica por el art. 1.11 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.2 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 30.
 El Estado se organiza territorialmente, a efectos judiciales, en Municipios, Partidos, Provincias y Comunidades Autónomas.
@@ -196,19 +193,16 @@ Artículo 35.
 4. Emitidos los precitados informes, el Gobierno procederá a la tramitación del oportuno proyecto normativo.
 5. La demarcación judicial será revisada cada cinco años o antes si las circunstancias lo aconsejan, mediante ley elaborada conforme al procedimiento anteriormente establecido.
 6. Las Comunidades Autónomas, previo informe del Consejo General del Poder Judicial, determinarán, por ley, la capitalidad de los partidos judiciales.
-Se modifica por el art. único.14 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica el apartado 6 por el art. 9.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 Artículo 36.
 La creación de las Secciones de las Audiencias y Tribunales y de plazas judiciales, siempre que no suponga alteración de la demarcación judicial, corresponderá al Gobierno, oídos preceptivamente la comunidad autónoma afectada y el Consejo General del Poder Judicial.
-Se modifica por el art. 1.12 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 37.
 1. Corresponde al Ministerio de Justicia o al órgano competente de la comunidad autónoma con competencias en materia de justicia proveer a los juzgados y tribunales de los medios precisos para el desarrollo de su función con independencia y eficacia.
 2. A tal efecto, el Consejo General del Poder Judicial remitirá anualmente al Ministerio de Justicia o al órgano competente de la comunidad autónoma con competencias en materia de justicia una relación circunstanciada de las necesidades que estime existentes.
-Se modifica por el art. único.3 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se declara la inconstitucionalidad y nulidad del apartado 4 por Sentencia del TC 56/1990, de 29 de marzo. Ref. BOE-T-1990-10080
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2a9c905c6443 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:c6e70b1935d5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 84.
 1. Habrá un Tribunal de Instancia en cada partido judicial, con sede en su capital, de la que tomará su nombre.
@@ -230,7 +224,6 @@ c) Que el número total de plazas judiciales del Tribunal de Instancia sea igual
 4. El ejercicio de la función jurisdiccional corresponde a los jueces, las juezas, los magistrados y las magistradas destinados o destinadas en las diferentes Secciones que integren los Tribunales de Instancia. Su adscripción a las referidas Secciones será funcional. Conforme a criterios de racionalización del trabajo, los jueces, las juezas, los magistrados y las magistradas destinados o destinadas en una Sección del Tribunal de Instancia podrán conocer de los asuntos de nuevo ingreso de otras Secciones que lo integren, siempre que se trate de asuntos del mismo orden jurisdiccional. Esta asignación se realizará mediante acuerdo del Consejo General del Poder Judicial, a propuesta de la Presidencia del Tribunal y oída la Junta de Jueces y Juezas del orden jurisdiccional al que se refiera. Cuando la asignación se acuerde para cubrir ausencias provocadas por la concesión de comisiones de servicio o licencias de larga duración, podrá afectar a los asuntos de nuevo ingreso o a aquellos de los que esté conociendo el juez, la jueza, el magistrado o la magistrada que se encuentre en alguna de tales situaciones. Dichos acuerdos deberán publicarse en el "Boletín Oficial del Estado".
 5. Se podrá establecer que algunas de las Secciones que integren los Tribunales de Instancia extiendan su jurisdicción a uno o varios partidos judiciales de la misma provincia, o de varias provincias limítrofes dentro del ámbito de un mismo Tribunal Superior de Justicia.
 6. En el Tribunal de Instancia se podrá nombrar a dos de sus jueces, juezas, magistrados o magistradas, conforme a un turno anual preestablecido y público, para que, junto con aquel o aquella a quien le hubiere sido turnado el asunto inicialmente, se encarguen de la instrucción de un determinado proceso penal o conozcan en primera instancia de un procedimiento de cualquier orden jurisdiccional cuando, en atención al volumen, la especial complejidad o el número de intervinientes de un procedimiento, tal nombramiento favorezca el ejercicio de la función jurisdiccional. En estos casos, para la adopción de cuantas resoluciones se dictaren en el curso del proceso, actuará como ponente aquel o aquella a quien le hubiere sido turnado el asunto inicialmente. Estos jueces, juezas, magistrados o magistradas conocerán de dicho procedimiento hasta su completa terminación, sin perjuicio de que se les puedan seguir repartiendo otros asuntos.
-Se modifica por el art. 1.21 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 85.
 Con carácter general, en los Tribunales de Instancia, las Secciones Civiles o las Civiles y de Instrucción que constituyan una Sección Única extenderán su jurisdicción a un partido judicial.
@@ -240,10 +233,9 @@ Estas Secciones conocerán, en el orden civil:
 3.º De los recursos que establezca la ley contra las resoluciones de los jueces y las juezas de paz del partido.
 4.º De las cuestiones de competencia en materia civil entre los jueces y las juezas de paz del partido.
 5.º De las solicitudes de reconocimiento y ejecución de sentencias y demás resoluciones judiciales extranjeras y de la ejecución de laudos o resoluciones arbitrales extranjeros, a no ser que, con arreglo a lo acordado en los tratados y otras normas internacionales, corresponda su conocimiento a otra Sección o Tribunal.
-Se modifica por el art. 1.22 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se suprime el apartado 6 por el art. único.4 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se añade el apartado 6 por el art. único.22 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica el apartado 5 por el art. único.2 de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica por el art. único.11 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1971af01578c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:fd69880a0ad7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 86.
 1. Cuando se estime conveniente, en función de la carga de trabajo, se creará en el Tribunal de Instancia una Sección de Familia, Infancia y Capacidad, que extenderá su jurisdicción a todo el partido judicial.
@@ -265,11 +257,9 @@ k) Las que versen sobre el reconocimiento de eficacia civil de resoluciones o de
 l) El reconocimiento y la ejecución de sentencias y resoluciones judiciales extranjeras civiles sobre menores, familia y medidas de apoyo.
 m) Los procesos para la efectividad de los derechos reconocidos en el artículo 160 del Código Civil.
 n) Cualesquiera otras materias civiles relativas a la familia o la protección de la infancia o las personas con discapacidad.
-Se modifica por el art. 1.23 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.5 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se deroga por el art. único.2 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627.
 
 Artículo 86 ter.
 (Suprimido)
-Se suprime por el art. 1.24 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.7 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se modifican los apartados 1 y 2 por el art. único.23 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifican los apartados 1.4º y 3 y se deroga el 2.g) por el art. único.3 y disposición derogatoria de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica la letra f) del apartado 2 y se añade el apartado 3 por la disposición final 1.1 y 2 de la Ley Orgánica 13/2007, de 19 de noviembre. Ref. BOE-A-2007-19879. Se modifica la letra g) del apartado 2 por el art. 1 de la Ley Orgánica 20/2003, de 23 de diciembre. Ref. BOE-A-2003-23645. Se añade por el art. 2.7 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812
 
 ## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:31f31c47ed6e · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
@@ -356,7 +346,7 @@ Artículo 87 ter.
 Se suprime por el art. 1.26 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade la letra h) al apartado 2 por el art. 1 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#ap Se añade el apartado 6 por el art. único.2 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifican las letras a) y d) y se añade la g) al apartado 1 por el art. único.25 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra f) al apartado 1 por el art. único.3 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade la letra e) del apartado 1 por la disposición final 1 de la Ley Orgánica 3/2005, de 8 de julio. Ref. BOE-A-2005-11863. Se añade por el art. 44 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760.
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:956c2efbc917 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:f6f923f0e321 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 88.
 1. Con carácter general, en los Tribunales de Instancia, las Secciones de Instrucción o las Secciones Únicas extenderán su jurisdicción a un partido judicial.
@@ -377,7 +367,6 @@ Para acordar dicha agrupación será necesario contar con la propuesta o informe
 El Consejo General del Poder Judicial, antes de adoptar decisión alguna sobre la propuesta de que se trate, recabará el parecer del Ministerio de Justicia y el de la Comunidad Autónoma con competencias en materia de Justicia. En todo caso, la efectividad de dicha decisión no implicará el aumento de dotaciones presupuestarias.
 5. La agrupación de Secciones a que se refiere el apartado anterior estará presidida por el Presidente o la Presidenta del Tribunal de Instancia del partido judicial con mayor número de habitantes quien, junto con los Presidentes o Presidentas de Sección que la integren, o, en su defecto, con los Presidentes o Presidentas de los Tribunales de Instancia afectados, elaborará las normas para el reparto de asuntos concretos materia de la agrupación, que posteriormente se aprobarán por la Sala de Gobierno del Tribunal Superior de Justicia respectivo. Tales normas de reparto no podrán afectar a los procedimientos ya en trámite en cada una de las Secciones.
 6. El reparto de asuntos entre las diferentes Secciones se realizará por el letrado o la letrada directores del Servicio Común General del Tribunal de Instancia con mayor número de habitantes de entre los que componen la agrupación. El Presidente o la Presidenta del Tribunal de Instancia de ese partido judicial con mayor número de habitantes resolverá, con carácter gubernativo, las cuestiones que se planteen y corregirá las irregularidades que puedan producirse, adoptando las medidas necesarias y promoviendo, en su caso, la exigencia de las responsabilidades que procedan.
-Se modifica por el art. 1.27 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añaden los párrafos segundo y tercero por la disposición final 2.6 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se modifica por el art. único.4 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica por el art. único de la Ley Orgánica 6/2010, de 27 de julio. Ref. BOE-A-2010-12133. Se modifica por el art. único.2 de la Ley Orgánica 2/2003, de 14 de marzo. Ref. BOE-A-2003-5450 Se modifica por el art. 2.3 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:353a8289918c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
@@ -466,7 +455,7 @@ Igualmente, permitirá establecer un registro estadístico de las menores vícti
 Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer prevista en este artículo, actualizado por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#a1, entrará en vigor el 3 de octubre de 2025, según establece su disposición final 38.3. Redacción anterior: "
 
 ## Ficha `sub_div_013` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:bd5b0a185fe3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:3fb46c4851be · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 89. La Ley de planta y demarcación puede establecer, como órganos distintos, en aquellos partidos en que fuere conveniente, los Juzgados de Primera Instancia y los Juzgados de Instrucción."
 Se modifica por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer, prevista en este artículo, entrará en vigor el 3 de octubre de 2025, según establece la disposición final 38.3 de la citada Ley Orgánica.
@@ -488,10 +477,9 @@ c) Dictar sentencia de conformidad con la acusación en los casos establecidos p
 d) La emisión y la ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley.
 6. El Consejo General del Poder Judicial deberá estudiar, en el ámbito de sus competencias, la necesidad o carencia de dependencias que impidan la confrontación de la víctima y el agresor durante el proceso, así como impulsar, en su caso, la creación de las mismas, en colaboración con el Ministerio de Justicia y las comunidades autónomas competentes. En todo caso, estas dependencias deberán ser plenamente accesibles, condición de obligado cumplimiento de los entornos, productos y servicios con el fin de que sean comprensibles, utilizables y practicables por todas las víctimas sin excepción.
 7. En caso de que los hechos objeto de instrucción por la Sección de Violencia contra la Infancia y Adolescencia también pudieran ser conocidos por la Sección de Violencia sobre la Mujer, la competencia le corresponderá en todo caso a la última.
-Se modifica por el art. 1.29 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 y 3 por la disposición final 1.6 y 7 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el apartado 4 por el art. único.5 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade el apartado 4 por el art. único de la Ley Orgánica 3/2010, de 10 de marzo. Ref. BOE-A-2010-4046. Se añade el último párrafo de los apartados 2 y 3 por el art. único.2 y 3 de la Ley Orgánica 2/2008, de 4 de diciembre. Ref. BOE-A-2008-19660. Se añade el párrafo segundo del apartado 2 por la disposición adicional 10.3 bis de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se añade por el art. 2.4 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_014` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:1edd67b8e7ac · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:29a51137f252 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 90.
 1. Con carácter general, en el Tribunal de Instancia, con sede en la capital de cada provincia y con jurisdicción en toda ella, existirá una Sección de lo Penal.
@@ -500,12 +488,10 @@ Artículo 90.
 A fin de facilitar el conocimiento de los asuntos instruidos por las Secciones de Violencia sobre la Mujer y las Secciones de Violencia contra la Infancia y la Adolescencia, y atendiendo al número de asuntos existentes, deberán especializarse una o varias plazas judiciales de la Sección de lo Penal, de conformidad con lo previsto en el artículo 96 de la presente ley.
 4. Corresponde asimismo a las Secciones de lo Penal la ejecución de las sentencias dictadas en causas por delito grave o menos grave por las Secciones de Instrucción, Secciones de Violencia sobre la Mujer y Secciones de Violencia contra la Infancia y la Adolescencia; el reconocimiento y ejecución de las resoluciones que impongan sanciones pecuniarias transmitidas por las autoridades competentes de otros Estados miembros de la Unión Europea, cuando las mismas deban cumplirse en territorio español, y los procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean competentes.
 5. Corresponde a las Secciones de lo Penal la emisión y la ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley.
-Se modifica por el art. 1.30 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade el apartado 7 por la disposición final 4.4 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se añade el apartado 6 por la disposición final 1 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441. Se añade el apartado 5 por el art. 3 de la Ley Orgánica 4/2011, de 11 de marzo. Ref. BOE-A-2011-4551. Se añade el apartado 4 por el art. único.7 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 91.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia, y con jurisdicción en toda ella, existirá una Sección de Menores. No obstante, cuando el volumen de trabajo lo aconseje, podrán establecerse Secciones de Menores cuya jurisdicción se extienda o bien a un partido determinado o agrupación de partidos, o bien a dos o más provincias de la misma comunidad autónoma. Tomarán su nombre de la población donde radique su sede.
 2. Corresponde a las Secciones de Menores de los Tribunales de Instancia el ejercicio de las funciones que establezcan las leyes para con los menores que hubieren incurrido en conductas tipificadas por la ley como delito o delito leve y aquellas otras que, en relación con los menores de edad, les atribuyan las leyes, así como de la emisión y la ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley.
-Se modifica por el art. 1.31 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 por la disposición final 1 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dfprimera. Se modifica por el art. único.8 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 92.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia, dentro del orden jurisdiccional penal, existirá una Sección de Vigilancia Penitenciaria, que tendrá las funciones jurisdiccionales previstas en la ley en materia de ejecución de penas privativas de libertad y medidas de seguridad, emisión y ejecución de los instrumentos de reconocimiento mutuo de resoluciones penales en la Unión Europea que les atribuya la ley, control jurisdiccional de la potestad disciplinaria de las autoridades penitenciarias, amparo de los derechos y beneficios de los internos en los establecimientos penitenciarios y demás que señale la ley.
@@ -513,10 +499,9 @@ Artículo 92.
 3. El número de Tribunales de Instancia con Secciones de Vigilancia Penitenciaria, su ámbito territorial y número de magistrados y magistradas integrantes de cada una de ellas, se determinará en la Ley de Demarcación y Planta Judicial, atendiendo principalmente a los establecimientos penitenciarios existentes y a la clase de éstos.
 4. Podrá establecerse que la Sección de Vigilancia Penitenciaria extienda su jurisdicción a dos o más provincias de la misma comunidad autónoma, o uno o más partidos dentro de la misma provincia.
 5. El juez, jueza, magistrado o magistrada destinado o destinada en una Sección de Vigilancia Penitenciaria podrá compatibilizar las funciones propias de esta Sección con las de otras Secciones del orden jurisdiccional penal del mismo Tribunal de Instancia.
-Se modifica por el art. 1.32 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3bdd0a09cc2d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:5363fbf589c7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 93.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia, y con jurisdicción en toda ella, existirá una Sección de lo Contencioso-Administrativo.
@@ -525,17 +510,15 @@ Artículo 93.
 4. Las Secciones de lo Contencioso-Administrativo conocerán, en primera o única instancia, de los recursos contencioso-administrativos contra actos que expresamente les atribuya la ley.
 5. También les corresponde autorizar, mediante auto, la entrada en los domicilios y en los restantes edificios o lugares cuyo acceso requiera el consentimiento de su titular, cuando ello proceda para la ejecución forzosa de actos de la Administración, salvo que se trate de la ejecución de medidas de protección de menores acordadas por la entidad pública competente en la materia.
 6. A dichas Secciones les compete igualmente la autorización para la entrada en domicilios y otros lugares constitucionalmente protegidos, que haya sido acordada por la Administración Tributaria en el marco de una actuación o procedimiento de aplicación de los tributos aún con carácter previo a su inicio formal cuando, requiriendo dicho acceso el consentimiento de su titular, este se oponga a ello o exista riesgo de tal oposición.
-Se modifica por el art. 1.33 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 Artículo 94.
 1. Con carácter general, en el Tribunal de Instancia con sede en la capital de cada provincia y con jurisdicción en toda ella existirá una Sección de lo Social.
 2. Podrán establecerse Secciones de lo Social en Tribunales de Instancia que tengan su sede en poblaciones distintas de la capital de provincia, delimitándose en cada caso el ámbito territorial de su jurisdicción.
 Asimismo, las Secciones de lo Social podrán excepcionalmente extender su jurisdicción a dos o más provincias dentro de la misma comunidad autónoma.
 3. Las Secciones de lo Social conocerán, en primera o única instancia, de los procesos sobre materias propias de este orden jurisdiccional que no estén atribuidos a otros órganos del mismo.
-Se modifica por el art. 1.34 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 1 y 4 por el art. único.6 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se renumera el apartado 4 como 5 y se añade un nuevo apartado 4 por el art. 1.3 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614
 
 ## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5d3ba0576855 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:58b3e8a52351 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 95.
 En la Villa de Madrid y con jurisdicción en todo el territorio nacional existirá un Tribunal Central de Instancia, que contará con las siguientes Secciones:
@@ -548,10 +531,9 @@ d) Sección de Vigilancia Penitenciaria, que tendrá las funciones jurisdicciona
 e) Sección de lo Contencioso-Administrativo, que conocerá, en primera o única instancia, de los recursos contencioso-administrativos contra disposiciones y actos emanados de autoridades, organismos, órganos y entidades públicas con competencia en todo el territorio nacional, en los términos que la ley establezca.
 Corresponde también a la Sección de lo Contencioso-Administrativo autorizar, mediante auto, la cesión de los datos que permitan la identificación a que se refiere el artículo 8.2 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico, la ejecución material de las resoluciones adoptadas por el órgano competente para que se interrumpa la prestación de servicios de la sociedad de la información o para que se retiren contenidos que vulneran la propiedad intelectual, en aplicación de la citada Ley 34/2002, de 11 de julio, así como la limitación al acceso de los destinatarios al servicio intermediario prevista en el artículo 51.2 b) del Reglamento (UE) 2022/2065 del Parlamento Europeo y del Consejo de 19 de octubre de 2022, relativo a un mercado único de servicios digitales y por el que se modifica la Directiva 2000/31/CE. Igualmente conocerá la Sección de lo Contencioso-Administrativo del procedimiento previsto en el artículo 12 bis de la Ley Orgánica 6/2002, de 27 de junio, de Partidos Políticos.
 Corresponde a la Sección de lo Contencioso-Administrativo autorizar, mediante auto, el requerimiento de información por parte de la Agencia Española de Protección de Datos y otras autoridades administrativas independientes de ámbito estatal a los operadores que presten servicios de comunicaciones electrónicas disponibles al público y de los prestadores de servicios de la sociedad de la información, cuando ello sea necesario de acuerdo con la legislación específica.
-Se modifica por el art. 1.35 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1
 
 ## Ficha `sub_div_017` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:65036362da69 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:58ebec01fc3a · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 96.
 1. El Consejo General del Poder Judicial podrá acordar, previo informe de las Salas de Gobierno y de las Administraciones con competencias en materia de Justicia, que en aquellas circunscripciones donde exista más de una plaza judicial de la misma Sección, una o varias de las personas destinadas en ellas asuman con carácter exclusivo el conocimiento de determinadas clases de asuntos o de las ejecuciones propias del orden jurisdiccional de que se trate, sin perjuicio de las labores de apoyo que puedan prestar los servicios comunes que al efecto se constituyan.
@@ -560,7 +542,6 @@ Artículo 96.
 En estos casos, los jueces, las juezas, los magistrados y las magistradas que ocupen la plaza o plazas objeto del acuerdo de especialización asumirán la competencia para conocer de todos aquellos asuntos asignados, aun cuando su conocimiento inicial estuviese atribuido a Secciones radicadas en distinto partido judicial. No podrá adoptarse este acuerdo para atribuir a los jueces, las juezas, los magistrados y las magistradas así especializados asuntos que por disposición legal estuviesen atribuidos a otros u otras de diferente clase. Tampoco podrán ser objeto de especialización por esta vía las plazas judiciales de las Secciones de Instrucción, sin perjuicio de cualesquiera otras medidas de exención de reparto o de refuerzo que fuese necesario adoptar por necesidades del servicio.
 4. Los acuerdos del Consejo General del Poder Judicial a que se refieren los apartados anteriores se publicarán en el "Boletín Oficial del Estado" y producirán efectos desde el inicio del año siguiente a aquel en que se adopte, salvo que, por razones de urgencia, razonadamente se establezca otro momento anterior.
 5. Los jueces, las juezas, los magistrados y las magistradas afectados continuarán conociendo hasta su conclusión de todos los procesos que estuvieran pendientes ante los mismos.
-Se modifica por el art. 1.36 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2 por el art. único.7 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 3.2 de la Ley Orgánica 7/2000, de 22 de diciembre. Ref. BOE-A-2000-23659
 
 Artículo 98.
 (Sin contenido)
@@ -568,12 +549,10 @@ Se deja sin contenido por el art. 1.37 de la Ley Orgánica 1/2025, de 2 de enero
 
 Artículo 99.
 En cada municipio donde no exista Tribunal de Instancia, y con jurisdicción en el término correspondiente, habrá un juez o una jueza de paz.
-Se modifica por el art. 1.39 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.13 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 100.
 1. Los Juzgados de Paz conocerán, en el orden civil, de la sustanciación en primera instancia, fallo y ejecución de los procesos que la ley determine y cumplirán también las demás funciones que la ley les atribuya.
 2. En el orden penal, conocerán en primera instancia de los procesos por delito leve que les atribuya la ley. Podrán intervenir, igualmente, en actuaciones penales de prevención, o por delegación, y en aquellas otras que señalen las leyes.
-Se modifica el apartado 2 por el art. 1.40 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 1 por el art. único.3 de la Ley Orgánica 8/2011, de 21 de julio. Ref. BOE-A-2011-12627. Se modifica el apartado 2 por el art. 2.5 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_018` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:77fd17137ba3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 3
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:820bcba310ca · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:36.687585 -->
+<!-- hash:73bdac4add0c · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:36.687585 -->
 
 Artículo 8. Concepto y clases de empleados públicos.
 1. Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales.
@@ -34,13 +34,11 @@ d) Por la finalización de la causa que dio lugar a su nombramiento.
 No obstante, transcurridos tres años desde el nombramiento del personal funcionario interino se producirá el fin de la relación de interinidad, y la vacante solo podrá ser ocupada por personal funcionario de carrera, salvo que el correspondiente proceso selectivo quede desierto, en cuyo caso se podrá efectuar otro nombramiento de personal funcionario interino.
 Excepcionalmente, el personal funcionario interino podrá permanecer en la plaza que ocupe temporalmente, siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha del nombramiento del funcionario interino y sea resuelta conforme a los plazos establecidos en el artículo 70 del TREBEP. En este supuesto podrá permanecer hasta la resolución de la convocatoria, sin que su cese dé lugar a compensación económica.
 5. Al personal funcionario interino le será aplicable el régimen general del personal funcionario de carrera en cuanto sea adecuado a la naturaleza de su condición temporal y al carácter extraordinario y urgente de su nombramiento, salvo aquellos derechos inherentes a la condición de funcionario de carrera.
-Se modifica por el art. 1.1 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se modifica por el art. 1.1 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 Artículo 11. Personal laboral.
 1. Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
 2. Las leyes de Función Pública que se dicten en desarrollo de este Estatuto establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral, respetando en todo caso lo establecido en el artículo 9.2.
 3. Los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito y capacidad. En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad, teniendo por finalidad atender razones expresamente justificadas de necesidad y urgencia.
-Se añade el apartado 3 por el art. 1.2 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Téngase en cuenta que este apartado 3 ya fue añadido por el Real Decreto-ley 14/2021, de 6 de julio. Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se añade el apartado 3 por el art. 1.2 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:22beaf2ba44c · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:47:36.687585 -->

@@ -646,14 +646,12 @@ Artículo 13. Validez y eficacia del acuerdo.
 2. Para que tenga valor de título ejecutivo el acuerdo habrá de ser elevado a escritura pública, o ser homologado judicialmente cuando proceda en los términos previstos en el artículo anterior, o bien constar en la certificación a que se refiere el artículo 103 bis de la Ley Hipotecaria si es consecuencia de una conciliación registral.
 
 ## Ficha `sub_div_044` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:426259c0b47d · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:cc2562fed61c · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 1. Concepto.
 Se entiende por mediación aquel medio adecuado de solución de controversias en que dos o más partes intentan voluntariamente, a través de un procedimiento estructurado, alcanzar por sí mismas un acuerdo con la intervención de un mediador.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.1 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 1. Concepto. Se entiende por mediación aquel medio de solución de controversias, cualquiera que sea su denominación, en que dos o más partes intentan voluntariamente alcanzar por sí mismas un acuerdo con la intervención de un mediador."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 2. Ámbito de aplicación.
 1. Esta Ley es de aplicación a las mediaciones en asuntos civiles o mercantiles, incluidos los conflictos transfronterizos, siempre que no afecten a derechos y obligaciones que no estén a disposición de las partes en virtud de la legislación aplicable.
@@ -662,7 +660,6 @@ En defecto de sometimiento expreso o tácito a esta Ley, la misma será aplicabl
 a) La mediación penal.
 b) La mediación con las Administraciones públicas.
 c) La mediación laboral.
-Se suprime la letra d) del apartado 2 por la disposición final 7 de la Ley 7/2017, de 2 de noviembre. Ref. BOE-A-2017-12659#df-7
 
 Artículo 3. Mediación en conflictos transfronterizos.
 1. Un conflicto es transfronterizo cuando al menos una de las partes está domiciliada o reside habitualmente en un Estado distinto a aquél en que cualquiera de las otras partes a las que afecta estén domiciliadas cuando acuerden hacer uso de la mediación o sea obligatorio acudir a la misma de acuerdo con la ley que resulte aplicable. También tendrán esta consideración los conflictos previstos o resueltos por acuerdo de mediación, cualquiera que sea el lugar en el que se haya realizado, cuando, como consecuencia del traslado del domicilio de alguna de las partes, el pacto o algunas de sus consecuencias se pretendan ejecutar en el territorio de un Estado distinto.
@@ -671,10 +668,8 @@ Artículo 3. Mediación en conflictos transfronterizos.
 Artículo 4. Efectos de la mediación sobre los plazos de prescripción y caducidad.
 La solicitud de inicio de la mediación conforme al artículo 16 interrumpirá la prescripción o suspenderá la caducidad de acciones desde la fecha en la que conste la recepción de dicha solicitud por el mediador o el depósito ante la institución de mediación en su caso, reiniciándose o reanudándose respectivamente el cómputo de los plazos en el caso de que en el plazo de quince días naturales desde la fecha de la recepción de la solicitud por el mediador o institución mediadora no se hubiera intentado por estos la comunicación con la otra parte, así como en el caso de que en el plazo de quince días naturales desde la recepción de la propuesta por la parte requerida, o desde la fecha de intento de la comunicación si dicha recepción no se produce, no se mantenga la primera reunión dirigida a alcanzar un acuerdo o no se obtenga respuesta por escrito.
 En caso de que se abra la mediación, la interrupción o la suspensión se prolongará hasta la fecha de la firma del acuerdo de mediación o, en su defecto, la firma del acta final, o cuando se produzca la terminación de la mediación por alguna de las causas previstas en esta ley.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.2 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 4. Efectos de la mediación sobre los plazos de prescripción y caducidad. La solicitud de inicio de la mediación conforme al artículo 16 suspenderá la prescripción o la caducidad de acciones desde la fecha en la que conste la recepción de dicha solicitud por el mediador, o el depósito ante la institución de mediación en su caso. Si en el plazo de quince días naturales a contar desde la recepción de la solicitud de inicio de la mediación no se firmara el acta de la sesión constitutiva prevista en el artículo 19, se reanudará el cómputo de los plazos. La suspensión se prolongará hasta la fecha de la firma del acuerdo de mediación o, en su defecto, la firma del acta final, o cuando se produzca la terminación de la mediación por alguna de las causas previstas en esta Ley."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 5. Las instituciones de mediación.
 1. Tienen la consideración de instituciones de mediación las entidades públicas o privadas, españolas o extranjeras, y las corporaciones de derecho público que tengan entre sus fines el impulso de la mediación, facilitando el acceso y administración de la misma, incluida la designación de mediadores, debiendo garantizar la transparencia en la referida designación. Si entre sus fines figurase también el arbitraje, adoptarán las medidas para asegurar la separación entre ambas actividades.
@@ -684,17 +679,15 @@ Las instituciones de mediación darán a conocer la identidad de los mediadores 
 3. El Ministerio de Justicia y las Administraciones públicas competentes velarán por que las instituciones de mediación respeten, en el desarrollo de sus actividades, los principios de la mediación establecidos en esta Ley, así como por la buena actuación de los mediadores, en la forma que establezcan sus normas reguladoras.
 
 ## Ficha `sub_div_045` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:b05b26d615ec · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:1c42d1b03159 · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 6. Requisito de procedibilidad y libre disposición.
 1. La mediación es uno de los medios adecuados de solución de controversias a los que las partes pueden acudir para intentar encontrar una solución extrajudicial a la controversia y cumplir con el requisito de procedibilidad previsto en el artículo 403.2 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 A efectos procesales, se entenderá cumplido este requisito con la celebración, al menos, de una sesión inicial ante el mediador, siempre que quede en ella constancia del objeto de la controversia y de los demás requisitos establecidos en el artículo 17. A dicha sesión habrán de asistir las partes, personalmente si se trata de personas físicas, y el representante legal o persona con facultad para transigir, si se trata de personas jurídicas.
-Téngase en cuenta que esta última actualización de la rúbrica y del apartado 1, establecida por la disposición final 20.3 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 6. Voluntariedad y libre disposición. 1. La mediación es voluntaria."
 2. Cuando exista un pacto por escrito que exprese el compromiso de someter a mediación las controversias surgidas o que puedan surgir, se deberá intentar el procedimiento pactado de buena fe, antes de acudir a la jurisdicción o a otra solución extrajudicial. Dicha cláusula surtirá estos efectos incluso cuando la controversia verse sobre la validez o existencia del contrato en el que conste.
 3. Nadie está obligado a mantenerse en el procedimiento de mediación ni a concluir un acuerdo.
-Se modifica la rúbrica y el apartado 1, con efectos de 3 de abril de 2025, por la disposición final 20.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 7. Igualdad de las partes e imparcialidad de los mediadores.
 En el procedimiento de mediación se garantizará que las partes intervengan con plena igualdad de oportunidades, manteniendo el equilibrio entre sus posiciones y el respeto hacia los puntos de vista por ellas expresados, sin que el mediador pueda actuar en perjuicio o interés de cualquiera de ellas.
@@ -712,13 +705,11 @@ c) Cuando, mediante resolución judicial motivada, sea solicitada por los jueces
 d) Cuando sea necesario por razones imperiosas de orden público, en particular cuando así lo requiera la protección del interés superior del menor o la prevención de daños a la integridad física o psicológica de una persona.
 Salvo en dichas excepciones, si se pretendiese por alguna de las partes la aportación de la información confidencial como prueba en un proceso judicial o un arbitraje no será admitida por aplicación de lo dispuesto en el artículo 183.3 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 3. La infracción del deber de confidencialidad generará responsabilidad en los términos previstos en el ordenamiento jurídico.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.4 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 9. Confidencialidad. 1. El procedimiento de mediación y la documentación utilizada en el mismo es confidencial. La obligación de confidencialidad se extiende al mediador, que quedará protegido por el secreto profesional, a las instituciones de mediación y a las partes intervinientes de modo que no podrán revelar la información que hubieran podido obtener derivada del procedimiento. 2. La confidencialidad de la mediación y de su contenido impide que los mediadores o las personas que participen en el procedimiento de mediación estén obligados a declarar o aportar documentación en un procedimiento judicial o en un arbitraje sobre la información y documentación derivada de un procedimiento de mediación o relacionada con el mismo, excepto: a) Cuando las partes de manera expresa y por escrito les dispensen del deber de confidencialidad. b) Cuando, mediante resolución judicial motivada, sea solicitada por los jueces del orden jurisdiccional penal. 3. La infracción del deber de confidencialidad generará responsabilidad en los términos previstos en el ordenamiento jurídico."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 ## Ficha `sub_div_046` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:c3adcd65a38e · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:bead93bcad5a · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 10. Las partes en la mediación.
 1. Sin perjuicio del respeto a los principios establecidos en esta Ley, la mediación se organizará del modo que las partes tengan por conveniente.
@@ -733,8 +724,6 @@ Las personas jurídicas que se dediquen a la mediación, sean sociedades profesi
 2. El mediador deberá estar en posesión de título oficial universitario o de formación profesional superior y contar con formación específica para ejercer la mediación, que se adquirirá mediante la realización de uno o varios cursos específicos impartidos por instituciones debidamente acreditadas, que tendrán validez para el ejercicio de la actividad mediadora en cualquier parte del territorio nacional.
 3. El mediador deberá suscribir un seguro o garantía equivalente que cubra la responsabilidad civil derivada de su actuación en los conflictos en que intervenga.
 4. Para actuar como mediador en los supuestos exigidos en el artículo 16.1 será necesaria la inscripción en el Registro de Mediadores e Instituciones de Mediación dependiente del Ministerio de Justicia o, en su caso, en los registros de mediadores habilitados por las Comunidades Autónomas.
-Téngase en cuenta que el apartado 4, añadido por la disposición final 20.5 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1
-Se añade el apartado 4, con efectos de 3 de abril de 2025, por la disposición final 20.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 12. Calidad y autorregulación de la mediación.
 El Ministerio de Justicia y las Administraciones públicas competentes, en colaboración con las instituciones de mediación, fomentarán y requerirán la adecuada formación inicial y continua de los mediadores, la elaboración de códigos de conducta voluntarios, así como la adhesión de aquéllos y de las instituciones de mediación a tales códigos.
@@ -742,7 +731,6 @@ El Ministerio de Justicia y las Administraciones públicas competentes, en colab
 Artículo 13. Actuación del mediador.
 1. El mediador facilitará la comunicación entre las partes y velará por que dispongan de la información y el asesoramiento suficientes.
 La asistencia de los abogados de las partes a cada una de las sesiones de mediación, de haber varias, será consensuada con las partes y el mediador y su inasistencia a alguna de ellas no invalidará el procedimiento de mediación cuando así se haya acordado.
-Téngase en cuenta que esta última actualización del apartado 1, establecida por la disposición final 20.6 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "1. El mediador facilitará la comunicación entre las partes y velará porque dispongan de la información y el asesoramiento suficientes."
 2. El mediador desarrollará una conducta activa tendente a lograr el acercamiento entre las partes, con respeto a los principios recogidos en esta Ley.
 3. El mediador podrá renunciar a desarrollar la mediación, con obligación de entregar un acta a las partes en la que conste su renuncia.
 4. El mediador no podrá iniciar o deberá abandonar la mediación cuando concurran circunstancias que afecten a su imparcialidad.
@@ -752,7 +740,6 @@ b) Cualquier interés directo o indirecto en el resultado de la mediación.
 c) Que el mediador, o un miembro de su empresa u organización, hayan actuado anteriormente a favor de una o varias de las partes en cualquier circunstancia, con excepción de la mediación.
 En tales casos el mediador sólo podrá aceptar o continuar la mediación cuando asegure poder mediar con total imparcialidad y siempre que las partes lo consientan y lo hagan constar expresamente.
 El deber de revelar esta información permanece a lo largo de todo el procedimiento de mediación.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por la disposición final 20.6 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 14. Responsabilidad de los mediadores.
 La aceptación de la mediación obliga a los mediadores a cumplir fielmente el encargo, incurriendo, si no lo hicieren, en responsabilidad por los daños y perjuicios que causaren. El perjudicado tendrá acción directa contra el mediador y, en su caso, la institución de mediación que corresponda con independencia de las acciones de reembolso que asistan a ésta contra los mediadores. La responsabilidad de la institución de mediación derivará de la designación del mediador o del incumplimiento de las obligaciones que le incumben.
@@ -763,7 +750,7 @@ Artículo 15. Coste de la mediación.
 Si las partes o alguna de ellas no realizaran en plazo la provisión de fondos solicitada, el mediador o la institución, podrán dar por concluida la mediación. No obstante, si alguna de las partes no hubiere realizado su provisión, el mediador o la institución, antes de acordar la conclusión, lo comunicará a las demás partes, por si tuvieren interés en suplirla dentro del plazo que hubiera sido fijado.
 
 ## Ficha `sub_div_047` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:a2799a041811 · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:e470e8ff7dcf · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 16. Solicitud de inicio.
 1. El procedimiento de mediación podrá iniciarse:
@@ -775,10 +762,8 @@ d) Por derivación judicial o del letrado o la letrada de la Administración de 
 3. Cuando de manera voluntaria se inicie una mediación estando en curso un proceso judicial, las partes de común acuerdo podrán solicitar su suspensión de conformidad con lo dispuesto en la legislación procesal.
 En los casos en que se derive a mediación por el juez, jueza o tribunal o por el letrado o letrada de la Administración de Justicia durante el curso del proceso, las partes designarán un mediador o institución de mediación debidamente acreditados ante los registros de mediadores del Ministerio de Justicia o de las Comunidades Autónomas. Si no llegasen a un acuerdo en la designación en el plazo común de cinco días, se nombrará el que por turno corresponda de la lista de mediadores de cada especialidad que exista en el Servicio de medios adecuados de solución de controversias o ante los propios tribunales.
 En todos los casos, la no aceptación por el mediador designado en primer lugar, salvo que sea justificada, se entenderá como renuncia automática a la designación efectuada, sin perjuicio de las responsabilidades disciplinarias en que pueda incurrir por razón de dicha negativa.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.7 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 16. Solicitud de inicio. 1. El procedimiento de mediación podrá iniciarse: a) De común acuerdo entre las partes. En este caso la solicitud incluirá la designación del mediador o la institución de mediación en la que llevarán a cabo la mediación, así como el acuerdo sobre el lugar en el que se desarrollarán las sesiones y la lengua o lenguas de las actuaciones. b) Por una de las partes en cumplimiento de un pacto de sometimiento a mediación existente entre aquéllas. 2. La solicitud se formulará ante las instituciones de mediación o ante el mediador propuesto por una de las partes a las demás o ya designado por ellas. 3. Cuando de manera voluntaria se inicie una mediación estando en curso un proceso judicial, las partes de común acuerdo podrán solicitar su suspensión de conformidad con lo dispuesto en la legislación procesal."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.7 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 17. Sesión inicial.
 1. Recibida la solicitud y salvo pacto en contrario de las partes, el mediador o la institución de mediación citará a las partes para la celebración de la sesión inicial. En caso de inasistencia injustificada de cualquiera de las partes a dicha sesión se entenderá que rehúsan la mediación solicitada y se tendrá por cumplido el requisito de procedibilidad. La información de qué parte o partes no asistieron a la sesión no será confidencial.
@@ -792,13 +777,11 @@ d) La fecha de la sesión.
 e) La declaración solemne de que las dos partes han intervenido de buena fe en el proceso, para que surta efectos ante la autoridad judicial correspondiente.
 f) En su caso, la inasistencia de cualquiera de las partes.
 La certificación por el mediador de la asistencia de las partes a esta sesión inicial, o el inicio del proceso de mediación de buena fe, aun cuando posteriormente se abandone por el desistimiento de cualquiera de las partes, satisface el requisito de procedibilidad del intento negociador previo a la interposición de la demanda.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.8 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 17. Información y sesiones informativas 1. Recibida la solicitud y salvo pacto en contrario de las partes, el mediador o la institución de mediación citará a las partes para la celebración de la sesión informativa. En caso de inasistencia injustificada de cualquiera de las partes a la sesión informativa se entenderá que desisten de la mediación solicitada. La información de qué parte o partes no asistieron a la sesión no será confidencial. En esa sesión el mediador informará a las partes de las posibles causas que puedan afectar a su imparcialidad, de su profesión, formación y experiencia; así como de las características de la mediación, su coste, la organización del procedimiento y las consecuencias jurídicas del acuerdo que se pudiera alcanzar, así como del plazo para firmar el acta de la sesión constitutiva. 2. Las instituciones de mediación podrán organizar sesiones informativas abiertas para aquellas personas que pudieran estar interesadas en acudir a este sistema de resolución de controversias, que en ningún caso sustituirán a la información prevista en el apartado 1."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.8 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 ## Ficha `sub_div_048` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:d1c52da7aeed · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:8540f68a19ab · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 18. Pluralidad de mediadores.
 1. La mediación será llevada a cabo por uno o varios mediadores.
@@ -811,18 +794,14 @@ b) La información del coste de la mediación o las bases para su determinación
 c) La declaración de aceptación voluntaria por las partes de la mediación y de que asumen las obligaciones de ella derivadas.
 d) El lugar de celebración y la lengua del procedimiento.
 2. De la sesión constitutiva se levantará un acta en la que consten estos aspectos, que será firmada tanto por las partes como por la persona o personas mediadoras. En otro caso, dicha acta declarará que la mediación se ha intentado sin efecto.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.9 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 19. Sesión constitutiva. 1. El procedimiento de mediación comenzará mediante una sesión constitutiva en la que las partes expresarán su deseo de desarrollar la mediación y dejarán constancia de los siguientes aspectos: a) La identificación de las partes. b) La designación del mediador y, en su caso, de la institución de mediación o la aceptación del designado por una de las partes. c) El objeto del conflicto que se somete al procedimiento de mediación. d) El programa de actuaciones y duración máxima prevista para el desarrollo del procedimiento, sin perjuicio de su posible modificación. e) La información del coste de la mediación o las bases para su determinación, con indicación separada de los honorarios del mediador y de otros posibles gastos. f) La declaración de aceptación voluntaria por las partes de la mediación y de que asumen las obligaciones de ella derivadas. g) El lugar de celebración y la lengua del procedimiento. 2. De la sesión constitutiva se levantará un acta en la que consten estos aspectos, que será firmada tanto por las partes como por el mediador o mediadores. En otro caso, dicha acta declarará que la mediación se ha intentado sin efecto."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.9 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 20. Duración del procedimiento.
 1. La duración del procedimiento de mediación será lo más breve posible y sus actuaciones se concentrarán en el mínimo número de sesiones.
 2. En los casos en que se opte por el intento de mediación como requisito de procedibilidad, la duración de la mediación no podrá exceder de tres meses desde la recepción de la solicitud por el mediador.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.10 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 20. Duración del procedimiento. La duración del procedimiento de mediación será lo más breve posible y sus actuaciones se concentrarán en el mínimo número de sesiones."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 21. Desarrollo de las actuaciones de mediación.
 1. El mediador convocará a las partes para cada sesión con la antelación necesaria, dirigirá las sesiones y facilitará la exposición de sus posiciones y su comunicación de modo igual y equilibrado.
@@ -837,7 +816,7 @@ Con la terminación del procedimiento se devolverán a cada parte los documentos
 El acta deberá ir firmada por todas las partes y por el mediador o mediadores y se entregará un ejemplar original a cada una de ellas. En caso de que alguna de las partes no quisiera firma el acta, el mediador hará constar en la misma esta circunstancia, entregando un ejemplar a las partes que lo deseen.
 
 ## Ficha `sub_div_049` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:fd75417e69de · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:d5e55f6a7af5 · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 23. El acuerdo de mediación.
 1. El acuerdo de mediación puede versar sobre una parte o sobre la totalidad de las materias sometidas a la mediación.
@@ -857,8 +836,6 @@ El acuerdo de mediación se presentará por cualquiera de las partes ante un not
 2. Para llevar a cabo la elevación a escritura pública del acuerdo de mediación, el notario verificará el cumplimiento de los requisitos exigidos en esta Ley y que su contenido no es contrario a Derecho.
 3. Cuando el acuerdo de mediación haya de ejecutarse en otro Estado, además de la elevación a escritura pública, será necesario el cumplimiento de los requisitos que, en su caso, puedan exigir los convenios internacionales en que España sea parte y las normas de la Unión Europea.
 4. Cuando el acuerdo se hubiere alcanzado en una mediación desarrollada después de iniciar un proceso judicial, las partes podrán solicitar del tribunal su homologación de acuerdo con lo dispuesto en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-Téngase en cuenta que esta última actualización de los apartados 1, segundo párrafo, y 4, establecida por la disposición final 20.11 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "1. Las partes podrán elevar a escritura pública el acuerdo alcanzado tras un procedimiento de mediación. El acuerdo de mediación se presentará por las partes ante un notario acompañado de copia de las actas de la sesión constitutiva y final del procedimiento, sin que sea necesaria la presencia del mediador. [...] 4. Cuando el acuerdo se hubiere alcanzado en una mediación desarrollada después de iniciar un proceso judicial, las partes podrán solicitar del tribunal su homologación de acuerdo con lo dispuesto en la Ley de Enjuiciamiento Civil."
-Se modifican los apartados 1, segundo párrafo, y 4, con efectos de 3 de abril de 2025, por la disposición final 20.11 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 26. Tribunal competente para la ejecución de los acuerdos de mediación.
 La ejecución de los acuerdos resultado de una mediación iniciada estando en curso un proceso se instará ante el tribunal que homologó el acuerdo.
@@ -868,7 +845,6 @@ Artículo 27. Ejecución de los acuerdos de mediación transfronterizos.
 1. Sin perjuicio de lo que dispongan la normativa de la Unión Europea y los convenios internacionales vigentes en España, el reconocimiento y ejecución de un acuerdo de mediación se producirá en la forma prevista en la Ley de cooperación jurídica internacional en materia civil.
 2. Un acuerdo de mediación que no haya sido declarado ejecutable por una autoridad extranjera sólo podrá ser ejecutado en España previa elevación a escritura pública por notario español a solicitud de las partes, o de una de ellas con el consentimiento expreso de las demás.
 3. El documento extranjero no podrá ser ejecutado cuando resulte contrario al orden público español.
-Se modifica por la disposición final 3 de la Ley 29/2015, de 30 de julio. Ref. BOE-A-2015-8564#dftercera.
 
 ## Ficha `sub_div_050` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:c99d568e1d45 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -967,7 +943,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.44 del R
 Se modifica por el art. 103.44 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 3 por la disposición final 1.6 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Se modifica el apartado 1.4 por el art. único.2 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifica el punto 11 del apartado 1 por el art. 4.4 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 1.1 por el art. 2.8 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.144 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el punto 13 al apartado 1 por el art. 2 de la Ley 42/2003, de 21 de noviembre. Ref. BOE-A-2003-21338 Téngase en cuenta que aunque esta Ley lo numera como punto 12, debe considerarse que se está añadiendo el punto 13, puesto que el núm. 12 lo añadió la Ley 39/2002, de 28 de octubre. Se añade el punto 12 al apartado 1 por el art. 1.7 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855 Se convierte a euros la cuantía contemplada en el apartado 2 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_055` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:79395ebd1367 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:9bad1c511e34 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 251. Reglas de determinación de la cuantía.
 La cuantía se fijará según el interés económico de la demanda, que se calculará de acuerdo con las reglas siguientes:
@@ -993,10 +969,9 @@ El tipo medio de negociación o, en su caso, la media del cambio medio ponderado
 Si los valores carecen de negociación, la cuantía se calculará de acuerdo con las normas de valoración contable vigentes en el momento de interposición de la demanda.
 11.ª Cuando la demanda tenga por objeto una prestación de hacer, su cuantía consistirá en el coste de aquello cuya realización se inste o en el importe de los daños y perjuicios derivados del incumplimiento, sin que en este caso sean acumulables ambas cantidades, salvo si además de instarse el cumplimiento, se pretende también la indemnización. El importe o cálculo de los daños y perjuicios habrá de ser tenido en cuenta cuando la prestación sea personalísima o consista en un no hacer, y ello incluso si lo que se insta con carácter principal es el cumplimiento.
 12.ª En los pleitos relativos a una herencia o a un conjunto de masas patrimoniales o patrimonios separados, se aplicarán las reglas anteriores respecto de los bienes, derechos o créditos que figuren comprendidos en la herencia o en el patrimonio objeto del litigio.
-Se modifica la regla 9 por el art. 2.9 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
 
 ## Ficha `sub_div_056` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:af6a14a1beaf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:bf9e5b69389b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 252. Reglas especiales en casos de procesos con pluralidad de objetos o de partes.
 Cuando en el proceso exista pluralidad de objetos o de partes, la cuantía de la demanda se calculará de acuerdo con las reglas siguientes:
@@ -1010,7 +985,6 @@ Sin perjuicio de lo anterior, si las acciones acumuladas fueran la de desahucio 
 6.ª La concurrencia de varios demandantes o de varios demandados en una misma demanda en nada afectará a la determinación de la cuantía, cuando la petición sea la misma para todos ellos. Lo mismo ocurrirá cuando los demandantes o demandados lo sean en virtud de vínculos de solidaridad.
 7.ª Cuando la pluralidad de partes determine también la pluralidad de las acciones afirmadas, la cuantía se determinará según las reglas de determinación de la cuantía que se contienen en este artículo.
 8.ª En caso de ampliación de la demanda, se estará también a lo ordenado en las reglas anteriores.
-Se modifica la regla 2 por el art. 2.10 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
 
 Artículo 253. Expresión de la cuantía en la demanda.
 1. El actor expresará justificadamente en su escrito inicial la cuantía de la demanda. Dicha cuantía se calculará, en todo caso, conforme a las reglas de los artículos anteriores.
@@ -1027,16 +1001,14 @@ El Tribunal no estará vinculado por el tipo de juicio solicitado en la demanda.
 Una vez calculada adecuadamente la cuantía, se dará al proceso el curso que corresponda.
 4. En ningún caso podrá el Tribunal inadmitir la demanda porque entienda inadecuado el procedimiento por razón de la cuantía. Pero si la demanda se limitare a indicar sin más la clase de juicio que corresponde, o si, tras apreciarse de oficio por el Secretario que la cuantía fijada es incorrecta, no existieren en aquélla elementos suficientes para calcularla correctamente, no se dará curso a los autos hasta que el actor no subsane el defecto de que se trate.
 El plazo para la subsanación será de diez días, pasados los cuales el Tribunal resolverá lo que proceda.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1, 2 y 4 por el art. 15.145 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_057` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:588246fa8fdc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:093849524a40 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 255. Impugnación de la cuantía y de la clase de juicio por razón de la cuantía.
 1. El demandado podrá impugnar la cuantía de la demanda cuando entienda que, de haberse determinado de forma correcta, el procedimiento a seguir sería otro, o resultaría procedente el recurso de apelación.
 2. En el juicio ordinario se impugnará la adecuación del procedimiento por razón de la cuantía en la contestación a la demanda y la cuestión será resuelta en la audiencia previa al juicio.
 3. En el juicio verbal, el demandado impugnará la cuantía o la clase de juicio por razón de la cuantía en la contestación a la demanda, y el tribunal resolverá la cuestión en el trámite del artículo 438.10.
-Se modifica el apartado 3, con efectos de 3 de abril de 2025, por el art. 22.21 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. 103.45 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3 por el art. único.29 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 ## Ficha `sub_div_058` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:d9a3934c92fe · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -1082,28 +1054,24 @@ La solicitud estará referida a la obtención de los datos necesarios para lleva
 2. En la solicitud de diligencias preliminares se expresarán sus fundamentos, con referencia circunstanciada al asunto objeto del juicio que se quiera preparar.
 
 ## Ficha `sub_div_059` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:6eb935f9f927 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:93202314071e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 3. Los gastos que se ocasionen a las personas que hubieren de intervenir en las diligencias serán a cargo del solicitante de las diligencias preliminares. Al pedir éstas, dicho solicitante ofrecerá caución para responder tanto de tales gastos como de los daños y perjuicios que se les pudieren irrogar. La caución se perderá, en favor de dichas personas, si, transcurrido un mes desde la terminación de las diligencias, dejare de interponerse la demanda, sin justificación suficiente, a juicio del tribunal.
 
 La caución podrá prestarse en la forma prevista en el párrafo segundo del apartado 2 del artículo 64 de esta Ley.
 
-Se modifica el punto 7 y se añaden los puntos 10 y 11 al apartado 1 por el art. 2.1 de la Ley 21/2014, de 4 de noviembre. Ref. BOE-A-2014-11404. Se reenumera el punto 7 como 9 y se añaden los puntos 7, 8 y 5 bis del apartado 1 por el art. 1.1 y la disposición final 3 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
-
 ## Ficha `sub_div_060` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e4fa566da103 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:3223792d934b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 257. Competencia.
 1. Será competente para resolver sobre las peticiones y solicitudes a que se refiere el artículo anterior el juez de primera instancia o de lo mercantil, cuando proceda, del domicilio de la persona que, en su caso, hubiera de declarar, exhibir o intervenir de otro modo en las actuaciones que se acordaran para preparar el juicio.
 En los casos de los números 6.º, 7.º, 8.º y 9.º del apartado 1 del artículo anterior, será competente el tribunal ante el que haya de presentarse la demanda determinada. Si, en estos casos, se solicitasen nuevas diligencias, a raíz del resultado de las hasta entonces practicadas, podrán instarse del mismo tribunal o bien del que, a raíz de los hechos averiguados en la anterior diligencia, resultaría competente para conocer de la misma pretensión o de nuevas pretensiones que pudieran eventualmente acumularse.
 2. No se admitirá declinatoria en las diligencias preliminares, pero el Juez al que se soliciten revisará de oficio su competencia y si entendiese que no le corresponde conocer de la solicitud, se abstendrá de conocer indicando al solicitante el Juzgado de Primera Instancia al que debe acudir. Si éste se inhibiere en su competencia, decidirá el conflicto negativo el tribunal inmediato superior común, según lo previsto en el artículo 60 de la presente Ley.
-Se modifica el apartado 1 por el art. 1.2 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 258. Decisión sobre las diligencias preliminares y recurso.
 1. Si el tribunal apreciare que la diligencia es adecuada a la finalidad que el solicitante persigue y que en la solicitud concurren justa causa e interés legítimo, accederá a la pretensión, fijando la caución que deba prestarse. El tribunal rechazará la petición de diligencias realizada, si no considerare que éstas resultan justificadas. La solicitud deberá resolverse en los cinco días siguientes a su presentación.
 2. Contra el auto que acuerde las diligencias no se dará recurso alguno. Contra el que las deniegue, cabrá recurso de apelación.
 3. Si la caución ordenada por el Tribunal no se prestare en tres días, contados desde que se dicte el auto en que conceda las diligencias, se procederá por el Letrado de la Administración de Justicia, mediante decreto dictado al efecto, al archivo definitivo de las actuaciones.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 15.146 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 259. Citación para la práctica de diligencias preliminares.
 1. En el auto en el que se acceda a la solicitud, se citará y requerirá a los interesados para que, en la sede de la Oficina judicial o en el lugar y del modo que se consideren oportunos, y dentro de los diez días siguientes, lleven a cabo la diligencia, que haya sido solicitada y acordada.
@@ -1111,17 +1079,15 @@ Artículo 259. Citación para la práctica de diligencias preliminares.
 En todo caso, el solicitante podrá acudir asesorado por un experto en la materia, que actuará siempre a costa del solicitante.
 3. En el caso de las diligencias del artículo 256.1.7.º, para garantizar la confidencialidad de la información requerida, el tribunal podrá ordenar que la práctica del interrogatorio se celebre a puerta cerrada. Esta decisión se adoptará en la forma establecida en el artículo 138.3 y a solicitud de cualquiera que acredite interés legítimo.
 4. La información obtenida mediante las diligencias de los números 7, 8, 10 y 11 del apartado 1 del artículo 256 se utilizará exclusivamente para la tutela jurisdiccional de los derechos de propiedad industrial o de propiedad intelectual del solicitante de las medidas, con prohibición de divulgarla o comunicarla a terceros. A instancia de cualquier interesado, el tribunal podrá atribuir carácter reservado a las actuaciones, para garantizar la protección de los datos e información que tuvieran carácter confidencial.
-Se modifica el apartado 2 por el art. único.30 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica el apartado 4 por el art. 2.2 de la Ley 21/2014, de 4 de noviembre. Ref. BOE-A-2014-11404. Se modifican los apartados 1 y 2 por el art. 15.147 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añaden los apartados 3 y 4 por el art. 1.3 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 260. Oposición a la práctica de diligencias preliminares. Efectos de la decisión.
 1. Dentro de los cinco días siguientes a aquel en que reciba la citación, la persona requerida para la práctica de diligencias preliminares podrá oponerse a ellas. En tal caso, se dará traslado de la oposición al requirente, quien podrá impugnarla por escrito en el plazo de cinco días. Las partes, en sus respectivos escritos de oposición y de impugnación de ésta, podrán solicitar la celebración de vista, siguiéndose los trámites previstos para los juicios verbales.
 2. Celebrada la vista, el tribunal resolverá, mediante auto, si considera que la oposición es justificada o si, por el contrario, carece de justificación.
 3. Si el tribunal considerare injustificada la oposición, condenará al requerido al pago de las costas causadas por el incidente. Esta decisión se acordará por medio de auto contra el que no cabrá recurso alguno.
 4. Si el tribunal considerare justificada la oposición, lo declarará así mediante auto, que podrá ser recurrido en apelación.
-Se modifica el apartado 1 por el art. único.31 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 ## Ficha `sub_div_061` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:26daef68193e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:ac71bdc3043d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 261. Negativa a llevar a cabo las diligencias.
 Si la persona citada y requerida no atendiese el requerimiento ni formulare oposición, el tribunal acordará, cuando resulte proporcionado, las siguientes medidas, por medio de un auto, en el que expresará las razones que las exigen:
@@ -1130,7 +1096,6 @@ Si la persona citada y requerida no atendiese el requerimiento ni formulare opos
 3.ª Si se tratase de la exhibición de una cosa y se conociese o presumiese fundadamente el lugar en que se encuentra, se procederá de modo semejante al dispuesto en el número anterior y se presentará la cosa al solicitante, que podrá pedir el depósito o medida de garantía más adecuada a la conservación de aquélla.
 4.ª Si se hubiera pedido la exhibición de documentos contables, se podrán tener por ciertos, a los efectos del juicio posterior, las cuentas y datos que presente el solicitante.
 5.ª Tratándose de las diligencias previstas en el artículo 256.1.6.º, ante la negativa del requerido o de cualquier otra persona que pudiera colaborar en la determinación de los integrantes del grupo, el tribunal ordenará que se acuerden las medidas de intervención necesarias, incluida la de entrada y registro, para encontrar los documentos o datos precisos, sin perjuicio de la responsabilidad penal en que se pudiera incurrir por desobediencia a la autoridad judicial. Iguales medidas ordenará el tribunal en los casos de los números 5 bis, 7.º y 8.º del apartado 1 del artículo 256, ante la negativa del requerido a la exhibición de documentos.
-Se modifica por el art. 1.4 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 262. Decisión sobre aplicación de la caución.
 1. Cuando se hayan practicado las diligencias acordadas o el tribunal las deniegue por considerar justificada la oposición, éste resolverá mediante auto, en el plazo de cinco días, sobre la aplicación de la caución a la vista de la petición de indemnización y de la justificación de gastos que se le presente, oído el solicitante.
@@ -1139,7 +1104,6 @@ La decisión sobre aplicación de la caución será apelable sin efectos suspens
 
 Artículo 263. Diligencias preliminares previstas en leyes especiales.
 Cuando se trate de las diligencias a que se refiere el artículo 256.1.9.º, los preceptos de este capítulo se aplicarán en lo que no se oponga a lo dispuesto en la legislación especial sobre la materia de que se trate.
-Se modifica por el art. 1.5 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 264. Documentos procesales.
 Con la demanda o la contestación habrán de presentarse:
@@ -1147,10 +1111,9 @@ Con la demanda o la contestación habrán de presentarse:
 2.º Los documentos que acrediten la representación que el litigante se atribuya.
 3.º Los documentos o dictámenes que acrediten el valor de la cosa litigiosa, a efectos de competencia y procedimiento.
 4.º El documento que acredite haberse intentado la actividad negociadora previa a la vía judicial cuando la ley exija dicho intento como requisito de procedibilidad, o declaración responsable de la parte de la imposibilidad de llevar a cabo la actividad negociadora previa a la vía judicial por desconocer el domicilio de la parte demandada o el medio por el que puede ser requerido.
-Se añade el punto 4º, con efectos de 3 de abril de 2025, por el art. 22.22 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.46 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.32 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 ## Ficha `sub_div_062` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b516f3e068b7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:7e5979ac4139 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 265. Documentos y otros escritos y objetos relativos al fondo del asunto.
 1. A toda demanda o contestación habrán de acompañarse:
@@ -1162,7 +1125,6 @@ Artículo 265. Documentos y otros escritos y objetos relativos al fondo del asun
 2. Sólo cuando las partes, al presentar su demanda o contestación, no puedan disponer de los documentos, medios e instrumentos a que se refieren los tres primeros números del apartado anterior, podrán designar el archivo, protocolo o lugar en que se encuentren, o el registro, libro registro, actuaciones o expediente del que se pretenda obtener una certificación.
 Si lo que pretenda aportarse al proceso se encontrara en archivo, protocolo, expediente o registro del que se puedan pedir y obtener copias fehacientes, se entenderá que el actor dispone de ello y deberá acompañarlo a la demanda, sin que pueda limitarse a efectuar la designación a que se refiere el párrafo anterior.
 3. No obstante lo dispuesto en los apartados anteriores, el actor podrá presentar en la audiencia previa al juicio, o en la vista del juicio verbal, los documentos, medios, instrumentos, dictámenes e informes, relativos al fondo del asunto, cuyo interés o relevancia sólo se ponga de manifiesto a consecuencia de alegaciones efectuadas por el demandado en la contestación a la demanda.
-Se modifica el apartado 3 y se suprime el 4 por el art. único.33 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 Artículo 266. Documentos exigidos en casos especiales.
 Se habrán de acompañar a la demanda:
@@ -1170,35 +1132,27 @@ Se habrán de acompañar a la demanda:
 2.º Los documentos que constituyan un principio de prueba del título en que se funden las demandas de retracto y, cuando la consignación del precio se exija por ley o por contrato, el documento que acredite haber consignado, si fuere conocido, el precio de la cosa objeto de retracto o haberse constituido caución que garantice la consignación en cuanto el precio se conociere.
 3.º El documento en que conste fehacientemente la sucesión mortis causa en favor del demandante, así como la relación de los testigos que puedan declarar sobre la ausencia de poseedor a título de dueño o usufructuario, cuando se pretenda que el Tribunal ponga al demandante en posesión de unos bienes que se afirme haber adquirido en virtud de aquella sucesión.
 4.º Aquellos otros documentos que esta u otra ley exija expresamente para la admisión de la demanda.
-Téngase en cuenta que esta última actualización establecida por la disposición final 4.10 de la Ley Orgánica 7/2015, de 21 de julio Ref. BOE-A-2015-8167#dfcuaa. entra en vigor el 1 de octubre de 2015, según determina su disposición final 10. Redacción anterior: "Se habrán de acompañar a la demanda: 1.º Las certificaciones y testimonios que acrediten haber terminado el proceso y haberse en él reclamado o recurrido cuando se interponga demanda de responsabilidad civil contra Jueces y Magistrados por daños y perjuicios causados en el ejercicio de sus funciones, con dolo, culpa o ignorancia inexcusable. 2.º Los documentos que justifiquen cumplidamente el título en cuya virtud se piden alimentos, cuando éste sea el objeto de la demanda. 3.º Los documentos que constituyan un principio de prueba del título en que se funden las demandas de retracto y, cuando la consignación del precio se exija por ley o por contrato, el documento que acredite haber consignado, si fuere conocido, el precio de la cosa objeto de retracto o haberse constituido caución que garantice la consignación en cuanto el precio se conociere. 4.º El documento en que conste fehacientemente la sucesión "mortis causa" en favor del demandante, así como la relación de los testigos que puedan declarar sobre la ausencia de poseedor a título de dueño o usufructuario, cuando se pretenda que el tribunal ponga al demandante en posesión de unos bienes que se afirme haber adquirido en virtud de aquella sucesión. 5.º Aquellos otros documentos que esta u otra Ley exija expresamente para la admisión de la demanda."
-Se modifica por la disposición final 4.10 por Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dfcuaa.
 
 ## Ficha `sub_div_063` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:82a55ab71bc4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:46826955d125 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 267. Forma de presentación de los documentos públicos.
 Cuando sean públicos los documentos que hayan de aportarse conforme a lo dispuesto en el artículo 265, podrán presentarse por copia simple, ya sea en soporte papel o, en su caso, en soporte electrónico a través de imagen digitalizada conforme a la normativa técnica del Comité Técnico Estatal de la Administración Judicial Electrónica sobre imagen electrónica y, si se impugnara su autenticidad, podrá llevarse a los autos original, copia o certificación del documento con los requisitos necesarios para que surta sus efectos probatorios.
-Téngase en cuenta que esta actualización, establecida por el art. 103.47 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Cuando sean públicos los documentos que hayan de aportarse conforme a lo dispuesto en el artículo 265, podrán presentarse por copia simple, ya sea en soporte papel o, en su caso, en soporte electrónico a través de imagen digitalizada incorporada como anexo que habrá de ir firmado mediante firma electrónica reconocida y, si se impugnara su autenticidad, podrá llevarse a los autos original, copia o certificación del documento con los requisitos necesarios para que surta sus efectos probatorios."
-Se modifica por el art. 103.47 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por la disposición final 6.1.5 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 Artículo 268. Forma de presentación de los documentos privados.
 1. Los documentos privados que hayan de aportarse se presentarán en original o mediante copia autenticada por el fedatario público competente y se unirán a los autos o se dejará testimonio de ellos, con devolución de los originales o copias fehacientes presentadas, si así lo solicitan los interesados. Estos documentos podrán ser también presentados mediante imágenes digitalizadas conforme a la normativa técnica del Comité Técnico Estatal de la Administración Judicial Electrónica sobre imagen electrónica y, si se impugnara su autenticidad, podrá llevarse a los autos original, copia o certificación del documento con los requisitos necesarios para que surta sus efectos probatorios.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.48 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Los documentos privados que hayan de aportarse se presentarán en original o mediante copia autenticada por el fedatario público competente y se unirán a los autos o se dejará testimonio de ellos, con devolución de los originales o copias fehacientes presentadas, si así lo solicitan los interesados. Estos documentos podrán ser también presentados mediante imágenes digitalizadas, incorporadas a anexos firmados electrónicamente."
 2. Si la parte sólo posee copia simple del documento privado, podrá presentar ésta, ya sea en soporte papel o mediante imagen digitalizada en la forma descrita en el apartado anterior, que surtirá los mismos efectos que el original, siempre que la conformidad de aquélla con éste no sea cuestionada por cualquiera de las demás partes.
 3. En el caso de que el original del documento privado se encuentre en un expediente, protocolo, archivo o registro público, se presentará copia auténtica o se designará el archivo, protocolo o registro, según lo dispuesto en el apartado 2 del artículo 265.
-Se modifica el apartado 1 por el art. 103.48 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por la disposición final 6.1.6 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 Artículo 268 bis. Presentación de documentos por medios electrónicos.
 La presentación de documentos por medios electrónicos se ajustará en todo caso a lo que determine la Ley que regule el uso de las tecnologías en la Administración de Justicia.
-Téngase en cuenta que este artículo, añadido por el art. 103.49 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
-Se añade por el art. 103.49 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Este artículo entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 269. Consecuencias de la falta de presentación inicial. Casos especiales.
 1. Cuando con la demanda, la contestación o, en su caso, en la audiencia previa al juicio, no se presentara alguno de los documentos, medios, instrumentos, dictámenes e informes que, según los preceptos de esta Ley, han de aportarse en esos momentos o no se designara el lugar en que el documento se encuentre, si no se dispusiese de él, no podrá ya la parte presentar el documento posteriormente, ni solicitar que se traiga a los autos, excepto en los casos previstos en el artículo siguiente.
 2. No se admitirán las demandas a las que no se acompañen los documentos a que se refiere el artículo 266.
 
 ## Ficha `sub_div_064` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:6e178aa7ed8d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:fe17452a2559 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 270. Presentación de documentos en momento no inicial del proceso.
 1. El tribunal después de la demanda y la contestación, o, cuando proceda, de la audiencia previa al juicio, sólo admitirá al actor o al demandado los documentos, medios e instrumentos relativos al fondo del asunto cuando se hallen en alguno de los casos siguientes:
@@ -1207,22 +1161,19 @@ Artículo 270. Presentación de documentos en momento no inicial del proceso.
 3.º No haber sido posible obtener con anterioridad los documentos, medios o instrumentos, por causas que no sean imputables a la parte, siempre que haya hecho oportunamente la designación a que se refiere el apartado 2 del artículo 265, o en su caso, el anuncio al que se refiere el número 4.º del apartado primero del artículo 265 de la presente Ley.
 2. Cuando un documento, medio o instrumento sobre hechos relativos al fondo del asunto, se presentase una vez precluidos los actos a que se refiere el apartado anterior, las demás partes podrán alegar en el juicio o en la vista la improcedencia de tomarlo en consideración, por no encontrarse en ninguno de los casos a que se refiere el apartado anterior. El tribunal resolverá en el acto y, si apreciare ánimo dilatorio o mala fe procesal en la presentación del documento, podrá, además, imponer al responsable una multa de 180 a 1.200 euros.
 3. La presentación de documentos en el curso de actos judiciales o procesales celebrados por videoconferencia, en los casos en los que dicha presentación sea posible de conformidad con la presente ley, se ajustará a lo establecido por la Ley que regule el uso de las tecnologías en la Administración de Justicia.
-Téngase en cuenta que el apartado 3, añadido por el art. 103.50 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
-Se añade el apartado 3 por el art. 103.50 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se convierten a euros las cuantías contemplada en el apartado 2 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 Artículo 271. Preclusión definitiva de la presentación y excepciones a la regla.
 1. No se admitirá a las partes ningún documento, instrumento, medio, informe o dictamen que se presente después de la vista o juicio, sin perjuicio de lo previsto en la regla tercera del artículo 435, sobre diligencias finales en el juicio ordinario.
 2. Se exceptúan de lo dispuesto en el apartado anterior, las sentencias o resoluciones judiciales o de autoridad administrativa, dictadas o notificadas en fecha no anterior al momento de formular las conclusiones, siempre que pudieran resultar condicionantes o decisivas para resolver en primera instancia o en cualquier recurso.
 Estas resoluciones se podrán presentar incluso dentro del plazo previsto para dictar sentencia, dándose traslado por diligencia de ordenación a las demás partes, para que, en el plazo común de cinco días, puedan alegar y pedir lo que estimen conveniente, con suspensión del plazo para dictar sentencia.
 El Tribunal resolverá sobre la admisión y alcance del documento en la misma sentencia.
-Se modifica el apartado 2 por el art. 15.148 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 272. Inadmisión de documento presentado injustificadamente en momento no inicial del proceso.
 Cuando se presente un documento con posterioridad a los momentos procesales establecidos en esta Ley, según los distintos casos y circunstancias, el tribunal, por medio de providencia, lo inadmitirá, de oficio o a instancia de parte, mandando devolverlo a quien lo hubiere presentado.
 Contra la resolución que acuerde la inadmisión no cabrá recurso alguno, sin perjuicio de hacerse valer en la segunda instancia.
 
 ## Ficha `sub_div_065` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:bd3f0a173dcc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:ceb8689bafa2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 273. Forma de presentación de los escritos y documentos.
 1. Todos los profesionales de la justicia están obligados al empleo de los sistemas telemáticos o electrónicos existentes en la Administración de Justicia para la presentación de escritos, iniciadores o no, y demás documentos, de forma tal que esté garantizada la autenticidad de la presentación y quede constancia fehaciente de la remisión y la recepción íntegras, así como de la fecha en que éstas se hicieren.
@@ -1238,41 +1189,33 @@ f) Los funcionarios de las Administraciones Públicas para los trámites y actua
 5. El incumplimiento del deber del uso de las tecnologías previsto en este artículo o de las especificaciones técnicas que se establezcan conllevará que el Letrado de la Administración de Justicia conceda un plazo máximo de cinco días para su subsanación. Si no se subsana en este plazo, los escritos y documentos se tendrán por no presentados a todos los efectos.
 6. Sin perjuicio de lo establecido en este artículo, se presentarán en soporte papel los escritos y documentos cuando expresamente lo indique la ley.
 De todo escrito y de cualquier documento que se aporte o presente en soporte papel y en las vistas se acompañarán tantas copias literales cuantas sean las otras partes.
-Se modifica el apartado 4, con efectos de 3 de abril de 2025, por el art. 22.23 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 4 por el art. 103.51 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.34 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, la disposición final 12.2 de la citada Ley 42/2015. Téngase en cuenta que las referencias a "Secretarios judiciales" deberán entenderse realizadas a "Letrados de la Administración de Justicia" conforme a la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera
 
 Artículo 274. Traslado por la oficina judicial de las copias a las otras partes interesadas, cuando no intervengan procuradores.
 Cuando las partes no actúen representadas por procurador, firmarán las copias de los escritos y documentos que presenten, respondiendo de su exactitud, y dichas copias se entregarán por el Letrado de la Administración de Justicia a la parte o partes contrarias.
 Si la presentación se realizara por medios telemáticos por estar obligados o haber optado por ello, siempre que cumplan los presupuestos y requisitos exigidos, el traslado de las copias a las demás partes se realizará por la oficina judicial por el medio que proceda.
-Se modifica por el art. único.35 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por la disposición final 6.1.7 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 Artículo 275. Efectos de la no presentación de copias.
 En los casos a que se refiere el artículo anterior, la omisión de la presentación de copias de los escritos y documentos no será motivo para dejar de admitir unos y otros.
 Dicha omisión se hará notar por el Letrado de la Administración de Justicia a la parte, que habrá de subsanarla en el plazo de cinco días. Cuando la omisión no se remediare dentro de dicho plazo, el Letrado de la Administración de Justicia expedirá las copias de los escritos y documentos a costa de la parte que hubiese dejado de presentarlas, salvo que se trate de los escritos de demanda o contestación, o de los documentos que deban acompañarles, en cuyo caso se tendrán aquéllos por no presentados o éstos por no aportados, a todos los efectos.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo por el art. 15.149 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_066` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:721c278ee9c9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:3b4287737fc4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 276. Traslado de copias de escritos y documentos cuando intervenga procurador.
 1. Cuando las partes estuvieren representadas por procurador, cada uno de éstos deberá trasladar a los procuradores de las restantes partes las copias de los escritos y documentos que presente al tribunal.
 2. El traslado de copias de los escritos y documentos presentados de forma telemática, se hará por medios telemáticos de forma simultánea a la presentación y se entenderá efectuado en la fecha y hora que conste en el resguardo acreditativo de su presentación. En caso de que el traslado tenga lugar en día y hora inhábil a efectos procesales conforme a la ley se entenderá efectuado el primer día y hora hábil siguiente.
 3. En los supuestos de presentación en soporte papel de conformidad con el apartado 4 del artículo 135, el procurador deberá trasladar de forma telemática y con carácter previo a los procuradores de las restantes partes las copias de los escritos y documentos que vaya a presentar al tribunal.
 Téngase en cuenta que el apartado 4 se suprime por el art. 103.52 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15, con efectos de 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "4. Lo dispuesto en los apartados anteriores de este artículo no será de aplicación cuando se trate del traslado de la demanda o de cualquier otro escrito que pueda originar la primera comparecencia en juicio. En tales casos, el procurador habrá de acompañar copias de dichos escritos y de los documentos que a ellos se acompañen y el Letrado de la Administración de Justicia efectuará el traslado conforme a lo dispuesto en los artículos 273 y 274 de esta Ley. Si el procurador omitiere la presentación de estas copias, se tendrá a los escritos por no presentados o a los documentos por no aportados, a todos los efectos."
-Se suprime el apartado 4 por el art. 103.52 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.36 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.150 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica por la disposición final 6.1.8 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 Artículo 277. Efectos de la omisión del traslado mediante procurador.
 Cuando sean de aplicación los dos primeros apartados del artículo anterior el Letrado de la Administración de Justicia no admitirá la presentación de escritos y documentos si no consta que se ha realizado el traslado de las copias correspondientes a las demás partes personadas.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.151 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 278. Efectos del traslado respecto del curso y cómputo de plazos.
 Cuando el acto del que se haya dado traslado en la forma establecida en el artículo 276 determine, según la ley, la apertura de un plazo para llevar a cabo una actuación procesal, el plazo comenzará su curso sin intervención del tribunal y deberá computarse desde el día siguiente al de la fecha que se haya hecho constar en las copias entregadas o al de la fecha en que se entienda efectuado el traslado cuando se utilicen los medios técnicos a que se refiere el artículo 135.
-Se modifica por el art. único.37 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica por la disposición final 6.1.9 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 Artículo 279. Función de las copias.
 1. Las pretensiones de las partes se deducirán en vista de las copias de los escritos, de los documentos y de las resoluciones del Tribunal o Letrado de la Administración de Justicia, que cada litigante habrá de conservar en su poder.
 2. No se entregarán a las partes los autos originales en formato papel, sin perjuicio de la puesta a disposición del expediente judicial electrónico en los casos en que proceda, y de que, en los casos en que no estén obligadas a intervenir a través de medios electrónicos con la Administración de Justicia, puedan pedir y obtener copia de algún escrito o documento.
-Téngase en cuenta que esta actualización del apartado 2, establecida por el art. 103.53 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. No se entregarán a las partes los autos originales, sin perjuicio de que puedan obtener, a su costa, copias de algún escrito o documento."
-Se modifica el apartado 2 por el art. 103.53 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.152 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_067` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:1e612bc109fb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -1291,7 +1234,7 @@ Artículo 282. Iniciativa de la actividad probatoria.
 Las pruebas se practicarán a instancia de parte. Sin embargo, el tribunal podrá acordar, de oficio, que se practiquen determinadas pruebas o que se aporten documentos, dictámenes u otros medios e instrumentos probatorios, cuando así lo establezca la ley.
 
 ## Ficha `sub_div_068` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e317ca28cc64 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:0b59bac02d13 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 283. Impertinencia o inutilidad de la actividad probatoria.
 1. No deberá admitirse ninguna prueba que, por no guardar relación con lo que sea objeto del proceso, haya de considerarse impertinente.
@@ -1313,7 +1256,6 @@ El presente apartado se entiende sin perjuicio de los derechos y obligaciones de
 a) la medida en que la reclamación o la defensa esté respaldada por hechos y pruebas disponibles que justifiquen la solicitud de exhibición de pruebas;
 b) el alcance y el coste de la exhibición de las pruebas, especialmente para cualquier tercero afectado, también para evitar las búsquedas indiscriminadas de información que probablemente no llegue a ser relevante para las partes en el procedimiento;
 c) el hecho de que las pruebas cuya exhibición se pide incluyen información confidencial, especialmente en relación con terceros, y las disposiciones existentes para proteger dicha información confidencial.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 Artículo 283 bis b). Reglas sobre confidencialidad.
 1. El tribunal podrá ordenar la exhibición de las pruebas que contengan información confidencial cuando lo considere pertinente en casos de acciones por daños. El tribunal, cuando ordene exhibir esa información y lo considere oportuno, adoptará las medidas necesarias para proteger la confidencialidad, en los términos previstos en este artículo.
@@ -1328,28 +1270,24 @@ A estos efectos, el tribunal podrá adoptar, entre otras, las siguientes medidas
 4.ª Encargar a peritos la elaboración de resúmenes de la información en una forma agregada no confidencial o en cualquier otra forma no confidencial.
 5.ª Redactar una versión no confidencial de una resolución judicial en la que se hayan suprimido pasajes que contengan datos confidenciales.
 6.ª Limitar el acceso a determinadas fuentes de prueba a los representantes y defensores legales de las partes y a peritos sujetos a obligación de confidencialidad.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 Artículo 283 bis c). Gastos y caución.
 1. Los gastos que ocasione la práctica de las medidas de acceso a fuentes de prueba serán a cargo del solicitante. El solicitante responderá también de los daños y perjuicios que pueda causar a resultas de una utilización indebida de aquéllas.
 2. La persona de quien se interese una medida de acceso a fuentes de prueba podrá pedir al tribunal que el solicitante preste caución suficiente para responder de los gastos, así como de los daños y perjuicios que se le pudieran irrogar. El tribunal accederá o no a esta petición y, en su caso, determinará el importe de la caución. La caución podrá otorgarse en cualquiera de las formas previstas en el párrafo segundo del apartado 3 del artículo 529 de esta ley.
 3. No podrá exigirse una caución que por su inadecuación impida el ejercicio de las facultades previstas en esta sección.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 ## Ficha `sub_div_069` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a271421fb837 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:064a3133e539 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 283 bis d). Competencia.
 1. Será tribunal competente para conocer de las solicitudes sobre medidas de acceso a fuentes de prueba el que esté conociendo del asunto en primera instancia o, si el proceso no se hubiese iniciado, el que sea competente para conocer de la demanda principal.
 2. No se admitirá declinatoria en las medidas de acceso a fuentes de prueba, pero el tribunal al que se soliciten revisará de oficio su competencia y si entendiese que no le corresponde conocer de la solicitud, se abstendrá de conocer indicando al solicitante el tribunal al que debe acudir. Si éste se inhibiere en su competencia, decidirá el conflicto negativo el tribunal inmediato superior común, según lo previsto en el artículo 60 de la presente ley.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 Artículo 283 bis e). Momento para la solicitud de medidas de acceso a fuentes de prueba.
 1. Las medidas de acceso a fuentes de prueba podrán solicitarse antes de la incoación del proceso, en la demanda, o durante la pendencia del proceso.
 2. Cuando las medidas se hubieran acordado antes de la incoación del proceso el solicitante habrá de presentar demanda en los veinte días siguientes a la terminación de su práctica. En caso de no hacerlo:
 a) El tribunal, de oficio, condenará en costas al solicitante y declarará que es responsable de los daños y perjuicios que haya producido al sujeto respecto del cual se adoptaron las medidas, que podrán hacerse efectivos de conformidad con lo dispuesto en los artículos 712 y siguientes de esta ley;
 b) el tribunal, a instancia de la parte perjudicada, podrá acordar las medidas necesarias para la revocación de los actos de cumplimiento que hubieran sido realizados, incluida, en particular, la devolución de todo tipo de documentos, actas, testimonios y objetos; asimismo, también a instancia de la parte perjudicada, podrá declarar que los datos e informaciones recabados por el solicitante no puedan ser utilizados por éste en ningún otro proceso, cuando se aprecie abuso por su parte. Estas peticiones se sustanciarán por los cauces del procedimiento previsto en el artículo siguiente.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 Artículo 283 bis f). Procedimiento.
 1. Recibida la solicitud, se dará traslado a la persona frente a la que se solicite la medida y, en su caso, también a la persona frente a la que se ejercite o pretenda ejercitarse la pretensión o la defensa, y se citará a todas las partes a una vista oral, que habrá de celebrarse dentro de los diez días siguientes sin necesidad de seguir el orden de los asuntos pendientes cuando así lo exija la efectividad de la medida solicitada.
@@ -1357,17 +1295,15 @@ Artículo 283 bis f). Procedimiento.
 3. En la vista, los sujetos interesados podrán exponer lo que convenga a su derecho, sirviéndose de cuantas pruebas dispongan, que se admitirán y practicarán si fueran útiles y pertinentes.
 4. Terminada la vista, el tribunal, en el plazo de cinco días, decidirá mediante auto. Contra esta resolución cabrá recurso de reposición, con efectos suspensivos, y si se desestimare la parte perjudicada podrá, en su caso, hacer valer sus derechos en la segunda instancia; pero si se tratare de solicitud formulada con carácter previo a la interposición de la demanda, cabrá directamente recurso de apelación. La parte apelante podrá solicitar la suspensión de la eficacia de la resolución impugnada. El tribunal de apelación se pronunciará sobre la suspensión solicitada mediante providencia sucintamente motivada que habrá de dictar tras la recepción de los autos, quedando entre tanto en suspenso la resolución impugnada.
 5. Las costas se impondrán con arreglo a los criterios generales establecidos en esta ley.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 Artículo 283 bis g). Ejecución de la medida de acceso a fuentes de prueba.
 1. En caso de que sea acordada por el tribunal, la prestación de caución será siempre previa a cualquier acto de cumplimiento de la medida acordada.
 2. El tribunal empleará los medios que fueran necesarios para la ejecución de la medida acordada y dispondrá lo que proceda sobre el lugar y modo en el que haya de cumplirse. En particular, cuando la medida acordada consista en el examen de documentos y títulos, el solicitante podrá acudir asesorado por un experto en la materia, que actuará siempre a su costa.
 3. De ser necesario podrá acordar mediante auto la entrada y registro de lugares cerrados y domicilios, y la ocupación de documentos y objetos que en ellos se encuentren.
 4. A instancia de cualquiera de las partes el tribunal dictará providencia dando por terminada la práctica de la medida.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 ## Ficha `sub_div_070` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:054a7916c983 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:9ddc8cc1c541 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 283 bis h). Consecuencias de la obstrucción a la práctica de las medidas de acceso a fuentes de prueba.
 1. Si el destinatario de la medida destruyese u ocultase las fuentes de prueba, o de cualquier otro modo imposibilitase el acceso efectivo a éstas, sin perjuicio de lo dispuesto en el apartado 3 del artículo anterior y de la responsabilidad penal en la que en su caso se pudiera incurrir por desobediencia a la autoridad judicial, el solicitante podrá pedir al tribunal que imponga alguna o algunas de las siguientes medidas:
@@ -1377,7 +1313,6 @@ c) Que desestime total o parcialmente las excepciones o reconvenciones que el su
 d) Que imponga al destinatario de las medidas una multa coercitiva que oscilará entre 600 y 60.000 de euros por día de retraso en el cumplimiento de la medida.
 2. A cualquiera de las medidas anteriores se podrá añadir la solicitud de que se condene al destinatario de la medida en las costas del incidente de acceso a las fuentes de prueba y en las costas del proceso principal, cualquiera que sea el resultado de éste.
 3. El tribunal dará traslado de esta petición a las demás partes por un plazo de diez días para que formulen alegaciones por escrito, tras lo cual resolverá mediante auto, que será recurrible en apelación.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 Artículo 283 bis i). Exhibición de las pruebas contenidas en un expediente de una autoridad de la competencia.
 1. La exhibición de las pruebas contenidas en un expediente de una autoridad de la competencia se regirá por lo dispuesto en este artículo, y, en lo que resulten supletoriamente aplicables, por las disposiciones generales de esta sección.
@@ -1399,16 +1334,14 @@ b) las solicitudes de transacción.
 9. En las acciones por daños podrá ordenarse en todo momento la exhibición de pruebas que figuren en el expediente de una autoridad de la competencia y no se encuadren en ninguna de las categorías enumeradas en el presente artículo.
 10. El tribunal no requerirá a las autoridades de la competencia la exhibición de pruebas contenidas en los expedientes de estas, salvo que ninguna parte o ningún tercero sea capaz, en una medida razonable, de aportar dichas pruebas.
 11. En la medida en que una autoridad de la competencia desee manifestar su punto de vista sobre la proporcionalidad de los requerimientos de exhibición, podrá presentar, por propia iniciativa, observaciones ante el tribunal llamado a decidir sobre la admisibilidad de dicha exhibición.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 ## Ficha `sub_div_071` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3b9bf8f96cee · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:27d314bf9a09 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 283 bis j). Límites impuestos al uso de pruebas obtenidas exclusivamente a través del acceso al expediente de una autoridad de la competencia.
 1. Las pruebas que se encuadren en las categorías definidas en el apartado 6 del artículo anterior, que sean obtenidas por una persona física o jurídica exclusivamente a través del acceso al expediente de una autoridad de la competencia, no serán admisibles en las acciones por daños derivados de infracciones al Derecho de la competencia.
 2. Hasta que la autoridad de la competencia haya dado por concluido el procedimiento con la adopción de una decisión o de otro modo, las pruebas que se encuadren en las categorías definidas en el apartado 5 del artículo anterior, que sean obtenidas por una persona física o jurídica exclusivamente a través del acceso al expediente de esa autoridad de la competencia, no se considerarán admisibles en las acciones por daños derivados de infracciones al Derecho de la competencia o bien quedarán protegidas de otro modo con arreglo a las normas aplicables.
 3. Las pruebas que sean obtenidas por una persona física o jurídica exclusivamente mediante el acceso al expediente de una autoridad de la competencia y que no estén contempladas en los apartados 1 o 2 de este artículo sólo podrán ser utilizadas en una acción por daños derivados de infracciones al Derecho de la competencia por dicha persona o por la persona física o jurídica que sea sucesora de sus derechos, incluida la persona que haya adquirido su reclamación.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 Artículo 283 bis k). Consecuencias del incumplimiento de las obligaciones de confidencialidad y uso de las fuentes de prueba.
 1. Sin perjuicio de la responsabilidad penal en que en su caso pudiera incurrirse por delito de desobediencia a la autoridad judicial, en caso de que se incumpliere algún deber de confidencialidad en el uso de fuentes de prueba o se incumplieren los límites en el uso de dichas fuentes de prueba, la parte perjudicada podrá solicitar al tribunal que imponga alguna o algunas de las siguientes medidas:
@@ -1417,10 +1350,9 @@ b) Que declare al infractor civilmente responsable de los daños y perjuicios ca
 c) Que se condene al infractor en las costas del incidente de acceso a las fuentes de prueba y en las costas del proceso principal, cualquiera que sea el resultado de éste.
 2. Si el tribunal apreciare que el incumplimiento no es grave podrá, en vez de acceder a lo solicitado por la parte perjudicada, imponer al infractor una multa que oscilará entre 6.000 y 1.000.000 de euros. A estos efectos, se podrá considerar infractor tanto a la parte como a sus representantes y defensores legales, pudiéndose imponer multas separadas a cada uno de ellos.
 3. El tribunal dará traslado de la solicitud a que se refiere el apartado 1 a las demás partes por un plazo de diez días para que formulen alegaciones por escrito, tras lo cual resolverá mediante auto, que será recurrible en apelación.
-Se añade por el art. 4 del Real Decreto-ley 9/2017, de 26 de mayo. Ref. BOE-A-2017-5855#ac
 
 ## Ficha `sub_div_072` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2473619c0c9a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:f6f7fbe93015 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 284. Forma de proposición de la prueba.
 La proposición de los distintos medios de prueba se hará expresándolos con separación. Se consignará, asimismo, el domicilio o residencia de las personas que hayan de ser citadas, en su caso, para la práctica de cada medio de prueba.
@@ -1429,7 +1361,6 @@ Cuando, en el juicio ordinario, las partes no dispusieren de algunos datos relat
 Artículo 285. Resolución sobre la admisibilidad de las pruebas propuestas.
 1. El tribunal resolverá sobre la admisión de cada una de las pruebas que hayan sido propuestas.
 2. Contra la resolución que admita o inadmita cada una de las pruebas sólo cabrá recurso de reposición, que se sustanciará y resolverá en el acto, y, si se desestimare, la parte podrá formular protesta al efecto de hacer valer sus derechos en la segunda instancia.
-Se modifica el apartado 2 por el art. único.38 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 Artículo 286. Hechos nuevos o de nueva noticia. Prueba.
 1. Si precluidos los actos de alegación previstos en esta Ley y antes de comenzar a transcurrir el plazo para dictar sentencia, ocurriese o se conociese algún hecho de relevancia para la decisión del pleito, las partes podrán hacer valer ese hecho, alegándolo de inmediato por medio de escrito, que se llamará de ampliación de hechos, salvo que la alegación pudiera hacerse en el acto del juicio o vista. En tal caso, se llevará a cabo en dichos actos cuanto se prevé en los apartados siguientes.
@@ -1437,14 +1368,12 @@ Artículo 286. Hechos nuevos o de nueva noticia. Prueba.
 3. Si el hecho nuevo o de nueva noticia no fuese reconocido como cierto, se propondrá y se practicará la prueba pertinente y útil del modo previsto en esta Ley según la clase de procedimiento cuando fuere posible por el estado de las actuaciones. En otro caso, en el juicio ordinario, se estará a lo dispuesto sobre las diligencias finales.
 4. El tribunal rechazará, mediante providencia, la alegación de hecho acaecido con posterioridad a los actos de alegación si esta circunstancia no se acreditase cumplidamente al tiempo de formular la alegación. Y cuando se alegase un hecho una vez precluidos aquellos actos pretendiendo haberlo conocido con posterioridad, el tribunal podrá acordar, mediante providencia, la improcedencia de tomarlo en consideración si, a la vista de las circunstancias y de las alegaciones de las demás partes, no apareciese justificado que el hecho no se pudo alegar en los momentos procesales ordinariamente previstos.
 En este último caso, si el tribunal apreciare ánimo dilatorio o mala fe procesal en la alegación, podrá imponer al responsable una multa de 120 a 600 euros.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.153 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se convierten a euros las cuantías contempladas en el apartado 4 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 Artículo 287. Ilicitud de la prueba.
 1. Cuando alguna de las partes entendiera que en la obtención u origen de alguna prueba admitida se han vulnerado derechos fundamentales habrá de alegarlo de inmediato, con traslado, en su caso, a las demás partes.
 Sobre esta cuestión, que también podrá ser suscitada de oficio por el tribunal, se resolverá en el acto del juicio. A tal efecto, se oirá a las partes y, en su caso, se practicarán las pruebas pertinentes y útiles que se propongan en el acto sobre el concreto extremo de la referida ilicitud.
 2. Contra la resolución a que se refiere el apartado anterior sólo cabrá recurso de reposición, que se interpondrá, sustanciará y resolverá en el mismo acto del juicio o vista, quedando a salvo el derecho de las partes a reproducir la impugnación de la prueba ilícita en la apelación contra la sentencia definitiva.
 3. En el caso de que la cuestión indicada en el apartado 1 se suscitase en el ámbito del juicio verbal, se resolverá conforme a lo dispuesto en el artículo 438.10.
-Se modifica el párrafo segundo del apartado 1 y se añade el apartado 3, con efectos de 3 de abril de 2025, por el art. 22.24 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
 Artículo 288. Sanciones por no ejecución de la prueba en el tiempo previsto.
 1. El litigante por cuya causa no se ejecutare temporáneamente una prueba admitida será sancionado por el tribunal con multa que no podrá ser inferior a 60 euros ni exceder de 600, salvo que acreditase falta de culpa o desistiese de practicar dicha prueba si él la hubiese propuesto.
@@ -1452,18 +1381,16 @@ Artículo 288. Sanciones por no ejecución de la prueba en el tiempo previsto.
 Se convierten a euros las cuantías contempladas en el apartado 1 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_073` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7dcdaa793b3f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:5b183d2909e5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 289. Forma de practicarse las pruebas.
 1. Las pruebas se practicarán contradictoriamente en vista pública, o con publicidad y documentación similares si no se llevasen a efecto en la sede del tribunal.
 2. Será inexcusable la presencia judicial en el interrogatorio de las partes y de testigos, en el reconocimiento de lugares, objetos o personas, en la reproducción de palabras, sonidos, imágenes y, en su caso, cifras y datos, así como en las explicaciones impugnaciones, rectificaciones o ampliaciones de los dictámenes periciales.
 3. Se llevarán a cabo ante el Letrado de la Administración de Justicia la presentación de documentos originales o copias auténticas, la aportación de otros medios o instrumentos probatorios, el reconocimiento de la autenticidad de un documento privado, la formación de cuerpos de escritura para el cotejo de letras y la mera ratificación de la autoría del dictamen pericial, siempre que tengan lugar fuera de la vista pública o el Letrado de la Administración de Justicia estuviera presente en el acto. Pero el Tribunal habrá de examinar por sí mismo la prueba documental, los informes y dictámenes escritos y cualesquiera otros medios o instrumentos que se aportaren.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 15.154 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 290. Señalamiento para actos de prueba que se practiquen separadamente.
 Todas las pruebas se practicarán en unidad de acto. Excepcionalmente, el Tribunal podrá acordar, mediante providencia, que determinadas pruebas se celebren fuera del acto de juicio o vista; en estos casos, el Letrado de la Administración de Justicia señalará, con al menos cinco días de antelación, el día y la hora en que hayan de practicarse los actos de prueba que no sea posible llevar a cabo en el juicio o vista. Si, excepcionalmente, la prueba no se practicare en la sede del Tribunal, se determinará y notificará el lugar de que se trate.
 Estas pruebas se practicarán en todo caso antes del juicio o vista.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.155 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 291. Citación y posible intervención de las partes en la práctica de las pruebas fuera del juicio.
 Aunque no sean sujetos u objetos de la prueba, las partes serán citadas con antelación suficiente, que será de al menos cuarenta y ocho horas, para la práctica de todas las pruebas que hayan de practicarse fuera del juicio o vista.
@@ -1474,7 +1401,6 @@ Artículo 292. Obligatoriedad de comparecer a la audiencia. Multas.
 2. Al tiempo de imponer la multa a que se refiere el apartado anterior, el Tribunal requerirá, mediante providencia, al multado para que comparezca cuando se le cite de nuevo por el Letrado de la Administración de Justicia, bajo apercibimiento de proceder contra él por desobediencia a la autoridad.
 3. Cuando, sin mediar previa excusa, un testigo o perito no compareciere al juicio o vista, el tribunal, oyendo a las partes que hubiesen comparecido, decidirá, mediante providencia, si la audiencia ha de suspenderse o debe continuar.
 4. Cuando, también sin mediar previa excusa, no compareciere un litigante que hubiese sido citado para responder a interrogatorio, se estará a lo dispuesto en el artículo 304 y se impondrá a aquél la multa prevista en el apartado 1 de este artículo.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.156 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se convierten a euros las cuantías contempladas en el apartado 1 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 Artículo 293. Casos y causas de anticipación de la prueba. Competencia.
 1. Previamente a la iniciación de cualquier proceso, el que pretenda incoarlo, o cualquiera de las partes durante el curso del mismo, podrá solicitar del tribunal la práctica anticipada de algún acto de prueba, cuando exista el temor fundado de que, por causa de las personas o por el estado de las cosas, dichos actos no puedan realizarse en el momento procesal generalmente previsto.
@@ -1484,10 +1410,9 @@ Iniciado el proceso, la petición de prueba anticipada se dirigirá al tribunal 
 Artículo 294. Proposición de prueba anticipada, admisión, tiempo y recursos.
 1. La proposición de pruebas anticipadas se realizará conforme a lo dispuesto en esta Ley para cada una de ellas, exponiendo las razones en que se apoye la petición.
 2. Si el Tribunal estimare fundada la petición, accederá a ella, disponiendo, por medio de providencia, que las actuaciones se practiquen cuando se considere necesario, siempre con anterioridad a la celebración del juicio o vista, realizándose por el Letrado de la Administración de Justicia el oportuno señalamiento.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.157 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_074` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2bbb24df51e5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:69ece2813034 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 295. Práctica contradictoria de la prueba anticipada.
 1. Cuando la prueba anticipada se solicite y se acuerde practicar antes del inicio del proceso, el que la haya solicitado designará la persona o personas a las que se proponga demandar en su día y serán citadas, con al menos cinco días de antelación, para que puedan tener en la práctica de la actuación probatoria la intervención que esta Ley autorice según el medio de prueba de que se trate.
@@ -1505,10 +1430,9 @@ Artículo 297. Medidas de aseguramiento de la prueba.
 En los casos de infracción de los derechos de propiedad industrial y de propiedad intelectual, una vez el solicitante de las medidas haya presentado aquellas pruebas de la infracción razonablemente disponibles, tales medidas podrán consistir en especial en la descripción detallada, con o sin toma de muestras, o la incautación efectiva de las mercancías y objetos litigiosos, así como de los materiales e instrumentos utilizados en la producción o la distribución de estas mercancías y de los documentos relacionados con ellas.
 3. En cuanto a la jurisdicción y a la competencia para el aseguramiento de la prueba, se estará a lo dispuesto sobre prueba anticipada.
 4. Cuando las medidas de aseguramiento de la prueba se hubiesen acordado antes del inicio del proceso, quedarán sin efecto si el solicitante no presenta su demanda en el plazo de veinte días siguientes a la fecha de la efectiva adopción de las medidas de aseguramiento acordadas. El tribunal, de oficio, acordará mediante auto que se alcen o revoquen los actos de cumplimiento que hubieran sido realizados, condenará al solicitante en las costas y declarará que es responsable de los daños y perjuicios que haya producido al sujeto respecto del cual se adoptaron las medidas.
-Se modifica el apartado 2 y se añade el apartado 4 por el art. 1.6 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 ## Ficha `sub_div_075` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0430eb9ff822 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:5fbbaeab9ff5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 298. Requisitos. Procedimiento para la adopción de las medidas de aseguramiento de la prueba. Contracautelas.
 1. El tribunal acordará adoptar, mediante providencia, las medidas oportunas en cada caso si se cumplen los siguientes requisitos:
@@ -1522,10 +1446,9 @@ Artículo 298. Requisitos. Procedimiento para la adopción de las medidas de ase
 6. Si la medida de aseguramiento se hubiera adoptado sin audiencia previa, quien fuera a ser demandado o ya lo hubiera sido o quien hubiera de soportarla podrán formular oposición en el plazo de veinte días, desde la notificación de la providencia que la acordó.
 7. La oposición a la medida podrá fundarse en la inexistencia de riesgos de daños irreparables en el derecho para la futura práctica de la prueba, así como en la posibilidad de acordar otras medidas igualmente conducentes que resulten menos gravosas. También podrá sustituirse por la caución prevista en el apartado 3. Sólo quien fuera a ser demandado o ya lo hubiese sido podrá aducir la imposibilidad, impertinencia o inutilidad de la prueba.
 8. Del escrito de oposición se dará traslado al solicitante y, en su caso, al ya demandado o a quien hubiera de soportar la medida. Todos ellos serán citados a una vista, en el plazo de cinco días, tras cuya celebración se decidirá sobre la oposición, en el plazo de tres días, por medio de un auto que es irrecurrible.
-Se modifica la rúbrica y se añaden los apartados 4 a 8 por el art. 1.7 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 ## Ficha `sub_div_076` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:881fa88f7833 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:c8659b176ccc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 399. La demanda y su contenido.
 1. El juicio principiará por demanda, en la que, consignados de conformidad con lo que se establece en el artículo 155 los datos y circunstancias de identificación del actor y del demandado y el domicilio o residencia en que pueden ser emplazados, se expondrán numerados y separados los hechos y los fundamentos de derecho, y se fijará con claridad y precisión lo que se pida.
@@ -1538,7 +1461,6 @@ Los actos de comunicación a través de dichos medios deberán realizarse en la 
 Así mismo, se hará constar en la demanda la descripción del proceso de negociación previo llevado a cabo o la imposibilidad del mismo, conforme a lo establecido en el ordinal 4.º del artículo 264, y se manifestarán, en su caso, los documentos que justifiquen que se ha acudido a un medio adecuado de solución de controversias, salvo en los supuestos exceptuados en la Ley de este requisito de procedibilidad.
 4. En los fundamentos de derecho, además de los que se refieran al asunto de fondo planteado, se incluirán, con la adecuada separación, las alegaciones que procedan sobre capacidad de las partes, representación de ellas o del procurador, jurisdicción, competencia y clase de juicio en que se deba sustanciar la demanda, así como sobre cualesquiera otros hechos de los que pueda depender la validez del juicio y la procedencia de una sentencia sobre el fondo.
 5. En la petición, cuando sean varios los pronunciamientos judiciales que se pretendan, se expresarán con la debida separación. Las peticiones formuladas subsidiariamente, para el caso de que las principales fuesen desestimadas, se harán constar por su orden y separadamente.
-Se modifican los apartados 1 y 3, con efectos de 3 de abril de 2025, por el art. 22.29 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. 103.68 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 400. Preclusión de la alegación de hechos y fundamentos jurídicos.
 1. Cuando lo que se pida en la demanda pueda fundarse en diferentes hechos o en distintos fundamentos o títulos jurídicos, habrán de aducirse en ella cuantos resulten conocidos o puedan invocarse al tiempo de interponerla, sin que sea admisible reservar su alegación para un proceso ulterior.
@@ -1555,10 +1477,9 @@ El demandado podrá oponerse en la contestación a la demanda a la acumulación 
 Artículo 403. Admisión y casos excepcionales de inadmisión de la demanda.
 1. Las demandas sólo se inadmitirán en los casos y por las causas expresamente previstas en esta Ley.
 2. No se admitirán las demandas cuando no se acompañen a ella los documentos que la ley expresamente exija para la admisión de aquellas, cuando no se hagan constar las circunstancias a las que se refiere el segundo párrafo del apartado 3 del artículo 399 en los casos en que se haya acudido a un medio adecuado de solución de controversias por exigirlo la ley como requisito de procedibilidad o cuando no se hayan efectuado los requerimientos, reclamaciones o consignaciones que se exijan en casos especiales.
-Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.30 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por la disposición final 4.11 por Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dfcuaa.
 
 ## Ficha `sub_div_077` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:bc86ca9e734b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:811508a03015 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 404. Admisión de la demanda, emplazamiento al demandado y plazo para la contestación.
 1. El Letrado de la Administración de Justicia, examinada la demanda, dictará decreto admitiendo la misma y dará traslado de ella al demandado para que la conteste en el plazo de veinte días.
@@ -1566,18 +1487,15 @@ Artículo 404. Admisión de la demanda, emplazamiento al demandado y plazo para 
 1) cuando estime falta de jurisdicción o competencia del Tribunal o
 2) cuando la demanda adoleciese de defectos formales y no se hubiesen subsanado por el actor en el plazo concedido para ello por el Letrado de la Administración de Justicia.
 3. En los procesos en los que sean de aplicación los artículos 81 y 82 del Tratado de la Comunidad Europea o los artículos 1 y 2 de la Ley de Defensa de la Competencia, el Letrado de la Administración de Justicia dará traslado a la Comisión Nacional de la Competencia de la resolución admitiendo la demanda en el plazo previsto en el párrafo primero.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.171 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el segundo párrafo por la disposición adicional 2.4 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946
 
 Artículo 405. Contestación y forma de la contestación a la demanda.
 1. En la contestación a la demanda, que se redactará en la forma prevenida para ésta en el artículo 399, el demandado deberá asumir idéntico compromiso que la persona demandante a los efectos de recibir notificaciones, requerimientos o emplazamientos personales directamente procedentes del órgano judicial, en los supuestos legalmente previstos o cuando actúe sin procurador o procuradora y siempre que se trate de personas obligadas a relacionarse electrónicamente con la Administración de Justicia, y expondrá los fundamentos de su oposición a las pretensiones del actor, alegando las excepciones materiales que tuviere por conveniente. Si considerare inadmisible la acumulación de acciones, lo manifestará así, expresando las razones de la inadmisibilidad. También podrá manifestar en la contestación su allanamiento a alguna o algunas de las pretensiones del actor, así como a parte de la única pretensión aducida.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el apartado 1 por el art. 103.69 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. En la contestación a la demanda, que se redactará en la forma prevenida para ésta en el artículo 399, el demandado expondrá los fundamentos de su oposición a las pretensiones del actor, alegando las excepciones materiales que tuviere por conveniente. Si considerare inadmisible la acumulación de acciones, lo manifestará así, expresando las razones de la inadmisibilidad. También podrá manifestar en la contestación su allanamiento a alguna o algunas de las pretensiones del actor, así como a parte de la única pretensión aducida."
 2. En la contestación a la demanda habrán de negarse o admitirse los hechos aducidos por el actor. El tribunal podrá considerar el silencio o las respuestas evasivas del demandado como admisión tácita de los hechos que le sean perjudiciales.
 3. También habrá de aducir el demandado, en la contestación a la demanda, las excepciones procesales y demás alegaciones que pongan de relieve cuanto obste a la válida prosecución y término del proceso mediante sentencia sobre el fondo.
 4. En cuanto a la subsanación de los posibles defectos del escrito de contestación a la demanda, será de aplicación lo dispuesto en el subapartado 2 del apartado 2 del artículo anterior.
-Se modifica el apartado 1 por el art. 103.69 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 4 por el art. 15.172 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_078` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:154f94152e26 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:2e84127c1234 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 406. Contenido y forma de la reconvención. Inadmisibilidad de la reconvención no conexa con la demanda y de la reconvención implícita.
 1. Al contestar a la demanda, el demandado podrá, por medio de reconvención, formular la pretensión o pretensiones que crea que le competen respecto del demandante. Sólo se admitirá la reconvención si existiere conexión entre sus pretensiones y las que sean objeto de la demanda principal.
@@ -1588,7 +1506,6 @@ Se procederá de la misma manera cuando el demandado alegare la nulidad a que se
 El auto que inadmita la reconvención por falta de competencia objetiva para conocer de la acción reconvencional podrá ser recurrido en apelación, suspendiéndose la tramitación del procedimiento principal hasta que dicho recurso sea resuelto.
 3. La reconvención se propondrá a continuación de la contestación y se acomodará a lo que para la demanda se establece en el artículo 399. La reconvención habrá de expresar con claridad la concreta tutela judicial que se pretende obtener respecto del actor y, en su caso, de otros sujetos. En ningún caso se considerará formulada reconvención en el escrito del demandado que finalice solicitando su absolución respecto de la pretensión o pretensiones de la demanda principal.
 4. Será de aplicación a la reconvención lo dispuesto para la demanda en el artículo 400.
-Se modifica el apartado 2 por la disposición final 1.7 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df
 
 Artículo 407. Destinatarios de la demanda reconvencional. Contestación a la reconvención.
 1. La reconvención podrá dirigirse también contra sujetos no demandantes, siempre que puedan considerarse litisconsortes voluntarios o necesarios del actor reconvenido por su relación con el objeto de la demanda reconvencional.
@@ -1598,7 +1515,6 @@ Artículo 408. Tratamiento procesal de la alegación de compensación y de la nu
 1. Si, frente a la pretensión actora de condena al pago de cantidad de dinero, el demandado alegare la existencia de crédito compensable, dicha alegación podrá ser controvertida por el actor en la forma prevenida para la contestación a la reconvención, aunque el demandado sólo pretendiese su absolución y no la condena al saldo que a su favor pudiera resultar.
 2. Si el demandado adujere en su defensa hechos determinantes de la nulidad absoluta del negocio en que se funda la pretensión o pretensiones del actor y en la demanda se hubiere dado por supuesta la validez del negocio, el actor podrá pedir al Letrado de la Administración de Justicia contestar a la referida alegación de nulidad en el mismo plazo establecido para la contestación a la reconvención, y así lo dispondrá el Letrado de la Administración de Justicia mediante decreto.
 3. La sentencia que en definitiva se dicte habrá de resolver sobre los puntos a que se refieren los apartados anteriores de este artículo y los pronunciamientos que la sentencia contenga sobre dichos puntos tendrán fuerza de cosa juzgada.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.173 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 409. Sustanciación y decisión de las pretensiones de la contestación y la reconvención.
 Las pretensiones que deduzca el demandado en la contestación y, en su caso, en la reconvención, se sustanciarán y resolverán al propio tiempo y en la misma forma que las que sean objeto de la demanda principal.
@@ -1618,7 +1534,7 @@ Artículo 413. Influencia del cambio de circunstancias en la sentencia sobre el 
 2. Cuando, según lo previsto en el apartado anterior, las pretensiones hayan quedado privadas de interés legítimo, se estará a lo dispuesto en el artículo 22.
 
 ## Ficha `sub_div_079` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:ba1ecc6cac5b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:7eec77607083 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 414. Finalidad, momento procesal y sujetos intervinientes en la audiencia.
 1. Una vez contestada la demanda y, en su caso, la reconvención, o transcurridos los plazos correspondientes, el letrado o letrada de la Administración de Justicia, dentro del tercer día, convocará a las partes a una audiencia, que habrá de celebrarse en el plazo de veinte días desde la convocatoria.
@@ -1629,7 +1545,6 @@ Al efecto del intento de arreglo o transacción, cuando las partes no concurrier
 3. Si no compareciere a la audiencia ninguna de las partes, se levantará acta haciéndolo constar y el tribunal, sin más trámites, dictará auto de sobreseimiento del proceso, ordenando el archivo de las actuaciones.
 También se sobreseerá el proceso si a la audiencia sólo concurriere el demandado y no alegare interés legítimo en que continúe el procedimiento para que se dicte sentencia sobre el fondo. Si fuere el demandado quien no concurriere, la audiencia se entenderá con el actor en lo que resultare procedente.
 4. Cuando faltare a la audiencia el abogado del demandante, se sobreseerá el proceso, salvo que el demandado alegare interés legítimo en la continuación del procedimiento para que se dicte sentencia sobre el fondo. Si faltare el abogado del demandado, la audiencia se seguirá con el demandante en lo que resultare procedente.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.31 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 2 por el art. 103.70 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por la disposición final 3.10 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica el apartado 1 por la disposición final 2.10 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifica el apartado 1 por el art. 15.174 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 415. Intento de solución extrajudicial de la controversia. Sobreseimiento por desistimiento bilateral. Homologación y eficacia del acuerdo.
 1. Comparecidas las partes, el tribunal declarará abierto el acto y comprobará si subsiste el litigio entre ellas.
@@ -1638,10 +1553,9 @@ Las partes de común acuerdo podrán también solicitar la suspensión del proce
 En este caso, el tribunal examinará previamente la concurrencia de los requisitos de capacidad jurídica y poder de disposición de las partes o de sus representantes debidamente acreditados, que asistan al acto.
 2. El acuerdo homologado judicialmente surtirá los efectos atribuidos por la ley a la transacción judicial y podrá llevarse a efecto por los trámites previstos para la ejecución de sentencias y convenios judicialmente aprobados. Dicho acuerdo podrá impugnarse por las causas y en la forma que se prevén para la transacción judicial.
 3. Si las partes no hubiesen llegado a un acuerdo o no se mostrasen dispuestas a concluirlo de inmediato, la audiencia continuará según lo previsto en los artículos siguientes. Cuando se hubiera suspendido el proceso para acudir a un medio adecuado de solución de controversias, terminada dicha actividad, cualquiera de las partes podrá solicitar que se alce la suspensión y se señale fecha para la continuación de la audiencia.
-Se modifica, con efectos de 3 de abril de 2025, por el art. 22.32 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. único.47 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican los apartados 1 y 3 por la disposición final 3.11 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifican los apartados 1 y 3 por la disposición final 2.11 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152.
 
 ## Ficha `sub_div_080` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0275f383cae7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:5eb4c79aac49 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 416. Examen y resolución de cuestiones procesales, con exclusión de las relativas a jurisdicción y competencia.
 1. Descartado el acuerdo entre las partes, el tribunal resolverá, del modo previsto en los artículos siguientes, sobre cualesquiera circunstancias que puedan impedir la válida prosecución y término del proceso mediante sentencia sobre el fondo y, en especial, sobre las siguientes:
@@ -1671,7 +1585,6 @@ El demandante, al dirigir la demanda a los litisconsortes, sólo podrá añadir 
 2. Si el actor se opusiere a la falta de litisconsorcio, aducida por el demandado, el tribunal oirá a las partes sobre este punto y, cuando la dificultad o complejidad del asunto lo aconseje, podrá resolverlo mediante auto que deberá dictar en el plazo de cinco días siguientes a la audiencia. En todo caso, ésta deberá proseguir para sus restantes finalidades.
 3. Si el tribunal entendiere procedente el litisconsorcio, concederá al actor el plazo que estime oportuno para constituirlo, que no podrá ser inferior a diez días. Los nuevos demandados podrán contestar a la demanda dentro del plazo establecido en el artículo 404, quedando entre tanto en suspenso, para el demandante y el demandado iniciales, el curso de las actuaciones.
 4. Transcurrido el plazo otorgado al actor para constituir el litisconsorcio sin haber aportado copias de la demanda y documentos anejos, dirigidas a nuevos demandados, se pondrá fin al proceso por medio de auto y se procederá al archivo definitivo de las actuaciones.
-Se modifica el apartado 4 por el art. 15.175 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 421. Resolución en casos de litispendencia o cosa juzgada.
 1. Cuando el tribunal aprecie la pendencia de otro juicio o la existencia de resolución firme sobre objeto idéntico, conforme a lo dispuesto en los apartados 2 y 3 del artículo 222, dará por finalizada la audiencia y dictará, en el plazo de los siguientes cinco días, auto de sobreseimiento.
@@ -1680,7 +1593,7 @@ Sin embargo, no se sobreseerá el proceso en el caso de que, conforme al apartad
 3. No obstante lo dispuesto en los apartados anteriores, cuando la dificultad o complejidad de las cuestiones suscitadas sobre litispendencia o cosa juzgada lo aconsejen, podrá también resolver sobre dichas cuestiones mediante auto, dentro de los cinco días siguientes a la audiencia, que proseguirá en todo caso para sus restantes finalidades. Si fuese necesario resolver sobre alguna cuestión de hecho, las actuaciones oportunas, que ordenará el tribunal, se practicarán dentro del plazo antedicho.
 
 ## Ficha `sub_div_081` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a802b6b449b7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:29022701446b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 422. Resolución en casos de inadecuación de procedimiento por razón de la cuantía.
 1. Si la alegación de procedimiento inadecuado formulada en la contestación a la demanda se fundase en disconformidad con el valor de la cosa litigiosa o con el modo de calcular, según las reglas legales, el interés económico de la demanda, el tribunal oirá a las partes en la audiencia y resolverá en el acto lo que proceda, ateniéndose, en su caso, al acuerdo al que pudieran llegar las partes respecto del valor de la cosa litigiosa.
@@ -1688,14 +1601,12 @@ Artículo 422. Resolución en casos de inadecuación de procedimiento por razón
 Si correspondiese seguir los trámites del juicio verbal el Juez pondrá fin a la audiencia, procediéndose a señalar fecha para la vista de dicho juicio, salvo que la demanda apareciese interpuesta fuera del plazo de caducidad que, por razón de la materia, establezca la ley. En este caso, el Juez declarará sobreseído el proceso.
 Siempre que el señalamiento pueda hacerse en el mismo acto, se hará por el Juez, teniendo en cuenta las necesidades de la agenda programada de señalamientos y las demás circunstancias contenidas en el artículo 182.4.
 En los restantes casos se fijará la fecha por el Letrado de la Administración de Justicia, conforme a lo prevenido en el artículo 182.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo del apartado 2 por el art. 15.176 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 423. Resolución en casos de inadecuación de procedimiento por razón de la materia.
 1. Cuando la alegación de procedimiento inadecuado se funde en no corresponder el que se sigue a la materia objeto del proceso, el tribunal, oídas las partes en la audiencia, podrá decidir motivadamente en el acto lo que estime procedente y si considera infundada la alegación, la audiencia proseguirá para sus restantes finalidades.
 2. También el tribunal, si la complejidad del asunto lo aconseja, podrá decidir lo que sea procedente sobre el procedimiento que se ha de seguir, dentro de los cinco días siguientes a la audiencia, que proseguirá en todo caso para sus restantes finalidades.
 3. Si el procedimiento adecuado fuese el del juicio verbal, al declararlo así se dispondrá que el Letrado de la Administración de Justicia cite a las partes para la vista, salvo que la demanda apareciese interpuesta fuera del plazo de caducidad que, por razón de la materia, establezca la ley. En este caso, se declarará sobreseído el proceso.
 También dispondrá el Tribunal el sobreseimiento si, al iniciarse la vista, no apareciesen cumplidos los requisitos especiales que las leyes exijan, por razón de la materia, para la admisión de la demanda.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 15.177 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 424. Actividad y resolución en caso de demanda defectuosa.
 1. Si el demandado alegare en la contestación a la demanda la falta de claridad o precisión de ésta en la determinación de las partes o en las pretensiones deducidas, o si el actor adujere en la audiencia esos mismos defectos en la contestación o en la reconvención, o si, de oficio, el tribunal apreciare unos u otros, admitirá en el acto de la audiencia las aclaraciones o precisiones oportunas.
@@ -1730,7 +1641,7 @@ Artículo 428. Fijación de los hechos controvertidos y posible sentencia inmedi
 3. Si las partes no pusieran fin al litigio mediante acuerdo, conforme al apartado anterior, pero estuvieren conformes en todos los hechos y la discrepancia quedase reducida a cuestión o cuestiones jurídicas, el tribunal dictará sentencia dentro de veinte días a partir del siguiente al de la terminación de la audiencia.
 
 ## Ficha `sub_div_083` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1e2bfb418a34 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:092fad1ccee4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 429. Proposición y admisión de la prueba. Señalamiento del juicio.
 1. Si no hubiese acuerdo de las partes para finalizar el litigio ni existiera conformidad sobre los hechos, la audiencia proseguirá para la proposición y admisión de la prueba.
@@ -1749,7 +1660,6 @@ También las partes deberán señalar qué declaraciones e interrogatorios consi
 6. No será necesario citar para el juicio a las partes que, por sí o por medio de su procurador, hayan comparecido a la audiencia previa.
 7. Cuando, de manera excepcional y motivada, y por razón de las pruebas admitidas, fuese de prever que el juicio no podrá finalizar en una sola sesión dentro del día señalado, la citación lo expresará así, indicando si la sesión o sesiones ulteriores se llevarán a cabo en el día o días inmediatamente sucesivos o en otros, que se señalarán por el Letrado de la Administración de Justicia, con expresión en todo caso de la hora en que las sesiones del juicio hayan de dar comienzo.
 8. Cuando la única prueba que resulte admitida sea la de documentos, y éstos ya se hubieran aportado al proceso sin resultar impugnados, o cuando se hayan presentado informes periciales, y ni las partes ni el tribunal solicitaren la presencia de los peritos en el juicio para la ratificación de su informe, el tribunal procederá a dictar sentencia, sin previa celebración del juicio, dentro de los veinte días siguientes a aquel en que termine la audiencia.
-Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.33 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. único.48 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2, 3 y 7 por el art. 15.178 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 430. Solicitud de nuevo señalamiento del juicio.
 Si cualquiera de los que hubieren de acudir al acto del juicio no pudiere asistir a éste por causa de fuerza mayor u otro motivo de análoga entidad podrá solicitar nuevo señalamiento de juicio. Esta solicitud se sustanciará y resolverá conforme a lo previsto en el artículo 183.
@@ -1758,14 +1668,12 @@ Artículo 431. Finalidad del juicio.
 El juicio tendrá por objeto la práctica de las pruebas de declaración de las partes, testifical, informes orales y contradictorios de peritos, reconocimiento judicial en su caso y reproducción de palabras, imágenes y sonidos. Asimismo, una vez practicadas las pruebas, en el juicio se formularán las conclusiones sobre éstas.
 
 ## Ficha `sub_div_084` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:92b9d05a8038 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:2c2b572cf837 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 432. Comparecencia e incomparecencia de las partes.
 1. Sin perjuicio de la intervención personal en el interrogatorio que se hubiera admitido, las partes comparecerán en el juicio representadas por procurador y asistidas de abogado.
 Las partes y sus representantes procesales deberán comparecer por videoconferencia o mediante la utilización de medios electrónicos para la reproducción del sonido y, en su caso, de la imagen, cuando el tribunal lo acordase de oficio o a instancia de alguna de ellas, y se cumplan los requisitos establecidos en el artículo 137 bis.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.71 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Sin perjuicio de la intervención personal en el interrogatorio que se hubiera admitido, las partes comparecerán en el juicio representadas por procurador y asistidas de abogado."
 2. Si no compareciere en el juicio ninguna de las partes, se levantará acta haciéndolo constar y el tribunal, sin más trámites, declarará el pleito visto para sentencia. Si sólo compareciere alguna de las partes, se procederá a la celebración del juicio.
-Se modifica el apartado 1 por el art. 103.71 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 433. Desarrollo del acto del juicio.
 1. El juicio comenzará practicándose, conforme a lo dispuesto en los artículos 299 y siguientes, las pruebas admitidas, pero si se hubiera suscitado o se suscitare la vulneración de derechos fundamentales en la obtención u origen de alguna prueba, se resolverá primero sobre esta cuestión.
@@ -1782,7 +1690,6 @@ Artículo 434. Sentencia.
 2. Si, dentro del plazo para dictar sentencia y conforme a lo prevenido en los artículos siguientes, se acordasen diligencias finales, quedará en suspenso el plazo para dictar aquélla.
 3. Se podrá suspender el plazo para dictar sentencia en los procedimientos sobre la aplicación de los artículos 81 y 82 del Tratado de la Comunidad Europea o de los artículos 1 y 2 de la Ley de Defensa de la Competencia cuando el tribunal tenga conocimiento de la existencia de un expediente administrativo ante la Comisión Europea, la Comisión Nacional de la Competencia o los órganos competentes de las Comunidades Autónomas y resulte necesario conocer el pronunciamiento del órgano administrativo. Dicha suspensión se adoptará motivadamente, previa audiencia de las partes, y se notificará al órgano administrativo. Este, a su vez, habrá de dar traslado de su resolución al tribunal.
 Contra el auto de suspensión del proceso sólo se dará recurso de reposición.
-Se añade el apartado 3 por la disposición adicional 2.5 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946
 
 Artículo 435. Diligencias finales. Procedencia.
 1. Sólo a instancia de parte podrá el tribunal acordar, mediante auto, como diligencias finales, la práctica de actuaciones de prueba, conforme a las siguientes reglas:
@@ -1802,13 +1709,12 @@ Téngase en cuenta que esta actualización del apartado 2, establecida por el ap
 Se modifica el apartado 2 por el art. 103.72 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.179 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_086` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:18c04b2b9d41 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:a9ce7be14281 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 437. Forma de la demanda. Acumulación objetiva y subjetiva de acciones.
 1. El juicio verbal principiará por demanda, con el contenido y forma propios del juicio ordinario, siendo también de aplicación lo dispuesto para dicho juicio en materia de preclusión de alegaciones y litispendencia.
 2. No obstante, en los juicios verbales en que no se actúe con abogado y procurador, el demandante podrá formular una demanda sucinta, donde se consignarán los datos y circunstancias de identificación del actor y del demandado y el domicilio o los domicilios en que pueden ser citados, y se fijará con claridad y precisión lo que se pida, concretando los hechos fundamentales en que se basa la petición.
 A tal fin, se podrán cumplimentar unos impresos normalizados que se hallarán a su disposición en el órgano judicial correspondiente o en la sede judicial electrónica.
-Téngase en cuenta que esta actualización del apartado 2, establecida por el art. 103.73 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. No obstante, en los juicios verbales en que no se actúe con abogado y procurador, el demandante podrá formular una demanda sucinta, donde se consignarán los datos y circunstancias de identificación del actor y del demandado y el domicilio o los domicilios en que pueden ser citados, y se fijará con claridad y precisión lo que se pida, concretando los hechos fundamentales en que se basa la petición. A tal fin, se podrán cumplimentar unos impresos normalizados que se hallarán a su disposición en el órgano judicial correspondiente."
 3. Si en la demanda se solicitase el desahucio de finca urbana por falta de pago de las rentas o cantidades debidas al arrendador, o por expiración legal o contractual del plazo, el demandante podrá anunciar en ella que asume el compromiso de condonar al arrendatario todo o parte de la deuda y de las costas, con expresión de la cantidad concreta, condicionándolo al desalojo voluntario de la finca dentro del plazo que se indique por el arrendador, que no podrá ser inferior al plazo de quince días desde que se notifique la demanda. Igualmente, podrá interesarse en la demanda que se tenga por solicitada la ejecución del lanzamiento en la fecha y hora que se fije por el juzgado a los efectos señalados en el apartado 3 del artículo 549.
 3 bis. Cuando se solicitase en la demanda la recuperación de la posesión de una vivienda o parte de ella a la que se refiere el párrafo segundo del numeral 4.º del apartado 1 del artículo 250, aquélla podrá dirigirse genéricamente contra los desconocidos ocupantes de la misma, sin perjuicio de la notificación que de ella se realice a quien en concreto se encontrare en el inmueble al tiempo de llevar a cabo dicha notificación. A la demanda se deberá acompañar el título en que el actor funde su derecho a poseer.
 4. No se admitirá en los juicios verbales la acumulación objetiva de acciones, salvo las excepciones siguientes:
@@ -1817,7 +1723,6 @@ Téngase en cuenta que esta actualización del apartado 2, establecida por el ar
 3.ª La acumulación de las acciones en reclamación de rentas o cantidades análogas vencidas y no pagadas, cuando se trate de juicios de desahucios de finca por falta de pago o por expiración legal o contractual del plazo, con independencia de la cantidad que se reclame. Asimismo, también podrán acumularse las acciones ejercitadas contra el fiador o avalista solidario previo requerimiento de pago no satisfecho.
 4.ª En los procedimientos de separación, divorcio o nulidad y en los que tengan por objeto obtener la eficacia civil de las resoluciones o decisiones eclesiásticas, cualquiera de los cónyuges podrá ejercer simultáneamente la acción de división de la cosa común respecto de los bienes que tengan en comunidad ordinaria indivisa. Si hubiere diversos bienes en régimen de comunidad ordinaria indivisa y uno de los cónyuges lo solicitare, el tribunal puede considerarlos en conjunto a los efectos de formar lotes o adjudicarlos.
 5. Podrán acumularse las acciones que uno tenga contra varios sujetos o varios contra uno siempre que se cumplan los requisitos establecidos en el artículo 72 y en el apartado 1 del artículo 73.
-Se modifica el apartado 2 por el art. 103.73 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 3 bis por el art. único.3 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifica por el art. único.49 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 2 por el art. 1.3 de la Ley 4/2011, de 24 de marzo. Ref. BOE-A-2011-5392. Se modifica el apartado 3 por el art. 2.11 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se añade el apartado 3 por la disposición final 3.5 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863 Se convierte a euros la cuantía contemplada en el apartado 2 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_087` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:3d5d7133174f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -1853,7 +1758,7 @@ En los dos supuestos anteriores, el decreto dando por terminado el juicio de des
 6. En todos los casos de desahucio, también se apercibirá al demandado en el requerimiento que se le realice que, de no comparecer a la vista, se declarará el desahucio sin más trámites y que queda citado para recibir la notificación de la sentencia que se dicte el sexto día siguiente al señalado para la vista, presencialmente o a través de sede electrónica. Igualmente, en la resolución que se dicte teniendo por opuesto al demandado se fijará día y hora exacta para que tenga lugar, en su caso, el lanzamiento, que deberá verificarse antes de treinta días desde la fecha señalada para la vista, advirtiendo al demandado que, si la sentencia fuese condenatoria y no se recurriera, se procederá al lanzamiento en el día y la hora fijadas, sin necesidad de notificación posterior.
 
 ## Ficha `sub_div_088` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:cb202f4266d2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:868b149a0c88 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 En todos los casos de desahucio y en todos los decretos o resoluciones judiciales que tengan como objeto el señalamiento del lanzamiento, independientemente de que este se haya intentado llevar a cabo con anterioridad, se deberá incluir el día y hora exacta en que tendrá lugar el mismo.
 
@@ -1871,10 +1776,8 @@ Contra este auto cabrá interponer recurso de reposición, que tendrá efecto su
 
 Cuando la única prueba que resulte admitida sea la de documentos, y éstos ya se hubieran aportado al proceso sin resultar impugnados, o cuando se hayan presentado informes periciales y el tribunal no haya considerado pertinente o útil la presencia de los peritos en el juicio, se procederá a dictar sentencia, sin previa celebración de la vista.
 
-Se modifica el apartado 8 y se añaden los apartados 9 y 10, con efectos de 3 de abril de 2025, por el art. 22.34 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican los apartados 1 y 4 y se añaden los apartados 5 a 8 por el art. 103.74 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.50 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta que las referencias a "Secretario judicial" deberán entenderse realizadas a "Letrado de la Administración de Justicia" conforme a la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167 Se añade una excepción 4 al apartado 3 por la disposición final 3.12 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2009-18733. Se modifica el apartado 3 por el art. 2.12 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se modifica el apartado 3 por la disposición final 3.6 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863 Se convierte a euros la cuantía contemplada en el punto 3 del apartado 3 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
-
 ## Ficha `sub_div_089` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:898d9a529ed9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:3c9cfd8f5341 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 438 bis. Procedimiento testigo.
 1. En el caso de las demandas referidas en el artículo 250.1.14.º, sin perjuicio de lo dispuesto en el párrafo primero del artículo 438.1, el letrado o letrada de la Administración de Justicia procederá a dar cuenta al tribunal, con carácter previo a la admisión de la demanda, cuando considere que la misma incluye pretensiones que están siendo objeto de procedimientos anteriores planteados por otros litigantes, que no es preciso realizar un control de transparencia de la cláusula ni valorar la existencia de vicios en el consentimiento del contratante y que las condiciones generales de contratación cuestionadas tienen identidad sustancial.
@@ -1889,11 +1792,9 @@ c) La extensión de los efectos de la sentencia dictada en el procedimiento test
 4. En caso de desistimiento, el letrado o letrada de la Administración de Justicia dictará decreto acordando el mismo, sin condena en costas.
 5. En caso de que se inste la continuación, el letrado o letrada de la Administración de Justicia alzará la suspensión y acordará la continuación del proceso en los términos que la parte demandante mantenga conforme al apartado 3.b). En estos casos, cuando el tribunal hubiera expresado en la providencia indicada en el apartado 3 la innecesaria continuación del procedimiento y se dicte una sentencia estimando íntegramente la parte de la demanda que coincida sustancialmente con aquello que fue resuelto en el procedimiento testigo, el tribunal, razonándolo, podrá disponer que cada parte abone sus propias costas y las comunes por mitad.
 6. Si el demandante solicitara la extensión de los efectos de la sentencia del procedimiento testigo, se estará a lo dispuesto en el artículo 519.
-Téngase en cuenta que este artículo, añadido por el art. 103.75 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
-Se añade por el art. 103.75 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Este artículo entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.50 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta que las referencias a "Secretario judicial" deberán entenderse realizadas a "Letrado de la Administración de Justicia" conforme a la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167 Se añade una excepción 4 al apartado 3 por la disposición final 3.12 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2009-18733. Se modifica el apartado 3 por el art. 2.12 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se modifica el apartado 3 por la disposición final 3.6 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863 Se convierte a euros la cuantía contemplada en el punto 3 del apartado 3 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_090` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d4810824f9f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:df1b0dd04b2c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 439. Inadmisión de la demanda en casos especiales.
 1. No se admitirán las demandas que pretendan retener o recobrar la posesión si se interponen transcurrido el plazo de un año a contar desde el acto de la perturbación o el despojo.
@@ -1908,13 +1809,20 @@ Artículo 439. Inadmisión de la demanda en casos especiales.
 a) Si el inmueble objeto de las mismas constituye vivienda habitual de la persona ocupante.
 b) Si concurre en la parte demandante la condición de gran tenedora de vivienda, en los términos que establece el artículo 3.k) de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda.
 En el caso de indicarse que no se tiene la condición de gran tenedor, a efectos de corroborar tal extremo, se deberá adjuntar a la demanda certificación del Registro de la Propiedad en el que consten la relación de propiedades a nombre de la parte actora.
-c) (Anulado)
-7. (Anulado)
+c) En el caso de que la parte demandante tenga la condición de gran tenedor, si la parte demandada se encuentra o no en situación de vulnerabilidad económica.
+Para acreditar la concurrencia o no de vulnerabilidad económica se deberá aportar documento acreditativo, de vigencia no superior a tres meses, emitido, previo consentimiento de la persona ocupante de la vivienda, por los servicios de las Administraciones autonómicas y locales competentes en materia de vivienda, asistencia social, evaluación e información de situaciones de necesidad social y atención inmediata a personas en situación o riesgo de exclusión social que hayan sido específicamente designados conforme la legislación y normativa autonómica en materia de vivienda.
+El requisito exigido en esta letra c) también podrá cumplirse mediante:
+1.º La declaración responsable emitida por la parte actora de que ha acudido a los servicios indicados anteriormente, en un plazo máximo de cinco meses de antelación a la presentación de la demanda, sin que hubiera sido atendida o se hubieran iniciado los trámites correspondientes en el plazo de dos meses desde que presentó su solicitud, junto con justificante acreditativo de la misma.
+2.º El documento acreditativo de los servicios competentes que indiquen que la persona ocupante no consiente expresamente el estudio de su situación económica en los términos previstos en la legislación y normativa autonómica en materia de vivienda. Este documento no podrá tener una vigencia superior a tres meses.
+7. En los casos de los números 1.º, 2.º, 4.º y 7.º del apartado 1 del artículo 250, en el caso de que la parte actora tenga la condición de gran tenedora en los términos previstos por el apartado anterior, el inmueble objeto de demanda constituya vivienda habitual de la persona ocupante y la misma se encuentre en situación de vulnerabilidad económica conforme lo previsto igualmente en el apartado anterior, no se admitirán las demandas en las que no se acredite que la parte actora se ha sometido al procedimiento de conciliación o intermediación que a tal efecto establezcan las Administraciones Públicas competentes, en base al análisis de las circunstancias de ambas partes y de las posibles ayudas y subvenciones existentes en materia de vivienda conforme a lo dispuesto en la legislación y normativa autonómica en materia de vivienda.
+El requisito anterior podrá acreditarse mediante alguna de las siguientes formas:
+1.º La declaración responsable emitida por la parte actora de que ha acudido a los servicios indicados anteriormente, en un plazo máximo de cinco meses de antelación a la presentación de la demanda, sin que hubiera sido atendida o se hubieran iniciado los trámites correspondientes en el plazo de dos meses desde que presentó su solicitud, junto con justificante acreditativo de la misma.
+2.º El documento acreditativo de los servicios competentes que indique el resultado del procedimiento de conciliación o intermediación, en el que se hará constar la identidad de las partes, el objeto de la controversia y si alguna de las partes ha rehusado participar en el procedimiento, en su caso. Este documento no podrá tener una vigencia superior a tres meses.
+En el caso de que la empresa arrendadora sea una entidad pública de vivienda el requisito anterior se podrá sustituir, en su caso, por la previa concurrencia de la acción de los servicios específicos de intermediación de la propia entidad, que se acreditará en los mismos términos del apartado anterior.
 8. Tampoco se admitirán las demandas de juicio verbal cuando no se cumplan los requisitos de admisibilidad, que, para casos especiales, puedan establecer las leyes.
-Se declara la inconstitucionalidad y nulidad de los apartados 6.c) y 7, en la redacción dada por la disposición final 5.2 de la Ley 12/2023, de 24 de mayo, por Sentencia del TC 26/2025, de 29 de enero. Ref. BOE-A-2025-4079 Se renumera el apartado 5 como 8 y se añade un nuevo 5, con efectos de 3 de abril de 2025, por el art. 22.35 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se añaden los apartados 6 y 7 por la disposición final 5.2 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se modifica el apartado 4 por el art. 4.5 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
 ## Ficha `sub_div_091` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d060e4e1ead6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:8844d238a7b6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 439 bis. Reclamación previa relativa a la actividad de concesión de préstamos o créditos de manera oficial.
 A los fines previstos en el apartado 5 del artículo 439, el consumidor remitirá la reclamación previa a la persona física o jurídica que realice la actividad de concesión de préstamos o créditos de manera profesional, que deberá admitir o denegar la reclamación. Recibida la reclamación, la persona o entidad destinataria efectuará un cálculo de la cantidad a devolver de manera desglosada, incluyendo necesariamente las cantidades que correspondan en concepto de intereses. En su caso, admitirá o rechazará la nulidad de las cláusulas que el consumidor señale como abusivas.
@@ -1927,7 +1835,6 @@ Si transcurrido el plazo de un mes a partir del momento en que conste fehaciente
 Si transcurriera dicho plazo de un mes sin hacerse efectiva la cantidad ofrecida, quedará expedita la vía judicial para el consumidor, sin perjuicio de que continúe el devengo de los intereses referidos.
 Las partes no podrán ejercitar entre sí ninguna acción judicial o extrajudicial en relación con el objeto de la reclamación previa durante el tiempo en que esta se sustancie. La posición mantenida por las partes durante esta negociación previa podrá ser valorada en el seno del proceso ulterior, caso de haberlo, a los efectos previstos en el artículo 394 y, en su caso, en los artículos 245 y 247. Este procedimiento de reclamación extrajudicial tendrá carácter gratuito.
 La formalización de la escritura pública y la inscripción registral que, en su caso, pudiera derivarse del acuerdo entre el concedente del préstamo o crédito y el consumidor devengará exclusivamente los derechos arancelarios notariales y registrales correspondientes, de manera respectiva, a un documento sin cuantía y a una inscripción mínima, cualquiera que sea la base.
-Se añade, con efectos de 3 de abril de 2025, por el art. 22.36 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
 ## Ficha `sub_div_092` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:10cac9b60116 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -1939,7 +1846,7 @@ En la citación se hará constar que la vista no se suspenderá por inasistencia
 Se modifica, con efectos de 3 de abril de 2025, por el art. 22.37 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.76 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 5 por la disposición final 5.3 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se modifican los apartados 3 y 4 por el art. 3.2 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#at Se modifica la rúbrica y el apartado 1 por el art. único.51 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 3 y 4 por el art. 2.4 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se modifica el apartado 1 por la disposición final 3.13 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica el apartado 3 y se añade el 4 por el art. 4.6 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 3 por el art. 2.13 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 1 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 1 por el art. 15.180 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el apartado 3 por la disposición final 3.7 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
 ## Ficha `sub_div_093` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4c551dd0c584 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:0eb91b8909de · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 441. Casos especiales en la tramitación inicial del juicio verbal.
 
@@ -1947,7 +1854,6 @@ Artículo 441. Casos especiales en la tramitación inicial del juicio verbal.
 
 Si nadie compareciere, se confirmará al demandante en la posesión; pero en caso de que se presentaren reclamantes, previo traslado de sus escritos al demandante, el Letrado de la Administración de Justicia le citará, con todos los comparecientes, a la vista, sustanciándose en adelante las actuaciones del modo que se dispone en los artículos siguientes.
 
-Téngase en cuenta que esta actualización del párrafo primero del apartado 1, establecida por el art. 103.77 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Interpuesta la demanda en el caso del número 3.º del apartado 1 del artículo 250, el Letrado de la Administración de Justicia llamará a los testigos propuestos por el demandante y, según sus declaraciones, el tribunal dictará auto en el que denegará u otorgará, sin perjuicio de mejor derecho, la posesión solicitada, llevando a cabo las actuaciones que repute conducentes a tal efecto. El auto será publicado por edictos, que se insertarán en un lugar visible de la sede del tribunal, en el Boletín Oficial de la Provincia y en uno de los periódicos de mayor circulación en la misma, a costa del demandante, instando a los interesados a comparecer y reclamar mediante contestación a la demanda, en el plazo de cuarenta días, si consideran tener mejor derecho que el demandante."
 
 1 bis. Cuando se trate de una demanda de recuperación de la posesión de una vivienda o parte de ella que se tramite según lo previsto en el artículo 250.1.4.º, la notificación se hará a quien se encuentre habitando aquélla. Se podrá hacer además a los ignorados ocupantes de la vivienda. A efectos de proceder a la identificación del receptor y demás ocupantes, quien realice el acto de comunicación podrá ir acompañado de los agentes de la autoridad.
 
@@ -2008,12 +1914,11 @@ A estos mismos efectos, el tribunal para apreciar la vulnerabilidad social podr�
 Se modifica el apartado 1 por el art. 103.77 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 1 bis y 5 y se añaden los apartados 6 y 7 por la disposición final 5.4 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se añade el apartado 5 por el art. 3.3 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#at Se deja sin efecto la incorporación del apartado 1 ter por Resolución de 22 de enero de 2019 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2019-799 Se añade el apartado 1 ter por el art. 3.1 del Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2018-17293#at Se añade el apartado 1 bis por el art. único.4 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifica por el art. único.52 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero del apartado 4 por el art. 4.7 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifican los apartados 1, 3 y 4 por el art. 15.181 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se convierte a euros la cuantía contemplada en el apartado 4 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_096` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:4845df4007ff · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:5d9332d9579d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 442. Inasistencia de las partes a la vista.
 1. Si el demandante no asistiese a la vista, y el demandado no alegare interés legítimo en la continuación del proceso para que se dicte sentencia sobre el fondo, se tendrá en el acto por desistido a aquél de la demanda, se le impondrán las costas causadas y se le condenará a indemnizar al demandado comparecido, si éste lo solicitare y acreditare los daños y perjuicios sufridos.
 2. Si no compareciere el demandado, se procederá a la celebración del juicio.
-Se modifica por el art. único.53 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 Artículo 443. Desarrollo de la vista.
 1. Comparecidas las partes, presencialmente o por videoconferencia en los casos que así se haya acordado, el tribunal declarará abierto el acto y comprobará si subsiste el litigio entre ellas. Si manifestasen haber llegado a un acuerdo o se mostrasen dispuestas a concluirlo de inmediato, podrán desistir del proceso o solicitar del tribunal que homologue lo acordado. El acuerdo homologado judicialmente surtirá los efectos atribuidos por la ley a la transacción judicial y podrá llevarse a efecto por los trámites previstos para la ejecución de sentencias y convenios judicialmente aprobados. Dicho acuerdo podrá impugnarse por las causas y en la forma que se prevén para la transacción judicial. Las partes de común acuerdo podrán también solicitar la suspensión del proceso de conformidad con lo previsto en el apartado 4 del artículo 19, para someterse a mediación u otro medio adecuado de solución de controversias. En este caso, el tribunal examinará previamente la concurrencia de los requisitos de capacidad jurídica y poder de disposición de las partes o de sus representantes debidamente acreditados, que asistan al acto. Cuando se hubiera suspendido el proceso para acudir a mediación u otro medio adecuado de solución de controversias, terminada la actividad de negociación sin acuerdo, cualquiera de las partes podrá solicitar que se alce la suspensión y se señale fecha para la continuación de la vista. Por el contrario, en el caso de haberse alcanzado acuerdo entre las partes, éstas deberán comunicarlo al tribunal para que decrete el archivo del procedimiento, sin perjuicio de solicitar previamente su homologación judicial.
@@ -2021,10 +1926,9 @@ Artículo 443. Desarrollo de la vista.
 La actividad de negociación deberá desarrollarse en el plazo máximo que fije el tribunal atendiendo a la complejidad del procedimiento y demás circunstancias concurrentes. No obstante, si quince días antes de cumplirse el plazo fijado judicialmente todas las partes manifestaran la conveniencia de prorrogar dicho plazo por una sola vez y por un tiempo determinado que deberán especificar de común acuerdo, el tribunal podrá acceder a ello si observa avances en la negociación que permiten prever una solución extrajudicial de la controversia en el nuevo plazo solicitado. Las partes deberán comunicar al tribunal si han alcanzado o no un acuerdo dentro del plazo fijado. Si han llegado a un acuerdo total el tribunal decretará el archivo del procedimiento, sin perjuicio de que las partes deban solicitar previamente su homologación judicial. En caso de desacuerdo o en caso de acuerdo parcial, y sin perjuicio de la homologación judicial del mismo, se acordará el levantamiento de la suspensión y la continuación de la vista para la práctica de las pruebas en el día que se señale al efecto. La asignación de fecha para la continuación de la vista se hará con carácter preferente.
 3. Si las partes no hubiesen llegado a un acuerdo o no se mostrasen dispuestas a concluirlo de inmediato, el tribunal dará la palabra a las partes para realizar aclaraciones y fijar los hechos sobre los que exista contradicción.
 4. Si no hubiere conformidad sobre todos ellos, se practicarán seguidamente las pruebas que resultaron en su momento admitidas. La proposición de prueba de las partes podrá completarse con arreglo a lo dispuesto en el apartado 1 del artículo 429.
-Se modifica, con efectos de 3 de abril de 2025, por el art. 22.38 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. único.54 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 3 por la disposición final 3.14 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112.
 
 ## Ficha `sub_div_097` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8095ba5da92e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:2c79bc848ca1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 444. Causas tasadas de oposición.
 1. Cuando en el juicio verbal se pretenda la recuperación de finca, rústica o urbana, dada en arrendamiento, por impago de la renta o cantidad asimilada sólo se permitirá al demandado alegar y probar el pago o las circunstancias relativas a la procedencia de la enervación.
@@ -2039,19 +1943,15 @@ Artículo 444. Causas tasadas de oposición.
 2.ª Pago acreditado documentalmente.
 3.ª Inexistencia o falta de validez de su consentimiento, incluida la falsedad de la firma.
 4.ª Falsedad del documento en que aparezca formalizado el contrato.
-Se modifica, con efectos de 3 de abril de 2025, por el art. 22.39 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.78 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 1 bis por el art. único.5 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833
 
 Artículo 445. Prueba, diligencias finales y presunciones en los juicios verbales.
 En materia de prueba, de diligencias finales y de presunciones, será de aplicación a los juicios verbales lo establecido en los capítulos V y VI del título I del presente libro, así como los artículos 435 y 436 de este texto legal.
-Se modifica, con efectos de 3 de abril de 2025, por el art. 22.40 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.79 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 446. Resoluciones sobre la prueba y recursos.
 Contra las resoluciones del tribunal sobre admisión o inadmisión de pruebas en el acto de la vista solo cabrá recurso de reposición, que se sustanciará y resolverá en el acto y, si se desestimare, la parte podrá formular protesta a efecto de hacer valer sus derechos, en su caso, en la segunda instancia.
-Téngase en cuenta que esta actualización, establecida por el art. 103.80 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Contra las resoluciones del tribunal sobre admisión o inadmisión de pruebas sólo cabrá recurso de reposición, que se sustanciará y resolverá en el acto, y si se desestimare, la parte podrá formular protesta a efecto de hacer valer sus derechos, en su caso, en la segunda instancia."
-Se modifica por el art. 103.80 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.55 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 ## Ficha `sub_div_098` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d43601492ad2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:afadc09c7c2d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 447. Sentencia. Ausencia de cosa juzgada en casos especiales.
 1. Practicadas las pruebas, incluidas las diligencias finales a las que serán de aplicación lo dispuesto en el artículo 435, el tribunal podrá conceder a las partes un turno de palabra para formular oralmente conclusiones. A continuación, se dará por terminada la vista y el tribunal, salvo en los casos en que pronuncie sentencia oralmente según lo establecido en el artículo 210.3, dictará sentencia dentro de los diez días siguientes. Se exceptúan los juicios verbales en que se pida el desahucio de finca urbana, en que la sentencia se dictará en los cinco días siguientes, convocándose en el acto de la vista a las partes a la sede del tribunal para recibir la notificación sino estuvieran representadas por procurador o no debiera realizarse por medios telemáticos, que tendrá lugar el día más próximo posible dentro de los cinco siguientes al de la sentencia.
@@ -2060,10 +1960,9 @@ Sin perjuicio de lo anterior, en las sentencias de condena por allanamiento a qu
 En relación con las demandas en las que se acumulen a la pretensión de desahucio o recuperación de finca dada en arrendamiento, por impago de renta o alquiler o por expiración legal o contractual del plazo, las acciones de reclamación de rentas o cantidades análogas vencidas y no pagadas, así como las acciones ejercitadas contra el fiador o avalista solidario, los pronunciamientos de la sentencia en relación con esas acciones acumuladas a la de desahucio producirán efectos de cosa juzgada.
 3. Carecerán también de efectos de cosa juzgada las sentencias que se dicten en los juicios verbales en que se pretenda la efectividad de derechos reales inscritos frente a quienes se opongan a ellos o perturben su ejercicio, sin disponer de título inscrito.
 4. Tampoco tendrán efectos de cosa juzgada las resoluciones judiciales a las que, en casos determinados, las leyes nieguen esos efectos.
-Se modifica el apartado 1 y se añade un párrafo en el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.41 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el primer párrafo del apartado 1 por el art. único.56 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican los apartados 1 y 2 por el art. 2.14 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Se modifica el apartado 1 por la disposición final 3.8 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863
 
 ## Ficha `sub_div_099` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:51d756eed9fa · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:39f8778811e3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 447 bis. Especialidades para la tramitación de los recursos contra las resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas.
 La impugnación de las resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas se sustanciará por los trámites del juicio verbal con las siguientes especialidades:
@@ -2082,12 +1981,10 @@ También podrá pretender el reconocimiento y restablecimiento de una situación
 12.ª Transcurrido el término para la remisión del expediente administrativo sin que éste hubiera sido enviado, la parte recurrente podrá pedir, por sí o a iniciativa del letrado de la Administración de Justicia, que se conceda plazo para formalizar la demanda.
 Si después de que la parte demandante hubiera usado del derecho establecido en el párrafo anterior se recibiera el expediente, el letrado de la Administración de Justicia pondrá éste de manifiesto a las partes por plazo común de diez días para que puedan efectuar las alegaciones complementarias que estimen oportunas.
 13.ª Presentada la demanda, el letrado de la Administración de Justicia dará traslado de la misma, con entrega del expediente administrativo o copia del mismo, a los interesados que hubieran comparecido, para que la contesten en el plazo de veinte días. Si la demanda se hubiere formalizado sin haberse recibido el expediente administrativo, se emplazará a la Oficina Española de Patentes y Marcas para contestar, apercibiéndola de que no se admitirá la contestación si no va acompañada de dicho expediente.
-Se añade por la disposición final 1.8 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df
 
 Artículo 748. Ámbito de aplicación del presente título.
 Las disposiciones del presente Título serán aplicables a los siguientes procesos:
 1.º Los que versen sobre la adopción de medidas judiciales de apoyo a personas con discapacidad.
-Téngase en cuenta que este apartado 1º, modificado por el art. 4.7 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1.º Los que versen sobre la capacidad de las personas y los de declaración de prodigalidad."
 2.º Los de filiación, paternidad y maternidad.
 3.º Los de nulidad del matrimonio, separación y divorcio y los de modificación de medidas adoptadas en ellos.
 4.º Los que versen exclusivamente sobre guarda y custodia de hijos menores o sobre alimentos reclamados por un progenitor contra el otro en nombre de los hijos menores.
@@ -2095,23 +1992,19 @@ Téngase en cuenta que este apartado 1º, modificado por el art. 4.7 de la Ley 8
 6.º Los que versen sobre las medidas relativas a la restitución de menores en los supuestos de sustracción internacional.
 7.º Los que tengan por objeto la oposición a las resoluciones administrativas en materia de protección de menores.
 8.º Los que versen sobre la necesidad de asentimiento en la adopción.
-Se modifica el apartado 1º, con efectos desde el 3 de septiembre de 2021, por el art. 4.7 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica por la disposición final 3.5 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 ## Ficha `sub_div_100` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e580acfafe50 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:a040f9ab2577 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 749. Intervención del Ministerio Fiscal.
 1. En los procesos sobre la adopción de medidas judiciales de apoyo a las personas con discapacidad, en los de nulidad matrimonial, en los de sustracción internacional de menores y en los de determinación e impugnación de la filiación, será siempre parte el Ministerio Fiscal, aunque no haya sido promotor de los mismos ni deba, conforme a la ley, asumir la defensa de alguna de las partes.
 El Ministerio Fiscal velará a lo largo de todo el procedimiento por la salvaguarda de la voluntad, deseos, preferencias y derechos de las personas con discapacidad que participen en dichos procesos, así como por el interés superior del menor.
 2. En los demás procesos a que se refiere este título será preceptiva la intervención del Ministerio Fiscal, siempre que alguno de los interesados en el procedimiento sea menor, persona con discapacidad o esté en situación de ausencia legal.
-Téngase en cuenta que los apartados 1 y 2, modificados por el art. 4.8 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. En los procesos sobre la capacidad de las personas, en los de nulidad matrimonial, en los de sustracción internacional de menores y en los de determinación e impugnación de la filiación será siempre parte el Ministerio Fiscal, aunque no haya sido promotor de los mismos ni deba, conforme a la Ley, asumir la defensa de alguna de las partes. El Ministerio Fiscal velará durante todo el proceso por la salvaguarda del interés superior de la persona afectada. 2. En los demás procesos a que se refiere este título será preceptiva la intervención del Ministerio Fiscal, siempre que alguno de los interesados en el procedimiento sea menor, incapacitado o esté en situación de ausencia legal."
-Se modifican los apartados 1 y 2, con efectos desde el 3 de septiembre de 2021, por el art. 4.8 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica el apartado 1 por la disposición final 3.6 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 Artículo 750. Representación y defensa de las partes.
 1. Fuera de los casos en que, conforme a la Ley, deban ser defendidas por el Ministerio Fiscal, las partes actuarán en los procesos a que se refiere este título con asistencia de abogado y representadas por procurador.
 2. En los procedimientos de separación o divorcio solicitado de común acuerdo por los cónyuges, éstos podrán valerse de una sola defensa y representación.
 No obstante lo dispuesto en el párrafo anterior, cuando alguno de los pactos propuestos por los cónyuges no fuera aprobado por el Tribunal, el Letrado de la Administración de Justicia requerirá a las partes a fin de que en el plazo de cinco días manifiesten si desean continuar con la defensa y representación únicas o si, por el contrario, prefieren litigar cada una con su propia defensa y representación. Asimismo, cuando, a pesar del acuerdo suscrito por las partes y homologado por el Tribunal, una de las partes pida la ejecución judicial de dicho acuerdo, el Letrado de la Administración de Justicia requerirá a la otra para que nombre abogado y procurador que la defienda y represente.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo del apartado 2 por el art. 15.338 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 751. Indisponibilidad del objeto del proceso.
 1. En los procesos a que se refiere este título no surtirán efecto la renuncia, el allanamiento ni la transacción.
@@ -2120,35 +2013,29 @@ Artículo 751. Indisponibilidad del objeto del proceso.
 2.º En los procesos de nulidad matrimonial por minoría de edad, cuando el cónyuge que contrajo matrimonio siendo menor ejercite, después de llegar a la mayoría de edad, la acción de nulidad.
 3.º En los procesos de nulidad matrimonial por error, coacción o miedo grave.
 4.º En los procesos de separación y divorcio.
-Téngase en cuenta que este apartado 2.1º, modificado por el art. 4.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1.º En los procesos de declaración de prodigalidad, así como en los que se refieran a filiación, paternidad y maternidad, siempre que no existan menores, incapacitados o ausentes interesados en el procedimiento."
 3. No obstante lo dispuesto en los apartados anteriores, las pretensiones que se formulen en los procesos a que se refiere este Título y que tengan por objeto materias sobre las que las partes puedan disponer libremente, según la legislación civil aplicable, podrán ser objeto de renuncia, allanamiento, transacción o desistimiento, conforme a lo previsto en el capítulo IV del Título I del Libro I de esta Ley.
-Se modifica el apartado 2.1º, con efectos desde el 3 de septiembre de 2021, por el art. 4.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 ## Ficha `sub_div_101` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:92f07e77609a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:63b3cd064f72 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 752. Prueba.
 1. Los procesos a que se refiere este Título se decidirán con arreglo a los hechos que hayan sido objeto de debate y resulten probados, con independencia del momento en que hubieren sido alegados o introducidos de otra manera en el procedimiento.
 Sin perjuicio de las pruebas que se practiquen a instancia del Ministerio Fiscal y de las demás partes, el tribunal podrá decretar de oficio cuantas estime pertinentes.
 Se podrá proponer por las partes o acordar de oficio por el tribunal la práctica de toda aquella prueba anticipada que se considere pertinente y útil al objeto del procedimiento. En este caso, se procurará que el resultado de dicha prueba admitida o acordada obre en las actuaciones con anterioridad a la celebración de la vista, estando a disposición de las partes.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.118 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Los procesos a que se refiere este Título se decidirán con arreglo a los hechos que hayan sido objeto de debate y resulten probados, con independencia del momento en que hubieren sido alegados o introducidos de otra manera en el procedimiento. Sin perjuicio de las pruebas que se practiquen a instancia del Ministerio Fiscal y de las demás partes, el tribunal podrá decretar de oficio cuantas estime pertinentes."
 2. La conformidad de las partes sobre los hechos no vinculará al tribunal, ni podrá éste decidir la cuestión litigiosa basándose exclusivamente en dicha conformidad o en el silencio o respuestas evasivas sobre los hechos alegados por la parte contraria. Tampoco estará el tribunal vinculado, en los procesos a que se refiere este título, a las disposiciones de esta Ley en materia de fuerza probatoria del interrogatorio de las partes, de los documentos públicos y de los documentos privados reconocidos.
 3. Lo dispuesto en los apartados anteriores será aplicable asimismo a la segunda instancia.
 4. Respecto de las pretensiones que se formulen en los procesos a que se refieren este título, y que tengan por objeto materias sobre las que las partes pueden disponer libremente según la legislación civil aplicable, no serán de aplicación las especialidades contenidas en los apartados anteriores.
-Se modifica el apartado 1 por el art. 103.118 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_102` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:dc6bc914c782 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:276ffb162f58 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 753. Tramitación.
 1. Salvo que expresamente se disponga otra cosa, los procesos a que se refiere este título se sustanciarán por los trámites del juicio verbal. El letrado o letrada de la Administración de Justicia dará traslado de la demanda al Ministerio Fiscal, cuando proceda, y a las demás personas que, conforme a la ley, deban ser parte en el procedimiento, hayan sido o no demandados, emplazándoles para que la contesten en el plazo de veinte días, conforme a lo establecido en el artículo 405.
 Cuando se presente ante un juzgado civil una demanda relativa a los procesos a que se refiere este título, de la que pueda ser competente por razón de la materia un juzgado de violencia sobre la mujer conforme a lo dispuesto por la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, se recabará la oportuna consulta al sistema de registros administrativos de apoyo a la Administración de Justicia, así como al sistema de gestión procesal correspondiente a fin de verificar la competencia conforme al artículo 49 bis de esta ley.
 La consulta al sistema de registros administrativos de apoyo a la Administración de Justicia y al sistema de gestión procesal correspondiente se reiterará antes de la celebración de la vista o comparecencia del procedimiento contencioso o de jurisdicción voluntaria o del acto de ratificación de los procedimientos de mutuo acuerdo.
 Del mismo modo, en el decreto de admisión, se requerirá a las partes para que comuniquen, en el plazo de cinco días, si existen o han existido procedimientos de violencia sobre la mujer entre los cónyuges o progenitores, su estado procesal actual, y si constan adoptadas medidas civiles o penales. Igualmente se advertirá a ambas partes de la obligación de comunicar inmediatamente cualquier procedimiento que inicien ante un juzgado de violencia sobre la mujer durante la tramitación del procedimiento civil, así como cualquier incidente de violencia sobre la mujer que se produzca.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.119 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Salvo que expresamente se disponga otra cosa, los procesos a que se refiere este título se sustanciarán por los trámites del juicio verbal. El letrado de la Administración de Justicia dará traslado de la demanda al Ministerio Fiscal, cuando proceda, y a las demás personas que, conforme a la ley, deban ser parte en el procedimiento, hayan sido o no demandados, emplazándoles para que la contesten en el plazo de veinte días, conforme a lo establecido en el artículo 405."
 2. En la celebración de la vista de juicio verbal en estos procesos y de la comparecencia a que se refiere el artículo 771 de la presente ley, una vez practicadas las pruebas el Tribunal permitirá a las partes formular oralmente sus conclusiones, siendo de aplicación a tal fin lo establecido en los apartados 2, 3 y 4 del artículo 433.
 3. Los procesos a los que se refiere este título serán de tramitación preferente siempre que alguno de los interesados en el procedimiento sea menor, persona con discapacidad con medidas judiciales de apoyo en las que se designe un apoyo con funciones representativas, o esté en situación de ausencia legal.
-Se modifica el apartado 1 por el art. 103.119 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 1 y 3, con efectos desde el 3 de septiembre de 2021, por el art. 4.10 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade el apartado 3 por el art. 4.35 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica por el art. 15.339 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 754. Exclusión de la publicidad.
 En los procesos a que se refiere este Título podrán decidir los tribunales, mediante providencia, de oficio o a instancia de parte, que los actos y vistas se celebren a puerta cerrada y que las actuaciones sean reservadas, siempre que las circunstancias lo aconsejen y aunque no se esté en ninguno de los casos del apartado 2 del artículo 138 de la presente Ley.
@@ -2156,44 +2043,36 @@ En los procesos a que se refiere este Título podrán decidir los tribunales, me
 Artículo 755. Acceso de las sentencias a Registros públicos.
 El letrado de la Administración de Justicia acordará que las sentencias y demás resoluciones dictadas en los procedimientos a que se refiere este Título se comuniquen de oficio a los Registros Civiles para la práctica de los asientos que correspondan.
 A petición de parte, se comunicarán también al Registro de la Propiedad, al Registro Mercantil, al Registro de Bienes Muebles o a cualquier otro Registro público a los efectos que en cada caso correspondan. En el caso de medidas de apoyo, la comunicación se hará únicamente a petición de la persona en favor de la cual el apoyo se ha constituido.
-Téngase en cuenta que este artículo, modificado por el art. 4.11 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 755. Acceso de las sentencias a Registros públicos. Cuando proceda, el Letrado de la Administración de Justicia acordará que las sentencias y demás resoluciones dictadas en los procedimientos a que se refiere este Título se comuniquen de oficio a los Registros Civiles para la práctica de los asientos que correspondan. A petición de parte, se comunicarán también a cualquier otro Registro público a los efectos que en cada caso procedan."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.11 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero por el art. 15.340 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_103` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:46e39043012a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:c80df27a8ee0 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 756. Ámbito de aplicación y competencia.
 1. En los supuestos en los que, de acuerdo con la legislación civil aplicable, sea pertinente el nombramiento de curador y en el expediente de jurisdicción voluntaria dirigido a tal efecto se haya formulado oposición, o cuando el expediente no haya podido resolverse, la adopción de medidas judiciales de apoyo a personas con discapacidad se regirá por lo establecido en este Capítulo.
 2. Será competente para conocer de las demandas sobre la adopción de medidas de apoyo a personas con discapacidad la autoridad judicial que conoció del previo expediente de jurisdicción voluntaria, salvo que la persona a la que se refiera la solicitud cambie con posterioridad de residencia, en cuyo caso lo será el juez de primera instancia del lugar en que esta resida.
 3. Si antes de la celebración de la vista se produjera un cambio de la residencia habitual de la persona a que se refiera el proceso, se remitirán las actuaciones al Juzgado correspondiente en el estado en que se hallen.
-Téngase en cuenta que este artículo, modificado por el art. 4.13 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 756. Competencia. Será competente para conocer de las demandas sobre capacidad y declaración de prodigalidad el Juez de Primera Instancia del lugar en que resida la persona a la que se refiera la declaración que se solicite."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.13 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 Artículo 757. Legitimación e intervención procesal.
 1. El proceso para la adopción judicial de medidas de apoyo a una persona con discapacidad puede promoverlo la propia persona interesada, su cónyuge no separado de hecho o legalmente o quien se encuentre en una situación de hecho asimilable, su descendiente, ascendiente o hermano.
 2. El Ministerio Fiscal deberá promover dicho proceso si las personas mencionadas en el apartado anterior no existieran o no hubieran presentado la correspondiente demanda, salvo que concluyera que existen otras vías a través de las que la persona interesada pueda obtener los apoyos que precisa.
 3. Cuando con la demanda se solicite el inicio del procedimiento de provisión de apoyos, las medidas de apoyo correspondientes y un curador determinado, se le dará a este traslado de aquella a fin de que pueda alegar lo que considere conveniente sobre dicha cuestión.
 4. Las personas legitimadas para instar el proceso de adopción de medidas judiciales de apoyo o que acrediten un interés legítimo podrán intervenir a su costa en el ya iniciado, con los efectos previstos en el artículo 13.
-Téngase en cuenta que este artículo, modificado por el art. 4.14 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 757. Legitimación en los procesos de incapacitación y de declaración de prodigalidad. 1. La declaración de incapacidad puede promoverla el presunto incapaz, el cónyuge o quien se encuentre en una situación de hecho asimilable, los descendientes, los ascendientes, o los hermanos del presunto incapaz. 2. El Ministerio Fiscal deberá promover la incapacitación si las personas mencionadas en el apartado anterior no existieran o no la hubieran solicitado. 3. Cualquier persona está facultada para poner en conocimiento del Ministerio Fiscal los hechos que puedan ser determinantes de la incapacitación. Las autoridades y funcionarios públicos que, por razón de sus cargos, conocieran la existencia de posible causa de incapacitación en una persona, deberán ponerlo en conocimiento del Ministerio Fiscal. 4. No obstante lo dispuesto en los apartados anteriores, la incapacitación de menores de edad, en los casos en que proceda conforme a la Ley, sólo podrá ser promovida por quienes ejerzan la patria potestad o la tutela. 5. La declaración de prodigalidad sólo podrá ser instada por el cónyuge, los descendientes o ascendientes que perciban alimentos del presunto pródigo o se encuentren en situación de reclamárselos y los representantes legales de cualquiera de ellos. Si no la pidieren los representantes legales, lo hará el Ministerio Fiscal."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.14 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica el apartado 1 por el art. 14 de la Ley 41/2003, de 18 de noviembre. Ref. BOE-A-2003-21053
 
 Artículo 758. Certificación registral y personación del demandado.
 1. Admitida la demanda, el letrado de la Administración de Justicia recabará certificación del Registro Civil y, en su caso, de otros Registros públicos que considere pertinentes sobre las medidas de apoyo inscritas.
 2. Una vez notificada la demanda por medio de remisión o entrega, o por edictos cuando la persona interesada no hubiera podido ser notificada personalmente, si transcurrido el plazo previsto para la contestación a la demanda la persona interesada no compareciera ante el Juzgado con su propia defensa y representación, el letrado de la Administración de Justicia procederá a designarle un defensor judicial, a no ser que ya estuviera nombrado o su defensa corresponda al Ministerio Fiscal por no ser el promotor del procedimiento. A continuación, se le dará al defensor judicial un nuevo plazo de veinte días para que conteste a la demanda si lo considera procedente.
 El letrado de la Administración de Justicia llevará a cabo las actuaciones necesarias para que la persona con discapacidad comprenda el objeto, la finalidad y los trámites del procedimiento, de conformidad con lo previsto en el artículo 7 bis.
-Téngase en cuenta que este artículo, modificado por el art. 4.15 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 ## Ficha `sub_div_104` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:6f5b444ca2c9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:1d0e71c0e471 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 758. Personación del demandado. El presunto incapaz o la persona cuya declaración de prodigalidad se solicite pueden comparecer en el proceso con su propia defensa y representación. Si no lo hicieren, serán defendidos por el Ministerio Fiscal, siempre que no haya sido éste el promotor del procedimiento. En otro caso, el Letrado de la Administración de Justicia les designará un defensor judicial, a no ser que estuviere ya nombrado."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.15 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo por la disposición final 3.7 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera. Se modifica el párrafo segundo por el art. 15.341 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 759. Pruebas preceptivas en primera y segunda instancia.
 1. En los procesos sobre adopción de medidas de apoyo a las que se refiere este Capítulo, además de las pruebas que se practiquen de conformidad con lo dispuesto en el artículo 752, el Tribunal practicará las siguientes:
@@ -2203,41 +2082,33 @@ Artículo 759. Pruebas preceptivas en primera y segunda instancia.
 2. En los casos en que la demanda haya sido presentada por la propia persona con discapacidad, el Tribunal podrá, previa solicitud de esta y de forma excepcional, no practicar las audiencias preceptivas, si así resultara más conveniente para la preservación de su intimidad.
 3. Cuando el nombramiento de curador no estuviera propuesto, sobre esta cuestión se oirá a la persona con discapacidad, al cónyuge no separado de hecho o legalmente o a quien se encuentre en situación de hecho asimilable, a sus parientes más próximos y a las demás personas que el Tribunal considere oportuno, siendo también de aplicación lo dispuesto en el apartado anterior.
 4. Si la sentencia que decida sobre las medidas de apoyo fuere apelada, se ordenará también de oficio en la segunda instancia la práctica de las pruebas preceptivas a que se refieren los apartados anteriores de este artículo.
-Téngase en cuenta que este artículo, modificado por el art. 4.16 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 759. Pruebas y audiencias preceptivas en los procesos de incapacitación. 1. En los procesos de incapacitación, además de las pruebas que se practiquen de conformidad con lo dispuesto en el artículo 752, el tribunal oirá a los parientes más próximos del presunto incapaz, examinará a éste por sí mismo y acordará los dictámenes periciales necesarios o pertinentes en relación con las pretensiones de la demanda y demás medidas previstas por las leyes. Nunca se decidirá sobre la incapacitación sin previo dictamen pericial médico, acordado por el tribunal. 2. Cuando se hubiera solicitado en la demanda de incapacitación el nombramiento de la persona o personas que hayan de asistir o representar al incapaz y velar por él, sobre esta cuestión se oirá a los parientes más próximos del presunto incapaz, a éste, si tuviera suficiente juicio, y a las demás personas que el tribunal considere oportuno. 3. Si la sentencia que decida sobre la incapacitación fuere apelada, se ordenará también de oficio en la segunda instancia la práctica de las pruebas preceptivas a que se refieren los apartados anteriores de este artículo."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.16 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 Artículo 760. Sentencia.
 Las medidas que adopte la autoridad judicial en la sentencia deberán ser conformes a lo dispuesto sobre esta cuestión en las normas de derecho civil que resulten aplicables.
-Téngase en cuenta que este artículo, modificado por el art. 4.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 760. Sentencia. 1. La sentencia que declare la incapacitación determinará la extensión y los límites de ésta, así como el régimen de tutela o guarda a que haya de quedar sometido el incapacitado, y se pronunciará, en su caso, sobre la necesidad de internamiento, sin perjuicio de lo dispuesto en el artículo 763. 2. En el caso a que se refiere el apartado 2 del artículo anterior, si el tribunal accede a la solicitud, la sentencia que declare la incapacitación o la prodigalidad nombrará a la persona o personas que, con arreglo a la Ley, hayan de asistir o representar al incapaz y velar por él. 3. La sentencia que declare la prodigalidad determinará los actos que el pródigo no puede realizar sin el consentimiento de la persona que deba asistirle."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 ## Ficha `sub_div_105` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8f0c770b4626 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:6ce394d7c628 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 761. Revisión de las medidas de apoyo judicialmente adoptadas.
 Las medidas contenidas en la sentencia dictada serán revisadas de conformidad con lo previsto en la legislación civil, debiendo seguirse los trámites previstos a tal efecto en la Ley de Jurisdicción Voluntaria.
 En caso de que se produjera oposición en el expediente de jurisdicción voluntaria de revisión a que se refiere el párrafo anterior, o si dicho expediente no hubiera podido resolverse, se deberá instar el correspondiente proceso contencioso conforme a lo previsto en el presente Capítulo, pudiendo promoverlo cualquiera de las personas mencionadas en el apartado 1 del artículo 757, así como quien ejerza el apoyo de la persona con discapacidad.
-Téngase en cuenta que este artículo, modificado por el art. 4.18 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 761. Reintegración de la capacidad y modificación del alcance de la incapacitación. 1. La sentencia de incapacitación no impedirá que, sobrevenidas nuevas circunstancias, pueda instarse un nuevo proceso que tenga por objeto dejar sin efecto o modificar el alcance de la incapacitación ya establecida. 2. Corresponde formular la petición para iniciar el proceso a que se refiere el apartado anterior, a las personas mencionadas en el apartado 1 del artículo 757, a las que ejercieren cargo tutelar o tuvieran bajo su guarda al incapacitado, al Ministerio Fiscal y al propio incapacitado. Si se hubiera privado al incapacitado de la capacidad para comparecer en juicio, deberá obtener expresa autorización judicial para actuar en el proceso por sí mismo. 3. En los procesos a que se refiere este artículo se practicarán de oficio las pruebas preceptivas a que se refiere el artículo 759, tanto en la primera instancia como, en su caso, en la segunda. La sentencia que se dicte deberá pronunciarse sobre si procede o no dejar sin efecto la incapacitación, o sobre si deben o no modificarse la extensión y los límites de ésta."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.18 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 Artículo 762. Medidas cautelares.
 1. Cuando el Tribunal competente tenga conocimiento de la existencia de una persona en una situación de discapacidad que requiera medidas de apoyo, adoptará de oficio las que estime necesarias para la adecuada protección de aquella o de su patrimonio y pondrá el hecho en conocimiento del Ministerio Fiscal para que inicie, si lo estima procedente, un expediente de jurisdicción voluntaria.
 2. El Ministerio Fiscal podrá también, en las mismas circunstancias, solicitar del Tribunal la inmediata adopción de las medidas a que se refiere el apartado anterior.
 Tales medidas podrán adoptarse, de oficio o a instancia de parte, en cualquier estado del procedimiento.
 3. Siempre que la urgencia de la situación no lo impida, las medidas a que se refieren los apartados anteriores se acordarán previa audiencia de las personas con discapacidad. Para ello será de aplicación lo dispuesto en los artículos 734, 735 y 736 de esta Ley.
-Téngase en cuenta que este artículo, modificado por el art. 4.19 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 762. Medidas cautelares. 1. Cuando el tribunal competente tenga conocimiento de la existencia de posible causa de incapacitación en una persona, adoptará de oficio las medidas que estime necesarias para la adecuada protección del presunto incapaz o de su patrimonio y pondrá el hecho en conocimiento del Ministerio Fiscal para que promueva, si lo estima procedente, la incapacitación. 2. El Ministerio Fiscal podrá también, en cuanto tenga conocimiento de la existencia de posible causa de incapacitación de una persona, solicitar del tribunal la inmediata adopción de las medidas a que se refiere el apartado anterior. Las mismas medidas podrán adoptarse, de oficio o a instancia de parte, en cualquier estado del procedimiento de incapacitación. 3. Como regla, las medidas a que se refieren los apartados anteriores se acordarán previa audiencia de las personas afectadas. Para ello será de aplicación lo dispuesto en los artículos 734, 735 y 736 de esta Ley."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.19 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 ## Ficha `sub_div_106` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:baeabe3b642b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:f41bd4e2b06e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 763. Internamiento no voluntario por razón de trastorno psíquico.
 1. El internamiento, por razón de trastorno psíquico, de una persona que no esté en condiciones de decidirlo por sí, aunque esté sometida a la patria potestad o a tutela, requerirá autorización judicial, que será recabada del tribunal del lugar donde resida la persona afectada por el internamiento.
@@ -2261,16 +2132,14 @@ Artículo 765.Ejercicio de las acciones que correspondan al hijo menor o hijo co
 1. Las acciones de determinación o de impugnación de la filiación que, conforme a lo dispuesto en la legislación civil, correspondan al hijo menor de edad, podrán ser ejercitadas por su representante legal o por el Ministerio Fiscal, indistintamente.
 Si fuere persona con discapacidad con medidas de apoyo para su ejercicio, dichas acciones podrán ser ejercitadas por ella, por quien preste el apoyo y se encuentre expresamente facultado para ello o, en su defecto, por el Ministerio Fiscal.
 2. En todos los procesos a que se refiere este capítulo, a la muerte del actor, sus herederos podrán continuar las acciones ya entabladas.
-Téngase en cuenta que este artículo, modificado por el art. 4.20 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 765. Ejercicio de las acciones que correspondan al hijo menor o incapacitado y sucesión procesal. 1. Las acciones de determinación o de impugnación de la filiación que, conforme a lo dispuesto en la legislación civil, correspondan al hijo menor de edad o incapacitado podrán ser ejercitadas por su representante legal o por el Ministerio Fiscal, indistintamente. ...
-Se modifica la rúbrica y el apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 4.20 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 Artículo 766. Legitimación pasiva.
 En los procesos a que se refiere este capítulo serán parte demandada, si no hubieran interpuesto ellos la demanda, las personas a las que en ésta se atribuya la condición de progenitores y de hijo, cuando se pida la determinación de la filiación y quienes aparezcan como progenitores y como hijo en virtud de la filiación legalmente determinada, cuando se impugne ésta. Si cualquiera de ellos hubiere fallecido, serán parte demandada sus herederos.
 
 ## Ficha `sub_div_107` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:444df9d07297 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:a2e73fc74e57 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 767. Especialidades en materia de procedimiento y prueba.
 1. En ningún caso se admitirá la demanda sobre determinación o impugnación de la filiación si con ella no se presenta un principio de prueba de los hechos en que se funde.
@@ -2284,7 +2153,6 @@ Artículo 768. Medidas cautelares.
 3. Como regla, las medidas a que se refieren los apartados anteriores se acordarán previa audiencia de las personas que pudieran resultar afectadas. Para ello será de aplicación lo dispuesto en los artículos 734, 735 y 736 de esta Ley.
 No obstante, cuando concurran razones de urgencia, se podrán acordar las medidas sin más trámites, y el Letrado de la Administración de Justicia mandará citar a los interesados a una comparecencia, que se celebrará dentro de los diez días siguientes y en la que, tras oír las alegaciones de los comparecientes sobre la procedencia de las medidas adoptadas, resolverá el Tribunal lo que proceda por medio de auto.
 Para la adopción de las medidas cautelares en estos procesos, podrá no exigirse caución a quien las solicite.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo del apartado 3 por el art. 15.342 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 769. Competencia.
 1. Salvo que expresamente se disponga otra cosa, será tribunal competente para conocer de los procedimientos a que se refiere este capítulo el Juzgado de Primera Instancia del lugar del domicilio conyugal. En el caso de residir los cónyuges en distintos partidos judiciales, será tribunal competente, a elección del demandante, el del último domicilio del matrimonio o el de residencia del demandado.
@@ -2293,15 +2161,13 @@ Los que no tuvieren domicilio ni residencia fijos podrán ser demandados en el l
 3. En los procesos que versen exclusivamente sobre guarda y custodia de hijos menores o sobre alimentos reclamados por un progenitor contra el otro en nombre de los hijos menores, será competente el Juzgado de Primera Instancia del lugar del último domicilio común de los progenitores. En el caso de residir los progenitores en distintos partidos judiciales, será tribunal competente, a elección del demandante, el del domicilio del demandado o el de la residencia del menor.
 4. El tribunal examinará de oficio su competencia.
 Son nulos los acuerdos de las partes que se opongan a lo dispuesto en este artículo.
-Se modifican los apartados 1 y 2 por la disposición final 3.8 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 ## Ficha `sub_div_108` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:77a7696ddfac · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:1e7a7ee8e70c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 770. Procedimiento.
 Las demandas de separación y divorcio, salvo las previstas en el artículo 777, las de nulidad del matrimonio y las demás que se formulen al amparo del título IV del libro I del Código Civil, se sustanciarán por los trámites del juicio verbal, conforme a lo establecido en el capítulo I de este título, y con sujeción, además, a las siguientes reglas:
 1.ª A la demanda deberá acompañarse certificación de la inscripción del matrimonio, y en su caso, las de inscripción de nacimiento de los hijos en el Registro Civil, así como los documentos en que el cónyuge funde su derecho. Si se solicitan medidas de carácter patrimonial, tanto la parte actora como la parte demandada deberán aportar los documentos de que dispongan que permitan evaluar la situación económica de los cónyuges, y en su caso, de los hijos, tales como declaraciones tributarias, nóminas, certificaciones bancarias, títulos de propiedad o certificaciones registrales. De igual forma se deberá acreditar, de existir, la resolución judicial o acuerdo en virtud del cual corresponde el uso de la vivienda familiar.
-Téngase en cuenta que esta actualización de la regla 1ª, establecida por el art. 103.120 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1.ª A la demanda deberá acompañarse la certificación de la inscripción del matrimonio y, en su caso, las de inscripción de nacimiento de los hijos en el Registro Civil, así como los documentos en que el cónyuge funde su derecho. Si se solicitaran medidas de carácter patrimonial, el actor deberá aportar los documentos de que disponga que permitan evaluar la situación económica de los cónyuges y, en su caso, de los hijos, tales como declaraciones tributarias, nóminas, certificaciones bancarias, títulos de propiedad o certificaciones registrales."
 2.ª La reconvención se propondrá con la contestación a la demanda. El actor dispondrá de 10 días para contestarla.
 Sólo se admitirá la reconvención:
 a) Cuando se funde en alguna de las causas que puedan dar lugar a la nulidad del matrimonio.
@@ -2317,10 +2183,9 @@ En las audiencias con los hijos menores o con los mayores con discapacidad que p
 6.ª En los procesos que versen exclusivamente sobre guarda y custodia de hijos menores o sobre alimentos reclamados en nombre de los hijos menores, para la adopción de las medidas cautelares que sean adecuadas a dichos procesos se seguirán los trámites establecidos en esta Ley para la adopción de medidas previas, simultáneas o definitivas en los procesos de nulidad, separación o divorcio.
 7.ª Las partes de común acuerdo podrán solicitar la suspensión del proceso de conformidad con lo previsto en el artículo 19.4 de esta Ley, para someterse a mediación.
 8.ª En los procesos matrimoniales en que existieran hijos comunes mayores de dieciséis años que se hallasen en situación de necesitar medidas de apoyo por razón de su discapacidad, se seguirán, en su caso, los trámites establecidos en esta ley para los procesos para la adopción judicial de medidas de apoyo a una persona con discapacidad.
-Se modifica la regla 1ª por el art. 103.120 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica la regla 4ª y se añade la 8ª, con efectos desde el 3 de septiembre de 2021, por el art. 4.21 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica la regla 4 por el art. 15.343 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica la regla 2, se añade un párrafo a la regla 4 y se añade la regla 7 por la disposición final 1.1 a 3 de la Ley 15/2005, de 8 de julio. Ref. BOE-A-2005-11864
 
 ## Ficha `sub_div_109` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b77a94c90a2d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:d81394863d6b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 771. Medidas provisionales previas a la demanda de nulidad, separación o divorcio. Solicitud, comparecencia y resolución.
 1. El cónyuge que se proponga demandar la nulidad, separación o divorcio de su matrimonio puede solicitar los efectos y medidas a que se refieren los artículos 102 y 103 del Código Civil ante el tribunal de su domicilio.
@@ -2331,16 +2196,14 @@ De esta resolución dará cuenta en el mismo día al tribunal para que pueda aco
 La falta de asistencia, sin causa justificada, de alguno de los cónyuges a la comparecencia podrá determinar que se consideren admitidos los hechos alegados por el cónyuge presente para fundamentar sus peticiones sobre medidas provisionales de carácter patrimonial.
 4. Finalizada la comparecencia o, en su caso, terminado el acto que se hubiere señalado para la práctica de la prueba que no hubiera podido producirse en aquélla, el tribunal resolverá, en el plazo de tres días, mediante auto, contra el que no se dará recurso alguno.
 5. Los efectos y medidas acordados de conformidad con lo dispuesto en este artículo sólo subsistirán si, dentro de los treinta días siguientes a su adopción se presenta la demanda de nulidad, separación o divorcio.
-Se modifica el párrafo segundo del apartado 2 por el art. 3.2 de la Ley 17/2021, de 15 de diciembre de 2021. Ref. BOE-A-2021-20727#at Se modifica el apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 4.22 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 y el párrafo primero del apartado 3 por el art. 15.344 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el párrafo primero del apartado 2 por la disposición final 1.4 de la Ley 15/2005, de 8 de julio. Ref. BOE-A-2005-11864
 
 Artículo 772. Confirmación o modificación de las medidas provisionales previas a la demanda, al admitirse ésta.
 1. Cuando se hubieren adoptado medidas con anterioridad a la demanda, admitida ésta, el Letrado de la Administración de Justicia unirá las actuaciones sobre adopción de dichas medidas a los autos del proceso de nulidad, separación o divorcio, solicitándose, a tal efecto, el correspondiente testimonio, si las actuaciones sobre las medidas se hubieran producido en Tribunal distinto del que conozca de la demanda.
 2. Sólo cuando el Tribunal considere que procede completar o modificar las medidas previamente acordadas ordenará que se convoque a las partes a una comparecencia, que señalará el Letrado de la Administración de Justicia y se sustanciará con arreglo a lo dispuesto en el artículo anterior.
 Contra el auto que se dicte no se dará recurso alguno.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.345 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_110` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7a647947e347 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:27e6c99f869e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 773. Medidas provisionales derivadas de la admisión de la demanda de nulidad, separación o divorcio.
 1. El cónyuge que solicite la nulidad de su matrimonio, la separación o el divorcio podrá pedir en la demanda lo que considere oportuno sobre las medidas provisionales a adoptar, siempre que no se hubieren adoptado con anterioridad. También podrán ambos cónyuges someter a la aprobación del tribunal el acuerdo a que hubieren llegado sobre tales cuestiones. Dicho acuerdo no será vinculante para las pretensiones respectivas de las partes ni para la decisión que pueda adoptar el tribunal en lo que respecta a las medidas definitivas.
@@ -2350,7 +2213,6 @@ Contra el auto que se dicte no se dará recurso alguno.
 4. También podrá solicitar medidas provisionales el cónyuge demandado, cuando no se hubieran adoptado con anterioridad o no hubieran sido solicitadas por el actor, con arreglo a lo dispuesto en los apartados precedentes. La solicitud deberá hacerse en la contestación a la demanda y se sustanciará en la vista principal, cuando ésta se señale dentro de los diez días siguientes a la contestación, resolviendo el tribunal por medio de auto no recurrible cuando la sentencia no pudiera dictarse inmediatamente después de la vista.
 Si la vista no pudiera señalarse en el plazo indicado, el Letrado de la Administración de Justicia convocará la comparecencia a que se refiere el apartado 3 de este artículo.
 5. Las medidas provisionales quedarán sin efecto cuando sean sustituidas por las que establezca definitivamente la sentencia o cuando se ponga fin al procedimiento de otro modo.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero del apartado 3 y el párrafo segundo del apartado 4 por el art. 15.346 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 774. Medidas definitivas.
 1. En la vista del juicio, si no lo hubieren hecho antes, conforme a lo dispuesto en los artículos anteriores, los cónyuges podrán someter al tribunal los acuerdos a que hubieren llegado para regular las consecuencias de la nulidad, separación o divorcio y proponer la prueba que consideren conveniente para justificar su procedencia.
@@ -2358,17 +2220,14 @@ Artículo 774. Medidas definitivas.
 3. El tribunal resolverá en la sentencia sobre las medidas solicitadas de común acuerdo por los cónyuges, tanto si ya hubieran sido adoptadas, en concepto de provisionales, como si se hubieran propuesto con posterioridad.
 4. En defecto de acuerdo de los cónyuges o en caso de no aprobación del mismo, el tribunal determinará, en la propia sentencia, las medidas que hayan de sustituir a las ya adoptadas con anterioridad en relación con los hijos, la vivienda familiar, las cargas del matrimonio, la atribución, convivencia y necesidades de los animales de compañía, disolución del régimen económico y las cautelas o garantías respectivas, estableciendo las que procedan si para alguno de estos conceptos no se hubiera adoptado ninguna.
 5. Los recursos que, conforme a la ley, se interpongan contra la sentencia no suspenderán la eficacia de las medidas que se hubieren acordado en ésta. Si la impugnación afectara únicamente a los pronunciamientos sobre medidas, se declarará por el Letrado de la Administración de Justicia la firmeza del pronunciamiento sobre la nulidad, separación o divorcio.
-Se modifica el apartado 4 por el art. 3.3 de la Ley 17/2021, de 15 de diciembre de 2021. Ref. BOE-A-2021-20727#at Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 5 por el art. 15.347 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_111` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a5de722ac23c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:1147ca1ddc27 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 775. Modificación de las medidas definitivas.
 1. El Ministerio Fiscal, habiendo hijos menores o hijos con discapacidad con medidas de apoyo atribuidas a sus progenitores y, en todo caso, los cónyuges, podrán solicitar del Tribunal que acordó las medidas definitivas, la modificación de las medidas convenidas por los cónyuges o de las adoptadas en defecto de acuerdo, siempre que hayan variado sustancialmente las circunstancias tenidas en cuenta al aprobarlas o acordarlas.
-Téngase en cuenta que este apartado 1, modificado por el art. 4.23 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. El Ministerio Fiscal, habiendo hijos menores o incapacitados y, en todo caso, los cónyuges, podrán solicitar del tribunal que acordó las medidas definitivas, la modificación de las medidas convenidas por los cónyuges o de las adoptadas en defecto de acuerdo, siempre que hayan variado sustancialmente las circunstancias tenidas en cuenta al aprobarlas o acordarlas."
 2. Estas peticiones se tramitarán conforme a lo dispuesto en el artículo 770. No obstante, si la petición se hiciera por ambos cónyuges de común acuerdo o por uno con el consentimiento del otro y acompañando propuesta de convenio regulador, regirá el procedimiento establecido en el artículo 777.
 3. Las partes podrán solicitar, en la demanda o en la contestación, la modificación provisional de las medidas definitivas concedidas en un pleito anterior. Esta petición se sustanciará con arreglo a lo previsto en el artículo 773.
-Se modifica el apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 4.23 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica por el art. único.72 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el apartado 2 por la disposición final 1.5 de la Ley 15/2005, de 8 de julio. Ref. BOE-A-2005-11864
 
 Artículo 776. Ejecución forzosa de los pronunciamientos de medidas.
 Los pronunciamientos sobre medidas se ejecutarán con arreglo a lo dispuesto en el Libro III de esta ley, con las especialidades siguientes:
@@ -2376,10 +2235,8 @@ Los pronunciamientos sobre medidas se ejecutarán con arreglo a lo dispuesto en 
 2.ª En caso de incumplimiento de obligaciones no pecuniarias de carácter personalísimo, no procederá la sustitución automática por el equivalente pecuniario prevista en el apartado tercero del artículo 709 y podrán, si así lo juzga conveniente el Tribunal, mantenerse las multas coercitivas mensuales todo el tiempo que sea necesario más allá del plazo de un año establecido en dicho precepto.
 3.ª El incumplimiento reiterado de las obligaciones derivadas del régimen de visitas, tanto por parte del progenitor guardador como del no guardador, podrá dar lugar a la modificación por el Tribunal del régimen de guarda y visitas siempre y cuando sea acorde con la evaluación del interés superior del menor realizada previamente.
 4.ª Cuando deban ser objeto de ejecución forzosa gastos extraordinarios, no expresamente previstos en las medidas definitivas o provisionales, deberá solicitarse previamente al despacho de ejecución la declaración de que la cantidad reclamada tiene la consideración de gasto extraordinario. Del escrito solicitando la declaración de gasto extraordinario se dará vista a la contraria y, en caso de oposición dentro de los cinco días siguientes, el Tribunal convocará a las partes a una vista que se sustanciará con arreglo a lo dispuesto en los artículos 440 y siguientes y que resolverá mediante auto.
-Téngase en cuenta que esta actualización, establecida por el art. 103.121 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "
 
 Artículo 776. Ejecución forzosa de los pronunciamientos sobre medidas. Los pronunciamientos sobre medidas se ejecutarán con arreglo a lo dispuesto en el Libro III de esta ley, con las especialidades siguientes: 1.ª Al cónyuge o progenitor que incumpla de manera reiterada las obligaciones de pago de cantidad que le correspondan podrán imponérsele por el Letrado de la Administración de Justicia multas coercitivas, con arreglo a lo dispuesto en el artículo 711 y sin perjuicio de hacer efectivas sobre su patrimonio las cantidades debidas y no satisfechas. 2.ª En caso de incumplimiento de obligaciones no pecuniarias de carácter personalísimo, no procederá la sustitución automática por el equivalente pecuniario prevista en el apartado tercero del artículo 709 y podrán, si así lo juzga conveniente el Tribunal, mantenerse las multas coercitivas mensuales todo el tiempo que sea necesario más allá del plazo de un año establecido en dicho precepto. 3.ª El incumplimiento reiterado de las obligaciones derivadas del régimen de visitas, tanto por parte del progenitor guardador como del no guardador, podrá dar lugar a la modificación por el Tribunal del régimen de guarda y visitas. 4.ª Cuando deban ser objeto de ejecución forzosa gastos extraordinarios, no expresamente previstos en las medidas definitivas o provisionales, deberá solicitarse previamente al despacho de ejecución la declaración de que la cantidad reclamada tiene la consideración de gasto extraordinario. Del escrito solicitando la declaración de gasto extraordinario se dará vista a la contraria y, en caso de oposición dentro de los cinco días siguientes, el Tribunal convocará a las partes a una vista que se sustanciará con arreglo a lo dispuesto en los artículos 440 y siguientes y que resolverá mediante auto."
-Se modifica por el art. 103.121 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.348 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_112` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:e0c006b0252c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -2422,7 +2279,7 @@ Téngase en cuenta que los apartados 5, 8 y 10, modificados por el art. 4.24 de 
 Se modifican los apartados 5, 8 y 10, con efectos desde el 3 de septiembre de 2021, por el art. 4.24 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 4 y se añade el 10 por la disposición final 3.9 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera. Se modifica el apartado 3 por el art. 15.349 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifican los apartados 2 y 5 por la disposición final 1.6 y 7 de la Ley 15/2005, de 8 de julio. Ref. BOE-A-2005-11864
 
 ## Ficha `sub_div_114` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d9b830e2eab6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:dd3e1fcfc1e1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 778. Eficacia civil de resoluciones de los tribunales eclesiásticos o de decisiones pontificias sobre matrimonio rato y no consumado.
 1. En las demandas en solicitud de la eficacia civil de las resoluciones dictadas por los tribunales eclesiásticos sobre nulidad del matrimonio canónico o las decisiones pontificias sobre matrimonio rato y no consumado, si no se pidiera la adopción o modificación de medidas, el tribunal dará audiencia por plazo de diez días al otro cónyuge y al Ministerio Fiscal y resolverá por medio de auto lo que resulte procedente sobre la eficacia en el orden civil de la resolución o decisión eclesiástica.
@@ -2443,10 +2300,9 @@ El control periódico de los ingresos corresponderá al Juzgado de Primera Insta
 7. Los menores no permanecerán en el centro más tiempo del estrictamente necesario para atender a sus necesidades específicas.
 El cese será acordado por el órgano judicial competente, de oficio o a propuesta de la Entidad Pública o del Ministerio Fiscal. Esta propuesta estará fundamentada en un informe psicológico, social y educativo.
 8. El menor será informado de las resoluciones que se adopten.
-Se añade por el art. 2.1 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#asegundo.
 
 ## Ficha `sub_div_115` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:de3d025e2a7e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:e32fe3bca848 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 778 ter. Entrada en domicilios y restantes lugares para la ejecución forzosa de las medidas de protección de menores.
 1. La Entidad Pública deberá solicitar al Juzgado de Primera Instancia con competencia en el lugar donde radique su domicilio, autorización para la entrada en domicilios y restantes edificios y lugares cuyo acceso requiera el consentimiento de su titular u ocupante, cuando ello sea necesario para la ejecución forzosa de las medidas adoptadas por ella para la protección de un menor. Cuando se trate de la ejecución de un acto confirmado por una resolución judicial, la solicitud se dirigirá al órgano que la hubiera dictado.
@@ -2463,10 +2319,9 @@ No obstante, cuando la Entidad Pública solicitante así lo pida de forma razona
 7. Contra el auto en que se acuerde o deniegue la autorización, aun cuando se hubiera dictado sin previa audiencia del interesado, cabrá recurso de apelación, sin efecto suspensivo, que deberá ser interpuesto en el plazo de los tres días siguientes, contados desde la notificación del auto, al que se dará una tramitación preferente.
 Aun denegada la solicitud, la Entidad Pública podrá reproducir la misma si cambiaran las circunstancias existentes en el momento de la petición.
 8. La entrada en el domicilio será practicada por el Letrado de la Administración de Justicia dentro de los límites establecidos, pudiendo auxiliarse de la fuerza pública, si fuera preciso, y siendo acompañado de la Entidad Pública solicitante. Finalizada la diligencia, se decretará el archivo del procedimiento.
-Se añade por el art. 2.2 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#asegundo. Téngase en cuenta que las referencias a "Secretarios judiciales" deberán entenderse realizadas a "Letrados de la Administración de Justicia" conforme a la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167
 
 ## Ficha `sub_div_116` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:097371e3076b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:6cdd3d42125a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 778 quáter. Ámbito de aplicación. Normas generales.
 1. En los supuestos en que, siendo aplicables un convenio internacional o las disposiciones de la Unión Europea, se pretenda la restitución de un menor o su retorno al lugar de procedencia por haber sido objeto de un traslado o retención ilícito y se encuentre en España, se procederá de acuerdo con lo previsto en este Capítulo. No será de aplicación a los supuestos en los que el menor procediera de un Estado que no forma parte de la Unión Europea ni sea parte de algún convenio internacional.
@@ -2478,7 +2333,6 @@ Artículo 778 quáter. Ámbito de aplicación. Normas generales.
 7. En este tipo de procesos y con la finalidad de facilitar las comunicaciones judiciales directas entre órganos jurisdiccionales de distintos países, si ello fuera posible y el Juez lo considerase necesario, podrá recurrirse al auxilio de las Autoridades Centrales implicadas, de las Redes de Cooperación Judicial Internacional existentes, de los miembros de la Red Internacional de Jueces de la Conferencia de La Haya y de los Jueces de enlace.
 8. El Juez podrá acordar a lo largo de todo el proceso, de oficio, a petición de quien promueva el procedimiento o del Ministerio Fiscal, las medidas cautelares oportunas y de aseguramiento del menor que estime pertinentes conforme al artículo 773, además de las previstas en el artículo 158 del Código Civil.
 Del mismo modo podrá acordar que durante la tramitación del proceso se garanticen los derechos de estancia o visita, relación y comunicación del menor con el demandante, incluso de forma supervisada, si ello fuera conveniente a los intereses del menor.
-Se añade por la disposición final 3.11 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera. Redactado conforme a la corrección de errores publicada en el BOE núm. 210, de 2 de septiembre de 2015. Ref. BOE-A-2015-9524.
 
 ## Ficha `sub_div_117` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:3b4dbf9dc4f9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -2505,7 +2359,7 @@ En la exploración del menor se garantizará que el mismo pueda ser oído en con
 10. Si se acordare la r
 
 ## Ficha `sub_div_118` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0fa6041747ac · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:0b36f1c94475 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 estitución o retorno del menor, en la resolución se establecerá que la persona que hubiere trasladado o retenido al menor abone las costas procesales, incluidas aquellas en que haya incurrido el solicitante, los gastos de viaje y los que ocasione la restitución o retorno del menor al Estado donde estuviera su residencia habitual con anterioridad a la sustracción.
 En los demás casos se declararán de oficio las costas del proceso.
@@ -2515,32 +2369,28 @@ a) Se interpondrá ante el tribunal que haya de resolver el recurso en el plazo 
 b) Admitido el recurso, las demás partes tendrán tres días para presentar escrito de oposición al recurso o, en su caso, de impugnación. En este último supuesto, igualmente el apelante principal dispondrá del plazo de tres días para manifestar lo que tenga por conveniente.
 c) Si hubiere de practicarse prueba o si se acordase la celebración de vista, el Letrado de la Administración de Justicia señalará día para dentro de los tres días siguientes.
 d) La resolución deberá ser dictada dentro de los tres días siguientes a la terminación de la vista o, en defecto de ésta, a contar desde el día siguiente a aquel en que se hubieran recibido los autos en el tribunal competente para la apelación.
-Téngase en cuenta que esta actualización del apartado 11, establecida por el art. 103.122 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "11. Contra la resolución que se dicte sólo cabrá recurso de apelación con efectos suspensivos, que tendrá tramitación preferente, debiendo ser resuelto en el improrrogable plazo de veinte días. En la tramitación del recurso de apelación se seguirán las siguientes especialidades: a) Se interpondrá en el plazo de tres días contados desde el día siguiente a la notificación de la resolución, debiendo el órgano judicial acordar su admisión o no dentro de las 24 horas siguientes a la presentación. b) Admitido el recurso, las demás partes tendrán tres días para presentar escrito de oposición al recurso o, en su caso, de impugnación. En este último supuesto, igualmente el apelante principal dispondrá del plazo de tres días para manifestar lo que tenga por conveniente. c) Tras ello, el Letrado de la Administración de Justicia ordenará la remisión de los autos en el mismo día al Tribunal competente para resolver la apelación, ante el cual deberán comparecer las partes en el plazo de 24 horas. d) Recibidos los autos, el Tribunal acordará lo que proceda sobre su admisión en el plazo de 24 horas. Si hubiere de practicarse prueba o si se acordase la celebración de vista, el Letrado de la Administración de Justicia señalará día para dentro de los tres días siguientes. e) La resolución deberá ser dictada dentro de los tres días siguientes a la terminación de la vista o, en defecto de ésta, a contar desde el día siguiente a aquel en que se hubieran recibido los autos en el Tribunal competente para la apelación."
 12. En cualquier momento del proceso, ambas partes podrán solicitar la suspensión del mismo de conformidad con lo previsto en el artículo 19.4, para someterse a mediación. También el Juez podrá en cualquier momento, de oficio o a petición de cualquiera de las partes, proponer una solución de mediación si, atendiendo a las circunstancias concurrentes, estima posible que lleguen a un acuerdo, sin que ello deba suponer un retraso injustificado del proceso. En tales casos, el Letrado de la Administración de Justicia acordará la suspensión por el tiempo necesario para tramitar la mediación. La Entidad Publica que tenga las funciones de protección del menor puede intervenir como mediadora si así se solicitase de oficio, por las partes o por el Ministerio Fiscal.
 La duración del procedimiento de mediación será lo más breve posible y sus actuaciones se concentrarán en el mínimo número de sesiones, sin que en ningún caso pueda la suspensión del proceso para mediación exceder del plazo legalmente previsto en este Capítulo.
 El procedimiento judicial se reanudará si lo solicita cualquiera de las partes o, en caso de alcanzarse un acuerdo en la mediación, que deberá ser aprobado por el Juez teniendo en cuenta la normativa vigente y el interés superior del niño.
 13. En la ejecución de la sentencia en la que se acuerde la restitución del menor o su retorno al Estado de procedencia, la Autoridad Central prestará la necesaria asistencia al Juzgado para garantizar que se realice sin peligro, adoptando en cada caso las medidas administrativas precisas.
 Si el progenitor que hubiera sido condenado a la restitución del menor o a su retorno se opusiere, impidiera u obstaculizara su cumplimiento, el Juez deberá adoptar las medidas necesarias para la ejecución de la sentencia de forma inmediata, pudiendo ayudarse de la asistencia de los servicios sociales y de las Fuerzas y Cuerpos de Seguridad.
-Se modifica el apartado 11 por el art. 103.122 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade por la disposición final 3.12 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera. Redactado conforme a la corrección de errores publicada en el BOE núm. 210, de 2 de septiembre de 2015. Ref. BOE-A-2015-9524.
 
 ## Ficha `sub_div_119` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:f26f0a84fca7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:c3739b6b6a3a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 778 sexies. Declaración de ilicitud de un traslado o retención internacional.
 Cuando un menor con residencia habitual en España sea objeto de un traslado o retención internacional, conforme a lo establecido en el correspondiente convenio o norma internacional aplicable, cualquier persona interesada, al margen del proceso que se inicie para pedir su restitución internacional, podrá dirigirse en España a la autoridad judicial competente para conocer del fondo del asunto con la finalidad de obtener una resolución que especifique que el traslado o la retención lo han sido ilícitos, a cuyo efecto podrán utilizarse los cauces procesales disponibles en el Título I del Libro IV para la adopción de medidas definitivas o provisionales en España, e incluso las medidas del artículo 158.
 La autoridad competente en España para emitir una decisión o una certificación del artículo 15 del Convenio de la Haya de 25 de octubre de 1980 sobre los aspectos civiles de la sustracción internacional de menores, que acredite que el traslado o retención del menor era ilícito en el sentido previsto en el artículo 3 del Convenio, cuando ello sea posible, lo será la última autoridad judicial que haya conocido en España de cualquier proceso sobre responsabilidad parental afectante al menor. En defecto de ello, será competente el Juzgado de Primera Instancia del último domicilio del menor en España. La Autoridad Central española hará todo lo posible por prestar asistencia al solicitante para que obtenga una decisión o certificación de esa clase.
-Se añade por la disposición final 3.13 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera. Redactado conforme a la corrección de errores publicada en el BOE núm. 210, de 2 de septiembre de 2015. Ref. BOE-A-2015-9524.
 
 ## Ficha `sub_div_120` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:c0defa4727ed · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:ce29f0b1afeb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 779. Carácter preferente del procedimiento. Competencia.
 Los procedimientos en los que se sustancie la oposición a las resoluciones administrativas en materia de protección de menores tendrán carácter preferente y deberán realizarse en el plazo de tres meses desde la fecha en que se hubieren iniciado. La acumulación de procedimientos no suspenderá el plazo máximo.
 Será competente para conocer de los mismos el Juzgado de Primera Instancia del domicilio de la Entidad Pública y, en su defecto o en los supuestos de los artículos 179 y 180 del Código Civil, el Tribunal del domicilio del adoptante.
-Se modifica por la disposición final 9 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-9 Se modifica por el art. 4.3 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#acuao. Se modifica por la disposición final 2.3 de la Ley 54/2007, de 28 de diciembre. Ref. BOE-A-2007-22438
 
 ## Ficha `sub_div_121` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3ab13b1ce7b5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:9d04e7817523 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 780. Oposición a las resoluciones administrativas en materia de protección de menores.
 1. No será necesaria reclamación previa en vía administrativa para formular oposición, ante los tribunales civiles, a las resoluciones administrativas en materia de protección de menores. La oposición a las mismas podrá formularse en el plazo de dos meses desde su notificación.
@@ -2552,15 +2402,13 @@ En el escrito consignará expresamente la fecha de notificación de la resoluci�
 La entidad administrativa, podrá ser requerida para aportar al Tribunal antes de la vista, las actualizaciones que se hayan producido en el expediente del menor.
 4. Recibido el testimonio o copia auténtica del expediente administrativo, el letrado o letrada de la Administración de Justicia, en el plazo máximo de cinco días, emplazará al actor por diez días para que presente la demanda, que se tramitará con arreglo a lo previsto en el artículo 753.
 El Tribunal dictará sentencia dentro de los diez días siguientes a la terminación del juicio.
-Téngase en cuenta que esta actualización de los apartados 3 y 4, establecida por el art. 103.123 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "3. El Letrado de la Administración de Justicia reclamará a la entidad administrativa un testimonio completo del expediente, que deberá ser aportado en el plazo de diez días. La entidad administrativa, podrá ser requerida para aportar al Tribunal antes de la vista, las actualizaciones que se hayan producido en el expediente del menor. 4. Recibido el testimonio del expediente administrativo, el Letrado de la Administración de Justicia, en el plazo máximo de cinco días, emplazará al actor por diez días para que presente la demanda, que se tramitará con arreglo a lo previsto en el artículo 753. El Tribunal dictará sentencia dentro de los diez días siguientes a la terminación del juicio."
 5. Se suprime.
 6. Si el Ministerio Fiscal, las partes o el Juez competente tuvieren conocimiento de la existencia de más de un procedimiento de oposición a resoluciones administrativas relativas a la protección de un mismo menor, pedirán los primeros y dispondrá el segundo, incluso de oficio, la acumulación ante el Juzgado que estuviera conociendo del procedimiento más antiguo.
 Acordada la acumulación, se procederá según dispone el artículo 84, con la especialidad de que no se suspenderá la vista que ya estuviera señalada si fuera posible tramitar el resto de procesos acumulados dentro del plazo determinado por el señalamiento. En caso contrario, el Letrado de la Administración de Justicia acordará la suspensión del que tuviera la vista ya fijada, hasta que los otros se hallen en el mismo estado, procediendo a realizar el nuevo señalamiento para todos con carácter preferente y, en todo caso, dentro de los diez días siguientes.
 Contra el auto que deniegue la acumulación podrán interponerse los recursos de reposición y apelación sin efectos suspensivos. Contra el auto que acuerde la acumulación no se dará recurso alguno.
-Se modifican los apartados 3 y 4 por el art. 103.123 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por la disposición final 9 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-9 Se modifican los apartados 1 y 2 y se añade el 5 por el art. 4.4 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#acuao. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 3 y 4 por el art. 15.350 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el apartado 1 por la disposición final 2.4 de la Ley 54/2007, de 28 de diciembre. Ref. BOE-A-2007-22438
 
 ## Ficha `sub_div_122` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:f5c2c73c3bd9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:cc8758d53acd · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 781. Procedimiento para determinar la necesidad de asentimiento en la adopción.
 1. Los progenitores que pretendan que se reconozca la necesidad de su asentimiento para la adopción podrán comparecer ante el Tribunal que esté conociendo del correspondiente expediente de adopción y manifestarlo así. El Letrado de la Administración de Justicia, con suspensión del expediente, otorgará el plazo de quince días para la presentación de la demanda, para cuyo conocimiento será competente el mismo Tribunal.
@@ -2570,18 +2418,15 @@ Una vez firme la resolución que se dicte en la pieza separada sobre la necesida
 Las citaciones se efectuarán de conformidad con las normas establecidas en la Ley de Jurisdicción Voluntaria para tales supuestos.
 El auto que ponga fin al procedimiento será susceptible de recurso de apelación, que tendrá efectos suspensivos.
 El testimonio de la resolución firme en la que se acuerde la adopción se remitirá al Registro Civil, para que se practique su inscripción.
-Se modifica por el art. 4.5 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#acuao. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.351 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el apartado 1 por la disposición final 2.5 de la Ley 54/2007, de 28 de diciembre. Ref. BOE-A-2007-22438
 
 Artículo 781 bis. Oposición a las resoluciones y actos de la Dirección General de los Registros y del Notariado en materia de Registro Civil.
 1. La oposición a las resoluciones de la Dirección General de los Registros y del Notariado en materia de Registro Civil, a excepción de las dictadas en materia de nacionalidad por residencia, podrá formularse en el plazo de dos meses desde su notificación, sin que sea necesaria la formulación de reclamación administrativa previa.
 2. Quien pretenda oponerse a las resoluciones presentará un escrito inicial en el que sucintamente expresará su pretensión y la resolución a que se opone.
 3. El letrado o letrada de la Administración de Justicia reclamará a la Dirección General de Seguridad Jurídica y Fe Pública un testimonio completo o copia auténtica del expediente, que deberá ser aportado en el plazo de veinte días.
 4. Recibido el testimonio o copia auténtica del expediente administrativo, el letrado o letrada de la Administración de Justicia emplazará al actor por veinte días para que presente la demanda, que se tramitará con arreglo a lo previsto en el artículo 753.
-Téngase en cuenta que esta actualización de los apartados 3 y 4, establecida por el art. 103.124 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "3. El letrado de la Administración de Justicia reclamará a la Dirección General de los Registros y del Notariado un testimonio completo del expediente, que deberá ser aportado en el plazo de veinte días. 4. Recibido el testimonio del expediente administrativo, el letrado de la Administración de Justicia emplazará al actor por veinte días para que presente la demanda, que se tramitará con arreglo a lo previsto en el artículo 753."
-Se modifican los apartados 3 y 4 por el art. 103.124 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade por la disposición final 4.3 de la Ley 20/2011, de 21 de julio. Ref. BOE-A-2011-12628#dfcuarta. Téngase en cuenta que se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera
 
 ## Ficha `sub_div_123` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:91b6111e1677 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:4414e522b2c8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 782. Solicitud de división judicial de la herencia.
 1. Cualquier coheredero o legatario de parte alícuota podrá reclamar judicialmente la división de la herencia, siempre que esta no deba efectuarla un comisario o contador-partidor designado por el testador, por acuerdo entre los coherederos o por el Letrado de la Administración de Justicia o el Notario.
@@ -2589,32 +2434,27 @@ Artículo 782. Solicitud de división judicial de la herencia.
 3. Los acreedores no podrán instar la división, sin perjuicio de las acciones que les correspondan contra la herencia, la comunidad hereditaria o los coherederos, que se ejercitarán en el juicio declarativo que corresponda, sin suspender ni entorpecer las actuaciones de división de la herencia.
 4. No obstante, los acreedores reconocidos como tales en el testamento o por los coherederos y los que tengan su derecho documentado en un título ejecutivo podrán oponerse a que se lleve a efecto la partición de la herencia hasta que se les pague o afiance el importe de sus créditos. Esta petición podrá deducirse en cualquier momento, antes de que se produzca la entrega de los bienes adjudicados a cada heredero.
 5. Los acreedores de uno o más de los coherederos podrán intervenir a su costa en la partición para evitar que ésta se haga en fraude o perjuicio de sus derechos.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por la disposición final 3.14 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 Artículo 783. Convocatoria de Junta para designar contador y peritos.
 1. Solicitada la división judicial de la herencia se acordará, cuando así se hubiere pedido y resultare procedente, la intervención del caudal hereditario y la formación de inventario.
 2. Practicadas las actuaciones anteriores o, si no fuera necesario, a la vista de la solicitud de división judicial de la herencia, el Letrado de la Administración de Justicia convocará a Junta a los herederos, a los legatarios de parte alícuota y al cónyuge sobreviviente, señalando día dentro de los diez siguientes.
 3. La citación de los interesados que estuvieren ya personados en las actuaciones se hará por medio del procurador. A los que no estuvieren personados se les citará personalmente, si su residencia fuere conocida. Si no lo fuere, se les llamará por edictos, conforme a lo dispuesto en el artículo 164.
 4. El letrado de la Administración de Justicia convocará también al Ministerio Fiscal para que represente a los interesados en la herencia que sean menores y no tengan representación legítima y a los ausentes cuyo paradero se ignore. La representación del Ministerio Fiscal cesará una vez que los menores estén habilitados de representante legal y, respecto de los ausentes, cuando se presenten en el juicio o puedan ser citados personalmente, aunque vuelvan a ausentarse.
-Téngase en cuenta que este apartado 4, modificado por el art. 4.25 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "4. El Letrado de la Administración de Justicia convocará también al Ministerio Fiscal para que represente a los interesados en la herencia que sean menores o incapacitados y no tengan representación legítima y a los ausentes cuyo paradero se ignore. La representación del Ministerio Fiscal cesará una vez que los menores o incapacitados estén habilitados de representante legal o defensor judicial y, respecto de los ausentes, cuando se presenten en el juicio o puedan ser citados personalmente, aunque vuelvan a ausentarse."
 5. Los acreedores a que se refiere el apartado 5 del artículo anterior serán convocados por el Letrado de la Administración de Justicia a la Junta cuando estuvieren personados en el procedimiento. Los que no estuvieren personados no serán citados, pero podrán participar en ella si concurren en el día señalado aportando los títulos justificativos de sus créditos.
-Se modifica el apartado 4, con efectos desde el 3 de septiembre de 2021, por el art. 4.25 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2, 4 y 5 por el art. 15.352 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 784. Designación del contador y de los peritos.
 1. La Junta se celebrará, con los que concurran, en el día y hora señalado y será presidida por el Letrado de la Administración de Justicia.
 2. Los interesados deberán ponerse de acuerdo sobre el nombramiento de un contador que practique las operaciones divisorias del caudal, así como sobre el nombramiento del perito o peritos que hayan de intervenir en el avalúo de los bienes. No podrá designarse más de un perito para cada clase de bienes que hayan de ser justipreciados.
 3. Si de la Junta resultare falta de acuerdo para el nombramiento de contador, se designará uno por sorteo, conforme a lo dispuesto en el artículo 341, de entre los abogados ejercientes con especiales conocimientos en la materia y con despacho profesional en el lugar del juicio. Si no hubiera acuerdo sobre los peritos, se designarán por igual procedimiento los que el contador o contadores estimen necesarios para practicar los avalúos, pero nunca más de uno por cada clase de bienes que deban ser tasados.
 4. Será aplicable al contador designado por sorteo lo dispuesto para la recusación y provisión de fondos de los peritos.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 4 por el art. 15.353 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_124` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:d5ea4b1201e2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:8670b6e57937 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 785. Entrega de la documentación al contador. Obligación de cumplir el encargo aceptado y plazo para hacerlo.
 1. Elegidos el contador y los peritos, en su caso, previa aceptación, el Letrado de la Administración de Justicia entregará los autos al primero y pondrá a disposición de éste y de los peritos cuantos objetos, documentos y papeles necesiten para practicar el inventario, cuando éste no hubiere sido hecho, y el avalúo, la liquidación y la división del caudal hereditario.
 2. La aceptación del contador dará derecho a cada uno de los interesados para obligarle a que cumpla su encargo.
 3. A instancia de parte, podrá el Letrado de la Administración de Justicia mediante diligencia fijar al contador un plazo para que presente las operaciones divisorias, y si no lo verificare, será responsable de los daños y perjuicios.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 3 por el art. 15.354 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 786. Práctica de las operaciones divisorias.
 1. El contador realizará las operaciones divisorias con arreglo a lo dispuesto en la ley aplicable a la sucesión del causante; pero si el testador hubiere establecido reglas distintas para el inventario, avalúo, liquidación y división de sus bienes, se atendrá a lo que resulte de ellas, siempre que no perjudiquen las legítimas de los herederos forzosos. Procurará, en todo caso, evitar la indivisión, así como la excesiva división de las fincas.
@@ -2632,32 +2472,27 @@ La oposición habrá de formularse por escrito, expresando los puntos de las ope
 5. Si no hubiere conformidad, el tribunal oirá a las partes y admitirá las pruebas que propongan y que no sean impertinentes o inútiles, continuando la sustanciación del procedimiento con arreglo a lo dispuesto para el juicio verbal.
 La sentencia que recaiga se llevará a efecto con arreglo a lo dispuesto en el artículo siguiente, pero no tendrá eficacia de cosa juzgada, pudiendo los interesados hacer valer los derechos que crean corresponderles sobre los bienes adjudicados en el juicio ordinario que corresponda.
 6. Cuando, conforme a lo establecido en el artículo 40 de esta ley, se hubieran suspendido las actuaciones por estar pendiente causa penal en que se investigue un delito de cohecho cometido en el avalúo de los bienes de la herencia, la suspensión se alzará por el Letrado de la Administración de Justicia, sin esperar a que la causa finalice por resolución firme, en cuanto los interesados, prescindiendo del avalúo impugnado, presentaren otro hecho de común acuerdo, en cuyo caso se dictará sentencia con arreglo a lo que resulte de éste.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 a 4 y 6 por el art. 15.355 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 788. Entrega de los bienes adjudicados a cada heredero.
 1. Aprobadas definitivamente las particiones, el Letrado de la Administración de Justicia procederá a entregar a cada uno de los interesados lo que en ellas le haya sido adjudicado y los títulos de propiedad, poniéndose previamente en éstos por el actuario notas expresivas de la adjudicación.
 2. Luego que sean protocolizadas, el Letrado de la Administración de Justicia dará a los partícipes que lo pidieren testimonio de su haber y adjudicación respectivos.
 3. No obstante lo dispuesto en los apartados anteriores, cuando se haya formulado por algún acreedor de la herencia la petición a que se refiere el apartado 4 del artículo 782, no se hará la entrega de los bienes a ninguno de los herederos ni legatarios sin estar aquéllos completamente pagados o garantizados a su satisfacción.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.356 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_125` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:8eb435d2632f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:b3b7e3b14bff · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 789. Terminación del procedimiento por acuerdo de los coherederos.
 En cualquier estado del juicio podrán los interesados separarse de su seguimiento y adoptar los acuerdos que estimen convenientes. Cuando lo solicitaren de común acuerdo, deberá el Letrado de la Administración de Justicia sobreseer el juicio y poner los bienes a disposición de los herederos.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.357 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 790. Aseguramiento de los bienes de la herencia y de los documentos del difunto.
 1. Siempre que el Tribunal tenga noticia del fallecimiento de una persona y no conste la existencia de testamento, ni de ascendientes, descendientes o cónyuge del finado o persona que se halle en una situación de hecho asimilable, ni de colaterales dentro del cuarto grado, adoptará de oficio las medidas más indispensables para el enterramiento del difunto si fuere necesario y para la seguridad de los bienes, libros, papeles, correspondencia y efectos del difunto susceptibles de sustracción u ocultación.
 De la misma forma procederá cuando las personas de que habla el párrafo anterior estuvieren ausentes o cuando alguno de ellos sea menor y no tenga representante legal.
 2. En los casos a que se refiere este artículo, luego que comparezcan los parientes, o se nombre representante legal a los menores, se les hará entrega de los bienes y efectos pertenecientes al difunto, cesando la intervención judicial, salvo lo dispuesto en el artículo siguiente, debiendo acudir al Notario a fin de que proceda a la incoación del expediente de declaración de herederos.
-Téngase en cuenta que este artículo, modificado por el art. 4.26 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 790. Aseguramiento de los bienes de la herencia y de los documentos del difunto. 1. Siempre que el Tribunal tenga noticia del fallecimiento de una persona y no conste la existencia de testamento, ni de ascendientes, descendientes o cónyuge del finado o persona que se halle en una situación de hecho asimilable, ni de colaterales dentro del cuarto grado, adoptará de oficio las medidas más indispensables para el enterramiento del difunto si fuere necesario y para la seguridad de los bienes, libros, papeles, correspondencia y efectos del difunto susceptibles de sustracción u ocultación. De la misma forma procederá cuando las personas de que habla el párrafo anterior estuvieren ausentes o cuando alguno de ellos sea menor o tenga capacidad modificada judicialmente y no tenga representante legal. 2. En los casos a que se refiere este artículo, luego que comparezcan los parientes, o se nombre representante legal a los menores o personas con capacidad modificada judicialmente, se les hará entrega de los bienes y efectos pertenecientes al difunto, cesando la intervención judicial, salvo lo dispuesto en el artículo siguiente, debiendo acudir al Notario a fin de que proceda a la incoación del expediente de declaración de herederos."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 4.26 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica por la disposición final 3.15 de la ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 ## Ficha `sub_div_126` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1920a64fcfb5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:3b94083422cd · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 791. Intervención judicial de la herencia cuando no conste la existencia de testamento ni de parientes llamados a la sucesión legítima.
 1. En el caso a que se refiere el apartado 1 del artículo anterior, una vez practicadas las actuaciones que en él se mencionan, el Letrado de la Administración de Justicia adoptará mediante diligencia las medidas que estime más conducentes para averiguar si la persona de cuya sucesión se trata ha muerto con disposición testamentaria o sin ella, ordenando, a tal efecto, que se traiga a los autos certificado del Registro General de Actos de Última Voluntad, así como el certificado de defunción luego que sea posible.
@@ -2669,7 +2504,6 @@ En la misma resolución ordenará de oficio la comunicación a la Delegación de
 3. Desde el momento en que la Administración General del Estado o la Administración de una Comunidad Autónoma comunique al Tribunal que ha iniciado un procedimiento para su declaración como heredero abintestato, éste acordará que recaiga sobre ella la designación para la administración de los bienes. En este caso, no se exigirá a la Administración Pública que preste caución y realizará los informes periciales cuando sean necesarios mediante servicios técnicos propios.
 La Administración deberá comunicar al Tribunal la resolución que ponga fin al procedimiento. Si dicha resolución concluyera que no procede efectuar la declaración de heredero abintestato a favor de la Administración, ésta no podrá continuar haciéndose cargo del caudal hereditario, solicitando al Tribunal que designe nuevo administrador judicial en el plazo de un mes desde aquella comunicación. Transcurrido este plazo de un mes, en todo caso, la Administración cesará en el cargo de administrador.
 Cuando esa resolución declare a la Administración heredera abintestato, el órgano judicial que estuviese conociendo de la intervención del caudal hereditario adoptará, antes de un mes, las provisiones conducentes a la entrega de los bienes y derechos integrantes del caudal hereditario.»
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 y se añade el 3 por la disposición final 3.16 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera. Se modifica el párrafo primero del apartado 1 por el art. 15.358 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 792. Intervención judicial de la herencia durante la tramitación de la declaración de herederos o de la división judicial de la herencia. Intervención a instancia de los acreedores de la herencia.
 1. Las actuaciones a que se refiere el apartado 2 del artículo anterior podrán acordarse a instancia de parte en los siguientes casos:
@@ -2677,10 +2511,9 @@ Artículo 792. Intervención judicial de la herencia durante la tramitación de 
 2.º Por cualquier coheredero o legatario de parte alícuota, al tiempo de solicitar la división judicial de la herencia, salvo que la intervención hubiera sido expresamente prohibida por disposición testamentaria.
 3.º Por la Administración Pública que haya iniciado un procedimiento para su declaración como heredero abintestato.
 2. También podrán pedir la intervención del caudal hereditario, con arreglo a lo establecido en el apartado segundo del artículo anterior, los acreedores reconocidos como tales en el testamento o por los coherederos y los que tengan su derecho documentado en un título ejecutivo.
-Se modifica el apartado 1 por la disposición final 3.17 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391.
 
 ## Ficha `sub_div_127` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fe5c71426d6f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:9778622e1b0a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 793. Primeras actuaciones y citación de los interesados para la formación de inventario.
 1. Acordada la intervención del caudal hereditario en cualquiera de los casos a que se refieren los artículos anteriores ordenará el tribunal, por medio de auto, si fuere necesario y no se hubiera efectuado anteriormente, la adopción de las medidas indispensables para la seguridad de los bienes, así como de los libros, papeles, correspondencia y efectos del difunto susceptibles de sustracción u ocultación.
@@ -2692,8 +2525,6 @@ Artículo 793. Primeras actuaciones y citación de los interesados para la forma
 4.º Los acreedores a cuya instancia se hubiere decretado la intervención del caudal hereditario y, en su caso, los que estuvieren personados en el procedimiento de división de la herencia.
 5.º El Ministerio Fiscal, siempre que pudiere haber parientes desconocidos con derecho a la sucesión legítima, o que alguno de los parientes conocidos con derecho a la herencia o de los herederos o legatarios de parte alícuota no pudiere ser citado personalmente por no ser conocida su residencia, o cuando cualquiera de los interesados sea menor y no tenga representante legal.
 6.º El abogado del Estado, o, en los casos previstos legalmente, los Servicios Jurídicos de las Comunidades Autónomas, cuando no conste la existencia de testamento ni de cónyuge o parientes que puedan tener derecho a la sucesión legítima.
-Téngase en cuenta que este apartado 3.5º, modificado por el art. 4.27 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "5.º El Ministerio Fiscal, siempre que pudiere haber parientes desconocidos con derecho a la sucesión legítima, o que alguno de los parientes conocidos con derecho a la herencia o de los herederos o legatarios de parte alícuota no pudiere ser citado personalmente por no ser conocida su residencia, o cuando cualquiera de los interesados sea menor o incapacitado y no tenga representante legal."
-Se modifica el apartado 3.5º, con efectos desde el 3 de septiembre de 2021, por el art. 4.27 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.359 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 794. Formación del inventario.
 1. Citados todos los que menciona el artículo anterior, en el día y hora señalados, procederá el Letrado de la Administración de Justicia, con los que concurran, a formar el inventario, el cual contendrá la relación de los bienes de la herencia y de las escrituras, documentos y papeles de importancia que se encuentren.
@@ -2701,10 +2532,9 @@ Artículo 794. Formación del inventario.
 3. Cuando no se pudiere terminar el inventario en el día señalado se continuará en los siguientes.
 4. Si se suscitare controversia sobre la inclusión o exclusión de bienes en el inventario, el Letrado de la Administración de Justicia hará constar en el acta las pretensiones de cada una de las partes sobre los referidos bienes y su fundamentación jurídica, y citará a los interesados a una vista, continuando la tramitación con arreglo a lo previsto para el juicio verbal.
 La sentencia que se pronuncie sobre la inclusión o exclusión de bienes en el inventario dejará a salvo los derechos de terceros.
-Se modifica el apartado 4 por el art. único.73 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero del apartado 4 por el art. 15.360 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_128` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:0b923b68f804 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:00a47136b4e2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 795. Resolución sobre la administración, custodia y conservación del caudal hereditario.
 Hecho el inventario, determinará el tribunal, por medio de auto, lo que según las circunstancias corresponda sobre la administración del caudal, su custodia y conservación, ateniéndose, en su caso, a lo que sobre estas materias hubiere dispuesto el testador y, en su defecto, con sujeción a las reglas siguientes:
@@ -2712,25 +2542,19 @@ Hecho el inventario, determinará el tribunal, por medio de auto, lo que según 
 2.º Se nombrará administrador al viudo o viuda y, en su defecto, al heredero o legatario de parte alícuota que tuviere mayor parte en la herencia. A falta de éstos, o si no tuvieren, a juicio del tribunal, la capacidad necesaria para desempeñar el cargo, podrá el tribunal nombrar administrador a cualquiera de los herederos o legatarios de parte alícuota, si los hubiere, o a un tercero.
 3.º El administrador deberá prestar, en cualquiera de las formas permitidas por esta Ley, caución bastante a responder de los bienes que se le entreguen, que será fijada por el tribunal. Podrá éste, no obstante, dispensar de la caución al cónyuge viudo o al heredero designado administrador cuando tengan bienes suficientes para responder de los que se le entreguen.
 4.º Los herederos y legatarios de parte alícuota podrán dispensar al administrador del deber de prestar caución. No habiendo acerca de esto conformidad, la caución será proporcionada al interés en el caudal de los que no otorguen su relevación. Se constituirá caución, en todo caso, respecto de la participación en la herencia de los menores que no tengan representante legal y de los ausentes a los que no se haya podido citar por ignorarse su paradero.
-Téngase en cuenta que este apartado 4º, modificado por el art. 4.28 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "4.º Los herederos y legatarios de parte alícuota podrán dispensar al administrador del deber de prestar caución. No habiendo acerca de esto conformidad, la caución será proporcionada al interés en el caudal de los que no otorguen su relevación. Se constituirá caución, en todo caso, respecto de la participación en la herencia de los menores o incapacitados que no tengan representante legal y de los ausentes a los que no se haya podido citar por ignorarse su paradero."
-Se modifica el apartado 4º, con efectos desde el 3 de septiembre de 2021, por el art. 4.28 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac
 
 Artículo 796. Cesación de la intervención judicial de la herencia.
 1. Cesará la intervención judicial de la herencia cuando se efectúe la declaración de herederos, a no ser que alguno de ellos pida la división judicial de la herencia, en cuyo caso podrá subsistir la intervención, si así se solicita, hasta que se haga entrega a cada heredero de los bienes que les hayan sido adjudicados.
 2. Durante la sustanciación del procedimiento de división judicial de la herencia podrán pedir los herederos, de común acuerdo, que cese la intervención judicial. El letrado de la Administración de Justicia así lo acordará mediante decreto, salvo cuando alguno de los interesados sea menor y no tenga representante legal o cuando haya algún heredero ausente al que no haya podido citarse por ignorarse su paradero.
 3. Si hubiera acreedores reconocidos en el testamento o por los coherederos o con derecho documentado en un título ejecutivo, que se hubieran opuesto a que se lleve a efecto la partición de la herencia hasta que se les pague o afiance el importe de sus créditos, no se acordará la cesación de la intervención hasta que se produzca el pago o afianzamiento.
-Téngase en cuenta que este artículo, modificado por el art. 4.29 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "2. Durante la sustanciación del procedimiento de división judicial de la herencia podrán pedir los herederos, de común acuerdo, que cese la intervención judicial. El Letrado de la Administración de Justicia así lo acordará mediante decreto, salvo cuando alguno de los interesados sea menor o incapacitado y no tenga representante legal o cuando haya algún heredero ausente al que no haya podido citarse por ignorarse su paradero."
-Se modifica el apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 4.29 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.361 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_129` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:33d4e801c9a1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:d4a8c53f48d5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 797. Posesión del cargo de administrador de la herencia.
 1. Nombrado el administrador y prestada por éste la caución, el Letrado de la Administración de Justicia le pondrá en posesión de su cargo, dándole a conocer a las personas que el mismo designe de aquéllas con quienes deba entenderse para su desempeño.
 2. Para que pueda acreditar su representación el letrado o letrada de la Administración de Justicia le dará testimonio o copia auténtica, en que conste su nombramiento y que se halla en posesión del cargo.
-Téngase en cuenta que esta actualización del apartado 2, establecida por el art. 103.125 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. Para que pueda acreditar su representación el Letrado de la Administración de Justicia le dará testimonio, en que conste su nombramiento y que se halla en posesión del cargo."
 3. Podrá hacerse constar en el Registro de la Propiedad el estado de administración de las fincas de la herencia y el nombramiento de administrador mediante el correspondiente mandamiento expedido por el Letrado de la Administración de Justicia con los requisitos previstos en la legislación hipotecaria.
-Se modifica el apartado 2 por el art. 103.125 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.362 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 798. Representación de la herencia por el administrador.
 Mientras la herencia no haya sido aceptada por los herederos, el administrador de los bienes representará a la herencia en todos los pleitos que se promuevan o que estuvieren principiados al fallecer el causante y ejercitará en dicha representación las acciones que pudieran corresponder al difunto, hasta que se haga la declaración de herederos.
@@ -2740,27 +2564,23 @@ Artículo 799. Rendición periódica de cuentas.
 1. El administrador rendirá cuenta justificada en los plazos que el tribunal le señale, los que serán proporcionados a la importancia y condiciones del caudal, sin que en ningún caso puedan exceder de un año.
 2. Al rendir la cuenta, el administrador consignará el saldo que de la misma resulte o presentará el resguardo original que acredite haberlo depositado en el establecimiento destinado al efecto. En el primer caso, el Letrado de la Administración de Justicia acordará inmediatamente mediante diligencia el depósito y, en el segundo, que se ponga en los autos diligencia expresiva de la fecha y cantidad del mismo.
 3. Para el efecto de instruirse de las cuentas y a fin de inspeccionar la administración o promover cualesquiera medidas que versen sobre rectificación o aprobación de aquéllas, serán puestas de manifiesto en la Oficina judicial a la parte que, en cualquier tiempo, lo pidiere.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.363 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 800. Rendición final de cuentas. Impugnación de las cuentas.
 1. Cuando el administrador cese en el desempeño de su cargo, rendirá una cuenta final complementaria de las ya presentadas.
 2. Todas las cuentas del administrador, incluso la final, serán puestas de manifiesto a las partes en la Oficina judicial, cuando cese en el desempeño de su cargo, por un término común, que el Letrado de la Administración de Justicia señalará mediante diligencia según la importancia de aquéllas.
 3. Pasado dicho término sin hacerse oposición a las cuentas, el Letrado de la Administración de Justicia dictará decreto aprobándolas y declarando exento de responsabilidad al administrador. En el mismo decreto mandará devolver al administrador la caución que hubiere prestado.
 4. Si las cuentas fueren impugnadas en tiempo hábil, se dará traslado del escrito de impugnación al cuentadante para que conteste conforme a lo establecido en el artículo 438. Las partes, en sus respectivos escritos de impugnación y contestación a ésta, podrán solicitar la celebración de vista, continuando la tramitación con arreglo a lo dispuesto para el juicio verbal.
-Se modifica el apartado 4 por el art. único.74 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.364 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_130` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fa673d0a4ddc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:c30b10381495 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 801. Conservación de los bienes de la herencia.
 1. El administrador está obligado bajo su responsabilidad, a conservar sin menoscabo los bienes de la herencia, y a procurar que den las rentas, productos o utilidades que corresponda.
 2. A este fin deberá hacer las reparaciones ordinarias que sean indispensables para la conservación de los bienes. Cuando sean necesarias reparaciones o gastos extraordinarios, lo pondrá en conocimiento del Juzgado, el cual, oyendo en una comparecencia a los interesados que menciona el apartado 3 del artículo 793, en el día y hora que a tal efecto se señale por el Letrado de la Administración de Justicia, y previo reconocimiento pericial y formación de presupuesto resolverá lo que estime procedente, atendidas las circunstancias del caso.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.365 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 802. Destino de las cantidades recaudadas por el administrador en el desempeño del cargo.
 1. El administrador depositará sin dilación a disposición del Juzgado las cantidades que recaude en el desempeño de su cargo, reteniendo únicamente las que fueren necesarias para atender los gastos de pleitos o notariales, pago de contribuciones y demás atenciones ordinarias.
 2. Para atender los gastos extraordinarios a que se refiere el artículo anterior el tribunal, mediante providencia, podrá dejar en poder del administrador la suma que se crea necesaria, mandando sacarla del depósito si no pudiere cubrirse con los ingresos ordinarios. Esto último se ordenará también cuando deba hacerse algún gasto ordinario y el administrador no disponga de la cantidad suficiente procedente de la administración de la herencia.
-Se modifica el apartado 1 por la disposición final 3.18 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera.
 
 Artículo 803. Prohibición de enajenar los bienes inventariados. Excepciones a dicha prohibición.
 1. El administrador no podrá enajenar ni gravar los bienes inventariados.
@@ -2779,29 +2599,25 @@ Artículo 804. Retribución del administrador.
 3.º Sobre el producto líquido de la venta de efectos públicos, el medio por 100.
 4.º Sobre los demás ingresos que haya en la administración, por conceptos diversos de los expresados en los párrafos precedentes, el Letrado de la Administración de Justicia le señalará del 4 al 10 por ciento, teniendo en consideración los productos del caudal y el trabajo de la administración.
 2. También podrá acordar el Letrado de la Administración de Justicia, mediante decreto, cuando lo considere justo, que se abonen al administrador los gastos de viajes que tenga necesidad de hacer para el desempeño de su cargo.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1.4 y 2 por el art. 15.366 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 805. Administraciones subalternas.
 1. Se conservarán las administraciones subalternas que para el cuidado de sus bienes tuviera el finado, con la misma retribución y facultades que aquél les hubiere otorgado.
 2. Dichos administradores rendirán sus cuentas y remitirán lo que recauden al administrador judicial, considerándose como dependientes del mismo, pero no podrán ser separados por éste sino por causa justa y con autorización mediante decreto del Letrado de la Administración de Justicia.
 3. Con la misma autorización podrá proveer el administrador judicial, bajo su responsabilidad las vacantes que resultaren.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.367 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 806. Ámbito de aplicación.
 La liquidación de cualquier régimen económico matrimonial que, por capitulaciones matrimoniales o por disposición legal, determine la existencia de una masa común de bienes y derechos sujeta a determinadas cargas y obligaciones se llevará a cabo, en defecto de acuerdo entre los cónyuges, con arreglo a lo dispuesto en el presente capítulo y a las normas civiles que resulten aplicables.
 
 Artículo 807. Competencia.
 Será competente para conocer del procedimiento de liquidación el Juzgado de Primera Instancia o Juzgado de Violencia sobre la Mujer que esté conociendo, o haya conocido o hubiera tenido la competencia para conocer del proceso de nulidad, separación o divorcio, o aquel ante el que se sigan o se hayan seguido las actuaciones sobre disolución del régimen económico matrimonial por alguna de las causas previstas en la legislación civil.
-Se modifica por el art. 2.1 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#as
 
 ## Ficha `sub_div_131` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e5691df06fe9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:4fd10954c014 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 808. Solicitud de inventario.
 1. Admitida la demanda de nulidad, separación o divorcio, o iniciado el proceso en que se haya demandado la disolución del régimen económico matrimonial, cualquiera de los cónyuges o sus herederos, podrá solicitar la formación de inventario.
 2. La solicitud a que se refiere el apartado anterior deberá acompañarse de una propuesta en la que, con la debida separación, se harán constar las diferentes partidas que deban incluirse en el inventario con arreglo a la legislación civil.
 A la solicitud se acompañarán también los documentos que justifiquen las diferentes partidas incluidas en la propuesta.
-Se modifica el apartado 1 por el art. 2.2 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#as
 
 Artículo 809. Formación del inventario.
 1. A la vista de la solicitud a que se refiere el artículo anterior, el Letrado de la Administración de Justicia señalará día y hora para que, en el plazo máximo de diez días, se proceda a la formación de inventario, mandando citar a los cónyuges.
@@ -2810,7 +2626,6 @@ Cuando, sin mediar causa justificada, alguno de los cónyuges no comparezca en e
 En el mismo día o en el siguiente, se resolverá por el Tribunal lo que proceda sobre la administración y disposición de los bienes incluidos en el inventario.
 2. Si se suscitare controversia sobre la inclusión o exclusión de algún concepto en el inventario o sobre el importe de cualquiera de las partidas, el Letrado de la Administración de Justicia hará constar en el acta las pretensiones de cada una de las partes sobre los referidos bienes y su fundamentación jurídica, y citará a los interesados a una vista, continuando la tramitación con arreglo a lo previsto para el juicio verbal.
 La sentencia resolverá sobre todas las cuestiones suscitadas, aprobando el inventario de la comunidad matrimonial, y dispondrá lo que sea procedente sobre la administración y disposición de los bienes comunes.
-Se modifica el apartado 2 por el art. único.75 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los párrafos primero y cuarto del apartado 1 y el párrafo primero del apartado 2 por el art. 15.368 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 810. Liquidación del régimen económico matrimonial.
 1. Concluido el inventario y, en su caso, una vez firme la resolución que declare disuelto el régimen económico matrimonial, cualquiera de los cónyuges o, de haber fallecido, sus herederos podrán solicitar la liquidación de este.
@@ -2818,10 +2633,9 @@ Artículo 810. Liquidación del régimen económico matrimonial.
 3. Admitida a trámite la solicitud de liquidación, el Letrado de la Administración de Justicia señalará, dentro del plazo máximo de diez días, el día y hora en que los cónyuges o, de haber fallecido, sus herederos deberán comparecer ante el mismo al objeto de alcanzar un acuerdo y, en su defecto, designar contador y, en su caso, peritos, para la práctica de las operaciones divisorias.
 4. Cuando, sin mediar causa justificada, alguno de los cónyuges o, de haber fallecido, sus herederos no comparezcan en el día señalado, se le tendrá por conforme con la propuesta de liquidación que efectúe el cónyuge o, de haber fallecido, el heredero que haya comparecido. En este caso, así como cuando, habiendo comparecido ambos cónyuges o, de haber fallecido, sus herederos, lleguen a un acuerdo, se consignará este en el acta y se dará por concluido el acto, llevándose a efecto lo acordado conforme a lo previsto en los dos primeros apartados del artículo 788 de esta ley.
 5. De no lograrse acuerdo entre los cónyuges o, de haber fallecido, sus herederos sobre la liquidación de su régimen económico-matrimonial, se procederá, mediante diligencia, al nombramiento de contador y, en su caso, peritos, conforme a lo establecido en el artículo 784 de esta ley, continuando la tramitación con arreglo a lo dispuesto en los artículos 785 y siguientes.
-Se modifica por el art. 2.3 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#as Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 3 y 5 por el art. 15.369 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_132` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7637276cb4e6 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:1ad8610934c1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 811. Liquidación del régimen de participación.
 1. No podrá solicitarse la liquidación de régimen de participación hasta que no sea firme la resolución que declare disuelto el régimen económico matrimonial.
@@ -2830,7 +2644,6 @@ Artículo 811. Liquidación del régimen de participación.
 4. Cuando, sin mediar causa justificada, alguno de los cónyuges no comparezca en el día señalado, se le tendrá por conforme con la propuesta de liquidación que efectúe el cónyuge que haya comparecido. En este caso, así como cuando, habiendo comparecido ambos cónyuges, lleguen a un acuerdo, se consignará éste en el acta y se dará por concluido el acto.
 5. De no existir acuerdo entre los cónyuges, el Letrado de la Administración de Justicia les citará a una vista, y continuará la tramitación con arreglo a lo previsto para el juicio verbal.
 La sentencia resolverá sobre todas las cuestiones suscitadas, determinando los patrimonios iniciales y finales de cada cónyuge, así como, en su caso, la cantidad que deba satisfacer el cónyuge cuyo patrimonio haya experimentado un mayor incremento y la forma en que haya de hacerse el pago.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 y el párrafo primero del 5 por el art. 15.370 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 812. Casos en que procede el proceso monitorio.
 1. Podrá acudir al proceso monitorio quien pretenda de otro el pago de deuda dineraria de cualquier importe, líquida, determinada, vencida y exigible, cuando la deuda se acredite de alguna de las formas siguientes:
@@ -2844,31 +2657,26 @@ Cuando la petición se presente por quien ostente la condición de cesionario de
 A estos efectos, el requisito de autorización e inscripción o, en su caso, de exención de inscripción registral deberá concurrir en el momento de la celebración del contrato respecto del prestamista y en el momento de la cesión del crédito respecto del cesionario.
 En el caso de las entidades inscritas en registros del Banco de España, la autorización prevista en los apartados anteriores se acreditará mediante la aportación de una consulta actualizada al registro especial habilitado en el sitio web del Banco de España.
 La falta de acreditación del prestamista o cesionario del crédito solo será subsanable cuando la entidad estuviera debidamente autorizada, pero hubiera omitido aportar la correspondiente acreditación.
-Téngase en cuenta que la actualización del apartado 3, añadida por la disposición final 2.3 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-2, entra en vigor el 25 de enero de 2027, según determina su disposición final 14.1.
-Se añade el apartado 3, con efectos de 25 de enero de 2027, por la disposición final 2.3 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-2 Téngase en cuenta para el régimen de aplicación de esta modificación, la disposición transitoria 12.2 del citado Real Decreto-ley. Se modifica el apartado 1 por el art. 4.36 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 1 por el art. 15.371 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se convierte a euros la cuantía contemplada en el apartado 1 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_133` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3e1f3d44754c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:9b7a0bfcf472 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 813. Competencia.
 Será exclusivamente competente para el proceso monitorio el Juzgado de Primera Instancia del domicilio o residencia del deudor o, si no fueren conocidos, el del lugar en que el deudor pudiera ser hallado a efectos del requerimiento de pago por el Tribunal, salvo que se trate de la reclamación de deuda a que se refiere el número 2.º del apartado 2 del artículo 812, en cuyo caso será también competente el Juzgado del lugar en donde se halle la finca, a elección del solicitante.
 En todo caso, no serán de aplicación las normas sobre sumisión expresa o tácita contenidas en la sección 2.ª del capítulo II del Título II del Libro I.
 Si, tras la realización de las correspondientes averiguaciones por el Letrado de la Administración de Justicia sobre el domicilio o residencia, éstas son infructuosas o el deudor es localizado en otro partido judicial, el juez dictará auto dando por terminado el proceso, haciendo constar tal circunstancia y reservando al acreedor el derecho a instar de nuevo el proceso ante el Juzgado competente.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade el último párrafo por el art. 1.5 de la Ley 4/2011, de 24 de marzo. Ref. BOE-A-2011-5392. Se modifica el párrafo primero por el art. 15.372 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 814. Petición inicial del procedimiento monitorio.
 1. El procedimiento monitorio comenzará por petición del acreedor en la que se expresarán la identidad del deudor, el domicilio o domicilios del acreedor y del deudor o el lugar en que residieran o pudieran ser hallados y el origen y cuantía de la deuda, acompañándose el documento o documentos a que se refiere el artículo 812.
 La petición podrá extenderse en impreso o formulario obtenido en papel o a través de la sede electrónica, que facilite la expresión de los extremos a que se refiere el apartado anterior.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.126 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. El procedimiento monitorio comenzará por petición del acreedor en la que se expresarán la identidad del deudor, el domicilio o domicilios del acreedor y del deudor o el lugar en que residieran o pudieran ser hallados y el origen y cuantía de la deuda, acompañándose el documento o documentos a que se refiere el artículo 812. La petición podrá extenderse en impreso o formulario que facilite la expresión de los extremos a que se refiere el apartado anterior."
 2. Para la presentación de la petición inicial del procedimiento monitorio no será preciso valerse de procurador y abogado.
-Se modifica el apartado 1 por el art. 103.126 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_134` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:849f5dacda18 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:1263c1a84de3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 815. Admisión de la petición y requerimiento de pago.
-1. Si los documentos aportados con la petición fueran de los previstos en el apartado 2 y 3 del artículo 812 o constituyeren un principio de prueba del derecho del peticionario, confirmado por lo que se exponga en aquella, el letrado o letrada de la Administración de Justicia requerirá al deudor para que, en el plazo de veinte días, pague al peticionario, acreditándolo ante el tribunal, o comparezca ante éste y alegue de forma fundada y motivada, en escrito de oposición, las razones por las que, a su entender, no debe, en todo o en parte, la cantidad reclamada. En caso contrario dará cuenta al juez o jueza para que resuelva lo que corresponda sobre la admisión a trámite de la petición inicial.
-Téngase en cuenta que la actualización del apartado 1, establecida por la disposición final 2.4 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-2, entra en vigor el 25 de enero de 2027, según determina su disposición final 14.1. Redacción anterior: "1. Si los documentos aportados con la petición fueran de los previstos en el apartado 2 del artículo 812 o constituyeren un principio de prueba del derecho del peticionario, confirmado por lo que se exponga en aquella, el letrado o letrada de la Administración de Justicia requerirá al deudor para que, en el plazo de veinte días, pague al peticionario, acreditándolo ante el tribunal, o comparezca ante éste y alegue de forma fundada y motivada, en escrito de oposición, las razones por las que, a su entender, no debe, en todo o en parte, la cantidad reclamada. En caso contrario dará cuenta al juez o jueza para que resuelva lo que corresponda sobre la admisión a trámite de la petición inicial. El requerimiento se notificará en la forma prevista en el artículo 161, con apercibimiento de que, de no pagar ni comparecer alegando razones de la negativa al pago, se despachará contra él ejecución según lo prevenido en el artículo siguiente. Sólo se admitirá el requerimiento al demandado por medio de edictos en el supuesto regulado en el siguiente apartado de este artículo."
+1. Si los documentos aportados con la petición fueran de los previstos en el apartado 2 del artículo 812 o constituyeren un principio de prueba del derecho del peticionario, confirmado por lo que se exponga en aquella, el letrado o letrada de la Administración de Justicia requerirá al deudor para que, en el plazo de veinte días, pague al peticionario, acreditándolo ante el tribunal, o comparezca ante éste y alegue de forma fundada y motivada, en escrito de oposición, las razones por las que, a su entender, no debe, en todo o en parte, la cantidad reclamada. En caso contrario dará cuenta al juez o jueza para que resuelva lo que corresponda sobre la admisión a trámite de la petición inicial.
+El requerimiento se notificará en la forma prevista en el artículo 161, con apercibimiento de que, de no pagar ni comparecer alegando razones de la negativa al pago, se despachará contra él ejecución según lo prevenido en el artículo siguiente. Sólo se admitirá el requerimiento al demandado por medio de edictos en el supuesto regulado en el siguiente apartado de este artículo.
 2. En las reclamaciones de deuda a que se refiere el numeral 2.º del apartado 2 del artículo 812, la notificación deberá efectuarse en el domicilio previamente designado por el deudor para las notificaciones y citaciones de toda índole relacionadas con los asuntos de la comunidad de propietarios. Si no se hubiere designado tal domicilio, se intentará la comunicación en el piso o local, y si tampoco pudiere hacerse efectiva de este modo, se le notificará conforme a lo dispuesto en el artículo 164 de la presente ley.
 3. Si de la documentación aportada con la petición se desprende que la cantidad reclamada no es correcta, el letrado o letrada de la Administración de Justicia dará traslado al juez o jueza, quien, en su caso, mediante auto podrá plantear al peticionario aceptar o rechazar una propuesta de requerimiento de pago por el importe inferior al inicialmente solicitado que especifique.
 Igualmente, si se considerase que la deuda se funda en un contrato celebrado entre un empresario o profesional y un consumidor o usuario, el letrado o letrada de la Administración de Justicia, previamente a efectuar el requerimiento de pago, dará cuenta al juez o jueza, quien, si estimare que alguna de las cláusulas que constituye el fundamento de la petición o que hubiese determinado la cantidad exigible pudiera ser calificada como abusiva, podrá plantear mediante auto una propuesta de requerimiento de pago por el importe que resultara de excluir de la cantidad reclamada la cuantía derivada de la aplicación de la cláusula.
@@ -2877,20 +2685,17 @@ Si la propuesta fuera aceptada se requerirá de pago al demandado por dicha cant
 En otro caso se tendrá al demandante por desistido, pudiendo hacer valer su pretensión únicamente en el procedimiento declarativo que corresponda.
 El auto que se dicte en este último caso será directamente apelable por la parte personada en el procedimiento.
 4. Si el tribunal no apreciara motivo para reducir la cantidad por la que se pide el requerimiento de pago, lo declarará así y el letrado o letrada de la Administración de Justicia procederá a requerir al deudor en los términos previstos en el apartado 1.
-Se modifica el apartado 1, con efectos de 25 de enero de 2027, por la disposición final 2.4 del Real Decreto-ley 44/2026, de 24 de noviembre. Ref. BOE-A-2026-24702#df-2 Téngase en cuenta para el régimen de aplicación de esta modificación, la disposición transitoria 12.2 del citado Real Decreto-ley. Se modifica por el art. 103.127 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el primer párrafo del apartado 1 y se añade el apartado 4 por el art. único.76 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para los procesos monitorios y ejecución de laudos arbitrales, la disposición transitoria 2 de la citada Ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade el apartado 3 por el art. 1.6 de la Ley 4/2011, de 24 de marzo. Ref. BOE-A-2011-5392. Se modifica el apartado 1 por el art. 15.373 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_135` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:1263253418b5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:fd228059d91c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 816. Incomparecencia del deudor requerido y despacho de la ejecución. Intereses.
 1. Si el deudor no atendiere el requerimiento de pago o no compareciere, el Letrado de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio y dará traslado al acreedor para que inste el despacho de ejecución, bastando para ello con la mera solicitud, sin necesidad de que transcurra el plazo de veinte días previsto en el artículo 548 de esta Ley.
 2. Despachada ejecución, proseguirá ésta conforme a lo dispuesto para la de sentencias judiciales, pudiendo formularse la oposición prevista en estos casos, pero el solicitante del proceso monitorio y el deudor ejecutado no podrán pretender ulteriormente en proceso ordinario la cantidad reclamada en el monitorio o la devolución de la que con la ejecución se obtuviere.
 Desde que se dicte el auto despachando ejecución la deuda devengará el interés a que se refiere el artículo 576.
-Se modifica el apartado 1 por el art. único.77 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.374 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 817. Pago del deudor.
 Si el deudor atendiere el requerimiento de pago, tan pronto como lo acredite, el Letrado de la Administración de Justicia acordará el archivo de las actuaciones.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.375 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 818. Oposición del deudor.
 1. Si el deudor presentare escrito de oposición dentro de plazo, el asunto se resolverá definitivamente en juicio que corresponda, teniendo la sentencia que se dicte fuerza de cosa juzgada.
@@ -2899,7 +2704,6 @@ Si la oposición del deudor se fundara en la existencia de pluspetición, se act
 2. Cuando la cuantía de la pretensión no excediera de la propia del juicio verbal, el letrado o la letrada de la Administración de Justicia dictará decreto dando por terminado el proceso monitorio y acordando seguir la tramitación conforme a lo previsto para este tipo de juicio, dando traslado de la oposición al actor, quien podrá impugnarla por escrito en el plazo de diez días. Presentado el escrito de impugnación o transcurrido el plazo sin haberse efectuado, se dictará diligencia de ordenación acordando conceder a ambas partes el plazo de cinco días a fin de que propongan la prueba que quieran practicar, debiendo, igualmente, indicar las personas que, por no poderlas presentar ellas mismas, han de ser citadas por el letrado o la letrada de la Administración de Justicia a la vista para que declaren en calidad de parte, testigos o peritos. A tal fin, facilitarán todos los datos y circunstancias precisos para llevar a cabo la citación y podrán pedir respuestas escritas a cargo de personas jurídicas o entidades públicas, por los trámites establecidos en el artículo 381, continuando el procedimiento por los trámites del artículo 438.9 y siguiente.
 Cuando el importe de la reclamación exceda de dicha cantidad, si el peticionario no interpusiera la demanda correspondiente dentro del plazo de un mes desde el traslado del escrito de oposición, el letrado o la letrada de la Administración de Justicia dictará decreto sobreseyendo las actuaciones y condenando en costas al acreedor. Si presentare la demanda, en el decreto poniendo fin al proceso monitorio acordará dar traslado de ella al demandado conforme a lo previsto en los artículos 404 y siguientes, salvo que no proceda su admisión, en cuyo caso acordará dar cuenta al juez o jueza para que resuelva lo que corresponda.
 3. En todo caso, cuando se reclamen rentas o cantidades debidas por el arrendatario de finca urbana y éste formulare oposición, el asunto se resolverá definitivamente por los trámites del juicio verbal, cualquiera que sea su cuantía.
-Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.80 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 2 por el art. único.78 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade el apartado 3 por el art. 2.19 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.376 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 819. Casos en que procede.
 Sólo procederá el juicio cambiario si, al incoarlo, se presenta letra de cambio, cheque o pagaré que reúnan los requisitos previstos en la Ley cambiaria y del cheque.
@@ -2910,7 +2714,7 @@ Si el tenedor del título demandare a varios deudores cuya obligación surge del
 No serán aplicables las normas sobre sumisión expresa o tácita contenida en la sección 2.ª del capítulo II, Título II del Libro I.
 
 ## Ficha `sub_div_136` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2a774e54716a · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:3c6c5b765726 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 821. Iniciación. Demanda. Requerimiento de pago y embargo preventivo.
 1. El juicio cambiario comenzará mediante demanda sucinta a la que se acompañará el título cambiario.
@@ -2936,13 +2740,11 @@ Artículo 824. Oposición cambiaria.
 Artículo 825. Efectos de la falta de oposición.
 Cuando el deudor no interpusiera demanda de oposición en el plazo establecido, el Tribunal despachará ejecución por las cantidades reclamadas y tras ello el Letrado de la Administración de Justicia trabará embargo si no se hubiera podido practicar o, conforme a lo previsto en el artículo 823, hubiese sido alzado.
 La ejecución despachada en este caso se sustanciará conforme a lo previsto en esta Ley para la de sentencias y resoluciones judiciales y arbitrales.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero por el art. 15.377 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 826. Sustanciación de la oposición cambiaria.
 Presentado por el deudor escrito de oposición, el Letrado de la Administración de Justicia dará traslado de él al acreedor para que lo impugne por escrito en el plazo de diez días. Las partes, en sus respectivos escritos de oposición y de impugnación de ésta, podrán solicitar la celebración de vista, siguiendo los trámites previstos en los artículos 438 y siguientes para el juicio verbal.
 Si no se solicitara la vista o si el tribunal no considerase procedente su celebración, se resolverá sin más trámites la oposición.
 Cuando se acuerde la celebración de vista, si no compareciere el deudor, el tribunal le tendrá por desistido de la oposición y adoptará las resoluciones previstas en el artículo anterior. Si no compareciere el acreedor, el tribunal resolverá sin oírle sobre la oposición.
-Se modifica por el art. único.79 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero por el art. 15.378 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 827. Sentencia sobre la oposición. Eficacia.
 1. En el plazo de diez días, el tribunal dictará sentencia resolviendo sobre la oposición. Si ésta fuera desestimada y la sentencia fuere recurrida, será provisionalmente ejecutable conforme a lo dispuesto en esta Ley.
@@ -2950,7 +2752,7 @@ Artículo 827. Sentencia sobre la oposición. Eficacia.
 3. La sentencia firme dictada en juicio cambiario producirá efectos de cosa juzgada, respecto de las cuestiones que pudieron ser en él alegadas y discutidas, pudiéndose plantear las cuestiones restantes en el juicio correspondiente.
 
 ## Ficha `sub_div_137` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:97766aebf6f9 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:56670f214cbb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 1. Objeto y ámbito de aplicación.
 1. La presente Ley tiene por objeto la regulación de los expedientes de jurisdicción voluntaria que se tramitan ante los órganos jurisdiccionales.
@@ -2961,7 +2763,6 @@ Artículo 2. Competencia en materia de jurisdicción voluntaria.
 2. En los expedientes de jurisdicción voluntaria la competencia territorial vendrá fijada por el precepto correspondiente en cada caso, sin que quepa modificarla por sumisión expresa o tácita.
 3. El impulso y la dirección de los expedientes corresponderá a los Secretarios judiciales, atribuyéndose al Juez o al Secretario judicial, según el caso, la decisión de fondo que recaiga sobre aquellos y las demás resoluciones que expresamente se indiquen por esta Ley.
 Cuando no venga atribuida la competencia expresamente a ninguno de ellos, el Juez decidirá los expedientes que afecten al interés público, al estado civil de las personas, los que precisen la tutela de normas sustantivas o puedan deparar actos de disposición, reconocimiento, creación o extinción de derechos subjetivos, así como cuando afecten a los derechos de menores o personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica. El resto de expedientes serán resueltos por el Secretario judicial.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 3, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 3. Legitimación y postulación.
@@ -2971,16 +2772,14 @@ En todo caso, será necesaria la actuación de Abogado y Procurador para la pres
 
 Artículo 4. Intervención del Ministerio Fiscal.
 El Ministerio Fiscal intervendrá en los expedientes de jurisdicción voluntaria cuando afecten al estado civil o condición de la persona o esté comprometido el interés de un menor o una persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, y en aquellos otros casos en que la ley expresamente así lo declare.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 5. Prueba.
 El Juez o el Secretario judicial, según quien sea el competente para el conocimiento del expediente, decidirá sobre la admisión de los medios de prueba que se le propongan, pudiendo ordenar prueba de oficio en los casos en que exista un interés público, se afecte a menores o personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, lo estime conveniente para clarificar algún elemento relevante y determinante de la cuestión o expresamente lo prevea la ley.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica", con efectos desde el 3 de septiembre de 2021, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_138` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:2e1d59f6d2c6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:14d66bd01c9c · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 6. Tramitación simultánea o posterior de expedientes o procesos.
 1. Cuando se tramiten simultáneamente dos o más expedientes con idéntico objeto, proseguirá la tramitación del que primero se hubiera iniciado y se acordará el archivo de los expedientes posteriormente incoados.
@@ -3000,8 +2799,6 @@ a) Todas las comunicaciones con las personas con discapacidad, orales o escritas
 b) Se facilitará a la persona con discapacidad la asistencia o apoyos necesarios para que pueda hacerse entender, lo que incluirá la interpretación en las lenguas de signos reconocidas legalmente y los medios de apoyo a la comunicación oral de personas sordas, con discapacidad auditiva y sordociegas.
 c) Se permitirá la participación de un profesional experto que a modo de facilitador realice tareas de adaptación y ajuste necesarias para que la persona con discapacidad pueda entender y ser entendida.
 d) La persona con discapacidad podrá estar acompañada de una persona de su elección desde el primer contacto con las autoridades y funcionarios.
-Téngase en cuenta que este artículo añadido por el art. 7.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 8. Carácter supletorio de la Ley de Enjuiciamiento Civil.
 Las disposiciones de la Ley de Enjuiciamiento Civil serán de aplicación supletoria a los expedientes de jurisdicción voluntaria en todo lo no regulado por la presente Ley.
@@ -3022,7 +2819,7 @@ b) Por el Encargado del registro correspondiente, siempre que verifique la concu
 3. El régimen jurídico contemplado en el presente artículo para las resoluciones dictadas por los órganos judiciales extranjeros será aplicable a las resoluciones pronunciadas por autoridades no pertenecientes a órganos judiciales extranjeros en materia de jurisdicción voluntaria cuya competencia corresponda, según esta Ley, al conocimiento de órganos judiciales.
 
 ## Ficha `sub_div_139` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:3e997d23bd28 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:2fb22d98fc6e · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 12. Efectos en España de los expedientes y actos de jurisdicción voluntaria acordados por autoridades extranjeras.
 1. Los actos de jurisdicción voluntaria acordados por las autoridades extranjeras que sean firmes surtirán efectos en España y accederán a los registros públicos españoles previa superación de su reconocimiento conforme a lo dispuesto en la legislación vigente.
@@ -3042,10 +2839,8 @@ Se expondrá a continuación con claridad y precisión lo que se pida, así como
 2. En la solicitud se consignarán los datos y circunstancias de identificación de las personas que puedan estar interesados en el expediente, así como el domicilio o domicilios en que puedan ser citados o cualquier otro dato que permita la identificación de los mismos.
 3. Cuando por ley no sea preceptiva la intervención de Abogado y Procurador, se facilitará al interesado en la Oficina judicial o a través de sede electrónica un impreso normalizado o formulario para llevar a cabo la solicitud, no siendo en este caso necesario que se concrete la fundamentación jurídica de lo solicitado.
 La solicitud podrá presentarse por cualquier medio, incluyendo los previstos en la normativa de acceso electrónico de los ciudadanos a la Administración de Justicia. De presentarse en papel, habrán de acompañarse tantas copias cuantos sean los interesados.
-Téngase en cuenta que esta actualización del artículo, establecida por la disposición final 4.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4, entra en vigor el 20 de marzo de 2024, según determina su disposición final 4.1. Redacción anterior: "
 
 Artículo 14. Iniciación del expediente. 1. Los expedientes se iniciarán de oficio, a instancia del Ministerio Fiscal o por solicitud formulada por persona legitimada, en la que se consignarán los datos y circunstancias de identificación del solicitante, con indicación de un domicilio a efectos de notificaciones. Se expondrá a continuación con claridad y precisión lo que se pida, así como una exposición de los hechos y fundamentos jurídicos en que fundamenta su pretensión. También se acompañarán, en su caso, los documentos y dictámenes que el solicitante considere de interés para el expediente, y tantas copias cuantos sean los interesados. 2. En la solicitud se consignarán los datos y circunstancias de identificación de las personas que puedan estar interesados en el expediente, así como el domicilio o domicilios en que puedan ser citados o cualquier otro dato que permita la identificación de los mismos. 3. Cuando por ley no sea preceptiva la intervención de Abogado y Procurador, en la Oficina Judicial se facilitará al interesado un impreso normalizado para formular la solicitud, no siendo en este caso necesario que se concrete la fundamentación jurídica de lo solicitado. La solicitud podrá presentarse por cualquier medio, incluyendo los previstos en la normativa de acceso electrónico de los ciudadanos a la Administración de Justicia."
-Se modifica por la disposición final 4.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 Artículo 15. Acumulación de expedientes.
 1. El Juez o el Secretario judicial, según quien sea competente para conocer el expediente, acordará de oficio o a instancia del interesado o del Ministerio Fiscal, la acumulación de expedientes cuando la resolución de uno pueda afectar a otro, o exista tal conexión entre ellos que pudiera dar lugar a resoluciones contradictorias.
@@ -3076,9 +2871,9 @@ Si sólo hubiera que oír al Ministerio Fiscal y no fuera necesaria la realizaci
 Si alguno de los interesados fuera a formular oposición, deberá hacerlo en los 5 días siguientes a su citación, y no se hará contencioso el expediente, ni impedirá que continúe su tramitación hasta que sea resuelto, salvo que la ley expresamente lo prevea. Del escrito de oposición se dará traslado a la parte solicitante inmediatamente.
 
 ## Ficha `sub_div_141` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:6d37c4be84cc · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:5db984899db7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
-Artículo 18. Celebración de la comparecencia.
+Artículo 18. Celebración de la comparecencia.
 1. La comparecencia se celebrará ante el Juez o el propio Secretario judicial, según quien tenga competencia para conocer del expediente, dentro de los treinta días siguientes a la admisión de la solicitud.
 2. La comparecencia se sustanciará por los trámites previstos en la Ley de Enjuiciamiento Civil para la vista del juicio verbal con las siguientes especialidades:
 1.ª Si el solicitante no asistiere a la comparecencia, el Juez o el Secretario judicial, dependiendo de a quién corresponda la resolución del expediente, acordará el archivo del expediente, teniéndole por desistido del mismo. Si no asistiese alguno de los demás citados, se celebrará el acto y continuará el expediente, sin más citaciones ni notificaciones que las que la ley disponga.
@@ -3091,19 +2886,17 @@ Tanto el Ministerio Fiscal en su informe como la autoridad judicial en la resolu
 En lo no previsto en este precepto, se aplicará lo dispuesto en la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil.
 5.ª En la celebración de la comparecencia, una vez practicadas las pruebas, se permitirá a los interesados formular oralmente sus conclusiones.
 6.ª El desarrollo de la comparecencia se registrará en soporte apto para la grabación y reproducción del sonido y de la imagen, de conformidad con lo dispuesto en la Ley de Enjuiciamiento Civil.
-Se modifica el apartado 2.4 por la disposición final 15 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-15 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2.4, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 19. Decisión del expediente.
 1. El expediente se resolverá por medio de auto o decreto, según corresponda la competencia al Juez o al Secretario judicial, en el plazo de cinco días a contar desde la terminación de la comparecencia o, si esta no se hubiera celebrado, desde la última diligencia practicada.
 2. Cuando el expediente afecte a los intereses de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, la decisión se podrá fundar en cualesquiera hechos de los que se hubiese tenido conocimiento como consecuencia de las alegaciones de los interesados, las pruebas o la celebración de la comparecencia, aunque no hubieran sido invocados por el solicitante ni por otros interesados.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 3. Resuelto un expediente de jurisdicción voluntaria y una vez firme la resolución, no podrá iniciarse otro sobre idéntico objeto, salvo que cambien las circunstancias que dieron lugar a aquél. Lo allí decidido vinculará a cualquier otra actuación o expediente posterior que resulten conexos a aquél.
 Esto será de aplicación también respecto a los expedientes tramitados por Notarios y Registradores en aquellas materias cuyo conocimiento sea concurrente con el de los Secretarios judiciales.
 4. La resolución de un expediente de jurisdicción voluntaria no impedirá la incoación de un proceso jurisdiccional posterior con el mismo objeto que aquél, debiendo pronunciarse la resolución que se dicte sobre la confirmación, modificación o revocación de lo acordado en el expediente de jurisdicción voluntaria.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_142` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:49966b116971 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:cb0653a8df57 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 20. Recursos.
 1. Contra las resoluciones interlocutorias dictadas en los expedientes de jurisdicción voluntaria cabrá recurso de reposición, en los términos previstos en la Ley de Enjuiciamiento Civil. Si la resolución impugnada se hubiera acordado durante la celebración de la comparecencia, el recurso se tramitará y resolverá oralmente en ese mismo momento.
@@ -3128,7 +2921,6 @@ a) Por quien no pueda contraer matrimonio por razón de edad.
 b) Por quien no tenga el consentimiento expreso de su representante legal o la asistencia del curador del reconocido ni del progenitor legalmente conocido, siempre que no hubiera sido reconocido en testamento o dentro del plazo establecido para practicar la inscripción del nacimiento.
 c) Por el padre, cuando el reconocimiento se hubiera realizado dentro del plazo establecido para practicar la inscripción del nacimiento y cuando ésta se hubiera suspendido a petición de la madre.
 4. También se instará la aprobación judicial para la validez del reconocimiento no matrimonial por una persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 4, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 4, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 24. Competencia, legitimación y postulación.
@@ -3140,28 +2932,25 @@ Artículo 25. Tramitación.
 Admitida a trámite la solicitud por el Secretario judicial, éste citará a comparecencia al solicitante y, según proceda, al progenitor conocido, al representante legal o curador del reconocido y a éste si tuviera suficiente madurez, y en todo caso si fuera mayor de 12 años, así como a sus descendientes si hubiere fallecido y los hubiere, y a las personas que se estime oportuno, así como al Ministerio Fiscal.
 
 ## Ficha `sub_div_143` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:5e9f96b5293f · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:ce17b18edc07 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 26. Resolución.
 1. El Juez resolverá lo que proceda sobre el reconocimiento de que se trate, atendiendo para ello al discernimiento del progenitor, la veracidad o autenticidad de su acto, la verosimilitud de la relación de procreación, sin necesidad de una prueba plena de la misma, y el interés del reconocido cuando sea menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica
 2. Cuando se trate del reconocimiento de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica otorgado por quien fuere hermano o pariente consanguíneo en línea recta del otro progenitor, el Juez sólo autorizará la determinación de la filiación cuando sea en interés del menor o de la persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica. El Juez invalidará dicha determinación si se presentara un documento público en el que conste la manifestación del reconocido al respecto, realizada una vez alcanzada la plena capacidad.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 y 2, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 3. El testimonio de dicha resolución se remitirá al Registro Civil competente para proceder a su inscripción.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 y 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 26 bis. Ámbito de aplicación.
 Se aplicarán las disposiciones de este Capítulo para recabar aprobación judicial para la modificación de la mención registral del sexo por personas mayores de doce años y menores de catorce.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_144` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e96492607740 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:7907c83814bb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 26 ter. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del domicilio de la persona cuya mención registral pretenda rectificarse o, si no lo tuviera en territorio nacional, el de su residencia en dicho territorio.
 2. Podrán promover este expediente las personas mayores de doce años y menores de catorce, asistidas por sus representantes legales. En el supuesto de desacuerdo de los progenitores o representante legal, entre sí o con la persona menor de edad, se procederá al nombramiento de un defensor judicial de conformidad con lo previsto en los artículos 235 y 236 del Código Civil.
 3. Si el expediente se insta por una persona menor con discapacidad, deberán disponerse en su favor las medidas de apoyo que pueda precisar.
 4. En la tramitación del presente expediente no será preceptiva la intervención de abogado ni procurador.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 quater. Tramitación.
 1. El expediente, que será de tramitación preferente, se iniciará mediante solicitud en la que la persona legitimada manifieste su disconformidad con el sexo mencionado en su inscripción de nacimiento y solicite autorización judicial para que se proceda a la correspondiente rectificación registral de la mención al sexo y, en su caso, al nombre que aparece en la inscripción.
@@ -3170,40 +2959,34 @@ Admitida a trámite la solicitud, el Juez citará a comparecer al solicitante y,
 3. El Juez podrá solicitar la práctica de las pruebas que considere necesarias para acreditar la madurez necesaria del menor y la estabilidad de su voluntad de rectificar registralmente la mención a su sexo, tendrá en consideración en todo momento el interés superior de la persona menor de edad y le facilitará la información sobre las consecuencias jurídicas de la rectificación solicitada y toda la información complementaria que proceda, en un lenguaje claro, accesible y adaptado a sus necesidades.
 Deberá informarle asimismo de la existencia de las medidas de asistencia e información que estén a disposición de la persona solicitante en los ámbitos sanitario, social, laboral, educativo y administrativo, incluyendo medidas de protección contra la discriminación, promoción del respeto y fomento de la igualdad de trato. Igualmente, pondrá en conocimiento de la persona menor de edad legitimada la existencia de asociaciones y otras organizaciones de protección de los derechos en este ámbito a las que puede acudir.
 4. Para su intervención como testigos serán idóneas todas las personas mayores de edad aun cuando estén ligadas a la persona solicitante por parentesco, por consanguinidad o afinidad en cualquier grado, vínculos de adopción, tutela o análogos, o relación de amistad.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 quinquies. Resolución.
 1. Previa audiencia de la persona menor, el Juez resolverá sobre la concesión o denegación de la aprobación judicial, considerando en todo caso el interés superior del menor de edad y previa comprobación de su voluntad estable de modificar la inscripción registral y de su madurez suficiente para comprender y evaluar de forma razonable e independiente las consecuencias de su decisión.
 La concesión no podrá estar condicionada a la previa exhibición de informe médico o psicológico relativo a la identidad sexual, ni a la previa modificación de la apariencia o función corporal de la persona a través de procedimientos médicos, quirúrgicos o de otra índole.
 2. El testimonio de dicha resolución se remitirá al Registro Civil competente para proceder, en su caso, a la inscripción de la rectificación aprobada judicialmente.
-Se añade por la disposición final 13.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 sexies. Ámbito de aplicación.
 Se aplicarán las disposiciones de este Capítulo para recabar aprobación judicial para la modificación de la mención registral relativa al sexo cuando respecto de la misma persona ya se haya realizado una rectificación de la inscripción registral relativa al sexo y una reversión de dicha modificación, de conformidad con lo dispuesto en el artículo 47, párrafo segundo, de la Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 septies. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del domicilio de la persona cuya mención registral pretenda rectificarse o, si no lo tuviera en territorio nacional, el de su residencia en dicho territorio.
 2. Podrá promover este expediente cualquiera de las personas que estén legitimadas para instar la rectificación de la mención registral del sexo.
 3. En la tramitación del presente expediente no será preceptiva la intervención de abogado ni procurador.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 Artículo 26 octies. Tramitación.
 1. El expediente, que será de tramitación preferente, comenzará con la presentación de una solicitud en la que la persona interesada manifieste su voluntad de revertir la rectificación registral anteriormente producida. Deberá ir acompañada de los medios de prueba que desee utilizar.
 2. Admitida a trámite la solicitud, el Juez citará a comparecencia al solicitante y, en su caso, a sus representantes legales, a las demás personas que estime oportuno, así como al Ministerio Fiscal.
 3. El Juez podrá solicitar la práctica de cualesquiera otras pruebas que considere oportunas.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_145` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:3e0ee5e12fd3 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:49b5f9e25267 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 26 nonies. Resolución.
 1. El Juez resolverá sobre la concesión o denegación de la aprobación judicial, considerando en todo caso, si el solicitante fuera persona menor de edad, el interés superior del menor.
 2. El testimonio de dicha resolución se remitirá al Registro Civil competente para proceder, en su caso, a la inscripción de la rectificación aprobada judicialmente.
-Se añade por la disposición final 13.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-13
 
 ## Ficha `sub_div_146` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:ab07411f9f75 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:7e040a0a2795 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 27. Ámbito de aplicación.
 1. Se aplicarán las disposiciones de este capítulo en los casos en que proceda conforme a la ley el nombramiento de un defensor judicial de menores o personas con discapacidad.
@@ -3212,30 +2995,25 @@ a) Hallarse los progenitores, tutor o persona designada para ejercer el apoyo au
 b) Negarse ambos progenitores, tutor o persona designada para ejercer el apoyo a representar o asistir en juicio al menor o persona con discapacidad.
 c) Hallarse los progenitores, tutor o persona designada para ejercer el apoyo en una situación de imposibilidad de hecho para la representación o asistencia en juicio.
 3. No obstante lo dispuesto en el apartado anterior, se nombrará defensor judicial al menor o persona con discapacidad, sin necesidad de habilitación previa, para litigar contra sus progenitores, tutor o curador, o para instar expedientes de jurisdicción voluntaria, o cuando se hallare legitimado para ello cuando se inste por el Ministerio Fiscal un procedimiento para la adopción de medidas de apoyo respecto de la persona con discapacidad. No procederá la solicitud si el otro progenitor o tutor, si lo hubiere, no tuviera un interés opuesto al menor o persona con discapacidad.
-Téngase en cuenta que esta última actualización establecida por el art. 7.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 27. Ámbito de aplicación. 1. Se aplicarán las disposiciones de este capítulo en los casos en que proceda conforme a la ley el nombramiento de un defensor judicial de menores o personas con capacidad modificada judicialmente o por modificar y, en todo caso, se solicitará: a) Cuando en algún asunto exista conflicto de intereses entre los menores o personas con capacidad modificada judicialmente y sus representantes legales o su curador, salvo que con el otro progenitor o tutor, si hubiere patria potestad o tutela conjunta, no haya tal conflicto. b) Cuando por cualquier causa, el tutor o el curador no desempeñare sus funciones hasta que cese la causa determinante o se designe otra persona para desempeñar el cargo. c) Cuando se tenga conocimiento de que una persona respecto a la que debe constituirse la tutela o curatela, precise la adopción de medidas para la administración de sus bienes, hasta que recaiga resolución judicial que ponga fin al procedimiento. 2. También se aplicarán las disposiciones de este capítulo en los casos en que proceda la habilitación y ulterior nombramiento de defensor judicial. Se instará la habilitación cuando el menor no emancipado o la persona con capacidad modificada judicialmente, siendo demandado o siguiéndosele gran perjuicio de no promover la demanda, se encuentre en alguno de los casos siguientes: a) Hallarse los progenitores, tutor o curador ausentes ignorándose su paradero, sin que haya motivo racional bastante para creer próximo su regreso. b) Negarse ambos progenitores, tutor o curador a representar o asistir en juicio al menor o persona con capacidad modificada judicialmente. c) Hallarse los progenitores, tutor o curador en una situación de imposibilidad de hecho para la representación o asistencia en juicio. 3. No obstante lo dispuesto en el apartado anterior, se nombrará defensor judicial al menor o persona con capacidad modificada judicialmente, sin necesidad de habilitación previa, para litigar contra sus progenitores, tutor o curador, o para instar expedientes de jurisdicción voluntaria, cuando se hallare legitimado para ello o para representarle cuando se inste por el Ministerio Fiscal el procedimiento para modificar judicialmente su capacidad. No procederá la solicitud si el otro progenitor o tutor, si lo hubiere, no tuviera un interés opuesto al menor o persona con capacidad modificada judicialmente."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 28. Competencia, legitimación y postulación.
 1. Será competente para el conocimiento de este expediente el Secretario judicial del Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad o, en su caso, aquél correspondiente al Juzgado de Primera Instancia que esté conociendo del asunto que exija el nombramiento de defensor judicial.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. El expediente se iniciará de oficio, a petición del Ministerio Fiscal, o por iniciativa del menor o persona con capacidad modificada judicialmente o cualquier otra persona que actúe en interés de éste.
 3. En la tramitación del presente expediente no será preceptiva la intervención de Abogado ni Procurador.
 Se sustituye la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, con efectos desde el desde el 3 de septiembre de 2021, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_147` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:8ff4a2a2c890 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:399c69c3b726 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 29. Efectos de la solicitud.
 Desde que se solicite la habilitación y hasta que acepte su cargo el defensor judicial o se archive el expediente por resolución firme, quedará suspendido el transcurso de los plazos de prescripción o de caducidad que afecten a la acción de cuyo ejercicio se trate.
 En el caso de que el menor o persona con discapacidad haya de comparecer como demandado o haya quedado sin representación procesal durante el procedimiento, el Ministerio Fiscal asumirá su representación y defensa hasta que se produzca el nombramiento de defensor judicial.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del párrafo segundo, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del párrafo segundo, con efectos desde el desde el 3 de septiembre de 2021, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 30. Comparecencia y resolución.
 1. El Secretario judicial convocará a comparecencia al solicitante, a los interesados que consten como tales en el expediente, a quienes estime pertinente su presencia, al menor o persona con discapacidad si tuvieren suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. En la resolución en que se acceda a lo solicitado se nombrará defensor judicial a quien el Secretario judicial estime más idóneo para el cargo, con determinación de las atribuciones que le confiera.
 3. El testimonio de la resolución de nombramiento de defensor judicial en el caso previsto en la letra c) del apartado 1 del artículo 27 se remitirá al Registro Civil competente para proceder a su inscripción.
 Se sustituye la expresión "persona con capacidad modificada judicialmente o a modificar" por "persona con discapacidad" del apartado 1, con efectos desde el desde el 3 de septiembre de 2021, por el art. 7.20.2 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
@@ -3267,7 +3045,7 @@ Artículo 36. Consentimiento.
 En el expediente, el Secretario judicial citará, para manifestar su consentimiento en presencia del Juez, al adoptante o adoptantes y al adoptando si fuere mayor de 12 años.
 
 ## Ficha `sub_div_148` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:86bcc2435552 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:cd34d61ef33a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 37. Asentimiento y audiencia.
 1. También deberán ser citados, para prestar el asentimiento a la adopción ante el Juez, las personas indicadas en el apartado 2 del artículo 177 del Código Civil.
@@ -3292,7 +3070,6 @@ Artículo 39. Tramitación.
 Artículo 40. Procedimiento para la exclusión de funciones tutelares del adoptante y extinción de la adopción.
 1. Las actuaciones judiciales a que se refieren los artículos 179 y 180 del Código Civil, se sustanciarán por los trámites del juicio que corresponda con arreglo a lo establecido en la Ley de Enjuiciamiento Civil y sus resoluciones serán remitidas al Registro Civil para su inscripción.
 2. Durante la sustanciación del procedimiento, el Juez adoptará, incluso de oficio, y previa audiencia del Ministerio Fiscal, las medidas de protección oportunas sobre la persona y bienes del adoptado menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 3. Si el adoptado fuera mayor de edad, la extinción de la adopción requerirá su consentimiento expreso.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
@@ -3300,7 +3077,7 @@ Artículo 41. Adopción internacional.
 En los casos de adopción internacional se estará a lo previsto en el artículo 9.5 del Código Civil y en la Ley 54/2007, de 28 de diciembre, de Adopción Internacional, así como a lo establecido al respecto en los Tratados y Convenios internacionales en que España sea parte y, en especial, en el Convenio de La Haya de 29 de mayo de 1993, relativo a la protección del niño y a la cooperación en materia de adopción internacional.
 
 ## Ficha `sub_div_149` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e6ab435e1f99 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:ef361d87caa1 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 42. Conversión de adopción simple o no plena en plena.
 1. El adoptante de adopción simple o no plena constituida por autoridad extranjera competente podrá instar ante los Tribunales españoles su conversión en una adopción regulada por el derecho español cuando concurra uno de los siguientes supuestos:
@@ -3321,11 +3098,9 @@ Si antes de la celebración de la comparecencia se produjera un cambio de la res
 Cualquier persona está facultada para poner en conocimiento del Ministerio Fiscal los hechos que puedan ser determinantes de una situación que requiera la adopción judicial de medidas de apoyo. Las autoridades y funcionarios públicos que, por razón de sus cargos, conocieran la existencia de dichos hechos respecto de cualquier persona, deberán ponerlo en conocimiento del Ministerio Fiscal. En ambos casos, este iniciará el presente expediente.
 4. La persona con discapacidad podrá actuar con su propia defensa y representación. Si no fuera previsible que proceda a realizar por sí misma tal designación, con la solicitud se pedirá que se le nombre un defensor judicial, quien actuará por medio de Abogado y Procurador.
 5. El letrado de la Administración de Justicia realizará las adaptaciones y los ajustes necesarios para que la persona con discapacidad comprenda el objeto, la finalidad y los trámites del expediente que le afecta, conforme a lo previsto en el artículo 7 bis de esta Ley.
-Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_150` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:c99decc4e55d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:7cfc6bd3a297 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 42 bis b). Procedimiento.
 1. A la solicitud se acompañarán los documentos que acrediten la necesidad de la adopción de medidas de apoyo, así como un dictamen pericial de los profesionales especializados de los ámbitos social y sanitario, que aconsejen las medidas de apoyo que resulten idóneas en cada caso. Asimismo, se propondrán aquellas pruebas que se considere necesario practicar en la comparecencia.
@@ -3337,8 +3112,6 @@ Asimismo, se practicarán aquellas pruebas que hubieren sido propuestas y result
 4. Si, tras la información ofrecida por la autoridad judicial, la persona con discapacidad opta por una medida alternativa de apoyo, se pondrá fin al expediente.
 5. La oposición de la persona con discapacidad a cualquier tipo de apoyo, la oposición del Ministerio Fiscal o la oposición de cualquiera de los interesados en la adopción de las medidas de apoyo solicitadas pondrá fin al expediente, sin perjuicio de que la autoridad judicial pueda adoptar provisionalmente las medidas de apoyo de aquella o de su patrimonio que considere convenientes. Dichas medidas podrán mantenerse por un plazo máximo de treinta días, siempre que con anterioridad no se haya presentado la correspondiente demanda de adopción de medidas de apoyo en juicio contencioso.
 No se considerará oposición a los efectos señalados en el párrafo anterior la relativa únicamente a la designación como curador de una persona concreta.
-Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 42 bis c). Auto y posterior revisión de las medidas judicialmente acordadas.
 1. Las medidas que se adopten en el auto que ponga fin al expediente deberán ser conformes a lo dispuesto en la legislación civil aplicable sobre esta cuestión. Tales medidas serán objeto de revisión periódica en el plazo y la forma en que disponga el auto que las hubiera acordado, debiendo seguirse el trámite contemplado en este artículo.
@@ -3346,31 +3119,25 @@ Cualquiera de las personas mencionadas en el apartado 3 del artículo 42 bis a),
 2. El Juzgado que dictó las medidas será también competente para conocer de la citada revisión, siempre que la persona con discapacidad permanezca residiendo en la misma circunscripción. En caso contrario, el Juzgado de la nueva residencia habrá de pedir un testimonio completo del expediente al Juzgado que anteriormente conoció del mismo, que lo remitirá en los diez días siguientes a la solicitud.
 3. En la revisión de las medidas, la autoridad judicial recabará un dictamen pericial cuando así lo considere necesario atendiendo a las circunstancias del caso, se entrevistará con la persona con discapacidad y ordenará aquellas otras actuaciones que considere necesarias. A estos efectos, la autoridad judicial podrá recabar informe de las entidades a las que se refiere el apartado 2 del artículo 42 bis b). Del resultado de dichas actuaciones se dará traslado a la persona con discapacidad, a quien ejerza las funciones de apoyo, al Ministerio Fiscal y a los interesados personados en el expediente previo, a fin de que puedan alegar lo que consideren pertinente en el plazo de diez días, así como aportar la prueba que estimen oportuna. Si alguno de los mencionados formulara oposición, se pondrá fin al expediente y se podrá instar la revisión de las medidas conforme a lo previsto en la Ley de Enjuiciamiento Civil.
 4. Recibidas las alegaciones y practicada la prueba, la autoridad judicial dictará nuevo auto con el contenido que proceda atendiendo a las circunstancias concurrentes.
-Téngase en cuenta que este artículo añadido por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_151` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f84c2ff1f01e · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:94e1e07c1522 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 43. Competencia y postulación.
 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad.
 2. El órgano judicial que haya conocido de un expediente sobre tutela, curatela o guarda de hecho, será competente para conocer de todas las incidencias, trámites y adopción de medidas o revisiones posteriores, siempre que el menor o persona con discapacidad resida en la misma circunscripción. En caso contrario, para conocer de alguna de esas incidencias, será preciso que se pida testimonio completo del expediente al Juzgado que anteriormente conoció del mismo, el cual lo remitirá en los diez días siguientes a la solicitud.
 3. En estos expedientes no será preceptiva la intervención de abogado y procurador, salvo en los relativos a la remoción del tutor o curador y a la extinción de poderes preventivos, en los que será necesaria la intervención de abogado.
-Téngase en cuenta que esta última actualización establecida por el art. 7.4 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 43. Competencia y postulación. 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con capacidad modificada judicialmente. 2. El órgano judicial que haya conocido de un expediente sobre tutela, curatela o guarda de hecho, será competente para conocer de todas las incidencias, trámites y adopción de medidas posteriores, siempre que el menor o persona con capacidad modificada judicialmente resida en la misma circunscripción. En caso contrario, para conocer de alguna de esas incidencias, será preciso que se pida testimonio completo del expediente al Juzgado que anteriormente conoció del mismo, el cual lo remitirá en los diez días siguientes a la solicitud. 3. En estos expedientes no será preceptiva la intervención de Abogado ni Procurador, salvo en el relativo a la remoción del tutor o curador en el que será necesaria la intervención de Abogado."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.4 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 44. Ámbito de aplicación.
 1. Se aplicará lo dispuesto en esta sección para la tramitación de los expedientes relativos a la tutela y la curatela.
 2. El expediente al que se refiere el artículo siguiente solamente será aplicable a la curatela cuando, tras la tramitación de un proceso sobre la adopción de medidas judiciales de apoyo a una persona con discapacidad, sea procedente el nombramiento de un nuevo curador, en sustitución de otro removido o fallecido.
-Téngase en cuenta que esta última actualización establecida por el art. 7.5 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 44. Ámbito de aplicación. Se aplicará lo dispuesto en esta Sección para la constitución de la tutela y de la curatela, siempre que no se solicite dicha constitución en un proceso judicial para modificar la capacidad de una persona."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.5 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_152` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f668df0e7816 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:0875731c13be · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 45. Tramitación, resolución y recurso.
 
@@ -3394,15 +3161,13 @@ También podrá con posterioridad, de oficio o a instancia de parte interesada, 
 
 Durante la sustanciación del recurso, e incluso si se instara un proceso ordinario posterior sobre el mismo objeto, quedará a cargo del tutor o curador electo, en su caso, el cuidado del menor o persona con discapacidad y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez.
 
-Téngase en cuenta que esta última actualización de los apartados 1, 2, 4, 5 y 6 establecida por el art. 7.6 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. El expediente se iniciará mediante solicitud en la que deberá expresarse el hecho que dé lugar a la tutela o curatela, acompañando los documentos acreditativos de la legitimación para promover el expediente e indicando los parientes más próximos de la persona respecto a la que deba constituirse la tutela o curatela y sus domicilios. Igualmente deberá acompañarse certificado de nacimiento de éste y, en su caso, el certificado de últimas voluntades de los progenitores, el testamento o documento público notarial otorgado por éstos en los que se disponga sobre la tutela o curatela de sus hijos menores o con la capacidad modificada judicialmente, o el documento público notarial otorgado por el propio afectado en el que se hubiera dispuesto en previsión sobre su propia tutela o curatela. 2. (...) Tanto el Juez como el Ministerio Fiscal actuarán de oficio en interés del menor o persona con capacidad modificada judicialmente, adoptando y proponiendo las medidas, diligencias, informes periciales y pruebas que estimen oportunas. 4. (...) En defecto de previsiones o cuando las mismas no fueran establecidas en interés del afectado, de oficio o a instancia del Ministerio Fiscal o del solicitante, en la resolución por la que se constituya la tutela o curatela u otra posterior, el Juez podrá acordar las medidas de vigilancia y control oportunas, en interés del constituido en tutela o curatela, así como exigir al tutor o curador informe sobre la situación personal del menor o persona con capacidad modificada judicialmente y el estado de la administración de sus bienes. Si se adoptaren en resolución posterior, se oirá previamente al tutor o curador, a la persona afectada si tuviere suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal. 5. El Juez, en la resolución por la que constituya la tutela o curatela o en otra posterior, podrá exigir al tutor o curador la constitución de fianza que asegure el cumplimiento de sus obligaciones, debiendo determinar, en tal caso, la modalidad y cuantía de la misma. También podrá con posterioridad, de oficio o a instancia de parte interesada, dejar sin efecto o modificar en todo o en parte la fianza que se hubiera prestado, tras haber oído al tutor o curador, a la persona afectada si tuviera suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal. 6. (...) Durante la sustanciación del recurso, quedará a cargo del tutor o curador electo, en su caso, el cuidado del menor o persona con capacidad modificada judicialmente y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez."
-
 ## Ficha `sub_div_153` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:b262ced8bd50 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Se modifican los apartados 1, 2, 4, 5 y 6, con efectos desde el 3 de septiembre de 2021, por el art. 7.6 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_154` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:44507935a70d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:4dfa70f27b52 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 46. Prestación de fianza, aceptación y posesión del cargo.
 1. Una vez firme la resolución por la que se constituya la tutela o curatela, se citará al designado para que comparezca en el plazo de quince días a fin de prestar la fianza establecida para garantizar el caudal del afectado, en su caso, y acepte el cargo o formule excusa.
@@ -3411,7 +3176,6 @@ Artículo 46. Prestación de fianza, aceptación y posesión del cargo.
 4. Cuando el nombrado lo fuera para el cargo de tutor o administrador de los bienes, le requerirá para que presente el inventario de los bienes de la persona afectada en el plazo de los sesenta días siguientes. Hasta que se apruebe el inventario de bienes, en su caso, la persona nombrada quedará a cargo del cuidado del menor o persona con discapacidad y de la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez.
 Téngase en cuenta que esta última actualización de los apartados 2, 3 y 4 establecida por el art. 7.7 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "2. Prestada la fianza, si se hubiera exigido, el Juez la declarará suficiente y acordará en la misma resolución las inscripciones, depósitos, medidas o diligencias que considere conveniente para la eficacia de la fianza y conservación de los bienes del menor o persona con capacidad modificada judicialmente. 3. Practicadas todas las diligencias acordadas, el designado aceptará en acta otorgada ante el Secretario judicial la obligación de cumplir los deberes de su cargo conforme a las leyes, y éste acordará dar posesión del cargo, le conferirá las facultades establecidas en la resolución judicial que acordó su nombramiento y le entregará certificación de ésta. 4. Cuando el designado lo fuera para el cargo del tutor o administrador de los bienes, le requerirá para que presente el inventario de los bienes del afectado en el plazo de los sesenta días siguientes. Hasta que se apruebe el inventario de bienes, en su caso, la persona designada quedará a cargo del cuidado del menor o persona con capacidad modificada judicialmente y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez."
 5. El Juzgado que haya acordado la tutela o curatela remitirá testimonio al Registro Civil correspondiente tanto de la resolución dictada como del acta de la posesión del cargo, a los efectos oportunos.
-Se modifican los apartados 2, 3 y 4, con efectos desde el 3 de septiembre de 2021, por el art. 7.7 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 47. Formación de inventario.
 1. El designado al que se hubiera nombrado administrador del caudal presentará, dentro del plazo otorgado, el inventario de bienes, que contendrá la relación de los bienes del afectado, así como las escrituras, documentos y papeles de importancia que se encuentren. A continuación, el Secretario judicial fijará día y hora para su formación y citará a los interesados, a las personas afectadas si tuvieran suficiente madurez y, en todo caso, al menor si tuviere más de 12 años y al Ministerio Fiscal.
@@ -3420,22 +3184,19 @@ La sentencia que se pronuncie sobre la inclusión o exclusión de bienes en el i
 3. Si no hubiera oposición o resuelta ésta, el Secretario judicial aprobará el inventario, debiendo la persona designada proceder a su administración en los términos establecidos en la resolución judicial.
 
 ## Ficha `sub_div_155` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:29d7b8fd9a3b · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:c76481f0eff6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 48. Retribución del cargo.
 1. Una vez firme la resolución por la que se constituya la tutela o se haya dictado sentencia en el procedimiento de provisión de apoyos, si el tutor o curador solicitare la retribución a que tienen derecho, el Juez la acordará, fijando su importe y el modo de percibirla tomando en consideración la complejidad y la extensión de las funciones encomendadas y el valor y la rentabilidad de los bienes del interesado. La decisión se adoptará después de oír al solicitante, a la persona con discapacidad, al menor si tuviera suficiente madurez y, en todo caso, si fuera mayor de doce años, al Ministerio Fiscal y a cuantas personas considere oportuno. Tanto el Juez como los interesados o el Ministerio Fiscal podrán proponer las diligencias, informes periciales y pruebas que estimen oportunas.
 El auto a que se refiere este artículo se ejecutará sin perjuicio del recurso de apelación, que no producirá efectos suspensivos.
 Téngase en cuenta que esta última actualización del apartado 1 establecida por el art. 7.8 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. Si se solicitare por el tutor o curador el establecimiento de una retribución y no estuviera fijada en la resolución que hubiera efectuado su nombramiento, el Juez la acordará siempre que el patrimonio del tutelado o asistido lo permita, fijará su importe y el modo de percibirla, atendiendo al trabajo a realizar y al valor y la rentabilidad de los bienes, después de oír al solicitante, al tutelado o asistido si tuviera suficiente madurez y, en todo caso, al menor si fuera mayor de 12 años, al Ministerio Fiscal y a cuantas personas considere oportuno. Tanto el Juez como las partes o el Ministerio Fiscal podrán proponer las diligencias, informes periciales y pruebas que estimen oportunas. El auto a que se refiere este artículo se ejecutará sin perjuicio del recurso de apelación, que no producirá efectos suspensivos."
 2. El mismo procedimiento se seguirá para modificar o extinguir dicha retribución.
-Se modifica el apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 7.8 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 49. Remoción.
 1. En los casos previstos por la legislación civil aplicable, de oficio, a solicitud del Ministerio Fiscal, del tutelado, del sujeto a curatela o de otra persona interesada, se podrá acordar la remoción del tutor o del curador, previa celebración de comparecencia. En esta se oirá al tutor o curador, a las personas que puedan sustituirle en el cargo, a la persona con discapacidad, al menor si tuviere suficiente madurez y, en todo caso, si fuera mayor de doce años, y al Ministerio Fiscal.
 Si se suscitare oposición, el expediente se hará contencioso y el Secretario judicial citará a los interesados a una vista, continuando la tramitación con arreglo a lo previsto para el juicio verbal.
-Téngase en cuenta que esta última actualización del párrafo primero del apartado 1 establecida por el art. 7.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. En los casos previstos por el Código Civil, de oficio, a solicitud del Ministerio Fiscal, del tutelado, del sujeto a curatela o de otra persona interesada, se podrá acordar la remoción del tutor o del curador, previa celebración de comparecencia, en la que se oirá también al tutor o curador, a la persona que le vaya a sustituir en el cargo y al afectado si tuviere suficiente madurez y, en todo caso, al menor si tuviere más de doce años y al Ministerio Fiscal. (...)"
 2. Durante la tramitación del expediente de remoción, el Juez podrá suspender al tutor o curador en sus funciones y el Secretario judicial nombrará al tutelado o sujeto a curatela un defensor judicial.
 3. El Juez acordará lo procedente, nombrando un nuevo tutor o curador conforme a la legislación civil, debiendo remitir la correspondiente comunicación al Registro Civil.
-Se modifica el párrafo primero del apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 7.9 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 50. Excusa.
 1. Si concurriera alguna de las causas previstas por el Código Civil para excusarse del ejercicio del cargo tutelar o de la curatela, el tutor o curador deberá alegarla dentro del plazo de quince días a contar desde que tenga conocimiento del nombramiento. Si el motivo de la excusa le sobreviniere durante su ejercicio, podrá alegarlo en cualquier momento, salvo las personas jurídicas, siempre que hubiera persona de parecidas condiciones para sustituirle.
@@ -3444,33 +3205,27 @@ Artículo 50. Excusa.
 4. Admitida la excusa se procederá al nombramiento de nuevo tutor o curador, debiendo remitir, en su caso, la correspondiente comunicación al Registro Civil.
 
 ## Ficha `sub_div_156` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e4e3069c7c10 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:1b6df70f52b6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 51. Rendición de cuentas.
 1. De acuerdo con la legislación civil aplicable o con la resolución judicial correspondiente, el tutor o curador presentará, en su caso, informes sobre la situación personal del menor o persona con discapacidad, o de rendiciones de cuentas.
 2. Presentados los informes, el letrado de la Administración de Justicia los trasladará a la persona con discapacidad, al menor si tuviera suficiente madurez y, en todo caso, si fuere mayor de doce años, a aquellos que aparecieran como interesados en el expediente y al Ministerio Fiscal. Si alguno de los anteriormente mencionados lo solicitara en el plazo de diez días, se citará a todos ellos a una comparecencia, pudiéndose proponer de oficio o a instancia de parte las diligencias y pruebas que se estimen oportunas.
 También podrá ordenar el Juez de oficio, a costa del patrimonio del tutelado o asistido, una prueba pericial contable o de auditoría aun cuando nadie haya solicitado la comparecencia, si en el informe se describieran operaciones complejas o que requieran una justificación técnica.
 3. Celebrada o no la comparecencia, el juez resolverá por medio de auto sobre los informes y la rendición de cuentas.
-Téngase en cuenta que esta última actualización de los apartado 1, 2 y 3 establecida por el art. 7.10 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. Anualmente, desde la aceptación del cargo, el tutor o curador deberá presentar dentro de los veinte días siguientes de cumplirse el plazo un informe sobre la situación personal del menor o persona con capacidad modificada judicialmente y una rendición de cuentas de la administración de sus bienes, si procediera. 2. Presentados los informes, el Secretario judicial citará a comparecencia ante el Juez al titular del cargo, al tutelado o asistido si tuviera suficiente madurez y, en todo caso, al menor si tuviere más de 12 años, a aquellos que estuvieran interesados y al Ministerio Fiscal, pudiéndose proponer de oficio o a instancia de parte las diligencias y pruebas que se estimen oportunas. 3. Tras ello, hubiera o no oposición, el Juez resolverá sobre los informes anuales y la rendición de cuentas."
 4. Estas disposiciones serán de aplicación en los supuestos de rendición final de cuentas por extinción de la tutela o curatela, debiendo ser presentada, en su caso, en el plazo de tres meses desde el cese del cargo, prorrogables por el tiempo que fuere necesario si concurre justa causa. En estos casos también se oirá, si procediera, al nuevo tutor o curador y a los herederos del tutelado o asistido, en su caso.
 5. En todo caso, la aprobación judicial de las cuentas presentadas no impedirá el ejercicio de las acciones que recíprocamente puedan asistir al tutor o curador y al tutelado o sujeto a curatela o a sus causahabientes por razón de la tutela o curatela.
-Se modifican los apartados 1, 2 y 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.10 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 51 bis. Extinción de los poderes preventivos.
 1. Cualquier persona legitimada para instar el procedimiento de provisión de apoyos y el curador, si lo hubiere, podrán instar la extinción de los poderes preventivos otorgados por la persona con discapacidad, si en el apoderado concurre alguna de las causas previstas para la remoción del curador.
 2. Admitida la solicitud, se citará a la comparecencia al solicitante, al apoderado, a la persona con discapacidad que precise apoyo y al Ministerio Fiscal. Si se suscitare oposición, el expediente se hará contencioso y el letrado de la Administración de Justicia citará a los interesados a una vista, continuando la tramitación con arreglo a lo previsto en el juicio verbal.
-Téngase en cuenta que este artículo añadido por el art. 7.11 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3.
-Se añade, con efectos desde el 3 de septiembre de 2021, por el art. 7.11 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_157` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:a15ee2cf7219 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:c90c50710c46 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 52. Requerimiento y medidas de control.
 1. A instancia del Ministerio Fiscal, de la persona que precise medidas de apoyo o de cualquiera que tenga un interés legítimo, la autoridad judicial que tenga conocimiento de la existencia de un guardador de hecho podrá requerirle para que informe de la situación de la persona y bienes del menor o de la persona con discapacidad y de su actuación en relación con los mismos.
 2. El Juez podrá establecer las medidas de control y de vigilancia que estime oportunas, sin perjuicio de promover expediente para la constitución de la tutela en el caso de los menores, si procediera. Tales medidas se adoptarán, previa comparecencia, citando a la persona a quien afecte la guarda de hecho, al guardador y al Ministerio Fiscal.
 3. En los casos en que, de acuerdo con la legislación civil aplicable, el guardador de hecho de una persona con discapacidad deba solicitar autorización judicial, antes de tomar una decisión, la autoridad judicial entrevistará por sí misma a la persona con discapacidad y podrá solicitar un informe pericial para acreditar la situación de esta. También podrá citar a la comparecencia a cuantas personas considere necesario oír en función del acto cuya autorización se solicite.
-Téngase en cuenta que esta última actualización establecida por el art. 7.12 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "1. A instancia del Ministerio Fiscal, del sometido a guarda o de cualquiera que tenga un interés legítimo, el Juez que tenga conocimiento de la existencia de un guardador de hecho, podrá requerirle para que informe de la situación de la persona y bienes del menor, de la persona con capacidad modificada judicialmente o de la que hubiera de estarlo, y de su actuación en relación con los mismos. 2. El Juez podrá establecer las medidas de control y de vigilancia que estime oportunas, sin perjuicio de promover expediente para la constitución de la tutela o curatela. Tales medidas se adoptarán, previa comparecencia, citando a la persona a quien afecte la guarda de hecho, al guardador y al Ministerio Fiscal."
-Se modifican los apartados 1 y 2 y se añade el 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.12 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 53. Competencia, legitimación y postulación.
 1. El Juez de Primera Instancia del domicilio del menor será competente para conocer de la solicitud de emancipación que inste el mayor de 16 años sujeto a patria potestad, por encontrarse en alguno de los supuestos previstos en el artículo 320 del Código Civil; en concreto:
@@ -3502,7 +3257,7 @@ Artículo 57. Competencia, legitimación y postulación.
 3. Los interesados no precisarán de Abogado ni Procurador para intervenir en el expediente.
 
 ## Ficha `sub_div_158` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:146a4043b220 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:11a810cab44c · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 58. Solicitud, tramitación y resolución del expediente.
 1. El expediente se iniciará mediante solicitud por escrito del Ministerio Fiscal en la que se consignarán los datos y circunstancias de identificación de la persona con discapacidad, de sus representantes o su curador, según proceda y de los demás interesados en el asunto, así como el domicilio o los domicilios en que pueden ser citados, y los hechos y demás alegaciones que procedan.
@@ -3517,7 +3272,6 @@ Artículo 59. Ámbito de aplicación, competencia, legitimación y postulación.
 1. Se aplicarán las disposiciones de este Capítulo para la obtención de autorización judicial del consentimiento a las intromisiones legítimas en el ámbito de protección delimitado por el artículo 3 de la Ley Orgánica 1/1982, de 5 de mayo, de protección civil del derecho al honor, a la intimidad personal y familiar y a la propia imagen, cuando el Ministerio Fiscal se hubiera opuesto al consentimiento otorgado por el representante legal de un menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
 2. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
 3. Para promover este expediente está legitimado el representante legal del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, sin que sea preceptiva la intervención de Abogado ni Procurador.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 a 3, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 1 a 3, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 60. Tramitación y resolución.
@@ -3526,18 +3280,15 @@ Artículo 60. Tramitación y resolución.
 3. El Juez dictará resolución al término de la comparecencia o, si la complejidad del asunto lo justificare, dentro de los cinco días siguientes, en atención al interés superior del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
 4. Contra esta resolución cabrá recurso de apelación, con efectos suspensivos, que se resolverá con carácter preferente.
 5. Si los representantes legales del menor o de la persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica quisieran que se revocara el consentimiento otorgado judicialmente, lo pondrán en conocimiento del Juez, quien dictará resolución dejándolo sin efecto.
-Téngase en cuenta que la sustitución de las expresiones "persona con capacidad modificada judicialmente"y "persona con la capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 5, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituyen las expresiones "persona con capacidad modificada judicialmente" y "persona con la capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" de los apartados 2, 3 y 5, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_159` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:f0af01f2da72 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:7258b80acdec · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 61. Ámbito de aplicación.
 Se aplicarán las disposiciones de este Capítulo en todos los casos en que el representante legal del menor o la persona que preste apoyo a la persona con discapacidad o el administrador de un patrimonio protegido necesite autorización o aprobación judicial para la validez de actos de disposición, gravamen u otros que se refieran a sus bienes o derechos o al patrimonio protegido, salvo que hubiera establecida una tramitación específica.
-Téngase en cuenta que esta última actualización establecida por el art. 7.13 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 61. Ámbito de aplicación. Se aplicarán las disposiciones de este Capítulo en todos los casos en que, conforme al Código Civil o la Ley 41/2003, de 18 de noviembre, de protección patrimonial de las personas con discapacidad, el representante legal del menor o persona con capacidad modificada judicialmente o el administrador de un patrimonio protegido necesite autorización o aprobación judicial para la validez de actos de disposición, gravamen u otros que se refieran a sus bienes o derechos o al patrimonio protegido, salvo que hubiera establecida una tramitación específica."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.13 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 62. Competencia, legitimación y postulación.
 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia de la residencia del menor o persona con discapacidad. Si antes de la celebración de la comparecencia se produjera un cambio de la residencia habitual de la persona a que se refiera el expediente, se remitirán las actuaciones al Juzgado correspondiente en el estado en que se hallen.
@@ -3545,10 +3296,8 @@ Artículo 62. Competencia, legitimación y postulación.
 Cuando se trate de la administración de bienes o derechos determinados, con facultades concretas sobre los mismos, conferida por su transmitente a título gratuito a favor de quien no ostente la representación legal, o cuando se ejerzan separadamente la tutela o curatela de la persona y la de los bienes deberá solicitar la autorización, si fuere precisa, el administrador designado por el transmitente o el tutor de los bienes.
 Si el acto fuera respecto a los bienes del patrimonio protegido, el legitimado será su administrador.
 3. No será preceptiva la intervención de abogado ni procurador siempre que el valor del acto para el que se inste el expediente no supere los 6.000 euros. Cuando lo supere, la solicitud inicial podrá realizarse sin necesidad de ambos profesionales, sin perjuicio de que el Juez pueda ordenar la actuación de todos los interesados por medio de abogado cuando la complejidad de la operación así lo requiera o comparezcan sujetos con intereses enfrentados.
-Téngase en cuenta que esta última actualización establecida por el art. 7.14 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 62. Competencia, legitimación y postulación. 1. Será competente para el conocimiento de este expediente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con capacidad modificada judicialmente. 2. Podrán promover este expediente quienes ostenten la representación legal del menor o persona con capacidad modificada judicialmente a los fines de realizar el acto jurídico de que se trate, el curador o el defensor judicial en su caso, así como el constituido en tutela o curatela, si no le hubiese sido prohibido. Cuando se trate de la administración de bienes o derechos determinados, con facultades concretas sobre los mismos, conferida por su transmitente a título gratuito a favor de quien no ostente la representación legal de un menor o persona con capacidad modificada judicialmente, o cuando se ejerzan separadamente la tutela de la persona y la de los bienes deberá solicitar la autorización, si fuere precisa, el administrador designado por el transmitente o el tutor de los bienes. Si el acto fuera respecto a los bienes del patrimonio protegido, el legitimado será su administrador. 3. No será preceptiva la intervención de Abogado ni Procurador siempre que el valor del acto para el que se inste el expediente no supere los 6.000 euros, siendo necesaria su actuación en otro caso."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.14 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 63. Solicitud.
 1. En la solicitud deberá expresarse el motivo del acto o negocio de que se trate, y se razonará la necesidad, utilidad o conveniencia del mismo; se identificará con precisión el bien o derecho a que se refiera; y se expondrá, en su caso, la finalidad a que deba aplicarse la suma que se obtenga.
@@ -3557,24 +3306,19 @@ Con la petición que se deduzca se presentarán los documentos y antecedentes ne
 3. Si la solicitud fuera para la realización de un acto de disposición podrá también incluirse en la solicitud la petición de que la autorización se extienda a la celebración de venta directa, sin necesidad de subasta ni intervención de persona o entidad especializada. En este caso, deberá acompañarse de dictamen pericial de valoración del precio de mercado del bien o derecho de que se trate y especificarse las demás condiciones del acto de disposición que se pretenda realizar.
 
 ## Ficha `sub_div_160` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:8fd73ced6e6a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:ce18268fbded · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 64. Tramitación.
 1. Admitida a trámite la solicitud por el letrado de la Administración de Justicia, este citará a comparecencia al Ministerio Fiscal, así como a todas las personas que, según los distintos casos, exijan las leyes y, en todo caso, a la persona con discapacidad y al menor que tenga suficiente madurez y, en todo caso, cuando sea mayor de doce años.
 2. Cuando proceda dictamen pericial, se acordará de oficio o a instancia de parte, y se emitirá antes de celebrarse la comparecencia, debiendo citarse a ella al perito o peritos que lo hubiesen emitido, si así se acordara, para responder a las cuestiones que le planteen tanto los intervinientes como el Juez.
-Téngase en cuenta que esta última actualización establecida por el art. 7.15 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 64. Tramitación. 1. Admitida a trámite la solicitud por el Secretario judicial, éste citará a comparecencia al Ministerio Fiscal, así como a todas las personas que, según los distintos casos, exijan las leyes y, en todo caso, al afectado que tuviera suficiente madurez y al menor mayor de 12 años. 2. Cuando proceda dictamen pericial se emitirá antes de celebrarse la comparecencia, debiendo citarse a ella al perito o peritos que lo hubiesen emitido, si así se acordara, para responder a las cuestiones que le planteen tanto los intervinientes como el Juez."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.15 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 65. Resolución.
 1. El Juez, teniendo en cuenta la justificación ofrecida y valorando su conveniencia a los intereses del menor o persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, resolverá concediendo o denegando la autorización o aprobación solicitada.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. (Suprimido).
-Téngase en cuenta que el apartado 2 queda suprimido por el art. 7.16 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, a partir del 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "2. La autorización para la venta de bienes o derechos se concederá bajo la condición de efectuarse en pública subasta previo dictamen pericial de valoración de los mismos, salvo que se hubiera instado la autorización por venta directa o por persona o entidad especializada, sin necesidad de subasta y el Juez así lo autorice. Se exceptúa el caso de que se trate de acciones, obligaciones u otros títulos admitidos a negociación en mercado secundario, en que se acordará que se enajenen con arreglo a las leyes que rigen estos mercados."
 3. En el caso de autorización solicitada para transigir, si fuera concedida por el Juez, determinará la expedición de testimonio que se entregará al solicitante para el uso que corresponda.
 4. Si se autorizare la realización de algún acto de gravamen sobre bienes o derechos que pertenezcan al menor o persona con discapacidad o la extinción de derechos reales a ellos pertenecientes, se ordenará seguir las mismas formalidades establecidas para la venta, con exclusión de la subasta.
-Téngase en cuenta que esta última actualización del apartado 4 establecida por el art. 7.16 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "4. Si se autorizare la realización de algún acto de gravamen sobre bienes o derechos que pertenezcan al menor o persona con capacidad modificada judicialmente, o la extinción de derechos reales a ellos pertenecientes, se ordenará seguir las mismas formalidades establecidas para la venta, con exclusión de la subasta."
 5. La resolución será recurrible en apelación con efectos suspensivos.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, se suprime el apartado 2 y se modifica el apartado 4, con efectos desde el 3 de septiembre de 2021, por el art. 7.16 y 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
@@ -3585,7 +3329,7 @@ Artículo 67. Ámbito de aplicación.
 Se aplicarán las normas de este Capítulo a las actuaciones judiciales previstas en el Título VIII del Libro I del Código Civil relativas a la desaparición y a las declaraciones de ausencia y fallecimiento de una persona.
 
 ## Ficha `sub_div_161` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:603079b64990 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:92c4a9af96dd · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 68. Competencia, legitimación y postulación.
 1. En la declaración de ausencia y fallecimiento, será competente el Juzgado de Primera Instancia del último domicilio de la persona de cuya declaración de ausencia o fallecimiento se trate, o, en su defecto, el de su última residencia.
@@ -3601,10 +3345,8 @@ Artículo 69. Defensor judicial en caso de desaparición.
 Artículo 70. Declaración de ausencia.
 1. La declaración de ausencia legal a que se refieren los artículos 182 a 184 del Código Civil, con el consiguiente nombramiento de representante del ausente, se instará por parte interesada o por el Ministerio Fiscal, aportando las pruebas precisas que acrediten la concurrencia en el caso de cuantos requisitos exige el mencionado Código para tal declaración.
 2. El letrado o letrada de la Administración de Justicia admitirá la solicitud y señalará día y hora para la comparecencia, que tendrá lugar en el plazo máximo de un mes, a la que citará al solicitante y al Ministerio fiscal, así como a los parientes indicados en la solicitud inicial y a quienes consten en el expediente como interesados, y ordenará publicar dos veces la resolución de admisión mediante edictos, con intervalo mínimo de ocho días, en la forma establecida en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil, en el Tablón Judicial Edictal Único y en el tablón del Ayuntamiento de la localidad en la que el ausente hubiere tenido su último domicilio. En el edicto se hará constar que podrá intervenir en la comparecencia cualquiera que pudiera tener interés en la declaración de ausencia.
-Téngase en cuenta que esta actualización del apartado 2, establecida por la disposición final 4.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4, entra en vigor el 20 de marzo de 2024, según determina su disposición final 4.1. Redacción anterior: "2. El Secretario judicial admitirá la solicitud y señalará día y hora para la comparecencia, que tendrá lugar en el plazo máximo de un mes, a la que citará al solicitante y al Ministerio Fiscal, así como a los parientes indicados en la solicitud inicial y a quienes consten en el expediente como interesados, y ordenará publicar dos veces la resolución de admisión mediante edictos, con intervalo mínimo de ocho días, en la forma establecida en la Ley de Enjuiciamiento Civil, en el «Boletín Oficial del Estado» y en el tablón del Ayuntamiento de la localidad en la que el ausente hubiere tenido su último domicilio. En el edicto se hará constar que podrá intervenir en la comparecencia cualquiera que pudiera tener interés en la declaración de ausencia."
 3. En estos expedientes, el Secretario judicial podrá adoptar de oficio o a instancia de interesado, con intervención del Ministerio Fiscal, cuantas medidas de averiguación e investigación considere procedentes, así como todas las de protección que juzgue útiles al desaparecido o ausente.
 4. Si en la comparecencia se propusiere la práctica de algún medio probatorio o actuación útil para la averiguación del paradero de la persona de que se trate en el expediente, el Secretario judicial podrá acordar su práctica posterior a la comparecencia.
-Se modifica el apartado 2 por la disposición final 4.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_162` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:cb153e7468e4 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -3646,7 +3388,7 @@ Artículo 78. Ámbito de aplicación y competencia.
 2. Será competente para conocer de estos expedientes el Juez de Primera Instancia de la localidad donde haya de realizarse la extracción o el trasplante, a elección del solicitante.
 
 ## Ficha `sub_div_163` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:edd56706bb00 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:0f4fc3b0a1a6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 79. Solicitud y tramitación del expediente.
 1. El expediente se iniciará mediante solicitud del donante o comunicación del Director del Centro sanitario en que vaya a efectuarse la extracción o persona en quien delegue, que expresará las circunstancias personales y familiares del donante, el objeto de la donación, el centro sanitario en que ha de efectuarse la extracción, la identidad del médico responsable del trasplante o extracción o en el que se delegue y se acompañará el certificado médico sobre la salud mental y física del donante, emitido de conformidad con lo dispuesto en la normativa correspondiente.
@@ -3668,10 +3410,9 @@ b) Que exista un principio de prueba de los hechos sobre los que se interesa la 
 c) Que de los hechos sobre los que se interesa la información no resulte perjuicio para una persona cierta y determinada.
 d) Que los hechos sobre los que se interesa la información no sean objeto de un procedimiento judicial en trámite.
 e) Que no exista otro procedimiento judicial legalmente indicado para la demostración de los hechos sobre los que se interesa la información.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3
 
 ## Ficha `sub_div_164` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:64e830b075d6 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:bdbf74acc569 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 80 ter. Competencia, legitimación y postulación.
 1. Será competente para conocer de este expediente el Juzgado de Primera Instancia del lugar donde acaecieron los hechos a los que se refiere la declaración judicial interesada y, si fueran varios lugares, el de cualquiera de ellos a elección del solicitante.
@@ -3680,7 +3421,6 @@ En su defecto, será competente el Juzgado de Primera Instancia que corresponda 
 Asimismo, ostenta legitimación activa el Ministerio Fiscal, quien actuará de oficio o a solicitud de cualquier persona.
 3. No es preceptiva la defensa de Letrado ni la representación por Procurador para la promoción e intervención en este expediente. En la Oficina Judicial existirán, a disposición de los interesados, impresos normalizados para formular la solicitud.
 4. El Ministerio Fiscal será siempre parte en este expediente.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3
 
 Artículo 80 quater. Tramitación y resolución.
 1. El expediente se iniciará a solicitud de la persona interesada o del Ministerio Fiscal. La solicitud expresará con claridad el contenido de la declaración judicial que se interesa y contendrá un relato de las circunstancias relevantes a los efectos de la solicitud, el principio de prueba y la identificación de las personas que puedan estar interesadas.
@@ -3694,12 +3434,10 @@ Si accediere a la solicitud, el Juez realizará en la parte dispositiva del auto
 6. En cualquier momento durante la tramitación del expediente, los interesados o afectados por los hechos objeto del mismo podrán formular su oposición a la emisión de la declaración judicial interesada.
 En tal caso, si estimare justificada la oposición, el Juez acordará por auto el sobreseimiento del expediente, con reserva a las partes de su derecho a ejercitar la acción correspondiente.
 Si el Juez no estimare justificada la oposición, mandará por auto la continuación del expediente hasta su resolución.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3 Redactado el apartado 2 conforme a la corrección de errores publicada en el BOE núm. 32, de 7 de febrero de 2023. Ref. BOE-A-2023-3123
 
 Artículo 80 quinquies. Recursos.
 1. Las resoluciones interlocutorias dictadas durante la tramitación del expediente son susceptibles de recurso de reposición, en los términos previstos en la Ley de Enjuiciamiento Civil.
 2. La resolución definitiva dictada según lo previsto en los apartados segundo, quinto o sexto del artículo anterior es susceptible de recurso de apelación, en los términos previstos en la Ley de Enjuiciamiento Civil.
-Se añade por la disposición final 3 de la Ley 20/2022, de 19 de octubre. Ref. BOE-A-2022-17099#df-3
 
 Artículo 81. Competencia, legitimación y postulación.
 1. El Juez de Primera Instancia del domicilio o, en su defecto, de la residencia de cualquiera de los contrayentes será competente para conocer de la solicitud de dispensa de los impedimentos de muerte dolosa del cónyuge o persona con la que hubiera estado unida por análoga relación de afectividad a la conyugal y de parentesco para contraer matrimonio del grado tercero entre colaterales, previstos en el artículo 48 del Código Civil.
@@ -3710,7 +3448,7 @@ Artículo 82. Solicitud.
 El expediente se iniciará mediante solicitud dirigida al Juzgado que expresará los motivos de índole particular, familiar o social en la que se basa, y a la que se acompañarán los documentos y antecedentes necesarios que acrediten la concurrencia de la justa causa exigida por el Código Civil para que proceda la dispensa y, en su caso, la proposición de prueba, cuya práctica se acordará por el Juez. Si se tratara del impedimento de parentesco, en la solicitud se expresará, con claridad el árbol genealógico de los contrayentes.
 
 ## Ficha `sub_div_165` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:c4de803e47cb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:4cf9d7a5d944 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 83. Tramitación y resolución.
 1. Admitida a trámite por el Secretario judicial la solicitud, citará a la comparecencia a los contrayentes y a aquellos que pudieran estar interesados, quienes serán oídos. Para la dispensa del impedimento de muerte dolosa del cónyuge anterior deberá citarse, además, al Ministerio Fiscal. En la comparecencia se practicarán las pruebas que hubieren sido propuestas y acordadas.
@@ -3721,7 +3459,6 @@ En el caso de concesión de la dispensa para el matrimonio, el Secretario judici
 
 Artículo 85. Tramitación.
 1. En los expedientes a que se refiere este Capítulo, una vez admitida la solicitud por el Secretario judicial, éste citará a la comparecencia al solicitante, al Ministerio Fiscal, a los progenitores, guardadores o tutores cuando proceda, a la persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica, en su caso o al menor si tuviere suficiente madurez y, en todo caso, si fuere mayor de 12 años. Si el titular de la patria potestad fuese un menor no emancipado, se citará también a sus progenitores y, a falta de éstos, a su tutor. Se podrá también acordar la citación de otros interesados.
-Téngase en cuenta que la sustitución de la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2. El Juez podrá acordar, de oficio o a instancia del solicitante, de los demás interesados o del Ministerio Fiscal, la práctica durante la comparecencia de las diligencias que considere oportunas. Si estas actuaciones tuvieran lugar después de la comparecencia, se dará traslado del acta correspondiente a los interesados para que puedan efectuar alegaciones en el plazo de cinco días.
 3. No será preceptiva la intervención de Abogado ni de Procurador para promover y actuar en estos expedientes.
 Se sustituye la expresión "persona con capacidad modificada judicialmente" por "persona con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 1, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.1 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
@@ -3742,30 +3479,24 @@ e) Para la adopción de las medidas necesarias para asegurar y proteger los bien
 a) Si el ejercicio conjunto de la patria potestad por los progenitores o la atribución de la guarda y custodia de los hijos hubiera sido establecido por resolución judicial, así como cuando estuvieran sujetos a tutela.
 b) Cuando la medida de apoyo de la persona con discapacidad hubiera sido provista judicialmente.
 3. Las medidas a que se refiere este Capítulo se adoptarán de oficio o a instancia del propio menor o persona con discapacidad, de cualquier pariente o del Ministerio Fiscal. Cuando se soliciten respecto de una persona con discapacidad, podrán adoptarse asimismo a instancia de cualquier interesado.
-Téngase en cuenta que esta última actualización establecida por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 ## Ficha `sub_div_166` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e5c88b0c1c41 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:3308c7f544db · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 87. Ámbito de aplicación, competencia y legitimación. 1. Se aplicarán las disposiciones de esta Sección para adoptar medidas en relación al ejercicio inadecuado de la potestad de guarda de menores o personas con capacidad modificada judicialmente o a la administración de sus bienes en los casos a que se refieren los artículos 158, 164, 165, 167 y 216 del Código Civil. Y en concreto: a) Para la adopción de las medidas de protección de los menores y de las personas con capacidad modificada judicialmente establecidas en el artículo 158 del Código Civil. b) Para el nombramiento de un administrador judicial para la administración de los bienes adquiridos por el hijo por sucesión en la que el padre, la madre o ambos hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, y no se hubiera designado por el causante persona para ello, ni pudiera tampoco desempeñar dicha función el otro progenitor. c) Para atribuir a los progenitores que carecieren de medios la parte de los frutos que en equidad proceda de los bienes adquiridos por el hijo por título gratuito cuando el disponente hubiere ordenado de manera expresa que no fueran para los mismos, así como de los adquiridos por sucesión en que el padre, la madre o ambos hubieran sido justamente desheredados o no hubieran podido heredar por causa de indignidad, y de aquellos donados o dejados a los hijos especialmente para su educación o carrera. d) Para la adopción de las medidas necesarias para asegurar y proteger los bienes de los hijos, exigir caución o fianza para continuar los progenitores con su administración o incluso nombrar un Administrador cuando la administración de los progenitores ponga en peligro el patrimonio del hijo. 2. Será competente el Juzgado de Primera Instancia del domicilio o, en su defecto, de la residencia del menor o persona con capacidad modificada judicialmente. No obstante, si el ejercicio conjunto de la patria potestad por los progenitores o la atribución de la guarda y custodia de los hijos hubiera sido establecido por resolución judicial, así como cuando estuvieran sujetos a tutela será competente para conocer del expediente el Juzgado de Primera Instancia que hubiera conocido del inicial. 3. Las medidas a que se refiere este Capítulo se adoptarán de oficio o a instancia del propio afectado, de cualquier pariente o del Ministerio Fiscal. Cuando se soliciten respecto de una persona con capacidad modificada judicialmente, podrán adoptarse asimismo a instancia de cualquier interesado."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 88. Resolución.
 Si el Juez estimare procedente la adopción de medidas, resolverá lo que corresponda designando persona o institución que, en su caso, haya de encargarse de la custodia del menor o del apoyo a la persona con discapacidad, adoptará las medidas procedentes en el caso conforme a lo establecido en la legislación civil aplicable y podrá nombrar, si procediere, un defensor judicial.
-Téngase en cuenta que esta última actualización establecida por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 88. Resolución. Si el Juez estimare procedente la adopción de medidas, resolverá lo que corresponda designando persona o institución que, en su caso, haya de encargarse de la custodia del menor o persona con capacidad modificada judicialmente, adoptará las medidas procedentes en el caso conforme a lo establecido en los artículos 158 y 167 del Código Civil, y podrá nombrar, si procediere, un defensor judicial o un administrador."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 89. Actuación en casos de tutela y curatela.
 En los casos de tutela del menor o curatela de la persona con discapacidad, el Juez que haya conocido del expediente remitirá testimonio de la resolución definitiva al que hubiese conocido del nombramiento de tutor o del curador, respectivamente, cuando sea uno distinto.
-Téngase en cuenta que esta última actualización establecida por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "
 
 Artículo 89. Actuación en casos de tutela. En los casos de tutela del menor o persona con capacidad modificada judicialmente, el Juez que haya conocido del expediente remitirá testimonio de la resolución definitiva al que hubiese conocido del nombramiento de tutor."
-Se modifica, con efectos desde el 3 de septiembre de 2021, por el art. 7.17 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_167` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:ce7a678629db · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:b892d5956d90 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 90. Ámbito de aplicación, competencia, postulación y tramitación.
 1. Se seguirán los trámites regulados en las normas comunes de esta Ley cuando los cónyuges, individual o conjuntamente, soliciten la intervención o autorización judicial para:
@@ -3779,7 +3510,6 @@ e) Realizar actos de disposición sobre inmuebles, establecimientos mercantiles,
 No será preceptiva la intervención de Abogado ni de Procurador para promover y actuar en estos expedientes, salvo que la intervención judicial fuera para la realización de un acto de carácter patrimonial con un valor superior a 6.000 euros, en cuyo caso será necesario.
 4. El Juez oirá en la comparecencia al solicitante, al cónyuge no solicitante, en su caso, y a los demás interesados, sin perjuicio de la práctica de las demás diligencias de prueba que estime pertinentes.
 5. En estos expedientes se dará audiencia al Ministerio Fiscal cuando estén comprometidos los intereses de los menores o personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 5, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 Se sustituye la expresión "personas con capacidad modificada judicialmente" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 5, con efectos desde el 3 de septiembre de 2021, por el art. 7.20.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 91. Ámbito de aplicación, competencia, postulación y tramitación.
@@ -3801,29 +3531,25 @@ c) Para la aprobación de la partición realizada por el contador-partidor cuand
 3. La tramitación y decisión de estos expedientes, que se ajustará a las normas comunes de esta Ley y a lo dispuesto en el Código Civil, corresponderá al Secretario judicial del Juzgado de Primera Instancia del último domicilio o residencia habitual del causante, o de donde estuviere la mayor parte de su patrimonio, con independencia de su naturaleza de conformidad con la ley aplicable, o el del lugar en que hubiera fallecido, siempre que estuvieran en España, a elección del solicitante. En defecto de todos ellos, será competente el Juzgado de Primera Instancia del lugar del domicilio del solicitante.
 
 ## Ficha `sub_div_168` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:9467876a9feb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:26d0e8877b63 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 93. Ámbito de aplicación.
 1. Se aplicarán las disposiciones de este Capítulo en todos los casos en que, conforme a la ley, la validez de la aceptación o repudiación de la herencia necesite autorización o aprobación judicial.
 2. En todo caso, precisarán autorización judicial:
 a) Los progenitores que ejerzan la patria potestad para repudiar la herencia o legados en nombre de sus hijos menores de 16 años, o si aun siendo mayores de esa edad, sin llegar a la mayoría, no prestaren su consentimiento.
 b) Los tutores, los curadores representativos y, en su caso, los defensores judiciales, para aceptar sin beneficio de inventario cualquier herencia o legado o para repudiar los mismos.
-Téngase en cuenta que esta última actualización de la letra b) del apartado 2 establecida por el art. 7.18 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, entra en vigor el 3 de septiembre de 2021, según determina su disposición final 3. Redacción anterior: "b) Los tutores, y en su caso, los defensores judiciales, para aceptar sin beneficio de inventario cualquier herencia o legado o para repudiar los mismos."
 c) Los acreedores del heredero que hubiere repudiado la herencia a la que hubiere sido llamado en perjuicio de aquellos, para aceptar la herencia en su nombre.
 3. Asimismo, será necesaria la aprobación judicial para la eficacia de la repudiación de la herencia realizada por los legítimos representantes de las asociaciones, corporaciones y fundaciones capaces de adquirir.
-Se modifica la letra b) del apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.18 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 94. Competencia, legitimación y postulación.
 1. Será competente para conocer de estos expedientes, cuya tramitación se ajustará a las normas comunes de esta ley, el Juzgado de Primera Instancia del último domicilio o, en su defecto, de la última residencia del causante y, si lo hubiere tenido en país extranjero, el del lugar de su último domicilio en España o donde estuviere la mayor parte de sus bienes, a elección del solicitante.
 Cuando sea llamado a la herencia un menor o persona con medidas judiciales de apoyo de personas con discapacidad, será competente para su conocimiento el Juzgado de Primera Instancia del lugar en que estos residan.
-Téngase en cuenta que este apartado 1, modificado por la disposición final 24 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-24, entra en vigor el 3 de abril de 2025 según establece su disposición final 38.1. Redacción anterior: "1. Será competente para conocer de estos expedientes, cuya tramitación se ajustará a las normas comunes de esta Ley, el Juzgado de Primera Instancia del último domicilio o, en su defecto, de la última residencia del causante y, si lo hubiere tenido en país extranjero, el del lugar de su último domicilio en España o donde estuviere la mayor parte de sus bienes, a elección del solicitante."
 2. Podrán promover este expediente los llamados a la herencia y los acreedores del heredero que hubiera repudiado la herencia.
 Si los llamados fueran menores, podrán promoverlo quienes ostenten su representación y, en su defecto, el Ministerio Fiscal.
 Si se tratara de personas con discapacidad provistas de medidas de apoyo representativo para este tipo de actos podrán promoverlo los que ejerzan el apoyo.
 Asimismo, podrá promoverlo el defensor judicial si no se le hubiera dado la autorización en el nombramiento.
 3. Será necesaria la intervención del Ministerio Fiscal en los casos establecidos en las letras a) y b) del apartado 2 del artículo 93.
 4. Para la actuación en estos expedientes no será preceptiva la intervención de Abogado ni Procurador cuando la cuantía del haber hereditario sea inferior a 6.000 euros.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por la disposición final 24 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-24 Se modifica el apartado 2, con efectos desde el 3 de septiembre de 2021, por el art. 7.19 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 Artículo 95. Resolución.
 1. El Juez, teniendo en cuenta la justificación ofrecida y valorando su conveniencia a los intereses de los llamados a la herencia, resolverá concediendo o denegando la autorización o aprobación solicitada.
@@ -4007,7 +3733,7 @@ Artículo 126. Competencia, legitimación y postulación.
 3. En la tramitación de estos expedientes será preceptiva la intervención de Abogado y Procurador.
 
 ## Ficha `sub_div_173` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:e6f0590b45b7 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:9dd05ee41b1a · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 127. Tramitación.
 1. El expediente se iniciará mediante escrito en que se hará constar la concurrencia de los requisitos exigidos legalmente para proceder a la disolución judicial de la sociedad, acompañando los documentos en que se apoye la solicitud.
@@ -4044,10 +3770,8 @@ Artículo 133. Competencia, legitimación y postulación.
 Artículo 134. Denuncia del hecho en el caso de valores admitidos a negociación en mercados secundarios oficiales.
 1. Podrá el legitimado según el artículo anterior, si su valor estuviere admitido a negociación en alguna Bolsa u otro mercado secundario oficial, dirigirse a la Sociedad Rectora del mercado secundario oficial correspondiente al domicilio de la entidad emisora para denunciar el robo, hurto, destrucción o extravío del título.
 2. La Sociedad Rectora del mercado secundario oficial correspondiente lo comunicará a las restantes Sociedades Rectoras, que lo publicarán en el tablón de anuncios para impedir la transmisión del título o títulos afectados. Igualmente, se publicará la denuncia en el Tablón Judicial Edictal Único y, si lo solicitara el denunciante, en un periódico de gran circulación a su elección.
-Téngase en cuenta que esta actualización del apartado 2, establecida por la disposición final 4.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4, entra en vigor el 20 de marzo de 2024, según determina su disposición final 4.1. Redacción anterior: "2. La Sociedad Rectora del mercado secundario oficial correspondiente lo comunicará a las restantes Sociedades Rectoras, que lo publicarán en el tablón de anuncios para impedir la transmisión del título o títulos afectados. Igualmente, se publicará la denuncia en el «Boletín Oficial del Estado» y, si lo solicitara el denunciante, en un periódico de gran circulación a su elección."
 3. El denunciante deberá solicitar la iniciación del expediente regulado en este Capítulo en el plazo máximo de nueve días a contar desde la formalización de la denuncia.
 4. Si no se notificase a la Sociedad Rectora del mercado secundario oficial la incoación del expediente, levantará la interdicción de los valores, lo comunicará a las Sociedades Rectoras de las restantes Bolsas o mercados oficiales y lo hará público mediante su fijación en el tablón de anuncios.
-Se modifica el apartado 2 por la disposición final 4.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-4 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_174` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:5c95966d827d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
@@ -4080,14 +3804,13 @@ Artículo 138. Tramitación.
 4. Aceptado el cargo, se le proveerá del consiguiente nombramiento, debiendo emitir el dictamen en el plazo de treinta días, el cual se incorporará al expediente, dándose por finalizado el mismo.
 
 ## Ficha `sub_div_175` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:192e8a944906 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
+<!-- hash:4a680ff9944d · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T22:52:14.611432 -->
 
 Artículo 139. Procedencia de la conciliación.
 1. Se podrá intentar la conciliación con arreglo a las previsiones de este Título para alcanzar un acuerdo con el fin de evitar un pleito.
 La utilización de este expediente para finalidades distintas de la prevista en el párrafo anterior y que suponga un manifiesto abuso de derecho o entrañe fraude de ley o procesal tendrá como consecuencia la inadmisión de plano de la petición.
 2. No se admitirán a trámite las peticiones de conciliación que se formulen en relación con:
 1.º Los juicios en que estén interesados los menores y las personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica.
-Téngase en cuenta que la sustitución de la expresión "personas con capacidad modificada judicialmente para la libre administración de sus bienes" por "personas con discapacidad con medidas de apoyo para el ejercicio de su capacidad jurídica" del apartado 2.1, por el art. 7.20.4 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3, produce efectos a partir del 3 de septiembre de 2021, según determina su disposición final 3.
 2.º Los juicios en que estén interesados el Estado, las Comunidades Autónomas y las demás Administraciones públicas, Corporaciones o Instituciones de igual naturaleza.
 3.º El proceso de reclamación de responsabilidad civil contra Jueces y Magistrados.
 4.º En general, los que se promuevan sobre materias no susceptibles de transacción ni compromiso.

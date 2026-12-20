@@ -186,7 +186,7 @@ Artículo 158
 2. Con el fin de corregir desequilibrios económicos interterritoriales y hacer efectivo el principio de solidaridad, se constituirá un Fondo de Compensación con destino a gastos de inversión, cuyos recursos serán distribuidos por las Cortes Generales entre las Comunidades Autónomas y provincias, en su caso.
 
 ## Ficha `sub_div_006` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:8f41eb9cb6a1 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:9fef68007d2f · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 1.
 1. Los Municipios son entidades básicas de la organización territorial del Estado y cauces inmediatos de participación ciudadana en los asuntos públicos, que institucionalizan y gestionan con autonomía los intereses propios de las correspondientes colectividades.
@@ -195,7 +195,6 @@ Artículo 1.
 Artículo 2.
 1. Para la efectividad de la autonomía garantizada constitucionalmente a las entidades locales, la legislación del Estado y la de las Comunidades Autónomas, reguladora de los distintos sectores de acción pública, según la distribución constitucional de competencias, deberá asegurar a los Municipios, las Provincias y las Islas su derecho a intervenir en cuantos asuntos afecten directamente al círculo de sus intereses, atribuyéndoles las competencias que proceda en atención a las características de la actividad pública de que se trate y a la capacidad de gestión de la Entidad Local, de conformidad con los principios de descentralización, proximidad, eficacia y eficiencia, y con estricta sujeción a la normativa de estabilidad presupuestaria y sostenibilidad financiera.
 2. Las Leyes básicas del Estado previstas constitucionalmente deberán determinar las competencias que ellas mismas atribuyan o que, en todo caso, deban corresponder a los entes locales en las materias que regulen.
-Se modifica el apartado 1 por el art. 1.1 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se declara que no es inconstitucional el apartado 2, interpretado en los términos del fundamento jurídico 3, por Sentencia del TC 214/1989, de 21 de diciembre. Ref. BOE-T-1990-624.
 
 Artículo 3.
 1. Son Entidades Locales territoriales:
@@ -206,7 +205,6 @@ c) La Isla en los archipiélagos balear y canario.
 a) Las Comarcas u otras entidades que agrupen varios Municipios, instituidas por las Comunidades Autónomas de conformidad con esta Ley y los correspondientes Estatutos de Autonomía.
 b) Las Áreas Metropolitanas.
 c) Las Mancomunidades de Municipios.
-Se modifica el apartado 2 por el art. 1.2 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Téngase en cuenta lo previsto en las disposiciones transitorias 4 y 5 de la citada Ley, sobre disolución de entidades de ámbito territorial inferior al Municipio y las que estén en constitución.
 
 Artículo 4.
 1. En su calidad de Administraciones públicas de carácter territorial, y dentro de la esfera de sus competencias, corresponden en todo caso a los municipios, las provincias y las islas:
@@ -220,18 +218,16 @@ g) La potestad de revisión de oficio de sus actos y acuerdos.
 h) Las prelaciones y preferencias y demás prerrogativas reconocidas a la Hacienda Pública para los créditos de la misma, sin perjuicio de las que correspondan a las Haciendas del Estado y de las comunidades autónomas; así como la inembargabilidad de sus bienes y derechos en los términos previstos en las leyes.
 2. Lo dispuesto en el número precedente podrá ser de aplicación a las entidades territoriales de ámbito inferior al municipal y, asimismo, a las comarcas, áreas metropolitanas y demás entidades locales, debiendo las leyes de las comunidades autónomas concretar cuáles de aquellas potestades serán de aplicación, excepto en el supuesto de las mancomunidades, que se rigen por lo dispuesto en el apartado siguiente.
 3. Corresponden a las mancomunidades de municipios, para la prestación de los servicios o la ejecución de las obras de su competencia, las potestades señaladas en el apartado 1 de este artículo que determinen sus Estatutos. En defecto de previsión estatutaria, les corresponderán todas las potestades enumeradas en dicho apartado, siempre que sean precisas para el cumplimiento de su finalidad, y de acuerdo con la legislación aplicable a cada una de dichas potestades, en ambos casos.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se declara la inconstitucionalidad y nulidad del inciso destacado del apartado 2 por Sentencia del TC 214/1989, de 21 de diciembre.Ref. BOE-T-1990-624
 
 Artículo 5.
 Para el cumplimiento de sus fines y en el ámbito de sus respectivas competencias, las Entidades locales, de acuerdo con la Constitución y las leyes, tendrán plena capacidad jurídica para adquirir, poseer, reivindicar, permutar, gravar o enajenar toda clase de bienes, celebrar contratos, establecer y explotar obras o servicios públicos, obligarse, interponer los recursos establecidos y ejercitar las acciones previstas en las leyes.
-Se modifica por el art. 1.1 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932 Se declara la inconstitucionalidad y nulidad si se interpreta en el sentido del fundamento jurídico 5 de la Sentencia del TC 214/1989, de 21 de diciembre. Ref. BOE-T-1990-624 Y por conexión todas las remisiones al mismo contenidas en la presente Ley.
 
 Artículo 6.
 1. Las entidades locales sirven con objetividad los intereses públicos que les están encomendados y actúan de acuerdo con los principios de eficacia, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.
 2. Los Tribunales ejercen el control de legalidad de los acuerdos y actos de las entidades locales.
 
 ## Ficha `sub_div_007` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:fa004ce912f5 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:69661587d2ad · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 7.
 1. Las competencias de las Entidades Locales son propias o atribuidas por delegación.
@@ -240,7 +236,6 @@ Artículo 7.
 Las competencias delegadas se ejercen en los términos establecidos en la disposición o en el acuerdo de delegación, según corresponda, con sujeción a las reglas establecidas en el artículo 27, y preverán técnicas de dirección y control de oportunidad y eficiencia.
 4. Las Entidades Locales solo podrán ejercer competencias distintas de las propias y de las atribuidas por delegación cuando no se ponga en riesgo la sostenibilidad financiera del conjunto de la Hacienda municipal, de acuerdo con los requerimientos de la legislación de estabilidad presupuestaria y sostenibilidad financiera y no se incurra en un supuesto de ejecución simultánea del mismo servicio público con otra Administración Pública. A estos efectos, serán necesarios y vinculantes los informes previos de la Administración competente por razón de materia, en el que se señale la inexistencia de duplicidades, y de la Administración que tenga atribuida la tutela financiera sobre la sostenibilidad financiera de las nuevas competencias.
 En todo caso, el ejercicio de estas competencias deberá realizarse en los términos previstos en la legislación del Estado y de las Comunidades Autónomas.
-Se modifica por el art. 1.3 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.
 
 Artículo 8.
 Sin perjuicio de lo dispuesto en el artículo anterior, las Provincias y las islas podrán realizar la gestión ordinaria de servicios propios de la Administración autonómica, de conformidad con los Estatutos de Autonomía y la legislación de las Comunidades Autónomas.
@@ -253,7 +248,6 @@ Artículo 10.
 2. Procederá la coordinación de las competencias de las Entidades Locales entre sí y, especialmente, con las de las restantes Administraciones públicas, cuando las actividades o los servicios locales trasciendan el interés propio de las correspondientes Entidades, incidan o condicionen relevantemente los de dichas Administraciones o sean concurrentes o complementarios de los de éstas.
 3. En especial, la coordinación de las Entidades Locales tendrá por objeto asegurar el cumplimiento de la legislación de estabilidad presupuestaria y sostenibilidad financiera.
 4. Las funciones de coordinación serán compatibles con la autonomía de las Entidades Locales.
-Se modifica el apartado 3 y se añade el 4 por el art. 1.4 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.
 
 Artículo 11.
 1. El Municipio es la entidad local básica de la organización territorial del Estado. Tiene personalidad jurídica y plena capacidad para el cumplimiento de sus fines.
@@ -262,7 +256,6 @@ Artículo 11.
 Artículo 12.
 1. El término municipal es el territorio en que el ayuntamiento ejerce sus competencias.
 2. Cada municipio pertenecerá a una sola provincia.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica por el art. único.1 de la Ley 4/1996, de 10 de enero. Ref. BOE-A-1996-753
 
 ## Ficha `sub_div_008` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
 <!-- hash:88d4c41e129e · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
@@ -317,7 +310,7 @@ f) El nuevo municipio aprobará un nuevo presupuesto para el ejercicio presupues
 Se modifica el apartado 2 por el art. 128.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40 Téngase en cuenta, para los procedimientos de desanexión iniciados o en tramitación, lo que establece la disposición transitoria 11 de el citado Real Decreto-ley. Se modifica por el art. 1.5 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 ## Ficha `sub_div_010` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:1066b3649b11 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:f0edfc17d042 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 14.
 1. Los cambios de denominación de los Municipios solo tendrán carácter oficial cuando, tras haber sido anotados en un Registro creado por la Administración del Estado para la inscripción de todas las entidades a que se refiere la presente Ley, se publiquen en el «Boletín Oficial del Estado».
@@ -328,7 +321,6 @@ Toda persona que viva en España está obligada a inscribirse en el Padrón del 
 El conjunto de personas inscritas en el Padrón municipal constituye la población del municipio.
 Los inscritos en el Padrón municipal son los vecinos del municipio.
 La condición de vecino se adquiere en el mismo momento de su inscripción en el Padrón.
-Se modifica por el art. único.2 de la Ley 4/1996, de 10 de enero. Ref. BOE-A-1996-753
 
 Artículo 16.
 1. El Padrón municipal es el registro administrativo donde constan los vecinos de un municipio. Sus datos constituyen prueba de la residencia en el municipio y del domicilio habitual en el mismo. Las certificaciones que de dichos datos se expidan tendrán carácter de documento público y fehaciente para todos los efectos administrativos.
@@ -347,10 +339,9 @@ g) Certificado o título escolar o académico que se posea.
 h) Cuantos otros datos puedan ser necesarios para la elaboración del Censo Electoral, siempre que se garantice el respeto a los derechos fundamentales reconocidos en la Constitución Española.
 Asimismo, de conformidad con la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la inscripción en el Padrón municipal podrá recoger la aportación voluntaria de los datos relativos a la designación de las personas que pueden representar a cada vecino ante la administración municipal a efectos padronales, el número de teléfono de contacto y la dirección de correo electrónico.
 3. Los datos obligatorios del Padrón Municipal se cederán a otras Administraciones públicas que lo soliciten sin consentimiento previo del afectado solamente cuando les sean necesarios para el ejercicio de sus respectivas competencias, y exclusivamente para asuntos en los que la residencia o el domicilio sean datos relevantes. También pueden servir para elaborar estadísticas oficiales sometidas al secreto estadístico, en los términos previstos en la Ley 12/1989, de 9 de mayo, de la Función Estadística Pública y en las leyes de estadística de las Comunidades Autónomas con competencia en la materia. Los datos de aportación voluntaria no serán susceptibles de cesión en ningún caso.
-Se modifica por el art. 128.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40 Téngase en cuenta, en relación con la nueva redacción dada al artículo 16.2.c), lo que establece la disposición transitoria 9 de el citado Real Decreto-ley. Se modifica la letra f) del apartado 2 por el art. 1.6 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se añaden los párrafos segundo y tercero al apartado 1 y se modifican los apartados 2.f) y 3 por el art. 3.1 a .3 de la Ley Orgánica 14/2003, de 20 de noviembre. Ref. BOE-A-2003-21187 Se modifica por el art. único.3 de la Ley 4/1996, de 10 de enero. Ref. BOE-A-1996-753
 
 ## Ficha `sub_div_011` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:8bf74dddd43c · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:8b3c239918ed · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 17.
 1. La formación, mantenimiento, revisión y custodia del Padrón municipal corresponde al Ayuntamiento, de acuerdo con lo que establezca la legislación del Estado.
@@ -372,10 +363,9 @@ C) Proponer la aprobación de las instrucciones técnicas precisas para la gesti
 D) Cualquier otra función que se le atribuya por disposición legal o reglamentaria.
 5. La Administración General del Estado, en colaboración con los Ayuntamientos y Administraciones de las Comunidades Autónomas confeccionará un Padrón de españoles residentes en el extranjero, al que será de aplicación las normas de esta Ley que regulan el Padrón municipal.
 Las personas inscritas en este Padrón se considerarán vecinos del municipio español que figura en los datos de su inscripción únicamente a efectos del ejercicio del derecho de sufragio, no constituyendo, en ningún caso, población del municipio.
-Se modifican los apartados 1, 3 y 4 por el art. 128.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40 Se añade el párrafo segundo al apartado 2 y se modifica el último párrafo del apartado 3 por el art. 3.4 de la Ley Orgánica 14/2003, de 20 de noviembre. Ref. BOE-A-2003-21187 Se modifica por el art. único.4 de la Ley 4/1996, de 10 de enero. Ref. BOE-A-1996-753
 
 ## Ficha `sub_div_012` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:35758cab71f0 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:e631913457d4 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 18.
 1. Son derechos y deberes de los vecinos:
@@ -389,13 +379,11 @@ g) Exigir la prestación y, en su caso, el establecimiento del correspondiente s
 h) Ejercer la iniciativa popular en los términos previstos en el artículo 70 bis.
 i) Aquellos otros derechos y deberes establecidos en las leyes.
 2. La inscripción de los extranjeros en el padrón municipal no constituirá prueba de su residencia legal en España ni les atribuirá ningún derecho que no les confiera la legislación vigente, especialmente en materia de derechos y libertades de los extranjeros en España.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica el apartado 2 por el art. único.5 de la Ley 4/1996, de 10 de enero. Ref. BOE-A-1996-753
 
 Artículo 19.
 1. El Gobierno y la administración municipal, salvo en aquellos municipios que legalmente funcionen en régimen de Concejo Abierto, corresponde al ayuntamiento, integrado por el Alcalde y los Concejales.
 2. Los Concejales son elegidos mediante sufragio universal, igual, libre, directo y secreto, y el Alcalde es elegido por los Concejales o por los vecinos; todo ello en los términos que establezca la legislación electoral general.
 3. El régimen de organización de los municipios señalados en el título X de esta ley se ajustará a lo dispuesto en el mismo. En lo no previsto por dicho título, será de aplicación el régimen común regulado en los artículos siguientes.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 Artículo 20.
 1. La organización municipal responde a las siguientes reglas:
@@ -406,10 +394,9 @@ d) La Comisión Especial de Sugerencias y Reclamaciones existe en los municipios
 e) La Comisión Especial de Cuentas existe en todos los municipios, de acuerdo con la estructura prevista en el artículo 116.
 2. Las leyes de las comunidades autónomas sobre el régimen local podrán establecer una organización municipal complementaria a la prevista en el número anterior.
 3. Los propios municipios, en los reglamentos orgánicos, podrán establecer y regular otros órganos complementarios, de conformidad con lo previsto en este artículo y en las leyes de las comunidades autónomas a las que se refiere el número anterior.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica por el art. 1.2 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932 Redactado el apartado 1.b) conforme a la corrección de errores publicada en BOE núm. 184, de 3 de agosto de 1999. Ref. BOE-A-1999-16744 Se declara la inconstitucionalidad y nulidad de los incisos destacados del apartado 1.c), si se interpreta en el sentido del fundamento jurídico 6, y del apartado 2, por Sentencia del TC 214/1989, de 21 de diciembre. Ref. BOE-T-1990-624
 
 ## Ficha `sub_div_013` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:6b23b7eff0c6 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:4151c72c2e2e · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 21.
 1. El Alcalde es el Presidente de la Corporación y ostenta las siguientes atribuciones:
@@ -435,10 +422,9 @@ r) Ordenar la publicación, ejecución y hacer cumplir los acuerdos del Ayuntami
 s) Las demás que expresamente le atribuyan las leyes y aquellas que la legislación del Estado o de las comunidades autónomas asignen al municipio y no atribuyan a otros órganos municipales.
 2. Corresponde asimismo al Alcalde el nombramiento de los Tenientes de Alcalde.
 3. El Alcalde puede delegar el ejercicio de sus atribuciones, salvo las de convocar y presidir las sesiones del Pleno y de la Junta de Gobierno Local, decidir los empates con el voto de calidad, la concertación de operaciones de crédito, la jefatura superior de todo el personal, la separación del servicio de los funcionarios y el despido del personal laboral, y las enunciadas en los párrafos a), e), j), k), l) y m) del apartado 1 de este artículo. No obstante, podrá delegar en la Junta de Gobierno Local el ejercicio de las atribuciones contempladas en el párrafo j).
-Se deroga el apartado 1.ñ) y .p) por la disposición derogatoria única.b) de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874 Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica el apartado 1.f) por el art. 46.1 de la Ley 55/1999, de 29 de diciembre. Ref. BOE-A-1999-24786 Se modifica por el art. 1.3 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932 Redactado el apartado 1.f) y .m) conforme a la corrección de errores publicada en BOE núm. 184, de 3 de agosto de 1999. Ref. BOE-A-1999-16744 Se añade la letra m) y se reordena la anterior letra m) como n) por el art. 4.1 y .2 de la Ley 7/1997, de 14 de abril. Ref. BOE-A-1997-7879 Se añade el párrafo n) al apartado 1 por el art. 4.1, 4.2 del Real Decreto-Ley 5/1996, de 7 de junio. Ref. BOE-A-1996-13000 Redactado conforme a la corrección de errores publicada en BOE núm. 147, de 18 de junio de 1996. Ref. BOE-A-1996-13887
 
 ## Ficha `sub_div_014` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:3f1e68e87bf0 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:46ca665d12f0 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 22.
 1. El Pleno, integrado por todos los Concejales, es presidido por el Alcalde.
@@ -463,7 +449,6 @@ p) Aquellas otras que deban corresponder al Pleno por exigir su aprobación una 
 q) Las demás que expresamente le confieran las leyes.
 3. Corresponde, igualmente, al Pleno la votación sobre la moción de censura al Alcalde y sobre la cuestión de confianza planteada por el mismo, que serán públicas y se realizarán mediante llamamiento nominal en todo caso, y se rigen por lo dispuesto en la legislación electoral general.
 4. El Pleno puede delegar el ejercicio de sus atribuciones en el Alcalde y en la Junta de Gobierno Local, salvo las enunciadas en el apartado 2, párrafos a), b), c), d), e), f), g), h), i), l) y p), y en el apartado 3 de este artículo.
-Se modifica el apartado 2 por la disposición adicional 9.1 de la Ley del Suelo y Rehabilitación Urbana, texto refundido aprobado por Real Decreto Legislativo 7/2015, de 30 de octubre. Ref. BOE-A-2015-11723#danovena. Se modifica el apartado 2 por la disposición adicional 9.1 del Real Decreto Legislativo 2/2008, de 20 de junio. Ref. BOE-A-2008-10792 Se deroga el apartado 1.n) y .o) por la disposición derogatoria única.b) de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874 Se modifica el párrafo primero y las letras c) y o) del apartado 2 por la disposición adicional 9.1 de la Ley 8/2007, de 28 de mayo. Ref. BOE-A-2007-10701 Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica por el art. 1.4 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932 Se modifica el apartado 2.c) por el art. 4.3 de la Ley 7/1997, de 14 de abril. Ref. BOE-A-1997-7879 Se modifica el apartado 2.c) por el art. 4.3 del Real Decreto-Ley 5/1996, de 7 de junio. Ref. BOE-A-1996-13000 Redactado conforme a la corrección de errores publicada en BOE núm. 147, de 18 de junio de 1996. Ref. BOE-A-1996-13887
 
 Artículo 23.
 1. La Junta de Gobierno Local se integra por el Alcalde y un número de Concejales no superior al tercio del número legal de los mismos, nombrados y separados libremente por aquél, dando cuenta al Pleno.
@@ -472,24 +457,21 @@ a) La asistencia al Alcalde en el ejercicio de sus atribuciones.
 b) Las atribuciones que el Alcalde u otro órgano municipal le delegue o le atribuyan las leyes.
 3. Los Tenientes de Alcalde sustituyen, por el orden de su nombramiento y en los casos de vacante, ausencia o enfermedad, al Alcalde, siendo libremente designados y removidos por éste de entre los miembros de la Junta de Gobierno Local y, donde ésta no exista, de entre los Concejales.
 4. El Alcalde puede delegar el ejercicio de determinadas atribuciones en los miembros de la Junta de Gobierno Local y, donde ésta no exista, en los Tenientes de Alcalde, sin perjuicio de las delegaciones especiales que, para cometidos específicos, pueda realizar en favor de cualesquiera Concejales, aunque no pertenecieran a aquélla.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica el apartado 2.b) por el art. 1.5 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932
 
 ## Ficha `sub_div_015` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:aabcc20400db · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:f5bbee68202e · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 24.
 1. Para facilitar la participación ciudadana en la gestión de los asuntos locales y mejorar ésta, los municipios podrán establecer órganos territoriales de gestión desconcentrada, con la organización, funciones y competencias que cada ayuntamiento les confiera, atendiendo a las características del asentamiento de la población en el término municipal, sin perjuicio de la unidad de gobierno y gestión del municipio.
 2. En los municipios señalados en el artículo 121 será de aplicación el régimen de gestión desconcentrada establecido en el artículo 128.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 Artículo 24 bis.
 1. Las leyes de las Comunidades Autónomas sobre régimen local regularán los entes de ámbito territorial inferior al Municipio, que carecerán de personalidad jurídica, como forma de organización desconcentrada del mismo para la administración de núcleos de población separados, bajo su denominación tradicional de caseríos, parroquias, aldeas, barrios, anteiglesias, concejos, pedanías, lugares anejos y otros análogos, o aquella que establezcan las leyes.
 2. La iniciativa corresponderá indistintamente a la población interesada o al Ayuntamiento correspondiente. Este último debe ser oído en todo caso.
 3. Solo podrán crearse este tipo de entes si resulta una opción más eficiente para la administración desconcentrada de núcleos de población separados de acuerdo con los principios previstos en la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
-Se añade por el art. 1.7 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Téngase en cuenta lo previsto en las disposiciones transitorias 4 y 5 de la citada Ley, sobre disolución de entidades de ámbito territorial inferior al Municipio y las que estén en constitución.
 
 ## Ficha `sub_div_016` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:cf94030f6d15 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:bc51032a0524 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 25.
 1. El Municipio, para la gestión de sus intereses y en el ámbito de sus competencias, puede promover actividades y prestar los servicios públicos que contribuyan a satisfacer las necesidades y aspiraciones de la comunidad vecinal en los términos previstos en este artículo.
@@ -517,10 +499,9 @@ q) Promoción de actuaciones en materia de igualdad de oportunidades, no discrim
 Los proyectos de leyes estatales se acompañarán de un informe del Ministerio de Hacienda y Administraciones Públicas en el que se acrediten los criterios antes señalados.
 5. La Ley determinará la competencia municipal propia de que se trate, garantizando que no se produce una atribución simultánea de la misma competencia a otra Administración Pública.
 6. Con carácter previo a la atribución de competencias a los municipios, de acuerdo con el principio de diferenciación, deberá realizarse una ponderación específica de la capacidad de gestión de la entidad local, dejando constancia de tal ponderación en la motivación del instrumento jurídico que realice la atribución competencial, ya sea en su parte expositiva o en la memoria justificativa correspondiente.
-Se añade la letra q) al apartado 2 por la disposición final 3.1 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#df-3 Se añade la letra p) al apartado 2 por la disposición final 2 del Real Decreto-ley 7/2026, de 20 de marzo. Ref. BOE-A-2026-6544#df-2 Se añade el apartado 6 por el art. 128.4 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40 Se añade la letra o) al apartado 2 por la disposición final 1 del Real Decreto-ley 9/2018, de 3 de agosto. Ref. BOE-A-2018-11135#df Se modifica por el art. 1.8 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se declara que no es inconstitucional el apartado 3, por conexión a lo declarado para el art. 2.2, interpretado en los términos del fundamento jurídico 3, por Sentencia del TC 214/1989, de 21 de diciembre. Ref. BOE-T-1990-624.
 
 ## Ficha `sub_div_017` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:d3c1287bf720 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:4347881c6725 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 26.
 1. Los Municipios deberán prestar, en todo caso, los servicios siguientes:
@@ -536,14 +517,13 @@ d) Acceso a los núcleos de población.
 e) Pavimentación de vías urbanas.
 f) Alumbrado público.
 Para coordinar la citada prestación de servicios la Diputación propondrá, con la conformidad de los municipios afectados, al Ministerio de Hacienda y Administraciones Públicas la forma de prestación, consistente en la prestación directa por la Diputación o la implantación de fórmulas de gestión compartida a través de consorcios, mancomunidades u otras fórmulas. Para reducir los costes efectivos de los servicios el mencionado Ministerio decidirá sobre la propuesta formulada que deberá contar con el informe preceptivo de la Comunidad Autónoma si es la Administración que ejerce la tutela financiera.
-Téngase en cuenta que se declaran inconstitucionales y nulos los incisos destacados, en la redacción dada por el art. 1.9 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756#aprimero., por Sentencia del TC 111/2016, de 9 de junio. Ref. BOE-A-2016-6839.
 Cuando el municipio justifique ante la Diputación que puede prestar estos servicios con un coste efectivo menor que el derivado de la forma de gestión propuesta por la Diputación provincial o entidad equivalente, el municipio podrá asumir la prestación y coordinación de estos servicios si la Diputación lo considera acreditado.
 Cuando la Diputación o entidad equivalente asuma la prestación de estos servicios repercutirá a los municipios el coste efectivo del servicio en función de su uso. Si estos servicios estuvieran financiados por tasas y asume su prestación la Diputación o entidad equivalente, será a ésta a quien vaya destinada la tasa para la financiación de los servicios.
 3. La asistencia de las Diputaciones o entidades equivalentes a los Municipios, prevista en el artículo 36, se dirigirá preferentemente al establecimiento y adecuada prestación de los servicios mínimos.
 Se declaran inconstitucionales y nulos los incisos destacados del apartado 2, en la redacción dada por el art. 1.9 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756#aprimero., por Sentencia del TC 111/2016, de 9 de junio. Ref. BOE-A-2016-6839. Se modifica por el art. 1.9 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se modifica el apartado 1.c) por el art. 24 del Real Decreto-Ley 7/1996, de 7 de junio. Ref. BOE-A-1996-13002 Se añade el apartado 4 por el art. 1 de la Ley 10/1993, de 21 de abril. Ref. BOE-A-1993-10455
 
 ## Ficha `sub_div_018` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:25575ba076d6 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:45ba47e520b1 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 27.
 1. El Estado y las Comunidades Autónomas, en el ejercicio de sus respectivas competencias, podrán delegar en los Municipios el ejercicio de sus competencias.
@@ -574,7 +554,6 @@ o) Cooperación con la Administración educativa a través de los centros asocia
 El incumplimiento de las obligaciones financieras por parte de la Administración autonómica delegante facultará a la Entidad Local delegada para compensarlas automáticamente con otras obligaciones financieras que ésta tenga con aquélla.
 7. La disposición o acuerdo de delegación establecerá las causas de revocación o renuncia de la delegación. Entre las causas de renuncia estará el incumplimiento de las obligaciones financieras por parte de la Administración delegante o cuando, por circunstancias sobrevenidas, se justifique suficientemente la imposibilidad de su desempeño por la Administración en la que han sido delegadas sin menoscabo del ejercicio de sus competencias propias. El acuerdo de renuncia se adoptará por el Pleno de la respectiva Entidad Local.
 8. Las competencias delegadas se ejercen con arreglo a la legislación del Estado o de las Comunidades Autónomas.
-Se modifica por el art. 1.10 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.
 
 Artículo 28.
 Podrán establecerse, en municipios determinados de menos de 20.000 habitantes, sistemas de gestión colaborativa dirigidos a garantizar los recursos suficientes para el cumplimiento de las competencias municipales y, en particular, para una prestación de calidad, financieramente sostenible, de los servicios públicos mínimos obligatorios, mediante medidas de racionalización organizativa y de funcionamiento; de garantía de la prestación de dichos servicios mediante fórmulas de gestión comunes o asociativas; de sostenimiento del personal en común con otro u otros municipios; y, en general, de fomento del desarrollo económico y social de los municipios.
@@ -582,7 +561,7 @@ La aplicación efectiva a un municipio de la gestión colaborativa requerirá de
 Se dota de contenido por el art. 128.5 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40 Se suprime por el art. 1.11 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756.
 
 ## Ficha `sub_div_019` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:51c41119cbdc · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:d85222055e0b · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 29.
 1. Funcionan en Concejo Abierto:
@@ -592,7 +571,6 @@ b) Aquellos otros en los que por su localización geográfica, la mejor gestión
 3. En el régimen de Concejo Abierto, el gobierno y la administración municipales corresponden a un Alcalde y una asamblea vecinal de la que forman parte todos los electores. Ajustan su funcionamiento a los usos, costumbres y tradiciones locales y, en su defecto, a lo establecido en esta Ley y las leyes de las Comunidades Autónomas sobre régimen local.
 4. No obstante lo anterior, los alcaldes de las corporaciones de municipios de menos de 100 residentes podrán convocar a sus vecinos a Concejo Abierto para decisiones de especial trascendencia para el municipio. Si así lo hicieren deberán someterse obligatoriamente al criterio de la Asamblea vecinal constituida al efecto.
 Los municipios que con anterioridad venían obligados por Ley en función del número de residentes a funcionar en Concejo Abierto, podrán continuar con ese régimen especial de gobierno y administración si tras la sesión constitutiva de la Corporación, convocada la Asamblea Vecinal, así lo acordaran por unanimidad los tres miembros electos y la mayoría de los vecinos.
-Se modifica por la disposición final 1.1 de la Ley Orgánica 2/2011, de 28 de enero. Ref. BOE-A-2011-1639.
 
 Artículo 30.
 Las Leyes sobre régimen local de las Comunidades Autónomas, en el marco de lo establecido en esta Ley, podrán establecer regímenes especiales para Municipios pequeños o de carácter rural y para aquellos que reúnan otras características que lo hagan aconsejable, como su carácter histórico-artístico o el predominio en su término de las actividades turísticas, industriales, mineras u otras semejantes.
@@ -610,14 +588,12 @@ La organización provincial responde a las siguientes reglas:
 2. Asimismo, existirán en todas las Diputaciones órganos que tengan por objeto el estudio, informe o consulta de los asuntos que han de ser sometidos a la decisión del Pleno, así como el seguimiento de la gestión del Presidente, la Junta de Gobierno y los Diputados que ostenten delegaciones, siempre que la respectiva legislación autonómica no prevea una forma organizativa distinta en este ámbito y sin perjuicio de las competencias de control que corresponden al Pleno.
 Todos los grupos políticos integrantes de la corporación tendrán derecho a participar en dichos órganos, mediante la presencia de Diputados pertenecientes a los mismos, en proporción al número de Diputados que tengan en el Pleno.
 3. El resto de los órganos complementarios de los anteriores se establece y regula por las propias Diputaciones. No obstante las leyes de las comunidades autónomas sobre régimen local podrán establecer una organización provincial complementaria de la prevista en este texto legal.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica por el art. 1.6 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932 Se declara la inconstitucionalidad y nulidad del inciso primero del apartado 2, si se interpreta en el sentido del fundamento jurídico 6, y la inconstitucionalidad y nulidad del inciso segundo del apartado 2, por Sentencia del TC 214/1989, de 21 de diciembre.Ref. BOE-T-1990-624
 
 Artículo 32 bis. Personal Directivo de Diputaciones, Cabildos y Consejos Insulares.
 El nombramiento del personal directivo que, en su caso, hubiera en las Diputaciones, Cabildos y Consejos Insulares deberá efectuarse de acuerdo a criterios de competencia profesional y experiencia, entre funcionarios de carrera del Estado, de las Comunidades Autónomas, de las Entidades Locales o con habilitación de carácter nacional que pertenezcan a cuerpos o escalas clasificados en el subgrupo A1, salvo que el correspondiente Reglamento Orgánico permita que, en atención a las características específicas de las funciones de tales órganos directivos, su titular no reúna dicha condición de funcionario.
-Se añade por el art. 1.12 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Téngase en cuenta que el régimen previsto en este artículo será de aplicación a los nombramientos que se produzcan con posterioridad a la entrada en vigor de la citada Ley, según establece su disposición transitoria octava.
 
 ## Ficha `sub_div_020` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:321b4b169b12 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:60732c8dbaf6 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 33.
 1. El Pleno de la Diputación está constituido por el Presidente y los Diputados.
@@ -640,10 +616,9 @@ n) (Derogada)
 o) Las demás que expresamente la atribuyan las leyes.
 3. Corresponde, igualmente, al Pleno la votación sobre la moción de censura al Presidente y sobre la cuestión de confianza planteada por el mismo, que serán públicas y se realizarán mediante llamamiento nominal en todo caso, y se rigen por lo dispuesto en la legislación electoral general.
 4. El Pleno puede delegar el ejercicio de sus atribuciones en el Presidente y en la Comisión de Gobierno, salvo las enunciadas en el número 2, letras a), b), c), d), e), f), h) y ñ), y número 3 de este artículo.
-Se deroga el apartado 2.l) y .n) por la disposición derogatoria única.b) de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874 Se modifica el apartado 3 por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica el apartado 2.l) por el art. 46.2 de la Ley 55/1999, de 29 de diciembre. Ref. BOE-A-1999-24786 Redactado el apartado 2.l) conforme a la corrección de errores publicada en BOE núm. 184, de 3 de agosto de 1999. Ref. BOE-A-1999-16744 Se modifican los apartados 2 y 3 y se añade el apartado 4 por el art. 1.7, de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932
 
 ## Ficha `sub_div_021` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:05e7d6a10cb3 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:aff20dc9074b · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 34.
 1. Corresponde en todo caso al Presidente de la Diputación:
@@ -665,7 +640,6 @@ n) Ordenar la publicación y ejecución y hacer cumplir los acuerdos de la Diput
 o) El ejercicio de aquellas otras atribuciones que la legislación del Estado o de las Comunidades Autónomas asigne a la Diputación y no estén expresamente atribuidas a otros órganos.
 2. El Presidente puede delegar el ejercicio de sus atribuciones, salvo la de convocar y presidir las sesiones del Pleno y de la Junta de Gobierno, decidir los empates con el voto de calidad, concertar operaciones de crédito, la jefatura superior de todo el personal, la separación del servicio de funcionarios y el despido del personal laboral, y las enunciadas en los párrafos a), i) y j) del número anterior.
 3. Corresponde, asimismo, al Presidente el nombramiento de los Vicepresidentes.
-Se deroga el apartado 1.k) y .m) por la disposición derogatoria única.b) de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874 Se modifica el apartado 2 y las letras c), k) y m) del apartado 1 por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifican los apartados 1.f) y .k) por el art. 46.3 y .4 de la Ley 55/1999, de 29 de diciembre. Ref. BOE-A-1999-24786 Se modifica por el art. 1.8 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932 Redactado el apartado 1.f) y .h) conforme a la corrección de errores publicada en BOE núm. 184, de 3 de agosto de 1999. Ref. BOE-A-1999-16744
 
 Artículo 35.
 1. La Junta de Gobierno se integra por el Presidente y un número de Diputados no superior al tercio del número legal de los mismos, nombrados y separados libremente por aquél, dando cuenta al Pleno.
@@ -674,10 +648,9 @@ a) La asistencia al Presidente en el ejercicio de sus atribuciones.
 b) Las atribuciones que el Presidente le delegue o le atribuyan las leyes.
 3. El Presidente puede delegar el ejercicio de determinadas atribuciones en los miembros de la Junta de Gobierno, sin perjuicio de las delegaciones especiales que para cometidos específicos pueda realizar a favor de cualesquiera Diputados, aunque no perteneciera a la Junta de Gobierno.
 4. Los Vicepresidentes sustituyen, por el orden de su nombramiento y en los casos de vacante, ausencia o enfermedad, al Presidente, siendo libremente designados por éste entre los miembros de la Junta de Gobierno.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103 Se modifica el apartado 2.b) por el art. 1.9 de la Ley 11/1999, de 21 de abril. Ref. BOE-A-1999-8932
 
 ## Ficha `sub_div_022` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:54251de4f56a · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:87e284ba9467 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 36.
 1. Son competencias propias de la Diputación o entidad equivalente las que le atribuyan en este concepto las leyes del Estado y de las Comunidades Autónomas en los diferentes sectores de la acción pública y, en todo caso, las siguientes:
@@ -698,7 +671,6 @@ b) Asegura el acceso de la población de la Provincia al conjunto de los servici
 Con esta finalidad, las Diputaciones o entidades equivalentes podrán otorgar subvenciones y ayudas con cargo a sus recursos propios para la realización y el mantenimiento de obras y servicios municipales, que se instrumentarán a través de planes especiales u otros instrumentos específicos.
 c) Garantiza el desempeño de las funciones públicas necesarias en los Ayuntamientos y les presta apoyo en la selección y formación de su personal sin perjuicio de la actividad desarrollada en estas materias por la Administración del Estado y la de las Comunidades Autónomas.
 d) Da soporte a los Ayuntamientos para la tramitación de procedimientos administrativos y realización de actividades materiales y de gestión, asumiéndolas cuando aquéllos se las encomienden.
-Se declara que no son inconstitucionales los apartados 1.g) y 2.a), segundo párrafo, en la redacción dada por la Ley 27/2013, interpretado en los términos de los fundamentos jurídicos 11 y 12.c), respectivamente, por Sentencia del TC 111/2016, de 9 de junio. Ref. BOE-A-2016-6839. En el mismo sentido, respecto al apartado 2.a), se pronuncian: - la Sentencia del TC 180/2016, de 20 de octubre, Ref. BOE-A-2016-11127, interpretado en los términos del fundamento jurídico 3 d). - y, en los términos del fundamento jurídico 2, las Sentencias del TC 44/2017, de 27 de abril, Ref. BOE-A-2017-5901, 54/2017, de 11 de mayo, Ref. BOE-A-2017-6850, 101/2017, de 20 de julio, Ref. BOE-A-2017-9660 y 93/2017, de 6 de julio. Ref. BOE-A-2017-9652. Se modifica por el art. 1.13 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 Artículo 37.
 1. Las Comunidades Autónomas podrán delegar competencias en las Diputaciones, así como encomendar a éstas la gestión ordinaria de servicios propios en los términos previstos en los Estatutos correspondientes. En este último supuesto las Diputaciones actuarán con sujeción plena a las instrucciones generales y particulares de las Comunidades.
@@ -706,7 +678,7 @@ Artículo 37.
 3. El ejercicio por las Diputaciones de las facultades delegadas se acomodará a lo dispuesto en el artículo 27.
 
 ## Ficha `sub_div_023` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:8b0156959ed1 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
+<!-- hash:1ed811a51cb6 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-13T23:06:08.895975 -->
 
 Artículo 38.
 Las previsiones establecidas para la Diputación en este Capítulo y en los restantes de la presente Ley serán de aplicación a aquellas otras Corporaciones de carácter representativo a las que corresponda el gobierno y la administración autónoma de la Provincia.
@@ -721,7 +693,6 @@ Artículo 41.
 1. Los Cabildos Insulares Canarios, como órganos de gobierno, administración y representación de cada isla, se rigen por las normas contenidas en la disposición adicional decimocuarta de esta ley y supletoriamente por las normas que regulan la organización y funcionamiento de las Diputaciones provinciales, asumiendo las competencias de éstas, sin perjuicio de lo dispuesto en el Estatuto de Autonomía de Canarias.
 2. En el Archipiélago Canario subsisten las mancomunidades provinciales interinsulares exclusivamente como órganos de representación y expresión de los intereses provinciales. Integran dichos órganos los Presidentes de los Cabildos insulares de las provincias correspondientes, presidiéndolos el del Cabildo de la Isla en que se halle la capital de la provincia.
 3. Los Consejos Insulares de las Islas Baleares, a los que son de aplicación las normas de esta ley que regulan la organización y funcionamiento de las Diputaciones provinciales, asumen sus competencias de acuerdo con lo dispuesto en esta ley y las que les correspondan de conformidad con el Estatuto de Autonomía de Baleares.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 Artículo 42.
 1. Las Comunidades Autónomas, de acuerdo con lo dispuesto en sus respectivos Estatutos, podrán crear en su territorio comarcas u otras entidades que agrupen varios Municipios, cuyas características determinen intereses comunes precisados de una gestión propia o demanden la prestación de servicios de dicho ámbito.
@@ -744,4 +715,3 @@ b) La Diputación o Diputaciones provinciales interesadas emitirán informe sobr
 c) Los Plenos de todos los ayuntamientos aprueban los estatutos.
 4. Se seguirá un procedimiento similar para la modificación o supresión de mancomunidades.
 5. Podrán integrarse en la misma mancomunidad municipios pertenecientes a distintas comunidades autónomas, siempre que lo permitan las normativas de las comunidades autónomas afectadas.
-Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103

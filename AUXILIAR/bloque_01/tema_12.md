@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 27
 
 ## Ficha `sub_div_001` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:b0a4c0aedbbd · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:8a8290ced909 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 1. Objeto de la ley.
 La presente ley orgánica tiene por objeto:
@@ -21,7 +21,6 @@ c) A los tratamientos sometidos a la normativa sobre protección de materias cla
 3. Los tratamientos a los que no sea directamente aplicable el Reglamento (UE) 2016/679 por afectar a actividades no comprendidas en el ámbito de aplicación del Derecho de la Unión Europea, se regirán por lo dispuesto en su legislación específica si la hubiere y supletoriamente por lo establecido en el citado reglamento y en la presente ley orgánica. Se encuentran en esta situación, entre otros, los tratamientos realizados al amparo de la legislación orgánica del régimen electoral general, los tratamientos realizados en el ámbito de instituciones penitenciarias y los tratamientos derivados del Registro Civil, los Registros de la Propiedad y Mercantiles.
 4. El tratamiento de datos llevado a cabo con ocasión de la tramitación por los órganos judiciales de los procesos de los que sean competentes, así como el realizado dentro de la gestión de la Oficina Judicial, se regirán por lo dispuesto en el Reglamento (UE) 2016/679 y la presente ley orgánica, sin perjuicio de las disposiciones de la Ley Orgánica 6/1985, de 1 julio, del Poder Judicial, que le sean aplicables.
 5. El tratamiento de datos llevado a cabo con ocasión de la tramitación por el Ministerio Fiscal de los procesos de los que sea competente, así como el realizado con esos fines dentro de la gestión de la Oficina Fiscal, se regirán por lo dispuesto en el Reglamento (UE) 2016/679 y la presente Ley Orgánica, sin perjuicio de las disposiciones de la Ley 50/1981, de 30 de diciembre, reguladora del Estatuto Orgánico del Ministerio Fiscal, la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial y de las normas procesales que le sean aplicables.
-Se añade el apartado 5 por la disposición final 4.1 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-4
 
 Artículo 3. Datos de las personas fallecidas.
 1. Las personas vinculadas al fallecido por razones familiares o de hecho así como sus herederos podrán dirigirse al responsable o encargado del tratamiento al objeto de solicitar el acceso a los datos personales de aquella y, en su caso, su rectificación o supresión.
@@ -150,7 +149,7 @@ Artículo 21. Tratamientos relacionados con la realización de determinadas oper
 2. En el caso de que la operación no llegara a concluirse, la entidad cesionaria deberá proceder con carácter inmediato a la supresión de los datos, sin que sea de aplicación la obligación de bloqueo prevista en esta ley orgánica.
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:a93ddb1511b7 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:43e4701cb051 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 22. Tratamientos con fines de videovigilancia.
 1. Las personas físicas o jurídicas, públicas o privadas, podrán llevar a cabo el tratamiento de imágenes a través de sistemas de cámaras o videocámaras con la finalidad de preservar la seguridad de las personas y bienes, así como de sus instalaciones.
@@ -174,12 +173,10 @@ La autoridad de control competente hará pública en su sede electrónica una re
 3. Cuando un afectado manifieste a un responsable su deseo de que sus datos no sean tratados para la remisión de comunicaciones comerciales, este deberá informarle de los sistemas de exclusión publicitaria existentes, pudiendo remitirse a la información publicada por la autoridad de control competente.
 4. Quienes pretendan realizar comunicaciones de mercadotecnia directa, deberán previamente consultar los sistemas de exclusión publicitaria que pudieran afectar a su actuación, excluyendo del tratamiento los datos de los afectados que hubieran manifestado su oposición o negativa al mismo. A estos efectos, para considerar cumplida la obligación anterior será suficiente la consulta de los sistemas de exclusión incluidos en la relación publicada por la autoridad de control competente.
 No será necesario realizar la consulta a la que se refiere el párrafo anterior cuando el afectado hubiera prestado, conforme a lo dispuesto en esta ley orgánica, su consentimiento para recibir la comunicación a quien pretenda realizarla.
-Se modifica el apartado 1 por la disposición final 4 de la Ley 10/2025, de 26 de diciembre. Ref. BOE-A-2025-26698#df-4
 
 Artículo 24. Tratamiento de datos para la protección de las personas que informen sobre infracciones normativas.
 Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que informen sobre infracciones normativas.
 Dichos tratamientos se regirán por lo dispuesto en el Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016, en esta ley orgánica y en la Ley reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción.
-Se modifica por la disposición final 7 de la Ley 2/2023, de 20 de febrero. Ref. BOE-A-2023-4513#df-7
 
 ## Ficha `sub_div_006` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
 <!-- hash:adae08488458 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
@@ -315,7 +312,7 @@ Las transferencias internacionales de datos se regirán por lo dispuesto en el R
 En todo caso se aplicarán a los tratamientos en que consista la propia transferencia las disposiciones contenidas en dichas normas, en particular las que regulan los principios de protección de datos.
 
 ## Ficha `sub_div_010` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:217097b6af6a · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:aa902b3bde12 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 41. Supuestos de adopción por la Agencia Española de Protección de Datos.
 1. La Agencia Española de Protección de Datos y las autoridades autonómicas de protección de datos podrán adoptar, conforme a lo dispuesto en el artículo 46.2.c) del Reglamento (UE) 2016/679, cláusulas contractuales tipo para la realización de transferencias internacionales de datos, que se someterán previamente al dictamen del Comité Europeo de Protección de Datos previsto en el artículo 64 del citado reglamento.
@@ -340,7 +337,6 @@ Su denominación oficial, de conformidad con lo establecido en el artículo 109.
 Se relaciona con el Gobierno a través del Ministerio de Justicia.
 2. La Agencia Española de Protección de Datos tendrá la condición de representante común de las autoridades de protección de datos del Reino de España en el Comité Europeo de Protección de Datos.
 3. La Agencia Española de Protección de Datos, el Consejo General del Poder Judicial y en su caso, la Fiscalía General del Estado, colaborarán en aras del adecuado ejercicio de las respectivas competencias que la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, les atribuye en materia de protección de datos personales en el ámbito de la Administración de Justicia.
-Se modifica el apartado 3 por la disposición final 4.2 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-4
 
 Artículo 45. Régimen jurídico.
 1. La Agencia Española de Protección de Datos se rige por lo dispuesto en el Reglamento (UE) 2016/679, la presente ley orgánica y sus disposiciones de desarrollo.
@@ -365,7 +361,7 @@ Corresponde a la Agencia Española de Protección de Datos supervisar la aplicac
 Asimismo, corresponde a la Agencia Española de Protección de Datos el desempeño de las funciones y potestades que le atribuyan otras leyes o normas de Derecho de la Unión Europea.
 
 ## Ficha `sub_div_012` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:19675cfaaf8a · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:f57d852a08b2 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 48. La Presidencia de la Agencia Española de Protección de Datos.
 1. La Presidencia de la Agencia Española de Protección de Datos la dirige, ostenta su representación y dicta sus resoluciones, circulares y directrices.
@@ -385,10 +381,9 @@ c) incompatibilidad, o
 d) condena firme por delito doloso.
 En los supuestos previstos en las letras a), b) y c) será necesaria la ratificación de la separación por las mayorías parlamentarias previstas en el apartado 3 de este artículo.
 6. Los actos y disposiciones dictados por la Presidencia de la Agencia Española de Protección de Datos ponen fin a la vía administrativa, siendo recurribles, directamente, ante la Sala de lo Contencioso-administrativo de la Audiencia Nacional.
-Se modifica el apartado 2 por la disposición final 9.1 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 ## Ficha `sub_div_013` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:2e75799ceda8 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:6214c14accf1 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 49. Consejo Consultivo de la Agencia Española de Protección de Datos.
 1. La Presidencia de la Agencia Española de Protección de Datos estará asesorada por un Consejo Consultivo compuesto por los siguientes miembros:
@@ -415,7 +410,6 @@ n) Un experto en transparencia y acceso a la información pública propuesto por
 
 Artículo 50. Publicidad.
 La Agencia Española de Protección de Datos publicará las resoluciones de su Presidencia que declaren haber lugar o no a la atención de los derechos reconocidos en los artículos 15 a 22 del Reglamento (UE) 2016/679, las que pongan fin a los procedimientos sancionadores y a los procedimientos de apercibimiento, las que archiven las actuaciones previas de investigación, las dictadas respecto de las entidades a que se refiere el artículo 77.1 de esta ley orgánica, las que impongan medidas cautelares y las demás que disponga su Estatuto.
-Se modifica por la disposición final 9.2 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 Artículo 51. Ámbito y personal competente.
 1. La Agencia Española de Protección de Datos desarrollará su actividad de investigación a través de las actuaciones previstas en el Título VIII y de los planes de auditoría preventivas.
@@ -424,7 +418,7 @@ Artículo 51. Ámbito y personal competente.
 4. Los funcionarios que desarrollen actividades de investigación tendrán la consideración de agentes de la autoridad en el ejercicio de sus funciones, y estarán obligados a guardar secreto sobre las informaciones que conozcan con ocasión de dicho ejercicio, incluso después de haber cesado en él.
 
 ## Ficha `sub_div_014` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:cd8ef0e5d032 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:ef9987a99482 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 52. Deber de colaboración.
 1. Las Administraciones Públicas, incluidas las tributarias y de la Seguridad Social, y los particulares estarán obligados a proporcionar a la Agencia Española de Protección de Datos los datos, informes, antecedentes y justificantes necesarios para llevar a cabo su actividad de investigación.
@@ -451,7 +445,6 @@ Artículo 53. Alcance de la actividad de investigación.
 Artículo 53 bis. Actuaciones de investigación a través de sistemas digitales.
 Las actuaciones de investigación podrán realizarse a través de sistemas digitales que, mediante la videoconferencia u otro sistema similar, permitan la comunicación bidireccional y simultánea de imagen y sonido, la interacción visual, auditiva y verbal entre la Agencia Española de Protección de Datos y el inspeccionado. Además, deben garantizar la transmisión y recepción seguras de los documentos e información que se intercambien, y, en su caso, recoger las evidencias necesarias y el resultado de las actuaciones realizadas asegurando su autoría, autenticidad e integridad.
 La utilización de estos sistemas se producirá cuando lo determine la Agencia y requerirá la conformidad del inspeccionado en relación con su uso y con la fecha y hora de su desarrollo.
-Se añade por la disposición final 9.3 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 ## Ficha `sub_div_015` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
 <!-- hash:dfe85df5223f · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
@@ -514,7 +507,7 @@ Artículo 63. Régimen jurídico.
 3. El Gobierno regulará por real decreto los procedimientos que tramite la Agencia Española de Protección de Datos al amparo de este Título, asegurando en todo caso los derechos de defensa y audiencia de los interesados.
 
 ## Ficha `sub_div_017` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:53402e8355d2 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:6ef8d83c804e · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 64. Forma de iniciación del procedimiento y duración.
 1. Cuando el procedimiento se refiera exclusivamente a la falta de atención de una solicitud de ejercicio de los derechos establecidos en los artículos 15 a 22 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, se iniciará por acuerdo de admisión a trámite, que se adoptará conforme a lo establecido en el artículo 65 de esta ley orgánica.
@@ -529,10 +522,9 @@ Será de aplicación en este caso lo dispuesto en los párrafos segundo y tercer
 4. El procedimiento podrá también tramitarse como consecuencia de la comunicación a la Agencia Española de Protección de Datos por parte de la autoridad de control de otro Estado miembro de la Unión Europea de la reclamación formulada ante la misma, cuando la Agencia Española de Protección de Datos tuviese la condición de autoridad de control principal para la tramitación de un procedimiento conforme a lo dispuesto en los artículos 56 y 60 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016. Será en este caso de aplicación lo dispuesto en los apartados 1, 2 y 3 de este artículo.
 5. Los plazos de tramitación establecidos en este artículo así como los de admisión a trámite regulados por el artículo 65.5 y de duración de las actuaciones previas de investigación previstos en el artículo 67.2, quedarán automáticamente suspendidos cuando deba recabarse información, consulta, solicitud de asistencia o pronunciamiento preceptivo de un órgano u organismo de la Unión Europea o de una o varias autoridades de control de los Estados miembros conforme con lo establecido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, por el tiempo que medie entre la solicitud y la notificación del pronunciamiento a la Agencia Española de Protección de Datos.
 6. El transcurso de los plazos de tramitación a los que se refiere el apartado anterior se podrá suspender, mediante resolución motivada, cuando resulte indispensable recabar información de un órgano jurisdiccional.
-Se modifica por la disposición final 9.4 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 ## Ficha `sub_div_018` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:5ecae8fba998 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:1b7f8b344530 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 65. Admisión a trámite de las reclamaciones.
 1. Cuando se presentase ante la Agencia Española de Protección de Datos una reclamación, esta deberá evaluar su admisibilidad a trámite, de conformidad con las previsiones de este artículo.
@@ -547,22 +539,19 @@ Si como consecuencia de dichas actuaciones de remisión, el responsable o encarg
 En el supuesto de que la Agencia Española de Protección de Datos actúe como consecuencia de la comunicación que le hubiera sido remitida por la autoridad de control de otro Estado miembro de la Unión Europea, conforme al artículo 64.4 de esta ley orgánica, el cómputo del plazo señalado en el párrafo anterior se iniciará una vez que se reciba en la Agencia toda la documentación necesaria para su tramitación.
 Cuando los hechos de una reclamación relativa a la posible existencia en el ámbito competencial de la Agencia, guarden identidad sustancial con los que sean objeto de unas actuaciones previas de investigación o de un procedimiento sancionador ya iniciado, en la notificación de la decisión de admisión a trámite se podrá indicar el número de expediente correspondiente a las actuaciones previas o al procedimiento correspondiente, así como de la dirección web en la que se publicará la resolución que ponga fin al mismo, a efectos de que el reclamante pueda conocer el curso y resultado de la investigación.
 6. Tras la admisión a trámite, si el responsable o encargado del tratamiento demuestran haber adoptado medidas para el cumplimiento de la normativa aplicable, la Agencia Española de Protección de Datos podrá resolver el archivo de la reclamación, cuando en el caso concreto concurran circunstancias que aconsejen la adopción de otras soluciones más moderadas o alternativas a la acción correctiva, siempre que no se hayan iniciado actuaciones previas de investigación o alguno de los procedimientos regulados en esta ley orgánica.
-Se modifican los apartados 4 y 5 y se añade el 6 por la disposición final 9.5 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 Artículo 66. Determinación del alcance territorial.
 1. Salvo en los supuestos a los que se refiere el artículo 64.4 de esta ley orgánica, la Agencia Española de Protección de Datos deberá, con carácter previo a la realización de cualquier otra actuación, incluida la admisión a trámite de una reclamación o el comienzo de actuaciones previas de investigación, examinar su competencia y determinar el carácter nacional o transfronterizo, en cualquiera de sus modalidades, del procedimiento a seguir.
 2. Si la Agencia Española de Protección de Datos considera que no tiene la condición de autoridad de control principal para la tramitación del procedimiento remitirá, sin más trámite, la reclamación formulada a la autoridad de control principal que considere competente, a fin de que por la misma se le dé el curso oportuno. La Agencia Española de Protección de Datos notificará esta circunstancia a quien, en su caso, hubiera formulado la reclamación.
 El acuerdo por el que se resuelva la remisión a la que se refiere el párrafo anterior implicará el archivo provisional del procedimiento, sin perjuicio de que por la Agencia Española de Protección de Datos se dicte, en caso de que así proceda, la resolución a la que se refiere el apartado 8 del artículo 60 del Reglamento (UE) 2016/679.
-Se modifica el apartado 1 por la disposición final 9.6 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 ## Ficha `sub_div_019` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:692bd5542a40 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:ecdd044892b7 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 67. Actuaciones previas de investigación.
 1. Antes de la adopción del acuerdo de inicio de procedimiento, y una vez admitida a trámite la reclamación si la hubiese, la Agencia Española de Protección de Datos podrá llevar a cabo actuaciones previas de investigación a fin de lograr una mejor determinación de los hechos y las circunstancias que justifican la tramitación del procedimiento.
 La Agencia Española de Protección de Datos actuará en todo caso cuando sea precisa la investigación de tratamientos que implique un tráfico masivo de datos personales.
 2. Las actuaciones previas de investigación se someterán a lo dispuesto en la sección 2.ª del capítulo I del título VII de esta ley orgánica y no podrán tener una duración superior a dieciocho meses a contar desde la fecha del acuerdo de admisión a trámite o de la fecha del acuerdo por el que se decida su iniciación cuando la Agencia Española de Protección de Datos actúe por propia iniciativa.
-Se modifica el apartado 2 por la disposición final 9.7 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 Artículo 68. Acuerdo de inicio del procedimiento para el ejercicio de la potestad sancionadora.
 1. Concluidas, en su caso, las actuaciones a las que se refiere el artículo anterior, corresponderá a la Presidencia de la Agencia Española de Protección de Datos, cuando así proceda, dictar acuerdo de inicio de procedimiento para el ejercicio de la potestad sancionadora, en que se concretarán los hechos, la identificación de la persona o entidad contra la que se dirija el procedimiento, la infracción que hubiera podido cometerse y su posible sanción.
@@ -680,7 +669,7 @@ ab) El desempeño de funciones que el artículo 41 del Reglamento (UE) 2016/679 
 ac) La falta de adopción por parte de los organismos acreditados de supervisión de un código de conducta de las medidas que resulten oportunas en caso que se hubiera producido una infracción del código, conforme exige el artículo 41.4 del Reglamento (UE) 2016/679.
 
 ## Ficha `sub_div_023` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:3eb8abbd090c · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:6b61f71695b2 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 74. Infracciones consideradas leves.
 Se consideran leves y prescribirán al año las restantes infracciones de carácter meramente formal de los artículos mencionados en los apartados 4 y 5 del artículo 83 del Reglamento (UE) 2016/679 y, en particular, las siguientes:
@@ -707,10 +696,9 @@ r) El incumplimiento por parte de los organismos acreditados de supervisión de 
 Artículo 75. Interrupción de la prescripción de la infracción.
 Interrumpirá la prescripción la iniciación, con conocimiento del interesado, del procedimiento sancionador, reiniciándose el plazo de prescripción si el expediente sancionador estuviere paralizado durante más de seis meses por causas no imputables al presunto infractor.
 Cuando la Agencia Española de Protección de Datos ostente la condición de autoridad de control principal y deba seguirse el procedimiento previsto en el artículo 60 del Reglamento (UE) 2016/679 interrumpirá la prescripción el conocimiento formal por el interesado del acuerdo de inicio.
-Se modifica el párrafo 2 por la disposición final 9.8 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 ## Ficha `sub_div_024` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:d65647ef5922 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:0829bb75642d · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 76. Sanciones y medidas correctivas.
 1. Las sanciones previstas en los apartados 4, 5 y 6 del artículo 83 del Reglamento (UE) 2016/679 se aplicarán teniendo en cuenta los criterios de graduación establecidos en el apartado 2 del citado artículo.
@@ -748,7 +736,6 @@ Asimismo, cuando las infracciones sean imputables a autoridades y directivos, y 
 5. Se comunicarán al Defensor del Pueblo o, en su caso, a las instituciones análogas de las comunidades autónomas las actuaciones realizadas y las resoluciones dictadas al amparo de este artículo.
 6. Cuando la autoridad competente sea la Agencia Española de Protección de Datos, esta publicará en su página web con la debida separación las resoluciones referidas a las entidades del apartado 1 de este artículo, con expresa indicación de la identidad del responsable o encargado del tratamiento que hubiera cometido la infracción.
 Cuando la competencia corresponda a una autoridad autonómica de protección de datos se estará, en cuanto a la publicidad de estas resoluciones, a lo que disponga su normativa específica.
-Se modifica el apartado 2 por la disposición final 9.9 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-9
 
 Artículo 78. Prescripción de las sanciones.
 1. Las sanciones impuestas en aplicación del Reglamento (UE) 2016/679 y de esta ley orgánica prescriben en los siguientes plazos:
@@ -762,7 +749,7 @@ Artículo 79. Los derechos en la Era digital.
 Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son plenamente aplicables en Internet. Los prestadores de servicios de la sociedad de la información y los proveedores de servicios de Internet contribuirán a garantizar su aplicación.
 
 ## Ficha `sub_div_025` — Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.
-<!-- hash:41af43292f07 · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
+<!-- hash:1c305461167e · fuente: BOE legislación consolidada BOE-A-2018-16673 · ingesta: 2026-12-12T18:15:01.200523 -->
 
 Artículo 80. Derecho a la neutralidad de Internet.
 Los usuarios tienen derecho a la neutralidad de Internet. Los proveedores de servicios de Internet proporcionarán una oferta transparente de servicios sin discriminación por motivos técnicos o económicos.
@@ -784,7 +771,6 @@ Las Administraciones educativas deberán incluir en el desarrollo del currículo
 2. El profesorado recibirá las competencias digitales y la formación necesaria para la enseñanza y transmisión de los valores y derechos referidos en el apartado anterior.
 3. Los planes de estudio de los títulos universitarios, en especial, aquellos que habiliten para el desempeño profesional en la formación del alumnado, garantizarán la formación en el uso y seguridad de los medios digitales y en la garantía de los derechos fundamentales en Internet.
 4. Las Administraciones Públicas incorporarán a los temarios de las pruebas de acceso a los cuerpos superiores y a aquéllos en que habitualmente se desempeñen funciones que impliquen el acceso a datos personales materias relacionadas con la garantía de los derechos digitales y en particular el de protección de datos.
-Se modifica el apartado 1 por la disposición final 4 de la Ley Orgánica 3/2020, de 29 de diciembre. Ref. BOE-A-2020-17264
 
 Artículo 84. Protección de los menores en Internet.
 1. Los padres, madres, tutores, curadores o representantes legales procurarán que los menores de edad hagan un uso equilibrado y responsable de los dispositivos digitales y de los servicios de la sociedad de la información a fin de garantizar el adecuado desarrollo de su personalidad y preservar su dignidad y sus derechos fundamentales.

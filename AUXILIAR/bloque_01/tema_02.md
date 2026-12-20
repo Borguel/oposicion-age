@@ -117,7 +117,7 @@ Artículo 169
 No podrá iniciarse la reforma constitucional en tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.
 
 ## Ficha `sub_div_003` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:1a76fe22cdc2 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
+<!-- hash:7f47948e7796 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
 
 Artículo primero
 Uno. El Tribunal Constitucional, como intérprete supremo de la Constitución, es independiente de los demás órganos constitucionales y está sometido sólo a la Constitución y a la presente Ley Orgánica.
@@ -137,7 +137,6 @@ f) De las impugnaciones previstas en el número dos del artículo ciento sesenta
 g) De la verificación de los nombramientos de los Magistrados del Tribunal Constitucional, para juzgar si los mismos reúnen los requisitos requeridos por la Constitución y la presente Ley.
 h) De las demás materias que le atribuyen la Constitución y las Leyes orgánicas.
 Dos. El Tribunal Constitucional podrá dictar reglamentos sobre su propio funcionamiento y organización, así como sobre el régimen de su personal y servicios, dentro del ámbito de la presente Ley. Estos reglamentos, que deberán ser aprobados por el Tribunal en Pleno, se publicarán en el «Boletín Oficial del Estado», autorizados por su Presidente.
-Se añade la letra e) bis al apartado 1 por el art. único.1 de la Ley Orgánica 12/2015, de 22 de septiembre. Ref. BOE-A-2015-10196. Se añade la letra d) bis al apartado 1 por el art. único.1 de la Ley Orgánica 7/1999, de 21 de abril. Ref. BOE-A-1999-8927. Se modifica la letra e) del apartado 1 por el art. único.1 de la Ley Orgánica 4/1985, de 7 de junio. Ref. BOE-A-1985-10478.
 
 Artículo tercero
 La competencia del Tribunal Constitucional se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden constitucional, directamente relacionadas con la materia de que conoce, a los solos efectos del enjuiciamiento constitucional de ésta.
@@ -146,7 +145,6 @@ Artículo cuarto
 1. En ningún caso se podrá promover cuestión de jurisdicción o competencia al Tribunal Constitucional. El Tribunal Constitucional delimitará el ámbito de su jurisdicción y adoptará cuantas medidas sean necesarias para preservarla, incluyendo la declaración de nulidad de aquellos actos o resoluciones que la menoscaben; asimismo podrá apreciar de oficio o a instancia de parte su competencia o incompetencia.
 2. Las resoluciones del Tribunal Constitucional no podrán ser enjuiciadas por ningún órgano jurisdiccional del Estado.
 3. Cuando el Tribunal Constitucional anule un acto o resolución que contravenga lo dispuesto en los dos apartados anteriores lo ha de hacer motivadamente y previa audiencia al Ministerio Fiscal y al órgano autor del acto o resolución.
-Se modifica por el art. único.1 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483.
 
 Artículo quinto
 El Tribunal Constitucional está integrado por doce miembros, con el título de Magistrados del Tribunal Constitucional.
@@ -156,7 +154,6 @@ Artículo sexto
 Uno. El Tribunal Constitucional actúa en Pleno, en Sala o en Sección.
 Dos. El Pleno está integrado por todos los Magistrados del Tribunal. Lo preside el Presidente del Tribunal y, en su defecto, el Vicepresidente y, a falta de ambos, el Magistrado más antiguo en el cargo y, en caso de igual antigüedad, el de mayor edad.
 Véase el artículo 17 del Reglamento de Organización y Personal del Tribunal Constitucional. Ref. BOE-A-1990-18696#art17.
-Se modifica el apartado 1 por el art. único.2 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483.
 
 Artículo séptimo
 Uno. El Tribunal Constitucional consta de dos Salas. Cada Sala está compuesta por seis Magistrados nombrados por el Tribunal en Pleno.
@@ -167,11 +164,9 @@ Artículo octavo
 1. Para el despacho ordinario y la decisión o propuesta, según proceda, sobre la admisibilidad o inadmisibilidad de procesos constitucionales, el Pleno y las Salas constituirán Secciones compuestas por el respectivo Presidente o quien le sustituya y dos Magistrados.
 2. Se dará cuenta al Pleno de las propuestas de admisión o inadmisión de asuntos de su competencia. En el caso de admisión, el Pleno podrá deferir a la Sala que corresponda el conocimiento del asunto de que se trate, en los términos previstos en esta ley.
 3. Podrá corresponder también a las Secciones el conocimiento y resolución de aquellos asuntos de amparo que la Sala correspondiente les defiera en los términos previstos en esta ley.
-Téngase en cuenta para su aplicación la disposición transitoria primera de la Ley Orgánica 6/2007, de 24 de mayo Ref. BOE-A-2007-10483, que establece lo siguiente: «Disposición transitoria primera. La posibilidad de que el Pleno defiera a las Salas o éstas a las Secciones el conocimiento y la resolución de asuntos que en principio corresponde a aquéllas, prevista en la nueva redacción de los artículos 8.2, 10.1.b), 10.2 y 52.2 de la Ley Orgánica del Tribunal Constitucional, se podrá aplicar a los procesos constitucionales iniciados antes de la vigencia de la presente Ley Orgánica.»
-Se modifica por el art. único.3 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483. Téngase en cuenta la disposición transitoria 1 en cuanto a la aplicación del apartado 2.
 
 ## Ficha `sub_div_004` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:4ecd0d2b9d39 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
+<!-- hash:183f10b73428 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
 
 Artículo noveno
 Uno. El Tribunal en Pleno elige de entre sus miembros por votación secreta a su Presidente y propone al Rey su nombramiento.
@@ -199,7 +194,6 @@ m) De la aprobación y modificación de los reglamentos del Tribunal.
 n) De cualquier otro asunto que sea competencia del Tribunal pero recabe para sí el Pleno, a propuesta del Presidente o de tres Magistrados, así como de los demás asuntos que le puedan ser atribuidos expresamente por una ley orgánica.
 2. En los casos previstos en los párrafos d), e) y f) del apartado anterior, en el trámite de admisión la decisión de fondo podrá atribuirse a la Sala que corresponda según un turno objetivo, lo que se comunicará a las partes.
 3. El Tribunal en Pleno, en ejercicio de su autonomía como órgano constitucional, elabora su presupuesto, que se integra como una sección independiente dentro de los Presupuestos Generales del Estado.
-Se añade la letra d) bis al apartado 1 por el art. único.2 de la Ley Orgánica 12/2015, de 22 de septiembre. Ref. BOE-A-2015-10196. Se modifica por el art. único.4 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483. Téngase en cuenta la disposición transitoria 1 en cuanto a la aplicación de los apartados 1.b) y 2. Se añade la letra c) bis al apartado 1 por el art. único.2 de la Ley Orgánica 7/1999, de 21 de abril. Ref. BOE-A-1999-8927.
 
 Artículo once
 Uno. Las Salas del Tribunal Constitucional conocerán de los asuntos que, atribuidos a la justicia constitucional, no sean de la competencia del Pleno.
@@ -216,12 +210,11 @@ El Tribunal en Pleno puede adoptar acuerdos cuando estén presentes, al menos, d
 El Acuerdo del Pleno del Tribunal Constitucional de 20 de enero de 2005 Ref. BOE-A-2005-1252, establece: «La sustitución de Magistrados, a los efectos previstos en el artículo 14 de la Ley Orgánica 2/1979, se hará conforme a las siguientes reglas: 1.ª Sustitución en las Salas. Si no hubiere Magistrados suficientes para formar Sala, ésta se integrará con Magistrados miembros de la otra Sala, por orden de menor antigüedad y, si ésta fuere igual, de menor edad. 2.ª Sustitución en las Secciones. Si no hubiere Magistrados suficientes para formar Sección, ésta se integrará con Magistrados miembros de la Sala correspondiente, o, en su defecto, de la otra Sala, siempre conforme al orden establecido en la regla anterior. El presente Acuerdo entrará en vigor el mismo día de su publicación en el “Boletín Oficial del Estado”.».
 
 ## Ficha `sub_div_005` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:d7011a232c7f · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
+<!-- hash:28823f1d1f10 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
 
 Artículo quince
 El Presidente del Tribunal Constitucional ejerce la representación del Tribunal, convoca y preside el Tribunal en Pleno y convoca las Salas; adopta las medidas precisas para el funcionamiento del Tribunal, de las Salas y de las Secciones; comunica a las Cámaras, al Gobierno o al Consejo General del Poder Judicial, en cada caso, las vacantes; nombra a los letrados, convoca los concursos para cubrir las plazas de funcionarios y los puestos de personal laboral, y ejerce las potestades administrativas sobre el personal del Tribunal.
 Artículo redactado conforme a la Ley Orgánica 6/2007, de 24 de mayo (Ref. BOE-A-2007-10483), por la que se modifica la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional. Véanse, al respecto, los artículos 1 y 14 a 19 del Reglamento de Organización y Personal del Tribunal Constitucional (Ref. BOE-A-1990-18696); los artículos 10 y 12 del Real Decreto 2099/1983, de 4 de agosto (Ref. BOE-A-1983-21534#art10), por el que se aprueba el Ordenamiento General de Precedencias en el Estado; el artículo 16 del Real Decreto 684/2010, de 11 de abril (Ref. BOE-A-2010-8188), por el que se aprueba el Reglamento de Honores Militares; el artículo 3 del Real Decreto 1123/2008, de 4 de julio (Ref. BOE-A-2008-11576), sobre pasaportes diplomáticos; la Ley Orgánica 1/1985, de 18 de enero (Ref. BOE-A-1985-1604), de incompatibilidades del personal al servicio del Tribunal Constitucional, Consejo General del Poder Judicial, componentes del Poder Judicial y personal al servicio de la Administración de Justicia, Tribunal de Cuentas y Consejo de Estado, cuyo único artículo declara aplicable la Ley 53/1984, de 26 de diciembre (Ref. BOE-A-1985-151), de Incompatibilidades del Personal al Servicio de las Administraciones Públicas, teniendo en cuenta que esta última ha sido objeto de diversas modificaciones, y el artículo 6.1.b), de la Ley Orgánica 5/1985, de 19 de junio (Ref. BOE-A-1985-11672), del Régimen Electoral General.
-Se modifica por el art. único.5 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483.
 
 Artículo dieciséis
 Uno. Los Magistrados y Magistradas del Tribunal Constitucional serán nombrados por el Rey, a propuesta de las Cámaras, del Gobierno y del Consejo General del Poder Judicial, en las condiciones que establece el artículo ciento cincuenta y nueve, uno, de la Constitución.
@@ -235,7 +228,7 @@ Los cuatro primeros apartados de este artículo están redactados de conformidad
 Se modifica el apartado 1 por el art. 2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#as Téngase en cuenta que esta modificación no será de aplicación hasta que proceda la próxima renovación o nombramiento de magistrados y magistradas del Tribunal Constitucional tras la entrada en vigor de la citada Ley Orgánica, según establece su disposición transitoria 2.1. Se añade el apartado 5 por el art. 2 de la Ley Orgánica 8/2010, de 4 de noviembre. Ref. BOE-A-2010-16973. Se añade el párrafo segundo del apartado 1 y los apartados 3 y 4, y se modifica el apartado 2 por el art. único.6 y 7 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483.
 
 ## Ficha `sub_div_006` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.
-<!-- hash:4d9c5d3859dd · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
+<!-- hash:2b4168925791 · fuente: BOE legislación consolidada BOE-A-1979-23709 · ingesta: 2026-12-12T18:13:41.778964 -->
 
 Artículo diecisiete
 Uno. Antes de los cuatro meses previos a la fecha de expiración de los nombramientos, el Presidente del Tribunal solicitará de los Presidentes de los órganos que han de hacer las propuestas para la designación de los nuevos Magistrados, que inicien el procedimiento para ello.
@@ -253,7 +246,6 @@ Ténganse en cuenta los artículos 127 y 159.4 de la Constitución y la Ley Org�
 Artículo veinte
 Los miembros de la carrera judicial y fiscal y, en general, los funcionarios públicos nombrados Magistrados y letrados del Tribunal pasarán a la situación de servicios especiales en su carrera de origen.
 Artículo redactado conforme a la Ley Orgánica 6/2007, de 24 de mayo (Ref. BOE-A-2007-10483).
-Se modifica por el art. único.8 de la Ley Orgánica 6/2007, de 24 de mayo. Ref. BOE-A-2007-10483.
 
 Artículo veintiuno
 El Presidente y los demás Magistrados del Tribunal Constitucional prestarán, al asumir su cargo ante el Rey, el siguiente juramento o promesa:

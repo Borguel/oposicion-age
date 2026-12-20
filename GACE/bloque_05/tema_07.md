@@ -4,9 +4,8 @@
 - Publicado: sí · fichas: 74
 
 ## Ficha `sub_div_025` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:99a660fc3c32 · fuente: - · ingesta: - -->
+<!-- hash:038b6ec50cdd · fuente: - · ingesta: - -->
 
-§ 60
 Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se 
 aprueba el texto refundido de la Ley del Estatuto de los Trabajadores. 
 [Inclusión parcial]
@@ -34,7 +33,7 @@ lo integren, respondiendo de las obligaciones inherentes a dicha representación
 ayudante, el empresario de aquel lo será también de este.
 
 ## Ficha `sub_div_026` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:4b7b99d0b619 · fuente: - · ingesta: - -->
+<!-- hash:0424e8225b53 · fuente: - · ingesta: - -->
 
 Artículo 13.  Trabajo a distancia.
 Las personas trabajadoras podrán prestar trabajo a distancia en los términos previstos 
@@ -43,35 +42,19 @@ CAPÍTULO II
 Contenido del contrato de trabajo
 Sección 1.ª Duración del contrato
 
-Artículo 14.  Periodo de prueba.
+Artículo 14. Periodo de prueba.
 1. Podrá concertarse por escrito un periodo de prueba, en los términos que, en su caso, se establezcan en los convenios colectivos. En todo caso, su duración no podrá superar los límites máximos previstos en los apartados siguientes, salvo que se justifique en el propio convenio colectivo una duración superior por la naturaleza del empleo, por el interés de la persona trabajadora o por la necesidad de evaluar su idoneidad en caso de suspensión de la relación laboral.
 La duración del periodo de prueba no podrá exceder de seis meses para técnicos y técnicas tituladas, ni de dos meses para las demás personas trabajadoras. En las empresas de menos de veinticinco personas trabajadoras, el periodo de prueba no podrá exceder de tres meses para las que no sean técnicas tituladas.
 En el supuesto de contratos de trabajo de duración determinada que se concierten por un periodo igual o superior a seis meses, el periodo de prueba no podrá exceder de un mes. Para contratos de duración determinada inferiores a seis meses, el periodo de prueba se reducirá en esta misma proporción.
-El empresario y el trabajador están, respectivamente, obligados a realizar las 
-experiencias que constituyan el objeto de la prueba.
-Será nulo el pacto que establezca un periodo de prueba cuando el trabajador haya ya 
-desempeñado las mismas funciones con anterioridad en la empresa, bajo cualquier 
-modalidad de contratación.
-2. Durante el periodo de prueba, la persona trabajadora tendrá los derechos y 
-obligaciones correspondientes al puesto de trabajo que desempeñe como si fuera de 
-plantilla, excepto los derivados de la resolución de la relación laboral, que podrá producirse a 
-instancia de cualquiera de las partes durante su transcurso.
-La resolución a instancia empresarial será nula en el caso de las trabajadoras por razón 
-de embarazo, desde la fecha de inicio del embarazo hasta el comienzo del período de 
-suspensión a que se refiere el artículo 48.4, o maternidad, salvo que concurran motivos no 
-relacionados con el embarazo o maternidad.
-3. Transcurrido el periodo de prueba sin que se haya producido el desistimiento, el 
-contrato producirá plenos efectos, computándose el tiempo de los servicios prestados en la 
-antigüedad de la persona trabajadora en la empresa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2620 –
-Las situaciones de incapacidad temporal, nacimiento, adopción, guarda con fines de 
-adopción, acogimiento, riesgo durante el embarazo, riesgo durante la lactancia, violencia de 
-género, que afecten a la persona trabajadora durante el periodo de prueba, interrumpen el 
-cómputo del mismo siempre que se produzca acuerdo entre ambas partes.
+La empresa y la persona trabajadora están, respectivamente, obligadas a realizar las experiencias que constituyan el objeto de la prueba.
+Será nulo el pacto que establezca un periodo de prueba cuando la persona trabajadora haya ya desempeñado las mismas funciones con anterioridad en la empresa, bajo cualquier modalidad de contratación.
+2. Durante el periodo de prueba, la persona trabajadora tendrá los derechos y obligaciones correspondientes al puesto de trabajo que desempeñe como si fuera de plantilla, excepto los derivados de la resolución de la relación laboral, que podrá producirse a instancia de cualquiera de las partes durante su transcurso.
+La resolución a instancia empresarial será nula en el caso de las trabajadoras por razón de embarazo, desde la fecha de inicio del embarazo hasta el comienzo del período de suspensión a que se refiere el artículo 48.4, o maternidad, salvo que concurran motivos no relacionados con el embarazo o maternidad.
+3. Transcurrido el periodo de prueba sin que se haya producido el desistimiento, el contrato producirá plenos efectos, computándose el tiempo de los servicios prestados en la antigüedad de la persona trabajadora en la empresa.
+Las situaciones de incapacidad temporal, nacimiento, adopción, guarda con fines de adopción, acogimiento, riesgo durante el embarazo, riesgo durante la lactancia, violencia de género, que afecten a la persona trabajadora durante el periodo de prueba, interrumpen el cómputo del mismo siempre que se produzca acuerdo entre ambas partes.
 
 ## Ficha `sub_div_027` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:b927d4d9c34d · fuente: - · ingesta: - -->
+<!-- hash:cd0e66cfb2a5 · fuente: - · ingesta: - -->
 
 Artículo 11.  Contrato formativo.
 
@@ -86,8 +69,6 @@ correspondientes niveles de estudios, en los términos establecidos en el aparta
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2613 –
 
 2. El contrato de formación en alternancia, que tendrá por objeto compatibilizar la
 
@@ -199,11 +180,7 @@ especialidades del Catálogo citado, siempre que dichos contratos respondan a di
 
 actividades vinculadas al ciclo, al plan o al programa formativo y sin que la duración máxima
 
-de todos los contratos pueda exceder el límite previsto en el apartado anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2614 –
+de todos los contratos pueda exceder el límite previsto en el apartado anterior. 
 
 i) El tiempo de trabajo efectivo, que habrá de ser compatible con el tiempo dedicado a las
 
@@ -266,7 +243,7 @@ de formación profesional, de acuerdo con lo previsto en la Ley Orgánica 5/2002
 junio, de las Cualificaciones y de la Formación Profesional, así como con quienes posean un
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:f8d45bdeaf43 · fuente: - · ingesta: - -->
+<!-- hash:16c1393d8ee1 · fuente: - · ingesta: - -->
 
 2.ª Necesidades formativas, siempre que se acredite la incompatibilidad horaria.
 
@@ -366,11 +343,7 @@ ordinaria de jubilación, en los términos establecidos en el texto refundido de
 
 de la Seguridad Social y demás disposiciones concordantes, se podrá celebrar un contrato
 
-de relevo, cuya jornada como mínimo será la dejada vacante por el jubilado parcial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2619 –
+de relevo, cuya jornada como mínimo será la dejada vacante por el jubilado parcial. 
 
 Dicho contrato de relevo podrá ser por tiempo indefinido o de duración determinada. En
 
@@ -448,196 +421,57 @@ representación legal de las personas trabajadoras y tendrá valor liberatorio a
 exceder la duración máxima de este contrato.
 
 ## Ficha `sub_div_030` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:1bde788869c0 · fuente: - · ingesta: - -->
+<!-- hash:c84aa64ce306 · fuente: - · ingesta: - -->
 
-Artículo 12.  Contrato a tiempo parcial y contrato de relevo.
-
-1. El contrato de trabajo se entenderá celebrado a tiempo parcial cuando se haya
-
-acordado la prestación de servicios durante un número de horas al día, a la semana, al mes
-
-o al año, inferior a la jornada de trabajo de un trabajador a tiempo completo comparable.
-
-A efectos de lo dispuesto en el párrafo anterior, se entenderá por «trabajador a tiempo
-
-completo comparable» a un trabajador a tiempo completo de la misma empresa y centro de
-
-trabajo, con el mismo tipo de contrato de trabajo y que realice un trabajo idéntico o similar. Si
-
-en la empresa no hubiera ningún trabajador comparable a tiempo completo, se considerará
-
-la jornada a tiempo completo prevista en el convenio colectivo de aplicación o, en su defecto,
-
-la jornada máxima legal.
-
-2. El contrato a tiempo parcial podrá concertarse por tiempo indefinido o por duración
-
-determinada en los supuestos en los que legalmente se permita la utilización de esta
-
-modalidad de contratación.
-
+Artículo 12. Contrato a tiempo parcial y contrato de relevo.
+1. El contrato de trabajo se entenderá celebrado a tiempo parcial cuando se haya acordado la prestación de servicios durante un número de horas al día, a la semana, al mes o al año, inferior a la jornada de trabajo de un trabajador a tiempo completo comparable.
+A efectos de lo dispuesto en el párrafo anterior, se entenderá por «trabajador a tiempo completo comparable» a un trabajador a tiempo completo de la misma empresa y centro de trabajo, con el mismo tipo de contrato de trabajo y que realice un trabajo idéntico o similar. Si en la empresa no hubiera ningún trabajador comparable a tiempo completo, se considerará la jornada a tiempo completo prevista en el convenio colectivo de aplicación o, en su defecto, la jornada máxima legal.
+2. El contrato a tiempo parcial podrá concertarse por tiempo indefinido o por duración determinada en los supuestos en los que legalmente se permita la utilización de esta modalidad de contratación.
 3. (Derogado)
-
 4. El contrato a tiempo parcial se regirá por las siguientes reglas:
-
-a) El contrato, conforme a lo dispuesto en el artículo 8.2, se deberá formalizar
-
-necesariamente por escrito. En el contrato deberá figurar el número de horas ordinarias de
-
-trabajo al día, a la semana, al mes o al año contratadas, así como el modo de su distribución
-
-según lo previsto en convenio colectivo.
-
-De no observarse estas exigencias, el contrato se presumirá celebrado a jornada
-
-completa, salvo prueba en contrario que acredite el carácter parcial de los servicios.
-
-b) Cuando el contrato a tiempo parcial conlleve la ejecución de una jornada diaria inferior
-
-a la de los trabajadores a tiempo completo y esta se realice de forma partida, solo será
-
-posible efectuar una única interrupción en dicha jornada diaria, salvo que se disponga otra
-
-cosa mediante convenio colectivo.
-
-c) Los trabajadores a tiempo parcial no podrán realizar horas extraordinarias, salvo en
-
-los supuestos a los que se refiere el artículo 35.3.
-
+a) El contrato, conforme a lo dispuesto en el artículo 8.2, se deberá formalizar necesariamente por escrito. En el contrato deberá figurar el número de horas ordinarias de trabajo al día, a la semana, al mes o al año contratadas, así como el modo de su distribución según lo previsto en convenio colectivo.
+De no observarse estas exigencias, el contrato se presumirá celebrado a jornada completa, salvo prueba en contrario que acredite el carácter parcial de los servicios.
+b) Cuando el contrato a tiempo parcial conlleve la ejecución de una jornada diaria inferior a la de los trabajadores a tiempo completo y esta se realice de forma partida, solo será posible efectuar una única interrupción en dicha jornada diaria, salvo que se disponga otra cosa mediante convenio colectivo.
+c) Los trabajadores a tiempo parcial no podrán realizar horas extraordinarias, salvo en los supuestos a los que se refiere el artículo 35.3.
 La realización de horas complementarias se regirá por lo dispuesto en el apartado 5.
-
-En todo caso, la suma de las horas ordinarias y complementarias, incluidas las
-
-previamente pactadas y las voluntarias, no podrá exceder del límite legal del trabajo a tiempo
-
-parcial definido en el apartado 1.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2617 –
-
-A estos efectos, la jornada de los trabajadores a tiempo parcial se registrará día a día y
-
-se totalizará mensualmente, entregando copia al trabajador, junto con el recibo de salarios,
-
-del resumen de todas las horas realizadas en cada mes, tanto las ordinarias como las
-
-complementarias a que se refiere el apartado 5.
-
-El empresario deberá conservar los resúmenes mensuales de los registros de jornada
-
-durante un periodo mínimo de cuatro años.
-
-En caso de incumplimiento de las referidas obligaciones de registro, el contrato se
-
-presumirá celebrado a jornada completa, salvo prueba en contrario que acredite el carácter
-
-parcial de los servicios.
-
-d) Las personas trabajadoras a tiempo parcial tendrán los mismos derechos que los
-
-trabajadores a tiempo completo. Cuando corresponda en atención a su naturaleza, tales
-
-derechos serán reconocidos en las disposiciones legales y reglamentarias y en los
-
-convenios colectivos de manera proporcional, en función del tiempo trabajado, debiendo
-
-garantizarse en todo caso la ausencia de discriminación, tanto directa como indirecta, entre
-
-mujeres y hombres.
-
-e) La conversión de un trabajo a tiempo completo en un trabajo parcial y viceversa
-
-tendrá siempre carácter voluntario para el trabajador y no se podrá imponer de forma
-
-unilateral o como consecuencia de una modificación sustancial de condiciones de trabajo al
-
-amparo de lo dispuesto en el artículo 41.1.a). El trabajador no podrá ser despedido ni sufrir
-
-ningún otro tipo de sanción o efecto perjudicial por el hecho de rechazar esta conversión, sin
-
-perjuicio de las medidas que, de conformidad con lo dispuesto en los artículos 51 y 52.c),
-
-puedan adoptarse por causas económicas, técnicas, organizativas o de producción.
-
-A fin de posibilitar la movilidad voluntaria en el trabajo a tiempo parcial, el empresario
-
-deberá informar a los trabajadores de la empresa sobre la existencia de puestos de trabajo
-
-vacantes, de manera que aquellos puedan formular solicitudes de conversión voluntaria de
-
-un trabajo a tiempo completo en un trabajo a tiempo parcial y viceversa, o para el incremento
-
-del tiempo de trabajo de los trabajadores a tiempo parcial, todo ello de conformidad con los
-
-procedimientos que se establezcan en convenio colectivo.
-
-Con carácter general, las solicitudes a que se refiere el párrafo anterior deberán ser
-
-tomadas en consideración, en la medida de lo posible, por el empresario. La denegación de
-
-la solicitud deberá ser notificada por el empresario al trabajador por escrito y de manera
-
-motivada.
-
-f) Los convenios colectivos establecerán medidas para facilitar el acceso efectivo de los
-
-trabajadores a tiempo parcial a la formación profesional continua, a fin de favorecer su
-
-progresión y movilidad profesionales.
-
-5. Se consideran horas complementarias las realizadas como adición a las horas
-
-ordinarias pactadas en el contrato a tiempo parcial, conforme a las siguientes reglas:
-
-a) El empresario solo podrá exigir la realización de horas complementarias cuando así lo
-
-hubiera pactado expresamente con el trabajador. El pacto sobre horas complementarias
-
-podrá acordarse en el momento de la celebración del contrato a tiempo parcial o con
-
-posterioridad al mismo, pero constituirá, en todo caso, un pacto específico respecto al
-
-contrato. El pacto se formalizará necesariamente por escrito.
-
-b) Solo se podrá formalizar un pacto de horas complementarias en el caso de contratos a
-
-tiempo parcial con una jornada de trabajo no inferior a diez horas semanales en cómputo
-
-anual.
-
-c) El pacto de horas complementarias deberá recoger el número de horas
-
-complementarias cuya realización podrá ser requerida por el empresario.
-
-El número de horas complementarias pactadas no podrá exceder del treinta por ciento
-
-de las horas ordinarias de trabajo objeto del contrato. Los convenios colectivos podrán
-
-establecer otro porcentaje máximo, que, en ningún caso, podrá ser inferior al citado treinta
-
-por ciento ni exceder del sesenta por ciento de las horas ordinarias contratadas.
-
-d) El trabajador deberá conocer el día y la hora de realización de las horas
-
-complementarias pactadas con un preaviso mínimo de tres días, salvo que el convenio
-
-establezca un plazo de preaviso inferior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2618 –
-
-e) El pacto de horas complementarias podrá quedar sin efecto por renuncia del
-
-trabajador, mediante un preaviso de quince días, una vez cumplido un año desde su
-
-celebración, cuando concurra alguna de las siguientes circunstancias:
-
+En todo caso, la suma de las horas ordinarias y complementarias, incluidas las previamente pactadas y las voluntarias, no podrá exceder del límite legal del trabajo a tiempo parcial definido en el apartado 1.
+A estos efectos, la jornada de los trabajadores a tiempo parcial se registrará día a día y se totalizará mensualmente, entregando copia al trabajador, junto con el recibo de salarios, del resumen de todas las horas realizadas en cada mes, tanto las ordinarias como las complementarias a que se refiere el apartado 5.
+El empresario deberá conservar los resúmenes mensuales de los registros de jornada durante un periodo mínimo de cuatro años.
+En caso de incumplimiento de las referidas obligaciones de registro, el contrato se presumirá celebrado a jornada completa, salvo prueba en contrario que acredite el carácter parcial de los servicios.
+d) Las personas trabajadoras a tiempo parcial tendrán los mismos derechos que los trabajadores a tiempo completo. Cuando corresponda en atención a su naturaleza, tales derechos serán reconocidos en las disposiciones legales y reglamentarias y en los convenios colectivos de manera proporcional, en función del tiempo trabajado, debiendo garantizarse en todo caso la ausencia de discriminación, tanto directa como indirecta, entre mujeres y hombres.
+e) La conversión de un trabajo a tiempo completo en un trabajo parcial y viceversa tendrá siempre carácter voluntario para el trabajador y no se podrá imponer de forma unilateral o como consecuencia de una modificación sustancial de condiciones de trabajo al amparo de lo dispuesto en el artículo 41.1.a). El trabajador no podrá ser despedido ni sufrir ningún otro tipo de sanción o efecto perjudicial por el hecho de rechazar esta conversión, sin perjuicio de las medidas que, de conformidad con lo dispuesto en los artículos 51 y 52.c), puedan adoptarse por causas económicas, técnicas, organizativas o de producción.
+f) Los convenios colectivos establecerán medidas para facilitar el acceso efectivo de los trabajadores a tiempo parcial a la formación profesional continua, a fin de favorecer su progresión y movilidad profesionales.
+5. Se consideran horas complementarias las realizadas como adición a las horas ordinarias pactadas en el contrato a tiempo parcial, conforme a las siguientes reglas:
+a) El empresario solo podrá exigir la realización de horas complementarias cuando así lo hubiera pactado expresamente con el trabajador. El pacto sobre horas complementarias podrá acordarse en el momento de la celebración del contrato a tiempo parcial o con posterioridad al mismo, pero constituirá, en todo caso, un pacto específico respecto al contrato. El pacto se formalizará necesariamente por escrito.
+b) Solo se podrá formalizar un pacto de horas complementarias en el caso de contratos a tiempo parcial con una jornada de trabajo no inferior a diez horas semanales en cómputo anual.
+c) El pacto de horas complementarias deberá recoger el número de horas complementarias cuya realización podrá ser requerida por el empresario.
+El número de horas complementarias pactadas no podrá exceder del treinta por ciento de las horas ordinarias de trabajo objeto del contrato. Los convenios colectivos podrán establecer otro porcentaje máximo, que, en ningún caso, podrá ser inferior al citado treinta por ciento ni exceder del sesenta por ciento de las horas ordinarias contratadas.
+d) La persona trabajadora deberá conocer el día y la hora de realización de las horas complementarias pactadas con un preaviso mínimo de tres días, salvo que el convenio establezca un plazo de preaviso inferior. Si no se cumplen estos requisitos la persona trabajadora tendrá derecho a rechazar la tarea asignada sin que ello tenga consecuencias desfavorables. En el caso de cancelación total o parcial por parte de la empresa de la realización de dichas horas, la persona trabajadora conservará el derecho a la retribución correspondiente a las horas no realizadas.
+e) El pacto de horas complementarias podrá quedar sin efecto por renuncia del trabajador, mediante un preaviso de quince días, una vez cumplido un año desde su celebración, cuando concurra alguna de las siguientes circunstancias:
 1.ª La atención de las responsabilidades familiares enunciadas en el artículo 37.6.
+2.ª Necesidades formativas, siempre que se acredite la incompatibilidad horaria.
+3.ª Incompatibilidad con otro contrato a tiempo parcial.
+f) El pacto de horas complementarias y las condiciones de realización de las mismas estarán sujetos a las reglas previstas en las letras anteriores. En caso de incumplimiento de tales reglas, la negativa del trabajador a la realización de las horas complementarias, pese a haber sido pactadas, no constituirá conducta laboral sancionable.
+g) Sin perjuicio del pacto de horas complementarias, en los contratos a tiempo parcial de duración indefinida con una jornada de trabajo no inferior a diez horas semanales en cómputo anual, el empresario podrá, en cualquier momento, ofrecer al trabajador la realización de horas complementarias de aceptación voluntaria, cuyo número no podrá superar el quince por ciento, ampliables al treinta por ciento por convenio colectivo, de las horas ordinarias objeto del contrato. La negativa del trabajador a la realización de estas horas no constituirá conducta laboral sancionable.
+Estas horas complementarias no se computarán a efectos de los porcentajes de horas complementarias pactadas que se establecen en la letra c).
+h) La realización de horas complementarias habrá de respetar, en todo caso, los límites en materia de jornada y descansos establecidos en los artículos 34.3 y 4; 36.1 y 37.1.
+i) Las horas complementarias efectivamente realizadas se retribuirán como ordinarias, computándose a efectos de bases de cotización a la Seguridad Social y periodos de carencia y bases reguladoras de las prestaciones. A tal efecto, el número y retribución de las horas complementarias realizadas se deberá recoger en el recibo individual de salarios y en los documentos de cotización a la Seguridad Social.
+6. Para que el trabajador pueda acceder a la jubilación parcial antes de alcanzar la edad ordinaria de jubilación, en los términos establecidos en el texto refundido de la Ley General de la Seguridad Social y demás disposiciones concordantes, la empresa deberá concertar simultáneamente un contrato de relevo indefinido y a tiempo completo.
+El contrato de relevo deberá mantenerse vigente desde la fecha de efectos de la jubilación parcial hasta, al menos, los dos años posteriores a la extinción de la jubilación parcial. En el supuesto de que el contrato se extinga antes de dicho plazo, el empresario estará obligado a celebrar un nuevo contrato de relevo en los mismos términos del extinguido. En caso de incumplimiento por parte del empresario de la presente obligación será responsable del reintegro de la pensión que haya percibido el pensionista a tiempo parcial.
+El contrato de relevo se celebrará con un trabajador en situación de desempleo o que tuviese concertado con la empresa un contrato de duración determinada. También podrá celebrarse un contrato fijo-discontinuo en los términos que se establezca reglamentariamente.
+El puesto de trabajo del trabajador relevista podrá ser el mismo o diferente al del trabajador sustituido. En todo caso, deberá existir una correspondencia entre las bases de cotización de ambos, en los términos previstos en el texto refundido de la Ley General de la Seguridad Social.
+La compatibilidad efectiva entre trabajo y pensión permitirá la acumulación del tiempo de trabajo en periodos de días en la semana, semanas en el mes, meses en el año u otros periodos de tiempo, de conformidad con lo dispuesto en pacto individual o, en su caso, en la negociación colectiva, en todas sus expresiones, incluido el acuerdo de centro de trabajo, sin que en ningún ámbito se pueda limitar o impedir su uso.
+7. Cuando el trabajador acceda a la jubilación parcial una vez alcanzada la edad ordinaria de jubilación, en los términos establecidos en el texto refundido de la Ley General de la Seguridad Social y demás disposiciones concordantes, se podrá celebrar un contrato de relevo, cuya jornada como mínimo será la dejada vacante por el jubilado parcial.
+Dicho contrato de relevo podrá ser por tiempo indefinido o de duración determinada. En este último supuesto su duración será coincidente con el tiempo en que se mantenga la jubilación parcial y, en todo caso, con un mínimo de un año.
+El contrato de relevo se celebrará con un trabajador en situación de desempleo o que tuviese concertado con la empresa un contrato de duración determinada.
+El puesto de trabajo del trabajador relevista podrá ser el mismo o diferente del trabajador sustituido.
+La compatibilidad efectiva entre trabajo y pensión permitirá la acumulación del tiempo de trabajo en periodos de días en la semana, semanas en el mes, meses en el año u otros periodos de tiempo, de conformidad con lo dispuesto en pacto individual o, en su caso, en la negociación colectiva, en todas sus expresiones, incluido el acuerdo de centro de trabajo, sin que en ningún ámbito se pueda limitar o impedir su uso.
+8. La ejecución del contrato a tiempo parcial y retribución del jubilado parcial serán compatibles con la pensión que la Seguridad Social reconozca al trabajador en concepto de jubilación parcial.
+El horario de trabajo del trabajador relevista podrá completar el del trabajador sustituido o simultanearse con él.
+En la negociación colectiva se podrán establecer medidas para impulsar la celebración de contratos de relevo.
 
 ## Ficha `sub_div_031` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:d449cdb886f2 · fuente: - · ingesta: - -->
+<!-- hash:b77a76381b62 · fuente: - · ingesta: - -->
 
 Artículo 15.  Duración del contrato de trabajo.
 
@@ -739,11 +573,7 @@ reducida por otra persona trabajadora, cuando dicha reducción se ampare en caus
 
 legalmente establecidas o reguladas en el convenio colectivo y se especifique en el contrato
 
-el nombre de la persona sustituida y la causa de la sustitución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2621 –
+el nombre de la persona sustituida y la causa de la sustitución. 
 
 El contrato de sustitución podrá ser también celebrado para la cobertura temporal de un
 
@@ -822,7 +652,7 @@ vacantes, a fin de garantizarles las mismas oportunidades de acceder a puestos
 permanentes que las demás personas trabajadoras. Esta información podrá facilitarse
 
 ## Ficha `sub_div_032` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:ad6dc002da50 · fuente: - · ingesta: - -->
+<!-- hash:7f9f962d0b90 · fuente: - · ingesta: - -->
 
 mediante un anuncio público en un lugar adecuado de la empresa o centro de trabajo, o
 
@@ -858,11 +688,7 @@ Asimismo, los convenios colectivos podrán establecer criterios de preferencia e
 
 personas con contratos de duración determinada o temporales, incluidas las personas
 
-puestas a disposición.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2622 –
+puestas a disposición. 
 
 Los convenios colectivos establecerán medidas para facilitar el acceso efectivo de estas
 
@@ -899,7 +725,7 @@ Trabajo y Seguridad Social, si advirtiera que se han sobrepasado los límites m�
 temporales establecidos.
 
 ## Ficha `sub_div_033` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:83c4d0f6e508 · fuente: - · ingesta: - -->
+<!-- hash:4c825d484d53 · fuente: - · ingesta: - -->
 
 Artículo 47.  Reducción de jornada o suspensión del contrato por causas económicas,
 
@@ -993,11 +819,7 @@ constitución de la comisión representativa no impedirá el inicio y transcurso
 
 consultas, y su constitución con posterioridad al inicio del mismo no comportará, en ningún
 
-caso, la ampliación de su duración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2626 –
+caso, la ampliación de su duración. 
 
 La autoridad laboral recabará informe preceptivo de la Inspección de Trabajo y
 
@@ -1090,7 +912,7 @@ la decisión empresarial afecte a un número de personas igual o superior a los 
 previstos en el artículo 51.1 se podrá reclamar en conflicto colectivo, sin perjuicio de la
 
 ## Ficha `sub_div_034` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:4b5862eae127 · fuente: - · ingesta: - -->
+<!-- hash:a6c9a4635eda · fuente: - · ingesta: - -->
 
 Artículo 16.  Contrato fijo-discontinuo.
 1. El contrato por tiempo indefinido fijo-discontinuo se concertará para la realización de 
@@ -1130,9 +952,7 @@ entre subcontrataciones.
 En estos supuestos, los convenios colectivos sectoriales podrán determinar un plazo 
 máximo de inactividad entre subcontratas, que, en defecto de previsión convencional, será 
 de tres meses. Una vez cumplido dicho plazo, la empresa adoptará las medidas 
-coyunturales o definitivas que procedan, en los términos previstos en esta norma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2623 –
+coyunturales o definitivas que procedan, en los términos previstos en esta norma. 
 5. Los convenios colectivos de ámbito sectorial podrán establecer una bolsa sectorial de 
 empleo en la que se podrán integrar las personas fijas-discontinuas durante los periodos de 
 inactividad, con el objetivo de favorecer su contratación y su formación continua durante 
@@ -1169,7 +989,7 @@ Modificación, suspensión y extinción del contrato de trabajo
 Sección 3.ª Suspensión del contrato
 
 ## Ficha `sub_div_035` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:5f96322f5509 · fuente: - · ingesta: - -->
+<!-- hash:503d0475a2fc · fuente: - · ingesta: - -->
 
 acción individual. La interposición del conflicto colectivo paralizará la tramitación de las
 
@@ -1193,11 +1013,7 @@ periodo inicial de reducción de jornada o suspensión de la relación laboral.
 
 Salvo en los plazos señalados, resultarán de aplicación a este periodo de consultas las
 
-previsiones recogidas en el apartado 3.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2627 –
+previsiones recogidas en el apartado 3. 
 
 5. Las empresas podrán aplicar la reducción de la jornada de trabajo o la suspensión de
 
@@ -1307,11 +1123,7 @@ autoridad laboral sobre su decisión de reducir la jornada de trabajo o suspende
 
 de trabajo, a que se refieren los apartados 3, 4, 5 y 6, comunicará, a través de los
 
-procedimientos automatizados que se establezcan:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2628 –
+procedimientos automatizados que se establezcan: 
 
 1.º El período dentro del cual se va a llevar a cabo la aplicación de la suspensión del
 
@@ -1360,7 +1172,7 @@ representación legal de las personas trabajadoras.
 Las empresas que desarrollen las acciones formativas a las que se refiere la disposición
 
 ## Ficha `sub_div_036` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:e9616f65a726 · fuente: - · ingesta: - -->
+<!-- hash:1589aaef55da · fuente: - · ingesta: - -->
 
 En ningún caso un mismo menor dará derecho a varios periodos de suspensión en la
 
@@ -1380,11 +1192,7 @@ ejercicio al otro adoptante, guardador con fines de adopción o acogedor.
 
 Las suspensiones previstas en las letras b) y c) podrán disfrutarse en régimen de jornada
 
-completa o de jornada parcial, previo acuerdo entre la empresa y la persona trabajadora, y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2632 –
+completa o de jornada parcial, previo acuerdo entre la empresa y la persona trabajadora, y 
 
 conforme se determine reglamentariamente. La persona trabajadora deberá comunicar a la
 
@@ -1474,7 +1282,7 @@ artículo 267 del texto refundido de la Ley General de la Seguridad Social y sus
 desarrollo.
 
 ## Ficha `sub_div_038` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:76b0cc9a7010 · fuente: - · ingesta: - -->
+<!-- hash:4415d12e90ad · fuente: - · ingesta: - -->
 
 Artículo 47 bis.  Mecanismo RED de Flexibilidad y Estabilización del Empleo.
 
@@ -1508,11 +1316,7 @@ titulares de los Ministerios de Trabajo y Economía Social, de Asuntos Económic
 
 Transformación Digital, y de Inclusión, Seguridad Social y Migraciones, previo informe de la
 
-Comisión Delegada del Gobierno para Asuntos Económicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2629 –
+Comisión Delegada del Gobierno para Asuntos Económicos. 
 
 En el ámbito de la modalidad sectorial, las organizaciones sindicales y empresariales
 
@@ -1624,11 +1428,7 @@ conocer los extremos relativos a la aplicación de los Mecanismos, las condicion
 
 en materia de cotización a la Seguridad Social para las empresas y prestaciones
 
-correspondientes, con el objetivo de desarrollar las debidas actuaciones de control.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2630 –
+correspondientes, con el objetivo de desarrollar las debidas actuaciones de control. 
 
 6. Se constituirá como fondo sin personalidad jurídica, adscrito al Ministerio de Trabajo y
 
@@ -1653,7 +1453,7 @@ de financiación de la Unión Europea orientados al cumplimiento del objeto y fi
 así como los rendimientos de cualquier naturaleza que genere el Fondo.
 
 ## Ficha `sub_div_039` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:75be8f010828 · fuente: - · ingesta: - -->
+<!-- hash:6c488da95318 · fuente: - · ingesta: - -->
 
 Artículo 48.  Suspensión con reserva de puesto de trabajo.
 
@@ -1739,11 +1539,7 @@ distribuye de la siguiente manera:
 
 a) Seis semanas ininterrumpidas inmediatamente posteriores al parto serán obligatorias
 
-y habrán de disfrutarse a jornada completa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2631 –
+y habrán de disfrutarse a jornada completa. 
 
 b) Once semanas, veintidós en el caso de monoparentalidad, que podrán distribuirse a
 
@@ -1885,7 +1681,7 @@ injustificados.
 despido improcedente.
 
 ## Ficha `sub_div_042` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:b453d84fd57f · fuente: - · ingesta: - -->
+<!-- hash:5438451db19c · fuente: - · ingesta: - -->
 
 Artículo 51.  Despido colectivo.
 
@@ -1899,11 +1695,7 @@ a) Diez trabajadores, en las empresas que ocupen menos de cien trabajadores.
 
 b) El diez por ciento del número de trabajadores de la empresa en aquellas que ocupen
 
-entre cien y trescientos trabajadores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2635 –
+entre cien y trescientos trabajadores. 
 
 c) Treinta trabajadores en las empresas que ocupen más de trescientos trabajadores.
 
@@ -2015,11 +1807,7 @@ constitución de la comisión representativa no impedirá el inicio y transcurso
 
 consultas, y su constitución con posterioridad al inicio del mismo no comportará, en ningún
 
-caso, la ampliación de su duración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2636 –
+caso, la ampliación de su duración. 
 
 La comunicación de la apertura del periodo de consultas se realizará mediante escrito
 
@@ -2143,7 +1931,7 @@ Cuando la extinción afecte a un número de trabajadores igual o superior al est
 en el artículo 51.1 se deberá seguir el procedimiento previsto en dicho artículo.
 
 ## Ficha `sub_div_045` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:73783f07c3dc · fuente: - · ingesta: - -->
+<!-- hash:0b12c7f2edbb · fuente: - · ingesta: - -->
 
 El informe de la inspección, además de comprobar los extremos de la comunicación y el
 
@@ -2201,11 +1989,7 @@ decisión final de despido colectivo que haya adoptado y las condiciones del mis
 
 Si en el plazo de quince días desde la fecha de la última reunión celebrada en el periodo
 
-de consultas, el empresario no hubiera comunicado a los representantes de los trabajadores NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2637 –
+de consultas, el empresario no hubiera comunicado a los representantes de los trabajadores 
 
 y a la autoridad laboral su decisión sobre el despido colectivo, se producirá la caducidad del
 
@@ -2317,14 +2101,10 @@ de abonar las cuotas destinadas a la financiación de un convenio especial respe
 
 trabajadores anteriormente señalados en los términos previstos en el texto refundido de la
 
-Ley General de la Seguridad Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2638 –
+Ley General de la Seguridad Social.
 
 ## Ficha `sub_div_046` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:f2466657aec5 · fuente: - · ingesta: - -->
+<!-- hash:5f47fbc6b914 · fuente: - · ingesta: - -->
 
 Artículo 53.  Forma y efectos de la extinción por causas objetivas.
 1. La adopción del acuerdo de extinción al amparo de lo prevenido en el artículo anterior 
@@ -2335,9 +2115,7 @@ escrita, la indemnización de veinte días por año de servicio, prorrateándose
 periodos de tiempo inferiores a un año y con un máximo de doce mensualidades.
 Cuando la decisión extintiva se fundase en el artículo 52.c), con alegación de causa 
 económica, y como consecuencia de tal situación económica no se pudiera poner a 
-disposición del trabajador la indemnización a que se refiere el párrafo anterior, el empresario, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2639 –
+disposición del trabajador la indemnización a que se refiere el párrafo anterior, el empresario, 
 haciéndolo constar en la comunicación escrita, podrá dejar de hacerlo, sin perjuicio del 
 derecho del trabajador de exigir de aquel su abono cuando tenga efectividad la decisión 
 extintiva.
@@ -2393,16 +2171,14 @@ la decisión extintiva producirá iguales efectos que los indicados para el desp
 con las siguientes modificaciones:
 a) En caso de procedencia, el trabajador tendrá derecho a la indemnización prevista en 
 el apartado 1, consolidándola de haberla recibido, y se entenderá en situación de desempleo 
-por causa a él no imputable.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2640 –
+por causa a él no imputable. 
 b) Si la extinción se declara improcedente y el empresario procede a la readmisión, el 
 trabajador habrá de reintegrarle la indemnización percibida. En caso de sustitución de la 
 readmisión por compensación económica, se deducirá de esta el importe de dicha 
 indemnización.
 
 ## Ficha `sub_div_047` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:d0b9959fe985 · fuente: - · ingesta: - -->
+<!-- hash:7f9124ca356b · fuente: - · ingesta: - -->
 
 Artículo 56.  Despido improcedente.
 1. Cuando el despido sea declarado improcedente, el empresario, en el plazo de cinco 
@@ -2437,9 +2213,7 @@ Artículo 57.  Procedimiento concursal.
 En caso de concurso, a los supuestos de modificación, suspensión y extinción colectivas 
 de los contratos de trabajo y de sucesión de empresa, se aplicarán las especialidades 
 previstas en la Ley 22/2003, de 9 de julio, Concursal.
-[ . . . ]NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-– 2642 –
+[ . . . ] 
 TÍTULO II
 De los derechos de representación colectiva y de reunión de los trabajadores 
 en la empresa
@@ -2484,7 +2258,7 @@ Tales comités intercentros no podrán arrogarse otras funciones que las que
 expresamente se les conceda en el convenio colectivo en que se acuerde su creación.
 
 ## Ficha `sub_div_048` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:65ad0ead8c67 · fuente: - · ingesta: - -->
+<!-- hash:63ec7333870b · fuente: - · ingesta: - -->
 
 Artículo 92.  Adhesión y extensión.
 
@@ -2544,11 +2318,7 @@ Asimismo, en estos contratos las situaciones de incapacidad temporal, riesgo dur
 
 embarazo, maternidad, adopción, guarda con fines de adopción, acogimiento, riesgo durante
 
-la lactancia y paternidad no interrumpirán el cómputo de la duración del contrato.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2661 –
+la lactancia y paternidad no interrumpirán el cómputo de la duración del contrato. 
 
 2. (Derogado).
 
@@ -2642,11 +2412,7 @@ Asimismo se incorporarán sucesiva y periódicamente a dicho Código de Trabajo 
 
 las disposiciones generales laborales mediante el procedimiento que se fije por el Gobierno
 
-en cuanto a la técnica de incorporación, según el rango de las normas incorporadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2662 –
+en cuanto a la técnica de incorporación, según el rango de las normas incorporadas. 
 
 Disposición adicional novena.  Comisión Consultiva Nacional de Convenios Colectivos.
 
@@ -2665,17 +2431,13 @@ a) El asesoramiento y consulta sobre el ámbito funcional de los convenios colec
 sobre el convenio colectivo de aplicación a una empresa, así como la consulta en el
 
 ## Ficha `sub_div_049` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:e8b0e5193c57 · fuente: - · ingesta: - -->
+<!-- hash:e512f701603f · fuente: - · ingesta: - -->
 
 establecido, conforme al artículo 83, órganos o procedimientos no judiciales de solución de
 
 conflictos en el ámbito territorial correspondiente, quienes sean parte en dichos periodos de
 
-consultas podrán someter de común acuerdo su controversia a dichos órganos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2664 –
+consultas podrán someter de común acuerdo su controversia a dichos órganos. 
 
 Disposición adicional decimocuarta.  Consideración de víctimas del terrorismo a efectos
 
@@ -2771,11 +2533,7 @@ discapacidad.
 
 tendrán derecho a una bonificación de cuotas con cargo a los presupuestos del Servicio
 
-Público de Empleo Estatal, durante la vigencia del contrato, del cincuenta por ciento de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2665 –
+Público de Empleo Estatal, durante la vigencia del contrato, del cincuenta por ciento de la 
 
 cuota empresarial de la Seguridad Social correspondiente a contingencias comunes,
 
@@ -2850,7 +2608,7 @@ temporalidad.
 previstas en el Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la
 
 ## Ficha `sub_div_050` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:e1e90f3fd074 · fuente: - · ingesta: - -->
+<!-- hash:2a0fd01adb83 · fuente: - · ingesta: - -->
 
 Disposición transitoria cuarta.  Negociación colectiva y modalidades contractuales.
 
@@ -2904,11 +2662,7 @@ Disposición transitoria octava.  Indemnización por finalización de contrato t
 
 1. La indemnización prevista a la finalización del contrato temporal establecida en el
 
-artículo 49.1.c) se aplicará de modo gradual conforme al siguiente calendario:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2668 –
+artículo 49.1.c) se aplicará de modo gradual conforme al siguiente calendario: 
 
 Ocho días de salario por cada año de servicio para los contratos temporales celebrados
 
@@ -3008,11 +2762,7 @@ igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la o
 
 oportunidades entre mujeres y hombres en el empleo y la ocupación, serán de aplicación
 
-gradual conforme a las siguientes reglas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2669 –
+gradual conforme a las siguientes reglas: 
 
 a) En el caso de nacimiento, la madre biológica disfrutará completamente de los periodos
 
@@ -3029,7 +2779,7 @@ semanas, de las cuales las dos primeras, deberá disfrutarlas de forma ininterru
 inmediatamente tras el parto.
 
 ## Ficha `sub_div_051` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:8e7b916d9892 · fuente: - · ingesta: - -->
+<!-- hash:fbf391496cbb · fuente: - · ingesta: - -->
 
 reforma laboral, la garantía de la estabilidad en el empleo y la transformación del mercado
 
@@ -3057,11 +2807,7 @@ regulación temporal de empleo regulados en los artículos 47 y 47 bis.
 
 Durante las reducciones de jornada de trabajo o suspensiones de contratos de trabajo a
 
-las que se refieren los artículos 47 y 47 bis, las empresas podrán desarrollar acciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2666 –
+las que se refieren los artículos 47 y 47 bis, las empresas podrán desarrollar acciones 
 
 formativas para cada una de las personas afectadas, que tendrán como objetivo la mejora de
 
@@ -3165,11 +2911,7 @@ Los órganos de representación, gobierno y administración de las asociaciones
 
 empresariales a las que hace referencia el artículo 87 de esta ley se nombrarán atendiendo
 
-al principio de representación paritaria y presencia equilibrada entre mujeres y hombres, de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 60  Texto refundido de la Ley del Estatuto de los Trabajadores [parcial]
-
-– 2667 –
+al principio de representación paritaria y presencia equilibrada entre mujeres y hombres, de 
 
 tal manera que las personas de cada sexo no superen el sesenta por ciento ni sean menos
 
@@ -3214,9 +2956,7 @@ A efectos de lo establecido los artículos 12.6 y 7, se tendrán en cuenta las e
 previstas en el texto refundido de la Ley General de la Seguridad Social.
 
 ## Ficha `sub_div_052` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:2344af5c4586 · fuente: - · ingesta: - -->
-
-§ 62
+<!-- hash:2a8c6eea075a · fuente: - · ingesta: - -->
 
 Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes
 
@@ -3295,8 +3035,6 @@ diálogo social, abandonar parcialmente esta dinámica.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2686 –
 
 La reforma que contiene este real decreto-ley pretende corregir de forma decidida esta
 
@@ -3399,7 +3137,7 @@ Legislativo 2/2015, de 23 de octubre, para garantizar los derechos laborales de 
 dedicadas al reparto en el ámbito de plataformas digitales.
 
 ## Ficha `sub_div_053` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:1de5377496f1 · fuente: - · ingesta: - -->
+<!-- hash:f4a2026ee104 · fuente: - · ingesta: - -->
 
 El siguiente y fundamental paso en la consecución de dichas reformas es la
 
@@ -3411,11 +3149,7 @@ economía en plena evolución marcada por las transiciones ecológica y digital.
 
 presente real decreto-ley introduce en la legislación española medidas para hacer efectivas
 
-cuatro de las reformas identificadas en el citado Componente 23, relativas a la simplificación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2687 –
+cuatro de las reformas identificadas en el citado Componente 23, relativas a la simplificación 
 
 de contratos (reforma 4), la modernización de la negociación colectiva (reforma 8), la
 
@@ -3527,11 +3261,7 @@ porcentaje muy elevado por pymes y micropymes, lo que hace especialmente necesar
 
 asegurar la eficiencia y productividad de las mismas a través de alternativas tecnológicas no
 
-asociadas al tamaño de las empresas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2688 –
+asociadas al tamaño de las empresas. 
 
 d) Un modelo de relaciones laborales desigual e injusto, porque la temporalidad se
 
@@ -3582,15 +3312,11 @@ inversiones en las empresas en capital tecnológico y humano y fomenta una auté
 capacidad de adaptación de las mismas, haciéndolas menos volátiles y sensibles a los
 
 ## Ficha `sub_div_054` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:375344db7a7b · fuente: - · ingesta: - -->
+<!-- hash:ef45f074bd88 · fuente: - · ingesta: - -->
 
 Es eficaz y proporcional, ya que regula los aspectos imprescindibles para posibilitar el
 
-cumplimiento de dicho objetivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2699 –
+cumplimiento de dicho objetivo. 
 
 Cumple también con el principio de transparencia, ya que identifica claramente su
 
@@ -3690,11 +3416,7 @@ impedimento o por limitaciones a la actividad normalizada vinculadas a la COVID-
 
 La tramitación y efectos de los expedientes de regulación temporal de empleo por
 
-impedimento o por limitaciones a la actividad normalizada vinculadas a la COVID-19, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2700 –
+impedimento o por limitaciones a la actividad normalizada vinculadas a la COVID-19, 
 
 regulados en el artículo 2 del Real Decreto-ley 18/2021, de 28 de septiembre, de medidas
 
@@ -3761,7 +3483,7 @@ Los citados contratos se realizarán de acuerdo con los principios constituciona
 igualdad, mérito y capacidad y en los términos establecidos en la Ley 20/2021, de 28 de
 
 ## Ficha `sub_div_055` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:059c6acaf657 · fuente: - · ingesta: - -->
+<!-- hash:2dee21a7947a · fuente: - · ingesta: - -->
 
 previsibilidad del contrato a través de una mejora de la información sobre la jornada y los
 
@@ -3851,11 +3573,7 @@ normalizada, a consecuencia de decisiones adoptadas por la autoridad competente,
 
 incorporando como mecanismo disponible, con un carácter permanente, el régimen de los
 
-expedientes de regulación temporal de empleo a causa de la COVID-19, que han NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2694 –
+expedientes de regulación temporal de empleo a causa de la COVID-19, que han 
 
 demostrado su eficacia para preservar empleo y tejido empresarial ante contingencias y
 
@@ -3932,7 +3650,7 @@ Trabajadores; al acceso a los datos de los expedientes de regulación temporal d
 por la Tesorería General de la Seguridad Social, el Servicio Público de Empleo Estatal y la
 
 ## Ficha `sub_div_056` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:56558a509c1a · fuente: - · ingesta: - -->
+<!-- hash:b2447e49c414 · fuente: - · ingesta: - -->
 
 las que les es de aplicación el Mecanismo RED de Flexibilidad y Estabilización del Empleo,
 
@@ -4028,11 +3746,7 @@ subvenir a ella (SSTC 29/1982, de 31 de mayo, FJ 3; 182/1997, de 20 de octubre, 
 
 En cuanto a la definición de la situación de urgencia, se ha precisado que no es
 
-necesario que tal definición expresa de la extraordinaria y urgente necesidad haya de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 62  Real Decreto-ley de medidas urgentes para la reforma laboral
-
-– 2697 –
+necesario que tal definición expresa de la extraordinaria y urgente necesidad haya de 
 
 contenerse siempre en el propio real decreto-ley, sino que tal presupuesto cabe deducirlo
 
@@ -4093,21 +3807,19 @@ concurrentes en cada caso (STC 137/2011, FJ 6; reiterado en SSTC 183/2014, FJ 5;
 Tras la declaración por la Organización Mundial de la Salud de la pandemia internacional
 
 ## Ficha `sub_n_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:d2de94edd48a · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:25.029805 -->
+<!-- hash:8670c148f16a · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T19:36:25.029805 -->
 
 Artículo 7. Normativa aplicable al personal laboral.
 El personal laboral al servicio de las Administraciones públicas se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan.
 No obstante, en materia de permisos de nacimiento, adopción, del progenitor diferente de la madre biológica, de lactancia y parental, el personal laboral al servicio de las Administraciones públicas se regirá por lo previsto en el presente Estatuto, no siendo de aplicación a este personal, por tanto, las previsiones del texto refundido de la Ley del Estatuto de los Trabajadores sobre las suspensiones de los contratos de trabajo que, en su caso, corresponderían por los mismos supuestos de hecho.
-Se modifica el párrafo segundo por el art. 2.1 del Real Decreto-ley 9/2025, de 29 de julio. Ref. BOE-A-2025-15741 Se modifica por el art. 3.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3
 
 Artículo 11. Personal laboral.
 1. Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
 2. Las leyes de Función Pública que se dicten en desarrollo de este Estatuto establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral, respetando en todo caso lo establecido en el artículo 9.2.
 3. Los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito y capacidad. En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad, teniendo por finalidad atender razones expresamente justificadas de necesidad y urgencia.
-Se añade el apartado 3 por el art. 1.2 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Téngase en cuenta que este apartado 3 ya fue añadido por el Real Decreto-ley 14/2021, de 6 de julio. Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se añade el apartado 3 por el art. 1.2 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 ## Ficha `sub_n_002` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:a0824c9791e7 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
+<!-- hash:7b9fcf65d35a · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
 
 Primero.
 Ordenar la inscripción del citado Convenio colectivo en el correspondiente Registro de convenios y acuerdos colectivos de trabajo con funcionamiento a través de medios electrónicos de este centro directivo, con notificación a la Comisión Negociadora.
@@ -4148,7 +3860,6 @@ Artículo 4. Compensación y sustitución.
 2. Si todo el articulado fuese anulado por la jurisdicción social las partes procederán a negociar un nuevo convenio colectivo. Hasta la vigencia del nuevo convenio colectivo se aplicará el anterior. Cuando la anulación fuese parcial se negociará la parte anulada manteniéndose vigente el resto del Convenio colectivo.
 3. Las condiciones de toda índole pactadas en el presente Convenio colectivo compensan y sustituyen a todas las existentes en el III Convenio único para el personal laboral de la Administración General del Estado, cualquiera que sea su naturaleza, origen o denominación.
 4. (Anulado).
-Se declara la nulidad del apartado 4 por Sentencia de la AN núm. 116/2019, de 10 de octubre de 2019, publicada por Resolución de 5 de noviembre de 2019. Ref. BOE-A-2019-16402
 
 Artículo 5. Principio de igualdad.
 1. La promoción de la igualdad de trato y oportunidades entre todo el personal laboral al servicio de la Administración General del Estado, constituye un principio básico que informa con carácter transversal el contenido del presente convenio y se configura como un criterio interpretativo en la aplicación del mismo.
@@ -4225,7 +3936,7 @@ Artículo 13. Constitución y composición de la Comisión Negociadora.
 3. Cada Organización Sindical integrante de la Comisión Negociadora podrá designar asesores o asesoras, con voz pero sin voto, hasta un número equivalente al 80% de su representatividad. Asimismo, la Administración podrá designar un número de personas asesoras equivalente al total de las designadas por las Organizaciones Sindicales.
 
 ## Ficha `sub_n_005` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:f54242687c36 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
+<!-- hash:4114c7294a5f · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
 
 Artículo 14. Constitución y composición de la Comisión Paritaria.
 1. Dentro de los quince días siguientes a la fecha de la publicación de este Convenio se constituirá la Comisión Paritaria.
@@ -4256,7 +3967,6 @@ s) Recibir información de las contrataciones formalizadas fuera de Convenio en 
 t) Recibir información semestral de los reingresos al servicio activo realizados según lo dispuesto en el artículo 96.4 del Convenio.
 u) Los expedientes que hayan de resolver tanto la Comisión Paritaria como la Subcomisión Paritaria deberán resolverse en el plazo máximo de tres meses. Una vez transcurrido dicho plazo sin resolución, se entenderán desestimados y el trabajador podrá acudir a la vía judicial para que el juez resuelva sobre el asunto.
 v) Cualquier otra función que expresamente se le atribuya en el Convenio.
-Se declara la nulidad de la letra q) por Sentencia de la AN núm. 116/2019, de 10 de octubre de 2019, publicada por Resolución de 5 de noviembre de 2019. Ref. BOE-A-2019-16402
 
 Artículo 16. Funcionamiento de la Comisión Paritaria.
 1. La Comisión Paritaria funcionará en Pleno y en Comisión Permanente y en el plazo de dos meses desde su constitución elaborará su propio Reglamento de funcionamiento, que se incorporará al Convenio y permanecerá en vigor hasta que sea sustituido por uno nuevo.
@@ -4646,7 +4356,7 @@ Artículo 49. Movilidad sin cambio de funciones.
 3. Los representantes legales de los trabajadores tendrán prioridad en cuanto a la permanencia.
 
 ## Ficha `sub_n_019` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:c3e2c2702e5b · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
+<!-- hash:abf8043505f4 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
 
 Artículo 50. Traslado obligatorio a un centro de trabajo en distinta localidad.
 1. El traslado obligatorio de centro de trabajo de un trabajador o trabajadora a una localidad distinta de aquella en que presta habitualmente sus servicios requerirá la existencia de razones técnicas, de eficiencia organizativa o de mejor prestación de los servicios públicos.
@@ -4698,7 +4408,6 @@ F) Retribución en especie.
 2. El salario base, las pagas extraordinarias, la antigüedad, el complemento personal de antigüedad, el complemento personal de unificación, el complemento personal de encuadramiento, el valor de las horas extraordinarias y el complemento de residencia se actualizarán anualmente, y con efectos de 1 de enero, en el porcentaje de incremento general de retribuciones que se fije para todos los empleados públicos de la Administración General del Estado.
 3. (Anulado).
 4. No se podrán reconocer al personal del presente convenio retribuciones salariales distintas de las expresamente previstas en el presente Convenio.
-Se declara la nulidad del apartado 3 por Sentencia de la AN núm. 116/2019, de 10 de octubre de 2019, publicada por Resolución de 5 de noviembre de 2019. Ref. BOE-A-2019-16402
 
 Artículo 57. Salario base.
 Es la parte de retribución del personal laboral fijada por unidad de tiempo que se percibe en doce mensualidades, según el grupo profesional y cuya cuantía, para el año 2019, aparece determinada para cada uno de los grupos en el anexo III.
@@ -4884,7 +4593,7 @@ Los puestos de trabajo que tengan asignado el complemento de obra no podrán ten
 El reconocimiento de este complemento será incompatible con el devengo de horas extraordinarias y con los gastos de manutención previstos en el Real Decreto 462/2002, de 24 de mayo, de indemnizaciones por razón del servicio, excepto en los supuestos en los que se realice una comisión de servicios de duración superior a 24 horas, en cuyo caso se devengarán las indemnizaciones previstas en el citado Real Decreto.
 
 ## Ficha `sub_n_024` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:dcaccb3d2712 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
+<!-- hash:72bd63a4c1ba · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->
 
 Igualmente, será incompatible con cualesquiera otras percepciones que pudieran corresponder al amparo de la disposición transitoria novena del Convenio único.
 
@@ -4929,8 +4638,6 @@ A estos efectos, las cuantías de la indemnización por residencia serán las co
 En el caso de que la aplicación de las cuantías anuales que se establezcan para este complemento fueran inferiores a las que vinieran percibiendo por el mismo concepto retributivo determinados trabajadores, éstos continuarán devengándola sin incremento alguno hasta el momento en que se alcancen las cuantías que se establezcan anualmente para cada correspondiente área del territorio nacional.
 
 Igualmente, en el caso de que algún trabajador o trabajadora de otras áreas territoriales no previstas en la vigente indemnización por residencia, viniera percibiendo este tipo de complemento, lo mantendrá en las cuantías que se derivaron de lo previsto en el artículo 75.6 del I Convenio único y en concepto de complemento personal no absorbible en tanto se mantenga la residencia que causó su devengo, tal como se indicaba en el citado artículo.
-
-Se modifica el apartado 5 por Acuerdo de la Comisión Negociadora publicado por Resolución de 16 de enero de 2023. Ref. BOE-A-2023-2142
 
 ## Ficha `sub_n_025` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
 <!-- hash:083613570d5e · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T19:36:25.029805 -->

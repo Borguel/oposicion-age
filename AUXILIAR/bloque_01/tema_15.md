@@ -23,7 +23,7 @@ Artículo 134
 7. La Ley de Presupuestos no puede crear tributos. Podrá modificarlos cuando una ley tributaria sustantiva así lo prevea.
 
 ## Ficha `sub_div_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:f598c6468ca9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:93b62b9af23f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 1. Objeto.
 Esta ley tiene por objeto la regulación del régimen presupuestario, económico-financiero, de contabilidad, intervención y de control financiero del sector público estatal.
@@ -47,7 +47,6 @@ h) Las entidades gestoras, servicios comunes y las mutuas colaboradoras con la S
 i) Cualesquiera organismos y entidades de derecho público vinculados o dependientes de la Administración General del Estado.
 3. Los órganos con dotación diferenciada en los Presupuestos Generales del Estado que, careciendo de personalidad jurídica, no están integrados en la Administración General del Estado, forman parte del sector público estatal, regulándose su régimen económico-financiero por esta Ley, sin perjuicio de las especialidades que se establezcan en sus normas de creación, organización y funcionamiento. No obstante, su régimen de contabilidad y de control quedará sometido en todo caso a lo establecido en dichas normas, sin que les sea aplicable en dichas materias lo establecido en esta Ley.
 Sin perjuicio de lo anterior, esta Ley no será de aplicación a las Cortes Generales, que gozan de autonomía presupuestaria de acuerdo con lo establecido en el artículo 72 de la Constitución; no obstante, se mantendrá la coordinación necesaria para la elaboración del Proyecto de Ley de Presupuestos Generales del Estado.
-Se añade el ordinal 3º a la letra a) del apartado 2 por la disposición final 17.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 8.1 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dfoctava. Se modifica el apartado 1.h) por la disposición final 8.1 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se modifica el apartado 1.d) por la disposición final 10.1 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 3. Sector público administrativo, empresarial y fundacional.
 A los efectos de esta Ley, el sector público estatal se divide en los siguientes:
@@ -61,8 +60,6 @@ a) Las entidades públicas empresariales.
 b) Las sociedades mercantiles estatales.
 c) Cualesquiera organismos y entidades de derecho público vinculados o dependientes de la Administración General del Estado, los consorcios y los fondos sin personalidad jurídica no incluidos en el sector público administrativo.
 3. El sector público fundacional, integrado por las fundaciones del sector público estatal.
-Téngase en cuenta que esta actualización, establecida por la disposición final 8.2 de la Ley 40/2015, de 1 de octubre Ref. BOE-A-2015-10566#dfoctava. entra en vigor el 2 de octubre de 2016, según determina su disposición final 18. Redacción anterior: "A los efectos de esta ley, el sector público estatal se divide en los siguientes: 1. El sector público administrativo, integrado por: a) Los sujetos mencionados en los párrafos a), b) y d) del apartado 1 y en el apartado 3 del artículo anterior. b) Las entidades mencionadas en los párrafos g) y h) del apartado 1 del artículo anterior, que cumplan alguna de las dos características siguientes: 1.ª Que su actividad principal no consista en la producción en régimen de mercado de bienes y servicios destinados al consumo individual o colectivo, o que efectúen operaciones de redistribución de la renta y de la riqueza nacional, en todo caso sin ánimo de lucro. 2.ª Que no se financien mayoritariamente con ingresos comerciales, entendiéndose como tales a los efectos de esta ley, los ingresos, cualquiera que sea su naturaleza, obtenidos como contrapartida de la entregas de bienes o prestaciones de servicios. 2. El sector público empresarial, integrado por: a) Las entidades públicas empresariales. b) Las sociedades mercantiles estatales. c) Las entidades mencionadas en los párrafos g) y h) del apartado 1 del artículo anterior no incluidas en el sector público administrativo. 3. El sector público fundacional, integrado por las fundaciones del sector público estatal."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 8.2 de la Ley 40/2015, de 1 de octubre Ref. BOE-A-2015-10566#dfoctava.
 
 ## Ficha `sub_div_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 <!-- hash:72ace9581a1b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
@@ -104,7 +101,7 @@ De igual preferencia gozarán los créditos por cuotas de la Seguridad Social y 
 Cuando concurran créditos a favor de la Administración General del Estado con créditos por cuotas de la Seguridad Social y conceptos de recaudación conjunta, se imputarán a prorrata de su respectivo importe.
 
 ## Ficha `sub_div_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:a3b7991cf651 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:e0e995047e51 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 10. Prerrogativas correspondientes a los derechos de naturaleza pública de la Hacienda Pública estatal.
 1. Sin perjuicio de las prerrogativas establecidas para cada derecho de naturaleza pública por su normativa reguladora, la cobranza de tales derechos se efectuará, en su caso, conforme a los procedimientos administrativos correspondientes y gozará de las prerrogativas establecidas para los tributos en la Ley General Tributaria, y de las previstas en el Reglamento General de Recaudación.
@@ -116,7 +113,6 @@ Para la suscripción y celebración de los acuerdos y convenios a que se refiere
 Cuando se trate de créditos correspondientes al Fondo de Garantía Salarial, la suscripción y celebración de convenios en el seno de procedimientos concursales requerirá la autorización del órgano competente, de acuerdo con la normativa reguladora del organismo autónomo.
 En los restantes créditos de la Hacienda Pública estatal la competencia corresponde al Ministro de Hacienda, pudiéndose delegar en los órganos de la Agencia Estatal de Administración Tributaria.
 Reglamentariamente se establecerán los procedimientos para asegurar la adecuada coordinación en los procedimientos concursales en que concurran créditos de la Hacienda Pública estatal con créditos de la Seguridad Social y del resto de las entidades que integran el sector público Estatal, y en aquellos procedimientos concursales en los que se concurra con procedimientos judiciales o administrativos de ejecución singular correspondientes a las referidas entidades.
-Se renumera el apartado 2 como 3 y se añade un apartado 2 por el art. 2 de la Ley 7/2012, de 29 de octubre. Ref. BOE-A-2012-13416.
 
 Artículo 11. Nacimiento, adquisición y extinción de los derechos de naturaleza pública de la Hacienda Pública estatal.
 1. Los derechos de naturaleza pública de la Hacienda Pública estatal se adquieren y nacen de conformidad con lo establecido en la normativa reguladora de cada derecho.
@@ -179,7 +175,7 @@ Artículo 19. Derechos de naturaleza privada de la Hacienda Pública estatal.
 2. Podrán aplazarse o fraccionarse las cantidades adeudadas a la Hacienda Pública estatal, en virtud de una relación jurídica de derecho privado, en los casos y con las condiciones que establezca el Ministro de Hacienda, para los correspondientes a la Administración General del Estado, y, conjuntamente, el Ministro de Hacienda y el correspondiente al Ministerio de adscripción del organismo autónomo, para los restantes.
 
 ## Ficha `sub_div_006` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:311bf6faae7d · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:4add0a6e360a · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 20. Fuentes de las obligaciones.
 Las obligaciones de la Hacienda Pública estatal nacen de la ley, de los negocios jurídicos y de los actos o hechos que, según derecho, las generen.
@@ -189,7 +185,6 @@ Artículo 21. Exigibilidad de las obligaciones.
 2. Si dichas obligaciones tienen por causa prestaciones o servicios, el pago no podrá efectuarse si el acreedor no ha cumplido o garantizado su correlativa obligación.
 3. En el ámbito de la Hacienda Pública estatal, no podrá efectuarse el desembolso anticipado de las aportaciones comprometidas en virtud de convenios de colaboración y encomiendas de gestión con carácter previo a la ejecución y justificación de las prestaciones previstas en los mismos, sin perjuicio de lo que puedan establecer las disposiciones especiales con rango de Ley que puedan resultar aplicables en cada caso.
 No obstante lo anterior, el acreedor de la Administración, en los términos que se determinen en el convenio de colaboración o encomienda de gestión, podrá tener derecho a percibir un anticipo por las operaciones preparatorias que resulten necesarias para realizar la actuaciones financiadas hasta un límite máximo del 10 por ciento de la cantidad total a percibir. En tal caso, se deberán asegurar los referidos pagos mediante la prestación de garantía salvo cuando el acreedor de la Administración sea una entidad del sector público estatal o la normativa reguladora del gasto de que se trate establezca lo contrario.
-Se modifica por la disposición final 14 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651.
 
 Artículo 22. Extinción de las obligaciones.
 1. Las obligaciones de la Hacienda Pública estatal se extinguen por las causas contempladas en el Código Civil y en el resto del ordenamiento jurídico.
@@ -214,10 +209,9 @@ b) El derecho a exigir el pago de las obligaciones ya reconocidas o liquidadas, 
 Artículo 26. Principios y reglas de programación presupuestaria.
 1. La programación presupuestaria se regirá por los principios de estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia en la asignación y utilización de los recursos públicos, responsabilidad y lealtad institucional, conforme a lo dispuesto en la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
 2. Las disposiciones legales y reglamentarias, en fase de elaboración y aprobación, los actos administrativos, los contratos y los convenios de colaboración y cualquier otra actuación de los sujetos que componen el sector público estatal que afecte a los gastos públicos, deben valorar sus repercusiones y efectos, y supeditarse de forma estricta a las disponibilidades presupuestarias y a los límites de los escenarios presupuestarios plurianuales.
-Se modifica el apartado 1 por la disposición final 5.1 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_div_007` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:5de342cf5f98 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:cd0692ddcb8c · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 27. Principios y reglas de gestión presupuestaria.
 1. La gestión del sector público estatal está sometida al régimen de presupuesto anual aprobado por las Cortes Generales y enmarcado en los límites de un escenario plurianual.
@@ -228,9 +222,7 @@ El carácter limitativo y vinculante de dichos créditos será el correspondient
 Se exceptúan de la anterior disposición las devoluciones de ingresos que se declaren indebidos por el tribunal o autoridad competentes y las previstas en la normativa reguladora de dichos ingresos, el reembolso del coste de las garantías aportadas por los administrados para obtener la suspensión cautelar del pago de los ingresos presupuestarios, en cuanto adquiera firmeza la declaración de su improcedencia, y las participaciones en la recaudación de los tributos cuando así esté previsto legalmente.
 Los importes por impagados, retrocesiones o reintegros de pagos indebidos de prestaciones económicas del Sistema de la Seguridad Social y los correspondientes a los reintegros de transferencias corrientes efectuadas entre entidades del Sistema de la Seguridad Social se imputarán al presupuesto de gastos corrientes en el ejercicio en que se reintegren, como minoración de las obligaciones satisfechas en cualquier caso.
 A los efectos de este apartado se entenderá por importe íntegro el resultante después de aplicar las exenciones y bonificaciones que sean procedentes.
-Téngase en cuenta que la modificación de este apartado 4, establecida por la disposición final 6 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. entra en vigor el 1 de enero de 2016. Redacción anterior: "4. Los derechos liquidados y las obligaciones reconocidas se aplicarán a los presupuestos por su importe íntegro, sin que puedan atenderse obligaciones mediante minoración de los derechos a liquidar o ya ingresados, salvo que la ley lo autorice de modo expreso. Se exceptúan de la anterior disposición las devoluciones de ingresos que se declaren indebidos por el tribunal o autoridad competentes y las previstas en la normativa reguladora de dichos ingresos, el reembolso del coste de las garantías aportadas por los administrados para obtener la suspensión cautelar del pago de los ingresos presupuestarios, en cuanto adquiera firmeza la declaración de su improcedencia, y las participaciones en la recaudación de los tributos cuando así esté previsto legalmente. A los efectos de este apartado se entenderá por importe íntegro el resultante después de aplicar las exenciones y bonificaciones que sean procedentes."
 5. El presupuesto y sus modificaciones contendrán información suficiente y adecuada para permitir la verificación del cumplimiento de los principios y reglas que los rigen y de los objetivos que se proponga alcanzar.
-Se modifica el apartado 4, con efectos de 1 de enero de 2016, por la disposición final 6 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644.
 
 Artículo 28. Escenarios presupuestarios plurianuales y objetivo de estabilidad.
 1. Los escenarios presupuestarios plurianuales en los que se enmarcarán anualmente los Presupuestos Generales del Estado, constituyen la programación de la actividad del sector público estatal con presupuesto limitativo en la que se definirán los equilibrios presupuestarios básicos, la previsible evolución de los ingresos y los recursos a asignar a las políticas de gasto, en función de sus correspondientes objetivos estratégicos y los compromisos de gasto ya asumidos. Los escenarios presupuestarios plurianuales determinarán los límites, referidos a los tres ejercicios siguientes, que la acción de gobierno debe respetar en los casos en que sus decisiones tengan incidencia presupuestaria.
@@ -239,10 +231,9 @@ Artículo 28. Escenarios presupuestarios plurianuales y objetivo de estabilidad.
 4. Los escenarios presupuestarios plurianuales estarán integrados por un escenario de ingresos y un escenario de gastos.
 El escenario de ingresos tendrá en cuenta los efectos tendenciales de la economía, los coyunturales que puedan estimarse y los derivados de cambios previstos en la normativa que los regula.
 El escenario de gastos asignará los recursos disponibles de conformidad con las prioridades establecidas para la realización de las distintas políticas de gasto, teniendo en cuenta en todo caso las obligaciones derivadas de la actividad del sector público que tengan su vencimiento en el período a considerar y los compromisos de gasto existentes en el momento de su elaboración que puedan generar obligaciones con vencimiento en el período que comprenda.
-Se modifica el apartado 2 por la disposición final 5.2 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_div_008` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:f22f5e1cd71c · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:193760107033 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 29. Programas plurianuales ministeriales.
 1. Los escenarios presupuestarios plurianuales contendrán la distribución orgánica de los recursos disponibles y se desarrollarán en programas plurianuales, referidos a los tres ejercicios siguientes, y ajustados a sus previsiones y límites, en los que por centros gestores se establecerán los objetivos a conseguir y las acciones necesarias para alcanzarlos así como las dotaciones de los programas presupuestarios.
@@ -280,10 +271,9 @@ b) Los derechos a reconocer durante el correspondiente ejercicio por los entes m
 c) Las operaciones no financieras y financieras a realizar por las entidades contempladas en el párrafo b) del apartado anterior.
 d) Los objetivos a alcanzar en el ejercicio por cada uno de los gestores responsables de los programas con los recursos que el respectivo presupuesto les asigna.
 e) La estimación de los beneficios fiscales que afecten a los tributos del Estado.
-Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.1 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
 
 ## Ficha `sub_div_009` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:6ceb3534a0a8 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:4464832af789 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 34. Ámbito temporal.
 1. El ejercicio presupuestario coincidirá con el año natural, y a él se imputarán:
@@ -294,7 +284,6 @@ b) Las obligaciones económicas reconocidas hasta el fin del mes de diciembre, s
 Asimismo, podrán atenderse con cargo a créditos del presupuesto del ejercicio corriente obligaciones pendientes de ejercicios anteriores, en los casos en que figure dotado un crédito específico destinado a dar cobertura a dichas obligaciones, con independencia de la existencia de saldo de crédito anulado en el ejercicio de procedencia.
 4. En el caso de obligaciones de ejercicios anteriores que fuera necesario imputar a presupuesto y no se hallen comprendidas en los supuestos previstos en los apartados anteriores, la imputación requerirá norma con rango de ley que la autorice.
 5. Los créditos iniciales dotados en los Presupuestos Generales del Estado para atender obligaciones de ejercicios anteriores solo podrán modificarse mediante el procedimiento previsto en los artículos 55, 56 y 57 de esta ley.
-Se modifican los apartados 3 y 5 por la disposición final 8.2 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Redactado conforme a la corrección de errores publicada en BOE núm. 71, de 24 de marzo de 2015. Ref. BOE-A-2015-3106. Se modifica el apartado 3 y se añade el apartado 5 por la disposición final 15.1 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 35. Los créditos y programas presupuestarios.
 1. Son créditos presupuestarios cada una de las asignaciones individualizadas de gasto, que figuran en los presupuestos de los órganos y entidades a que se refiere el artículo 33.1.ª) de esta ley, puestas a disposición de los centros gestores para la cobertura de las necesidades para las que hayan sido aprobados. Su especificación vendrá determinada, de acuerdo con la agrupación orgánica, por programas y económica que en cada caso proceda, conforme a lo establecido en los artículos 40, 43 y 44 de esta ley, sin perjuicio de los desgloses necesarios a efectos de la adecuada contabilización de su ejecución.
@@ -308,7 +297,7 @@ Los mismos constituyen la concreción anual de los programas presupuestarios de 
 La comprobación del grado de cumplimiento de un programa presupuestario se efectuará en función de los resultados cuando éstos sean mensurables e identificables. Cuando los resultados no sean mensurables la efectividad del programa se hará mediante indicadores que permitan su medición indirecta.
 
 ## Ficha `sub_div_010` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:8d1951862517 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:78cdec7cda30 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 36. Procedimiento de elaboración.
 1. La fijación anual del límite de gasto no financiero que debe respetar el presupuesto del Estado se efectuará con la extensión y de la forma prevista en el artículo 30 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
@@ -328,7 +317,6 @@ Cuarta. En el marco de este procedimiento, por orden del Ministro de Trabajo y A
 3. El presupuesto de ingresos de la Administración General del Estado será elaborado por el Ministerio de Hacienda, de forma que se ajuste a la distribución de recursos de la programación plurianual prevista en el artículo 29 y al cumplimiento de los objetivos de política económica establecidos por el Gobierno para el ejercicio.
 4. Las propuestas y demás documentación necesaria para la elaboración de los Presupuestos Generales del Estado se formularán y tramitarán sirviéndose de los medios informáticos que establezca al efecto el Ministerio de Hacienda quien asimismo fijará los plazos para su presentación en la orden que establezca el procedimiento de elaboración del anteproyecto.
 5. Corresponderá al Ministro de Hacienda elevar al acuerdo del Gobierno el anteproyecto de la Ley de Presupuestos Generales del Estado.
-Se modifica el apartado 1 por la disposición final 5.3 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 37. Remisión a las Cortes Generales.
 1. El proyecto de Ley de Presupuestos Generales del Estado, integrado por el articulado con sus anexos y los estados de ingresos y de gastos, con el nivel de especificación de créditos establecido en los artículos 40 y 41 de esta ley, será remitido a las Cortes Generales antes del día 1 de octubre del año anterior al que se refiera.
@@ -344,17 +332,15 @@ h) Las cuentas y balances de la Seguridad Social del año anterior.
 i) Los estados consolidados de los presupuestos.
 j) Un informe económico y financiero, que incluirá una explicación de los contenidos de cada presupuesto, con especificación de las principales modificaciones que presenten en relación con los vigentes.
 k) Una memoria de los beneficios fiscales.
-Se modifica el apartado 2 por la disposición final 17.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
 
 ## Ficha `sub_div_011` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:bca6df50fa94 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:0644ffe6e7e4 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 38. Prórroga de los Presupuestos Generales del Estado.
 1. Si la Ley de Presupuestos Generales del Estado no se aprobara antes del primer día del ejercicio económico correspondiente, se considerarán automáticamente prorrogados los presupuestos iniciales del ejercicio anterior hasta la aprobación y publicación de los nuevos en el ‘‘Boletín Oficial del Estado’’.
 2. La prórroga no afectará a los créditos para gastos correspondientes a programas o actuaciones que terminen en el ejercicio cuyos presupuestos se prorrogan o para obligaciones que se extingan en el mismo.
 3. La estructura orgánica del presupuesto prorrogado se adaptará, sin alteración de la cuantía total, a la organización administrativa en vigor en el ejercicio en que el presupuesto deba ejecutarse.
 4. El Consejo de Ministros, a propuesta del Ministerio de Hacienda, acordará los criterios para instrumentar la aplicación de los apartados anteriores.
-Se modifica por la disposición final 17.3 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
 
 Artículo 39. Estructura de los presupuestos del sector público estatal.
 La estructura de los Presupuestos Generales del Estado y de sus anexos se determinará, de acuerdo con lo establecido en esta ley, por el Ministerio de Hacienda teniendo en cuenta la organización del sector público estatal, la naturaleza económica de los ingresos y de los gastos y las finalidades y objetivos que se pretenda conseguir.
@@ -370,7 +356,6 @@ El Fondo de Contingencia recogerá la dotación para atender necesidades imprevi
 En los créditos para operaciones financieras se distinguirán las de activos financieros y las de pasivos financieros.
 Los capítulos se desglosarán en artículos y estos, a su vez, en conceptos que podrán dividirse en subconceptos.
 2. Con independencia de la estructura presupuestaria, los créditos se identificarán funcionalmente de acuerdo con su finalidad, deducida del programa en que aparezcan o, excepcionalmente, de su propia naturaleza, al objeto de disponer de una clasificación funcional del gasto.
-Se modifica el apartado 1.c) por la disposición final 5.4 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 41. Estructura de los estados de ingresos.
 Los estados de ingresos de los presupuestos a que se refiere el artículo 33.1.ª) de esta ley se estructurarán siguiendo las clasificaciones orgánica y económica:
@@ -393,10 +378,9 @@ c) Los declarados ampliables conforme a lo establecido en el artículo 54 de est
 d) Los que establezcan asignaciones identificando perceptor o beneficiario, con excepción de las destinadas atender transferencias corrientes o de capital al exterior.
 e) Los que, en su caso, se establezcan en la Ley de Presupuestos de cada ejercicio.
 f) Los créditos extraordinarios que se concedan durante el ejercicio.
-Se modifica el apartado 2, con efectos de 1 de enero de 2017, por la disposición final 12.2 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.1 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
 ## Ficha `sub_div_012` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:e3bf35ce2c73 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:c0d260dde240 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 44. Especificación del presupuesto de los organismos autónomos y de la Seguridad Social.
 1. En el presupuesto de los organismos autónomos, de la Seguridad Social y, en su caso, de las demás entidades del apartado 1 del artículo 3 de esta Ley, excepto las relacionadas en el artículo anterior, los créditos se especificarán a nivel de concepto, salvo los destinados a gastos de personal, gastos corrientes en bienes y servicios y las inversiones reales, que se especificarán a nivel de capítulo.
@@ -408,7 +392,6 @@ d) Los que establezcan asignaciones identificando perceptor o beneficiario, con 
 e) Los que, en su caso, se establezcan en la Ley de Presupuestos de cada ejercicio.
 f) Los créditos extraordinarios que se concedan durante el ejercicio.
 3. Los créditos del Presupuesto de la Seguridad Social se especificarán a nivel de grupo de programas, excepto los créditos para la acción protectora en su modalidad no contributiva y universal que se especificarán a nivel de programa.
-Se modifica el apartado 2, con efectos de 1 de enero de 2017, por la disposición final 12.3 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.2 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
 Artículo 45. Disponibilidades líquidas de los organismos autónomos y otras entidades integrantes del sector público estatal.
 Se autoriza al Ministro de Hacienda para declarar no disponibles las transferencias corrientes o de capital destinadas a las entidades integrantes del sector público estatal, cuando como consecuencia de la existencia de suficientes disponibilidades líquidas, pudieran no resultar necesarias para el ejercicio de su actividad presupuestada.
@@ -419,7 +402,7 @@ Artículo 46. Limitación de los compromisos de gasto.
 Los créditos para gastos son limitativos. No podrán adquirirse compromisos de gasto ni adquirirse obligaciones por cuantía superior al importe de los créditos autorizados en los estados de gastos, siendo nulos de pleno derecho los actos administrativos y las disposiciones generales con rango inferior a ley que incumplan esta limitación, sin perjuicio de las responsabilidades reguladas en el título VII de esta ley.
 
 ## Ficha `sub_div_013` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:8ed08ac3c78d · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:2727f0382a82 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 47. Compromisos de gasto de carácter plurianual.
 1. Podrán adquirirse compromisos de gastos que hayan de extenderse a ejercicios posteriores a aquel en que se autoricen, siempre que su ejecución se inicie en el propio ejercicio y que no superen los límites y anualidades fijados en el número siguiente.
@@ -431,7 +414,6 @@ Estas limitaciones no serán de aplicación a los compromisos derivados de la ca
 5. No podrán adquirirse compromisos de gasto con cargo a ejercicios futuros cuando se trate de la concesión de subvenciones a las que resulte de aplicación lo dispuesto en el artículo 22.2.a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones.
 6. En el caso de la tramitación anticipada de expedientes de contratación a que se refiere el artículo 117.2 de la Ley de Contratos del Sector Público, de encargos a medios propios y de convenios, podrá ultimarse incluso con la adjudicación y formalización del correspondiente contrato, la formalización del encargo o la suscripción del convenio, aun cuando su ejecución, ya sea en una o en varias anualidades, deba iniciarse en ejercicios posteriores.
 En la tramitación anticipada de los expedientes correspondientes a los negocios jurídicos referidos en el párrafo anterior, así como de aquellos otros expedientes de gasto cuya normativa reguladora permita llegar a la formalización del compromiso de gasto, se deberán cumplir los límites y anualidades o importes autorizados a que se refieren los apartados 2 a 5 de este artículo.
-Se modifica el apartado 6 por la disposición final 13.1 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-13 Se añade el apartado 6 por la disposición final 8.1 de la Ley 8/2013, de 26 de junio. Ref. BOE-A-2013-6938. Se modifica por la disposición final 14.2 y 3 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.1 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703. Se modifica el segundo párrafo del apartado 2 por la disposición final 2 de la Ley 30/2007, de 30 de octubre. Ref. BOE-A-2007-18874
 
 Artículo 47 bis. Modificación y resolución de compromisos de gasto plurianuales.
 En relación con las obligaciones nacidas de negocios o actos jurídicos, formalizados de conformidad con el ordenamiento jurídico y de los que derivasen compromisos de gastos de carácter plurianual adquiridos de acuerdo con lo establecido en el artículo 47 de esta Ley, cuando, excepcionalmente, en alguno de los ejercicios posteriores a aquel en que se asumió el compromiso, la correspondiente Ley de Presupuestos Generales del Estado no autorizase créditos suficientes para el cumplimiento de dichas obligaciones, se actuará de la siguiente manera:
@@ -439,10 +421,9 @@ En relación con las obligaciones nacidas de negocios o actos jurídicos, formal
 2.º) Siempre que lo permitan las disponibilidades de los créditos, se acordará, de acuerdo con el procedimiento establecido en las correspondientes normas, la reprogramación de las obligaciones asumidas por cada parte, con el consiguiente reajuste de anualidades, ajustándolo a las nuevas circunstancias.
 3.º) Cuando no resulte posible proceder en los términos indicados en el punto 2.º) anterior, el órgano competente acordará la resolución del negocio siguiendo el procedimiento establecido en las correspondientes normas, y fijando las compensaciones que, en su caso, procedan.
 En aquellos supuestos en los que la obligación de la Hacienda Pública estuviera condicionada, en el propio negocio o acto jurídico del que derive, a la existencia de crédito adecuado y suficiente en los Presupuestos Generales del Estado de cada uno de los ejercicios para los que se comprometió, el órgano administrativo, con carácter previo a acordar la resolución de la relación jurídica, valorará el presupuesto de gastos autorizado y el grado de ejecución del objeto del negocio, a fin de considerar soluciones alternativas antes de que opere la condición resolutoria, para lo cual deberá notificar de forma fehaciente al tercero tal circunstancia.
-Se añade por la disposición final 14.4 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651.
 
 ## Ficha `sub_div_014` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:aab0e58edc00 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:8a7bd0858a31 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 48. Adquisiciones, obras con pago aplazado y otros compromisos de carácter plurianual.
 1. Podrá ser diferido el vencimiento de la obligación de pago del precio de compra de bienes inmuebles adquiridos directamente cuyo importe exceda de seis millones de euros, sin que, en ningún caso, el desembolso inicial a la firma de la escritura pueda ser inferior al 25 por ciento del precio, pudiendo distribuirse el resto en los cuatro ejercicios siguientes dentro de las limitaciones porcentuales contenidas en el artículo 47 de esta ley.
@@ -461,7 +442,6 @@ c) Las incorporaciones de crédito, conforme al artículo 58.
 En ningún caso podrá utilizarse el Fondo para financiar modificaciones destinadas a dar cobertura a gastos o actuaciones que deriven de decisiones discrecionales de la Administración, que carezcan de cobertura presupuestaria.
 2. La aplicación del Fondo de Contingencia se aprobará, a propuesta del Ministro de Economía y Hacienda, mediante acuerdo del Consejo de Ministros, previamente a la autorización de las respectivas modificaciones de crédito.
 El Gobierno remitirá a las Cortes Generales, a través de su Oficina Presupuestaria, un informe trimestral acerca de la utilización del Fondo Regulado en este artículo. La oficina pondrá dicha documentación a disposición de los Diputados, Senadores y las Comisiones parlamentarias.
-Se modifica el párrafo 2 del apartado 2 por la disposición final 15.2 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.2 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 Artículo 51. Modificación de los créditos iniciales.
 La cuantía y finalidad de los créditos contenidos en los presupuestos de gastos sólo podrán ser modificadas durante el ejercicio, dentro de los límites y con arreglo al procedimiento establecido en los artículos siguientes, mediante:
@@ -480,10 +460,9 @@ Esta restricción no afectará a créditos con carácter ampliable de las entida
 d) En el ámbito de las entidades que integran el sistema de la Seguridad Social no podrán minorarse créditos ampliables salvo para financiar otros créditos ampliables.
 2. Las anteriores restricciones no afectarán a las transferencias de crédito que hayan de realizarse como consecuencia de reorganizaciones administrativas o traspaso de competencias a comunidades autónomas ; las que se deriven de convenios o acuerdos de colaboración entre distintos departamentos ministeriales, órganos del Estado con secciones diferenciadas en el Presupuesto del Estado u organismos autónomos; las que se efectúen para dar cumplimiento a lo dispuesto en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español y las que se realicen desde el programa de imprevistos.
 3. En ningún caso las transferencias podrán crear créditos destinados a subvenciones nominativas o aumentar los ya existentes salvo que sean conformes con lo dispuesto en la Ley General de Subvenciones o se trate de subvenciones o aportaciones a otros entes del sector público.
-Se modifica el apartado 3 por la disposición final 19.1 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20 Se modifica la letra b) del apartado 1, con efectos de 1 de enero de 2017, por la disposición final 12.4 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 3, con efectos de 1 de enero de 2007, por la disposición final 9.1 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 ## Ficha `sub_div_015` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:d9b59064c95a · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:afaa07ea80bd · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 53. Generaciones de crédito.
 1. Las generaciones son modificaciones que incrementan los créditos como consecuencia de la realización de determinados ingresos no previstos o superiores a los contemplados en el presupuesto inicial.
@@ -499,7 +478,6 @@ f) Ingresos por reintegros de pagos indebidos realizados con cargo a créditos d
 Cuando la enajenación se refiera a inmovilizado, la generación únicamente podrá realizarse en los créditos correspondientes a operaciones de la misma naturaleza económica.
 Los ingresos procedentes de reembolso de préstamos únicamente podrán dar lugar a generaciones en aquellos créditos destinados a la concesión de nuevos préstamos.
 5. Con carácter excepcional podrán generar crédito en el Presupuesto del ejercicio los ingresos realizados en el último trimestre del ejercicio anterior.
-Se modifica el apartado 3 por la disposición final 5.5 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_div_016` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 <!-- hash:01eb20c10f34 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
@@ -544,7 +522,7 @@ La financiación de las ampliaciones de crédito en el Presupuesto de las Entida
 Se modifica el apartado 2.a) por la disposición final 2 de la Ley 19/2021, de 20 de diciembre. Ref. BOE-A-2021-21007#df-2 Se añade la letra h) al apartado 2 por la disposición final 4 de la Ley 10/2021, de 9 de julio. Ref. BOE-A-2021-11472#df-4 Se añade la letra h) al apartado 2 por la disposición final 4 del Real Decreto-ley 28/2020, de 22 de septiembre. Ref. BOE-A-2020-11043#df-4 Se deja sin efecto la modificación por la que se añade la letra h) al apartado 2, por Resolución de 10 de septiembre de 2020 que publica el Acuerdo del Congreso de los Diputados por el que deroga el Real Decreto-ley 27/2020, de 4 de agosto. Ref. BOE-A-2020-10491 Se añade la letra h) al apartado 2 por la disposición final 9 del Real Decreto-ley 27/2020, de 4 de agosto. Ref. BOE-A-2020-9131#df-9 Se modifica el apartado 2.a) por la disposición final 2 del Real Decreto-ley 20/2020, de 29 de mayo. Ref. BOE-A-2020-5493#df-2 Se modifica el párrafo 2 del apartado 3 por la disposición final 8.3 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se modifican los apartados 2.a), 3 y 4 por la disposición final 5.6 y 7 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745. Se modifica el apartado 2.d) y e), con efectos de 1 de enero de 2009, por la disposición final 10.2 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744 Se modifica el apartado 2, con efectos de 1 de enero de 2008, por la disposición final 12.1 de la Ley 51/2007, de 26 de diciembre. Ref. BOE-A-2007-22295 Se modifica el apartado 4, con efectos de 1 de enero de 2007, por la disposición final 9.2 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 ## Ficha `sub_div_018` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:5f49a67a7a0f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:fb5ae2bfcccd · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 55. Créditos extraordinarios y suplementos de crédito del Estado.
 1. Cuando haya de realizarse con cargo al Presupuesto del Estado algún gasto que no pueda demorarse hasta el ejercicio siguiente, y no exista crédito adecuado o sea insuficiente y no ampliable el consignado y su dotación no resulte posible a través de las restantes figuras previstas en el artículo 51, deberá procederse a la tramitación de un crédito extraordinario o suplementario del inicialmente previsto. La financiación de éstos se realizará de la forma que se indica a continuación:
@@ -555,7 +533,6 @@ a) Cuando se trate de créditos extraordinarios y suplementos de crédito para a
 b) Cuando se trate de créditos extraordinarios o suplementarios para atender obligaciones del propio ejercicio cuando se financien con baja en otros créditos.
 c) Cuando se trate de créditos extraordinarios o suplementarios que afecten a operaciones financieras del Presupuesto.
 3. El Consejo de Ministros autorizará los créditos extraordinarios y suplementos de crédito para atender obligaciones del ejercicio corriente o de ejercicios anteriores si se hubiera anulado crédito en el ejercicio de procedencia, cuando se financien con cargo al Fondo de Contingencia.
-Se modifican los apartados 2 y 3 por la disposición final 15.3 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 56. Reglas para los créditos extraordinarios y suplementarios de los organismos autónomos.
 1. Cuando la necesidad de un crédito extraordinario o suplementario afecte al presupuesto de un organismo autónomo se tramitará su autorización de conformidad con lo establecido en los apartados siguientes.
@@ -570,10 +547,9 @@ No se computarán para la determinación de dichos límites las modificaciones q
 5. Cuando un crédito extraordinario deba autorizarse en un capítulo que no exista en el presupuesto de gastos inicial del organismo autónomo, la autorización le corresponderá al Presidente o Director del organismo autónomo cuando no supere la cuantía de 500.000 euros, al Ministro de Economía y Hacienda si excediendo del anterior importe no supera la cuantía de 1.000.000 de euros, y al Consejo de Ministros en los restantes casos.
 6. El Ministro de Hacienda y Administraciones Públicas remitirá a las Cortes Generales, a través de su Oficina Presupuestaria, un informe trimestral de los créditos extraordinarios y suplementos de crédito tramitados al amparo de este artículo. La oficina pondrá dicha documentación a disposición de los Diputados, Senadores y las Comisiones parlamentarias.
 7. En el supuesto de que el crédito extraordinario o el suplemento de crédito se destinara a atender obligaciones de ejercicios anteriores, para las que no se anulara crédito en el ejercicio de procedencia, se remitirá un proyecto de Ley a las Cortes Generales, de conformidad con el procedimiento previsto en el artículo anterior.
-Se modifica el apartado 6 y se añade el apartado 7 por la disposición final 15.4 y 5 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.3 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765 Se modifica el apartado 5 y se reenumera el apartado 6, con efectos de 1 de enero de 2007, por la disposición final 9.3 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865 La anterior numeración del apartado 6 era apartado 5.
 
 ## Ficha `sub_div_019` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:c2ae2982f28a · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:75a4bfdbaaaa · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 57. Créditos extraordinarios y suplementos de crédito de la Seguridad Social.
 1. Cuando la necesidad de un crédito extraordinario o suplementario afecte al presupuesto de las entidades de la Seguridad Social, se tramitará su autorización de conformidad con lo establecido en los apartados siguientes.
@@ -583,13 +559,11 @@ Por excepción, no será preceptivo el informe del Ministerio de Economía y Hac
 3. Los límites porcentuales establecidos en el apartado 2 anterior, a los efectos de determinar la competencia para acordar estas modificaciones, se referirán al conjunto de las efectuadas en el ejercicio presupuestario para el respectivo presupuesto, sin que sean computables en su determinación las financiadas con incremento de la aportación del Estado.
 4. El Ministro de Empleo y Seguridad Social remitirá a las Cortes Generales, a través de su Oficina Presupuestaria, un informe trimestral de los créditos extraordinarios y suplementos de crédito concedidos al amparo de este artículo. La oficina pondrá dicha documentación a disposición de los Diputados, Senadores y las Comisiones parlamentarias.
 5. En el supuesto de que el crédito extraordinario o el suplemento de crédito se destinara a atender obligaciones de ejercicios anteriores, para las que no se anulara crédito en el ejercicio de procedencia que afecte al presupuesto del Instituto Nacional de Gestión Sanitaria o al del Instituto de Mayores y Servicios Sociales, la Ministra de Sanidad, Servicios Sociales e Igualdad propondrá al Consejo de Ministros la remisión de un proyecto de ley a las Cortes Generales, previo informe de la Dirección General de Presupuestos y dictamen del Consejo de Estado. Este mismo procedimiento se aplicará a propuesta de la Ministra de Empleo y Seguridad Social cuando se trate de créditos para atender gastos del resto de entidades de la Seguridad Social.
-Se modifica el apartado 5 por la disposición final 8.4 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se modifica el apartado 4 y se añade el apartado 5 por la disposición final 15.6 y 7 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 2, párrafo primero por la disposición final 5.8 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745. Se modifica el apartado 2, con efectos de 1 de enero de 2008, por la disposición final 12.2 de la Ley 51/2007, de 26 de diciembre. Ref. BOE-A-2007-22295
 
 Artículo 58. Incorporaciones de crédito.
 No obstante lo dispuesto en el artículo 49, se podrán incorporar a los correspondientes créditos de un ejercicio los remanentes de crédito del ejercicio anterior, en los siguientes casos:
 a) Cuando así lo disponga una norma de rango legal.
 b) Los procedentes de las generaciones a que se refiere el apartado 2 del artículo 53, en sus párrafos a) y e).
-Téngase en cuenta que se deja sin efecto lo previsto en la letra b), durante la vigencia de los presupuestos generales del Estado para el año 2023, en la forma señalada en el art. 10.5 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#a1-2
 c) Los derivados de retenciones efectuadas para la financiación de créditos extraordinarios o suplementos de crédito, cuando haya sido anticipado su pago de acuerdo con el procedimiento previsto en esta ley y las leyes de concesión hayan quedado pendientes de aprobación por el Parlamento al final del ejercicio presupuestario.
 d) Los que resulten de créditos extraordinarios y suplementos de crédito que hayan sido concedidos mediante norma con rango de ley en el último mes del ejercicio presupuestario anterior.
 Las incorporaciones de crédito que afecten al presupuesto del Estado se financiarán mediante baja en el Fondo de Contingencia conforme a lo previsto en el artículo 50 de esta ley o con baja en otros créditos de operaciones no financieras.
@@ -598,11 +572,10 @@ En el presupuesto de la Seguridad Social podrán incorporarse a los correspondie
 Se deja sin efecto lo previsto en la letra b), durante la vigencia de los presupuestos generales del Estado para el año 2023, en la forma señalada en el art. 10.5 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#a1-2 Se deja sin efecto lo previsto en la letra b), durante la vigencia de los presupuestos generales del Estado para el año 2022, por el art. 10.5 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#a1-2 Se deja sin efecto lo previsto en la letra b), durante la vigencia de los presupuestos generales del Estado para el año 2021, por el art. 10.5 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#a1-2
 
 ## Ficha `sub_div_020` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:f532cb6b4b2d · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:d27b56dbcd6a · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 59. Exclusión de la aplicación de determinadas modificaciones al Fondo de Contingencia.
 A las modificaciones relativas al pago de la Deuda Pública, a las que afecten a los créditos destinados a financiar a las Comunidades Autónomas y Entidades Locales en aplicación de sus respectivos sistemas de financiación, así como a las que no reduzcan la capacidad de financiación del Estado en el ejercicio, computadas en la forma establecida en el artículo 27 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera, no les será de aplicación respecto de su financiación lo establecido en los artículos 50, 54 y 58 de la presente Ley, con excepción de los créditos extraordinarios y suplementos de crédito a que se refiere el artículo 58.c) anterior.
-Se modifica por la disposición final 14.5 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifica por la disposición final 5.9 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745. Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.3 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 Artículo 60. Anticipos de Tesorería.
 1. Con carácter excepcional, el Gobierno, a propuesta del Ministro de Economía, podrá conceder anticipos de Tesorería para atender gastos inaplazables, con el límite máximo en cada ejercicio del uno por ciento de los créditos autorizados al Estado por la Ley de Presupuestos Generales del Estado, en los siguientes casos:
@@ -627,10 +600,9 @@ c) Las incorporaciones de remanentes reguladas en el artículo 58.
 d) Las ampliaciones de crédito previstas en el artículo 54.1, sin perjuicio de las competencias asignadas a los Presidentes y Directores de las Entidades de la Seguridad Social en el artículo 63.3.
 e) Las previstas, respecto del presupuesto de los organismos autónomos, en el párrafo b) del apartado 3 del artículo 56.
 2. Acordar o denegar las modificaciones presupuestarias, en los supuestos de competencia de los titulares de los ministerios y organismos autónomos, cuando exista informe negativo de la Intervención Delegada y el titular de la competencia lo remita en discrepancia al Ministro de Hacienda.
-Se modifica el apartado 1.d), con efectos de 1 de enero de 2008, por la disposición final 12.3 de la Ley 51/2007, de 26 de diciembre. Ref. BOE-A-2007-22295
 
 ## Ficha `sub_div_021` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:325741c5cf36 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:c8f05877ff35 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 63. Competencias de los ministros.
 1. Los titulares de los distintos ministerios podrán autorizar, previo informe favorable de la Intervención Delegada competente en el ministerio o, en su caso, en las entidades a que se refiere el artículo 3.1 de esta ley, las siguientes modificaciones presupuestarias:
@@ -646,7 +618,6 @@ c) Las transferencias entre un mismo programa y capítulo o programas de la mism
 No obstante, cuando las transferencias incrementen créditos para la acción protectora de la Seguridad Social en su modalidad no contributiva y universal con baja en créditos destinados a la acción protectora de la Seguridad Social en su modalidad contributiva, se requerirá el informe favorable del Ministerio de Hacienda.
 Estas competencias podrán ser avocadas, en todo o en parte, por el Ministro de Sanidad y Consumo respecto del presupuesto de Instituto Nacional de Gestión Sanitaria y por el Ministro de Trabajo y Asuntos Sociales con respecto al presupuesto de las restantes Entidades de la Seguridad Social.
 4. Una vez autorizadas las modificaciones presupuestarias a que se refiere este artículo los acuerdos que afecten al presupuesto del Estado o de sus organismos se remitirán a la Dirección General de Presupuestos del Ministerio de Hacienda para instrumentar su ejecución.
-Se modifica el apartado 1.a) por el art. 3 del Real Decreto-Ley 8/2010, de 20 de mayo. Ref. BOE-A-2010-8228 Se modifica el apartado 3.b), con efectos de 1 de enero de 2007, por la disposición final 9.4 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 64. Presupuesto.
 1. Las sociedades mercantiles estatales y las entidades públicas empresariales elaborarán un presupuesto de explotación que detallará los recursos y dotaciones anuales correspondientes. Asimismo, formarán un presupuesto de capital con el mismo detalle. Los presupuestos de explotación y de capital se integrarán en los Presupuestos Generales del Estado.
@@ -655,10 +626,9 @@ Los fondos a que se refiere el apartado 2 del artículo 2 de esta Ley y las fund
 2. Los presupuestos de explotación y de capital estarán constituidos por una previsión de la cuenta de resultados y del estado de flujos de efectivo del correspondiente ejercicio. Como anexo a dichos presupuestos se acompañará una previsión del balance de la entidad, así como la documentación complementaria que determine el Ministerio de Economía y Hacienda.
 3. Las entidades remitirán los estados financieros señalados en el apartado anterior referidos, además de al ejercicio relativo al proyecto de Presupuestos Generales del Estado, a la liquidación del último ejercicio cerrado y al avance de la liquidación del ejercicio corriente.
 4. Junto con los presupuestos de explotación y de capital, se remitirá por las entidades una memoria explicativa de su contenido, de la ejecución del ejercicio anterior y de la previsión de la ejecución del ejercicio corriente.
-Se modifica, con efectos de 1 de enero de 2009, por la disposición final 10.3 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 ## Ficha `sub_div_022` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:f2ebd652de8d · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:37d878a3da47 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 65. Programa de actuación plurianual.
 1. Las entidades que deban elaborar los presupuestos de explotación y de capital con arreglo a lo dispuesto en el artículo 64 de esta Ley formularán, asimismo, anualmente un programa de actuación plurianual, con las excepciones contempladas en el apartado 2 del artículo 66 de esta Ley.
@@ -671,7 +641,6 @@ d) Memoria de las principales actuaciones de la entidad.
 e) Programa de inversiones.
 f) Plan financiero del período que cuantificará los recursos y las fuentes externas de financiación.
 g) La restante documentación que determine el Ministerio de Economía y Hacienda.
-Se modifica, con efectos de 1 de enero de 2009, por la disposición final 10.3 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 66. Tramitación.
 1. Los presupuestos de explotación y de capital junto con los programas de actuación plurianual se remitirán telemáticamente por las entidades a través del departamento del que dependan funcionalmente, al Ministerio de Economía y Hacienda. La estructura básica, la documentación complementaria de dichos documentos y el plazo de remisión se establecerá por el Ministerio de Economía y Hacienda y se desarrollará por cada entidad con arreglo a sus necesidades.
@@ -679,10 +648,9 @@ Artículo 66. Tramitación.
 3. Las entidades públicas empresariales y otras entidades del sector público estatal, incluidas las sociedades mercantiles estatales, sometidas a la normativa mercantil en materia contable, que, ejerciendo el control sobre otras entidades sometidas a dicha normativa, formen un grupo de acuerdo con los criterios previstos en el artículo 42.1 del Código de Comercio, podrán presentar sus presupuestos de explotación y de capital y, en su caso, sus programas de actuación plurianual de forma consolidada con las entidades que lo integran, relacionando las entidades objeto de presentación consolidada. Esta norma no se aplicará a aquellas sociedades mercantiles estatales que, a su vez, estén participadas mayoritariamente, de forma directa o indirecta, por otra entidad que deba elaborar los presupuestos de explotación y de capital.
 No están obligados a presentar el programa de actuación plurianual de forma consolidada en el caso de que alguna de las sociedades del grupo tenga la consideración de sociedad mercantil estatal, con forma de sociedad anónima, cuyas acciones estén admitidas a negociación en un mercado secundario oficial de valores.
 Deberán presentar, en todo caso, el presupuesto de explotación y de capital y, en su caso, el programa de actuación plurianual de forma individualizada, las entidades públicas empresariales, salvo las que sean tenedoras de acciones de sociedades mercantiles estatales, con forma de sociedad anónima, cuyas acciones estén admitidas a negociación en un mercado secundario oficial de valores, así como las fundaciones del sector público estatal, y las sociedades mercantiles estatales que soliciten con cargo a los Presupuestos Generales del Estado subvenciones de explotación o capital u otra aportación de cualquier naturaleza.
-Se modifican los apartados 2 y 3 por la disposición final 17.4 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 1 de enero de 2009, por la disposición final 10.3 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744 Se suprime el apartado 4, con efectos de 1 de enero de 2006, por la disposición adicional 42.1 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
 ## Ficha `sub_div_023` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:5a6ec43bbb38 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:721e2f98bfad · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 67. Modificaciones Presupuestarias.
 1. Las sociedades mercantiles estatales, las entidades públicas empresariales y las fundaciones del sector público estatal dirigirán su funcionamiento a la consecución de los objetivos emanados de los planteamientos reflejados en sus presupuestos de explotación y capital y en sus programas de actuación plurianual, en su caso.
@@ -694,7 +662,6 @@ b) Si las variaciones afectasen al volumen de endeudamiento a corto y largo plaz
 – De la persona titular del Ministerio de Hacienda y Función Pública cuando su importe sea superior a 600.000 euros pero no exceda de la cuantía de 12.000.000 euros de las cifras aprobadas en su presupuesto de capital,
 – Del Consejo de Ministros cuando su importe exceda de la cuantía de 12.000.000 euros de las cifras aprobadas en su presupuesto de capital.
 3. La evaluación de la variación del volumen de endeudamiento a corto y largo plazo respecto a lo reflejado en los presupuestos de explotación y de capital se efectuará en términos netos y con relación al fin del ejercicio, sin que con cargo al mismo se computen las variaciones de pasivo circulante derivadas de operaciones de tesorería concertadas con las entidades filiales y empresas en que se participe, directa o indirectamente, de forma mayoritaria.
-Se modifica el apartado 2 por la disposición final 13.2 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-13 Se modifica el apartado 2 y se añade el apartado 3 por la disposición final 5.10 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745. Se modifica, con efectos de 1 de enero de 2009, por la disposición final 10.3 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 68. Contratos-Programa con el Estado.
 1. En los supuestos en que se estipulen Contratos-Programa con el Estado que den lugar a regímenes especiales, tanto por las entidades a que se refiere el apartado 1 del artículo 64 de esta Ley como por cualquier otra que reciban subvenciones de explotación y de capital u otra aportación de naturaleza distinta con cargo a los Presupuestos Generales del Estado se establecerán, como mínimo, las correspondientes cláusulas sobre las siguientes materias, si bien podrán excluirse alguna de éstas cuando por razón del objeto no sea necesaria su incorporación al mismo:
@@ -706,7 +673,6 @@ e) Efectos que han de derivarse del incumplimiento de los compromisos acordados.
 f) Control por el Ministerio de Economía y Hacienda de la ejecución del Contrato-Programa y de los resultados derivados de su aplicación.
 2. El control a que se refiere el párrafo f) del apartado 1 anterior no excluirá el que pueda corresponder a los respectivos departamentos u organismos de los que dependan las entidades que hayan suscrito el correspondiente Contrato-Programa.
 3. La suscripción del Contrato-Programa a que se refieren los apartados anteriores no excluirá la elaboración del presupuesto de explotación y de capital y del programa de actuación plurianual.
-Se modifica, con efectos de 1 de enero de 2009, por la disposición final 10.3 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 69. Principios de funcionamiento de la gestión económico-financiera.
 1. Los sujetos que integran el sector público estatal adecuarán su gestión económico-financiera al cumplimiento de la eficacia en la consecución de los objetivos fijados y de la eficiencia en la asignación y utilización de recursos públicos, en un marco de objetividad y transparencia en su actividad administrativa.
@@ -715,7 +681,7 @@ Artículo 69. Principios de funcionamiento de la gestión económico-financiera.
 4. Los titulares de los entes y órganos administrativos que componen el sector público estatal serán responsables de la consecución de los objetivos fijados, promoviendo un uso eficiente de los recursos públicos y prestando un servicio de calidad a los ciudadanos.
 
 ## Ficha `sub_div_024` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:cf026544d332 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:f2503742939f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 70. Sistema de objetivos.
 1. Los centros gestores del gasto responsables de los distintos programas presupuestarios establecerán, a través de la elaboración de los programas plurianuales a que se refiere el artículo 30 de esta ley, un sistema de objetivos a cumplir en su respectiva área de actuación, adecuado a la naturaleza y características de ésta.
@@ -743,10 +709,9 @@ El reconocimiento de obligaciones con cargo a la Hacienda Pública estatal se pr
 5. La persona titular del Ministerio de Hacienda y Función Pública, a propuesta de la Intervención General de la Administración del Estado, con el fin de garantizar el avance en la transformación digital del ciclo de ejecución y control del gasto público, determinará los documentos y requisitos que conforme a cada tipo de gastos correspondan a las diferentes fases del procedimiento de gasto descrito en los párrafos 2, 3 y 4.
 6. De acuerdo con lo establecido en el apartado 1 del artículo 22 de esta ley, las obligaciones de la Administración General del Estado, de sus organismos autónomos y de la Seguridad Social se extinguen por el pago, la compensación, la prescripción o cualquier otro medio en los términos establecidos en esta ley y en las disposiciones especiales que resulten de aplicación.
 7. Cuando la naturaleza de la operación o gasto así lo determinen, se acumularán en un solo acto las fases de ejecución precisas.
-Se modifica por la disposición final 14.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica el apartado 1 por la disposición final 19.2 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 ## Ficha `sub_div_025` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:ccc6fad463db · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:0abb892058cc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 74. Competencias en materia de gestión de gastos.
 1. Corresponde a los Ministros y a los titulares de los demás órganos del Estado con dotaciones diferenciadas en los Presupuestos Generales del Estado aprobar y comprometer los gastos propios de sus presupuestos, salvo los casos reservados por la Ley a la competencia del Consejo de Ministros, así como reconocer las obligaciones económicas correspondientes, e interesar del Ordenador general de pagos del Estado la realización de los correspondientes pagos.
@@ -760,7 +725,6 @@ Asimismo, las modificaciones de convenios o contratos-programa autorizados por e
 También requerirán la previa autorización del Consejo de Ministros a que hace referencia el presente artículo aquellos acuerdos que tengan por objeto la resolución de convenios o contratos-programa cuya suscripción o modificación hubiera sido autorizada por dicho órgano conforme a lo dispuesto en los párrafos anteriores, con independencia del momento en que dichos negocios jurídicos hubieran sido suscritos.
 La autorización del Consejo de Ministros implicará la aprobación del gasto que se derive del convenio o contrato-programa.
 Con carácter previo a la suscripción de cualquier convenio o contrato-programa se tramitará el oportuno expediente de gasto, en el cual figurará el importe máximo de las obligaciones a adquirir, y en el caso de que se trate de gastos de carácter plurianual, la correspondiente distribución por anualidades. En los supuestos en que, conforme a los párrafos anteriores, resulte preceptiva la autorización del Consejo de Ministros, la tramitación del expediente de gasto se llevará a cabo antes de la elevación del asunto a dicho órgano.
-Se modifica el apartado 5 por la disposición final 17.5 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.5 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 5 por la disposición final 15.8 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 5, con efectos de 1 de enero de 2007, por la disposición final 9.5 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 75. Ordenación de pagos.
 1. Bajo la superior autoridad del Ministro de Economía, competen al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado.
@@ -769,12 +733,11 @@ Artículo 75. Ordenación de pagos.
 4. Los Ministros de Economía y de Trabajo y Asuntos Sociales, en los ámbitos de sus respectivas competencias, podrán disponer la modificación o eliminación de cualquiera de los procedimientos de pago a través de intermediario señalados en el apartado anterior.
 
 ## Ficha `sub_div_026` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:bb46d3159bb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:2b8f1ed538ab · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 76. Embargo de derechos de cobro.
 Las providencias y diligencias de embargo, mandamientos de ejecución, acuerdos de inicio de procedimiento administrativo de compensación y actos de contenido análogo, dictados por órganos judiciales o administrativos, en relación con derechos de cobro que los particulares ostenten frente a la Administración General del Estado o frente a la Administración de la Seguridad Social y que sean pagaderos a través de la Ordenación de Pagos del Estado o a través de la Ordenación de pagos de las entidades gestoras y servicios comunes de la Seguridad Social, se comunicarán necesariamente a la Dirección General del Tesoro y Política Financiera o a la Tesorería General de la Seguridad Social para su debida práctica mediante consulta al sistema de información contable y contendrán al menos la identificación del afectado con expresión del nombre o denominación social y su número de identificación fiscal, el importe del embargo, ejecución o retención y la especificación del derecho de cobro afectado con expresión del importe, órgano a quien corresponde la propuesta de pago y obligación a pagar.
 Los órganos de la Administración General del Estado, distintos de la Dirección General del Tesoro y Política Financiera, a los que se comuniquen los actos referidos en el párrafo anterior que recaigan sobre derechos de cobro pagaderos por la Ordenación de Pagos del Estado únicamente deberán remitirlos a la citada Dirección General cuando los mismos reúnan los requisitos especificados en el párrafo anterior. En caso contrario, aquéllos deberán proceder a la devolución motivada de los documentos recibidos al órgano judicial o administrativo que haya dictado el acuerdo.
-Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.4 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
 Artículo 77. Pagos indebidos y demás reintegros.
 1. A los efectos de esta Ley se entiende por pago indebido el que se realiza por error material, aritmético o de hecho, en favor de persona en quien no concurra derecho alguno de cobro frente a la Administración con respecto a dicho pago o en cuantía que excede de la consignada en el acto o documento que reconoció el derecho del acreedor.
@@ -782,10 +745,9 @@ Artículo 77. Pagos indebidos y demás reintegros.
 3. La revisión de los actos de los que se deriven reintegros distintos a los correspondientes a los pagos indebidos a que se refiere el apartado 1 anterior se realizará de acuerdo con los procedimientos de revisión de oficio de actos nulos o anulables, previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, o de conformidad con los procedimientos específicos de reintegro establecidos en las normas reguladoras de los distintos ingresos, según la causa que determine su invalidez. La efectividad de los ingresos por reintegro se someterá a lo establecido en el Capítulo II del Título I de esta Ley.
 4. A salvo de lo establecido por la normativa reguladora de los distintos reintegros, el reintegro de pagos indebidos o declarados inválidos con arreglo a lo establecido en el apartado anterior devengará el interés previsto en el artículo 17 de esta Ley, desde el momento en que se produjo el pago hasta la fecha en que se acuerde la procedencia del reintegro, o, en su caso, hasta la fecha en que el perceptor proceda a la devolución voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.
 Lo dispuesto en el párrafo anterior resultará también de aplicación en los casos en los que proceda el reintegro de las cantidades percibidas de la Hacienda Pública estatal por haber incumplido el perceptor de los fondos las condiciones establecidas para su entrega o por no haberse justificado correctamente su cumplimiento.
-Se modifica por la disposición final 14.6 de la ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2006, por la disposición adicional 42.2 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
 ## Ficha `sub_div_027` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:419bd387c04b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:87392a9d23a4 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 78. Anticipos de caja fija y fondos de maniobra.
 1. De acuerdo con lo preceptuado en esta Ley y en su desarrollo reglamentario, los ministros y los presidentes o directores de los organismos autónomos, previo informe de su Intervención Delegada en ambos casos, establecerán, en el ámbito de sus respectivas competencias, las normas que regulan los pagos satisfechos mediante anticipos de caja fija, determinando los criterios generales de los gastos que puedan ser satisfechos por tal sistema, los conceptos presupuestarios a los que serán aplicables los límites cuantitativos establecidos para cada uno de ellos, su aplicación al presupuesto y cuantas estimaciones se consideren oportunas.
@@ -797,10 +759,9 @@ El porcentaje indicado en el párrafo primero de este apartado podrá incrementa
 4. Igualmente, la cuantía global de los fondos de maniobra asignados a todos los centros de gestión pertenecientes a una misma entidad de la Seguridad Social no podrá exceder del tres por ciento de los créditos del capítulo destinado a gastos corrientes de bienes y servicios del presupuesto vigente en cada momento.
 Porcentaje que podrá ser elevado hasta un siete por ciento por el Ministro de Trabajo y Asuntos Sociales.
 5. Las unidades administrativas responsables de estos fondos, que formarán parte del Tesoro Público o del patrimonio de la Seguridad Social, según corresponda, justificarán su aplicación y situación conforme se establezca reglamentariamente.
-Se modifica el apartado 1, con efectos de 1 de enero de 2009, por la disposición final 10.4 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 ## Ficha `sub_div_028` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:67fd770a19dc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
+<!-- hash:155ea9296d10 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:15:37.821436 -->
 
 Artículo 79. Pagos a justificar.
 1. Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las obligaciones en el momento previsto en el apartado 4 del artículo 73, podrán tramitarse propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar.
@@ -813,7 +774,6 @@ En todo caso, la cantidad no invertida de los libramientos en el ejercicio en qu
 4. Los perceptores de estas órdenes de pago a justificar quedan obligados a rendir cuenta justificativa de la aplicación de las cantidades recibidas. El plazo de rendición de las cuentas será de tres meses, excepto las correspondientes a pagos de expropiaciones y pagos en el extranjero que podrán ser rendidas en el plazo de seis meses. El Ministro, o en quien éste delegue, y, en su caso, los presidentes o directores de los organismos autónomos del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social podrán, excepcionalmente, ampliar estos plazos a seis y doce meses respectivamente, a propuesta del órgano gestor del crédito y con informe de sus respectivas Intervenciones.
 5. Los perceptores de las órdenes de pago a justificar son responsables, en los términos previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta.
 6. En el curso de los dos meses siguientes a la fecha de aportación de los documentos justificativos a que se refieren los apartados anteriores de este artículo, se llevará a cabo la aprobación o reparo de la cuenta por la autoridad competente.
-Se modifica el apartado 3 por la disposición final 17.6 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica el apartado 4, con efectos de 1 de enero de 2009, por la disposición final 10.5 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 80. Gestión de Presupuestos de ingresos.
 1. La gestión del Presupuesto de ingresos se realizará en las siguientes fases sucesivas o simultáneas:
@@ -825,4 +785,3 @@ b) Extinción del derecho.
 Artículo 81. Devoluciones de ingresos.
 En la gestión de devoluciones de ingresos se distinguirá el reconocimiento del derecho a la devolución, cuyo origen será la realización de un ingreso indebido u otra causa legalmente establecida, y el pago de la devolución.
 Sin perjuicio de las especialidades en materia tributaria, en las devoluciones de ingresos indebidos derivadas de la revisión administrativa o judicial del acto del que dimane la obligación de ingreso, el derecho a la devolución integrará, además del importe ingresado, el resultante de aplicar sobre éste el interés legal del dinero fijado en la Ley de Presupuestos vigente en cada período desde la fecha en que se hubiese realizado el ingreso indebido en el Tesoro Público hasta la fecha en que se proponga el pago de la devolución.
-Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.

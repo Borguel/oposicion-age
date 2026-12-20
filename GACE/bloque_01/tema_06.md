@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 36
 
 ## Ficha `sub_div_001` — Constitución Española
-<!-- hash:dc43ea880a58 · fuente: - · ingesta: - -->
+<!-- hash:17acfa5a0e66 · fuente: - · ingesta: - -->
 
 Artículo 111.  
 1. El Gobierno y cada uno de sus miembros están sometidos a las interpelaciones y 
@@ -60,9 +60,7 @@ declaración.
 Consejo de Ministros, previa autorización del Congreso de los Diputados. La autorización y 
 proclamación del estado de excepción deberá determinar expresamente los efectos del 
 mismo, el ámbito territorial a que se extiende y su duración, que no podrá exceder de treinta 
-días, prorrogables por otro plazo igual, con los mismos requisitos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 30 –
+días, prorrogables por otro plazo igual, con los mismos requisitos. 
 4. El estado de sitio será declarado por la mayoría absoluta del Congreso de los 
 Diputados, a propuesta exclusiva del Gobierno. El Congreso determinará su ámbito 
 territorial, duración y condiciones.
@@ -112,12 +110,10 @@ Artículo 120.
 1. Las actuaciones judiciales serán públicas, con las excepciones que prevean las leyes 
 de procedimiento.
 2. El procedimiento será predominantemente oral, sobre todo en materia criminal.
-3. Las sentencias serán siempre motivadas y se pronunciarán en audiencia pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 31 –
+3. Las sentencias serán siempre motivadas y se pronunciarán en audiencia pública.
 
 ## Ficha `sub_div_002` — Constitución Española
-<!-- hash:c40309983466 · fuente: - · ingesta: - -->
+<!-- hash:3fa86ad5165d · fuente: - · ingesta: - -->
 
 Artículo 85.  
 Las disposiciones del Gobierno que contengan legislación delegada recibirán el título de 
@@ -126,9 +122,7 @@ Decretos Legislativos.
 Artículo 86.  
 1. En caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones 
 legislativas provisionales que tomarán la forma de Decretos-leyes y que no podrán afectar al 
-ordenamiento de las instituciones básicas del Estado, a los derechos, deberes y libertades NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 25 –
+ordenamiento de las instituciones básicas del Estado, a los derechos, deberes y libertades 
 de los ciudadanos regulados en el Título I, al régimen de las Comunidades Autónomas ni al 
 Derecho electoral general.
 2. Los Decretos-leyes deberán ser inmediatamente sometidos a debate y votación de 
@@ -183,9 +177,7 @@ Generales, y las promulgará y ordenará su inmediata publicación.
 
 Artículo 92.  
 1. Las decisiones políticas de especial trascendencia podrán ser sometidas a referéndum 
-consultivo de todos los ciudadanos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 26 –
+consultivo de todos los ciudadanos. 
 2. El referéndum será convocado por el Rey, mediante propuesta del Presidente del 
 Gobierno, previamente autorizada por el Congreso de los Diputados.
 3. Una ley orgánica regulará las condiciones y el procedimiento de las distintas 
@@ -231,14 +223,12 @@ TÍTULO IV
 Del Gobierno y de la Administración
 
 ## Ficha `sub_div_003` — Constitución Española
-<!-- hash:9b83a19e4934 · fuente: - · ingesta: - -->
+<!-- hash:b395aaaf349d · fuente: - · ingesta: - -->
 
 Artículo 97.  
 El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa 
 del Estado. Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la 
-Constitución y las leyes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 27 –
+Constitución y las leyes. 
 
 Artículo 98.  
 1. El Gobierno se compone del Presidente, de los Vicepresidentes, en su caso, de los 
@@ -294,9 +284,7 @@ Artículo 103.
 acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y 
 coordinación, con sometimiento pleno a la ley y al Derecho.
 2. Los órganos de la Administración del Estado son creados, regidos y coordinados de 
-acuerdo con la ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 28 –
+acuerdo con la ley. 
 3. La ley regulará el estatuto de los funcionarios públicos, el acceso a la función pública 
 de acuerdo con los principios de mérito y capacidad, las peculiaridades del ejercicio de su 
 derecho a sindicación, el sistema de incompatibilidades y las garantías para la imparcialidad 
@@ -348,12 +336,10 @@ Artículo 110.
 Gobierno.
 2. Los miembros del Gobierno tienen acceso a las sesiones de las Cámaras y a sus 
 Comisiones y la facultad de hacerse oír en ellas, y podrán solicitar que informen ante las 
-mismas funcionarios de sus Departamentos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 2  Constitución Española
-– 29 –
+mismas funcionarios de sus Departamentos.
 
 ## Ficha `sub_div_004` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:20bf24891bfb · fuente: - · ingesta: - -->
+<!-- hash:925227e23bb3 · fuente: - · ingesta: - -->
 
 Artículo 1.  Del Gobierno.
 1. El Gobierno dirige la política interior y exterior, la Administración civil y militar y la 
@@ -371,9 +357,7 @@ Ministros en su gestión.
 2. En todo caso, corresponde al Presidente del Gobierno:
 a) Representar al Gobierno.
 b) Establecer el programa político del Gobierno y determinar las directrices de la política 
-interior y exterior y velar por su cumplimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 87 –
+interior y exterior y velar por su cumplimiento. 
 c) Proponer al Rey, previa deliberación del Consejo de Ministros, la disolución del 
 Congreso, del Senado o de las Cortes Generales.
 d) Plantear ante el Congreso de los Diputados, previa deliberación del Consejo de 
@@ -427,9 +411,7 @@ ejercicio de las siguientes funciones:
 a) Aprobar los proyectos de ley y su remisión al Congreso de los Diputados o, en su 
 caso, al Senado.
 b) Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.
-c) Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 88 –
+c) Aprobar los Reales Decretos-leyes y los Reales Decretos Legislativos. 
 d) Acordar la negociación y firma de Tratados internacionales, así como su aplicación 
 provisional.
 e) Remitir los Tratados internacionales a las Cortes Generales en los términos previstos 
@@ -520,9 +502,7 @@ CAPÍTULO I
 Del Gobierno, su composición, organización y funciones
 
 ## Ficha `sub_div_006` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:6ff1b9d110bc · fuente: - · ingesta: - -->
-
-§ 5
+<!-- hash:0a7e168b95e9 · fuente: - · ingesta: - -->
 
 Ley 50/1997, de 27 de noviembre, del Gobierno
 
@@ -599,8 +579,6 @@ constitucional si no es a través de una reforma de la Constitución («garantí
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 85 –
 
 Ahora bien, la potestad legislativa puede y debe operar autónomamente siempre y cuando
 
@@ -712,14 +690,10 @@ mandato contenido en el artículo 98.4 de la Constitución- y, en especial, los 
 
 acceso al cargo, su nombramiento y cese, el sistema de suplencias y el régimen de
 
-incompatibilidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 5  Ley del Gobierno
-
-– 86 –
+incompatibilidades.
 
 ## Ficha `sub_div_007` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:db1c48fc41c5 · fuente: - · ingesta: - -->
+<!-- hash:d0544eb42ba1 · fuente: - · ingesta: - -->
 
 Artículo 6.  De las Comisiones Delegadas del Gobierno.
 1. La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será 
@@ -751,9 +725,7 @@ De los órganos de colaboración y apoyo del Gobierno
 Artículo 7.  De los Secretarios de Estado.
 1. Los Secretarios de Estado son órganos superiores de la Administración General del 
 Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector 
-de actividad específica de un Departamento o de la Presidencia del Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 89 –
+de actividad específica de un Departamento o de la Presidencia del Gobierno. 
 2. Actúan bajo la dirección del titular del Departamento al que pertenezcan. Cuando 
 estén adscritos a la Presidencia del Gobierno, actúan bajo la dirección del Presidente.
 3. Las competencias de los Secretarios de Estado son las que se determinan en la Ley 
@@ -796,7 +768,7 @@ disponiéndose los medios necesarios para garantizar el carácter secreto o rese
 deliberaciones.
 
 ## Ficha `sub_div_008` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:508b14048b6d · fuente: - · ingesta: - -->
+<!-- hash:7f4c558e07d5 · fuente: - · ingesta: - -->
 
 Artículo 9.  Del Secretariado del Gobierno.
 1. El Secretariado del Gobierno, como órgano de apoyo del Consejo de Ministros, de las 
@@ -810,9 +782,7 @@ Gobierno.
 d) El archivo y custodia de las convocatorias, órdenes del día y actas de las reuniones.
 e) Velar por el cumplimiento de los principios de buena regulación aplicables a las 
 iniciativas normativas y contribuir a la mejora de la calidad técnica de las disposiciones 
-aprobadas por el Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 90 –
+aprobadas por el Gobierno. 
 f) Velar por la correcta y fiel publicación de las disposiciones y normas emanadas del 
 Gobierno que deban insertarse en el "Boletín Oficial del Estado".
 2. Asimismo, el Secretariado del Gobierno, como órgano de asistencia al Ministro de la 
@@ -857,9 +827,7 @@ reglamentariamente. El resto de miembros del Gabinete tendrán la situación y g
 administrativo que les corresponda en virtud de la legislación correspondiente.
 3. Las retribuciones de los miembros de los Gabinetes se determinan por el Consejo de 
 Ministros dentro de las consignaciones presupuestarias establecidas al efecto adecuándose, 
-en todo caso, a las retribuciones de la Administración General del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 91 –
+en todo caso, a las retribuciones de la Administración General del Estado. 
 TÍTULO II
 Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de 
 los Directores de los Gabinetes
@@ -894,7 +862,7 @@ sustitución del separado.
 Gobierno tras su cese.
 
 ## Ficha `sub_div_009` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:845336fd73c3 · fuente: - · ingesta: - -->
+<!-- hash:a948a0348280 · fuente: - · ingesta: - -->
 
 Artículo 13.  De la suplencia.
 1. En los casos de vacante, ausencia o enfermedad, las funciones del Presidente del 
@@ -915,9 +883,7 @@ Artículo 14.  Del régimen de incompatibilidades de los miembros del Gobierno.
 propias del mandato parlamentario, ni cualquier otra función pública que no derive de su 
 cargo, ni actividad profesional o mercantil alguna.
 2. Será de aplicación, asimismo, a los miembros del Gobierno el régimen de 
-incompatibilidades de los altos cargos de la Administración General del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 92 –
+incompatibilidades de los altos cargos de la Administración General del Estado. 
 CAPÍTULO II
 De los Secretarios de Estado
 
@@ -968,9 +934,7 @@ Artículo 18.  Del funcionamiento del Consejo de Ministros.
 actuando como Secretario el Ministro de la Presidencia.
 2. Las reuniones del Consejo de Ministros podrán tener carácter decisorio o deliberante.
 3. El orden del día de las reuniones del Consejo de Ministros se fijará por el Presidente 
-del Gobierno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 93 –
+del Gobierno. 
 4. De las sesiones del Consejo de Ministros se levantará acta en la que figurarán, 
 exclusivamente, las circunstancias relativas al tiempo y lugar de su celebración, la relación 
 de asistentes, los acuerdos adoptados y los informes presentados.
@@ -1008,7 +972,7 @@ TÍTULO IV
 Del Gobierno en funciones
 
 ## Ficha `sub_div_010` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:7f3dec1275c8 · fuente: - · ingesta: - -->
+<!-- hash:fb90b6a89acf · fuente: - · ingesta: - -->
 
 Artículo 21.  Del Gobierno en funciones.
 1. El Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida 
@@ -1024,9 +988,7 @@ justifique, cualesquiera otras medidas.
 4. El Presidente del Gobierno en funciones no podrá ejercer las siguientes facultades:
 a) Proponer al Rey la disolución de alguna de las Cámaras, o de las Cortes Generales.
 b) Plantear la cuestión de confianza.
-c) Proponer al Rey la convocatoria de un referéndum consultivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 94 –
+c) Proponer al Rey la convocatoria de un referéndum consultivo. 
 5. El Gobierno en funciones no podrá ejercer las siguientes facultades:
 a) Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.
 b) Presentar proyectos de ley al Congreso de los Diputados o, en su caso, al Senado.
@@ -1077,9 +1039,7 @@ Ministro de la Presidencia, dictada a propuesta de los Ministros interesados.
 2. Los reglamentos se ordenarán según la siguiente jerarquía:
 1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado 
 en el Consejo de Ministros.
-2.º Disposiciones aprobadas por Orden Ministerial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 95 –
+2.º Disposiciones aprobadas por Orden Ministerial. 
 
 Artículo 25.  Plan Anual Normativo.
 1. El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas 
@@ -1102,13 +1062,9 @@ Por orden del Ministerio de la Presidencia se aprobarán los modelos que conteng
 información a remitir sobre cada iniciativa normativa para su inclusión en el Plan.
 
 ## Ficha `sub_div_011` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:876f897c3ebe · fuente: - · ingesta: - -->
+<!-- hash:e5cf5faa12fe · fuente: - · ingesta: - -->
 
-ninguna objeción, se entenderá concedida la aprobación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 5  Ley del Gobierno
-
-– 97 –
+ninguna objeción, se entenderá concedida la aprobación. 
 
 Será además necesario informe previo del Ministerio de Política Territorial cuando la
 
@@ -1220,18 +1176,14 @@ actuaciones practicadas.
 
 11. Lo dispuesto en este artículo y en el siguiente no será de aplicación para la
 
-tramitación y aprobación de decretos-leyes, a excepción de la elaboración de la memoria NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 5  Ley del Gobierno
-
-– 98 –
+tramitación y aprobación de decretos-leyes, a excepción de la elaboración de la memoria 
 
 prevista en el apartado 3, con carácter abreviado, y lo establecido en los números 1, 8, 9
 
 y 10.
 
 ## Ficha `sub_div_012` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:a3f561ccc7e9 · fuente: - · ingesta: - -->
+<!-- hash:aa133c741ed2 · fuente: - · ingesta: - -->
 
 Artículo 29.  Del control de los actos del Gobierno.
 1. El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda 
@@ -1280,20 +1232,16 @@ de 26 de julio de 1957.
 b) Los artículos que conforme a la disposición derogatoria 2.b) de la Ley de Organización 
 y Funcionamiento de la Administración General del Estado continuaban vigentes de la Ley 
 10/1983, de 16 de agosto, de Organización de la Administración Central del Estado.
-c) Los artículos 48 a 53 de la Ley de Conflictos Jurisdiccionales, de 17 de julio de 1948.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 100 –
+c) Los artículos 48 a 53 de la Ley de Conflictos Jurisdiccionales, de 17 de julio de 1948. 
 d) Los artículos 129 a 132 de la Ley de Procedimiento Administrativo, de 17 de julio de 
 1958.
 e) Se suprimen las menciones a los Directores de los Gabinetes de los Secretarios de 
 Estado contenidas en el artículo 1.g) de la Ley 12/1995, de 11 de mayo, de 
 Incompatibilidades de los miembros del Gobierno de la Nación y de los altos cargos de la 
-Administración General del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 101 –
+Administración General del Estado.
 
 ## Ficha `sub_div_013` — Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
-<!-- hash:d94342cc87df · fuente: - · ingesta: - -->
+<!-- hash:9cccfe636912 · fuente: - · ingesta: - -->
 
 podrán manifestar al Presidente del Consejo de Estado su voluntad de incorporarse a él.
 
@@ -1331,11 +1279,7 @@ g) El Abogado General del Estado-Director del Servicio Jurídico del Estado.
 
 h) El Director del Centro de Estudios Políticos y Constitucionales.
 
-i) El Gobernador del Banco de EspañaNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 390 –
+i) El Gobernador del Banco de España 
 
 Artículo noveno.
 
@@ -1439,11 +1383,7 @@ tres Consejeros Permanentes designados para cada año por el Pleno a propuesta d
 
 Comisión Permanente se integrarán en el Tribunal de Conflictos previsto en el artículo 38 de
 
-la Ley Orgánica 6/1985, de 1 de julio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 391 –
+la Ley Orgánica 6/1985, de 1 de julio. 
 
 Artículo trece.
 
@@ -1506,9 +1446,7 @@ se llevará a cabo entre Letrados por riguroso orden de antigüedad en el Cuerpo
 carácter general para los funcionarios de la Administración Civil del Estado, salvo por lo que
 
 ## Ficha `sub_div_014` — Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
-<!-- hash:dbb60965f798 · fuente: - · ingesta: - -->
-
-§ 9
+<!-- hash:d4f369e155ce · fuente: - · ingesta: - -->
 
 Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
 
@@ -1577,8 +1515,6 @@ en Pleno.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 388 –
 
 Corresponderá en todo caso al Consejo de Ministros resolver en aquellos asuntos en
 
@@ -1670,11 +1606,7 @@ asistencia a la Comisión de Estudios de funcionarios de otros cuerpos de la Adm
 
 en los términos previstos en el reglamento orgánico del Consejo de Estado y, en defecto de
 
-este, en los términos que la propia Comisión determine a propuesta de su Presidente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 389 –
+este, en los términos que la propia Comisión determine a propuesta de su Presidente. 
 
 Artículo sexto.
 
@@ -1735,7 +1667,7 @@ Artículo octavo.
 condición de Consejeros natos de Estado con carácter vitalicio, y en cualquier momento
 
 ## Ficha `sub_div_015` — Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
-<!-- hash:ed2bef05ccde · fuente: - · ingesta: - -->
+<!-- hash:45a77c804275 · fuente: - · ingesta: - -->
 
 respecta a las funciones de carácter docente, que serán compatibles cuando no perjudiquen
 
@@ -1775,11 +1707,7 @@ caso de empate decidirá el voto de calidad del que presida.
 
 Cuatro. Los miembros que discrepen del dictamen o acuerdo mayoritario podrán formular
 
-voto particular por escrito, dentro del plazo que reglamentariamente se determine.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 392 –
+voto particular por escrito, dentro del plazo que reglamentariamente se determine. 
 
 Artículo diecisiete.
 
@@ -1873,11 +1801,7 @@ El Consejo de Estado en Pleno deberá ser consultado en los siguientes asuntos:
 
 1. Anteproyectos de reforma constitucional, cuando la propuesta no haya sido elaborada
 
-por el propio Consejo de Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 393 –
+por el propio Consejo de Estado. 
 
 2. Anteproyectos de leyes que hayan de dictarse en ejecución, cumplimiento o desarrollo
 
@@ -1950,7 +1874,7 @@ Autónomas.
 Seis. Impugnación de las disposiciones y resoluciones adoptadas por los órganos de las
 
 ## Ficha `sub_div_016` — Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
-<!-- hash:7d9861976739 · fuente: - · ingesta: - -->
+<!-- hash:f6d7691ad53a · fuente: - · ingesta: - -->
 
 Comunidades Autónomas ante el Tribunal Constitucional, con carácter previo a la
 
@@ -1990,11 +1914,7 @@ Catorce. Concesión de créditos extraordinarios o suplementos de crédito.
 
 Quince. Concesión y rehabilitación de honores y privilegios cuando así se establezca por
 
-disposición legal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 394 –
+disposición legal. 
 
 Dieciséis. Asuntos relativos a la organización, competencia y funcionamiento del Consejo
 
@@ -2082,11 +2002,7 @@ Artículo veintisiete.
 
 El Consejo de Estado elaborará su presupuesto, que figurará como una Sección dentro
 
-de los Presupuestos Generales del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 395 –
+de los Presupuestos Generales del Estado. 
 
 DISPOSICIONES FINALES
 
@@ -2118,16 +2034,11 @@ Cuarta.
 
 A la entrada en vigor del Reglamento Orgánico quedará totalmente derogada la Ley
 
-Orgánica del Consejo de Estado de 25 de noviembre de 1944.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 9  Ley Orgánica del Consejo de Estado
-
-– 396 –
+Orgánica del Consejo de Estado de 25 de noviembre de 1944.
 
 ## Ficha `sub_div_017` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:0cecb0d027f0 · fuente: - · ingesta: - -->
+<!-- hash:72297a8f6a0e · fuente: - · ingesta: - -->
 
-§ 10
 Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el 
 Reglamento Orgánico del Consejo de Estado
 Presidencia del Gobierno
@@ -2158,15 +2069,9 @@ REGLAMENTO ORGÁNICO DEL CONSEJO DE ESTADO
 TÍTULO PRIMERO
 DISPOSICIONES GENERALES
 
-Artículo 1.  Carácter, autonomía, precedencia, sede y tratamiento.
+Artículo 1. Carácter, autonomía, precedencia, sede y tratamiento.
 1. El Consejo de Estado es el Supremo Organo Consultivo del Gobierno.
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
-– 397 –
-2. Ejerce la función consultiva con autonomía orgánica y funcional para garantizar su 
-objetividad e independencia de acuerdo con la Constitución y las leyes. Su organización, 
-funcionamiento y régimen interior se regirán por lo dispuesto en su ley orgánica y en este 
-reglamento.
+2. Ejerce la función consultiva con autonomía orgánica y funcional para garantizar su objetividad e independencia de acuerdo con la Constitución y las leyes. Su organización, funcionamiento y régimen interior se regirán por lo dispuesto en su ley orgánica y en este reglamento.
 
 Artículo 2.  Funciones.
 1. El Consejo de Estado emitirá dictamen en cuantos asuntos sometan a su consulta el 
@@ -2206,7 +2111,7 @@ que, siendo preceptiva la consulta al Consejo de Estado, el Ministro consultante
 parecer del Consejo.
 
 ## Ficha `sub_div_018` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:0f11141d03e1 · fuente: - · ingesta: - -->
+<!-- hash:ed30931efea6 · fuente: - · ingesta: - -->
 
 Artículo 15.  Posesión.
 El Presidente tomará posesión de su cargo en sesión que, al efecto, celebrará el Pleno. 
@@ -2225,9 +2130,7 @@ demás que, con carácter general, están declarados incompatibles con el cargo 
 2. Asimismo, será incompatible con el mandato de Diputado, Senador o miembro de una 
 Asamblea de Comunidad Autónoma.
 3. El Presidente tendrá la obligación de Inhibirse del conocimiento de los asuntos en 
-cuyo despacho hubiere intervenido, o que interesen a Empresas en cuya dirección, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 400 –
+cuyo despacho hubiere intervenido, o que interesen a Empresas en cuya dirección, 
 asesoramiento o administración hubiera participado él mismo o personas de su familia 
 dentro del segundo grado civil por consanguinidad, o afinidad.
 
@@ -2254,7 +2157,7 @@ acuerdos.
 públicas las deliberaciones acerca de cualquier asunto sometido a consulta.
 
 ## Ficha `sub_div_019` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:f050d235f62d · fuente: - · ingesta: - -->
+<!-- hash:4abe496025a5 · fuente: - · ingesta: - -->
 
 Artículo 7.  Resolución o disposición adoptada, notificaciones y emisiones.
 1. Las disposiciones y resoluciones sobre asuntos informados por el Consejo expresarán 
@@ -2267,9 +2170,7 @@ particular formulado por el Consejero (o los Consejeros) ...».
 4. La autoridad consultante comunicará, en el plazo de quince días, al Secretario general 
 la adopción o publicación de la resolución o disposición general consultada. A estos efectos, 
 el Secretario general llevará el registro a que se refiere el artículo 59.7.ª de este Reglamento 
-orgánico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 398 –
+orgánico. 
 5. Cuando en el despacho de algún asunto se hubiera omitido indebidamente la 
 audiencia del Consejo, su Presidente lo significará a quien corresponda.
 6. El Secretario general comunicará al Letrado Mayor de la Sección que hubiera 
@@ -2316,9 +2217,7 @@ Consejo en Pleno e informar en él cuando lo consideren conveniente.
 
 Artículo 11.  De la Comisión Permanente.
 Componen la Comisión Permanente el Presidente, los Consejeros permanentes y el 
-Secretario general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 399 –
+Secretario general. 
 
 Artículo 12.  De las Secciones y de las Ponencias especiales.
 1. Cada Sección del Consejo de Estado se compone de un Consejero permanente que la 
@@ -2356,7 +2255,7 @@ permanente a quien corresponda según el orden de las Secciones.
 Ministros del Gobierno.
 
 ## Ficha `sub_div_020` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:af2450f52273 · fuente: - · ingesta: - -->
+<!-- hash:92a51bda870c · fuente: - · ingesta: - -->
 
 Artículo 19.  Atribuciones en la dirección del Consejo.
 En la dirección del Consejo le corresponde:
@@ -2387,9 +2286,7 @@ los informes orales o escritos a que se refiere el artículo 18.2 de la ley org�
 Comisión Permanente, de la Comisión de Estudios o del Pleno, los antecedentes, informes y 
 pruebas a que se refiere el artículo 18.3 de la ley orgánica.
 10º. Designar, en cada caso, el Letrado Mayor que haya de reemplazar temporalmente al 
-Secretario general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 401 –
+Secretario general. 
 11º. Designar, a petición del Gobierno, individualmente, a un Letrado del Consejo de 
 Estado para el desempeño de cometidos especiales y participación en comisiones de 
 estudio sobre cuestiones de singular relevancia o interés público, siempre que resulten 
@@ -2441,9 +2338,7 @@ Individualmente a los Consejeros de Estado para el desempeño de cometidos espec
 participación en comisiones de estudio para cuestiones de singular relevancia o interés 
 público.
 2. En tales supuestos su actuación no será imputable en ningún caso al Consejo de 
-Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 402 –
+Estado. 
 
 Artículo 23.  Tratamiento.
 El tratamiento de los Consejeros es el de excelencia y lo conservarán aun cuando 
@@ -2458,7 +2353,7 @@ respectiva.
 Subsección 2.ª De los Consejeros permanentes
 
 ## Ficha `sub_div_021` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:f3ddcdbd87c6 · fuente: - · ingesta: - -->
+<!-- hash:e764690d787b · fuente: - · ingesta: - -->
 
 Artículo 51.  Funcionamiento del Tribunal.
 1. Para que el Tribunal pueda actuar será necesaria la asistencia de todos sus 
@@ -2487,9 +2382,7 @@ los proyectos de dictamen en que el ejercicio consiste. Cualquier miembro del Tr
 examinar, además, los que no le hubieran correspondido.
 4. Para la práctica del quinto ejercicio, el Tribunal podrá, por mediación del Presidente 
 del Consejo, requerir el asesoramiento de un funcionario del Servicio de Interpretación de 
-Lenguas del Ministerio de Asuntos Exteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 408 –
+Lenguas del Ministerio de Asuntos Exteriores. 
 5. Al concluir cada sesión se publicará la relación de los opositores aprobados y 
 excluidos y se convocará a los que deban actuar en la próxima.
 
@@ -2540,9 +2433,7 @@ de la Comisión de Estudios.
 3.ª Autorizar los dictámenes aprobados por el Consejo de Estado y las modificaciones 
 que en ellos se introduzcan.
 4.ª Autorizar los documentos relativos a los estudios, informes y memorias y a las 
-propuestas legislativas o de reforma constitucional que apruebe el Consejo de Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 409 –
+propuestas legislativas o de reforma constitucional que apruebe el Consejo de Estado. 
 5.ª Expedir certificaciones de actas, acuerdos, dictámenes y sus copias; estudios, 
 informes y memorias y propuestas legislativas o de reforma constitucional, con el visto bueno 
 del Presidente.
@@ -2558,7 +2449,7 @@ remitidas por los Letrados Mayores conforme a lo que el artículo 66 de este reg
 previene.
 
 ## Ficha `sub_div_022` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:4227095feed4 · fuente: - · ingesta: - -->
+<!-- hash:0fd4854e7a19 · fuente: - · ingesta: - -->
 
 Artículo 60.  Atribuciones como Jefe de Personal.
 Como Jefe de Personal del Cuerpo de Letrados y de los demás funcionarios adscritos al 
@@ -2598,9 +2489,7 @@ adscrito especialmente para auxiliarle en sus funciones.
 Artículo 63.  Funciones.
 El Letrado de Secretaría desempeñará los trabajos que el Secretario general le 
 encomendare y singularmente redactar, bajo su dirección, los proyectos de dictamen en los 
-asuntos en que el Secretario general fuese ponente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 410 –
+asuntos en que el Secretario general fuese ponente. 
 Subsección 3.ª De los Mayores y Letrados
 
 Artículo 64.  Funciones.
@@ -2654,12 +2543,10 @@ sugerencias que pudieran desprenderse de los trabajos realizados.
 
 Artículo 67.  Sustitución.
 Los Mayores serán sustituidos en sus funciones por el Letrado más antiguo de la 
-Sección a que pertenezcan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 411 –
+Sección a que pertenezcan.
 
 ## Ficha `sub_div_023` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:504b088fc89c · fuente: - · ingesta: - -->
+<!-- hash:0670a128ed56 · fuente: - · ingesta: - -->
 
 Artículo 25.  Nombramiento.
 1. Los Consejeros permanentes, en número igual al de las Secciones del Consejo, son 
@@ -2698,9 +2585,7 @@ dictaminar sobre su idoneidad legal e incompatibilidades.
 2. El Presidente del Consejo de Estado podrá someter el asunto a dictamen del Pleno 
 antes de ponerlo en conocimiento del Gobierno.
 3. El juramento o promesa y la toma de posesión se regirán por lo dispuesto en los 
-artículos 15 y 19, número 5.º, de este Reglamento Orgánico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 403 –
+artículos 15 y 19, número 5.º, de este Reglamento Orgánico. 
 
 Artículo 30.  Emolumentos.
 Los Consejeros permanentes tendrán los emolumentos proporcionados a su categoría 
@@ -2750,7 +2635,7 @@ el despacho y ponencia de los asuntos cuando por cualquier razón lo estimaran p
 4.° Apercibir a cualquier funcionario de su Sección.
 
 ## Ficha `sub_div_024` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:b1b951c08a9d · fuente: - · ingesta: - -->
+<!-- hash:5bb302aa99a8 · fuente: - · ingesta: - -->
 
 Artículo 40.  Plantillas.
 La plantilla orgánica del Cuerpo de Letrados del Consejo de Estado se compondrá de un 
@@ -2775,9 +2660,7 @@ se relacione con el fondo de los asuntos.
 Artículo 43.  Licencias.
 Las licencias por tiempo que no exceda de diez días podrá concederlas a los Mayores y 
 Letrados el Consejero Presidente de la Sección; las de tiempo más largo, así como las del 
-Secretario, habrán de ser concedidas por el Presidente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 406 –
+Secretario, habrán de ser concedidas por el Presidente. 
 
 Artículo 44.  Incompatibilidades.
 Los Letrados del Consejo de Estado tendrán las incompatibilidades establecidas con 
@@ -2830,9 +2713,7 @@ las seis materias siguientes:
 3.º Historia política de España desde el siglo XV.
 4.º Historia de las relaciones internacionales a partir de la Edad Moderna.
 5.º Filosofía del Derecho y del Estado.
-6.º Historia del Pensamiento y de las Instituciones Económicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 407 –
+6.º Historia del Pensamiento y de las Instituciones Económicas. 
 4. El tercer ejercicio consistirá en disertar oralmente, durante un plazo mínimo de media 
 hora y máximo de una hora, sobre un tema sacado a la suerte entre los cincuenta que el 
 Tribunal seleccione del cuestionarlo de temas del primer ejercicio y que publicará cuando 
@@ -2861,7 +2742,7 @@ general, un Letrado Mayor y un Letrado que actuará de Secretario del Tribunal, 
 todos ellos por la Comisión Permanente.
 
 ## Ficha `sub_div_025` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:4fdaaafee596 · fuente: - · ingesta: - -->
+<!-- hash:29591282261d · fuente: - · ingesta: - -->
 
 Artículo 34.  Funciones en la Comisión de Estudios y en los grupos de trabajo.
 1. Los Consejeros permanentes que formen parte de la Comisión de Estudios tienen la 
@@ -2869,9 +2750,7 @@ obligación de asistir con voz y voto a sus sesiones, siempre que hubieran sido 
 reglamentariamente, y deberán excusar su asistencia cuando esta les fuese imposible.
 2. En las sesiones deliberarán sobre los estudios, informes o memorias y las propuestas 
 legislativas o de reforma constitucional que les fuesen sometidas. Podrán proponer su 
-aceptación, modificación, ampliación o rechazo, así como que queden sobre la mesa. En el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 404 –
+aceptación, modificación, ampliación o rechazo, así como que queden sobre la mesa. En el 
 caso de discrepar del parecer de la mayoría en relación con las propuestas legislativas o de 
 reforma constitucional, podrán formular un voto particular, razonado, dentro del plazo de 20 
 días y conforme al artículo 107 de este reglamento.
@@ -2924,9 +2803,7 @@ los cargos enumerados en el artículo 9 de la Ley Orgánica.
 3. Sólo podrán cesar, durante el período de su mandato, por renuncia o por causa de 
 delito doloso, incapacidad permanente o incumplimiento de su función, apreciada en Real 
 Decreto acordado en Consejo de Ministros, previa audiencia del interesado e informe 
-favorable del Consejo de Estado en Pleno.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 405 –
+favorable del Consejo de Estado en Pleno. 
 
 Artículo 37.  Posesión.
 Designados los Consejeros natos y electivos y previa su declaración de idoneidad, se 
@@ -2956,7 +2833,7 @@ Sección 4.ª De los Letrados del Consejo
 Subsección 1.ª Disposiciones comunes
 
 ## Ficha `sub_div_026` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:ee996e3c4d4d · fuente: - · ingesta: - -->
+<!-- hash:87325c0e45d7 · fuente: - · ingesta: - -->
 
 Artículo 79.  Encargado del Registro.
 El Registro del Consejo estará a cargo de un funcionario de los Cuerpos Generales, con 
@@ -2964,9 +2841,7 @@ arreglo a lo que se determine en las plantillas orgánicas, y tendrá como funci
 específicas:
 1.ª Anotar en los libros la entrada y salida de toda clase de expedientes y 
 comunicaciones, con la fecha de su pase a las Secciones, o a la Secretaría General y la de 
-salida y devolución de aquéllos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 413 –
+salida y devolución de aquéllos. 
 2.ª Examinar el índice de los expedientes para comprobar si están o no completos, 
 circunstancia que hará constar al pasar el expediente a la dependencia que corresponda.
 3.ª Expedir a la Secretaría General los partes de entrada y salida de los expedientes.
@@ -3019,9 +2894,7 @@ funcionarios del mismo y por personas ajenas al Consejo con fines de investigaci
 estudio, previo cumplimiento de los requisitos que determine el Presidente del Consejo, a 
 propuesta de la Comisión Permanente.
 2. La Ponencia especial de Biblioteca tendrá las siguientes funciones:
-1.ª Aprobar el plan general de adquisiciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 414 –
+1.ª Aprobar el plan general de adquisiciones. 
 2.ª Proponer a la Comisión Permanente las modificaciones del régimen de utilización y 
 préstamo del Archivo y Biblioteca cuando las estime oportunas.
 3.ª Coordinar los Servicios de Archivo, Biblioteca y Publicaciones con los de otras 
@@ -3065,7 +2938,7 @@ El Presidente, los Consejeros Permanentes, el Secretario general y los Letrados 
 la toga tradicional en las sesiones y cuando el Presidente lo determine.
 
 ## Ficha `sub_div_027` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:fa8e62d6d186 · fuente: - · ingesta: - -->
+<!-- hash:7c01b0ea548a · fuente: - · ingesta: - -->
 
 Artículo 68.  Funciones generales de los Letrados.
 A los Letrados corresponde:
@@ -3117,9 +2990,7 @@ Secciones, coordinando la actividad del personal adscrito a las mismas.
 2. Son funciones específicas del mismo:
 1.ª Velar directamente por la disciplina de los funcionarios-administrativos y auxiliares de 
 los Cuerpos Generales adscritos al Consejo.
-2.ª Distribuir y vigilar los trabajos encomendados a los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 412 –
+2.ª Distribuir y vigilar los trabajos encomendados a los mismos. 
 3.ª Realizar la confrontación de las copias con los dictámenes aprobados por el Consejo.
 4.ª Cumplir cuantas instrucciones reciba del Secretario general.
 3. En caso de vacante, enfermedad o ausencia será sustituido por el funcionario que 
@@ -3166,7 +3037,7 @@ funciones la colaboración y auxilio en las de índole económica encomendadas a
 Servicios Económicos.
 
 ## Ficha `sub_div_028` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:9a7e3fb4ad67 · fuente: - · ingesta: - -->
+<!-- hash:16a8688c7cea · fuente: - · ingesta: - -->
 
 Artículo 93.  Insignias.
 1. Las insignias de los miembros del Consejo serán las siguientes:
@@ -3176,9 +3047,7 @@ Artículo 93.  Insignias.
 4.ª La del Secretario general, medalla y placa plateadas.
 5.ª La de los Mayores, placa plateada.
 6.ª La de los Letrados, botón de solapa plateado.
-2. Las medallas, las placas y los botones llevarán el emblema del Consejo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 415 –
+2. Las medallas, las placas y los botones llevarán el emblema del Consejo. 
 
 Artículo 94.  Tarjeta de identidad.
 Todos los miembros y funcionarios del Consejo dispondrán de una tarjeta de identidad 
@@ -3230,9 +3099,7 @@ Gobierno, sobre las que el pronunciamiento del Pleno se adoptará por mayoría s
 caso de empate, decidirá el voto de calidad del que preside.
 2. Para las votaciones se seguirá en el Pleno el orden inverso al de colocación, pasando 
 de izquierda a derecha por lo que a los Consejeros permanentes se refiere, para votar en 
-último lugar el Presidente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 416 –
+último lugar el Presidente. 
 
 Artículo 100.  Preparación.
 1. Corresponde a las Secciones preparar el despacho de los asuntos que hayan de ser 
@@ -3266,7 +3133,7 @@ por escrito, al menos con 20 días de anticipación. Se acompañará la document
 complementaria que dicha Comisión considere necesaria.
 
 ## Ficha `sub_div_029` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:f3d6e27ac4b9 · fuente: - · ingesta: - -->
+<!-- hash:4d44132ae9d8 · fuente: - · ingesta: - -->
 
 Artículo 102.  Deliberaciones.
 1. Pedida la palabra por algún Consejero, se abrirá la discusión sobre el dictamen y se 
@@ -3292,9 +3159,7 @@ con los informes o memorias se podrán formular, además, enmiendas a su conteni
 contuvieran conclusiones, se aplicarán, en los términos que correspondan, las reglas del 
 apartado precedente.
 3. Cada propuesta legislativa o de reforma constitucional será sometida a un debate 
-inicial de conjunto, concluido el cual el Presidente fijará un plazo en el que los Consejeros NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 417 –
+inicial de conjunto, concluido el cual el Presidente fijará un plazo en el que los Consejeros 
 podrán presentar, por escrito, enmiendas concretas. Tras el análisis de las enmiendas por la 
 Comisión de Estudios, esta expondrá por escrito su posición y la ponencia que, en definitiva, 
 adopte se elevará al Pleno para su debate y decisión.
@@ -3349,9 +3214,7 @@ su caso, de las propuestas alternativas que hubieran obtenido un mínimo de siet
 Artículo 109.  Archivo.
 Las minutas de los diversos dictámenes, estudios, informes, memorias, propuestas 
 legislativas o de reforma constitucional, enmiendas, votos particulares y propuestas 
-alternativas, la comunicación del acuerdo y, en su caso, el informe del Letrado Mayor a que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 418 –
+alternativas, la comunicación del acuerdo y, en su caso, el informe del Letrado Mayor a que 
 se refiere el articulo 7.6 de este reglamento orgánico, serán archivados juntamente con la 
 copia del documento definitivo.
 
@@ -3364,7 +3227,7 @@ A las sesiones del Pleno deben asistir todos los Mayores y Letrados.
 Sección 2.ª De la Comisión Permanente y de la Comisión de Estudios
 
 ## Ficha `sub_div_030` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:c9a3cdf8d2ca · fuente: - · ingesta: - -->
+<!-- hash:3ebd99e523b7 · fuente: - · ingesta: - -->
 
 Artículo 112.  De la Comisión Permanente.
 1. La Comisión Permanente se reunirá periódicamente y siempre que la convoque el 
@@ -3403,9 +3266,7 @@ Sección 3.ª De las Secciones y de los grupos de trabajo
 Artículo 114.  Reuniones.
 Las Secciones del Consejo de Estado se reunirán con la periodicidad necesaria y con 
 tiempo suficiente para que sus proyectos de dictamen se entreguen en la Secretaría General 
-con setenta y dos horas de antelación a la reunión de la Comisión Permanente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 419 –
+con setenta y dos horas de antelación a la reunión de la Comisión Permanente. 
 
 Artículo 115.  Distribución de los asuntos.
 1. Entre las Secciones se distribuirán los asuntos, en función de los Ministerios de que 
@@ -3441,7 +3302,7 @@ Las sesiones serán convocadas por el Consejero Presidente de la Sección, cursa
 citación, en su nombre el Mayor de la misma.
 
 ## Ficha `sub_div_031` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:2ce7879835f2 · fuente: - · ingesta: - -->
+<!-- hash:b2c3f5858e28 · fuente: - · ingesta: - -->
 
 Artículo 118.  Despacho.
 1. En la reunión de la Sección, se comenzará por el examen y, en su caso, aprobación 
@@ -3464,49 +3325,12 @@ limitarse a dar cuenta de los motivos por los que proceda aquella petición, sin
 fondo del asunto.
 4. Igualmente, podrá el Consejero proponer acerca de la solicitud de informes orales o 
 escritos de personas técnicas, y acerca de si procede o no proponer la audiencia de los 
-interesados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 420 –
+interesados. 
 
-Artículo 119.  De los grupos de trabajo.
-1. La Comisión de Estudios, a propuesta del Presidente, acordará la constitución de 
-grupos de trabajo a los fines siguientes:
-1.° Elaborar las propuestas legislativas o de reforma constitucional que el Gobierno 
-encomiende al Consejo de Estado.
-2.° Realizar los estudios, informes o memorias que el Gobierno solicite o que el propio 
-Presidente del Consejo de Estado encargue a la Comisión de Estudios.
-2. Los grupos de trabajo serán dirigidos por el Presidente del Consejo de Estado o por el 
-Consejero miembro de la Comisión de Estudios que aquel designe, oída la Comisión.
-3. La organización y funcionamiento de los grupos de trabajo, así como la participación 
-de sus miembros se regirán por lo establecido en la Ley Orgánica del Consejo de Estado y 
-en este reglamento.
-En el acuerdo de constitución de cada grupo de trabajo se habrá de determinar su objeto 
-y el plazo inicialmente previsto para la elaboración de la tarea encomendada. El Presidente 
-del Consejo de Estado, por propia iniciativa o a propuesta del Consejero que presida el 
-grupo, acordará la asignación de medios personales y materiales.
-4. Participarán en los grupos de trabajo los Letrados del Consejo de Estado que se 
-consideren necesarios en función de las tareas encomendadas.
-5. Cuando la índole de los trabajos lo requiera, podrá recabarse la participación temporal 
-y circunscrita a la tarea de que se trate de funcionarios de otros cuerpos de las 
-Administraciones públicas o de personas ajenas a estas siempre que, por sus cualidades y 
-preparación, se estime necesaria. A tal efecto, se podrán utilizar, según procedan y 
-convengan a juicio del Presidente del Consejo de Estado, las formas previstas en la 
-legislación funcionarial y de contratos.
-6. Los miembros de los grupos de trabajo podrán percibir las dietas, gratificaciones o 
-complemento de productividad que fije el Presidente del Consejo de Estado, de acuerdo con 
-lo dispuesto en el apartado 15 del artículo 19 de este reglamento.
-7. El Presidente del Consejo de Estado, con el acuerdo de la Comisión de Estudios, 
-podrá encomendar al Centro de Estudios Políticos y Constitucionales la realización de tareas 
-determinadas para llevar a cabo los estudios, informes o memorias, así como la elaboración 
-de los anteproyectos que el Gobierno encargue al Consejo de Estado, sin perjuicio de las 
-participaciones individuales que pueda requerir conforme al precedente apartado 5.
-8. Cuando la índole de los asuntos lo requiera, el Presidente del Consejo de Estado, oída 
-la Comisión de Estudios, podrá solicitar directamente la colaboración de otros organismos 
-autónomos o unidades y servicios administrativos para la realización de los estudios, 
-informes o memorias que le hayan sido encargados por el Gobierno, informando de ello a los 
-departamentos ministeriales de los que dependan los servicios solicitados. Dichos 
-departamentos adoptarán las medidas necesarias para que las solicitudes sean 
-cumplimentadas.
+Artículo 119. Ponencias especiales.
+1. El Presidente del Consejo de Estado, oída la Comisión Permanente, podrá constituir Ponencias especiales.
+2. En cada caso, designará el Consejero que deba presidirla.
+
 Sección 4.ª De las Ponencias especiales
 
 Artículo 120.  Ponencias especiales.
@@ -3520,9 +3344,7 @@ Memoria y de Presupuestos y Gestión Económica.
 Artículo 121.  Ponencias especiales singulares.
 1. Podrán constituirse Ponencias especiales para los siguientes asuntos:
 1.º Elaboración del programa de las oposiciones a que se refiere el artículo 49 de este 
-Reglamento Orgánico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 421 –
+Reglamento Orgánico. 
 2.º Examen de las consultas relativas a los asuntos personales de los Consejeros y el 
 Presidente.
 3.º Estudio y preparación de los asuntos para su despacho cuando el proyecto de 
@@ -3537,7 +3359,7 @@ Comunidad Autónoma, el Pleno o la Comisión Permanente.
 a la Secretaría General.
 
 ## Ficha `sub_div_032` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:7b283bca7817 · fuente: - · ingesta: - -->
+<!-- hash:c6cec2f428b1 · fuente: - · ingesta: - -->
 
 Artículo 122.  Funcionamiento.
 Las Ponencias especiales funcionarán de acuerdo con las normas señaladas para las 
@@ -3578,9 +3400,7 @@ interesada, y así lo manifieste, una Comunidad Autónoma.
 2. El Presidente fijará el plazo de la audiencia que, en todo caso, deberá otorgarse con 
 vista del expediente en la sede del Consejo de Estado, conforme a la Ley de Procedimiento 
 Administrativo, salvo que la consulta fuera urgente, en cuyo caso el Presidente, oída la 
-Sección respectiva, fijará el plazo que estime conveniente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 422 –
+Sección respectiva, fijará el plazo que estime conveniente. 
 
 Artículo 126.  Informes.
 Por conducto del órgano consultante, o directamente, pueden ser invitados a informar 
@@ -3616,7 +3436,7 @@ garanticen el normal despacho de los expedientes y la celebración de las sesion
 órganos colegiados.
 
 ## Ficha `sub_div_033` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:ef64f065e215 · fuente: - · ingesta: - -->
+<!-- hash:ec7fa7dced37 · fuente: - · ingesta: - -->
 
 Artículo 130.  Forma de los dictámenes.
 1. En la redacción de los dictámenes se expondrán separadamente los antecedentes de 
@@ -3636,9 +3456,7 @@ acuerdo con el Consejo de Estado.
 incoación de expediente de responsabilidad por culpa contra algún funcionario, lo hará 
 constar mediante «acordada», en forma separada del cuerpo del dictamen, que no se 
 publicará, dictándose la resolución de acuerdo con, u oído, el Consejo de Estado «y lo 
-acordado», siguiéndose entonces las actuaciones correspondientes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 423 –
+acordado», siguiéndose entonces las actuaciones correspondientes. 
 5. Cuando se trate de conflictos jurisdiccionales y de cuestiones de competencia, el 
 dictamen adoptará precisamente la forma de proyecto de decisión resolutoria, con 
 resultandos y considerandos.
@@ -3690,9 +3508,7 @@ una sección dentro de los Presupuestos Generales del Estado.
 Gestión Económica la elaboración del anteproyecto del estado de gastos, debidamente 
 documentado.
 3. De la Ponencia especial de Presupuestos y Gestión Económica formará parte el 
-Consejero a cuyo cargo esté la Sección de Hacienda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 424 –
+Consejero a cuyo cargo esté la Sección de Hacienda. 
 4. Un Interventor Delegado de la Intervención General de la Administración del Estado 
 ejercerá las funciones de control reguladas en la Ley 47/2003, de 23 de noviembre, General 
 Presupuestaria, mediante el ejercicio de la función interventora y el control financiero 
@@ -3716,7 +3532,7 @@ competencia de la Comisión Permanente o de la Comisión de Estudios, así lo so
 Presidente del Gobierno o acuerde el Presidente del Consejo de Estado someterlos al Pleno.
 
 ## Ficha `sub_div_034` — Real Decreto 1674/1980, de 18 de julio, por el que se aprueba el Reglamento Orgánico del Consejo de Estado
-<!-- hash:04b9d902c86a · fuente: - · ingesta: - -->
+<!-- hash:41fff9e1355e · fuente: - · ingesta: - -->
 
 Artículo 138.  Competencia de la Comisión Permanente y de la Comisión de Estudios.
 1. La Comisión Permanente del Consejo de Estado deberá ser consultada en los asuntos 
@@ -3747,9 +3563,7 @@ Comisión Permanente.
 Artículo 141.  Audiencia potestativa.
 El Consejo de Estado, sea en Pleno o en Comisión Permanente, puede ser oído en 
 cualquier asunto en que, sin ser obligatoria la consulta, el Presidente del Gobierno o 
-cualquier Ministro lo estimen conveniente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 425 –
+cualquier Ministro lo estimen conveniente. 
 
 Artículo 142.  Consulta por las Comunidades Autónomas.
 1. Las Comunidades Autónomas podrán, por conducto de sus Presidentes, solicitar 
@@ -3787,12 +3601,10 @@ Mientras no se promulgue la Ley a la que se refiere el artículo 84 de este Regl
 Orgánico, el Archivo sólo será accesible al personal del Consejo. Excepcionalmente, el 
 Presidente, oída la Comisión Permanente, podrá permitir que en el Archivo se realicen 
 trabajos de investigación o estudio por personas ajenas al Consejo, de calificada solvencia 
-científica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 10  Reglamento Orgánico del Consejo de Estado
-– 426 –
+científica.
 
 ## Ficha `sub_div_035` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:2234ddcb601a · fuente: - · ingesta: - -->
+<!-- hash:4e7548a2adeb · fuente: - · ingesta: - -->
 
 Artículo 26.  Procedimiento de elaboración de normas con rango de Ley y reglamentos.
 
@@ -3860,11 +3672,7 @@ a) Oportunidad de la propuesta y alternativas de regulación estudiadas, lo que 
 
 incluir una justificación de la necesidad de la nueva norma frente a la alternativa de no
 
-aprobar ninguna regulación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 5  Ley del Gobierno
-
-– 96 –
+aprobar ninguna regulación. 
 
 b) Contenido y análisis jurídico, con referencia al Derecho nacional y de la Unión
 
@@ -3977,7 +3785,7 @@ sometida al órgano competente para promulgarla. Si transcurridos 15 días desde
 recepción de la solicitud y de los textos definitivos de la propuesta no se hubiera formulado
 
 ## Ficha `sub_div_036` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:3d91e4413b05 · fuente: - · ingesta: - -->
+<!-- hash:609d61cbf68f · fuente: - · ingesta: - -->
 
 Artículo 27.  Tramitación urgente de iniciativas normativas en el ámbito de la Administración 
 General del Estado.
@@ -4027,6 +3835,4 @@ c) La sostenibilidad de la disposición.
 El informe podrá contener recomendaciones específicas de modificación y, en su caso, 
 derogación de las normas evaluadas, cuando así lo aconsejase el resultado del análisis.
 TÍTULO VI
-Del control del GobiernoNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 5  Ley del Gobierno
-– 99 –
+Del control del Gobierno

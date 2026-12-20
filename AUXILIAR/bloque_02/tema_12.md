@@ -1,4 +1,4 @@
-# Internet y navegadores web. Asistentes de inteligencia artificial en el puesto de trabajo. Uso responsable y riesgos.
+# Internet. Funcionalidades básicas de los navegadores web. Asistentes de inteligencia artificial en el puesto de trabajo. Uso responsable y riesgos.
 
 - Oposición: **AUXILIAR** · bloque: `bloque_02` (Actividad Administrativa y Ofimática) · tema: `tema_12`
 - Publicado: sí · fichas: 12

@@ -4,9 +4,7 @@
 - Publicado: sí · fichas: 55
 
 ## Ficha `sub_div_001` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:a68faed8b729 · fuente: - · ingesta: - -->
-
-§ 13
+<!-- hash:2222cfe33f1b · fuente: - · ingesta: - -->
 
 Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema
 
@@ -85,8 +83,6 @@ Administraciones públicas de las medidas informáticas, tecnológicas y organiz
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 532 –
 
 seguridad, que garanticen un adecuado nivel de interoperabilidad técnica, semántica y
 
@@ -194,10 +190,10 @@ se tratan las infraestructuras y los servicios comunes, elementos reconocidos de
 
 dinamización, simplificación y propagación de la interoperabilidad, a la vez que facilitadores
 
-de la relación multilateral; en cuarto lugar, se trata la reutilización, aplicada a las aplicaciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+de la relación multilateral; en cuarto lugar, se trata la reutilización, aplicada a las aplicaciones
 
 ## Ficha `sub_div_002` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:8010794c727a · fuente: - · ingesta: - -->
+<!-- hash:3d6c12d1e569 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 1. El presente real decreto tiene por objeto regular el Esquema Nacional de 
@@ -213,9 +209,7 @@ tecnológica.
 Artículo 2.  Definiciones.
 A los efectos previstos en este real decreto, las definiciones, palabras, expresiones y 
 términos se entenderán en el sentido indicado en el Glosario de Términos incluido en el 
-anexo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 534 –
+anexo. 
 
 Artículo 3.  Ámbito de aplicación.
 1. El ámbito de aplicación del presente real decreto será el establecido en el artículo 2 de 
@@ -267,9 +261,7 @@ protocolos y criterios funcionales o técnicos necesarios para acceder a dichos 
 necesarios mecanismos de gobierno de los sistemas interoperables, así como las 
 condiciones de seguridad aplicables. Estas condiciones deberán en todo caso resultar 
 conformes a los principios, derechos y obligaciones contenidos en la Ley Orgánica 15/1999 
-de 13 de diciembre, de Protección de Datos de Carácter Personal y su normativa de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 535 –
+de 13 de diciembre, de Protección de Datos de Carácter Personal y su normativa de 
 desarrollo, así como a lo dispuesto en el Esquema Nacional de Seguridad, y los 
 instrumentos jurídicos que deberán suscribir las Administraciones públicas requeridoras de 
 dichos servicios, datos y documentos.
@@ -290,11 +282,7 @@ como entidades a las cuales se les encomienda la gestión de apartados globales 
 de la interoperabilidad organizativa, semántica o técnica.
 
 ## Ficha `sub_div_003` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:7fd4c9a555a2 · fuente: - · ingesta: - -->
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 533 –
+<!-- hash:29a527db8bb9 · fuente: - · ingesta: - -->
 
 de las Administraciones públicas, de la documentación asociada y de otros objetos de
 
@@ -367,7 +355,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_004` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:4b1d5502a50c · fuente: - · ingesta: - -->
+<!-- hash:58ba57edae80 · fuente: - · ingesta: - -->
 
 Artículo 21.  Condiciones para la recuperación y conservación de documentos.
 1. Las Administraciones públicas adoptarán las medidas organizativas y técnicas 
@@ -393,9 +381,7 @@ calificadoras que correspondan, de acuerdo con la legislación en vigor, las nor
 administrativas y obligaciones jurídicas que resulten de aplicación en cada caso.
 g) El acceso completo e inmediato a los documentos a través de métodos de consulta en 
 línea que permitan la visualización de los documentos con todo el detalle de su contenido, la 
-recuperación exhaustiva y pertinente de los documentos, la copia o descarga en línea en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 541 –
+recuperación exhaustiva y pertinente de los documentos, la copia o descarga en línea en los 
 formatos originales y la impresión a papel de aquellos documentos que sean necesarios. El 
 sistema permitirá la consulta durante todo el período de conservación al menos de la firma 
 electrónica, incluido, en su caso, el sello de tiempo, y de los metadatos asociados al 
@@ -451,12 +437,10 @@ Cuando la firma y los certificados no puedan garantizar la autenticidad y la evi
 los documentos electrónicos a lo largo del tiempo, éstas les sobrevendrán a través de su 
 conservación y custodia en los repositorios y archivos electrónicos, así como de los 
 metadatos de gestión de documentos y otros metadatos vinculados, de acuerdo con las 
-características que se definirán en la Política de gestión de documentos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 542 –
+características que se definirán en la Política de gestión de documentos.
 
 ## Ficha `sub_div_005` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:c12069242c36 · fuente: - · ingesta: - -->
+<!-- hash:4abee1a3e461 · fuente: - · ingesta: - -->
 
 Artículo 18.  Interoperabilidad en la política de firma electrónica y de certificados.
 1. La Administración General del Estado definirá una política de firma electrónica y de 
@@ -496,9 +480,7 @@ estos perfiles comunes puedan ser reconocidos por las aplicaciones de las distin
 Administraciones Públicas sin ningún tipo de restricción técnica, semántica u organizativa.
 7. Los procedimientos en los que se utilicen certificados de firma electrónica deberán 
 atenerse a la política de firma electrónica y de certificados aplicable en su ámbito, 
-particularmente en la aplicación de los datos obligatorios y opcionales, las reglas de creación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 540 –
+particularmente en la aplicación de los datos obligatorios y opcionales, las reglas de creación 
 y validación de firma electrónica, los algoritmos a utilizar y longitudes de clave mínimas 
 aplicables.
 
@@ -529,7 +511,7 @@ CAPÍTULO X
 Recuperación y conservación del documento electrónico
 
 ## Ficha `sub_div_006` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:ff98c480de45 · fuente: - · ingesta: - -->
+<!-- hash:9604bdf0de4e · fuente: - · ingesta: - -->
 
 Artículo 11.  Estándares aplicables.
 1. Las Administraciones públicas usarán estándares abiertos, así como, en su caso y de 
@@ -572,9 +554,7 @@ potencial de reutilización, a la aplicabilidad multiplataforma y multicanal y a
 implementación bajo diversos modelos de desarrollo de aplicaciones.
 4. Para el uso de los estándares complementarios a la selección indicada en el apartado 
 anterior, se tendrá en cuenta la definición de «uso generalizado por los ciudadanos» 
-establecida en el anexo del presente real decreto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 537 –
+establecida en el anexo del presente real decreto. 
 5. En cualquier caso los ciudadanos podrán elegir las aplicaciones o sistemas para 
 relacionarse con las Administraciones públicas, o dirigirse a las mismas, siempre y cuando 
 utilicen estándares abiertos o, en su caso, aquellos otros que sean de uso generalizado por 
@@ -620,14 +600,12 @@ de la Armada, de conformidad con lo previsto sobre la hora legal en el Real Decr
 1308/1992, de 23 de octubre, por el que se declara al Laboratorio del Real Instituto y 
 Observatorio de la Armada, como laboratorio depositario del patrón nacional de Tiempo y 
 laboratorio asociado al Centro Español de Metrología y, cuando sea posible, con la hora 
-oficial a nivel europeo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 538 –
+oficial a nivel europeo. 
 CAPÍTULO VIII
 Reutilización y transferencia de tecnología
 
 ## Ficha `sub_div_007` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:884a2906e743 · fuente: - · ingesta: - -->
+<!-- hash:31666489d67e · fuente: - · ingesta: - -->
 
 Artículo 16.  Condiciones de licenciamiento aplicables.
 1. Las condiciones de licenciamiento de las aplicaciones informáticas, documentación 
@@ -679,9 +657,7 @@ otras Administraciones Públicas. En el caso de disponer de un directorio propio
 garantizar que las aplicaciones disponibles en ese directorio propio se pueden consultar 
 también a través del Centro de Transferencia de Tecnología.
 2. Las Administraciones Públicas conectarán los directorios de aplicaciones para su libre 
-reutilización entre sí; y con instrumentos equivalentes del ámbito de la Unión Europea.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 539 –
+reutilización entre sí; y con instrumentos equivalentes del ámbito de la Unión Europea. 
 3. Las Administraciones Públicas publicarán las aplicaciones reutilizables, en modo 
 producto o en modo servicio, en los directorios de aplicaciones para su libre reutilización, con 
 al menos el siguiente contenido:
@@ -698,7 +674,7 @@ CAPÍTULO IX
 Firma electrónica y certificados
 
 ## Ficha `sub_div_008` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:dcbf9c651226 · fuente: - · ingesta: - -->
+<!-- hash:282f549111db · fuente: - · ingesta: - -->
 
 Artículo 9.  Inventarios de información administrativa.
 1. Cada Administración Pública mantendrá actualizado el conjunto de sus inventarios de 
@@ -734,9 +710,7 @@ o dependientes de aquélla, titulares de competencias en materias sujetas a inte
 información con los ciudadanos y con otras Administraciones públicas, así como en materia 
 de infraestructuras, servicios y herramientas comunes, establecerán y publicarán los 
 correspondientes modelos de datos de intercambio que serán de obligatoria aplicación para 
-los intercambios de información en las Administraciones públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 536 –
+los intercambios de información en las Administraciones públicas. 
 3. Los modelos de datos a los que se refieren los apartados 1 y 2, se ajustarán a lo 
 previsto sobre estándares en el artículo 11 y se publicarán, junto con las definiciones y 
 codificaciones asociadas, a través del Centro de Interoperabilidad Semántica de la 
@@ -749,7 +723,7 @@ CAPÍTULO V
 Interoperabilidad técnica
 
 ## Ficha `sub_div_009` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:aa6da83aed64 · fuente: - · ingesta: - -->
+<!-- hash:ebde26e30a81 · fuente: - · ingesta: - -->
 
 Artículo 23.  Formatos de los documentos.
 1. Con el fin de garantizar la conservación, el documento se conservará en el formato en 
@@ -798,14 +772,12 @@ Artículo 28.  Publicación de conformidad.
 Los órganos y Entidades de Derecho Público de las Administraciones públicas darán 
 publicidad, en las correspondientes sedes electrónicas, a las declaraciones de conformidad y 
 a otros posibles distintivos de interoperabilidad de los que sean acreedores, obtenidos 
-respecto al cumplimiento del Esquema Nacional de Interoperabilidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-– 543 –
+respecto al cumplimiento del Esquema Nacional de Interoperabilidad. 
 CAPÍTULO XII
 Actualización
 
 ## Ficha `sub_div_010` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:bc9bf4917812 · fuente: - · ingesta: - -->
+<!-- hash:c2676d1d7166 · fuente: - · ingesta: - -->
 
 necesarias para la aplicación y desarrollo de lo establecido en el presente real decreto, sin
 
@@ -843,11 +815,7 @@ semántica y organizativa.
 
 Ciclo de vida de un documento electrónico: Conjunto de las etapas o períodos por los
 
-que atraviesa la vida del documento, desde su identificación en un sistema de gestión de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 547 –
+que atraviesa la vida del documento, desde su identificación en un sistema de gestión de 
 
 documentos, hasta su selección para conservación permanente, de acuerdo con la
 
@@ -961,11 +929,7 @@ información y conocimiento entre ellos.
 
 Interoperabilidad organizativa: Es aquella dimensión de la interoperabilidad relativa a la
 
-capacidad de las entidades y de los procesos a través de los cuales llevan a cabo sus NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 548 –
+capacidad de las entidades y de los procesos a través de los cuales llevan a cabo sus 
 
 actividades para colaborar con el objeto de alcanzar logros mutuamente acordados relativos
 
@@ -1012,7 +976,7 @@ públicas españolas y europeas.
 Marca de tiempo: La asignación por medios electrónicos de la fecha y, en su caso, la
 
 ## Ficha `sub_div_011` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:7c9d82bde1ea · fuente: - · ingesta: - -->
+<!-- hash:c752e2949f60 · fuente: - · ingesta: - -->
 
 Artículo 29.  Actualización permanente.
 
@@ -1114,11 +1078,7 @@ l) Norma Técnica de Reutilización de recursos de información: tratará de las
 
 comunes sobre la localización, descripción e identificación unívoca de los recursos de
 
-información puestos a disposición del público por medios electrónicos para su reutilización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 544 –
+información puestos a disposición del público por medios electrónicos para su reutilización. 
 
 m) Norma Técnica de interoperabilidad de inventario y codificación de objetos
 
@@ -1203,7 +1163,7 @@ funcionales y técnicos para la plena interoperabilidad de los registros electr�
 apoderamientos pertenecientes a las Administraciones, así como la interconexión de estos a
 
 ## Ficha `sub_div_012` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:69a269703216 · fuente: - · ingesta: - -->
+<!-- hash:932f20c5177b · fuente: - · ingesta: - -->
 
 las sedes electrónicas, A los registros mercantiles, de la propiedad, y a los protocolos
 
@@ -1235,11 +1195,7 @@ de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, a
 
 normas técnicas de interoperabilidad y las publicará mediante Resolución de la persona
 
-titular de la Secretaría de Estado de Función Pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 545 –
+titular de la Secretaría de Estado de Función Pública. 
 
 3. Para la redacción y actualización de las normas técnicas de interoperabilidad
 
@@ -1339,11 +1295,7 @@ información.
 
 La normativa relativa a la reutilización de recursos de información deberá estar aprobada
 
-a más tardar el 1 de junio de 2012.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 546 –
+a más tardar el 1 de junio de 2012. 
 
 Disposición transitoria primera.  Adecuación de sistemas y servicios.
 
@@ -1400,7 +1352,7 @@ Disposición final segunda.  Desarrollo normativo.
 Se autoriza al titular del Ministerio de la Presidencia, para dictar las disposiciones
 
 ## Ficha `sub_div_013` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:cd00339ceba2 · fuente: - · ingesta: - -->
+<!-- hash:fb88a37a537d · fuente: - · ingesta: - -->
 
 hora a un documento electrónico.
 
@@ -1468,11 +1420,7 @@ Política de gestión de documentos electrónicos: Orientaciones o directrices q
 
 una organización para la creación y gestión de documentos auténticos, fiables y disponibles
 
-a lo largo del tiempo, de acuerdo con las funciones y actividades que le son propias. La NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 549 –
+a lo largo del tiempo, de acuerdo con las funciones y actividades que le son propias. La 
 
 política se aprueba al más alto nivel dentro de la organización, y asigna responsabilidades
 
@@ -1528,14 +1476,10 @@ Uso generalizado por los ciudadanos: Usado por casi todas las personas físicas,
 
 personas jurídicas y entes sin personalidad que se relacionen o sean susceptibles de
 
-relacionarse con las Administraciones públicas españolas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 13  Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica
-
-– 550 –
+relacionarse con las Administraciones públicas españolas.
 
 ## Ficha `sub_div_014` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:33c4e04e73a8 · fuente: - · ingesta: - -->
+<!-- hash:12f12784d88b · fuente: - · ingesta: - -->
 
 relacionarse con las Administraciones Públicas por parte de las personas interesadas y por
 
@@ -1629,11 +1573,7 @@ la sección 4ª regula la acreditación de la representación de las personas in
 
 El título II se cierra con el capítulo III, que en sus dos secciones regula los Registros
 
-electrónicos, las notificaciones electrónicas y los otros actos de comunicación electrónicos. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 577 –
+electrónicos, las notificaciones electrónicas y los otros actos de comunicación electrónicos. 
 
 Así, la sección 1ª regula los registros electrónicos (entre otros aspectos, el Registro
 
@@ -1714,7 +1654,7 @@ de asistencia y resolución de problemas y por el que se modifica el Reglamento 
 1024/2012.
 
 ## Ficha `sub_div_015` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:1aa99bc02673 · fuente: - · ingesta: - -->
+<!-- hash:a64215e8d483 · fuente: - · ingesta: - -->
 
 Digitalización de las Administraciones Públicas 2021 -2025, que supone un salto decisivo en
 
@@ -1734,11 +1674,7 @@ objetivos mencionados: mejorar la eficiencia administrativa, incrementar la tran
 
 participación, garantizar servicios digitales fácilmente utilizables y mejorar la seguridad
 
-jurídica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 575 –
+jurídica. 
 
 En primer lugar, persigue mejorar la eficiencia administrativa para hacer efectiva una
 
@@ -1850,11 +1786,7 @@ que tendrá para las personas destinatarias de la norma y para la organización 
 
 funcionamiento de la Administración el desarrollo o uso de los medios y servicios de la
 
-Administración digital que conlleve la aplicación de la normativa proyectada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 576 –
+Administración digital que conlleve la aplicación de la normativa proyectada. 
 
 Por su parte, el Reglamento de actuación y funcionamiento del Sector Público por
 
@@ -1877,9 +1809,7 @@ progreso de las tecnologías y sistemas de comunicaciones electrónicas, para ga
 tanto la independencia en la elección de las alternativas tecnológicas necesarias para
 
 ## Ficha `sub_div_016` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:b6b036d9c361 · fuente: - · ingesta: - -->
-
-§ 16
+<!-- hash:80e579357389 · fuente: - · ingesta: - -->
 
 Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el
 
@@ -1962,8 +1892,6 @@ entidades vinculados o dependientes se realizará a través de medios electróni
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 574 –
 
 establece la obligatoriedad de relacionarse electrónicamente con la Administración para las
 
@@ -2060,7 +1988,7 @@ tanto a nivel transversal como en ámbitos estratégicos, que actúe como tracto
 cambios tecnológicos. El último hito en estrategia transformadora lo constituye el Plan de
 
 ## Ficha `sub_div_017` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:98422a38123a · fuente: - · ingesta: - -->
+<!-- hash:69fb6aabb947 · fuente: - · ingesta: - -->
 
 El título IV finaliza con el capítulo II, que regula la transferencia y uso compartido de
 
@@ -2096,11 +2024,7 @@ notificaciones electrónicas aplicables; la adhesión de los órganos constituci
 
 las plataformas, registros o servicios electrónicos de la Administración General del Estado; la
 
-situación de las sedes electrónicas y subsedes electrónicas en el ámbito estatal existentes a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 578 –
+situación de las sedes electrónicas y subsedes electrónicas en el ámbito estatal existentes a 
 
 la entrada en vigor de este real decreto; la interoperabilidad de los registros electrónicos de
 
@@ -2200,11 +2124,7 @@ electrónicos, cuyo texto se incluye a continuación.
 
 Disposición transitoria primera.  Destrucción de documentos en soporte no electrónico.
 
-(Anulada)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 579 –
+(Anulada) 
 
 Disposición transitoria segunda.  Portales de internet existentes y aplicaciones específicas
 
@@ -2235,7 +2155,7 @@ PAGe de la Administración General del Estado la información que se ha contenid
 portales hasta la supresión.
 
 ## Ficha `sub_div_018` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:d24ea32d15e5 · fuente: - · ingesta: - -->
+<!-- hash:5dfc8cb6f0d3 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto y ámbito de aplicación.
 1. Este Reglamento tiene por objeto el desarrollo de la Ley 39/2015, de 1 de octubre, del 
@@ -2268,9 +2188,7 @@ electrónicos esté centrado en las personas usuarias, de forma que se minimice 
 conocimiento necesario para el uso del servicio.
 d) El principio de interoperabilidad, entendido como la capacidad de los sistemas de 
 información y, por ende, de los procedimientos a los que éstos dan soporte, de compartir 
-datos y posibilitar el intercambio de información entre ellos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 581 –
+datos y posibilitar el intercambio de información entre ellos. 
 e) El principio de proporcionalidad, en cuya virtud sólo se exigirán las garantías y 
 medidas de seguridad adecuadas a la naturaleza y circunstancias de los distintos trámites y 
 actuaciones electrónicos.
@@ -2320,14 +2238,12 @@ c) Redes sociales.
 d) Telefónico.
 e) Correo electrónico.
 f) Cualquier otro canal que pueda establecerse de acuerdo con lo previsto en el artículo 
-12 de la Ley 39/2015, de 1 de octubre.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 582 –
+12 de la Ley 39/2015, de 1 de octubre. 
 TÍTULO I
 Portales de internet, Punto de Acceso General electrónico y sedes electrónicas
 
 ## Ficha `sub_div_019` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:256e1dbe11c1 · fuente: - · ingesta: - -->
+<!-- hash:c9ffd994c302 · fuente: - · ingesta: - -->
 
 3. Realizado el proceso previsto en el apartado anterior, en el plazo máximo de un año
 
@@ -2399,11 +2315,7 @@ b) El segundo párrafo del apartado 3 del artículo 3, los artículos 6, 7.4, 8,
 
 13.2, 17, 18.2, 19.3, 19.4, 21.4, 23.2, 24, 25.4, 28.3, 30.2, 31, 33, 36, 38.1, el segundo
 
-párrafo del apartado 4 del artículo 39, los artículos 40, 42.5, 48, 53.5, 55.2, 57, 60.3, 62.2 y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 580 –
+párrafo del apartado 4 del artículo 39, los artículos 40, 42.5, 48, 53.5, 55.2, 57, 60.3, 62.2 y 
 
 las disposiciones adicionales primera, segunda, cuarta, quinta, sexta, el segundo apartado
 
@@ -2436,7 +2348,7 @@ TÍTULO PRELIMINAR
 Disposiciones generales
 
 ## Ficha `sub_div_020` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:51bc2e617875 · fuente: - · ingesta: - -->
+<!-- hash:6a6452ad83c9 · fuente: - · ingesta: - -->
 
 Artículo 5.  Portales de internet de las Administraciones Públicas.
 1. De acuerdo con lo previsto en el artículo 39 de la Ley 40/2015, de 1 de octubre, se 
@@ -2490,9 +2402,7 @@ la Administración Pública correspondiente.
 todas las sedes electrónicas y sedes asociadas de la Administración Pública 
 correspondiente.
 Además, esta sede podrá incluir un área personalizada a través de la cual cada 
-interesado, mediante procedimientos seguros que garanticen la integridad y confidencialidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 583 –
+interesado, mediante procedimientos seguros que garanticen la integridad y confidencialidad 
 de sus datos personales, podrá acceder a su información, al seguimiento de los trámites 
 administrativos que le afecten y a las notificaciones y comunicaciones en el ámbito de la 
 Administración Pública competente.
@@ -2535,7 +2445,7 @@ identificación a los que se refiere el artículo 9.2 de la Ley 39/2015, de 1 de
 que el acceso a su carpeta Ciudadana solo se haga por sí mismo o por tercero autorizado.
 
 ## Ficha `sub_div_021` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:81a069ccc29d · fuente: - · ingesta: - -->
+<!-- hash:39e1e5304f0a · fuente: - · ingesta: - -->
 
 Artículo 9.  Sedes electrónicas de las Administraciones Públicas.
 1. De acuerdo con lo previsto en el artículo 38 de la Ley 40/2015, de 1 de octubre, una 
@@ -2546,9 +2456,7 @@ identificación de la Administración Pública y, en su caso, la identificación
 de las personas interesadas.
 2. La titularidad de la sede electrónica corresponde a una Administración Pública, o bien 
 a uno o varios organismos públicos o entidades de derecho público en el ámbito de sus 
-competencias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 584 –
+competencias. 
 
 Artículo 10.  Creación y supresión de las sedes electrónicas y sedes electrónicas asociadas.
 1. Se podrán crear una o varias sedes electrónicas asociadas a una sede electrónica 
@@ -2588,7 +2496,7 @@ procedimientos y de cargas administrativas para las personas interesadas y cualq
 razón de interés general que justifique su creación.
 
 ## Ficha `sub_div_022` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:bc6f53d3ab33 · fuente: - · ingesta: - -->
+<!-- hash:bc16dfc1586e · fuente: - · ingesta: - -->
 
 Artículo 15.  Sistemas de identificación, firma y verificación.
 1. Las Administraciones Públicas admitirán, en sus relaciones por medios electrónicos, 
@@ -2625,9 +2533,7 @@ voluntad y consentimiento de los interesados.
 4. La Administración no será responsable de la utilización por terceras personas de los 
 medios de identificación personal y firma electrónica del interesado, salvo que concurran los 
 requisitos establecidos en el artículo 32 de la Ley 40/2015, de 1 de octubre, para la exigencia 
-de responsabilidad patrimonial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 588 –
+de responsabilidad patrimonial. 
 
 Artículo 16.  Plataformas de verificación de certificados electrónicos y de otros sistemas de 
 identificación.
@@ -2671,7 +2577,7 @@ Sección 2.ª Identificación electrónica de las administraciones públicas y
 autenticación del ejercicio de su competencia
 
 ## Ficha `sub_div_023` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:bdff0a572d1d · fuente: - · ingesta: - -->
+<!-- hash:abaaf836143a · fuente: - · ingesta: - -->
 
 Artículo 13.  Actuación administrativa automatizada.
 1. La tramitación electrónica de una actuación administrativa podrá llevarse a cabo, entre 
@@ -2714,9 +2620,7 @@ los términos establecidos en los artículos 68.1, cuando se trate de una solici
 y 73.2, cuando se trate de otro acto, ambos de la Ley 39/2015, de 1 de octubre, con la 
 indicación de que, si así no lo hiciera y previa resolución que deberá ser dictada en los 
 términos previstos en el artículo 21 de dicha ley, se le tendrá por desistido de su solicitud o 
-se le podrá declarar decaído en su derecho al trámite correspondiente, respectivamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 587 –
+se le podrá declarar decaído en su derecho al trámite correspondiente, respectivamente. 
 3. En el caso de que el escrito o solicitud presentada adolezca de cualquier otro defecto 
 subsanable, por la falta de cumplimiento de los requisitos exigidos en los artículos 66, 67 y 
 73 de la Ley 39/2015, de 1 de octubre, o por la falta de otros requisitos exigidos por la 
@@ -2732,7 +2636,7 @@ Sección 1.ª Disposiciones comunes a la identificación y autenticación y
 condiciones de interoperabilidad
 
 ## Ficha `sub_div_024` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:51052af37968 · fuente: - · ingesta: - -->
+<!-- hash:f8c44305469c · fuente: - · ingesta: - -->
 
 Artículo 18.  Identificación de las sedes electrónicas y de las sedes electrónicas asociadas.
 1. De acuerdo con lo previsto en el artículo 38 de la Ley 40/2015, de 1 de octubre, las 
@@ -2746,9 +2650,7 @@ identificarán mediante certificados cualificados de autenticación de sitio web
 Con carácter adicional y para su identificación inmediata, los ciudadanos y ciudadanas 
 dispondrán de la información general obligatoria que debe constar en las mismas de acuerdo 
 con lo establecido en este Reglamento. Las direcciones electrónicas que tengan la condición 
-de sede electrónica o sede electrónica asociada deberán hacerlo constar de forma visible e NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 589 –
+de sede electrónica o sede electrónica asociada deberán hacerlo constar de forma visible e 
 inequívoca. Para facilitar su identificación, seguirán las disposiciones generales que se 
 establezcan para la imagen institucional de la Administración General del Estado y su 
 dirección electrónica incluirá el nombre de dominio «.gob.es».
@@ -2798,12 +2700,10 @@ permitiéndose en todo caso la comprobación de la integridad del documento medi
 acceso a la sede electrónica correspondiente.
 2. Cada Administración determinará los medios admitidos para la firma electrónica en las 
 entidades de derecho privado vinculadas o dependientes cuando estas tramiten 
-procedimientos de forma automatizada en el ejercicio de potestades administrativas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 590 –
+procedimientos de forma automatizada en el ejercicio de potestades administrativas.
 
 ## Ficha `sub_div_025` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:1a3f3c3cf19f · fuente: - · ingesta: - -->
+<!-- hash:ef53dca599b0 · fuente: - · ingesta: - -->
 
 Artículo 11.  Contenido y servicios de las sedes electrónicas y sedes asociadas.
 1. Toda sede electrónica o sede electrónica asociada dispondrá del siguiente contenido 
@@ -2821,9 +2721,7 @@ d) La relación de sistemas de identificación y firma electrónica que sean adm
 utilizados en la misma.
 e) La normativa reguladora del Registro al que se acceda a través de la sede electrónica.
 f) La fecha y hora oficial, así como el calendario de días inhábiles a efectos del cómputo 
-de plazos aplicable a la Administración en que se integre el órgano, organismo público o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 585 –
+de plazos aplicable a la Administración en que se integre el órgano, organismo público o 
 entidad de derecho público vinculado o dependiente que sea titular de la sede electrónica o 
 sede electrónica asociada.
 g) Información acerca de cualquier incidencia técnica que acontezca e imposibilite el 
@@ -2879,9 +2777,7 @@ integridad, veracidad y actualización de la información o procedimientos que f
 misma, sin perjuicio de la debida diligencia del titular de la primera respecto de la 
 incorporación de los contenidos en la misma.
 3. En caso de que una sede electrónica o sede electrónica asociada contenga 
-procedimientos, servicios o ambos, cuya competencia corresponda a otro órgano NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 586 –
+procedimientos, servicios o ambos, cuya competencia corresponda a otro órgano 
 administrativo, organismo público o entidad de derecho público vinculado o dependiente, sea 
 de la misma o de diferente Administración, el titular de la competencia será responsable de 
 la integridad, veracidad y actualización de lo relativo a dichos procedimientos, servicios o 
@@ -2893,7 +2789,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_026` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:0a05ea49ddc8 · fuente: - · ingesta: - -->
+<!-- hash:ed05559c013c · fuente: - · ingesta: - -->
 
 Artículo 21.  Sistemas de firma basados en código seguro de verificación para la actuación 
 administrativa automatizada.
@@ -2947,9 +2843,7 @@ un plazo superior. Transcurrido este tiempo, será necesario solicitarlo al órg
 Administración Pública, organismo público o entidad de derecho público que emitió el 
 documento. En este caso, cuando utilice medios electrónicos, la certificación de la 
 verificación se realizará mediante firma electrónica del titular del órgano competente o del 
-empleado o empleada público que tenga atribuida la actuación por aquel órgano.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 591 –
+empleado o empleada público que tenga atribuida la actuación por aquel órgano. 
 
 Artículo 22.  Sistemas de firma electrónica del personal al servicio de las Administraciones 
 Públicas.
@@ -2969,15 +2863,13 @@ entidades de derecho privado vinculadas o dependientes de esta cuando tramiten
 procedimientos en el ejercicio de potestades administrativas.
 
 ## Ficha `sub_div_027` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:ff0dec7d5f56 · fuente: - · ingesta: - -->
+<!-- hash:c790bc1967ed · fuente: - · ingesta: - -->
 
 Artículo 29.  Sistemas de firma electrónica de las personas interesadas admitidos por las 
 Administraciones Públicas y régimen de uso.
 1. De acuerdo con lo previsto en el artículo 10.2 de la Ley 39/2015, de 1 de octubre, en 
 el caso de que los interesados optaran por relacionarse con las Administraciones Públicas a 
-través de medios electrónicos, se considerarán válidos a efectos de firma:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 594 –
+través de medios electrónicos, se considerarán válidos a efectos de firma: 
 a) Sistemas de firma electrónica reconocida o cualificada y avanzada basados en 
 certificados electrónicos cualificados de firma electrónica expedidos por prestadores 
 incluidos en la «Lista de confianza de prestadores cualificados de servicios de confianza».
@@ -3033,16 +2925,14 @@ habilitado sólo será válida para los trámites y actuaciones que haya determi
 carácter previo cada ministerio, organismo público o entidad de derecho público vinculado o 
 dependiente y en los términos que se especifiquen mediante orden conjunta de la persona 
 titular del Ministerio de Política Territorial y Función Pública y de la persona titular del 
-Ministerio de Asuntos Económicos y Transformación Digital. En el PAGe de la Administración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 595 –
+Ministerio de Asuntos Económicos y Transformación Digital. En el PAGe de la Administración 
 General del Estado y en las sedes electrónicas asociadas de cada ministerio o en la sede 
 electrónica o sede asociada del organismo público o entidad de derecho público en su 
 ámbito de competencia, se mantendrá una relación pública, permanentemente actualizada, 
 de dichos trámites y actuaciones.
 
 ## Ficha `sub_div_028` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:dd1d24fc8679 · fuente: - · ingesta: - -->
+<!-- hash:89fb05894405 · fuente: - · ingesta: - -->
 
 Artículo 23.  Certificados electrónicos de empleado público con número de identificación 
 profesional.
@@ -3082,9 +2972,7 @@ establezcan en función del nivel de seguridad que corresponda al trámite de qu
 acuerdo al Esquema Nacional de Seguridad.
 2. Dicho personal podrá firmar mediante sistemas de firma electrónica basados en 
 certificados electrónicos cualificados facilitados específicamente a sus empleados y 
-empleadas. Estos sistemas podrán ser utilizados por estos en el desempeño efectivo de su NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 592 –
+empleadas. Estos sistemas podrán ser utilizados por estos en el desempeño efectivo de su 
 puesto de trabajo, para los trámites y actuaciones que realicen por razón del mismo, o para 
 relacionarse con las Administraciones públicas cuando estas lo admitan.
 3. Se podrá disponer de sistemas de identificación de personal basados en repositorios 
@@ -3117,7 +3005,7 @@ Esquema Nacional de Seguridad
 Sección 3.ª Identificación y firma de las personas interesadas
 
 ## Ficha `sub_div_029` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:93f416a7bd85 · fuente: - · ingesta: - -->
+<!-- hash:7456f3ad6ecf · fuente: - · ingesta: - -->
 
 Artículo 26.  Sistemas de identificación de las personas interesadas en el procedimiento.
 1. De acuerdo con lo previsto en la Ley 39/2015, de 1 de octubre, los interesados podrán 
@@ -3140,9 +3028,7 @@ seguridad pública, previo informe vinculante de la Secretaría de Estado de Seg
 Ministerio del Interior.
 Las Administraciones Públicas deberán garantizar que la utilización de uno de los 
 sistemas previstos en las letras a) y b) sea posible para todo procedimiento, aun cuando se 
-admita para ese mismo procedimiento alguno de los previstos en la letra c).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 593 –
+admita para ese mismo procedimiento alguno de los previstos en la letra c). 
 
 Artículo 27.  Atributos mínimos de los certificados electrónicos cuando se utilizan para la 
 identificación de las personas interesadas ante las Administraciones Públicas.
@@ -3195,7 +3081,7 @@ Estatal para la identificación, autenticación y firma electrónica mediante el
 concertadas.
 
 ## Ficha `sub_div_030` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:de77bb64c8cc · fuente: - · ingesta: - -->
+<!-- hash:f2ad29ca0060 · fuente: - · ingesta: - -->
 
 Artículo 33.  Registro Electrónico de Apoderamientos de la Administración General del 
 Estado.
@@ -3235,9 +3121,7 @@ información de los apoderamientos de los que sea poderdante o apoderado.
 5. Mediante orden conjunta de la persona titular del Ministerio de Política Territorial y 
 Función Pública y de la persona titular del Ministerio de Asuntos Económicos y 
 Transformación Digital se regularán los requisitos y condiciones de funcionamiento del 
-Registro Electrónico de Apoderamientos de la Administración General del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 597 –
+Registro Electrónico de Apoderamientos de la Administración General del Estado. 
 
 Artículo 34.  Acreditación de la representación mediante certificado electrónico cualificado 
 de representante.
@@ -3271,7 +3155,7 @@ revocación o cese de representaciones inscritas en el Registro Mercantil, consu
 electrónicamente y de modo gratuito el Registro Mercantil.
 
 ## Ficha `sub_div_031` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:cf4c1722a535 · fuente: - · ingesta: - -->
+<!-- hash:2df2fec14c3a · fuente: - · ingesta: - -->
 
 Artículo 31.  Registro de Funcionarios Habilitados de la Administración General del Estado.
 1. Se crea el Registro de Funcionarios Habilitados en el ámbito de la Administración 
@@ -3321,9 +3205,7 @@ oficinas de asistencia en materia de registros o comparecencia electrónica en l
 correspondiente sede electrónica o sede electrónica asociada.
 b) Mediante acreditación de su inscripción en el registro electrónico de apoderamientos 
 de la Administración Pública competente o en sus registros particulares de apoderamientos.
-c) Mediante un certificado electrónico cualificado de representante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 596 –
+c) Mediante un certificado electrónico cualificado de representante. 
 d) Mediante documento público cuya matriz conste en un archivo notarial o de una 
 inscripción practicada en un registro mercantil.
 4. En el caso de actuaciones en nombre de persona jurídica, la capacidad de 
@@ -3338,7 +3220,7 @@ electrónica o sede electrónica asociada de cada una de las Administraciones P�
 publicarán los trámites electrónicos que podrán realizarse con esta representación.
 
 ## Ficha `sub_div_032` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:71b30634e485 · fuente: - · ingesta: - -->
+<!-- hash:bf52fbd5a431 · fuente: - · ingesta: - -->
 
 Artículo 36.  Autorización de representantes de terceros por la Administración General del 
 Estado y sus organismos públicos y entidades de derecho público vinculados o 
@@ -3363,9 +3245,7 @@ contenido íntegro, deben suscribir las personas físicas o jurídicas miembros 
 organizaciones o corporaciones firmantes que se adhieran al mismo.
 3. De acuerdo con lo previsto en el artículo 32.5, en el ámbito de la Administración 
 General del Estado y sus organismos públicos y entidades de derecho público vinculados o 
-dependientes, los trámites electrónicos que podrán realizarse con esta representación se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 598 –
+dependientes, los trámites electrónicos que podrán realizarse con esta representación se 
 publicarán en la sede electrónica del PAGe de la Administración General del Estado y en las 
 respectivas sedes electrónicas o sedes electrónicas asociadas.
 CAPÍTULO III
@@ -3413,12 +3293,10 @@ organismos públicos o entidades de derecho público vinculados o dependientes a
 vayan dirigidos. Dicho servicio electrónico será accesible desde la sede electrónica del PAGe 
 de la Administración General del Estado.
 2. Las anotaciones en el Registro General de la Administración General del Estado 
-tendrán plena eficacia y validez para todas las Administraciones Públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 599 –
+tendrán plena eficacia y validez para todas las Administraciones Públicas.
 
 ## Ficha `sub_div_033` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:5ff99e541d12 · fuente: - · ingesta: - -->
+<!-- hash:c79727ae3988 · fuente: - · ingesta: - -->
 
 Artículo 39.  Presentación y tratamiento de documentos en registro.
 1. Las Administraciones Públicas podrán determinar los formatos y estándares a los que 
@@ -3475,9 +3353,7 @@ corresponda.
 b) La anotación, en su caso, de los asientos de salida que se realicen de acuerdo con lo 
 dispuesto en el artículo 16 de la Ley 39/2015, de 1 de octubre.
 c) La emisión del correspondiente recibo que acredite la fecha y hora de presentación de 
-solicitudes, comunicaciones y documentos que presenten las personas interesadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 600 –
+solicitudes, comunicaciones y documentos que presenten las personas interesadas. 
 d) La expedición de copias electrónicas auténticas tras la digitalización de cualquier 
 documento original o copia auténtica que presenten las personas interesadas y que se vaya 
 a incorporar a un expediente administrativo a través de dicha oficina en el registro 
@@ -3499,7 +3375,7 @@ j) Cualesquiera otras funciones que se les atribuyan legal o reglamentariamente.
 Sección 2.ª Comunicaciones y notificaciones electrónicas
 
 ## Ficha `sub_div_034` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:e06e8381f11f · fuente: - · ingesta: - -->
+<!-- hash:0fb31876ad10 · fuente: - · ingesta: - -->
 
 Artículo 41.  Comunicaciones administrativas a las personas interesadas por medios 
 electrónicos.
@@ -3533,12 +3409,10 @@ acuerdo con lo previsto en el artículo 22.1.g) de la Ley 39/2015, de 1 de octub
 g) La realización del requerimiento de anulación o revisión de actos entre 
 administraciones previsto en el artículo 22.2.a) de la Ley 39/2015, de 1 de octubre, así como 
 su cumplimiento o, en su caso, la resolución del correspondiente recurso contencioso-
-administrativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 601 –
+administrativo.
 
 ## Ficha `sub_div_035` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:773a21ebd20f · fuente: - · ingesta: - -->
+<!-- hash:ac5fb0d47a05 · fuente: - · ingesta: - -->
 
 Artículo 43.  Aviso de puesta a disposición de la notificación.
 1. De acuerdo con lo previsto en el artículo 41.6 de la Ley 39/2015, de 1 de octubre, con 
@@ -3589,9 +3463,7 @@ se aloja en la sede electrónica del PAGe de la Administración General del Esta
 3. La adhesión a la Dirección Electrónica Habilitada única se realizará en los términos 
 previstos en el artículo 65.
 Todas las Administraciones Públicas y sus organismos públicos y entidades de derecho 
-público vinculados o dependientes colaborarán para establecer sistemas interoperables que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 603 –
+público vinculados o dependientes colaborarán para establecer sistemas interoperables que 
 permitan que las personas físicas y jurídicas puedan acceder a todas sus notificaciones a 
 través de la Dirección Electrónica Habilitada única, tal como establece el artículo 43 de la 
 Ley 39/2015, de 1 de octubre.
@@ -3622,7 +3494,7 @@ sincronizará automáticamente con la sede electrónica o sede electrónica asoc
 en su caso, la notificación también se hubiera puesto a disposición del interesado.
 
 ## Ficha `sub_div_036` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:a32eadf69494 · fuente: - · ingesta: - -->
+<!-- hash:272416986c5e · fuente: - · ingesta: - -->
 
 Artículo 45.  Notificación electrónica en sede electrónica o sede electrónica asociada.
 1. Con carácter previo al acceso al contenido de la notificación puesta a disposición del 
@@ -3643,9 +3515,7 @@ notificación también se hubiera puesto a disposición del interesado en aquell
 3. De conformidad con el artículo 43.3 de la Ley 39/2015, de 1 de octubre, se entenderá 
 cumplida la obligación de notificar en plazo por parte de la Administración, a que se refiere el 
 artículo 40.4 de dicha ley, con la puesta a disposición de la notificación en la sede o en la 
-dirección electrónica habilitada única.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 604 –
+dirección electrónica habilitada única. 
 TÍTULO III
 Expediente administrativo electrónico
 CAPÍTULO I
@@ -3696,14 +3566,12 @@ correspondiente proceso de digitalización.
 
 Artículo 49.  Emisión de copias de documentos aportados en papel por el interesado.
 Cuando el interesado presente en papel una copia de un documento público 
-administrativo o de un documento privado para incorporarlo a un expediente administrativo, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 605 –
+administrativo o de un documento privado para incorporarlo a un expediente administrativo, 
 el proceso de digitalización por la Administración Pública generará una copia electrónica que 
 tendrá el mismo valor que la copia presentada en papel.
 
 ## Ficha `sub_div_037` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:70cc0210858e · fuente: - · ingesta: - -->
+<!-- hash:131153a4eac6 · fuente: - · ingesta: - -->
 
 Artículo 42.  Práctica de las notificaciones a través de medios electrónicos.
 1. De acuerdo con lo previsto en el artículo 43.1 de la Ley 39/2015, de 1 de octubre, las 
@@ -3760,9 +3628,7 @@ acaecido con anterioridad a dicha comunicación, le serán imputables al interes
 por cumplida por la Administración, a todos los efectos, la obligación de puesta a disposición 
 de la notificación electrónica en la sede electrónica o sede electrónica asociada, a través de 
 la Dirección Electrónica Habilitada única o ambas, según proceda, a la persona jurídica o 
-persona física cuya sucesión el interesado no ha hecho valer.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 602 –
+persona física cuya sucesión el interesado no ha hecho valer. 
 5. Toda notificación cuyo emisor pertenezca al ámbito estatal a que se refiere el artículo 
 1.2 de este Reglamento se pondrá a disposición del interesado a través de la Dirección 
 Electrónica Habilitada única, incluyendo el supuesto previsto en el artículo 42.1 de la Ley 
@@ -3771,7 +3637,7 @@ sede electrónica o sede electrónica asociada de forma complementaria a la pues
 disposición en la Dirección Electrónica Habilitada única.
 
 ## Ficha `sub_div_038` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:3291f6046393 · fuente: - · ingesta: - -->
+<!-- hash:ca8d7d435a22 · fuente: - · ingesta: - -->
 
 Artículo 65.  Adhesión a las plataformas de la Administración General del Estado.
 
@@ -3865,11 +3731,7 @@ de plataformas, registros o servicios electrónicos que se utilicen, de modo que
 
 su compatibilidad informática e interconexión, así como la transmisión telemática de las
 
-solicitudes, escritos y comunicaciones que se realicen en sus correspondientes plataformas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 612 –
+solicitudes, escritos y comunicaciones que se realicen en sus correspondientes plataformas. 
 
 Disposición adicional primera.  Obligatoriedad de uso de medios electrónicos en los
 
@@ -3954,7 +3816,7 @@ administrativas a las sedes electrónicas y sedes electrónicas asociadas y sist
 notificaciones electrónicas aplicables.
 
 ## Ficha `sub_div_039` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:43543698e895 · fuente: - · ingesta: - -->
+<!-- hash:7679c4aaf36a · fuente: - · ingesta: - -->
 
 De acuerdo con lo previsto en el artículo 2.2.b) de la Ley 39/2015, de 1 de octubre, y el
 
@@ -3974,11 +3836,7 @@ vinculación o dependencia o, en su caso, a la sede electrónica o sede electró
 
 del organismo de derecho público con el que mantengan la misma, en ambos casos
 
-mediante la formalización del correspondiente instrumento de adhesión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 613 –
+mediante la formalización del correspondiente instrumento de adhesión. 
 
 Las personas interesadas obligadas a relacionarse electrónicamente con las entidades
 
@@ -4088,11 +3946,7 @@ en el ámbito estatal existentes a la entrada en vigor de este real decreto.
 
 sedes electrónicas existentes en la Administración General del Estado en la fecha de
 
-entrada en vigor de este real decreto pasan a tener naturaleza de sedes electrónicas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 614 –
+entrada en vigor de este real decreto pasan a tener naturaleza de sedes electrónicas 
 
 asociadas de la sede electrónica de la Administración General del Estado, que es la sede del
 
@@ -4135,7 +3989,7 @@ electrónicas, a los registros mercantiles, de la propiedad y a los protocolos n
 2. En el ámbito de la Administración General del Estado, el cumplimiento de las
 
 ## Ficha `sub_div_040` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:7f1c1aad1694 · fuente: - · ingesta: - -->
+<!-- hash:e10ddc8744cf · fuente: - · ingesta: - -->
 
 Artículo 54.  Conservación de documentos electrónicos.
 1. De acuerdo con lo previsto en el artículo 46 de la Ley 40/2015, de 1 de octubre, las 
@@ -4157,9 +4011,7 @@ existencia de procedimientos judiciales que afecten o puedan afectar a documento
 electrónicos, estos deberán conservarse a disposición de los órganos jurisdiccionales, hasta 
 tanto exista constancia de la terminación del procedimiento judicial correspondiente en las 
 sucesivas instancias, por haber recaído resolución no susceptible de recurso o 
-procedimiento alguno ante órganos jurisdiccionales nacionales o internacionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 607 –
+procedimiento alguno ante órganos jurisdiccionales nacionales o internacionales. 
 3. La conservación de los documentos electrónicos deberá realizarse de forma que 
 permita su acceso y comprenda, como mínimo, su identificación, contenido, metadatos, 
 firma, estructura y formato.
@@ -4211,9 +4063,7 @@ administrativa por medios electrónicos
 
 Artículo 56.  Relaciones interadministrativas e interorgánicas por medios electrónicos.
 De acuerdo con lo previsto en el artículo 3.2 de la Ley 40/2015, de 1 de octubre, las 
-Administraciones Públicas, en el ejercicio de sus competencias, estarán obligadas a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 608 –
+Administraciones Públicas, en el ejercicio de sus competencias, estarán obligadas a 
 relacionarse a través de medios electrónicos entre sí y con sus órganos, organismos 
 públicos y entidades vinculados o dependientes.
 Esta misma obligación será de aplicación a las entidades de derecho privado vinculadas 
@@ -4233,7 +4083,7 @@ o dependientes de las Administraciones públicas cuando actúen en el ejercicio 
 potestades administrativas.
 
 ## Ficha `sub_div_041` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:93bca0e8b252 · fuente: - · ingesta: - -->
+<!-- hash:d0b918176b17 · fuente: - · ingesta: - -->
 
 Artículo 58.  Adhesión a sedes electrónicas y sedes electrónicas asociadas.
 Las Administraciones Públicas y los organismos públicos y entidades de derecho público 
@@ -4271,9 +4121,7 @@ sistemas de gestión de expedientes de las unidades de tramitación correspondie
 Artículo 61.  Transmisiones de datos.
 1. Las transmisiones de datos a las que se refiere el artículo 155 de la Ley 40/2015, de 1 
 de octubre, realizadas a través de redes corporativas de las Administraciones Públicas para 
-el envío de documentos elaborados por cualquier Administración, mediante consulta a las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 609 –
+el envío de documentos elaborados por cualquier Administración, mediante consulta a las 
 plataformas de intermediación de datos u otros sistemas electrónicos habilitados al efecto, 
 tienen la consideración de certificados administrativos necesarios para el procedimiento o 
 actuación administrativa.
@@ -4313,7 +4161,7 @@ servicios de asistencia y resolución de problemas y por el que se modifica el R
 usuaria solicitante para proceder a su uso por parte del órgano o entidad tramitadora.
 
 ## Ficha `sub_div_042` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:88faad0ee28e · fuente: - · ingesta: - -->
+<!-- hash:4a383414a2e7 · fuente: - · ingesta: - -->
 
 Artículo 50.  Referencia temporal de los documentos administrativos electrónicos.
 1. Todos los documentos administrativos electrónicos deberán llevar asociadas una de 
@@ -4366,9 +4214,7 @@ histórico y cultural.
 Artículo 53.  Tiempo de conservación y destrucción de documentos.
 1. Los documentos presentados por el interesado en soporte papel que por cualquier 
 circunstancia no le puedan ser devueltos en el momento de su presentación, una vez 
-digitalizados serán conservados a su disposición durante seis meses para que pueda NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 606 –
+digitalizados serán conservados a su disposición durante seis meses para que pueda 
 recogerlos, independientemente del procedimiento administrativo al que se incorporen o de 
 la Administración Pública a que vayan dirigidos, salvo que reglamentariamente la 
 Administración correspondiente establezca un plazo mayor.
@@ -4402,7 +4248,7 @@ CAPÍTULO II
 Archivo electrónico de documentos
 
 ## Ficha `sub_div_043` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:88bd471c959d · fuente: - · ingesta: - -->
+<!-- hash:868fed4e4a69 · fuente: - · ingesta: - -->
 
 Artículo 62.  Plataformas de intermediación de datos.
 1. Las plataformas de intermediación de datos dejarán constancia de la fecha y hora en 
@@ -4420,9 +4266,7 @@ Administración General del Estado y sus organismos públicos y entidades de der
 público vinculados o dependientes a que se refiere la Ley 39/2015, de 1 de octubre. Dicha 
 Plataforma será gestionada la Secretaría General de Administración Digital y actuará como 
 un punto a través del cual cualquier órgano, organismo público o entidad de derecho público 
-podrá consultar los datos o documentos asociados al procedimiento de que se trate, con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 610 –
+podrá consultar los datos o documentos asociados al procedimiento de que se trate, con 
 independencia de que la presentación de los citados datos o documentos tenga carácter 
 preceptivo o facultativo en el procedimiento de que se trate.
 3. La Plataforma de Intermediación de la Administración General del Estado actuará 
@@ -4477,9 +4321,7 @@ reutilización, si existen soluciones disponibles para su reutilización, que pu
 total o parcialmente las necesidades, mejoras o actualizaciones que se pretenden cubrir, y 
 siempre que los requisitos tecnológicos de interoperabilidad y seguridad así lo permitan.
 Las conclusiones con respecto al resultado de dicha consulta al directorio general se 
-incorporarán en el expediente de contratación y reflejarán, en su caso, que no existen NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-– 611 –
+incorporarán en el expediente de contratación y reflejarán, en su caso, que no existen 
 soluciones disponibles para su reutilización que puedan satisfacer total o parcialmente las 
 necesidades, mejoras o actualizaciones que se pretenden cubrir.
 En el caso de existir una solución disponible para su reutilización total o parcial, la 
@@ -4488,7 +4330,7 @@ establecido en el artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, de Est
 Presupuestaria y Sostenibilidad Financiera.
 
 ## Ficha `sub_div_044` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:ab1b3897e0d5 · fuente: - · ingesta: - -->
+<!-- hash:596521c987b2 · fuente: - · ingesta: - -->
 
 sectorial, con diversos modos de provisión, como servicio o como producto, o integración a
 
@@ -4536,11 +4378,7 @@ Públicas bajo las condiciones que estas fijen.
 
 – Política de firma electrónica: Conjunto de directrices y normas técnicas aplicables a la
 
-utilización de certificados y firma electrónica dentro de su ámbito de aplicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 618 –
+utilización de certificados y firma electrónica dentro de su ámbito de aplicación. 
 
 – Política de gestión de documentos electrónicos: Orientaciones o directrices que define
 
@@ -4632,16 +4470,11 @@ intercambio de asientos electrónicos de registro entre las Administraciones Pú
 
 de su producción, pudiendo determinar en qué fase y por quién se han producido, en su
 
-caso, las modificaciones del documento original.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 619 –
+caso, las modificaciones del documento original.
 
 ## Ficha `sub_div_045` — Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del
-<!-- hash:8b26e30e60c4 · fuente: - · ingesta: - -->
+<!-- hash:986658ed6be9 · fuente: - · ingesta: - -->
 
-§ 17
 Orden HAP/1949/2014, de 13 de octubre, por la que se regula el 
 Punto de Acceso General de la Administración General del Estado y 
 se crea su sede electrónica
@@ -4683,7 +4516,6 @@ Las funciones principales del citado Punto, como posibilitar el acceso a la info
 servicios de la Administración General del Estado, Comunidades Autónomas y Entidades 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 620 –
 Locales, han venido realizándose parcialmente en los últimos años a través del sitio web 
 Portal 060 (www.060.es), establecido en el ámbito de la Red 060 de Atención al Ciudadano, 
 creada al amparo del Acuerdo de Consejo de Ministros de 15 julio de 2005 y, por ende, 
@@ -4724,7 +4556,7 @@ CAPÍTULO II
 Punto de Acceso General
 
 ## Ficha `sub_div_046` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:53dc94388a58 · fuente: - · ingesta: - -->
+<!-- hash:70568648ab29 · fuente: - · ingesta: - -->
 
 previsiones del artículo 33.2 del Reglamento sobre el acceso al Registro Electrónico de
 
@@ -4786,11 +4618,7 @@ los procedimientos administrativos regulados en leyes especiales por razón de l
 
 que no exijan alguno de los trámites previstos en la citada ley o regulen trámites adicionales
 
-o distintos se regirán, respecto a estos, por lo dispuesto en dichas leyes especiales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 615 –
+o distintos se regirán, respecto a estos, por lo dispuesto en dichas leyes especiales. 
 
 2. Las siguientes actuaciones y procedimientos se regirán por su normativa específica y
 
@@ -4899,7 +4727,7 @@ destrucción de información, u otras acciones perjudiciales.
 – Código Seguro de Verificación (CSV): Código que identifica a un documento
 
 ## Ficha `sub_div_047` — Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del
-<!-- hash:03399a2af8b7 · fuente: - · ingesta: - -->
+<!-- hash:625ca392e33a · fuente: - · ingesta: - -->
 
 Artículo 2.  Alcance y características.
 1. El PAG, con los dominios www.administracion.es y www.administracion.gob.es, 
@@ -4913,9 +4741,7 @@ dependientes deberán coordinar sus sedes electrónicas con la sede del PAG en l
 previstos en el artículo 5.
 3. El PAG proporcionará información sobre los procedimientos y servicios 
 correspondientes a otras Administraciones Públicas, mediante la formalización de los 
-correspondientes instrumentos de colaboración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 17  Punto de Acceso General de la Administración General del Estado y su sede electrónica
-– 621 –
+correspondientes instrumentos de colaboración. 
 4. Sin perjuicio de estos instrumentos, el acceso a procedimientos, servicios, e 
 informaciones de las Administraciones Públicas, así como el intercambio de información 
 entre ellas, se ajustará a lo previsto en los artículos 8 y 9 del Real Decreto 4/2010, de 8 de 
@@ -4970,9 +4796,7 @@ Artículo 5.  Titularidad y gestión.
 titularidad del PAG corresponderá al Ministerio de Hacienda y Administraciones Públicas, 
 que establecerá los principios generales y directrices básicos de funcionamiento del mismo.
 2. La gestión del PAG corresponde a la Dirección General de Organización 
-Administrativa y Procedimientos que la ejercerá a través de la Subdirección General de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 17  Punto de Acceso General de la Administración General del Estado y su sede electrónica
-– 622 –
+Administrativa y Procedimientos que la ejercerá a través de la Subdirección General de la 
 Inspección General de Servicios de la Administración General del Estado y Atención al 
 Ciudadano, en coordinación con la Dirección de Tecnologías de la Información y las 
 Comunicaciones, de acuerdo con lo previsto en el artículo 16.1.e) del Real Decreto 
@@ -4983,13 +4807,9 @@ provisión y actualización de la información que provea el portal en relación
 procedimientos, servicios e informaciones a través de los mecanismos que se establezcan.
 
 ## Ficha `sub_div_048` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:28f5fd5fba04 · fuente: - · ingesta: - -->
+<!-- hash:e6bd693db0e6 · fuente: - · ingesta: - -->
 
-electrónico y cuya finalidad es garantizar el origen e integridad de los documentos mediante NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 616 –
+electrónico y cuya finalidad es garantizar el origen e integridad de los documentos mediante 
 
 el acceso a la sede electrónica correspondiente; el carácter único del código generado para
 
@@ -5103,11 +4923,7 @@ los servicios en el mercado interior.
 
 • los métodos y los criterios para evaluar el rendimiento de los productos de
 
-construcción, tal como se definen en el artículo 2, punto 1, del Reglamento (UE) n.º 305/2011 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 16  Reglamento de actuación y funcionamiento del sector público por medios electrónicos
-
-– 617 –
+construcción, tal como se definen en el artículo 2, punto 1, del Reglamento (UE) n.º 305/2011 
 
 del Parlamento Europeo y del Consejo, de 9 de marzo de 2011, por el que se establecen
 
@@ -5174,7 +4990,7 @@ necesidades comunes de las personas usuarias en diversos ámbitos de la Administ
 junto con su gobernanza operativa de apoyo, que pueden tener carácter horizontal o
 
 ## Ficha `sub_div_049` — Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del
-<!-- hash:3038af16f6d7 · fuente: - · ingesta: - -->
+<!-- hash:114edea3c02b · fuente: - · ingesta: - -->
 
 Artículo 6.  Gobernanza.
 1. Con el fin de garantizar una adecuada coordinación de la información contenida en el 
@@ -5219,9 +5035,7 @@ del Real Decreto 1671/2009, de 6 de noviembre.
 2. El ámbito de aplicación de la sede comprenderá la totalidad de los Departamentos 
 ministeriales y de los Organismos públicos vinculados o dependientes. Asimismo, la sede 
 electrónica del PAG extenderá su ámbito a los organismos que se determinen en los 
-instrumentos de colaboración con otras Administraciones Públicas que, en su caso, formalice NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 17  Punto de Acceso General de la Administración General del Estado y su sede electrónica
-– 623 –
+instrumentos de colaboración con otras Administraciones Públicas que, en su caso, formalice 
 el Ministerio de Hacienda y Administraciones Públicas, al amparo de lo establecido en los 
 artículos 3.3 y 9.1 del Real Decreto 1671/2009, de 6 de noviembre.
 3. Esta sede se considerará como la sede central de la Administración General del 
@@ -5258,7 +5072,7 @@ c) Para la atención telefónica, los servicios de información departamental, e
 060.
 
 ## Ficha `sub_div_050` — Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del
-<!-- hash:dcd7489be729 · fuente: - · ingesta: - -->
+<!-- hash:bb670dfcd1b7 · fuente: - · ingesta: - -->
 
 Artículo 11.  Medios para la formulación de quejas y sugerencias.
 1. Los medios disponibles para la formulación de quejas y sugerencias en relación con el 
@@ -5286,9 +5100,7 @@ vinculado o dependiente responsable de la información que provea el PAG y en ni
 podrá generar incremento de gasto público.
 Disposición adicional segunda.  Referencias al portal 060.
 Las referencias al portal 060 que se contengan en cualquier Convenio de colaboración 
-suscrito para la implantación de oficinas integradas se entenderán realizadas al PAG.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 17  Punto de Acceso General de la Administración General del Estado y su sede electrónica
-– 625 –
+suscrito para la implantación de oficinas integradas se entenderán realizadas al PAG. 
 Disposición transitoria única.  Portal 060 y Sede 060.
 El portal 060 (www.060.es) y su sede (https://sede.060.gob.es) seguirán en 
 funcionamiento hasta la puesta en marcha del PAG.
@@ -5315,12 +5127,10 @@ La presente orden entrará en vigor el día siguiente al de su publicación en e
 Oficial del Estado».
 ANEXO
 Fichero de datos personales
-(Suprimido)NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 17  Punto de Acceso General de la Administración General del Estado y su sede electrónica
-– 626 –
+(Suprimido)
 
 ## Ficha `sub_div_051` — Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del
-<!-- hash:6127d2380948 · fuente: - · ingesta: - -->
+<!-- hash:e40887f5169a · fuente: - · ingesta: - -->
 
 Artículo 9.  Contenidos.
 1. La sede electrónica del PAG dispondrá del contenido mínimo y de los servicios 
@@ -5339,9 +5149,7 @@ otros.
 g) Enlace a la orden de creación, publicada en el Boletín Oficial del Estado.
 h) Buzón de contacto del PAG.
 i) Cualquier otro contenido de interés para el ciudadano que deba figurar en la Sede 
-Electrónica del PAG.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 17  Punto de Acceso General de la Administración General del Estado y su sede electrónica
-– 624 –
+Electrónica del PAG. 
 3. A medida que los recursos y desarrollos técnicos lo permitan, la Sede Electrónica del 
 PAG posibilitará el acceso a sus contenidos en lenguas cooficiales.
 

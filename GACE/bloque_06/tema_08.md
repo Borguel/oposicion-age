@@ -4,9 +4,7 @@
 - Publicado: sí · fichas: 92
 
 ## Ficha `sub_div_023` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:ab2439ef617c · fuente: - · ingesta: - -->
-
-§ 87
+<!-- hash:e162ac7b2d3f · fuente: - · ingesta: - -->
 
 Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se
 
@@ -73,8 +71,6 @@ correspondientes del texto refundido.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 3488 –
 
 Disposición derogatoria única.  Derogación normativa.
 
@@ -184,11 +180,7 @@ regularización y control del empleo sumergido y fomento de la rehabilitación d
 
 22. Las disposiciones adicionales decimoquinta, trigésima tercera, trigésima novena,
 
-cuadragésima primera, cuadragésima sexta y quincuagésima segunda y el apartado 2 de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3489 –
+cuadragésima primera, cuadragésima sexta y quincuagésima segunda y el apartado 2 de la
 
 ## Ficha `sub_div_024` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
 <!-- hash:577462329427 · fuente: - · ingesta: - -->
@@ -268,7 +260,7 @@ Sección 1.ª Afiliación al sistema y altas, bajas y variaciones de datos en lo
 regímenes que lo integran
 
 ## Ficha `sub_div_025` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:af85ba9337ff · fuente: - · ingesta: - -->
+<!-- hash:0d40af9bd237 · fuente: - · ingesta: - -->
 
 Artículo 15.  Obligatoriedad y alcance de la afiliación.
 La afiliación a la Seguridad Social es obligatoria para las personas a que se refiere el 
@@ -279,9 +271,7 @@ producirse con posterioridad a la afiliación.
 Artículo 16.  Afiliación, altas, bajas y variaciones de datos.
 1. La afiliación podrá practicarse a petición de las personas y entidades obligadas a 
 dicho acto, a instancia de los interesados o de oficio por la Administración de la Seguridad 
-Social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3490 –
+Social. 
 2. Corresponderá a las personas y entidades que reglamentariamente se determinen, el 
 cumplimiento de las obligaciones de solicitar la afiliación y de dar cuenta a los 
 correspondientes organismos de la Administración de la Seguridad Social de los hechos 
@@ -338,9 +328,7 @@ derechos ni expectativas de derechos a favor del trabajador o de terceros.
 Esta obligación será exigible también con relación a los instrumentos de carácter 
 complementario o alternativo que contemplen compromisos por jubilación tales como 
 mutualidades de previsión social, mutualidades alternativas, planes de previsión social 
-empresariales, planes de previsión asegurados, planes y fondos de pensiones y seguros NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3491 –
+empresariales, planes de previsión asegurados, planes y fondos de pensiones y seguros 
 individuales y colectivos de instrumentación de compromisos por pensiones de las 
 empresas. La información deberá facilitarse con la misma periodicidad y en términos 
 comparables y homogéneos con la suministrada por la Seguridad Social.
@@ -348,7 +336,7 @@ Sección 2.ª Cotización a la Seguridad Social y por conceptos de recaudación
 conjunta
 
 ## Ficha `sub_div_026` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:e442d9794b29 · fuente: - · ingesta: - -->
+<!-- hash:ba401ff180cc · fuente: - · ingesta: - -->
 
 Artículo 51.  Residencia a efectos de prestaciones y de complementos por mínimos.
 1. Los beneficiarios de prestaciones económicas, o de complementos por mínimos, cuyo 
@@ -364,9 +352,7 @@ territorio español esté motivada por causas de enfermedad debidamente justific
 No obstante lo dispuesto en el párrafo anterior, a efectos de las prestaciones y subsidios 
 por desempleo, será de aplicación lo que determine su normativa específica.
 3. Para el mantenimiento del derecho a las prestaciones sanitarias en las que se exija la 
-residencia en territorio español, se entenderá que el beneficiario de dichas prestaciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3509 –
+residencia en territorio español, se entenderá que el beneficiario de dichas prestaciones 
 tiene su residencia habitual en España aun cuando haya tenido estancias en el extranjero, 
 siempre que estas no superen los noventa días naturales a lo largo de cada año natural.
 
@@ -420,9 +406,7 @@ Artículo 54.  Caducidad.
 al año, a contar desde el día siguiente al de haber sido notificada en forma al interesado su 
 reconocimiento.
 2. Cuando se trate de prestaciones periódicas, el derecho al percibo de cada 
-mensualidad caducará al año de su respectivo vencimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3510 –
+mensualidad caducará al año de su respectivo vencimiento. 
 
 Artículo 55.  Reintegro de prestaciones indebidas.
 1. Los trabajadores y las demás personas que hayan percibido indebidamente 
@@ -442,190 +426,40 @@ complemento de maternidad por aportación demográfica a la Seguridad Social
 Subsección 1.ª Disposiciones comunes
 
 ## Ficha `sub_div_027` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:eec747758183 · fuente: - · ingesta: - -->
+<!-- hash:1738cc0e0402 · fuente: - · ingesta: - -->
 
-Artículo 60.  Complemento de pensiones contributivas para la reducción de la brecha de
-
-género.
-
-1. Las mujeres que hayan tenido uno o más hijos o hijas y que sean beneficiarias de una
-
-pensión contributiva de jubilación, de incapacidad permanente o de viudedad, tendrán
-
-derecho a un complemento por cada hijo o hija, debido a la incidencia que, con carácter
-
-general, tiene la brecha de género en el importe de las pensiones contributivas de la
-
-Seguridad Social de las mujeres. El derecho al complemento por cada hijo o hija se
-
-reconocerá o mantendrá a la mujer siempre que no medie solicitud y reconocimiento del
-
-complemento en favor del otro progenitor y si este otro es también mujer, se reconocerá a
-
-aquella que sea titular de pensiones públicas cuya suma sea de menor cuantía.
-
-Para que los hombres puedan tener derecho al reconocimiento del complemento deberá
-
-concurrir alguno de los siguientes requisitos:
-
-a) Tener reconocida una pensión de viudedad por el fallecimiento del otro progenitor de
-
-los hijos o hijas en común, siempre que alguno de ellos tenga derecho a percibir una pensión
-
-de orfandad.
-
-b) Causar una pensión contributiva de jubilación o incapacidad permanente y haber
-
-interrumpido o haber visto afectada su carrera profesional con ocasión del nacimiento o
-
-adopción, con arreglo a las siguientes condiciones:
-
-1.ª En el supuesto de hijos o hijas nacidos o adoptados hasta el 31 de diciembre de
-
-1994, tener más de ciento veinte días sin cotización entre los nueve meses anteriores al
-
-nacimiento y los tres años posteriores a dicha fecha o, en caso de adopción, entre la fecha
-
-de la resolución judicial por la que se constituya y los tres años siguientes, siempre que la
-
-suma de las cuantías de las pensiones reconocidas sea inferior a la suma de las pensiones
-
-que le corresponda a la mujer.
-
-2.ª En el supuesto de hijos o hijas nacidos o adoptados desde el 1 de enero de 1995,
-
-que la suma de las bases de cotización de los veinticuatro meses siguientes al del
-
-nacimiento o al de la resolución judicial por la que se constituya la adopción sea inferior, en
-
-más de un 15 por ciento, a la de los veinticuatro meses inmediatamente anteriores, siempre
-
-que la cuantía de las sumas de las pensiones reconocidas sea inferior a la suma de las
-
-pensiones que le corresponda a la mujer.
-
-3.ª En cualquiera de los supuestos a que se refieren las condiciones 1.ª y 2.ª para el
-
-cálculo de períodos cotizados y de bases de cotización no se tendrán en cuenta los
-
-beneficios en la cotización establecidos en el artículo 237.
-
-4.ª Si los dos progenitores son hombres y se dan las condiciones anteriores en ambos,
-
-se reconocerá a aquel que sea titular de pensiones públicas cuya suma sea de menor
-
-cuantía.
-
-5.ª El requisito, para causar derecho al complemento, de que la suma de las pensiones
-
-reconocidas sea inferior a la suma de las pensiones que le corresponda al otro progenitor se
-
-exigirá en el momento en que ambos progenitores causen derecho a una prestación
-
-contributiva en los términos previstos en la norma.
-
-2. El reconocimiento del complemento al segundo progenitor supondrá la extinción del
-
-complemento ya reconocido al primer progenitor y producirá efectos económicos el primer
-
-día del mes siguiente al de la resolución, siempre que la misma se dicte dentro de los seis
-
-meses siguientes a la solicitud o, en su caso, al reconocimiento de la pensión que la cause;
-
-pasado este plazo, los efectos se producirán desde el primer día del séptimo mes.
-
-Antes de dictar la resolución reconociendo el derecho al segundo progenitor se dará
-
-audiencia al que viniera percibiendo el complemento.
-
-3. Este complemento tendrá a todos los efectos naturaleza jurídica de pensión pública
-
-contributiva.
-
-El importe del complemento por hijo o hija se fijará en la correspondiente Ley de
-
-Presupuestos Generales del Estado. La cuantía a percibir estará limitada a cuatro veces el
-
-importe mensual fijado por hijo o hija y será incrementada al comienzo de cada año en el
-
-mismo porcentaje previsto en la correspondiente Ley de Presupuestos Generales del Estado
-
-para las pensiones contributivas.
-
-La percepción del complemento estará sujeta además a las siguientes reglas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3513 –
-
+Artículo 60. Complemento de pensiones contributivas para la reducción de la brecha de género.
+1. Las mujeres que hayan tenido uno o más hijos o hijas y que sean beneficiarias de una pensión contributiva de jubilación, de incapacidad permanente o de viudedad, tendrán derecho a un complemento por cada hijo o hija, debido a la incidencia que, con carácter general, tiene la brecha de género en el importe de las pensiones contributivas de la Seguridad Social de las mujeres. El derecho al complemento por cada hijo o hija se reconocerá o mantendrá a la mujer siempre que no medie solicitud y reconocimiento del complemento en favor del otro progenitor y si este otro es también mujer, se reconocerá a aquella que sea titular de pensiones públicas cuya suma sea de menor cuantía.
+Para que los hombres puedan tener derecho al reconocimiento del complemento deberá concurrir alguno de los siguientes requisitos:
+a) Tener reconocida una pensión de viudedad por el fallecimiento del otro progenitor de los hijos o hijas en común, siempre que alguno de ellos tenga derecho a percibir una pensión de orfandad.
+b) Causar una pensión contributiva de jubilación o incapacidad permanente y haber interrumpido o haber visto afectada su carrera profesional con ocasión del nacimiento o adopción, con arreglo a las siguientes condiciones:
+1.ª En el supuesto de hijos o hijas nacidos o adoptados hasta el 31 de diciembre de 1994, tener más de ciento veinte días sin cotización entre los nueve meses anteriores al nacimiento y los tres años posteriores a dicha fecha o, en caso de adopción, entre la fecha de la resolución judicial por la que se constituya y los tres años siguientes, siempre que la suma de las cuantías de las pensiones reconocidas sea inferior a la suma de las pensiones que le corresponda a la mujer.
+2.ª En el supuesto de hijos o hijas nacidos o adoptados desde el 1 de enero de 1995, que la suma de las bases de cotización de los veinticuatro meses siguientes al del nacimiento o al de la resolución judicial por la que se constituya la adopción sea inferior, en más de un 15 por ciento, a la de los veinticuatro meses inmediatamente anteriores, siempre que la cuantía de las sumas de las pensiones reconocidas sea inferior a la suma de las pensiones que le corresponda a la mujer.
+3.ª En cualquiera de los supuestos a que se refieren las condiciones 1.ª y 2.ª para el cálculo de períodos cotizados y de bases de cotización no se tendrán en cuenta los beneficios en la cotización establecidos en el artículo 237.
+4.ª Si los dos progenitores son hombres y se dan las condiciones anteriores en ambos, se reconocerá a aquel que sea titular de pensiones públicas cuya suma sea de menor cuantía.
+5.ª El requisito, para causar derecho al complemento, de que la suma de las pensiones reconocidas sea inferior a la suma de las pensiones que le corresponda al otro progenitor se exigirá en el momento en que ambos progenitores causen derecho a una prestación contributiva en los términos previstos en la norma.
+2. El reconocimiento del complemento al segundo progenitor supondrá la extinción del complemento ya reconocido al primer progenitor y producirá efectos económicos el primer día del mes siguiente al de la resolución, siempre que la misma se dicte dentro de los seis meses siguientes a la solicitud o, en su caso, al reconocimiento de la pensión que la cause; pasado este plazo, los efectos se producirán desde el primer día del séptimo mes.
+Antes de dictar la resolución reconociendo el derecho al segundo progenitor se dará audiencia al que viniera percibiendo el complemento.
+3. Este complemento tendrá a todos los efectos naturaleza jurídica de pensión pública contributiva.
+El importe del complemento por hijo o hija se fijará en la correspondiente Ley de Presupuestos Generales del Estado. La cuantía a percibir estará limitada a cuatro veces el importe mensual fijado por hijo o hija y será incrementada al comienzo de cada año en el mismo porcentaje previsto en la correspondiente Ley de Presupuestos Generales del Estado para las pensiones contributivas.
+La percepción del complemento estará sujeta además a las siguientes reglas:
 a) Cada hijo o hija dará derecho únicamente al reconocimiento de un complemento.
-
-A efectos de determinar el derecho al complemento, así como su cuantía, únicamente se
-
-computarán los hijos o hijas que con anterioridad al hecho causante de la pensión
-
-correspondiente hubieran nacido con vida o hubieran sido adoptados.
-
-b) No se reconocerá el derecho al complemento al padre o a la madre que haya sido
-
-privado de la patria potestad por sentencia fundada en el incumplimiento de los deberes
-
-inherentes a la misma o dictada en causa criminal o matrimonial.
-
-Tampoco se reconocerá el derecho al complemento al padre que haya sido condenado
-
-por violencia contra la mujer, en los términos que se defina por la ley o por los instrumentos
-
-internacionales ratificados por España, ejercida sobre la madre, ni al padre o a la madre que
-
-haya sido condenado o condenada por ejercer violencia contra los hijos o hijas.
-
-c) El complemento será satisfecho en catorce pagas, junto con la pensión que determine
-
-el derecho al mismo.
-
-d) El importe del complemento no será tenido en cuenta en la aplicación del límite
-
-máximo de pensiones previsto en los artículos 57 y 58.7.
-
-e) El importe de este complemento no tendrá la consideración de ingreso o rendimiento
-
-de trabajo en orden a determinar si concurren los requisitos para tener derecho al
-
-complemento por mínimos previsto en el artículo 59. Cuando concurran dichos requisitos, se
-
-reconocerá la cuantía mínima de pensión según establezca anualmente la correspondiente
-
-Ley de Presupuestos Generales del Estado. A este importe se sumará el complemento para
-
-la reducción de la brecha de género.
-
-f) Cuando la pensión contributiva que determina el derecho al complemento se cause por
-
-totalización de períodos de seguro a prorrata temporis  en aplicación de normativa
-
-internacional, el importe real del complemento será el resultado de aplicar a la cuantía a la
-
-que se refiere el apartado anterior, que será considerada importe teórico, la prorrata aplicada
-
-a la pensión a la que acompaña.
-
-4. No se tendrá derecho a este complemento en los casos de jubilación parcial, a la que
-
-se refiere el artículo 215 y el apartado sexto de la disposición transitoria cuarta.
-
-No obstante, se reconocerá el complemento que proceda cuando desde la jubilación
-
-parcial se acceda a la jubilación plena, una vez cumplida la edad que en cada caso
-
-corresponda.
-
-5. Sin perjuicio de lo dispuesto en el apartado 2, el complemento se abonará en tanto la
-
-persona beneficiaria perciba una de las pensiones citadas en el apartado 1. En
+A efectos de determinar el derecho al complemento, así como su cuantía, únicamente se computarán los hijos o hijas que con anterioridad al hecho causante de la pensión correspondiente hubieran nacido con vida o hubieran sido adoptados.
+b) No se reconocerá el derecho al complemento al padre o a la madre que haya sido privado de la patria potestad por sentencia fundada en el incumplimiento de los deberes inherentes a la misma o dictada en causa criminal o matrimonial.
+Tampoco se reconocerá el derecho al complemento al padre que haya sido condenado por violencia contra la mujer, en los términos que se defina por la ley o por los instrumentos internacionales ratificados por España, ejercida sobre la madre, ni al padre o a la madre que haya sido condenado o condenada por ejercer violencia contra los hijos o hijas.
+c) El complemento será satisfecho en catorce pagas, junto con la pensión que determine el derecho al mismo.
+d) El importe del complemento no será tenido en cuenta en la aplicación del límite máximo de pensiones previsto en los artículos 57 y 58.7.
+e) El importe de este complemento no tendrá la consideración de ingreso o rendimiento de trabajo en orden a determinar si concurren los requisitos para tener derecho al complemento por mínimos previsto en el artículo 59. Cuando concurran dichos requisitos, se reconocerá la cuantía mínima de pensión según establezca anualmente la correspondiente Ley de Presupuestos Generales del Estado. A este importe se sumará el complemento para la reducción de la brecha de género.
+f) Cuando la pensión contributiva que determina el derecho al complemento se cause por totalización de períodos de seguro a prorrata temporis en aplicación de normativa internacional, el importe real del complemento será el resultado de aplicar a la cuantía a la que se refiere el apartado anterior, que será considerada importe teórico, la prorrata aplicada a la pensión a la que acompaña.
+4. No se tendrá derecho a este complemento en los casos de jubilación parcial, a la que se refiere el artículo 215 y el apartado sexto de la disposición transitoria cuarta.
+No obstante, se reconocerá el complemento que proceda cuando desde la jubilación parcial se acceda a la jubilación plena, una vez cumplida la edad que en cada caso corresponda.
+5. Sin perjuicio de lo dispuesto en el apartado 2, el complemento se abonará en tanto la persona beneficiaria perciba una de las pensiones citadas en el apartado 1. En consecuencia, su nacimiento, suspensión y extinción coincidirá con el de la pensión que haya determinado su reconocimiento. No obstante, cuando en el momento de la suspensión o extinción de dicha pensión la persona beneficiaria tuviera derecho a percibir otra distinta, de entre las previstas en el apartado 1, el abono del complemento se mantendrá, quedando vinculado al de esta última.
+6. Los complementos que pudieran ser reconocidos en cualquiera de los regímenes de Seguridad Social serán incompatibles entre sí, siendo abonado en el régimen en el que el causante de la pensión tenga más periodos de alta.
+7. Para determinar qué pensiones o suma de pensiones de los progenitores tiene menor cuantía se computarán dichas pensiones teniendo en cuenta su importe inicial, una vez revalorizadas, sin computar los complementos que pudieran corresponder.
+Cuando ambos progenitores sean del mismo sexo y coincida el importe de las pensiones computables de cada uno de ellos, el complemento se reconocerá a aquél que haya solicitado en primer lugar la pensión con derecho a complemento.
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:7a227b47fc95 · fuente: - · ingesta: - -->
+<!-- hash:072eece3e481 · fuente: - · ingesta: - -->
 
 Artículo 82.  Particularidades de las prestaciones y servicios gestionados.
 
@@ -737,11 +571,7 @@ atribuidos a los partes médicos en esta ley y en sus normas de desarrollo.
 
 Los actos que se dicten en el ejercicio de las funciones mencionadas en el párrafo
 
-anterior serán motivados y se formalizarán por escrito, estando supeditada su eficacia a la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3526 –
+anterior serán motivados y se formalizarán por escrito, estando supeditada su eficacia a la 
 
 notificación al beneficiario. Asimismo se notificarán al empresario en los supuestos en que el
 
@@ -804,7 +634,7 @@ obstante, en el caso de incomparecencia del trabajador el día señalado para la
 médica, se comunicará la inasistencia en el mismo día a la mutua que realizó la propuesta.
 
 ## Ficha `sub_div_029` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:9ceb58b3d6d0 · fuente: - · ingesta: - -->
+<!-- hash:f4797204add3 · fuente: - · ingesta: - -->
 
 Artículo 78.  Régimen de personal.
 1. Los funcionarios de la Administración de la Seguridad Social se regirán por lo 
@@ -829,9 +659,7 @@ Subsección 1.ª Disposiciones generales
 Artículo 80.  Definición y objeto.
 1. Son mutuas colaboradoras con la Seguridad Social las asociaciones privadas de 
 empresarios constituidas mediante autorización del Ministerio de Empleo y Seguridad Social 
-e inscripción en el registro especial dependiente de este, que tienen por finalidad colaborar NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3524 –
+e inscripción en el registro especial dependiente de este, que tienen por finalidad colaborar 
 en la gestión de la Seguridad Social, bajo la dirección y tutela del mismo, sin ánimo de lucro 
 y asumiendo sus asociados responsabilidad mancomunada en los supuestos y con el 
 alcance establecidos en esta ley.
@@ -886,12 +714,10 @@ adquiriendo desde entonces personalidad jurídica.
 3. La denominación de la mutua incluirá la expresión «Mutua Colaboradora con la 
 Seguridad Social», seguida del número con el que haya sido inscrita. La denominación 
 deberá ser utilizada en todos los centros y dependencias de la entidad, así como en sus 
-relaciones con sus asociados, adheridos y trabajadores protegidos, y con terceros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3525 –
+relaciones con sus asociados, adheridos y trabajadores protegidos, y con terceros.
 
 ## Ficha `sub_div_030` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:6e35d962df10 · fuente: - · ingesta: - -->
+<!-- hash:39dd5c9c337f · fuente: - · ingesta: - -->
 
 La mutua dispondrá de un plazo de cuatro días para comprobar si la incomparecencia fue
 
@@ -945,11 +771,7 @@ tratamientos terapéuticos y rehabilitadores que las mismas soliciten.
 
 d) Son actos de control y seguimiento de la prestación económica, aquellos dirigidos a
 
-comprobar la concurrencia de los hechos que originan la situación de necesidad y de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3527 –
+comprobar la concurrencia de los hechos que originan la situación de necesidad y de los 
 
 requisitos que condicionan el nacimiento o mantenimiento del derecho, así como los
 
@@ -1063,10 +885,10 @@ la Seguridad Social, el coste originado por la realización de pruebas diagnóst
 
 tratamientos y procesos de recuperación funcional dirigidos a evitar la prolongación
 
-innecesaria de los procesos de baja laboral por contingencias comunes de los trabajadores NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+innecesaria de los procesos de baja laboral por contingencias comunes de los trabajadores
 
 ## Ficha `sub_div_031` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:a285ec40fe70 · fuente: - · ingesta: - -->
+<!-- hash:7b7290ab40eb · fuente: - · ingesta: - -->
 
 Artículo 83.  Régimen de opción de los empresarios asociados y de los trabajadores por 
 cuenta propia adheridos.
@@ -1119,9 +941,7 @@ El periodo de vigencia de la adhesión será de un año, pudiendo prorrogarse po
 igual duración. El procedimiento para formalizar el documento de adhesión, su contenido y 
 efectos, se regulará reglamentariamente.
 2. Las mutuas colaboradoras con la Seguridad Social deberán aceptar toda proposición 
-de asociación y de adhesión que se les formule, sin que la falta de pago de las cotizaciones NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3529 –
+de asociación y de adhesión que se les formule, sin que la falta de pago de las cotizaciones 
 sociales les excuse del cumplimiento de la obligación ni constituya causa de resolución del 
 convenio o documento suscrito, o sus anexos.
 3. La información y datos sobre los empresarios asociados, los trabajadores por cuenta 
@@ -1132,7 +952,7 @@ están sometidos al régimen establecido en el artículo 77, sin que, en consecu
 ser cedidos o comunicados a terceros, salvo en los supuestos establecidos en dicho artículo.
 
 ## Ficha `sub_div_032` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:f3b2327cd4c5 · fuente: - · ingesta: - -->
+<!-- hash:a0b6e1fb31a3 · fuente: - · ingesta: - -->
 
 Artículo 88.  El Director Gerente y el resto de personal de la mutua.
 1. El Director Gerente ejerce la dirección ejecutiva de la mutua y le corresponde 
@@ -1174,9 +994,7 @@ ejecutivas incluyen su retribución mínima obligatoria y se fijarán por la Jun
 conforme al grupo de clasificación en que resulte catalogada la mutua.
 Las retribuciones complementarias del Director Gerente y del personal que ejerza 
 funciones ejecutivas comprenden un complemento del puesto y un complemento variable 
-que se fijarán por la Junta Directiva de la mutua.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3532 –
+que se fijarán por la Junta Directiva de la mutua. 
 El complemento del puesto se asignará teniendo en cuenta la situación retributiva del 
 directivo en comparación con puestos similares del mercado de referencia, la estructura 
 organizativa dependiente del puesto, el peso relativo del puesto dentro de la organización y 
@@ -1211,7 +1029,7 @@ las Leyes de Presupuestos Generales del Estado establezcan en esta materia para 
 público.
 
 ## Ficha `sub_div_033` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:7bd71e8c747f · fuente: - · ingesta: - -->
+<!-- hash:5f65ecab9c40 · fuente: - · ingesta: - -->
 
 Artículo 129.  Normas de procedimiento, autenticación y firma.
 1. La tramitación de las prestaciones y demás actos en materia de Seguridad Social, 
@@ -1265,9 +1083,7 @@ Datos de Identidad y Residencia (SVDIR).
 del titular de la Dirección General del Servicio Público de Empleo Estatal en materia de 
 protección por desempleo, se podrán establecer sistemas de firma electrónica no 
 criptográfica en sus relaciones con los interesados, respecto a los procedimientos y trámites 
-que se determinen.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3547 –
+que se determinen. 
 Los sistemas de firma electrónica no criptográfica requerirán la previa verificación de la 
 identidad del interesado, a través de los medios a que se refiere el apartado 4.
 Las aplicaciones informáticas en las que se utilice un sistema de firma electrónica no 
@@ -1292,7 +1108,7 @@ caso, auditoría del sistema de información y de su código fuente. Asimismo, s
 órgano que debe ser considerado responsable a efectos de impugnación.
 
 ## Ficha `sub_div_034` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:0b3c3b36ee12 · fuente: - · ingesta: - -->
+<!-- hash:66485cdb7d95 · fuente: - · ingesta: - -->
 
 Artículo 136.  Extensión.
 1. Estarán obligatoriamente incluidos en el campo de aplicación del Régimen General de 
@@ -1342,9 +1158,7 @@ h) Las personas que presten servicios retribuidos en entidades o instituciones d
 carácter benéfico-social.
 i) Los laicos o seglares que presten servicios retribuidos en los establecimientos o 
 dependencias de las entidades o instituciones eclesiásticas. Por acuerdo especial con la 
-jerarquía eclesiástica competente se regulará la situación de los trabajadores laicos y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3550 –
+jerarquía eclesiástica competente se regulará la situación de los trabajadores laicos y 
 seglares que presten sus servicios retribuidos a organismos o dependencias de la Iglesia y 
 cuya misión primordial consista en ayudar directamente en la práctica del culto.
 j) Los conductores de vehículos de turismo al servicio de particulares.
@@ -1375,7 +1189,7 @@ asimilación prevista en el apartado 1 mediante real decreto, a propuesta del Mi
 Empleo y Seguridad Social.
 
 ## Ficha `sub_div_035` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:6745011330a7 · fuente: - · ingesta: - -->
+<!-- hash:176d828d91c4 · fuente: - · ingesta: - -->
 
 Artículo 147.  Base de cotización.
 1. La base de cotización para todas las contingencias y situaciones amparadas por la 
@@ -1432,9 +1246,7 @@ o por fuerza mayor, quedará exenta la parte de indemnización percibida que no 
 límites establecidos con carácter obligatorio en el mencionado Estatuto para el despido 
 improcedente.
 d) Las prestaciones de la Seguridad Social, las mejoras de las prestaciones por 
-incapacidad temporal concedidas por las empresas y las asignaciones destinadas por estas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3555 –
+incapacidad temporal concedidas por las empresas y las asignaciones destinadas por estas 
 para satisfacer gastos de estudios dirigidos a la actualización, capacitación o reciclaje del 
 personal a su servicio, cuando tales estudios vengan exigidos por el desarrollo de sus 
 actividades o las características de los puestos de trabajo.
@@ -1458,7 +1270,7 @@ general, ya sea por sectores laborales en los que la prolongación de la jornada
 característica de su actividad.
 
 ## Ficha `sub_div_036` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:b81fd3fdf39d · fuente: - · ingesta: - -->
+<!-- hash:38e394cc4a82 · fuente: - · ingesta: - -->
 
 Artículo 142.  Sujeto responsable.
 1. El empresario es sujeto responsable del cumplimiento de la obligación de cotizar e 
@@ -1515,9 +1327,7 @@ gestación desde el día primero de la semana trigésima novena y aquella en la 
 encuentren las personas donantes de órganos o tejidos para su trasplante; en la de 
 nacimiento y cuidado de menor; en la de riesgo durante el embarazo y en la de riesgo 
 durante la lactancia natural; así como en las demás situaciones previstas en el artículo 166 
-en que así se establezca reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3553 –
+en que así se establezca reglamentariamente. 
 Sin perjuicio de lo dispuesto en el párrafo anterior, las empresas tendrán derecho a una 
 reducción del 75 por ciento de las cuotas empresariales a la Seguridad Social por 
 contingencias comunes durante la situación de incapacidad temporal de aquellos 
@@ -1543,7 +1353,7 @@ asimilados a trabajadores por cuenta ajena, así como para otros supuestos estab
 legal o reglamentariamente.
 
 ## Ficha `sub_div_037` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:86ff5e085259 · fuente: - · ingesta: - -->
+<!-- hash:c2167117cf66 · fuente: - · ingesta: - -->
 
 Artículo 156.  Concepto de accidente de trabajo.
 1. Se entiende por accidente de trabajo toda lesión corporal que el trabajador sufra con 
@@ -1597,9 +1407,7 @@ preceptivo, el informe del Ministerio de Sanidad, Servicios Sociales e Igualdad.
 
 Artículo 158.  Concepto de accidente no laboral y de enfermedad común.
 1. Se considerará accidente no laboral el que, conforme a lo establecido en el artículo 
-156, no tenga el carácter de accidente de trabajo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3559 –
+156, no tenga el carácter de accidente de trabajo. 
 2. Se considerará que constituyen enfermedad común las alteraciones de la salud que 
 no tengan la condición de accidentes de trabajo ni de enfermedades profesionales, conforme 
 a lo dispuesto, respectivamente, en los apartados 2.e), f) y g) del artículo 156 y en el artículo 
@@ -1639,7 +1447,7 @@ año natural inmediatamente anterior en el porcentaje de variación media conoci
 de Precios de Consumo en el último año indicado más dos puntos porcentuales.
 
 ## Ficha `sub_div_038` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:5ea3243234b8 · fuente: - · ingesta: - -->
+<!-- hash:0e23817c8099 · fuente: - · ingesta: - -->
 
 Artículo 174.  Extinción del derecho al subsidio.
 1. El derecho al subsidio se extinguirá por el transcurso del plazo máximo de quinientos 
@@ -1685,9 +1493,7 @@ de incapacidad temporal derivada de enfermedad común, se computarán exclusivam
 cotizaciones efectuadas a partir de la resolución de la incapacidad permanente.
 No obstante, aun cuando se trate de la misma o similar patología y no hubiesen 
 transcurrido ciento ochenta días naturales desde la denegación de la incapacidad 
-permanente, podrá iniciarse un nuevo proceso de incapacidad temporal, por una sola vez, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3567 –
+permanente, podrá iniciarse un nuevo proceso de incapacidad temporal, por una sola vez, 
 cuando el Instituto Nacional de la Seguridad Social, a través de los órganos competentes 
 para evaluar, calificar y revisar la situación de incapacidad permanente del trabajador, 
 considere que el trabajador puede recuperar su capacidad laboral. Para ello, el Instituto 
@@ -1723,32 +1529,23 @@ días naturales, de producirse con posterioridad dicha declaración de inexisten
 incapacidad permanente.
 
 ## Ficha `sub_div_039` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:5003e1b726e0 · fuente: - · ingesta: - -->
+<!-- hash:0fabc4f99156 · fuente: - · ingesta: - -->
 
-Artículo 171.  Prestación económica.
-La prestación económica en las diversas situaciones constitutivas de incapacidad 
-temporal consistirá en un subsidio equivalente a un tanto por ciento sobre la base 
-reguladora, que se fijará y se hará efectivo en los términos establecidos en esta ley y en sus 
-normas de desarrollo.
-No obstante, en la situación especial de incapacidad temporal por donación de órganos o 
-tejidos para su trasplante, prevista en el párrafo cuarto del artículo 169, apartado 1, letra a), 
-la prestación consistirá en un subsidio equivalente al cien por ciento de la base reguladora 
-establecida para la prestación de incapacidad temporal derivada de contingencias comunes.
+Artículo 171. Prestación económica.
+1. La prestación económica en las diversas situaciones constitutivas de incapacidad temporal consistirá en un subsidio equivalente a un tanto por ciento sobre la base reguladora, que se fijará y se hará efectivo en los términos establecidos en esta ley y en sus normas de desarrollo.
+En la situación especial de incapacidad temporal por donación de órganos o tejidos para su trasplante, prevista en el artículo 169.1.a).3.ª, la prestación consistirá en un subsidio equivalente al cien por ciento de la base reguladora establecida para la prestación de incapacidad temporal derivada de contingencias comunes.
+Por su parte, en las situaciones previstas en el artículo 169.1.a).1.ª, 2.ª, 4.ª y 5.ª la prestación consistirá en un subsidio de cuantía equivalente a la del subsidio de incapacidad temporal por contingencias comunes, si bien se abonará en los términos previstos en el artículo 173.1.
+2. La base reguladora para el cálculo del subsidio de incapacidad temporal por contingencias comunes será el resultado de dividir el importe de la base de cotización por dichas contingencias del mes inmediatamente anterior al mes previo al del hecho causante, por el número de días a que dicha cotización se refiera.
+A efectos de lo dispuesto en el párrafo anterior, cuando la persona trabajadora perciba retribución mensual y haya permanecido en alta en la empresa todo el mes natural, la base de cotización correspondiente se dividirá entre treinta.
+En el supuesto de contingencias profesionales, la base reguladora será el resultado de sumar la base de cotización por contingencias profesionales del mes inmediatamente anterior al mes previo al del hecho causante, sin horas extraordinarias, dividida por el número de días a que corresponda dicha cotización, más las horas extraordinarias realizadas en el año anterior al mes previo al del hecho causante divididas entre 365 días.
+3. A efectos de lo dispuesto en el apartado anterior, cuando la persona trabajadora haya ingresado en la empresa en el mes anterior al del hecho causante, para el cálculo de la base reguladora se tomará la base de cotización por contingencias comunes o por contingencias profesionales correspondiente al mes inmediatamente anterior al del hecho causante, dividido entre el número de días a que dicha cotización se refiera.
+Cuando la persona trabajadora hubiera ingresado en la empresa en el mismo mes del hecho causante, para el cálculo de la base reguladora se tomará la base de cotización por contingencias comunes o profesionales correspondiente a los días transcurridos desde el día de alta en la empresa hasta el día anterior al de la baja médica, inclusive, y se dividirá por el número de días a que dicha cotización se refiera.
 
-Artículo 172.  Beneficiarios.
-Serán beneficiarios del subsidio por incapacidad temporal las personas incluidas en este 
-Régimen General que se encuentren en cualquiera de las situaciones determinadas en el 
-artículo 169, siempre que, además de reunir la condición general exigida en el artículo 165.1, 
-acrediten los siguientes períodos mínimos de cotización:
-a) En caso de enfermedad común, ciento ochenta días dentro de los cinco años 
-inmediatamente anteriores al hecho causante. En las situaciones especiales previstas en los 
-párrafos segundo y cuarto del artículo 169.1.a), no se exigirán periodos mínimos de 
-cotización.
-En la situación especial prevista en el párrafo tercero del artículo 169.1.a) se exigirá que 
-la interesada acredite los periodos mínimos de cotización señalados en el artículo 178.1, 
-según la edad que tenga cumplida en el momento de inicio del descanso.
-b) En caso de accidente, sea o no de trabajo, y de enfermedad profesional, no se exigirá 
-ningún período previo de cotización.
+Artículo 172. Beneficiarios.
+Serán beneficiarias del subsidio por incapacidad temporal las personas incluidas en este Régimen General que se encuentren en cualquiera de las situaciones determinadas en el artículo 169, siempre que, además de reunir la condición general exigida en el artículo 165.1, acrediten los siguientes períodos mínimos de cotización:
+a) En caso de enfermedad común, 180 días dentro de los cinco años inmediatamente anteriores al hecho causante. En las situaciones especiales previstas en el artículo 169.1.a).1.ª, 3.ª, 4.ª y 5.ª no se exigirán periodos mínimos de cotización.
+En la situación especial prevista en el artículo 169.1.a).2.ª se exigirá que la persona interesada acredite los periodos mínimos de cotización señalados en el artículo 178.1 según la edad que tenga cumplida en el momento de inicio del descanso, tomando como referencia la fecha de la baja médica.
+b) En caso de accidente, sea o no de trabajo, y de enfermedad profesional, no se exigirá ningún período previo de cotización.
 
 Artículo 173.  Nacimiento y duración del derecho al subsidio.
 1. En caso de accidente de trabajo o enfermedad profesional, el subsidio se abonará 
@@ -1766,9 +1563,7 @@ En la situación especial de incapacidad temporal por interrupción del embarazo
 en el mismo párrafo segundo del artículo 169.1.a), así como en la situación especial de 
 gestación desde el día primero de la semana trigésima novena de gestación, prevista en el 
 párrafo tercero del mismo artículo, el subsidio se abonará a cargo de la entidad gestora o 
-colaboradora que cubra la incapacidad temporal por contingencias comunes desde el día NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3566 –
+colaboradora que cubra la incapacidad temporal por contingencias comunes desde el día 
 siguiente al de la baja en el trabajo, estando a cargo del empresario el salario íntegro 
 correspondiente al día de la baja.
 2. El subsidio se abonará mientras el beneficiario se encuentre en situación de 
@@ -1782,7 +1577,7 @@ prestación correspondiente a dicha situación en tanto ésta deba mantenerse.
 la prestación económica por incapacidad temporal.
 
 ## Ficha `sub_div_040` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:89eb6d25f1e1 · fuente: - · ingesta: - -->
+<!-- hash:34d93f697fac · fuente: - · ingesta: - -->
 
 Artículo 179.  Prestación económica.
 1. La prestación económica por nacimiento y cuidado de menor consistirá en un subsidio 
@@ -1830,9 +1625,7 @@ período mínimo de cotización establecido en el artículo 178.
 
 Artículo 182.  Prestación económica.
 1. La prestación económica por nacimiento y cuidado de menor regulada en esta sección 
-tendrá la consideración de no contributiva a los efectos del artículo 109.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3570 –
+tendrá la consideración de no contributiva a los efectos del artículo 109. 
 2. La cuantía de la prestación será igual al 100 por ciento del indicador público de renta 
 de efectos múltiples (IPREM) vigente en cada momento, salvo que la base reguladora 
 calculada conforme al artículo 179 o al artículo 248 fuese de cuantía inferior, en cuyo caso se 
@@ -1877,7 +1670,7 @@ Reglamentariamente se determinarán los requisitos que deberá cumplir esta
 documentación.
 
 ## Ficha `sub_div_041` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:725fef231b36 · fuente: - · ingesta: - -->
+<!-- hash:4bea7965d0d6 · fuente: - · ingesta: - -->
 
 Artículo 195.  Beneficiarios.
 1. Tendrán derecho a las prestaciones por incapacidad permanente las personas 
@@ -1908,9 +1701,7 @@ pensión, con un mínimo, en todo caso, de cinco años. En este supuesto, al men
 parte del período de cotización exigible deberá estar comprendida dentro de los diez años 
 inmediatamente anteriores al hecho causante.
 En los supuestos en que se acceda a la pensión de incapacidad permanente desde una 
-situación de alta o asimilada a la de alta, sin obligación de cotizar, el período de los diez NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3575 –
+situación de alta o asimilada a la de alta, sin obligación de cotizar, el período de los diez 
 años, dentro de los cuales deba estar comprendido, al menos, una quinta parte del período 
 de cotización exigible, se computará, hacia atrás, desde la fecha en que cesó la obligación 
 de cotizar.
@@ -1965,12 +1756,10 @@ incapacidad permanente derive de enfermedad común, se considerará como base
 reguladora el resultado de aplicar únicamente lo establecido en la norma a) del apartado 1 
 del artículo 197.
 6. Las prestaciones a que se refiere el presente artículo se harán efectivas en la cuantía 
-y condiciones que se determinen en las normas de desarrollo de esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3576 –
+y condiciones que se determinen en las normas de desarrollo de esta ley.
 
 ## Ficha `sub_div_042` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:65b4277e2e28 · fuente: - · ingesta: - -->
+<!-- hash:3ca117c9da54 · fuente: - · ingesta: - -->
 
 Artículo 197.  Base reguladora de las pensiones de incapacidad permanente derivada de 
 contingencias comunes.
@@ -2015,9 +1804,7 @@ base reguladora, se aplicarán las reglas previstas en el apartado 1.a) del pres
 aparecieran meses durante los cuales no hubiese existido obligación de cotizar, las primeras 
 cuarenta y ocho mensualidades se integrarán con la base mínima de entre todas las 
 existentes en cada momento, y el resto de mensualidades con el 50 por ciento de dicha base 
-mínima.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3577 –
+mínima. 
 En los supuestos en que en alguno de los meses a tener en cuenta para la 
 determinación de la base reguladora, la obligación de cotizar exista solo durante una parte 
 del mismo, procederá la integración señalada en el párrafo anterior, por la parte del mes en 
@@ -2060,7 +1847,7 @@ profesionales, las normas de este capítulo a las peculiaridades y característi
 de dicha contingencia.
 
 ## Ficha `sub_div_043` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:eb1281bb9682 · fuente: - · ingesta: - -->
+<!-- hash:245eb365df35 · fuente: - · ingesta: - -->
 
 Artículo 207.  Jubilación anticipada por causa no imputable al trabajador.
 
@@ -2188,11 +1975,7 @@ adelanta la
 
 jubilación% reducción % reducción % reducción % reducción
 
-48 30,00 28,00 26,00 24,00NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3582 –
+48 30,00 28,00 26,00 24,00 
 
 Periodo cotizado:
 
@@ -2329,7 +2112,7 @@ cotizaciones acreditadas en cada uno de ellos se superpongan, al menos, durante 
 años.
 
 ## Ficha `sub_div_045` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:d1fe7103ade2 · fuente: - · ingesta: - -->
+<!-- hash:b70b4ec9ad1c · fuente: - · ingesta: - -->
 
 Artículo 209.  Base reguladora de la pensión de jubilación.
 1. La base reguladora de la pensión de jubilación será el cociente que resulte de dividir 
@@ -2368,9 +2151,7 @@ Las 24 bases de cotización B i descartadas tomarán valor 0 en la fórmula.
 Siendo i = 1, 2,…348.
 2. Sin perjuicio de lo establecido en el artículo 161.2, para la determinación de la base 
 reguladora de la pensión de jubilación no se podrán computar los incrementos de las bases 
-de cotización producidos en los dos últimos años, que sean consecuencia de aumentos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3585 –
+de cotización producidos en los dos últimos años, que sean consecuencia de aumentos 
 salariales superiores al incremento medio interanual experimentado en el convenio colectivo 
 aplicable o, en su defecto, en el correspondiente sector.
 3. Se exceptúan de la norma general establecida en el apartado anterior los incrementos 
@@ -2435,7 +2216,7 @@ Para el cómputo de los períodos de cotización se tomarán períodos completos
 se equipare a un período la fracción del mismo.
 
 ## Ficha `sub_div_047` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:fd346f0c419b · fuente: - · ingesta: - -->
+<!-- hash:56a41f6845f7 · fuente: - · ingesta: - -->
 
 Artículo 210.  Cuantía de la pensión.
 
@@ -2503,11 +2284,7 @@ de su importe y el de la pensión o pensiones que tuviera reconocidas el interes
 
 cómputo anual, pueda superar la cuantía del tope máximo de la base de cotización vigente
 
-en cada momento, también en cómputo anual.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3586 –
+en cada momento, también en cómputo anual. 
 
 b) Una cantidad a tanto alzado, cuya cuantía vendrá determinada en función de los
 
@@ -2593,11 +2370,7 @@ pensión en un 0,50 por ciento por cada trimestre o fracción de trimestre de an
 
 sistema de cálculo se extenderá a los supuestos contemplados en el apartado 3 del
 
-artículo 208.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3587 –
+artículo 208. 
 
 5. El coeficiente del 0,50 por ciento a que se refiere el apartado anterior y lo previsto en
 
@@ -2608,13 +2381,11 @@ previsiones de los artículos 206 y 206 bis, en relación con los grupos o activ
 profesionales cuyos trabajos sean de naturaleza excepcionalmente penosa, tóxica, peligrosa
 
 ## Ficha `sub_div_048` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:f3bfa33aefca · fuente: - · ingesta: - -->
+<!-- hash:8a4aecfd98c4 · fuente: - · ingesta: - -->
 
 Artículo 208.  Jubilación anticipada por voluntad del interesado.
 1. El acceso a la jubilación anticipada por voluntad del interesado exigirá los siguientes 
-requisitos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3583 –
+requisitos: 
 a) Tener cumplida una edad que sea inferior en dos años, como máximo, a la edad que 
 en cada caso resulte de aplicación según lo establecido en el artículo 205.1.a), sin que a 
 estos efectos resulten de aplicación los coeficientes reductores a que se refieren los artículos 
@@ -2682,9 +2453,7 @@ Para el cómputo de los períodos de cotización se tomarán períodos completos
 se equipare a un período la fracción del mismo.
 3. Cuando en el momento de acogerse a esta modalidad de jubilación el trabajador esté 
 percibiendo el subsidio por desempleo del artículo 274, y lo haya hecho durante al menos 
-tres meses, serán de aplicación los coeficientes reductores previstos para la jubilación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3584 –
+tres meses, serán de aplicación los coeficientes reductores previstos para la jubilación 
 anticipada por causas no imputables al trabajador, sin perjuicio del cumplimiento de los 
 requisitos del apartado 1 de este precepto.
 
@@ -2732,7 +2501,7 @@ generarán nuevos derechos sobre las prestaciones de la Seguridad Social.
 o insalubre, o con las personas con discapacidad.
 
 ## Ficha `sub_div_051` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:087dfcc1e8f9 · fuente: - · ingesta: - -->
+<!-- hash:17c21ce50845 · fuente: - · ingesta: - -->
 
 Artículo 225.  Compatibilidad de la pensión y prestación de orfandad.
 1. Sin perjuicio de lo previsto en el apartado 2 del artículo anterior, la pensión o 
@@ -2742,9 +2511,7 @@ viudedad que aquel perciba.
 Será de aplicación a las pensiones de orfandad lo previsto, respecto de las pensiones de 
 viudedad, en el segundo párrafo del artículo 223.1, salvo que el fallecimiento se hubiera 
 producido como consecuencia de violencia contra la mujer, en los términos en que se defina 
-por la ley o por los instrumentos internacionales ratificados por España, en cuyo caso será NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3595 –
+por la ley o por los instrumentos internacionales ratificados por España, en cuyo caso será 
 compatible con el reconocimiento de otra pensión de orfandad en cualquiera de los 
 regímenes de Seguridad Social.
 2. Los huérfanos incapacitados para el trabajo con derecho a pensión de orfandad, 
@@ -2799,15 +2566,13 @@ contingencias comunes.
 Para el cálculo de la base reguladora en los supuestos de prestaciones derivadas de 
 contingencias comunes se computará la totalidad de las bases por las que se haya 
 efectuado la cotización durante el periodo establecido reglamentariamente anterior al mes 
-previo al del hecho causante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3596 –
+previo al del hecho causante. 
 La prestación de orfandad se calculará aplicando el porcentaje correspondiente a la base 
 mínima de cotización de entre todas las existentes vigente en el momento del hecho 
 causante.
 
 ## Ficha `sub_div_052` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:8b7dc37459dd · fuente: - · ingesta: - -->
+<!-- hash:3f96e1b823f7 · fuente: - · ingesta: - -->
 
 Artículo 215.  Jubilación parcial.
 1. Los trabajadores que hayan cumplido la edad a que se refiere el artículo 205.1.a) y 
@@ -2864,9 +2629,7 @@ acceda a la jubilación plena en cualquiera de sus modalidades, el empresario es
 obligado a celebrar un nuevo contrato en los mismos términos del extinguido. En caso de 
 incumplimiento por parte del empresario, de las condiciones establecidas en el presente 
 artículo en materia de contrato de relevo, será responsable del reintegro de la pensión que 
-haya percibido el pensionista a tiempo parcial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3590 –
+haya percibido el pensionista a tiempo parcial. 
 f) Sin perjuicio de la reducción de jornada a que se refiere la letra c), durante el período 
 de disfrute de la jubilación parcial, empresa y trabajador cotizarán por la base de cotización 
 que, en su caso, hubiese correspondido de seguir trabajando este a jornada completa.
@@ -2943,7 +2706,7 @@ cada uno de los pensionistas de orfandad o en favor de familiares no podrá supe
 importe que, en cada momento, le hubiera correspondido por dicho incremento.
 
 ## Ficha `sub_div_054` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:7c286fc36137 · fuente: - · ingesta: - -->
+<!-- hash:d14d022ea81e · fuente: - · ingesta: - -->
 
 Artículo 229.  Límite de las cuantías de las pensiones.
 1. La suma de las cuantías de las pensiones por muerte y supervivencia no podrá 
@@ -2995,9 +2758,7 @@ que el sujeto investigado es responsable de un delito doloso de homicidio, así 
 tramitación del proceso penal y de los diferentes recursos.
 En el acuerdo de inicio del procedimiento de revisión del reconocimiento de la prestación 
 a que se refiere este artículo se acordará, si no se hubiera producido antes, la suspensión 
-cautelar de su percibo hasta la resolución firme que ponga fin a dicho procedimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3597 –
+cautelar de su percibo hasta la resolución firme que ponga fin a dicho procedimiento.
 
 ## Ficha `sub_div_055` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
 <!-- hash:4e504a132c79 · fuente: - · ingesta: - -->
@@ -3028,81 +2789,24 @@ artículo 221, sin perjuicio de las excepciones establecidas reglamentariamente.
 viudedad.
 
 ## Ficha `sub_div_056` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:f8ec380bf02e · fuente: - · ingesta: - -->
+<!-- hash:7457715956f0 · fuente: - · ingesta: - -->
 
-Artículo 224.  Pensión de orfandad y prestación de orfandad.
-1. Tendrán derecho a la pensión de orfandad, en régimen de igualdad, cada uno de los 
-hijos e hijas del causante o de la causante fallecida, cualquiera que sea la naturaleza de su 
-filiación, siempre que, en el momento de la muerte, sean menores de veintiún años o estén 
-incapacitados para el trabajo y que el causante se encontrase en alta o situación asimilada a 
-la de alta, o fuera pensionista en los términos del artículo 217.1.c).
-Será de aplicación, asimismo, a las pensiones de orfandad lo previsto en el segundo 
-párrafo del artículo 219.1.
-Tendrán derecho a la prestación de orfandad, en régimen de igualdad, cada uno de los 
-hijos e hijas de la causante fallecida, cualquiera que sea la naturaleza de su filiación, cuando 
-el fallecimiento se hubiera producido por violencia contra la mujer, en los términos en que se 
-defina por la ley o por los instrumentos internacionales ratificados por España, y en todo 
-caso cuando se deba a la comisión contra la mujer de alguno de los supuestos de violencias 
-sexuales determinados por la Ley Orgánica de garantía integral de la libertad sexual, 
-siempre que los hijos e hijas se hallen en circunstancias equiparables a una orfandad 
-absoluta y no reúnan los requisitos necesarios para causar una pensión de orfandad. La 
-cuantía de esta prestación será el 70 por ciento de su base reguladora, siempre que los 
-rendimientos de la unidad familiar de convivencia, incluidas las personas huérfanas, dividido 
-por el número de miembros que la componen, no superen en cómputo anual el 75 por ciento 
-del Salario Mínimo Interprofesional vigente en cada momento, excluida la parte proporcional 
-de las pagas extraordinarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3594 –
-En el supuesto de que hubiera más de una persona beneficiaria de esta prestación, el 
-importe conjunto de las mismas podrá situarse en el 118 por ciento de la base reguladora, y 
-nunca será inferior al mínimo equivalente a la pensión de viudedad con cargas familiares.
-2. El derecho a la pensión de orfandad y al incremento previsto reglamentariamente para 
-los casos de orfandad absoluta y, en su caso, a la prestación de orfandad, se suspenderá en 
-el supuesto de adopción de los hijos e hijas de la causante fallecida como consecuencia de 
-violencia sobre la mujer, cuando los rendimientos de la unidad de convivencia en que se 
-integran, divididos por el número de miembros que la componen, incluidas las personas 
-huérfanas adoptadas, superen en cómputo anual el 75 por ciento del Salario Mínimo 
-Interprofesional vigente en cada momento, excluida la parte proporcional de las pagas 
-extraordinarias.
-Asimismo, cuando la muerte por violencia contra la mujer de la causante de la pensión o 
-prestación de orfandad hubiera sido producida por un agresor distinto del progenitor de los 
-hijos e hijas de la causante, se reconocerá el derecho a la pensión de orfandad con el 
-incremento que correspondiese o, en su caso, la prestación de orfandad, cuando los 
-rendimientos de la unidad de convivencia en que se integran no superen el mismo 
-porcentaje establecido en el párrafo anterior. En otro caso, se suspenderá el derecho a su 
-percibo.
-En los supuestos anteriores, la suspensión tendrá efectos desde el día siguiente a aquél 
-en que concurra la causa de la suspensión.
-El derecho a la pensión o a la prestación se recuperará cuando los ingresos de la unidad 
-de convivencia no superen los límites señalados anteriormente. La recuperación tendrá 
-efectos desde el día siguiente a aquél en que se modifique la cuantía de los ingresos 
-percibidos, siempre que se solicite dentro de los tres meses siguientes a la indicada fecha. 
-En caso contrario, la pensión o prestación recuperada tendrá una retroactividad máxima de 
-tres meses, a contar desde la solicitud.
-En los casos en que se haya mantenido el percibo de la pensión o de la prestación de 
-orfandad, aunque se haya constituido la adopción, la nueva pensión o prestación de 
-orfandad que pudiese generarse como consecuencia del fallecimiento de una de las 
-personas adoptantes, será incompatible con la pensión o prestación de orfandad que se 
-venía percibiendo, debiendo optar por una de ellas.
-A los efectos previstos en este artículo, se presumirá la orfandad absoluta cuando se 
-hubiera producido abandono de la responsabilidad familiar del progenitor supérstite y se 
-hubiera otorgado el acogimiento o tutela de la persona huérfana por violencia contra la mujer 
-a favor de terceros o familiares, así como en otros supuestos determinados 
-reglamentariamente.
-3. Podrá ser beneficiario de la pensión de orfandad o de la prestación de orfandad, 
-siempre que en la fecha del fallecimiento del causante fuera menor de veinticinco años, el 
-hijo del causante que no efectúe un trabajo lucrativo por cuenta ajena o propia, o cuando 
-realizándolo, los ingresos que obtenga resulten inferiores, en cómputo anual, a la cuantía 
-vigente para el salario mínimo interprofesional, también en cómputo anual.
-Si el huérfano estuviera cursando estudios y cumpliera los veinticinco años durante el 
-transcurso del curso escolar, la percepción de la pensión y la prestación de orfandad se 
-mantendrá hasta el día primero del mes inmediatamente posterior al de inicio del siguiente al 
-curso académico.
-4. La pensión de orfandad y la prestación de orfandad se abonará a quien tenga a su 
-cargo a los beneficiarios según determinación reglamentaria.
+Artículo 224. Pensión de orfandad y prestación de orfandad.
+1. Tendrán derecho a la pensión de orfandad, en régimen de igualdad, cada uno de los hijos e hijas del causante o de la causante fallecida, cualquiera que sea la naturaleza de su filiación, siempre que, en el momento de la muerte, sean menores de veintiún años o estén incapacitados para el trabajo y que el causante se encontrase en alta o situación asimilada a la de alta, o fuera pensionista en los términos del artículo 217.1.c).
+Será de aplicación, asimismo, a las pensiones de orfandad lo previsto en el segundo párrafo del artículo 219.1.
+Tendrán derecho a la prestación de orfandad, en régimen de igualdad, cada uno de los hijos e hijas de la causante fallecida, cualquiera que sea la naturaleza de su filiación, siempre que cumplan los requisitos de edad a que se refiere el primer párrafo, cuando el fallecimiento se hubiera producido por violencia contra la mujer, en los términos en que se defina por la ley o por los instrumentos internacionales ratificados por España, y en todo caso cuando se deba a la comisión contra la mujer de alguno de los supuestos de violencias sexuales determinados por la Ley Orgánica de garantía integral de la libertad sexual y no reúnan los requisitos necesarios para causar una pensión de orfandad.
+El importe de esta prestación será el equivalente al doble del salario mínimo interprofesional mensual vigente en cada momento.
+En el supuesto de que hubiera más de una persona beneficiaria de esta prestación, el importe conjunto de las mismas no podrá superar el importe de dicha cuantía.
+En todo caso, cuando el fallecimiento se hubiera producido por violencia contra la mujer, en los términos descritos en este artículo, el importe mínimo mensual de la pensión de orfandad será el equivalente al doble del salario mínimo interprofesional mensual vigente en cada momento. En el supuesto de que hubiera más de una persona beneficiaria de esta pensión, el importe conjunto de las mismas no podrá superar el importe de dicha cuantía.
+Las diferencias existentes entre las cuantías de las pensiones que hubieran correspondido y las que realmente se abonen serán financiadas mediante una transferencia del Estado al presupuesto de la Seguridad Social.
+2. Cuando el fallecimiento se hubiera producido por violencia contra la mujer, en los términos descritos en este artículo, el derecho a la pensión de orfandad y, en su caso, a la prestación de orfandad, no se extinguirá en el supuesto de adopción de los hijos e hijas de la causante fallecida como consecuencia de violencia sobre la mujer.
+La nueva pensión o prestación de orfandad que pudiese generarse como consecuencia del fallecimiento de una de las personas adoptantes será incompatible con la pensión o prestación de orfandad que se venía percibiendo, debiendo optar por una de ellas.
+3. Podrá ser beneficiario de la pensión de orfandad o de la prestación de orfandad, siempre que en la fecha del fallecimiento del causante fuera menor de veinticinco años, el hijo del causante que no efectúe un trabajo lucrativo por cuenta ajena o propia, o cuando realizándolo, los ingresos que obtenga resulten inferiores, en cómputo anual, a la cuantía vigente para el salario mínimo interprofesional, también en cómputo anual.
+Si el huérfano estuviera cursando estudios y cumpliera los veinticinco años durante el transcurso del curso escolar, la percepción de la pensión y la prestación de orfandad se mantendrá hasta el día primero del mes inmediatamente posterior al de inicio del siguiente al curso académico.
+4. La pensión de orfandad y la prestación de orfandad se abonará a quien tenga a su cargo a los beneficiarios según determinación reglamentaria.
 
 ## Ficha `sub_div_057` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:80401acd4ac6 · fuente: - · ingesta: - -->
+<!-- hash:62280b4c371e · fuente: - · ingesta: - -->
 
 Artículo 233.  Incremento de las pensiones de orfandad y en favor de familiares, en 
 determinados supuestos.
@@ -3111,9 +2815,7 @@ por la comisión de un delito doloso de homicidio en cualquiera de sus formas no
 adquirir la condición de beneficiario de la pensión de viudedad, o la hubiese perdido, los hijos 
 del mismo que sean titulares de la pensión de orfandad causada por la víctima del delito 
 tendrán derecho al incremento previsto reglamentariamente para los casos de orfandad 
-absoluta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3598 –
+absoluta. 
 Los titulares de la pensión en favor de familiares podrán, en esos mismos supuestos, ser 
 beneficiarios del incremento previsto reglamentariamente, siempre y cuando no haya otras 
 personas con derecho a pensión de muerte y supervivencia causada por la víctima.
@@ -3163,9 +2865,7 @@ institución tutelar del menor o, en su caso, curatelar de la persona mayor de e
 debe abonarse la pensión de orfandad. Adoptadas dichas medidas con motivo de dicha 
 situación procesal, la entidad gestora, cuando así proceda, comunicará también al Ministerio 
 Fiscal la resolución por la que se ponga fin al proceso y la firmeza o no de la resolución 
-judicial en que se acuerde.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3599 –
+judicial en que se acuerde. 
 CAPÍTULO XV
 Protección a la familia
 
@@ -3178,7 +2878,7 @@ funcionaria en el momento del parto, se hubiera cotizado durante la totalidad de
 semanas o durante el tiempo que corresponda si el parto fuese múltiple.
 
 ## Ficha `sub_div_058` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:0ab17bc9efd4 · fuente: - · ingesta: - -->
+<!-- hash:bd75971efb7c · fuente: - · ingesta: - -->
 
 Artículo 247.  Cómputo de los periodos de cotización.
 1. Para los trabajadores a tiempo parcial, a efectos de acreditar los períodos de 
@@ -3199,58 +2899,22 @@ cuidado de menor, a efectos de acreditar los períodos de cotización necesarios
 en cuenta los distintos períodos durante los cuales el trabajador haya estado en situación de 
 alta con un contrato fijo-discontinuo.
 
-Artículo 248.  Cuantía de las prestaciones económicas.
-1. En la determinación de la base reguladora de las prestaciones económicas se tendrán 
-en cuenta las siguientes reglas:
-a) La base reguladora de las prestaciones de jubilación e incapacidad permanente se 
-calculará conforme a la regla general.
-b) La base reguladora diaria de la prestación por nacimiento y cuidado de menor será el 
-resultado de dividir entre trescientos sesenta y cinco la suma de las bases de cotización NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3603 –
-acreditadas en la empresa en los doce meses naturales inmediatamente anteriores al mes 
-previo al del hecho causante.
-Si las bases de cotización acreditadas en la empresa con anterioridad al mes previo al 
-del hecho causante se refieren a un período inferior a doce meses, la base reguladora diaria 
-será el resultado de dividir la suma de las bases cotizadas acreditadas entre el número de 
-días naturales a que esas cotizaciones correspondan.
-En los supuestos en que la persona haya ingresado en la empresa en el mes anterior al 
-del hecho causante o en el mismo mes de éste, para el cálculo de la base reguladora se 
-tendrán en cuenta las reglas establecidas, respectivamente, en los párrafos primero y 
-segundo del artículo 179.2.
-No obstante, la prestación por nacimiento y cuidado de menor podrá reconocerse 
-mediante resolución provisional conforme a lo previsto en el artículo 179.3.
-c) La base reguladora diaria de la prestación por incapacidad temporal será el resultado 
-de dividir la suma de las bases de cotización a tiempo parcial acreditadas desde la última 
-alta, con un máximo de tres meses inmediatamente anteriores al mes previo al del hecho 
-causante, entre el número de días naturales comprendidos en el período.
-Para las personas con contrato fijo-discontinuo la base reguladora diaria de la prestación 
-por incapacidad temporal será el resultado de dividir la suma de las bases de cotización 
-acreditadas desde su alta en el correspondiente régimen a consecuencia del inicio de la 
-prestación de servicios motivado por el último llamamiento, con un máximo de tres meses 
-inmediatamente anteriores al mes previo al del hecho causante, entre el número de días 
-naturales comprendidos en el período.
-La prestación económica se abonará durante todos los días naturales en que la persona 
-beneficiaria se encuentre en la situación de incapacidad temporal.
-2. Cuando proceda la integración de períodos durante los que no haya habido obligación 
-de cotizar, ésta se llevará a cabo con la base mínima de cotización de entre las aplicables en 
-cada momento, correspondiente al número de horas contratadas en último término.
-3. Para determinar el porcentaje aplicable a la base reguladora de las pensiones de 
-jubilación y de incapacidad permanente derivada de enfermedad común, se tendrán en 
-cuenta los distintos períodos durante los cuales el trabajador haya permanecido en alta con 
-un contrato a tiempo parcial, cualquiera que sea la duración de la jornada realizada en cada 
-uno de ellos.
-En el caso de los trabajadores fijos discontinuos, todo el período durante el cual el 
-trabajador haya estado en situación de alta con un contrato fijo-discontinuo se multiplicará 
-por un coeficiente de 1,5, sin que el número total de días cotizados anualmente pueda 
-superar el número de días naturales de cada año.
-4. A los trabajadores que, conforme a lo previsto en el artículo 210.2, prolonguen su 
-actividad con un contrato a tiempo parcial o fijo discontinuo se les reconocerá el 
-complemento económico de la pensión de jubilación previsto en dicho artículo.
-En el caso de los trabajadores a tiempo parcial, para alcanzar cada año completo 
-cotizado se tendrán en cuenta los periodos de cotización establecidos en el artículo 247.1. 
-En el caso de los trabajadores fijos discontinuos, se tendrán en cuenta los periodos de 
-cotización aplicando lo previsto en el artículo 247.2.
+Artículo 248. Cuantía de las prestaciones económicas.
+1. En la determinación de la base reguladora de las prestaciones económicas se tendrán en cuenta las siguientes reglas:
+a) La base reguladora de las prestaciones de jubilación e incapacidad permanente se calculará conforme a la regla general.
+b) La base reguladora diaria de la prestación por nacimiento y cuidado de menor será el resultado de dividir entre trescientos sesenta y cinco la suma de las bases de cotización acreditadas en la empresa en los doce meses naturales inmediatamente anteriores al mes previo al del hecho causante.
+Si las bases de cotización acreditadas en la empresa con anterioridad al mes previo al del hecho causante se refieren a un período inferior a doce meses, la base reguladora diaria será el resultado de dividir la suma de las bases cotizadas acreditadas entre el número de días naturales a que esas cotizaciones correspondan.
+En los supuestos en que la persona haya ingresado en la empresa en el mes anterior al del hecho causante o en el mismo mes de éste, para el cálculo de la base reguladora se tendrán en cuenta las reglas establecidas, respectivamente, en los párrafos primero y segundo del artículo 179.2.
+No obstante, la prestación por nacimiento y cuidado de menor podrá reconocerse mediante resolución provisional conforme a lo previsto en el artículo 179.3.
+c) La base reguladora diaria de la prestación por incapacidad temporal será el resultado de dividir la suma de las bases de cotización a tiempo parcial acreditadas desde la última alta, con un máximo de tres meses inmediatamente anteriores al mes previo al del hecho causante, entre el número de días naturales comprendidos en el período.
+Para las personas con contrato fijo-discontinuo la base reguladora diaria de la prestación por incapacidad temporal será el resultado de dividir la suma de las bases de cotización acreditadas desde su alta en el correspondiente régimen a consecuencia del inicio de la prestación de servicios motivado por el último llamamiento, con un máximo de tres meses inmediatamente anteriores al mes previo al del hecho causante, entre el número de días naturales comprendidos en el período.
+La prestación económica se abonará durante todos los días naturales en que la persona beneficiaria se encuentre en la situación de incapacidad temporal.
+2. Cuando proceda la integración de períodos durante los que no haya habido obligación de cotizar, ésta se llevará a cabo con la base mínima de cotización de entre las aplicables en cada momento, correspondiente al número de horas contratadas en último término.
+3. Para determinar el porcentaje aplicable a la base reguladora de las pensiones de jubilación y de incapacidad permanente derivada de enfermedad común, se tendrán en cuenta los distintos períodos durante los cuales el trabajador haya permanecido en alta con un contrato a tiempo parcial, cualquiera que sea la duración de la jornada realizada en cada uno de ellos.
+En el caso de los trabajadores fijos discontinuos, todo el período durante el cual el trabajador haya estado en situación de alta con un contrato fijo-discontinuo se multiplicará por un coeficiente de 1,5, sin que el número total de días cotizados anualmente pueda superar el número de días naturales de cada año.
+4. A los trabajadores que, conforme a lo previsto en el artículo 210.2, prolonguen su actividad con un contrato a tiempo parcial o fijo discontinuo se les reconocerá el complemento económico de la pensión de jubilación previsto en dicho artículo.
+En el caso de los trabajadores a tiempo parcial, para alcanzar cada año completo cotizado se tendrán en cuenta los periodos de cotización establecidos en el artículo 247.1. En el caso de los trabajadores fijos discontinuos, se tendrán en cuenta los periodos de cotización aplicando lo previsto en el artículo 247.2.
+
 Sección 2.ª Trabajadores contratados para la formación y el aprendizaje.
 
 Artículo 249.  Acción protectora y cotización.
@@ -3261,12 +2925,10 @@ Respecto a la protección por desempleo, resultará de aplicación lo establecid
 título III con las especialidades previstas en el artículo 290.
 2. Los contratos suscritos conforme a lo dispuesto en el apartado anterior de este 
 artículo estarán exentos de la cotización por formación profesional.
-Sección 3.ªNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3604 –
+Sección 3.ª
 
 ## Ficha `sub_div_059` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:e916de30b71a · fuente: - · ingesta: - -->
+<!-- hash:48e9cc55a054 · fuente: - · ingesta: - -->
 
 Artículo 236.  Beneficios por cuidado de hijos o menores.
 1. Sin perjuicio de lo dispuesto en el artículo anterior, se computará como periodo 
@@ -3311,9 +2973,7 @@ Las cotizaciones realizadas durante los períodos en que se reduce la jornada en
 último párrafo del apartado 4, así como en el tercer párrafo del apartado 6 del artículo 37 del 
 texto refundido de la Ley del Estatuto de los Trabajadores, se computarán incrementadas 
 hasta el 100 por cien de la cuantía que hubiera correspondido si se hubiera mantenido sin 
-dicha reducción la jornada de trabajo, a efectos de las prestaciones por jubilación, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3600 –
+dicha reducción la jornada de trabajo, a efectos de las prestaciones por jubilación, 
 incapacidad permanente, muerte y supervivencia, nacimiento y cuidado de menor, riesgo 
 durante el embarazo, riesgo durante la lactancia natural e incapacidad temporal.
 4. Cuando las situaciones de excedencia señaladas en los apartados 1 y 2 hubieran 
@@ -3356,7 +3016,7 @@ que les sean propios gozarán del trato fiscal y de las demás exenciones conced
 términos que las normas aplicables establezcan.
 
 ## Ficha `sub_div_060` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:6267a31f1d03 · fuente: - · ingesta: - -->
+<!-- hash:c65f70cb08f3 · fuente: - · ingesta: - -->
 
 Artículo 249 ter.  Inactividad de artistas en espectáculos públicos incluidos en el Régimen
 
@@ -3434,11 +3094,7 @@ a) El propio trabajador será el sujeto responsable del cumplimiento de la oblig
 
 cotizar y del ingreso de las cuotas correspondientes.
 
-b) La cotización tendrá carácter mensual.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3605 –
+b) La cotización tendrá carácter mensual. 
 
 c) La base de cotización aplicable será la base mínima vigente en cada momento, por
 
@@ -3502,42 +3158,21 @@ El pago de dicha prestación será asumido mediante la modalidad de pago directo
 
 Instituto Nacional de la Seguridad Social.
 
-Artículo 249 quater.  Compatibilidad de la pensión de jubilación con la actividad artística.
-
-1. El percibo del 100 por ciento del importe de la pensión de jubilación contributiva será
-
-compatible con la actividad artística en los términos del presente artículo:
-
-a) Con el trabajo por cuenta ajena y por cuenta propia de las personas que desarrollen
-
-una actividad artística
-
-A estos efectos, se entiende por actividad artística, la realizada por las personas que
-
-desarrollan actividades artísticas, sean dramáticas, de doblaje, coreográfica, de variedades,
-
-musicales, canto, baile, de figuración, de especialistas, de dirección artística, de cine, de
-
-orquesta, de adaptación musical, de escena, de realización, de coreografía, de obra
-
-audiovisual, artista de circo, artista de marionetas, magia, guionistas, y, en todo caso, la
-
-desarrollada por cualquier persona cuya actividad sea reconocida como artista intérprete o
-
-ejecutante del título I del libro segundo del texto refundido de la Ley de Propiedad Intelectual,
-
-aprobado por del Real Decreto Legislativo 1/1996, de 12 de abril, regularizando, aclarando y
-
-armonizando las disposiciones legales vigentes sobre la materia, o como artista, artista
-
-intérprete o ejecutante por los convenios colectivos que sean de aplicación en las artes
-
-escénicas, la actividad audiovisual y la musical, conforme al artículo 1. 2, párrafo 2.º del RD
-
-1435/1985, de 1 de agosto, por el que se regula la relación laboral especial de las personas
+Artículo 249 quater. Compatibilidad de la pensión de jubilación con la actividad artística.
+1. El percibo del 100 por ciento del importe de la pensión de jubilación contributiva será compatible con la actividad artística en los términos del presente artículo:
+a) Con el trabajo por cuenta ajena y por cuenta propia de las personas que desarrollen una actividad artística
+A estos efectos, se entiende por actividad artística, la realizada por las personas que desarrollan actividades artísticas, sean dramáticas, de doblaje, coreográfica, de variedades, musicales, canto, baile, de figuración, de especialistas, de dirección artística, de cine, de orquesta, de adaptación musical, de escena, de realización, de coreografía, de obra audiovisual, artista de circo, artista de marionetas, magia, guionistas, y, en todo caso, la desarrollada por cualquier persona cuya actividad sea reconocida como artista intérprete o ejecutante del título I del libro segundo del texto refundido de la Ley de Propiedad Intelectual, aprobado por del Real Decreto Legislativo 1/1996, de 12 de abril, regularizando, aclarando y armonizando las disposiciones legales vigentes sobre la materia, o como artista, artista intérprete o ejecutante por los convenios colectivos que sean de aplicación en las artes escénicas, la actividad audiovisual y la musical, conforme al artículo 1. 2, párrafo 2.º del RD 1435/1985, de 1 de agosto, por el que se regula la relación laboral especial de las personas artistas que desarrollan su actividad en las artes escénicas, audiovisuales y musicales, así como de las personas que realizan actividades técnicas o auxiliares necesarias para el desarrollo de dicha actividad.
+b) Con el trabajo por cuenta ajena y la actividad por cuenta propia desempeñada por autores de obras literarias, artísticas o científicas, tal como se definen en el capítulo I del título II del libro primero de la Ley de Propiedad Intelectual, aprobado por del Real Decreto Legislativo 1/1996, de 12 de abril, se perciban o no derechos de propiedad intelectual por dicha actividad, incluidos los generados por su transmisión a terceros y con independencia de que por la misma actividad perciban otras remuneraciones conexas.
+2. El importe de la pensión de jubilación contributiva compatible con la actividad artística incluye el complemento para pensiones inferiores a la mínima y el complemento por maternidad o reducción de la brecha de género.
+3. El beneficiario de la situación de compatibilidad tendrá la consideración de pensionista a todos los efectos.
+4. No podrá acogerse a esta modalidad de compatibilidad el beneficiario de una pensión contributiva de jubilación de la Seguridad Social que, además de desarrollar la actividad artística, realice cualquier otro trabajo por cuenta ajena o por cuenta propia diferente a la indicada actividad que dé lugar a su inclusión en el campo de aplicación del Régimen General o de alguno de los regímenes especiales de la Seguridad Social.
+De igual forma, se excluye del ámbito de este artículo cualquier modalidad de jubilación anticipada en tanto su titular no cumpla la edad ordinaria de jubilación que le corresponda de acuerdo con el artículo 205.1.a).
+5. Como alternativa al régimen de compatibilidad previsto en este artículo, el beneficiario de una pensión contributiva de jubilación de la Seguridad Social en que concurran las circunstancias previstas en los apartados anteriores podrá optar por la aplicación del régimen jurídico previsto para cualesquiera otras modalidades de compatibilidad entre pensión y trabajo, establecidas legal o reglamentariamente, cuando reúna los requisitos para ello.
+De igual forma, el pensionista de jubilación en quien concurran las circunstancias previstas en este artículo también podrá optar por la suspensión del percibo de su pensión. En tal caso, el alta y la cotización a la Seguridad Social se realizará conforme a las normas que rijan en el régimen de Seguridad Social que corresponda en función de su actividad.
+6. La prestación de incapacidad temporal causada durante la compatibilidad prevista en el presente artículo se extinguirá en la fecha en la que se cause baja en el régimen correspondiente de la Seguridad Social.
 
 ## Ficha `sub_div_061` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:e1170fc6819a · fuente: - · ingesta: - -->
+<!-- hash:5c7dab893610 · fuente: - · ingesta: - -->
 
 Artículo 253.  Reglas de inclusión.
 
@@ -3595,11 +3230,7 @@ mismo día para distintos empresarios.
 
 A efectos del cumplimiento del requisito establecido en el apartado 2, se asimilarán a
 
-jornadas reales los días en que los trabajadores se encuentren en las situaciones de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3608 –
+jornadas reales los días en que los trabajadores se encuentren en las situaciones de 
 
 incapacidad temporal derivada de contingencias profesionales, maternidad, paternidad,
 
@@ -3709,11 +3340,7 @@ En el supuesto de que el trabajador provenga de una situación de alta por otra 
 
 o de una situación asimilada a la de alta y solicite su reincorporación dentro de los tres
 
-meses antes señalados, podrá optar porque sus efectos tengan lugar bien desde la fecha de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3609 –
+meses antes señalados, podrá optar porque sus efectos tengan lugar bien desde la fecha de 
 
 efectos de la baja por esa otra actividad o de la extinción de dicha situación asimilada o bien
 
@@ -3728,7 +3355,7 @@ siguiente al del cumplimiento de dicho requisito.
 3.º Cuando la exclusión se hubiera producido de oficio por falta de ingreso de la
 
 ## Ficha `sub_div_062` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:42a94a7693b1 · fuente: - · ingesta: - -->
+<!-- hash:104fe75c1269 · fuente: - · ingesta: - -->
 
 Artículo 254.  Afiliación, altas, bajas y variaciones de datos.
 La afiliación y las altas, bajas y variaciones de datos de los trabajadores agrarios por 
@@ -3773,9 +3400,7 @@ efectuará con arreglo a la base de cotización por contingencias profesionales.
 Los tipos de cotización aplicables para la cotización por estos conceptos serán los 
 siguientes:
 1.º Para la contingencia de desempleo, los fijados en cada ejercicio por la 
-correspondiente Ley de Presupuestos Generales del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3610 –
+correspondiente Ley de Presupuestos Generales del Estado. 
 2.º Para la cotización al Fondo de Garantía Salarial, el 0,10 por ciento, a cargo exclusivo 
 del empresario.
 3.º Para la cotización por formación profesional, el 0,18 por ciento, siendo el 0,15 por 
@@ -3815,7 +3440,7 @@ empresarial a la cuota por contingencias comunes que para los contratos de traba
 temporales cuya duración efectiva sea inferior a siete días se prevé en el artículo 151.
 
 ## Ficha `sub_div_063` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:887647d61aad · fuente: - · ingesta: - -->
+<!-- hash:22b504c4b0ad · fuente: - · ingesta: - -->
 
 Artículo 270.  Cuantía de la prestación por desempleo.
 1. La base reguladora de la prestación por desempleo será el promedio de la base por la 
@@ -3857,9 +3482,7 @@ de efectos múltiples en función de las horas trabajadas en ambos trabajos.
 los apartados anteriores, en proporción a la reducción de la jornada de trabajo.
 6. En los supuestos de reducción de jornada previstos en los apartados 5, 6 y 8 del 
 artículo 37 del texto refundido de la Ley del Estatuto de los Trabajadores, para el cálculo de 
-la base reguladora, las bases de cotización se computarán incrementadas hasta el 100 por NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3620 –
+la base reguladora, las bases de cotización se computarán incrementadas hasta el 100 por 
 ciento de la cuantía que hubiera correspondido si se hubiera mantenido, sin reducción, el 
 trabajo a tiempo completo o parcial.
 Si la situación legal de desempleo se produce estando el trabajador en las situaciones de 
@@ -3868,7 +3491,7 @@ anteriores se determinarán teniendo en cuenta el indicador público de rentas d
 múltiples en función de las horas trabajadas antes de la reducción de la jornada.
 
 ## Ficha `sub_div_064` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:42f86d14e3a0 · fuente: - · ingesta: - -->
+<!-- hash:c3dec41482d2 · fuente: - · ingesta: - -->
 
 artículo 51.4 del texto refundido de la Ley del Estatuto de los Trabajadores para los despidos
 
@@ -3902,11 +3525,7 @@ artículo cuando se refieren, respectivamente, a los supuestos de los artículos
 
 45.1.n) del texto refundido de la Ley del Estatuto de los Trabajadores, se acreditará por
 
-comunicación escrita del empresario sobre la extinción o suspensión temporal de la relación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3617 –
+comunicación escrita del empresario sobre la extinción o suspensión temporal de la relación 
 
 laboral, junto con la orden de protección a favor de la víctima o, en su defecto, junto con
 
@@ -3929,7 +3548,7 @@ situación de excedencia forzosa, ni en ninguna otra que le permita el reingreso
 de trabajo.
 
 ## Ficha `sub_div_065` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:176c312c636b · fuente: - · ingesta: - -->
+<!-- hash:f73ede4a97b3 · fuente: - · ingesta: - -->
 
 Artículo 268.  Solicitud, nacimiento y conservación del derecho a las prestaciones.
 1. Las personas que cumplan los requisitos establecidos en el artículo 266 deberán 
@@ -3974,9 +3593,7 @@ Ley reguladora de la jurisdicción social, las cantidades percibidas por este en
 prestaciones por desempleo se considerarán indebidas por causa no imputable al trabajador.
 En tal caso, la entidad gestora cesará en el abono de las prestaciones por desempleo y 
 reclamará a la Tesorería General de la Seguridad Social las cotizaciones efectuadas durante 
-la percepción de las prestaciones. El empresario deberá ingresar a la entidad gestora las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3618 –
+la percepción de las prestaciones. El empresario deberá ingresar a la entidad gestora las 
 cantidades percibidas por el trabajador, deduciéndolas de los salarios dejados de percibir 
 que hubieran correspondido, con el límite de la suma de tales salarios.
 A efectos de lo dispuesto en los párrafos anteriores, se aplicará lo establecido en el 
@@ -3998,14 +3615,12 @@ extinción inicial, cotizando por ese período, que se considerará como de ocup
 a todos los efectos.
 
 ## Ficha `sub_div_066` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:13921b6d177c · fuente: - · ingesta: - -->
+<!-- hash:2d953d2146ea · fuente: - · ingesta: - -->
 
 Artículo 272.  Extinción del derecho.
 El derecho a la percepción de la prestación por desempleo se extinguirá en los casos 
 siguientes:
-a) Agotamiento del plazo de duración de la prestación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3622 –
+a) Agotamiento del plazo de duración de la prestación. 
 b) Imposición de sanción en los términos previstos en el texto refundido de la Ley sobre 
 Infracciones y Sanciones en el Orden Social, aprobado por el Real Decreto Legislativo 
 5/2000, de 4 de agosto.
@@ -4043,32 +3658,15 @@ enfermedades profesionales, Fondo de Garantía Salarial y formación profesional
 CAPÍTULO III
 Nivel asistencial
 
-Artículo 274.  Beneficiarios del subsidio por desempleo.
-1. Serán beneficiarios del subsidio los desempleados que, cumpliendo los requisitos 
-establecidos en el apartado 2, se encuentren en alguna de las siguientes situaciones:
-a) Haber agotado la prestación por desempleo. En caso de ser menor de cuarenta y 
-cinco años sin responsabilidades familiares se exigirá, además, que la prestación por 
-desempleo agotada haya tenido una duración igual o superior a trescientos sesenta días.
-b) Encontrarse en situación legal de desempleo sin tener cubierto el periodo mínimo de 
-cotización para tener derecho a la prestación contributiva, siempre que hayan cotizado al 
-menos noventa días.
-En el caso de que en los seis meses anteriores a la solicitud se acrediten varias 
-situaciones legales de desempleo, a efectos de determinación del período de ocupación 
-cotizada para el reconocimiento de este subsidio, se estará a lo establecido en el artículo 
-269.2.
-Podrán acceder a estos subsidios quienes mantengan uno o varios contratos a tiempo 
-parcial, siempre que la suma de las jornadas trabajadas en dichos contratos sea inferior a 
-una jornada completa y cumplan el resto de los requisitos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3623 –
-2. Además, en la fecha de la solicitud del subsidio se exigirá no tener derecho a la 
-prestación contributiva por desempleo, no encontrase en supuesto de incompatibilidad y 
-carecer de rentas propias, o bien, alternativamente, acreditar responsabilidades familiares.
-3. Serán beneficiarios del subsidio para trabajadores mayores de cincuenta y dos años 
-quienes cumplan los requisitos establecidos en el artículo 280.
-4. En todos los casos, el reconocimiento del derecho al subsidio exigirá la inscripción 
-como demandante de empleo, así como la suscripción del acuerdo de actividad regulado en 
-el artículo 3 de la Ley 3/2023, de 28 de febrero.
+Artículo 274. Beneficiarios del subsidio por desempleo.
+1. Serán beneficiarios del subsidio los desempleados que, cumpliendo los requisitos establecidos en el apartado 2, se encuentren en alguna de las siguientes situaciones:
+a) Haber agotado la prestación por desempleo. En caso de ser menor de cuarenta y cinco años sin responsabilidades familiares se exigirá, además, que la prestación por desempleo agotada haya tenido una duración igual o superior a trescientos sesenta días.
+b) Encontrarse en situación legal de desempleo sin tener cubierto el periodo mínimo de cotización para tener derecho a la prestación contributiva, siempre que hayan cotizado al menos noventa días.
+En el caso de que en los seis meses anteriores a la solicitud se acrediten varias situaciones legales de desempleo, a efectos de determinación del período de ocupación cotizada para el reconocimiento de este subsidio, se estará a lo establecido en el artículo 269.2.
+Podrán acceder a estos subsidios quienes mantengan uno o varios contratos a tiempo parcial, siempre que la suma de las jornadas trabajadas en dichos contratos sea inferior a una jornada completa y cumplan el resto de los requisitos.
+2. Además, en la fecha de la solicitud del subsidio se exigirá no tener derecho a la prestación contributiva por desempleo, no encontrase en supuesto de incompatibilidad y carecer de rentas propias, o bien, alternativamente, acreditar responsabilidades familiares.
+3. Serán beneficiarios del subsidio para trabajadores mayores de cincuenta y dos años quienes cumplan los requisitos establecidos en el artículo 280.
+4. En todos los casos, el reconocimiento del derecho al subsidio exigirá la inscripción como demandante de empleo, así como la suscripción del acuerdo de actividad regulado en el artículo 3 de la Ley 3/2023, de 28 de febrero.
 
 ## Ficha `sub_div_067` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
 <!-- hash:8242ee1b0098 · fuente: - · ingesta: - -->
@@ -4121,502 +3719,105 @@ empleo y la reactivación del acuerdo de actividad a que se refiere el artículo
 suscripción de un nuevo acuerdo.
 
 ## Ficha `sub_div_069` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:959b4526c8b2 · fuente: - · ingesta: - -->
+<!-- hash:a9f836000677 · fuente: - · ingesta: - -->
 
-Artículo 275.  Carencia de rentas y responsabilidades familiares.
-1. Se entenderá cumplido el requisito de carencia de rentas propias en la fecha de la 
-solicitud del alta inicial o de las prórrogas o reanudaciones del subsidio cuando las rentas de 
-cualquier naturaleza de la persona solicitante o beneficiaria durante el mes natural anterior a 
-dichas fechas no superen el 75 por ciento del salario mínimo interprofesional, excluida la 
-parte proporcional de dos pagas extraordinarias.
-2. Se entenderá cumplido el requisito de responsabilidades familiares en la fecha de la 
-solicitud del alta inicial o de las prórrogas o reanudaciones del subsidio cuando la suma de 
-las rentas obtenidas durante el mes natural anterior a dichas fechas por el conjunto de la 
-unidad familiar, incluida la persona solicitante o beneficiaria, dividida entre el número de 
-miembros que la componen, no supere el 75 por ciento del salario mínimo interprofesional, 
-excluida la parte proporcional de dos pagas extraordinarias.
-3. A los efectos previstos en este artículo se entenderá por unidad familiar la compuesta 
-por la persona solicitante o beneficiaria, su cónyuge o pareja de hecho y los hijos e hijas 
-menores de veintiséis años, o mayores con discapacidad, o menores acogidos y acogidas o 
-en guarda con fines de adopción o acogimiento, que convivan o dependan económicamente 
-de la persona solicitante o beneficiaria.
-Se considerará pareja de hecho la constituida con análoga relación de afectividad a la 
-conyugal por quienes, no hallándose impedidos para contraer matrimonio, no tengan vínculo 
-matrimonial, ni constituida pareja de hecho con otra persona y acrediten mediante 
-certificación de la inscripción en alguno de los registros específicos existentes en las 
-Comunidades Autónomas o Ayuntamientos del lugar de residencia, en su caso, o documento 
-público en el que conste la constitución de dicha pareja. Tanto la mencionada inscripción 
-como la formalización del correspondiente documento público deberán haberse producido 
-con una antelación mínima de dos años con respecto a la fecha de la solicitud del subsidio. 
-No se exigirá el requisito de inscripción en un registro de parejas de hecho, ni constitución de 
-dicha pareja en documento público, en el caso de que se tengan hijos o hijas comunes.
-4. Se considerarán como rentas o ingresos computables cualesquiera bienes, derechos 
-o rendimientos derivados del trabajo, del capital mobiliario o inmobiliario, de las actividades 
-económicas y los de naturaleza prestacional contributiva o no contributiva, públicas o 
-privadas. También se considerarán rentas las pensiones alimenticias y las compensatorias, 
-acordadas en caso de separación, divorcio, nulidad matrimonial o en procesos de adopción 
-de medidas paternofiliales cuando no exista convivencia entre los progenitores.
-Además, son rentas los incrementos patrimoniales derivados de actos inter vivos o mortis 
-causa, las plusvalías o ganancias patrimoniales, así como los rendimientos que puedan 
-deducirse del montante económico del patrimonio, aplicando a su valor el 100 por ciento del 
-tipo de interés legal del dinero vigente, con la excepción de la vivienda habitualmente 
-ocupada por el trabajador y de los bienes cuyas rentas hayan sido computadas, todo ello en 
-los términos que se establezcan reglamentariamente.
-Las rentas se computarán por su rendimiento íntegro o bruto. El rendimiento que 
-procede de las actividades empresariales, profesionales, agrícolas, ganaderas o artísticas, 
-se computará por la diferencia entre los ingresos y los gastos necesarios para su obtención.
+Artículo 275. Carencia de rentas y responsabilidades familiares.
+1. Se entenderá cumplido el requisito de carencia de rentas propias en la fecha de la solicitud del alta inicial o de las prórrogas o reanudaciones del subsidio cuando las rentas de cualquier naturaleza de la persona solicitante o beneficiaria durante el mes natural anterior a dichas fechas no superen el 75 por ciento del salario mínimo interprofesional, excluida la parte proporcional de dos pagas extraordinarias.
+2. Se entenderá cumplido el requisito de responsabilidades familiares en la fecha de la solicitud del alta inicial o de las prórrogas o reanudaciones del subsidio cuando la suma de las rentas obtenidas durante el mes natural anterior a dichas fechas por el conjunto de la unidad familiar, incluida la persona solicitante o beneficiaria, dividida entre el número de miembros que la componen, no supere el 75 por ciento del salario mínimo interprofesional, excluida la parte proporcional de dos pagas extraordinarias.
+3. A los efectos previstos en este artículo se entenderá por unidad familiar la compuesta por la persona solicitante o beneficiaria, su cónyuge o pareja de hecho y los hijos e hijas menores de veintiséis años, o mayores con discapacidad, o menores acogidos y acogidas o en guarda con fines de adopción o acogimiento, que convivan o dependan económicamente de la persona solicitante o beneficiaria.
+Se considerará pareja de hecho la constituida con análoga relación de afectividad a la conyugal por quienes, no hallándose impedidos para contraer matrimonio, no tengan vínculo matrimonial, ni constituida pareja de hecho con otra persona y acrediten mediante certificación de la inscripción en alguno de los registros específicos existentes en las Comunidades Autónomas o Ayuntamientos del lugar de residencia, en su caso, o documento público en el que conste la constitución de dicha pareja. Tanto la mencionada inscripción como la formalización del correspondiente documento público deberán haberse producido con una antelación mínima de dos años con respecto a la fecha de la solicitud del subsidio. No se exigirá el requisito de inscripción en un registro de parejas de hecho, ni constitución de dicha pareja en documento público, en el caso de que se tengan hijos o hijas comunes.
+4. Se considerarán como rentas o ingresos computables cualesquiera bienes, derechos o rendimientos derivados del trabajo, del capital mobiliario o inmobiliario, de las actividades económicas y los de naturaleza prestacional contributiva o no contributiva, públicas o privadas. También se considerarán rentas las pensiones alimenticias y las compensatorias, acordadas en caso de separación, divorcio, nulidad matrimonial o en procesos de adopción de medidas paternofiliales cuando no exista convivencia entre los progenitores.
+Además, son rentas los incrementos patrimoniales derivados de actos inter vivos o mortis causa, las plusvalías o ganancias patrimoniales, así como los rendimientos que puedan deducirse del montante económico del patrimonio, aplicando a su valor el 100 por ciento del tipo de interés legal del dinero vigente, con la excepción de la vivienda habitualmente ocupada por el trabajador y de los bienes cuyas rentas hayan sido computadas, todo ello en los términos que se establezcan reglamentariamente.
+Las rentas se computarán por su rendimiento íntegro o bruto. El rendimiento que procede de las actividades empresariales, profesionales, agrícolas, ganaderas o artísticas, se computará por la diferencia entre los ingresos y los gastos necesarios para su obtención.
 5. No se consideran rentas o ingresos computables:
-a) El importe de las cuotas destinadas a la financiación del convenio especial con la 
-Administración de la Seguridad Social percibidas por la persona solicitante o beneficiaria.
-b) El importe correspondiente a la indemnización legal prevista en el texto refundido de la 
-Ley del Estatuto de los Trabajadores para cada uno de los supuestos de extinción del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3624 –
-contrato de trabajo, con independencia de que su pago sea único o periódico. En todo caso, 
-a los efectos previstos en este artículo, se computará como renta el exceso que sobre dicha 
-cantidad pueda haberse pactado.
-c) El importe de las percepciones económicas obtenidas por asistencia a acciones de 
-formación profesional o en el trabajo o para realizar prácticas académicas externas que 
-formen parte del plan de estudios, obtenidas por la persona solicitante o beneficiaria o por 
-cualquier otro miembro de la unidad familiar.
-d) A efectos de reanudaciones y prórrogas del subsidio, las rentas derivadas del trabajo 
-por cuenta ajena a tiempo completo o a tiempo parcial devengadas por la persona 
-beneficiaria, durante el periodo de percepción del complemento de apoyo al empleo.
-e) Las rentas del trabajo y las prestaciones públicas percibidas por la persona solicitante 
-que no se mantengan en la fecha de la solicitud.
-6. A los efectos de determinar si se cumplen los requisitos de carencia de rentas, o de 
-responsabilidades familiares, en la solicitud de alta inicial, reanudación y de las prórrogas del 
-subsidio, el interesado suscribirá una declaración responsable en la que deberá hacer 
-constar todas las rentas e ingresos obtenidos durante el mes natural anterior tanto por él, 
-como, en su caso, por el resto de los miembros de su unidad familiar. Dicha declaración será 
-posteriormente contrastada con los datos que consten en sus declaraciones tributarias.
-La ocultación de rentas a la entidad gestora por parte de los solicitantes que, de haberlas 
-tenido en cuenta, hubieran supuesto la denegación de la solicitud de reanudación o de 
-prórroga implicará que el importe correspondiente al derecho reconocido en base a la misma 
-sea declarado indebidamente percibido por la persona trabajadora, por lo que se le 
-reclamará conforme a lo establecido en el artículo 295. Dicho periodo, indebidamente 
-percibido, además, se entenderá como consumido a todos los efectos.
-7. Los requisitos de carencia de rentas y, en su caso, de existencia de responsabilidades 
-familiares deberán concurrir en la fecha de la solicitud del subsidio, así como en la fecha de 
-la solicitud de sus prórrogas o reanudaciones.
+a) El importe de las cuotas destinadas a la financiación del convenio especial con la Administración de la Seguridad Social percibidas por la persona solicitante o beneficiaria.
+b) El importe correspondiente a la indemnización legal prevista en el texto refundido de la Ley del Estatuto de los Trabajadores para cada uno de los supuestos de extinción del contrato de trabajo, con independencia de que su pago sea único o periódico. En todo caso, a los efectos previstos en este artículo, se computará como renta el exceso que sobre dicha cantidad pueda haberse pactado.
+c) El importe de las percepciones económicas obtenidas por asistencia a acciones de formación profesional o en el trabajo o para realizar prácticas académicas externas que formen parte del plan de estudios, obtenidas por la persona solicitante o beneficiaria o por cualquier otro miembro de la unidad familiar.
+d) A efectos de reanudaciones y prórrogas del subsidio, las rentas derivadas del trabajo por cuenta ajena a tiempo completo o a tiempo parcial devengadas por la persona beneficiaria, durante el periodo de percepción del complemento de apoyo al empleo.
+e) Las rentas del trabajo y las prestaciones públicas percibidas por la persona solicitante que no se mantengan en la fecha de la solicitud.
+6. A los efectos de determinar si se cumplen los requisitos de carencia de rentas, o de responsabilidades familiares, en la solicitud de alta inicial, reanudación y de las prórrogas del subsidio, el interesado suscribirá una declaración responsable en la que deberá hacer constar todas las rentas e ingresos obtenidos durante el mes natural anterior tanto por él, como, en su caso, por el resto de los miembros de su unidad familiar. Dicha declaración será posteriormente contrastada con los datos que consten en sus declaraciones tributarias.
+La ocultación de rentas a la entidad gestora por parte de los solicitantes que, de haberlas tenido en cuenta, hubieran supuesto la denegación de la solicitud de reanudación o de prórroga implicará que el importe correspondiente al derecho reconocido en base a la misma sea declarado indebidamente percibido por la persona trabajadora, por lo que se le reclamará conforme a lo establecido en el artículo 295. Dicho periodo, indebidamente percibido, además, se entenderá como consumido a todos los efectos.
+7. Los requisitos de carencia de rentas y, en su caso, de existencia de responsabilidades familiares deberán concurrir en la fecha de la solicitud del subsidio, así como en la fecha de la solicitud de sus prórrogas o reanudaciones.
 
 ## Ficha `sub_div_070` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:cc19f45c0d76 · fuente: - · ingesta: - -->
-
-Artículo 280.  Beneficiarios del subsidio por desempleo para mayores de cincuenta y dos
-
-años.
-
-1. Podrán acceder al subsidio para mayores de cincuenta y dos años los trabajadores
-
-que, en la fecha en que se encuentren en el supuesto previsto en el artículo 274.1 tengan
-
-cumplida dicha edad y además en la fecha del hecho causante del subsidio establecido en el
-
-artículo 276.1, acrediten todos los requisitos, salvo la edad, para acceder a cualquier tipo de
-
-pensión contributiva de jubilación en el sistema de la Seguridad Social, hayan cotizado
-
-efectivamente en España por desempleo durante al menos seis años a lo largo de su vida
-
-laboral, sin que a estos efectos resulte de aplicación el artículo 235, y cumplan los requisitos
-
-establecidos en el apartado 2.
-
-Las personas que, en la fecha en que se encontraron en el supuesto previsto en el
-
-artículo 274.1, cumplieran todos los requisitos establecidos en el primer párrafo de este
-
-apartado, salvo el de tener cumplida la edad de cincuenta y dos años, podrán solicitar el
-
-acceso a este subsidio a partir de la fecha en que cumplan dicha edad, siempre que cumplan
-
-el resto de requisitos establecidos en el párrafo primero y que hayan permanecido inscritos
-
-ininterrumpidamente como demandantes de empleo en los servicios públicos de empleo
-
-desde la fecha del agotamiento de la prestación contributiva o de la situación legal de
-
-desempleo, hasta la fecha de la solicitud. En este supuesto se considerará como fecha del
-
-hecho causante la del cumplimiento de la edad de cincuenta y dos años.
-
-A los efectos previstos en este precepto, las personas que hayan percibido o agotado la
-
-Renta Activa de Inserción regulada en el Real Decreto 1369/2006, de 24 de noviembre, por
-
-el que se regula el programa de renta activa de inserción para desempleados con especiales
-
-necesidades económicas y dificultad para encontrar empleo, la prestación por cese de
-
-actividad regulada en el título V o el subsidio extraordinario por desempleo previsto en la
-
-disposición adicional vigésima séptima de esta ley, no se asimilan a quienes se encuentren
-
-en la situación prevista en el artículo 274.1.
-
-Se entenderá cumplido el requisito de inscripción ininterrumpida cuando cada una de las
-
-posibles interrupciones haya tenido una duración inferior a noventa días naturales, no NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3627 –
-
-computándose los períodos que correspondan a la realización de actividad por cuenta propia
-
-o ajena. En este último caso, el trabajador no podrá acceder al subsidio cuando el cese en el
-
-último trabajo fuera voluntario.
-
-También podrán solicitar el subsidio para trabajadores mayores de cincuenta y dos años
-
-quienes cumplan todos los requisitos previstos en el primer párrafo de este apartado en la
-
-fecha en la que tengan derecho a reanudar cualquier subsidio, así como quienes, reuniendo
-
-dichos requisitos, cumplan la edad de cincuenta y dos años durante la percepción de
-
-cualquiera de los subsidios previstos en el artículo 274. En este supuesto se considerará
-
-como fecha del hecho causante la de la reanudación del subsidio.
-
-2. Para acceder al subsidio para mayores de cincuenta y dos años los trabajadores
-
-deberán acreditar, en la fecha de presentación de la solicitud, que carecen de rentas propias,
-
-en los términos previstos en el artículo 275.1.
-
-El cumplimiento del requisito de carencia de rentas propias deberá mantenerse durante
-
-todo el tiempo de percepción del subsidio.
-
-3. El derecho al subsidio por desempleo nacerá a partir del día siguiente al del hecho
-
-causante, siempre que se solicite en el plazo de quince días hábiles siguientes a la fecha del
-
-mismo. Solicitado fuera de dicho plazo, el derecho el subsidio nacerá el día de presentación
-
-de la solicitud.
-
-4. La cuantía del subsidio por desempleo para trabajadores mayores de cincuenta y dos
-
-años será igual al 80 por ciento del indicador público de rentas de efectos múltiples mensual
-
-vigente en cada momento.
-
-5. El subsidio para trabajadores mayores de cincuenta y dos años se suspenderá por las
-
-causas previstas en el artículo 271 y se reanudará en la forma y plazos previstos en el
-
-mismo.
-
-Asimismo, el subsidio para trabajadores mayores de cincuenta y dos años se
-
-suspenderá por las siguientes causas:
-
-a) Cuando se cumplan doce meses desde la fecha de nacimiento del derecho o de su
-
-última reanudación, en el supuesto de que el interesado no haya presentado la declaración
-
-anual de rentas prevista en el apartado 8 dentro del plazo establecido en el mismo.
-
-b) En la fecha en que se deje de cumplir el requisito de carencia de rentas propias, si
-
-dicho incumplimiento tiene una duración inferior a doce meses.
-
-El derecho se reanudará, en el supuesto previsto en la letra a) anterior, a partir de la
-
-fecha en que se solicite la misma aportando la declaración anual de rentas que acredite el
-
-mantenimiento de los requisitos, y en el supuesto previsto en la letra b), a partir de la fecha
-
-en que de nuevo se cumpla el requisito de carencia de rentas, siempre que en este caso, la
-
-solicitud de reanudación se presente dentro del plazo de los quince días hábiles siguientes al
-
-de dicho cumplimiento. En caso contrario, el subsidio se reanudará a partir de la fecha de su
-
-solicitud.
-
-Procederá la denegación de la reanudación solicitada una vez transcurridos doce meses
-
-desde la fecha de efectos de la suspensión del subsidio.
-
-Este plazo de doce meses se ampliará por el periodo equivalente a aquél durante el cual
-
-se realicen trabajos por cuenta propia o ajena. En este caso se exigirá que el último cese
-
-previo a la reanudación sea involuntario o constituya situación legal de desempleo.
-
-6. El subsidio se extinguirá por las causas previstas en el artículo 272, excepto la
-
-regulada en la letra h) de dicho artículo, así como por el incumplimiento del requisito de
-
-carencia de rentas durante un periodo igual o superior a doce meses. Igualmente se
-
-producirá la extinción del subsidio por el transcurso de doce meses desde la fecha de
-
-efectos de su suspensión sin haberse reanudado, salvo lo previsto en el último párrafo del
-
-apartado anterior.
-
-7. Los beneficiarios del subsidio para mayores de cincuenta y dos años vendrán
-
-obligados a comunicar a la entidad gestora cualquier incremento en sus rentas que pudieran
-
-afectar al mantenimiento de su derecho, en el momento en que dicha circunstancia se
-
-produzca.
-
-8. Sin perjuicio de lo previsto en el apartado anterior, para mantener la percepción del
-
-subsidio para trabajadores mayores de cincuenta y dos años los beneficiarios deberán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3628 –
+<!-- hash:da0741e672f3 · fuente: - · ingesta: - -->
+
+Artículo 280. Beneficiarios del subsidio por desempleo para mayores de cincuenta y dos años.
+1. Podrán acceder al subsidio para mayores de cincuenta y dos años los trabajadores que, en la fecha en que se encuentren en el supuesto previsto en el artículo 274.1 tengan cumplida dicha edad y además en la fecha del hecho causante del subsidio establecido en el artículo 276.1, acrediten todos los requisitos, salvo la edad, para acceder a cualquier tipo de pensión contributiva de jubilación en el sistema de la Seguridad Social, hayan cotizado efectivamente en España por desempleo durante al menos seis años a lo largo de su vida laboral, sin que a estos efectos resulte de aplicación el artículo 235, y cumplan los requisitos establecidos en el apartado 2.
+Las personas que, en la fecha en que se encontraron en el supuesto previsto en el artículo 274.1, cumplieran todos los requisitos establecidos en el primer párrafo de este apartado, salvo el de tener cumplida la edad de cincuenta y dos años, podrán solicitar el acceso a este subsidio a partir de la fecha en que cumplan dicha edad, siempre que cumplan el resto de requisitos establecidos en el párrafo primero y que hayan permanecido inscritos ininterrumpidamente como demandantes de empleo en los servicios públicos de empleo desde la fecha del agotamiento de la prestación contributiva o de la situación legal de desempleo, hasta la fecha de la solicitud. En este supuesto se considerará como fecha del hecho causante la del cumplimiento de la edad de cincuenta y dos años.
+A los efectos previstos en este precepto, las personas que hayan percibido o agotado la Renta Activa de Inserción regulada en el Real Decreto 1369/2006, de 24 de noviembre, por el que se regula el programa de renta activa de inserción para desempleados con especiales necesidades económicas y dificultad para encontrar empleo, la prestación por cese de actividad regulada en el título V o el subsidio extraordinario por desempleo previsto en la disposición adicional vigésima séptima de esta ley, no se asimilan a quienes se encuentren en la situación prevista en el artículo 274.1.
+Se entenderá cumplido el requisito de inscripción ininterrumpida cuando cada una de las posibles interrupciones haya tenido una duración inferior a noventa días naturales, no computándose los períodos que correspondan a la realización de actividad por cuenta propia o ajena. En este último caso, el trabajador no podrá acceder al subsidio cuando el cese en el último trabajo fuera voluntario.
+También podrán solicitar el subsidio para trabajadores mayores de cincuenta y dos años quienes cumplan todos los requisitos previstos en el primer párrafo de este apartado en la fecha en la que tengan derecho a reanudar cualquier subsidio, así como quienes, reuniendo dichos requisitos, cumplan la edad de cincuenta y dos años durante la percepción de cualquiera de los subsidios previstos en el artículo 274. En este supuesto se considerará como fecha del hecho causante la de la reanudación del subsidio.
+2. Para acceder al subsidio para mayores de cincuenta y dos años los trabajadores deberán acreditar, en la fecha de presentación de la solicitud, que carecen de rentas propias, en los términos previstos en el artículo 275.1.
+El cumplimiento del requisito de carencia de rentas propias deberá mantenerse durante todo el tiempo de percepción del subsidio.
+3. El derecho al subsidio por desempleo nacerá a partir del día siguiente al del hecho causante, siempre que se solicite en el plazo de quince días hábiles siguientes a la fecha del mismo. Solicitado fuera de dicho plazo, el derecho el subsidio nacerá el día de presentación de la solicitud.
+4. La cuantía del subsidio por desempleo para trabajadores mayores de cincuenta y dos años será igual al 80 por ciento del indicador público de rentas de efectos múltiples mensual vigente en cada momento.
+5. El subsidio para trabajadores mayores de cincuenta y dos años se suspenderá por las causas previstas en el artículo 271 y se reanudará en la forma y plazos previstos en el mismo.
+Asimismo, el subsidio para trabajadores mayores de cincuenta y dos años se suspenderá por las siguientes causas:
+a) Cuando se cumplan doce meses desde la fecha de nacimiento del derecho o de su última reanudación, en el supuesto de que el interesado no haya presentado la declaración anual de rentas prevista en el apartado 8 dentro del plazo establecido en el mismo.
+b) En la fecha en que se deje de cumplir el requisito de carencia de rentas propias, si dicho incumplimiento tiene una duración inferior a doce meses.
+El derecho se reanudará, en el supuesto previsto en la letra a) anterior, a partir de la fecha en que se solicite la misma aportando la declaración anual de rentas que acredite el mantenimiento de los requisitos, y en el supuesto previsto en la letra b), a partir de la fecha en que de nuevo se cumpla el requisito de carencia de rentas, siempre que en este caso, la solicitud de reanudación se presente dentro del plazo de los quince días hábiles siguientes al de dicho cumplimiento. En caso contrario, el subsidio se reanudará a partir de la fecha de su solicitud.
+Procederá la denegación de la reanudación solicitada una vez transcurridos doce meses desde la fecha de efectos de la suspensión del subsidio.
+Este plazo de doce meses se ampliará por el periodo equivalente a aquél durante el cual se realicen trabajos por cuenta propia o ajena. En este caso se exigirá que el último cese previo a la reanudación sea involuntario o constituya situación legal de desempleo.
+6. El subsidio se extinguirá por las causas previstas en el artículo 272, excepto la regulada en la letra h) de dicho artículo, así como por el incumplimiento del requisito de carencia de rentas durante un periodo igual o superior a doce meses. Igualmente se producirá la extinción del subsidio por el transcurso de doce meses desde la fecha de efectos de su suspensión sin haberse reanudado, salvo lo previsto en el último párrafo del apartado anterior.
+7. Los beneficiarios del subsidio para mayores de cincuenta y dos años vendrán obligados a comunicar a la entidad gestora cualquier incremento en sus rentas que pudieran afectar al mantenimiento de su derecho, en el momento en que dicha circunstancia se produzca.
+8. Sin perjuicio de lo previsto en el apartado anterior, para mantener la percepción del subsidio para trabajadores mayores de cincuenta y dos años los beneficiarios deberán presentar ante la entidad gestora una declaración anual de sus rentas, acompañada de la documentación acreditativa que corresponda.
+Dicha declaración se deberá presentar cada vez que transcurran doce meses desde la fecha del nacimiento del derecho o desde la fecha de su última reanudación, en el plazo de los quince días hábiles siguientes a aquel en el que se cumpla el período señalado.
+Cuando, con ocasión de la tramitación de la declaración anual de rentas, el beneficiario comunique o la entidad gestora detecte que, durante algún periodo dentro de los doce meses anteriores, se han dejado de cumplir los requisitos de carencia de rentas, se procederá a la suspensión del subsidio por el periodo durante el que se hayan dejado de reunir dichos requisitos, regularizando los periodos e importes percibidos.
+Si el incumplimiento de los requisitos durante algún periodo dentro de los doce meses anteriores a la fecha en la que se ha de presentar la declaración anual de rentas no fuera comunicado por el beneficiario en el momento de producirse ni con ocasión de la primera declaración anual de rentas tras producirse dicha circunstancia, ni hubiera podido ser detectado durante la tramitación de esta primera declaración anual de rentas por la entidad gestora, una vez constatado por ésta, procederá a la regularización del derecho por el periodo que corresponda por incumplimiento de los requisitos, así como al inicio del correspondiente procedimiento sancionador por no comunicar la concurrencia de una causa de suspensión del derecho en el momento de producirse.
+9. La entidad gestora cotizará por la contingencia de jubilación durante la percepción del subsidio por desempleo para trabajadores mayores de cincuenta y dos años.
+Las cotizaciones efectuadas conforme a lo previsto en el párrafo anterior tendrán efecto para el cálculo de la base reguladora de la pensión de jubilación y porcentaje aplicable a aquella en cualquiera de sus modalidades, así como para completar el tiempo necesario para el acceso a la jubilación anticipada. En ningún caso dichas cotizaciones tendrán validez y eficacia jurídica para acreditar el período mínimo de cotización exigido en el artículo 205.1.b), que, de conformidad con lo dispuesto en el apartado 1, ha debido quedar acreditado en la fecha de solicitud del subsidio regulado en este artículo.
+A efectos de determinar la cotización se tomará como base de cotización el 125 por cien de la base mínima de cotización en el Régimen General de la Seguridad Social, vigente en cada momento.
+En caso de percibir el complemento de apoyo al empleo, la base por la que deberá cotizarse se reducirá en proporción a la jornada trabajada.
+El Gobierno podrá extender a otros colectivos de trabajadores lo dispuesto en este apartado.
 
 ## Ficha `sub_div_071` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:af803b29eda2 · fuente: - · ingesta: - -->
-
-Artículo 282.  Incompatibilidades.
-
-1. La prestación y el subsidio por desempleo serán incompatibles con el trabajo por
-
-cuenta propia aunque su realización no implique la inclusión obligatoria en alguno de los
-
-regímenes de la Seguridad Social o en alguna mutualidad de previsión social alternativa al
-
-Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o
-
-Autónomos.
-
-Con carácter general, la prestación y el subsidio por desempleo, serán incompatibles con
-
-la obtención de prestaciones contributivas de carácter económico de la Seguridad Social,
-
-salvo que éstas hubieran sido compatibles con el trabajo que originó la prestación o el
-
-subsidio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3629 –
-
-2. La prestación por desempleo será incompatible con el trabajo por cuenta ajena,
-
-excepto cuando éste se realice a tiempo parcial y se haya solicitado la compatibilidad por el
-
-trabajador, en cuyo caso se deducirá del importe de la prestación, la parte proporcional al
-
-tiempo trabajado. Si la compatibilidad se solicita dentro de los quince días hábiles siguientes
-
-a la fecha de inicio de la relación laboral, se aplicará desde dicha fecha. En caso contrario se
-
-aplicará desde la fecha de la solicitud, siempre que ésta se presente antes de que
-
-transcurran doce meses desde la fecha de inicio de la relación laboral.
-
-La deducción a que se refiere el párrafo anterior se efectuará además de cuando el
-
-trabajador esté percibiendo la prestación por desempleo como consecuencia de la pérdida
-
-de un trabajo a tiempo completo o parcial y obtenga un nuevo trabajo a tiempo parcial,
-
-cuando tenga varios contratos a tiempo parcial y pierda uno de ellos.
-
-3. Para quienes accedan al subsidio por desempleo manteniendo uno o varios contratos
-
-a tiempo parcial así como para quienes siendo beneficiarios del mismo inicien una relación
-
-laboral a tiempo completo o parcial, el subsidio se compatibilizará como complemento de
-
-apoyo al empleo conforme a lo previsto en este artículo.
-
-La cuantía del complemento de apoyo al empleo se determinará, cada trimestre, en
-
-función de la jornada pactada al inicio de la compatibilización y del trimestre en que se
-
-encuentre en cada momento el perceptor del complemento de apoyo respecto al inicio del
-
-subsidio conforme a la siguiente tabla:
-
-Trimestre en que se encuentre el
-
-perceptor respecto al inicio del
-
-subsidioCAE. Empleo a tiempo completo
-
-(% IPREM)CAE. Empleo a tiempo parcial >=
-
-75 % de la jornada (% IPREM)CAE. Empleo a tiempo parcial
-
-<75 % y >=50 % de la jornada (%
-
-IPREM)CAE. Empleo a tiempo parcial
-
-<50 % de la jornada (% IPREM)
-
-En el 1 trimestre. 80 75 70 60
-
-En el 2 trimestre. 60 50 45 40
-
-En el 3 trimestre. 40 35 30 25
-
-En el 4 trimestre. 30 25 20 15
-
-En el 5 trimestre y siguientes. 20 15 10 5
-
-Las situaciones de pluriempleo y modificaciones de jornada sobrevenidas tras la
-
-determinación de la cuantía del complemento de apoyo al empleo no producirán ningún
-
-efecto sobre la misma.
-
-El complemento de apoyo al empleo se percibirá mientras se mantenga la relación
-
-laboral que lo originó. Durante su percepción, con independencia del porcentaje aplicado, se
-
-consumirán tantos días de la duración del subsidio como los días percibidos en concepto de
-
-complemento de apoyo al empleo.
-
-Su duración máxima será de ciento ochenta días, que podrán percibirse en uno o
-
-sucesivos periodos de compatibilidad, con el límite del número de días que restasen por
-
-percibir de la duración máxima del subsidio reconocido. Llegado al límite anterior o agotada
-
-la duración máxima del subsidio, este quedará suspendido por realización de un trabajo por
-
-cuenta ajena y sujeto a las condiciones generales de reanudación por esta causa o
-
-extinguido por agotamiento, respectivamente.
-
-La extinción o suspensión de la relación laboral, o la interrupción de la actividad fija
-
-discontinua que haya originado el complemento de apoyo al empleo, deberá ser comunicada
-
-a la entidad gestora por el beneficiario, en el plazo de los quince días hábiles siguientes, e
-
-implicará la suspensión del subsidio, que podrá reanudarse sin compatibilidad previa
-
-solicitud del interesado siempre que acredite situación legal de desempleo e inscripción
-
-como demandante de empleo y que cumpla los requisitos de carencia de rentas o de
-
-responsabilidades familiares.
-
-No obstante, si en la fecha de extinción o suspensión de dicha relación laboral, o de
-
-interrupción de la actividad, se mantuviera otra, se podrá seguir percibiendo el complemento
-
-de apoyo al empleo según lo regulado en este apartado, previo ajuste de su cuantía
-
-considerando la jornada ordinaria de trabajo pactada y el trimestre en que se encuentre el
-
-subsidio en el momento de surtir efectos la variación.
-
-No se podrá compatibilizar el subsidio con el desempeño de un empleo por cuenta ajena
-
-cuando la contratación sea efectuada por:
-
-a) Empresas que tengan autorizado expediente de regulación de empleo en el momento
-
-de la contratación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3630 –
-
-b) Empresas en las que el desempleado beneficiario del subsidio haya trabajado en los
-
-últimos doce meses anteriores.
-
-Tampoco se aplicará la compatibilidad prevista en este apartado respecto de las
-
-relaciones laborales suspendidas en virtud de expediente de regulación de empleo o del
-
-Mecanismo RED, ni cuando se trate de contrataciones que afecten al cónyuge,
-
-ascendientes, descendientes y demás parientes por consanguinidad o afinidad, o en su caso
-
-por adopción, hasta el segundo grado inclusive, del empresario o de quienes ostenten
-
-cargos de dirección o sean miembros de los órganos de administración de las entidades o de
-
-las empresas que revistan la forma jurídica de sociedad, así como las que se produzcan con
-
-estos últimos.
-
-4. La prestación y el subsidio serán compatibles con la percepción de cualquier tipo de
-
-rentas mínimas, salarios sociales o ayudas análogas de asistencia social concedidas por
-
-cualquier Administración Pública, y con la percepción de las prestaciones económicas no
-
-contributivas de la Seguridad Social, excepto la de jubilación.
-
-5. La prestación y el subsidio serán compatibles con la realización de prácticas
-
-formativas, prácticas académicas externas incluidas en programas de formación profesional
-
-o programas de formación en el trabajo.
-
-6. Las prestaciones y el subsidio por desempleo regulados en el título III y en las
-
-disposiciones adicionales quincuagésima séptima y quincuagésima octava, son
-
-incompatibles con las medidas de protección social previstas en la disposición adicional
+<!-- hash:7a2c2f7bb812 · fuente: - · ingesta: - -->
+
+Artículo 282. Incompatibilidades.
+1. La prestación y el subsidio por desempleo serán incompatibles con el trabajo por cuenta propia aunque su realización no implique la inclusión obligatoria en alguno de los regímenes de la Seguridad Social o en alguna mutualidad de previsión social alternativa al Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos.
+Con carácter general, la prestación y el subsidio por desempleo, serán incompatibles con la obtención de prestaciones contributivas de carácter económico de la Seguridad Social, salvo que éstas hubieran sido compatibles con el trabajo que originó la prestación o el subsidio.
+2. La prestación por desempleo será incompatible con el trabajo por cuenta ajena, excepto cuando éste se realice a tiempo parcial y se haya solicitado la compatibilidad por el trabajador, en cuyo caso se deducirá del importe de la prestación, la parte proporcional al tiempo trabajado. Si la compatibilidad se solicita dentro de los quince días hábiles siguientes a la fecha de inicio de la relación laboral, se aplicará desde dicha fecha. En caso contrario se aplicará desde la fecha de la solicitud, siempre que ésta se presente antes de que transcurran doce meses desde la fecha de inicio de la relación laboral.
+La deducción a que se refiere el párrafo anterior se efectuará además de cuando el trabajador esté percibiendo la prestación por desempleo como consecuencia de la pérdida de un trabajo a tiempo completo o parcial y obtenga un nuevo trabajo a tiempo parcial, cuando tenga varios contratos a tiempo parcial y pierda uno de ellos.
+3. Para quienes accedan al subsidio por desempleo manteniendo uno o varios contratos a tiempo parcial así como para quienes siendo beneficiarios del mismo inicien una relación laboral a tiempo completo o parcial, el subsidio se compatibilizará como complemento de apoyo al empleo conforme a lo previsto en este artículo.
+La cuantía del complemento de apoyo al empleo se determinará, cada trimestre, en función de la jornada pactada al inicio de la compatibilización y del trimestre en que se encuentre en cada momento el perceptor del complemento de apoyo respecto al inicio del subsidio conforme a la siguiente tabla:
+CAE. Empleo a tiempo completo (% IPREM)
+CAE. Empleo a tiempo parcial >= 75 % de la jornada (% IPREM)
+Las situaciones de pluriempleo y modificaciones de jornada sobrevenidas tras la determinación de la cuantía del complemento de apoyo al empleo no producirán ningún efecto sobre la misma.
+El complemento de apoyo al empleo se percibirá mientras se mantenga la relación laboral que lo originó. Durante su percepción, con independencia del porcentaje aplicado, se consumirán tantos días de la duración del subsidio como los días percibidos en concepto de complemento de apoyo al empleo.
+Su duración máxima será de ciento ochenta días, que podrán percibirse en uno o sucesivos periodos de compatibilidad, con el límite del número de días que restasen por percibir de la duración máxima del subsidio reconocido. Llegado al límite anterior o agotada la duración máxima del subsidio, este quedará suspendido por realización de un trabajo por cuenta ajena y sujeto a las condiciones generales de reanudación por esta causa o extinguido por agotamiento, respectivamente.
+La extinción o suspensión de la relación laboral, o la interrupción de la actividad fija discontinua que haya originado el complemento de apoyo al empleo, deberá ser comunicada a la entidad gestora por el beneficiario, en el plazo de los quince días hábiles siguientes, e implicará la suspensión del subsidio, que podrá reanudarse sin compatibilidad previa solicitud del interesado siempre que acredite situación legal de desempleo e inscripción como demandante de empleo y que cumpla los requisitos de carencia de rentas o de responsabilidades familiares.
+No obstante, si en la fecha de extinción o suspensión de dicha relación laboral, o de interrupción de la actividad, se mantuviera otra, se podrá seguir percibiendo el complemento de apoyo al empleo según lo regulado en este apartado, previo ajuste de su cuantía considerando la jornada ordinaria de trabajo pactada y el trimestre en que se encuentre el subsidio en el momento de surtir efectos la variación.
+No se podrá compatibilizar el subsidio con el desempeño de un empleo por cuenta ajena cuando la contratación sea efectuada por:
+a) Empresas que tengan autorizado expediente de regulación de empleo en el momento de la contratación.
+b) Empresas en las que el desempleado beneficiario del subsidio haya trabajado en los últimos doce meses anteriores.
+Tampoco se aplicará la compatibilidad prevista en este apartado respecto de las relaciones laborales suspendidas en virtud de expediente de regulación de empleo o del Mecanismo RED, ni cuando se trate de contrataciones que afecten al cónyuge, ascendientes, descendientes y demás parientes por consanguinidad o afinidad, o en su caso por adopción, hasta el segundo grado inclusive, del empresario o de quienes ostenten cargos de dirección o sean miembros de los órganos de administración de las entidades o de las empresas que revistan la forma jurídica de sociedad, así como las que se produzcan con estos últimos.
+4. La prestación y el subsidio serán compatibles con la percepción de cualquier tipo de rentas mínimas, salarios sociales o ayudas análogas de asistencia social concedidas por cualquier Administración Pública, y con la percepción de las prestaciones económicas no contributivas de la Seguridad Social, excepto la de jubilación.
+5. La prestación y el subsidio serán compatibles con la realización de prácticas formativas, prácticas académicas externas incluidas en programas de formación profesional o programas de formación en el trabajo.
+6. Las prestaciones y el subsidio por desempleo regulados en el título III y en las disposiciones adicionales quincuagésima séptima y quincuagésima octava, son incompatibles con las medidas de protección social previstas en la disposición adicional cuadragésima primera y cuadragésima sexta de la misma, dirigidas, respectivamente, a las personas trabajadoras afectadas por el Mecanismo RED y por expedientes de regulación temporal de empleo autorizados con base en lo previsto en el artículo 47.5 y 6 del texto refundido de la Ley del Estatuto de los Trabajadores.
+7. Cuando así lo establezca algún programa de fomento al empleo destinado a colectivos con dificultad de inserción en el mercado de trabajo, se podrá compatibilizar la percepción de la prestación contributiva por desempleo pendiente de percibir con el trabajo por cuenta propia, en cuyo caso la entidad gestora podrá abonar al trabajador el importe mensual de la prestación en la cuantía y duración que se determinen, sin incluir la cotización a la Seguridad Social.
 
 ## Ficha `sub_div_072` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:3caf24e1b5ba · fuente: - · ingesta: - -->
+<!-- hash:87c0cac95c20 · fuente: - · ingesta: - -->
 
-Artículo 318.  Normas aplicables.
+Artículo 318. Normas aplicables.
 Será de aplicación a este régimen especial:
-a) En materia de protección por nacimiento y cuidado de menor, lo dispuesto en el 
-capítulo VI del título II, excepto el artículo 179.1 y 2.
-La prestación económica por nacimiento y cuidado de menor consistirá en un subsidio 
-equivalente al 100 por ciento de una base reguladora cuya cuantía diaria será el resultado de 
-dividir la suma de las bases de cotización acreditadas a este régimen especial durante los 
-seis meses inmediatamente anteriores al mes previo al del hecho causante entre ciento 
-ochenta.
-De no haber permanecido en alta en el régimen especial durante la totalidad del referido 
-período de seis meses, la base reguladora será el resultado de dividir las bases de 
-cotización al régimen especial acreditadas en los seis meses inmediatamente anteriores al 
-mes previo al del hecho causante entre los días en que el trabajador haya estado en alta en 
-dicho régimen dentro de ese período.
-Los períodos durante los que el trabajador por cuenta propia tendrá derecho a percibir el 
-subsidio por nacimiento y cuidado de menor serán coincidentes, en lo relativo tanto a su 
-duración como a su distribución, con los períodos de descanso laboral establecidos para los 
-trabajadores por cuenta ajena. Los trabajadores de este régimen especial podrán igualmente 
-percibir el subsidio por nacimiento y cuidado de menor en régimen de jornada parcial, en los 
-términos y condiciones que se establezcan reglamentariamente.
-b) En materia de corresponsabilidad en el cuidado del lactante, riesgo durante el 
-embarazo, riesgo durante la lactancia natural y cuidado de menores afectados por cáncer u 
-otra enfermedad grave, lo dispuesto, respectivamente, en los capítulos VII, VIII, IX y X del 
-título II, en los términos y condiciones que se establezcan reglamentariamente.
-c) En materia de incapacidad permanente, lo dispuesto en los artículos 194, apartados 2 
-y 3; 195 excepto el apartado 2; 197, apartados 1, 2 y 3; y 200.
-Asimismo, será de aplicación lo previsto en el último párrafo del apartado 2 y el apartado 
-4 del artículo 196. A efectos de determinar el importe mínimo de la pensión y del cálculo del 
-complemento a que se refieren, respectivamente, dichos apartados se tomará en 
-consideración como base mínima de cotización la vigente en cada momento en el Régimen NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3648 –
-General, cualquiera que sea el régimen con arreglo a cuyas normas se reconozcan las 
-pensiones de incapacidad permanente total y de gran incapacidad.
-d) En materia de jubilación, lo dispuesto en los artículos 205; 206 y 206 bis; 208; 209, 
-excepto la letra b) del apartado 1; 210; 213, 214, 249 quater y la disposición transitoria 
-trigésima cuarta.
-Lo dispuesto en el artículo 215 será de aplicación en los términos y condiciones que se 
-establezcan reglamentariamente.
-e) En materia de muerte y supervivencia, lo dispuesto en los artículos 219, 220, 221, 
-222, 223, 224, 225; 226, apartados 4 y 5; 227, apartado 1, párrafo segundo; 229; 231; 232; 
-233; y 234.
+a) En materia de protección por nacimiento y cuidado de menor, lo dispuesto en el capítulo VI del título II, excepto el artículo 179.1 y 2.
+La prestación económica por nacimiento y cuidado de menor consistirá en un subsidio equivalente al 100 por ciento de una base reguladora cuya cuantía diaria será el resultado de dividir la suma de las bases de cotización acreditadas a este régimen especial durante los seis meses inmediatamente anteriores al mes previo al del hecho causante entre ciento ochenta.
+De no haber permanecido en alta en el régimen especial durante la totalidad del referido período de seis meses, la base reguladora será el resultado de dividir las bases de cotización al régimen especial acreditadas en los seis meses inmediatamente anteriores al mes previo al del hecho causante entre los días en que el trabajador haya estado en alta en dicho régimen dentro de ese período.
+Los períodos durante los que el trabajador por cuenta propia tendrá derecho a percibir el subsidio por nacimiento y cuidado de menor serán coincidentes, en lo relativo tanto a su duración como a su distribución, con los períodos de descanso laboral establecidos para los trabajadores por cuenta ajena. Los trabajadores de este régimen especial podrán igualmente percibir el subsidio por nacimiento y cuidado de menor en régimen de jornada parcial, en los términos y condiciones que se establezcan reglamentariamente.
+b) En materia de corresponsabilidad en el cuidado del lactante, riesgo durante el embarazo, riesgo durante la lactancia natural y cuidado de menores afectados por cáncer u otra enfermedad grave, lo dispuesto, respectivamente, en los capítulos VII, VIII, IX y X del título II, en los términos y condiciones que se establezcan reglamentariamente.
+c) En materia de incapacidad permanente, lo dispuesto en los artículos 194, apartados 2 y 3; 195 excepto el apartado 2; 197, apartados 1, 2 y 3; y 200.
+Asimismo, será de aplicación lo previsto en el último párrafo del apartado 2 y el apartado 4 del artículo 196. A efectos de determinar el importe mínimo de la pensión y del cálculo del complemento a que se refieren, respectivamente, dichos apartados se tomará en consideración como base mínima de cotización la vigente en cada momento en el Régimen General, cualquiera que sea el régimen con arreglo a cuyas normas se reconozcan las pensiones de incapacidad permanente total y de gran incapacidad.
+d) En materia de jubilación, lo dispuesto en los artículos 205; 206 y 206 bis; 208; 209, excepto la letra b) del apartado 1; 210; 213, 214, 249 quater y la disposición transitoria trigésima cuarta.
+Lo dispuesto en el artículo 215 será de aplicación en los términos y condiciones que se establezcan reglamentariamente.
+e) En materia de muerte y supervivencia, lo dispuesto en los artículos 219, 220, 221, 222, 223, 224, 225; 226, apartados 4 y 5; 227, apartado 1, párrafo segundo; 229; 231; 232; 233; y 234.
 f) Las normas sobre protección a la familia contenidas en el capítulo XV del título II.
 g) Lo dispuesto en el artículo 163.
+h) En materia de incapacidad temporal, lo dispuesto en el capítulo V del Título II, excepto: los dos últimos párrafos del artículo 170.2, el artículo 171.2 y 3, el artículo 173.3 y el tercer párrafo del artículo 174.5.
+La base reguladora de la prestación de incapacidad temporal, cualquiera que sea la contingencia, estará constituida por la base de cotización a este régimen especial correspondiente al mes inmediatamente anterior al mes previo al del hecho causante, dividida entre treinta.
+Si el alta en el régimen especial se hubiera producido en el mismo mes de la baja médica se aplicará lo dispuesto en el párrafo anterior referido al indicado mes. De haberse producido en el mes anterior al de la baja médica, para el cálculo de la base reguladora se tomará la base de cotización correspondiente al mes inmediatamente anterior al de la baja médica.
+En la aplicación del artículo 173.1 se tendrán por no puestas las referencias a los días en que el salario o la prestación está a cargo del empresario.
 
 Artículo 319.  Efectos de las cuotas anteriores al alta.
 1. Cuando, reuniéndose los requisitos para estar incluidos en este régimen especial, no 
@@ -4650,7 +3851,7 @@ tramo 1 de la tabla general de bases a que se refiere la regla 1.ª del artícul
 anualmente en la Ley de Presupuestos Generales del Estado.
 
 ## Ficha `sub_div_073` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:77104a57c727 · fuente: - · ingesta: - -->
+<!-- hash:cde72436e2c6 · fuente: - · ingesta: - -->
 
 Artículo 321.  Nacimiento y cuantía de la prestación de incapacidad temporal.
 1. Para los trabajadores incluidos en este régimen especial, el nacimiento de la 
@@ -4662,9 +3863,7 @@ nacerá a partir del día siguiente al de la baja.
 2. Los porcentajes aplicables a la base reguladora para la determinación de la cuantía de 
 la prestación económica por incapacidad temporal derivada de contingencias comunes serán 
 los vigentes en el Régimen General respecto a los procesos derivados de las indicadas 
-contingencias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3649 –
+contingencias. 
 
 Artículo 322.  Cuantía de la pensión de jubilación.
 La cuantía de la pensión de jubilación en este régimen especial se determinará aplicando 
@@ -4687,7 +3886,7 @@ en sus normas de aplicación y desarrollo, con las particularidades que en ellos
 establezcan.
 
 ## Ficha `sub_div_074` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:f98980aed01a · fuente: - · ingesta: - -->
+<!-- hash:9285d2a33317 · fuente: - · ingesta: - -->
 
 Artículo 333.  Trabajadores autónomos económicamente dependientes.
 1. Se encontrarán en situación legal de cese de actividad los trabajadores autónomos 
@@ -4726,9 +3925,7 @@ alegado y la fecha a partir de la cual se produce el cese de la actividad del tr
 autónomo. En el caso de no producirse la comunicación por escrito, el trabajador autónomo 
 podrá solicitar al cliente que cumpla con dicho requisito, y si transcurridos diez días desde la 
 solicitud el cliente no responde, el trabajador autónomo económicamente dependiente podrá 
-acudir al órgano gestor informando de dicha situación, aportando copia de la solicitud NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3657 –
+acudir al órgano gestor informando de dicha situación, aportando copia de la solicitud 
 realizada al cliente y solicitando le sea reconocido el derecho a la protección por cese de 
 actividad.
 d) La causa injustificada, mediante comunicación expedida por el cliente en un plazo de 
@@ -4766,7 +3963,7 @@ En ambos casos se requerirá la acreditación de la situación de pérdidas o de
 disminución del patrimonio neto en los términos establecidos en el apartado 1.
 
 ## Ficha `sub_div_075` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:04617330e887 · fuente: - · ingesta: - -->
+<!-- hash:1d07702e93db · fuente: - · ingesta: - -->
 
 Artículo 338.  Duración de la prestación económica.
 1. La duración de la prestación por cese de actividad estará en función de los períodos 
@@ -4813,9 +4010,7 @@ inmediatamente anteriores a la situación legal de cese.
 En el Régimen Especial de los Trabajadores del Mar la base reguladora se calculará 
 sobre la totalidad de la base de cotización por esta contingencia, sin aplicación de los 
 coeficientes correctores de cotización, y además, los períodos de veda obligatoria aprobados 
-por la autoridad competente no se tendrán en cuenta para el computo del período de doce NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3661 –
+por la autoridad competente no se tendrán en cuenta para el computo del período de doce 
 meses continuados e inmediatamente anteriores a la situación legal de cese de actividad, 
 siempre y cuando en esos períodos de veda no se hubiera percibido la prestación por cese 
 de actividad.
@@ -4844,16 +4039,14 @@ tendrá en cuenta el indicador público de rentas de efectos múltiples mensual,
 en una sexta parte, vigente en el momento del nacimiento del derecho.
 
 ## Ficha `sub_div_076` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:3351c2b9c7cd · fuente: - · ingesta: - -->
+<!-- hash:1bc9878114e1 · fuente: - · ingesta: - -->
 
 Artículo 360.  Cuantía.
 La cuantía de la prestación económica por parto o adopción múltiples será la siguiente:
 Número de hijos nacidos o adoptados Número de veces el salario mínimo interprofesional
 2 4
 3 8
-4 y más 12NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3670 –
+4 y más 12 
 Sección 5.ª Disposiciones comunes
 
 Artículo 361.  Incompatibilidades.
@@ -4877,63 +4070,22 @@ CAPÍTULO II
 Pensiones no contributivas
 Sección 1.ª Incapacidad no contributiva
 
-Artículo 363.  Beneficiarios.
-1. Tendrán derecho a la pensión de incapacidad no contributiva las personas que 
-cumplan los siguientes requisitos:
+Artículo 363. Beneficiarios.
+1. Tendrán derecho a la pensión de incapacidad no contributiva las personas que cumplan los siguientes requisitos:
 a) Ser mayor de dieciocho y menor de sesenta y cinco años de edad.
-b) Residir legalmente en territorio español y haberlo hecho durante cinco años, de los 
-cuales dos deberán ser inmediatamente anteriores a la fecha de solicitud de la pensión.
-c) Estar afectadas por una discapacidad o por una enfermedad crónica, en un grado 
-igual o superior al 65 por ciento.
-d) Carecer de rentas o ingresos suficientes. Se considerará que existen rentas o 
-ingresos insuficientes cuando la suma, en cómputo anual, de los mismos sea inferior al 
-importe, también en cómputo anual, de la prestación a que se refiere el apartado 1 del 
-artículo siguiente.
-Aunque el solicitante carezca de rentas o ingresos propios, en los términos señalados en 
-el párrafo anterior, si convive con otras personas en una misma unidad económica, 
-únicamente se entenderá cumplido el requisito de carencia de rentas o ingresos suficientes 
-cuando la suma de los de todos los integrantes de aquella sea inferior al límite de 
-acumulación de recursos obtenido conforme a lo establecido en los apartados siguientes.
-Los beneficiarios de la pensión de incapacidad no contributiva que sean contratados por 
-cuenta ajena, se establezcan por cuenta propia o se acojan a los programas de renta activa 
-de inserción para trabajadores desempleados de larga duración mayores de cuarenta y cinco 
-años recuperarán automáticamente, en su caso, el derecho a dicha pensión cuando, 
-respectivamente, se les extinga su contrato, dejen de desarrollar su actividad laboral o cesen 
-en el programa de renta activa de inserción, a cuyo efecto, no obstante lo previsto en el 
-apartado 5, no se tendrán en cuenta, en el cómputo anual de sus rentas, las que hubieran 
-percibido en virtud de su actividad laboral por cuenta ajena, propia o por su integración en el 
-programa de renta activa de inserción en el ejercicio económico en que se produzca la 
-extinción del contrato, el cese en la actividad laboral o en el citado programa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3671 –
-2. Los límites de acumulación de recursos, en el supuesto de unidad económica, serán 
-equivalentes a la cuantía, en cómputo anual, de la pensión, más el resultado de multiplicar el 
-70 por ciento de dicha cifra por el número de convivientes, menos uno.
-3. Cuando la convivencia, dentro de una misma unidad económica, se produzca entre el 
-solicitante y sus descendientes o ascendientes en primer grado, los límites de acumulación 
-de recursos serán equivalentes a dos veces y media la cuantía que resulte de aplicar lo 
-dispuesto en el apartado 2.
-4. Existirá unidad económica en todos los casos de convivencia de un beneficiario con 
-otras personas, sean o no beneficiarias, unidas con aquel por matrimonio o por lazos de 
-parentesco de consanguinidad hasta el segundo grado.
-5. A efectos de lo establecido en los apartados anteriores, se considerarán como 
-ingresos o rentas computables, cualesquiera bienes y derechos, derivados tanto del trabajo 
-como del capital, así como los de naturaleza prestacional.
-No obstante, no se computarán los rendimientos obtenidos por el ejercicio de actividades 
-artísticas a las que se refiere el artículo 249 quater, en tanto no excedan del importe del 
-salario mínimo interprofesional en cómputo anual. Los rendimientos que excedan de esta 
-cuantía se tomarán en cuenta a efectos de la consideración de las rentas o ingresos anuales 
-a que se refiere el artículo 364.2.
-Cuando el solicitante o los miembros de la unidad de convivencia en que esté inserto 
-dispongan de bienes muebles o inmuebles, se tendrán en cuenta sus rendimientos efectivos. 
-Si no existen rendimientos efectivos, se valorarán según las normas establecidas para el 
-Impuesto sobre la Renta de las Personas Físicas, con la excepción, en todo caso, de la 
-vivienda habitualmente ocupada por el beneficiario. Tampoco se computarán las 
-asignaciones periódicas por hijos a cargo.
-6. Las rentas o ingresos propios, así como los ajenos computables, por razón de 
-convivencia en una misma unidad económica, la residencia en territorio español y el grado 
-de discapacidad o de enfermedad crónica condicionan tanto el derecho a pensión como la 
-conservación de la misma y, en su caso, la cuantía de aquella.
+b) Residir legalmente en territorio español y haberlo hecho durante cinco años, de los cuales dos deberán ser inmediatamente anteriores a la fecha de solicitud de la pensión.
+c) Estar afectadas por una discapacidad o por una enfermedad crónica, en un grado igual o superior al 65 por ciento.
+d) Carecer de rentas o ingresos suficientes. Se considerará que existen rentas o ingresos insuficientes cuando la suma, en cómputo anual, de los mismos sea inferior al importe, también en cómputo anual, de la prestación a que se refiere el apartado 1 del artículo siguiente.
+Aunque el solicitante carezca de rentas o ingresos propios, en los términos señalados en el párrafo anterior, si convive con otras personas en una misma unidad económica, únicamente se entenderá cumplido el requisito de carencia de rentas o ingresos suficientes cuando la suma de los de todos los integrantes de aquella sea inferior al límite de acumulación de recursos obtenido conforme a lo establecido en los apartados siguientes.
+A los efectos de apreciar la carencia de rentas o ingresos suficientes no se considerarán rentas o ingresos computables las indemnizaciones por responsabilidad civil por daños personales en la cuantía legal o judicialmente reconocidas. No quedarán excluidas las cantidades que tengan naturaleza salarial, prestacional, retributiva o de sustitución ordinaria de rentas, aunque se abonen en ejecución de una resolución judicial o acuerdo, ni los rendimientos que produzcan las cantidades indemnizatorias una vez percibidas.
+Los beneficiarios de la pensión de incapacidad no contributiva que sean contratados por cuenta ajena, se establezcan por cuenta propia o se acojan a los programas de renta activa de inserción para trabajadores desempleados de larga duración mayores de cuarenta y cinco años recuperarán automáticamente, en su caso, el derecho a dicha pensión cuando, respectivamente, se les extinga su contrato, dejen de desarrollar su actividad laboral o cesen en el programa de renta activa de inserción, a cuyo efecto, no obstante lo previsto en el apartado 5, no se tendrán en cuenta, en el cómputo anual de sus rentas, las que hubieran percibido en virtud de su actividad laboral por cuenta ajena, propia o por su integración en el programa de renta activa de inserción en el ejercicio económico en que se produzca la extinción del contrato, el cese en la actividad laboral o en el citado programa.
+2. Los límites de acumulación de recursos, en el supuesto de unidad económica, serán equivalentes a la cuantía, en cómputo anual, de la pensión, más el resultado de multiplicar el 70 por ciento de dicha cifra por el número de convivientes, menos uno.
+3. Cuando la convivencia, dentro de una misma unidad económica, se produzca entre el solicitante y sus descendientes o ascendientes en primer grado, los límites de acumulación de recursos serán equivalentes a dos veces y media la cuantía que resulte de aplicar lo dispuesto en el apartado 2.
+4. Existirá unidad económica en todos los casos de convivencia de un beneficiario con otras personas, sean o no beneficiarias, unidas con aquel por matrimonio o por lazos de parentesco de consanguinidad hasta el segundo grado.
+5. A efectos de lo establecido en los apartados anteriores, se considerarán como ingresos o rentas computables, cualesquiera bienes y derechos, derivados tanto del trabajo como del capital, así como los de naturaleza prestacional.
+No obstante, no se computarán los rendimientos obtenidos por el ejercicio de actividades artísticas a las que se refiere el artículo 249 quater, en tanto no excedan del importe del salario mínimo interprofesional en cómputo anual. Los rendimientos que excedan de esta cuantía se tomarán en cuenta a efectos de la consideración de las rentas o ingresos anuales a que se refiere el artículo 364.2.
+Cuando el solicitante o los miembros de la unidad de convivencia en que esté inserto dispongan de bienes muebles o inmuebles, se tendrán en cuenta sus rendimientos efectivos. Si no existen rendimientos efectivos, se valorarán según las normas establecidas para el Impuesto sobre la Renta de las Personas Físicas, con la excepción, en todo caso, de la vivienda habitualmente ocupada por el beneficiario. Tampoco se computarán las asignaciones periódicas por hijos a cargo.
+6. Las rentas o ingresos propios, así como los ajenos computables, por razón de convivencia en una misma unidad económica, la residencia en territorio español y el grado de discapacidad o de enfermedad crónica condicionan tanto el derecho a pensión como la conservación de la misma y, en su caso, la cuantía de aquella.
 
 ## Ficha `sub_div_077` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
 <!-- hash:bba80b7666db · fuente: - · ingesta: - -->
@@ -4967,7 +4119,7 @@ CAPÍTULO III
 Disposiciones comunes a las prestaciones no contributivas
 
 ## Ficha `sub_div_078` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:fdd05ceec61b · fuente: - · ingesta: - -->
+<!-- hash:4b0b348eb7f8 · fuente: - · ingesta: - -->
 
 cotizada, el tipo de cotización previsto en la normativa reguladora del convenio especial. De
 
@@ -5033,11 +4185,7 @@ alguna actividad por la que se efectúen cotizaciones al sistema de la Seguridad
 
 cuotas coincidentes con las correspondientes a la actividad realizada, hasta la cuantía de
 
-estas últimas, se aplicarán al pago del convenio especial durante el período a cargo del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3679 –
+estas últimas, se aplicarán al pago del convenio especial durante el período a cargo del 
 
 trabajador recogido en el último párrafo del apartado 2, en los términos que
 
@@ -5144,15 +4292,11 @@ IV del título IV de esta ley se entenderán también realizadas a la persona li
 estable con aquel por una relación de afectividad análoga a la conyugal una vez que se
 
 ## Ficha `sub_div_079` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:2cd52cca3235 · fuente: - · ingesta: - -->
+<!-- hash:e04da7a9443f · fuente: - · ingesta: - -->
 
 alta por dicha actividad hasta la fecha en que se produzca el hecho causante de la pensión
 
-de jubilación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3683 –
+de jubilación. 
 
 Asimismo, mantendrán el derecho a estos mismos beneficios quienes habiendo
 
@@ -5262,11 +4406,7 @@ de las Administraciones Públicas de Navarra.
 
 1. A efectos de las pensiones de incapacidad permanente, jubilación y muerte y
 
-supervivencia del sistema de la Seguridad Social, en cualquiera de sus regímenes, se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3684 –
+supervivencia del sistema de la Seguridad Social, en cualquiera de sus regímenes, se 
 
 computarán los períodos cotizados por los trabajadores a alguno de los Montepíos de las
 
@@ -5321,7 +4461,7 @@ los Montepíos de las Administraciones Públicas de Navarra.
 La presente disposición no será de aplicación en relación al Régimen Especial de la
 
 ## Ficha `sub_div_080` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:101734bb3200 · fuente: - · ingesta: - -->
+<!-- hash:a838e9c19968 · fuente: - · ingesta: - -->
 
 de los Trabajadores por Cuenta Propia o Autónomos con respecto a profesionales
 
@@ -5383,11 +4523,7 @@ coeficiente reductor del 0,20 a los años completos efectivamente trabajados com
 
 del Cuerpo de la Ertzaintza o como integrantes de los colectivos que quedaron incluidos en
 
-el mismo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3682 –
+el mismo. 
 
 La aplicación de la reducción de la edad de jubilación prevista en el párrafo anterior en
 
@@ -5496,7 +4632,7 @@ que resulte reducida aquélla, que se establecen en el apartado anterior, serán
 a los miembros del Cuerpo de Mossos d’Esquadra que hayan permanecido en situación de
 
 ## Ficha `sub_div_081` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:61ea54b37bf5 · fuente: - · ingesta: - -->
+<!-- hash:65b98e73dea4 · fuente: - · ingesta: - -->
 
 2. Los trabajadores autónomos, trabajadores autónomos por su condición de socios de
 
@@ -5558,11 +4694,7 @@ Sin perjuicio de lo dispuesto en el artículo 47.3 del texto refundido de la Ley
 
 Infracciones y Sanciones en el Orden Social, en el supuesto de que se incumpla lo dispuesto
 
-en las disposiciones que regulen esta prestación, será aplicable para el reintegro de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3700 –
+en las disposiciones que regulen esta prestación, será aplicable para el reintegro de 
 
 prestaciones indebidamente percibidas lo establecido en el artículo 55 del texto refundido de
 
@@ -5662,11 +4794,7 @@ cuyas empresas tengan trabajadores asalariados, se exigirá igualmente:
 
 2.1 Resolución de la autoridad laboral autorizando la aplicación del mecanismo RED en
 
-su modalidad sectorial para los trabajadores de la empresa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3701 –
+su modalidad sectorial para los trabajadores de la empresa. 
 
 2.2 Que la adopción de las medidas del mecanismo RED afecte al 75 por ciento de la
 
@@ -5687,7 +4815,7 @@ trimestres fiscales anteriores a la solicitud de la prestación, por todas las a
 económicas, empresariales o profesionales que desarrolle, no alcancen la cuantía del salario
 
 ## Ficha `sub_div_082` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:520b91c8e61f · fuente: - · ingesta: - -->
+<!-- hash:090bf9dbb8c5 · fuente: - · ingesta: - -->
 
 cuando el trabajador autónomo se encuentre en situación de nacimiento, adopción, guarda
 
@@ -5703,11 +4831,7 @@ encontrase en situación de nacimiento, adopción, guarda con fines de adopción
 
 acogimiento familiar, pasará a percibir la prestación por nacimiento y cuidado de menor. Una
 
-vez extinguida la prestación por nacimiento y cuidado de menor, el órgano gestor, de oficio, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3703 –
+vez extinguida la prestación por nacimiento y cuidado de menor, el órgano gestor, de oficio, 
 
 reanudará el abono de la prestación para la sostenibilidad de la actividad de las personas
 
@@ -5815,11 +4939,7 @@ La solicitud deberá ir acompañada de la resolución de la autoridad laboral do
 
 constar el trabajador o los trabajadores autónomos que están afectados y el período en el
 
-que se producirá la reducción de la actividad o suspensión, así como del porcentaje de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3704 –
+que se producirá la reducción de la actividad o suspensión, así como del porcentaje de 
 
 afectación de la plantilla que debe ser de al menos el 75 por ciento de los trabajadores de la
 
@@ -5880,7 +5000,7 @@ del Estatuto de los Trabajadores donde deberá estar incluido el trabajador aut�
 económicamente dependiente.
 
 ## Ficha `sub_div_083` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:0f90a780106f · fuente: - · ingesta: - -->
+<!-- hash:e89999a5bcd9 · fuente: - · ingesta: - -->
 
 2. Durante el cumplimiento de condena que implique privación de libertad.
 
@@ -5908,11 +5028,7 @@ menos seis meses consecutivos.
 
 2. También deberá mantenerse al corriente en las cotizaciones a la Seguridad Social de
 
-los trabajadores de la empresa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3698 –
+los trabajadores de la empresa. 
 
 3. El trabajador autónomo sin trabajadores por cuenta ajena perceptor de esta
 
@@ -6020,11 +5136,7 @@ bis del texto refundido de la Ley del Estatuto de los Trabajadores de al menos e
 
 ciento de la plantilla de la empresa, deberán solicitar a la autoridad laboral su inclusión en las
 
-medidas para poder tener acceso a esta prestación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3699 –
+medidas para poder tener acceso a esta prestación. 
 
 El informe que deba emitir la Inspección de Trabajo de conformidad con el artículo 47 bis
 
@@ -6077,7 +5189,7 @@ recabarán los datos necesarios de la empresa o de las administraciones pública
 comprobar la concurrencia de los requisitos exigidos.
 
 ## Ficha `sub_div_084` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:1736bf47f318 · fuente: - · ingesta: - -->
+<!-- hash:6e83f09986bf · fuente: - · ingesta: - -->
 
 ministerial se creará un observatorio para el análisis y seguimiento de su aplicación y
 
@@ -6137,11 +5249,7 @@ en el último dato disponible de la Encuesta de Condiciones de Vida del Institut
 
 Estadística, actualizada hasta el año correspondiente de acuerdo con el crecimiento medio
 
-interanual de esa renta en los últimos ocho años.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3710 –
+interanual de esa renta en los últimos ocho años. 
 
 2. La brecha existente entre la cuantía de referencia y el umbral de la pobreza calculado
 
@@ -6245,10 +5353,10 @@ nivel contributivo sin necesidad de acreditar residencia en España, siempre que
 
 todos los requisitos establecidos en la legislación aplicable y en las condiciones que se
 
-establezcan reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+establezcan reglamentariamente.
 
 ## Ficha `sub_div_085` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:25314a8ee0c8 · fuente: - · ingesta: - -->
+<!-- hash:40d58823360d · fuente: - · ingesta: - -->
 
 regímenes derogados.
 
@@ -6272,11 +5380,7 @@ en el Mutualismo Laboral, o viceversa.
 
 2.ª) Quienes tuvieran la condición de mutualista el 1 de enero de 1967 podrán causar el
 
-derecho a la pensión de jubilación a partir de los sesenta años. En tal caso, la cuantía de la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3716 –
+derecho a la pensión de jubilación a partir de los sesenta años. En tal caso, la cuantía de la 
 
 pensión se reducirá en un 8 por ciento por cada año o fracción de año que, en el momento
 
@@ -6388,11 +5492,7 @@ entrada en vigor de dicha ley.
 
 5. Se seguirá aplicando la regulación de la pensión de jubilación, en sus diferentes
 
-modalidades, requisitos de acceso, condiciones y reglas de determinación de prestaciones, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3717 –
+modalidades, requisitos de acceso, condiciones y reglas de determinación de prestaciones, 
 
 vigentes antes de la entrada en vigor de la Ley 27/2011, de 1 de agosto, de actualización
 
@@ -6417,7 +5517,7 @@ adoptadas en procedimientos concursales, aprobados, suscritos o declarados con
 anterioridad a 1 de abril de 2013.
 
 ## Ficha `sub_div_086` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:5c248b66bdc1 · fuente: - · ingesta: - -->
+<!-- hash:2889c3ab7635 · fuente: - · ingesta: - -->
 
 Será condición indispensable que los indicados acuerdos colectivos de empresa se
 
@@ -6507,11 +5607,7 @@ g) Sin perjuicio de la reducción de jornada a que se refiere la letra d), duran
 
 de disfrute de la jubilación parcial, empresa y trabajador cotizarán por el 80 por ciento de la
 
-base de cotización que, en su caso, hubiese correspondido al jubilado parcial de seguir NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3718 –
+base de cotización que, en su caso, hubiese correspondido al jubilado parcial de seguir 
 
 trabajando este a jornada completa. Esta cotización se aplicará de forma gradual de acuerdo
 
@@ -6586,7 +5682,7 @@ las bases de cotización de los últimos 318 meses entre 371, cuando dicho cálc
 más favorable que el vigente en la fecha en que se cause la pensión.
 
 ## Ficha `sub_div_087` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:5320bad71bb3 · fuente: - · ingesta: - -->
+<!-- hash:9b01dca176b2 · fuente: - · ingesta: - -->
 
 Menos de 36 años. 65 años y 4 meses.
 
@@ -6680,11 +5776,7 @@ A partir de 1 de enero de 2018, la base reguladora de la pensión de jubilación
 
 resultado de dividir por 294 las bases de cotización durante los 252 meses inmediatamente
 
-anteriores al mes previo al del hecho causante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3721 –
+anteriores al mes previo al del hecho causante. 
 
 A partir de 1 de enero de 2019, la base reguladora de la pensión de jubilación será el
 
@@ -6767,7 +5859,7 @@ Durante los años 2013 a 2019. Por cada mes adicional de cotización entre los m
 Durante los años 2020 a 2022. Por cada mes adicional de cotización entre los meses 1 y 106, el 0,21 por ciento y por cada uno de los 146 meses siguientes, el 0,19 por ciento.
 
 ## Ficha `sub_div_088` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:785d495f6f60 · fuente: - · ingesta: - -->
+<!-- hash:59dc652c5c55 · fuente: - · ingesta: - -->
 
 A partir de 2044, se aplicará lo previsto en el artículo 209.1 en la redacción vigente
 
@@ -6803,11 +5895,7 @@ requisito de edad en alguno de los demás regímenes que se hayan tenido en cuen
 
 totalización de los períodos de cotización, en los términos que se establecen en los
 
-apartados siguientes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3719 –
+apartados siguientes. 
 
 2. Para la aplicación de lo establecido en el tercer párrafo del apartado anterior será
 
@@ -6913,11 +6001,7 @@ años de cotización.
 
 Las edades de jubilación y el período de cotización a que se refiere el artículo 205.1.a),
 
-así como las referencias a la edad que se contienen en los artículos 152.1, 207.1.a) y 2, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3720 –
+así como las referencias a la edad que se contienen en los artículos 152.1, 207.1.a) y 2, 
 
 208.1.a) y 2, 214.1.a) y 311.1 se aplicarán de forma gradual, en los términos que resultan del
 
@@ -6940,7 +6024,7 @@ Menos de 35 años y 9 meses. 65 años y 3 meses.
 201636 o más años. 65 años.
 
 ## Ficha `sub_div_089` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:0270da778ab3 · fuente: - · ingesta: - -->
+<!-- hash:1a207dc048cb · fuente: - · ingesta: - -->
 
 2.º Hasta el año 2022, las retribuciones mensuales y las bases de cotización de la escala
 
@@ -6984,8 +6068,6 @@ profesionales se determinarán conforme a lo establecido en el artículo 147 de 
 
 que la cotización pueda ser inferior a la base mínima que se establezca legalmente.
 
-Téngase en cuenta que, con efectos desde el 1 de enero de 2024, se suspende lo
-
 establecido en el apartado 1.a).4º por la disposición transitoria 8 del Real Decreto-ley 8/2023, de
 
 27 de diciembre. Ref. BOE-A-2023-26452
@@ -7004,11 +6086,7 @@ Régimen General de la Seguridad Social.
 
 2.º Para la cotización por contingencias profesionales, sobre la base de cotización que
 
-corresponda según lo indicado en el apartado a) se aplicará el tipo de cotización previsto en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3724 –
+corresponda según lo indicado en el apartado a) se aplicará el tipo de cotización previsto en 
 
 la tarifa de primas establecidas legalmente, siendo la cuota resultante a cargo exclusivo del
 
@@ -7110,11 +6188,7 @@ ley y, en particular, en el artículo 255 la cotización durante los períodos d
 
 Sistema Especial para Trabajadores por Cuenta Ajena Agrarios se someterá a las siguientes
 
-condiciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3725 –
+condiciones: 
 
 A) A partir del año 2012, las bases de cotización por todas las contingencias y conceptos
 
@@ -7127,7 +6201,7 @@ En el citado ejercicio, la base máxima de cotización aplicable será de 1.800 
 mensuales o 78,26 euros por jornada realizada. Las futuras Leyes de Presupuestos
 
 ## Ficha `sub_div_090` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:f6fb8c4ab96c · fuente: - · ingesta: - -->
+<!-- hash:a7e3a4bec4eb · fuente: - · ingesta: - -->
 
 Durante los años 2023 a 2026. Por cada mes adicional de cotización entre los meses 1 y 49, el 0,21 por ciento y por cada uno de los 209 meses siguientes, el 0,19 por ciento.
 
@@ -7149,11 +6223,7 @@ De conformidad con la disposición transitoria segunda de la Ley 40/2007, de 4 d
 
 diciembre, de medidas en materia de Seguridad Social, lo previsto en el párrafo primero del
 
-artículo 206.6 de esta ley no se aplicará a los trabajadores incluidos en los diferentes NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3722 –
+artículo 206.6 de esta ley no se aplicará a los trabajadores incluidos en los diferentes 
 
 regímenes especiales que, en la fecha de entrada en vigor de la citada ley tuviesen
 
@@ -7175,63 +6245,18 @@ durante el que se hayan extendido dichas exenciones será considerado como cotiz
 
 efectos del cálculo de la pensión correspondiente.
 
-Disposición transitoria decimotercera.  Norma transitoria sobre pensión de viudedad en
-
-supuestos de separación judicial o divorcio anteriores al 1 de enero de 2008.
-
-1. El reconocimiento del derecho a la pensión de viudedad no quedará condicionado a
-
-que la persona divorciada o separada judicialmente sea acreedora de la pensión
-
-compensatoria a que se refiere el párrafo segundo del artículo 220.1, cuando entre la fecha
-
-del divorcio o de la separación judicial y la fecha del fallecimiento del causante de la pensión
-
-de viudedad haya transcurrido un periodo de tiempo no superior a diez años, siempre que el
-
-vínculo matrimonial haya tenido una duración mínima de diez años y además concurra en el
-
-beneficiario alguna de las condiciones siguientes:
-
+Disposición transitoria decimotercera. Norma transitoria sobre pensión de viudedad en supuestos de separación judicial o divorcio anteriores al 1 de enero de 2008.
+1. El reconocimiento del derecho a la pensión de viudedad no quedará condicionado a que la persona divorciada o separada judicialmente sea acreedora de la pensión compensatoria a que se refiere el párrafo segundo del artículo 220.1, cuando entre la fecha del divorcio o de la separación judicial y la fecha del fallecimiento del causante de la pensión de viudedad haya transcurrido un periodo de tiempo no superior a diez años, siempre que el vínculo matrimonial haya tenido una duración mínima de diez años y además concurra en el beneficiario alguna de las condiciones siguientes:
 a) La existencia de hijos comunes del matrimonio.
-
-b) Que tenga una edad superior a los cincuenta años en la fecha del fallecimiento del
-
-causante de la pensión.
-
-La cuantía de la pensión de viudedad resultante se calculará de acuerdo con la
-
-normativa vigente con anterioridad a la fecha de entrada en vigor de la Ley 40/2007, de 4 de
-
-diciembre, de medidas en materia de Seguridad Social.
-
-En los supuestos a que se refiere el primer párrafo de esta disposición transitoria, la
-
-persona divorciada o separada judicialmente que hubiera sido deudora de la pensión
-
-compensatoria no tendrá derecho a pensión de viudedad.
-
-En cualquier caso, la separación o divorcio debe haberse producido con anterioridad a la
-
-fecha de la entrada en vigor de la Ley 40/2007, de 4 de diciembre.
-
-Lo dispuesto en esta disposición transitoria será también de aplicación a los hechos
-
-causantes producidos entre el 1 de enero de 2008 y el 31 de diciembre de 2009, e
-
-igualmente les será de aplicación lo dispuesto en el artículo 220 de esta ley.
-
-2. También tendrán derecho a la pensión de viudedad las personas que se encuentren
-
-en la situación señalada en el primer párrafo del apartado anterior, aunque no reúnan los
-
-requisitos señalados en el mismo, siempre que se trate de personas con sesenta y cinco o
-
-más años, no tengan derecho a otra pensión pública y la duración del matrimonio con el
-
-causante de la pensión no haya sido inferior a quince años.
-
+b) Que tenga una edad superior a los cincuenta años en la fecha del fallecimiento del causante de la pensión.
+La cuantía de la pensión de viudedad resultante se calculará de acuerdo con la normativa vigente con anterioridad a la fecha de entrada en vigor de la Ley 40/2007, de 4 de diciembre, de medidas en materia de Seguridad Social.
+En los supuestos a que se refiere el primer párrafo de esta disposición transitoria, la persona divorciada o separada judicialmente que hubiera sido deudora de la pensión compensatoria no tendrá derecho a pensión de viudedad.
+En cualquier caso, la separación o divorcio debe haberse producido con anterioridad a la fecha de la entrada en vigor de la Ley 40/2007, de 4 de diciembre.
+Lo dispuesto en esta disposición transitoria será también de aplicación a los hechos causantes producidos entre el 1 de enero de 2008 y el 31 de diciembre de 2009, e igualmente les será de aplicación lo dispuesto en el artículo 220 de esta ley.
+2. También tendrán derecho a la pensión de viudedad las personas que se encuentren en la situación señalada en el primer párrafo del apartado anterior, aunque no reúnan los requisitos señalados en el mismo, siempre que se trate de personas con sesenta y cinco o más años y la duración del matrimonio con el causante de la pensión no haya sido inferior a quince años.
 La pensión se reconocerá en los términos previstos en el apartado anterior.
+3. Aquellas personas a las que se les hubiera reconocido la pensión de viudedad al amparo de lo previsto en la redacción del apartado 2 anterior al Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales, que hayan visto suspendido el derecho a su percepción o el de otra pensión contributiva del sistema de la Seguridad Social como consecuencia de su aplicación, podrán solicitar la rehabilitación de la pensión suspendida siempre que acrediten el mantenimiento del resto de requisitos exigidos. Todo ello sin perjuicio de la aplicación del límite máximo previsto para el supuesto de concurrencia de pensiones públicas.
+La solicitud deberá presentarse en el plazo improrrogable de los doce meses siguientes a la entrada en vigor del Real Decreto-ley 31/2026, de 20 de octubre. La rehabilitación de la pensión suspendida tendrá efectos económicos desde el día primero del mes siguiente al de la solicitud.
 
 Disposición transitoria decimocuarta.  Aplicación de beneficios por cuidado de hijos o
 
@@ -7257,11 +6282,7 @@ un máximo de doscientos setenta días cotizados por cada hijo o menor acogido a
 
 2. En función de las posibilidades económicas del sistema de la Seguridad Social,
 
-podrán adoptarse las disposiciones necesarias para que el cómputo, como cotización NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3723 –
+podrán adoptarse las disposiciones necesarias para que el cómputo, como cotización 
 
 efectiva, del periodo de cuidado por hijo o menor, en los términos contenidos en el párrafo
 
@@ -7300,7 +6321,7 @@ con arreglo a la escala, en función de la retribución percibida por los emplea
 prevista anualmente en la Ley de Presupuestos Generales del Estado.
 
 ## Ficha `sub_div_091` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:2d42c63c654a · fuente: - · ingesta: - -->
+<!-- hash:dc7d453e2d4e · fuente: - · ingesta: - -->
 
 No obstante, si dichas cooperativas modificaran el régimen de encuadramiento de sus
 
@@ -7336,11 +6357,7 @@ comprendidos en el campo de aplicación del sistema de la Seguridad Social. Las 
 
 que se establezcan contendrán las disposiciones de carácter económico que compensen, en
 
-cada caso, la integración dispuesta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3728 –
+cada caso, la integración dispuesta. 
 
 Disposición transitoria vigésima segunda.  Deudas con la Seguridad Social de los clubes
 
@@ -7444,11 +6461,7 @@ subsidios de garantía de ingresos mínimos y por ayuda de tercera persona, a qu
 
 el artículo 8.3 y la disposición transitoria única del texto refundido de la Ley General de
 
-derechos de las personas con discapacidad y de su inclusión social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-
-– 3729 –
+derechos de las personas con discapacidad y de su inclusión social. 
 
 Disposición transitoria vigésima quinta.  Pervivencia de subsidios económicos de
 
@@ -7467,87 +6480,18 @@ social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, en 
 y condiciones que se prevén en la legislación específica que los regula, salvo que los
 
 ## Ficha `sub_div_092` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:c79c260bff25 · fuente: - · ingesta: - -->
+<!-- hash:4e0c9af75008 · fuente: - · ingesta: - -->
 
-Artículo 194.  Grados de incapacidad permanente.
-1. La incapacidad permanente, cualquiera que sea su causa determinante, se 
-clasificará con arreglo a los siguientes grados:
-a) Incapacidad permanente parcial para la profesión habitual.
-b) Incapacidad permanente total para la profesión habitual.
-c) Incapacidad permanente absoluta para todo trabajo.
+Artículo 194. Grados de incapacidad permanente.
+1. La incapacidad permanente, cualquiera que sea su causa determinante, se clasificará, en función del porcentaje de reducción de la capacidad de trabajo del interesado, valorado de acuerdo con la lista de enfermedades que se apruebe reglamentariamente en los siguientes grados:
+a) Incapacidad permanente parcial.
+b) Incapacidad permanente total.
+c) Incapacidad permanente absoluta.
 d) Gran incapacidad.
-2. Se entenderá por profesión habitual, en caso de accidente, sea o no de 
-trabajo, la desempeñada normalmente por el trabajador al tiempo de sufrirlo. En caso 
-de enfermedad común o profesional, aquella a la que el trabajador dedicaba su 
-actividad fundamental durante el período de tiempo, anterior a la iniciación de la 
-incapacidad, que reglamentariamente se determine.
-3. Se entenderá por incapacidad permanente parcial para la profesión habitual la 
-que, sin alcanzar el grado de total, ocasione al trabajador una disminución no inferior 
-al 33 por ciento en su rendimiento normal para dicha profesión, sin impedirle la 
-realización de las tareas fundamentales de la misma.
-4. Se entenderá por incapacidad permanente total para la profesión habitual la 
-que inhabilite al trabajador para la realización de todas o de las fundamentales tareas 
-de dicha profesión, siempre que pueda dedicarse a otra distinta.
-5. Se entenderá por incapacidad permanente absoluta para todo trabajo la que 
-inhabilite por completo al trabajador para toda profesión u oficio.
-6. Se entenderá por gran incapacidad la situación del trabajador afecto de 
-incapacidad permanente y que, por consecuencia de pérdidas anatómicas o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3730 –
-funcionales, necesite la asistencia de otra persona para los actos más esenciales de 
-la vida, tales como vestirse, desplazarse, comer o análogos.»
-Dos. Hasta que no se desarrolle reglamentariamente dicho artículo, todas las referencias 
-que en este texto refundido y en las demás disposiciones se realizasen a la «incapacidad 
-permanente parcial» deberán entenderse hechas a la «incapacidad permanente parcial para 
-la profesión habitual»; las que se realizasen a la «incapacidad permanente total» deberán 
-entenderse hechas a la «incapacidad permanente total para la profesión habitual»; y las 
-hechas a la «incapacidad permanente absoluta», a la «incapacidad permanente absoluta 
-para todo trabajo».
-Disposición transitoria vigésima séptima.  Complementos por mínimos para pensiones 
-contributivas.
-1. La limitación prevista en el artículo 59.2 con respecto a la cuantía de los 
-complementos necesarios para alcanzar la cuantía mínima de pensiones, no será de 
-aplicación en relación con las pensiones que hubieran sido causadas con anterioridad a 1 de 
-enero de 2013.
-2. Asimismo, el requisito de residencia en territorio español a que hace referencia el 
-artículo 59.1 para tener derecho al complemento para alcanzar la cuantía mínima de las 
-pensiones, se exigirá para aquellas pensiones cuyo hecho causante se produzca a partir del 
-día 1 de enero de 2013.
-Disposición transitoria vigésima octava.  Acreditación de determinadas situaciones 
-legales de desempleo.
-La situación legal de desempleo en los supuestos recogidos en los párrafos 2.º, 3.º y 4.º 
-del apartado 1.a) del artículo 267, hasta que no se desarrolle reglamentariamente dicho 
-artículo, se acreditará por el trabajador en la forma siguiente:
-1.º En el caso de extinción del contrato por muerte, jubilación o incapacidad del 
-empresario individual, mediante comunicación escrita del empresario, sus herederos o 
-representante legal notificando al trabajador la extinción de la relación laboral por alguna de 
-dichas causas o bien acta de conciliación administrativa o judicial, o resolución judicial 
-definitiva, en los términos fijados en el párrafo siguiente.
-2.º En el caso de despido, mediante la notificación por escrito a que se refiere el artículo 
-55.1 del texto refundido de la Ley del Estatuto de los Trabajadores. En defecto de dicha 
-notificación la acreditación se realizará mediante certificado de empresa o informe de la 
-Inspección de Trabajo y Seguridad Social en los que consten el cese involuntario en la 
-prestación de trabajo y su fecha de efectos, o el acta de conciliación administrativa en la que 
-conste que el trabajador impugna el despido y el empresario no comparece.
-Asimismo podrá acreditarse mediante acta de conciliación administrativa o judicial o 
-resolución judicial definitiva declarando la procedencia o improcedencia del despido. En el 
-supuesto de improcedencia, deberá también acreditarse que el empresario, o el trabajador 
-cuando sea representante legal de los trabajadores, no ha optado por la readmisión.
-3.º En el caso de despido basado en causas objetivas, mediante comunicación escrita al 
-trabajador en los términos previstos en el artículo 53 del texto refundido de la Ley del 
-Estatuto de los Trabajadores, o bien acta de conciliación administrativa o judicial o resolución 
-judicial definitiva en los términos fijados en el párrafo anterior.
-Disposición transitoria vigésima novena.  Cobertura de la prestación económica por 
-incapacidad temporal de los trabajadores incorporados al Régimen Especial de la Seguridad 
-Social de los Trabajadores por Cuenta Propia o Autónomos con anterioridad al 1 de enero de 
-1998.
-La obligación de formalizar con una mutua colaboradora con la Seguridad Social la 
-protección por la prestación económica por incapacidad temporal establecida en el artículo 
-83.1.b) no será exigible a los trabajadores incorporados al Régimen Especial de 
-Trabajadores por Cuenta Propia o Autónomos con anterioridad al 1 de enero de 1998 y que 
-tuvieran cubierta la misma con la entidad gestora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3731 –
+2. La calificación de la incapacidad permanente en sus distintos grados se determinará en función del porcentaje de reducción de la capacidad de trabajo que reglamentariamente se establezca.
+A efectos de la determinación del grado de la incapacidad, se tendrá en cuenta la incidencia de la reducción de la capacidad de trabajo en el desarrollo de la profesión que ejercía el interesado o del grupo profesional, en que aquella estaba encuadrada, antes de producirse el hecho causante de la incapacidad permanente.
+3. La lista de enfermedades, la valoración de las mismas, a efectos de la reducción de la capacidad de trabajo, y la determinación de los distintos grados de incapacidad, así como el régimen de incompatibilidades de los mismos, serán objeto de desarrollo reglamentario por el Gobierno, previo informe del Consejo General del Instituto Nacional de la Seguridad Social.
+
 Disposición transitoria trigésima.  Acceso al subsidio extraordinario de desempleo en 
 determinados supuestos.
 Podrán ser beneficiarios del subsidio extraordinario regulado en la disposición adicional 
@@ -7566,10 +6510,9 @@ dependencia existentes a la fecha de entrada en vigor del Real Decreto-ley 6/201
 marzo, de me
 
 ## Ficha `sub_div_093` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:0fa64ffe6ff9 · fuente: - · ingesta: - -->
+<!-- hash:c5b306cbd1ed · fuente: - · ingesta: - -->
 
 Seguridad Social [parcial]
-– 3733 –
 Período cotizado igual o superior a treinta y ocho años y seis meses e inferior a cuarenta y 
 un años y seis meses
 Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
@@ -7629,9 +6572,7 @@ Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
 24 4,90 5,80 6,70 7,60 8,50 9,40 10,30 11,20 12,10 13,00
 23 4,80 5,60 6,40 7,20 8,00 8,80 9,60 10,40 11,20 12,00
 22 4,70 5,40 6,10 6,80 7,50 8,20 8,90 9,60 10,30 11,00
-21 4,15 4,80 5,45 6,10 6,75 7,40 8,05 8,70 9,35 10,00NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3734 –
+21 4,15 4,80 5,45 6,10 6,75 7,40 8,05 8,70 9,35 10,00 
 Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
 20 4,07 4,64 5,21 5,78 6,35 6,92 7,49 8,06 8,63 9,20
 19 3,99 4,48 4,97 5,46 5,95 6,44 6,93 7,42 7,91 8,40
@@ -7677,7 +6618,7 @@ cuentas anuales correspondientes al ejercicio 2022 que realicen las mutuas colab
 con la Seguridad Social.
 
 ## Ficha `sub_div_094` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:3a5dede39ce6 · fuente: - · ingesta: - -->
+<!-- hash:e91fe0ac7559 · fuente: - · ingesta: - -->
 
 Disposición transitoria cuadragésima.  Normas transitorias sobre la base reguladora de la 
 pensión de jubilación.
@@ -7718,9 +6659,7 @@ al del hecho causante.
 Desde 1 de enero de 2034, la base reguladora de la pensión de jubilación será el 
 resultado de dividir entre 371,00 la suma de las 318 bases de cotización de mayor importe 
 comprendidas dentro del período de los 336 meses inmediatamente anteriores al mes previo 
-al del hecho causante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3738 –
+al del hecho causante. 
 Desde 1 de enero de 2035, la base reguladora de la pensión de jubilación será el 
 resultado de dividir entre 373,33 la suma de las 320 bases de cotización de mayor importe 
 comprendidas dentro del período de los 340 meses inmediatamente anteriores al mes previo 
@@ -7733,7 +6672,7 @@ Desde de 1 de enero de 2037, la base reguladora de la pensión de jubilación se
 calculará aplicando, en su integridad, lo establecido en el artículo 209.1.
 
 ## Ficha `sub_div_095` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:acd64b169284 · fuente: - · ingesta: - -->
+<!-- hash:f280c7ca694f · fuente: - · ingesta: - -->
 
 Disposición transitoria trigésima quinta [sic].  Compatibilidad de la pensión contributiva 
 de jubilación con el trabajo de los facultativos de atención primaria médicos de familia y 
@@ -7746,9 +6685,7 @@ percibiendo el setenta y cinco por ciento del importe resultante en el reconocim
 de la pensión, una vez aplicado, si procede, el límite máximo de pensión pública.
 Asimismo, podrán acceder a esta compatibilidad los facultativos de atención primaria 
 indicados en el párrafo anterior que hubieran accedido a la pensión contributiva de jubilación 
-y se reincorporen al servicio activo, siempre que el hecho causante de dicha pensión haya NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3735 –
+y se reincorporen al servicio activo, siempre que el hecho causante de dicha pensión haya 
 tenido lugar a partir del 1 de enero de 2022 o se hubieren acogido en su día a la 
 compatibilidad de la pensión de jubilación con el nombramiento como personal estatutario o 
 funcionario de las y los profesionales sanitarios, realizado al amparo del Real Decreto-ley 
@@ -7802,9 +6739,7 @@ temporal, en todo caso el abono de la pensión de jubilación se suspenderá el 
 mes siguiente al de la baja médica y se reanudará el día primero del mes siguiente al del alta 
 médica.
 Lo establecido en el apartado anterior se aplicará igualmente en los supuestos de 
-recaída.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3736 –
+recaída. 
 En todo caso, el derecho al subsidio por incapacidad temporal se extinguirá por la 
 finalización del trabajo compatible, además de por las causas generales previstas en la 
 normativa vigente.
@@ -7821,7 +6756,7 @@ disposición adicional decimoséptima del texto refundido de Ley de Clases Pasiv
 Estado.
 
 ## Ficha `sub_div_096` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:b7268a3cfd43 · fuente: - · ingesta: - -->
+<!-- hash:7f630409cd1f · fuente: - · ingesta: - -->
 
 Disposición transitoria cuadragésima primera.  Integración de períodos sin obligación de 
 cotizar para el cálculo de las pensiones de jubilación en tanto la brecha de género de las 
@@ -7872,9 +6807,7 @@ Tipo cotización % Tipo cotización % Tipo cotización %
 2037 3,67 4 4,67
 2038 3,90 4,25 4,96
 2039 4,13 4,5 5,25
-2040 4,35 4,75 5,54NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 87  Texto refundido de la Ley General de la Seguridad Social [parcial]
-– 3739 –
+2040 4,35 4,75 5,54 
 AñoRetribuciones desde base 
 máxima hasta 10 % adicional 
 de la base máximaRetribuciones desde el 10 % 
@@ -8165,7 +7098,7 @@ Artículo 24. Otras normas generales sobre traslados al extranjero.
 3. El personal destinado en el extranjero que cesase en el destino a petición propia antes de llevar dieciocho meses en él, salvo que obedezca a enfermedad o a razones familiares graves deberá reintegrar el importe de las indemnizaciones percibidas por los pasajes de su familia y por el traslado de mobiliario y enseres en virtud de lo previsto en el primer párrafo del apartado 1 de este mismo artículo, en su caso, sin que tampoco tenga derecho a que se le abonen los pasajes de regreso de él ni los de su familia, ni el traslado a España de su mobiliario y enseres personales.
 
 ## Ficha `sub_n_009` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
-<!-- hash:9f0466a0ee4b · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+<!-- hash:1273d623e3fd · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
 
 Artículo 25. Gastos de instalación del personal destinado en el extranjero.
 1. El personal a que se refiere el apartado 1 del artículo 24 del presente Real Decreto, cuando sea destinado de España al extranjero por un periodo previsto como superior a dieciocho meses o, en dichas condiciones cambie en él de población por razón de nuevo destino, tendrá derecho, en concepto de gastos de instalación, a percibir para cada traslado y por una sola vez, una cantidad con los siguientes límites máximos calculados sobre los devengos totales anuales que le correspondan en su nuevo destino por retribuciones, excluidas las de carácter personal derivadas de la antigüedad, y por la indemnización regulada en el artículo 4 del Real Decreto 6/1995, de 13 de enero, aplicándose para el cálculo de ésta los módulos vigentes en el lugar de destino en el momento de la toma de posesión: 8 por 100 en el caso de que sean uno o dos los miembros de la unidad familiar que se trasladen, 10 por 100 para cuando sea tres o cuatro el número de dichos miembros, y 12 por 100 cuando lo sean en mayor número a cuatro.
@@ -8179,13 +7112,12 @@ Artículo 26. Normas particulares sobre traslados al extranjero.
 Dicho plazo se contará a partir del momento en que el personal haya tomado posesión del primer destino en el extranjero después del último ocupado en España, pudiendo computarse el año como cumplido antes de su vencimiento, en el caso de que así lo solicite, por causa justificada y sea autorizado por el órgano de personal de su destino.
 A efectos de cómputos de plazos sucesivos no se tendrá en cuenta la fecha en que, dentro del año natural que correspondiese, se hubieran disfrutado las últimas vacaciones.
 La concesión de las vacaciones quedará sujeta a las disposiciones legales y reglamentarias en la materia.
-Téngase en cuenta que se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2023 según establece la disposición adicional 32 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-32
 4. El personal en activo tendrá derecho al traslado, hasta la población que señale, por cuenta del Estado del cadáver de cualquiera de los miembros de su familia.
 En caso de fallecimiento de personal destinado en el extranjero, su familia tendrá derecho, por una sola vez, a las indemnizaciones fijadas en los apartados 1 y 2 del artículo 24 de este Real Decreto hasta la población que señalen. Asimismo, tendrá derecho al traslado del cadáver por cuenta del Estado.
 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2023, por la disposición adicional 32 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-32 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2022, por la disposición adicional 30 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2021, por la disposición adicional 33 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#da-34 Se suspende la eficacia del apartado 3 por la disposición adicional 36 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-37 Se suspende la eficacia del apartado 3 por la disposición adicional 28 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2016 por la disposición adicional 19 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2015 por la disposición adicional 19 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2013 por la disposición adicional 23 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifica el apartado 3 por el art. único del Real Decreto 1616/2007, de 7 de diciembre. Ref. BOE-A-2007-21602.
 
 ## Ficha `sub_n_010` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
-<!-- hash:e7a0948f7a1b · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
+<!-- hash:ee5917ee55d5 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T19:40:39.330175 -->
 
 Artículo 27. Normas generales sobre asistencias.
 1. Se entenderá por «asistencia» la indemnización reglamentaria que, de acuerdo con lo previsto en los artículos siguientes, proceda abonar por:
@@ -8197,13 +7129,11 @@ c) Colaboración con carácter no permanente ni habitual en institutos, escuelas
 Las cantidades devengadas que superen los límites fijados para la percepción de asistencias en el párrafo anterior de este apartado y en los artículos 28.3, 32 y 33 del presente Real Decreto serán ingresadas directamente en el Tesoro Público por los centros pagadores a que se refiere el apartado anterior.
 4. Las percepciones correspondientes a las asistencias reguladas en este artículo serán compatibles con las dietas que puedan corresponder a los que para la asistencia o concurrencia se desplacen de su residencia oficial.
 5. Los centros pagadores efectuarán las retenciones a efectos del IRPF que correspondan según la normativa vigente en cada caso para dicho impuesto.
-Se modifica el apartado 1.a) por la disposición final 1.1 del Real Decreto 228/2014, de 4 de abril. Ref. BOE-A-2014-3821. Téngase en cuenta la disposición transitoria única para las indemnizaciones ya concedidas.
 
 Artículo 28. Asistencias por la concurrencia a reuniones de órganos colegiados de la Administración y de los organismos públicos y de consejos de administración de empresas con capital o control públicos.
 1. Las asistencias por la concurrencia, personal o por representación, a reuniones de órganos colegiados de la Administración y de los organismos públicos, cualquiera que sea la naturaleza y funciones de dichos órganos, se abonarán, excepcionalmente, en aquellos casos en que así se autorice por el Ministro de Hacienda y Administraciones Públicas. A tal efecto, este Ministerio, a iniciativa del Departamento interesado, fijará inicialmente las correspondientes cuantías máximas a percibir en concepto de asistencias que tendrán validez durante el ejercicio en curso y el siguiente. Para periodos bienales sucesivos el Ministerio de Hacienda y Administraciones Públicas autorizará, en su caso, a solicitud del propio órgano, a través del Departamento al que está adscrito o vinculado, la continuidad de las mismas una vez tenido en cuenta el cumplimiento de lo previsto sobre la comunicación periódica a que se refiere el apartado 2 del artículo anterior.
 2. Las empresas con capital o control públicos fijarán las compensaciones económicas por la asistencia a sus Consejos de Administración de acuerdo con los criterios generales establecidos en sus propios Estatutos o Reglamentos, dentro de las cuantías máximas establecidas por el Ministerio de Hacienda con carácter general para cada grupo de empresas según la importancia de las mismas.
 3. En ningún caso se podrá percibir por las asistencias a que se refieren los dos apartados anteriores un importe anual superior al 40 por 100 de las retribuciones, excluidas las de carácter personal derivadas de la antigüedad, que correspondan, asimismo anualmente, por el puesto de trabajo principal.
-Se modifica el título y el apartado 1 por la disposición final 1.2 y 3 del Real Decreto 228/2014, de 4 de abril. Ref. BOE-A-2014-3821. Téngase en cuenta la disposición transitoria única para las indemnizaciones ya concedidas.
 
 Artículo 29. Autorización de asistencias por la participación en tribunales y órganos de selección de personal.
 Se abonarán asistencias a los miembros de los tribunales de oposiciones y concursos encargados de la selección de personal o de las pruebas cuya superación sea necesaria para el ejercicio de profesiones o para la realización de actividades, siempre que dichos procesos de selección conlleven la realización de ejercicios escritos u orales, así como a los colaboradores técnicos, administrativos y de servicios de dichos órganos, en aquellos casos que expresamente lo autorice el Ministerio de Administraciones Públicas, previo informe del Ministerio de Hacienda.

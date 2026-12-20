@@ -1,6 +1,6 @@
 # Informe de coherencia del temario
 
-_Generado: 2026-12-19T12:37 UTC_ · 269 temas · 9055 fichas · **459 hallazgos**
+_Generado: 2026-12-20T12:43 UTC_ · 294 temas · 9313 fichas · **463 hallazgos**
 
 ## Temas sin fichas (0)
 
@@ -10,13 +10,14 @@ _Sin hallazgos._
 
 _Todas las fichas tienen título._
 
-## Fichas muy cortas (< 150 caracteres) (20)
+## Fichas muy cortas (< 150 caracteres) (21)
 
 - `GACE/bloque_01/tema_08` ficha `sub_div_023` — 127 caracteres
 - `GACE/bloque_03/tema_02` ficha `sub_div_014` — 86 caracteres
 - `GACE/bloque_03/tema_10` ficha `sub_div_014` — 141 caracteres
 - `GACE/bloque_06/tema_08` ficha `sub_div_050` — 49 caracteres
 - `METRO/bloque_01/tema_02` ficha `sub_div_006` — 44 caracteres
+- `AUXILIAR_ROZAS/bloque_05/tema_01` ficha `sub_div_011` — 110 caracteres
 - `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_026` — 68 caracteres
 - `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_065` — 79 caracteres
 - `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_076` — 142 caracteres
@@ -33,7 +34,7 @@ _Todas las fichas tienen título._
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_026` — 79 caracteres
 - `GESTION_PROCESAL/bloque_03/tema_17` ficha `sub_div_024` — 120 caracteres
 
-## Texto duplicado en varias fichas de la misma oposición (417)
+## Texto duplicado en varias fichas de la misma oposición (420)
 
 - `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_004` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_001`
 - `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_005` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_002`
@@ -47,6 +48,7 @@ _Todas las fichas tienen título._
 - `AUXILIO_JUDICIAL/bloque_01/tema_01` ficha `sub_div_015` = `AUXILIO_JUDICIAL/bloque_01/tema_04` ficha `sub_div_004`
 - `TRAMITACION_PROCESAL/bloque_01/tema_01` ficha `sub_div_015` = `TRAMITACION_PROCESAL/bloque_01/tema_04` ficha `sub_div_004`
 - `GESTION_PROCESAL/bloque_01/tema_01` ficha `sub_div_015` = `GESTION_PROCESAL/bloque_01/tema_04` ficha `sub_div_004`
+- `AUXILIAR_ROZAS/bloque_02/tema_01` ficha `sub_div_007` = `AUXILIAR_ROZAS/bloque_02/tema_02` ficha `sub_div_002`
 - `AGE/bloque_02/tema_01` ficha `sub_div_012` = `AGE/bloque_03/tema_07` ficha `sub_div_059`
 - `AUXILIAR/bloque_01/tema_16` ficha `sub_div_059` = `AUXILIAR/bloque_02/tema_01` ficha `sub_div_010`
 - `AGE/bloque_02/tema_01` ficha `sub_div_013` = `AGE/bloque_03/tema_07` ficha `sub_div_060`
@@ -144,6 +146,8 @@ _Todas las fichas tienen título._
 - `GACE/bloque_05/tema_06` ficha `sub_div_009` = `GACE/bloque_06/tema_08` ficha `sub_n_009`
 - `GACE/bloque_05/tema_06` ficha `sub_div_010` = `GACE/bloque_06/tema_08` ficha `sub_n_010`
 - `GACE/bloque_05/tema_06` ficha `sub_div_011` = `GACE/bloque_06/tema_08` ficha `sub_n_011`
+- `AUXILIAR_ROZAS/bloque_02/tema_01` ficha `sub_div_006` = `AUXILIAR_ROZAS/bloque_02/tema_02` ficha `sub_div_001`
+- `AUXILIAR_ROZAS/bloque_02/tema_01` ficha `sub_div_008` = `AUXILIAR_ROZAS/bloque_02/tema_02` ficha `sub_div_003`
 - `GESTION_PROCESAL/bloque_02/tema_05` ficha `sub_div_037` = `GESTION_PROCESAL/bloque_02/tema_13` ficha `sub_div_016` = `GESTION_PROCESAL/bloque_03/tema_15` ficha `sub_div_017` = `GESTION_PROCESAL/bloque_03/tema_20` ficha `sub_div_017` = `GESTION_PROCESAL/bloque_03/tema_41` ficha `sub_div_026`
 - `GESTION_PROCESAL/bloque_02/tema_05` ficha `sub_div_038` = `GESTION_PROCESAL/bloque_02/tema_13` ficha `sub_div_017` = `GESTION_PROCESAL/bloque_03/tema_15` ficha `sub_div_018` = `GESTION_PROCESAL/bloque_03/tema_20` ficha `sub_div_018` = `GESTION_PROCESAL/bloque_03/tema_41` ficha `sub_div_027`
 - `GESTION_PROCESAL/bloque_02/tema_05` ficha `sub_div_039` = `GESTION_PROCESAL/bloque_02/tema_13` ficha `sub_div_018` = `GESTION_PROCESAL/bloque_03/tema_15` ficha `sub_div_019` = `GESTION_PROCESAL/bloque_03/tema_20` ficha `sub_div_019` = `GESTION_PROCESAL/bloque_03/tema_41` ficha `sub_div_028`
@@ -480,5 +484,5 @@ _Todas las fichas tienen título._
 
 ## Solo informativo
 
-- 1960 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
-- 103 fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador (Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo.
+- 2009 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
+- 100 fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador (Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo.

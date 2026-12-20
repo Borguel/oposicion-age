@@ -100,7 +100,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.44 del R
 Se modifica por el art. 103.44 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el apartado 3 por la disposición final 1.6 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Se modifica el apartado 1.4 por el art. único.2 de la Ley 5/2018, de 11 de junio. Ref. BOE-A-2018-7833 Se modifica el punto 11 del apartado 1 por el art. 4.4 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 1.1 por el art. 2.8 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.144 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade el punto 13 al apartado 1 por el art. 2 de la Ley 42/2003, de 21 de noviembre. Ref. BOE-A-2003-21338 Téngase en cuenta que aunque esta Ley lo numera como punto 12, debe considerarse que se está añadiendo el punto 13, puesto que el núm. 12 lo añadió la Ley 39/2002, de 28 de octubre. Se añade el punto 12 al apartado 1 por el art. 1.7 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855 Se convierte a euros la cuantía contemplada en el apartado 2 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:79395ebd1367 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:9bad1c511e34 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 251. Reglas de determinación de la cuantía.
 La cuantía se fijará según el interés económico de la demanda, que se calculará de acuerdo con las reglas siguientes:
@@ -126,10 +126,9 @@ El tipo medio de negociación o, en su caso, la media del cambio medio ponderado
 Si los valores carecen de negociación, la cuantía se calculará de acuerdo con las normas de valoración contable vigentes en el momento de interposición de la demanda.
 11.ª Cuando la demanda tenga por objeto una prestación de hacer, su cuantía consistirá en el coste de aquello cuya realización se inste o en el importe de los daños y perjuicios derivados del incumplimiento, sin que en este caso sean acumulables ambas cantidades, salvo si además de instarse el cumplimiento, se pretende también la indemnización. El importe o cálculo de los daños y perjuicios habrá de ser tenido en cuenta cuando la prestación sea personalísima o consista en un no hacer, y ello incluso si lo que se insta con carácter principal es el cumplimiento.
 12.ª En los pleitos relativos a una herencia o a un conjunto de masas patrimoniales o patrimonios separados, se aplicarán las reglas anteriores respecto de los bienes, derechos o créditos que figuren comprendidos en la herencia o en el patrimonio objeto del litigio.
-Se modifica la regla 9 por el art. 2.9 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:af6a14a1beaf · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:bf9e5b69389b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 252. Reglas especiales en casos de procesos con pluralidad de objetos o de partes.
 Cuando en el proceso exista pluralidad de objetos o de partes, la cuantía de la demanda se calculará de acuerdo con las reglas siguientes:
@@ -143,7 +142,6 @@ Sin perjuicio de lo anterior, si las acciones acumuladas fueran la de desahucio 
 6.ª La concurrencia de varios demandantes o de varios demandados en una misma demanda en nada afectará a la determinación de la cuantía, cuando la petición sea la misma para todos ellos. Lo mismo ocurrirá cuando los demandantes o demandados lo sean en virtud de vínculos de solidaridad.
 7.ª Cuando la pluralidad de partes determine también la pluralidad de las acciones afirmadas, la cuantía se determinará según las reglas de determinación de la cuantía que se contienen en este artículo.
 8.ª En caso de ampliación de la demanda, se estará también a lo ordenado en las reglas anteriores.
-Se modifica la regla 2 por el art. 2.10 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733
 
 Artículo 253. Expresión de la cuantía en la demanda.
 1. El actor expresará justificadamente en su escrito inicial la cuantía de la demanda. Dicha cuantía se calculará, en todo caso, conforme a las reglas de los artículos anteriores.
@@ -160,16 +158,14 @@ El Tribunal no estará vinculado por el tipo de juicio solicitado en la demanda.
 Una vez calculada adecuadamente la cuantía, se dará al proceso el curso que corresponda.
 4. En ningún caso podrá el Tribunal inadmitir la demanda porque entienda inadecuado el procedimiento por razón de la cuantía. Pero si la demanda se limitare a indicar sin más la clase de juicio que corresponde, o si, tras apreciarse de oficio por el Secretario que la cuantía fijada es incorrecta, no existieren en aquélla elementos suficientes para calcularla correctamente, no se dará curso a los autos hasta que el actor no subsane el defecto de que se trate.
 El plazo para la subsanación será de diez días, pasados los cuales el Tribunal resolverá lo que proceda.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1, 2 y 4 por el art. 15.145 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_008` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:588246fa8fdc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:093849524a40 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 255. Impugnación de la cuantía y de la clase de juicio por razón de la cuantía.
 1. El demandado podrá impugnar la cuantía de la demanda cuando entienda que, de haberse determinado de forma correcta, el procedimiento a seguir sería otro, o resultaría procedente el recurso de apelación.
 2. En el juicio ordinario se impugnará la adecuación del procedimiento por razón de la cuantía en la contestación a la demanda y la cuestión será resuelta en la audiencia previa al juicio.
 3. En el juicio verbal, el demandado impugnará la cuantía o la clase de juicio por razón de la cuantía en la contestación a la demanda, y el tribunal resolverá la cuestión en el trámite del artículo 438.10.
-Se modifica el apartado 3, con efectos de 3 de abril de 2025, por el art. 22.21 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. 103.45 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3 por el art. único.29 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:d9a3934c92fe · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
@@ -215,28 +211,24 @@ La solicitud estará referida a la obtención de los datos necesarios para lleva
 2. En la solicitud de diligencias preliminares se expresarán sus fundamentos, con referencia circunstanciada al asunto objeto del juicio que se quiera preparar.
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:6eb935f9f927 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:93202314071e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 3. Los gastos que se ocasionen a las personas que hubieren de intervenir en las diligencias serán a cargo del solicitante de las diligencias preliminares. Al pedir éstas, dicho solicitante ofrecerá caución para responder tanto de tales gastos como de los daños y perjuicios que se les pudieren irrogar. La caución se perderá, en favor de dichas personas, si, transcurrido un mes desde la terminación de las diligencias, dejare de interponerse la demanda, sin justificación suficiente, a juicio del tribunal.
 
 La caución podrá prestarse en la forma prevista en el párrafo segundo del apartado 2 del artículo 64 de esta Ley.
 
-Se modifica el punto 7 y se añaden los puntos 10 y 11 al apartado 1 por el art. 2.1 de la Ley 21/2014, de 4 de noviembre. Ref. BOE-A-2014-11404. Se reenumera el punto 7 como 9 y se añaden los puntos 7, 8 y 5 bis del apartado 1 por el art. 1.1 y la disposición final 3 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
-
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:e4fa566da103 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:3223792d934b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 257. Competencia.
 1. Será competente para resolver sobre las peticiones y solicitudes a que se refiere el artículo anterior el juez de primera instancia o de lo mercantil, cuando proceda, del domicilio de la persona que, en su caso, hubiera de declarar, exhibir o intervenir de otro modo en las actuaciones que se acordaran para preparar el juicio.
 En los casos de los números 6.º, 7.º, 8.º y 9.º del apartado 1 del artículo anterior, será competente el tribunal ante el que haya de presentarse la demanda determinada. Si, en estos casos, se solicitasen nuevas diligencias, a raíz del resultado de las hasta entonces practicadas, podrán instarse del mismo tribunal o bien del que, a raíz de los hechos averiguados en la anterior diligencia, resultaría competente para conocer de la misma pretensión o de nuevas pretensiones que pudieran eventualmente acumularse.
 2. No se admitirá declinatoria en las diligencias preliminares, pero el Juez al que se soliciten revisará de oficio su competencia y si entendiese que no le corresponde conocer de la solicitud, se abstendrá de conocer indicando al solicitante el Juzgado de Primera Instancia al que debe acudir. Si éste se inhibiere en su competencia, decidirá el conflicto negativo el tribunal inmediato superior común, según lo previsto en el artículo 60 de la presente Ley.
-Se modifica el apartado 1 por el art. 1.2 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 258. Decisión sobre las diligencias preliminares y recurso.
 1. Si el tribunal apreciare que la diligencia es adecuada a la finalidad que el solicitante persigue y que en la solicitud concurren justa causa e interés legítimo, accederá a la pretensión, fijando la caución que deba prestarse. El tribunal rechazará la petición de diligencias realizada, si no considerare que éstas resultan justificadas. La solicitud deberá resolverse en los cinco días siguientes a su presentación.
 2. Contra el auto que acuerde las diligencias no se dará recurso alguno. Contra el que las deniegue, cabrá recurso de apelación.
 3. Si la caución ordenada por el Tribunal no se prestare en tres días, contados desde que se dicte el auto en que conceda las diligencias, se procederá por el Letrado de la Administración de Justicia, mediante decreto dictado al efecto, al archivo definitivo de las actuaciones.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 15.146 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 259. Citación para la práctica de diligencias preliminares.
 1. En el auto en el que se acceda a la solicitud, se citará y requerirá a los interesados para que, en la sede de la Oficina judicial o en el lugar y del modo que se consideren oportunos, y dentro de los diez días siguientes, lleven a cabo la diligencia, que haya sido solicitada y acordada.
@@ -244,17 +236,15 @@ Artículo 259. Citación para la práctica de diligencias preliminares.
 En todo caso, el solicitante podrá acudir asesorado por un experto en la materia, que actuará siempre a costa del solicitante.
 3. En el caso de las diligencias del artículo 256.1.7.º, para garantizar la confidencialidad de la información requerida, el tribunal podrá ordenar que la práctica del interrogatorio se celebre a puerta cerrada. Esta decisión se adoptará en la forma establecida en el artículo 138.3 y a solicitud de cualquiera que acredite interés legítimo.
 4. La información obtenida mediante las diligencias de los números 7, 8, 10 y 11 del apartado 1 del artículo 256 se utilizará exclusivamente para la tutela jurisdiccional de los derechos de propiedad industrial o de propiedad intelectual del solicitante de las medidas, con prohibición de divulgarla o comunicarla a terceros. A instancia de cualquier interesado, el tribunal podrá atribuir carácter reservado a las actuaciones, para garantizar la protección de los datos e información que tuvieran carácter confidencial.
-Se modifica el apartado 2 por el art. único.30 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica el apartado 4 por el art. 2.2 de la Ley 21/2014, de 4 de noviembre. Ref. BOE-A-2014-11404. Se modifican los apartados 1 y 2 por el art. 15.147 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añaden los apartados 3 y 4 por el art. 1.3 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 260. Oposición a la práctica de diligencias preliminares. Efectos de la decisión.
 1. Dentro de los cinco días siguientes a aquel en que reciba la citación, la persona requerida para la práctica de diligencias preliminares podrá oponerse a ellas. En tal caso, se dará traslado de la oposición al requirente, quien podrá impugnarla por escrito en el plazo de cinco días. Las partes, en sus respectivos escritos de oposición y de impugnación de ésta, podrán solicitar la celebración de vista, siguiéndose los trámites previstos para los juicios verbales.
 2. Celebrada la vista, el tribunal resolverá, mediante auto, si considera que la oposición es justificada o si, por el contrario, carece de justificación.
 3. Si el tribunal considerare injustificada la oposición, condenará al requerido al pago de las costas causadas por el incidente. Esta decisión se acordará por medio de auto contra el que no cabrá recurso alguno.
 4. Si el tribunal considerare justificada la oposición, lo declarará así mediante auto, que podrá ser recurrido en apelación.
-Se modifica el apartado 1 por el art. único.31 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico.
 
 ## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:39d3c78b469c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:2fc9846c37b9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 261. Negativa a llevar a cabo las diligencias.
 Si la persona citada y requerida no atendiese el requerimiento ni formulare oposición, el tribunal acordará, cuando resulte proporcionado, las siguientes medidas, por medio de un auto, en el que expresará las razones que las exigen:
@@ -263,7 +253,6 @@ Si la persona citada y requerida no atendiese el requerimiento ni formulare opos
 3.ª Si se tratase de la exhibición de una cosa y se conociese o presumiese fundadamente el lugar en que se encuentra, se procederá de modo semejante al dispuesto en el número anterior y se presentará la cosa al solicitante, que podrá pedir el depósito o medida de garantía más adecuada a la conservación de aquélla.
 4.ª Si se hubiera pedido la exhibición de documentos contables, se podrán tener por ciertos, a los efectos del juicio posterior, las cuentas y datos que presente el solicitante.
 5.ª Tratándose de las diligencias previstas en el artículo 256.1.6.º, ante la negativa del requerido o de cualquier otra persona que pudiera colaborar en la determinación de los integrantes del grupo, el tribunal ordenará que se acuerden las medidas de intervención necesarias, incluida la de entrada y registro, para encontrar los documentos o datos precisos, sin perjuicio de la responsabilidad penal en que se pudiera incurrir por desobediencia a la autoridad judicial. Iguales medidas ordenará el tribunal en los casos de los números 5 bis, 7.º y 8.º del apartado 1 del artículo 256, ante la negativa del requerido a la exhibición de documentos.
-Se modifica por el art. 1.4 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 262. Decisión sobre aplicación de la caución.
 1. Cuando se hayan practicado las diligencias acordadas o el tribunal las deniegue por considerar justificada la oposición, éste resolverá mediante auto, en el plazo de cinco días, sobre la aplicación de la caución a la vista de la petición de indemnización y de la justificación de gastos que se le presente, oído el solicitante.
@@ -272,7 +261,6 @@ La decisión sobre aplicación de la caución será apelable sin efectos suspens
 
 Artículo 263. Diligencias preliminares previstas en leyes especiales.
 Cuando se trate de las diligencias a que se refiere el artículo 256.1.9.º, los preceptos de este capítulo se aplicarán en lo que no se oponga a lo dispuesto en la legislación especial sobre la materia de que se trate.
-Se modifica por el art. 1.5 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 293. Casos y causas de anticipación de la prueba. Competencia.
 1. Previamente a la iniciación de cualquier proceso, el que pretenda incoarlo, o cualquiera de las partes durante el curso del mismo, podrá solicitar del tribunal la práctica anticipada de algún acto de prueba, cuando exista el temor fundado de que, por causa de las personas o por el estado de las cosas, dichos actos no puedan realizarse en el momento procesal generalmente previsto.
@@ -282,7 +270,6 @@ Iniciado el proceso, la petición de prueba anticipada se dirigirá al tribunal 
 Artículo 294. Proposición de prueba anticipada, admisión, tiempo y recursos.
 1. La proposición de pruebas anticipadas se realizará conforme a lo dispuesto en esta Ley para cada una de ellas, exponiendo las razones en que se apoye la petición.
 2. Si el Tribunal estimare fundada la petición, accederá a ella, disponiendo, por medio de providencia, que las actuaciones se practiquen cuando se considere necesario, siempre con anterioridad a la celebración del juicio o vista, realizándose por el Letrado de la Administración de Justicia el oportuno señalamiento.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.157 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 295. Práctica contradictoria de la prueba anticipada.
 1. Cuando la prueba anticipada se solicite y se acuerde practicar antes del inicio del proceso, el que la haya solicitado designará la persona o personas a las que se proponga demandar en su día y serán citadas, con al menos cinco días de antelación, para que puedan tener en la práctica de la actuación probatoria la intervención que esta Ley autorice según el medio de prueba de que se trate.
@@ -291,7 +278,7 @@ Artículo 295. Práctica contradictoria de la prueba anticipada.
 4. La prueba practicada anticipadamente podrá realizarse de nuevo si, en el momento de proposición de la prueba, fuera posible llevarla a cabo y alguna de las partes así lo solicitara. En tal caso, el tribunal admitirá que se practique la prueba de que se trate y valorará según las reglas de la sana crítica tanto la realizada anticipadamente como la efectuada con posterioridad.
 
 ## Ficha `sub_div_013` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:21ece62f2703 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:1bbfd930b458 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 296. Custodia de los materiales de las actuaciones de prueba anticipada.
 1. Los documentos y demás piezas de convicción en que consistan las pruebas anticipadas o que se obtengan como consecuencia de su práctica, así como los materiales que puedan reflejar fielmente las actuaciones probatorias realizadas y sus resultados, quedarán bajo la custodia del Secretario del tribunal que hubiere acordado la prueba hasta que se interponga la demanda, a la que se unirán, o hasta que llegue el momento procesal de conocerlos y valorarlos.
@@ -303,7 +290,6 @@ Artículo 297. Medidas de aseguramiento de la prueba.
 En los casos de infracción de los derechos de propiedad industrial y de propiedad intelectual, una vez el solicitante de las medidas haya presentado aquellas pruebas de la infracción razonablemente disponibles, tales medidas podrán consistir en especial en la descripción detallada, con o sin toma de muestras, o la incautación efectiva de las mercancías y objetos litigiosos, así como de los materiales e instrumentos utilizados en la producción o la distribución de estas mercancías y de los documentos relacionados con ellas.
 3. En cuanto a la jurisdicción y a la competencia para el aseguramiento de la prueba, se estará a lo dispuesto sobre prueba anticipada.
 4. Cuando las medidas de aseguramiento de la prueba se hubiesen acordado antes del inicio del proceso, quedarán sin efecto si el solicitante no presenta su demanda en el plazo de veinte días siguientes a la fecha de la efectiva adopción de las medidas de aseguramiento acordadas. El tribunal, de oficio, acordará mediante auto que se alcen o revoquen los actos de cumplimiento que hubieran sido realizados, condenará al solicitante en las costas y declarará que es responsable de los daños y perjuicios que haya producido al sujeto respecto del cual se adoptaron las medidas.
-Se modifica el apartado 2 y se añade el apartado 4 por el art. 1.6 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 Artículo 298. Requisitos. Procedimiento para la adopción de las medidas de aseguramiento de la prueba. Contracautelas.
 1. El tribunal acordará adoptar, mediante providencia, las medidas oportunas en cada caso si se cumplen los siguientes requisitos:
@@ -317,7 +303,6 @@ Artículo 298. Requisitos. Procedimiento para la adopción de las medidas de ase
 6. Si la medida de aseguramiento se hubiera adoptado sin audiencia previa, quien fuera a ser demandado o ya lo hubiera sido o quien hubiera de soportarla podrán formular oposición en el plazo de veinte días, desde la notificación de la providencia que la acordó.
 7. La oposición a la medida podrá fundarse en la inexistencia de riesgos de daños irreparables en el derecho para la futura práctica de la prueba, así como en la posibilidad de acordar otras medidas igualmente conducentes que resulten menos gravosas. También podrá sustituirse por la caución prevista en el apartado 3. Sólo quien fuera a ser demandado o ya lo hubiese sido podrá aducir la imposibilidad, impertinencia o inutilidad de la prueba.
 8. Del escrito de oposición se dará traslado al solicitante y, en su caso, al ya demandado o a quien hubiera de soportar la medida. Todos ellos serán citados a una vista, en el plazo de cinco días, tras cuya celebración se decidirá sobre la oposición, en el plazo de tres días, por medio de un auto que es irrecurrible.
-Se modifica la rúbrica y se añaden los apartados 4 a 8 por el art. 1.7 de la Ley 19/2006, de 5 de junio. Ref. BOE-A-2006-9960
 
 ## Ficha `sub_div_014` — Ley Orgánica 1/2025, de 2 de enero, de medidas en materia de eficiencia del Servicio Público de Justicia.
 <!-- hash:60d3b74e83a6 · fuente: BOE legislación consolidada BOE-A-2025-76 · ingesta: 2026-12-13T23:53:17.595036 -->
@@ -962,14 +947,12 @@ Artículo 13. Validez y eficacia del acuerdo.
 2. Para que tenga valor de título ejecutivo el acuerdo habrá de ser elevado a escritura pública, o ser homologado judicialmente cuando proceda en los términos previstos en el artículo anterior, o bien constar en la certificación a que se refiere el artículo 103 bis de la Ley Hipotecaria si es consecuencia de una conciliación registral.
 
 ## Ficha `sub_div_057` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:426259c0b47d · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:cc2562fed61c · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 1. Concepto.
 Se entiende por mediación aquel medio adecuado de solución de controversias en que dos o más partes intentan voluntariamente, a través de un procedimiento estructurado, alcanzar por sí mismas un acuerdo con la intervención de un mediador.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.1 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 1. Concepto. Se entiende por mediación aquel medio de solución de controversias, cualquiera que sea su denominación, en que dos o más partes intentan voluntariamente alcanzar por sí mismas un acuerdo con la intervención de un mediador."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 2. Ámbito de aplicación.
 1. Esta Ley es de aplicación a las mediaciones en asuntos civiles o mercantiles, incluidos los conflictos transfronterizos, siempre que no afecten a derechos y obligaciones que no estén a disposición de las partes en virtud de la legislación aplicable.
@@ -978,7 +961,6 @@ En defecto de sometimiento expreso o tácito a esta Ley, la misma será aplicabl
 a) La mediación penal.
 b) La mediación con las Administraciones públicas.
 c) La mediación laboral.
-Se suprime la letra d) del apartado 2 por la disposición final 7 de la Ley 7/2017, de 2 de noviembre. Ref. BOE-A-2017-12659#df-7
 
 Artículo 3. Mediación en conflictos transfronterizos.
 1. Un conflicto es transfronterizo cuando al menos una de las partes está domiciliada o reside habitualmente en un Estado distinto a aquél en que cualquiera de las otras partes a las que afecta estén domiciliadas cuando acuerden hacer uso de la mediación o sea obligatorio acudir a la misma de acuerdo con la ley que resulte aplicable. También tendrán esta consideración los conflictos previstos o resueltos por acuerdo de mediación, cualquiera que sea el lugar en el que se haya realizado, cuando, como consecuencia del traslado del domicilio de alguna de las partes, el pacto o algunas de sus consecuencias se pretendan ejecutar en el territorio de un Estado distinto.
@@ -987,10 +969,8 @@ Artículo 3. Mediación en conflictos transfronterizos.
 Artículo 4. Efectos de la mediación sobre los plazos de prescripción y caducidad.
 La solicitud de inicio de la mediación conforme al artículo 16 interrumpirá la prescripción o suspenderá la caducidad de acciones desde la fecha en la que conste la recepción de dicha solicitud por el mediador o el depósito ante la institución de mediación en su caso, reiniciándose o reanudándose respectivamente el cómputo de los plazos en el caso de que en el plazo de quince días naturales desde la fecha de la recepción de la solicitud por el mediador o institución mediadora no se hubiera intentado por estos la comunicación con la otra parte, así como en el caso de que en el plazo de quince días naturales desde la recepción de la propuesta por la parte requerida, o desde la fecha de intento de la comunicación si dicha recepción no se produce, no se mantenga la primera reunión dirigida a alcanzar un acuerdo o no se obtenga respuesta por escrito.
 En caso de que se abra la mediación, la interrupción o la suspensión se prolongará hasta la fecha de la firma del acuerdo de mediación o, en su defecto, la firma del acta final, o cuando se produzca la terminación de la mediación por alguna de las causas previstas en esta ley.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.2 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 4. Efectos de la mediación sobre los plazos de prescripción y caducidad. La solicitud de inicio de la mediación conforme al artículo 16 suspenderá la prescripción o la caducidad de acciones desde la fecha en la que conste la recepción de dicha solicitud por el mediador, o el depósito ante la institución de mediación en su caso. Si en el plazo de quince días naturales a contar desde la recepción de la solicitud de inicio de la mediación no se firmara el acta de la sesión constitutiva prevista en el artículo 19, se reanudará el cómputo de los plazos. La suspensión se prolongará hasta la fecha de la firma del acuerdo de mediación o, en su defecto, la firma del acta final, o cuando se produzca la terminación de la mediación por alguna de las causas previstas en esta Ley."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 5. Las instituciones de mediación.
 1. Tienen la consideración de instituciones de mediación las entidades públicas o privadas, españolas o extranjeras, y las corporaciones de derecho público que tengan entre sus fines el impulso de la mediación, facilitando el acceso y administración de la misma, incluida la designación de mediadores, debiendo garantizar la transparencia en la referida designación. Si entre sus fines figurase también el arbitraje, adoptarán las medidas para asegurar la separación entre ambas actividades.
@@ -1000,17 +980,15 @@ Las instituciones de mediación darán a conocer la identidad de los mediadores 
 3. El Ministerio de Justicia y las Administraciones públicas competentes velarán por que las instituciones de mediación respeten, en el desarrollo de sus actividades, los principios de la mediación establecidos en esta Ley, así como por la buena actuación de los mediadores, en la forma que establezcan sus normas reguladoras.
 
 ## Ficha `sub_div_058` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:b05b26d615ec · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:1c42d1b03159 · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 6. Requisito de procedibilidad y libre disposición.
 1. La mediación es uno de los medios adecuados de solución de controversias a los que las partes pueden acudir para intentar encontrar una solución extrajudicial a la controversia y cumplir con el requisito de procedibilidad previsto en el artículo 403.2 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 A efectos procesales, se entenderá cumplido este requisito con la celebración, al menos, de una sesión inicial ante el mediador, siempre que quede en ella constancia del objeto de la controversia y de los demás requisitos establecidos en el artículo 17. A dicha sesión habrán de asistir las partes, personalmente si se trata de personas físicas, y el representante legal o persona con facultad para transigir, si se trata de personas jurídicas.
-Téngase en cuenta que esta última actualización de la rúbrica y del apartado 1, establecida por la disposición final 20.3 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 6. Voluntariedad y libre disposición. 1. La mediación es voluntaria."
 2. Cuando exista un pacto por escrito que exprese el compromiso de someter a mediación las controversias surgidas o que puedan surgir, se deberá intentar el procedimiento pactado de buena fe, antes de acudir a la jurisdicción o a otra solución extrajudicial. Dicha cláusula surtirá estos efectos incluso cuando la controversia verse sobre la validez o existencia del contrato en el que conste.
 3. Nadie está obligado a mantenerse en el procedimiento de mediación ni a concluir un acuerdo.
-Se modifica la rúbrica y el apartado 1, con efectos de 3 de abril de 2025, por la disposición final 20.3 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 7. Igualdad de las partes e imparcialidad de los mediadores.
 En el procedimiento de mediación se garantizará que las partes intervengan con plena igualdad de oportunidades, manteniendo el equilibrio entre sus posiciones y el respeto hacia los puntos de vista por ellas expresados, sin que el mediador pueda actuar en perjuicio o interés de cualquiera de ellas.
@@ -1028,13 +1006,11 @@ c) Cuando, mediante resolución judicial motivada, sea solicitada por los jueces
 d) Cuando sea necesario por razones imperiosas de orden público, en particular cuando así lo requiera la protección del interés superior del menor o la prevención de daños a la integridad física o psicológica de una persona.
 Salvo en dichas excepciones, si se pretendiese por alguna de las partes la aportación de la información confidencial como prueba en un proceso judicial o un arbitraje no será admitida por aplicación de lo dispuesto en el artículo 183.3 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 3. La infracción del deber de confidencialidad generará responsabilidad en los términos previstos en el ordenamiento jurídico.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.4 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 9. Confidencialidad. 1. El procedimiento de mediación y la documentación utilizada en el mismo es confidencial. La obligación de confidencialidad se extiende al mediador, que quedará protegido por el secreto profesional, a las instituciones de mediación y a las partes intervinientes de modo que no podrán revelar la información que hubieran podido obtener derivada del procedimiento. 2. La confidencialidad de la mediación y de su contenido impide que los mediadores o las personas que participen en el procedimiento de mediación estén obligados a declarar o aportar documentación en un procedimiento judicial o en un arbitraje sobre la información y documentación derivada de un procedimiento de mediación o relacionada con el mismo, excepto: a) Cuando las partes de manera expresa y por escrito les dispensen del deber de confidencialidad. b) Cuando, mediante resolución judicial motivada, sea solicitada por los jueces del orden jurisdiccional penal. 3. La infracción del deber de confidencialidad generará responsabilidad en los términos previstos en el ordenamiento jurídico."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.4 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 ## Ficha `sub_div_059` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:c3adcd65a38e · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:bead93bcad5a · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 10. Las partes en la mediación.
 1. Sin perjuicio del respeto a los principios establecidos en esta Ley, la mediación se organizará del modo que las partes tengan por conveniente.
@@ -1049,8 +1025,6 @@ Las personas jurídicas que se dediquen a la mediación, sean sociedades profesi
 2. El mediador deberá estar en posesión de título oficial universitario o de formación profesional superior y contar con formación específica para ejercer la mediación, que se adquirirá mediante la realización de uno o varios cursos específicos impartidos por instituciones debidamente acreditadas, que tendrán validez para el ejercicio de la actividad mediadora en cualquier parte del territorio nacional.
 3. El mediador deberá suscribir un seguro o garantía equivalente que cubra la responsabilidad civil derivada de su actuación en los conflictos en que intervenga.
 4. Para actuar como mediador en los supuestos exigidos en el artículo 16.1 será necesaria la inscripción en el Registro de Mediadores e Instituciones de Mediación dependiente del Ministerio de Justicia o, en su caso, en los registros de mediadores habilitados por las Comunidades Autónomas.
-Téngase en cuenta que el apartado 4, añadido por la disposición final 20.5 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1
-Se añade el apartado 4, con efectos de 3 de abril de 2025, por la disposición final 20.5 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 12. Calidad y autorregulación de la mediación.
 El Ministerio de Justicia y las Administraciones públicas competentes, en colaboración con las instituciones de mediación, fomentarán y requerirán la adecuada formación inicial y continua de los mediadores, la elaboración de códigos de conducta voluntarios, así como la adhesión de aquéllos y de las instituciones de mediación a tales códigos.
@@ -1058,7 +1032,6 @@ El Ministerio de Justicia y las Administraciones públicas competentes, en colab
 Artículo 13. Actuación del mediador.
 1. El mediador facilitará la comunicación entre las partes y velará por que dispongan de la información y el asesoramiento suficientes.
 La asistencia de los abogados de las partes a cada una de las sesiones de mediación, de haber varias, será consensuada con las partes y el mediador y su inasistencia a alguna de ellas no invalidará el procedimiento de mediación cuando así se haya acordado.
-Téngase en cuenta que esta última actualización del apartado 1, establecida por la disposición final 20.6 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "1. El mediador facilitará la comunicación entre las partes y velará porque dispongan de la información y el asesoramiento suficientes."
 2. El mediador desarrollará una conducta activa tendente a lograr el acercamiento entre las partes, con respeto a los principios recogidos en esta Ley.
 3. El mediador podrá renunciar a desarrollar la mediación, con obligación de entregar un acta a las partes en la que conste su renuncia.
 4. El mediador no podrá iniciar o deberá abandonar la mediación cuando concurran circunstancias que afecten a su imparcialidad.
@@ -1068,7 +1041,6 @@ b) Cualquier interés directo o indirecto en el resultado de la mediación.
 c) Que el mediador, o un miembro de su empresa u organización, hayan actuado anteriormente a favor de una o varias de las partes en cualquier circunstancia, con excepción de la mediación.
 En tales casos el mediador sólo podrá aceptar o continuar la mediación cuando asegure poder mediar con total imparcialidad y siempre que las partes lo consientan y lo hagan constar expresamente.
 El deber de revelar esta información permanece a lo largo de todo el procedimiento de mediación.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por la disposición final 20.6 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 14. Responsabilidad de los mediadores.
 La aceptación de la mediación obliga a los mediadores a cumplir fielmente el encargo, incurriendo, si no lo hicieren, en responsabilidad por los daños y perjuicios que causaren. El perjudicado tendrá acción directa contra el mediador y, en su caso, la institución de mediación que corresponda con independencia de las acciones de reembolso que asistan a ésta contra los mediadores. La responsabilidad de la institución de mediación derivará de la designación del mediador o del incumplimiento de las obligaciones que le incumben.
@@ -1079,7 +1051,7 @@ Artículo 15. Coste de la mediación.
 Si las partes o alguna de ellas no realizaran en plazo la provisión de fondos solicitada, el mediador o la institución, podrán dar por concluida la mediación. No obstante, si alguna de las partes no hubiere realizado su provisión, el mediador o la institución, antes de acordar la conclusión, lo comunicará a las demás partes, por si tuvieren interés en suplirla dentro del plazo que hubiera sido fijado.
 
 ## Ficha `sub_div_060` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:a2799a041811 · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:e470e8ff7dcf · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 16. Solicitud de inicio.
 1. El procedimiento de mediación podrá iniciarse:
@@ -1091,10 +1063,8 @@ d) Por derivación judicial o del letrado o la letrada de la Administración de 
 3. Cuando de manera voluntaria se inicie una mediación estando en curso un proceso judicial, las partes de común acuerdo podrán solicitar su suspensión de conformidad con lo dispuesto en la legislación procesal.
 En los casos en que se derive a mediación por el juez, jueza o tribunal o por el letrado o letrada de la Administración de Justicia durante el curso del proceso, las partes designarán un mediador o institución de mediación debidamente acreditados ante los registros de mediadores del Ministerio de Justicia o de las Comunidades Autónomas. Si no llegasen a un acuerdo en la designación en el plazo común de cinco días, se nombrará el que por turno corresponda de la lista de mediadores de cada especialidad que exista en el Servicio de medios adecuados de solución de controversias o ante los propios tribunales.
 En todos los casos, la no aceptación por el mediador designado en primer lugar, salvo que sea justificada, se entenderá como renuncia automática a la designación efectuada, sin perjuicio de las responsabilidades disciplinarias en que pueda incurrir por razón de dicha negativa.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.7 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 16. Solicitud de inicio. 1. El procedimiento de mediación podrá iniciarse: a) De común acuerdo entre las partes. En este caso la solicitud incluirá la designación del mediador o la institución de mediación en la que llevarán a cabo la mediación, así como el acuerdo sobre el lugar en el que se desarrollarán las sesiones y la lengua o lenguas de las actuaciones. b) Por una de las partes en cumplimiento de un pacto de sometimiento a mediación existente entre aquéllas. 2. La solicitud se formulará ante las instituciones de mediación o ante el mediador propuesto por una de las partes a las demás o ya designado por ellas. 3. Cuando de manera voluntaria se inicie una mediación estando en curso un proceso judicial, las partes de común acuerdo podrán solicitar su suspensión de conformidad con lo dispuesto en la legislación procesal."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.7 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 17. Sesión inicial.
 1. Recibida la solicitud y salvo pacto en contrario de las partes, el mediador o la institución de mediación citará a las partes para la celebración de la sesión inicial. En caso de inasistencia injustificada de cualquiera de las partes a dicha sesión se entenderá que rehúsan la mediación solicitada y se tendrá por cumplido el requisito de procedibilidad. La información de qué parte o partes no asistieron a la sesión no será confidencial.
@@ -1108,13 +1078,11 @@ d) La fecha de la sesión.
 e) La declaración solemne de que las dos partes han intervenido de buena fe en el proceso, para que surta efectos ante la autoridad judicial correspondiente.
 f) En su caso, la inasistencia de cualquiera de las partes.
 La certificación por el mediador de la asistencia de las partes a esta sesión inicial, o el inicio del proceso de mediación de buena fe, aun cuando posteriormente se abandone por el desistimiento de cualquiera de las partes, satisface el requisito de procedibilidad del intento negociador previo a la interposición de la demanda.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.8 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 17. Información y sesiones informativas 1. Recibida la solicitud y salvo pacto en contrario de las partes, el mediador o la institución de mediación citará a las partes para la celebración de la sesión informativa. En caso de inasistencia injustificada de cualquiera de las partes a la sesión informativa se entenderá que desisten de la mediación solicitada. La información de qué parte o partes no asistieron a la sesión no será confidencial. En esa sesión el mediador informará a las partes de las posibles causas que puedan afectar a su imparcialidad, de su profesión, formación y experiencia; así como de las características de la mediación, su coste, la organización del procedimiento y las consecuencias jurídicas del acuerdo que se pudiera alcanzar, así como del plazo para firmar el acta de la sesión constitutiva. 2. Las instituciones de mediación podrán organizar sesiones informativas abiertas para aquellas personas que pudieran estar interesadas en acudir a este sistema de resolución de controversias, que en ningún caso sustituirán a la información prevista en el apartado 1."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.8 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 ## Ficha `sub_div_061` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:d1c52da7aeed · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:8540f68a19ab · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 18. Pluralidad de mediadores.
 1. La mediación será llevada a cabo por uno o varios mediadores.
@@ -1127,18 +1095,14 @@ b) La información del coste de la mediación o las bases para su determinación
 c) La declaración de aceptación voluntaria por las partes de la mediación y de que asumen las obligaciones de ella derivadas.
 d) El lugar de celebración y la lengua del procedimiento.
 2. De la sesión constitutiva se levantará un acta en la que consten estos aspectos, que será firmada tanto por las partes como por la persona o personas mediadoras. En otro caso, dicha acta declarará que la mediación se ha intentado sin efecto.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.9 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 19. Sesión constitutiva. 1. El procedimiento de mediación comenzará mediante una sesión constitutiva en la que las partes expresarán su deseo de desarrollar la mediación y dejarán constancia de los siguientes aspectos: a) La identificación de las partes. b) La designación del mediador y, en su caso, de la institución de mediación o la aceptación del designado por una de las partes. c) El objeto del conflicto que se somete al procedimiento de mediación. d) El programa de actuaciones y duración máxima prevista para el desarrollo del procedimiento, sin perjuicio de su posible modificación. e) La información del coste de la mediación o las bases para su determinación, con indicación separada de los honorarios del mediador y de otros posibles gastos. f) La declaración de aceptación voluntaria por las partes de la mediación y de que asumen las obligaciones de ella derivadas. g) El lugar de celebración y la lengua del procedimiento. 2. De la sesión constitutiva se levantará un acta en la que consten estos aspectos, que será firmada tanto por las partes como por el mediador o mediadores. En otro caso, dicha acta declarará que la mediación se ha intentado sin efecto."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.9 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 20. Duración del procedimiento.
 1. La duración del procedimiento de mediación será lo más breve posible y sus actuaciones se concentrarán en el mínimo número de sesiones.
 2. En los casos en que se opte por el intento de mediación como requisito de procedibilidad, la duración de la mediación no podrá exceder de tres meses desde la recepción de la solicitud por el mediador.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 20.10 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "
 
 Artículo 20. Duración del procedimiento. La duración del procedimiento de mediación será lo más breve posible y sus actuaciones se concentrarán en el mínimo número de sesiones."
-Se modifica, con efectos de 3 de abril de 2025, por la disposición final 20.10 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 21. Desarrollo de las actuaciones de mediación.
 1. El mediador convocará a las partes para cada sesión con la antelación necesaria, dirigirá las sesiones y facilitará la exposición de sus posiciones y su comunicación de modo igual y equilibrado.
@@ -1153,7 +1117,7 @@ Con la terminación del procedimiento se devolverán a cada parte los documentos
 El acta deberá ir firmada por todas las partes y por el mediador o mediadores y se entregará un ejemplar original a cada una de ellas. En caso de que alguna de las partes no quisiera firma el acta, el mediador hará constar en la misma esta circunstancia, entregando un ejemplar a las partes que lo deseen.
 
 ## Ficha `sub_div_062` — Ley 5/2012, de 6 de julio, de mediación en asuntos civiles y mercantiles.
-<!-- hash:fd75417e69de · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
+<!-- hash:d5e55f6a7af5 · fuente: BOE legislación consolidada BOE-A-2012-9112 · ingesta: 2026-12-13T23:53:17.595036 -->
 
 Artículo 23. El acuerdo de mediación.
 1. El acuerdo de mediación puede versar sobre una parte o sobre la totalidad de las materias sometidas a la mediación.
@@ -1173,8 +1137,6 @@ El acuerdo de mediación se presentará por cualquiera de las partes ante un not
 2. Para llevar a cabo la elevación a escritura pública del acuerdo de mediación, el notario verificará el cumplimiento de los requisitos exigidos en esta Ley y que su contenido no es contrario a Derecho.
 3. Cuando el acuerdo de mediación haya de ejecutarse en otro Estado, además de la elevación a escritura pública, será necesario el cumplimiento de los requisitos que, en su caso, puedan exigir los convenios internacionales en que España sea parte y las normas de la Unión Europea.
 4. Cuando el acuerdo se hubiere alcanzado en una mediación desarrollada después de iniciar un proceso judicial, las partes podrán solicitar del tribunal su homologación de acuerdo con lo dispuesto en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-Téngase en cuenta que esta última actualización de los apartados 1, segundo párrafo, y 4, establecida por la disposición final 20.11 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-20, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "1. Las partes podrán elevar a escritura pública el acuerdo alcanzado tras un procedimiento de mediación. El acuerdo de mediación se presentará por las partes ante un notario acompañado de copia de las actas de la sesión constitutiva y final del procedimiento, sin que sea necesaria la presencia del mediador. [...] 4. Cuando el acuerdo se hubiere alcanzado en una mediación desarrollada después de iniciar un proceso judicial, las partes podrán solicitar del tribunal su homologación de acuerdo con lo dispuesto en la Ley de Enjuiciamiento Civil."
-Se modifican los apartados 1, segundo párrafo, y 4, con efectos de 3 de abril de 2025, por la disposición final 20.11 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#df-20
 
 Artículo 26. Tribunal competente para la ejecución de los acuerdos de mediación.
 La ejecución de los acuerdos resultado de una mediación iniciada estando en curso un proceso se instará ante el tribunal que homologó el acuerdo.
@@ -1184,4 +1146,3 @@ Artículo 27. Ejecución de los acuerdos de mediación transfronterizos.
 1. Sin perjuicio de lo que dispongan la normativa de la Unión Europea y los convenios internacionales vigentes en España, el reconocimiento y ejecución de un acuerdo de mediación se producirá en la forma prevista en la Ley de cooperación jurídica internacional en materia civil.
 2. Un acuerdo de mediación que no haya sido declarado ejecutable por una autoridad extranjera sólo podrá ser ejecutado en España previa elevación a escritura pública por notario español a solicitud de las partes, o de una de ellas con el consentimiento expreso de las demás.
 3. El documento extranjero no podrá ser ejecutado cuando resulte contrario al orden público español.
-Se modifica por la disposición final 3 de la Ley 29/2015, de 30 de julio. Ref. BOE-A-2015-8564#dftercera.

@@ -1,12 +1,10 @@
-# Política ambiental: distribución de competencias. Conservación de la biodiversidad. Prevención de la contaminación y del cambio climático.
+# Política ambiental. Distribución de competencias. Conservación de la biodiversidad. Prevención de la contaminación y el cambio climático.
 
 - Oposición: **GACE** · bloque: `bloque_03` (Políticas públicas) · tema: `tema_03`
 - Publicado: sí · fichas: 115
 
 ## Ficha `sub_div_001` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:6d8a07957a36 · fuente: - · ingesta: - -->
-
-§ 21
+<!-- hash:b7e8a324a273 · fuente: - · ingesta: - -->
 
 Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la
 
@@ -81,8 +79,6 @@ el mundo. En la misma línea, el Plan de Acción de la Cumbre Mundial de Desarro
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 791 –
 
 Sostenible de Johannesburgo, 2002, avalado por la Asamblea General de las Naciones
 
@@ -191,7 +187,7 @@ información y participación de los ciudadanos en el diseño y ejecución de la
 públicas, incluida la elaboración de disposiciones de carácter general dirigidas a la
 
 ## Ficha `sub_div_002` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:f6c85b0115d4 · fuente: - · ingesta: - -->
+<!-- hash:fd6fc156af28 · fuente: - · ingesta: - -->
 
 Patrimonio Natural y de la Biodiversidad, cuya finalidad es el establecimiento y la definición
 
@@ -269,11 +265,7 @@ lucrativos que persigan el logro de los objetivos de esta Ley, así como, en su 
 
 evaluación ambiental prevista en la Ley 9/2006, de 28 de abril, sobre evaluación de los
 
-efectos de determinados planes y programas en el medio ambiente. Adicionalmente, la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 794 –
+efectos de determinados planes y programas en el medio ambiente. Adicionalmente, la 
 
 voluntad de esta Ley de atender no sólo a la conservación y restauración, sino también a la
 
@@ -356,7 +348,7 @@ El tercer capítulo del Título II se centra en la Red Ecológica Europea Natura
 compuesta por los Lugares de Importancia Comunitaria, las Zonas Especiales de
 
 ## Ficha `sub_div_003` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:5bed8a0ea048 · fuente: - · ingesta: - -->
+<!-- hash:f933e5498a47 · fuente: - · ingesta: - -->
 
 Conservación y las Zonas de Especial Protección para las Aves. Estos espacios tendrán la
 
@@ -388,11 +380,7 @@ Consejo, de 21 de mayo de 1992, relativa a la conservación de los hábitats nat
 
 fauna y flora silvestres, que ha sido objeto de transposición por norma de rango
 
-reglamentario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 795 –
+reglamentario. 
 
 Para asegurar la preservación de los valores que han dado lugar a la definición de estas
 
@@ -506,11 +494,7 @@ Amenazadas, que constituirán el marco orientativo de los Planes de recuperació
 
 conservación que elaborarán y aprobarán las Comunidades autónomas en el ámbito
 
-terrestre.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 796 –
+terrestre. 
 
 Como complemento a las acciones de conservación «in situ», para las especies incluidas
 
@@ -519,7 +503,7 @@ en el Catálogo Español de Especies Amenazadas, la ley establece, en el capítu
 de este Título III, la obligación de impulsar el desarrollo de programas de cría o propagación
 
 ## Ficha `sub_div_004` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:e9dd46895b9d · fuente: - · ingesta: - -->
+<!-- hash:b019b4dd2405 · fuente: - · ingesta: - -->
 
 consecución de los objetivos de esta Ley.
 
@@ -527,11 +511,7 @@ La ley viene a derogar y sustituir a la Ley 4/1989, de 27 de marzo, de Conservac
 
 los Espacios Naturales y de la Flora y Fauna Silvestres que, a su vez, en parte procedía de
 
-la Ley de 2 de mayo de 1975, de Espacios Naturales Protegidos, y a las sucesivas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 792 –
+la Ley de 2 de mayo de 1975, de Espacios Naturales Protegidos, y a las sucesivas 
 
 modificaciones de aquélla. La Ley 4/1989 introdujo en España desde una perspectiva
 
@@ -645,11 +625,7 @@ Nacional de Protección de la Naturaleza y las nuevas establecidas por esta Ley,
 
 Comisión Estatal para el Patrimonio Natural y la Biodiversidad como órgano consultivo y de
 
-cooperación en materia de protección del patrimonio natural y la biodiversidad entre el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 793 –
+cooperación en materia de protección del patrimonio natural y la biodiversidad entre el 
 
 Estado y las Comunidades autónomas, cuyos informes o propuestas serán sometidos para
 
@@ -688,7 +664,7 @@ Conferencia Sectorial de Medio Ambiente, antes de hacerse público.
 El segundo componente del Título primero hace referencia al Plan Estratégico Estatal del
 
 ## Ficha `sub_div_005` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:6fb672cde06c · fuente: - · ingesta: - -->
+<!-- hash:9551e034340c · fuente: - · ingesta: - -->
 
 fuera de su hábitat natural, en especial cuando tales programas hayan sido previstos en las
 
@@ -796,11 +772,7 @@ de taxones silvestres y el reparto de beneficios derivados de su utilización, d
 
 dispuesto en el Convenio sobre la Diversidad Biológica y sus instrumentos de desarrollo y,
 
-en su caso, en el Tratado Internacional sobre Recursos Fitogenéticos para la Alimentación y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 797 –
+en su caso, en el Tratado Internacional sobre Recursos Fitogenéticos para la Alimentación y 
 
 la Agricultura de la Organización Mundial para la Alimentación y la Agricultura (FAO). El
 
@@ -853,7 +825,7 @@ restauración y mejora del patrimonio natural y de la biodiversidad; y la compet
 Comunidades autónomas para el establecimiento de incentivos a las externalidades
 
 ## Ficha `sub_div_006` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:0fe99327dd81 · fuente: - · ingesta: - -->
+<!-- hash:d60abcec995e · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 Esta Ley establece el régimen jurídico básico de la conservación, uso sostenible, mejora 
@@ -878,9 +850,7 @@ e) La integración de los requisitos de la conservación, uso sostenible, mejora
 restauración del patrimonio natural y la biodiversidad en las políticas sectoriales y, en 
 particular, en la toma de decisiones en el ámbito político, económico y social, así como la 
 participación justa y equitativa en el reparto de beneficios que se deriven de la utilización de 
-los recursos genéticos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 799 –
+los recursos genéticos. 
 f) La prevalencia de la protección ambiental sobre la ordenación territorial y urbanística y 
 los supuestos básicos de dicha prevalencia.
 g) La precaución en las intervenciones que puedan afectar a espacios naturales o 
@@ -903,15 +873,11 @@ exigencias ecológicas, científicas y culturales, habida cuenta de las exigenci
 recreativas.
 
 ## Ficha `sub_div_007` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:8db1ef714095 · fuente: - · ingesta: - -->
+<!-- hash:f7d7de7546c5 · fuente: - · ingesta: - -->
 
 diversidad biológica y geológica, que tienen un valor relevante medioambiental, paisajístico,
 
-científico o cultural.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 801 –
+científico o cultural. 
 
 28. Recursos biológicos: los recursos genéticos, los organismos o partes de ellos, las
 
@@ -1023,11 +989,7 @@ propagadas para el logro simultáneo de objetivos de estudio, divulgación, ense
 
 conservación de la diversidad vegetal.
 
-42. Suelta: Liberación de ejemplares de especies en el medio natural.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 802 –
+42. Suelta: Liberación de ejemplares de especies en el medio natural. 
 
 43. Utilización de recursos genéticos: la realización de actividades de investigación y
 
@@ -1038,7 +1000,7 @@ mediante la aplicación de biotecnología, conforme a la definición que se esti
 artículo 2 del Convenio sobre la Diversidad Biológica.
 
 ## Ficha `sub_div_008` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:e10d8dc7a0e0 · fuente: - · ingesta: - -->
+<!-- hash:329eab534783 · fuente: - · ingesta: - -->
 
 Artículo 3.  Definiciones.
 
@@ -1106,11 +1068,7 @@ o la migración de especímenes de esas especies.
 
 cuales se implican a los propietarios y usuarios del territorio en la conservación y uso de los
 
-valores y los recursos naturales, culturales y paisajísticos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 800 –
+valores y los recursos naturales, culturales y paisajísticos. 
 
 10. Ecosistema: complejo dinámico de comunidades vegetales, animales y de
 
@@ -1219,7 +1177,7 @@ interacción de factores naturales y/o humanos, tal como la percibe la població
 27. Patrimonio Natural: conjunto de bienes y recursos de la naturaleza fuente de
 
 ## Ficha `sub_div_009` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:dbe00eb10b6e · fuente: - · ingesta: - -->
+<!-- hash:cf5e71f2458d · fuente: - · ingesta: - -->
 
 positivas de los terrenos que se hallen ubicados en espacios declarados protegidos.
 
@@ -1283,11 +1241,7 @@ Constitución (STC 38/2002, FJ 11).
 
 Además, se hace una salvaguardia de las competencias en materia de marina mercante
 
-previstas en la Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 798 –
+previstas en la Ley 27/1992, de 24 de noviembre, de Puertos del Estado y de la Marina 
 
 Mercante, atribuidas al Estado por el artículo 149.1.20.ª de la Constitución, tal y como ha
 
@@ -1348,7 +1302,7 @@ actualizados.
 TÍTULO PRELIMINAR
 
 ## Ficha `sub_div_010` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:3d53c246b4c8 · fuente: - · ingesta: - -->
+<!-- hash:70a90005accd · fuente: - · ingesta: - -->
 
 Artículo 4.  Función social y pública del patrimonio natural y la biodiversidad.
 1. El patrimonio natural y la biodiversidad desempeñan una función social relevante por 
@@ -1400,9 +1354,7 @@ de la fragmentación de los hábitats y el mantenimiento y, en su caso, la resta
 integridad de los ecosistemas.
 g) Fomentarán el aumento de los conocimientos, la base científica y las tecnologías 
 referidas a la diversidad biológica, sus valores y funcionamiento, su estado y tendencias y 
-las consecuencias de su pérdida.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 803 –
+las consecuencias de su pérdida. 
 
 Artículo 6.  Competencias de las Administraciones Públicas sobre biodiversidad marina.
 1. Corresponde a la Administración General del Estado, a través del Ministerio de 
@@ -1439,7 +1391,7 @@ la Comisión Estatal para el Patrimonio Natural y la Biodiversidad serán someti
 conocimiento o aprobación, a la Conferencia Sectorial de Medio Ambiente.
 
 ## Ficha `sub_div_011` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:381a0510cd9b · fuente: - · ingesta: - -->
+<!-- hash:7029a58eb8f8 · fuente: - · ingesta: - -->
 
 Artículo 17.  Planes de Ordenación de los Recursos Naturales.
 1. Los Planes de Ordenación de los Recursos Naturales son el instrumento específico 
@@ -1486,9 +1438,7 @@ recursos naturales y los componentes de la biodiversidad y geodiversidad que lo 
 g) Contribuir al establecimiento y la consolidación de redes ecológicas compuestas por 
 espacios de alto valor natural, que permitan los movimientos y la dispersión de las 
 poblaciones de especies de la flora y de la fauna y el mantenimiento de los flujos que 
-garanticen la funcionalidad de los ecosistemas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 808 –
+garanticen la funcionalidad de los ecosistemas. 
 
 Artículo 19.  Alcance.
 1. Los efectos de los Planes de Ordenación de los Recursos Naturales tendrán el 
@@ -1536,7 +1486,7 @@ h) Memoria económica acerca de los costes e instrumentos financieros previstos 
 aplicación.
 
 ## Ficha `sub_div_012` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:30149607d75f · fuente: - · ingesta: - -->
+<!-- hash:3a05527a5b33 · fuente: - · ingesta: - -->
 
 Artículo 13.  Elaboración y aprobación del Plan Estratégico Estatal del Patrimonio Natural y 
 de la Biodiversidad.
@@ -1561,9 +1511,7 @@ diez años.
 
 Artículo 14.  Planificación sectorial.
 1. Con el fin de integrar sus objetivos y acciones en las políticas sectoriales que sean 
-competencia de la Administración General del Estado, el Ministerio de Medio Ambiente y los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 806 –
+competencia de la Administración General del Estado, el Ministerio de Medio Ambiente y los 
 Ministerios afectados elaborarán de forma conjunta los Planes Sectoriales que desarrollen el 
 Plan Estratégico Estatal del Patrimonio Natural y de la Biodiversidad, tanto en el medio 
 terrestre como marino.
@@ -1613,9 +1561,7 @@ desarrollarán, en un plazo máximo de tres años a contar desde la aprobación 
 Estrategia estatal, sus propias estrategias, que incluirán, al menos, los objetivos contenidos 
 en la estrategia estatal.
 CAPÍTULO IV
-Planes de Ordenación de los Recursos NaturalesNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 807 –
+Planes de Ordenación de los Recursos Naturales 
 
 Artículo 16.  De la planificación de los recursos y espacios naturales a proteger.
 1. Los recursos naturales y, en especial, los espacios naturales a proteger, serán objeto 
@@ -1625,7 +1571,7 @@ señalados en el artículo 2 de esta Ley.
 tendrán los objetivos y contenidos establecidos en esta Ley.
 
 ## Ficha `sub_div_013` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:fd26e4d99d7a · fuente: - · ingesta: - -->
+<!-- hash:54d71147f4f9 · fuente: - · ingesta: - -->
 
 Artículo 27.  Estrategias y planes de conservación y restauración.
 1. La Conferencia Sectorial de Medio Ambiente, a propuesta de la Comisión Estatal para 
@@ -1648,9 +1594,7 @@ Protección de espacios
 
 Artículo 28.  Definición de espacios naturales protegidos.
 1. Tendrán la consideración de espacios naturales protegidos los espacios del territorio 
-nacional, incluidas las aguas continentales, y el medio marino, junto con la zona económica NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 811 –
+nacional, incluidas las aguas continentales, y el medio marino, junto con la zona económica 
 exclusiva y la plataforma continental, que cumplan al menos uno de los requisitos siguientes 
 y sean declarados como tales:
 a) Contener sistemas o elementos naturales representativos, singulares, frágiles, 
@@ -1703,9 +1647,7 @@ En estos Planes, que serán periódicamente revisados, se fijarán las normas ge
 de uso y gestión del Parque.
 6. Los Planes Rectores prevalecerán sobre el planeamiento urbanístico. Cuando sus 
 determinaciones sean incompatibles con las de la normativa urbanística en vigor, ésta se 
-revisará de oficio por los órganos competentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 812 –
+revisará de oficio por los órganos competentes. 
 
 Artículo 32.  Las Reservas Naturales.
 1. Las Reservas Naturales son espacios naturales, cuya creación tiene como finalidad la 
@@ -1718,7 +1660,7 @@ geológico, salvo en aquellos casos que por razones de investigación, conservac
 educativas se permita la misma, previa la pertinente autorización administrativa.
 
 ## Ficha `sub_div_014` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:1957bd2c85c5 · fuente: - · ingesta: - -->
+<!-- hash:35ae8187b660 · fuente: - · ingesta: - -->
 
 Artículo 8.  Consejo Estatal para el Patrimonio Natural y la Biodiversidad.
 Se crea el Consejo Estatal para el Patrimonio Natural y la Biodiversidad, como órgano de 
@@ -1730,9 +1672,7 @@ de la asociación de ámbito estatal más representativa.
 Su composición y funciones se determinarán reglamentariamente, previa consulta con 
 las Comunidades autónomas garantizándose, en todo caso, la participación de las 
 organizaciones profesionales, científicas, empresariales, sindicales y ecologistas más 
-representativas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 804 –
+representativas. 
 TÍTULO I
 Instrumentos para el conocimiento y la planificación del patrimonio natural y 
 de la biodiversidad
@@ -1783,9 +1723,7 @@ Estatal para el Patrimonio Natural y la Biodiversidad y de la Conferencia Sector
 Ambiente, mediante orden del Ministerio de Agricultura, Alimentación y Medio Ambiente.
 Los Indicadores más significativos se incorporarán al Inventario de Operaciones 
 Estadísticas del Ministerio de Agricultura, Alimentación y Medio Ambiente y al Plan 
-Estadístico Nacional.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 805 –
+Estadístico Nacional. 
 
 Artículo 11.  Informes sobre el estado del Patrimonio Natural y de la Biodiversidad.
 Partiendo de los datos del Inventario Español del Patrimonio Natural y de la 
@@ -1817,7 +1755,7 @@ c) las acciones a desarrollar por la Administración General del Estado y las es
 presupuestarias necesarias para su ejecución.
 
 ## Ficha `sub_div_015` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:7fc1632f83c7 · fuente: - · ingesta: - -->
+<!-- hash:029a69ada107 · fuente: - · ingesta: - -->
 
 Artículo 21.  Corredores ecológicos y Áreas de montaña.
 Las Administraciones Públicas preverán, en su planificación ambiental o en los Planes 
@@ -1827,9 +1765,7 @@ protegidos Red Natura 2000 y entre aquellos espacios naturales de singular relev
 la biodiversidad. Para ello se otorgará un papel prioritario a los cursos fluviales, las vías 
 pecuarias, las áreas de montaña y otros elementos del territorio, lineales y continuos, o que 
 actúan como puntos de enlace, con independencia de que tengan la condición de espacios 
-naturales protegidos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 809 –
+naturales protegidos. 
 Las Administraciones Públicas promoverán unas directrices de conservación de las 
 áreas de montaña que atiendan, como mínimo, a los valores paisajísticos, hídricos y 
 ambientales de las mismas.
@@ -1879,9 +1815,7 @@ Catalogación de hábitats en peligro de desaparición
 
 Artículo 25.  El Catálogo Español de Hábitats en Peligro de Desaparición.
 1. Bajo la dependencia del Ministerio de Agricultura, Alimentación y Medio Ambiente, con 
-carácter administrativo y ámbito estatal, se crea el Catálogo Español de Hábitats en Peligro NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 810 –
+carácter administrativo y ámbito estatal, se crea el Catálogo Español de Hábitats en Peligro 
 de Desaparición, que se instrumentará reglamentariamente, y en el que se incluirán los 
 hábitats en peligro de desaparición, cuya conservación o, en su caso, restauración exija 
 medidas específicas de protección y conservación, por hallarse, al menos, en alguna de las 
@@ -1912,7 +1846,7 @@ recesión y eliminar el riesgo de desaparición de estos hábitats en los instru
 planificación y de otro tipo adecuados a estos fines.
 
 ## Ficha `sub_div_016` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:05d09e13528f · fuente: - · ingesta: - -->
+<!-- hash:89b523c84b7f · fuente: - · ingesta: - -->
 
 Artículo 33.  Áreas Marinas Protegidas.
 1. Las Áreas Marinas Protegidas son espacios naturales designados para la protección 
@@ -1956,9 +1890,7 @@ a) La conservación de los valores singulares que los caracterizan.
 b) La preservación de la interacción armoniosa entre la naturaleza y la cultura en una 
 zona determinada.
 3. En los Paisajes Protegidos se procurará el mantenimiento de las prácticas de carácter 
-tradicional que contribuyan a la preservación de sus valores y recursos naturales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 813 –
+tradicional que contribuyan a la preservación de sus valores y recursos naturales. 
 
 Artículo 36.  Requisitos para la declaración de los Parques y las Reservas Naturales.
 1. La declaración de los Parques y Reservas Naturales exigirá la previa elaboración y 
@@ -2001,15 +1933,13 @@ integradas, al menos, por el conjunto de los términos municipales donde se encu
 ubicado el espacio natural de que se trate y su zona periférica de protección.
 
 ## Ficha `sub_div_017` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:1f0394be80f2 · fuente: - · ingesta: - -->
+<!-- hash:522e66b0c9f6 · fuente: - · ingesta: - -->
 
 Artículo 43.  Lugares de Importancia Comunitaria y Zonas Especiales de Conservación.
 1. Los LIC son aquellos espacios del conjunto del territorio nacional o del medio marino, 
 junto con la zona económica exclusiva y la plataforma continental, aprobados como tales, 
 que contribuyen de forma apreciable al mantenimiento o, en su caso, al restablecimiento del 
-estado de conservación favorable de los tipos de hábitats naturales y los hábitats de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 815 –
+estado de conservación favorable de los tipos de hábitats naturales y los hábitats de las 
 especies de interés comunitario, que figuran respectivamente en los anexos I y II de esta ley, 
 en su área de distribución natural.
 2. La Administración General del Estado y las comunidades autónomas, en el ámbito de 
@@ -2066,12 +1996,10 @@ información sobre sus límites geográficos y los hábitats y especies por los 
 cada uno. De dichas declaraciones, se dará cuenta al Ministerio de Agricultura, Alimentación 
 y Medio Ambiente a efectos de su comunicación a la Comisión Europea, de conformidad con 
 lo establecido en el artículo 10 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico 
-de las Administraciones públicas y del Procedimiento Administrativo Común.»NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 816 –
+de las Administraciones públicas y del Procedimiento Administrativo Común.»
 
 ## Ficha `sub_div_018` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:c2c1ce7bc65e · fuente: - · ingesta: - -->
+<!-- hash:3a7be5aeae59 · fuente: - · ingesta: - -->
 
 Artículo 40.  Utilidad pública y derecho de tanteo y retracto sobre espacios naturales 
 protegidos.
@@ -2087,9 +2015,7 @@ transmisión pretendida y, en su caso, copia fehaciente de la escritura pública
 sido instrumentada la citada transmisión. Dentro del plazo que establezca la legislación de 
 las Comunidades autónomas desde dicha notificación, la administración podrá ejercer el 
 derecho de tanteo obligándose al pago del precio convenido en un período no superior a un 
-ejercicio económico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 814 –
+ejercicio económico. 
 La Comunidad autónoma podrá ejercer, en los mismos términos previstos para el 
 derecho de tanteo, el de retracto en el plazo que fije su legislación, a partir de la notificación 
 o de la fecha en que tenga conocimiento fehaciente de la transmisión.
@@ -2139,7 +2065,7 @@ compatibles con los valores que justifican la declaración como espacios Red Nat
 contribuyan al bienestar de las poblaciones locales y a la creación de empleo.
 
 ## Ficha `sub_div_019` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:b476fd5715d3 · fuente: - · ingesta: - -->
+<!-- hash:bbd607b3d9ae · fuente: - · ingesta: - -->
 
 Artículo 46.  Medidas de conservación de la Red Natura 2000.
 1. Respecto de las ZEC y las ZEPA, la Administración General del Estado y las 
@@ -2194,9 +2120,7 @@ o del órgano de Gobierno de la comunidad autónoma. Dicho acuerdo deberá ser m
 público.
 La adopción de las medidas compensatorias se llevará a cabo, en su caso, durante el 
 procedimiento de evaluación ambiental de planes y programas y de evaluación de impacto 
-ambiental de proyectos, de acuerdo con lo dispuesto en la normativa aplicable. Dichas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 817 –
+ambiental de proyectos, de acuerdo con lo dispuesto en la normativa aplicable. Dichas 
 medidas se aplicarán en la fase de planificación y ejecución que determine la evaluación 
 ambiental.
 Las medidas compensatorias adoptadas serán remitidas, por el cauce correspondiente, a 
@@ -2224,22 +2148,14 @@ Europea, éste quedará sometido a lo dispuesto en los apartados 4, 5 y 6 de est
 dispuesto en los apartados 4 y 5 de este artículo.
 
 ## Ficha `sub_div_020` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:a4df2dbd9709 · fuente: - · ingesta: - -->
+<!-- hash:6eeac474b30a · fuente: - · ingesta: - -->
 
-Artículo 52.  Alteración de la delimitación de los espacios protegidos.
-1. Sólo podrá alterarse la delimitación de espacios naturales protegidos o de la Red 
-Natura 2000, reduciendo su superficie total o excluyendo terrenos de los mismos, cuando así 
-lo justifiquen los cambios provocados en ellos por su evolución natural, científicamente 
-demostrada. En el caso de alteraciones en las delimitaciones de espacios protegidos Red 
-Natura 2000, los cambios debidos a la evolución natural deberán aparecer debidamente 
-reflejados en los resultados del seguimiento previsto en el artículo 47(*).
-2. Toda alteración de la delimitación de áreas protegidas deberá someterse a información 
-pública, que en el caso de los espacios protegidos Red Natura 2000 se hará de forma previa 
-a la remisión de la propuesta de descatalogación a la Comisión Europea y la aceptación por 
-ésta de tal descatalogación.
-3. El cumplimiento de lo previsto en los párrafos anteriores no eximirá de las normas 
-adicionales de protección que establezcan las Comunidades autónomas.
+Artículo 52. Alteración de la delimitación de los espacios protegidos.
+1. Sólo podrá alterarse la delimitación de espacios naturales protegidos o de la Red Natura 2000, reduciendo su superficie total o excluyendo terrenos de los mismos, cuando así lo justifiquen los cambios provocados en ellos por su evolución natural, científicamente demostrada. En el caso de alteraciones en las delimitaciones de espacios protegidos Red Natura 2000, los cambios debidos a la evolución natural deberán aparecer debidamente reflejados en los resultados del seguimiento previsto en el artículo 47(*).
+2. Toda alteración de la delimitación de áreas protegidas deberá someterse a información pública, que en el caso de los espacios protegidos Red Natura 2000 se hará de forma previa a la remisión de la propuesta de descatalogación a la Comisión Europea y la aceptación por ésta de tal descatalogación.
+3. El cumplimiento de lo previsto en los párrafos anteriores no eximirá de las normas adicionales de protección que establezcan las Comunidades autónomas.
 (*) La remisión al art. 47 se entiende hecha al actual art. 48.
+
 CAPÍTULO VI
 Información ambiental en el Registro de la Propiedad
 
@@ -2269,16 +2185,14 @@ meramente informativos, recomendando en cualquier caso, además, la consulta con
 autoridades ambientales competentes.
 4. Igualmente, el Catastro Inmobiliario tendrá acceso a la información a que se refiere el 
 apartado segundo, en los términos previstos en esta ley, de conformidad con lo dispuesto en 
-su normativa reguladora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 820 –
+su normativa reguladora. 
 TÍTULO III
 Conservación de la biodiversidad
 CAPÍTULO I
 Conservación in situ de la biodiversidad autóctona silvestre
 
 ## Ficha `sub_div_021` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:f63ef63c4c77 · fuente: - · ingesta: - -->
+<!-- hash:e7a47fdf3d91 · fuente: - · ingesta: - -->
 
 Artículo 55.  Reintroducción de especies silvestres autóctonas extinguidas.
 1. Las Administraciones públicas promoverán la reintroducción de las especies de la 
@@ -2326,9 +2240,7 @@ en las que la especie objetivo no está presente en la actualidad, los proyectos
 deberán comunicarse, para conocimiento, a la Comisión Estatal para el Patrimonio Natural y 
 la Biodiversidad, debiendo contar en todo caso con autorización preceptiva de la 
 Administración General del Estado o de la comunidad autónoma, en sus respectivos ámbitos 
-competenciales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 822 –
+competenciales. 
 5. Se podrá contemplar la realización de reintroducciones experimentales de especies 
 silvestres autóctonas extinguidas que no sean esenciales para la conservación de tal 
 especie, para comprobar que dicha especie reintroducida se integra en el ecosistema y 
@@ -2343,7 +2255,7 @@ necesarias para revertir la situación a la existente con anterioridad a la de l
 ilegal, con la erradicación de los ejemplares liberados y sus descendientes.
 
 ## Ficha `sub_div_022` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:a6cf39d90925 · fuente: - · ingesta: - -->
+<!-- hash:45f3aaaa2f3a · fuente: - · ingesta: - -->
 
 Artículo 54.  Garantía de conservación de especies autóctonas silvestres.
 1. La Administración General del Estado y las comunidades autónomas, en el ámbito de 
@@ -2393,9 +2305,7 @@ Para las especies de animales no comprendidos en alguna de las categorías defin
 en los artículos 56 y 58, estas prohibiciones no se aplicarán en los supuestos con regulación 
 específica, en especial en la legislación de montes, caza, agricultura, sanidad y salud 
 públicas, pesca continental y pesca marítima, o en los supuestos regulados por la 
-Administración General del Estado o las comunidades autónomas, en el ámbito de sus NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 821 –
+Administración General del Estado o las comunidades autónomas, en el ámbito de sus 
 competencias, para su explotación, de manera compatible con la conservación de esas 
 especies.
 5 bis. Queda prohibida la suelta no autorizada de ejemplares de especies alóctonas y 
@@ -2406,7 +2316,7 @@ responsables de los daños ocasionados por las especies de fauna silvestre, exce
 supuestos establecidos en la normativa sectorial específica.
 
 ## Ficha `sub_div_023` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:d0f9c225453d · fuente: - · ingesta: - -->
+<!-- hash:67b27bf21d1e · fuente: - · ingesta: - -->
 
 Artículo 47.  Coherencia y conectividad de la Red.
 Con el fin de mejorar la coherencia ecológica y la conectividad de la Red Natura 2000, 
@@ -2436,9 +2346,7 @@ Artículo 49.  Cambio de categoría.
 La descatalogación total o parcial de un espacio incluido en Red Natura 2000 solo podrá 
 proponerse cuando así lo justifiquen los cambios provocados en el mismo por la evolución 
 natural, científicamente demostrada, reflejados en los resultados del seguimiento definido en 
-el artículo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 818 –
+el artículo anterior. 
 En todo caso, el procedimiento incorporará un trámite de información pública, previo a la 
 remisión de la propuesta a la Comisión Europea.
 CAPÍTULO IV
@@ -2489,12 +2397,10 @@ la materia, los espacios naturales inscritos en el Inventario Español de Espaci
 Protegidos se asignarán, junto con su denominación original, a las categorías establecidas 
 internacionalmente, en especial por la Unión Internacional para la Naturaleza (UICN).
 3. Las Comunidades autónomas facilitarán la información necesaria correspondiente 
-para mantener actualizado el Inventario.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 819 –
+para mantener actualizado el Inventario.
 
 ## Ficha `sub_div_024` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:e2fb3484c628 · fuente: - · ingesta: - -->
+<!-- hash:85f383ce1092 · fuente: - · ingesta: - -->
 
 Artículo 56.  Listado de Especies Silvestres en Régimen de Protección Especial.
 1. Se crea el Listado de Especies Silvestres en Régimen de Protección Especial, que se 
@@ -2537,9 +2443,7 @@ actuación hecha con el propósito de darles muerte, capturarlos, perseguirlos o
 así como la destrucción o deterioro de sus nidos, vivares y lugares de reproducción, 
 invernada o reposo.
 c) En ambos casos, la de poseer, naturalizar, transportar, vender, comerciar o 
-intercambiar, ofertar con fines de venta o intercambio, importar o exportar ejemplares vivos o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 823 –
+intercambiar, ofertar con fines de venta o intercambio, importar o exportar ejemplares vivos o 
 muertos, así como sus propágulos o restos, salvo en los casos en los que estas actividades, 
 de una forma controlada por la Administración, puedan resultar claramente beneficiosas para 
 su conservación, en los casos que reglamentariamente se determinen.
@@ -2579,7 +2483,7 @@ de las especies del Catálogo Español de Especies Amenazadas en sus catálogos
 autonómicos, incluyéndolas en una categoría superior de amenaza.
 
 ## Ficha `sub_div_025` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:71061a49a37f · fuente: - · ingesta: - -->
+<!-- hash:b25ade7e2c44 · fuente: - · ingesta: - -->
 
 Artículo 59.  Efectos de la inclusión en el Catálogo Español de Especies Amenazadas.
 1. En lo que se refiere al Catálogo Español de Especies Amenazadas:
@@ -2594,9 +2498,7 @@ integrados en otros planes, que eviten las afecciones negativas para las especie
 motivado la designación de esas áreas.
 b) La inclusión de un taxón o población en la categoría de "vulnerable" conllevará la 
 adopción, en un plazo máximo de cinco años, de un plan de conservación que incluya las 
-medidas más adecuadas para el cumplimiento de los objetivos buscados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 824 –
+medidas más adecuadas para el cumplimiento de los objetivos buscados. 
 c) Para aquellos taxones o poblaciones que comparten los mismos problemas de 
 conservación o ámbitos geográficos similares, se podrán elaborar planes que abarquen 
 varios taxones o poblaciones simultáneamente.
@@ -2651,12 +2553,10 @@ Administración, en el ámbito de sus competencias.
 de conservación de especies amenazadas marinas y las de lucha contra las amenazas para 
 la biodiversidad marina, dando prioridad a las que afecten a mayor número de especies 
 incluidas en el Catálogo Español de Especies Amenazadas, como la captura accidental por 
-artes de pesca, la colisión con embarcaciones o el ruido submarino.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 825 –
+artes de pesca, la colisión con embarcaciones o el ruido submarino.
 
 ## Ficha `sub_div_026` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:ac57987f0df9 · fuente: - · ingesta: - -->
+<!-- hash:f967556eaf19 · fuente: - · ingesta: - -->
 
 Artículo 61.  Excepciones.
 1. Las prohibiciones establecidas en este capítulo podrán quedar sin efecto, previa 
@@ -2711,9 +2611,7 @@ procede, las soluciones alternativas no adoptadas y los datos científicos utili
 e) Las medidas de control que se aplicarán.
 6. Las comunidades autónomas comunicarán al Ministerio de Agricultura, Alimentación y 
 Medio Ambiente las autorizaciones acordadas según lo previsto en este artículo, a efectos 
-de su posterior notificación a la Comisión Europea y a los Organismos internacionales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 826 –
+de su posterior notificación a la Comisión Europea y a los Organismos internacionales 
 pertinentes, señalando, en cada caso, los controles ejercidos y los resultados obtenidos de 
 los mismos.
 7. En el caso de captura en vivo de ejemplares, los métodos de captura o marcaje deben 
@@ -2744,7 +2642,7 @@ jardines botánicos y los centros públicos y privados de investigación o conse
 participar en los programas de cría en cautividad y propagación de especies amenazadas.
 
 ## Ficha `sub_div_027` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:e3e88eb49a34 · fuente: - · ingesta: - -->
+<!-- hash:218a2090451a · fuente: - · ingesta: - -->
 
 Artículo 63.  Conservación ex situ de material biológico y genético de especies silvestres.
 1. Con objeto de preservar la diversidad genética de las especies silvestres y de 
@@ -2771,14 +2669,12 @@ anualmente, dicha información a la Administración competente de su comunidad a
 5. Se crea el Inventario Español de Bancos de Material Biológico y Genético de especies 
 silvestres, dependiente del Ministerio de Agricultura, Alimentación y Medio Ambiente, que 
 tendrá carácter informativo y en el que se incluirán los datos que vuelquen las comunidades 
-autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 827 –
+autónomas. 
 CAPÍTULO III
 Prevención y control de las especies exóticas invasoras
 
 ## Ficha `sub_div_028` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:d078267cec25 · fuente: - · ingesta: - -->
+<!-- hash:818c841fcab0 · fuente: - · ingesta: - -->
 
 Artículo 65.  Especies objeto de caza y pesca.
 1. La caza y la pesca en aguas continentales sólo podrá realizarse sobre las especies 
@@ -2810,9 +2706,7 @@ de celo, reproducción y crianza y la caza durante el trayecto de regreso hacia 
 cría en el caso de especies migratorias.
 c) Sólo podrán ser objeto de comercialización, vivas o muertas, las especies que 
 reglamentariamente se determinen, de acuerdo con los Convenios Internacionales y la 
-normativa de la Unión Europea.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 830 –
+normativa de la Unión Europea. 
 d) Se podrán establecer moratorias temporales o prohibiciones especiales cuando 
 razones de orden biológico o sanitario lo aconsejen. En relación con las especies objeto de 
 caza y pesca, cuando existan razones de orden biológico o sanitario que aconsejen el 
@@ -2857,7 +2751,7 @@ reclamo macho, en los lugares en donde sea tradicional y con las limitaciones pr
 garantizar la conservación de la especie.
 
 ## Ficha `sub_div_029` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:50d3818a74a8 · fuente: - · ingesta: - -->
+<!-- hash:c5dfa449674e · fuente: - · ingesta: - -->
 
 Artículo 67.  Inventario Español de Caza y Pesca.
 El Inventario Español de Caza y Pesca, dependiente del Ministerio de Medio Ambiente, 
@@ -2867,9 +2761,7 @@ migradoras.
 Se incluirán en el Inventario los datos que faciliten los órganos competentes de las 
 Comunidades autónomas. Con este objeto, los titulares de los derechos cinegéticos y 
 piscícolas y, en general, los cazadores y pescadores, vendrán obligados a suministrar la 
-correspondiente información a las Comunidades autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 831 –
+correspondiente información a las Comunidades autónomas. 
 TÍTULO IV
 Uso sostenible del patrimonio natural y de la biodiversidad
 CAPÍTULO I
@@ -2920,9 +2812,7 @@ la conservación básica de la zona núcleo con el desarrollo ambientalmente sos
 zona de protección a través del correspondiente planeamiento de ordenación, uso y gestión, 
 específico o integrado en el planeamiento de las respectivas zonas núcleo.
 3.º Una o varias zonas de transición entre la Reserva y el resto del espacio, que permitan 
-incentivar el desarrollo socioeconómico para la mejora del bienestar de la población, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 832 –
+incentivar el desarrollo socioeconómico para la mejora del bienestar de la población, 
 aprovechando los potenciales recursos específicos de la Reserva de forma sostenible, 
 respetando los objetivos de la misma y del Programa Persona y Biosfera.
 b) Unas estrategias específicas de evolución hacia los objetivos señalados, con su 
@@ -2937,7 +2827,7 @@ Acceso a los recursos genéticos procedentes de taxones silvestres y
 distribución de beneficios
 
 ## Ficha `sub_div_030` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:28abee66354a · fuente: - · ingesta: - -->
+<!-- hash:b192383eb7f0 · fuente: - · ingesta: - -->
 
 Artículo 64 bis.  Especies exóticas invasoras de preocupación para la Unión.
 1. La gestión de las especies exóticas invasoras preocupantes para la Unión se hará 
@@ -2972,9 +2862,7 @@ de Ceuta y Melilla, en aplicación del apartado 1 del artículo 12 del Real Decr
 20 de abril, para el desarrollo del Inventario Español del Patrimonio Natural y la 
 Biodiversidad.
 3. Cuando se detecte la presencia de ejemplares de especies catalogadas objeto de 
-aprovechamiento piscícola o cinegético fuera de las áreas de distribución contempladas en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 829 –
+aprovechamiento piscícola o cinegético fuera de las áreas de distribución contempladas en 
 el apartado 2, no se podrá autorizar en esas zonas su caza o pesca. En este caso, las 
 administraciones competentes deberán proceder, en la medida de sus posibilidades, al 
 control y posible erradicación de estas especies mediante metodologías apropiadas.
@@ -2996,7 +2884,7 @@ CAPÍTULO IV
 De la protección de las especies en relación con la caza y la pesca continental
 
 ## Ficha `sub_div_031` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:687a42b94637 · fuente: - · ingesta: - -->
+<!-- hash:bb4c6d95e8ed · fuente: - · ingesta: - -->
 
 Artículo 64.  Catálogo Español de Especies Exóticas Invasoras.
 1. Se crea el Catálogo Español de Especies Exóticas Invasoras, cuya estructura y 
@@ -3050,9 +2938,7 @@ Las estrategias, planes y campañas de control o erradicación de las especies d
 contar con acciones indicadores y un programa de seguimiento que permita evaluar su 
 eficacia.
 6. Por parte de las administraciones competentes, se llevará a cabo un seguimiento de 
-las especies exóticas con potencial invasor, en especial de aquellas que han demostrado NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 828 –
+las especies exóticas con potencial invasor, en especial de aquellas que han demostrado 
 ese carácter en otros países o regiones, con el fin de proponer, llegado el caso, su inclusión 
 en el Catálogo Español de Especies Exóticas Invasoras.
 7. El Ministerio de Agricultura y Pesca, Alimentación y Medio Ambiente y las 
@@ -3077,7 +2963,7 @@ del apartado quinto de este artículo.
 estrategias para las especies exóticas invasoras marinas.
 
 ## Ficha `sub_div_032` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:1f820ad2c8dc · fuente: - · ingesta: - -->
+<!-- hash:0d0afc00aae5 · fuente: - · ingesta: - -->
 
 Artículo 71.  Acceso y utilización de los recursos genéticos procedentes de taxones
 
@@ -3157,11 +3043,7 @@ fines exclusivamente taxonómicos, quedando prohibida en estos casos su transmis
 
 terceros, salvo cuando sea para idénticos fines.
 
-Igualmente quedan excluidos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 833 –
+Igualmente quedan excluidos: 
 
 a) Los recursos fitogenéticos para la agricultura y la alimentación, que se regulan por la
 
@@ -3270,7 +3152,7 @@ utilización sostenible, notificándolo al órgano designado por el Ministerio d
 Alimentación y Medio Ambiente como punto focal nacional en la materia, a efectos de que
 
 ## Ficha `sub_div_033` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:b9a2310e54c1 · fuente: - · ingesta: - -->
+<!-- hash:3ac8886fa0ce · fuente: - · ingesta: - -->
 
 Artículo 77.  Incentivos a las externalidades positivas en el ámbito de los espacios 
 protegidos y de los acuerdos de custodia del territorio.
@@ -3278,9 +3160,7 @@ protegidos y de los acuerdos de custodia del territorio.
 incentivar las externalidades positivas de terrenos que se hallen ubicados en espacios 
 declarados protegidos o en los cuales existan acuerdos de custodia del territorio 
 debidamente formalizados por sus propietarios ante entidades de custodia. Para ello se 
-tendrán en cuenta, entre otros, los siguientes servicios prestados por los ecosistemas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 836 –
+tendrán en cuenta, entre otros, los siguientes servicios prestados por los ecosistemas: 
 a) La conservación, restauración y mejora del patrimonio natural, de la biodiversidad, 
 geodiversidad y del paisaje en función de las medidas específicamente adoptadas para tal 
 fin, con especial atención a hábitats y especies amenazados.
@@ -3293,7 +3173,7 @@ superficiales y subterráneos.
 d) La recarga de acuíferos y la prevención de riesgos geológicos.
 
 ## Ficha `sub_div_034` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:b4db97de4b32 · fuente: - · ingesta: - -->
+<!-- hash:bf56b27f0b0e · fuente: - · ingesta: - -->
 
 Artículo 78.  El Fondo de restauración ecológica y resiliencia (FRER) (FCPJ).
 
@@ -3383,11 +3263,7 @@ El FRER realizará las contrataciones a través de los órganos colegiados o de 
 
 organismos que actuarán como órganos de contratación y que se definirán
 
-reglamentariamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 837 –
+reglamentariamente. 
 
 8. El FRER tiene la naturaleza jurídica propia de los fondos carentes de personalidad
 
@@ -3477,7 +3353,7 @@ a los órganos del Convenio sobre la Diversidad Biológica.NORMATIVA PARA INGRES
 – 834 –
 
 ## Ficha `sub_div_036` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:a37f21865a85 · fuente: - · ingesta: - -->
+<!-- hash:af404f239812 · fuente: - · ingesta: - -->
 
 Artículo 72.  Control de la utilización de los recursos genéticos.
 1. El seguimiento y las medidas de cumplimiento de la utilización de los recursos 
@@ -3528,9 +3404,7 @@ prácticas se compartan equitativamente.
 c) Promoverán la realización de Inventarios de los Conocimientos Tradicionales 
 relevantes para la conservación y el uso sostenible de la biodiversidad y geodiversidad, con 
 especial atención a los etnobotánicos. Éstos se integrarán en el Inventario Español de los 
-Conocimientos Tradicionales relativos al Patrimonio Natural y la Biodiversidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 835 –
+Conocimientos Tradicionales relativos al Patrimonio Natural y la Biodiversidad. 
 2. La utilización en España de conocimientos tradicionales asociados a recursos 
 genéticos provenientes de un tercer país se ajustará a lo dispuesto en la normativa nacional 
 de acceso a los conocimientos tradicionales asociados a recursos genéticos de dicho país, 
@@ -3576,7 +3450,7 @@ vehículos o cualquier otro bien o servicio, así como las directrices mínimas 
 fijadas en un precedente plan de gestión.
 
 ## Ficha `sub_div_037` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:022a360f21e8 · fuente: - · ingesta: - -->
+<!-- hash:09e74dba12c7 · fuente: - · ingesta: - -->
 
 Artículo 79.  Disposiciones generales.
 1. Las acciones u omisiones que infrinjan lo prevenido en la presente Ley generarán 
@@ -3588,9 +3462,7 @@ el infractor deberá reparar el daño causado en la forma y condiciones fijadas 
 a indemnizar los daños y perjuicios que no puedan ser reparados, en los términos de la 
 correspondiente resolución.
 3. La valoración de los daños al medio ambiente necesaria para la determinación de las 
-infracciones y sanciones reguladas en este Título se realizará de acuerdo con el método de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 838 –
+infracciones y sanciones reguladas en este Título se realizará de acuerdo con el método de 
 evaluación a que se refiere Ley 26/2007, de 23 de octubre, de Responsabilidad 
 Medioambiental y sus disposiciones de desarrollo.
 4. Cuando no sea posible determinar el grado de participación de las distintas personas 
@@ -3613,7 +3485,7 @@ TÍTULO VI
 De las infracciones y sanciones
 
 ## Ficha `sub_div_039` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:786790e249e8 · fuente: - · ingesta: - -->
+<!-- hash:15605d20db59 · fuente: - · ingesta: - -->
 
 Artículo 81.  Clasificación de las sanciones.
 1. Las infracciones tipificadas en el artículo anterior serán sancionadas con las siguientes 
@@ -3666,18 +3538,14 @@ administración instructora pasará el tanto de culpa al órgano jurisdiccional 
 abstendrá de proseguir el procedimiento sancionador mientras la autoridad judicial no 
 hubiera dictado sentencia firme o resolución que ponga fin al procedimiento. La sanción de la 
 autoridad judicial excluirá la imposición de sanción administrativa, en los casos en que se 
-aprecie la identidad del sujeto, del hecho y del fundamento. De no haberse estimado la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 841 –
+aprecie la identidad del sujeto, del hecho y del fundamento. De no haberse estimado la 
 existencia de delito o falta, la Administración podrá continuar el expediente sancionador, con 
 base en los hechos que la jurisdicción competente haya considerado probados.
 
 ## Ficha `sub_div_040` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:d6dd3b7bfa85 · fuente: - · ingesta: - -->
+<!-- hash:f074f2bab089 · fuente: - · ingesta: - -->
 
 VA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 843 –
 Disposición adicional décima.  Evaluación ambiental de los planes de gestión de espacios 
 naturales protegidos o de los lugares de la Red Natura 2000.
 Solo los planes de gestión de espacios naturales protegidos o de los lugares de la Red 
@@ -3724,9 +3592,7 @@ por el que se establecen medidas para contribuir a garantizar la biodiversidad m
 conservación de los hábitats naturales y de la fauna y flora silvestres.
 2. Asimismo, se derogan, en lo referente a la caza con reclamo, los siguientes artículos: 
 los artículos 23.5.a), b), y c); 31.15; y 34.2 de la Ley 1/1970, de 4 de abril, de Caza, y los 
-artículos 25.13.a), b) y c); 33.15, 33.18, 33.19; 37; 48.1.15; 48.2.17; 48.2.31 y 48.3.46 del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 844 –
+artículos 25.13.a), b) y c); 33.15, 33.18, 33.19; 37; 48.1.15; 48.2.17; 48.2.31 y 48.3.46 del 
 Decreto 506/1971, de 25 de marzo, por el que se aprueba el Reglamento para la ejecución 
 de la Ley de Caza.
 3. El artículo 10 del Real Decreto 139/2011, de 4 de febrero, para el desarrollo del 
@@ -3774,7 +3640,7 @@ artículo 45.6.c).
 Disposición final noven
 
 ## Ficha `sub_div_041` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:840bc8a4e13d · fuente: - · ingesta: - -->
+<!-- hash:1b6d6b7654ab · fuente: - · ingesta: - -->
 
 Artículo 80.  Tipificación y clasificación de las infracciones.
 
@@ -3864,11 +3730,7 @@ para la flora y fauna silvestres.
 
 m) La captura, persecución injustificada de especies de fauna silvestre y el arranque y
 
-corta de especies de flora en aquellos supuestos en que sea necesaria autorización NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 839 –
+corta de especies de flora en aquellos supuestos en que sea necesaria autorización 
 
 administrativa, de acuerdo con la regulación específica de la legislación de montes, caza y
 
@@ -3953,7 +3815,7 @@ x) El incumplimiento de los demás requisitos, obligaciones o prohibiciones esta
 en esta ley.
 
 ## Ficha `sub_div_042` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:cf89444f23ce · fuente: - · ingesta: - -->
+<!-- hash:684c04e6eafc · fuente: - · ingesta: - -->
 
 Artículo 83.  Prescripción de las infracciones y sanciones.
 1. Las infracciones a que se refiere esta Ley calificadas como muy graves prescribirán a 
@@ -4003,9 +3865,7 @@ Ley 30/2006, de 26 de julio, de semillas y plantas de vivero y de recursos fitog
 b) Los recursos pesqueros regulados por la Ley 3/2001, de 26 de marzo, de Pesca 
 Marítima del Estado.
 c) Los recursos zoogenéticos para la agricultura y la alimentación, que se regirán por su 
-normativa específica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 842 –
+normativa específica. 
 Disposición adicional cuarta.  Comisión Estatal para el Patrimonio Natural y la 
 Biodiversidad y Consejo Estatal para el Patrimonio Natural y la Biodiversidad.
 1. La Comisión Estatal para el Patrimonio Natural y la Biodiversidad, creada en el artículo 
@@ -4064,7 +3924,7 @@ ampliación de la UE" (Hab. 01/11b-rev. 1) aprobadas por el Comité Hábitats el
 escrita, Comisión Europea, Dirección General de Medio Ambiente.
 
 ## Ficha `sub_div_044` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:11bcf6b47228 · fuente: - · ingesta: - -->
+<!-- hash:465befdede51 · fuente: - · ingesta: - -->
 
 2. Las infracciones recogidas en el apartado anterior se calificarán del siguiente modo:
 
@@ -4092,18 +3952,14 @@ reincidencia cuando se cometa una infracción leve del mismo tipo que la que mot
 
 sanción anterior en el plazo de los dos años siguientes a la notificación de ésta, siempre que
 
-la resolución sancionadora haya adquirido firmeza en vía administrativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-
-– 840 –
+la resolución sancionadora haya adquirido firmeza en vía administrativa. 
 
 c) Como leves, las recogidas en los apartados g bis), p), q), r), s) y x), si no se hubieran
 
 producido daños o su valoración no supera los 100.000 euros.
 
 ## Ficha `sub_div_045` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:e74a112f063e · fuente: - · ingesta: - -->
+<!-- hash:a68e5f2252f6 · fuente: - · ingesta: - -->
 
 El código corresponde al código NATURA 2000.
 El signo "*" significa: tipos de hábitats prioritarios.
@@ -4135,9 +3991,7 @@ arenosas.
 1410 Pastizales salinos mediterráneos ( Jucentalia maritimi ).
 1420 Matorrales halófilos mediterráneos y termoatlánticos ( Sarcocornetea fructicosae) .
 1430 Matorrales halo-nitrófilos ( Pegano-Salsoletea ).
-15. Estepas continentales halofilas y gipsófilas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 846 –
+15. Estepas continentales halofilas y gipsófilas. 
 1510 * Estepas salinas mediterráneas ( Limonietalia ).
 1520 * Vegetación gipsícola ibérica ( Gypsophiletalia ).
 1530 * Estepas y marismas salinas panónicas.
@@ -4187,9 +4041,7 @@ uniflorae  y/o Isoëto-Nanojuncetea .
 3170 * Estanques temporales mediterráneos.
 3180 * Turloughs.
 3190 Lagos de karst en yeso.
-31A0 * Lechos de loto de lagos termales de Transilvania.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 847 –
+31A0 * Lechos de loto de lagos termales de Transilvania. 
 32. Aguas corrientes – tramos de cursos de agua con dinámica natural y semi-natural 
 (lechos menores, medios y mayores), en los que la calidad del agua no presenta 
 alteraciones significativas.
@@ -4240,14 +4092,12 @@ rocosas ( Berberidion  p.p.).
 (Astrag
 
 ## Ficha `sub_div_046` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:367972c9206e · fuente: - · ingesta: - -->
+<!-- hash:d2d266288164 · fuente: - · ingesta: - -->
 
 a.  Potestades reglamentarias en Ceuta y Melilla.
 Las Ciudades de Ceuta y Melilla ejercerán las potestades normativas reglamentarias que 
 tienen atribuidas por las Leyes Orgánicas 1/1995 y 2/1995, de 13 de marzo, dentro del 
-marco de esta Ley y de las que el Estado promulgue a tal efecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 845 –
+marco de esta Ley y de las que el Estado promulgue a tal efecto. 
 Disposición final décima.  Entrada en vigor.
 La presente ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial 
 del Estado.
@@ -4257,7 +4107,7 @@ la designación de zonas de especial conservación
 Interpretación
 
 ## Ficha `sub_div_047` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:7eb85e5c0660 · fuente: - · ingesta: - -->
+<!-- hash:66c36e35182b · fuente: - · ingesta: - -->
 
 sylvestris  de los Cárpatos Occidentales.
 91R0 Bosques dináricos dolomitícolas de pino silvestre ( Genisto januensis- Pinetum ).
@@ -4290,9 +4140,7 @@ Rhododendron ponticum, Salix  y otros.
 Securinegion tinctoriae ).
 93. Bosques esclerófilos mediterráneos.
 9310 Robledales del Egeo de Quercus brachyphylla .
-9320 Bosques de Olea y Ceratonia .NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 851 –
+9320 Bosques de Olea y Ceratonia . 
 9330 Bosques de Quercus suber .
 9340 Encinares de Quercus ilex y Quercus rotundifolia .
 9350 Bosques de Quercus macrolepis .
@@ -4340,9 +4188,7 @@ especies que, figurando en el presente anexo, están también incluidas en el an
 pero no en el anexo IV.
 a) Animales
 VERTEBRADOS.
-MAMÍFEROS.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 852 –
+MAMÍFEROS. 
 INSECTIVORA.
 Talpidae.
 Galemys pyrenaicus.
@@ -4396,9 +4242,7 @@ Ursidae.
 Mustelidae.
 * Gulo gulo.
 Lutra lutra.
-Mustela eversmanii.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 853 –
+Mustela eversmanii. 
 * Mustela lutreola.
 Vormela peregusna.
 Felidae.
@@ -4451,20 +4295,16 @@ Gallotia galloti insulanagae.
 Podarcis lilfordi.
 Podarcis pityusensis.
 Scincidae.
-Chalcides simonyi (Chalcides occidentalis).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 854 –
+Chalcides simonyi (Chalcides occidentalis). 
 G
 
 ## Ficha `sub_div_048` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:b7fee4df94a2 · fuente: - · ingesta: - -->
+<!-- hash:8a80e5b652fc · fuente: - · ingesta: - -->
 
 alo-Plantaginetum subulatae ).
 5420 Matorrales espinosos de tipo frigánico del Sarcopoterium spinosum .
 5430 Matorrales espinosos de tipo frigánico endémicos del Euphorbio-Verbascion .
-6. FORMACIONES HERBOSAS NATURALES Y SEMINATURALES.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 848 –
+6. FORMACIONES HERBOSAS NATURALES Y SEMINATURALES. 
 61. Prados naturales.
 6110 * Prados calcáreos cársticos o basófilos del Alysso-Sedion albi .
 6120 * Prados calcáreos de arenas xéricas.
@@ -4515,9 +4355,7 @@ officinalis ).
 7140 »Mires» de transición y tremedales.
 7150 Depresiones sobre sustratos turbosos del Rhynchosporion .
 7160 Manantiales ricos en minerales y surgencias de fens.
-72. Turberas calcáreas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 849 –
+72. Turberas calcáreas. 
 7210 * Turberas calcáreas del Cladium mariscus  y con especies del Caricion davallianae .
 7220 * Manantiales petrificantes con formación de tuf ( Cratoneurion ).
 7230 Turberas bajas alcalinas.
@@ -4567,9 +4405,7 @@ costeras.
 robori-petraeae o Ilici-Fagenion ).
 9130 Hayedos del Asperulo-Fagetum .
 9140 Hayedos subalpinos medioeuropeos de Acer y Rumex arifolius.
-9150 Hayedos calcícolas medioeuropeos del Cephalanthero-Fagion .NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 850 –
+9150 Hayedos calcícolas medioeuropeos del Cephalanthero-Fagion . 
 9160 Robledales pedunculados o albares subatlánticos y medioeuropeos del Carpinion 
 betuli .
 9170 Robledales del Galio-Carpinetum .
@@ -4596,7 +4432,7 @@ albae ).
 91Q0 Bosques calcófilos de Pinus
 
 ## Ficha `sub_div_049` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:04a2beffdec1 · fuente: - · ingesta: - -->
+<!-- hash:690a63b75fb2 · fuente: - · ingesta: - -->
 
 Leuzea longifolia Hoffmanns. & Link.
 Ligularia sibirica (L.) Cass.
@@ -4609,9 +4445,7 @@ Senecio jacobea  L. subsp. gotlandicus  (Neuman) Sterner.
 Senecio nevadensis  Boiss. & Reuter.
 * Serratula lycopifolia  (Vill.) A.Kern.
 Tephroseris longifolia  (Jacq.) Griseb et Schenk subsp. moravica .
-CONVOLVULACEAE.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 863 –
+CONVOLVULACEAE. 
 * Convolvulus argyrothamnus  Greuter.
 * Convolvulus fernandesii  Pinto da Silva & Teles.
 CRUCIFERAE.
@@ -4662,9 +4496,7 @@ ELATINACEAE.
 Elatine gussonei  (Sommier) Brullo et al.
 ERICACEAE.
 Rhododendron luteum  Sweet.
-EUPHORBIACEAE.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 864 –
+EUPHORBIACEAE. 
 * Euphorbia margalidiana  Kuhbier & Lewejohann.
 Euphorbia transtagana  Boiss.
 GENTIANACEAE.
@@ -4714,9 +4546,7 @@ Hippuris tetraphylla  L. Fil.
 HYPERICACEAE.
 * Hypericum aciferum  (Greuter) N.K.B. Robson.
 IRIDACEAE.
-Crocus cyprius  Boiss. et Kotschy.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 865 –
+Crocus cyprius  Boiss. et Kotschy. 
 Crocus hartmannianus  Holmboe.
 Gladiolus palustris  Gaud.
 Iris aphylla  L. subsp. hungarica  Hegi.
@@ -4769,9 +4599,7 @@ Allium grosii  Font Quer.
 * Chionodoxa lochiae  Meikle in Kew Bull.
 Colchicum arenarium  Waldst. et Kit.
 Hyacinthoides vicentina  (Hoffmans. & Link) Rothm.
-* Muscari gussonei  (Parl.) Tod.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 866 –
+* Muscari gussonei  (Parl.) Tod. 
 Scilla litardierei  Breist.
 * Scilla morr isii Meikle.
 Tulipa cypria  Stapf.
@@ -4804,7 +4632,7 @@ Ophrys melitensis  (Salkowski) J et P Devillers-Terschuren.
 Platanthera obtusata  (Pursh) subsp. oligantha
 
 ## Ficha `sub_div_050` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:6134e6366b04 · fuente: - · ingesta: - -->
+<!-- hash:493fe74a986a · fuente: - · ingesta: - -->
 
 ucus palmensis  Link.
 CARYOPHYLLACEAE.
@@ -4822,9 +4650,7 @@ Andryala crithmifolia  Ait.
 Argyranthemum thalassophylum  (Svent.) Hump.
 Argyranthemum winterii  (Svent.) Humphries.
 * Atractylis arbuscula  Svent. & Michaelis.
-Atractylis preauxiana  Schultz.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 871 –
+Atractylis preauxiana  Schultz. 
 Calendula maderensis  DC.
 Cheirolophus duranii  (Burchard) Holub.
 Cheirolophus ghomerytus  (Svent.) Holub.
@@ -4872,9 +4698,7 @@ GERANIACEAE.
 * Geranium maderense P. F. Yeo.
 GRAMINEAE.
 Deschampsia maderensis (Haeck. & Born.) Buschm.
-Phalaris maderensis (Menezes) Menezes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 872 –
+Phalaris maderensis (Menezes) Menezes. 
 GLOBULARIACEAE.
 * Globularia ascanii D. Bramwell & Kunkel.
 * Globularia sarcophylla Svent.
@@ -4920,9 +4744,7 @@ Limonium dendroides  Svent.
 POLYGONACEAE.
 Rumex azoricus  Rech. fil.
 RHAMNACEAE.
-Frangula azorica  Tutin.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 873 –
+Frangula azorica  Tutin. 
 ROSACEAE.
 * Bencomia brachystachya  Svent.
 Bencomia sphaerocarpa  Svent.
@@ -4970,9 +4792,7 @@ total que abarque dicho tipo de hábitat natural por lo que se refiere al territ
 c) Grado de conservación de la estructura y de las funciones del tipo de hábitat natural 
 de que se trate y posibilidad de restauración.
 d) Evaluación global del valor del lugar para la conservación del tipo de hábitat natural en 
-cuestión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 874 –
+cuestión. 
 B. Criterios de evaluación del lugar para una especie dada del anexo II.
 a) Tamaño y densidad de la población de la especie que esté presente en el lugar en 
 relación con las poblaciones presentes en el territorio nacional.
@@ -4992,7 +4812,7 @@ prioritarios y especies prioritarias que hayan sido seleccionados por las Admini
 públicas competentes con arreglo a los criterios enumerados e
 
 ## Ficha `sub_div_051` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:b6e23430add0 · fuente: - · ingesta: - -->
+<!-- hash:55adfaa64b92 · fuente: - · ingesta: - -->
 
 ekkonidae.
 Phyllodactylus europaeus.
@@ -5046,9 +4866,7 @@ PETROMYZONIFORMES.
 Petromyzonidae.
 Eudontomyzon spp.  (o).
 Lampetra fluviatilis  (V) (excepto las poblaciones finlandesas y suecas).
-Lampetra planeri  (o) (excepto las poblaciones estonias, finlandesas y suecas).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 855 –
+Lampetra planeri  (o) (excepto las poblaciones estonias, finlandesas y suecas). 
 Lethenteron zanandreai  (V).
 Petromyzon marinus  (o) (excepto las poblaciones suecas).
 ACIPENSERIFORMES.
@@ -5102,9 +4920,7 @@ Rutilus pigus  (V).
 Rutilus rubilio  (o).
 Rutilus arcasii  (o).
 Rutilus macrolepidotus  (o).
-Rutilus lemmingii  (o).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 856 –
+Rutilus lemmingii  (o). 
 Rutilus frisii meidingeri  (V).
 Rutilus alburnoides  (o).
 Scardinius graecus  (o).
@@ -5155,9 +4971,7 @@ Agathidium pulchellum  (o).
 Bolbelasmus unicornis.
 Boros schneideri  (o).
 Buprestis splendens.
-Carabus hampei.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 857 –
+Carabus hampei. 
 Carabus hungaricus.
 * Carabus menetriesi pacholei.
 * Carabus olympiae.
@@ -5214,9 +5028,7 @@ Glyphipterix loricatella.
 Gortyna borelii lunata.
 Graellsia isabellae  (V).
 Hesperia comma catena  (o).
-Hypodryas maturna.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 858 –
+Hypodryas maturna. 
 Leptidea morsei.
 Lignyoptera fumidaria.
 Lycaena dispar.
@@ -5269,16 +5081,14 @@ Anisus vorticulus.
 Caseo
 
 ## Ficha `sub_div_052` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:47091e2d61e3 · fuente: - · ingesta: - -->
+<!-- hash:07dd7b1e8f39 · fuente: - · ingesta: - -->
 
 lus calculus.
 Caseolus commixta.
 Caseolus sphaerula.
 Chilostoma banaticum.
 Discula leacockiana.
-Discula tabellata.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 859 –
+Discula tabellata. 
 Discus guerinianus.
 Elona quimperiana.
 Geomalacus maculosus.
@@ -5326,9 +5136,7 @@ Trichomanes speciosum  Willd.
 ISOETACEAE.
 Isoetes boryana  Durieu.
 Isoetes malinverniana  Ces. & De Not.
-MARSILEACEAE.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 860 –
+MARSILEACEAE. 
 Marsilea batardae  Launert.
 Marsilea quadrifolia  L.
 Marsilea strigosa  Willd.
@@ -5378,9 +5186,7 @@ Campanula romanica  Săvul.
 * Campanula sabatia  De Not.
 * Campanula serrata  (Kit.) Hendrych.
 Campanula zoysii Wulfen.
-Jasione crispa (Pourret) Samp. subsp. serpentinica  Pinto da Silva.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 861 –
+Jasione crispa (Pourret) Samp. subsp. serpentinica  Pinto da Silva. 
 Jasione lusitanica  A. DC.
 CARYOPHYLLACEAE.
 Arenaria ciliata  L. subsp. pseudofrigida  Ostenf. & O.C. Dahl.
@@ -5434,9 +5240,7 @@ COMPOSITAE.
 * Anthemis glaberrima  (Rech. f.) Greuter.
 Artemisia campestris  L. subsp. bottnica  A.N. Lundström ex Kindb.
 * Artemisia granatensis  Boiss.
-* Artemisia laciniata  Willd.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 862 –
+* Artemisia laciniata  Willd. 
 Artemisia oelandica  (Besser) Komaror.
 * Artemisia pancicii  (Janka) Ronn.
 * Aster pyrenaeus  Desf. ex DC.
@@ -5483,7 +5287,7 @@ Leontodon boryi Boiss.
 * Leontodon siculus (Guss.) Finch & Sell.
 
 ## Ficha `sub_div_053` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:4f91b75c0197 · fuente: - · ingesta: - -->
+<!-- hash:d750dbaebb5f · fuente: - · ingesta: - -->
 
 n los apartados A y B.
 Etapa 2: Evaluación de la importancia comunitaria de los lugares incluidos en las listas 
@@ -5522,9 +5326,7 @@ su hábitat, con el fin de asegurar su supervivencia y su reproducción en su
 9. Puffinus mauretanicus, Pardela balear.
 Puffinus yelkouan, Pardela mediterránea.
 10. Puffinus assimílis, Pardela chica.
-11. Pelagodroma marina, Paíño pechialbo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 875 –
+11. Pelagodroma marina, Paíño pechialbo. 
 12. Hydrobates pelagicus, Paíño común.
 13. Oceanodroma leucorhoa, Paíño boreal.
 14. Oceanodroma castro, Paíño de Madeira.
@@ -5581,9 +5383,7 @@ Madeira).
 64. Aquila adalberti, Águila imperial ibérica.
 65. Aquila chrysaetos, Águila real.
 66. Hieraaetus pennatus, Aguililla calzada.
-67. Hieraaetus fasciatus, Águila-azor perdicera.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 876 –
+67. Hieraaetus fasciatus, Águila-azor perdicera. 
 68. Pandion haliaetus, Águila pescadora.
 69. Falco naumanni, Cernícalo primilla.
 70. Falco vespertinus, Cernícalo patirrojo.
@@ -5643,7 +5443,7 @@ Calidris alpina schinzii, Correlimos común.
 123. Sterna albifr
 
 ## Ficha `sub_div_054` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:841d5e593bf8 · fuente: - · ingesta: - -->
+<!-- hash:8c1724427b6f · fuente: - · ingesta: - -->
 
 (Turez.) Hulten.
 OROBANCHACEAE.
@@ -5662,9 +5462,7 @@ Papaver radicatum  Rottb. subsp. hyperboreum  Nordh.
 PLANTAGINACEAE.
 Plantago algarbiensis  Sampaio ( Plantago bracteosa  (Willk.) G. Sampaio).
 Plantago almogravensis  Franco.
-PLUMBAGINACEAE.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 867 –
+PLUMBAGINACEAE. 
 Armeria berlengensis  Daveau.
 * Armeria helodes  Martini & Pold.
 Armeria neglecta  Girard.
@@ -5717,9 +5515,7 @@ Agrimonia pilosa Ledebour.
 Potentilla delphinensis Gren. & Godron.
 Potentilla emilii-popii Nyárády.
 * Pyrus magyarica Terpo.
-Sorbus teodorii Liljefors.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 868 –
+Sorbus teodorii Liljefors. 
 RUBIACEAE.
 Galium cracoviense Ehrend.
 * Galium litorale Guss.
@@ -5768,9 +5564,7 @@ ULMACEAE.
 Zelkova abelicea  (Lam.) Boiss.
 UMBELLIFERAE.
 * Angelica heterocarpa  Lloyd.
-Angelica palustris  (Besser) Hoffm.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 869 –
+Angelica palustris  (Besser) Hoffm. 
 * Apium bermejoi  Llorens.
 Apium repens  (Jacq.) Lag.
 Athamanta cortiana  Ferrarini.
@@ -5824,9 +5618,7 @@ Petalophyllum ralfsii  (Wils.) Nees & Gott. (o).
 Plagiomnium drummondii  (Bruch & Schimp.) T. Kop. (o).
 Riccia breidleri  Jur. (o).
 Riella helicophylla  (Bory & Mont.) Mont. (o).
-Scapania massolongi  (K. Müll.) K. Müll. (o).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 870 –
+Scapania massolongi  (K. Müll.) K. Müll. (o). 
 Sphagnum pylaisii  Brid. (o).
 Tayloria rudolphiana  (Garov) B. & S. (o).
 Tortella rigens  (N. Alberts) (o).
@@ -5857,7 +5649,7 @@ CAPRIFOLIACEAE.
 * Samb
 
 ## Ficha `sub_div_055` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:aad641f53a4a · fuente: - · ingesta: - -->
+<!-- hash:9881919e83a2 · fuente: - · ingesta: - -->
 
 Las especies que figuran en el presente anexo están indicadas:.
 – Por el nombre de la especie o subespecie, o.
@@ -5890,9 +5682,7 @@ Pteromys volans (Sciuropterus russicus).
 Spermophilus citellus (Citellus citellus).
 Spermophilus suslicus (Citellus suslicus).
 Sciurus anomalus.
-Castoridae.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 879 –
+Castoridae. 
 Castor fiber  (excepto las poblaciones estonias, letonas, lituanas, polacas, 
 finlandesas y suecas).
 Cricetidae.
@@ -5946,9 +5736,7 @@ Rupicapra rupicapra balcanica.
 Rupicapra rupicapra tatrica.
 CETÁCEA.
 Todas las especies.
-REPTILES.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 880 –
+REPTILES. 
 TESTUDINATA.
 Testudinidae.
 Testudo graeca.
@@ -6004,9 +5792,7 @@ Podarcis sicula.
 Podarcis taurica.
 Podarcis tiliguerta.
 Podarcis wagleriana.
-Scincidae.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 881 –
+Scincidae. 
 Ablepharus kitaibelii.
 Chalcides bedriagai.
 Chalcides ocellatus.
@@ -6061,9 +5847,7 @@ Salamandridae.
 Chioglossa lusitanica.
 Euproctus asper.
 Euproctus montanus.
-Euproctus platycephalus.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 882 –
+Euproctus platycephalus. 
 Mertensiella luschani (Salamandra luschani).
 Salamandra atra.
 Salamandra aurorae.
@@ -6118,9 +5902,7 @@ Hyla sarda.
 PECES.
 ACIPENSERIFORMES.
 Acipenseridae.
-Acipenser naccarii.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 883 –
+Acipenser naccarii. 
 Acipenser sturio.
 SALMONIFORMES.
 Coregonidae.
@@ -6153,11 +5935,9 @@ Carabus olympiae.
 Carabus vari
 
 ## Ficha `sub_div_056` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:082239e1fd35 · fuente: - · ingesta: - -->
+<!-- hash:67d6dd0927ab · fuente: - · ingesta: - -->
 
-ons, Charrancito común.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 877 –
+ons, Charrancito común. 
 124. Chlidonias hybridus, Fumarel cariblanco.
 125. Chlidonias niger, Fumarel común.
 126. Uria aalge ibericus, Arao común (subespecie ibérica).
@@ -6214,9 +5994,7 @@ ons, Charrancito común.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA AD
 177. Sitta krueperi, Trepador de Krüper.
 178. Sitta whiteheadi, Trepador corso.
 179. Certhia brachydactyla dorotheae, Agateador común de Chipre.
-180. Lanius collurio, Alcaudón dorsirrojo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 878 –
+180. Lanius collurio, Alcaudón dorsirrojo. 
 181. Lanius minor, Alcaudón chico.
 182. Lanius nubicus, Alcaudón cúbico.
 183. Pyrrhocorax pyrrhocorax, Chova piquirroja.
@@ -6233,7 +6011,7 @@ Especies animales y vegetales de interés comunitario que requieren una
 protección estricta
 
 ## Ficha `sub_div_057` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:a0ef95749e1b · fuente: - · ingesta: - -->
+<!-- hash:0e1168063fbf · fuente: - · ingesta: - -->
 
 olosus.
 Carabus zawadszkii.
@@ -6256,9 +6034,7 @@ Pytho kolwensis.
 Rosalia alpina.
 Lepidoptera.
 Apatura metis.
-Arytrura musculus.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 884 –
+Arytrura musculus. 
 Catopta thrips.
 Chondrosoma fiduciarium.
 Coenonympha hero.
@@ -6315,9 +6091,7 @@ Ophiogomphus cecilia.
 Oxygastra curtisii.
 Stylurus flavipes.
 Sympecma braueri.
-Orthoptera.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 885 –
+Orthoptera. 
 Baetica ustulata.
 Brachytrupes megacephalus.
 Isophya costata.
@@ -6371,9 +6145,7 @@ Unionoida.
 Margaritifera auricularia.
 Unio crassus.
 Dreissenidae.
-Congeria kusceri.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 886 –
+Congeria kusceri. 
 ECHINODERMATA.
 Echinoidea.
 Centrostephanus longispinus.
@@ -6416,9 +6188,7 @@ Ramonda serbica  Pancic.
 IRIDACEAE.
 Crocus etruscus  Parl.
 Iris boissieri  Henriq.
-Iris marisca  Ricci & Colasante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 887 –
+Iris marisca  Ricci & Colasante. 
 LABIATAE.
 Rosmarinus tomentosus  Huber-Morath & Maire.
 Teucrium charidemi  Sandwith.
@@ -6465,9 +6235,7 @@ Thymelaea broterana  P. Cout.
 UMBELLIFERAE.
 Bunium brevifolium  Lowe.
 VIOLACEAE.
-Viola athois  W. Becker.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 888 –
+Viola athois  W. Becker. 
 Viola cazorlensis  Gandoger.
 ANEXO VI
 ESPECIES ANIMALES Y VEGETALES DE INTERÉS COMUNITARIO CUYA 
@@ -6505,7 +6273,7 @@ Viverridae.
 Genet
 
 ## Ficha `sub_div_058` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:3f9cdcd37ee5 · fuente: - · ingesta: - -->
+<!-- hash:76042537a410 · fuente: - · ingesta: - -->
 
 ta genetta.
 Herpestes ichneumon.
@@ -6521,9 +6289,7 @@ Rupicapra rupicapra ornata y Rupicapra rupicapra tatrica).
 ANFIBIOS.
 ANURA.
 Ranidae.
-Rana esculenta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 889 –
+Rana esculenta. 
 Rana perezi.
 Rana ridibunda.
 Rana temporaria.
@@ -6573,9 +6339,7 @@ Unionidae.
 Microcondylaea compressa.
 Unio elongatulus.
 ANNELIDA.
-HIRUDINOIDEA-ARHYNCHOBDELLAE.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 890 –
+HIRUDINOIDEA-ARHYNCHOBDELLAE. 
 Hirudinidae.
 Hirudo medicinalis.
 ARTHROPODA.
@@ -6625,9 +6389,7 @@ Burdet.
 GENTIANACEAE.
 Gentiana lutea L.
 IRIDACEAE.
-Iris lusitanica Ker-Gawler.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 891 –
+Iris lusitanica Ker-Gawler. 
 LABIATAE.
 Teucrium salviastrum Schreber subsp. salviastrum Schreber.
 LEGUMINOSAE.
@@ -6670,9 +6432,7 @@ tranquilizantes,.
 b) medios de transporte.
 - aeronaves.
 - vehículos a motor.
-- barcos a motor (salvo para el ejercicio de la pesca).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 892 –
+- barcos a motor (salvo para el ejercicio de la pesca). 
 ANEXO VIII
 GEODIVERSIDAD DEL TERRITORIO ESPAÑOL
 I. Unidades geológicas más representativas
@@ -6710,14 +6470,11 @@ Levante español.
 18. Mineralizaciones de mercurio de la región de Almadén.
 19. La Faja Pirítica Ibérica.
 20. Las mineralizaciones de Pb-Zn y Fe del Urgoniano de la cuenca Vasco-Cantábrica.
-21. Complejos ofiolíticos de la Península Ibérica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 21  Ley del Patrimonio Natural y de la Biodiversidad
-– 893 –
+21. Complejos ofiolíticos de la Península Ibérica.
 
 ## Ficha `sub_div_059` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:324007e866c9 · fuente: - · ingesta: - -->
+<!-- hash:71f1336e3dd7 · fuente: - · ingesta: - -->
 
-§ 37
 Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
 Jefatura del Estado
 «BOE» núm. 291, de 4 de diciembre de 2025
@@ -6730,7 +6487,7 @@ Sabed: Que las Cortes Generales han aprobado y Yo vengo en sancionar la siguient
 ley:
 
 ## Ficha `sub_div_060` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:f4704ff61bab · fuente: - · ingesta: - -->
+<!-- hash:082180aa2031 · fuente: - · ingesta: - -->
 
 PREÁMBULO
 I
@@ -6758,7 +6515,6 @@ En efecto, la movilidad aparece también esencialmente vinculada a las política
 protección del medio ambiente y el clima, así como, en general, al desarrollo económico y 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 1467 –
 social de los territorios, resultando fundamental para el logro de los objetivos de cohesión de 
 los diferentes estados y regiones.
 De acuerdo con estas ideas preliminares, la movilidad se debe entender como un nuevo 
@@ -6815,9 +6571,7 @@ la Constitución Española).
 Por ello, sin perjuicio de la utilización de los otros títulos competenciales estatales más 
 específicos que hasta ahora han permitido al Estado regular el tráfico y las infraestructuras, y 
 el resto de competencias transversales y en especial la que le asiste en materia de medio 
-ambiente y procedimiento administrativo, muchos de los preceptos de esta ley se dictan al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1468 –
+ambiente y procedimiento administrativo, muchos de los preceptos de esta ley se dictan al 
 amparo de la competencia exclusiva del Estado para la regulación de las condiciones 
 básicas que garanticen la igualdad de todos los españoles en el ejercicio de los derechos 
 constitucionales del artículo 149.1.1 de la Constitución Española, respetando las 
@@ -6827,7 +6581,7 @@ carácter puramente principal o programático, dejando un amplio espacio para el
 desarrollo normativo por parte de
 
 ## Ficha `sub_div_061` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c4b38e524d43 · fuente: - · ingesta: - -->
+<!-- hash:94da94b652ad · fuente: - · ingesta: - -->
 
 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres.
 – El Consejo Superior de Tráfico, Seguridad Vial y Movilidad Sostenible, creado por el 
@@ -6845,9 +6599,7 @@ de un Consejo Asesor. Este Consejo Asesor también tiene funciones específicas 
 por normativas sectoriales. En la disposición adicional primera se establecen los aspectos 
 esenciales, mientras que su régimen de funcionamiento se regulará por orden ministerial.
 El tercer instrumento del Sistema General de Movilidad Sostenible es un instrumento 
-digital: el Espacio de Datos Integrado de Movilidad (EDIM).NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1473 –
+digital: el Espacio de Datos Integrado de Movilidad (EDIM). 
 Los documentos más avanzados de gobernanza pública publicados por organismos 
 internacionales, como la OCDE, insisten en la necesidad de mejorar la calidad en la 
 formulación de las políticas públicas a través de la incorporación de datos, o «evidencias» en 
@@ -6903,9 +6655,7 @@ así como en las acciones formativas vinculadas al sistema de formación profesi
 acceso a una información pública fiable y relevante, la comunicación regular y persuasiva, 
 así como la formación en nuevos conocimientos y habilidades, son elementos básicos para 
 la participación de la sociedad en el análisis y definición de las políticas públicas en materia 
-de movilidad sostenible, así como para el respaldo de su adopción y evaluación. Asimismo, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1474 –
+de movilidad sostenible, así como para el respaldo de su adopción y evaluación. Asimismo, 
 se fomentará el diseño e implementación de itinerarios urbanos seguros a los centros 
 escolares que garantice la autonomía de movimiento de la infancia, en el marco de la 
 Convención Internacional sobre los Derechos del Niño de la ONU de 1989.
@@ -6920,7 +6670,7 @@ En la sección 2.ª se recogen los aspectos inclusivos de la movilidad, incluyen
 ordenación del sistema de medios de movilidad en el ámbito urbano, el fomen
 
 ## Ficha `sub_div_062` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:0d667a6a4eaf · fuente: - · ingesta: - -->
+<!-- hash:314cafc3dfd5 · fuente: - · ingesta: - -->
 
 ransporte se encuentra ante una etapa de profundos cambios que se 
 acentuarán en las próximas décadas. Las nuevas tecnologías, la automatización, los retos 
@@ -6972,9 +6722,7 @@ podría aumentar la eficacia de las políticas y encaminadas a facilitar la recu
 el ámbito específico de las infraestructuras de transporte, lo mismo ha hecho la Autoridad 
 Independiente de Responsabilidad Fiscal, AAI (AIReF), en el ya mencionado estudio de 
 Evaluación del Gasto Público correspondiente al año 2019 relativo a Infraestructuras de 
-Transporte («spending review») presentado el 30 de julio de 2020, que establece en su NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1472 –
+Transporte («spending review») presentado el 30 de julio de 2020, que establece en su 
 propuesta n.º 13: «Crear mecanismos de coordinación y cooperación entre las 
 Administraciones y reformar la Conferencia Sectorial de Infraestructuras».
 El título I de la ley crea y regula, como instrumento de cooperación y colaboración, el 
@@ -7015,7 +6763,7 @@ movilidad:
 – El Consejo Nacional de Transportes Terrestres, regulado en el artículo 36 de la Ley
 
 ## Ficha `sub_div_063` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:664fa143dd37 · fuente: - · ingesta: - -->
+<!-- hash:e92210fa0174 · fuente: - · ingesta: - -->
 
 to de la 
 movilidad activa, las políticas y acciones de movilidad inclusiva para personas con 
@@ -7060,9 +6808,7 @@ Por otra parte, no debe olvidarse que, en un sistema descarbonizado y eficiente,
 de la bicicleta o ciclo se presenta como una opción de transporte absolutamente sostenible, 
 cuya utilización, en general, redunda en la mejora de la salud de las personas y genera 
 confianza, siempre que se establezcan condiciones y medidas que permitan su uso de forma 
-segura.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1475 –
+segura. 
 Por estas razones, la disposición adicional sexta se centra en el impulso decidido a la 
 movilidad activa y en concreto en el papel de la bicicleta o ciclo, en el sistema de 
 transportes, a través de la creación de una Estrategia Estatal de impulso al uso de la 
@@ -7109,7 +6855,7 @@ cuando afecten a territorios afectados por el reto demográfico, en las condicio
 establezcan reglamentariamente. Además, con el objetivo de situar a las personas
 
 ## Ficha `sub_div_064` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:6a6bb5b4260e · fuente: - · ingesta: - -->
+<!-- hash:d94783a0d324 · fuente: - · ingesta: - -->
 
 las Administraciones a quienes compete formular sus 
 propias políticas de movilidad sostenible. De hecho, se enuncian en la ley los principios 
@@ -7160,9 +6906,7 @@ dirigido a mejorar la vida de todos, con un futuro sostenible, y socialmente jus
 cuenta con 17 Objetivos de Desarrollo Sostenible para transformar el mundo. Estos objetivos 
 no incluyen el derecho a la movilidad, pero la movilidad sostenible resulta imprescindible 
 para poder avanzar en la consecución de la mayoría de ellos; concretamente, es básica para 
-el «ODS-7 Energía asequible y no contaminante», ya que el transporte es responsable del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1469 –
+el «ODS-7 Energía asequible y no contaminante», ya que el transporte es responsable del 
 29 % de los gases de efecto invernadero, para el «ODS-9 Industria, innovación e 
 infraestructura», ya que el derecho a la movilidad sostenible requiere la disposición de 
 infraestructuras resilientes, y el «ODS-11 Ciudades y comunidades sostenibles», que 
@@ -7199,7 +6943,7 @@ contaminante, así como de un tratamiento combinado de las emisiones, congestió
 mejora del t
 
 ## Ficha `sub_div_065` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:ffa139126d99 · fuente: - · ingesta: - -->
+<!-- hash:011f2aa0341c · fuente: - · ingesta: - -->
 
 ransporte público.
 La Estrategia de movilidad sostenible e inteligente, presentada en diciembre de 2020, 
@@ -7223,9 +6967,7 @@ Europea. Los expedientes del paquete «Fit for 55», que afectan a diferentes se
 economía y que se encuentran en su mayoría aprobados en la actualidad, incluyen varios 
 instrumentos normativos que serán claves para ayudar a descarbonizar el transporte por 
 carretera, aéreo y marítimo de la Unión Europea, cuyos objetivos y fines son compartidos por 
-esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1470 –
+esta ley. 
 El papel del transporte y la movilidad, como sector y actividad intensivos en el consumo 
 de energía, por ahora en su mayoría de origen fósil, es fundamental en la lucha contra las 
 causas del cambio climático y para la mejora de la calidad del aire en áreas urbanas y 
@@ -7282,16 +7024,14 @@ de los consumos energéticos del sector del transporte.
 En resumen, es fundamental que los marcos estratégicos, la legislación y sus desarrollos 
 reglamentarios por la Administración General del Estado, las comunidades autónomas y las 
 entidades locales, en el marco de sus respectivas competencias, estén alineados con el 
-objetivo para el horizonte de 2050 que fije la ‘Estrategia a Largo Plazo para una Economía NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1471 –
+objetivo para el horizonte de 2050 que fije la ‘Estrategia a Largo Plazo para una Economía 
 Española Moderna, Competitiva y Climáticamente Neutra en 2050’, así como con los hitos y 
 metas establecidos en el correspondiente ‘Plan Nacional Integrado de Energía y Clima’.
 III
 El sector del t
 
 ## Ficha `sub_div_066` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:adfcfe03e9da · fuente: - · ingesta: - -->
+<!-- hash:dbd156d42071 · fuente: - · ingesta: - -->
 
 en el 
 centro de las decisiones de política pública, se establece la necesidad de que el sistema de 
@@ -7305,9 +7045,7 @@ infraestructuras vinculadas a los servicios.
 Por último, se establecen, como una categoría específica, los servicios de movilidad de 
 conexión con los servicios ferroviarios y los servicios regulares en autobús. Por un lado, se 
 trata de servicios cuyo objeto es mejorar el acceso a las estaciones de ferrocarril y por tanto 
-facilitar el uso de este modo de transporte a través de la intermodalidad. Por otro, se podrán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1476 –
+facilitar el uso de este modo de transporte a través de la intermodalidad. Por otro, se podrán 
 promover servicios de movilidad de conexión a otras líneas regulares de autobús 
 preexistentes, entre los municipios que no dispongan de parada en la citada línea regular y 
 las paradas más próximas de localidades atendidas por las líneas regulares, con horarios 
@@ -7364,9 +7102,7 @@ El mapa actual de las concesiones vigentes es el resultado de un proceso que ha
 evolucionado a lo largo de los casi cien años que han transcurrido desde la planificación de 
 las primeras líneas regulares de personas. En este proceso han tenido lugar no solo cambios 
 normativos, sino también sucesivas modificaciones, ampliaciones y unificaciones de tramos, 
-así como diferentes traspasos de competencias entre Administraciones territoriales. Todo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1477 –
+así como diferentes traspasos de competencias entre Administraciones territoriales. Todo 
 ello ha generado múltiples disfuncionalidades en el conjunto del sistema, como la existencia 
 de numerosos contratos que no satisfacen adecuadamente la finalidad propia del transporte 
 público regular de competencia estatal.
@@ -7384,7 +7120,7 @@ rurales, evitando las consecuencias negativas que puede producir el aislamiento 
 núcleos de poblaci
 
 ## Ficha `sub_div_067` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:973c41e42942 · fuente: - · ingesta: - -->
+<!-- hash:e810d091cd3c · fuente: - · ingesta: - -->
 
 ón en los que resulta más acusado el descenso en el número de 
 habitantes y su envejecimiento.
@@ -7428,9 +7164,7 @@ Estado en la red ferroviaria de interés general aprobado en el Consejo de Minis
 transporte ferroviario es una fórmula muy eficiente, tanto desde una perspectiva ambiental 
 como económica, cuando el nivel de utilización es alto y las administraciones públicas deben 
 fomentar su uso. Sin embargo, no lo es en el caso de niveles muy bajos de utilización: por 
-ello, no suele ser la mejor solución para los territorios de baja densidad de población. NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1478 –
+ello, no suele ser la mejor solución para los territorios de baja densidad de población. 
 Ninguna sociedad puede permitirse financiar con dinero público trenes que vayan vacíos, 
 porque ello tiene un alto coste de oportunidad (el dinero se podría dedicar a mejores usos 
 para la ciudadanía) y no da respuesta a las necesidades de movilidad. En este sentido, para 
@@ -7476,7 +7210,7 @@ naturaleza de bien público, por implicar a diversos sectores y territorios, y p
 a muy larg
 
 ## Ficha `sub_div_068` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:fc4164557238 · fuente: - · ingesta: - -->
+<!-- hash:e2c988e75796 · fuente: - · ingesta: - -->
 
 , y tal y como se recomienda por los organismos externos, aconseja el 
 establecimiento de procedimientos comunes para los distintos tipos de evaluación 
@@ -7520,9 +7254,7 @@ de transporte colectivo urbano.
 El transporte urbano de personas es un ámbito de gran relevancia económica, social y 
 ambiental. Según los datos de la Estadística de Transporte de Viajeros (TV) del Instituto 
 Nacional de Estadística (INE), cada año se realizan en España más de tres mil millones de 
-viajes urbanos en transporte regular colectivo, lo que representa más del 60 % de todos los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1481 –
+viajes urbanos en transporte regular colectivo, lo que representa más del 60 % de todos los 
 viajes realizados en España. Por otra parte, según la Comisión Europea, la circulación 
 urbana es la causa del 40 % de las emisiones de CO 2 y del 70 % de las emisiones de otros 
 contaminantes procedentes del transporte por carretera.
@@ -7568,7 +7300,7 @@ Asimismo, se regulan también condiciones que podrá establecer el Ministerio de
 y Movilidad Sostenible para promover los principios y
 
 ## Ficha `sub_div_069` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:3988a62934a8 · fuente: - · ingesta: - -->
+<!-- hash:0b7c4df04954 · fuente: - · ingesta: - -->
 
 o plazo que trascienden a los gobiernos y generaciones que las deciden, 
 acometen y financian, la movilidad y las infraestructuras son un asunto de Estado.
@@ -7583,9 +7315,7 @@ la vida de las personas, sin perjuicio de que todavía haya aspectos que corregi
 avanzar. Esta transformación se ha realizado por gobiernos de diferentes orientaciones 
 políticas y con un alto grado de consenso social y político.
 Sin embargo, algunas de las grandes infraestructuras de transporte construidas en 
-España no han contribuido a la convergencia en PIB o renta per cápita de los territorios en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1479 –
+España no han contribuido a la convergencia en PIB o renta per cápita de los territorios en 
 los que se ubican, lo cual exige un ejercicio riguroso de análisis para asegurar que las 
 inversiones que se planifiquen y ejecuten a futuro cumplan de manera eficiente la función 
 para la que fueron concebidas.
@@ -7641,9 +7371,7 @@ establecen a través del Documento de Regulación Aeroportuaria (DORA) previsto 
 competitividad y la eficiencia. Las inversiones del DORA se financian a través de las tarifas 
 aeroportuarias y su establecimiento se somete a trámite de participación de las compañías 
 aéreas y a informe de la Comisión Nacional de los Mercados y la Competencia (CNMC), lo 
-que supone, de facto, un contrapeso suficiente para garantizar la rentabilidad de las mismas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1480 –
+que supone, de facto, un contrapeso suficiente para garantizar la rentabilidad de las mismas. 
 No ocurre lo mismo en el caso de las inversiones ferroviarias y viarias, que se financian 
 en su mayoría presupuestariamente y en las que, de acuerdo con las conclusiones del 
 estudio de la Autoridad Independiente de Responsabilidad Fiscal, AAI (AIReF), al que se ha 
@@ -7660,7 +7388,7 @@ En este contexto, la disparidad de metodologías existentes para la realización
 evaluaciones
 
 ## Ficha `sub_div_070` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c56ba439836b · fuente: - · ingesta: - -->
+<!-- hash:c7a6128a802f · fuente: - · ingesta: - -->
 
 objetivos de esta ley.
 En el texto se recogen los conceptos en los que se basará la metodología de cálculo 
@@ -7675,9 +7403,7 @@ equidad para favorecer un servicio de calidad también en los municipios de meno
 capacidad de financiación del servicio. Además, se establecen unos límites a la contribución 
 financiera del Estado en relación con los costes operativos, y el déficit de explotación para 
 evitar inequidades o distorsiones. Finalmente, se regulan las convocatorias para proyectos 
-de inversión que se puedan subvencionar con cargo al FECMO-FCPJ.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1482 –
+de inversión que se puedan subvencionar con cargo al FECMO-FCPJ. 
 IX
 El título V se dedica a la innovación, la digitalización y la formación en transporte y 
 movilidad.
@@ -7732,9 +7458,7 @@ específicos. La utilización de la misma es cada vez más intensa en el ámbito
 la movilidad. De manera específica, la innovación en los vehículos no tripulados, conectados 
 o automatizados es constante, incluyendo en este campo tanto los drones o aeronaves no 
 tripuladas (UAS en sus siglas en inglés), como los vehículos automatizados por carretera, 
-trenes y embarcaciones náuticas autónomas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1483 –
+trenes y embarcaciones náuticas autónomas. 
 La utilización de estos vehículos no se encuentra permitida de forma generalizada hoy 
 en día, y desde el punto de vista de la seguridad, cada tipo de vehículo cuenta con un marco 
 regulatorio sectorial, tanto a nivel europeo como, en ocasiones, a nivel nacional. Además, se 
@@ -7754,7 +7478,7 @@ innovación de esta tecnología que puede ofrecer considerables beneficios para 
 Con una adecuada regulación y políti
 
 ## Ficha `sub_div_071` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c77bcc91c0df · fuente: - · ingesta: - -->
+<!-- hash:e49851351f1c · fuente: - · ingesta: - -->
 
 transversal para la identificación de nuevas necesidades formativas, tanto desde el 
 ámbito universitario como desde el ámbito de la formación profesional o de capacitación. Sin 
@@ -7763,9 +7487,7 @@ necesidad de abordar este sector de una manera más específica, que es precisam
 que se pretende en este artículo.
 XII
 El título VI tiene por objeto regular determinadas cuestiones en materia de transporte de 
-mercancías y de logística.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1485 –
+mercancías y de logística. 
 El sector del transporte de mercancías y la logística en España tiene un valor estratégico 
 innegable para la economía nacional, tal y como lo corroboran las magnitudes económicas 
 sobre su participación en el PIB, su dimensión y el número de empleos que genera.
@@ -7820,9 +7542,7 @@ el equilibrio territorial o en las expectativas de desarrollo. Lo dispuesto en e
 la regulación general contenida en la Ley 19/2013, de 9 de diciembre, de Transparencia, 
 Acceso a la Información Pública y Buen Gobierno, refiriéndose a la misma con el objeto de 
 asegurar el cumplimiento de sus principios y obligaciones en el ejercicio de actuaciones y 
-políticas relacionadas con la movilidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1486 –
+políticas relacionadas con la movilidad. 
 En este sentido, cabe destacar que el contenido de este título enlaza con el concepto de 
 «gobierno abierto», que tiene como objetivo que los ciudadanos y las ciudadanas colaboren 
 en la creación y la mejora de los servicios públicos y en el robustecimiento de la 
@@ -7851,7 +7571,7 @@ Este régimen se ha configurado bajo el principio de intervención mínima del d
 sancionad
 
 ## Ficha `sub_div_072` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:ad27188aa37f · fuente: - · ingesta: - -->
+<!-- hash:d7b6b4ade856 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto y finalidad de la ley.
 1. La presente ley tiene por objeto establecer las condiciones necesarias para que los 
@@ -7866,9 +7586,7 @@ multimodal integrado de movilidad para todas las personas, seguro, sostenible, a
 inclusivo y digitalizado, a un coste razonable para el usuario y el conjunto de la sociedad 
 adaptado al entorno y a las necesidades de movilidad de cada momento.
 b) Facilitar la existencia de un sistema de transportes multimodal de mercancías y 
-logística eficiente, sostenible y resiliente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1488 –
+logística eficiente, sostenible y resiliente. 
 c) Dotar a las administraciones públicas de los instrumentos necesarios para la 
 implantación y desarrollo de este sistema multimodal integrado de movilidad.
 d) Fortalecer los mecanismos de coordinación, cooperación y transparencia en el diseño 
@@ -7886,7 +7604,7 @@ revisiones del Plan Nacional Integrado de Energía y Clima (PNIEC) en los térmi
 en la Ley 7/2021, de 20 de mayo, de cambio climático y transición energética.
 
 ## Ficha `sub_div_073` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c93f204acf1b · fuente: - · ingesta: - -->
+<!-- hash:c183a00a4f47 · fuente: - · ingesta: - -->
 
 puntos de conexión y transbordo de personas, en particular con el transporte público
 
@@ -7902,11 +7620,7 @@ q) Plan de movilidad sostenible de entidades locales: instrumento de planificaci
 
 recoge un conjunto de actuaciones dentro de un determinado ámbito territorial cuyo objetivo
 
-es implantar modelos de movilidad y formas de desplazamiento con menor impacto NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1490 –
+es implantar modelos de movilidad y formas de desplazamiento con menor impacto 
 
 ambiental, como el transporte público, los servicios de movilidad compartida y colaborativa, y
 
@@ -8016,11 +7730,7 @@ primera de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico.
 
 2. De manera específica, en relación con el espacio controlado de pruebas regulado en
 
-el capítulo I del título V, se entenderá por:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1491 –
+el capítulo I del título V, se entenderá por: 
 
 a) Autoridad de supervisión: administración, ente u organismo que, por razón de la
 
@@ -8071,7 +7781,7 @@ fuera de la Unión Europea, que sea responsable del desarrollo de un proyecto pi
 conforme a lo previsto en el capítulo I del título V de esta ley.
 
 ## Ficha `sub_div_074` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:7de9b4168822 · fuente: - · ingesta: - -->
+<!-- hash:4d3eee50d789 · fuente: - · ingesta: - -->
 
 Artículo 2.  Definiciones.
 
@@ -8149,11 +7859,7 @@ congestión, contaminación atmosférica, contaminación de las aguas, cambio cl
 
 ocupación y fragmentación del territorio, pérdida de biodiversidad, reducción de la
 
-conectividad ecológica y deterioro de la naturaleza, generación de desigualdad social.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1489 –
+conectividad ecológica y deterioro de la naturaleza, generación de desigualdad social. 
 
 i) Estación de recarga para vehículos eléctricos: infraestructura de acceso público
 
@@ -8263,7 +7969,7 @@ forma supervisada, sujetas a las condiciones acordadas en el protocolo y de conf
 con lo previsto en el capítulo I del título V de esta ley.
 
 ## Ficha `sub_div_076` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c0cab5baad17 · fuente: - · ingesta: - -->
+<!-- hash:529a1369fbc2 · fuente: - · ingesta: - -->
 
 Artículo 3.  Relaciones entre Administraciones públicas.
 1. Las Administraciones públicas ajustarán sus actuaciones en materia de transportes y 
@@ -8291,9 +7997,7 @@ derecho a la movilidad en los términos establecidos en el ordenamiento jurídic
 un sistema de movilidad, definido como un conjunto de infraestructuras para el transporte, 
 modos de transporte y servicios accesibles que faciliten el transporte de las mercancías y los 
 desplazamientos de las personas con independencia de sus circunstancias de discapacidad, 
-edad, salud, sexo, género, situación socioeconómica o cualquier otra característica de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1492 –
+edad, salud, sexo, género, situación socioeconómica o cualquier otra característica de 
 similar relevancia a las anteriores, en los términos más amplios de autonomía, seguridad, 
 comodidad y asequibilidad.
 3. El sistema de movilidad constituye un elemento esencial para mejorar la calidad de 
@@ -8311,7 +8015,7 @@ actuales y futuras, la prosperidad económica, la cohesión social, el equilibri
 calidad de vida y la igualdad de género, evitando situaciones de pobreza de transporte.
 
 ## Ficha `sub_div_077` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:5003eaadb54e · fuente: - · ingesta: - -->
+<!-- hash:32920af94b5d · fuente: - · ingesta: - -->
 
 Artículo 5.  Principios rectores.
 La acción de las administraciones públicas en sus respectivos ámbitos de competencia 
@@ -8352,9 +8056,7 @@ económica, la producción industrial y distribución de bienes de consumo, resp
 principios de neutralidad climática y neutralidad competitiva.
 6. Digitalización. La movilidad deberá aprovechar el potencial de la digitalización y la 
 tecnología, como herramientas para mejorar la adecuación del sistema a las necesidades de 
-la ciudadanía y del sector productivo de la manera más eficiente posible.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1493 –
+la ciudadanía y del sector productivo de la manera más eficiente posible. 
 7. Accesibilidad Universal. Los sistemas de transportes y movilidad, incluyendo servicios, 
 infraestructuras y procesos, deberán concebirse y proyectarse desde el origen de tal forma 
 que puedan ser comprensibles, utilizables y practicables por todas las personas, en la mayor 
@@ -8391,7 +8093,7 @@ TÍTULO I
 Sistema General de Movilidad Sostenible
 
 ## Ficha `sub_div_078` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:42dcf9d5c984 · fuente: - · ingesta: - -->
+<!-- hash:f1d94f3215f3 · fuente: - · ingesta: - -->
 
 Artículo 10.  Funciones del Foro Territorial de Movilidad Sostenible.
 1. El Foro Territorial de Movilidad Sostenible tendrá las siguientes funciones:
@@ -8432,9 +8134,7 @@ de investigación y, en general, de las entidades cívicas y sociales, incluido 
 asociativo de la discapacidad.
 
 Artículo 12.  Funciones del Consejo Superior de Movilidad Sostenible.
-El Consejo Superior de Movilidad Sostenible tendrá las siguientes funciones:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1496 –
+El Consejo Superior de Movilidad Sostenible tendrá las siguientes funciones: 
 a) Emitir informe preceptivo en el procedimiento de elaboración del Documento de 
 Orientaciones para la Movilidad Sostenible (DOMOS) y documentos complementarios, así 
 como en sus revisiones. Así mismo informará preceptivamente el Instrumento de 
@@ -8455,7 +8155,7 @@ administraciones u órganos sobre esta materia.
 f) Informar en otros supuestos que reglamentariamente se determinen.
 
 ## Ficha `sub_div_079` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:d2c92d2e1b76 · fuente: - · ingesta: - -->
+<!-- hash:eda5799fb03d · fuente: - · ingesta: - -->
 
 Artículo 6.  El Sistema General de Movilidad Sostenible.
 1. Se crea el Sistema General de Movilidad Sostenible como instrumento de cooperación 
@@ -8475,9 +8175,7 @@ parte del Sistema General de Movilidad Sostenible, de acuerdo con lo previsto en
 a) El Foro Territorial de Movilidad Sostenible.
 b) El Consejo Superior de Movilidad Sostenible.
 4. El Sistema General de Movilidad Sostenible contará con dos herramientas para el 
-desarrollo de su actividad:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1494 –
+desarrollo de su actividad: 
 a) El Documento de Orientaciones para la Movilidad Sostenible (DOMOS) y sus 
 documentos complementarios, con carácter vinculante, en todo caso, para la Administración 
 General del Estado.
@@ -8532,9 +8230,7 @@ Movilidad Sostenible y entre las vocalías deberán quedar representadas las com
 autónomas, las ciudades con estatuto de autonomía, los municipios de más de medio millón 
 de habitantes, las entidades locales con competencias en materia de movilidad y transportes 
 designadas por la Federación Española de Municipios y Provincias o entidad que la 
-sustituya, garantizando la representatividad de todos los territorios, así como de las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1495 –
+sustituya, garantizando la representatividad de todos los territorios, así como de las 
 Administraciones públicas competentes en materia de movilidad y transportes en los 
 territorios históricos e insulares.
 3. Cuando la naturaleza de los asuntos y temas a tratar justifique o aconseje su 
@@ -8550,7 +8246,7 @@ una comunidad o ciudad autónoma o de una entidad local, requerirá la conformid
 misma.
 
 ## Ficha `sub_div_080` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:b656307f13ef · fuente: - · ingesta: - -->
+<!-- hash:4356c37ef494 · fuente: - · ingesta: - -->
 
 Artículo 18.  Los documentos de recomendaciones metodológicas.
 1. Los documentos de recomendaciones metodológicas son documentos 
@@ -8584,9 +8280,7 @@ revisión, en cada uno de los ámbitos descritos en el apartado anterior y tendr
 las herramientas y tecnologías para una planificación de las políticas de movilidad más 
 eficiente y sostenible.
 La accesibilidad universal a las infraestructuras y medios de transporte será principio 
-inspirador de estas recomendaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1500 –
+inspirador de estas recomendaciones. 
 4. En el seno del Foro Territorial de Movilidad Sostenible se podrá acordar el contenido 
 de estas recomendaciones metodológicas para cada uno de los ámbitos de aplicación de las 
 mismas. El Consejo Superior de Movilidad Sostenible informará sobre su contenido.
@@ -8639,9 +8333,7 @@ d) Plataformas electrónicas y materiales formativos.
 e) Realización de programas o campañas de promoción y apoyo a las acciones que 
 desarrollen entidades públicas o privadas.
 f) Impulso a redes de colaboración, intercambio y aprendizaje horizontal de entidades y 
-profesionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1501 –
+profesionales. 
 3. En la Ley de Presupuestos Generales del Estado de cada año se detallarán las 
 partidas específicas asociadas a las actuaciones de concienciación y sensibilización para 
 desarrollar una cultura de movilidad segura, saludable y sostenible.
@@ -8649,7 +8341,7 @@ desarrollar una cultura de movilidad segura, saludable y sostenible.
 deben ser en formato accesible y de lectura fácil.
 
 ## Ficha `sub_div_081` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:eedc22900b17 · fuente: - · ingesta: - -->
+<!-- hash:174fbb20fd45 · fuente: - · ingesta: - -->
 
 Artículo 15.  El Documento de Orientaciones para la Movilidad Sostenible (DOMOS) y 
 documentos complementarios.
@@ -8665,9 +8357,7 @@ elaboración del anteproyecto de DOMOS sobre la base del índice de contenidos q
 presentará el Ministerio de Transportes y Movilidad Sostenible. Reglamentariamente se 
 desarrollará la composición de esta comisión. Dicha comisión técnica contará en todo caso 
 con representación del Ministerio para la Transición Ecológica y el Reto Demográfico y del 
-Ministerio del Interior a través de la Dirección General de Tráfico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1498 –
+Ministerio del Interior a través de la Dirección General de Tráfico. 
 El anteproyecto será informado preceptivamente por el Foro Territorial de Movilidad 
 Sostenible y el Consejo Superior de Movilidad Sostenible y, por último, será sometido a 
 información pública. Analizadas y valoradas las alegaciones, la comisión técnica elaborará 
@@ -8721,9 +8411,7 @@ del territorio y en la planificación urbana, incluyendo los fundamentos para la
 previa de la movilidad generada por los nuevos desarrollos urbanísticos.
 b) Orientaciones sobre la forma de integrar la gestión de la movilidad en la planificación 
 de las grandes infraestructuras de transporte y movilidad.
-c) Modalidades de procesos de participación pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1499 –
+c) Modalidades de procesos de participación pública. 
 d) Orientaciones sobre los procedimientos para la elaboración periódica de encuestas de 
 caracterización de la movilidad de los ciudadanos y ciudadanas.
 e) Orientaciones sobre posibles instrumentos normativos y financieros a implementar 
@@ -8746,7 +8434,7 @@ de las políticas de movilidad sostenible.
 previamente por el INE en su planificación estadística nacional.
 
 ## Ficha `sub_div_082` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:4147f6f4a72b · fuente: - · ingesta: - -->
+<!-- hash:1a47d32dbffb · fuente: - · ingesta: - -->
 
 Artículo 23.  Instrumento de planificación en materia de transportes y movilidad de las 
 Comunidades Autónomas.
@@ -8768,9 +8456,7 @@ autonómica establezca otra periodicidad.
 2. Las Comunidades Autónomas podrán recomendar o exigir que dispongan de planes 
 de movilidad sostenible los municipios no incluidos en el apartado anterior, entidades 
 supramunicipales con competencias en materia de planificación del territorio, urbanismo, 
-transportes o movilidad, y agrupaciones de municipios. Cuando un municipio quede NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1503 –
+transportes o movilidad, y agrupaciones de municipios. Cuando un municipio quede 
 integrado en el ámbito de una entidad supramunicipal obligada a tener un plan de movilidad 
 sostenible, esta obligación sustituirá el requerimiento específico del apartado 1.
 3. Los planes de movilidad sostenible podrán tener en cuenta, como referencia, los 
@@ -8823,7 +8509,7 @@ sostenible para grandes centros de actividad y los parámetros e indicadores má
 de los mismos, según se acuerde en el marco del Foro Territorial de Movilidad Sostenible.
 
 ## Ficha `sub_div_083` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:94a5679b5448 · fuente: - · ingesta: - -->
+<!-- hash:207a8b5e1d5b · fuente: - · ingesta: - -->
 
 Artículo 21.  Formación a la ciudadanía en movilidad sostenible.
 1. El sistema educativo español y el sistema de formación profesional promoverán la 
@@ -8872,9 +8558,7 @@ Artículo 22.  Instrumento de Planificación Estratégica Estatal en Movilidad (
 de planificación estratégica, que constituya el marco de referencia plurianual de la política 
 general de infraestructuras de transporte y servicios de movilidad y transporte de 
 competencia estatal, con una visión integral e intermodal, que incorpore los escenarios 
-presupuestarios, fije una orientación de prioridades y establezca condiciones a los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1502 –
+presupuestarios, fije una orientación de prioridades y establezca condiciones a los 
 instrumentos de planificación de infraestructuras incluidos en la normativa sectorial. Dicha 
 planificación debe contemplar no sólo la generación de nueva infraestructura sino también la 
 gestión de la conservación de la infraestructura existente con unos niveles de calidad, 
@@ -8920,7 +8604,7 @@ condiciones para que las personas menores de edad puedan explorar y disfrutar de
 hábitat cotidiano e ir progresivamente adquiriendo autonomía en sus desplazamientos.
 
 ## Ficha `sub_div_085` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:25d7e3097314 · fuente: - · ingesta: - -->
+<!-- hash:7ad780677d3d · fuente: - · ingesta: - -->
 
 Artículo 27.  Seguimiento.
 1. Sin perjuicio de lo que establezca la normativa de las comunidades autónomas, los 
@@ -8956,9 +8640,7 @@ y saludables en los entornos urbanos y metropolitanos, así como los que reduzca
 ocupación del espacio público. En concreto, tratará de favorecerse, en el orden siguiente:
 a) La movilidad activa, primando especialmente la movilidad a pie, la movilidad de las 
 personas con discapacidad o movilidad reducida que transitan por las zonas peatonales en 
-aparatos autorizados, así como la movilidad en bicicleta o ciclo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1506 –
+aparatos autorizados, así como la movilidad en bicicleta o ciclo. 
 b) El transporte público colectivo.
 c) Los esquemas de movilidad de alta ocupación que supongan un beneficio en términos 
 de reducción de externalidades, ocupación del espacio público u otros.
@@ -8977,15 +8659,13 @@ a la oferta tecnológica existente por tipo y dimensiones de vehículo industria
 motorizados como la ciclo logística u otros medios eficientes.
 
 ## Ficha `sub_div_086` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:dae1eff187de · fuente: - · ingesta: - -->
+<!-- hash:d15a05805f92 · fuente: - · ingesta: - -->
 
 Artículo 26.  Planes de movilidad sostenible al trabajo.
 1. En el plazo de doce meses desde la entrada en vigor de esta ley, las empresas y las 
 entidades pertenecientes al sector público de acuerdo con lo establecido en el artículo 2 de 
 la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, deberán disponer 
-de planes de movilidad sostenible al trabajo para aquellos centros de trabajo con más de 200 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1504 –
+de planes de movilidad sostenible al trabajo para aquellos centros de trabajo con más de 200 
 personas trabajadoras o 100 por turno cuyo centro de trabajo habitual sea dicho centro de 
 actividad.
 Dicha obligación será aplicable también a las entidades pertenecientes al sector público 
@@ -9041,9 +8721,7 @@ emisiones y de servicios de movilidad colaborativa, así como impulsar la movili
 incluyendo herramientas para facilitar la recarga pública o privada de este tipo de medios de 
 transporte.
 En los centros de trabajo anteriores, las Administraciones competentes en materia de 
-transportes y movilidad velarán por la inclusión de dichas medidas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1505 –
+transportes y movilidad velarán por la inclusión de dichas medidas. 
 6. En caso de que coincidan en el mismo lugar varios centros de trabajo a los que se 
 refiere el apartado 1, se promoverán los oportunos mecanismos de coordinación entre ellos 
 para el intercambio de información y la puesta en marcha de soluciones de movilidad 
@@ -9065,7 +8743,7 @@ urbanística de cada municipio, de conformidad a la legislación de cada comunid
 autónoma.
 
 ## Ficha `sub_div_087` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:8a97d772e23f · fuente: - · ingesta: - -->
+<!-- hash:024a9e952ad5 · fuente: - · ingesta: - -->
 
 Artículo 33.  Carriles reservados a determinados vehículos.
 1. Las administraciones públicas, en el ámbito de sus respectivas competencias, 
@@ -9122,9 +8800,7 @@ del Ministerio de Transportes y Movilidad Sostenible competentes en el sector a�
 con los gestores de infraestructuras aeroportuarias, los órganos del Ministerio para la 
 Transición Ecológica y el Reto Demográfico competentes en materia de desarrollo de la 
 política energética, las Administraciones territoriales competentes, prestadores de servicios 
-de asistencia en tierra y los operadores de la red de transporte o distribución de energía NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1510 –
+de asistencia en tierra y los operadores de la red de transporte o distribución de energía 
 eléctrica, analizarán la situación individual de los aeropuertos de competencia del Estado 
 para evaluar las necesidades de fomento de la eficiencia energética y electrificación para un 
 posible suministro de energía eléctrica a las aeronaves estacionadas.
@@ -9146,7 +8822,7 @@ de efecto invernadero en el ámbito aeroportuario en los términos establecidos 
 regulación europea y nacional de aplicación.
 
 ## Ficha `sub_div_088` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:f68045e17329 · fuente: - · ingesta: - -->
+<!-- hash:0bd18084f37d · fuente: - · ingesta: - -->
 
 Artículo 29.  Planificación urbana para el fomento de la movilidad activa.
 
@@ -9224,11 +8900,7 @@ activa y autónoma.
 
 f) La instalación del mobiliario urbano y los servicios básicos necesarios (por ejemplo,
 
-bancos y asientos, fuentes de agua potable, fuentes ornamentales y estanques, aseos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1507 –
+bancos y asientos, fuentes de agua potable, fuentes ornamentales y estanques, aseos 
 
 públicos, etc.) que faciliten la movilidad activa, el descanso y la estancia en los espacios
 
@@ -9323,7 +8995,7 @@ universal de los distintos medios de transporte y sus entornos, sin interrupcion
 h) El desarrollo de una política de movilidad infantil que persiga asegurar el acceso de la
 
 ## Ficha `sub_div_089` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:4bc6c920d26c · fuente: - · ingesta: - -->
+<!-- hash:5b71aff1e292 · fuente: - · ingesta: - -->
 
 Artículo 35.  Uso y suministro de fuentes de energía alternativas en puertos.
 1. Con el fin de contribuir a la descarbonización del transporte y a la mejora de la calidad 
@@ -9361,9 +9033,7 @@ impulse el desarrollo de los procesos de electrificación de servicios portuario
 general.
 Asimismo, el Gobierno promoverá, a través de los Planes de Descarbonización del 
 sector en el marco de la Estrategia Marítima 2025-2050, el establecimiento de un objetivo 
-para que, a través de medidas que incentiven el uso de combustibles renovables de origen NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1511 –
+para que, a través de medidas que incentiven el uso de combustibles renovables de origen 
 no biológico (RFNBO), se garantice el cumplimiento de los objetivos específicos ya fijados 
 para el transporte marítimo en la normativa europea, incluyendo el Reglamento (UE) 
 2023/1805 FuelEU Maritime. Dichos planes incluirán el impulso de corredores verdes 
@@ -9412,7 +9082,7 @@ Sección 4.ª Información y gestión ambiental y de la energía en los servicio
 transporte
 
 ## Ficha `sub_div_090` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:38583d1ad168 · fuente: - · ingesta: - -->
+<!-- hash:559731c74e50 · fuente: - · ingesta: - -->
 
 Artículo 36.  Cálculo e información de la huella de carbono.
 1. Las administraciones públicas, en el ámbito de sus competencias, promoverán la 
@@ -9421,9 +9091,7 @@ transporte y producidos por las entidades públicas y empresas que presten servi
 transporte, servicios de movilidad, o actividades auxiliares o complementarias del transporte 
 o de los servicios de movilidad. En particular, impulsarán el cálculo, la reducción y la 
 compensación de las emisiones de gases de efecto invernadero que generen dichas 
-empresas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1512 –
+empresas. 
 2. En el plazo de un año desde la aprobación de la metodología a la que hace referencia 
 el apartado 4, y según las condiciones que en ella se establezcan, las entidades públicas o 
 privadas que presten o comercialicen un servicio de transporte o un servicio de movilidad, de 
@@ -9480,9 +9148,7 @@ compensación y proyectos de absorción de dióxido de carbono.
 sobre la huella de carbono a través de lo establecido en la normativa reglamentaria 
 reguladora del registro de huella de carbono, compensación y proyectos de absorción de 
 dióxido de carbono. El Registro incluirá, a través de sus documentos de apoyo y guías, un 
-apartado específico para la actividad portuaria y aeroportuaria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1513 –
+apartado específico para la actividad portuaria y aeroportuaria. 
 4. De acuerdo con lo estipulado en el Real Decreto 102/2011, de 28 de enero, relativo a 
 la mejora de la calidad del aire, las autoridades competentes en materia de toma de datos y 
 evaluación de la calidad del aire deberán asegurar la correcta medición y control de la 
@@ -9491,7 +9157,7 @@ muestreo cumplan con los criterios de macro implantación para la protección de
 recogidos en el anexo III del citado real decreto.
 
 ## Ficha `sub_div_091` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:5d9f62e8e8aa · fuente: - · ingesta: - -->
+<!-- hash:18c29b863050 · fuente: - · ingesta: - -->
 
 Artículo 45.  Establecimiento de obligaciones de servicio público en transportes de 
 competencia estatal.
@@ -9535,9 +9201,7 @@ Con carácter excepcional, cuando concurran circunstancias especiales en un terr
 en las condiciones de conectividad que así lo justifiquen para el desarrollo económico y 
 social de las poblaciones afectadas, podrán declararse obligaciones de servicio público que, 
 cumpliendo la normativa europea, no cumplan las condiciones del apartado 3, cuando éstas 
-se hubieran adoptado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1517 –
+se hubieran adoptado. 
 
 Artículo 46.  Corresponsabilidad en la financiación de las obligaciones de servicio público en 
 transportes de competencia estatal.
@@ -9555,14 +9219,12 @@ aéreo en rutas dentro de la península corresponderá en todo caso a las admini
 proponentes y no será asumida en ningún caso por la Administración General del Estado.
 
 ## Ficha `sub_div_092` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:f2e43fb44466 · fuente: - · ingesta: - -->
+<!-- hash:c291c31543aa · fuente: - · ingesta: - -->
 
 Artículo 49.  Criterios para la planificación de las infraestructuras de transporte de 
 competencia estatal.
 La planificación de las infraestructuras de transporte de competencia estatal responderá 
-a los criterios establecidos en el Instrumento de Planificación Estratégica Estatal en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1519 –
+a los criterios establecidos en el Instrumento de Planificación Estratégica Estatal en 
 Movilidad (IPEEM) al que se refiere el artículo 22 a los procedimientos establecidos en las 
 leyes sectoriales de aplicación y a los preceptos establecidos en la presente ley.
 
@@ -9615,7 +9277,7 @@ estudios realizados en fase de planificación, especialmente en lo que se refier
 inversión y demanda de la actuación, así como optimizar el proceso de toma de decisiones.
 
 ## Ficha `sub_div_093` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:7b91d11a9af9 · fuente: - · ingesta: - -->
+<!-- hash:af6b91fe8152 · fuente: - · ingesta: - -->
 
 Artículo 38.  Sistemas de gestión ambiental y de la energía.
 1. Las administraciones públicas, en el ámbito de sus competencias, promoverán la 
@@ -9658,9 +9320,7 @@ vehículos de movilidad personal y el transporte público bajo demanda en trayec
 interurbanos.
 3. Las administraciones públicas impulsarán la introducción de soluciones tecnológicas 
 de información, acceso y pago de los servicios de transporte y movilidad que sean más 
-eficientes en atención a las necesidades del entorno y los recursos disponibles.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1514 –
+eficientes en atención a las necesidades del entorno y los recursos disponibles. 
 
 Artículo 40.  Servicios de transporte y movilidad para permitir el ejercicio del derecho a la 
 movilidad en desplazamientos intrautonómicos.
@@ -9694,7 +9354,7 @@ mantenimiento, servicios tecnológicos, centros de gestión de operaciones, apar
 cualesquiera otros vinculados a la prestación del servicio.
 
 ## Ficha `sub_div_094` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:52d96364c697 · fuente: - · ingesta: - -->
+<!-- hash:2842748a94be · fuente: - · ingesta: - -->
 
 Artículo 42.  Servicios de movilidad de conexión con el ferrocarril y con los servicios 
 regulares en autobús.
@@ -9719,9 +9379,7 @@ contribución financiera de las administraciones públicas.
 prestar con autorizaciones de transporte público interurbano de viajeros en vehículos de 
 turismo, las Comunidades Autónomas podrán promover áreas de prestación conjunta entre 
 los municipios afectados y/o extender a las estaciones ferroviarias el régimen previsto en el 
-artículo 127.1 del Reglamento de Ordenación de los Transportes Terrestres.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1515 –
+artículo 127.1 del Reglamento de Ordenación de los Transportes Terrestres. 
 5. Los operadores de líneas de transporte regular de personas en autobús u otros 
 agentes comercializadores podrán comercializar en un único billete viajes conjuntos que 
 tengan una etapa en una línea de transporte regular ya existente y otra etapa en transporte 
@@ -9775,9 +9433,7 @@ c) Eficacia y eficiencia en el gasto público. Deberá tenerse en cuenta la prop
 entre la obligación impuesta y la necesidad de garantizar unas condiciones adecuadas de 
 acceso al sistema de transportes.
 d) Cohesión social y territorial. Deberán considerarse las particularidades de cada 
-territorio y criterios poblacionales para garantizar una toma de decisiones lo más fiel posible NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1516 –
+territorio y criterios poblacionales para garantizar una toma de decisiones lo más fiel posible 
 a la realidad territorial y que busque la vertebración del territorio y la mitigación de los efectos 
 de la despoblación.
 e) Transparencia, objetividad y no discriminación.
@@ -9789,15 +9445,13 @@ h) Rendición de cuentas y responsabilidad, que ha de guiar toda intervención d
 administración en el mercado.
 
 ## Ficha `sub_div_095` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:2da51c0646f8 · fuente: - · ingesta: - -->
+<!-- hash:77283feb02e6 · fuente: - · ingesta: - -->
 
 Artículo 51.  Análisis preliminar de rentabilidad socioambiental de las infraestructuras de 
 transporte estatales.
 1. Antes del inicio de cualquier estudio informativo o primer documento requerido por la 
 normativa sectorial de aplicación para la planificación de una nueva actuación, una mejora o 
-modernización de una infraestructura ya existente, de competencia estatal y con las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1520 –
+modernización de una infraestructura ya existente, de competencia estatal y con las 
 especialidades establecidas en los apartados siguientes será preceptiva la realización de un 
 análisis preliminar de rentabilidad socioambiental, que deberá tener un resultado positivo, de 
 acuerdo a los umbrales de rentabilidad socioambiental mínima que se establezcan en la 
@@ -9854,16 +9508,14 @@ de servicios que sean competencia de una o varias Comunidades Autónomas, el Min
 de Transportes y Movilidad Sostenible solicitará el informe de dichas Comunidades 
 Autónomas en todo cuanto afecte a dichos servicios. Dicho informe deberá remitirse en el 
 plazo de un mes, transcurrido el cual se proseguirá con el estudio si no se ha recibido el 
-informe.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1521 –
+informe. 
 9. El Consejo de Ministros, por razones de interés general debidamente motivadas, 
 podrá autorizar la continuación de aquellos expedientes donde el análisis preliminar no haya 
 alcanzado un resultado positivo. La persona titular del Ministerio de Transportes y Movilidad 
 Sostenible informará a la Comisión del Congreso de estas autorizaciones.
 
 ## Ficha `sub_div_096` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:896c83e022aa · fuente: - · ingesta: - -->
+<!-- hash:7cf2a6680969 · fuente: - · ingesta: - -->
 
 Artículo 52.  Estudio de rentabilidad de las infraestructuras de transporte estatales.
 1. La decisión final sobre la ejecución de una nueva actuación financiada total o 
@@ -9913,9 +9565,7 @@ Artículo 54.  Infraestructuras de transporte de interés general y planificaci�
 Los informes que deban emitir las autoridades competentes en materia de planificación 
 territorial velarán por que los instrumentos de ordenación del territorio que afecten a la 
 movilidad salvaguarden y respeten las infraestructuras de transporte de interés general y sus 
-elementos funcionales e instalaciones de servicio, así como su operativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1522 –
+elementos funcionales e instalaciones de servicio, así como su operativa. 
 TÍTULO IV
 Contribución del Estado a la financiación de la movilidad sostenible
 
@@ -9955,7 +9605,7 @@ concienciación y sensibilización que promuevan las respectivas Administracione
 desarrollar una cultura de movilidad segura, saludable y sostenible.
 
 ## Ficha `sub_div_097` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c3876e21e16d · fuente: - · ingesta: - -->
+<!-- hash:4836a35d4174 · fuente: - · ingesta: - -->
 
 Artículo 63.  Ámbito competencial y colaboración entre autoridades.
 1. Las autoridades públicas con competencias en la materia cooperarán entre sí para 
@@ -9989,9 +9639,7 @@ por lo dispuesto en este capítulo y en el protocolo conforme a lo previsto en e
 2. La admisión al espacio controlado de pruebas regulado en este capítulo para la 
 realización de pruebas de un proyecto piloto no supondrá, en ningún caso, autorización para 
 el comienzo del ejercicio de una actividad regulada o sujeta a autorización bajo la regulación 
-de transporte o movilidad o para la prestación habitual de servicios de carácter profesional NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1527 –
+de transporte o movilidad o para la prestación habitual de servicios de carácter profesional 
 diferentes de los específicamente previstos en el protocolo, ni podrá tener carácter 
 indefinido.
 3. En caso de que en el proyecto piloto participen operadores que ya cuenten con 
@@ -10047,14 +9695,12 @@ El plazo de dos años se contará a partir de la fecha de la resolución adminis
 relativa a la interrupción o finalización.
 Excepcionalmente, podrán ser admitidos los promotores que, hallándose en la situación 
 descrita en este apartado, acrediten haber subsanado los defectos en los que hubiera 
-incurrido su proyecto, así como haber adoptado las medidas técnicas, organizativas y de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1528 –
+incurrido su proyecto, así como haber adoptado las medidas técnicas, organizativas y de 
 personal apropiadas para la desaparición de las causas que motivaron la interrupción o 
 finalización o de las pruebas.
 
 ## Ficha `sub_div_098` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:0aae08eee76e · fuente: - · ingesta: - -->
+<!-- hash:9c31f08c725e · fuente: - · ingesta: - -->
 
 Artículo 58.  Condición de beneficiario y requisitos que deben cumplirse.
 1. Podrán ser beneficiarios de las subvenciones para el transporte público colectivo 
@@ -10071,9 +9717,7 @@ apartados (1.º) y (2.º) anteriores, sean capitales de provincia o capitales de
 autónoma.
 4.º Reglamentariamente se podrán establecer las condiciones en las que los municipios 
 no incluidos en los apartados anteriores y que presten un servicio público colectivo de 
-transporte urbano pudieran ser beneficiarios de estas subvenciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1524 –
+transporte urbano pudieran ser beneficiarios de estas subvenciones. 
 b) Las autoridades de transporte metropolitano que, de acuerdo con lo establecido en las 
 leyes o en sus normas de creación, tengan atribuida la gestión de los servicios públicos 
 recogidos en el artículo 55 siempre que la población sobre la que se prestan estos servicios 
@@ -10103,7 +9747,7 @@ movilidad activa.
 e) El cumplimiento de determinados valores de indicadores de calidad del servicio.
 
 ## Ficha `sub_div_099` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:b658d2975ac7 · fuente: - · ingesta: - -->
+<!-- hash:fb45c3f4cce6 · fuente: - · ingesta: - -->
 
 Artículo 68.  Protocolo de pruebas.
 1. Cuando un proyecto sea admitido en el espacio controlado de pruebas, la Comisión de 
@@ -10124,9 +9768,7 @@ administraciones competentes y las condiciones específicas de acceso a dichos d
 d) Las fases del proyecto y los objetivos previstos en cada una de las fases junto con el 
 alcance de la prueba y la duración de la misma.
 e) Los recursos con los que, en su caso, contará el promotor para llevar a cabo las 
-pruebas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1530 –
+pruebas. 
 f) El régimen de garantías para cubrir su eventual responsabilidad conforme a lo previsto 
 en el.
 g) La propuesta de la autoridad o autoridades de supervisión y la expresa declaración de 
@@ -10182,13 +9824,11 @@ Artículo 69.  Inicio de las pruebas.
 Una vez celebrado el protocolo y recabado el consentimiento informado conforme a lo 
 previsto en el artículo 70, en el plazo de seis meses, deberán dar comienzo las pruebas 
 integrantes del proyecto piloto según los términos recogidos en dicho protocolo. Este plazo 
-podrá ser ampliado o reducido cuando concurran razones que justifiquen esta circunstancia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1531 –
+podrá ser ampliado o reducido cuando concurran razones que justifiquen esta circunstancia. 
 Sección 2.ª Régimen de garantías y protección de los participantes
 
 ## Ficha `sub_div_100` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c6ff801d1640 · fuente: - · ingesta: - -->
+<!-- hash:475e45eabaeb · fuente: - · ingesta: - -->
 
 Artículo 74.  Seguimiento de las pruebas.
 1. La autoridad de supervisión que sea designada responsable del seguimiento de la 
@@ -10225,9 +9865,7 @@ Asimismo, el proyecto piloto o cualquiera de las pruebas podrán interrumpirse o
 por finalizados motivadamente en caso de que la autoridad o autoridades de supervisión 
 aprecien manifiestas deficiencias o eventuales riesgos para la seguridad del sistema de 
 transportes y sus infraestructuras o la protección a los participantes o de las personas 
-usuarias de otros servicios de transporte o movilidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1533 –
+usuarias de otros servicios de transporte o movilidad. 
 En los supuestos previstos en los párrafos anteriores, la resolución motivada de 
 interrupción o finalización del proyecto piloto o de las pruebas pondrá fin a la vía 
 administrativa.
@@ -10269,7 +9907,7 @@ la Comisión de Expertos para la determinación de la propuesta de regulación c
 señalado en el artículo siguiente.
 
 ## Ficha `sub_div_101` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:96eb1e2d3ed3 · fuente: - · ingesta: - -->
+<!-- hash:043904c71074 · fuente: - · ingesta: - -->
 
 Artículo 102.  Informe de actividad en materia de políticas públicas de movilidad y 
 transportes.
@@ -10291,9 +9929,7 @@ c) En relación con las inversiones en infraestructuras estatales del transporte
 1.º Relación de obras licitadas durante el año anterior, con los resultados de los análisis 
 de rentabilidad económica, social, ambiental y, en su caso, financiera, del artículo 50.
 2.º Relación de proyectos que han sido objeto de excepción con base en lo estipulado en 
-el artículo 53.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1543 –
+el artículo 53. 
 3.º Resumen de las principales conclusiones de los análisis ex post  realizados el año 
 anterior a los que se refiere el artículo 50.
 d) En relación con las obligaciones de servicio público en transportes de competencia 
@@ -10343,9 +9979,7 @@ suministrarlos.
 c) La utilización para finalidades distintas de suministro de datos al EDIM de los datos 
 personales obtenidos directamente por parte de los operadores de transporte, gestores de 
 infraestructura y centros de actividad. En este caso, el procedimiento sancionador será el 
-establecido en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1544 –
+establecido en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos 
 Personales y garantía de los derechos digitales por el órgano competente en materia de 
 protección de datos personales.
 2. Infracciones en materia del régimen de participación en el espacio controlado de 
@@ -10360,7 +9994,7 @@ c) El incumplimiento de contratación de un seguro de responsabilidad civil, ava
 seguro de caución u otra equivalente en los casos requeridos.
 
 ## Ficha `sub_div_102` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:2447014274b1 · fuente: - · ingesta: - -->
+<!-- hash:e9da14a7165a · fuente: - · ingesta: - -->
 
 Artículo 106.  Infracciones leves.
 Son infracciones leves:
@@ -10398,9 +10032,7 @@ atendiendo, en cada caso, a la propia gravedad de la infracción, a la naturalez
 y perjuicios causados y a la conducta anterior de los infractores.
 
 Artículo 108.  Prescripción de las infracciones.
-1. Las infracciones graves prescribirán a los tres años y las leves a los seis meses.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1545 –
+1. Las infracciones graves prescribirán a los tres años y las leves a los seis meses. 
 2. El plazo de prescripción de las infracciones comenzará a contarse desde el día en que 
 la infracción se hubiera cometido. En el caso de infracciones continuadas o permanentes, el 
 plazo comenzará a correr desde que finalizó la conducta infractora.
@@ -10418,7 +10050,7 @@ procedimiento de ejecución, volviendo a transcurrir el plazo si el mismo está 
 durante más de seis meses por causa no imputable al infractor.
 
 ## Ficha `sub_div_103` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:a5cd10beab19 · fuente: - · ingesta: - -->
+<!-- hash:3b4c0acda57b · fuente: - · ingesta: - -->
 
 Artículo 97.  Nodos logísticos de importancia estratégica estatal.
 1. Tendrán la consideración de nodos logísticos de importancia estratégica estatal 
@@ -10467,9 +10099,7 @@ digitalizados que permitan una mejora de la eficiencia de las cadenas logística
 que se hace referencia en el artículo 10, se incluirá la elaboración y actualización de un 
 catálogo de nodos logísticos intermodales, incluyendo los servicios que se prestan en los 
 mismos. Este catálogo deberá recoger, al menos, los nodos logísticos de importancia 
-estratégica y los nodos logísticos de interés autonómico que se hayan declarado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1542 –
+estratégica y los nodos logísticos de interés autonómico que se hayan declarado. 
 TÍTULO VII
 Participación pública y transparencia
 
@@ -10503,7 +10133,7 @@ encuentran en construcción.
 c) Análisis ex post  a los que se refiere el artículo 50.
 
 ## Ficha `sub_div_104` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:00ec3f02fc7c · fuente: - · ingesta: - -->
+<!-- hash:43cdb6f78adb · fuente: - · ingesta: - -->
 
 Artículo 110.  Competencia y procedimiento sancionador.
 
@@ -10571,11 +10201,7 @@ existentes en el Ministerio, sin que sea necesario el incremento de su dotación
 
 medidas incluidas en esta disposición no podrán suponer incremento de dotaciones ni de
 
-retribuciones ni de otros gastos de personal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1546 –
+retribuciones ni de otros gastos de personal. 
 
 Disposición adicional segunda.  Aprobación del primer Documento de Orientaciones para
 
@@ -10681,18 +10307,14 @@ Disposición adicional quinta.  Respuesta ante episodios de alta contaminación.
 
 contaminación en los que las actividades que se ejecutan en las infraestructuras de
 
-transporte de competencia estatal que pudieran tener una contribución significativa, los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1547 –
+transporte de competencia estatal que pudieran tener una contribución significativa, los 
 
 gestores de las infraestructuras y las autoridades estatales competentes para adoptar
 
 medidas en relación con las actividades que se ejecutan en las infraestructuras de interés
 
 ## Ficha `sub_div_105` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:3ea1479575f7 · fuente: - · ingesta: - -->
+<!-- hash:138ae19d7ce6 · fuente: - · ingesta: - -->
 
 general deberán disponer de un protocolo de actuación que contemple, en el marco de sus
 
@@ -10796,11 +10418,7 @@ llevarán a cabo cada 5 años.
 
 3. Corresponde al Consejo de Ministros la aprobación de la Estrategia Estatal de impulso
 
-del uso de la bicicleta, a propuesta del Ministerio de Transportes y Movilidad Sostenible.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1548 –
+del uso de la bicicleta, a propuesta del Ministerio de Transportes y Movilidad Sostenible. 
 
 4. Las administraciones públicas podrán colaborar en la promoción de vías ciclistas que
 
@@ -10875,15 +10493,11 @@ General de Tráfico, y gestionado por la Jefatura Central de Tráfico.
 b) El Punto de acceso nacional de transporte multimodal, contemplado en el artículo 90
 
 ## Ficha `sub_div_106` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:19539f87f81f · fuente: - · ingesta: - -->
+<!-- hash:fa241137ba53 · fuente: - · ingesta: - -->
 
 i. Contar con capacidad adjudicada cuando se haya producido la restricción temporal de
 
-capacidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1554 –
+capacidad. 
 
 ii. En el caso de no contar con capacidad adjudicada, debe acreditarse que se han
 
@@ -10995,11 +10609,7 @@ otras ayudas o subvenciones por la misma restricción temporal de capacidad dura
 
 ejercicio de la convocatoria correspondiente, procedentes de cualquier Administración o ente
 
-público, nacional, de la Unión Europea o de organismos internacionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1555 –
+público, nacional, de la Unión Europea o de organismos internacionales. 
 
 Asimismo, estas aportaciones son incompatibles con la obtención de cualquier
 
@@ -11060,7 +10670,7 @@ Mediante orden del Ministerio de Transportes y Movilidad Sostenible se aprobará
 bases reguladoras de las subvenciones reguladas en esta disposición, que tendrán en
 
 ## Ficha `sub_div_107` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:c2e30a9b6b68 · fuente: - · ingesta: - -->
+<!-- hash:103503f117c0 · fuente: - · ingesta: - -->
 
 de esta ley y en el Reglamento Delegado (UE) 2017/1926, de la Comisión, de 31 de mayo de
 
@@ -11090,11 +10700,7 @@ financiadas mediante sistemas concesionales antes de la entrada en vigor de la l
 
 analizando la eficiencia de su construcción y explotación desde el punto de vista social,
 
-económico y ambiental.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1549 –
+económico y ambiental. 
 
 Disposición adicional novena.  Transporte ferroviario de mercancías.
 
@@ -11188,11 +10794,7 @@ Territorios Históricos del País Vasco, en las materias que sean de su competen
 
 País Vasco mantendrán las facultades y competencias que les corresponden en los términos
 
-de los convenios vigentes, suscritos con el Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1550 –
+de los convenios vigentes, suscritos con el Estado. 
 
 Disposición adicional decimotercera.  Obligación de ofrecer información comprensible a
 
@@ -11239,7 +10841,7 @@ En el ámbito del transporte de personas, se adoptarán las medidas necesarias p
 impulso del transporte ferroviario, cuando con ello se dé solución a las necesidades de
 
 ## Ficha `sub_div_108` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:e9bf69966905 · fuente: - · ingesta: - -->
+<!-- hash:16edafc7204b · fuente: - · ingesta: - -->
 
 movilidad de la ciudadanía de una forma eficiente en términos medioambientales, sociales y
 
@@ -11299,11 +10901,7 @@ propia capacidad de sector para descarbonizarse.
 
 Transportes y Movilidad Sostenible presentará el estudio al que hace referencia el apartado
 
-2.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1551 –
+2. 
 
 4. Este estudio será sometido a un proceso de audiencia pública tras el cual, una vez
 
@@ -11401,11 +10999,7 @@ voluntaria de vehículos antiguos del parque móvil español.
 
 A tal fin, la normativa de desarrollo contemplará como criterios de actuación, entre otros,
 
-los siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1552 –
+los siguientes: 
 
 – La creación de un Plan Nacional de Renovación del Parque Automovilístico Español
 
@@ -11428,7 +11022,7 @@ adquisición de vehículos de ocasión o usados cuya motorización sea de Euro 6
 Disposición adicional vigesimosegunda.  Movilidad en los territorios ultraperiféricos,
 
 ## Ficha `sub_div_109` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:adb66f6da618 · fuente: - · ingesta: - -->
+<!-- hash:80b3827f9671 · fuente: - · ingesta: - -->
 
 insulares y Ceuta y Melilla.
 
@@ -11514,11 +11108,7 @@ apartado anterior.
 
 el Estado colaborará en su financiación mediante la suscripción, dentro del ordenamiento
 
-vigente, de un convenio específico para cada una de las actuaciones. Estos convenios NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1553 –
+vigente, de un convenio específico para cada una de las actuaciones. Estos convenios 
 
 tendrán carácter plurianual, con una duración adecuada al plazo de ejecución de las
 
@@ -11617,7 +11207,7 @@ En este supuesto, la empresa ferroviaria se deberá encontrar en alguna de las s
 circunstancias:
 
 ## Ficha `sub_div_110` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:1f6d47635a4b · fuente: - · ingesta: - -->
+<!-- hash:76e4d36dc9ef · fuente: - · ingesta: - -->
 
 los actos de servicio y en los actos motivados por estos, actuarán como personal habilitado y
 
@@ -11709,11 +11299,7 @@ su objetivo sea finalizar una actuación completa.
 
 5. Aquellas actuaciones que supongan un incremento relevante de capacidad o una
 
-modificación funcional operativa substancial contempladas en los planes directores de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1563 –
+modificación funcional operativa substancial contempladas en los planes directores de los 
 
 aeropuertos de interés general aprobados y no tramitados con arreglo al Real Decreto
 
@@ -11806,7 +11392,7 @@ su plazo.
 b) Las relaciones de servicio público diferentes de las anteriores que traigan causa de
 
 ## Ficha `sub_div_111` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:bfa28974a958 · fuente: - · ingesta: - -->
+<!-- hash:6ff242cb8bd3 · fuente: - · ingesta: - -->
 
 En el plazo de seis meses de la entrada en vigor de esta ley, el Gobierno debe elaborar
 
@@ -11816,11 +11402,7 @@ Sectorial de Transportes a efectos de tener en consideración las propuestas de 
 
 comunidades autónomas y acordar un esquema estable y a largo plazo que pueda implicar a
 
-todos los agentes concernidos por la materia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1559 –
+todos los agentes concernidos por la materia. 
 
 Disposición adicional trigésima séptima.  Promoción del transporte a demanda en las
 
@@ -11922,11 +11504,7 @@ carretera de ámbito estatal, de acuerdo con los criterios establecidos en el ar
 
 establecimiento de dichos servicios se tramitará con carácter previo de conformidad con lo
 
-dispuesto en los artículos 70 y siguientes de la Ley 16/1987, de 30 de julio, de Ordenación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1560 –
+dispuesto en los artículos 70 y siguientes de la Ley 16/1987, de 30 de julio, de Ordenación 
 
 de los Transportes Terrestres y 61 y siguientes de su Reglamento de desarrollo, aprobado
 
@@ -12001,7 +11579,7 @@ La gestión, justificación y el resto de las actuaciones relacionadas con los g
 derivados de la ejecución de los compromisos originados para ambas administraciones en
 
 ## Ficha `sub_div_112` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:41ba7c2503cf · fuente: - · ingesta: - -->
+<!-- hash:139170d49a6d · fuente: - · ingesta: - -->
 
 cuenta los principios y objetivos de esta ley. Las ayudas se tramitarán por el procedimiento
 
@@ -12047,11 +11625,7 @@ zonas de bajas emisiones.
 
 Se permite el acceso al interior de las zonas de bajas emisiones de los vehículos de
 
-auxilio en vías públicas que desarrollen una operación de auxilio y así lo hayan comunicado NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1556 –
+auxilio en vías públicas que desarrollen una operación de auxilio y así lo hayan comunicado 
 
 a la autoridad competente en materia de regulación, ordenación y gestión del tráfico; todo
 
@@ -12153,11 +11727,7 @@ producidas en julio de 2024, garantizando nuevamente las indemnizaciones por 15 
 
 minutos de retraso, del 50 % y el 100 % del importe, respectivamente, en los servicios de alta
 
-velocidad y larga distancia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1557 –
+velocidad y larga distancia. 
 
 Disposición adicional trigésima segunda.  Contribución financiera del Estado para la
 
@@ -12180,7 +11750,7 @@ de derechos de emisión de gases de efecto invernadero en la Unión.
 En particular, se deberán publicar convocatorias específicas para apoyar actuaciones
 
 ## Ficha `sub_div_113` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:daf1c4b915a1 · fuente: - · ingesta: - -->
+<!-- hash:a8f017bc1501 · fuente: - · ingesta: - -->
 
 dirigidas a la mejora de la eficiencia energética de los buques y de las infraestructuras
 
@@ -12268,11 +11838,7 @@ las ayudas reguladas en este artículo.
 
 Secretaría General de Movilidad Sostenible. La resolución pondrá fin a la vía administrativa.
 
-La competencia para aprobar los gastos y autorizar los compromisos, reconocimientos de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1558 –
+La competencia para aprobar los gastos y autorizar los compromisos, reconocimientos de 
 
 obligaciones y propuestas de pago que procedan, así como expedir y autorizar los
 
@@ -12363,7 +11929,7 @@ b) Estar situado dentro del casco urbano.
 Disposición adicional trigésima sexta.  Financiación del transporte público.
 
 ## Ficha `sub_div_114` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:bdc23d580b9c · fuente: - · ingesta: - -->
+<!-- hash:d7896838feca · fuente: - · ingesta: - -->
 
 generadora de servicios de transporte de personas o de intermediaria, cada una con
 
@@ -12379,11 +11945,7 @@ información que pueda resultar de interés para la programación y realización
 
 ello de acuerdo con la información sobre servicios de transporte programado requerida en el
 
-anexo del Reglamento Delegado 2024/490 de la Comisión del 29 de noviembre de 2023, que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1566 –
+anexo del Reglamento Delegado 2024/490 de la Comisión del 29 de noviembre de 2023, que 
 
 actualiza el Reglamento Delegado (UE) 2017/1926 de la Comisión de 31 de mayo de 2017
 
@@ -12495,11 +12057,7 @@ que pueda resultar de interés para las posibles personas usuarias de estos serv
 
 ello de acuerdo con la información sobre servicios de transporte y movilidad a la demanda
 
-requerida en el anexo del Reglamento Delegado 2024/490 de la Comisión del 29 de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1567 –
+requerida en el anexo del Reglamento Delegado 2024/490 de la Comisión del 29 de 
 
 noviembre de 2023, que actualiza el Reglamento Delegado (UE) 2017/1926 de la Comisión
 
@@ -12542,7 +12100,7 @@ información por parte del Ministerio de Transportes y Movilidad Sostenible.
 servicio del transporte y la movilidad.
 
 ## Ficha `sub_div_115` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:2af68ff7ca0c · fuente: - · ingesta: - -->
+<!-- hash:bff1eb0d75c0 · fuente: - · ingesta: - -->
 
 procedimientos distintos del procedimiento de licitación competitiva, que estuvieran vigentes
 
@@ -12552,11 +12110,7 @@ esta ley tendrán una duración limitada cuyo plazo no superará en ningún caso
 
 diciembre de 2032, sin perjuicio de que la Administración titular del servicio y la entidad
 
-prestadora del mismo acordaran proceder a su extinción con anterioridad a dicha fecha.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1564 –
+prestadora del mismo acordaran proceder a su extinción con anterioridad a dicha fecha. 
 
 En el plazo máximo de tres meses desde la entrada en vigor de esta ley, las
 
@@ -12650,11 +12204,7 @@ Disposición final novena.  Desarrollo reglamentario.
 
 Se autoriza al Gobierno para dictar las disposiciones necesarias para la ejecución y
 
-desarrollo de lo dispuesto en esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1565 –
+desarrollo de lo dispuesto en esta ley. 
 
 Disposición final décima.  Comienzo en la utilización del procedimiento de financiación del
 

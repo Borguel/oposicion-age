@@ -185,7 +185,7 @@ Artículo 32. Política española de cooperación para el desarrollo.
 3. La Administración española planteará un proceso progresivo, a medio plazo, de integración efectiva del principio de igualdad y del enfoque de género en desarrollo (GED), en todos los niveles de su gestión, que haga posible y efectiva la aplicación de la Estrategia Sectorial de Igualdad entre mujeres y hombres, que contemple actuaciones específicas para alcanzar la transversalidad en las actuaciones de la cooperación española, y la promoción de medidas de acción positiva que favorezcan cambios significativos en la implantación del principio de igualdad, tanto dentro de la Administración como en el mandato de desarrollo de la propia cooperación española.
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:4e085e5156a2 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:8467b31b2dbe · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 33. Contratos de las Administraciones públicas.
 Las Administraciones públicas, en el ámbito de sus respectivas competencias, a través de sus órganos de contratación y, en relación con la ejecución de los contratos que celebren, podrán establecer condiciones especiales con el fin de promover la igualdad entre mujeres y hombres en el mercado de trabajo, de acuerdo con lo establecido en la legislación de contratos del sector público.
@@ -209,7 +209,6 @@ b) Utilizar el lenguaje en forma no sexista.
 c) Adoptar, mediante la autorregulación, códigos de conducta tendentes a transmitir el contenido del principio de igualdad.
 d) Colaborar con las campañas institucionales dirigidas a fomentar la igualdad entre mujeres y hombres y a erradicar la violencia contra las mujeres.
 2. La Corporación RTVE promoverá la incorporación de las mujeres a puestos de responsabilidad directiva y profesional. Asimismo, fomentará la relación con asociaciones y grupos de mujeres para identificar sus necesidades e intereses en el ámbito de la comunicación.
-Se modifica la letra d) del apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 10.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 38. Agencia EFE.
 1. En el ejercicio de sus actividades, la Agencia EFE velará por el respeto del principio de igualdad entre mujeres y hombres y, en especial, por la utilización no sexista del lenguaje, y perseguirá en su actuación los siguientes objetivos:
@@ -218,7 +217,6 @@ b) Utilizar el lenguaje en forma no sexista.
 c) Adoptar, mediante la autorregulación, códigos de conducta tendentes a transmitir el contenido del principio de igualdad.
 d) Colaborar con las campañas institucionales dirigidas a fomentar la igualdad entre mujeres y hombres y a erradicar la violencia contra las mujeres.
 2. La Agencia EFE promoverá la incorporación de las mujeres a puestos de responsabilidad directiva y profesional. Asimismo, fomentará la relación con asociaciones y grupos de mujeres para identificar sus necesidades e intereses en el ámbito de la comunicación.
-Se modifica la letra d) del apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 10.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 39. La igualdad en los medios de comunicación social de titularidad privada.
 1. Todos los medios de comunicación respetarán la igualdad entre mujeres y hombres, evitando cualquier forma de discriminación.
@@ -235,7 +233,7 @@ Artículo 42. Programas de mejora de la empleabilidad de las mujeres.
 2. Los Programas de inserción laboral activa comprenderán todos los niveles educativos y edad de las mujeres, incluyendo los de Formación Profesional, Escuelas Taller y Casas de Oficios, dirigidos a personas en desempleo, se podrán destinar prioritariamente a colectivos específicos de mujeres o contemplar una determinada proporción de mujeres.
 
 ## Ficha `sub_div_006` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:fbca8202b9ac · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:d7ec0cbe75a8 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 43. Promoción de la igualdad en la negociación colectiva.
 De acuerdo con lo establecido legalmente, mediante la negociación colectiva se podrán establecer medidas de acción positiva para favorecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres.
@@ -248,11 +246,9 @@ Artículo 44. Los derechos de conciliación de la vida personal, familiar y labo
 Artículo 45. Elaboración y aplicación de los planes de igualdad.
 1. Las empresas están obligadas a respetar la igualdad de trato y de oportunidades en el ámbito laboral y, con esta finalidad, deberán adoptar medidas dirigidas a evitar cualquier tipo de discriminación laboral entre mujeres y hombres, medidas que deberán negociar, y en su caso acordar, con los representantes legales de los trabajadores en la forma que se determine en la legislación laboral.
 2. En el caso de las empresas de cincuenta o más trabajadores, las medidas de igualdad a que se refiere el apartado anterior deberán dirigirse a la elaboración y aplicación de un plan de igualdad, con el alcance y contenido establecidos en este capítulo, que deberá ser asimismo objeto de negociación en la forma que se determine en la legislación laboral.
-Téngase en cuenta que esta modificación del apartado 2, incorporada por el art. 1.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 se aplicará paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida a su vez, por el art. 1.3 del citado Real Decreto-ley 6/2019.
 3. Sin perjuicio de lo dispuesto en el apartado anterior, las empresas deberán elaborar y aplicar un plan de igualdad cuando así se establezca en el convenio colectivo que sea aplicable, en los términos previstos en el mismo.
 4. Las empresas también elaborarán y aplicarán un plan de igualdad, previa negociación o consulta, en su caso, con la representación legal de los trabajadores y trabajadoras, cuando la autoridad laboral hubiera acordado en un procedimiento sancionador la sustitución de las sanciones accesorias por la elaboración y aplicación de dicho plan, en los términos que se fijen en el indicado acuerdo.
 5. La elaboración e implantación de planes de igualdad será voluntaria para las demás empresas, previa consulta a la representación legal de los trabajadores y trabajadoras.
-Se modifica el apartado 2 por el art. 1.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 Téngase en cuenta que esta modificación se aplicará paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida por el art. 1.3 del citado Real Decreto-ley 6/2019.
 
 Artículo 46. Concepto y contenido de los planes de igualdad de las empresas.
 1. Los planes de igualdad de las empresas son un conjunto ordenado de medidas, adoptadas después de realizar un diagnóstico de situación, tendentes a alcanzar en la empresa la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar la discriminación por razón de sexo.
@@ -272,11 +268,9 @@ La elaboración del diagnóstico se realizará en el seno de la Comisión Negoci
 4. Se crea un Registro de Planes de Igualdad de las Empresas, como parte de los Registros de convenios y acuerdos colectivos de trabajo dependientes de la Dirección General de Trabajo del Ministerio de Trabajo, Migraciones y Seguridad Social y de las Autoridades Laborales de las Comunidades Autónomas.
 5. Las empresas están obligadas a inscribir sus planes de igualdad en el citado registro.
 6. Reglamentariamente se desarrollará el diagnóstico, los contenidos, las materias, las auditorías salariales, los sistemas de seguimiento y evaluación de los planes de igualdad; así como el Registro de Planes de Igualdad, en lo relativo a su constitución, características y condiciones para la inscripción y acceso.
-Téngase en cuenta que esta modificación del apartado 2, y los apartados añadidos 4 a 6, incorporados por el art. 1.2 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 se aplicarán paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida a su vez, por el art. 1.3 del citado Real Decreto-ley 6/2019.
-Se modifica el apartado 2 y se añaden del 4 al 6 por el art. 1.2 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a1 Téngase en cuenta que esta modificación se aplicará paulatinamente en la forma establecida por la disposición transitoria décima segunda de la presente norma, añadida por el art. 1.3 del citado Real Decreto-ley 6/2019.
 
 ## Ficha `sub_div_007` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:85f4543a01a6 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:a3c308ad8b6f · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 47. Transparencia en la implantación del plan de igualdad.
 Se garantiza el acceso de la representación legal de los trabajadores y trabajadoras o, en su defecto, de los propios trabajadores y trabajadoras, a la información sobre el contenido de los Planes de igualdad y la consecución de sus objetivos.
@@ -286,7 +280,6 @@ Artículo 48. Medidas específicas para prevenir la comisión de delitos y otras
 1. Las empresas deberán promover condiciones de trabajo que eviten la comisión de delitos y otras conductas contra la libertad sexual y la integridad moral en el trabajo, incidiendo especialmente en el acoso sexual y el acoso por razón de sexo, incluidos los cometidos en el ámbito digital.
 Con esta finalidad se podrán establecer medidas que deberán negociarse con los representantes de los trabajadores, tales como la elaboración y difusión de códigos de buenas prácticas, la realización de campañas informativas o acciones de formación.
 2. Los representantes de los trabajadores deberán contribuir a prevenir la comisión de delitos y otras conductas contra la libertad sexual y la integridad moral en el trabajo, con especial atención al acoso sexual y el acoso por razón de sexo, incluidos los cometidos en el ámbito digital, mediante la sensibilización de los trabajadores y trabajadoras frente al mismo y la información a la dirección de la empresa de las conductas o comportamientos de que tuvieran conocimiento y que pudieran propiciarlo.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 10.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 49. Apoyo para la implantación voluntaria de planes de igualdad.
 Para impulsar la adopción voluntaria de planes de igualdad, el Gobierno establecerá medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas, que incluirán el apoyo técnico necesario.
@@ -323,7 +316,7 @@ Artículo 55. Informe de impacto de género en las pruebas de acceso al empleo p
 La aprobación de convocatorias de pruebas selectivas para el acceso al empleo público deberá acompañarse de un informe de impacto de género, salvo en casos de urgencia y siempre sin perjuicio de la prohibición de discriminación por razón de sexo.
 
 ## Ficha `sub_div_008` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:c04d767ba0ba · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:91e67c41e64a · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 56. Permisos y beneficios de protección a la maternidad y la conciliación de la vida personal, familiar y laboral.
 Sin perjuicio de las mejoras que pudieran derivarse de acuerdos suscritos entre la Administración General del Estado o los organismos públicos vinculados o dependientes de ella con los representantes del personal al servicio de la Administración Pública, la normativa aplicable a los mismos establecerá un régimen de excedencias, reducciones de jornada, permisos u otros beneficios con el fin de proteger la maternidad y facilitar la conciliación de la vida personal, familiar y laboral. Con la misma finalidad se reconocerá un permiso de paternidad, en los términos que disponga dicha normativa.
@@ -365,17 +358,15 @@ Las normas sobre personal de las Fuerzas Armadas procurarán la efectividad del 
 
 Artículo 66. Aplicación en las Fuerzas Armadas de las normas referidas al personal de las administraciones públicas.
 Las normas referidas al personal al servicio de las administraciones públicas en materia de igualdad, protección integral contra la violencia de género y la violencia sexual, y la conciliación de la vida personal, familiar y profesional serán de aplicación en las Fuerzas Armadas, con las adaptaciones que resulten necesarias y en los términos establecidos en su normativa específica.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 10.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 ## Ficha `sub_div_009` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres.
-<!-- hash:16ebae36f187 · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:4247b08ad85b · fuente: BOE legislación consolidada BOE-A-2007-6115 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 67. Respeto del principio de igualdad.
 Las normas reguladoras de las Fuerzas y Cuerpos de Seguridad del Estado promoverán la igualdad efectiva entre mujeres y hombres, impidiendo cualquier situación de discriminación profesional, especialmente, en el sistema de acceso, formación, ascensos, destinos y situaciones administrativas.
 
 Artículo 68. Aplicación de las normas referidas al personal de las administraciones públicas en las Fuerzas y Cuerpos de Seguridad.
 Las normas referidas al personal al servicio de las administraciones públicas en materia de igualdad, prevención de la violencia de género y la violencia sexual, y la conciliación de la vida personal, familiar y profesional serán de aplicación en las Fuerzas y Cuerpos de Seguridad, adaptándose, en su caso, a las peculiaridades de las funciones que tienen encomendadas, en los términos establecidos por su normativa específica.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 10.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-10
 
 Artículo 69. Igualdad de trato en el acceso a bienes y servicios.
 1. Todas las personas físicas o jurídicas que, en el sector público o en el privado, suministren bienes o servicios disponibles para el público, ofrecidos fuera del ámbito de la vida privada y familiar, estarán obligadas, en sus actividades y en las transacciones consiguientes, al cumplimiento del principio de igualdad de trato entre mujeres y hombres, evitando discriminaciones, directas o indirectas, por razón de sexo.
@@ -388,7 +379,6 @@ En el acceso a bienes y servicios, ningún contratante podrá indagar sobre la s
 Artículo 71. Factores actuariales.
 1. Se prohíbe la celebración de contratos de seguros o de servicios financieros afines en los que, al considerar el sexo como factor de cálculo de primas y prestaciones, se generen diferencias en las primas y prestaciones de las personas aseguradas.
 2. Los costes relacionados con el embarazo y el parto no justificarán diferencias en las primas y prestaciones de las personas consideradas individualmente, sin que puedan autorizarse diferencias al respecto.
-Se suprime el párrafo segundo del apartado 1 por la disposición final 13.1 de la Ley 11/2013, de 26 de julio. Ref. BOE-A-2013-8187.
 
 Artículo 72. Consecuencias del incumplimiento de las prohibiciones.
 1. Sin perjuicio de otras acciones y derechos contemplados en la legislación civil y mercantil, la persona que, en el ámbito de aplicación del artículo 69, sufra una conducta discriminatoria, tendrá derecho a indemnización por los daños y perjuicios sufridos.
@@ -428,14 +418,13 @@ Artículo 78. Consejo de Participación de la Mujer.
 2. Reglamentariamente, se establecerán su régimen de funcionamiento, competencias y composición, garantizándose, en todo caso, la participación del conjunto de las Administraciones públicas y de las asociaciones y organizaciones de mujeres de ámbito estatal.
 
 ## Ficha `sub_div_011` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:e27631bee483 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:f540834a10e7 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 1. Objeto de la Ley.
 1. La presente Ley tiene por objeto actuar contra la violencia que, como manifestación de la discriminación, la situación de desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre éstas por parte de quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.
 2. Por esta ley se establecen medidas de protección integral cuya finalidad es prevenir, sancionar y erradicar esta violencia y prestar asistencia a las mujeres, a sus hijos menores y a los menores sujetos a su tutela, o guarda y custodia, víctimas de esta violencia.
 3. La violencia de género a que se refiere la presente Ley comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad.
 4. La violencia de género a que se refiere esta Ley también comprende la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad por parte de las personas indicadas en el apartado primero.
-Se añade el apartado 4 por la disposición final 10 de la Ley Orgánica 8/2021, de 4 de junio. Ref. BOE-A-2021-9347#df-10 Se modifica el apartado 2 por la disposición final 3.1 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 2. Principios rectores.
 A través de esta Ley se articula un conjunto integral de medidas encaminadas a alcanzar los siguientes fines:
@@ -460,7 +449,6 @@ d) Controlado por una Comisión de amplia participación, que se creará en un p
 La Delegación del Gobierno contra la Violencia de Género, oída la Comisión a la que se refiere el párrafo anterior, elaborará el Informe anual de evaluación del Plan Estatal de Sensibilización y Prevención de la Violencia de Género y lo remitirá a las Cortes Generales.
 2. Los poderes públicos, en el marco de sus competencias, impulsarán además campañas de información y sensibilización específicas con el fin de prevenir la violencia de género.
 3. Las campañas de información y sensibilización contra esta forma de violencia se realizarán de manera que se garantice el acceso a las mismas de las personas con discapacidad.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_012` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
 <!-- hash:170f530c892a · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
@@ -512,7 +500,7 @@ Los medios de comunicación fomentarán la protección y salvaguarda de la igual
 La difusión de informaciones relativas a la violencia sobre la mujer garantizará, con la correspondiente objetividad informativa, la defensa de los derechos humanos, la libertad y dignidad de las mujeres víctimas de violencia y de sus hijos. En particular, se tendrá especial cuidado en el tratamiento gráfico de las informaciones.
 
 ## Ficha `sub_div_013` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:1483e44c0f06 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:1ce7357852b0 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 15. Sensibilización y formación.
 1. Las Administraciones sanitarias, en el seno del Consejo Interterritorial del Sistema Nacional de Salud, promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género y propondrán las medidas que estimen necesarias a fin de optimizar la contribución del sector sanitario en la lucha contra este tipo de violencia.
@@ -532,17 +520,15 @@ Artículo 17. Garantía de los derechos de las víctimas.
 3. Los servicios de información y orientación, atención psicosocial inmediata, telefónica y en línea, asesoramiento jurídico 24 horas, los servicios de acogida y asistencia social integral, consistentes en orientación jurídica, psicológica y social destinadas a las víctimas de violencias contra las mujeres tendrán carácter de servicios esenciales.
 En caso de que concurra cualquier situación que dificulte el acceso o la prestación de tales servicios, las administraciones públicas competentes adoptarán las medidas necesarias para garantizar su normal funcionamiento y su adaptación, si fuera necesario, a las necesidades específicas de las víctimas derivadas de la situación de dicha situación excepcional.
 Igualmente, se garantizará el normal funcionamiento y prestación del sistema de seguimiento por medios telemáticos del cumplimiento de las medidas cautelares y penas de prohibición de aproximación en materia de violencia de género.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 18. Derecho a la información.
 1. Las mujeres víctimas de violencia de género tienen derecho a recibir plena información y asesoramiento adecuado a su situación personal, sin que pueda existir discriminación en el acceso a los mismos, a través de los servicios, organismos u oficinas que puedan disponer las administraciones públicas.
 Dicha información comprenderá las medidas contempladas en esta ley relativas a su protección y seguridad, y los derechos y ayudas previstos en la misma, así como la referente al lugar de prestación de los servicios de atención, emergencia, apoyo y recuperación integral.
 2. Se garantizará, a través de los medios necesarios, que las mujeres con discapacidad víctimas de violencia de género tengan acceso integral a la información sobre sus derechos y sobre los recursos existentes. Esta información deberá ofrecerse en formato accesible y comprensible a las personas con discapacidad, tales como lengua de signos u otras modalidades u opciones de comunicación, incluidos los sistemas alternativos y aumentativos.
 3. Asimismo, se articularán los medios necesarios para que las mujeres víctimas de violencia de género que por sus circunstancias personales y sociales puedan tener una mayor dificultad para el acceso integral a la información, tengan garantizado el ejercicio efectivo de este derecho. La información deberá ser accesible para las mujeres que desconozcan el castellano o, en su caso, la otra lengua oficial de su territorio de residencia.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_014` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:4b1fe92e1c3b · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:221a9d816f2f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 19. Derecho a la atención integral.
 1. Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de atención, de emergencia, de apoyo y acogida y de recuperación integral. La organización de estos servicios por parte de las comunidades autónomas y las Corporaciones Locales responderá a los principios de atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional.
@@ -559,16 +545,14 @@ g) Apoyo a la formación e inserción laboral.
 5. También tendrán derecho a la asistencia social integral a través de estos servicios sociales los menores que se encuentren bajo la patria potestad o guarda y custodia de la persona agredida, o convivan en contextos familiares en los que se cometen actos de violencia de género. A estos efectos, los servicios sociales deberán contar con personal específicamente formado para atender a los menores, con el fin de prevenir y evitar de forma eficaz las situaciones que puedan comportar daños psíquicos y físicos a los menores que viven en entornos familiares donde existe violencia de género. En particular, deberán contar con profesionales de la psicología infantil para la atención de las hijas e hijos menores víctimas de violencia de género, incluida la violencia vicaria.
 6. En los instrumentos y procedimientos de cooperación entre la Administración General del Estado y la Administración de las comunidades autónomas en las materias reguladas en este artículo, se incluirán compromisos de aportación, por parte de la Administración General del Estado, de recursos financieros referidos específicamente a la prestación de los servicios.
 7. Los organismos de igualdad orientarán y valorarán los programas y acciones que se lleven a cabo y emitirán recomendaciones para su mejora.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 19 bis. Derecho a la atención sanitaria.
 1. El Sistema Público de Salud garantizará a las mujeres víctimas de violencia de género, así como a sus hijos e hijas, el derecho a la atención sanitaria, con especial atención psicológica y psiquiátrica, y al seguimiento de la evolución de su estado de salud hasta su total recuperación, en lo concerniente a la sintomatología o las secuelas psíquicas y físicas derivadas de la situación de violencia sufrida. Asimismo, los servicios sanitarios deberán contar con psicólogos infantiles para la atención de los hijos e hijas menores que sean víctimas de violencia vicaria.
 2. Estos servicios se prestarán, garantizando la privacidad y la intimidad de las mujeres y el respeto, en todo caso, a las decisiones que ellas tomen en relación a su atención sanitaria.
 3. Asimismo, se establecerán medidas específicas para la detección, intervención y asistencia en situaciones de violencia contra mujeres con discapacidad, mujeres con problemas de salud mental, adicciones u otras problemáticas u otros casos de adicciones derivadas o añadidas a la violencia.
-Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_015` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:8d0f2a6b8225 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:0d87de21df9f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 20. Asistencia jurídica.
 1. Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida. En estos supuestos, una misma dirección letrada deberá asumir la defensa de la víctima, siempre que con ello se garantice debidamente su derecho de defensa. Este derecho asistirá también a los causahabientes en caso de fallecimiento de la víctima, siempre que no fueran partícipes en los hechos. En todo caso, se garantizará la defensa jurídica, gratuita y especializada de forma inmediata a todas las víctimas de violencia de género que lo soliciten.
@@ -578,7 +562,6 @@ Artículo 20. Asistencia jurídica.
 5. Los Colegios de Procuradores adoptarán las medidas necesarias para la designación urgente de procurador o procuradora en los procedimientos que se sigan por violencia de género cuando la víctima desee personarse como acusación particular.
 6. El abogado o abogada designado para la víctima tendrá también habilitación legal para la representación procesal de aquella hasta la designación del procurador o procuradora, en tanto la víctima no se haya personado como acusación conforme a lo dispuesto en el apartado siguiente. Hasta entonces cumplirá el abogado o abogada el deber de señalamiento de domicilio a efectos de notificaciones y traslados de documentos.
 7. Las víctimas de violencia de género podrán personarse como acusación particular en cualquier momento del procedimiento si bien ello no permitirá retrotraer ni reiterar las actuaciones ya practicadas antes de su personación, ni podrá suponer una merma del derecho de defensa del acusado.
-Se modifica el apartado 4 y se añaden los apartados 5 a 7 por el art. único.1 del Real Decreto-ley 9/2018, de 3 de agosto. Ref. BOE-A-2018-11135#au Se modifica el apartado 1 por la disposición final 6 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#dfsexta. Redactado el apartado 1 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 Artículo 21. Derechos laborales y de Seguridad Social.
 1. La trabajadora víctima de violencia de género tendrá derecho, en los términos previstos en el Estatuto de los Trabajadores, a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica, al cambio de centro de trabajo, a la adaptación de su puesto de trabajo y a los apoyos que precise por razón de su discapacidad para su reincorporación, a la suspensión de la relación laboral con reserva de puesto de trabajo y a la extinción del contrato de trabajo.
@@ -587,21 +570,18 @@ Artículo 21. Derechos laborales y de Seguridad Social.
 4. Las ausencias o faltas de puntualidad al trabajo motivadas por la situación física o psicológica derivada de la violencia de género se considerarán justificadas y serán remuneradas, cuando así lo determinen los servicios sociales de atención o servicios de salud, según proceda, sin perjuicio de que dichas ausencias sean comunicadas por la trabajadora a la empresa a la mayor brevedad.
 5. A las trabajadoras por cuenta propia víctimas de violencia de género que cesen en su actividad para hacer efectiva su protección o su derecho a la asistencia social integral, se les considerará en situación de cese temporal de la actividad en los términos previstos en el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, y se les suspenderá la obligación de cotización durante un período de seis meses, que les serán considerados como de cotización efectiva a efectos de las prestaciones de Seguridad Social. Asimismo, su situación será considerada como asimilada al alta.
 A los efectos de lo previsto en el párrafo anterior, se tomará una base de cotización equivalente al promedio de las bases cotizadas durante los seis meses previos a la suspensión de la obligación de cotizar.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.6 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_016` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:d1ffe609e74f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:19e4fad44d2f · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 22. Programa específico de empleo.
 1. En el marco de los planes anuales de empleo a los que se refiere el artículo 11 del texto refundido de la Ley de Empleo, aprobado por Real Decreto Legislativo 3/2015, de 23 de octubre, se desarrollará un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo.
 Este programa incluirá medidas para favorecer el inicio de una nueva actividad por cuenta propia.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.7 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 23. Acreditación de situaciones de violencia de género.
 Las situaciones de violencia de género que dan lugar al reconocimiento de los derechos regulados en esta ley se acreditarán mediante una sentencia condenatoria por cualquiera de las manifestaciones de la violencia contra las mujeres previstas en esta ley, una orden de protección o cualquier otra resolución judicial que acuerde una medida cautelar a favor de la víctima, o bien por el informe del Ministerio Fiscal que indique la existencia de indicios de que la demandante es víctima de violencia de género. También podrán acreditarse las situaciones de violencia contra las mujeres mediante informe de los servicios sociales, de los servicios especializados, o de los servicios de acogida de la Administración Pública competente destinados a las víctimas de violencia de género, o por cualquier otro título, siempre que ello esté previsto en las disposiciones normativas de carácter sectorial que regulen el acceso a cada uno de los derechos y recursos.
 En el caso de víctimas menores de edad, la acreditación podrá realizarse, además, por documentos sanitarios oficiales de comunicación a la Fiscalía o al órgano judicial.
 El Gobierno y las comunidades autónomas, en el marco de la Conferencia Sectorial de Igualdad, diseñarán, de común acuerdo, los procedimientos básicos que permitan poner en marcha los sistemas de acreditación de las situaciones de violencia de género.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.8 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9 Se modifica por el art. único.2 del Real Decreto-ley 9/2018, de 3 de agosto. Ref. BOE-A-2018-11135#au
 
 Artículo 24. Ámbito de los derechos.
 La funcionaria víctima de violencia de género tendrá derecho a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica de centro de trabajo y a la excedencia en los términos que se determinen en su legislación específica.
@@ -619,17 +599,15 @@ Artículo 27. Ayudas sociales.
 La concurrencia de las circunstancias de violencia se acreditará de conformidad con lo establecido en el artículo 23 de esta Ley.
 4. En el caso de que la víctima tenga responsabilidades familiares, su importe podrá alcanzar el de un período equivalente al de 18 meses de subsidio, o de 24 meses si la víctima o alguno de los familiares que conviven con ella tiene reconocida oficialmente una minusvalía en grado igual o superior al 33 por 100, en los términos que establezcan las disposiciones de desarrollo de la presente Ley.
 5. Estas ayudas serán compatibles con cualquiera de las previstas en la Ley 35/1995, de 11 de diciembre, de Ayudas y Asistencia a las Víctimas de Delitos Violentos y contra la Libertad Sexual, así como con cualquier otra ayuda económica de carácter autonómico o local concedida por la situación de violencia de género.
-Se modifican los apartados 2 y 5 por el art. único.3 del Real Decreto-ley 9/2018, de 3 de agosto. Ref. BOE-A-2018-11135#au
 
 Artículo 28. Acceso a la vivienda y residencias públicas para mayores.
 Las mujeres víctimas de violencia de género serán consideradas colectivos prioritarios en el acceso a viviendas protegidas y residencias públicas para mayores, en los términos que determine la legislación aplicable.
 
 Artículo 28 bis. Alcance y garantía del derecho.
 Las víctimas de violencia de género tienen derecho a la reparación, lo que comprende la compensación económica por los daños y perjuicios derivados de la violencia, las medidas necesarias para su completa recuperación física, psíquica y social, las acciones de reparación simbólica y las garantías de no repetición.
-Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.9 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 ## Ficha `sub_div_017` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:5112b30cf662 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:56cc61184e10 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 28 ter. Medidas para garantizar el derecho a la reparación.
 1. Las víctimas de violencia de género tienen derecho a la reparación, lo que comprende la indemnización a la que se refiere el apartado siguiente, las medidas necesarias para su completa recuperación física, psíquica y social, las acciones de reparación simbólica y las garantías de no repetición.
@@ -644,13 +622,11 @@ e) El tratamiento terapéutico, social y de salud sexual y reproductiva.
 Asimismo, las administraciones públicas podrán establecer ayudas complementarias destinadas a las víctimas que, por la especificidad o gravedad de las secuelas derivadas de la violencia, no encuentren una respuesta adecuada o suficiente en la red de recursos de atención y recuperación. En particular, dichas víctimas podrán recibir ayudas adicionales para financiar los tratamientos sanitarios adecuados, incluyendo los tratamientos de reconstrucción genital femenina, si fueran necesarios.
 5. Con el objetivo de cumplir las garantías de no repetición, las administraciones públicas, en el marco de sus respectivas competencias, impulsarán las medidas necesarias para que las víctimas cuenten con protección efectiva ante represalias o amenazas.
 6. Las administraciones públicas promoverán, a través de homenajes y de acciones de difusión pública, el compromiso colectivo frente a la violencia contra las mujeres y el respeto por las víctimas.
-Se añade, con efectos desde el 7 de octubre de 2022, por la disposición final 9.9 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 29. La Delegación del Gobierno contra la Violencia de Género.
 1. La Delegación del Gobierno contra la Violencia de Género, adscrita al Ministerio de Igualdad o al departamento con competencias en la materia, formulará las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno y elaborará la Macroencuesta de Violencia contra las Mujeres. Asimismo, coordinará e impulsará cuantas acciones se realicen en dicha materia, trabajando en colaboración y coordinación con las administraciones con competencia en la materia.
 2. La persona titular de la Delegación del Gobierno contra la Violencia de Género estará legitimada ante los órganos jurisdiccionales para intervenir en defensa de los derechos y de los intereses tutelados en esta ley en colaboración y coordinación con las administraciones con competencias en la materia.
 3. Reglamentariamente se determinará el rango y las funciones concretas de la persona titular de la Delegación del Gobierno contra la Violencia de Género.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.10 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 30. Observatorio Estatal de Violencia sobre la Mujer.
 1. Se constituirá el Observatorio Estatal de Violencia sobre la Mujer, como órgano colegiado adscrito al Ministerio de Trabajo y Asuntos Sociales, al que corresponderá el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género. Estos informes, estudios y propuestas considerarán de forma especial la situación de las mujeres con mayor riesgo de sufrir violencia de género o con mayores dificultades para acceder a los servicios. En cualquier caso, los datos contenidos en dichos informes, estudios y propuestas se consignarán desagregados por sexo.
@@ -658,7 +634,7 @@ Artículo 30. Observatorio Estatal de Violencia sobre la Mujer.
 3. Reglamentariamente se determinarán sus funciones, su régimen de funcionamiento y su composición, en la que se garantizará, en todo caso, la participación de las Comunidades Autónomas, las entidades locales, los agentes sociales, las asociaciones de consumidores y usuarios, y las organizaciones de mujeres con implantación en todo el territorio del Estado así como de las organizaciones empresariales y sindicales más representativas.
 
 ## Ficha `sub_div_018` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:e3bb202f03b4 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:2ed82c64f6d6 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 31. Fuerzas y Cuerpos de Seguridad.
 1. El Gobierno establecerá, en las Fuerzas y Cuerpos de Seguridad del Estado, unidades especializadas en la prevención de la violencia de género y en el control de la ejecución de las medidas judiciales adoptadas.
@@ -673,7 +649,6 @@ Artículo 32. Planes de colaboración.
 Tales protocolos impulsarán las actividades de prevención, detección precoz e intervención continuada con la mujer sometida a violencia de género o en riesgo de padecerla.
 Los protocolos, además de referirse a los procedimientos a seguir, harán referencia expresa a las relaciones con la Administración de Justicia, en aquellos casos en que exista constatación o sospecha fundada de daños físicos o psíquicos ocasionados por estas agresiones o abusos.
 4. En las actuaciones previstas en este artículo se considerará de forma especial la situación de las mujeres que, por sus circunstancias personales y sociales puedan tener mayor riesgo de sufrir la violencia de género o mayores dificultades para acceder a los servicios previstos en esta ley, tales como las pertenecientes a minorías, las inmigrantes, las que se encuentran en situación de exclusión social, las mujeres con discapacidad, las mujeres mayores o aquellas que viven en el ámbito rural.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.11 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9 Redactados los apartados 1 y 3 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 Artículo 33. Suspensión de penas.
 El párrafo segundo del apartado 1, 6.ª, del artículo 83 del Código Penal, en la redacción dada por la Ley Orgánica 15/2003, queda redactado de la forma siguiente:
@@ -752,7 +727,7 @@ Se adiciona un artículo 87 bis en la Ley Orgánica 6/1985, de 1 de julio, del P
 4. En los partidos judiciales en que exista un solo Juzgado de Primera Instancia e Instrucción será éste el que asuma el conocimiento de los asuntos a que se refiere el artículo 87 ter de esta Ley.»
 
 ## Ficha `sub_div_021` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:5b1a8bdac267 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:83e23b2b7fa1 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 44. Competencia.
 Se adiciona un artículo 87 ter en la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, con la siguiente redacción:
@@ -787,7 +762,6 @@ Se adiciona un nuevo párrafo al artículo 82.4 en la Ley Orgánica 6/1985, de 1
 
 Artículo 47. Formación.
 El Gobierno, el Consejo General del Poder Judicial y las comunidades autónomas, en el ámbito de sus respectivas competencias, asegurarán una formación específica relativa a la igualdad y no discriminación por razón de sexo y sobre violencia de género en los cursos de formación de Jueces y Magistrados, Fiscales, Secretarios Judiciales, Fuerzas y Cuerpos de Seguridad y Médicos Forenses. En todo caso, en los cursos de formación anteriores se introducirá el enfoque de la discapacidad de las víctimas y se tendrá en cuenta la violencia vicaria.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.12 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 48. Jurisdicción de los Juzgados.
 Se modifica el apartado 1 del artículo 4 de la Ley 38/1988, de 28 de diciembre, de Demarcación y Planta Judicial, que queda redactado de la siguiente forma:
@@ -858,7 +832,7 @@ En estos supuestos no serán de aplicación las restantes normas de esta secció
 Redactados los apartados 1, 2 y 3 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 ## Ficha `sub_div_024` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:cc43ee5213a5 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:e7846e037bd0 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 58. Competencias en el orden penal.
 Se modifica el artículo 14 de la Ley de Enjuiciamiento Criminal, que queda redactado de la siguiente forma:
@@ -886,13 +860,12 @@ Se adiciona un nuevo artículo 17 bis en la Ley de Enjuiciamiento Criminal, cuya
 Artículo 61. Disposiciones generales.
 1. Las medidas de protección y seguridad previstas en el presente capítulo serán compatibles con cualesquiera de las medidas cautelares y de aseguramiento que se pueden adoptar en los procesos civiles y penales.
 2. En todos los procedimientos relacionados con la violencia de género, el Juez competente deberá pronunciarse en todo caso, de oficio o a instancia de las víctimas, de los hijos, de las personas que convivan con ellas o se hallen sujetas a su guarda o custodia, del Ministerio Fiscal o de la Administración de la que dependan los servicios de atención a las víctimas o su acogida, sobre la pertinencia de la adopción de las medidas cautelares y de aseguramiento contempladas en este capítulo, especialmente sobre las recogidas en los artículos 64, 65 y 66, determinando su plazo y su régimen de cumplimiento y, si procediera, las medidas complementarias a ellas que fueran precisas.
-Se modifica el apartado 2 por la disposición final 3.2 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 62. De la orden de protección.
 Recibida la solicitud de adopción de una orden de protección, el Juez de Violencia sobre la Mujer y, en su caso, el Juez de Guardia, actuarán de conformidad con lo dispuesto en el artículo 544 ter de la Ley de Enjuiciamiento Criminal.
 
 ## Ficha `sub_div_025` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:2c243b3dafa2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
+<!-- hash:7fd9a88f18c1 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:05:28.219460 -->
 
 Artículo 63. De la protección de datos y las limitaciones a la publicidad.
 1. En las actuaciones y procedimientos relacionados con la violencia de género se protegerá la intimidad de las víctimas; en especial, sus datos personales, los de sus descendientes y los de cualquier otra persona que esté bajo su guarda o custodia.
@@ -912,11 +885,9 @@ Redactado el apartado 2 conforme a la corrección de errores del BOE núm. 87, d
 Artículo 65. De las medidas de suspensión de la patria potestad o la custodia de menores.
 El Juez podrá suspender para el inculpado por violencia de género el ejercicio de la patria potestad, guarda y custodia, acogimiento, tutela, curatela o guarda de hecho, respecto de los menores que dependan de él.
 Si no acordara la suspensión, el Juez deberá pronunciarse en todo caso sobre la forma en la que se ejercerá la patria potestad y, en su caso, la guarda y custodia, el acogimiento, la tutela, la curatela o la guarda de hecho de lo menores. Asimismo, adoptará las medidas necesarias para garantizar la seguridad, integridad y recuperación de los menores y de la mujer, y realizará un seguimiento periódico de su evolución.
-Se modifica por la disposición final 3.3 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 66. De la medida de suspensión del régimen de visitas, estancia, relación o comunicación con los menores.
 El Juez ordenará la suspensión del régimen de visitas, estancia, relación o comunicación del inculpado por violencia de género respecto de los menores que dependan de él. Si, en interés superior del menor, no acordara la suspensión, el Juez deberá pronunciarse en todo caso sobre la forma en que se ejercerá el régimen de estancia, relación o comunicación del inculpado por violencia de género respecto de los menores que dependan del mismo. Asimismo, adoptará las medidas necesarias para garantizar la seguridad, integridad y recuperación de los menores y de la mujer, a través de servicios de atención especializada, y realizará un seguimiento periódico de su evolución, en coordinación con dichos servicios.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.13 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9 Se modifica por la disposición final 3.4 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 67. De la medida de suspensión del derecho a la tenencia, porte y uso de armas.
 El Juez podrá acordar, respecto de los inculpados en delitos relacionados con la violencia a que se refiere esta Ley, la suspensión del derecho a la tenencia, porte y uso de armas, con la obligación de depositarlas en los términos establecidos por la normativa vigente.

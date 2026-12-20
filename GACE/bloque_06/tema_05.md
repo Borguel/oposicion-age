@@ -4,9 +4,8 @@
 - Publicado: sí · fichas: 170
 
 ## Ficha `sub_div_015` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:6315db0044ee · fuente: - · ingesta: - -->
+<!-- hash:d3d50efb9dee · fuente: - · ingesta: - -->
 
-§ 71
 Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan 
 General de Contabilidad Pública
 Ministerio de Economía y Hacienda
@@ -48,7 +47,6 @@ Contabilidad del Sector Público (NIC-SP), elaboradas por la Federación Interna
 Contables (IFAC), a través del IPSASB, «Junta de Normas Contables Internacionales para el 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 2863 –
 Sector Público». Aunque en el ámbito de la contabilidad pública no existe una norma de la 
 Unión Europea que obligue a los Estados miembros a aplicar las NIC-SP, por parte de la 
 IFAC se recomienda su adopción, con el fin de lograr una información consistente y 
@@ -101,7 +99,7 @@ valoración posterior del inmovilizado material, inversiones inmobiliarias e inm
 intangible r
 
 ## Ficha `sub_div_016` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:5dde9fbb9c42 · fuente: - · ingesta: - -->
+<!-- hash:88e317464c1c · fuente: - · ingesta: - -->
 
 o en el estado de cambios en el patrimonio neto los gastos e ingresos devengados por la 
 entidad hasta dicha fecha. En el PGCP´94, esta última referencia solo se realizaba respecto 
@@ -130,9 +128,7 @@ Hay que mencionar también el valor en uso, que se define de forma diferente par
 activos que incorporan rendimientos económicos futuros que para los activos portadores de 
 potencial de servicio. Para los primeros, se define como el valor actual de los flujos de 
 efectivo esperados a través de su utilización en el curso normal de la actividad de la entidad 
-y, en su caso enajenación, actualizados a un tipo de interés de mercado sin riesgo. Para los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2874 –
+y, en su caso enajenación, actualizados a un tipo de interés de mercado sin riesgo. Para los 
 activos portadores de potencial de servicio, el valor en uso se define como el valor actual del 
 activo manteniendo su potencial de servicio, estableciéndose que su determinación se 
 realizará por el coste de reposición del activo menos la amortización acumulada calculada 
@@ -188,11 +184,11 @@ el precio actual de mercado de una reparación o inspección general similar, co
 como una sustitución, dando de baja cualquier importe procedente de una gran reparación 
 que pudiera permanecer en el valor contable del inmovilizado. Estos costes se amortizarán 
 de forma distinta a la del resto del elemento, durante el periodo que medie hasta la gran 
-reparación o inspección general.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+reparación o inspección general. 
 § 71  Plan Genera
 
 ## Ficha `sub_div_017` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:fd59942aa651 · fuente: - · ingesta: - -->
+<!-- hash:17d965ac5fbd · fuente: - · ingesta: - -->
 
 e clasificarán a la fecha de la apertura, en las categorías que 
 correspondan de las previstas en las normas de reconocimiento y valoración 8.ª2 y 9.ª2, 
@@ -241,9 +237,7 @@ según la categoría en la que se clasifiquen.
 i) Provisiones por obligaciones asumidas derivadas del desmantelamiento o retiro y otras 
 asociadas al inmovilizado material, tales como los costes de rehabilitación del lugar sobre el 
 que se asienta, se calcularán y contabilizarán por el valor actual que tengan a la fecha del 
-balance de apertura contra la cuenta representativa del bien.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2868 –
+balance de apertura contra la cuenta representativa del bien. 
 Disposición transitoria tercera.  Información a incluir en las cuentas anuales del primer 
 ejercicio en el que se aplique el Plan General de Contabilidad Pública.
 Las primeras cuentas anuales que se formulen aplicando el Plan General de 
@@ -291,7 +285,7 @@ empresa aprobado por el Real Decreto 1643/1990, de 20 de diciembre, con las adap
 propias a las características jurídicas y económicas de las administraciones públic
 
 ## Ficha `sub_div_018` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:766bf4e3ef2f · fuente: - · ingesta: - -->
+<!-- hash:0d898b3196e8 · fuente: - · ingesta: - -->
 
 y un activo en la entidad beneficiaria y en la aportante, 
 respectivamente.
@@ -300,9 +294,7 @@ significativos respecto al PGCP´94, tan solo mencionar que se establece la obli
 contabilizar una provisión cuando al cierre del ejercicio esté pendiente el cumplimiento de 
 alguna de las condiciones establecidas para su percepción, pero no existan dudas 
 razonables sobre su futuro cumplimiento. En el PGCP´94 la contabilización de esta provisión 
-era optativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2881 –
+era optativa. 
 Por lo que afecta a las transferencias y subvenciones recibidas, el ingreso se reconocerá 
 por la entidad beneficiaria cuando exista un acuerdo individualizado de concesión a favor de 
 la entidad, se hayan cumplido las condiciones asociadas a su disfrute y no existan dudas 
@@ -359,9 +351,7 @@ abono a una cuenta de patrimonio neto y, posteriormente, se imputará al resulta
 económico patrimonial en proporción a la dotación a la amortización del bien o derecho, o en 
 su caso, cuando se produzca su enajenación o baja en inventario. En el PGCP´94 la entidad 
 cesionaria registraba el bien por el valor venal con abono a una cuenta de patrimonio 
-recibido en cesión, permaneciendo en dicha cuenta hasta que se producía la reversión del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2882 –
+recibido en cesión, permaneciendo en dicha cuenta hasta que se producía la reversión del 
 bien. La entidad cedente del bien o derecho, en el nuevo Plan General de Contabilidad 
 Pública registra un gasto por subvenciones, por el valor contable del bien o derecho cedido, 
 con abono a la cuenta que corresponda según la naturaleza del bien o derecho cedido. En el 
@@ -383,10 +373,9 @@ calculadas a esa fecha. En el nuevo Plan General de Contabilidad Pública, en l�
 recogido en l
 
 ## Ficha `sub_div_019` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:4b4cbc8401ae · fuente: - · ingesta: - -->
+<!-- hash:1a7ea8cd655a · fuente: - · ingesta: - -->
 
 l de Contabilidad Pública
-– 2875 –
 Por lo que afecta a las amortizaciones, señalar como novedad, que se permite la 
 amortización del coste del terreno cuando incluya costes de desmantelamiento, traslado y 
 rehabilitación, amortizándose esa porción del terreno a lo largo del periodo en el que se 
@@ -443,9 +432,7 @@ de lograr la armonización con el PGC aplicable a las empresas, en este Plan Gen
 Contabilidad Pública se permite su activación cuando se cumplan determinadas condiciones 
 estableciéndose su amortización durante su vida útil, y siempre dentro del plazo de cinco 
 años, teniendo, por tanto, el mismo tratamiento que el PGCP´94. Por lo que afecta a los 
-gastos de desarrollo, en el nuevo Plan General de Contabilidad Pública, si se cumplen todas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2876 –
+gastos de desarrollo, en el nuevo Plan General de Contabilidad Pública, si se cumplen todas 
 las condiciones recogidas en la norma, la activación será obligatoria, a diferencia del PGCP
 ´94, en el que la activación era opcional. Además, en cuanto a la amortización de los gastos 
 de desarrollo capitalizados se efectuará durante la vida útil de los mismos que, en principio, 
@@ -473,7 +460,7 @@ todos los riesgos y ventajas inherentes a la propiedad del activo objeto del con
 regulando la norma los supuestos en los que se presume que se cede
 
 ## Ficha `sub_div_020` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:965c3b650f25 · fuente: - · ingesta: - -->
+<!-- hash:c1000d3b80b3 · fuente: - · ingesta: - -->
 
 jos de efectivo se distingue entre las actividades de gestión, de 
 inversión y de financiación. Las actividades de gestión incluyen las transacciones que 
@@ -484,9 +471,7 @@ inmovilizado no financiero y de inversiones financieras. Las actividades de fina
 incluyen los cobros procedentes de la adquisición por terceros de títulos valores emitidos por 
 la entidad, aportaciones de la entidad o entidades propietarias, deudas con entidades de 
 crédito, así como los pagos a la entidad o entidades propietarias o por reembolsos de 
-pasivos financieros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2884 –
+pasivos financieros. 
 El estado de liquidación del presupuesto, no sufre modificaciones importantes respecto 
 al PGCP´94, tan solo algunas reubicaciones de la información y en el estado del resultado 
 presupuestario, el cambio de denominación del saldo presupuestario del ejercicio y superávit 
@@ -540,9 +525,7 @@ Quinta parte
 Se dedica a las definiciones y relaciones contables de los grupos, subgrupos y cuentas 
 del Plan. Las relaciones contables definen los motivos más comunes de cargo y abono de 
 las cuentas, sin agotar todas las posibilidades que cada una de ellas admiten. Por lo tanto, 
-cuando se trate de operaciones cuya contabilización no se haya recogido de forma expresa, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2885 –
+cuando se trate de operaciones cuya contabilización no se haya recogido de forma expresa, 
 se efectuará realizando el asiento o asientos que procedan, utilizando los criterios 
 establecidos con carácter general.
 PRIMERA PARTE
@@ -571,7 +554,7 @@ En aquellos casos excepcionales en los que dicho cumplimiento fuera incompatible
 la ima
 
 ## Ficha `sub_div_021` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:4100b8e46c93 · fuente: - · ingesta: - -->
+<!-- hash:3a1cbe8468cd · fuente: - · ingesta: - -->
 
 n todos los riesgos y 
 ventajas.
@@ -605,9 +588,7 @@ Otra novedad del Plan General de Contabilidad Pública son los activos en estado
 venta. Son activos clasificados inicialmente como no corrientes cuyo valor contable se va a 
 recuperar mediante su venta en un futuro próximo, en lugar de por su uso continuado. Para 
 aplicar esta clasificación, el activo debe estar disponible en sus condiciones actuales para la 
-venta inmediata, y esta ha de ser altamente probable, recogiendo la norma las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2877 –
+venta inmediata, y esta ha de ser altamente probable, recogiendo la norma las 
 circunstancias que se tienen que cumplir para considerar que esta venta sea altamente 
 probable.
 En sintonía con lo establecido en la norma NIIF-5, «Activos no corrientes mantenidos 
@@ -664,7 +645,7 @@ hasta su enajenación o deterioro, momento en el que se imputarán a resultados.
 Tambié
 
 ## Ficha `sub_div_022` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:587e6e4e8ba8 · fuente: - · ingesta: - -->
+<!-- hash:b96b880621d1 · fuente: - · ingesta: - -->
 
 , de acuerdo con el 
 procedimiento establecido en cada caso, se dicten los correspondientes actos que 
@@ -719,9 +700,7 @@ ha dictado el acto de reconocimiento de su correlativa obligación.
 Asimismo, en aquellas subvenciones y transferencias nominativas que, de acuerdo con 
 su regulación específica, se hacen efectivas mediante entregas a cuenta de una liquidación 
 definitiva posterior, la entidad beneficiaria podrá reconocer como ingresos presupuestarios 
-las entregas a cuenta al inicio del periodo al que se refieran (esto es con periodicidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2890 –
+las entregas a cuenta al inicio del periodo al que se refieran (esto es con periodicidad 
 mensual, trimestral, etc.). El reconocimiento, en su caso, del ingreso presupuestario derivado 
 de la liquidación definitiva se efectuará de acuerdo con el criterio establecido en el párrafo 
 anterior.
@@ -766,7 +745,7 @@ mercado fiable. En este sentido, el precio cotizado en un mercado activo será l
 referencia del valor razonable, entendiéndose por tal aquel en e
 
 ## Ficha `sub_div_023` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:bd67036c5275 · fuente: - · ingesta: - -->
+<!-- hash:419624aecc56 · fuente: - · ingesta: - -->
 
 les como las de corretaje, los gastos de intervención 
 de fedatario público y otros, y se excluyen las primas o descuentos obtenidos en la compra o 
@@ -789,9 +768,7 @@ utilizable económicamente por parte de uno o más usuarios o el número de unid
 producción que se espera obtener del activo por parte de uno o más usuarios.
 14) Coste de reposición depreciado de un activo.
 Es el coste de reposición de dicho activo menos, en su caso, la amortización acumulada 
-calculada sobre la base de tal coste, de forma que refleje el funcionamiento, uso y disfrute ya NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2893 –
+calculada sobre la base de tal coste, de forma que refleje el funcionamiento, uso y disfrute ya 
 efectuado del activo, sin perjuicio de considerar también la obsolescencia técnica que 
 pudiera afectarle.
 Este coste se deprecia con el fin de reflejar el activo en sus condiciones actuales y 
@@ -839,9 +816,7 @@ intermediarios; y
 su emplazamiento, en la medida en que se reconozca una provisión.
 En el caso de que la entidad devengue gastos provenientes de su propia organización, 
 solo se considerarán que forman parte del precio de adquisición si cumplen todas las 
-condiciones siguientes:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2894 –
+condiciones siguientes: 
 a) Son directamente atribuibles a la adquisición o puesta en condiciones de servicio del 
 elemento patrimonial.
 b) Pueden ser medidos e imputados con fiabilidad, aplicándoles un criterio estricto de 
@@ -873,7 +848,7 @@ elaboración del bien. Igualmente se añadirá la parte que razonablemente corre
 costes indirectos relacionados con la fabricación o elaboració
 
 ## Ficha `sub_div_024` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:1190edfdb5d3 · fuente: - · ingesta: - -->
+<!-- hash:b9741a64b746 · fuente: - · ingesta: - -->
 
 n.
 El proceso de distribución de los costes indirectos fijos a cada unidad producida se 
@@ -900,9 +875,7 @@ esta misma norma.
 c) Valor razonable.
 Corresponde al importe definido en el marco conceptual de la contabilidad pública de 
 este Plan.
-3. Activación de gastos financieros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2895 –
+3. Activación de gastos financieros. 
 En los inmovilizados que necesiten un periodo de tiempo superior a un año para estar en 
 condiciones de uso, las entidades podrán incorporar al precio de adquisición o coste de 
 producción los gastos financieros que se hayan devengado con anterioridad a su puesta en 
@@ -955,9 +928,7 @@ no se ajusten mediante efectivo, se tratarán como subvenciones recibidas o entr
 según el caso.
 d.2) En aquellos supuestos en los que activos intercambiados son similares desde un 
 punto de vista funcional y vida útil, o cuando no pueda obtenerse una estimación fiable del 
-valor razonable de ninguno de los activos intercambiados:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2896 –
+valor razonable de ninguno de los activos intercambiados: 
 (a) Si en la operación no se realiza ningún intercambio de efectivo: por el valor contable 
 del activo entregado con el límite, cuando esté disponible, del valor razonable del activo 
 recibido si este fuera menor.
@@ -978,7 +949,7 @@ apartado (a) anterior.
 e) Para los activos af
 
 ## Ficha `sub_div_025` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:c52e26a5833c · fuente: - · ingesta: - -->
+<!-- hash:49697e64566e · fuente: - · ingesta: - -->
 
 cuando el importe recuperable sea superior a su valor contable.
 La reversión de un deterioro de valor en un activo, se reconocerá en el resultado del 
@@ -990,9 +961,7 @@ reconocerá en el resultado del ejercicio.
 Después de haber reconocido una reversión de un deterioro de valor, los cargos por 
 amortización del activo se ajustarán para los ejercicios futuros, con el fin de distribuir el valor 
 contable revisado del activo menos su eventual valor residual, de una forma sistemática a lo 
-largo de su vida útil restante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2900 –
+largo de su vida útil restante. 
 La reversión del deterioro tendrá como límite el valor contable del inmovilizado que 
 estaría reconocido en la fecha de reversión si no se hubiese registrado el deterioro de valor.
 9. Activos dados de baja y retirados del uso.
@@ -1044,9 +1013,7 @@ años.
 2. Reconocimiento y valoración.
 Las infraestructuras, inversiones militares especializadas de naturaleza material y bienes 
 del patrimonio histórico, deberán registrarse en contabilidad cuando se cumplan los criterios 
-de reconocimiento de un activo previstos en el marco conceptual de la contabilidad pública NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2901 –
+de reconocimiento de un activo previstos en el marco conceptual de la contabilidad pública 
 de este Plan y su valoración se realizará de acuerdo con lo establecido en la norma de 
 reconocimiento y valoración n.º 2, «Inmovilizado material».
 Cuando no se puedan valorar de forma fiable los bienes del patrimonio histórico deberá 
@@ -1079,7 +1046,7 @@ tiene para obtener rentas o plusvalías y otra parte se utiliza en la producció
 bienes o servicios, o bien
 
 ## Ficha `sub_div_026` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:f3fa2d4e13a9 · fuente: - · ingesta: - -->
+<!-- hash:a7b9c5495953 · fuente: - · ingesta: - -->
 
 para fines administrativos, la entidad las contabilizará por separado 
 si dichas partes pueden ser vendidas separadamente. Si estas partes no pueden ser 
@@ -1101,9 +1068,7 @@ b) Cambio del modelo de la revalorización al modelo de coste.
 El valor contable del inmueble afectado por la reclasificación será el que correspondería 
 al mismo según el modelo de coste. Para ello, se eliminarán, en el momento de su 
 reclasificación, el saldo pendiente de imputación de la partida específica del patrimonio neto 
-así como el correspondiente a la amortización acumulada relativa a dicha revalorización.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2902 –
+así como el correspondiente a la amortización acumulada relativa a dicha revalorización. 
 c) Cambio del modelo de coste al modelo de la revalorización.
 La diferencia que pudiera existir en la fecha de la reclasificación, entre el valor contable 
 del inmueble y su valor razonable, se tratará de la siguiente forma:
@@ -1153,9 +1118,7 @@ reconocimiento y valoración.
 Los desembolsos posteriores a la adquisición de un activo reconocido como inmovilizado 
 intangible deben incorporarse como más importe en el activo solo cuando sea posible que 
 este desembolso vaya a permitir a dicho activo generar rendimientos económicos futuros o 
-un potencial de servicio y el desembolso pueda estimarse y atribuirse directamente al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2903 –
+un potencial de servicio y el desembolso pueda estimarse y atribuirse directamente al 
 mismo. Cualquier otro desembolso posterior debe reconocerse como un gasto en el 
 resultado del ejercicio.
 Los desembolsos sobre un inmovilizado intangible reconocidos como gastos del ejercicio 
@@ -1184,7 +1147,7 @@ amortización. La amortización de un inmovilizado intangible con una vida útil
 cesará cuando el activo esté sin u
 
 ## Ficha `sub_div_027` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:10b047877516 · fuente: - · ingesta: - -->
+<!-- hash:1caaa918c0bb · fuente: - · ingesta: - -->
 
 lizar su periodo de 
 utilización.
@@ -1224,9 +1187,7 @@ como financiero salvo que resulte evidente que es operativo.
 1.3 Contabilidad del arrendatario.
 El arrendatario en el momento inicial deberá reconocer el activo según su naturaleza y la 
 obligación asociada al mismo como pasivo por el mismo importe, que será el menor valor 
-entre el valor razonable del activo arrendado y el valor actual de los pagos acordados con el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2906 –
+entre el valor razonable del activo arrendado y el valor actual de los pagos acordados con el 
 arrendador durante el plazo del arrendamiento, incluyendo, en su caso, la opción de compra, 
 y con exclusión de las cuotas de carácter contingente así como de los costes de los servicios 
 y demás gastos que, de acuerdo con las normas de valoración n.º 2, «Inmovilizado 
@@ -1279,14 +1240,12 @@ reconocimiento y valoración n.º 8, «Activos financieros».
 1. Concepto.
 Los activos en estado de venta son activos no financieros clasificados inicialmente como 
 no corrientes cuyo valor contable se recuperará fundamentalmente a través de una 
-transacción de venta, en lugar de por su uso continuado. Para aplicar la clasificación NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2907 –
+transacción de venta, en lugar de por su uso continuado. Para aplicar la clasificación 
 anterior, el activo debe estar disponible, en sus condiciones actuales, para su venta 
 inmediata, sujeto exclusivamente a los términos usuales y habituales para la vent
 
 ## Ficha `sub_div_028` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:6c28d5d88daa · fuente: - · ingesta: - -->
+<!-- hash:f9ec3181e384 · fuente: - · ingesta: - -->
 
 lorados como consecuencia de la realización de un inventario 
 inicial: el valor razonable, siempre y cuando no pudiera establecerse el valor contable 
@@ -1324,9 +1283,7 @@ dichos componentes se pueden contabilizar como activos separados si tienen vidas
 claramente diferenciadas a las de los activos con los que están relacionados.
 Siempre que se cumplan los criterios de reconocimiento, los gastos incurridos en el 
 reemplazo o renovación del componente se contabilizan como una adquisición de un activo 
-incorporado y una baja del valor contable del activo reemplazado. Si no fuera posible para la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2897 –
+incorporado y una baja del valor contable del activo reemplazado. Si no fuera posible para la 
 entidad determinar el valor contable de la parte sustituida, podrá utilizarse, a los efectos de 
 su identificación, el precio actual de mercado del componente sustituido.
 En la valoración del inmovilizado material se tendrá en cuenta la incidencia de los costes 
@@ -1384,11 +1341,9 @@ un conjunto de activos de similar naturaleza y uso en las actividades de una ent
 7. Amortización.NORMATIVA PARA INGRESO EN EL CUERPO DE GE
 
 ## Ficha `sub_div_029` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:d07307c0505c · fuente: - · ingesta: - -->
+<!-- hash:49996cdd3f74 · fuente: - · ingesta: - -->
 
 STIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2898 –
 a) Concepto.
 La amortización es la distribución sistemática de la depreciación de un activo a lo largo 
 de su vida útil. Su determinación se realizará, en cada momento, distribuyendo la base 
@@ -1440,9 +1395,7 @@ determinación del importe amortizable del edificio.
 No obstante, si el coste del terreno incluye los costes de desmantelamiento, traslado y 
 rehabilitación, esa porción del terreno se amortizará a lo largo del periodo en el que se 
 obtengan los rendimientos económicos o potencial de servicio por haber incurrido en esos 
-gastos. En algunos casos, el terreno en sí mismo puede tener una vida útil limitada, en cuyo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2899 –
+gastos. En algunos casos, el terreno en sí mismo puede tener una vida útil limitada, en cuyo 
 caso se amortizará de forma que refleje los rendimientos económicos o potencial de servicio 
 que se van a derivar del mismo.
 8. Deterioro.
@@ -1486,7 +1439,7 @@ menos su eventual valor residual, de una forma sistemática a lo largo de su vid
 Se revertirá el deterioro de valor reconocido en ejercicios anteriores para un activo
 
 ## Ficha `sub_div_030` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:776abc2be1f3 · fuente: - · ingesta: - -->
+<!-- hash:5272d02322d9 · fuente: - · ingesta: - -->
 
 r deterioro antes de que haya transcurrido 
 dicho plazo o descendido la cotización en el mencionado porcentaje.
@@ -1514,9 +1467,7 @@ financieros a valor razonable con cambios en resultados.
 b) Los instrumentos financieros derivados no podrán reclasificarse fuera de la categoría 
 de activos financieros a valor razonable con cambios en resultados.
 c) Si como consecuencia de un evento inusual y altamente improbable de que se repita 
-en un futuro, surgido con posterioridad a su clasificación inicial, un instrumento de deuda NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2913 –
+en un futuro, surgido con posterioridad a su clasificación inicial, un instrumento de deuda 
 clasificado en la categoría de activos financieros a valor razonable con cambios en 
 resultados no se mantiene ya con la intención de realizarlo en el corto plazo, la entidad podrá 
 reclasificarlo a la categoría de inversiones mantenidas hasta el vencimiento, si tiene la 
@@ -1571,9 +1522,7 @@ se reconocerán como resultados del ejercicio.
 A estos efectos, en la valoración inicial de los activos financieros se registrarán de forma 
 independiente, atendiendo a su vencimiento, el importe de los dividendos acordados por el 
 órgano competente en el momento de la adquisición, así como el importe de los intereses 
-explícitos devengados y no vencidos en dicho momento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2914 –
+explícitos devengados y no vencidos en dicho momento. 
 Los dividendos acordados después de la adquisición que correspondan a beneficios 
 obtenidos antes de la adquisición, se registrarán como modificación del valor inicial de la 
 inversión.
@@ -1583,11 +1532,9 @@ activos financieros disponibles para la venta y activos financieros a valor razo
 cam
 
 ## Ficha `sub_div_031` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:2a81bdc054da · fuente: - · ingesta: - -->
+<!-- hash:f12a4b9cea87 · fuente: - · ingesta: - -->
 
-financiera.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2909 –
+financiera. 
 Para determinar el momento del reconocimiento de los activos financieros que surjan de 
 derechos no contractuales, se estará a lo dispuesto al efecto en la norma de reconocimiento 
 y valoración n.º 18, «Transferencias y subvenciones», para el caso de transferencias o 
@@ -1641,9 +1588,7 @@ corresponda de acuerdo con las condiciones contractuales a la fecha de cierre de
 Las correcciones valorativas por deterioro, así como su reversión, se reconocerán como 
 un gasto o un ingreso, respectivamente, en el resultado del ejercicio. La reversión del 
 deterioro tendrá como límite el valor contable que tendría el crédito en la fecha de reversión 
-si no se hubiese registrado el deterioro de valor.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2910 –
+si no se hubiese registrado el deterioro de valor. 
 5. Inversiones mantenidas hasta el vencimiento.
 5.1 Valoración inicial.
 Las inversiones mantenidas hasta el vencimiento se valorarán inicialmente por su valor 
@@ -1687,7 +1632,7 @@ No obstante, si existiera una inversión anterior a su calificación como entida
 multigrupo o asociada, se considerará como coste de dicha inversión el valo
 
 ## Ficha `sub_div_032` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:bfd5f5b11c6f · fuente: - · ingesta: - -->
+<!-- hash:f105943175a3 · fuente: - · ingesta: - -->
 
 su valor 
 razonable, se justificará que se cumplen todos los requisitos que, a tal efecto, se contemplan 
@@ -1707,9 +1652,7 @@ riesgo cubierto sean compensados casi completamente por los cambios en el valor
 razonable o en los flujos de efectivo del instrumento de cobertura.
 – La eficacia real de la cobertura, es decir, la relación entre el resultado del instrumento 
 de cobertura y el de la partida cubierta, está en un rango del ochenta al ciento veinticinco por 
-ciento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2920 –
+ciento. 
 c) La eficacia de la cobertura puede ser determinada de forma fiable, esto es, el valor 
 razonable o los flujos de efectivo de la partida cubierta y el valor razonable del instrumento 
 de cobertura deben poderse determinar de forma fiable.
@@ -1763,9 +1706,7 @@ correspondientes al importe y al riesgo cubiertos. Ello se conseguirá cuando, p
 cubra un pasivo financiero mediante una permuta en la que la corriente deudora tenga las 
 mismas características (moneda, tipo de interés de referencia, vencimiento de intereses, 
 etc.) que la partida cubierta.
-5.2 Valoración de la partida cubierta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2921 –
+5.2 Valoración de la partida cubierta. 
 5.2.1 Activos y pasivos reconocidos en balance.
 Cuando se cubra un activo o un pasivo de las variaciones en su valor razonable, las 
 variaciones de la partida cubierta atribuibles al riesgo cubierto se reconocerán 
@@ -1788,7 +1729,7 @@ activo o pasivo, designado como partida cubierta, que sean atribuibles al riesgo
 reconocerán como un activo o pasivo con i
 
 ## Ficha `sub_div_033` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7729a9e36dde · fuente: - · ingesta: - -->
+<!-- hash:375cc86ccf0b · fuente: - · ingesta: - -->
 
 r contable que 
 debiera tener la misma antes de que la entidad pase a tener esa calificación. En su caso, los 
@@ -1799,9 +1740,7 @@ similares, que, en su caso, se hubiesen adquirido.
 En caso de aportaciones no dinerarias, para la valoración inicial de la inversión se 
 aplicará lo establecido en el punto 4.d) de la norma de reconocimiento y valoración n.º 2, 
 «Inmovilizado material», para los activos adquiridos en permuta.
-7.2 Valoración posterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2911 –
+7.2 Valoración posterior. 
 Las inversiones en el patrimonio de entidades del grupo, multigrupo y asociadas, se 
 valorarán por su coste, menos, en su caso, el importe acumulado de las correcciones 
 valorativas por deterioro.
@@ -1855,9 +1794,7 @@ inversión cuando tengan poca importancia relativa.
 En el caso de los instrumentos de patrimonio, formará parte del valor inicial, el importe 
 de los derechos preferentes de suscripción y similares, que, en su caso, se hubiesen 
 adquirido.
-8.2 Valoración posterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2912 –
+8.2 Valoración posterior. 
 Los activos financieros disponibles para la venta se valorarán por su valor razonable, sin 
 deducir los costes de transacción en que se pudiera incurrir en su enajenación. Los cambios 
 que se produzcan en el valor razonable se registrarán directamente en el patrimonio neto, 
@@ -1889,7 +1826,7 @@ de su cotización, sin que se haya producido la recuperación de su valor, sin p
 pudiera ser necesario reconocer una pérdida po
 
 ## Ficha `sub_div_034` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:ff2a73e8bb48 · fuente: - · ingesta: - -->
+<!-- hash:ca6d5ed1148a · fuente: - · ingesta: - -->
 
 sustancial de las condiciones 
 actuales de un pasivo financiero, cuando el valor actual de los flujos de efectivo del pasivo 
@@ -1901,9 +1838,7 @@ Las modificaciones sustanciales de las condiciones actuales de un pasivo financi
 registrarán con el mismo criterio que el establecido en el apartado a) del punto 6.4 anterior 
 para el intercambio de instrumentos de deuda que tengan condiciones sustancialmente 
 diferentes. Para la valoración inicial del nuevo pasivo se utilizará como tipo de actualización 
-de los flujos a pagar el tipo de mercado de un pasivo semejante.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2918 –
+de los flujos a pagar el tipo de mercado de un pasivo semejante. 
 Las modificaciones no sustanciales de las condiciones actuales de un pasivo financiero 
 se registrarán con el mismo criterio que el establecido en el apartado b) del punto 6.4 
 anterior para el intercambio de instrumentos de deuda que no tengan condiciones 
@@ -1954,9 +1889,7 @@ La relación de cobertura debe designarse por la totalidad del tiempo durante el
 instrumento de cobertura permanece en circulación.
 Dos o más derivados, o proporciones de ellos, podrán designarse conjuntamente como 
 instrumentos de cobertura.
-Un instrumento se puede designar para cubrir más de un riesgo siempre que:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2919 –
+Un instrumento se puede designar para cubrir más de un riesgo siempre que: 
 – se puedan identificar claramente los diferentes riesgos cubiertos,
 – exista una designación específica del instrumento de cobertura para cada uno de los 
 diferentes riesgos cubiertos, y
@@ -1994,7 +1927,7 @@ la naturaleza del riesgo concreto que se está cubriendo.
 – En el caso de que el instrumento de cobertura no se vaya a valorar por
 
 ## Ficha `sub_div_035` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:a7093cc29f91 · fuente: - · ingesta: - -->
+<!-- hash:0a03c4a2dac4 · fuente: - · ingesta: - -->
 
 mputación al resultado del ejercicio.
 Cuando la entidad suscriba un compromiso en firme para adquirir un activo o asumir un 
@@ -2030,9 +1963,7 @@ en el patrimonio neto, se imputarán en el resultado del ejercicio a medida que 
 cubierta afecte al resultado.
 6. Interrupción de la contabilidad de coberturas.
 La contabilidad de coberturas se interrumpirá en cualquiera de las siguientes 
-circunstancias:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2922 –
+circunstancias: 
 a) El instrumento de cobertura expira o es vendido, resuelto o ejercido; o
 b) La cobertura deje de cumplir los requisitos señalados en el apartado 4 anterior; o
 c) La entidad revoque la designación.
@@ -2084,9 +2015,7 @@ indicados en la norma de reconocimiento y valoración n.º 2, «Inmovilizado mat
 1.3 Métodos de asignación de valor.
 Cuando se trate de bienes concretos que forman parte de un inventario de bienes 
 intercambiables entre sí, se adoptará con carácter general el método del precio medio o 
-coste medio ponderado. El método FIFO es aceptable y puede adoptarse, si la entidad lo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2923 –
+coste medio ponderado. El método FIFO es aceptable y puede adoptarse, si la entidad lo 
 considera más conveniente para su gestión. Se utilizará el mismo método para inventarios 
 de la misma naturaleza o uso.
 Cuando no se pueda asignar el valor por los métodos anteriores se podrá determinar 
@@ -2095,7 +2024,7 @@ Cuando se trate de bienes no intercambiables entre sí o bienes producidos y seg
 para un proyecto específico, el valor se asignará identificando
 
 ## Ficha `sub_div_036` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:95f0911982d1 · fuente: - · ingesta: - -->
+<!-- hash:dbe2b45374be · fuente: - · ingesta: - -->
 
 bios en resultados.
 En los activos financieros a interés variable, las variaciones entre los intereses explícitos 
@@ -2143,9 +2072,7 @@ criterios específicos en otra norma de reconocimiento y valoración.
 2. Clasificación de los pasivos financieros.
 A los solos efectos de su valoración, los pasivos financieros se clasificarán inicialmente 
 en las siguientes categorías:
-a) Pasivos financieros al coste amortizado, que incluyen:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2915 –
+a) Pasivos financieros al coste amortizado, que incluyen: 
 a.1) Débitos y partidas a pagar por operaciones derivadas de la actividad habitual.
 a.2) Deudas representadas en valores negociables emitidos con la intención de 
 mantenerlos hasta el vencimiento y aquellas que se espera recomprar antes del vencimiento 
@@ -2198,11 +2125,9 @@ Las partidas a pagar con vencimiento a largo plazo que no tengan un tipo de inte
 contractual y los préstamos recibidos a largo pla
 
 ## Ficha `sub_div_037` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:cb98e85307ad · fuente: - · ingesta: - -->
+<!-- hash:e6c05bfcc6e7 · fuente: - · ingesta: - -->
 
 LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2925 –
 a) Partidas monetarias.–Los elementos patrimoniales de carácter monetario 
 denominados en moneda extranjera se valorarán aplicando el tipo de cambio al contado 
 existente en esa fecha.
@@ -2254,9 +2179,7 @@ recuperables directamente de la Hacienda Pública.
 El IVA repercutido no formará parte del ingreso derivado de las operaciones gravadas 
 por dicho impuesto o del importe neto obtenido en la enajenación o disposición por otra vía 
 en el caso de baja en cuentas de activos no corrientes, y será objeto de registro en una 
-rúbrica específica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2926 –
+rúbrica específica. 
 Las reglas sobre el IVA repercutido serán aplicables, en su caso, al IGIC y a cualquier 
 otro impuesto indirecto soportado en la adquisición de activos o servicios que no sean 
 recuperables directamente de la Hacienda Pública.
@@ -2303,7 +2226,7 @@ c) Los gastos asociados con la transacción pueden ser medidos con fiabilidad.
 Los ingresos procedentes de una prestación de servicios deben reconocers
 
 ## Ficha `sub_div_038` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9ca217553060 · fuente: - · ingesta: - -->
+<!-- hash:ffe209eb65c6 · fuente: - · ingesta: - -->
 
 el precio o los costes 
 específicamente imputables a cada bien individualmente considerado.
@@ -2351,9 +2274,7 @@ con suficiente grado de fiabilidad, los ingresos derivados del mismo se reconoce
 resultado del ejercicio, en base al grado de avance o realización de la obra al final de cada 
 ejercicio.
 El precio de adquisición o coste de producción se calculará conforme a lo establecido en 
-la norma de reconocimiento y valoración 11.ª, "Existencias".NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2924 –
+la norma de reconocimiento y valoración 11.ª, "Existencias". 
 Se considera que se pueden estimar con suficiente fiabilidad los ingresos y los costes 
 asociados a un contrato o acuerdo cuando concurren las siguientes circunstancias:
 a) Se pueden medir razonablemente los recursos totales del contrato.
@@ -2406,7 +2327,7 @@ En cada fecha de presentación de las cuentas anuales se aplicarán las siguient
 para realizar la conversión de los saldos denominados en moneda extranjera a euros:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE
 
 ## Ficha `sub_div_039` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:60c316ead772 · fuente: - · ingesta: - -->
+<!-- hash:b3981031bd8e · fuente: - · ingesta: - -->
 
 tal obligación; y
 c) puede hacerse una estimación fiable del importe de la obligación.
@@ -2414,9 +2335,7 @@ A los efectos anteriores debe tenerse en cuenta lo siguiente:
 – Se reconocerán como provisiones solo aquellas obligaciones surgidas a raíz de 
 sucesos pasados, cuya existencia sea independiente de las acciones futuras de la entidad.
 – No se pueden reconocer provisiones para gastos en los que sea necesario incurrir para 
-funcionar en el futuro.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2929 –
+funcionar en el futuro. 
 – Un suceso que no haya dado lugar al nacimiento inmediato de una obligación, puede 
 hacerlo en una fecha posterior, por causa de los cambios legales o por actuaciones de la 
 entidad. A estos efectos, también se consideran cambios legales aquellos en los que la 
@@ -2467,9 +2386,7 @@ a.1) Los cambios en el pasivo incrementarán o disminuirán el coste del activo
 correspondiente.
 a.2) El importe deducido del coste del activo no excederá de su valor contable. Si una 
 disminución en el pasivo excede el importe del valor contable del activo, el exceso se 
-reconocerá inmediatamente en el resultado del ejercicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2930 –
+reconocerá inmediatamente en el resultado del ejercicio. 
 Como consecuencia del ajuste del activo, la base amortizable deberá ser modificada y 
 las cuotas de amortización se repartirán durante su vida útil restante.
 b) Si el activo se valora según el modelo de la revalorización:
@@ -2518,7 +2435,7 @@ La entidad no debe proceder al reconocimiento de ningún pasivo contingente en e
 balance. No obstante s
 
 ## Ficha `sub_div_040` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:d215f9a763fb · fuente: - · ingesta: - -->
+<!-- hash:9ec1b4eeda79 · fuente: - · ingesta: - -->
 
 n gasto, sino una participación en el patrimonio neto 
 de la entidad que recibe el bien por el valor razonable del usufructo cedido y la entidad 
@@ -2555,9 +2472,7 @@ de la actividad conjunta, y
 incurridos en la actividad conjunta, así como los gastos incurridos individualmente como 
 consecuencia de su participación en la actividad conjunta.
 En el reconocimiento y valoración de dichos activos, pasivos, ingresos y gastos se 
-aplicarán los criterios previstos en la norma de reconocimiento y valoración correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2935 –
+aplicarán los criterios previstos en la norma de reconocimiento y valoración correspondiente. 
 b) Transacciones entre un partícipe y la actividad conjunta.–Cuando el partícipe aporte o 
 venda activos a la actividad conjunta, el reconocimiento de cualquier porción de los 
 resultados económicos derivados de la transacción, reflejará el fondo económico de la 
@@ -2609,9 +2524,7 @@ acuerdo, quedan fuera del alcance de esta norma, salvo que se destinen a la pres
 servicios accesorios o complementarios recogidos en el acuerdo de concesión, en cuyo 
 caso, y exclusivamente para estos activos, se excepciona el cumplimiento del requisito 
 enumerado en la letra a) de la definición de acuerdo de concesión.
-2. Reconocimiento y valoración inicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2936 –
+2. Reconocimiento y valoración inicial. 
 La entidad concedente de un acuerdo de concesión registrará en su activo, según su 
 naturaleza, los activos de concesión, ya sean proporcionados por ella o por la entidad 
 concesionaria, así como cualquier mejora en un activo ya existente.
@@ -2621,7 +2534,7 @@ Por tanto, la entidad concedente mantendrá en su activo los activos de concesi�
 exis
 
 ## Ficha `sub_div_041` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:13b38080a733 · fuente: - · ingesta: - -->
+<!-- hash:7ec69000530f · fuente: - · ingesta: - -->
 
 tentes en su contabilidad con anterioridad al acuerdo y que, en virtud del contenido del 
 mismo se van a utilizar para la prestación del servicio público. Estos activos mantendrán su 
@@ -2668,9 +2581,7 @@ anteriores.
 3. Valoración posterior.
 En la valoración posterior de los activos de concesión se aplicará lo previsto al respecto 
 en las normas de reconocimiento y valoración 2.ª, "Inmovilizado material" y 5.ª, "Inmovilizado 
-intangible", según proceda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2937 –
+intangible", según proceda. 
 4. Acuerdos de concesión para la prestación de un servicio sin construcción o aportación 
 de activos de concesión por la entidad concesionaria.
 Cuando el acuerdo de concesión se refiera únicamente a la explotación por parte de la 
@@ -2720,7 +2631,7 @@ periodos fueron formuladas y la entidad debería haber empleado en la elaboraci�
 estados.
 
 ## Ficha `sub_div_042` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:a7bf4b864186 · fuente: - · ingesta: - -->
+<!-- hash:75468356d098 · fuente: - · ingesta: - -->
 
 directamente en el patrimonio neto, distinguiendo 
 los ingresos de los gastos.
@@ -2769,9 +2680,7 @@ bienes y derechos adscritos.
 Cuando alguno de los importes incluidos en las partidas 4, «Otras aportaciones de la 
 entidad o entidades propietarias», y 6, «Otras devoluciones a la entidad o entidades 
 propietarias», tenga relevancia, se mostrará en una partida separada.
-8. Estado de flujos de efectivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2944 –
+8. Estado de flujos de efectivo. 
 El estado de flujos de efectivo informa sobre el origen y destino de los movimientos 
 habidos en las partidas monetarias de activo representativas de efectivo y otros activos 
 líquidos equivalentes, e indica la variación neta sufrida por las mismas en el ejercicio.
@@ -2818,7 +2727,7 @@ caja fija», figurará entre los pagos de esta categoría cuando no sea posible 
 en una de las tres categorías anteriore
 
 ## Ficha `sub_div_043` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:31571283f844 · fuente: - · ingesta: - -->
+<!-- hash:6b3eaab108f4 · fuente: - · ingesta: - -->
 
 obiliarias, todos ellos de carácter amortizable, así como aquellas recibidas para la 
 cancelación de un pasivo que suponga una financiación específica de un elemento 
@@ -2851,9 +2760,7 @@ partida 3.c), «Ventas netas y prestaciones de servicios. Imputación de ingreso
 construidos o adquiridos para otras entidades», que habrá de crearse al efecto. Cuando no 
 pueda, de acuerdo con la norma de reconocimiento y valoración n.º 12, «Activos construidos 
 o adquiridos para otras entidades», utilizarse el grado de realización para la valoración de los 
-ingresos derivados de estas inversiones, la variación de existencias de las mismas se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2942 –
+ingresos derivados de estas inversiones, la variación de existencias de las mismas se 
 incluirá en la partida 4, «Variación de existencias de productos terminados y en curso de 
 fabricación y deterioro de valor».
 5. La partida 7, «Excesos de provisiones», recoge estas operaciones, mientras que las 
@@ -2908,9 +2815,7 @@ todos los cambios habidos en el patrimonio neto distinguiendo entre:
 correcciones de errores.
 – Los ingresos y gastos reconocidos en el ejercicio.
 – Las operaciones con la entidad o entidades propietarias, en las que estos actúen como 
-tales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2943 –
+tales. 
 – Otras variaciones que se produzcan en el patrimonio neto.
 2. En la segunda parte, «Estado de ingresos y gastos reconocidos», se recogerán los 
 cambios en el patrimonio neto derivados de:
@@ -2918,7 +2823,7 @@ cambios en el patrimonio neto derivados de:
 – Los ingresos y gastos reconocidos
 
 ## Ficha `sub_div_044` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:be15ae120cfe · fuente: - · ingesta: - -->
+<!-- hash:07a67ecb9ae2 · fuente: - · ingesta: - -->
 
 4, «Bienes del patrimonio histórico», del epígrafe, A.II, «Inmovilizado 
 material» del activo, incluirá todos los bienes que participen de esta naturaleza con 
@@ -2930,9 +2835,7 @@ para su venta fuera del curso ordinario de las operaciones, se incluirán en el 
 otras cuentas a cobrar», del activo incluirá todos los deudores de carácter presupuestario 
 excepto aquellos relativos al capítulo de enajenación de inversiones reales, cuando no 
 constituyan actividad habitual de la entidad, o referidos a activos o pasivos financieros. 
-También incluirán los deudores de carácter no presupuestario que se deriven de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2940 –
+También incluirán los deudores de carácter no presupuestario que se deriven de 
 aplazamientos y fraccionamientos a corto plazo de deudores presupuestarios de esta 
 partida.
 6. Dentro de la partida 2, «Otras cuentas a cobrar», del epígrafe B.III, «Deudores y otras 
@@ -2988,9 +2891,7 @@ financiero, creará las partidas «Acreedores por arrendamiento financiero a lar
 respectivamente, del pasivo del balance.
 18. Cuando no se pueda reexpresar en la columna relativa al ejercicio anterior una 
 corrección de un error material o un cambio de criterio, en su caso se deberá informar en la 
-memoria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2941 –
+memoria. 
 19. Los créditos y deudas con entidades del grupo, multigrupo y asociadas figurarán en 
 partidas separadas de las que correspondan a los créditos y débitos con otras entidades.
 20. Cuando entre los activos de concesión se incluyan activos intangibles, se creará una 
@@ -3017,7 +2918,7 @@ b) Las subvenciones recibidas para financiar activos materiales, intangibles e i
 inm
 
 ## Ficha `sub_div_045` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7909e0413148 · fuente: - · ingesta: - -->
+<!-- hash:a55febe4f04b · fuente: - · ingesta: - -->
 
 tidad en el 
 ejercicio, facilitando la comprensión de las cuentas anuales objeto de presentación, con el fin 
@@ -3063,9 +2964,7 @@ imputación a resultados
 negociables   
 220 (2820) (2920) 1. Terrenos    170, 1772. Deudas con entidades de 
 crédito   
-221 (2821) (2921) 2. Construcciones    176 3. Derivados financieros    NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2947 –
+221 (2821) (2921) 2. Construcciones    176 3. Derivados financieros 
 N.º CTAS. ACTIVONOTAS
 EN
 MEMORIAEJ. N EJ. N-1 N.º CTAS. PATRIMONIO NETO Y PASIVONOTAS
@@ -3154,9 +3053,7 @@ N.° CTAS.  NOTAS EN MEMORIA EJ. N EJ. N-1
  1. Ingresos tributarios y cotizaciones sociales    
 720, 721, 722, 723, 724, 725, 726,727, 
 728, 73a) Impuestos    
-740, 742 b) Tasas    NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2948 –
+740, 742 b) Tasas 
 744 c) Otros ingresos tributarios    
 729 d) Cotizaciones sociales    
  2. Transferencias y subvenciones recibidas    
@@ -3186,7 +3083,7 @@ un elemento patrimonial
 (6931), (6932)
 
 ## Ficha `sub_div_046` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:4e0543d072fd · fuente: - · ingesta: - -->
+<!-- hash:a7c277d2e551 · fuente: - · ingesta: - -->
 
 s.
 V. Efecto de las variaciones de los tipos de cambio. Este apartado recoge, con el fin de 
@@ -3200,9 +3097,7 @@ siguiente:
 por el reintegro o devolución de aquellos, cuando estos se produjeran en el mismo ejercicio. 
 En caso contrario, si los cobros por reintegros de pagos previos, se producen en distinto 
 ejercicio, no se descontarán de los mismos, y se reflejarán como flujos de efectivo de las 
-actividades de gestión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2945 –
+actividades de gestión. 
 Los cobros del estado de flujos de efectivo se mostrarán, en todos los casos, netos de 
 los pagos realizados por la devolución de aquellos.
 2. Los cobros y pagos por cuenta de otras entidades, o de terceros podrán mostrarse 
@@ -3257,9 +3152,7 @@ el Resultado presupuestario. Además, para aquellas entidades cuya normativa
 presupuestaria así lo exija, se incluye el estado del Resultado de operaciones comerciales.
 La liquidación del Presupuesto de gastos y la liquidación del Presupuesto de ingresos se 
 presentarán al menos con el nivel de desagregación del Presupuesto aprobado y de sus 
-modificaciones posteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2946 –
+modificaciones posteriores. 
 En la liquidación del Presupuesto de ingresos, en la columna denominada «derechos 
 anulados» se incluirán los derechos anulados por anulación de liquidaciones, cobradas 
 previamente o no, así como, los anulados por aplazamiento o fraccionamiento; en la 
@@ -3283,11 +3176,8 @@ Deberá indicarse cualquier otra información no incluida en el modelo de la mem
 sea necesaria para permitir el conocimiento de la situación y actividad de la en
 
 ## Ficha `sub_div_047` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:b8a104579dfb · fuente: - · ingesta: - -->
+<!-- hash:77ad6c077380 · fuente: - · ingesta: - -->
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2951 –
 Partida 
 presupuestariaDescripciónCréditos presupuestarios Gastos 
 compro- 
@@ -3360,7 +3250,7 @@ de crédito
 (3=1+2)
 
 ## Ficha `sub_div_049` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:143ebbae4736 · fuente: - · ingesta: - -->
+<!-- hash:08d56390d4b5 · fuente: - · ingesta: - -->
 
 TOTAL           
 III. Resultado de operaciones comerciales
@@ -3398,9 +3288,7 @@ Contenido de la memoria
 4. Normas de reconocimiento y valoración.
 5. Inmovilizado material.
 6. Inversiones inmobiliarias.
-7. Inmovilizado intangible.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2952 –
+7. Inmovilizado intangible. 
 8. Arrendamientos financieros y otras operaciones de naturaleza similar.
 9. Activos financieros.
 10. Pasivos financieros.
@@ -3454,9 +3342,7 @@ señalando la naturaleza y valoración de los activos de concesión así como de
 contraprestación a realizar, en su caso, por los activos aportados por la entidad 
 concesionaria o por la prestación del servicio; periodo de concesión; fechas de revisión de 
 precios y bases sobre las que se negocian; otros derechos y obligaciones derivados de los 
-acuerdos, tales como subvenciones, anticipos reintegrables, préstamos participativos y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2953 –
+acuerdos, tales como subvenciones, anticipos reintegrables, préstamos participativos y 
 ayudas; modificaciones del acuerdo producidas durante el ejercicio; alternativas de 
 renovación y cese.
 A estos efectos, se entiende por clase una agrupación de acuerdos de concesión de 
@@ -3493,7 +3379,7 @@ costes de ampliación, modernización y mejoras, costes de gran reparación o in
 general, c
 
 ## Ficha `sub_div_050` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:b50d8a954dc8 · fuente: - · ingesta: - -->
+<!-- hash:4442c13dc816 · fuente: - · ingesta: - -->
 
 ostes de desmantelamiento del activo y restauración de su emplazamiento, y los 
 criterios sobre la determinación del coste de los trabajos efectuados por la entidad para su 
@@ -3513,9 +3399,7 @@ bien sea el del coste o el de revalorización.
 arrendamiento financiero y otras operaciones de naturaleza similar.
 5. Permutas; indicando el criterio seguido y la justificación de su aplicación, en particular, 
 las circunstancias que han llevado a considerar a una permuta como de activos no similares 
-desde un punto de vista funcional o vida útil.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2954 –
+desde un punto de vista funcional o vida útil. 
 6. Activos y pasivos financieros; indicando:
 a) Criterios empleados para la calificación y valoración de las diferentes categorías de 
 activos financieros y pasivos financieros, así como para el reconocimiento de cambios de 
@@ -3569,9 +3453,7 @@ sus cuentas anuales los saldos correspondientes a la actividad conjunta en que p
 dichos activos.
 16. Acuerdos de concesión: Se indicarán los criterios seguidos para la valoración de los 
 activos de concesión, así como para la valoración, en su caso, de las partidas acreedoras 
-derivadas de los mismos, ya sean pasivos financieros o cuentas de ajustes por la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2955 –
+derivadas de los mismos, ya sean pasivos financieros o cuentas de ajustes por la 
 periodificación de ingresos pendientes de devengar, así como los criterios de imputación de 
 éstos a resultados.
 5.  Inmovilizado material.
@@ -3603,7 +3485,7 @@ futuros, se informará de los cambios de estimación que afecten a valores resid
 costes est
 
 ## Ficha `sub_div_051` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:ae04fa948bff · fuente: - · ingesta: - -->
+<!-- hash:4e4de369a3cc · fuente: - · ingesta: - -->
 
 imados de desmantelamiento del activo y la restauración de su emplazamiento, 
 vidas útiles y métodos de amortización, así como grandes reparaciones o inspecciones 
@@ -3629,9 +3511,7 @@ h) Identificación de los entes a los que se haya entregado bienes en adscripci�
 el ejercicio.
 i) Identificación de los bienes recibidos en cesión durante el ejercicio.
 j) Identificación de los entes a los que se haya entregado bienes en cesión durante el 
-ejercicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2956 –
+ejercicio. 
 k) Arrendamientos financieros y otras operaciones de naturaleza similar de importe 
 significativo sobre bienes del inmovilizado material, sin perjuicio de la información requerida 
 en otras partes de la memoria.
@@ -3682,9 +3562,7 @@ deterioro.
 – Criterio empleado para determinar el valor razonable menos los costes de venta, en su 
 caso, y
 – Tipo o tipos de actualización utilizados en las estimaciones actuales y en las anteriores 
-para determinar el valor en uso, si fuera este el método empleado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2957 –
+para determinar el valor en uso, si fuera este el método empleado. 
 f) Importe agregado de los desembolsos por investigación y desarrollo que se han 
 reconocido como gastos durante el ejercicio, así como la justificación del cumplimiento de las 
 circunstancias que soportan la capitalización de gastos de investigación y desarrollo.
@@ -3796,15 +3674,13 @@ venta
 Total
 
 ## Ficha `sub_div_054` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:098db0e810e5 · fuente: - · ingesta: - -->
+<!-- hash:7b2048bd34a1 · fuente: - · ingesta: - -->
 
 SUBTOTAL OTRAS 
 ENTIDADES      
 TOTAL       
 5. Otra información:
-a) El importe de las deudas con garantía real.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2961 –
+a) El importe de las deudas con garantía real. 
 b) Deudas impagadas durante el ejercicio y situación del impago a la fecha de 
 formulación de las cuentas anuales.
 c) Otras situaciones distintas del impago que hayan otorgado al prestamista el derecho a 
@@ -3854,9 +3730,7 @@ importe y proyección temporal.
 o valoración de los activos construidos o adquiridos para otras entidades y resto de 
 existencias.
 13.  Moneda extranjera.
-Se informará sobre:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2962 –
+Se informará sobre: 
 1. Importe global, a nivel partida del balance, de los elementos de activo y pasivo 
 denominados en moneda extranjera.
 2. Importe de las diferencias de cambio reconocidas en el resultado del ejercicio, 
@@ -3905,16 +3779,14 @@ a) Una breve descripción de su naturaleza.
 b) Evolución previsible, así como los factores de los que depende.
 c) En el caso excepcional en que una provisión no se haya podido registrar en el balance 
 debido a que no puede ser valorada de forma fiable, adicionalmente, se explicarán los 
-motivos por los que no se puede hacer dicha valoración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2963 –
+motivos por los que no se puede hacer dicha valoración. 
 3. Para cada tipo de activo contingente se indicará:
 a) Una breve descripción de su naturaleza.
 b) Evolución previsible, así como los factores de los que depende.
 16.  Información sobre medio ambiente.
 
 ## Ficha `sub_div_055` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:8a4f5b5dd482 · fuente: - · ingesta: - -->
+<!-- hash:c256e642f31d · fuente: - · ingesta: - -->
 
 23.5 Remanente de tesorería.
 El remanente de tesorería constituye un recurso presupuestario obtenido, con carácter 
@@ -3950,9 +3822,7 @@ constituidos a corto plazo».
 comerciales que, en su caso, realice la entidad.
 4. En las obligaciones pendientes de pago, se distinguirá:
 – El importe total de las obligaciones pendientes de pago del presupuesto corriente.
-– El importe total de las obligaciones pendientes de pago de presupuestos cerrados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2973 –
+– El importe total de las obligaciones pendientes de pago de presupuestos cerrados. 
 – El importe total de las obligaciones pendientes de pago correspondientes a acreedores 
 que, de acuerdo con la normativa vigente, no son presupuestarios y tampoco lo serán en el 
 momento de su vencimiento. A estos efectos, la incorporación del saldo de las siguientes 
@@ -4007,9 +3877,7 @@ N.º de cuentas Componentes Ejercicio N Ejercicio N-1
 295, 298, 490, 495, 598 II. Exceso de financiación afectada    
  III. Saldos de dudoso cobro    
  IV. Remanente de teseroría no afectado= (I-II-III)    
-23.6 Derechos presupuestarios pendientes de cobro según su grado de exigibilidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2974 –
+23.6 Derechos presupuestarios pendientes de cobro según su grado de exigibilidad. 
 Información sobre la situación de los derechos pendientes de cobro indicando tanto para 
 los de presupuesto corriente como para los derivados de presupuestos cerrados:
 – Pendientes de notificar.
@@ -4019,7 +3887,7 @@ los de presupuesto corriente como para los derivados de presupuestos cerrados:
 –
 
 ## Ficha `sub_div_056` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9ed181b0031e · fuente: - · ingesta: - -->
+<!-- hash:e2f1ae4e7a5d · fuente: - · ingesta: - -->
 
 personal.
   6441. Acción Social.
@@ -4031,9 +3899,7 @@ personal.
   6500. A la entidad o entidades propietarias.
   6501. Al resto de entidades.
  651. Subvenciones.
-  6510. A la entidad o entidades propietarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2991 –
+  6510. A la entidad o entidades propietarias. 
   6511. Al resto de entidades.
 66. GASTOS FINANCIEROS.
  660. Gastos financieros por actualización de provisiones.
@@ -4098,9 +3964,7 @@ ORDINARIA Y GASTOS EXCEPCIONALES.
   6815. Amortización de instalaciones técnicas y otras instalaciones.
   6816. Amortización de mobiliario.
   6817. Amortización de equipos para procesos de información.
-  6818. Amortización de elementos de transporte.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2992 –
+  6818. Amortización de elementos de transporte. 
   6819. Amortización de otro inmovilizado material.
  682. Amortización de las inversiones inmobiliarias.
   6820. Amortización de inversiones en terrenos.
@@ -4148,7 +4012,7 @@ Ventas e ingresos por naturaleza
 70. VENTAS E INGRESOS POR ACTIVOS CONSTRUI
 
 ## Ficha `sub_div_057` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7d16fa4bbf71 · fuente: - · ingesta: - -->
+<!-- hash:99d1f85758d4 · fuente: - · ingesta: - -->
 
 .
   5430. Activos por derivados financieros a corto plazo designados instrumentos de cobertura.
@@ -4186,9 +4050,7 @@ PERIODIFICACIÓN.
  568. Ingresos financieros cobrados por anticipado.
 57. EFECTIVO Y ACTIVOS LÍQUIDOS EQUIVALENTES.
  570. Caja.
-  5700. Caja.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2989 –
+  5700. Caja. 
   5708. Caja. Pagos a justificar.
   5709. Caja. Anticipos de caja fija.
  571. Bancos e instituciones de crédito. Cuentas operativas.
@@ -4247,9 +4109,7 @@ Compras y gastos por naturaleza
 62. SERVICIOS EXTERIORES.
  620. Gastos en investigación y desarrollo.
  621. Arrendamientos y cánones.
-  6210. Terrenos y bienes naturales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2990 –
+  6210. Terrenos y bienes naturales. 
   6211. Construcciones.
   6212. Infraestructuras.
   6213. Bienes del patrimonio histórico.
@@ -4307,7 +4167,7 @@ Compras y gastos por naturaleza
   6440. Formación y perfeccionamiento del
 
 ## Ficha `sub_div_058` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:73eadeb83826 · fuente: - · ingesta: - -->
+<!-- hash:dd28fb871610 · fuente: - · ingesta: - -->
 
 3) Cobertura de los gastos corrientes: Pone de manifiesto la relación existente entre los 
 gastos de gestión ordinaria con los ingresos de la misma naturaleza.
@@ -4317,9 +4177,7 @@ Ingresos de gestión ordinaria
 a) Del presupuesto de gastos corriente:
 1) EJECUCIÓN DEL PRESUPUESTO DE GASTOS: Refleja la proporción de los créditos 
 aprobados en el ejercicio que han dado lugar a reconocimiento de obligaciones 
-presupuestarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2976 –
+presupuestarias. 
 Obligaciones reconocidas netas
 Créditos totales
 2) REALIZACIÓN DE PAGOS: Refleja la proporción de obligaciones reconocidas en 
@@ -4354,9 +4212,7 @@ Previsiones definitivas
 2) REALIZACIÓN DE COBROS: Recoge el porcentaje que suponen los cobros obtenidos 
 en el ejercicio sobre los derechos reconocidos netos.
 Recaudación neta
-Derechos reconocidos netosNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2977 –
+Derechos reconocidos netos 
 3) PLAZO DE REALIZACIÓN DE COBROS: Refleja el número de días que por término 
 medio tarda la entidad en cobrar sus ingresos, es decir, en recaudar sus derechos 
 reconocidos derivados de la ejecución del presupuesto.
@@ -4406,9 +4262,7 @@ COSTES CALCULADOS
 Amortizaciones   
 Previsión Social de Funcionarios 2   
 COSTES FINANCIEROS   
-COSTES DE TRANSFERENCIAS   NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2978 –
+COSTES DE TRANSFERENCIAS 
 ELEMENTOS IMPORTE %
 OTROS COSTES   
 TOTAL   
@@ -4459,9 +4313,7 @@ TOTAL
 Los indicadores de gestión son instrumentos de medición elegidos como variables 
 relevantes que pretenden informar sobre aspectos globales o concretos de la organización, 
 atendiendo, especialmente, a la evaluación de la eficacia, eficiencia y economía en la 
-prestación de, al menos, los servicios o actividades financiados con tasas o precios públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2979 –
+prestación de, al menos, los servicios o actividades financiados con tasas o precios públicos. 
 1) Indicadores de eficacia:
 a)
 Número de actuaciones realizadas
@@ -4470,7 +4322,7 @@ b) Plazo medio de espera para recibir un determinado servicio público7.
 c) Porcentaje de población cubierta por un determinado servicio púb
 
 ## Ficha `sub_div_059` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:e9e32f362cbf · fuente: - · ingesta: - -->
+<!-- hash:8f9282420d93 · fuente: - · ingesta: - -->
 
 derivados financieros a largo plazo.
  177. Intereses a largo plazo de deudas con entidades de crédito.
@@ -4487,9 +4339,7 @@ Activo no corriente
  201. Inversión en desarrollo.
  203. Propiedad industrial e intelectual.
  206. Aplicaciones informáticas.
- 207. Inversiones sobre activos utilizados en régimen de arrendamiento o cedidos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2982 –
+ 207. Inversiones sobre activos utilizados en régimen de arrendamiento o cedidos. 
  208. Anticipos para inmovilizaciones intangibles.
  209. Otro inmovilizado intangible.
 21.INMOVILIZACIONES MATERIALES.
@@ -4550,9 +4400,7 @@ multigrupo y asociadas.
   2520. Créditos a largo plazo por enajenación de inmovilizado.
   2521. Deudores a largo plazo por aplazamiento y fraccionamiento.
   2529. Otros créditos a largo plazo.
- 253. Activos por derivados financieros a largo plazo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2983 –
+ 253. Activos por derivados financieros a largo plazo. 
   2530. Activos por derivados financieros a largo plazo designados instrumentos de cobertura.
   2531. Activos por otros derivados financieros a largo plazo.
  254. Créditos a largo plazo al personal.
@@ -4607,7 +4455,7 @@ cedidos.
  292. Deterioro de valor de las inver
 
 ## Ficha `sub_div_060` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:c8efb35ba521 · fuente: - · ingesta: - -->
+<!-- hash:a59dc75e5614 · fuente: - · ingesta: - -->
 
 siones inmobiliarias.
   2920. Deterioro de valor de inversiones en terrenos.
@@ -4620,9 +4468,7 @@ multigrupo y asociadas.
 asociadas.
  294. Deterioro de valor de valores representativos de deuda a largo plazo de entidades del grupo, 
 multigrupo y asociadas.
-  2940. Deterioro de valor de valores mantenidos al vencimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2984 –
+  2940. Deterioro de valor de valores mantenidos al vencimiento. 
   2941. Deterioro de valor de valores disponibles para la venta.
  295. Deterioro de valor de créditos a largo plazo a entidades del grupo, multigrupo y asociadas.
  296. Deterioro de valor de participaciones en el patrimonio neto a largo plazo.
@@ -4673,9 +4519,7 @@ Existencias y otros activos en estado de venta
 37.ACTIVOS CONSTRUIDOS O ADQUIRIDOS PARA OTRAS ENTIDADES.
  370. Activos construidos o adquiridos para otras entidades.
 38.ACTIVOS EN ESTADO DE VENTA.
- 380. Activos en estado de venta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2985 –
+ 380. Activos en estado de venta. 
  385. Otros activos en estado de venta.
 39.DETERIORO DE VALOR DE EXISTENCIAS Y OTROS ACTIVOS EN ESTADO DE VENTA.
  390. Deterioro de valor de mercaderías.
@@ -4735,9 +4579,7 @@ Acreedores y deudores
  436. Deudores por operaciones comerciales. Presupuestos cerrados.
  437. Devolución de ingresos.
  438. Derechos cancelados de presupuesto corriente.
-  4380. Por cobros en especie.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 2986 –
+  4380. Por cobros en especie. 
   4381. Por insolvencias y otras causas.
  439. Derechos cancelados de presupuestos cerrados.
   4390. Por cobros en especie.
@@ -4767,7 +4609,7 @@ ENTES PÚBLICOS.
  453. Entes públicos, por ingresos pend
 
 ## Ficha `sub_div_061` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:492db6f0bec3 · fuente: - · ingesta: - -->
+<!-- hash:40cbbfde4d33 · fuente: - · ingesta: - -->
 
 creedores por obligaciones reconocidas. 
 Presupuestos de gastos cerrados», o a la cuenta 406, «Acreedores por operaciones 
@@ -4811,9 +4653,7 @@ directamente en el patrimonio neto, hasta que, de conformidad con lo previsto en
 de reconocimiento y valoración, se produzca, en su caso, su traspaso o imputación a la 
 cuenta del resultado económico patrimonial.
 130. Subvenciones para la financiación del inmovilizado no financiero y de activos 
-en estado de venta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3000 –
+en estado de venta. 
 Las recibidas, para el establecimiento o estructura fija de la entidad (activos no 
 corrientes) cuando no sean reintegrables, de acuerdo con los criterios establecidos en la 
 norma de reconocimiento y valoración n.º 18, «Transferencias y subvenciones».
@@ -4864,9 +4704,7 @@ operaciones financieras».
 b.2) En el caso de subvenciones para la financiación de activos financieros, cuando se 
 produzca su enajenación o baja en inventario, con abono a la cuenta 842, «Imputación de 
 subvenciones para la financiación de operaciones financieras».
-133. Ajustes por valoración en activos financieros disponibles para la venta.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3001 –
+133. Ajustes por valoración en activos financieros disponibles para la venta. 
 Ajustes producidos por la valoración a valor razonable de los activos financieros 
 clasificados en la categoría de disponibles para la venta, de acuerdo con la norma de 
 reconocimiento y valoración n.º 8, «Activos financieros».
@@ -4879,7 +4717,7 @@ activos financieros disponibles para la venta, con cargo a la cuenta 900, «Bene
 activos financieros disponibles
 
 ## Ficha `sub_div_062` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:224cf530d9d1 · fuente: - · ingesta: - -->
+<!-- hash:6f929411f49e · fuente: - · ingesta: - -->
 
 para venta».
 a.2) Al cierre del ejercicio, por el traspaso o imputación de pérdidas de activos 
@@ -4924,9 +4762,7 @@ la norma de reconocimiento y valoración n.º 2, «Inmovilizado material» se in
 cuenta los ajustes producidos por la valoración a valor razonable de los activos no corrientes 
 a los que se les aplique dicho modelo.
 Figurará en el patrimonio neto del balance, en el epígrafe III, «Ajustes por cambio de 
-valor».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3002 –
+valor». 
 Con carácter general, el movimiento de la cuenta es el siguiente:
 a) Se abonará al cierre del ejercicio, por las variaciones positivas en el valor razonable 
 de los activos no corrientes, con cargo a la cuenta 920, «Ajustes positivos en la valoración 
@@ -4978,15 +4814,13 @@ La parte de las provisiones cuya cancelación se prevea en el corto plazo deber�
 en el pasivo corriente del balance, en el epígrafe I, «Provisiones a corto plazo»; a estos 
 efectos se traspasará el importe que representen las provisiones con vencimiento a corto 
 plazo a las cuentas correspondientes del subgrupo 58, «Provisiones a corto plazo».
-142. Provisión a largo plazo para responsabilidades.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3003 –
+142. Provisión a largo plazo para responsabilidades. 
 Pasivos surgidos por obligaciones de cuantía indeterminada para hacer frente a 
 responsabilidades procedentes de litigios en curso, indemnizaciones u obligaciones 
 derivadas de avales y otr
 
 ## Ficha `sub_div_063` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:f2353ecc4878 · fuente: - · ingesta: - -->
+<!-- hash:8ef7c0ff5a2f · fuente: - · ingesta: - -->
 
 as garantías similares a cargo de la entidad.
 Su movimiento es el siguiente:
@@ -5035,9 +4869,7 @@ b.2) Por el exceso de provisión, con abono a la subcuenta 7958, «Exceso de pro
 para transferencias y subvenciones».
 149. Otras provisiones a largo plazo.
 Otras obligaciones de pago de tipo legal, contractual o implícitas de la entidad, con 
-cuantía o vencimiento incierto, no recogidas en las demás cuentas de este subgrupo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3004 –
+cuantía o vencimiento incierto, no recogidas en las demás cuentas de este subgrupo. 
 Se incluyen en esta cuenta aquellas provisiones para prevenir o reparar daños sobre el 
 medio ambiente, salvo las que tengan su origen en el desmantelamiento, retiro o 
 rehabilitación del inmovilizado, que se contabilizarán según lo establecido en la cuenta 143, 
@@ -5088,9 +4920,7 @@ financieros al coste amortizado», según su signo.
 b.3) Cuando la deuda sea asumida por otra entidad, con abono a la cuenta 752, 
 «Subvenciones para la cancelación de deudas genéricas».
 c) Se cargará o abonará con abono o cargo a las cuentas 768, «Diferencias positivas de 
-cambio», ó 668, «Diferencias negativas de cambio», respectivamente, como consecuencia NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3005 –
+cambio», ó 668, «Diferencias negativas de cambio», respectivamente, como consecuencia 
 del ajuste del valor de la deuda al tipo de cambio vigente en la fecha de cierre del ejercicio o 
 de la cancelación.
 155. Deudas representadas en otros valores negociables a largo plazo.
@@ -5099,7 +4929,7 @@ superior a un año, representados en valores negociables, distintos de los anter
 El contenido y
 
 ## Ficha `sub_div_064` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:81e5001c554a · fuente: - · ingesta: - -->
+<!-- hash:150a96c7d270 · fuente: - · ingesta: - -->
 
 movimiento de esta cuenta es análogo al señalado para la cuenta 150, 
 «Obligaciones y bonos a largo plazo».
@@ -5147,9 +4977,7 @@ estos efectos se traspasará el importe que representen las deudas a largo plazo
 vencimiento a corto plazo a las cuentas correspondientes del subgrupo 51, «Deudas a corto 
 plazo con entidades del grupo, multigrupo y asociadas».
 160. Deudas a largo plazo con entidades de crédito del grupo, multigrupo y 
-asociadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3006 –
+asociadas. 
 Las contraídas con entidades de crédito del grupo, multigrupo y asociadas por préstamos 
 recibidos y otros débitos, con vencimiento superior a un año.
 Su movimiento es análogo al de la cuenta 170, «Deudas a largo plazo con entidades de 
@@ -5199,9 +5027,7 @@ asociadas.
 asociadas.
 Efectivo recibido de entidades del grupo, multigrupo y asociadas como garantía del 
 cumplimiento de una obligación, a plazo superior a un año.
-Su movimiento es análogo al de la cuenta 180, «Fianzas recibidas a largo plazo».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3007 –
+Su movimiento es análogo al de la cuenta 180, «Fianzas recibidas a largo plazo». 
 168. Depósitos recibidos a largo plazo de entidades del grupo, multigrupo y 
 asociadas.
 Efectivo recibido en concepto de depósito irregular de entidades del grupo, multigrupo y 
@@ -5220,7 +5046,7 @@ cobertura.
 177. Intereses a largo plazo
 
 ## Ficha `sub_div_065` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:05a129fe06b1 · fuente: - · ingesta: - -->
+<!-- hash:3c7ee8b4d994 · fuente: - · ingesta: - -->
 
 de deudas con entidades de crédito.
 178. Intereses a largo plazo de otras deudas.
@@ -5257,9 +5083,7 @@ cargará la subcuenta 6655, «Pérdidas en pasivos financieros al coste amortiza
 abonará la subcuenta 7655, «Beneficios en pasivos financieros al coste amortizado», por los 
 posibles resultados negativos o positivos, respectivamente, derivados de dicha operación.
 b.3) Cuando la deuda sea asumida por otra entidad, con abono a la cuenta 752, 
-«Subvenciones para la cancelación de deudas genéricas».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3008 –
+«Subvenciones para la cancelación de deudas genéricas». 
 c) Se cargará o abonará con abono o cargo a las cuentas 768, «Diferencias positivas de 
 cambio», o 668, «Diferencias negativas de cambio», respectivamente, como consecuencia 
 del ajuste del valor de la deuda al tipo de cambio vigente en la fecha de cierre del ejercicio o 
@@ -5308,9 +5132,7 @@ los términos recogidos en la norma de reconocimiento y valoración n.º 6, «Ar
 otras operaciones de naturaleza similar».
 a) Se abonará:
 a.1) Por la recepción a conformidad del derecho de uso sobre los bienes suministrados, 
-con cargo a cuentas del grupo 2, «Activo no corriente».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3009 –
+con cargo a cuentas del grupo 2, «Activo no corriente». 
 a.2) Por la imputación de la parte devengada en el ejercicio de la diferencia entre el valor 
 de reembolso al vencimiento y el valor inicial de la deuda, con cargo a la subcuenta 6626, 
 «Intereses de otras deudas».
@@ -5334,7 +5156,7 @@ ingresos corriente».
 b) Se carg
 
 ## Ficha `sub_div_066` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7a83899129da · fuente: - · ingesta: - -->
+<!-- hash:c27648db6f5c · fuente: - · ingesta: - -->
 
 ará por las cantidades satisfechas en el momento de la liquidación, con abono, 
 generalmente, a la cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de 
@@ -5367,9 +5189,7 @@ las subcuentas 6646, «Pérdidas en otros derivados financieros», y 7646, «Ben
 otros derivados financieros», respectivamente.
 177. Intereses a largo plazo de deudas con entidades de crédito.
 Intereses a pagar, con vencimiento a largo plazo, de deudas con entidades de crédito.
-Su movimiento es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3010 –
+Su movimiento es el siguiente: 
 a) Se abonará, por el importe de los intereses devengados durante el ejercicio, con 
 vencimiento superior a un año, con cargo a la subcuenta 6625, «Intereses de deudas con 
 entidades de crédito».
@@ -5420,9 +5240,7 @@ imputarse al presupuesto.
 b) Se cargará, a la cancelación anticipada, con abono a la cuenta 400, «Acreedores por 
 obligaciones reconocidas. Presupuesto de gastos corriente», o a cuentas del subgrupo 57, 
 «Efectivo y activos líquidos equivalentes», según proceda.
-186. Ingresos anticipados a largo plazo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3011 –
+186. Ingresos anticipados a largo plazo. 
 Ingresos contabilizados cuyo devengo se producirá en ejercicios posteriores al de su 
 registro.
 Figurará en el pasivo no corriente del balance, en el epígrafe V, "Ajustes por 
@@ -5448,7 +5266,7 @@ un año.
 200. Inversión en investigación
 
 ## Ficha `sub_div_067` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7415bc78ddf3 · fuente: - · ingesta: - -->
+<!-- hash:a99d83dafc16 · fuente: - · ingesta: - -->
 
 cambio de uso, con cargo, a las cuentas correspondientes de los subgrupos 
 22, «Inversiones inmobiliarias», o 38, «Activos en estado de venta» y, en su caso, la cuenta 
@@ -5487,9 +5305,7 @@ ejercicio, abonándose esta cuenta con cargo a la cuenta 676, «Otras pérdidas 
 ordinaria».
 215. Instalaciones técnicas y otras instalaciones.
 Instalaciones técnicas: unidades complejas de uso especializado que comprenden: 
-edificaciones, maquinaria, material, piezas o elementos, incluidos los sistemas informáticos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3016 –
+edificaciones, maquinaria, material, piezas o elementos, incluidos los sistemas informáticos 
 que, aún siendo separables por naturaleza, están ligados de forma definitiva para su 
 funcionamiento y sometidos al mismo ritmo de amortización; se incluirán asimismo, los 
 repuestos o recambios válidos exclusivamente para este tipo de instalaciones.
@@ -5538,9 +5354,7 @@ c) Se abonarán:
 c.1) Por las enajenaciones, y en general por la baja del activo, con cargo, generalmente, 
 a la cuenta 430, «Deudores por derechos reconocidos. Presupuesto de ingresos corriente» 
 y, en su caso, a las cuentas 282, «Amortización acumulada de inversiones inmobiliarias», y 
-292, «Deterioro de valor de las inversiones inmobiliarias».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3017 –
+292, «Deterioro de valor de las inversiones inmobiliarias». 
 Al mismo tiempo se cargará la cuenta 672, «Pérdidas procedentes de las inversiones 
 inmobiliarias», o se abonará la cuenta 772, «Beneficios procedentes de las inversiones 
 inmobiliarias», por los posibles resultados negativos o positivos, respectivamente, derivados 
@@ -5561,7 +5375,7 @@ inversiones inmobiliarias».
 234. Maquinaria
 
 ## Ficha `sub_div_068` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:425e4ee65526 · fuente: - · ingesta: - -->
+<!-- hash:d16d24eca11e · fuente: - · ingesta: - -->
 
 .
 201. Inversión en desarrollo.
@@ -5589,9 +5403,7 @@ Es la indagación original y planificada que persigue descubrir nuevos conocimie
 superior compresión de los existentes en los terrenos científico o técnico. Contiene los 
 gastos de investigación activados por la entidad, de acuerdo con lo establecido en las 
 normas de reconocimiento y valoración de este texto.
-Su movimiento es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3012 –
+Su movimiento es el siguiente: 
 a) Se cargará, por el importe de los gastos que deben figurar en esta cuenta, con abono 
 a la cuenta 780, «Trabajos realizados para el inmovilizado intangible».
 b) Se abonará por la baja del activo, en su caso, con cargo a la cuenta 670, «Pérdidas 
@@ -5642,9 +5454,7 @@ Importe satisfecho por la propiedad o por el derecho al uso de programas inform�
 bien, el coste de producción de los elaborados por la propia entidad, cuando esté prevista su 
 utilización en varios ejercicios. También incluye los gastos de desarrollo de las páginas 
 «web» generadas internamente por la entidad, siempre que su utilización esté prevista 
-durante varios ejercicios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3013 –
+durante varios ejercicios. 
 Su movimiento es el siguiente:
 a) Se cargará con abono a:
 a.1) Generalmente, la cuenta 400, «Acreedores por obligaciones reconocidas. 
@@ -5667,7 +5477,7 @@ arrendamiento o cedidos en uso, cuando de conformidad con la norma de reconocimi
 valoración n.º 6, «Arrendamientos y otras o
 
 ## Ficha `sub_div_069` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:466c4b9e23e7 · fuente: - · ingesta: - -->
+<!-- hash:fc33ee130d47 · fuente: - · ingesta: - -->
 
 peraciones de naturaleza similar», no deba 
 calificarse como arrendamiento financiero, siempre que dichas inversiones no sean 
@@ -5701,9 +5511,7 @@ a) Se cargará, generalmente, por el precio de adquisición con abono a la cuent
 «Acreedores por obligaciones reconocidas. Presupuesto de gastos corriente»,
 b) Se abonará por las enajenaciones y en general por su baja del activo, con cargo a la 
 cuenta 430, «Deudores por derechos reconocidos. Presupuesto de ingresos corriente» y, en 
-su caso, a las subcuentas 2809, «Amortización acumulada de otro inmovilizado intangible», NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3014 –
+su caso, a las subcuentas 2809, «Amortización acumulada de otro inmovilizado intangible», 
 y 2909, «Deterioro de valor de otro inmovilizado intangible», así como en caso de pérdidas a 
 la cuenta 670, «Pérdidas procedentes del inmovilizado intangible».
 21.  INMOVILIZACIONES MATERIALES.
@@ -5757,9 +5565,7 @@ c) Se abonarán:
 c.1) Por las enajenaciones, y en general por la baja del activo, con cargo, generalmente 
 a la cuenta 430, «Deudores por derechos reconocidos. Presupuesto de ingresos corriente» 
 y, en su caso, a las cuentas 281, «Amortización acumulada del inmovilizado material», y 291, 
-«Deterioro de valor del inmovilizado material», a través de sus divisionarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3015 –
+«Deterioro de valor del inmovilizado material», a través de sus divisionarias. 
 Al mismo tiempo se cargará la cuenta 671, «Pérdidas procedentes del inmovilizado 
 material», o se abonará la cuenta 771, «Beneficios procedentes del inmovilizado material», 
 por los posibles resultados negativos o positivos, respectivamente, derivados de la 
@@ -5776,7 +5582,7 @@ económica con cargo a la cuenta 651, «Subvenciones».
 c.4) Por su
 
 ## Ficha `sub_div_070` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9508fa21122f · fuente: - · ingesta: - -->
+<!-- hash:ad6a444ea7a2 · fuente: - · ingesta: - -->
 
 ción.
 b.2) Por la reversión de los bienes aportados en adscripción a organismos públicos 
@@ -5818,9 +5624,7 @@ resultados negativos o positivos, respectivamente, derivados de la operación.
 b.2) Cuando una participación en una entidad del grupo, multigrupo y asociadas deje de 
 tener tal calificación, con cargo a la cuenta 250, «Inversiones financieras a largo plazo en 
 instrumentos de patrimonio», por su valor razonable. Al mismo tiempo, por la diferencia entre 
-el valor razonable y el valor contable, se cargará la cuenta 800, «Pérdidas en activos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3020 –
+el valor razonable y el valor contable, se cargará la cuenta 800, «Pérdidas en activos 
 financieros disponibles para la venta», o se abonará la cuenta 900, «Beneficios en activos 
 financieros disponibles para la venta», según su signo.
 b.3) Por el importe del deterioro hasta el límite de los aumentos valorativos registrados 
@@ -5870,9 +5674,7 @@ Su movimiento es análogo al de la cuenta 259, «Desembolsos pendientes sobre
 participaciones en el patrimonio neto a largo plazo».
 25.  OTRAS INVERSIONES FINANCIERAS A LARGO PLAZO.
 250. Inversiones financieras a largo plazo en instrumentos de patrimonio.
-251. Valores representativos de deuda a largo plazo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3021 –
+251. Valores representativos de deuda a largo plazo. 
 2510. Valores representativos de deuda a largo plazo mantenidos a vencimiento.
 2511. Valores representativos de deuda a largo plazo disponibles para la venta.
 252. Créditos a largo plazo.
@@ -5883,7 +5685,7 @@ participaciones en el patrimonio neto a largo plazo».
 2530. Activos por
 
 ## Ficha `sub_div_071` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:4075007cec5b · fuente: - · ingesta: - -->
+<!-- hash:aaa5a80dffc8 · fuente: - · ingesta: - -->
 
 derivados financieros a largo plazo designados instrumentos de 
 cobertura.
@@ -5928,9 +5730,7 @@ divisionaria de la cuenta 240, «Participaciones a largo plazo en entidades del 
 multigrupo y asociadas». Al mismo tiempo, por la diferencia entre el valor razonable y el 
 valor contable, se cargará la cuenta 800, «Pérdidas en activos financieros disponibles para la 
 venta», o se abonará la cuenta 900, «Beneficios en activos financieros disponibles para la 
-venta», según su signo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3022 –
+venta», según su signo. 
 a.5) En caso de deterioro, por las variaciones negativas del valor razonable imputadas 
 previamente al patrimonio neto, con abono a la cuenta 902, «Imputación de pérdidas en 
 activos financieros disponibles para la venta».
@@ -5982,14 +5782,12 @@ a.4) Por la reclasificación desde la categoría de disponible para la venta, co
 subcuenta 2511, «Valores representativos de deuda a largo plazo disponibles para la venta».
 b) Se abonará:
 b.1) Por la enajenación, amortización anticipada o baja del activo de los valores, con 
-cargo, generalmente, a la cuenta 430, «Deudores por derechos reconocidos. Presupuesto de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3023 –
+cargo, generalmente, a la cuenta 430, «Deudores por derechos reconocidos. Presupuesto de 
 ingresos corriente». Al mismo tiempo en caso de enajenación, se cargará la subcuenta 6650, 
 «Pérdidas en inversiones financieras al coste a
 
 ## Ficha `sub_div_072` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:34a0ef104cd1 · fuente: - · ingesta: - -->
+<!-- hash:c39c0d54d4da · fuente: - · ingesta: - -->
 
 mortizado», o se abonará la subcuenta 7650, 
 «Beneficios en inversiones financieras al coste amortizado», por los posibles resultados, 
@@ -6040,9 +5838,7 @@ Funcionará a través de sus divisionarias.
 El contenido y movimiento de las subcuentas que comprende es el siguiente:
 2520. Créditos a largo plazo por enajenación de inmovilizado.
 Créditos a terceros cuyo vencimiento sea superior a un año, con origen en operaciones 
-de enajenación de inmovilizado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3024 –
+de enajenación de inmovilizado. 
 a) Se cargará:
 a.1) Por el importe de dichos créditos, excluidos los intereses que en su caso se 
 hubieran acordado, con abono a las cuentas de inmovilizado correspondientes.
@@ -6095,11 +5891,9 @@ Funcionará a través de sus divisionarias.
 El contenido y movimiento de las subcuen
 
 ## Ficha `sub_div_073` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7f379735fb6c · fuente: - · ingesta: - -->
+<!-- hash:434e44ec625e · fuente: - · ingesta: - -->
 
-tas que comprende es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3025 –
+tas que comprende es el siguiente: 
 2530. Activos por derivados financieros a largo plazo designados instrumentos de 
 cobertura.
 Recoge la valoración favorable para la entidad de los derivados financieros designados 
@@ -6149,9 +5943,7 @@ a.1) La cuenta 761, «Ingresos de valores representativos de deuda», por los in
 devengados.
 a.2) La cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de gastos 
 corriente», a la suscripción o compra de los valores, por el importe de los intereses 
-devengados con vencimiento en ejercicios posteriores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3026 –
+devengados con vencimiento en ejercicios posteriores. 
 b) Se abonará en los casos de enajenación o amortización anticipada de valores y en 
 general de baja del activo, con cargo a la cuenta 430, «Deudores por derechos reconocidos. 
 Presupuesto de ingresos corriente».
@@ -6202,14 +5994,12 @@ deberá figurar en el activo corriente del balance en el epígrafe V, «Inversio
 corto plazo»; a estos efectos se traspasará el importe que representen las fianzas y 
 depósitos constituidos a largo plazo con vencimiento a corto a las cuentas correspondientes 
 del subgrupo 56, «Fianzas y depósitos recibidos y constituidos a corto plazo y ajustes por 
-periodificación».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3027 –
+periodificación». 
 260. Fianzas constituidas a largo plazo.
 Efectivo ent
 
 ## Ficha `sub_div_074` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:bcae904d6f9e · fuente: - · ingesta: - -->
+<!-- hash:2962e10c3c6c · fuente: - · ingesta: - -->
 
 isponibles para la venta.
 295. Deterioro de valor de créditos a largo plazo a entidades del grupo, multigrupo 
@@ -6247,9 +6037,7 @@ Por el importe del deterioro estimado que se deba imputar a resultados, con carg
 cuentas 690, «Pérdidas por deterioro del inmovilizado intangible», 691, «Pérdidas por 
 deterioro del inmovilizado material», o 692, «Pérdidas por deterioro de las inversiones 
 inmobiliarias».
-b) Se cargarán:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3030 –
+b) Se cargarán: 
 b.1) Cuando desaparezcan las causas que determinaron el reconocimiento de la 
 corrección valorativa por deterioro, con abono a la cuenta 790, «Reversión del deterioro del 
 inmovilizado intangible», 791, «Reversión del deterioro del inmovilizado material», o 792, 
@@ -6300,9 +6088,7 @@ Su movimiento es el siguiente:
 a) Se abonará por el importe del deterioro estimado, con cargo a la subcuenta 6970, 
 «Pérdidas por deterioro de créditos a entidades del grupo, multigrupo y asociadas».
 b) Se cargará, cuando desaparezcan las causas que determinaron el reconocimiento de 
-la corrección valorativa por deterioro, o cuando se den de baja los saldos de los créditos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3031 –
+la corrección valorativa por deterioro, o cuando se den de baja los saldos de los créditos 
 correspondientes con abono a la subcuenta 7970, «Reversión del deterioro de créditos a 
 entidades del grupo, multigrupo y asociadas»
 296. Deterioro de valor de participaciones en el patrimonio neto a largo plazo.
@@ -6318,7 +6104,7 @@ entidades».
 b) Se cargará con abono a la c
 
 ## Ficha `sub_div_075` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:4c7723e8f9bc · fuente: - · ingesta: - -->
+<!-- hash:34a124f31f1e · fuente: - · ingesta: - -->
 
 regado como garantía del cumplimiento de una obligación, a plazo superior a 
 un año.
@@ -6368,9 +6154,7 @@ arrendamiento o cedidos.
 2821. Amortización acumulada de inversiones en construcciones.
 Expresión contable de la distribución sistemática a lo largo de la vida útil, de la 
 depreciación de las inversiones en inmovilizado por su utilización en la actividad de la 
-entidad y de las inversiones inmobiliarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3028 –
+entidad y de las inversiones inmobiliarias. 
 Las cuentas de este subgrupo funcionarán a través de sus divisionarias y minorarán la 
 partida de activo no corriente del balance en la que figure el correspondiente elemento 
 patrimonial.
@@ -6420,9 +6204,7 @@ arrendamiento o cedidos.
 2915. Deterioro de valor de instalaciones técnicas y otras instalaciones.
 2916. Deterioro de valor de mobiliario.
 2917. Deterioro de valor de equipos para procesos de información.
-2918. Deterioro de valor de elementos de transporte.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3029 –
+2918. Deterioro de valor de elementos de transporte. 
 2919. Deterioro de valor de otro inmovilizado material.
 292. Deterioro de valor de las inversiones inmobiliarias.
 2920. Deterioro de valor de inversiones en terrenos.
@@ -6439,12 +6221,10 @@ entidades del grupo, multigrupo y asociadas.
 2941. Deterioro de valor de valores d
 
 ## Ficha `sub_div_076` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:e14863c55aea · fuente: - · ingesta: - -->
+<!-- hash:812255d07608 · fuente: - · ingesta: - -->
 
 motivo con abono a la cuenta que corresponda del subgrupo 38, «Activos en estado de 
-venta».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3036 –
+venta». 
 GRUPO 4
 Acreedores y deudores
 Cuentas a cobrar y a pagar derivadas de operaciones realizadas con terceros, que 
@@ -6495,9 +6275,7 @@ existencias, los gastos y las pérdidas.
 a.5) La cuenta 413, «Acreedores por operaciones devengadas», cuando se dicte el acto 
 administrativo de reconocimiento y liquidación de la obligación presupuestaria.
 a.6) La cuenta 447, «Deudores por provisiones de fondos a justificar», en el momento de 
-la tramitación de la propuesta de pago correspondiente a libramientos de fondos con el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3037 –
+la tramitación de la propuesta de pago correspondiente a libramientos de fondos con el 
 carácter de pagos a justificar, cuando el cajero pagador es un órgano ajeno a la entidad 
 contable.
 a.7) La subcuenta 5750, «Bancos e instituciones de crédito. Pagos a justificar», por los 
@@ -6552,13 +6330,11 @@ b) Se cargará con abono a:
 b.1) Cuentas del subgrupo 57, «Efectivo y activos líquidos eq
 
 ## Ficha `sub_div_077` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:1ed40107509a · fuente: - · ingesta: - -->
+<!-- hash:a0c0d56e125b · fuente: - · ingesta: - -->
 
 uivalentes», por el importe 
 de los pagos realizados en efectivo, o a la cuenta 557, «Formalización», por los pagos 
-virtuales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3038 –
+virtuales. 
 b.2) La cuenta 778, «Ingresos excepcionales», por el importe de las prescripciones que 
 se hayan producido.
 La suma de su haber indicará el total de obligaciones reconocidas con cargo a 
@@ -6610,9 +6386,7 @@ de diciembre del ejercicio precedente. Esta cuenta sólo se utilizará en aquell
 cuyo presupuesto de ingresos incluya el resultado de operaciones comerciales.
 Figurará en el pasivo corriente del balance, en el epígrafe IV, «Acreedores y otras 
 cuentas a pagar».
-Su movimiento es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3039 –
+Su movimiento es el siguiente: 
 a) Se abonará con cargo a la cuenta 120, «Resultados de ejercicios anteriores», por la 
 modificación del saldo inicial de las obligaciones reconocidas en ejercicios anteriores como 
 consecuencia de errores. En el caso que la operación tuviera poca importancia relativa se 
@@ -6668,7 +6442,7 @@ b) Se cargará con abono a cuentas del subgrupo 57, «Efectivo y activos líquid
 equiva
 
 ## Ficha `sub_div_078` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:c91a9c62e7cd · fuente: - · ingesta: - -->
+<!-- hash:ba5cb472b267 · fuente: - · ingesta: - -->
 
 a la cuenta 710, «Variación de existencias de productos en curso».
 34.  PRODUCTOS SEMITERMINADOS.
@@ -6690,9 +6464,7 @@ II, «Existencias», y su movimiento es análogo al del subgrupo 33, «Productos
 360. Subproductos A.
 361. Subproductos B.
 365. Residuos A.
-366. Residuos B.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3034 –
+366. Residuos B. 
 368. Materiales recuperados A.
 369. Materiales recuperados B.
 Subproductos: Los de carácter secundario o accesorio al proceso principal de 
@@ -6741,9 +6513,7 @@ a) Se cargará, en el momento del alta de los bienes con abono a la cuenta 438,
 «Derechos cancelados de presupuesto corriente», o 439, «Derechos cancelados de 
 presupuestos cerrados», cuando los bienes se reciben para la cancelación de derechos de 
 cobro presupuestarios o a la cuenta representativa del crédito no presupuestario, en su caso.
-b) Se abonará:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3035 –
+b) Se abonará: 
 b.1) En el momento en el que se produzca su enajenación o disposición por otra vía, con 
 cargo generalmente a la cuenta 430, «Deudores por derechos reconocidos. Presupuesto de 
 ingresos corriente».
@@ -6790,7 +6560,7 @@ activos en estado de venta».
 b.2) Cuando se enajene el activo en estado de venta o se dé de baja por cualquier otro
 
 ## Ficha `sub_div_079` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9eb1dded2604 · fuente: - · ingesta: - -->
+<!-- hash:45d2dc5184e0 · fuente: - · ingesta: - -->
 
 uenta 250, «Inversiones financieras a largo plazo en 
 instrumentos de patrimonio», cuando se enajenen o se den de baja las participaciones.
@@ -6829,9 +6599,7 @@ Existencias y otros activos en estado de venta
 Comprende los activos poseídos para ser vendidos en el curso normal de la explotación, 
 en proceso de producción o en forma de materiales o suministros para ser consumidos en el 
 proceso de producción o en la prestación de servicios; mercaderías, materias primas, otros 
-aprovisionamientos, productos en curso, productos semiterminados, productos terminados, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3032 –
+aprovisionamientos, productos en curso, productos semiterminados, productos terminados, 
 subproductos, residuos y materiales recuperados, así como los activos construidos o 
 adquiridos para otras entidades y los activos en estado de venta.
 Las denominaciones y códigos de las cuentas de este grupo son orientativas, por tanto, 
@@ -6878,9 +6646,7 @@ Materias energéticas susceptibles de almacenamiento.
 322. Repuestos.
 Piezas destinadas a ser montadas en instalaciones, equipos o máquinas en sustitución 
 de otras semejantes. Se incluyen las que tengan un ciclo de almacenamiento inferior a un 
-año.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3033 –
+año. 
 325. Materiales diversos.
 Otras materias de consumo que no han de incorporarse al producto fabricado. En esta 
 cuenta se contabilizará material de diversa índole relacionado con la actividad de la entidad, 
@@ -6910,11 +6676,9 @@ b) Se cargarán, por el importe del inventario de existencias al final del ejerc
 cierra, con abono
 
 ## Ficha `sub_div_080` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:0071ab0647e9 · fuente: - · ingesta: - -->
+<!-- hash:eee088f53b51 · fuente: - · ingesta: - -->
 
-lentes», por el pago realizado a los acreedores.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3040 –
+lentes», por el pago realizado a los acreedores. 
 Su saldo, acreedor, recogerá el importe del IVA soportado que tiene la condición de 
 deducible pendiente de pago a los acreedores.
 411. Acreedores por periodificación de gastos presupuestarios.
@@ -6963,9 +6727,7 @@ Su movimiento es el siguiente:
 a) Se abonará, al devengo de la operación o al menos al final de cada mes, con cargo a 
 la cuentas del grupo 6, «Compras y gastos por naturaleza», o a las cuentas de balance, 
 representativas de las operaciones devengadas.
-b) Se cargará con abono a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3041 –
+b) Se cargará con abono a: 
 b.1) La cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de gastos 
 corriente», cuando se dicte el acto administrativo de reconocimiento y liquidación de la 
 obligación presupuestaria.
@@ -7017,14 +6779,13 @@ a) Se abonará, en el momento que se dicte el acuerdo de devolución de ingresos
 cargo a cuentas de los grupos 1, «Financiación básica», 2, «Activo no corriente», 5, 
 «Cuentas financieras», 6, «Compras y gastos por naturaleza», o 7, «Ventas e ingresos por 
 naturaleza», según el origen de la devolución o, en su caso, a la cuenta 585, «Provisión a 
-corto plazo para devolución de ingresos».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+corto plazo para devolución de ingresos». 
 § 71  P
 
 ## Ficha `sub_div_081` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:2a7030282a0d · fuente: - · ingesta: - -->
+<!-- hash:4071b1dbe297 · fuente: - · ingesta: - -->
 
 lan General de Contabilidad Pública
-– 3042 –
 b) Se cargará con abono a cuentas del subgrupo 57, «Efectivo y activos líquidos 
 equivalentes», por los pagos realizados.
 La suma de su haber indicará el total de obligaciones reconocidas por devolución de 
@@ -7073,9 +6834,7 @@ Su saldo, acreedor, recogerá lo pendiente de satisfacer por este concepto.
 4300. Operaciones de gestión.
 4301. Otras cuentas a cobrar.
 4302. Inversiones financieras en entidades del grupo, multigrupo y asociadas.
-4303. Otras inversiones financieras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3043 –
+4303. Otras inversiones financieras. 
 431. Deudores por derechos reconocidos. Presupuestos de ingresos cerrados.
 4310. Operaciones de gestión.
 4311. Otras cuentas a cobrar.
@@ -7126,9 +6885,7 @@ plazo.
 a.3) Cuentas del grupo 5, «Cuentas financieras», por la formalización de operaciones de 
 endeudamiento, enajenación de inversiones financieras temporales, reintegro de créditos 
 concedidos, así como, en su caso, la constitución de fianzas y depósitos recibidos a corto 
-plazo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3044 –
+plazo. 
 a.4) Cuentas del grupo 7, «Ventas e ingresos por naturaleza», por la venta de 
 existencias, los ingresos y los beneficios.
 a.5) Cuentas del subgrupo 38, «Activos en estado de venta» por la venta de dichos 
@@ -7148,7 +6905,7 @@ sean imputables al presupuesto de ingresos.
 a.11) La cuenta 639, «Ajustes positivos en la imposic
 
 ## Ficha `sub_div_082` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:ee43ec9e66d4 · fuente: - · ingesta: - -->
+<!-- hash:70fd1861b712 · fuente: - · ingesta: - -->
 
 ión indirecta», por el importe de la 
 regularización anual.
@@ -7188,9 +6945,7 @@ financieras", que figurará en el epígrafe V, "Inversiones financieras a corto 
 Funcionará a través de sus divisionarias, atendiendo al origen o a la naturaleza de los 
 derechos, de acuerdo con lo establecido en las normas de elaboración de las cuentas 
 anuales.
-Su movimiento es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3045 –
+Su movimiento es el siguiente: 
 a) Se cargará con abono a la cuenta 120, «Resultados de ejercicios anteriores», o bien a 
 la cuenta de balance a la que el ingreso presupuestario se hubiera imputado, por la 
 modificación del saldo entrante de los derechos reconocidos en ejercicios anteriores como 
@@ -7241,9 +6996,7 @@ pendientes de cobro en la cuenta 431, «Deudores por derechos reconocidos. Presu
 de ingresos cerrados».
 Funcionará a través de sus divisionarias.
 Su movimiento es el siguiente:
-a) Se abonará con cargo a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3046 –
+a) Se abonará con cargo a: 
 a.1) La cuenta 120,«Resultados de ejercicios anteriores», o bien la cuenta de balance a 
 la que el ingreso presupuestario se hubiera imputado, por la anulación de derechos por 
 anulación de liquidaciones. En el caso que la operación tuviera poca importancia relativa, se 
@@ -7253,7 +7006,7 @@ subcuenta 2521, «Deudores a largo plazo por aplazamiento y fraccionamiento»,
 representativas de los créditos a corto y a largo plazo que surjan c
 
 ## Ficha `sub_div_083` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:1646d748f140 · fuente: - · ingesta: - -->
+<!-- hash:2421a08cb465 · fuente: - · ingesta: - -->
 
 omo consecuencia de la 
 anulación de derechos presupuestarios por aplazamiento y fraccionamiento.
@@ -7299,9 +7052,7 @@ comerciales. Presupuestos cerrados». Esta operación se realizará directamente
 necesidad de asiento.
 436. Deudores por operaciones comerciales. Presupuestos cerrados.
 Recoge en 1 de enero el saldo de derechos reconocidos por operaciones comerciales en 
-ejercicios anteriores pendientes de cobro en 31 de diciembre anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3047 –
+ejercicios anteriores pendientes de cobro en 31 de diciembre anterior. 
 Figurará en el activo corriente del balance, en el epígrafe III, «Deudores y otras cuentas 
 a cobrar».
 Su movimiento es el siguiente:
@@ -7351,9 +7102,7 @@ a.4) La cuenta de imputación que corresponda por la cancelación de derechos po
 causas.
 b) Se cargará con abono a la cuenta 430, «Deudores por derechos reconocidos. 
 Presupuesto de ingresos corriente», en fin de ejercicio por la regularización de los derechos 
-cancelados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3048 –
+cancelados. 
 Su saldo, acreedor, antes de la regularización, recogerá los derechos cancelados en 
 especie y por insolvencias y otras causas en el ejercicio, correspondientes a derechos 
 reconocidos en el mismo.
@@ -7369,7 +7118,7 @@ a.1) La cuenta de balance representativa del bien o derecho recibido, por la can
 de
 
 ## Ficha `sub_div_084` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:38d34a39381d · fuente: - · ingesta: - -->
+<!-- hash:13732e60f26c · fuente: - · ingesta: - -->
 
 o superior a un año.
 Funcionará a través de sus divisionarias.
@@ -7400,9 +7149,7 @@ efectivo de la emisión, y a la cuenta 400, «Acreedores por obligaciones recono
 Presupuesto de gastos corriente», por la diferencia entre el valor de reembolso y el efectivo 
 de la emisión.
 Simultáneamente, la diferencia que, en caso de amortización anticipada, pueda existir 
-entre el valor de reembolso y el valor contable se cargará a la subcuenta 6655, «Pérdidas en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3062 –
+entre el valor de reembolso y el valor contable se cargará a la subcuenta 6655, «Pérdidas en 
 pasivos financieros al coste amortizado», o se abonará a la subcuenta 7655, «Beneficios en 
 pasivos financieros al coste amortizado», según su signo.
 b.3) Cuando la deuda sea asumida por otra entidad, con abono a la cuenta 752, 
@@ -7454,9 +7201,7 @@ Funcionará a través de sus divisionarias.
 Su movimiento es el siguiente:
 a) Se abonará, por el importe de los intereses devengados durante el ejercicio con 
 vencimiento en el siguiente, con cargo a la cuenta 661, «Intereses de empréstitos y otras 
-emisiones análogas».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3063 –
+emisiones análogas». 
 b) Se cargará, al vencimiento de los intereses y en la cancelación anticipada, con abono, 
 generalmente, a la cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de 
 gastos corriente».
@@ -7479,7 +7224,7 @@ asociadas.
 grupo, multi
 
 ## Ficha `sub_div_085` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:c2f96f99f075 · fuente: - · ingesta: - -->
+<!-- hash:91e3ffdaec59 · fuente: - · ingesta: - -->
 
 grupo y asociadas.
 516. Deudas a corto plazo con entidades del grupo, multigrupo y asociadas 
@@ -7514,9 +7259,7 @@ y asociadas.
 asociadas.
 Deudas con entidades del grupo, multigrupo y asociadas, en calidad de suministradores 
 de bienes definidos en el grupo 2, «Activo no corriente», con vencimiento no superior a un 
-año.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3064 –
+año. 
 Su movimiento es análogo al de la cuenta 523, «Proveedores de inmovilizado a corto 
 plazo».
 512. Acreedores por arrendamiento financiero a corto plazo, entidades del grupo, 
@@ -7565,9 +7308,7 @@ Efectivo recibido en concepto de depósito irregular de entidades del grupo, mul
 asociadas, a plazo no superior a un año.
 Su movimiento es análogo al de la cuenta 561, «Depósitos recibidos a corto plazo».
 52.  DEUDAS A CORTO PLAZO POR PRÉSTAMOS RECIBIDOS Y OTROS CONCEPTOS.
-520. Deudas a corto plazo con entidades de crédito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3065 –
+520. Deudas a corto plazo con entidades de crédito. 
 521. Deudas a corto plazo.
 522. Deudas a corto plazo transformables en subvenciones.
 523. Proveedores de inmovilizado a corto plazo.
@@ -7599,7 +7340,7 @@ a) Se abonará:
 a.1) A la formalización de la deuda, por el importe recibido
 
 ## Ficha `sub_div_086` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:0c0bda50f445 · fuente: - · ingesta: - -->
+<!-- hash:11562034bc5b · fuente: - · ingesta: - -->
 
 cutido.
 IGIC devengado con motivo de la entrega de bienes o de la prestación de servicios y de 
@@ -7636,9 +7377,7 @@ b) Se cargará, al principio del ejercicio siguiente, con abono a cuentas del gr
 «Ventas e ingresos por naturaleza».
 49.  DETERIORO DE VALOR DE CRÉDITOS.
 490. Deterioro de valor de créditos.
-4900. Operaciones de gestión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3060 –
+4900. Operaciones de gestión. 
 4901. Otras cuentas a cobrar.
 4902. Inversiones financieras en entidades del grupo, multigrupo y asociadas.
 4903. Otras inversiones financieras.
@@ -7687,9 +7426,7 @@ Activos y pasivos financieros corrientes, excepto aquellos que deban figurar en 
 5000. Obligaciones y bonos al coste amortizado.
 5001. Obligaciones y bonos a valor razonable con cambios en resultados.
 505. Deudas representadas en otros valores negociables a corto plazo.
-5050. Otros valores negociables al coste amortizado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3061 –
+5050. Otros valores negociables al coste amortizado. 
 5051. Otros valores negociables a valor razonable con cambios en resultados.
 506. Intereses a corto plazo de empréstitos y otras emisiones análogas.
 5060. Intereses a corto plazo de obligaciones y bonos al coste amortizado.
@@ -7714,7 +7451,7 @@ Refleja las obligaciones y bonos en circulación cuyo vencimiento o cancelación
 producirse en un plazo n
 
 ## Ficha `sub_div_087` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:621368f3620a · fuente: - · ingesta: - -->
+<!-- hash:3554a2a884c7 · fuente: - · ingesta: - -->
 
 abonará cuando se dicte el acuerdo de reconocimiento del derecho con cargo a la 
 cuenta 430, «Deudores por derechos reconocidos. Presupuesto de ingresos corriente».
@@ -7739,9 +7476,7 @@ entidad contable.
 Figurará en el activo corriente del balance, en el epígrafe III, «Deudores y otras cuentas 
 a cobrar».
 Su movimiento es el siguiente:
-a) Se cargará con abono a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3051 –
+a) Se cargará con abono a: 
 a.1) La cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de gastos 
 corriente», en el momento de la tramitación del pago a justificar correspondiente a un cajero 
 pagador ajeno a la entidad.
@@ -7791,9 +7526,7 @@ recaudación (gestión) de recursos de otros entes que realice la entidad, sujet
 contabilidad.
 Si la entidad lo estima oportuno las cuentas de este subgrupo podrán funcionar a través 
 de divisionarias en función del procedimiento de exacción de los derechos.
-450. Deudores por derechos reconocidos de recursos de otros entes públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3052 –
+450. Deudores por derechos reconocidos de recursos de otros entes públicos. 
 Recoge los recursos liquidados de otros entes públicos, que deben ser recaudados por 
 la entidad.
 Figurará en el activo corriente del balance, en el epígrafe III, «Deudores y otras cuentas 
@@ -7829,7 +7562,7 @@ liquidaciones», por la anulación de derechos reconocidos por anulación de liq
 a.2) La cu
 
 ## Ficha `sub_div_088` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:453122a1b452 · fuente: - · ingesta: - -->
+<!-- hash:b8a9b44b8098 · fuente: - · ingesta: - -->
 
 , con cargo a cuentas del 
 subgrupo 57, «Efectivo y activos líquidos equivalentes», o a la cuenta 430, «Deudores por 
@@ -7853,9 +7586,7 @@ c) Se cargará o abonará con abono o cargo a las cuentas 768, «Diferencias pos
 cambio», o 668, «Diferencias negativas de cambio», respectivamente, como consecuencia 
 del ajuste del valor de la deuda al tipo de cambio vigente en la fecha de cierre del ejercicio o 
 de la cancelación.
-521. Deudas a corto plazo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3066 –
+521. Deudas a corto plazo. 
 Las contraídas con terceros por préstamos recibidos y otros débitos no incluidos en otras 
 cuentas de este subgrupo, con vencimiento no superior a un año.
 Su movimiento es análogo al señalado para la cuenta 520, «Deudas a corto plazo con 
@@ -7904,9 +7635,7 @@ Importe correspondiente a las operaciones con derivados financieros con valoraci
 desfavorable para la entidad, cuyo vencimiento o fecha en la que se esperan liquidar no sea 
 superior a un año.
 Funcionará a través de sus divisionarias.
-El contenido y movimiento de las subcuentas que comprende es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3067 –
+El contenido y movimiento de las subcuentas que comprende es el siguiente: 
 5260. Pasivos por derivados financieros a corto plazo designados instrumentos de 
 cobertura.
 Recoge la valoración desfavorable para la entidad de los derivados financieros 
@@ -7939,7 +7668,7 @@ a) Se abonará por el importe recibido, en su caso, en el momento de la contrata
 cargo, generalmente, a cuentas del subgru
 
 ## Ficha `sub_div_089` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:2cd65c9771a7 · fuente: - · ingesta: - -->
+<!-- hash:ba5013d28519 · fuente: - · ingesta: - -->
 
 rgo, a las cuentas 910, «Beneficios por 
 coberturas», y 810, «Pérdidas por coberturas», respectivamente, por la variación del valor 
@@ -7978,9 +7707,7 @@ financieras designadas instrumentos de cobertura».
 544. Créditos a corto plazo al personal.
 Créditos concedidos al personal de la entidad, cuyo vencimiento no sea superior a un 
 año.
-Su movimiento es análogo al señalado para la cuenta 542, «Créditos a corto plazo».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3076 –
+Su movimiento es análogo al señalado para la cuenta 542, «Créditos a corto plazo». 
 545. Dividendo a cobrar.
 Créditos por dividendos, sean definitivos o «a cuenta», cuya distribución ha sido 
 acordada por la sociedad a que corresponden.
@@ -8030,9 +7757,7 @@ a) Se cargará, a la formalización, con abono, generalmente, a la cuenta 400,
 b) Se abonará, a la recuperación o traspaso de los fondos, con cargo, generalmente, a la 
 cuenta 430, «Deudores por derechos reconocidos. Presupuesto de ingresos corriente».
 549. Desembolsos pendientes sobre participaciones en el patrimonio neto a corto 
-plazo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3077 –
+plazo. 
 Desembolsos pendientes, no exigidos, sobre participaciones en el patrimonio neto de 
 sociedades mercantiles, cuando se trate de inversiones financieras a corto plazo.
 Figurará en el activo corriente del balance, minorando la partida en la que se reflejen las 
@@ -8056,7 +7781,7 @@ no desembolsadas totalmente.
 558. Provisiones de fondos para pagos a justificar y antic
 
 ## Ficha `sub_div_090` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:522b27bd1c18 · fuente: - · ingesta: - -->
+<!-- hash:dd07032e3524 · fuente: - · ingesta: - -->
 
 po 57, «Efectivo y activos líquidos equivalentes», 
 o a la cuenta 430, «Deudores por derechos reconocidos. Presupuesto de ingresos 
@@ -8080,9 +7805,7 @@ gastos corriente».
 5267. Intereses a corto plazo de otras permutas financieras.
 Su movimiento es análogo al de la subcuenta 5266, utilizando como contrapartida la 
 subcuenta 6626, «Intereses de otras deudas».
-527. Intereses a corto plazo de deudas con entidades de crédito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3068 –
+527. Intereses a corto plazo de deudas con entidades de crédito. 
 Intereses a pagar, con vencimiento a corto plazo, de deudas con entidades de crédito.
 Su movimiento es el siguiente:
 a) Se abonará, por el importe de los intereses devengados durante el ejercicio, con 
@@ -8134,9 +7857,7 @@ Las cuentas de este subgrupo figurarán en el activo corriente del balance, en e
 IV, «Inversiones financieras a corto plazo en entidades del grupo, multigrupo y asociadas».
 La parte de las inversiones a largo plazo, con entidades del grupo, multigrupo y 
 asociadas, cuyo vencimiento o cancelación vaya a producirse en el corto plazo deberá 
-figurar en el activo corriente del balance, en el epígrafe IV, «Inversiones financieras a corto NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3069 –
+figurar en el activo corriente del balance, en el epígrafe IV, «Inversiones financieras a corto 
 plazo en entidades del grupo, multigrupo y asociadas»; a estos efectos se traspasará a este 
 subgrupo el importe que represente la inversión a largo plazo cuyo vencimiento o 
 cancelación vaya a producirse en el corto plazo de las cuentas correspondientes del 
@@ -8166,7 +7887,7 @@ entidades del grupo, multigrupo y asociadas», o se abonará la subcuenta 7660, 
 en participaciones en entidades del grupo, multigrupo y as
 
 ## Ficha `sub_div_091` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:2f7df7b1e0cf · fuente: - · ingesta: - -->
+<!-- hash:fd142c06d372 · fuente: - · ingesta: - -->
 
 plazo 
 no superior a un año.
@@ -8191,9 +7912,7 @@ b.1) Por las enajenaciones y en general por su baja del activo, con cargo a la c
 desembolsos pendientes, con cargo a la cuenta 549, «Desembolsos pendientes sobre 
 participaciones en el patrimonio neto a corto plazo».
 Además, en el caso de participaciones valoradas al coste, se cargará la subcuenta 6651, 
-«Pérdidas en inversiones en instrumentos de patrimonio valorados al coste», o se abonará la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3072 –
+«Pérdidas en inversiones en instrumentos de patrimonio valorados al coste», o se abonará la 
 subcuenta 7651, «Beneficios en inversiones en instrumentos de patrimonio valorados al 
 coste», por los posibles resultados, negativos o positivos, respectivamente, derivados de la 
 operación.
@@ -8244,9 +7963,7 @@ subcuenta 5411, «Valores representativos de deuda a corto plazo disponibles par
 a.5) Por la reclasificación desde la categoría de activos financieros a valor razonable con 
 cambios en resultados, con abono a la subcuenta 5412, «Valores representativos de deuda a 
 valor razonable con cambios en resultados».
-b) Se abonará:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3073 –
+b) Se abonará: 
 b.1) Por la amortización, enajenación o baja del activo de los valores, con cargo a la 
 cuenta 430, «Deudores por derechos reconocidos. Presupuesto de ingresos corriente». Al 
 mismo tiempo, en caso de enajenación, se cargará la subcuenta 6650, «Pérdidas en 
@@ -8272,7 +7989,7 @@ gastos corriente».
 a.3) Con abono a la cuenta 761, «Ingresos de valo
 
 ## Ficha `sub_div_092` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:e1899a167d70 · fuente: - · ingesta: - -->
+<!-- hash:2f71a393ad8f · fuente: - · ingesta: - -->
 
 ociadas», por los posibles 
 resultados, negativos o positivos, respectivamente, derivados de la operación.
@@ -8299,9 +8016,7 @@ contrapartida las cuentas relativas a entidades del grupo, multigrupo y asociada
 535. Intereses a corto plazo de inversiones financieras en entidades del grupo, 
 multigrupo y asociadas.
 Intereses a cobrar, con vencimiento no superior a un año, de valores representativos de 
-deuda y de créditos a entidades del grupo, multigrupo y asociadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3070 –
+deuda y de créditos a entidades del grupo, multigrupo y asociadas. 
 Su movimiento es análogo al de las cuentas 546, «Intereses a corto plazo de valores 
 representativos de deuda», y 547, «Intereses a corto plazo de créditos», utilizando en la 
 contrapartida las cuentas relativas a entidades del grupo, multigrupo y asociadas.
@@ -8349,9 +8064,7 @@ cobertura.
 5431. Activos por otros derivados financieros a corto plazo.
 5436. Intereses a corto plazo de permutas financieras designadas instrumentos de 
 cobertura.
-5437. Intereses a corto plazo de otras permutas financieras.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3071 –
+5437. Intereses a corto plazo de otras permutas financieras. 
 544. Créditos a corto plazo al personal.
 545. Dividendo a cobrar.
 546. Intereses a corto plazo de valores representativos de deuda.
@@ -8384,7 +8097,7 @@ Recoge las inversiones en instrumentos de patrimonio clasificadas en la categor�
 activos financieros disponibles para la venta que se esperen enajenar o extinguir en un
 
 ## Ficha `sub_div_093` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:156f3626cb89 · fuente: - · ingesta: - -->
+<!-- hash:f16d36a7396f · fuente: - · ingesta: - -->
 
 res representativos de deuda», por la 
 imputación de la diferencia devengada entre el valor de reembolso al vencimiento y el valor 
@@ -8415,9 +8128,7 @@ devengados.
 5412. Valores representativos de deuda a valor razonable con cambios en resultados.
 Recoge las inversiones en valores representativos de deuda clasificadas en la categoría 
 activos financieros a valor razonable con cambios en resultados.
-a) Se cargará:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3074 –
+a) Se cargará: 
 a.1) A la suscripción o compra, por la contraprestación entregada, excluidos los intereses 
 devengados y no vencidos, con abono, generalmente, a la cuenta 400, «Acreedores por 
 obligaciones reconocidas. Presupuesto de gastos corriente».
@@ -8467,9 +8178,7 @@ El contenido y movimiento de las subcuentas que comprende es el siguiente:
 5430. Activos por derivados financieros a corto plazo designados instrumentos de 
 cobertura.
 Recoge la valoración favorable para la entidad de los derivados financieros designados 
-instrumentos de cobertura.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3075 –
+instrumentos de cobertura. 
 a) Se cargará por las cantidades satisfechas, en su caso, en el momento de la 
 contratación, con abono, generalmente, a cuentas del subgrupo 57, «Efectivo y activos 
 líquidos equivalentes», o a la cuenta 400, «Acreedores por obligaciones reconocidas. 
@@ -8487,7 +8196,7 @@ deba imputarse a la cuenta del resultado económico-patrimonial del ejercicio.
 d) Se cargará o abonará, con abono o ca
 
 ## Ficha `sub_div_094` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:f16bb93eab84 · fuente: - · ingesta: - -->
+<!-- hash:eec680a9a1ae · fuente: - · ingesta: - -->
 
 pendientes de aprobación al final del ejercicio 
 anterior.
@@ -8523,9 +8232,7 @@ largo plazo».
 Efectivo recibido como garantía del cumplimiento de una obligación, a plazo no superior 
 a un año.
 Figurará en el pasivo corriente del balance en el epígrafe II, «Deudas a corto plazo».
-Su movimiento es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3082 –
+Su movimiento es el siguiente: 
 a) Se abonará, a la constitución, con cargo a la cuenta 430, «Deudores por derechos 
 reconocidos. Presupuesto de ingresos corriente», o a cuentas del subgrupo 57, «Efectivo y 
 activos líquidos equivalentes», si la operación no tuviera que imputarse al presupuesto.
@@ -8576,9 +8283,7 @@ activos líquidos equivalentes», según proceda.
 567. Gastos financieros pagados por anticipado.
 Gastos financieros pagados por la entidad que corresponden al ejercicio siguiente.
 Figurará en el activo corriente del balance en el epígrafe VI, «Ajustes por 
-periodificación».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3083 –
+periodificación». 
 Su movimiento es el siguiente:
 a) Se cargará, al cierre del ejercicio, con abono a las cuentas del subgrupo 66, «Gastos 
 financieros», que hayan registrado los gastos financieros a imputar al ejercicio posterior.
@@ -8608,7 +8313,7 @@ Bancos e instituciones de crédito. Cuentas restringidas de recaudación.
 577. Activos líquidos equi
 
 ## Ficha `sub_div_095` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:a06ba2a4420d · fuente: - · ingesta: - -->
+<!-- hash:41bcf8876776 · fuente: - · ingesta: - -->
 
 uentas operativas», o a la cuenta 400, «Acreedores por 
 obligaciones reconocidas. Presupuesto de gastos corriente», si la operación tuviera que 
@@ -8628,9 +8333,7 @@ inmovilizado no financiero.
 589. Otras provisiones a corto plazo.
 Recoge las provisiones incluidas en el subgrupo 14, «Provisiones a largo plazo», cuya 
 cancelación se prevea en el corto plazo, así como las provisiones que en el momento de su 
-reconocimiento se espera tener que cancelar en un plazo no superior a un año.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3088 –
+reconocimiento se espera tener que cancelar en un plazo no superior a un año. 
 Las cuentas de este subgrupo figurarán en el pasivo corriente del balance en el epígrafe 
 I, «Provisiones a corto plazo».
 El movimiento de las cuentas de este subgrupo es análogo al de las correspondientes 
@@ -8678,9 +8381,7 @@ Su movimiento es el siguiente:
 a) Se abonará por el importe del deterioro estimado que se deba imputar a resultados, 
 con cargo a la subcuenta 6961, «Pérdidas por deterioro de participaciones en sociedades del 
 grupo, multigrupo y asociadas».
-b) Se cargará, con abono a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3089 –
+b) Se cargará, con abono a: 
 b.1) La subcuenta 7961, «Reversión del deterioro de participaciones en sociedades del 
 grupo, multigrupo y asociadas», cuando desaparezcan las causas que determinaron el 
 reconocimiento de la corrección valorativa por deterioro.
@@ -8719,7 +8420,7 @@ Correcciones valorativas por deterioro del valor de las participaciones a corto 
 entidades que no son del grupo, multigrupo y asociadas.
 
 ## Ficha `sub_div_096` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9c48cf38a20f · fuente: - · ingesta: - -->
+<!-- hash:6318553825c6 · fuente: - · ingesta: - -->
 
 Su movimiento es el siguiente:
 a) Se abonará por el importe del deterioro estimado, con cargo a la subcuenta 6962, 
@@ -8735,9 +8436,7 @@ asociadas.
 Funcionará a través de sus divisionarias.
 Su movimiento es análogo al de la cuenta 594, «Deterioro de valor de valores 
 representativos de deuda a corto plazo de entidades del grupo, multigrupo y asociadas», 
-utilizando como contrapartida las subcuentas 6966, «Pérdidas por deterioro de valores NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3090 –
+utilizando como contrapartida las subcuentas 6966, «Pérdidas por deterioro de valores 
 representativos de deuda de otras entidades», y 7966, «Reversión del deterioro de valores 
 representativos de deuda de otras entidades».
 598. Deterioro de valor de créditos a corto plazo.
@@ -8786,9 +8485,7 @@ subgrupos 30, «Comerciales», 31, «Materias primas», y 32, «Otros aprovision
 destinados a la venta o a ser consumidos durante el ejercicio económico.
 También recogen las adquisiciones de bienes incluidos en el subgrupo 37, «Activos 
 construidos o adquiridos para otras entidades», cuando tales activos no se construyan 
-directamente por la entidad gestora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3091 –
+directamente por la entidad gestora. 
 Comprende también los trabajos que, formando parte del proceso de producción propia, 
 se encarguen a otras entidades.
 Su movimiento es el siguiente:
@@ -8841,7 +8538,7 @@ Cuentas destinadas a registrar, al cierre del ejercicio, las variaciones entre l
 existencias finales y las iniciales, correspondiente
 
 ## Ficha `sub_div_097` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:89d28983595a · fuente: - · ingesta: - -->
+<!-- hash:57a9cf5e0833 · fuente: - · ingesta: - -->
 
 rtado», a través de sus divisionarias, con abono a la 
 cuenta 410 «Acreedores por IVA soportado». Este asiento es de signo negativo. En segundo 
@@ -8867,9 +8564,7 @@ b) Se cargará, por su saldo, al cierre del ejercicio, con abono a la cuenta 129
 640. Sueldos y salarios.
 641. Indemnizaciones.
 642. Cotizaciones sociales a cargo del empleador.
-643. Aportaciones a sistemas complementarios de pensiones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3095 –
+643. Aportaciones a sistemas complementarios de pensiones. 
 644. Otros gastos sociales.
 6440. Formación y perfeccionamiento del personal.
 6441. Acción Social.
@@ -8915,9 +8610,7 @@ beneficiarios, se imputarán a la cuenta 650, «Transferencias».
 651. Subvenciones.
 6510. A la entidad o entidades propietarias.
 6511. Al resto de entidades.
-650. Transferencias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3096 –
+650. Transferencias. 
 Las que tienen por objeto una entrega dineraria o en especie sin contraprestación directa 
 por parte de los beneficiarios, destinándose a financiar operaciones o actividades no 
 singularizadas.
@@ -8968,12 +8661,10 @@ asociadas.
 6660. Pérdidas en participaciones
 
 ## Ficha `sub_div_098` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:0b549fc9e549 · fuente: - · ingesta: - -->
+<!-- hash:d1ac0b7e5d4b · fuente: - · ingesta: - -->
 
 s a los subgrupos 30, «Comerciales», 31, 
-«Materias primas», y 32, «Otros aprovisionamientos».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3092 –
+«Materias primas», y 32, «Otros aprovisionamientos». 
 Se cargarán por el importe de las existencias iniciales y se abonarán por el de las 
 existencias finales, con abono y cargo, respectivamente, a cuentas de los subgrupos 30, 
 «Comerciales», 31, «Materias primas», y 32, «Otros aprovisionamientos». El saldo que 
@@ -9024,9 +8715,7 @@ del ejercicio».
 6296. Traslados.
 6297. Comunicaciones telefónicas.
 6298. Otras comunicaciones.
-6299. Otros servicios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3093 –
+6299. Otros servicios. 
 Servicios de naturaleza diversa adquiridos por la entidad, no incluidos en el subgrupo 60, 
 «Compras» o que no formen parte del precio de adquisición del inmovilizado o de las 
 inversiones financieras.
@@ -9074,9 +8763,7 @@ pública; seguridad vial; medicina preventiva y alimentación; y, en general, la
 propiciar el conocimiento y colaboración de los servicios públicos, a través de los diversos 
 medios de comunicación social.
 628. Suministros.
-Electricidad y cualquier otro abastecimiento que no tuviere la cualidad de almacenable.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3094 –
+Electricidad y cualquier otro abastecimiento que no tuviere la cualidad de almacenable. 
 629. Comunicaciones y otros servicios.
 Gastos de teléfono, télex, telégrafo y correos u otro medio de comunicación, así como 
 aquellos gastos no comprendidos en las cuentas anteriores.
@@ -9106,11 +8793,9 @@ Simultáneamente, se realizarán dos asientos consecutivos. Primero se cargará 
 472, «Hacienda Pública, IVA sopo
 
 ## Ficha `sub_div_099` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:4ac9a8a9b640 · fuente: - · ingesta: - -->
+<!-- hash:b93db1356c9e · fuente: - · ingesta: - -->
 
-en entidades del grupo, multigrupo y asociadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3097 –
+en entidades del grupo, multigrupo y asociadas. 
 6661. Pérdidas en valores representativos de deuda de entidades del grupo, multigrupo y 
 asociadas al coste amortizado.
 6662. Pérdidas de créditos a entidades del grupo, multigrupo y asociadas.
@@ -9158,9 +8843,7 @@ Importe de los intereses devengados durante el ejercicio, correspondientes a deu
 entidades del grupo, multigrupo y asociadas, cualquiera que sea el plazo de vencimiento y el 
 modo en que estén instrumentados tales intereses.
 Funcionará a través de sus divisionarias.
-a) Se cargará:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3098 –
+a) Se cargará: 
 a.1) Al devengo de los intereses con abono a cuentas de los subgrupos 16, «Deudas a 
 largo plazo con entidades del grupo, multigrupo y asociadas», y 51, «Deudas a corto plazo 
 con entidades del grupo, multigrupo y asociadas».
@@ -9210,13 +8893,11 @@ cuenta del resultado económico patrimonial», por la transferencia a la cuenta 
 económico patrimonial del importe negativo que se haya reconocido directamente en el 
 patrimonio neto, cuando la entidad no espere que tenga lugar la transacción prevista 
 cubierta.
-6646. Pérdidas en otros derivados financieros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3099 –
+6646. Pérdidas en otros derivados financieros. 
 Se cargará
 
 ## Ficha `sub_div_100` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7bb59090eae4 · fuente: - · ingesta: - -->
+<!-- hash:7c2a3fd4797a · fuente: - · ingesta: - -->
 
 deterioro de propiedad industrial e intelectual.
 6906. Pérdidas por deterioro de aplicaciones informáticas.
@@ -9259,9 +8940,7 @@ grupo, multigrupo y asociadas.
 6971. Pérdidas por deterioro de créditos a otras entidades.
 690/691/692. Pérdidas por deterioro de…
 Corrección valorativa por deterioro de carácter reversible en el inmovilizado intangible, 
-en el material y en las inversiones inmobiliarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3102 –
+en el material y en las inversiones inmobiliarias. 
 Se cargará, por el importe del deterioro estimado, con abono a las cuentas 290, 
 «Deterioro de valor del inmovilizado intangible», 291, «Deterioro de valor del inmovilizado 
 material», y 292, «Deterioro de valor de las inversiones inmobiliarias», respectivamente.
@@ -9313,9 +8992,7 @@ por activos adquiridos o construidos para otras entidades», y 71, «Variación 
 son orientativas, por tanto, cada entidad podrá desarrollar tantas cuentas como su actividad 
 exija.
 En general, todas las cuentas del grupo 7, «Ventas e ingresos por naturaleza», se 
-cargan, al cierre del ejercicio, con abono a la cuenta 129, «Resultado del ejercicio»; por ello NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3103 –
+cargan, al cierre del ejercicio, con abono a la cuenta 129, «Resultado del ejercicio»; por ello 
 al exponer el juego de las sucesivas del grupo sólo se hará referencia a los motivos de 
 abono. En las excepciones se citarán los motivos de cargo y cuentas de contrapartida.
 Las anulaciones de derechos de cobro presupuestarios con origen en ingresos recogidos 
@@ -9327,7 +9004,7 @@ mediante un cargo a la cuenta que corresponda del grupo 7, «Ventas e ingresos p
 naturaleza», con abono a la cuenta 418, «Acreedores por dev
 
 ## Ficha `sub_div_101` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:9daa75c11174 · fuente: - · ingesta: - -->
+<!-- hash:1cb6b70e99cb · fuente: - · ingesta: - -->
 
 por la disminución en el valor razonable del derivado financiero con abono a 
 las subcuentas 1761, «Pasivos por otros derivados financieros a largo plazo», 2531, 
@@ -9379,9 +9056,7 @@ cuenta 400, «Acreedores por obligaciones reconocidas. Presupuesto de gastos cor
 GESTIÓN ORDINARIA Y GASTOS EXCEPCIONALES.
 670. Pérdidas procedentes del inmovilizado intangible.
 671. Pérdidas procedentes del inmovilizado material.
-672. Pérdidas procedentes de las inversiones inmobiliarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3100 –
+672. Pérdidas procedentes de las inversiones inmobiliarias. 
 674. Pérdidas procedentes de activos en estado de venta.
 676. Otras pérdidas de gestión ordinaria.
 678. Gastos excepcionales.
@@ -9431,9 +9106,7 @@ o cedidos.
 682. Amortización de las inversiones inmobiliarias.
 6820. Amortización de inversiones en terrenos.
 6821. Amortización de inversiones en construcciones.
-680/681/682. Amortización de…NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3101 –
+680/681/682. Amortización de… 
 Expresión de la depreciación sistemática anual efectiva sufrida por el inmovilizado 
 intangible y material por su utilización y por las inversiones inmobiliarias.
 Se cargarán, por la dotación del ejercicio, con abono a cuentas del subgrupo 28, 
@@ -9443,11 +9116,9 @@ Se cargarán, por la dotación del ejercicio, con abono a cuentas del subgrupo 2
 6903. Pérdidas por
 
 ## Ficha `sub_div_102` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:0772442ba9bd · fuente: - · ingesta: - -->
+<!-- hash:5c728725495f · fuente: - · ingesta: - -->
 
 CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3112 –
 Beneficios producidos por la baja, enajenación, o cancelación de instrumentos 
 financieros con entidades del grupo, multigrupo y asociadas, excepto las que deban 
 registrarse en la cuenta 764, «Beneficios en instrumentos financieros a valor razonable».
@@ -9498,9 +9169,7 @@ tengan poca importancia relativa y que, de acuerdo con la normativa aplicable, s
 imputar al presupuesto de ingresos de la entidad.
 Aquellos reintegros que tengan importancia relativa se registrarán en la correspondiente 
 cuenta de gastos por naturaleza, salvo los derivados de errores producidos en ejercicios 
-anteriores que se registrarán en la cuenta 120, «Resultados de ejercicios anteriores».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3113 –
+anteriores que se registrarán en la cuenta 120, «Resultados de ejercicios anteriores». 
 Su movimiento es el siguiente:
 Se abonará, al reconocimiento de los ingresos presupuestarios, con cargo a la cuenta 
 430, «Deudores por derechos reconocidos. Presupuesto de ingresos corriente».
@@ -9550,16 +9219,14 @@ cargarán a cuentas del grupo 6, «Compras y gastos por naturaleza», con abono 
 del subgrupo 40, «Acreedores presupuestarios».
 780. Trabajos realizados para el inmovilizado intangible.
 Contrapartida de gastos de investigación y desarrollo y otros realizados para la creación 
-de los bienes comprendidos en el subgrupo 20, «Inmovilizaciones intangibles».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3114 –
+de los bienes comprendidos en el subgrupo 20, «Inmovilizaciones intangibles». 
 Se abonará, por el importe anual de los gastos que sean objeto de inventario, con cargo 
 a cuentas del subgrupo 20, «Inmovilizaciones intangibles».
 781. Trabajos realizados para el inmovilizado material.
 Co
 
 ## Ficha `sub_div_103` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:7b7336dab487 · fuente: - · ingesta: - -->
+<!-- hash:c165e8e01c02 · fuente: - · ingesta: - -->
 
 es.
 756. Subvenciones para la financiación de operaciones financieras imputadas al 
@@ -9567,9 +9234,7 @@ ejercicio.
 7560. De la entidad o entidades propietarias.
 7561. Del resto de entidades.
 Importes que deben ser imputados al resultado del ejercicio por transferencias y 
-subvenciones recibidas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3108 –
+subvenciones recibidas. 
 Las cuentas de este subgrupo funcionarán a través de sus divisionarias.
 750. Transferencias.
 Fondos recibidos por la entidad, sin contraprestación directa por su parte, destinándose 
@@ -9618,9 +9283,7 @@ en estado de venta».
 Importe traspasado al resultado del ejercicio de las subvenciones recibidas para la 
 financiación de activos corrientes y gastos y de operaciones financieras.
 Se abonará, en el momento de la imputación a la cuenta del resultado económico 
-patrimonial de la subvención, con cargo a la cuenta 841, «Imputación de subvenciones para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3109 –
+patrimonial de la subvención, con cargo a la cuenta 841, «Imputación de subvenciones para 
 la financiación de activos corrientes y gastos», u 842, «Imputación de subvenciones para la 
 financiación de operaciones financieras», en función de su destino.
 755. Subvenciones para gastos financieros del ejercicio. 
@@ -9668,16 +9331,14 @@ Ingresos a favor de la entidad, devengados en el ejercicio, procedentes de
 participaciones en el patrimonio neto de entidades que no sean del grupo, multigrupo y 
 asociadas.
 Se abonará, por el importe de los dividendos a percibir, con cargo a la cuenta 430, 
-«Deudores por derechos reconocidos. Presupuesto de ingresos corriente» por los dividendos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3110 –
+«Deudores por derechos reconocidos. Presupuesto de ingresos corriente» por los dividendos 
 vencidos, y a la cuenta 545, «Dividendo a cobrar», por los dividendos no vencidos y con 
 vencimiento no superior a un año.
 761. Ingresos de valores representativos de deuda.
 Int
 
 ## Ficha `sub_div_104` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:d0e2597503ed · fuente: - · ingesta: - -->
+<!-- hash:9318a77ebfcd · fuente: - · ingesta: - -->
 
 96. Reversión del deterioro de participaciones y valores representativos de 
 deuda.
@@ -9713,9 +9374,7 @@ resultado económico patrimonial del ejercicio en que se generan.
 800. Pérdidas en activos financieros disponibles para la venta.
 802. Imputación de beneficios en activos financieros disponibles para la venta.
 Recoge, durante el ejercicio, las variaciones negativas en el valor razonable de los 
-activos financieros clasificados en la categoría «Activos financieros disponibles para la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3117 –
+activos financieros clasificados en la categoría «Activos financieros disponibles para la 
 venta», así como la imputación a la cuenta del resultado económico-patrimonial de las 
 variaciones positivas en el valor razonable de dichos activos reconocidas previamente en el 
 patrimonio neto.
@@ -9763,9 +9422,7 @@ b) Se abonará por su saldo, al cierre del ejercicio, con cargo a la cuenta 134,
 por valoración de instrumentos de cobertura».
 811. Imputación de beneficios por coberturas.
 Funcionará a través de sus divisionarias.
-El contenido y movimiento de las subcuentas que comprende es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3118 –
+El contenido y movimiento de las subcuentas que comprende es el siguiente: 
 8110. Imputación de beneficios por coberturas a la cuenta del resultado económico 
 patrimonial.
 Su movimiento es el siguiente:
@@ -9788,7 +9445,7 @@ por valoración de instrumentos de cobertura».
 disminución de su valor r
 
 ## Ficha `sub_div_105` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:13d6eae219af · fuente: - · ingesta: - -->
+<!-- hash:b6e82c4e3d63 · fuente: - · ingesta: - -->
 
 azonable.
 821. Ajustes negativos en la valoración del inmovilizado no financiero por 
@@ -9821,9 +9478,7 @@ contingentes»
 b) Se abonará, al cierre del ejercicio, con cargo a la cuenta 136, «Ajustes por valoración 
 del inmovilizado no financiero».
 821. Ajustes negativos en la valoración del inmovilizado no financiero por 
-amortizaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3119 –
+amortizaciones. 
 Cuenta que recoge, cuando la entidad siga el modelo de la revalorización, la parte del 
 gasto por amortización del ejercicio que exceda del gasto de amortización del ejercicio según 
 el modelo del coste.
@@ -9872,9 +9527,7 @@ gastos.
 840/841/842. Imputación de…...
 Cuentas que recogen la transferencia a la cuenta del resultado económico patrimonial de 
 las subvenciones recibidas que han sido imputadas previamente al patrimonio neto.
-Funcionará a través de sus divisionarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3120 –
+Funcionará a través de sus divisionarias. 
 Su movimiento es el siguiente:
 a) Se cargarán:
 a.1) En el momento de la imputación a la cuenta del resultado económico patrimonial de 
@@ -9907,7 +9560,7 @@ correspondientes normas de reconocimiento y valoración.
 Su movimient
 
 ## Ficha `sub_div_106` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:12ecf63146f1 · fuente: - · ingesta: - -->
+<!-- hash:e233c347bb1a · fuente: - · ingesta: - -->
 
 o es el siguiente:
 a) Se cargará, en el momento en que se produzca el deterioro de valor del activo 
@@ -9926,9 +9579,7 @@ económico patrimonial del ejercicio en el que se generan.
 902. Imputación de pérdidas en activos financieros disponibles para la venta.
 Recoge, durante el ejercicio, las variaciones positivas en el valor razonable de los activos 
 financieros clasificados en la categoría activos financieros disponibles para la venta, así 
-como la imputación a la cuenta del resultado económico-patrimonial, o a la cuenta del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3121 –
+como la imputación a la cuenta del resultado económico-patrimonial, o a la cuenta del 
 correspondiente activo, de las variaciones negativas en el valor razonable de dichos activos 
 reconocidas previamente en el patrimonio neto.
 900. Beneficios en activos financieros disponibles para la venta.
@@ -9977,9 +9628,7 @@ b) Se cargará por su saldo, al cierre del ejercicio, con abono a la cuenta 134,
 por valoración de instrumentos de cobertura».
 911. Imputación de pérdidas por coberturas.
 Funcionará a través de sus divisionarias.
-El contenido y movimiento de las subcuentas que comprende es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3122 –
+El contenido y movimiento de las subcuentas que comprende es el siguiente: 
 9110. Imputación de pérdidas por coberturas a la cuenta del resultado económico 
 patrimonial.
 a) Se abonará con cargo a la subcuenta correspondiente de la subcuenta 6645, 
@@ -10017,7 +9666,7 @@ correspondientes elementos patrimoniales.
 a.2) Por las disminuciones en la valoración de la provisión por desmantelamie
 
 ## Ficha `sub_div_107` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:032b5946edb1 · fuente: - · ingesta: - -->
+<!-- hash:0aab54520b02 · fuente: - · ingesta: - -->
 
 iente:
 a) Se abonará, por la retención, con cargo a la subcuenta 0030, «Créditos disponibles».
@@ -10056,9 +9705,7 @@ por el importe de las cantidades comprometidas, fase D de la ejecución del pres
 b) Se cargará con abono a:
 b.1) La cuenta 004, en el momento del cierre, por el importe de la suma total de las 
 obligaciones reconocidas.
-b.2) La cuenta 004, en el momento del cierre, por su saldo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3128 –
+b.2) La cuenta 004, en el momento del cierre, por su saldo. 
 La suma de su haber recogerá el importe total de gastos comprometidos durante el 
 ejercicio.
 Su saldo, acreedor, recogerá, antes del cierre, el importe de los compromisos de crédito.
@@ -10107,9 +9754,7 @@ modificaciones positivas que se produzcan. Por las modificaciones negativas el a
 de signo negativo.
 b) Se abonará, simultáneamente al asiento anterior, con cargo a la cuenta 008, 
 «Presupuesto de ingresos: previsiones definitivas», por el mismo importe.
-Esta cuenta aparecerá saldada en todo momento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3129 –
+Esta cuenta aparecerá saldada en todo momento. 
 008. Presupuesto de ingresos: previsiones definitivas.
 Importe total de las previsiones del presupuesto de ingresos inicialmente aprobado más 
 las modificaciones.
@@ -10144,7 +9789,7 @@ cancelados.
 031.
 
 ## Ficha `sub_div_108` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:6e0a5263b181 · fuente: - · ingesta: - -->
+<!-- hash:a6976b8028a1 · fuente: - · ingesta: - -->
 
 , a través de acto formal, se produzcan en las previsiones 
 de ingresos.
@@ -10193,9 +9838,7 @@ Funcionará a través de sus divisionarias.
 0030. Créditos disponibles.
 Recoge la totalidad de los créditos presupuestos aprobados en el ejercicio, tanto los 
 iniciales como sus modificaciones, así como la utilización de los mismos.
-Su movimiento es el siguiente:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3126 –
+Su movimiento es el siguiente: 
 a) Se abonará con cargo a:
 a.1) La cuenta 001, «Presupuesto de gastos: créditos iniciales», por los créditos que 
 figuran inicialmente en el presupuesto.
@@ -10247,9 +9890,7 @@ Su saldo, acreedor, recogerá, antes del cierre, el total de créditos retenidos
 de utilizar.
 0032. Créditos retenidos para transferencias.
 Recoge la retención de créditos producida como consecuencia de la expedición del 
-certificado de existencia de crédito en los expedientes de transferencias de crédito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3127 –
+certificado de existencia de crédito en los expedientes de transferencias de crédito. 
 Su movimiento es el siguiente:
 a) Se abonará con cargo a:
 a.1) La subcuenta 0030, «Créditos disponibles», por el importe de la retención efectuada. 
@@ -10264,7 +9905,7 @@ provocan la no disponibilidad de los mismos.
 Su movimiento es el sigu
 
 ## Ficha `sub_div_109` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:1f5fb3730677 · fuente: - · ingesta: - -->
+<!-- hash:5d774b80e423 · fuente: - · ingesta: - -->
 
 Créditos anticipados.
 Cuenta acreedora que comprende, especificados por conceptos, los anticipos de 
@@ -10281,9 +9922,7 @@ correspondieran a anticipos que se cancelan. Este asiento será de signo negativ
 Su saldo, acreedor, recogerá los anticipos concedidos pendientes de utilización.
 034. Gastos autorizados.
 Recoge las autorizaciones de gasto aprobadas con aplicación a anticipos de tesorería 
-concedidos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3130 –
+concedidos. 
 Su movimiento es el siguiente:
 a) Se abonará con cargo a:
 a.1) La cuenta 031, «Créditos anticipados», por las autorizaciones de gastos.
@@ -10315,12 +9954,10 @@ operaciones realizadas en cada fase desde la iniciación de las correspondientes
 anticipo) es necesario mantener a lo largo de la vigencia del mismo, la totalidad de las cifras 
 que integran las sumas del debe y del haber de las cuentas del subgrupo que le afectan. Por 
 ello el traslado al ejercicio siguiente no se hará por el saldo con que aparezcan en el balance 
-de situación, sino por las sumas del debe y haber del balance de sumas previo a aquel.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3131 –
+de situación, sino por las sumas del debe y haber del balance de sumas previo a aquel.
 
 ## Ficha `sub_div_110` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:4d4d18945d01 · fuente: - · ingesta: - -->
+<!-- hash:da64a9f0aaa9 · fuente: - · ingesta: - -->
 
 nto, 
 restauración o similar, cuando proceda de acuerdo con la norma de reconocimiento y 
@@ -10336,9 +9973,7 @@ y de activos en estado de venta.
 9410. De la entidad o entidades propietarias.
 9411. Del resto de entidades.
 942. Ingresos de subvenciones para la financiación de operaciones financieras.
-9420. De la entidad o entidades propietarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3123 –
+9420. De la entidad o entidades propietarias. 
 9421. Del resto de entidades.
 940/941/942 Ingresos de subvenciones para…
 Subvenciones recibidas en un ejercicio no imputadas al resultado económico patrimonial 
@@ -10387,9 +10022,7 @@ valoración n.º 8, «Activos financieros».
 multigrupo y asociadas.
 Su movimiento es el siguiente:
 a) Se abonará en el momento en que el importe recuperable sea superior al valor 
-contable de las inversiones, hasta el límite de los ajustes valorativos negativos previos, con NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3124 –
+contable de las inversiones, hasta el límite de los ajustes valorativos negativos previos, con 
 cargo a las cuentas 240, «Participaciones a largo plazo en entidades del grupo, multigrupo y 
 asociadas», o 530, «Participaciones a corto plazo en entidades del grupo, multigrupo y 
 asociadas».
@@ -10437,18 +10070,14 @@ La utilización de este grupo es facultativa por parte de la entidad.
 Destinada a recoger el importe de los presupuestos de ingresos y gastos aprobados para 
 cada ejercicio y de sus posteriores modificaciones.
 Su movimiento es el siguiente:
-a) Se abonará con cargo a:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 71  Plan General de Contabilidad Pública
-– 3125 –
+a) Se abonará con cargo a: 
 a.1) La cuenta 006, «Presupuesto de ingresos: previsiones iniciales», por el importe del 
 presupuesto de ingresos aprobado.
 a.2) La cuenta 007, «Presupuesto de ingresos: modificación de previsiones», por el 
 importe de las modificaciones que
 
 ## Ficha `sub_div_111` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:e3de06e5a321 · fuente: - · ingesta: - -->
-
-§ 76
+<!-- hash:77b598180ecd · fuente: - · ingesta: - -->
 
 Ley 38/2003, de 17 de noviembre, General de Subvenciones
 
@@ -10523,8 +10152,6 @@ el énfasis en las prioridades de gasto, así como el incremento del control y d
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 3187 –
 
 han reducido paulatinamente las necesidades de financiación del sector público y han
 
@@ -10638,18 +10265,14 @@ de ayudas públicas estatales y sus efectos en el mercado y la competencia.
 
 La mejora de la gestión y el seguimiento de las subvenciones, la corrección de las
 
-insuficiencias normativas y el control de las conductas fraudulentas que se pueden dar en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3188 –
+insuficiencias normativas y el control de las conductas fraudulentas que se pueden dar en 
 
 este ámbito son esenciales para conseguir asignaciones eficaces y eficientes desde esta
 
 modalidad de gasto y hacer compatible la creciente importancia de las políticas de
 
 ## Ficha `sub_div_112` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:406c9fa831a3 · fuente: - · ingesta: - -->
+<!-- hash:a55be7cbd6aa · fuente: - · ingesta: - -->
 
 subvenciones con la actual orientación de la política presupuestaria.
 
@@ -10759,11 +10382,7 @@ De acuerdo con lo señalado, constituye legislación básica la definición del 
 
 aplicación de la ley, las disposiciones comunes que definen los elementos subjetivos y
 
-objetivos de la relación jurídica subvencional, el régimen de coordinación de la actuación de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3189 –
+objetivos de la relación jurídica subvencional, el régimen de coordinación de la actuación de 
 
 las diferentes Administraciones públicas, determinadas normas de gestión y justificación de
 
@@ -10824,7 +10443,7 @@ existir entrega de fondos públicos.
 No obstante, cuando la Administración asuma la obligación de satisfacer a la entidad
 
 ## Ficha `sub_div_113` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:6b98203df6f8 · fuente: - · ingesta: - -->
+<!-- hash:e20051902b88 · fuente: - · ingesta: - -->
 
 la concreción de las mismas, y aquellas que corresponde imponer a conductas tipificadas
 
@@ -10836,11 +10455,7 @@ extinción de la responsabilidad derivada de las infracciones.
 
 También se determina en este capítulo la competencia para imponer sanciones,
 
-recayendo en los titulares de los ministerios concedentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3193 –
+recayendo en los titulares de los ministerios concedentes. 
 
 Por último, se especifican en este capítulo, respecto de las sanciones pecuniarias,
 
@@ -10869,7 +10484,7 @@ CAPÍTULO I
 Del ámbito de aplicación de la ley
 
 ## Ficha `sub_div_114` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:88bf14dd8e8d · fuente: - · ingesta: - -->
+<!-- hash:914ebcafc17a · fuente: - · ingesta: - -->
 
 prestamista todo o parte de los intereses, tendrá la consideración de subvención a los
 
@@ -10921,11 +10536,7 @@ Se ha ampliado la relación de obligaciones de los beneficiarios, incluyendo de 
 
 expresa las de índole contable y registral, con el objeto de garantizar la adecuada realización
 
-de las actuaciones de comprobación y control financiero.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3190 –
+de las actuaciones de comprobación y control financiero. 
 
 Cuando en la gestión y distribución de los fondos públicos participen entidades
 
@@ -11037,11 +10648,7 @@ competente para resolver.
 
 En el capítulo III se regula el procedimiento de concesión directa, aplicable únicamente
 
-en los supuestos previstos en la ley, y caracterizado por la no exigencia del cumplimiento de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3191 –
+en los supuestos previstos en la ley, y caracterizado por la no exigencia del cumplimiento de 
 
 los principios de publicidad y concurrencia. Cuando se trate de subvenciones en que se
 
@@ -11060,7 +10667,7 @@ entidad colaboradora de las subvenciones concedidas. Se prevé expresamente la p
 del beneficiario de concertar con terceros la ejecución parcial de la actividad subvencionada,
 
 ## Ficha `sub_div_115` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:81fb1928fe5e · fuente: - · ingesta: - -->
+<!-- hash:bcecd1f89084 · fuente: - · ingesta: - -->
 
 siempre que así se prevea en las bases reguladoras, con un límite establecido en la propia
 
@@ -11156,11 +10763,7 @@ Administración para exigir el reintegro, concluyendo con la enumeración de los
 
 reintegro y responsables: de la obligación de reintegrar responden no sólo los beneficiarios y
 
-entidades colaboradoras, sino también los administradores de las sociedades mercantiles, o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3192 –
+entidades colaboradoras, sino también los administradores de las sociedades mercantiles, o 
 
 aquellos que ostenten la representación legal de otras personas jurídicas, los socios y
 
@@ -11257,7 +10860,7 @@ exención de responsabilidad.
 En el capítulo II se establecen las clases de sanciones, los criterios de graduación para
 
 ## Ficha `sub_div_116` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:7063d10b0474 · fuente: - · ingesta: - -->
+<!-- hash:de06447e056b · fuente: - · ingesta: - -->
 
 Artículo 4.  Exclusiones del ámbito de aplicación de la ley.
 Quedan excluidos del ámbito de aplicación de esta ley:
@@ -11267,9 +10870,7 @@ Electoral General.
 c) Las subvenciones reguladas en la Ley Orgánica 3/1987, de 2 de julio, de Financiación 
 de los Partidos Políticos.
 d) Las subvenciones a los grupos parlamentarios de las Cámaras de las Cortes 
-Generales, en los términos previstos en los Reglamentos del Congreso de los Diputados y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3195 –
+Generales, en los términos previstos en los Reglamentos del Congreso de los Diputados y 
 del Senado, así como las subvenciones a los grupos parlamentarios de las Asambleas 
 autonómicas y a los grupos políticos de las corporaciones locales, según establezca su 
 propia normativa.
@@ -11323,9 +10924,7 @@ satisfacer el Estado a la Administración o entidad responsable por cualquier co
 presupuestario o no presupuestario, siempre que no se trate de recursos del sistema de 
 financiación, de acuerdo con lo previsto en la normativa aplicable.
 2. La derivación de responsabilidad a sujetos distintos de los previstos en el apartado 
-anterior se hará conforme a lo establecido en la letra b) del apartado anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3196 –
+anterior se hará conforme a lo establecido en la letra b) del apartado anterior. 
 CAPÍTULO II
 Disposiciones comunes a las subvenciones públicas
 
@@ -11350,63 +10949,30 @@ b) Eficacia en el cumplimiento de los objetivos fijados por la Administración o
 c) Eficiencia en la asignación y utilización de los recursos públicos.
 
 ## Ficha `sub_div_117` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:b0ddf1bc3fee · fuente: - · ingesta: - -->
+<!-- hash:fa7bfb37bb97 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 Esta ley tiene por objeto la regulación del régimen jurídico general de las subvenciones 
 otorgadas por las Administraciones públicas.
 
-Artículo 2.  Concepto de subvención.
-1. Se entiende por subvención, a los efectos de esta ley, toda disposición dineraria 
-realizada por cualesquiera de los sujetos contemplados en el artículo 3 de esta ley, a favor 
-de personas públicas o privadas, y que cumpla los siguientes requisitos:
+Artículo 2. Concepto de subvención.
+1. Se entiende por subvención, a los efectos de esta ley, toda disposición dineraria realizada por cualesquiera de los sujetos contemplados en el artículo 3 de esta ley, a favor de personas públicas o privadas, y que cumpla los siguientes requisitos:
 a) Que la entrega se realice sin contraprestación directa de los beneficiarios.
-b) Que la entrega esté sujeta al cumplimiento de un determinado objetivo, la ejecución 
-de un proyecto, la realización de una actividad, la adopción de un comportamiento singular, 
-ya realizados o por desarrollar, o la concurrencia de una situación, debiendo el beneficiario 
-cumplir las obligaciones materiales y formales que se hubieran establecido.
-c) Que el proyecto, la acción, conducta o situación financiada tenga por objeto el fomento 
-de una actividad de utilidad pública o interés social o de promoción de una finalidad pública.
-2. No están comprendidas en el ámbito de aplicación de esta ley las aportaciones 
-dinerarias entre diferentes Administraciones públicas, para financiar globalmente la actividad 
-de la Administración a la que vayan destinadas, y las que se realicen entre los distintos 
-agentes de una Administración cuyos presupuestos se integren en los Presupuestos 
-Generales de la Administración a la que pertenezcan, tanto si se destinan a financiar 
-globalmente su actividad como a la realización de actuaciones concretas a desarrollar en el 
-marco de las funciones que tenga atribuidas, siempre que no resulten de una convocatoria 
-pública.
-3. Tampoco estarán comprendidas en el ámbito de aplicación de esta ley las 
-aportaciones dinerarias que en concepto de cuotas, tanto ordinarias como extraordinarias, 
-realicen las entidades que integran la Administración local a favor de las asociaciones a que 
-se refiere la disposición adicional quinta de la Ley 7/1985, de 2 de abril, Reguladora de las 
-Bases del Régimen Local.
+b) Que la entrega esté sujeta al cumplimiento de un determinado objetivo, la ejecución de un proyecto, la realización de una actividad, la adopción de un comportamiento singular, ya realizados o por desarrollar, o la concurrencia de una situación, debiendo el beneficiario cumplir las obligaciones materiales y formales que se hubieran establecido.
+c) Que el proyecto, la acción, conducta o situación financiada tenga por objeto el fomento de una actividad de utilidad pública o interés social o de promoción de una finalidad pública.
+2. No están comprendidas en el ámbito de aplicación de esta ley las aportaciones dinerarias entre diferentes Administraciones públicas, para financiar globalmente la actividad de la Administración a la que vayan destinadas, y las que se realicen entre los distintos agentes de una Administración cuyos presupuestos se integren en los Presupuestos Generales de la Administración a la que pertenezcan, tanto si se destinan a financiar globalmente su actividad como a la realización de actuaciones concretas a desarrollar en el marco de las funciones que tenga atribuidas, siempre que no resulten de una convocatoria pública.
+3. Tampoco estarán comprendidas en el ámbito de aplicación de esta ley las aportaciones dinerarias que en concepto de cuotas, tanto ordinarias como extraordinarias, realicen las entidades que integran la Administración local a favor de las asociaciones a que se refiere la disposición adicional quinta de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local.
 4. No tienen carácter de subvenciones los siguientes supuestos:
 a) Las prestaciones contributivas y no contributivas del Sistema de la Seguridad Social.
-b) Las pensiones asistenciales por ancianidad a favor de los españoles no residentes en 
-España, en los términos establecidos en su normativa reguladora.
-c) También quedarán excluidas, en la medida en que resulten asimilables al régimen de 
-prestaciones no contributivas del Sistema de Seguridad Social, las prestaciones 
-asistenciales y los subsidios económicos a favor de españoles no residentes en España, así 
-como las prestaciones a favor de los afectados por el virus de inmunodeficiencia humana y 
-de los minusválidos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3194 –
-d) Las prestaciones a favor de los afectados por el síndrome tóxico y las ayudas sociales 
-a las personas con hemofilia u otras coagulopatías congénitas que hayan desarrollado la 
-hepatitis C reguladas en la Ley 14/2002, de 5 de junio.
-e) Las prestaciones derivadas del sistema de clases pasivas del Estado, pensiones de 
-guerra y otras pensiones y prestaciones por razón de actos de terrorismo.
+b) Las pensiones asistenciales por ancianidad a favor de los españoles no residentes en España, en los términos establecidos en su normativa reguladora.
+c) También quedarán excluidas, en la medida en que resulten asimilables al régimen de prestaciones no contributivas del Sistema de Seguridad Social, las prestaciones asistenciales y los subsidios económicos a favor de españoles no residentes en España, así como las prestaciones a favor de los afectados por el virus de inmunodeficiencia humana y de los minusválidos.
+d) Las prestaciones a favor de los afectados por el síndrome tóxico y las ayudas sociales a las personas con hemofilia u otras coagulopatías congénitas que hayan desarrollado la hepatitis C reguladas en la Ley 14/2002, de 5 de junio.
+e) Las prestaciones derivadas del sistema de clases pasivas del Estado, pensiones de guerra y otras pensiones y prestaciones por razón de actos de terrorismo.
 f) Las prestaciones reconocidas por el Fondo de Garantía Salarial.
 g) Los beneficios fiscales y beneficios en la cotización a la Seguridad Social.
-h) El crédito oficial, salvo en los supuestos en que la Administración pública subvencione 
-al prestatario la totalidad o parte de los intereses u otras contraprestaciones de la operación 
-de crédito.
-i) Las ayudas económicas a las víctimas de violencia de género concedidas según lo 
-establecido en el artículo 27 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de 
-Protección Integral contra la Violencia de Género, a las víctimas de violencias sexuales 
-concedidas según lo establecido en el artículo 41 de la Ley Orgánica de garantía integral de 
-la libertad sexual y en la Ley 35/1995, de 11 de diciembre, de ayudas y asistencia a las 
-víctimas de delitos violentos y contra la libertad sexual.
+h) El crédito oficial, salvo en los supuestos en que la Administración pública subvencione al prestatario la totalidad o parte de los intereses u otras contraprestaciones de la operación de crédito.
+i) Las ayudas económicas a las víctimas de violencia de género concedidas según lo establecido en el artículo 27 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, a las víctimas de violencias sexuales concedidas según lo establecido en el artículo 41 de la Ley Orgánica de garantía integral de la libertad sexual y en la Ley 35/1995, de 11 de diciembre, de ayudas y asistencia a las víctimas de delitos violentos y contra la libertad sexual.
+j) Las ayudas económicas de emergencia o urgencia social gestionadas por las administraciones competentes a través de los servicios sociales, destinadas a cubrir necesidades básicas de la ciudadanía.
 
 Artículo 3.  Ámbito de aplicación subjetivo.
 Las subvenciones otorgadas por las Administraciones públicas se ajustarán a las 
@@ -11438,7 +11004,7 @@ conjuntamente con otras Administraciones, en cuanto a las fases del procedimient
 corresponda gestionar a dichos órganos.
 
 ## Ficha `sub_div_118` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:155784bf9c7c · fuente: - · ingesta: - -->
+<!-- hash:4a45a860cef3 · fuente: - · ingesta: - -->
 
 Artículo 12.  Entidades colaboradoras.
 1. Será entidad colaboradora aquella que, actuando en nombre y por cuenta del órgano 
@@ -11449,9 +11015,7 @@ de los fondos recibidos. Estos fondos, en ningún caso, se considerarán integra
 patrimonio.
 Igualmente tendrán esta condición los que habiendo sido denominados beneficiarios 
 conforme a la normativa comunitaria tengan encomendadas, exclusivamente, las funciones 
-enumeradas en el párrafo anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3198 –
+enumeradas en el párrafo anterior. 
 2. Podrán ser consideradas entidades colaboradoras los organismos y demás entes 
 públicos, las sociedades mercantiles participadas íntegra o mayoritariamente por las 
 Administraciones públicas, organismos o entes de derecho público y las asociaciones a que 
@@ -11466,7 +11030,7 @@ Estado y sus organismos públicos podrán actuar como entidades colaboradoras re
 las subvenciones concedidas por las comunidades autónomas y corporaciones locales.
 
 ## Ficha `sub_div_119` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:c98e548129c8 · fuente: - · ingesta: - -->
+<!-- hash:35e547a99e7b · fuente: - · ingesta: - -->
 
 Artículo 9.  Requisitos para el otorgamiento de las subvenciones.
 1. En aquellos casos en los que, de acuerdo con los artículos 87 a 89 del Tratado 
@@ -11499,9 +11063,7 @@ Artículo 10.  Órganos competentes para la concesión de subvenciones.
 los presidentes o directores de los organismos y las entidades públicas vinculados o 
 dependientes de la Administración General del Estado, cualquiera que sea el régimen 
 jurídico a que hayan de sujetar su actuación, son los órganos competentes para conceder 
-subvenciones, en sus respectivos ámbitos, previa consignación presupuestaria para este fin.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3197 –
+subvenciones, en sus respectivos ámbitos, previa consignación presupuestaria para este fin. 
 2. No obstante lo dispuesto en el apartado anterior, la concesión de subvenciones de 
 cuantía superior a 12 millones de euros requerirá la previa autorización del Consejo de 
 Ministros o, en el caso de que así lo establezca la normativa reguladora de la subvención, de 
@@ -11550,7 +11112,7 @@ agrupación hasta que haya transcurrido el plazo de prescripción previsto en lo
 65 de esta ley.
 
 ## Ficha `sub_div_120` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:3999662499b9 · fuente: - · ingesta: - -->
+<!-- hash:3e94e84a03e9 · fuente: - · ingesta: - -->
 
 Cuentas que contenga una trascripción desglosada de la información en materia de pagos
 
@@ -11574,11 +11136,7 @@ anterior, «Informe de Procedimientos Acordados», elaborado por un auditor insc
 
 Registro Oficial de Auditores de Cuentas, que, en base a la revisión de una muestra
 
-representativa de las facturas pendientes de pago a proveedores de la sociedad a una fecha NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3200 –
+representativa de las facturas pendientes de pago a proveedores de la sociedad a una fecha 
 
 de referencia, concluya sin la detección de excepciones al cumplimiento de los plazos de
 
@@ -11639,7 +11197,7 @@ expedido por la autoridad competente, podrá ser sustituido por una declaración
 otorgada ante una autoridad administrativa o notario público.
 
 ## Ficha `sub_div_121` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:b7071042b6df · fuente: - · ingesta: - -->
+<!-- hash:093895076631 · fuente: - · ingesta: - -->
 
 Artículo 13.  Requisitos para obtener la condición de beneficiario o entidad colaboradora.
 
@@ -11723,11 +11281,7 @@ cualquiera de sus miembros.
 
 j) Las prohibiciones de obtener subvenciones afectarán también a aquellas empresas de
 
-las que, por razón de las personas que las rigen o de otras circunstancias, pueda presumirse NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3199 –
+las que, por razón de las personas que las rigen o de otras circunstancias, pueda presumirse 
 
 que son continuación o que derivan, por transformación, fusión o sucesión, de otras
 
@@ -11818,7 +11372,7 @@ presentar cuenta de pérdidas y ganancias abreviada, mediante:
 1.º Certificación emitida por auditor inscrito en el Registro Oficial de Auditores de
 
 ## Ficha `sub_div_122` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:9956cfe68db5 · fuente: - · ingesta: - -->
+<!-- hash:4714be20ac79 · fuente: - · ingesta: - -->
 
 Artículo 14.  Obligaciones de los beneficiarios.
 1. Son obligaciones del beneficiario:
@@ -11845,9 +11399,7 @@ f) Disponer de los libros contables, registros diligenciados y demás documentos
 debidamente auditados en los términos exigidos por la legislación mercantil y sectorial 
 aplicable al beneficiario en cada caso, así como cuantos estados contables y registros 
 específicos sean exigidos por las bases reguladoras de las subvenciones, con la finalidad de 
-garantizar el adecuado ejercicio de las facultades de comprobación y control.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3201 –
+garantizar el adecuado ejercicio de las facultades de comprobación y control. 
 g) Conservar los documentos justificativos de la aplicación de los fondos recibidos, 
 incluidos los documentos electrónicos, en tanto puedan ser objeto de las actuaciones de 
 comprobación y control.
@@ -11884,7 +11436,7 @@ de las competencias de los órganos de control comunitarios y de las del Tribuna
 Cuentas.
 
 ## Ficha `sub_div_123` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:ae87bbc1bb33 · fuente: - · ingesta: - -->
+<!-- hash:f7d1bd6431ab · fuente: - · ingesta: - -->
 
 Artículo 16.  Convenios y contratos con Entidades Colaboradoras.
 1. Se formalizará un convenio de colaboración entre el órgano administrativo concedente 
@@ -11905,9 +11457,7 @@ c) Plazo de duración del convenio de colaboración.
 d) Medidas de garantía que sea preciso constituir a favor del órgano administrativo 
 concedente, medios de constitución y procedimiento de cancelación.
 e) Requisitos que debe cumplir y hacer cumplir la entidad colaboradora en las diferentes 
-fases del procedimiento de gestión de las subvenciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3202 –
+fases del procedimiento de gestión de las subvenciones. 
 f) En caso de colaboración en la distribución de los fondos públicos, determinación del 
 período de entrega de los fondos a la entidad colaboradora y de las condiciones de depósito 
 de los fondos recibidos hasta su entrega posterior a los beneficiarios.
@@ -11951,21 +11501,18 @@ apartado 3 ó 4 de este artículo así como el que resulte preceptivo de acuerdo
 normativa reguladora de los contratos públicos, deberá hacer mención expresa al 
 sometimiento del contratista al resto de las obligaciones impuestas a las entidades 
 colaboradoras por esta Ley.
-Téngase en cuenta que se declara inconstitucional la disposición final 11 de la Ley 2/2008, 
 de 23 de diciembre. Ref. BOE-A-2008-20744 . que da redacción al título y a los apartados 5 y 6 
 de este artículo, con los efectos establecidos en el fundamento jurídico 3.j), por Sentencia del 
 TC 206/2013, de 5 de diciembre. Ref. BOE-A-2014-223 .
 
 ## Ficha `sub_div_124` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:230245e84e77 · fuente: - · ingesta: - -->
+<!-- hash:1d624ae16461 · fuente: - · ingesta: - -->
 
 Artículo 17.  Bases reguladoras de la concesión de las subvenciones.
 1. En el ámbito de la Administración General del Estado, así como de los organismos 
 públicos y restantes entidades de derecho público con personalidad jurídica propia 
 vinculadas o dependientes de aquélla, los ministros correspondientes establecerán las 
-oportunas bases reguladoras de la concesión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3203 –
+oportunas bases reguladoras de la concesión. 
 Las citadas bases se aprobarán por orden ministerial, de acuerdo con el procedimiento 
 previsto en el artículo 24 de la Ley 50/1997, de 27 de noviembre, del Gobierno, y previo 
 informe de los servicios jurídicos y de la Intervención Delegada correspondiente, y serán 
@@ -11986,7 +11533,6 @@ del apartado 3 del artículo 11 de esta Ley; diario oficial en el que se publica
 la convocatoria, por conducto de la BDNS , una vez que se haya presentado ante ésta el 
 texto de la convocatoria y la información requerida para su publicación; y forma y plazo en 
 que deben presentarse las solicitudes.
-Téngase en cuenta que se declara la inconstitucionalidad del inciso destacado en negrita 
 del apartado 3.b) por Sentencia del TC 33/2018, de 12 de abril, que no será de aplicación a las 
 Comunidades Autónomas, sin perjuicio de su aplicación a las demás Administraciones sujetas a 
 la Ley General de Subvenciones, según establece su fundamento jurídico 11. Ref. BOE-
@@ -12017,9 +11563,7 @@ públicos o privados, nacionales, de la Unión Europea o de organismos internaci
 n) Criterios de graduación de los posibles incumplimientos de condiciones impuestas con 
 motivo de la concesión de las subvenciones. Estos criterios resultarán de aplicación para 
 determinar la cantidad que finalmente haya de percibir el beneficiario o, en su caso, el 
-importe a reintegrar, y deberán responder al principio de proporcionalidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3204 –
+importe a reintegrar, y deberán responder al principio de proporcionalidad. 
 
 Artículo 18.  Publicidad de las subvenciones.
 1. La Base de Datos Nacional de Subvenciones operará como sistema nacional de 
@@ -12066,7 +11610,7 @@ Este apartado no será de aplicación en los supuestos en que el beneficiario se
 Administración pública.
 
 ## Ficha `sub_div_126` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:e80522e4f38e · fuente: - · ingesta: - -->
+<!-- hash:1fb350943397 · fuente: - · ingesta: - -->
 
 8. En aplicación de los principios recogidos en la Ley 19/2013, de 9 de diciembre, de
 
@@ -12144,11 +11688,7 @@ como medio electrónico previsto en el segundo párrafo del artículo 5.4 de la 
 
 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, en los
 
-términos que reglamentariamente se establezcan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3207 –
+términos que reglamentariamente se establezcan. 
 
 Los responsables de suministrar la información conforme al apartado 4 de este artículo
 
@@ -12181,7 +11721,7 @@ general y el plazo de su publicación, que se fijarán de modo que se promueva e
 sus derechos por parte de los interesados.
 
 ## Ficha `sub_div_127` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:84c27e2b49f2 · fuente: - · ingesta: - -->
+<!-- hash:d5e26f79049e · fuente: - · ingesta: - -->
 
 Artículo 20.  Base de Datos Nacional de Subvenciones (BDNS).
 
@@ -12209,11 +11749,7 @@ otorgadas y efectivamente percibidas, resoluciones de reintegros y sanciones imp
 
 Igualmente contendrá la identificación de las personas o entidades incursas en las
 
-prohibiciones contempladas en las letras a) y h) del apartado 2 del artículo 13. La inscripción NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3205 –
+prohibiciones contempladas en las letras a) y h) del apartado 2 del artículo 13. La inscripción 
 
 permanecerá registrada en la BDNS hasta que transcurran 10 años desde la fecha de
 
@@ -12325,11 +11861,7 @@ Comunidades Autónomas en el ejercicio de sus funciones.
 
 i) La colaboración con la Comisión Nacional de Defensa de los Mercados y la
 
-Competencia para el análisis de las ayudas públicas desde la perspectiva de la competencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3206 –
+Competencia para el análisis de las ayudas públicas desde la perspectiva de la competencia. 
 
 En estos casos, la cesión de datos será realizada preferentemente mediante la
 
@@ -12368,7 +11900,7 @@ responsabilidades penales o civiles que pudieren corresponder, la infracción de
 particular deber de secreto se considerará siempre falta disciplinaria muy grave.
 
 ## Ficha `sub_div_128` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:e90223a99dd4 · fuente: - · ingesta: - -->
+<!-- hash:39f4199a56e7 · fuente: - · ingesta: - -->
 
 Artículo 21.  Régimen de garantías.
 El régimen de las garantías, medios de constitución, depósito y cancelación que tengan 
@@ -12404,9 +11936,7 @@ A efectos de lo establecido en el párrafo anterior, se entiende por subvención
 nominativamente en los Presupuestos Generales del Estado aquella en que al menos su 
 dotación presupuestaria y beneficiario aparezcan determinados en los estados de gasto del 
 Presupuesto. El objeto de estas subvenciones deberá quedar determinado expresamente en 
-el correspondiente convenio de colaboración o resolución de concesión que, en todo caso, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3208 –
+el correspondiente convenio de colaboración o resolución de concesión que, en todo caso, 
 deberá ser congruente con la clasificación funcional y económica del correspondiente crédito 
 presupuestario.
 b) Aquellas cuyo otorgamiento o cuantía venga impuesto a la Administración por una 
@@ -12421,7 +11951,7 @@ CAPÍTULO II
 Del procedimiento de concesión en régimen de concurrencia competitiva
 
 ## Ficha `sub_div_129` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:fbed39c1327d · fuente: - · ingesta: - -->
+<!-- hash:a6c0f025c858 · fuente: - · ingesta: - -->
 
 Artículo 24.  Instrucción.
 1. La instrucción del procedimiento de concesión de subvenciones corresponde al 
@@ -12451,9 +11981,7 @@ evaluación efectuada.
 El órgano instructor, a la vista del expediente y del informe del órgano colegiado, 
 formulará la propuesta de resolución provisional, debidamente motivada, que deberá 
 notificarse a los interesados en la forma que establezca la convocatoria, y se concederá un 
-plazo de 10 días para presentar alegaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3210 –
+plazo de 10 días para presentar alegaciones. 
 Se podrá prescindir del trámite de audiencia cuando no figuren en procedimiento ni sean 
 tenidos en cuenta otros hechos ni otras alegaciones y pruebas que las aducidas por los 
 interesados. En este caso, la propuesta de resolución formulada tendrá el carácter de 
@@ -12506,7 +12034,7 @@ notificación o publicación se ajustará a las disposiciones contenidas en el a
 citada ley.
 
 ## Ficha `sub_div_130` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:fc1cf76acd07 · fuente: - · ingesta: - -->
+<!-- hash:4abd77a70bef · fuente: - · ingesta: - -->
 
 Artículo 23.  Iniciación.
 1. El procedimiento para la concesión de subvenciones se inicia siempre de oficio.
@@ -12547,9 +12075,7 @@ determinados en la norma o convocatoria, salvo que los documentos exigidos ya es
 en poder de cualquier órgano de la Administración actuante, en cuyo caso el solicitante 
 podrá acogerse a lo establecido en el párrafo f) del artículo 35 de la Ley 30/1992, de 26 de 
 noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento 
-Administrativo Común, siempre que se haga constar la fecha y el órgano o dependencia en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3209 –
+Administrativo Común, siempre que se haga constar la fecha y el órgano o dependencia en 
 que fueron presentados o, en su caso, emitidos, y cuando no hayan transcurrido más de 
 cinco años desde la finalización del procedimiento al que correspondan.
 En los supuestos de imposibilidad material de obtener el documento, el órgano 
@@ -12578,14 +12104,12 @@ de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraci
 Públicas y del Procedimiento Administrativo Común.
 
 ## Ficha `sub_div_131` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:6004b5efc95d · fuente: - · ingesta: - -->
+<!-- hash:7cab5a454f74 · fuente: - · ingesta: - -->
 
 Artículo 27.  Reformulación de las solicitudes.
 1. Cuando la subvención tenga por objeto la financiación de actividades a desarrollar por 
 el solicitante y el importe de la subvención de la propuesta de resolución provisional sea 
-inferior al que figura en la solicitud presentada, se podrá instar del beneficiario, si así se ha NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3211 –
+inferior al que figura en la solicitud presentada, se podrá instar del beneficiario, si así se ha 
 previsto en las bases reguladoras, la reformulación de su solicitud para ajustar los 
 compromisos y condiciones a la subvención otorgable.
 2. Una vez que la solicitud merezca la conformidad del órgano colegiado, se remitirá con 
@@ -12636,9 +12160,7 @@ actividad subvencionada, no aporten valor añadido al contenido de la misma.
 3. Cuando la actividad concertada con terceros exceda del 20 por ciento del importe de 
 la subvención y dicho importe sea superior a 60.000 euros, la subcontratación estará 
 sometida al cumplimiento de los siguientes requisitos:
-a) Que el contrato se celebre por escrito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3212 –
+a) Que el contrato se celebre por escrito. 
 b) Que la celebración del mismo se autorice previamente por la entidad concedente de la 
 subvención en la forma que se determine en las bases reguladoras.
 4. No podrá fraccionarse un contrato con el objeto de disminuir la cuantía del mismo y 
@@ -12671,7 +12193,7 @@ programa, que no hayan obtenido subvención por no reunir los requisitos o no al
 valoración suficiente.
 
 ## Ficha `sub_div_132` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:5d0c26933ec9 · fuente: - · ingesta: - -->
+<!-- hash:d5275c9d3294 · fuente: - · ingesta: - -->
 
 Artículo 30.  Justificación de las subvenciones públicas.
 1. La justificación del cumplimiento de las condiciones impuestas y de la consecución de 
@@ -12696,9 +12218,7 @@ términos establecidos reglamentariamente.
 La acreditación de los gastos también podrá efectuarse mediante facturas electrónicas, 
 siempre que cumplan los requisitos exigidos para su aceptación en el ámbito tributario.
 Reglamentariamente, se establecerá un sistema de validación y estampillado de 
-justificantes de gasto que permita el control de la concurrencia de subvenciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3213 –
+justificantes de gasto que permita el control de la concurrencia de subvenciones. 
 4. Cuando las actividades hayan sido financiadas, además de con la subvención, con 
 fondos propios u otras subvenciones o recursos, deberá acreditarse en la justificación el 
 importe, procedencia y aplicación de tales fondos a las actividades subvencionadas.
@@ -12719,7 +12239,7 @@ establecidos en este capítulo o la justificación insuficiente de la misma llev
 reintegro en las condiciones previstas en el artículo 37 de esta ley.
 
 ## Ficha `sub_div_133` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:154e4e96c39a · fuente: - · ingesta: - -->
+<!-- hash:abd93946fe87 · fuente: - · ingesta: - -->
 
 Artículo 31.  Gastos subvencionables.
 1. Se consideran gastos subvencionables, a los efectos previstos en esta ley, aquellos 
@@ -12755,9 +12275,7 @@ inventariables, se seguirán las siguientes reglas:
 a) Las bases reguladoras fijarán el período durante el cual el beneficiario deberá destinar 
 los bienes al fin concreto para el que se concedió la subvención, que no podrá ser inferior a 
 cinco años en caso de bienes inscribibles en un registro público, ni a dos años para el resto 
-de bienes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3214 –
+de bienes. 
 En el caso de bienes inscribibles en un registro público, deberá hacerse constar en la 
 escritura esta circunstancia, así como el importe de la subvención concedida, debiendo ser 
 objeto estos extremos de inscripción en el registro público correspondiente.
@@ -12807,7 +12325,7 @@ normas de contabilidad generalmente admitidas y, en todo caso, en la medida en q
 costes correspondan al período en que efectivamente se realiza la actividad.
 
 ## Ficha `sub_div_134` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:3b5b80aa9102 · fuente: - · ingesta: - -->
+<!-- hash:d8c0abf60ec8 · fuente: - · ingesta: - -->
 
 Artículo 35.  Retención de pagos.
 1. Una vez acordado el inicio del procedimiento de reintegro, como medida cautelar, el 
@@ -12841,9 +12359,7 @@ Del reintegro
 Artículo 36.  Invalidez de la resolución de concesión.
 1. Son causas de nulidad de la resolución de concesión:
 a) Las indicadas en el artículo 62.1 de la Ley 30/1992, de 26 de noviembre, de Régimen 
-Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3217 –
+Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común. 
 b) La carencia o insuficiencia de crédito, de conformidad con lo establecido en el artículo 
 60 de la Ley General Presupuestaria y las demás normas de igual carácter de las 
 Administraciones públicas sujetas a esta ley.
@@ -12862,14 +12378,12 @@ obligación de devolver las cantidades percibidas.
 las causas de reintegro contempladas en el artículo siguiente.
 
 ## Ficha `sub_div_135` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:75480a658048 · fuente: - · ingesta: - -->
+<!-- hash:ed7dee4e45fc · fuente: - · ingesta: - -->
 
 Artículo 32.  Comprobación de subvenciones.
 1. El órgano concedente comprobará la adecuada justificación de la subvención, así 
 como la realización de la actividad y el cumplimiento de la finalidad que determinen la 
-concesión o disfrute de la subvención.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3215 –
+concesión o disfrute de la subvención. 
 2. La entidad colaboradora, en su caso, realizará, en nombre y por cuenta del órgano 
 concedente, las comprobaciones previstas en el párrafo b) del apartado 1 del artículo 15 de 
 esta ley.
@@ -12923,9 +12437,7 @@ Se producirá la pérdida del derecho al cobro total o parcial de la subvención
 supuesto de falta de justificación o de concurrencia de alguna de las causas previstas en el 
 artículo 37 de esta ley.
 4. Cuando la naturaleza de la subvención así lo justifique, podrán realizarse pagos a 
-cuenta. Dichos abonos a cuenta podrán suponer la realización de pagos fraccionados que NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3216 –
+cuenta. Dichos abonos a cuenta podrán suponer la realización de pagos fraccionados que 
 responderán al ritmo de ejecución de las acciones subvencionadas, abonándose por cuantía 
 equivalente a la justificación presentada.
 También se podrán realizar pagos anticipados que supondrán entregas de fondos con 
@@ -12945,7 +12457,7 @@ corriente en el cumplimiento de sus obligaciones tributarias y frente a la Segur
 sea deudor por resolución de procedencia de reintegro.
 
 ## Ficha `sub_div_136` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:e0139e58b96f · fuente: - · ingesta: - -->
+<!-- hash:1e2424b0796c · fuente: - · ingesta: - -->
 
 Artículo 37.  Causas de reintegro.
 1. También procederá el reintegro de las cantidades percibidas y la exigencia del interés 
@@ -12984,9 +12496,7 @@ cualesquiera Administraciones o entes públicos o privados, nacionales, de la Un
 o de organismos internacionales.
 h) La adopción, en virtud de lo establecido en los artículos 87 a 89 del Tratado de la 
 Unión Europea, de una decisión de la cual se derive una necesidad de reintegro.
-i) En los demás supuestos previstos en la normativa reguladora de la subvención.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3218 –
+i) En los demás supuestos previstos en la normativa reguladora de la subvención. 
 2. Cuando el cumplimiento por el beneficiario o, en su caso, entidad colaboradora se 
 aproxime de modo significativo al cumplimiento total y se acredite por éstos una actuación 
 inequívocamente tendente a la satisfacción de sus compromisos, la cantidad a reintegrar 
@@ -13032,7 +12542,7 @@ c) Por cualquier actuación fehaciente del beneficiario o de la entidad colabora
 conducente a la liquidación de la subvención o del reintegro.
 
 ## Ficha `sub_div_137` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:5ac730be6496 · fuente: - · ingesta: - -->
+<!-- hash:22c8a847f373 · fuente: - · ingesta: - -->
 
 Artículo 40.  Obligados al reintegro.
 1. Los beneficiarios y entidades colaboradoras, en los casos contemplados en el artículo 
@@ -13043,9 +12553,7 @@ Esta obligación será independiente de las sanciones que, en su caso, resulten 
 2. Los miembros de las personas y entidades contempladas en el apartado 2 y en el 
 segundo párrafo del apartado 3 del artículo 11 de esta ley responderán solidariamente de la 
 obligación de reintegro del beneficiario en relación a las actividades subvencionadas que se 
-hubieran comprometido a efectuar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3219 –
+hubieran comprometido a efectuar. 
 Responderán solidariamente de la obligación de reintegro los representantes legales del 
 beneficiario cuando éste careciera de capacidad de obrar.
 Responderán solidariamente los miembros, partícipes o cotitulares de las entidades a 
@@ -13099,9 +12607,7 @@ en esta ley y en sus disposiciones de desarrollo.
 órgano competente, bien por propia iniciativa, bien como consecuencia de orden superior, a 
 petición razonada de otros órganos o por denuncia. También se iniciará a consecuencia del 
 informe de control financiero emitido por la Intervención General de la Administración del 
-Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3220 –
+Estado. 
 3. En la tramitación del procedimiento se garantizará, en todo caso, el derecho del 
 interesado a la audiencia.
 4. El plazo máximo para resolver y notificar la resolución del procedimiento de reintegro 
@@ -13123,7 +12629,7 @@ TÍTULO III
 Del control financiero de subvenciones
 
 ## Ficha `sub_div_138` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:21bdb93eef9f · fuente: - · ingesta: - -->
+<!-- hash:9cb8cc58d275 · fuente: - · ingesta: - -->
 
 Artículo 59.  Clases de sanciones.
 1. Las infracciones en materia de subvenciones se sancionarán mediante la imposición 
@@ -13171,9 +12677,7 @@ establecidos.
 3.º La utilización de personas o entidades interpuestas que dificulten la comprobación de 
 la realidad de la actividad subvencionada.
 Cuando concurra esta circunstancia en la comisión de una infracción grave o muy grave, 
-el porcentaje de la sanción mínima se incrementará entre 20 y 100 puntos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3229 –
+el porcentaje de la sanción mínima se incrementará entre 20 y 100 puntos. 
 d) La ocultación a la Administración, mediante la falta de presentación de la 
 documentación justificativa o la presentación de documentación incompleta o inexacta, de 
 los datos necesarios para la verificación de la aplicación dada a la subvención recibida. 
@@ -13216,39 +12720,17 @@ cuando de ello se derive la imposibilidad de contrastar la información facilita
 beneficiario o la entidad colaboradora.
 
 ## Ficha `sub_div_139` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:acad1d9400b0 · fuente: - · ingesta: - -->
+<!-- hash:2f22483a1f80 · fuente: - · ingesta: - -->
 
-Artículo 62.  Sanciones por infracciones graves.
-1. Las infracciones graves serán sancionadas con multa pecuniaria proporcional del 
-tanto al doble de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso 
-de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
-2. Cuando el importe del perjuicio económico correspondiente a la infracción grave 
-represente más del 50 por ciento de la subvención concedida o de las cantidades recibidas 
-por las entidades colaboradoras, y excediera de 30.000 euros, concurriendo alguna de las 
-circunstancias previstas en los párrafos b) y c) del apartado 1 del artículo 60 de esta ley, los 
-infractores podrán ser sancionados, además, con:
-a) Pérdida, durante un plazo de hasta tres años, de la posibilidad de obtener 
-subvenciones, ayudas públicas y avales de la Administración u otros entes públicos.
-b) Prohibición, durante un plazo de hasta tres años, para celebrar contratos con la 
-Administración u otros entes públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3230 –
-c) Pérdida, durante un plazo de hasta tres años, de la posibilidad de actuar como entidad 
-colaboradora en relación con las subvenciones reguladas en esta ley.
-3. Cuando las administraciones, organismos o entidades contemplados en el apartado 
-20.3(*) no cumplan con la obligación de suministro de información, se impondrá una multa, 
-previo apercibimiento, de 3000 euros, que podrá reiterarse mensualmente hasta que se 
-cumpla con la obligación.
-En caso de que el incumplimiento se produzca en un órgano de la Administración 
-General del Estado, será de aplicación el régimen sancionador para infracciones graves 
-previsto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información 
-pública y buen gobierno, correspondiendo la instrucción del procedimiento sancionador al 
-órgano competente del Ministerio de Hacienda y Administraciones Públicas.
+Artículo 62. Sanciones por infracciones graves.
+1. Las infracciones graves serán sancionadas con multa pecuniaria proporcional del tanto al doble de la cantidad indebidamente obtenida, aplicada o no justificada o, en el caso de entidades colaboradoras, de los fondos indebidamente aplicados o justificados.
+2. Cuando el importe del perjuicio económico correspondiente a la infracción grave represente más del 50 por ciento de la subvención concedida o de las cantidades recibidas por las entidades colaboradoras, y excediera de 30.000 euros, concurriendo alguna de las circunstancias previstas en los párrafos b) y c) del apartado 1 del artículo 60 de esta ley, los infractores podrán ser sancionados, además, con:
+a) Pérdida, durante un plazo de hasta tres años, de la posibilidad de obtener subvenciones, ayudas públicas y avales de la Administración u otros entes públicos.
+b) Prohibición, durante un plazo de hasta tres años, para celebrar contratos con la Administración u otros entes públicos.
+c) Pérdida, durante un plazo de hasta tres años, de la posibilidad de actuar como entidad colaboradora en relación con las subvenciones reguladas en esta ley.
+3. Cuando las administraciones, organismos o entidades contemplados en el apartado 20.3(*) no cumplan con la obligación de suministro de información, se impondrá una multa, previo apercibimiento, de 3000 euros, que podrá reiterarse mensualmente hasta que se cumpla con la obligación.
+En caso de que el incumplimiento se produzca en un órgano de la Administración General del Estado, será de aplicación el régimen sancionador para infracciones graves previsto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, correspondiendo la instrucción del procedimiento sancionador al órgano competente del Ministerio de Hacienda y Administraciones Públicas.
 (*) La referencia debe entenderse hecha al apartado 4 del art. 20.
-Téngase en cuenta que se declara que no es inconstitucional el apartado 3, interpretado en 
-los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se 
-refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 
-12 de abril. Ref. BOE-A-2018-6825
 
 Artículo 63.  Sanciones por infracciones muy graves.
 1. Las infracciones muy graves serán sancionadas con multa pecuniaria proporcional del 
@@ -13281,9 +12763,7 @@ Artículo 65.  Prescripción de infracciones y sanciones.
 1. Las infracciones prescribirán en el plazo de cuatro años a contar desde el día en que 
 la infracción se hubiera cometido.
 2. Las sanciones prescribirán en el plazo de cuatro años a contar desde el día siguiente 
-a aquel en que hubiera adquirido firmeza la resolución por la que se impuso la sanción.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3231 –
+a aquel en que hubiera adquirido firmeza la resolución por la que se impuso la sanción. 
 3. El plazo de prescripción se interrumpirá conforme a lo establecido en el artículo 132 
 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de la Administraciones 
 Públicas y del Procedimiento Administrativo Común.
@@ -13291,7 +12771,7 @@ Públicas y del Procedimiento Administrativo Común.
 declaración por el interesado.
 
 ## Ficha `sub_div_140` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:23843e512a55 · fuente: - · ingesta: - -->
+<!-- hash:1510fea8711f · fuente: - · ingesta: - -->
 
 Artículo 56.  Infracciones leves.
 Constituyen infracciones leves los incumplimientos de las obligaciones recogidas en esta 
@@ -13326,9 +12806,7 @@ realizado actuaciones tendentes a dilatar, entorpecer o impedir las actuaciones 
 funcionarios de la Intervención General de la Administración del Estado o de las 
 comunidades autónomas en el ejercicio de las funciones de control financiero.
 Entre otras, constituyen resistencia, obstrucción, excusa o negativa las siguientes 
-conductas:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3227 –
+conductas: 
 1.ª No aportar o no facilitar el examen de documentos, informes, antecedentes, libros, 
 registros, ficheros, justificantes, asientos de contabilidad, programas y archivos informáticos, 
 sistemas operativos y de control y cualquier otro dato objeto de comprobación.
@@ -13382,16 +12860,14 @@ o entes públicos o privados, nacionales, de la Unión Europea o de organismos
 internacionales.
 d) La falta de entrega, por parte de las entidades colaboradoras, cuando así se 
 establezca, a los beneficiarios de los fondos recibidos de acuerdo con los criterios previstos 
-en las bases reguladoras de la subvención.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3228 –
+en las bases reguladoras de la subvención. 
 e) Las demás conductas tipificadas como infracciones muy graves en la normativa de la 
 Unión Europea en materia de subvenciones.
 CAPÍTULO II
 De las sanciones
 
 ## Ficha `sub_div_141` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:5bd9653be088 · fuente: - · ingesta: - -->
+<!-- hash:cc082900b1ac · fuente: - · ingesta: - -->
 
 Artículo 66.  Competencia para la imposición de sanciones.
 1. Las sanciones en materia de subvenciones serán acordadas e impuestas por los 
@@ -13418,7 +12894,6 @@ del Estado, los órganos competentes serán los establecidos en el artículo 31 
 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen 
 gobierno, correspondiendo la instrucción al órgano competente del Ministerio de Hacienda y 
 Administraciones Públicas.
-Téngase en cuenta que se declara que no es inconstitucional el apartado 4, interpretado en 
 los términos del fundamento jurídico 12.b), en el sentido de que las multas coercitivas a que se 
 refiere no pueden imponerse a las Comunidades Autónomas, por Sentencia del TC 33/2018, de 
 12 de abril. Ref. BOE-A-2018-6825
@@ -13436,12 +12911,10 @@ como de las actuaciones de control financiero previstas en esta ley.
 
 Artículo 68.  Extinción de la responsabilidad derivada de la comisión de infracciones.
 La responsabilidad derivada de las infracciones se extingue por el pago o cumplimiento 
-de la sanción o por prescripción o por fallecimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 76  Ley General de Subvenciones
-– 3232 –
+de la sanción o por prescripción o por fallecimiento.
 
 ## Ficha `sub_div_142` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:4db08ded3cf4 · fuente: - · ingesta: - -->
+<!-- hash:26f1c4ff7c17 · fuente: - · ingesta: - -->
 
 Artículo 69.  Responsabilidades.
 
@@ -13537,11 +13010,7 @@ El control financiero sobre las subvenciones concedidas por las entidades gestor
 
 servicios comunes de la Seguridad Social será ejercido por la Intervención General de la
 
-Seguridad Social en los términos previstos en esta ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3233 –
+Seguridad Social en los términos previstos en esta ley. 
 
 Disposición adicional cuarta.  Contratación de la colaboración para la realización de
 
@@ -13636,7 +13105,7 @@ administrativas en materia de subvenciones que se regirán, respectivamente, por
 establecido en los títulos III y IV de esta ley.
 
 ## Ficha `sub_div_143` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:6d9e67f53b8a · fuente: - · ingesta: - -->
+<!-- hash:bc6f8cfe817b · fuente: - · ingesta: - -->
 
 Sin perjuicio de lo anterior, los órganos competentes en materia de incentivos regionales,
 
@@ -13644,11 +13113,7 @@ una vez emitido el informe de control financiero por la Intervención General de
 
 Administración del Estado, podrán ejercer en todo caso las competencias que el Reglamento
 
-de desarrollo de la Ley 50/1985, aprobado por el Real Decreto 1535/1987, de 11 de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3234 –
+de desarrollo de la Ley 50/1985, aprobado por el Real Decreto 1535/1987, de 11 de 
 
 diciembre, les atribuye para acordar de oficio la concesión de prórrogas para la completa
 
@@ -13748,11 +13213,7 @@ Lo establecido en el título III de esta ley sobre el objeto del control financi
 
 obligación de colaboración de los beneficiarios, las entidades colaboradoras y los terceros
 
-relacionados con el objeto de la subvención o justificación, así como las facultades y deberes NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3235 –
+relacionados con el objeto de la subvención o justificación, así como las facultades y deberes 
 
 del personal controlador, será de aplicación al control financiero de las subvenciones de las
 
@@ -13817,9 +13278,7 @@ de un 50 por ciento por bienes o derechos aportados o cedidos por las referidas 
 Disposición adicional decimoséptima.  Control y evaluación de objetivos.
 
 ## Ficha `sub_div_144` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:880da1cf282d · fuente: - · ingesta: - -->
-
-§ 77
+<!-- hash:1ce90b4550d7 · fuente: - · ingesta: - -->
 
 Real Decreto 887/2006, de 21 de julio, por el que se aprueba el
 
@@ -13894,8 +13353,6 @@ a la que ha de procederse en aplicación de la disposición final cuarta de la L
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 3241 –
 
 III
 
@@ -14004,7 +13461,7 @@ competencias, la sección 3.ª regula disposiciones relativas a los beneficiario
 fundamentalmente, las reglas relativas al cumplimiento y acreditación de determinadas
 
 ## Ficha `sub_div_145` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:ef7a988763e6 · fuente: - · ingesta: - -->
+<!-- hash:37d145326cb9 · fuente: - · ingesta: - -->
 
 entidades de derecho público del sector público estatal que se rijan por el derecho privado.
 
@@ -14068,11 +13525,7 @@ establezca el Ministerio de Ciencia e Innovación, no será de aplicación lo pr
 
 artículo 29, 3, letra b), en el artículo 29,7,d) y en el artículo 31,3 de la presente Ley General
 
-de Subvenciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3238 –
+de Subvenciones. 
 
 Disposición transitoria primera.  Adaptación de la normativa reguladora.
 
@@ -14168,18 +13621,14 @@ de control interno ejercido por la Intervención General de la Administración d
 
 segundo párrafo del apartado 1 del artículo 34, el apartado 6 del artículo 36, el párrafo b) del
 
-apartado 1 del artículo 37, el apartado 3 del artículo 38 bis y los artículos 43, 44 y 45.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3239 –
+apartado 1 del artículo 37, el apartado 3 del artículo 38 bis y los artículos 43, 44 y 45. 
 
 Disposición final primera.  Habilitación competencial y carácter de legislación básica.
 
 1. Esta ley se dicta al amparo de lo dispuesto en el artículo 149.1.13.ª, 14.ª y 18.ª de la
 
 ## Ficha `sub_div_146` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:91b5760070a3 · fuente: - · ingesta: - -->
+<!-- hash:75d071c72814 · fuente: - · ingesta: - -->
 
 Constitución, constituyendo legislación básica del Estado, los siguientes preceptos:
 
@@ -14233,14 +13682,10 @@ reglamento general para su aplicación.
 
 2. La presente ley entrará en vigor tres meses después de su publicación en el "Boletín
 
-Oficial del Estado".NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 76  Ley General de Subvenciones
-
-– 3240 –
+Oficial del Estado".
 
 ## Ficha `sub_div_147` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:505837559b35 · fuente: - · ingesta: - -->
+<!-- hash:d1148f937852 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto y régimen jurídico.
 1. El presente Reglamento tiene por objeto el desarrollo de la Ley 38/2003, de 17 de 
@@ -14285,9 +13730,7 @@ contraprestación a cargo del beneficiario.
 b) Los convenios y conciertos celebrados entre Administraciones Públicas que tengan 
 por objeto la realización de los planes y programas conjuntos a que se refiere el artículo 7 de 
 la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y 
-del Procedimiento Administrativo Común o la canalización de las subvenciones gestionadas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3247 –
+del Procedimiento Administrativo Común o la canalización de las subvenciones gestionadas 
 a que se refiere el artículo 86 de la Ley 47/2003, de 26 de noviembre, General 
 Presupuestaria, así como los convenios en que las Administraciones Públicas que los 
 suscriban ostenten competencias compartidas de ejecución.
@@ -14323,7 +13766,7 @@ el interés de demora correspondiente, de conformidad con lo dispuesto en el art
 Ley General de Subvenciones.
 
 ## Ficha `sub_div_148` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:8ea0402a2bb6 · fuente: - · ingesta: - -->
+<!-- hash:444e98d7d3a5 · fuente: - · ingesta: - -->
 
 obligaciones. El objetivo cardinal que persigue esta regulación no es otro que reducir las
 
@@ -14331,11 +13774,7 @@ exigencias de acreditación de requisitos allí donde sean innecesarias y supong
 
 formal prescindible para los beneficiarios y entidades colaboradoras. Con carácter general,
 
-se determinan expresamente los requisitos para considerar a un beneficiario o entidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3242 –
+se determinan expresamente los requisitos para considerar a un beneficiario o entidad 
 
 colaboradora al corriente de las obligaciones tributarias y con la Seguridad Social. Asimismo,
 
@@ -14443,11 +13882,7 @@ entidades colaboradoras, todo ello con el propósito de facilitar soluciones uni
 
 válidas, que, en todo caso, deberán concretarse en el proceso de aprobación de las
 
-diferentes bases reguladoras de las subvenciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3243 –
+diferentes bases reguladoras de las subvenciones. 
 
 IV
 
@@ -14496,7 +13931,7 @@ carácter previo a la concesión de las subvenciones. Adicionalmente, se estable
 régimen de convocatoria abierta en procedimientos de concesión en régimen de
 
 ## Ficha `sub_div_149` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:bbf13c7a7116 · fuente: - · ingesta: - -->
+<!-- hash:50289d7a09e5 · fuente: - · ingesta: - -->
 
 Artículo 4.  Régimen jurídico de las subvenciones a intereses u otras contraprestaciones de 
 operaciones de crédito subvencionadas por la Administración General del Estado.
@@ -14518,9 +13953,7 @@ que se refiere el párrafo primero del artículo 3.2 de la Ley General de Subven
 no actúen en el ejercicio de potestades administrativas y las entidades vinculadas o 
 dependientes de la Administración General del Estado a que se refiere el párrafo segundo 
 del artículo 3.2 de la citada Ley, así como las fundaciones del sector público estatal, estarán 
-sujetas a los principios de gestión y de información previstos respectivamente en los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3248 –
+sujetas a los principios de gestión y de información previstos respectivamente en los 
 artículos 8.3 y 20 de la Ley, en las entregas dinerarias que realicen a favor de terceros sin 
 contraprestación.
 La concesión de estas entregas se ajustará al procedimiento elaborado por la entidad, de 
@@ -14574,9 +14007,7 @@ subvenciones concedidas por cualquiera de las Administraciones Públicas definid
 artículo 3 de la Ley que hayan sido financiadas total o parcialmente con cargo a fondos de la 
 Unión Europea se regularán por la normativa comunitaria y por las normas nacionales de 
 desarrollo o transposición de aquéllas. Además, resultarán de aplicación supletoria los 
-procedimientos de concesión y de control previstos en la citada Ley.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3249 –
+procedimientos de concesión y de control previstos en la citada Ley. 
 2. El régimen de reintegros e infracciones y sanciones administrativas establecido en la 
 Ley General de Subvenciones será asimismo de aplicación a las subvenciones financiadas 
 total o parcialmente con cargo a fondos de la Unión Europea, cuando así proceda de 
@@ -14585,7 +14016,7 @@ CAPÍTULO II
 Junta Consultiva de Subvenciones
 
 ## Ficha `sub_div_150` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:86c5c78eeccd · fuente: - · ingesta: - -->
+<!-- hash:a6b177dd899d · fuente: - · ingesta: - -->
 
 concurrencia competitiva, por medio del cual a través de un acto de convocatoria se pueden
 
@@ -14649,11 +14080,7 @@ de la cuenta podrá reducirse, bastando con presentar una memoria de actuación,
 
 relación clasificada de gastos y un detalle de ingresos, sin necesidad de aportar como
 
-documentación complementaria los justificantes de gasto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3244 –
+documentación complementaria los justificantes de gasto. 
 
 Otra alternativa que regula extensamente el reglamento es la posibilidad de justificación
 
@@ -14759,27 +14186,21 @@ noviembre, General de Subvenciones, requería la participación del reglamento d
 
 y, a su vez, una función que tiene una proyección innovadora, y que busca
 
-determinantemente incorporar reglas, técnicas, procedimientos y sistemas de gestión que se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3245 –
+determinantemente incorporar reglas, técnicas, procedimientos y sistemas de gestión que se 
 
 traduzcan en mejoras sustanciales en la gestión de subvenciones por parte de nuestras
 
 Administraciones públicas.
 
 ## Ficha `sub_div_151` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:210d33b3a5b7 · fuente: - · ingesta: - -->
+<!-- hash:37ac01eb5d89 · fuente: - · ingesta: - -->
 
 Artículo 12.  Contenido del plan estratégico.
 1. Los planes estratégicos tendrán el siguiente contenido:
 a) Objetivos estratégicos, que describen el efecto e impacto que se espera lograr con la 
 acción institucional durante el periodo de vigencia del plan y que han de estar vinculados con 
 los objetivos establecidos en los correspondientes programas presupuestarios. Cuando los 
-objetivos estratégicos afecten al mercado, se deberán identificar además los fallos que se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3251 –
+objetivos estratégicos afecten al mercado, se deberán identificar además los fallos que se 
 aspira a corregir, con los efectos previstos en el apartado 2 del artículo 8 de la Ley General 
 de Subvenciones.
 b) Líneas de subvención en las que se concreta el plan de actuación. Para cada línea de 
@@ -14833,9 +14254,7 @@ Artículo 14.  Seguimiento de planes estratégicos de subvenciones.
 relevante disponible.
 2. Cada Departamento ministerial emitirá antes del 30 de abril de cada año un informe 
 sobre el grado de avance de la aplicación del plan, sus efectos y las repercusiones 
-presupuestarias y financieras que se deriven de su aplicación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3252 –
+presupuestarias y financieras que se deriven de su aplicación. 
 3. El informe, junto con el plan actualizado, serán remitidos a la Secretaría de Estado de 
 Hacienda y Presupuestos y comunicados por cada Departamento ministerial a las Cortes 
 Generales.
@@ -14857,7 +14276,7 @@ Sección 2.ª Disposiciones relativas a los órganos competentes para la
 concesión de subvenciones
 
 ## Ficha `sub_div_152` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:41b9e5e6add3 · fuente: - · ingesta: - -->
+<!-- hash:9772241f6b7c · fuente: - · ingesta: - -->
 
 En su virtud, a propuesta del Vicepresidente Segundo del Gobierno y Ministro de
 
@@ -14941,11 +14360,7 @@ Disposición final única.  Entrada en vigor.
 
 El presente Real Decreto entrará en vigor a los tres meses de su publicación en el
 
-«Boletín Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3246 –
+«Boletín Oficial del Estado». 
 
 REGLAMENTO DE LA LEY 38/2003, DE 17 DE NOVIEMBRE, GENERAL DE
 
@@ -14960,7 +14375,7 @@ CAPÍTULO I
 Del ámbito de aplicación
 
 ## Ficha `sub_div_153` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:7aaf49d42fe4 · fuente: - · ingesta: - -->
+<!-- hash:96948de8191f · fuente: - · ingesta: - -->
 
 Artículo 8.  Objeto y naturaleza jurídica.
 1. La Junta Consultiva de Subvenciones, adscrita al Ministerio de Economía y Hacienda, 
@@ -15005,9 +14420,7 @@ reintegros ni de las sanciones administrativas en los procedimientos incoados al
 lo dispuesto en la citada Ley.
 4. Podrán solicitar informes de la Junta Consultiva de Subvenciones:
 a) Los Secretarios de Estado, los Subsecretarios, los Secretarios Generales y los 
-Directores Generales de los Ministerios.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3250 –
+Directores Generales de los Ministerios. 
 b) Los Presidentes o Directores de los organismos autónomos y de las entidades 
 públicas empresariales y demás entidades del sector público estatal, así como de las 
 Entidades Gestoras y Servicios Comunes de la Seguridad Social.
@@ -15055,7 +14468,7 @@ años, salvo que por la especial naturaleza del sector afectado, sea conveniente
 un plan estratégico de duración diferente.
 
 ## Ficha `sub_div_154` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:deb0fc6717bb · fuente: - · ingesta: - -->
+<!-- hash:695495187b18 · fuente: - · ingesta: - -->
 
 Artículo 22 bis.  Informe de Procedimientos Acordados.
 El Informe de Procedimientos Acordados deberá realizarse sobre la documentación 
@@ -15103,9 +14516,7 @@ con la Seguridad Social.
 La presentación de declaración responsable sustituirá a la presentación de las 
 certificaciones previstas en los apartados 2 y 3 del artículo 22 en los siguientes casos:
 1. Las subvenciones que se concedan a Mutualidades de funcionarios, colegios de 
-huérfanos y entidades similares.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3256 –
+huérfanos y entidades similares. 
 2. Las becas y demás subvenciones concedidas a alumnos que se destinen 
 expresamente a financiar acciones de formación profesional reglada y en centros de 
 formación públicos o privados.
@@ -15155,7 +14566,7 @@ aprobado mediante Real Decreto 1098/2001, de 12 de octubre, deberá pronunciarse
 acerca de la prohibición para obtener subvenciones.
 
 ## Ficha `sub_div_155` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:ee6c7e29b384 · fuente: - · ingesta: - -->
+<!-- hash:d207971d7b82 · fuente: - · ingesta: - -->
 
 Artículo 16.  Comunicación a la Unión Europea de proyectos de establecimiento, concesión 
 o modificación de una subvención.
@@ -15186,9 +14597,7 @@ entenderá que es completa, y que abarca no solamente el procedimiento de conces
 también las facultades de comprobación y, en su caso, la incoación, instrucción y resolución 
 del procedimiento de reintegro previsto en la Ley General de Subvenciones. No obstante, el 
 Real Decreto que apruebe la desconcentración podrá imponer limitaciones al ejercicio de las 
-funciones enunciadas en este apartado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3253 –
+funciones enunciadas en este apartado. 
 Sección 3.ª Disposiciones relativas a los beneficiarios y a entidades 
 colaboradoras
 
@@ -15238,16 +14647,14 @@ acuerdo singular, en moratoria o se hubiera acordado su suspensión con ocasión
 impugnación de tales deudas.
 
 ## Ficha `sub_div_156` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:0c8c21bbbdcc · fuente: - · ingesta: - -->
+<!-- hash:64443a43a23b · fuente: - · ingesta: - -->
 
 Artículo 20.  Residencia fiscal.
 1. A los efectos de lo previsto en el artículo 13.2.f) de la Ley, no podrán obtener la 
 condición de beneficiarios o entidades colaboradoras las personas o entidades que tengan 
 su residencia fiscal en los territorios identificados reglamentariamente como paraísos 
 fiscales, a menos que tengan la condición de órganos consultivos de la Administración 
-española, o que por la naturaleza de la subvención se exceptúe por su normativa reguladora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3254 –
+española, o que por la naturaleza de la subvención se exceptúe por su normativa reguladora. 
 2. A estos efectos, se atenderá a la situación correspondiente al periodo impositivo de la 
 declaración anual del Impuesto sobre la Renta de las Personas Físicas, el Impuesto sobre la 
 Renta de no Residentes o el Impuesto sobre Sociedades cuyo plazo reglamentario de 
@@ -15303,9 +14710,7 @@ que quede garantizada su autenticidad, integridad y conservación.
 subvención conllevará la autorización del solicitante para que el órgano concedente obtenga 
 de forma directa la acreditación de las circunstancias previstas en los artículos 18 y 19 de 
 este Real Decreto a través de certificados telemáticos, en cuyo caso el solicitante no deberá 
-aportar la correspondiente certificación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3255 –
+aportar la correspondiente certificación. 
 No obstante, el solicitante podrá denegar expresamente el consentimiento, debiendo 
 aportar entonces la certificación en los términos previstos en los apartados anteriores.
 5. En cualquier caso, los solicitantes que no tengan su residencia fiscal en territorio 
@@ -15313,7 +14718,7 @@ español deberán presentar un certificado de residencia fiscal emitido por las 
 competentes de su país de residencia.
 
 ## Ficha `sub_div_157` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:84ff14294134 · fuente: - · ingesta: - -->
+<!-- hash:994a9f35c6f6 · fuente: - · ingesta: - -->
 
 Artículo 33.  Comunicación de subvenciones concurrentes.
 1. Cuando se solicite una subvención para un proyecto o actividad y se hubiera 
@@ -15350,9 +14755,7 @@ Sección 7.ª Garantías
 Artículo 42.  Régimen general de garantías.
 1. Procederá la constitución de garantías en los supuestos en los que las bases 
 reguladoras así lo impongan, y en la forma que se determine en las mismas de acuerdo con 
-lo establecido en esta Sección.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3259 –
+lo establecido en esta Sección. 
 En procedimientos en los que concurran varios solicitantes, las bases reguladoras 
 podrán prever que determinados beneficiarios no constituyan garantías cuando, la 
 naturaleza de las actuaciones financiadas o las especiales características del beneficiario así 
@@ -15405,15 +14808,13 @@ La autoridad administrativa a cuya disposición se hayan constituido las garant�
 acordará su cancelación en el plazo de quince días desde la finalización del procedimiento 
 de selección, sin perjuicio de que la garantía constituida por la entidad seleccionada pueda 
 retenerse hasta la formalización de la colaboración, momento en el que, en su caso, deberá 
-completarse con la extensión prevista en el artículo 53 de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3260 –
+completarse con la extensión prevista en el artículo 53 de este Reglamento. 
 Transcurrido el plazo anterior sin que se haya procedido a acordar la cancelación de la 
 garantía resultará de aplicación lo previsto en el artículo 52.4 de este Reglamento.
 Subsección 2.ª Garantías en pagos anticipados y abonos a cuenta
 
 ## Ficha `sub_div_158` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:cdeeec0cad5c · fuente: - · ingesta: - -->
+<!-- hash:b4a9f92f43bf · fuente: - · ingesta: - -->
 
 Artículo 29.  Registros de solicitantes de subvenciones.
 1. La Administración concedente podrá crear registros en los que podrán inscribirse 
@@ -15421,9 +14822,7 @@ voluntariamente los solicitantes de subvenciones, aportando la documentación ac
 de su personalidad y capacidad de obrar, así como, en su caso, la que acredite la 
 representación de quienes actúen en su nombre.
 2. Los certificados expedidos por dichos registros eximirán de presentar, en cada 
-concreta convocatoria, los documentos acreditativos de los requisitos reseñados en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3257 –
+concreta convocatoria, los documentos acreditativos de los requisitos reseñados en el 
 apartado anterior, siempre que no se hayan producido modificaciones o alteraciones que 
 afecten a los datos inscritos.
 3. En la Administración General del Estado, sus Organismos autónomos, entidades 
@@ -15475,9 +14874,7 @@ de dicho incumplimiento pudieran derivarse por aplicación del artículo 37 de l
 la que corresponda efectuar a los beneficiarios de subvenciones de acuerdo con las 
 obligaciones de publicidad activa establecidas en la Ley 19/2013, de 9 de diciembre, de 
 transparencia, acceso a la información pública y buen gobierno, y su normativa de 
-desarrollo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3258 –
+desarrollo. 
 Sección 5.ª Financiación de las actividades
 
 Artículo 32.  Aportación de financiación propia en las actividades subvencionadas.
@@ -15495,7 +14892,7 @@ ejecución de la actividad subvencionada, debiendo ser reintegrada en tal caso l
 pública únicamente por el importe que rebasara el coste total de dicha actividad.
 
 ## Ficha `sub_div_159` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:829d35ec3951 · fuente: - · ingesta: - -->
+<!-- hash:3b23ade60284 · fuente: - · ingesta: - -->
 
 Artículo 53.  Garantías en cumplimiento de compromisos asumidos por entidades 
 colaboradoras.
@@ -15523,9 +14920,7 @@ plazo de justificación, podrán mantenerse las garantías que se consideren ade
 términos previstos en las bases reguladoras, sin que en ningún caso puedan:
 a) Mantenerse una vez cumplidos plenamente los compromisos.
 b) Alcanzar un importe superior a la cantidad que hubiera de reintegrarse por el 
-incumplimiento del compromiso garantizado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3262 –
+incumplimiento del compromiso garantizado. 
 
 Artículo 54.  Garantías y otras medidas cautelares en cumplimiento de compromisos 
 asumidos por beneficiarios.
@@ -15574,13 +14969,11 @@ suficiente, atendiendo al número de solicitudes una vez finalizado el plazo de 
 el artículo 22.2 de la Ley.
 
 ## Ficha `sub_div_160` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:2c2a1a70939b · fuente: - · ingesta: - -->
+<!-- hash:d5c1fc526b12 · fuente: - · ingesta: - -->
 
 Artículo 56.  Tramitación anticipada.
 1. La convocatoria podrá aprobarse en un ejercicio presupuestario anterior a aquél en el 
-que vaya a tener lugar la resolución de la misma, siempre que la ejecución del gasto se NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3263 –
+que vaya a tener lugar la resolución de la misma, siempre que la ejecución del gasto se 
 realice en la misma anualidad en que se produce la concesión y se cumpla alguna de las 
 siguientes circunstancias:
 a) Exista normalmente crédito adecuado y suficiente para la cobertura presupuestaria del 
@@ -15628,7 +15021,7 @@ CAPÍTULO II
 Procedimiento de concesión en régimen de concurrencia competitiva
 
 ## Ficha `sub_div_161` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:1a98ef194484 · fuente: - · ingesta: - -->
+<!-- hash:16b8971eb852 · fuente: - · ingesta: - -->
 
 Artículo 45.  Exigencia de garantías en pagos a cuenta o anticipados.
 De acuerdo con lo establecido en el artículo 17 de la Ley, cuando las bases reguladoras 
@@ -15677,9 +15070,7 @@ Entidad local, según la Administración ante la que haya de surtir efecto la ga
 las garantías a instancia del órgano competente para acordar el reintegro de las cantidades 
 anticipadas de acuerdo con los procedimientos establecidos en su normativa reguladora.
 3. Cuando la garantía no sea bastante para satisfacer las responsabilidades a las que 
-está afecta, la Administración procederá al cobro de la diferencia continuando el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3261 –
+está afecta, la Administración procederá al cobro de la diferencia continuando el 
 procedimiento administrativo de apremio, con arreglo a lo establecido en las respectivas 
 normas de recaudación.
 
@@ -15706,7 +15097,7 @@ Subsección 3.ª Garantías en cumplimiento de compromisos asumidos por
 beneficiarios y entidades colaboradoras
 
 ## Ficha `sub_div_162` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:e8c620cd06dd · fuente: - · ingesta: - -->
+<!-- hash:90c01122cf63 · fuente: - · ingesta: - -->
 
 Artículo 60.  Criterios de valoración.
 1. En las bases reguladoras deberán recogerse los criterios de valoración de las 
@@ -15741,9 +15132,7 @@ En la resolución de concesión deberán quedar claramente identificados los com
 asumidos por los beneficiarios; cuando el importe de la subvención y su percepción 
 dependan de la realización por parte del beneficiario de una actividad propuesta por él 
 mismo, deberá quedar claramente identificada tal propuesta o el documento donde se 
-formuló.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3266 –
+formuló. 
 
 Artículo 63.  Resolución.
 1. El órgano competente resolverá el procedimiento de concesión en el plazo de quince 
@@ -15786,7 +15175,7 @@ CAPÍTULO III
 Procedimiento de concesión directa
 
 ## Ficha `sub_div_163` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:e9c096e071f7 · fuente: - · ingesta: - -->
+<!-- hash:99257de834e0 · fuente: - · ingesta: - -->
 
 Artículo 58.  Aprobación del gasto por una cuantía máxima y distribución entre créditos 
 presupuestarios.
@@ -15794,9 +15183,7 @@ presupuestarios.
 subvenciones convocadas y los créditos presupuestarios a los que se imputan.
 No podrán concederse subvenciones por importe superior a la cuantía total máxima 
 fijada en la convocatoria sin que previamente se realice una nueva convocatoria, salvo en el 
-supuesto previsto en el apartado siguiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3264 –
+supuesto previsto en el apartado siguiente. 
 2. Excepcionalmente, la convocatoria podrá fijar, además de la cuantía total máxima 
 dentro de los créditos disponibles, una cuantía adicional cuya aplicación a la concesión de 
 subvenciones no requerirá de una nueva convocatoria.
@@ -15851,9 +15238,7 @@ forma simultánea la realización de varios procedimientos de selección sucesiv
 de un ejercicio presupuestario, para una misma línea de subvención.
 2. En la convocatoria abierta deberá concretarse el número de resoluciones sucesivas 
 que deberán recaer y, para cada una de ellas:
-a) El importe máximo a otorgar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3265 –
+a) El importe máximo a otorgar. 
 b) El plazo máximo de resolución de cada uno de los procedimientos.
 c) El plazo en que, para cada una de ellas, podrán presentarse las solicitudes.
 3. El importe máximo a otorgar en cada periodo se fijará atendiendo a su duración y al 
@@ -15874,7 +15259,7 @@ c) El empleo de esta posibilidad no podrá suponer en ningún caso menoscabo de 
 derechos de los solicitantes del periodo de origen.
 
 ## Ficha `sub_div_164` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:0f7a258d8ca2 · fuente: - · ingesta: - -->
+<!-- hash:234a925c4296 · fuente: - · ingesta: - -->
 
 Artículo 65.  Procedimiento de concesión de las subvenciones previstas nominativamente 
 en los presupuestos.
@@ -15887,9 +15272,7 @@ del presupuesto.
 organismos públicos vinculados o dependientes de ambas, será de aplicación a dichas 
 subvenciones, en defecto de normativa especifica que regule su concesión, lo previsto en la 
 Ley General de Subvenciones y en este Reglamento, salvo en lo que en una y otro afecte a 
-la aplicación de los principios de publicidad y concurrencia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3267 –
+la aplicación de los principios de publicidad y concurrencia. 
 3. El procedimiento para la concesión de estas subvenciones se iniciará de oficio por el 
 centro gestor del crédito presupuestario al que se imputa la subvención, o a instancia del 
 interesado, y terminará con la resolución de concesión o el convenio.
@@ -15943,9 +15326,7 @@ competente y previo informe del Ministerio de Economía y Hacienda, las normas e
 reguladoras de las subvenciones.
 El citado Real Decreto tendrá el carácter de bases reguladoras de las subvenciones que 
 establece, e incluirá los extremos expresados en el apartado 3 del artículo 28 de la Ley 
-General de Subvenciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3268 –
+General de Subvenciones. 
 3. La elaboración del Real Decreto a que se hace referencia en el apartado anterior se 
 ajustara al procedimiento regulado en el artículo 24 de Ley 50/1997, de 27 de noviembre, del 
 Gobierno.
@@ -15968,7 +15349,7 @@ CAPÍTULO I
 Subcontratación
 
 ## Ficha `sub_div_165` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:3c32463db248 · fuente: - · ingesta: - -->
+<!-- hash:ecb63bb80930 · fuente: - · ingesta: - -->
 
 Artículo 68.  Subcontratación de las actividades subvencionadas.
 1. La realización de la actividad subvencionada es obligación personal del beneficiario 
@@ -15999,9 +15380,7 @@ patronos o quienes ejerzan su administración, así como los cónyuges o persona
 con análoga relación de afectividad y familiares hasta el cuarto grado de consanguinidad o 
 de afinidad hasta el segundo.
 g) Las personas jurídicas o agrupaciones sin personalidad y las personas físicas, 
-jurídicas o agrupaciones sin personalidad que conforme a normas legales, estatutarias o NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3269 –
+jurídicas o agrupaciones sin personalidad que conforme a normas legales, estatutarias o 
 acuerdos contractuales tengan derecho a participar en más de un 50 por ciento en el 
 beneficio de las primeras.
 3. La Administración podrá comprobar, dentro del período de prescripción, el coste así 
@@ -16048,7 +15427,7 @@ Sección 2.ª De la cuenta justificativa
 Subsección 1.ª Cuenta justificativa con aportación de justificantes de gasto
 
 ## Ficha `sub_div_166` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:149e017a30ff · fuente: - · ingesta: - -->
+<!-- hash:c0ee94bd8963 · fuente: - · ingesta: - -->
 
 Artículo 88.  Pago de la subvención.
 1. El pago de la subvención se realizará previa justificación, por el beneficiario, y en la 
@@ -16099,9 +15478,7 @@ Artículo 90.  Devolución a iniciativa del perceptor.
 Se entiende por devolución voluntaria aquella que es realizada por el beneficiario sin el 
 previo requerimiento de la Administración.
 En la convocatoria se deberán dar publicidad de los medios disponibles para que el 
-beneficiario pueda efectuar esta devolución.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3277 –
+beneficiario pueda efectuar esta devolución. 
 Cuando se produzca la devolución voluntaria, la Administración calculará los intereses 
 de demora de acuerdo con lo previsto en el artículo 38 de la Ley General de Subvenciones y 
 hasta el momento en que se produjo la devolución efectiva por parte del beneficiario.
@@ -16110,20 +15487,10 @@ Del reintegro
 CAPÍTULO I
 Disposiciones generales
 
-Artículo 91.  Reintegro por incumplimiento de las obligaciones establecidas con motivo de la 
-concesión de la subvención.
-1. El beneficiario deberá cumplir todos y cada uno de los objetivos, actividades, y 
-proyectos, adoptar los comportamientos que fundamentaron la concesión de la subvención y 
-cumplir los compromisos asumidos con motivo de la misma. En otro caso procederá el 
-reintegro total o parcial, atendiendo a los criterios establecidos en las bases reguladoras de 
-la subvención.
-2. Cuando la subvención se hubiera concedido para financiar inversiones o gastos de 
-distinta naturaleza, la ejecución deberá ajustarse a la distribución acordada en la resolución 
-de concesión y, salvo que las bases reguladoras o la resolución de concesión establezcan 
-otra cosa, no podrán compensarse unos conceptos con otros.
-3. En los casos previstos en el apartado 1 del artículo 32 de este Reglamento, procederá 
-el reintegro proporcional si el coste efectivo final de la actividad resulta inferior al 
-presupuestado.
+Artículo 91. Reintegro por incumplimiento de las obligaciones establecidas con motivo de la concesión de la subvención.
+1. El beneficiario deberá cumplir todos y cada uno de los objetivos, actividades, y proyectos, adoptar los comportamientos que fundamentaron la concesión de la subvención y cumplir los compromisos asumidos con motivo de la misma. En otro caso procederá el reintegro total o parcial, atendiendo a los criterios establecidos en las bases reguladoras de la subvención.
+2. Cuando la subvención se hubiera concedido para financiar inversiones o gastos de distinta naturaleza, la ejecución deberá ajustarse a la distribución acordada en la resolución de concesión y, salvo que las bases reguladoras o la resolución de concesión establezcan otra cosa, no podrán compensarse unos conceptos con otros.
+3. En los casos previstos en el apartado 1 del artícu­lo 32 de este Reglamento, procederá el reintegro proporcional si el coste efectivo final de la actividad resulta inferior al presupuestado.
 
 Artículo 92.  Reintegro por incumplimiento de la obligación de justificación.
 1. Cuando transcurrido el plazo otorgado para la presentación de la justificación, ésta no 
@@ -16140,7 +15507,7 @@ procederá el reintegro de la subvención correspondiente a cada uno de los gast
 cuya justificación indebida hubiera detectado la Administración.
 
 ## Ficha `sub_div_167` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:255add29dfe8 · fuente: - · ingesta: - -->
+<!-- hash:030e66981a9b · fuente: - · ingesta: - -->
 
 Artículo 80.  Supuestos de justificación a través de estados contables.
 1. Las bases reguladoras podrán prever que la subvención se justifique mediante la 
@@ -16191,9 +15558,7 @@ justificativas presentadas ante los órganos administrativos competentes, todo e
 alcance que se determine en el plan anual previsto en el apartado 3 del artículo 159 de la 
 Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 3. Si como consecuencia de la revisión llevada a cabo conforme a lo previsto en 
-apartado 2 de este artículo, se observase una falta de concordancia entre las cuentas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3274 –
+apartado 2 de este artículo, se observase una falta de concordancia entre las cuentas 
 justificativas presentadas y los registros contables o justificantes que las acreditan, se 
 emitirán informes separados dirigidos a los órganos concedentes de las subvenciones en los 
 que se indicarán tales extremos.
@@ -16223,7 +15588,7 @@ CAPÍTULO IV
 Comprobación de subvenciones
 
 ## Ficha `sub_div_168` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:7330b8c280ca · fuente: - · ingesta: - -->
+<!-- hash:3a4ed386995d · fuente: - · ingesta: - -->
 
 Artículo 75.  Cuenta justificativa simplificada.
 1. A los efectos de lo dispuesto en el apartado 2 del artículo 30 de la Ley, para 
@@ -16246,9 +15611,7 @@ como de los intereses derivados de los mismos.
 3. El órgano concedente comprobará, a través de las técnicas de muestreo que se 
 acuerden en las bases reguladoras, los justificantes que estime oportunos y que permitan 
 obtener evidencia razonable sobre la adecuada aplicación de la subvención, a cuyo fin podrá 
-requerir al beneficiario la remisión de los justificantes de gasto seleccionados.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3272 –
+requerir al beneficiario la remisión de los justificantes de gasto seleccionados. 
 Sección 3.ª De los módulos
 
 Artículo 76.  Ámbito de aplicación de los módulos.
@@ -16298,18 +15661,14 @@ subvencionada con indicación del importe y su procedencia.
 Artículo 79.  Obligaciones formales de los beneficiarios en régimen de módulos.
 Los beneficiarios están dispensados de la obligación de presentación de libros, registros 
 y documentos de trascendencia contable o mercantil, salvo previsión expresa en contrario en 
-las bases reguladoras de la subvención.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3273 –
+las bases reguladoras de la subvención. 
 Sección 4.ª De la presentación de estados contables
 
 ## Ficha `sub_div_169` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:9c75f716ca8f · fuente: - · ingesta: - -->
+<!-- hash:c0939a41e308 · fuente: - · ingesta: - -->
 
 Artículo 72.  Contenido de la cuenta justificativa.
-La cuenta justificativa contendrá, con carácter general, la siguiente documentación:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3270 –
+La cuenta justificativa contendrá, con carácter general, la siguiente documentación: 
 1. Una memoria de actuación justificativa del cumplimiento de las condiciones impuestas 
 en la concesión de la subvención, con indicación de las actividades realizadas y de los 
 resultados obtenidos.
@@ -16362,9 +15721,7 @@ b) El auditor de cuentas lleve a cabo la revisión de la cuenta justificativa co
 que se determine en las bases reguladoras de la subvención y con sujeción a las normas de 
 actuación y supervisión que, en su caso, proponga el órgano que tenga atribuidas las 
 competencias de control financiero de subvenciones en el ámbito de la administración 
-pública concedente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3271 –
+pública concedente. 
 c) La cuenta justificativa incorpore, además de la memoria de actuaciones a que se 
 refiere el apartado 1 del artículo 72 de este Reglamento, una memoria económica abreviada.
 2. En aquellos casos en que el beneficiario esté obligado a auditar sus cuentas anuales 
@@ -16397,7 +15754,7 @@ concedente con arreglo a unos criterios técnicos que garantice la adecuada cali
 Subsección 3.ª Cuenta justificativa simplificada
 
 ## Ficha `sub_div_170` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:b1427500ecc5 · fuente: - · ingesta: - -->
+<!-- hash:f42d9c4aaf27 · fuente: - · ingesta: - -->
 
 Artículo 84.  Comprobación de la adecuada justificación de la subvención.
 1. El órgano concedente de la subvención llevará a cabo la comprobación de la 
@@ -16421,9 +15778,7 @@ En el supuesto previsto en el apartado anterior, la revisión de las facturas o 
 de valor probatorio análogo que, en su caso, formen parte de la cuenta justificativa, deberán 
 ser objeto de comprobación en los cuatro años siguientes sobre la base de una muestra 
 representativa, sin perjuicio de las especialidades previstas en el apartado 3 del artículo 75 
-de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3275 –
+de este Reglamento. 
 
 Artículo 85.  Comprobación de la realización de la actividad y del cumplimiento de la 
 finalidad que determinen la concesión y disfrute de la subvención.
@@ -16474,23 +15829,19 @@ justificar el cumplimiento de dicha obligación De haberse efectuado una provisi
 en virtud de lo previsto en el párrafo anterior el órgano concedente autorizará su disposición. 
 Cuando los honorarios sean de cuenta de la Administración, el beneficiario tendrá derecho al 
 reintegro de la cantidad depositada por él y al resarcimiento de los gastos que dicho depósito 
-haya podido ocasionar.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3276 –
+haya podido ocasionar. 
 CAPÍTULO V
 Procedimiento de gestión presupuestaria
 
 ## Ficha `sub_div_171` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:33934aee119c · fuente: - · ingesta: - -->
+<!-- hash:0323e387f051 · fuente: - · ingesta: - -->
 
 Artículo 93.  Reintegro por incumplimiento de la obligación de adoptar las medidas de 
 difusión de la financiación pública recibida.
 Procederá el reintegro por incumplimiento de la adopción de las medidas de difusión de 
 la financiación pública recibida cuando el beneficiario no adopte las medidas establecidas en 
 las bases reguladoras ni las medidas alternativas propuestas por la Administración y 
-previstas en el artículo 31.3 de este Reglamento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3278 –
+previstas en el artículo 31.3 de este Reglamento. 
 CAPÍTULO II
 Procedimiento de reintegro
 Sección 1.ª Disposiciones generales
@@ -16543,9 +15894,7 @@ Estado.
 4. El transcurso del plazo de un mes previsto en el artículo 51 de la Ley General de 
 Subvenciones sin que se hubiera iniciado el procedimiento de reintegro en los términos 
 previstos en el artículo 94 de este Reglamento, o, en su caso, se hubiera planteado la 
-oportuna discrepancia, tendrá los siguientes efectos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3279 –
+oportuna discrepancia, tendrá los siguientes efectos: 
 a) Quedarán automáticamente levantadas las medidas cautelares que se hubieran 
 adoptado en el desarrollo del control financiero.
 b) No se considerará interrumpida la prescripción por las actuaciones de control 
@@ -16579,7 +15928,7 @@ indicando cuál es a su parecer el importe exigible de reintegro, y señalando l
 las que se separa, en su caso, del importe inicialmente exigido.
 
 ## Ficha `sub_div_172` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:636cadf9c5f9 · fuente: - · ingesta: - -->
+<!-- hash:bc00c8e82e5d · fuente: - · ingesta: - -->
 
 Artículo 99.  Informe de reintegro.
 1. Las alegaciones presentadas por el beneficiario y el parecer del órgano gestor, serán 
@@ -16601,9 +15950,7 @@ Artículo 101.  Resolución del procedimiento de reintegro.
 los artículos 41 y 42 de la Ley General de Subvenciones.
 2. Una vez recaída resolución, y simultáneamente a su notificación al interesado, el 
 órgano gestor dará traslado de la misma a la Intervención General de la Administración del 
-Estado, a través del órgano controlador correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3280 –
+Estado, a través del órgano controlador correspondiente. 
 3. A efectos de lo previsto en el segundo párrafo del apartado 5 del artículo 51 de la Ley 
 General de Subvenciones, el órgano controlador podrá requerir del gestor información sobre 
 el estado de tramitación de los expedientes de reintegro.
@@ -16633,7 +15980,7 @@ informes en que se documenten las actuaciones de control financiero a que se ref
 artículo 50 de la Ley General de Subvenciones.
 
 ## Ficha `sub_div_173` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:17b186c547b8 · fuente: - · ingesta: - -->
+<!-- hash:589afcdff0e9 · fuente: - · ingesta: - -->
 
 Autónomas y las Entidades Locales, a fin de que éstas últimas puedan justificar las
 
@@ -16643,11 +15990,7 @@ subvenciones concedidas por el Estado a través de un certificado emitido por el
 
 el cumplimiento de la finalidad de la subvención, así como del informe emitido por la
 
-Intervención u órgano de control equivalente de la Comunidad Autónoma o de la Entidad NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3284 –
+Intervención u órgano de control equivalente de la Comunidad Autónoma o de la Entidad 
 
 Local, que acredite la veracidad y la regularidad de la documentación justificativa de la
 
@@ -16749,11 +16092,7 @@ La Intervención General de la Administración del Estado podrá omitir alguno d
 
 requisitos anteriores en el caso de posible concurrencia de delito, de control de fondos
 
-europeos o de otras circunstancias excepcionales debidamente justificadas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3285 –
+europeos o de otras circunstancias excepcionales debidamente justificadas. 
 
 2. La designación de personal asesor seguirá el siguiente procedimiento:
 
@@ -16816,7 +16155,7 @@ considerará parte integrante de las funciones del puesto de trabajo de los ases
 debiendo colaborar sus superiores jerárquicos en la adecuada prestación de este servicio.
 
 ## Ficha `sub_div_174` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:7ba8d6034425 · fuente: - · ingesta: - -->
+<!-- hash:4390c32f91fd · fuente: - · ingesta: - -->
 
 6. El asesor o perito deberá guardar la debida confidencialidad y sigilo de las
 
@@ -16862,11 +16201,7 @@ Presupuestos Generales del Estado; y la Resolución de 28 de abril de 1986, de l
 
 General de Hacienda, de exoneraciones de subvenciones del cumplimiento de los requisitos
 
-prevenidos en la Orden de 28 de abril de 1986, del Ministro de Economía y Hacienda sobre NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 77  Reglamento de la Ley General de Subvenciones
-
-– 3286 –
+prevenidos en la Orden de 28 de abril de 1986, del Ministro de Economía y Hacienda sobre 
 
 acreditación del cumplimiento de obligaciones tributarias por beneficiarios de subvenciones
 
@@ -16904,29 +16239,8 @@ modifican las especificaciones técnicas y la estructura lógica de la informaci
 
 intercambio de información con los órganos gestores de subvenciones y ayudas públicas.
 
-Disposición transitoria cuarta.  Aplicación del régimen de la base de datos nacional de
-
-subvenciones en el ámbito de las Comunidades Autónomas.
-
-En el ámbito de las Comunidades Autónomas, los órganos a que se refieren los
-
-apartados 1 y 2 del artículo 36 de este Reglamento que no pudieran habilitar los
-
-procedimientos necesarios para el suministro de la información en los términos establecidos
-
-por el Ministro de Economía y Hacienda en desarrollo de lo dispuesto en la Sección 6.ª del
-
-Capítulo III del Título Preliminar de este Reglamento, podrán solicitar justificadamente a la
-
-Intervención General de la Administración del Estado, a través de los órganos previstos en el
-
-artículo 36.4.a) de este Reglamento, un aplazamiento de sus obligaciones hasta el 1 de
-
-enero de 2008, si bien este aplazamiento del momento del envío de información no exonera
-
-de la obligación de suministrar toda la información sobre las subvenciones a las que resulte
-
-de aplicación el presente Reglamento desde la fecha de su entrada en vigor.
+Disposición transitoria cuarta. Aplicación del régimen de la base de datos nacional de subvenciones en el ámbito de las Comunidades Autónomas.
+En el ámbito de las Comunidades Autónomas, los órganos a que se refieren los apartados 1 y 2 del artícu­lo 36 de este Reglamento que no pudieran habilitar los procedimientos necesarios para el suministro de la información en los términos establecidos por el Ministro de Economía y Hacienda en desarrollo de lo dispuesto en la Sección 6.ª del Capítulo III del Título Preliminar de este Reglamento, podrán solicitar justificadamente a la Intervención General de la Administración del Estado, a través de los órganos previstos en el artículo 36.4.a) de este Reglamento, un aplazamiento de sus obligaciones hasta el 1 de enero de 2008, si bien este aplazamiento del momento del envío de información no exonera de la obligación de suministrar toda la información sobre las subvenciones a las que resulte de aplicación el presente Reglamento desde la fecha de su entrada en vigor.
 
 Disposición transitoria quinta.  Aplicación del régimen de la base de datos nacional de
 
@@ -16965,15 +16279,13 @@ General de Subvenciones, salvo los siguientes Capítulos, Secciones, artículos,
 mismos o disposiciones que se enumeran:
 
 ## Ficha `sub_div_175` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:da213cd65720 · fuente: - · ingesta: - -->
+<!-- hash:cb85bd608b4a · fuente: - · ingesta: - -->
 
 Artículo 3.
 
 Artículo 4.
 
-Artículo 5.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3287 –
+Artículo 5. 
 
 Artículo 7.2.
 Capítulo II del título preliminar.
@@ -17012,7 +16324,9 @@ Disposición adicional tercera.
 Disposición adicional sexta.
 Disposición adicional séptima.
 Disposición adicional octava.
-Disposición adicional novena.
+Disposición adicional novena. Justificación de subvenciones concedidas por la Administración General del Estado a Comunidades Autónomas y Entidades Locales, así como a sus organismos y entidades públicas vinculadas o dependientes de éstas.
+El Estado promoverá la celebración de convenios de colaboración con las Comunidades Autónomas y las Entidades Locales, a fin de que éstas últimas puedan justificar las subvenciones concedidas por el Estado a través de un certificado emitido por el titular del órgano que ha percibido la subvención por el que se acredite la realización de la actividad y el cumplimiento de la finalidad de la subvención, así como del informe emitido por la Intervención u órgano de control equivalente de la Comunidad Autónoma o de la Entidad Local, que acredite la veracidad y la regularidad de la documentación justificativa de la subvención.
+
 Disposición adicional decimotercera.
 Disposición transitoria primera.
 Disposición transitoria segunda.
@@ -17028,12 +16342,10 @@ acuerdo con lo establecido en el apartado 1 de esta Disposición.
 Disposición final segunda.  Desarrollo normativo.
 Se autoriza al Ministro de Economía y Hacienda para que mediante Orden Ministerial 
 establezca las normas que regulen los procedimientos relativos a la justificación de 
-subvenciones mediante el empleo de medios electrónicos, informáticos y telemáticos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 77  Reglamento de la Ley General de Subvenciones
-– 3288 –
+subvenciones mediante el empleo de medios electrónicos, informáticos y telemáticos.
 
 ## Ficha `sub_n_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:0a5dc1a11773 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
+<!-- hash:869f93474539 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
 
 Artículo 69. Principios de funcionamiento de la gestión económico-financiera.
 1. Los sujetos que integran el sector público estatal adecuarán su gestión económico-financiera al cumplimiento de la eficacia en la consecución de los objetivos fijados y de la eficiencia en la asignación y utilización de recursos públicos, en un marco de objetividad y transparencia en su actividad administrativa.
@@ -17067,10 +16379,9 @@ El reconocimiento de obligaciones con cargo a la Hacienda Pública estatal se pr
 5. La persona titular del Ministerio de Hacienda y Función Pública, a propuesta de la Intervención General de la Administración del Estado, con el fin de garantizar el avance en la transformación digital del ciclo de ejecución y control del gasto público, determinará los documentos y requisitos que conforme a cada tipo de gastos correspondan a las diferentes fases del procedimiento de gasto descrito en los párrafos 2, 3 y 4.
 6. De acuerdo con lo establecido en el apartado 1 del artículo 22 de esta ley, las obligaciones de la Administración General del Estado, de sus organismos autónomos y de la Seguridad Social se extinguen por el pago, la compensación, la prescripción o cualquier otro medio en los términos establecidos en esta ley y en las disposiciones especiales que resulten de aplicación.
 7. Cuando la naturaleza de la operación o gasto así lo determinen, se acumularán en un solo acto las fases de ejecución precisas.
-Se modifica por la disposición final 14.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica el apartado 1 por la disposición final 19.2 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 ## Ficha `sub_n_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:ccc6fad463db · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
+<!-- hash:0abb892058cc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
 
 Artículo 74. Competencias en materia de gestión de gastos.
 1. Corresponde a los Ministros y a los titulares de los demás órganos del Estado con dotaciones diferenciadas en los Presupuestos Generales del Estado aprobar y comprometer los gastos propios de sus presupuestos, salvo los casos reservados por la Ley a la competencia del Consejo de Ministros, así como reconocer las obligaciones económicas correspondientes, e interesar del Ordenador general de pagos del Estado la realización de los correspondientes pagos.
@@ -17084,7 +16395,6 @@ Asimismo, las modificaciones de convenios o contratos-programa autorizados por e
 También requerirán la previa autorización del Consejo de Ministros a que hace referencia el presente artículo aquellos acuerdos que tengan por objeto la resolución de convenios o contratos-programa cuya suscripción o modificación hubiera sido autorizada por dicho órgano conforme a lo dispuesto en los párrafos anteriores, con independencia del momento en que dichos negocios jurídicos hubieran sido suscritos.
 La autorización del Consejo de Ministros implicará la aprobación del gasto que se derive del convenio o contrato-programa.
 Con carácter previo a la suscripción de cualquier convenio o contrato-programa se tramitará el oportuno expediente de gasto, en el cual figurará el importe máximo de las obligaciones a adquirir, y en el caso de que se trate de gastos de carácter plurianual, la correspondiente distribución por anualidades. En los supuestos en que, conforme a los párrafos anteriores, resulte preceptiva la autorización del Consejo de Ministros, la tramitación del expediente de gasto se llevará a cabo antes de la elevación del asunto a dicho órgano.
-Se modifica el apartado 5 por la disposición final 17.5 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.5 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 5 por la disposición final 15.8 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 5, con efectos de 1 de enero de 2007, por la disposición final 9.5 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 75. Ordenación de pagos.
 1. Bajo la superior autoridad del Ministro de Economía, competen al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado.
@@ -17093,12 +16403,11 @@ Artículo 75. Ordenación de pagos.
 4. Los Ministros de Economía y de Trabajo y Asuntos Sociales, en los ámbitos de sus respectivas competencias, podrán disponer la modificación o eliminación de cualquiera de los procedimientos de pago a través de intermediario señalados en el apartado anterior.
 
 ## Ficha `sub_n_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:bb46d3159bb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
+<!-- hash:2b8f1ed538ab · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
 
 Artículo 76. Embargo de derechos de cobro.
 Las providencias y diligencias de embargo, mandamientos de ejecución, acuerdos de inicio de procedimiento administrativo de compensación y actos de contenido análogo, dictados por órganos judiciales o administrativos, en relación con derechos de cobro que los particulares ostenten frente a la Administración General del Estado o frente a la Administración de la Seguridad Social y que sean pagaderos a través de la Ordenación de Pagos del Estado o a través de la Ordenación de pagos de las entidades gestoras y servicios comunes de la Seguridad Social, se comunicarán necesariamente a la Dirección General del Tesoro y Política Financiera o a la Tesorería General de la Seguridad Social para su debida práctica mediante consulta al sistema de información contable y contendrán al menos la identificación del afectado con expresión del nombre o denominación social y su número de identificación fiscal, el importe del embargo, ejecución o retención y la especificación del derecho de cobro afectado con expresión del importe, órgano a quien corresponde la propuesta de pago y obligación a pagar.
 Los órganos de la Administración General del Estado, distintos de la Dirección General del Tesoro y Política Financiera, a los que se comuniquen los actos referidos en el párrafo anterior que recaigan sobre derechos de cobro pagaderos por la Ordenación de Pagos del Estado únicamente deberán remitirlos a la citada Dirección General cuando los mismos reúnan los requisitos especificados en el párrafo anterior. En caso contrario, aquéllos deberán proceder a la devolución motivada de los documentos recibidos al órgano judicial o administrativo que haya dictado el acuerdo.
-Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.4 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
 Artículo 77. Pagos indebidos y demás reintegros.
 1. A los efectos de esta Ley se entiende por pago indebido el que se realiza por error material, aritmético o de hecho, en favor de persona en quien no concurra derecho alguno de cobro frente a la Administración con respecto a dicho pago o en cuantía que excede de la consignada en el acto o documento que reconoció el derecho del acreedor.
@@ -17106,10 +16415,9 @@ Artículo 77. Pagos indebidos y demás reintegros.
 3. La revisión de los actos de los que se deriven reintegros distintos a los correspondientes a los pagos indebidos a que se refiere el apartado 1 anterior se realizará de acuerdo con los procedimientos de revisión de oficio de actos nulos o anulables, previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, o de conformidad con los procedimientos específicos de reintegro establecidos en las normas reguladoras de los distintos ingresos, según la causa que determine su invalidez. La efectividad de los ingresos por reintegro se someterá a lo establecido en el Capítulo II del Título I de esta Ley.
 4. A salvo de lo establecido por la normativa reguladora de los distintos reintegros, el reintegro de pagos indebidos o declarados inválidos con arreglo a lo establecido en el apartado anterior devengará el interés previsto en el artículo 17 de esta Ley, desde el momento en que se produjo el pago hasta la fecha en que se acuerde la procedencia del reintegro, o, en su caso, hasta la fecha en que el perceptor proceda a la devolución voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.
 Lo dispuesto en el párrafo anterior resultará también de aplicación en los casos en los que proceda el reintegro de las cantidades percibidas de la Hacienda Pública estatal por haber incumplido el perceptor de los fondos las condiciones establecidas para su entrega o por no haberse justificado correctamente su cumplimiento.
-Se modifica por la disposición final 14.6 de la ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2006, por la disposición adicional 42.2 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
 ## Ficha `sub_n_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:419bd387c04b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
+<!-- hash:87392a9d23a4 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
 
 Artículo 78. Anticipos de caja fija y fondos de maniobra.
 1. De acuerdo con lo preceptuado en esta Ley y en su desarrollo reglamentario, los ministros y los presidentes o directores de los organismos autónomos, previo informe de su Intervención Delegada en ambos casos, establecerán, en el ámbito de sus respectivas competencias, las normas que regulan los pagos satisfechos mediante anticipos de caja fija, determinando los criterios generales de los gastos que puedan ser satisfechos por tal sistema, los conceptos presupuestarios a los que serán aplicables los límites cuantitativos establecidos para cada uno de ellos, su aplicación al presupuesto y cuantas estimaciones se consideren oportunas.
@@ -17121,10 +16429,9 @@ El porcentaje indicado en el párrafo primero de este apartado podrá incrementa
 4. Igualmente, la cuantía global de los fondos de maniobra asignados a todos los centros de gestión pertenecientes a una misma entidad de la Seguridad Social no podrá exceder del tres por ciento de los créditos del capítulo destinado a gastos corrientes de bienes y servicios del presupuesto vigente en cada momento.
 Porcentaje que podrá ser elevado hasta un siete por ciento por el Ministro de Trabajo y Asuntos Sociales.
 5. Las unidades administrativas responsables de estos fondos, que formarán parte del Tesoro Público o del patrimonio de la Seguridad Social, según corresponda, justificarán su aplicación y situación conforme se establezca reglamentariamente.
-Se modifica el apartado 1, con efectos de 1 de enero de 2009, por la disposición final 10.4 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 ## Ficha `sub_n_005` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:67fd770a19dc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
+<!-- hash:155ea9296d10 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
 
 Artículo 79. Pagos a justificar.
 1. Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las obligaciones en el momento previsto en el apartado 4 del artículo 73, podrán tramitarse propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar.
@@ -17137,7 +16444,6 @@ En todo caso, la cantidad no invertida de los libramientos en el ejercicio en qu
 4. Los perceptores de estas órdenes de pago a justificar quedan obligados a rendir cuenta justificativa de la aplicación de las cantidades recibidas. El plazo de rendición de las cuentas será de tres meses, excepto las correspondientes a pagos de expropiaciones y pagos en el extranjero que podrán ser rendidas en el plazo de seis meses. El Ministro, o en quien éste delegue, y, en su caso, los presidentes o directores de los organismos autónomos del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social podrán, excepcionalmente, ampliar estos plazos a seis y doce meses respectivamente, a propuesta del órgano gestor del crédito y con informe de sus respectivas Intervenciones.
 5. Los perceptores de las órdenes de pago a justificar son responsables, en los términos previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta.
 6. En el curso de los dos meses siguientes a la fecha de aportación de los documentos justificativos a que se refieren los apartados anteriores de este artículo, se llevará a cabo la aprobación o reparo de la cuenta por la autoridad competente.
-Se modifica el apartado 3 por la disposición final 17.6 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica el apartado 4, con efectos de 1 de enero de 2009, por la disposición final 10.5 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 80. Gestión de Presupuestos de ingresos.
 1. La gestión del Presupuesto de ingresos se realizará en las siguientes fases sucesivas o simultáneas:
@@ -17149,10 +16455,9 @@ b) Extinción del derecho.
 Artículo 81. Devoluciones de ingresos.
 En la gestión de devoluciones de ingresos se distinguirá el reconocimiento del derecho a la devolución, cuyo origen será la realización de un ingreso indebido u otra causa legalmente establecida, y el pago de la devolución.
 Sin perjuicio de las especialidades en materia tributaria, en las devoluciones de ingresos indebidos derivadas de la revisión administrativa o judicial del acto del que dimane la obligación de ingreso, el derecho a la devolución integrará, además del importe ingresado, el resultante de aplicar sobre éste el interés legal del dinero fijado en la Ley de Presupuestos vigente en cada período desde la fecha en que se hubiese realizado el ingreso indebido en el Tesoro Público hasta la fecha en que se proponga el pago de la devolución.
-Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 ## Ficha `sub_n_006` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:9212b9666a2b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
+<!-- hash:9a1a8a0611a7 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
 
 Artículo 82. Operaciones de tesorería con la Unión Europea.
 1. Se autoriza al Ministro de Economía a llevar a cabo las operaciones de tesorería que exijan las relaciones financieras con la Unión Europea.
@@ -17165,11 +16470,9 @@ Tal puesta a disposición se efectuará a medida que se vayan recibiendo los men
 2. De las operaciones de tesorería efectuadas en virtud de lo dispuesto en los párrafos a) y b) del apartado anterior se remitirá a las Cortes Generales, a través de su Oficina Presupuestaria, un informe trimestral. La oficina pondrá dicha documentación a disposición de los Diputados, Senadores y las Comisiones parlamentarias.
 3. En caso de que, excepcionalmente de acuerdo con la normativa en vigor, se produzcan anticipos de fondos como consecuencia de la intermediación del Banco de España en los pagos o por la especial tramitación de las relaciones financieras con la Unión Europea, estos anticipos deberán quedar cancelados antes de finalizar el ejercicio económico en que se hayan producido.
 No obstante, los anticipos para ejecución de acciones y programas financiados o cofinanciados por fondos europeos que estuvieran pendientes de cancelar al finalizar el ejercicio, podrán cancelarse en el ejercicio siguiente.
-Se modifica el apartado 2 por la disposición final 15.9 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 1.a), con efectos de 1 de enero de 2007, por la disposición final 9.6 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 83. Actuaciones cofinanciadas.
 En el caso de acciones cofínanciadas entre el Presupuesto General de las Comunidades Europeas y el del Estado, el presupuesto de gastos de éste necesariamente ha de recoger, junto con la financiación a cargo del Estado, el importe de la cofínanciación procedente de la Unión Europea. La financiación con cargo al Estado se librará junto con los anticipos de tesorería recogidos en el artículo 82, exceptuando las actuaciones cofinanciadas con FEDER, Fondo de Cohesión y Fondo Social Europeo.
-Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.5 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 Artículo 84. Reintegro de ayudas y responsabilidad financiera derivados de la gestión de los fondos procedentes de la Unión Europea.
 El reintegro de ayudas y la responsabilidad financiera derivados de la gestión de los fondos procedentes de la Unión Europea se someterá a lo previsto en la Ley General de Subvenciones y en la normativa comunitaria.
@@ -17222,15 +16525,13 @@ Sexta. Los remanentes de fondos no comprometidos resultantes al finalizar cada e
 Si el gasto o actuación a la que corresponda el remanente resulta suprimida en el presupuesto del ejercicio siguiente, se destinará aquél en primer lugar a hacer efectivas las obligaciones pendientes de pago al fin del ejercicio inmediatamente anterior y el sobrante que no estuviese comprometido se reintegrará al Estado.
 
 ## Ficha `sub_n_008` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:b126d67f813f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
+<!-- hash:857f619955b9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->
 
 Séptima. Finalizado el ejercicio económico, y no más tarde del 31 de marzo del ejercicio siguiente, las Comunidades Autónomas remitirán al departamento ministerial correspondiente un estado de ejecución del ejercicio, indicando las cuantías totales de compromisos de créditos, obligaciones reconocidas y pagos realizados en el año, detallado por cada una de las aplicaciones presupuestarias del Presupuesto de Gastos del Estado desde las que se realizaron las transferencias de fondos. La información será puesta en conocimiento de la Conferencia Sectorial y tenida en cuenta en la adopción de los acuerdos de distribución de fondos.
 
 Octava. Las Comunidades Autónomas que gestionen los créditos a que se refiere el presente artículo, deberán proceder a un adecuado control de los fondos recibidos que asegure la correcta obtención, disfrute y destino de los mismos por los perceptores finales.
 
 3. En el caso de actuaciones cofinanciadas con el Fondo Europeo Agrícola de Desarrollo Rural (FEADER) que cuenten con una programación aprobada por la Unión Europea y cuya ejecución sea competencia de las Comunidades Autónomas, los créditos que figuren en la Ley de Presupuestos Generales del Estado, como aportación de fondos de la Administración General del Estado (AGE) se librarán con la periodicidad con la que se remitan los importes financiados con los anticipos de tesorería a que se refiere el artículo 82.1.a).
-
-Se modifica por la disposición final 17.7 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica por la disposición final 15.10 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se añade el apartado 3 por la disposición final 5.11 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745. Se modifica el párrafo final de la regla cuarta del apartado 2, con efectos de 1 de enero de 2008, por la disposición final 12.4 de la Ley 51/2007, de 26 de diciembre. Ref. BOE-A-2007-22295 Se modifica el apartado 2, con efectos de 1 de enero de 2006, por la disposición adicional 42.3 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
 ## Ficha `sub_n_009` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 <!-- hash:75256bcdef0d · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:38:31.175550 -->

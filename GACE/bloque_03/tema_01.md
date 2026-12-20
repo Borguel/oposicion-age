@@ -152,7 +152,7 @@ Artículo 3. Memoria abreviada.
 3. El órgano u órganos proponentes deberán justificar oportunamente en la propia memoria los motivos de su elaboración abreviada.
 
 ## Ficha `sub_div_001` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:d03cdd8c6d4c · fuente: - · ingesta: - -->
+<!-- hash:55c80771700e · fuente: - · ingesta: - -->
 
 sido evaluada. Para alcanzar tal objetivo se regula la figura del Informe de Resultados, el
 
@@ -246,11 +246,7 @@ sus funciones, en especial la función evaluadora, y que se constituya como un n
 
 conocimiento y en un referente en materia evaluadora. Se avanzan también en este capítulo
 
-los fines generales que ha de perseguir la Agencia, así como las principales competencias NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-
-– 517 –
+los fines generales que ha de perseguir la Agencia, así como las principales competencias 
 
 que asumirá, sin perjuicio del posterior desarrollo de las mismas en su estatuto. Una de
 
@@ -333,7 +329,7 @@ Administrativo Común de las Administraciones Públicas, la elaboración de esta
 los principios de buena regulación recogidos en su artículo 129.
 
 ## Ficha `sub_div_002` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:30f4bb77a9f9 · fuente: - · ingesta: - -->
+<!-- hash:2cfa56fad313 · fuente: - · ingesta: - -->
 
 Se cumple con los principios de necesidad y eficacia, por cuanto la norma tiene por
 
@@ -365,11 +361,7 @@ de audiencia e información pública.
 
 Por último, en relación con el principio de eficiencia, la norma, a través de la evaluación,
 
-fomenta el uso eficiente de los recursos públicos mediante la formulación de políticas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-
-– 518 –
+fomenta el uso eficiente de los recursos públicos mediante la formulación de políticas 
 
 públicas basada en evidencias y no supone cargas administrativas adicionales para la
 
@@ -400,7 +392,7 @@ TÍTULO PRELIMINAR
 Disposiciones generales
 
 ## Ficha `sub_div_003` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:28ba0b15d188 · fuente: - · ingesta: - -->
+<!-- hash:1fd4c9b5e85a · fuente: - · ingesta: - -->
 
 imprescindible generar redes internas de apoyo a la evaluación de políticas públicas,
 
@@ -440,11 +432,7 @@ supletorio de la Ley.
 
 En definitiva, esta ley conforma un sistema robusto y coherente de mejora de la calidad,
 
-diseño y evaluación de las políticas públicas en España, que se complementa con las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-
-– 515 –
+diseño y evaluación de las políticas públicas en España, que se complementa con las 
 
 actuaciones previstas en el Componente 29 relativas al refuerzo de la evaluación ex post  a
 
@@ -556,11 +544,7 @@ evaluador.
 
 El Capítulo IV delimita las características y los elementos mínimos del proceso evaluador
 
-y sus fases. Así, el proceso evaluador podrá tener distintos modos de articulación, pero en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-
-– 516 –
+y sus fases. Así, el proceso evaluador podrá tener distintos modos de articulación, pero en 
 
 todo caso incluirá el diseño de la evaluación, la elaboración del Informe Final de Evaluación
 
@@ -583,7 +567,7 @@ decisiones sobre la acción pública tengan en cuenta los resultados recogidos e
 de evaluación a la hora de continuar, abandonar o rediseñar una política pública que ya ha
 
 ## Ficha `sub_div_004` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:aff07f5984a6 · fuente: - · ingesta: - -->
+<!-- hash:e90f2f24cd4c · fuente: - · ingesta: - -->
 
 Artículo 11.  Análisis previo de evaluabilidad. Informe de Evaluabilidad.
 1. Los anteproyectos de ley, los programas o planes estratégicos, y todo tipo de 
@@ -608,9 +592,7 @@ debe posibilitar la monitorización periódica y sistemática de la ejecución d
 pública, e identificar de manera preliminar los datos necesarios para su evaluación.
 c) La gobernanza de la política pública objeto de evaluación, en la que se analizarán los 
 recursos humanos y materiales y se comprobará la existencia de mecanismos de 
-coordinación y cooperación entre partes implicadas. Se incluirán las responsabilidades de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 522 –
+coordinación y cooperación entre partes implicadas. Se incluirán las responsabilidades de 
 cada nivel y las diferentes estructuras de dichos mecanismos, así como el formato de 
 comunicación.
 3. El análisis de evaluabilidad podrá realizarse por un equipo evaluador interno o externo 
@@ -662,9 +644,7 @@ público.
 2. La Agencia Estatal de Evaluación de Políticas Públicas elaborará indicadores 
 generales de evaluación ex ante  de la medición efectiva de los resultados esperados en la 
 igualdad de género, en la infancia, en el equilibrio intergeneracional, en el reto demográfico, 
-en la transformación digital, empleo, justicia social y sostenibilidad medioambiental. Podrán NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 523 –
+en la transformación digital, empleo, justicia social y sostenibilidad medioambiental. Podrán 
 participar en la construcción de estos indicadores los departamentos ministeriales 
 competentes en la materia propia de la perspectiva de análisis que incorporará el indicador.
 3. La Agencia Estatal de Evaluación de Políticas Públicas establecerá, en coordinación 
@@ -673,7 +653,7 @@ indicadores de evaluación ex ante  y la participación de los ministerios compe
 de la materia.
 
 ## Ficha `sub_div_005` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:a0362bc8bdd8 · fuente: - · ingesta: - -->
+<!-- hash:0a0267f1e536 · fuente: - · ingesta: - -->
 
 cuyo componente 11, «Modernización de las Administraciones Públicas», nuestro país
 
@@ -773,11 +753,7 @@ en la actuación del sector público, colaborar para que el sector público esta
 
 la asignación y utilización de los recursos públicos y permitir el control de responsabilidades
 
-y la rendición de cuentas a la sociedad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-
-– 514 –
+y la rendición de cuentas a la sociedad. 
 
 En primer lugar, en cuanto al proceso de toma de decisiones, a través de la
 
@@ -854,7 +830,7 @@ públicas como un proceso externo de control o auditoria, sino como un método i
 aprendizaje y producción de las mejoras de las políticas públicas. Para ello, es
 
 ## Ficha `sub_div_006` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:90439e18d7ae · fuente: - · ingesta: - -->
+<!-- hash:9c57da9893c5 · fuente: - · ingesta: - -->
 
 Artículo 14.  Sistema de Indicadores Comunes.
 1. Se crea el Sistema de Indicadores Comunes con la finalidad de contribuir a la gestión 
@@ -898,9 +874,7 @@ La Agencia Estatal de Evaluación de Políticas Públicas, en colaboración con 
 Nacional de Administración Pública y, en su caso, con el Instituto de Estudios Fiscales, 
 identificará las competencias necesarias para el desempeño de la función evaluadora y 
 diseñará planes específicos de formación en materia de evaluación de políticas públicas 
-para las empleadas y empleados públicos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 524 –
+para las empleadas y empleados públicos. 
 
 Artículo 17.  Código ético del equipo evaluador.
 El equipo evaluador tendrá en cuenta los siguientes principios de conducta en el ejercicio 
@@ -952,7 +926,7 @@ problema, de la teoría causal de la política pública y de sus objetivos, acti
 recursos.
 
 ## Ficha `sub_div_007` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:80f126ea9459 · fuente: - · ingesta: - -->
+<!-- hash:f185f106698b · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 1. Esta ley tiene por objeto estructurar el sistema público de evaluación de políticas 
@@ -987,9 +961,7 @@ evaluación de esa política.
 conocimiento exacto de un hecho o sirve para deducir las consecuencias derivadas del 
 mismo.
 7. Indicador: Es un dato o información, individual o agrupada, que permite medir el 
-progreso o efectos de una política pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 519 –
+progreso o efectos de una política pública. 
 
 Artículo 3.  Ámbito de aplicación.
 1. Las disposiciones de la Ley se aplicarán a la evaluación de las políticas públicas 
@@ -1040,9 +1012,7 @@ política, la lógica o teoría que sustenta el diseño, los instrumentos de imp
 política pública, y los mecanismos de seguimiento y evaluación.
 b) Elementos colaborativos en el diseño y la implementación, como la cocreación, la 
 construcción con la ciudadanía, en partenariados, o coparticipación.
-c) Gobernanza de los datos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 520 –
+c) Gobernanza de los datos. 
 d) Métricas en su diseño e implementación que permitan el seguimiento y la evaluación 
 de las políticas públicas.
 e) Impactos de la política pública: sociales, ambientales, de cambio climático, de género, 
@@ -1052,7 +1022,7 @@ f) Grado de innovación que implica o aporta.
 g) Otros que puedan formularse.
 
 ## Ficha `sub_div_008` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:e18e8eb85525 · fuente: - · ingesta: - -->
+<!-- hash:d29eb6941590 · fuente: - · ingesta: - -->
 
 Artículo 7.  Criterios de valor público de la formulación para la evaluación de las políticas 
 públicas.
@@ -1095,9 +1065,7 @@ las necesidades reales.
 Artículo 9.  Modalidades de evaluación según su contenido y objeto.
 1. Dependiendo de su contenido y objeto, la evaluación será:
 a) Evaluación de diseño, que se centrará en los aspectos relacionados con los 
-elementos que justifican la necesidad de la política pública y el diseño de las políticas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 521 –
+elementos que justifican la necesidad de la política pública y el diseño de las políticas. 
 b) Evaluación de implementación, que tendrá por objeto la valoración del despliegue y el 
 progreso de la ejecución de la política pública, así como el análisis de los mecanismos 
 internos y los recursos.
@@ -1159,7 +1127,7 @@ gasto público y será atendido con los medios personales, técnicos y presupues
 Agencia Estatal de Evaluación de Políticas Públicas.
 
 ## Ficha `sub_div_010` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:85881811acc6 · fuente: - · ingesta: - -->
+<!-- hash:148100af6011 · fuente: - · ingesta: - -->
 
 Artículo 26.  Evaluaciones obligatorias de políticas públicas departamentales.
 1. Cada ministerio asegurará la realización de una evaluación ex ante  y una evaluación 
@@ -1179,9 +1147,7 @@ en el ámbito de la infancia, la inclusión social o en la racionalidad administ
 tienen una duración estimada de ejecución de cuatro o más años.
 5. Las evaluaciones de carácter obligatorio a las que se refiere el presente artículo se 
 entienden sin perjuicio de las demás evaluaciones que se determinen por parte del 
-departamento ministerial en el Plan de Evaluación departamental correspondiente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 527 –
+departamento ministerial en el Plan de Evaluación departamental correspondiente. 
 CAPÍTULO II
 Organización institucional de la evaluación de las políticas públicas en la 
 Administración General del Estado
@@ -1208,57 +1174,38 @@ requieran. En todo caso se constituirá un Grupo de Trabajo de indicadores para 
 la definición y construcción de los indicadores generales de evaluación ex ante  contenidos 
 en el artículo 13.2.
 
-Artículo 29.  Agencia Estatal de Evaluación de Políticas Públicas.
-1. De acuerdo con lo previsto en el artículo 91 de la Ley 40/2015, de 1 de octubre, del 
-Régimen Jurídico del Sector Público, se autoriza la creación de la Agencia Estatal de 
-Evaluación de Políticas Públicas, como organismo público con personalidad jurídica pública 
-y patrimonio propios y plena capacidad de obrar. En el ejercicio de sus funciones de 
-evaluación la Agencia actuará con independencia y autonomía.
+Artículo 29. Agencia Estatal de Evaluación de Políticas Públicas.
+1. De acuerdo con lo previsto en el artículo 91 de la Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público, se autoriza la creación de la Agencia Estatal de Evaluación de Políticas Públicas, como organismo público con personalidad jurídica pública y patrimonio propios y plena capacidad de obrar. En el ejercicio de sus funciones de evaluación la Agencia actuará con independencia y autonomía.
 2. La actuación de la Agencia responderá a los siguientes fines:
-a) La supervisión, coordinación e impulso del sistema público de evaluación de políticas 
-públicas en la Administración General del Estado.
-b) La coordinación, acompañamiento y apoyo a los departamentos ministeriales en las 
-materias recogidas en las disposiciones de esta ley.
-c) La promoción de las relaciones institucionales con los sistemas de evaluación de 
-políticas públicas de otras administraciones públicas.
+a) La supervisión, coordinación e impulso del sistema público de evaluación de políticas públicas en la Administración General del Estado.
+b) La coordinación, acompañamiento y apoyo a los departamentos ministeriales en las materias recogidas en las disposiciones de esta ley.
+c) La promoción de las relaciones institucionales con los sistemas de evaluación de políticas públicas de otras administraciones públicas.
 d) La realización de aquellas evaluaciones que se determine.
-3. De acuerdo con los fines enunciados, corresponderá a la Agencia, sin perjuicio de su 
-desarrollo estatutario:
+e) La reducción de cargas y la simplificación administrativa en la evaluación de las políticas públicas.
+3. De acuerdo con los fines enunciados, corresponderá a la Agencia, sin perjuicio de su desarrollo estatutario:
 a) La formulación y difusión de metodologías de evaluación.
 b) La definición de indicadores generales de evaluación ex ante.
 c) El diseño, gestión y seguimiento del Sistema de Indicadores Comunes del artículo 14.
 d) La elaboración de la propuesta del Plan de Evaluaciones Estratégicas del Gobierno.
 e) La aprobación de los Planes de Evaluación departamentales.
-f) La realización del Informe de Evaluabilidad de las políticas públicas incluidas en el 
-Plan de Evaluaciones Estratégicas del Gobierno.
-g) La elaboración de la Memoria del estado general de la institucionalización de la 
-evaluación de las políticas públicas.
-h) El desarrollo de un mecanismo de coordinación para el seguimiento de los resultados 
-y la verificación del cumplimiento de las recomendaciones de las evaluaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 12  Ley de institucionalización de la evaluación de políticas públicas en la AGE
-– 528 –
-i) El fomento de la cultura evaluadora y de la formación de las empleadas y empleados 
-públicos en evaluación de políticas públicas.
-j) La elaboración de la propuesta de una estrategia de ámbito estatal para reforzar el 
-sistema público de evaluación en las administraciones públicas.
+f) La realización del Informe de Evaluabilidad de las políticas públicas incluidas en el Plan de Evaluaciones Estratégicas del Gobierno.
+g) La elaboración de la Memoria del estado general de la institucionalización de la evaluación de las políticas públicas.
+h) El desarrollo de un mecanismo de coordinación para el seguimiento de los resultados y la verificación del cumplimiento de las recomendaciones de las evaluaciones.
+i) El fomento de la cultura evaluadora y de la formación de las empleadas y empleados públicos en evaluación de políticas públicas.
+j) La elaboración de la propuesta de una estrategia de ámbito estatal para reforzar el sistema público de evaluación en las administraciones públicas.
 k) La cooperación con otras administraciones públicas en materia de evaluación.
-l) La promoción de la colaboración con Universidades y otras instituciones de 
-investigación.
-m) Representar a la Administración General del Estado ante organismos e instituciones 
-internacionales en materia de evaluación de políticas públicas.
+l) La promoción de la colaboración con Universidades y otras instituciones de investigación.
+m) Representar a la Administración General del Estado ante organismos e instituciones internacionales en materia de evaluación de políticas públicas.
 n) La actualización del portal temático de evaluación de políticas públicas.
-ñ) La emisión de informe preceptivo sobre la regulación específica en materia de 
-evaluación que se adopte en las actividades de evaluación referidas en el artículo 3.4.
-o) Cualesquiera otras que le asigne la normativa vigente.
-4. Estará adscrita a la Secretaría de Estado de Función Pública. Se regirá por lo 
-establecido en su estatuto orgánico y por lo dispuesto en la Ley 40/2015, de 1 de octubre, de 
-Régimen Jurídico del Sector Público.
-5. La asistencia jurídica, consistente en el asesoramiento y la representación y defensa 
-en juicio de la Agencia, corresponderá a los abogados del Estado integrados en el Servicio 
-Jurídico del Estado.
+ñ) La emisión de informe preceptivo sobre la regulación específica en materia de evaluación que se adopte en las actividades de evaluación referidas en el artículo 3.4.
+o) Incluir, en los términos que se desarrollen reglamentariamente, en la evaluación de las políticas públicas su contribución a la simplificación administrativa y a la reducción de cargas administrativas y velar por la incorporación en los proyectos normativos de las recomendaciones formuladas en esta materia o, en caso de que no se atiendan, por la adecuada justificación de su no incorporación, sin perjuicio de las competencias atribuidas a la Secretaría de Estado de Función Pública en materia de simplificación administrativa, reducción de cargas administrativas y regulatorias y mejora de los procedimientos administrativos.
+p) La participación con voz y sin voto, en la Conferencia Sectorial para la Mejora Regulatoria y el Clima de Negocios.
+q) Cualesquiera otras funciones que le asigne la normativa vigente.
+4. Estará adscrita a la Secretaría de Estado de Economía y Apoyo a la Empresa. Se regirá por lo establecido en su estatuto orgánico y por lo dispuesto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+5. La asistencia jurídica, consistente en el asesoramiento y la representación y defensa en juicio de la Agencia, corresponderá a los abogados del Estado integrados en el Servicio Jurídico del Estado.
 
 ## Ficha `sub_div_024` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:f8b732be1a2c · fuente: - · ingesta: - -->
+<!-- hash:8a210feff83c · fuente: - · ingesta: - -->
 
 Artículo 2.  La información general.
 1. Es la información administrativa relativa a la identificación, fines, competencia, 
@@ -1276,9 +1223,7 @@ conocimiento.
 4. Se utilizarán los medios de difusión que en cada circunstancia resulten adecuados, 
 potenciando aquellos que permitan la información a distancia, ya se trate de publicaciones, 
 sistemas telefónicos o cualquier otra forma de comunicación que los avances tecnológicos 
-permitan.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 552 –
+permitan. 
 
 Artículo 3.  La información particular.
 1. Es la concerniente al estado o contenido de los procedimientos en tramitación, y a la 
@@ -1335,9 +1280,7 @@ dispuesto en el capítulo III.
 f) De asistencia a los ciudadanos en el ejercicio del derecho de petición, reconocido por 
 los artículos 29 y 77 de la Constitución.
 Las unidades de información administrativa orientarán a los ciudadanos sobre la 
-naturaleza y el modo de ejercer este derecho, así como sobre las autoridades y órganos a NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 553 –
+naturaleza y el modo de ejercer este derecho, así como sobre las autoridades y órganos a 
 los que hayan de dirigir sus escritos; sin perjuicio de ello, estas unidades deberán elevar a 
 los órganos competentes las peticiones que reciban, en las que no figure el destinatario o 
 conste erróneamente.
@@ -1346,9 +1289,8 @@ Organización de la información administrativa
 Sección 1.ª Las unidades de información administrativa
 
 ## Ficha `sub_div_025` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:b35fe94c5583 · fuente: - · ingesta: - -->
+<!-- hash:e35ceeb975a0 · fuente: - · ingesta: - -->
 
-§ 14
 Real Decreto 208/1996, de 9 de febrero, por el que se regulan los 
 servicios de información administrativa y atención al ciudadano
 Ministerio para las Administraciones Públicas
@@ -1390,7 +1332,6 @@ Estos aspectos constituyen el eje de los dos primeros capítulos de que consta l
 El capítulo I regula las funciones de información administrativa y de atención al ciudadano, 
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 551 –
 comenzando por distinguir los tipos de información que ha de ser ofrecida a los ciudadanos, 
 atendiendo a su contenido y a sus destinatarios; a continuación, determina las funciones que 
 comprende la atención personalizada, cuya finalidad última no es otra que facilitar a los 
@@ -1428,7 +1369,7 @@ La información encomendada a las unidades y oficinas a las que se refiere el ca
 de este Real Decreto podrá ser general o particular.
 
 ## Ficha `sub_div_026` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:e5cb5089cabd · fuente: - · ingesta: - -->
+<!-- hash:a51d521053ae · fuente: - · ingesta: - -->
 
 Artículo 9.  Oficinas de información y atención al ciudadano de los órganos territoriales de la 
 Administración General del Estado.
@@ -1461,9 +1402,7 @@ Comunidades Autónomas cuyas funciones consistirán principalmente en el estudio
 de las condiciones de la información administrativa en las oficinas territoriales de la 
 Administración General del Estado y en especial la mejora de la comunicación para el 
 mantenimiento y explotación conjunta de las bases de datos necesarias para proporcionar al 
-ciudadano la información que demande en cualquiera de las oficinas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 556 –
+ciudadano la información que demande en cualquiera de las oficinas. 
 Los Delegados del Gobierno en las Comunidades Autónomas designarán los 
 representantes de la información administrativa que deben formar parte de los grupos de 
 trabajo establecidos en el párrafo anterior, quienes, a su vez, dirigirán ponencias técnicas 
@@ -1490,7 +1429,7 @@ Artículo 13.  Comisiones Ministeriales de Información Administrativa.
 (Derogado)
 
 ## Ficha `sub_div_027` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:c41ad12c58a1 · fuente: - · ingesta: - -->
+<!-- hash:598ef1734337 · fuente: - · ingesta: - -->
 
 Artículo 14.  Normas de funcionamiento de los órganos colegiados de información 
 administrativa.
@@ -1514,9 +1453,7 @@ Departamento ministerial para el cumplimiento de lo previsto en este Real Decret
 efectuará en el plazo de seis meses desde su entrada en vigor.
 2. El Libro de Quejas y Sugerencia regulado en el capítulo III deberá estar a disposición 
 de los ciudadanos en el plazo de tres meses, a contar igualmente desde la entrada en vigor 
-del presente Real Decreto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 557 –
+del presente Real Decreto. 
 3. En los Departamentos ministeriales en los que se disponga de Libro de Quejas, 
 sugerencias o cualquier otra denominación adecuarán el mismo a lo dispuesto en este Real 
 Decreto en el plazo de tres meses.
@@ -1531,17 +1468,12 @@ colegiados y la adaptación orgánica de las unidades que se configuran en él n
 originar aumento alguno de gasto público.
 Disposición final segunda.  Entrada en vigor.
 Este Real Decreto entrará en vigor el día siguiente al de su publicación en el «Boletín 
-Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 558 –
+Oficial del Estado». 
 ANEXO
 LIBRO DE QUEJAS Y SUGERENCIAS
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 559 –
 
 ## Ficha `sub_div_028` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:04c70a13ab07 · fuente: - · ingesta: - -->
+<!-- hash:80d1d382c60e · fuente: - · ingesta: - -->
 
 Artículo 5.  Unidades departamentales de información administrativa.
 1. En cada Ministerio el titular de la Subdirección General que tenga encomendada la 
@@ -1589,9 +1521,7 @@ Decreto.
 a las fuentes de la información.
 b) De distribución y difusión de la información, con los siguientes cometidos:
 1.º Recepción de los textos de las publicaciones para su diseño y reproducción, sin 
-perjuicio de las competencias atribuidas a las unidades editoras departamentales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 554 –
+perjuicio de las competencias atribuidas a las unidades editoras departamentales. 
 2.º Distribución a las unidades dependientes de la propia organización.
 3.º Distribución a las unidades exteriores.
 4.º Difusión general de las publicaciones y de las bases de datos según su destino, con 
@@ -1614,43 +1544,18 @@ material impreso del Departamento.
 asegurar la coordinación en ellas de su estilo y de la imagen de identidad.
 
 ## Ficha `sub_div_029` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:a090881e0e58 · fuente: - · ingesta: - -->
+<!-- hash:4cfbb4e78028 · fuente: - · ingesta: - -->
 
-Artículo 6.  Centro de Información Administrativa.
-1. El Centro de Información Administrativa del Ministerio para las Administraciones 
-Públicas se halla adscrito a la Secretaría de Estado para la Administración Pública, a través 
-de la Inspección General de Servicios de la Administración Pública, con nivel orgánico de 
-Subdirección General, de acuerdo con lo dispuesto en el artículo 5 del Real Decreto 
-221/1987, de 20 de febrero, por el que se determina la estructura orgánica básica del 
-Ministerio.
-2. Desarrollará las funciones propias de las unidades departamentales de información 
-administrativa, y además específicamente las siguientes:
-a) Mantener actualizadas y distribuir las bases de datos de la Administración General del 
-Estado, con la colaboración de las demás unidades departamentales de información 
-administrativa.
-b) Sostener un sistema de información administrativa al ciudadano, eminentemente 
-telefónico, sobre los servicios públicos y trámites de toda la Administración General del 
-Estado, mediante el establecimiento y coordinación de centros y oficinas centralizadas de 
-información, de acuerdo con lo dispuesto en el artículo 5 del Real Decreto 221/1987, de 20 
-de febrero, según redacción del Real Decreto 1410/1995, de 4 de agosto.
-c) Cooperar en el desarrollo de las unidades y oficinas de información de los demás 
-Departamentos y organismos de la Administración General del Estado, procurando mantener 
-la necesaria coordinación y cohesión entre ellos para lograr un nivel y un sistema 
-homogéneos de atención al ciudadano.
-d) Actuar como órgano ejecutivo permanente de la Comisión Interministerial de 
-Información Administrativa(*) en relación con las iniciativas y reclamaciones que reciba sobre 
-la función informativa y con los acuerdos adoptados por ella, y servir de unidad de apoyo 
-técnico y administrativo a la Secretaría de dicha Comisión.
-e) Promover y organizar, en colaboración con el Instituto Nacional de Administración 
-Pública, cursos de capacitación en materias relacionadas con las funciones propias de las 
-unidades de información administrativa y participar en cursos, jornadas, seminarios, 
-coloquios u otros actos sobre las mismas materias organizados por otros órganos o 
-entidades de derecho público vinculadas o dependientes de la Administración General del 
-Estado.
-(*) La Comisión Interministerial de Información Administrativa ha sido suprimida por el Real Decreto 776/2011, 
-de 3 de junio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 14  Regulación de los servicios de información administrativa y atención al ciudadano
-– 555 –
+Artículo 6. Centro de Información Administrativa.
+1. El Centro de Información Administrativa del Ministerio para las Administraciones Públicas se halla adscrito a la Secretaría de Estado para la Administración Pública, a través de la Inspección General de Servicios de la Administración Pública, con nivel orgánico de Subdirección General, de acuerdo con lo dispuesto en el artículo 5 del Real Decreto 221/1987, de 20 de febrero, por el que se determina la estructura orgánica básica del Ministerio.
+2. Desarrollará las funciones propias de las unidades departamentales de información administrativa, y además específicamente las siguientes:
+a) Mantener actualizadas y distribuir las bases de datos de la Administración General del Estado, con la colaboración de las demás unidades departamentales de información administrativa.
+b) Sostener un sistema de información administrativa al ciudadano, eminentemente telefónico, sobre los servicios públicos y trámites de toda la Administración General del Estado, mediante el establecimiento y coordinación de centros y oficinas centralizadas de información, de acuerdo con lo dispuesto en el artículo 5 del Real Decreto 221/1987, de 20 de febrero, según redacción del Real Decreto 1410/1995, de 4 de agosto.
+c) Cooperar en el desarrollo de las unidades y oficinas de información de los demás Departamentos y organismos de la Administración General del Estado, procurando mantener la necesaria coordinación y cohesión entre ellos para lograr un nivel y un sistema homogéneos de atención al ciudadano.
+d) Actuar como órgano ejecutivo permanente de la Comisión Interministerial de Información Administrativa(*) en relación con las iniciativas y reclamaciones que reciba sobre la función informativa y con los acuerdos adoptados por ella, y servir de unidad de apoyo técnico y administrativo a la Secretaría de dicha Comisión.
+e) Promover y organizar, en colaboración con el Instituto Nacional de Administración Pública, cursos de capacitación en materias relacionadas con las funciones propias de las unidades de información administrativa y participar en cursos, jornadas, seminarios, coloquios u otros actos sobre las mismas materias organizados por otros órganos o entidades de derecho público vinculadas o dependientes de la Administración General del Estado.
+(*) La Comisión Interministerial de Información Administrativa ha sido suprimida por el Real Decreto 776/2011, de 3 de junio.
+
 Sección 2.ª Oficinas de información y atención al ciudadano
 
 Artículo 7.  Funciones y cometidos.
@@ -1676,9 +1581,7 @@ información especializada o sectorial en los edificios donde se ubiquen los ser
 dependencias.
 
 ## Ficha `sub_div_030` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:25425b3cb522 · fuente: - · ingesta: - -->
-
-§ 15
+<!-- hash:f79c8369fe86 · fuente: - · ingesta: - -->
 
 Real Decreto 951/2005, de 29 de julio, por el que se establece el
 
@@ -1761,8 +1664,6 @@ abril, de Organización y Funcionamiento de la Administración General del Estad
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 560 –
 
 en el capítulo I de su título II, asigna a los órganos superiores y directivos de los ministerios
 
@@ -1865,7 +1766,7 @@ fin de estimular su aplicación y el reconocimiento material a sus protagonistas
 individuales.
 
 ## Ficha `sub_div_031` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:4812777e0fc6 · fuente: - · ingesta: - -->
+<!-- hash:ffcafa236060 · fuente: - · ingesta: - -->
 
 Por último, las cinco disposiciones adicionales atañen, respectivamente, a la
 
@@ -1879,11 +1780,7 @@ Servicios previstas en el artículo 4.2 y las disposiciones adicionales quinta y
 
 Decreto 799/2005, de 1 de julio, por el que se regulan las inspecciones generales de
 
-servicios de los departamentos ministeriales, y a la especificidad de las quejas y sugerencias NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-
-– 561 –
+servicios de los departamentos ministeriales, y a la especificidad de las quejas y sugerencias 
 
 en el ámbito de las unidades de la Secretaría de Estado de Hacienda y Presupuestos. La
 
@@ -1918,7 +1815,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_032` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:8ce873fc5191 · fuente: - · ingesta: - -->
+<!-- hash:75bfb3498a63 · fuente: - · ingesta: - -->
 
 Artículo 1.  Objeto.
 Este real decreto tiene por objeto establecer el marco general para la mejora de la 
@@ -1953,9 +1850,7 @@ programas.
 determinarán el órgano o unidad a los que, de acuerdo con lo establecido en el capítulo I del 
 título II y en el capítulo I del título III de la Ley 6/1997, de 14 de abril, de Organización y 
 Funcionamiento de la Administración General del Estado, se asignan las funciones de 
-coordinación y seguimiento global de los programas en su respectivo ámbito.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 562 –
+coordinación y seguimiento global de los programas en su respectivo ámbito. 
 4. Las autoridades señaladas en el apartado anterior remitirán a la Secretaría General 
 para la Administración Pública, dentro del primer semestre de cada año, un informe conjunto 
 de seguimiento de los programas de calidad.
@@ -2007,9 +1902,7 @@ Programa de cartas de servicios
 
 Artículo 8.  Definición.
 1. Las cartas de servicios son documentos que constituyen el instrumento a través del 
-cual los órganos, organismos y entidades de la Administración General del Estado informan NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 563 –
+cual los órganos, organismos y entidades de la Administración General del Estado informan 
 a los ciudadanos y usuarios sobre los servicios que tienen encomendados, sobre los 
 derechos que les asisten en relación con aquellos y sobre los compromisos de calidad en su 
 prestación.
@@ -2022,7 +1915,7 @@ General del Estado o de esta y otras Administraciones públicas. Estas cartas se
 conforme al procedimiento que determine el Ministerio de Administraciones Públicas.
 
 ## Ficha `sub_div_033` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:75e998b767e2 · fuente: - · ingesta: - -->
+<!-- hash:7137d93acaef · fuente: - · ingesta: - -->
 
 Artículo 12.  Seguimiento de las cartas de servicios.
 1. Los órganos y organismos realizarán un control continuo del grado de cumplimiento de 
@@ -2042,9 +1935,7 @@ Subsecretarías a la Secretaría General para la Administración Pública.
 4. La Secretaría General para la Administración Pública determinará el procedimiento por 
 el que las organizaciones públicas podrán solicitar voluntariamente la certificación de sus 
 cartas de servicios, a la vista del rigor en su elaboración, de la calidad de los compromisos 
-asumidos y de su grado de cumplimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 565 –
+asumidos y de su grado de cumplimiento. 
 
 Artículo 13.  Cartas de servicios electrónicos.
 1. Los departamentos y organismos que cuenten con servicios electrónicos operativos 
@@ -2096,9 +1987,7 @@ para la correcta tramitación de la queja o sugerencia.
 Administración, el ciudadano podrá dirigirse a la Inspección General de Servicios del 
 departamento correspondiente para conocer los motivos de la falta de contestación y para 
 que dicha Inspección proponga, en su caso, a los órganos competentes la adopción de las 
-medidas oportunas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 566 –
+medidas oportunas. 
 
 Artículo 17.  Actuaciones de las unidades responsables.
 1. La Inspección General de Servicios de cada departamento hará el seguimiento de las 
@@ -2119,7 +2008,7 @@ respuestas y medidas adoptadas, en su caso, se incorporará al informe conjunto 
 refiere el artículo 3.4.
 
 ## Ficha `sub_div_034` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:f344e4a71ab5 · fuente: - · ingesta: - -->
+<!-- hash:c7df9095d0c8 · fuente: - · ingesta: - -->
 
 Artículo 31.  Incentivos al rendimiento.
 1. La participación del personal en los programas de calidad regulados en este real 
@@ -2136,9 +2025,7 @@ A estos efectos, la Ley de Presupuestos Generales del Estado fijará en cada eje
 importe máximo que percibirán estos 10 órganos u organismos. Esta cantidad se distribuirá 
 entre ellos en función del número y composición de sus efectivos, a fin de salvaguardar el 
 debido equilibrio en las percepciones individuales del personal que preste servicios en cada 
-uno de ellos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 571 –
+uno de ellos. 
 3. Aquellos órganos u organismos a los que se haya acreditado la dotación económica a 
 que se refiere el apartado anterior sólo podrán volver a recibirla por un concepto análogo si 
 hubiese transcurrido un periodo de tres años.
@@ -2185,9 +2072,7 @@ del Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios 
 información administrativa y atención al ciudadano.
 Disposición derogatoria única.  Derogación normativa.
 Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan, 
-contradigan o resulten incompatibles con lo dispuesto en este real decreto y, en especial:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 572 –
+contradigan o resulten incompatibles con lo dispuesto en este real decreto y, en especial: 
 a) El Real Decreto 1259/1999, de 16 de julio, por el que se regulan las cartas de 
 servicios y los premios a la calidad en la Administración General del Estado.
 b) El capítulo III del Real Decreto 208/1996, de 9 de febrero, por el que se regulan los 
@@ -2198,12 +2083,10 @@ meses desde la entrada en vigor de este real decreto, las disposiciones y medida
 necesarias para su aplicación y desarrollo.
 Disposición final segunda.  Entrada en vigor.
 El presente real decreto entrará en vigor el día siguiente al de su publicación en el 
-«Boletín Oficial del Estado».NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 573 –
+«Boletín Oficial del Estado».
 
 ## Ficha `sub_div_035` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:3cdb1d878b6c · fuente: - · ingesta: - -->
+<!-- hash:cf1b0926d165 · fuente: - · ingesta: - -->
 
 Artículo 19.  Efectos.
 Las quejas formuladas conforme a lo previsto en este real decreto no tendrán, en ningún 
@@ -2239,9 +2122,7 @@ Artículo 21.  Desarrollo.
 de entre los modelos a los que se refiere el artículo 20.1, el más adecuado a su situación.
 2. Durante los preparativos y la realización de las autoevaluaciones contarán con el 
 apoyo de la unidad a la que se refiere el artículo 3.3, así como, en su caso, con el soporte 
-formativo que proporcione la Secretaría General para la Administración Pública.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 567 –
+formativo que proporcione la Secretaría General para la Administración Pública. 
 3. En función de los resultados de cada ejercicio periódico de autoevaluación, validados 
 según lo previsto en el artículo 20.3, las organizaciones autoevaluadas elaborarán sus 
 planes o programas de mejora. La unidad ministerial responsable de la evaluación externa 
@@ -2293,14 +2174,12 @@ interno y, por otra, para facilitar la preselección de candidaturas a estos úl
 Artículo 25.  Características de los premios.
 1. Los premios tendrán las características, modalidades, contenido y efectos que 
 determine el Ministerio de Administraciones Públicas.
-2. Los premios se convocarán por orden del Ministro de Administraciones Públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 568 –
+2. Los premios se convocarán por orden del Ministro de Administraciones Públicas. 
 CAPÍTULO VII
 Programa del Observatorio de la Calidad de los Servicios Públicos
 
 ## Ficha `sub_div_036` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:c41a81367ab6 · fuente: - · ingesta: - -->
+<!-- hash:3d2a2f39d1af · fuente: - · ingesta: - -->
 
 Artículo 9.  Estructura y contenido de las cartas de servicios.
 Las cartas de servicios expresarán de forma clara, sencilla y comprensible para los 
@@ -2344,9 +2223,7 @@ cada uno de los servicios, indicando claramente para las terceras la forma de ac
 medios de transporte público.
 2.º Dirección postal, telefónica y telemática de la unidad operativa responsable para todo 
 lo relacionado con la carta de servicios, incluidas las reclamaciones por incumplimiento de 
-los compromisos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 564 –
+los compromisos. 
 3.º Otros datos de interés sobre la organización y sus servicios.
 En el caso de las cartas que se prevén en los apartados 2 y 3 del artículo 8, la 
 información estará referida al servicio determinado del que se trate.
@@ -2384,7 +2261,7 @@ Delegaciones, Subdelegaciones del Gobierno y Direcciones Insulares, así como en
 dirección de Internet www.administracion.es.
 
 ## Ficha `sub_div_037` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:3b290a47819a · fuente: - · ingesta: - -->
+<!-- hash:599ccb7a7587 · fuente: - · ingesta: - -->
 
 Artículo 30.  Funciones de la Agencia Estatal de Evaluación de las Políticas Públicas y la 
 Calidad de los servicios.
@@ -2420,9 +2297,7 @@ y el procedimiento específico para las cartas de servicios de gestión comparti
 2.º Emitir el informe previo a la aprobación de las cartas de servicios al que se refiere el 
 artículo 11.1.
 3.º Certificar, a petición de las organizaciones, cartas de servicios, a la vista de las 
-verificaciones que prevé el artículo 12.2.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 570 –
+verificaciones que prevé el artículo 12.2. 
 4.º Hacer el seguimiento global del grado de cumplimiento de los compromisos de las 
 cartas de servicios, así como de las medidas de subsanación aplicadas, en su caso.
 d) Relativas al programa de quejas y sugerencias:
@@ -2458,7 +2333,7 @@ CAPÍTULO IX
 Incentivos
 
 ## Ficha `sub_div_038` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:92911f5c81d4 · fuente: - · ingesta: - -->
+<!-- hash:f822e3f51641 · fuente: - · ingesta: - -->
 
 Artículo 26.  Creación y fines.
 1. Se constituye el Observatorio de la Calidad de los Servicios Públicos como plataforma 
@@ -2503,9 +2378,7 @@ servicios públicos analizados, que reflejará la información descrita en este 
 la derivada de la aplicación de los otros programas de calidad regulados en este real 
 decreto. Asimismo, el informe anual incluirá las conclusiones y recomendaciones o 
 propuestas de mejora derivadas de la consideración conjunta de toda la información antes 
-referida.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 15  Marco general para la mejora de la calidad en la Administración General del Estado
-– 569 –
+referida. 
 CAPÍTULO VIII
 Responsabilidades y competencias en los programas
 
@@ -2524,13 +2397,9 @@ calidad en la Administración General del Estado, así como la gestión de los p
 señalados en los párrafos e) y f) del artículo 3.1.
 
 ## Ficha `sub_div_077` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:2038f47ecf47 · fuente: - · ingesta: - -->
+<!-- hash:899b93ed1677 · fuente: - · ingesta: - -->
 
-Procedimiento Administrativo Común de las Administraciones Públicas, transcurrido dicho NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 699 –
+Procedimiento Administrativo Común de las Administraciones Públicas, transcurrido dicho 
 
 plazo, el informe se entenderá emitido con carácter favorable y podrá continuarse con la
 
@@ -2633,7 +2502,7 @@ operadores con la Administración y simplificar el cumplimiento de los trámites
 administrativos.
 
 ## Ficha `sub_div_078` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:e49cb6adf75f · fuente: - · ingesta: - -->
+<!-- hash:f6568e18605f · fuente: - · ingesta: - -->
 
 «c) Cualquier otro sistema que las Administraciones públicas consideren válido en
 
@@ -2655,11 +2524,7 @@ por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo
 
 vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de
 
-diez días desde su solicitud.»NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 776 –
+diez días desde su solicitud.» 
 
 Tres. Se añade una nueva disposición adicional séptima que queda redactada como
 
@@ -2761,11 +2626,7 @@ electrónicas).
 
 2. Mediante esta ley se adoptan medidas para la ejecución o aplicación de los siguientes
 
-Reglamentos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 20  Ley General de Telecomunicaciones
-
-– 777 –
+Reglamentos: 
 
 a) Reglamento (UE) 531/2012, del Parlamento Europeo y del Consejo, de 13 de junio de
 
@@ -2820,7 +2681,7 @@ Tasas en materia de telecomunicaciones
 prestación de servicios y realización de actividades por la Secretaría de Estado de
 
 ## Ficha `sub_div_079` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:5a1172a001f0 · fuente: - · ingesta: - -->
+<!-- hash:067f61b20cc4 · fuente: - · ingesta: - -->
 
 Artículo 8.  Cooperación entre Administraciones.
 1. Las Administraciones educativas y las Corporaciones locales coordinarán sus 
@@ -2874,9 +2735,7 @@ misma Comunidad Autónoma. A tal efecto, en los procedimientos de admisión de a
 se tendrá en cuenta esta circunstancia.
 3. Con la misma finalidad, y en aplicación del principio de colaboración, corresponde a 
 las Administraciones educativas facilitar a alumnos y profesores de otras Comunidades 
-Autónomas el acceso a sus instalaciones con valor educativo y la utilización de sus recursos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 930 –
+Autónomas el acceso a sus instalaciones con valor educativo y la utilización de sus recursos. 
 TÍTULO I
 Las Enseñanzas y su Ordenación
 CAPÍTULO I
@@ -2917,7 +2776,7 @@ h) Promover, aplicar y desarrollar las normas sociales que promueven la igualdad
 género.
 
 ## Ficha `sub_div_080` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:c21d41619a35 · fuente: - · ingesta: - -->
+<!-- hash:5aeff83068f2 · fuente: - · ingesta: - -->
 
 Artículo 111 bis.  Tecnologías de la Información y la Comunicación.
 1. El Ministerio de Educación y Formación Profesional establecerá, previa consulta a las 
@@ -2929,9 +2788,7 @@ Para ello, se identificarán los tipos básicos de sistemas de información util
 Administraciones educativas, tanto para la gestión académica y administrativa como para el 
 soporte al aprendizaje, y se determinarán las especificaciones técnicas básicas de los 
 mismos y los distintos niveles de compatibilidad y seguridad en el tratamiento de los datos 
-que deben alcanzar. Dentro de estas especificaciones, se considerarán especialmente NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 975 –
+que deben alcanzar. Dentro de estas especificaciones, se considerarán especialmente 
 relevantes las definiciones de los protocolos y formatos para el intercambio de datos entre 
 sistemas de información de las Administraciones educativas.
 Estas medidas también irán encaminadas a potenciar y a facilitar el aprovechamiento de 
@@ -2987,14 +2844,12 @@ cultura digital en los centros y en las aulas.
 recursos digitales necesarios, para garantizar el ejercicio del derecho a la educación de 
 todos los niños y niñas en igualdad de condiciones.
 En todo caso, las tecnologías de la información y la comunicación (TIC) y los recursos 
-didácticos que se empleen, se ajustarán a la normativa reguladora de los servicios y NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 976 –
+didácticos que se empleen, se ajustarán a la normativa reguladora de los servicios y 
 sociedad de la información y de los derechos de propiedad intelectual, concienciando en el 
 respeto de los derechos de terceros.
 
 ## Ficha `sub_div_081` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:c94d9ef39153 · fuente: - · ingesta: - -->
+<!-- hash:05c0165403da · fuente: - · ingesta: - -->
 
 Artículo 112.  Medios materiales y humanos.
 1. Corresponde a las Administraciones educativas dotar a los centros públicos de los 
@@ -3046,9 +2901,7 @@ Centros privados
 
 Artículo 114.  Denominación.
 Los centros privados podrán adoptar cualquier denominación, excepto la que 
-corresponde a centros públicos o pueda inducir a confusión con ellos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 977 –
+corresponde a centros públicos o pueda inducir a confusión con ellos. 
 
 Artículo 115.  Carácter propio de los centros privados.
 1. Los titulares de los centros privados tendrán derecho a establecer el carácter propio 
@@ -3068,7 +2921,7 @@ CAPÍTULO IV
 Centros privados concertados
 
 ## Ficha `sub_div_082` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:d0030731134a · fuente: - · ingesta: - -->
+<!-- hash:4ed6b8b5c420 · fuente: - · ingesta: - -->
 
 e gestión a plazas de 
 otras Administraciones educativas y, en su caso, si procede, la adjudicación de aquellas que 
@@ -3112,9 +2965,7 @@ excepcionalmente, en las condiciones que se establezcan, en la educación secund
 obligatoria.
 c) El cuerpo a extinguir de profesores técnicos de formación profesional, que 
 desempeñará sus funciones en la formación profesional y, excepcionalmente, en las 
-condiciones que se establezcan, en la educación secundaria obligatoria.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 997 –
+condiciones que se establezcan, en la educación secundaria obligatoria. 
 d) Los Cuerpos de Profesores y Profesoras y Catedráticos y Catedráticas de 
 Enseñanzas Artísticas Superiores, que desempeñarán sus funciones en los estudios 
 superiores de los centros de enseñanzas artísticas superiores.
@@ -3171,7 +3022,7 @@ Secundaria, de Enseñanzas Artísticas Profesionales, de Escuelas Oficiales de i
 los Cuerpos a extinguir d
 
 ## Ficha `sub_div_083` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:8431a40a4daa · fuente: - · ingesta: - -->
+<!-- hash:0e5ec6c258ac · fuente: - · ingesta: - -->
 
 ficaciones que se utilizará en el acceso a la universidad para el alumnado mencionado en 
 las letras b), c) y d) del apartado anterior.
@@ -3199,9 +3050,7 @@ dándose por cumplido dicho trámite y continuándose con el procedimiento.
 no universitarios con validez académica oficial serán inembargables en todos los casos.
 3. Procederá el reintegro de las cantidades percibidas en concepto de becas y ayudas al 
 estudio, de conformidad con lo dispuesto en el artículo 37.1.i) de la Ley 38/2003, de 17 de 
-noviembre, General de Subvenciones, en aquellos casos en los que las personas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1007 –
+noviembre, General de Subvenciones, en aquellos casos en los que las personas 
 beneficiarias no reunieran alguno o algunos de los requisitos establecidos para la obtención 
 de las becas o ayudas o no los hubieran acreditado debidamente.
 4. La identificación de los solicitantes de becas y ayudas del sistema estatal de becas así 
@@ -3254,9 +3103,7 @@ equivalentes a los títulos oficiales de Técnico Superior de Formación Profesi
 Superior de Artes Plásticas y Diseño, o de Técnico Deportivo Superior del Sistema Educativo 
 Español, obtenidos o realizados en sistemas educativos de Estados que no sean miembros 
 de la Unión Europea con los que no se hayan suscrito acuerdos internacionales para el 
-reconocimiento del título de Bachiller en régimen de reciprocidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 23  Ley Orgánica de Educación
-– 1008 –
+reconocimiento del título de Bachiller en régimen de reciprocidad. 
 2. Para su acceso a la universidad, el alumnado recogido en esta disposición adicional 
 trigésima sexta, deberá cumplir los requisitos establecidos para la homologación del título, 
 diploma o estudio obtenido o realizado en el extranjero.
@@ -3307,7 +3154,7 @@ TÍTULO PRELIMINAR
 Disposiciones generales
 
 ## Ficha `sub_div_085` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:f12d287425a1 · fuente: - · ingesta: - -->
+<!-- hash:88a921dd5901 · fuente: - · ingesta: - -->
 
 or, pues se considera que los objetivos de la ley no se lograrán a base de rígidas 
 sanciones sino mediante un importante impulso de la formación en materia de movilidad 
@@ -3337,9 +3184,7 @@ mediante su publicación, así como la de su Memoria del Análisis de Impacto No
 la sede electrónica asociada del Ministerio de Transportes y Movilidad Sostenible, a efectos 
 de que pudiera ser conocido dicho texto en el trámite de audiencia e información pública por 
 todos los ciudadanos. Previo a la elaboración de esta norma, se sustanció una consulta 
-pública, tal y como indica el artículo 26.2 de la Ley 50/1997, de 27 de noviembre, del NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1487 –
+pública, tal y como indica el artículo 26.2 de la Ley 50/1997, de 27 de noviembre, del 
 Gobierno. Además, incluye un título con medidas para fomentar la transparencia en este 
 ámbito.
 Por último, en relación con el principio de eficiencia, las cargas que genera la norma son 
@@ -3378,7 +3223,7 @@ TÍTULO PRELIMINAR
 Disposiciones generales
 
 ## Ficha `sub_div_086` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:bf18eda0a66d · fuente: - · ingesta: - -->
+<!-- hash:41f214ac223b · fuente: - · ingesta: - -->
 
 ca pública en conducción automatizada, se podrá 
 proteger la seguridad física y ciberseguridad de la ciudadanía y los derechos de las personas 
@@ -3419,9 +3264,7 @@ su «Estrategia de movilidad sostenible e inteligente» que incluye específicam
 dedicada a la «Innovación, datos e inteligencia artificial para una movilidad más inteligente».
 Por otro lado, la Directiva 2010/40/UE del Parlamento Europeo y del Consejo, por la que 
 se establece el marco para la implantación de los sistemas de transporte inteligentes en el 
-sector del transporte por carretera y para las interfaces con otros modos de transporte, NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1484 –
+sector del transporte por carretera y para las interfaces con otros modos de transporte, 
 traspuesta al ordenamiento jurídico nacional mediante el Real Decreto 662/2012, recoge seis 
 acciones prioritarias a llevar a cabo, de las cuales cuatro de ellas dan lugar a puntos de 
 acceso nacionales de información. Son los denominados puntos de acceso nacionales sobre 
@@ -3471,7 +3314,7 @@ las necesidades reales del sistema productivo. Ya existen en España mecanismos 
 carácter
 
 ## Ficha `sub_div_087` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:f0dd7b5dac19 · fuente: - · ingesta: - -->
+<!-- hash:6b72f6c6723d · fuente: - · ingesta: - -->
 
 Artículo 13.  Espacio de Datos Integrado de Movilidad (EDIM).
 1. Se crea el Espacio de Datos Integrado de Movilidad (EDIM) como instrumento digital 
@@ -3510,9 +3353,7 @@ establecerá la definición y normalización de datos y flujos, la selección de
 requerimientos técnicos necesarios para la integración de la información y para su análisis 
 desde la perspectiva del principio de accesibilidad universal. Asimismo, establecerá, 
 conforme al mismo procedimiento, el cronograma temporal para su desarrollo de acuerdo 
-con los recursos que puedan disponerse.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1497 –
+con los recursos que puedan disponerse. 
 5. El EDIM estará a disposición de las administraciones públicas. Asimismo, en los 
 términos de acceso y difusión que se acuerden en el Foro Territorial de Movilidad Sostenible, 
 se podrá poner a disposición de los gestores y profesionales de la movilidad y transportes, a 
@@ -3550,7 +3391,7 @@ CAPÍTULO I
 Bases para la movilidad sostenible
 
 ## Ficha `sub_div_088` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:0a7e3279eea6 · fuente: - · ingesta: - -->
+<!-- hash:4c0cf0d0afa2 · fuente: - · ingesta: - -->
 
 Artículo 47.  Seguimiento y evaluación de las obligaciones de servicio público en transportes 
 de competencia estatal.
@@ -3588,9 +3429,7 @@ financieras asociadas a dicha contratación y a la provisión de los servicios. 
 servicio y el control del mismo corresponderá en cualquier caso al Estado, el cual podrá en 
 todo momento suspender temporalmente o extinguir definitivamente la declaración de las 
 obligaciones de servicio público, si éstas dejan de cumplir el objetivo social por el que fueron 
-declaradas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1518 –
+declaradas. 
 
 Artículo 48.  Servicios de transporte público regular de personas por carretera de 
 competencia estatal.
@@ -3644,7 +3483,7 @@ CAPÍTULO III
 Planificación de infraestructuras de transporte de competencia estatal
 
 ## Ficha `sub_div_089` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:b303e13b46f8 · fuente: - · ingesta: - -->
+<!-- hash:6c9aca61b2b5 · fuente: - · ingesta: - -->
 
 Artículo 66.  Solicitud de admisión al espacio controlado de pruebas.
 1. Las solicitudes de admisión al espacio controlado de pruebas se presentarán por los 
@@ -3698,9 +3537,7 @@ desde que se reciba la solicitud por parte de la Oficina.
 2. Cuando la Comisión entienda que un proyecto no cumple las condiciones de admisión 
 o que concurren otras circunstancias que hicieran imposible o desaconsejable el inicio de las 
 pruebas, el informe motivado de la Comisión podrá proponer las medidas a adoptar que, en 
-caso de integrarse adecuadamente en el proyecto, podrían dar lugar a su admisión.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1529 –
+caso de integrarse adecuadamente en el proyecto, podrían dar lugar a su admisión. 
 3. Podrán ser inadmitidos los proyectos cuyos objetivos coincidan con los de otro que ya 
 haya sido aprobado o cuyas pruebas estén en curso. No obstante, en caso de interrupción 
 del proyecto en fase de prueba, el promotor cuyo proyecto fue inadmitido por coincidencia de 
@@ -3737,7 +3574,7 @@ pruebas, una relación de los proyectos que hayan resultado admitidos, con indic
 autoridad o autoridades de supervisión designadas para cada prueba.
 
 ## Ficha `sub_div_090` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:0f15ccc694db · fuente: - · ingesta: - -->
+<!-- hash:66e3a7631a4a · fuente: - · ingesta: - -->
 
 Artículo 81.  Principios de actuación de las Administraciones públicas para la regulación y 
 promoción de la introducción progresiva de los vehículos automatizados en el sistema de 
@@ -3777,9 +3614,7 @@ Las administraciones públicas, en función de sus competencias, deberán facili
 OFVA la información y los trámites necesarios para que los solicitantes puedan obtener a 
 través de la misma todas las autorizaciones necesarias para la realización de la prueba.
 2. La gestión de las autorizaciones necesarias para la realización de pruebas en las vías 
-públicas se hará por los interesados a través de la OFVA, o por los cauces formales NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1536 –
+públicas se hará por los interesados a través de la OFVA, o por los cauces formales 
 habilitados al efecto por las administraciones competentes en función del alcance de la 
 prueba a realizar.
 3. La OFVA será desarrollada y gestionada por la Dirección General de Tráfico del 
@@ -3830,7 +3665,7 @@ para los prestadores de este tipo de servicios.
 5. La información proporcionada deberá estar siempre actualizada.
 
 ## Ficha `sub_div_091` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:1898b4802ea5 · fuente: - · ingesta: - -->
+<!-- hash:4ae0e1fbe54f · fuente: - · ingesta: - -->
 
 Artículo 77.  Propuesta de regulación.
 1. Tras la entrega de los informes finales de evaluación de las pruebas practicadas, y a la 
@@ -3845,9 +3680,7 @@ personas expertas en movilidad para que emita informe con su opinión al respect
 procedan a remitir la propuesta, su informe de opinión y el informe de evaluación, a la 
 Oficina.
 No obstante, en caso de discrepancias en la formulación de la propuesta, entre las 
-diferentes autoridades de supervisión intervinientes, la misma será elevada a la Comisión de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1534 –
+diferentes autoridades de supervisión intervinientes, la misma será elevada a la Comisión de 
 personas expertas en movilidad, que será quien adopte una redacción unificada en base a 
 los informes y propuestas que les sean remitidos por las autoridades de supervisión.
 La Oficina analizará la propuesta de regulación recibida y remitirá los borradores de 
@@ -3902,9 +3735,7 @@ en relación con la materia y características del mismo. La selección respetar
 de independencia, responsabilidad y conocimiento específico del sector.
 2. Su composición, que será variable en función de las características del proyecto y la 
 disponibilidad de dichas personas expertas, contará, como mínimo, con la persona titular de 
-la Oficina, que ostentará su presidencia, y, al menos, con otras cuatro personas NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1535 –
+la Oficina, que ostentará su presidencia, y, al menos, con otras cuatro personas 
 profesionales de reconocido prestigio especialistas en la materia concreta del proyecto, entre 
 las que deberá figurar al menos una persona experta jurista, que serán designadas por la 
 persona titular de la Secretaría de Estado de Transportes y Movilidad Sostenible.
@@ -3920,15 +3751,13 @@ CAPÍTULO II
 Vehículo automatizado
 
 ## Ficha `sub_div_092` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:70f38d4d04b4 · fuente: - · ingesta: - -->
+<!-- hash:6c61630e0970 · fuente: - · ingesta: - -->
 
 Artículo 86.  Datos abiertos de infraestructuras de transporte y otras infraestructuras y 
 equipamientos al servicio del transporte y la movilidad.
 1. Los gestores de infraestructuras de transporte, operadores de infraestructuras de 
 transporte, y gestores de otras infraestructuras y equipamientos al servicio del transporte y la 
-movilidad que ejerzan actividad relacionada con el transporte de personas y la movilidad en NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1537 –
+movilidad que ejerzan actividad relacionada con el transporte de personas y la movilidad en 
 cualquier parte del territorio nacional, garantizarán la disponibilidad de los datos de sus 
 infraestructuras y equipamientos establecidos en el anexo I de esta ley que se encuentren 
 digitalizados, de forma gratuita y actualizada. La provisión de los datos se llevará a cabo en 
@@ -3982,9 +3811,7 @@ Artículo 89.  Datos de transporte y movilidad con fines estadísticos.
 estadísticos relevantes relacionados con el transporte y la movilidad y su impacto sobre la 
 seguridad y la sostenibilidad, teniendo en cuenta la legislación vigente sobre transparencia y 
 protección de datos, reutilización de la información del sector público, gobernanza del dato, 
-así como las provisiones relativas al respeto del secreto estadístico.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 37  Ley de Movilidad Sostenible
-– 1538 –
+así como las provisiones relativas al respeto del secreto estadístico. 
 Estos datos se proporcionarán de forma desagregada por sexo y edad para facilitar el 
 conocimiento de las distintas necesidades de mujeres y hombres en cuanto a la movilidad y 
 la utilización de espacios, infraestructuras y servicios.
@@ -4000,7 +3827,7 @@ estadísticos autonómicos y tendrá la consideración de estadísticas para fin
 para fines autonómicos, respectivamente.
 
 ## Ficha `sub_div_093` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:61d7a23aa0a5 · fuente: - · ingesta: - -->
+<!-- hash:493845e278f3 · fuente: - · ingesta: - -->
 
 Se refiere a toda la información de las infraestructuras vinculadas a los servicios de
 
@@ -4070,11 +3897,7 @@ e) Actualización de datos: Los responsables del suministro de datos actualizar�
 
 oportunamente sus datos cuando se produzcan cambios y corregirán sin demora los datos
 
-inexactos que detecten ellos mismos o por indicación del Punto de Acceso Nacional de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1568 –
+inexactos que detecten ellos mismos o por indicación del Punto de Acceso Nacional de 
 
 Transporte Multimodal, de usuarios finales, desarrolladores o de cualquier otra entidad
 
@@ -4156,8 +3979,4 @@ Operaciones de integración del ferrocarril en ciudades. 0
 
 Otras actuaciones ferroviarias no incluidas en los apartados anteriores y no recogidas
 
-en las excepciones del artículo 53 de la ley.50NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 37  Ley de Movilidad Sostenible
-
-– 1569 –
+en las excepciones del artículo 53 de la ley.50

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 37
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:9cdc0e04e059 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:3f9e0ff7a05d · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 14. Derechos individuales.
 Los empleados públicos tienen los siguientes derechos de carácter individual en correspondencia con la naturaleza jurídica de su relación de servicio:
@@ -26,7 +26,6 @@ n) A la jubilación según los términos y condiciones establecidas en las norma
 o) A las prestaciones de la Seguridad Social correspondientes al régimen que les sea de aplicación.
 p) A la libre asociación profesional.
 q) A los demás derechos reconocidos por el ordenamiento jurídico.
-Se modifican las letras h) e i) por la disposición final 16.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se añade la letra j bis) por la disposición final 14 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-14
 
 Artículo 15. Derechos individuales ejercidos colectivamente.
 Los empleados públicos tienen los siguientes derechos individuales que se ejercen de forma colectiva:
@@ -105,7 +104,7 @@ Artículo 26. Retribuciones de los funcionarios en prácticas.
 Las Administraciones Públicas determinarán las retribuciones de los funcionarios en prácticas que, como mínimo, se corresponderán a las del sueldo del Subgrupo o Grupo, en el supuesto de que éste no tenga Subgrupo, en que aspiren a ingresar.
 
 ## Ficha `sub_div_003` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:a1b58c84d89f · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:a23c7a05f8fc · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 27. Retribuciones del personal laboral.
 Las retribuciones del personal laboral se determinarán de acuerdo con la legislación laboral, el convenio colectivo que sea aplicable y el contrato de trabajo, respetando en todo caso lo establecido en el artículo 21 del presente Estatuto.
@@ -124,7 +123,6 @@ Artículo 30. Deducción de retribuciones.
 Artículo 47. Jornada de trabajo de los funcionarios públicos.
 1. Las Administraciones Públicas establecerán la jornada general y las especiales de trabajo de sus funcionarios públicos. La jornada de trabajo podrá ser a tiempo completo o a tiempo parcial.
 2. Las Administraciones Públicas adoptarán medidas de flexibilización horaria para garantizar la conciliación de la vida familiar y laboral de los empleados públicos que tengan a su cargo a hijos e hijas menores de doce años, así como de los empleados públicos que tengan necesidades de cuidado respecto de los hijos e hijas mayores de doce años, el cónyuge o pareja de hecho, familiares por consanguinidad hasta el segundo grado, así como de otras personas que convivan en el mismo domicilio, y que por razones de edad, accidente o enfermedad no puedan valerse por sí mismos.
-Se modifica por el art. 3 del Real Decreto-ley 2/2024, de 21 de mayo. Ref. BOE-A-2024-10235#at Se deja sin efecto la modificación por Resolución de 10 de enero de 2024 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 7/2023, de 19 de diciembre. Ref. BOE-A-2024-664 Se modifica por el art. 3 del Real Decreto-ley 7/2023, de 19 de diciembre. Ref. BOE-A-2023-25759#at
 
 Artículo 47 bis. Teletrabajo.
 1. Se considera teletrabajo aquella modalidad de prestación de servicios a distancia en la que el contenido competencial del puesto de trabajo puede desarrollarse, siempre que las necesidades del servicio lo permitan, fuera de las dependencias de la Administración, mediante el uso de tecnologías de la información y comunicación.
@@ -133,7 +131,6 @@ El teletrabajo deberá contribuir a una mejor organización del trabajo a travé
 3. El personal que preste sus servicios mediante teletrabajo tendrá los mismos deberes y derechos, individuales y colectivos, recogidos en el presente Estatuto que el resto del personal que preste sus servicios en modalidad presencial, incluyendo la normativa de prevención de riesgos laborales que resulte aplicable, salvo aquellos que sean inherentes a la realización de la prestación del servicio de manera presencial.
 4. La Administración proporcionará y mantendrá a las personas que trabajen en esta modalidad, los medios tecnológicos necesarios para su actividad.
 5. El personal laboral al servicio de las Administraciones Públicas se regirá, en materia de teletrabajo, por lo previsto en el presente Estatuto y por sus normas de desarrollo.
-Se añade por el art. 1 del Real Decreto-ley 29/2020, de 29 de septiembre. Ref. BOE-A-2020-11415#a1
 
 ## Ficha `sub_div_004` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:0a817c842dfa · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
@@ -320,7 +317,7 @@ Las semanas de descanso acumulado o interrumpido, así como las semanas de cuida
 Se modifica por el art. 2.2 del Real Decreto-ley 42/2026, de 24 de noviembre. Ref. BOE-A-2026-24700 Se modifica la letra e) por la disposición final 11 de la Ley 4/2026, de 1 de octubre. Ref. BOE-A-2026-20528#df-11 Se modifican las letras a), b), c) y g) por el art. 2.2 del Real Decreto-ley 9/2025, de 29 de julio. Ref. BOE-A-2025-15741 Téngase en cuenta la disposición transitoria única del citado Real Decreto-ley en cuanto a la aplicación a hechos causantes anteriores a la entrada en vigor y a la forma de solicitud. Se modifica la letra d) por la disposición final 10.1 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-10 Se añade la letra g) por el art. 128.2 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a1-40 Se modifica la letra e) por la disposición final 4 del Real Decreto-ley 2/2023, de 16 de marzo. Ref. BOE-A-2023-6967#df-4 Téngase en cuenta, para la reducción de jornada extinguida por cumplir 23 años, lo dispuesto en la disposición transitoria 5 del citado Real Decreto-ley. Ref. BOE-A-2023-6967#dt-5 Se modifican las letras a), c) y d) por la disposición final 16.3 a 5 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16 Se modifica la rúbrica y la letra d), con efectos desde el 7 de octubre de 2022, por la disposición final 15.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-15 Se modifica la letra e) por la disposición final 26 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Redactada conforme a la corrección de errores publicada en BOE núm. 125, de 26 de mayo de 2022. Ref. BOE-A-2022-8562 Se modifican los apartados b) y c) por la disposición final 37.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-38 Se modifican los apartados a) a d), con efectos de 1 de abril de 2019, por el art. 3.3 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3 Téngase en cuenta que la modificación del apartado c) se aplicará paulatinamente en la forma establecida por la disposición transitoria novena de la presente norma, añadida por el art. 3.4 del citado Real Decreto-ley 6/2019. Se modifica el primer párrafo de la letra c) por la disposición final 38.3 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-39 Redactada la letra e) conforme a la corrección de errores publicada en BOE núm. 278, de 20 de noviembre de 2015. Ref. BOE-A-2015-12525.
 
 ## Ficha `sub_div_010` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:df8cd40989fe · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:c0a606206374 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 50. Vacaciones de los funcionarios públicos.
 1. Los funcionarios públicos tendrán derecho a disfrutar, durante cada año natural, de unas vacaciones retribuidas de veintidós días hábiles, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor.
@@ -328,7 +325,6 @@ A los efectos de lo previsto en el presente artículo, no se considerarán como 
 2. Cuando las situaciones de permiso de maternidad, incapacidad temporal, riesgo durante la lactancia o riesgo durante el embarazo impidan iniciar el disfrute de las vacaciones dentro del año natural al que correspondan, o una vez iniciado el periodo vacacional sobreviniera una de dichas situaciones, el periodo vacacional se podrá disfrutar aunque haya terminado el año natural a que correspondan y siempre que no hayan transcurrido más de dieciocho meses a partir del final del año en que se hayan originado.
 3. El período de vacaciones anuales retribuidas de los funcionarios públicos no puede ser sustituido por una cuantía económica. En los casos de renuncia voluntaria deberá garantizarse en todo caso el disfrute de las vacaciones devengadas.
 No obstante lo anterior, en los casos de conclusión de la relación de servicios de los funcionarios públicos por causas ajenas a la voluntad de estos, tendrán derecho a solicitar el abono de una compensación económica por las vacaciones devengadas y no disfrutadas; y en particular, en los casos de jubilación por incapacidad permanente o por fallecimiento, hasta un máximo de dieciocho meses.
-Se añade el apartado 3 por la disposición final 37.3 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-38
 
 Artículo 51. Jornada de trabajo, permisos y vacaciones del personal laboral.
 Para el régimen de jornada de trabajo, permisos y vacaciones del personal laboral se estará a lo establecido en este capítulo y en la legislación laboral correspondiente.
@@ -350,7 +346,6 @@ Artículo 53. Principios éticos.
 10. Cumplirán con diligencia las tareas que les correspondan o se les encomienden y, en su caso, resolverán dentro de plazo los procedimientos o expedientes de su competencia.
 11. Ejercerán sus atribuciones según el principio de dedicación al servicio público absteniéndose no solo de conductas contrarias al mismo, sino también de cualesquiera otras que comprometan la neutralidad en el ejercicio de los servicios públicos.
 12. Guardarán secreto de las materias clasificadas u otras cuya difusión esté prohibida legalmente, y mantendrán la debida discreción sobre aquellos asuntos que conozcan por razón de su cargo, sin que puedan hacer uso de la información obtenida para beneficio propio o de terceros, o en perjuicio del interés público.
-Se modifica el apartado 4 por la disposición final 16.6 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16
 
 ## Ficha `sub_div_011` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
 <!-- hash:559324ca5cc7 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
@@ -386,7 +381,7 @@ e) Principio de presunción de inocencia.
 Los hechos declarados probados por resoluciones judiciales firmes vinculan a la Administración.
 
 ## Ficha `sub_div_012` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:f651b57de2f5 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:ea8453dd1fd4 · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 95. Faltas disciplinarias.
 1. Las faltas disciplinarias pueden ser muy graves, graves y leves.
@@ -413,7 +408,6 @@ a) El grado en que se haya vulnerado la legalidad.
 b) La gravedad de los daños causados al interés público, patrimonio o bienes de la Administración o de los ciudadanos.
 c) El descrédito para la imagen pública de la Administración.
 4. Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto determinarán el régimen aplicable a las faltas leves, atendiendo a las anteriores circunstancias.
-Se modifica la letra b) del apartado 2 por la disposición final 16.9 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-16
 
 Artículo 96. Sanciones.
 1. Por razón de las faltas cometidas podrán imponerse las siguientes sanciones:
@@ -642,7 +636,7 @@ Artículo 24. Otras normas generales sobre traslados al extranjero.
 3. El personal destinado en el extranjero que cesase en el destino a petición propia antes de llevar dieciocho meses en él, salvo que obedezca a enfermedad o a razones familiares graves deberá reintegrar el importe de las indemnizaciones percibidas por los pasajes de su familia y por el traslado de mobiliario y enseres en virtud de lo previsto en el primer párrafo del apartado 1 de este mismo artículo, en su caso, sin que tampoco tenga derecho a que se le abonen los pasajes de regreso de él ni los de su familia, ni el traslado a España de su mobiliario y enseres personales.
 
 ## Ficha `sub_div_021` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
-<!-- hash:9f0466a0ee4b · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:1273d623e3fd · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 25. Gastos de instalación del personal destinado en el extranjero.
 1. El personal a que se refiere el apartado 1 del artículo 24 del presente Real Decreto, cuando sea destinado de España al extranjero por un periodo previsto como superior a dieciocho meses o, en dichas condiciones cambie en él de población por razón de nuevo destino, tendrá derecho, en concepto de gastos de instalación, a percibir para cada traslado y por una sola vez, una cantidad con los siguientes límites máximos calculados sobre los devengos totales anuales que le correspondan en su nuevo destino por retribuciones, excluidas las de carácter personal derivadas de la antigüedad, y por la indemnización regulada en el artículo 4 del Real Decreto 6/1995, de 13 de enero, aplicándose para el cálculo de ésta los módulos vigentes en el lugar de destino en el momento de la toma de posesión: 8 por 100 en el caso de que sean uno o dos los miembros de la unidad familiar que se trasladen, 10 por 100 para cuando sea tres o cuatro el número de dichos miembros, y 12 por 100 cuando lo sean en mayor número a cuatro.
@@ -656,13 +650,12 @@ Artículo 26. Normas particulares sobre traslados al extranjero.
 Dicho plazo se contará a partir del momento en que el personal haya tomado posesión del primer destino en el extranjero después del último ocupado en España, pudiendo computarse el año como cumplido antes de su vencimiento, en el caso de que así lo solicite, por causa justificada y sea autorizado por el órgano de personal de su destino.
 A efectos de cómputos de plazos sucesivos no se tendrá en cuenta la fecha en que, dentro del año natural que correspondiese, se hubieran disfrutado las últimas vacaciones.
 La concesión de las vacaciones quedará sujeta a las disposiciones legales y reglamentarias en la materia.
-Téngase en cuenta que se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2023 según establece la disposición adicional 32 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-32
 4. El personal en activo tendrá derecho al traslado, hasta la población que señale, por cuenta del Estado del cadáver de cualquiera de los miembros de su familia.
 En caso de fallecimiento de personal destinado en el extranjero, su familia tendrá derecho, por una sola vez, a las indemnizaciones fijadas en los apartados 1 y 2 del artículo 24 de este Real Decreto hasta la población que señalen. Asimismo, tendrá derecho al traslado del cadáver por cuenta del Estado.
 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2023, por la disposición adicional 32 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#da-32 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2022, por la disposición adicional 30 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se mantiene la suspensión de la eficacia del apartado 3, para el ejercicio presupuestario de 2021, por la disposición adicional 33 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#da-34 Se suspende la eficacia del apartado 3 por la disposición adicional 36 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-37 Se suspende la eficacia del apartado 3 por la disposición adicional 28 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2016 por la disposición adicional 19 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2015 por la disposición adicional 19 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende la eficacia del apartado 3 durante el ejercicio presupuestario 2013 por la disposición adicional 23 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifica el apartado 3 por el art. único del Real Decreto 1616/2007, de 7 de diciembre. Ref. BOE-A-2007-21602.
 
 ## Ficha `sub_div_022` — Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.
-<!-- hash:e7a0948f7a1b · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:ee5917ee55d5 · fuente: BOE legislación consolidada BOE-A-2002-10337 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 27. Normas generales sobre asistencias.
 1. Se entenderá por «asistencia» la indemnización reglamentaria que, de acuerdo con lo previsto en los artículos siguientes, proceda abonar por:
@@ -674,13 +667,11 @@ c) Colaboración con carácter no permanente ni habitual en institutos, escuelas
 Las cantidades devengadas que superen los límites fijados para la percepción de asistencias en el párrafo anterior de este apartado y en los artículos 28.3, 32 y 33 del presente Real Decreto serán ingresadas directamente en el Tesoro Público por los centros pagadores a que se refiere el apartado anterior.
 4. Las percepciones correspondientes a las asistencias reguladas en este artículo serán compatibles con las dietas que puedan corresponder a los que para la asistencia o concurrencia se desplacen de su residencia oficial.
 5. Los centros pagadores efectuarán las retenciones a efectos del IRPF que correspondan según la normativa vigente en cada caso para dicho impuesto.
-Se modifica el apartado 1.a) por la disposición final 1.1 del Real Decreto 228/2014, de 4 de abril. Ref. BOE-A-2014-3821. Téngase en cuenta la disposición transitoria única para las indemnizaciones ya concedidas.
 
 Artículo 28. Asistencias por la concurrencia a reuniones de órganos colegiados de la Administración y de los organismos públicos y de consejos de administración de empresas con capital o control públicos.
 1. Las asistencias por la concurrencia, personal o por representación, a reuniones de órganos colegiados de la Administración y de los organismos públicos, cualquiera que sea la naturaleza y funciones de dichos órganos, se abonarán, excepcionalmente, en aquellos casos en que así se autorice por el Ministro de Hacienda y Administraciones Públicas. A tal efecto, este Ministerio, a iniciativa del Departamento interesado, fijará inicialmente las correspondientes cuantías máximas a percibir en concepto de asistencias que tendrán validez durante el ejercicio en curso y el siguiente. Para periodos bienales sucesivos el Ministerio de Hacienda y Administraciones Públicas autorizará, en su caso, a solicitud del propio órgano, a través del Departamento al que está adscrito o vinculado, la continuidad de las mismas una vez tenido en cuenta el cumplimiento de lo previsto sobre la comunicación periódica a que se refiere el apartado 2 del artículo anterior.
 2. Las empresas con capital o control públicos fijarán las compensaciones económicas por la asistencia a sus Consejos de Administración de acuerdo con los criterios generales establecidos en sus propios Estatutos o Reglamentos, dentro de las cuantías máximas establecidas por el Ministerio de Hacienda con carácter general para cada grupo de empresas según la importancia de las mismas.
 3. En ningún caso se podrá percibir por las asistencias a que se refieren los dos apartados anteriores un importe anual superior al 40 por 100 de las retribuciones, excluidas las de carácter personal derivadas de la antigüedad, que correspondan, asimismo anualmente, por el puesto de trabajo principal.
-Se modifica el título y el apartado 1 por la disposición final 1.2 y 3 del Real Decreto 228/2014, de 4 de abril. Ref. BOE-A-2014-3821. Téngase en cuenta la disposición transitoria única para las indemnizaciones ya concedidas.
 
 Artículo 29. Autorización de asistencias por la participación en tribunales y órganos de selección de personal.
 Se abonarán asistencias a los miembros de los tribunales de oposiciones y concursos encargados de la selección de personal o de las pruebas cuya superación sea necesaria para el ejercicio de profesiones o para la realización de actividades, siempre que dichos procesos de selección conlleven la realización de ejercicios escritos u orales, así como a los colaboradores técnicos, administrativos y de servicios de dichos órganos, en aquellos casos que expresamente lo autorice el Ministerio de Administraciones Públicas, previo informe del Ministerio de Hacienda.
@@ -798,7 +789,7 @@ Artículo 13.
 Igualmente incurrirán en responsabilidad los funcionarios que encubrieren las faltas consumadas muy graves y graves cuando de dicho acto se deriven graves daños para la Administración o los ciudadanos y serán sancionados de acuerdo con los criterios previstos en el artículo anterior.
 
 ## Ficha `sub_div_025` — Real Decreto 33/1986, de 10 de enero, por el que se aprueba el Reglamento de Régimen Disciplinario de los Funcionarios d
-<!-- hash:1398fca29748 · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:d1e6090556d1 · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 14.
 Por razón de las faltas a que se refiere este Reglamento, podrán imponerse las siguientes sanciones:
@@ -807,7 +798,6 @@ b) Suspensión de funciones.
 c) Traslado con cambio de residencia.
 d) (Derogada)
 e) Apercibimiento.
-Se deroga la letra d) por el art. 36 de la Ley 31/1991, de 30 de diciembre. Ref. BOE-A-1991-30903
 
 Artículo 15.
 La sanción de separación de servicio, únicamente podrá imponerse por faltas muy graves.
@@ -820,7 +810,6 @@ Los funcionarios sancionados con traslado con cambio de residencia, no podrán o
 
 Artículo 17.
 Las faltas leves solamente podrán ser corregidas con las sanciones que se señalan en los apartados d) o e) del artículo 14.
-Se deroga el párrafo segundo por el art. 36 de la Ley 31/1991, de 30 de diciembre. Ref. BOE-A-1991-30903
 
 Artículo 18.
 1. No se podrán imponer sanciones por faltas graves o muy graves, sino en virtud de expediente instruido al efecto, con arreglo al procedimiento regulado en el título II del presente Reglamento.
@@ -925,7 +914,7 @@ Artículo 44.
 Oído el inculpado o transcurrido el plazo sin alegación alguna, se remitirá con carácter inmediato el expediente completo al órgano que haya acordado la incoación del procedimiento, el cual lo remitirá al órgano competente para que proceda a dictar la decisión que corresponda o, en su caso, ordenará al Instructor la práctica de las diligencias que considere necesarias.
 
 ## Ficha `sub_div_027` — Real Decreto 33/1986, de 10 de enero, por el que se aprueba el Reglamento de Régimen Disciplinario de los Funcionarios d
-<!-- hash:81af31237b80 · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:23f7b8e9ca3f · fuente: BOE legislación consolidada BOE-A-1986-1216 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 45.
 1. La resolución, que pone fin al procedimiento disciplinario, deberá adoptarse en el plazo de diez días, salvo en caso de separación del servicio, y resolverá todas las cuestiones planteadas en el expediente.
@@ -954,14 +943,13 @@ Artículo 50.
 El Ministro de la Presidencia podrá acordar la inejecución de la sanción, y el órgano competente para resolver podrá acordar su suspensión temporal por tiempo inferior al de su prescripción.
 Si la sanción fuera de separación del servicio, el acuerdo de su inejecución o suspensión corresponderá al Consejo de Ministros.
 Ambos acuerdos deberán adoptarse de oficio, o a instancia del interesado, siempre que mediare causa fundada para ello.
-Se deroga el párrafo cuarto por la disposición derogatoria.2 del Real Decreto 1085/1990, de 31 de agosto. Ref. BOE-A-1990-22199
 
 Artículo 51.
 Las sanciones disciplinarías que se impongan a los funcionarios se anotarán en el Registro Central de Personal, con indicación de las faltas que los motivaron.
 La cancelación de estas anotaciones se producirá de oficio o a instancia del interesado en la forma prevista en el número 2 del artículo 93 de la Ley de Funcionarios, de 7 de febrero de 1964. En ningún caso se computarán a efectos de reincidencia las sanciones canceladas o que hubieran podido serlo.
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:3b856d846f84 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:ec48b15d8367 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo único.
 Se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado que se inserta a continuación.
@@ -974,7 +962,6 @@ Artículo 2. Mecanismos de cobertura.
 a) El Régimen de Clases Pasivas del Estado, de acuerdo con sus normas específicas.
 b) El Régimen del Mutualismo Administrativo que se regula en la presente Ley.
 2. No obstante lo anterior, los funcionarios de carrera de la Administración Civil del Estado que hayan ingresado a partir del 1 de enero de 2011, quedarán integrados en el Régimen General de la Seguridad Social a los exclusivos efectos de pensiones, de acuerdo con lo dispuesto en el apartado 1 del artículo 20 del Real Decreto-ley 13/2010, de 3 de diciembre, de actuaciones en el ámbito fiscal, laboral y liberalizadoras para fomentar la inversión y la creación de empleo.
-Se modifica por la disposición final 10.1 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 3. Campo de aplicación.
 1. Quedan obligatoriamente incluidos en el campo de aplicación de este Régimen especial:
@@ -1003,7 +990,7 @@ Artículo 6. Régimen de personal.
 El personal al servicio de la Mutualidad General de Funcionarios Civiles del Estado será funcionario o laboral en los mismos términos que los establecidos para la Administración General del Estado.
 
 ## Ficha `sub_div_029` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:5248de047f7b · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:96a398643665 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 7. Afiliación y altas.
 1. El personal funcionario de carrera de la Administración Civil del Estado se incorporará obligatoriamente, como mutualista, a la Mutualidad General de Funcionarios Civiles del Estado, en el momento de la toma de posesión de su cargo, cuando adquiera la condición de funcionario, o sea rehabilitado en dicha condición, o reingrese al servicio activo, y conservará la condición de mutualista, con los mismos derechos y obligaciones que en la situación de servicio activo, cuando pase a alguna de las siguientes situaciones:
@@ -1019,7 +1006,6 @@ g) Suspensión provisional o firme de funciones.
 Los funcionarios de carrera de la Administración Civil del Estado, transferidos a las Comunidades Autónomas, que accedan por promoción interna a Cuerpos o Escalas propios de la Comunidad Autónoma de destino, y sin perjuicio de su situación de excedencia voluntaria en el Cuerpo de la Administración Civil del Estado, quedarán incluidos obligatoriamente en el Régimen General de la Seguridad Social, sin perjuicio de que puedan mantener la condición de mutualistas de la Mutualidad General de Funcionarios Civiles del Estado.
 En el caso de que deseen mantener su condición de mutualistas, deberán ejercitar esta opción, por una sola vez, en el plazo de quince días desde la toma de posesión en el nuevo Cuerpo o Escala.
 El mantenimiento de dichos funcionarios en el Mutualismo Administrativo no comportará, en ningún caso, su inclusión en el Régimen de Clases Pasivas del Estado, a efectos de derechos pasivos.
-Se modifica el apartado 1 por el art. 28 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437#a2-10 Se añade el apartado 3 por la disposición final 6.1 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
 
 Artículo 8. Baja, mantenimiento facultativo y suspensión de la situación de alta.
 1. Causan baja como mutualistas obligatorios:
@@ -1030,7 +1016,6 @@ d) Los funcionarios que sean afiliados obligatoriamente al Régimen especial de 
 2. Podrán mantener facultativamente la situación de alta como mutualistas voluntarios, con igualdad de derechos, los funcionarios a que se refieren los párrafos a), b) y c) del apartado 1 de este artículo, siempre que abonen exclusivamente a su cargo las cuotas correspondientes al funcionario y al Estado.
 El ejercicio de este derecho de opción se ajustará, en cuanto a la forma, plazos y procedimiento, a las normas que se establezcan reglamentariamente.
 3. Podrán optar por suspender el alta en la Mutualidad General de Funcionarios Civiles del Estado, y cesar en sus derechos y obligaciones respecto a la misma, los funcionarios incluidos en este Régimen especial, que se encuentren en la situación de servicios especiales por prestar servicios como personal de la administración de la Unión Europea o de otra organización internacional en la que España sea parte y que estén acogidos obligatoriamente al régimen de previsión de la mencionada organización, mientras dure dicha situación, y siempre que no estén incluidos en el supuesto contemplado en el párrafo c) del apartado 1 de este artículo.
-Se modifica el apartado 1.a) por la disposición final 6.2 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387
 
 Artículo 9. Afiliación a más de un Régimen de la Seguridad Social.
 1. El Reglamento General del Mutualismo Administrativo determinará el régimen aplicable a los funcionarios que pasen de un Cuerpo a otro, dentro de la Administración Civil del Estado, así como el de aquellos que ocupen simultáneamente varias plazas por estar legalmente establecida su compatibilidad.
@@ -1038,7 +1023,7 @@ Artículo 9. Afiliación a más de un Régimen de la Seguridad Social.
 3. Cuando una única prestación de servicios sea causa de la inclusión obligatoria de un funcionario público en más de un Régimen de la Seguridad Social, podrá optar, por una sola vez, por pertenecer exclusivamente al Régimen especial de la Seguridad Social de los funcionarios públicos que le corresponda. Si la doble afiliación afecta a dos regímenes especiales de funcionarios, podrá optar, también por una sola vez, por pertenecer a uno solo de ellos.
 
 ## Ficha `sub_div_030` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:59d8211923fe · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:492bb33fb1f3 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 10. Régimen de cotización de los mutualistas.
 1. La cotización a la Mutualidad General de Funcionarios Civiles del Estado será obligatoria para todos los mutualistas, con excepción de los mutualistas jubilados y de quienes se encuentren en la situación de excedencia voluntaria para atender al cuidado de hijos o familiares.
@@ -1050,7 +1035,6 @@ Las cuotas correspondientes a los períodos de tiempo en que se disfruten licenc
 5. El régimen de cotización de los mutualistas, que mantengan facultativamente su situación de alta, será el dispuesto en el apartado 2 del artículo 8.
 6. La obligación de pago de las cotizaciones a la Mutualidad prescribirá a los cuatro años a contar desde la fecha en que preceptivamente debieron ser ingresadas. La prescripción quedará interrumpida por las causas ordinarias y, en todo caso, por cualquier actuación administrativa realizada con conocimiento formal del obligado al pago de la cotización conducente a la liquidación o recaudación de la deuda y, especialmente, por el requerimiento al deudor.
 7. Los mutualistas obligados a cotizar tendrán derecho a la devolución total o parcial de las cuotas o al exceso de las mismas, ingresadas indebidamente. El plazo para ejercitar este derecho será de cuatro años a partir de la fecha en que se hubiesen hecho efectivas. Formarán parte de la cotización a devolver los recargos, intereses y costas que se hubieren satisfecho cuando el ingreso indebido se hubiere realizado por vía de apremio, así como el interés legal aplicado, en su caso, a las cantidades ingresadas.
-Se modifica el apartado 2 por la disposición final 8.1 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653 Se añade el apartado 7 por el art. 45.1 de la Ley 53/2002, de 30 de diciembre. Ref. BOE-A-2002-25412. Se añade el apartado 6 por el art. 29.1 de la Ley 14/2000, de 29 de diciembre. Ref. BOE-A-2000-24357.
 
 Artículo 11. Contingencias protegidas.
 Los mutualistas y, en su caso, los familiares o asimilados a su cargo quedan concretamente protegidos, de acuerdo con lo previsto en esta Ley, en las siguientes contingencias:
@@ -1059,17 +1043,14 @@ b) Incapacidad temporal, derivada bien de enfermedad común o profesional, bien 
 c) Incapacidad permanente en los mismos supuestos del apartado anterior.
 d) Cargas familiares.
 e) Situación especial de incapacidad temporal por donación de órganos o tejidos para su trasplante, prevista en el artículo 18.
-Téngase en cuenta que la letra e), añadida por el art. 6.1 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693, entra en vigor el 3 de marzo de 2025, según determina su disposición final 4.
-Se añade la letra e) por el art. 6.1 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693 Esta modificación entra en vigor el 3 de marzo de 2025, según establece la disposición final 4 de la citada Ley.
 
 ## Ficha `sub_div_031` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:26496ba4c4b4 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:332f0ba465c6 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 12. Prestaciones.
 1. Las prestaciones a que tienen derecho los mutualistas o sus beneficiarios, cuando se encuentren en los supuestos de hecho legalmente establecidos, serán las siguientes:
 a) Asistencia sanitaria.
 b) Subsidios por incapacidad temporal, incluida la situación especial de incapacidad temporal por donación de órganos o tejidos para su trasplante prevista en el artículo 18, riesgo durante el embarazo o riesgo durante la lactancia natural.
-Téngase en cuenta que esta actualización de la letra b) del apartado 1, establecida por el art. 6.2 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693, entra en vigor el 3 de marzo de 2025, según determina su disposición final 4. Redacción anterior: "b) Subsidios por incapacidad temporal, riesgo durante el embarazo o riesgo durante la lactancia natural."
 c) Prestaciones recuperadoras por incapacidad permanente total, absoluta y gran invalidez.
 d) Prestaciones para la remuneración de la persona encargada de la asistencia del gran inválido.
 e) Indemnizaciones por lesiones, mutilaciones o deformidades causadas por enfermedad profesional o en acto de servicio o como consecuencia de él.
@@ -1079,7 +1060,6 @@ h) Prestaciones familiares por hijo a cargo minusválido.
 i) Ayudas económicas en los casos de parto múltiple.
 2. Las prestaciones citadas en el apartado anterior que, una vez reconocidas exijan un pago económico al mutualista o a sus beneficiarios, serán abonadas únicamente en la cuenta corriente o libreta ordinaria abierta a su nombre.
 3. Respecto de las prestaciones de MUFACE, que exijan un pago periódico o vitalicio al mutualista o sus beneficiarios y que hayan sido reconocidas o solicitadas antes de 1 de enero de 2011, los habilitados de Clases Pasivas estarán obligados a abonar a su mandante, ya sea mediante transferencia bancaria o mediante cheque el importe íntegro de la prestación que le haya sido pagado por MUFACE, sin practicar deducción alguna. Las comisiones, gastos de gestión, o impuestos derivados del ejercicio de la actividad profesional que repercuta en su cliente deberán cobrarlos de forma separada.
-Se modifica la letra b) del apartado 1 por el art. 6.2 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693 Esta modificación entra en vigor el 3 de marzo de 2025, según establece la disposición final 4 de la citada Ley. Se numera el apartado 1 y se añaden los apartados 2 y 3, con efectos de 1 de enero de 2011, por la disposición final 7.1 a 4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703. Se modifica la letra b) por la disposición adicional 23 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115.
 
 Artículo 13. Objeto.
 1. La asistencia sanitaria tiene por objeto la prestación de los servicios médicos, quirúrgicos y farmacéuticos conducentes a conservar o restablecer la salud de los beneficiarios de este Régimen especial, así como su aptitud para el trabajo.
@@ -1087,20 +1067,17 @@ Artículo 13. Objeto.
 
 Artículo 14. Contingencias protegidas.
 Las contingencias cubiertas por la prestación de la asistencia sanitaria son las de enfermedad común o profesional y las lesiones ocasionadas por accidente común o en acto de servicio o como consecuencia de él, sea por accidente o riesgo específico del cargo, la situación especial de incapacidad temporal por donación de órganos o tejidos para su trasplante, así como el embarazo, el parto y el puerperio, en la extensión y términos que en esta Ley se establecen y en los que se determinen en el Reglamento General del Mutualismo Administrativo.
-Téngase en cuenta que esta actualización, establecida por el art. 6.3 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693, entra en vigor el 3 de marzo de 2025, según determina su disposición final 4. Redacción anterior: "
 
 Artículo 14. Contingencias protegidas. Las contingencias cubiertas por la prestación de la asistencia sanitaria son las de enfermedad común o profesional y las lesiones ocasionadas por accidente común o en acto de servicio o como consecuencia de él, sea por accidente o riesgo específico del cargo, así como el embarazo, el parto y el puerperio, en la extensión y términos que en esta Ley se establecen y en los que se determinen en el Reglamento General del Mutualismo Administrativo."
-Se modifica por el art. 6.3 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693 Esta modificación entra en vigor el 3 de marzo de 2025, según establece la disposición final 4 de la citada Ley.
 
 Artículo 15. Beneficiarios de asistencia sanitaria.
 1. La asistencia sanitaria se dispensará a todos los mutualistas incluidos en el ámbito de aplicación de este Régimen especial y jubilados mutualistas, así como a los beneficiarios de ambos.
 2. Para la determinación de la condición de beneficiario a cargo de un mutualista de este Régimen, se estará a lo dispuesto en el Reglamento General del Mutualismo Administrativo que, asimismo, establecerá los supuestos y condiciones en que se dispensará la asistencia sanitaria tanto a los viudos como a los huérfanos de mutualistas activos o jubilados.
 El reconocimiento o mantenimiento por MUFACE de la condición de beneficiario a cargo de un mutualista será incompatible con la condición de asegurado o beneficiario a efectos de la asistencia sanitaria a través del Sistema Nacional de Salud, reconocida por cualquiera de los otros organismos públicos competentes a tal efecto.
 3. En ningún caso, MUFACE facilitará a su cargo la prestación de asistencia sanitaria a los familiares o asimilados de los mutualistas cuando aquéllos no tengan reconocida la condición de beneficiarios del mutualismo administrativo, salvo en el caso del recién nacido cuando la madre sea mutualista o beneficiaria y en los supuestos de adopción o acogimiento, durante los primeros quince días desde el momento del parto, desde la decisión administrativa o judicial de acogimiento o desde la resolución judicial por la que se constituya la adopción.
-Se modifican los apartados 2 y 3 por la disposición final 10.2 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 ## Ficha `sub_div_032` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:e28b96b95515 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:d3d9c682bfa2 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 16. Contenido de la asistencia sanitaria.
 La prestación de asistencia sanitaria comprende:
@@ -1108,7 +1085,6 @@ a) Los servicios de atención primaria, incluida la atención primaria de urgenc
 b) La prestación farmacéutica, que incluye las fórmulas magistrales, las especialidades y los efectos y accesorios farmacéuticos, con la extensión determinada para los beneficiarios del Sistema Nacional de Salud. Los beneficiarios participarán mediante el pago de una cantidad porcentual por receta o, en su caso, por medicamento, que se determinará reglamentariamente.
 El modelo receta oficial será el establecido por la Mutualidad, con sujeción a lo previsto en la normativa vigente, y podrá emitirse en soporte papel y en soporte electrónico.
 c) Las prestaciones complementarias, cuya definición, extensión y contenido se determinarán reglamentariamente.
-Se modifica por la disposición final 10.3 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 17. Forma de la prestación.
 1. La asistencia sanitaria se facilitará por la Mutualidad General de Funcionarios Civiles del Estado, bien directamente o por concierto con otras entidades o establecimientos públicos o privados. Estos conciertos se establecerán preferentemente con instituciones de la Seguridad Social.
@@ -1117,26 +1093,22 @@ Artículo 17. Forma de la prestación.
 Artículo 18. Contingencias protegidas.
 1. Tendrán la consideración de estados o situaciones determinantes de la incapacidad temporal los de enfermedad, accidente y los denominados períodos de observación en caso de enfermedad profesional.
 Se considerará situación especial de incapacidad temporal aquella en la que se encuentre el personal comprendido en el apartado 1 del artículo 3 de este texto refundido donante de órganos o tejidos para su trasplante. Esta situación comprenderá tanto los días discontinuos como ininterrumpidos, en los que el donante reciba asistencia sanitaria y esté impedido para el servicio o la práctica como consecuencia de la preparación médica de la cirugía, como los transcurridos desde el día del ingreso hospitalario para la realización de esta preparación hasta que sea dado de alta por curación.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 6.4 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693, entra en vigor el 3 de marzo de 2025, según determina su disposición final 4. Redacción anterior: "1. Tendrán la consideración de estados o situaciones determinantes de la incapacidad temporal los de enfermedad, accidente y los denominados períodos de observación en caso de enfermedad profesional."
 2. Los permisos o licencias por parto, adopción o acogimiento, tanto preadoptivo como permanente o simple, y de paternidad por el nacimiento, acogimiento o adopción de un hijo, establecidos en el artículo 49 de la Ley 7/2007, del Estatuto Básico del Empleado Público, no tendrán la consideración de incapacidad temporal. Si al término del permiso por parto continuase la imposibilidad de incorporarse al trabajo, se iniciarán las licencias que dan lugar a la incapacidad temporal.
-Se modifica el apartado 1 por el art. 6.4 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693 Esta modificación entra en vigor el 3 de marzo de 2025, según establece la disposición final 4 de la citada Ley. Se modifica, con efectos a partir del 1 de enero de 2009, por la disposición final 7 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744.
 
 ## Ficha `sub_div_033` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:0b8b618e4521 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:16c0f4f85bc7 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 19. Situación de incapacidad temporal.
 1. Se encontrarán en situación de incapacidad temporal los funcionarios que acrediten padecer un proceso patológico por enfermedad o lesión por accidente que les impida con carácter temporal el normal desempeño de sus funciones públicas o que se encuentren en período de observación médica por enfermedad profesional, siempre y cuando reciban la asistencia sanitaria necesaria para su recuperación facilitada por la Mutualidad General de Funcionarios Civiles del Estado y hayan obtenido licencia por enfermedad.
 Asimismo, se encontrarán en situación de incapacidad temporal las funcionarias que se encuentren en las situaciones especiales de incapacidad temporal por contingencias comunes a que se refiere el artículo 169.1.a), 1.ª, 2.ª, 4.ª y 5.ª, del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, en los términos de los artículos 144, 172 y 173 de la misma norma.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 6 del Real Decreto-ley 31/2026, de 20 de octubre. Ref. BOE-A-2026-21872#as-2, produce efectos desde el 1 de diciembre de 2026, según determina su disposición final 4.2. Redacción anterior: "1. Se encontrarán en situación de incapacidad temporal los funcionarios que acrediten padecer un proceso patológico por enfermedad o lesión por accidente que les impida con carácter temporal el normal desempeño de sus funciones públicas o que se encuentren en período de observación médica por enfermedad profesional, siempre y cuando reciban la asistencia sanitaria necesaria para su recuperación facilitada por la Mutualidad General de Funcionarios Civiles del Estado y hayan obtenido licencia por enfermedad. Asimismo, se encontrará en situación de incapacidad temporal el personal funcionario que se encuentre en las situaciones especiales de incapacidad temporal por contingencias comunes a que se refiere el artículo 169.1.a), párrafos segundo y tercero, del texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, en los términos de los artículos 144, 172 y 173 de la misma norma."
 2. Reglamentariamente se determinará la acreditación del proceso patológico o del periodo de observación médica y la improcedencia de instar la iniciación del procedimiento de jubilación por incapacidad permanente para el servicio.
 3. La concesión de las licencias y sus posibles prórrogas a los que tendrán derecho los funcionarios que se encuadren en la situación establecida en el apartado 1 corresponderá a los órganos administrativos con competencia en materias de gestión de personal.
 Para la concesión y control de estas licencias los órganos administrativos con competencia en materias de gestión de personal podrán hacer uso del asesoramiento facultativo propio o ajeno que consideren oportuno.
 4. Sin perjuicio de lo dispuesto en el apartado anterior, la Mutualidad General de Funcionarios Civiles del Estado podrá ejercer el control y seguimiento de la situación de incapacidad temporal del funcionario desde el inicio de la situación mediante el reconocimiento a efectuar por las Unidades Médicas de Seguimiento de las que disponga, propias o dependientes de otras Entidades Gestoras de la Seguridad Social y Servicios Públicos de Salud con los que la Mutualidad establezca acuerdos de colaboración.
 5. Los reconocimientos médicos mencionados en el apartado anterior serán potestativos, pero sus resultados vincularán para la concesión o denegación de las licencias y sus sucesivas prórrogas. Reglamentariamente se determinarán las situaciones, períodos y formas en los que se llevarán a cabo los seguimientos de los distintos procesos patológicos, salvaguardando, en todo caso, el derecho a la intimidad y la dignidad de la persona y la autonomía del paciente, así como a la confidencialidad de las informaciones referentes a su estado de salud sanitario, según lo dispuesto en la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal.
-Se modifica el apartado 1, con efectos desde el 1 de diciembre de 2026, por el art. 6 del Real Decreto-ley 31/2026, de 20 de octubre. Ref. BOE-A-2026-21872#as-2 Se modifica el apartado 1 por el art. 6.5 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693 Esta modificación entra en vigor el 3 de marzo de 2025, según establece la disposición final 4 de la citada Ley. Se añade un párrafo al apartado 1 por la disposición final 6 de la Ley Orgánica 1/2023, de 28 de febrero. Ref. BOE-A-2023-5364#df-6 Esta modificación entra en vigor el 1 de junio de 2023, según establece la disposición final 17 de la citada Ley Orgánica. Se modifica, con efectos a partir del 1 de enero de 2009, por la disposición final 7 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744.
 
 ## Ficha `sub_div_034` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:233f5184c911 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:59c657a77367 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 20. Duración y extinción.
 1. La duración y extinción de la situación de incapacidad temporal serán las previstas para el Régimen General de la Seguridad Social con las particularidades que se establecen en los apartados siguientes.
@@ -1145,10 +1117,9 @@ Artículo 20. Duración y extinción.
 4. Cuando la situación de incapacidad temporal se extinga por el transcurso del plazo máximo establecido en el Régimen General de la Seguridad Social, se procederá al examen de la situación de incapacidad temporal del funcionario en los mismos términos y plazos establecidos en este Régimen y por parte del correspondiente equipo o unidad de valoración de incapacidades permanentes a la que la Mutualidad General de Funcionarios Civiles del Estado haya encomendado esta función o que resulte procedente de acuerdo con el Cuerpo o Escala del funcionario.
 Este examen determinará si el estado de incapacitación del funcionario dará lugar a su calificación de incapacitado con carácter permanente para las funciones propias de su Cuerpo o Escala y a la consiguiente declaración de jubilación por incapacidad permanente para el servicio.
 En aquellos casos en los que se dictamine que, continuando la necesidad de tratamiento médico por la expectativa de recuperación o la mejora del estado del funcionario con vistas a su reincorporación al servicio, la situación clínica del interesado hiciera aconsejable demorar la citada calificación, ésta podrá retrasarse por el período preciso, que, en ningún caso, podrá rebasar el tiempo máximo de duración desde la fecha en que se haya iniciado la situación de incapacidad temporal, según lo establecido en el Régimen General. En este período se prorrogarán los efectos de la situación de incapacidad temporal.
-Se modifica, con efectos a partir del 1 de enero de 2009, por la disposición final 7 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744. Se modifica el apartado 2 por la disposición adicional 17.1 de la Ley 40/2007, de 4 de diciembre. Ref. BOE-A-2007-20910. Se modifica, con efectos a partir del 1 de enero de 2007, por la disposición final 6.1 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865.
 
 ## Ficha `sub_div_035` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:937fe4e244c2 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:326fa15c8d1b · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 21. Prestación económica.
 1. La prestación económica en la situación de incapacidad temporal consistirá:
@@ -1158,19 +1129,16 @@ b) Desde el cuarto mes percibirá las retribuciones básicas, la prestación por
 2.ª El 75 por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia.
 c) En la situación especial de incapacidad temporal por donación de órganos o tejidos para su trasplante, prevista en el artículo 18, el subsidio por incapacidad temporal a cargo de la Mutualidad General de Funcionarios Civiles del Estado tendrá una cuantía igual al 100 por ciento de las retribuciones complementarias devengadas desde el tercer mes de licencia.
 Durante los tres primeros meses la persona mutualista tendrá derecho al percibo de la totalidad de las retribuciones previstas en las Leyes y Reglamentos aplicables según su respectiva Carrera, Cuerpo y Escala, a cargo de los órganos de personal correspondientes.
-Téngase en cuenta que la letra c), añadida al apartado 1 por el art. 6.6 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693, entra en vigor el 3 de marzo de 2025, según determina su disposición final 4.
 2. A efectos de lo establecido en este artículo, los sueldos, trienios, pagas extraordinarias y las retribuciones complementarias, se abonarán con cargo a los mismos conceptos presupuestarios por los que se venían percibiendo.
 3. En ningún caso la suma resultante de las cantidades a cargo del órgano para el que presta sus funciones el mutualista y la del subsidio podrá exceder del importe de las percepciones que el funcionario tuviera en el tercer mes de licencia.
 4. La Mutualidad General de Funcionarios Civiles del Estado podrá encomendar al órgano para el que preste servicio el funcionario la gestión del pago del subsidio por incapacidad temporal al que tenga derecho, sin detrimento de las capacidades de control y seguimiento establecidas en el artículo 19.
 5. El derecho al subsidio económico por incapacidad temporal, cualquiera que sea la situación que haya dado lugar al mismo, se entenderá, en todo caso, extinguido por el transcurso del plazo máximo de duración, incluido el de prórroga de efectos, desde la fecha en que se haya iniciado la situación de incapacidad temporal establecido en el Régimen General.
-Se añade la letra c) al apartado 1 por el art. 6.6 de la Ley 6/2024, de 20 de diciembre. Ref. BOE-A-2024-26693 Esta modificación entra en vigor el 3 de marzo de 2025, según establece la disposición final 4 de la citada Ley. Se deroga el apartado 1.a) por la disposición derogatoria única.5 del Real Decreto-ley 20/2012, de 13 de junio. Ref. BOE-A-2012-9364. Se modifica, con efectos a partir del 1 de enero de 2009, por la disposición final 7 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744. Se modifica el apartado 3 por la disposición adicional 17.2 de la Ley 40/2007, de 4 de diciembre. Ref. BOE-A-2007-20910. Se añade, con efectos a partir del 1 de enero de 2007, el apartado 3 por la disposición final 6.2 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865.
 
 Artículo 22. Situación de riesgo durante el embarazo o riesgo durante la lactancia natural.
 1. Las situaciones de riesgo durante el embarazo o durante la lactancia natural de hijos menores de 9 meses tendrán la misma consideración que la situación de incapacidad temporal derivada de enfermedad profesional, por lo que no requerirán de periodo de carencia y sus contenidos asistenciales serán los previstos para esta situación.
 2. La concesión de las licencias por riesgo durante el embarazo o durante la lactancia natural y sus posibles prórrogas corresponderá a los órganos administrativos con competencia en materias de gestión de personal.
 3. Reglamentariamente se establecerá la forma y contenidos de la evaluación médica del riesgo para la salud de la madre, hija o hijo, y de la acreditación de que este riesgo deriva de las funciones habituales del puesto de trabajo, así como que el riesgo no es evitable mediante la modificación temporal de funciones o puesto o el traslado provisional de la funcionaria a otro puesto de trabajo, de conformidad con lo establecido en el artículo 26 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.
 4. En las situaciones a que se refiere este artículo, los derechos económicos en toda la duración de la licencia serán los establecidos en el artículo 21 precedente con la particularidad de que la prestación económica equivalente al subsidio por incapacidad temporal consistirá en un subsidio a cargo de la Mutualidad General de Funcionarios Civiles del Estado en cuantía igual al 100 por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia.
-Se modifica, con efectos a partir del 1 de enero de 2009, por la disposición final 7 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744. Se añade el apartado 2 pasando su único párrafo a ser el apartado 1, por la disposición adicional 17.3 de la Ley 40/2007, de 4 de diciembre. Ref. BOE-A-2007-20910. Se modifica por la disposición adicional 23 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115.
 
 ## Ficha `sub_div_036` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
 <!-- hash:86b91a998e65 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
@@ -1214,7 +1182,7 @@ Artículo 30. Servicios sociales.
 2. La incorporación de los servicios sociales a que se refiere el apartado anterior se determinará por Orden del Ministro de Administraciones Públicas, previo informe del Ministerio de Trabajo y Asuntos Sociales, en la que se regulará su alcance y régimen financiero.
 
 ## Ficha `sub_div_037` — Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Soci
-<!-- hash:9fec07c0665d · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
+<!-- hash:f2dbb80f4a23 · fuente: BOE legislación consolidada BOE-A-2000-12140 · ingesta: 2026-12-12T18:15:32.703445 -->
 
 Artículo 31. Asistencia social.
 1. La Mutualidad General de Funcionarios Civiles del Estado dispensará los servicios y auxilios económicos que, en atención a estados y situaciones de necesidad, se consideren precisos.
@@ -1243,7 +1211,6 @@ Artículo 35. Aportaciones y subvenciones estatales.
 2. La cuantía de las aportaciones estatales se fijará anualmente en la Ley de Presupuestos Generales del Estado, mediante el establecimiento de un porcentaje aplicable sobre los haberes reguladores a que se refiere el apartado 2 del artículo 10.
 3. Se consignarán, igualmente, en los Presupuestos Generales del Estado, las subvenciones precisas para financiar las prestaciones por hijo a cargo minusválido, así como el déficit que, en su caso, se produzca en el Fondo especial regulado en la disposición adicional sexta de esta Ley.
 Las aportaciones estatales serán, en todo caso, independientes de estas subvenciones, así como de cualquier otra de las incluidas en el párrafo c) del artículo anterior.
-Se modifica el apartado 2 por la disposición final 8.2 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653
 
 Artículo 36. Régimen patrimonial.
 1. El régimen patrimonial de la Mutualidad General de Funcionarios Civiles del Estado será el establecido en el artícu lo 48 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, pudiendo disponer de los bienes patrimoniales propios que resulten innecesarios para el cumplimiento de sus fines, sin perjuicio de lo dispuesto en dicho artículo para estos supuestos.

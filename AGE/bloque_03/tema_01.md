@@ -76,7 +76,7 @@ Artículo 103
 3. La ley regulará el estatuto de los funcionarios públicos, el acceso a la función pública de acuerdo con los principios de mérito y capacidad, las peculiaridades del ejercicio de su derecho a sindicación, el sistema de incompatibilidades y las garantías para la imparcialidad en el ejercicio de sus funciones.
 
 ## Ficha `sub_div_003` — Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil.
-<!-- hash:0e7add9d8ef2 · fuente: BOE legislación consolidada BOE-A-1889-4763 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:af660083a25c · fuente: BOE legislación consolidada BOE-A-1889-4763 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 1.
 1. Las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho.
@@ -87,27 +87,23 @@ Los usos jurídicos que no sean meramente interpretativos de una declaración de
 5. Las normas jurídicas contenidas en los tratados internacionales no serán de aplicación directa en España en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el «Boletín Oficial del Estado».
 6. La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del derecho.
 7. Los Jueces y Tribunales tienen el deber inexcusable de resolver en todo caso los asuntos de que conozcan, ateniéndose al sistema de fuentes establecido.
-Se modifica por el Decreto 1836/1974, de 31 de mayo. Ref. BOE-A-1974-1083.
 
 Artículo 2.
 1. Las leyes entrarán en vigor a los veinte días de su completa publicación en el «Boletín Oficial del Estado», si en ellas no se dispone otra cosa.
 2. Las leyes sólo se derogan por otras posteriores. La derogación tendrá el alcance que expresamente se disponga y se extenderá siempre a todo aquello que en la ley nueva, sobre la misma materia sea incompatible con la anterior. Por la simple derogación de una ley no recobran vigencia las que ésta hubiere derogado.
 3. Las leyes no tendrán efecto retroactivo, si no dispusieren lo contrario.
-Se modifica por el Decreto 1836/1974, de 31 de mayo. Ref. BOE-A-1974-1083.
 
 Artículo 3.
 1. Las normas se interpretarán según el sentido propio de sus palabras, en relación con el contexto, los antecedentes históricos y legislativos, y la realidad social del tiempo en que han de ser aplicadas, atendiendo fundamentalmente al espíritu y finalidad de aquellas.
 2. La equidad habrá de ponderarse en la aplicación de las normas, si bien las resoluciones de los Tribunales sólo podrán descansar de manera exclusiva en ella cuando la ley expresamente lo permita.
-Se modifica por el Decreto 1836/1974, de 31 de mayo. Ref. BOE-A-1974-1083.
 
 Artículo 4.
 1. Procederá la aplicación analógica de las normas cuando éstas no contemplen un supuesto específico, pero regulen otro semejante entre los que se aprecie identidad de razón.
 2. Las leyes penales, las excepcionales y las de ámbito temporal no se aplicarán a supuestos ni en momentos distintos de los comprendidos expresamente en ellas.
 3. Las disposiciones de este Código se aplicarán como supletorias en las materias regidas por otras leyes.
-Se modifica por el Decreto 1836/1974, de 31 de mayo. Ref. BOE-A-1974-1083.
 
 ## Ficha `sub_div_004` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:4940767e1d31 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:4f1969ac9a87 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 37. Inderogabilidad singular.
 1. Las resoluciones administrativas de carácter particular no podrán vulnerar lo establecido en una disposición de carácter general, aunque aquéllas procedan de un órgano de igual o superior jerarquía al que dictó la disposición general.
@@ -134,18 +130,14 @@ Las leyes podrán habilitar directamente a Autoridades Independientes u otros or
 5. En aplicación del principio de transparencia, las Administraciones Públicas posibilitarán el acceso sencillo, universal y actualizado a la normativa en vigor y los documentos propios de su proceso de elaboración, en los términos establecidos en el artículo 7 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno; definirán claramente los objetivos de las iniciativas normativas y su justificación en el preámbulo o exposición de motivos; y posibilitarán que los potenciales destinatarios tengan una participación activa en la elaboración de las normas.
 6. En aplicación del principio de eficiencia, la iniciativa normativa debe evitar cargas administrativas innecesarias o accesorias y racionalizar, en su aplicación, la gestión de los recursos públicos.
 7. Cuando la iniciativa normativa afecte a los gastos o ingresos públicos presentes o futuros, se deberán cuantificar y valorar sus repercusiones y efectos, y supeditarse al cumplimiento de los principios de estabilidad presupuestaria y sostenibilidad financiera.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b), salvo los párrafos segundo y tercero del apartado 4, y la inconstitucionalidad y nulidad de los incisos destacados en negrita del párrafo tercero del apartado 4, por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b), salvo los párrafos segundo y tercero del apartado 4, y la inconstitucionalidad y nulidad de los incisos destacados en negrita del párrafo tercero del apartado 4, por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 ## Ficha `sub_div_005` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-<!-- hash:975027d5b86d · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:a51b04d2c1d4 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 130. Evaluación normativa y adaptación de la normativa vigente a los principios de buena regulación.
 1. Las Administraciones Públicas revisarán periódicamente su normativa vigente para adaptarla a los principios de buena regulación y para comprobar la medida en que las normas en vigor han conseguido los objetivos previstos y si estaba justificado y correctamente cuantificado el coste y las cargas impuestas en ellas.
 El resultado de la evaluación se plasmará en un informe que se hará público, con el detalle, periodicidad y por el órgano que determine la normativa reguladora de la Administración correspondiente.
 2. Las Administraciones Públicas promoverán la aplicación de los principios de buena regulación y cooperarán para promocionar el análisis económico en la elaboración de las normas y, en particular, para evitar la introducción de restricciones injustificadas o desproporcionadas a la actividad económica.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 Artículo 131. Publicidad de las normas.
 Las normas con rango de ley, los reglamentos y disposiciones administrativas habrán de publicarse en el diario oficial correspondiente para que entren en vigor y produzcan efectos jurídicos. Adicionalmente, y de manera facultativa, las Administraciones Públicas podrán establecer otros medios de publicidad complementarios.
@@ -155,8 +147,6 @@ La publicación del «Boletín Oficial del Estado» en la sede electrónica del 
 Artículo 132. Planificación normativa.
 1. Anualmente, las Administraciones Públicas harán público un Plan Normativo que contendrá las iniciativas legales o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.
 2. Una vez aprobado, el Plan Anual Normativo se publicará en el Portal de la Transparencia de la Administración Pública correspondiente.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b) y 7 c) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b) y 7 c) por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 Artículo 133. Participación de los ciudadanos en el procedimiento de elaboración de normas con rango de Ley y reglamentos.
 1. Con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará una consulta pública, a través del portal web de la Administración competente en la que se recabará la opinión de los sujetos y de las organizaciones más representativas potencialmente afectados por la futura norma acerca de:
@@ -168,29 +158,23 @@ d) Las posibles soluciones alternativas regulatorias y no regulatorias.
 3. La consulta, audiencia e información públicas reguladas en este artículo deberán realizarse de forma tal que los potenciales destinatarios de la norma y quienes realicen aportaciones sobre ella tengan la posibilidad de emitir su opinión, para lo cual deberán ponerse a su disposición los documentos necesarios, que serán claros, concisos y reunir toda la información precisa para poder pronunciarse sobre la materia.
 4. Podrá prescindirse de los trámites de consulta, audiencia e información públicas previstos en este artículo en el caso de normas presupuestarias u organizativas de la Administración General del Estado, la Administración autonómica, la Administración local o de las organizaciones dependientes o vinculadas a éstas, o cuando concurran razones graves de interés público que lo justifiquen.
 Cuando la propuesta normativa no tenga un impacto significativo en la actividad económica, no imponga obligaciones relevantes a los destinatarios o regule aspectos parciales de una materia, podrá omitirse la consulta pública regulada en el apartado primero. Si la normativa reguladora del ejercicio de la iniciativa legislativa o de la potestad reglamentaria por una Administración prevé la tramitación urgente de estos procedimientos, la eventual excepción del trámite por esta circunstancia se ajustará a lo previsto en aquella.
-Téngase en cuenta que este artículo se declara contrario al orden constitucional de competencias en los términos del fundamento jurídico 7 b) y, salvo el inciso de su apartado primero «Con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará una consulta pública» y el primer párrafo de su apartado 4, en los términos del fundamento jurídico 7 c), por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
-Se declara contrario al orden constitucional de competencias en los términos del f.j. 7 b) y, salvo el inciso de su apartado primero «Con carácter previo a la elaboración del proyecto o anteproyecto de ley o de reglamento, se sustanciará una consulta pública» y el primer párrafo de su apartado 4, en los términos del f.j. 7 c), por Sentencia del TC 55/2018, de 24 de mayo. Ref. BOE-A-2018-8574
 
 ## Ficha `sub_div_006` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:464ff0422c72 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:76e44a3542ff · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 22. Del ejercicio de la iniciativa legislativa y la potestad reglamentaria del Gobierno.
 El Gobierno ejercerá la iniciativa y la potestad reglamentaria de conformidad con los principios y reglas establecidos en el Título VI de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en el presente Título.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 Artículo 22. De la iniciativa legislativa del Gobierno. 1. El Gobierno ejercerá la iniciativa legislativa prevista en los artículos 87 y 88 de la Constitución mediante la elaboración, aprobación y posterior remisión de los proyectos de ley al Congreso de los Diputados o, en su caso, al Senado. 2. El procedimiento de elaboración de proyectos de ley a que se refiere el apartado anterior, se iniciará en el ministerio o ministerios competentes mediante la elaboración del correspondiente anteproyecto, que irá acompañado por la memoria, los estudios o informes sobre la necesidad y oportunidad del mismo, un informe sobre el impacto por razón de género de las medidas que se establecen en el mismo, así como por una memoria económica que contenga la estimación del coste a que dará lugar. En todo caso, los anteproyectos de ley habrán de ser informados por la Secretaría General Técnica. 3. El titular del Departamento proponente elevará el Anteproyecto al Consejo de Ministros a fin de que éste decida sobre los ulteriores trámites y, en particular, sobre las consultas, dictámenes e informes que resulten convenientes, así como sobre los términos de su realización, sin perjuicio de los legalmente preceptivos. 4. Una vez cumplidos los trámites a que se refiere el apartado anterior, el titular del Departamento proponente someterá el Anteproyecto, de nuevo, al Consejo de Ministros para su aprobación como Proyecto de Ley y su remisión al Congreso de los Diputados o, en su caso, al Senado, acompañándolo de una Exposición de Motivos y de la Memoria y demás antecedentes necesarios para pronunciarse sobre él. 5. Cuando razones de urgencia así lo aconsejen, el Consejo de Ministros podrá prescindir de los trámites contemplados en el apartado tercero de este artículo, salvo los que tengan carácter preceptivo, y acordar la aprobación de un Proyecto de Ley y su remisión al Congreso de los Diputados o, en su caso, al Senado."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera. Se modifica el apartado 2 por el art. 1 de la Ley 30/2003, de 13 de octubre. Ref. BOE-A-2003-18920
 
 Artículo 23. Disposiciones de entrada en vigor.
 Sin perjuicio de lo establecido en el artículo 2.1 del Código Civil, las disposiciones de entrada en vigor de las leyes o reglamentos, cuya aprobación o propuesta corresponda al Gobierno o a sus miembros, y que impongan nuevas obligaciones a las personas físicas o jurídicas que desempeñen una actividad económica o profesional como consecuencia del ejercicio de ésta, preverán el comienzo de su vigencia el 2 de enero o el 1 de julio siguientes a su aprobación.
 Lo previsto en este artículo no será de aplicación a los reales decretos-leyes, ni cuando el cumplimiento del plazo de transposición de directivas europeas u otras razones justificadas así lo aconsejen, debiendo quedar este hecho debidamente acreditado en la respectiva Memoria.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 Artículo 23. De la potestad reglamentaria. 1. El ejercicio de la potestad reglamentaria corresponde al Gobierno de acuerdo con la Constitución y las leyes. 2. Los reglamentos no podrán regular materias objeto de reserva de ley, ni infringir normas con dicho rango. Además, sin perjuicio de su función de desarrollo o colaboración con respecto a la ley, no podrán tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones, así como tributos, cánones u otras cargas o prestaciones personales o patrimoniales de carácter público. 3. Los reglamentos se ajustarán a las siguientes normas de competencia y jerarquía: 1º. Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o del Consejo de Ministros. 2º. Disposiciones aprobadas por Orden Ministerial. Ningún reglamento podrá vulnerar preceptos de otro de jerarquía superior. 4. Son nulas las resoluciones administrativas que vulneren lo establecido en un reglamento, aunque hayan sido dictadas por órganos de igual o superior jerarquía que el que lo haya aprobado."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_007` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:bce3e3c53fee · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:921fc8561ec1 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 24. De la forma y jerarquía de las disposiciones y resoluciones del Gobierno de la Nación y de sus miembros.
 1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes:
@@ -203,13 +187,11 @@ f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cu
 2. Los reglamentos se ordenarán según la siguiente jerarquía:
 1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros.
 2.º Disposiciones aprobadas por Orden Ministerial.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 Artículo 24. Del procedimiento de elaboración de los reglamentos. 1. La elaboración de los reglamentos se ajustará al siguiente procedimiento: a) La iniciación del procedimiento de elaboración de un reglamento se llevará a cabo por el centro directivo competente mediante la elaboración del correspondiente proyecto, al que se acompañará un informe sobre la necesidad y oportunidad de aquél, así como una memoria económica que contenga la estimación del coste a que dará lugar. b) A lo largo del proceso de elaboración deberán recabarse, además de los informes, dictámenes y aprobaciones previas preceptivos, cuantos estudios y consultas se estimen convenientes para garantizar el acierto y la legalidad del texto. En todo caso, los reglamentos deberán ir acompañados de un informe sobre el impacto por razón de género de las medidas que se establecen en el mismo. c) Elaborado el texto de una disposición que afecte a los derechos e intereses legítimos de los ciudadanos, se les dará audiencia, durante un plazo razonable y no inferior a quince días hábiles, directamente o a través de las organizaciones y asociaciones reconocidas por la ley que los agrupen o los representen y cuyos fines guarden relación directa con el objeto de la disposición. La decisión sobre el procedimiento escogido para dar audiencia a los ciudadanos afectados será debidamente motivada en el expediente por el órgano que acuerde la apertura del trámite de audiencia. Asimismo, y cuando la naturaleza de la disposición lo aconseje, será sometida a información pública durante el plazo indicado. Este trámite podrá ser abreviado hasta el mínimo de siete días hábiles cuando razones debidamente motivadas así lo justifiquen. Sólo podrá omitirse dicho trámite cuando graves razones de interés público, que asimismo deberán explicitarse, lo exijan. d) No será necesario el trámite previsto en la letra anterior, si las organizaciones o asociaciones mencionadas hubieran participado por medio de informes o consultas en el proceso de elaboración indicado en el apartado b). e) El trámite de audiencia a los ciudadanos, en sus diversas formas, reguladas en la letra c), no se aplicará a las disposiciones que regulan los órganos, cargos y autoridades de la presente Ley, así como a las disposiciones orgánicas de la Administración General del Estado o de las organizaciones dependientes o adscritas a ella. f) Junto a la memoria o informe sucintos que inician el procedimiento de elaboración del reglamento se conservarán en el expediente todos los estudios y consultas evacuados y demás actuaciones practicadas. 2. En todo caso, los proyectos de reglamentos habrán de ser informados por la Secretaría General Técnica, sin perjuicio del dictamen del Consejo de Estado en los casos legalmente previstos. 3. Será necesario informe previo del Ministerio de Administraciones Públicas cuando la norma reglamentaria pudiera afectar a la distribución de las competencias entre el Estado y las Comunidades Autónomas. 4. La entrada en vigor de los reglamentos aprobados por el Gobierno requiere su íntegra publicación en el «Boletín Oficial del Estado»."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera. Se añade un párrafo al apartado 1 b) por el art. 2 d la Ley 30/2003, de 13 de octubre. Ref. BOE-A-2003-18920
 
 ## Ficha `sub_div_008` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:6a13e3fbc1f1 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:1b4772a55a80 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 25. Plan Anual Normativo.
 1. El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas legislativas o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.
@@ -217,13 +199,11 @@ Artículo 25. Plan Anual Normativo.
 3. Cuando se eleve para su aprobación por el órgano competente una propuesta normativa que no figurara en el Plan Anual Normativo al que se refiere el presente artículo será necesario justificar este hecho en la correspondiente Memoria del Análisis de Impacto Normativo.
 4. El Plan Anual Normativo estará coordinado por el Ministerio de la Presidencia, con el objeto de asegurar la congruencia de todas las iniciativas que se tramiten y de evitar sucesivas modificaciones del régimen legal aplicable a un determinado sector o área de actividad en un corto espacio de tiempo. El Ministro de la Presidencia elevará el Plan al Consejo de Ministros para su aprobación antes del 30 de abril.
 Por orden del Ministerio de la Presidencia se aprobarán los modelos que contengan la información a remitir sobre cada iniciativa normativa para su inclusión en el Plan.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 Artículo 25. De la forma de las disposiciones y resoluciones del Gobierno, de sus miembros y de las Comisiones Delegadas. Las decisiones de los órganos regulados en esta Ley revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos Leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_009` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:767b2dec4bf3 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:b1f00a3a2cb9 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 26. Procedimiento de elaboración de normas con rango de Ley y reglamentos.
 
@@ -259,7 +239,6 @@ La concurrencia de alguna o varias de estas razones, debidamente motivadas, se j
 
 La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales.
 
-Téngase en cuenta que esta actualización del apartado 2, establecida por la disposición final 11.2 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-11, entra en vigor el 3 de abril de 2025 según determina su disposición final 38.1. Redacción anterior: "2. Se sustanciará una consulta pública, a través del portal web del departamento competente, con carácter previo a la elaboración del texto, en la que se recabará opinión de los sujetos potencialmente afectados por la futura norma y de las organizaciones más representativas acerca de: a) Los problemas que se pretenden solucionar con la nueva norma. b) La necesidad y oportunidad de su aprobación. c) Los objetivos de la norma. d) Las posibles soluciones alternativas regulatorias y no regulatorias. Podrá prescindirse del trámite de consulta pública previsto en este apartado en el caso de la elaboración de normas presupuestarias u organizativas de la Administración General del Estado o de las organizaciones dependientes o vinculadas a éstas, cuando concurran razones graves de interés público que lo justifiquen, o cuando la propuesta normativa no tenga un impacto significativo en la actividad económica, no imponga obligaciones relevantes a los destinatarios o regule aspectos parciales de una materia. También podrá prescindirse de este trámite de consulta en el caso de tramitación urgente de iniciativas normativas, tal y como se establece en el artículo 27.2. La concurrencia de alguna o varias de estas razones, debidamente motivadas, se justificarán en la Memoria del Análisis de Impacto Normativo. La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales."
 
 3. El centro directivo competente elaborará con carácter preceptivo una Memoria del Análisis de Impacto Normativo, que deberá contener los siguientes apartados:
 
@@ -286,7 +265,7 @@ La Memoria del Análisis de Impacto Normativo incluirá cualquier otro extremo q
 Cuando razones de urgencia así lo aconsejen, y siempre que se hayan cumplimentado los trámites de carácter preceptivo, el Consejo de Ministros podrá prescindir de este y acordar la aprobación del anteproyecto de ley o proyecto de real decreto legislativo y su remisión, en su caso, al Congreso de los Diputados o al Senado, según corresponda.
 
 ## Ficha `sub_div_010` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:2ec3dc5b9580 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:482bba5f7f74 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 5. A lo largo del procedimiento de elaboración de la norma, el centro directivo competente recabará, además de los informes y dictámenes que resulten preceptivos, cuantos estudios y consultas se estimen convenientes para garantizar el acierto y la legalidad del texto.
 
@@ -332,10 +311,8 @@ Reglamentariamente se determinará la composición del órgano encargado de la r
 
 11. Lo dispuesto en este artículo y en el siguiente no será de aplicación para la tramitación y aprobación de decretos-leyes, a excepción de la elaboración de la memoria prevista en el apartado 3, con carácter abreviado, y lo establecido en los números 1, 8, 9 y 10.
 
-Se modifica el apartado 2, con efectos desde el 3 de abril de 2025, por la disposición final 11.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76 Se modifica el apatado 5 por la disposición final 8 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-8 Se añade la letra h) al apartado 3 por la disposición final 5 de la Ley 7/2021, de 20 de mayo. Ref. BOE-A-2021-8447#df-5 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
-
 ## Ficha `sub_div_011` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:f6e8116e4de0 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
+<!-- hash:9af2c9cdb77a · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-12T19:05:24.712050 -->
 
 Artículo 27. Tramitación urgente de iniciativas normativas en el ámbito de la Administración General del Estado.
 1. El Consejo de Ministros, a propuesta del titular del departamento al que corresponda la iniciativa normativa, podrá acordar la tramitación urgente del procedimiento de elaboración y aprobación de anteproyectos de ley, reales decretos legislativos y de reales decretos, en alguno de los siguientes casos:
@@ -346,8 +323,6 @@ La Memoria del Análisis de Impacto Normativo que acompañe al proyecto menciona
 a) Los plazos previstos para la realización de los trámites del procedimiento de elaboración, establecidos en ésta o en otra norma, se reducirán a la mitad de su duración. Si, en aplicación de la normativa reguladora de los órganos consultivos que hubieran de emitir dictamen, fuera necesario un acuerdo para requerirlo en dicho plazo, se adoptará por el órgano competente; y si fuera el Consejo de Ministros, se recogerá en el acuerdo previsto en el apartado 1 de este artículo.
 b) No será preciso el trámite de consulta pública previsto en el artículo 26.2, sin perjuicio de la realización de los trámites de audiencia pública o de información pública sobre el texto a los que se refiere el artículo 26.6, cuyo plazo de realización será de siete días.
 c) La falta de emisión de un dictamen o informe preceptivo en plazo no impedirá la continuación del procedimiento, sin perjuicio de su eventual incorporación y consideración cuando se reciba.
-Téngase en cuenta que este artículo, añadido por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley.
-Se añade, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 28. Informe anual de evaluación.
 1. El Consejo de Ministros, a propuesta del Ministerio de la Presidencia, aprobará, antes del 30 de abril de cada año, un informe anual en el que se refleje el grado de cumplimiento del Plan Anual Normativo del año anterior, las iniciativas adoptadas que no estaban inicialmente incluidas en el citado Plan, así como las incluidas en anteriores informes de evaluación con objetivos plurianuales que hayan producido al menos parte de sus efectos en el año que se evalúa.
@@ -356,5 +331,3 @@ a) La eficacia de la norma, entendiendo por tal la medida en que ha conseguido l
 b) La eficiencia de la norma, identificando las cargas administrativas que podrían no haber sido necesarias.
 c) La sostenibilidad de la disposición.
 El informe podrá contener recomendaciones específicas de modificación y, en su caso, derogación de las normas evaluadas, cuando así lo aconsejase el resultado del análisis.
-Téngase en cuenta que este artículo, añadido por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley.
-Se añade, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.

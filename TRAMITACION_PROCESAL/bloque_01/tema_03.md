@@ -101,7 +101,7 @@ Disuelto el Congreso o expirado su mandato, si se produjere alguna de las situac
 6. La declaración de los estados de alarma, de excepción y de sitio no modificarán el principio de responsabilidad del Gobierno y de sus agentes reconocidos en la Constitución y en las leyes.
 
 ## Ficha `sub_div_003` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:2daa28bd3aed · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:351144843145 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 1. Del Gobierno.
 1. El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.
@@ -137,11 +137,9 @@ b) Ejercer la potestad reglamentaria en las materias propias de su Departamento.
 c) Ejercer cuantas otras competencias les atribuyan las leyes, las normas de organización y funcionamiento del Gobierno y cualesquiera otras disposiciones.
 d) Refrendar, en su caso, los actos del Rey en materia de su competencia.
 2. Además de los Ministros titulares de un Departamento, podrán existir Ministros sin cartera, a los que se les atribuirá la responsabilidad de determinadas funciones gubernamentales. En caso de que existan Ministros sin cartera, por Real Decreto se determinará el ámbito de sus competencias, la estructura administrativa, así como los medios materiales y personales que queden adscritos al mismo.
-Téngase en cuenta que esta última actualización del apartado 2, establecida por la disposición final 3.1 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "2. Además de los Ministros titulares de un Departamento, podrán existir Ministros sin cartera, a los que se les atribuirá la responsabilidad de determinadas funciones gubernamentales."
-Se modifica el apartado 2, con efectos de 2 de octubre de 2016, por la disposición final 3.1 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_004` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:686ebb3f1969 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:462fc4631640 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 5. Del Consejo de Ministros.
 1. Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones:
@@ -157,9 +155,7 @@ i) Crear, modificar y suprimir los órganos directivos de los Departamentos Mini
 j) Adoptar programas, planes y directrices vinculantes para todos los órganos de la Administración General del Estado.
 k) Ejercer cuantas otras atribuciones le confieran la Constitución, las leyes y cualquier otra disposición.
 2. A las reuniones del Consejo de Ministros podrán asistir los Secretarios de Estado y excepcionalmente otros altos cargos, cuando sean convocados para ello, sin perjuicio de lo dispuesto en los tratados internacionales válidamente celebrados por España.
-Téngase en cuenta que esta actualización del apartado 2, establecida por la disposición final 11.1 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-11, entra en vigor el 3 de abril de 2025 según determina su disposición final 38.1. Redacción anterior: "2. A las reuniones del Consejo de Ministros podrán asistir los Secretarios de Estado y excepcionalmente otros altos cargos, cuando sean convocados para ello."
 3. Las deliberaciones del Consejo de Ministros serán secretas.
-Se modifica el apartado 2, con efectos desde el 3 de abril de 2025, por la disposición final 11.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.2 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 6. De las Comisiones Delegadas del Gobierno.
 1. La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno.
@@ -169,7 +165,6 @@ b) Los miembros del Gobierno y, en su caso, Secretarios de Estado que la integra
 c) Las funciones que se atribuyen a la Comisión.
 d) El miembro de la Comisión al que corresponde la Secretaría de la misma.
 e) El régimen interno de funcionamiento y en particular el de convocatorias y suplencias.
-Téngase en cuenta que esta última actualización del apartado 2, establecida por la disposición final 3.3 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "2. El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso: a) El miembro del Gobierno que asume la presidencia de la Comisión. b) Los miembros del Gobierno y, en su caso, Secretarios de Estado que la integran. c) Las funciones que se atribuyen a la Comisión. d) El miembro de la Comisión al que corresponde la Secretaría de la misma."
 3. No obstante lo dispuesto en el apartado anterior, podrán ser convocados a las reuniones de las Comisiones Delegadas los titulares de aquellos otros órganos superiores y directivos de la Administración General del Estado que se estime conveniente.
 4. Corresponde a las Comisiones Delegadas, como órganos colegiados del Gobierno:
 a) Examinar las cuestiones de carácter general que tengan relación con varios de los Departamentos Ministeriales que integren la Comisión.
@@ -177,17 +172,14 @@ b) Estudiar aquellos asuntos que, afectando a varios Ministerios, requieran la e
 c) Resolver los asuntos que, afectando a más de un Ministerio, no requieran ser elevados al Consejo de Ministros.
 d) Ejercer cualquier otra atribución que les confiera el ordenamiento jurídico o que les delegue el Consejo de Ministros.
 5. Las deliberaciones de las Comisiones Delegadas del Gobierno serán secretas.
-Se modifica, con efectos de 2 de octubre de 2016, el apartado 2 por la disposición final 3.3 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_005` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:d3400a31fe54 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:efb384af4286 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 7. De los Secretarios de Estado.
 1. Los Secretarios de Estado son órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.
 2. Actúan bajo la dirección del titular del Departamento al que pertenezcan. Cuando estén adscritos a la Presidencia del Gobierno, actúan bajo la dirección del Presidente.
-Téngase en cuenta que esta última actualización del apartado 2, establecida por la disposición final 3.4 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "2. Actúan bajo la dirección del titular del Departamento al que pertenezcan. Cuando estén adscritos a la Presidencia del Gobierno, actúan bajo la dirección del Presidente. Asimismo, podrán ostentar por delegación expresa de sus respectivos Ministros la representación de éstos en materias propias de su competencia, incluidas aquéllas con proyección internacional, sin perjuicio, en todo caso, de las normas que rigen las relaciones de España con otros Estados y con las Organizaciones internacionales."
 3. Las competencias de los Secretarios de Estado son las que se determinan en la Ley de Organización y Funcionamiento de la Administración General del Estado.
-Se modifica, con efectos de 2 de octubre de 2016, el apartado 2 por la disposición final 3.4 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 8. De la Comisión General de Secretarios de Estado y Subsecretarios.
 1. La Comisión General de Secretarios de Estado y Subsecretarios estará integrada por los titulares de las Secretarías de Estado y por los Subsecretarios de los distintos Departamentos Ministeriales.
@@ -199,10 +191,9 @@ Asistirá igualmente el Abogado General del Estado y aquellos altos cargos con r
 a) El examen de todos los asuntos que vayan a someterse a aprobación del Consejo de Ministros, excepto los nombramientos, ceses, ascensos a cualquiera de los empleos de la categoría de oficiales generales y aquéllos que, excepcionalmente y por razones de urgencia, deban ser sometidos directamente al Consejo de Ministros.
 b) El análisis o discusión de aquellos asuntos que, sin ser competencia del Consejo de Ministros o sus Comisiones Delegadas, afecten a varios Ministerios y sean sometidos a la Comisión por su presidente.
 6. La Comisión General de Secretarios de Estado y Subsecretarios podrá celebrar sesiones, deliberar y aprobar actas a distancia por medios electrónicos, siempre que los miembros participantes se encuentren en territorio español y quede acreditada su identidad. Asimismo, se deberá asegurar la comunicación entre ellos en tiempo real durante la sesión, disponiéndose los medios necesarios para garantizar el carácter secreto o reservado de sus deliberaciones.
-Se añade el apartado 6 por el art. 221.1 del Real Decreto-ley 5/2023, de 28 de junio. Ref. BOE-A-2023-15135#a2-33 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.5 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_006` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:ee3aa142924d · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:3f77914ccafe · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 9. Del Secretariado del Gobierno.
 1. El Secretariado del Gobierno, como órgano de apoyo del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y de la Comisión General de Secretarios de Estado y Subsecretarios, ejercerá las siguientes funciones:
@@ -218,11 +209,9 @@ b) La tramitación de los actos y disposiciones del Rey cuyo refrendo correspond
 c) La tramitación de los actos y disposiciones que el ordenamiento jurídico atribuye a la competencia del Presidente del Gobierno.
 3. El Secretariado del Gobierno se integra en la estructura orgánica del Ministerio de la Presidencia, tal como se prevea en el Real Decreto de estructura de ese Ministerio. El Director del Secretariado del Gobierno ejercerá la secretaría adjunta de la Comisión General de Secretarios de Estado y Subsecretarios.
 4. De conformidad con las funciones que tiene atribuidas y de acuerdo con las normas que rigen la elaboración de las disposiciones de carácter general, el Secretariado del Gobierno propondrá al Ministro de la Presidencia la aprobación de las instrucciones que han de seguirse para la tramitación de asuntos ante los órganos colegiados del Gobierno y los demás previstos en el apartado segundo de este artículo. Las instrucciones preverán expresamente la forma de documentar las propuestas y acuerdos adoptados por medios electrónicos, que deberán asegurar la identidad de los órganos intervinientes y la fehaciencia del contenido.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.6 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "1. El Secretariado del Gobierno, como órgano de apoyo del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y de la Comisión General de Secretarios de Estado y Subsecretarios, ejercerá las siguientes funciones: a) La asistencia al Ministro-Secretario del Consejo de Ministros. b) La remisión de las convocatorias a los diferentes miembros de los órganos colegiados anteriormente enumerados. c) La colaboración con las Secretarías Técnicas de las Comisiones Delegadas del Gobierno. d) El archivo y custodia de las convocatorias, órdenes del día y actas de las reuniones. e) Velar por la correcta y fiel publicación de las disposiciones y normas emanadas del Gobierno que deban insertarse en el «Boletín Oficial del Estado». 2. El Secretariado del Gobierno se integra en la estructura orgánica del Ministerio de la Presidencia."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.6 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_007` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:b2943f7f9bcc · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:722238c237a7 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 10. De los Gabinetes.
 1. Los Gabinetes son órganos de apoyo político y técnico del Presidente del Gobierno, de los Vicepresidentes, de los Ministros y de los Secretarios de Estado. Los miembros de los Gabinetes realizan tareas de confianza y asesoramiento especial sin que en ningún caso puedan adoptar actos o resoluciones que correspondan legalmente a los órganos de la Administración General del Estado o de las organizaciones adscritas a ella, sin perjuicio de su asistencia o pertenencia a órganos colegiados que adopten decisiones administrativas. Asimismo, los directores de los gabinetes podrán dictar los actos administrativos propios de la jefatura de la unidad que dirigen.
@@ -230,13 +219,9 @@ Particularmente, los Gabinetes prestan su apoyo a los miembros del Gobierno y Se
 El Gabinete de la Presidencia del Gobierno se regulará por Real Decreto del Presidente en el que se determinará, entre otros aspectos, su estructura y funciones. El resto de Gabinetes se regulará por lo dispuesto en esta Ley.
 2. Los Directores de Gabinete tendrán el nivel orgánico que se determine reglamentariamente. El resto de miembros del Gabinete tendrán la situación y grado administrativo que les corresponda en virtud de la legislación correspondiente.
 3. Las retribuciones de los miembros de los Gabinetes se determinan por el Consejo de Ministros dentro de las consignaciones presupuestarias establecidas al efecto adecuándose, en todo caso, a las retribuciones de la Administración General del Estado.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.7 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "1. Los Gabinetes son órganos de apoyo político y técnico del Presidente del Gobierno, de los Vicepresidentes, de los Ministros y de los Secretarios de Estado. Los miembros de los Gabinetes realizan tareas de confianza y asesoramiento especial sin que en ningún caso puedan adoptar actos o resoluciones que correspondan legalmente a los órganos de la Administración General del Estado o de las organizaciones adscritas a ella. Particularmente les prestan su apoyo en el desarrollo de su labor política, en el cumplimiento de las tareas de carácter parlamentario y en sus relaciones con las instituciones y la organización administrativa. 2. A los Directores, Subdirectores y demás miembros de estos Gabinetes les corresponde el nivel orgánico que reglamentariamente se determine. 3. El número y las retribuciones de sus miembros se determinan por el Consejo de Ministros dentro de las consignaciones presupuestarias establecidas al efecto adecuándose, en todo caso, a las retribuciones de la Administración General del Estado."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.7 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 11. De los requisitos de acceso al cargo.
 Para ser miembro del Gobierno se requiere ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo, así como no estar inhabilitado para ejercer empleo o cargo público por sentencia judicial firme y reunir el resto de requisitos de idoneidad previstos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.8 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "Para ser miembro del Gobierno se requiere ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo, así como no estar inhabilitado para ejercer empleo o cargo público por sentencia judicial firme."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.8 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 12. Del nombramiento y cese.
 1. El nombramiento y cese del Presidente del Gobierno se producirá en los términos previstos en la Constitución.
@@ -244,17 +229,14 @@ Artículo 12. Del nombramiento y cese.
 2 bis. En el nombramiento de las personas titulares de las Vicepresidencias y los Ministerios se garantizará el principio de presencia equilibrada de mujeres y hombres, de forma que cada uno de los sexos suponga como mínimo el cuarenta por ciento en su conjunto.
 3. La separación de los Vicepresidentes del Gobierno llevará aparejada la extinción de dichos órganos, salvo el caso en que simultáneamente se designe otro vicepresidente en sustitución del separado.
 4. Por Real Decreto se regulará el estatuto que fuera aplicable a los Presidentes del Gobierno tras su cese.
-Se añade el apartado 2 bis por el art. 7 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#as-3 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.9 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_008` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:88878352fbf1 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:507101ea52ba · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 13. De la suplencia.
 1. En los casos de vacante, ausencia o enfermedad, las funciones del Presidente del Gobierno serán asumidas por los Vicepresidentes, de acuerdo con el correspondiente orden de prelación, y, en defecto de ellos, por los Ministros, según el orden de precedencia de los Departamentos.
 2. La suplencia de los Ministros, para el despacho ordinario de los asuntos de su competencia, será determinada por Real Decreto del Presidente del Gobierno, debiendo recaer, en todo caso, en otro miembro del Gobierno. El Real Decreto expresará entre otras cuestiones la causa y el carácter de la suplencia.
 3. No se entenderá por ausencia la interrupción transitoria de la asistencia a la reunión de un órgano colegiado. En tales casos, las funciones que pudieran corresponder al miembro del gobierno durante esa situación serán ejercidas por la siguiente autoridad en rango presente.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.10 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "1. En los casos de vacante, ausencia o enfermedad, las funciones del Presidente del Gobierno serán asumidas por los Vicepresidentes, de acuerdo con el correspondiente orden de prelación, y, en defecto de ellos, por los Ministros, según el orden de precedencia de los Departamentos. 2. La suplencia de los Ministros, para el despacho ordinario de los asuntos de su competencia, será determinada por Real Decreto del Presidente del Gobierno, debiendo recaer, en todo caso, en otro miembro del Gobierno. El Real Decreto expresará la causa y el carácter de la suplencia."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.10 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 14. Del régimen de incompatibilidades de los miembros del Gobierno.
 1. Los miembros del Gobierno no podrán ejercer otras funciones representativas que las propias del mandato parlamentario, ni cualquier otra función pública que no derive de su cargo, ni actividad profesional o mercantil alguna.
@@ -288,7 +270,7 @@ Artículo 19. De las actas de las Comisiones Delegadas del Gobierno y de la Comi
 A las Comisiones Delegadas del Gobierno y a la Comisión General de Secretarios de Estado y Subsecretarios les será de aplicación lo dispuesto en el artículo 18 de la presente Ley en relación con las actas de dichos órganos colegiados.
 
 ## Ficha `sub_div_009` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:d396fad4c457 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:238a5b33e6a1 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 20. Delegación y avocación de competencias.
 1. Pueden delegar el ejercicio de competencias propias:
@@ -302,10 +284,8 @@ c) Las atribuidas a los órganos colegiados del Gobierno, con la excepción prev
 d) Las atribuidas por una ley que prohíba expresamente la delegación.
 4. El Consejo de Ministros podrá avocar para sí, a propuesta del Presidente del Gobierno, el conocimiento de un asunto cuya decisión corresponda a las Comisiones Delegadas del Gobierno.
 La avocación se realizará mediante acuerdo motivado al efecto, del que se hará mención expresa en la decisión que se adopte en el ejercicio de la avocación. Contra el acuerdo de avocación no cabrá recurso, aunque podrá impugnarse en el que, en su caso, se interponga contra la decisión adoptada.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.11 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 Artículo 20. De la delegación de competencias. 1. Pueden delegar el ejercicio de competencias propias: a) El Presidente del Gobierno en favor del Vicepresidente o Vicepresidentes y de los Ministros. b) Los Ministros en favor de los Secretarios de Estado dependientes de ellos, de los Delegados del Gobierno en las Comunidades Autónomas y de los órganos directivos del Ministerio. 2. Asimismo, son delegables las funciones administrativas del Consejo de Ministros en las Comisiones Delegadas del Gobierno. 3. No son en ningún caso delegables las siguientes competencias: a) Las atribuidas directamente por la Constitución. b) Las relativas al nombramiento y separación de los altos cargos atribuidas al Consejo de Ministros. c) Las atribuidas a los órganos colegiados del Gobierno, con la excepción prevista en el apartado 2 de este artículo. d) Las atribuidas por una ley que prohíba expresamente la delegación."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.11 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 21. Del Gobierno en funciones.
 1. El Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de confianza parlamentaria previstos en la Constitución, o por dimisión o fallecimiento de su Presidente.
@@ -322,21 +302,17 @@ b) Presentar proyectos de ley al Congreso de los Diputados o, en su caso, al Sen
 
 Artículo 22. Del ejercicio de la iniciativa legislativa y la potestad reglamentaria del Gobierno.
 El Gobierno ejercerá la iniciativa y la potestad reglamentaria de conformidad con los principios y reglas establecidos en el Título VI de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en el presente Título.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 ## Ficha `sub_div_010` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:68754186836e · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:4f4d08197f51 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 22. De la iniciativa legislativa del Gobierno. 1. El Gobierno ejercerá la iniciativa legislativa prevista en los artículos 87 y 88 de la Constitución mediante la elaboración, aprobación y posterior remisión de los proyectos de ley al Congreso de los Diputados o, en su caso, al Senado. 2. El procedimiento de elaboración de proyectos de ley a que se refiere el apartado anterior, se iniciará en el ministerio o ministerios competentes mediante la elaboración del correspondiente anteproyecto, que irá acompañado por la memoria, los estudios o informes sobre la necesidad y oportunidad del mismo, un informe sobre el impacto por razón de género de las medidas que se establecen en el mismo, así como por una memoria económica que contenga la estimación del coste a que dará lugar. En todo caso, los anteproyectos de ley habrán de ser informados por la Secretaría General Técnica. 3. El titular del Departamento proponente elevará el Anteproyecto al Consejo de Ministros a fin de que éste decida sobre los ulteriores trámites y, en particular, sobre las consultas, dictámenes e informes que resulten convenientes, así como sobre los términos de su realización, sin perjuicio de los legalmente preceptivos. 4. Una vez cumplidos los trámites a que se refiere el apartado anterior, el titular del Departamento proponente someterá el Anteproyecto, de nuevo, al Consejo de Ministros para su aprobación como Proyecto de Ley y su remisión al Congreso de los Diputados o, en su caso, al Senado, acompañándolo de una Exposición de Motivos y de la Memoria y demás antecedentes necesarios para pronunciarse sobre él. 5. Cuando razones de urgencia así lo aconsejen, el Consejo de Ministros podrá prescindir de los trámites contemplados en el apartado tercero de este artículo, salvo los que tengan carácter preceptivo, y acordar la aprobación de un Proyecto de Ley y su remisión al Congreso de los Diputados o, en su caso, al Senado."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera. Se modifica el apartado 2 por el art. 1 de la Ley 30/2003, de 13 de octubre. Ref. BOE-A-2003-18920
 
 Artículo 23. Disposiciones de entrada en vigor.
 Sin perjuicio de lo establecido en el artículo 2.1 del Código Civil, las disposiciones de entrada en vigor de las leyes o reglamentos, cuya aprobación o propuesta corresponda al Gobierno o a sus miembros, y que impongan nuevas obligaciones a las personas físicas o jurídicas que desempeñen una actividad económica o profesional como consecuencia del ejercicio de ésta, preverán el comienzo de su vigencia el 2 de enero o el 1 de julio siguientes a su aprobación.
 Lo previsto en este artículo no será de aplicación a los reales decretos-leyes, ni cuando el cumplimiento del plazo de transposición de directivas europeas u otras razones justificadas así lo aconsejen, debiendo quedar este hecho debidamente acreditado en la respectiva Memoria.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 Artículo 23. De la potestad reglamentaria. 1. El ejercicio de la potestad reglamentaria corresponde al Gobierno de acuerdo con la Constitución y las leyes. 2. Los reglamentos no podrán regular materias objeto de reserva de ley, ni infringir normas con dicho rango. Además, sin perjuicio de su función de desarrollo o colaboración con respecto a la ley, no podrán tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones, así como tributos, cánones u otras cargas o prestaciones personales o patrimoniales de carácter público. 3. Los reglamentos se ajustarán a las siguientes normas de competencia y jerarquía: 1º. Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o del Consejo de Ministros. 2º. Disposiciones aprobadas por Orden Ministerial. Ningún reglamento podrá vulnerar preceptos de otro de jerarquía superior. 4. Son nulas las resoluciones administrativas que vulneren lo establecido en un reglamento, aunque hayan sido dictadas por órganos de igual o superior jerarquía que el que lo haya aprobado."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 24. De la forma y jerarquía de las disposiciones y resoluciones del Gobierno de la Nación y de sus miembros.
 1. Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes:
@@ -349,13 +325,11 @@ f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cu
 2. Los reglamentos se ordenarán según la siguiente jerarquía:
 1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en el Consejo de Ministros.
 2.º Disposiciones aprobadas por Orden Ministerial.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 ## Ficha `sub_div_011` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:f7612efb77be · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:147ead55fd11 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 24. Del procedimiento de elaboración de los reglamentos. 1. La elaboración de los reglamentos se ajustará al siguiente procedimiento: a) La iniciación del procedimiento de elaboración de un reglamento se llevará a cabo por el centro directivo competente mediante la elaboración del correspondiente proyecto, al que se acompañará un informe sobre la necesidad y oportunidad de aquél, así como una memoria económica que contenga la estimación del coste a que dará lugar. b) A lo largo del proceso de elaboración deberán recabarse, además de los informes, dictámenes y aprobaciones previas preceptivos, cuantos estudios y consultas se estimen convenientes para garantizar el acierto y la legalidad del texto. En todo caso, los reglamentos deberán ir acompañados de un informe sobre el impacto por razón de género de las medidas que se establecen en el mismo. c) Elaborado el texto de una disposición que afecte a los derechos e intereses legítimos de los ciudadanos, se les dará audiencia, durante un plazo razonable y no inferior a quince días hábiles, directamente o a través de las organizaciones y asociaciones reconocidas por la ley que los agrupen o los representen y cuyos fines guarden relación directa con el objeto de la disposición. La decisión sobre el procedimiento escogido para dar audiencia a los ciudadanos afectados será debidamente motivada en el expediente por el órgano que acuerde la apertura del trámite de audiencia. Asimismo, y cuando la naturaleza de la disposición lo aconseje, será sometida a información pública durante el plazo indicado. Este trámite podrá ser abreviado hasta el mínimo de siete días hábiles cuando razones debidamente motivadas así lo justifiquen. Sólo podrá omitirse dicho trámite cuando graves razones de interés público, que asimismo deberán explicitarse, lo exijan. d) No será necesario el trámite previsto en la letra anterior, si las organizaciones o asociaciones mencionadas hubieran participado por medio de informes o consultas en el proceso de elaboración indicado en el apartado b). e) El trámite de audiencia a los ciudadanos, en sus diversas formas, reguladas en la letra c), no se aplicará a las disposiciones que regulan los órganos, cargos y autoridades de la presente Ley, así como a las disposiciones orgánicas de la Administración General del Estado o de las organizaciones dependientes o adscritas a ella. f) Junto a la memoria o informe sucintos que inician el procedimiento de elaboración del reglamento se conservarán en el expediente todos los estudios y consultas evacuados y demás actuaciones practicadas. 2. En todo caso, los proyectos de reglamentos habrán de ser informados por la Secretaría General Técnica, sin perjuicio del dictamen del Consejo de Estado en los casos legalmente previstos. 3. Será necesario informe previo del Ministerio de Administraciones Públicas cuando la norma reglamentaria pudiera afectar a la distribución de las competencias entre el Estado y las Comunidades Autónomas. 4. La entrada en vigor de los reglamentos aprobados por el Gobierno requiere su íntegra publicación en el «Boletín Oficial del Estado»."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera. Se añade un párrafo al apartado 1 b) por el art. 2 d la Ley 30/2003, de 13 de octubre. Ref. BOE-A-2003-18920
 
 Artículo 25. Plan Anual Normativo.
 1. El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas legislativas o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.
@@ -363,13 +337,11 @@ Artículo 25. Plan Anual Normativo.
 3. Cuando se eleve para su aprobación por el órgano competente una propuesta normativa que no figurara en el Plan Anual Normativo al que se refiere el presente artículo será necesario justificar este hecho en la correspondiente Memoria del Análisis de Impacto Normativo.
 4. El Plan Anual Normativo estará coordinado por el Ministerio de la Presidencia, con el objeto de asegurar la congruencia de todas las iniciativas que se tramiten y de evitar sucesivas modificaciones del régimen legal aplicable a un determinado sector o área de actividad en un corto espacio de tiempo. El Ministro de la Presidencia elevará el Plan al Consejo de Ministros para su aprobación antes del 30 de abril.
 Por orden del Ministerio de la Presidencia se aprobarán los modelos que contengan la información a remitir sobre cada iniciativa normativa para su inclusión en el Plan.
-Téngase en cuenta que esta última actualización, establecida por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. Redacción anterior: "
 
 Artículo 25. De la forma de las disposiciones y resoluciones del Gobierno, de sus miembros y de las Comisiones Delegadas. Las decisiones de los órganos regulados en esta Ley revisten las formas siguientes: a) Reales Decretos Legislativos y Reales Decretos Leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución. b) Reales Decretos del Presidente del Gobierno, las disposiciones y actos cuya adopción venga atribuida al Presidente. c) Reales Decretos acordados en Consejo de Ministros, las decisiones que aprueben normas reglamentarias de la competencia de éste y las resoluciones que deban adoptar dicha forma jurídica. d) Acuerdos del Consejo de Ministros, las decisiones de dicho órgano colegiado que no deban adoptar la forma de Real Decreto. e) Acuerdos adoptados en Comisiones Delegadas del Gobierno, las disposiciones y resoluciones de tales órganos colegiados. Tales acuerdos revestirán la forma de Orden del Ministro competente o del Ministro de la Presidencia, cuando la competencia corresponda a distintos Ministros. f) Órdenes Ministeriales, las disposiciones y resoluciones de los Ministros. Cuando la disposición o resolución afecte a varios Departamentos revestirá la forma de Orden del Ministro de la Presidencia, dictada a propuesta de los Ministros interesados."
-Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 ## Ficha `sub_div_012` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:767b2dec4bf3 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:b1f00a3a2cb9 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 26. Procedimiento de elaboración de normas con rango de Ley y reglamentos.
 
@@ -405,7 +377,6 @@ La concurrencia de alguna o varias de estas razones, debidamente motivadas, se j
 
 La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales.
 
-Téngase en cuenta que esta actualización del apartado 2, establecida por la disposición final 11.2 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#df-11, entra en vigor el 3 de abril de 2025 según determina su disposición final 38.1. Redacción anterior: "2. Se sustanciará una consulta pública, a través del portal web del departamento competente, con carácter previo a la elaboración del texto, en la que se recabará opinión de los sujetos potencialmente afectados por la futura norma y de las organizaciones más representativas acerca de: a) Los problemas que se pretenden solucionar con la nueva norma. b) La necesidad y oportunidad de su aprobación. c) Los objetivos de la norma. d) Las posibles soluciones alternativas regulatorias y no regulatorias. Podrá prescindirse del trámite de consulta pública previsto en este apartado en el caso de la elaboración de normas presupuestarias u organizativas de la Administración General del Estado o de las organizaciones dependientes o vinculadas a éstas, cuando concurran razones graves de interés público que lo justifiquen, o cuando la propuesta normativa no tenga un impacto significativo en la actividad económica, no imponga obligaciones relevantes a los destinatarios o regule aspectos parciales de una materia. También podrá prescindirse de este trámite de consulta en el caso de tramitación urgente de iniciativas normativas, tal y como se establece en el artículo 27.2. La concurrencia de alguna o varias de estas razones, debidamente motivadas, se justificarán en la Memoria del Análisis de Impacto Normativo. La consulta pública deberá realizarse de tal forma que todos los potenciales destinatarios de la norma tengan la posibilidad de emitir su opinión, para lo cual deberá proporcionarse un tiempo suficiente, que en ningún caso será inferior a quince días naturales."
 
 3. El centro directivo competente elaborará con carácter preceptivo una Memoria del Análisis de Impacto Normativo, que deberá contener los siguientes apartados:
 
@@ -432,7 +403,7 @@ La Memoria del Análisis de Impacto Normativo incluirá cualquier otro extremo q
 Cuando razones de urgencia así lo aconsejen, y siempre que se hayan cumplimentado los trámites de carácter preceptivo, el Consejo de Ministros podrá prescindir de este y acordar la aprobación del anteproyecto de ley o proyecto de real decreto legislativo y su remisión, en su caso, al Congreso de los Diputados o al Senado, según corresponda.
 
 ## Ficha `sub_div_013` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:2ec3dc5b9580 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:482bba5f7f74 · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 5. A lo largo del procedimiento de elaboración de la norma, el centro directivo competente recabará, además de los informes y dictámenes que resulten preceptivos, cuantos estudios y consultas se estimen convenientes para garantizar el acierto y la legalidad del texto.
 
@@ -478,10 +449,8 @@ Reglamentariamente se determinará la composición del órgano encargado de la r
 
 11. Lo dispuesto en este artículo y en el siguiente no será de aplicación para la tramitación y aprobación de decretos-leyes, a excepción de la elaboración de la memoria prevista en el apartado 3, con carácter abreviado, y lo establecido en los números 1, 8, 9 y 10.
 
-Se modifica el apartado 2, con efectos desde el 3 de abril de 2025, por la disposición final 11.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76 Se modifica el apatado 5 por la disposición final 8 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-8 Se añade la letra h) al apartado 3 por la disposición final 5 de la Ley 7/2021, de 20 de mayo. Ref. BOE-A-2021-8447#df-5 Se modifica, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
-
 ## Ficha `sub_div_014` — Ley 50/1997, de 27 de noviembre, del Gobierno.
-<!-- hash:de4361d6627a · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:af11b2f3696b · fuente: BOE legislación consolidada BOE-A-1997-25336 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 27. Tramitación urgente de iniciativas normativas en el ámbito de la Administración General del Estado.
 1. El Consejo de Ministros, a propuesta del titular del departamento al que corresponda la iniciativa normativa, podrá acordar la tramitación urgente del procedimiento de elaboración y aprobación de anteproyectos de ley, reales decretos legislativos y de reales decretos, en alguno de los siguientes casos:
@@ -492,8 +461,6 @@ La Memoria del Análisis de Impacto Normativo que acompañe al proyecto menciona
 a) Los plazos previstos para la realización de los trámites del procedimiento de elaboración, establecidos en ésta o en otra norma, se reducirán a la mitad de su duración. Si, en aplicación de la normativa reguladora de los órganos consultivos que hubieran de emitir dictamen, fuera necesario un acuerdo para requerirlo en dicho plazo, se adoptará por el órgano competente; y si fuera el Consejo de Ministros, se recogerá en el acuerdo previsto en el apartado 1 de este artículo.
 b) No será preciso el trámite de consulta pública previsto en el artículo 26.2, sin perjuicio de la realización de los trámites de audiencia pública o de información pública sobre el texto a los que se refiere el artículo 26.6, cuyo plazo de realización será de siete días.
 c) La falta de emisión de un dictamen o informe preceptivo en plazo no impedirá la continuación del procedimiento, sin perjuicio de su eventual incorporación y consideración cuando se reciba.
-Téngase en cuenta que este artículo, añadido por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley.
-Se añade, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 28. Informe anual de evaluación.
 1. El Consejo de Ministros, a propuesta del Ministerio de la Presidencia, aprobará, antes del 30 de abril de cada año, un informe anual en el que se refleje el grado de cumplimiento del Plan Anual Normativo del año anterior, las iniciativas adoptadas que no estaban inicialmente incluidas en el citado Plan, así como las incluidas en anteriores informes de evaluación con objetivos plurianuales que hayan producido al menos parte de sus efectos en el año que se evalúa.
@@ -502,25 +469,20 @@ a) La eficacia de la norma, entendiendo por tal la medida en que ha conseguido l
 b) La eficiencia de la norma, identificando las cargas administrativas que podrían no haber sido necesarias.
 c) La sostenibilidad de la disposición.
 El informe podrá contener recomendaciones específicas de modificación y, en su caso, derogación de las normas evaluadas, cuando así lo aconsejase el resultado del análisis.
-Téngase en cuenta que este artículo, añadido por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley.
-Se añade, con efectos de 2 de octubre de 2016, por la disposición final 3.12 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera.
 
 Artículo 29. Del control de los actos del Gobierno.
 1. El Gobierno está sujeto a la Constitución y al resto del ordenamiento jurídico en toda su actuación.
 2. Todos los actos y omisiones del Gobierno están sometidos al control político de las Cortes Generales.
 3. Los actos, la inactividad y las actuaciones materiales que constituyan una vía de hecho del Gobierno y de los órganos y autoridades regulados en la presente Ley son impugnables ante la jurisdicción contencioso-administrativa, de conformidad con lo dispuesto en su Ley reguladora.
 4. La actuación del Gobierno es impugnable ante el Tribunal Constitucional en los términos de la Ley Orgánica reguladora del mismo.
-Téngase en cuenta que este artículo, añadido por la disposición final 3.13 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera., entra en vigor el 2 de octubre de 2016, según determina la disposición final 18 de la citada ley. No obstante, su contenido se corresponde con el anterior artículo 26, vigente hasta la citada fecha.
-Se añade, con efectos de 2 de octubre de 2016, por la disposición final 3.13 de la Ley 40/2015, de 1 de octubre. Ref. BOE-A-2015-10566#dftercera. Su anterior numeración era art. 26.
 
 ## Ficha `sub_div_015` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:3caa07403d36 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:31489f028d2c · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 54. Principios y competencias de organización y funcionamiento de la Administración General del Estado.
 1. La Administración General del Estado actúa y se organiza de acuerdo con los principios establecidos en el artículo 3, así como los de descentralización funcional y desconcentración funcional y territorial.
 Asimismo, garantizará el principio de presencia equilibrada de mujeres y hombres en los nombramientos y designaciones de las personas titulares de los órganos superiores y directivos y en el personal de alta dirección de las entidades del sector público institucional estatal, de acuerdo con lo establecido en los artículos 55 bis y 84 bis.
 2. Las competencias en materia de organización administrativa, régimen de personal, procedimientos e inspección de servicios, no atribuidas específicamente conforme a una Ley a ningún otro órgano de la Administración General del Estado, ni al Gobierno, corresponderán al Ministerio de Hacienda y Administraciones Públicas.
-Se modifica el apartado 1 por el art. 8.1 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#ao
 
 Artículo 55. Estructura de la Administración General del Estado.
 1. La organización de la Administración General del Estado responde a los principios de división funcional en Departamentos ministeriales y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas, salvo las excepciones previstas por esta Ley.
@@ -549,7 +511,6 @@ b) La sujeción al control y evaluación de la gestión por el órgano superior 
 
 Artículo 55 bis. Presencia equilibrada de mujeres y hombres en los órganos superiores y directivos de la Administración General del Estado.
 Las personas titulares de las Secretarías de Estado y de los órganos directivos de la Administración General del Estado se nombrarán atendiendo al principio de representación equilibrada entre mujeres y hombres, de tal manera que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada departamento ministerial.
-Se añade por el art. 8.2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#ao Téngase en cuenta para su aplicación lo previsto en la disposición transitoria 1.3 de la citada Ley Orgánica.
 
 Artículo 56. Elementos organizativos básicos.
 1. Las unidades administrativas son los elementos organizativos básicos de las estructuras orgánicas. Las unidades comprenden puestos de trabajo o dotaciones de plantilla vinculados funcionalmente por razón de sus cometidos y orgánicamente por una jefatura común. Pueden existir unidades administrativas complejas, que agrupen dos o más unidades menores.
@@ -624,7 +585,7 @@ j) Administrar los créditos para gastos de los presupuestos del Ministerio por 
 k) Cualesquiera otras competencias que les atribuya la legislación en vigor.
 
 ## Ficha `sub_div_018` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:6c339a2b2f96 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:ebcf09d996db · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 63. Los Subsecretarios.
 1. Los Subsecretarios ostentan la representación ordinaria del Ministerio, dirigen los servicios comunes, ejercen las competencias correspondientes a dichos servicios comunes y, en todo caso, las siguientes:
@@ -651,7 +612,6 @@ q) Cualesquiera otras que sean inherentes a los servicios comunes del Ministerio
 2. La Subsecretaría del Ministerio de la Presidencia, en coordinación con la Secretaría General de la Presidencia del Gobierno, ejercerá las competencias propias de los servicios comunes de los Departamentos en relación con el área de la Presidencia del Gobierno.
 3. Los Subsecretarios serán nombrados y separados por Real Decreto del Consejo de Ministros a propuesta del titular del Ministerio.
 Los nombramientos habrán de efectuarse entre funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales, pertenecientes al Subgrupo A1, a que se refiere el artículo 76 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto legislativo 5/2015, de 30 de octubre, o entre personas que hubieran perdido tal condición como consecuencia de su jubilación. En todo caso, habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
-Se modifica el apartado 3 por la disposición final 3.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-3
 
 Artículo 64. Los Secretarios generales.
 1. Cuando las normas que regulan la estructura de un Ministerio prevean la existencia de un Secretario general, deberán determinar las competencias que le correspondan sobre un sector de actividad administrativa determinado.
@@ -660,7 +620,7 @@ Artículo 64. Los Secretarios generales.
 Los nombramientos habrán de efectuarse entre personas con cualificación y experiencia en el desempeño de puestos de responsabilidad en la gestión pública o privada. En todo caso, habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
 
 ## Ficha `sub_div_019` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:0b25524bd725 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:a99cdf61bd70 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 65. Los Secretarios generales técnicos.
 1. Los Secretarios generales técnicos, bajo la inmediata dependencia del Subsecretario, tendrán las competencias sobre servicios comunes que les atribuya el Real Decreto de estructura del Departamento y, en todo caso, las relativas a producción normativa, asistencia jurídica y publicaciones.
@@ -677,7 +637,6 @@ d) Impulsar y supervisar las actividades que forman parte de la gestión ordinar
 e) Las demás atribuciones que le confieran las leyes y reglamentos.
 2. Los Directores generales serán nombrados y separados por Real Decreto del Consejo de Ministros, a propuesta del titular del Departamento o del Presidente del Gobierno.
 Los nombramientos habrán de efectuarse entre funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales, pertenecientes al Subgrupo A1, a que se refiere el artículo 76 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobada por Real Decreto legislativo 5/2015, de 30 de octubre, o entre personas que hubieran perdido tal condición como consecuencia de su jubilación, salvo que el Real Decreto de estructura permita que, en atención a las características específicas de las funciones de la Dirección General, su titular no reúna dicha condición de funcionario, debiendo motivarse mediante memoria razonada la concurrencia de las especiales características que justifiquen esa circunstancia excepcional. En todo caso, habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
-Se modifica el apartado 2 por la disposición final 3.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-3
 
 Artículo 67. Los Subdirectores generales.
 1. Los Subdirectores generales son los responsables inmediatos, bajo la supervisión del Director general o del titular del órgano del que dependan, de la ejecución de aquellos proyectos, objetivos o actividades que les sean asignados, así como de la gestión ordinaria de los asuntos de la competencia de la Subdirección General.
@@ -798,7 +757,7 @@ Artículo 80. El Servicio Exterior del Estado.
 El Servicio Exterior del Estado se rige en todo lo concerniente a su composición, organización, funciones, integración y personal por lo dispuesto en la Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado y en su normativa de desarrollo y, supletoriamente, por lo dispuesto en esta Ley.
 
 ## Ficha `sub_div_023` — Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transpor
-<!-- hash:245c261be814 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:81d29b3a41c2 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 1. Organización general del Departamento.
 1. Corresponde al Ministerio de Transportes y Movilidad Sostenible la propuesta y ejecución de la política del Gobierno en los ámbitos de las infraestructuras de transporte terrestre, aéreo y marítimo, de competencia estatal; de control, ordenación y regulación administrativa de los servicios de transporte correspondientes; de impulso de la movilidad sostenible, en su dimensión social, económica y medioambiental, incluyendo el impulso a la movilidad activa; de ordenación normativa de los servicios postales; de impulso y dirección de los servicios estatales relativos a astronomía, geodesia, geofísica y cartografía; y de planificación y programación de las inversiones relativas a las infraestructuras, materias y servicios mencionados, a fin de garantizar una movilidad segura y sostenible, basada en criterios de justicia social.
@@ -809,7 +768,6 @@ c) El Defensor/a de Víctimas de Accidentes de Transporte Colectivo, con rango d
 3. Como órgano de apoyo y asistencia inmediata al titular del Ministerio de Transportes y Movilidad Sostenible existe un Gabinete, cuyo titular tiene el rango de director general, con la estructura que se establece en el artículo 23.2 del Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales.
 4. Depende directamente del titular del Departamento, con rango de subdirección general, la Subdirección General de Relaciones Internacionales, a la que corresponde ejercer la coordinación y seguimiento de las relaciones internacionales en las materias competencia del Departamento, y de la representación del mismo en instituciones internacionales, especialmente la Unión Europea, en colaboración con el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación, sin perjuicio de las competencias de los órganos superiores y directivos del Departamento.
 5. Las competencias atribuidas en este real decreto se entenderán en coordinación y sin perjuicio de aquellas que corresponden a otros departamentos ministeriales.
-Se añade la letra c) al apartado 2 por la disposición final 2.1 del Real Decreto 981/2026, de 11 de noviembre. Ref. BOE-A-2026-23760#df-2
 
 ## Ficha `sub_div_024` — Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transpor
 <!-- hash:2f6016dc7e85 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
@@ -875,7 +833,7 @@ x) El seguimiento y aplicación de la política de transportes de la Unión Euro
 y) La determinación de los servicios mínimos de carácter obligatorio para asegurar la prestación de los servicios esenciales en el ámbito de sus competencias, en los supuestos de conflicto laboral o de absentismo empresarial.
 
 ## Ficha `sub_div_025` — Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transpor
-<!-- hash:d06d82568ca8 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:e82ddc13be40 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 4. Corresponde al titular de la Secretaría de Estado celebrar contratos relativos a asuntos de dicho órgano y los convenios no reservados al titular del Ministerio; así como conceder subvenciones y ayudas con cargo a los créditos de gasto propios de la Secretaría de Estado, con los límites establecidos por el titular del Departamento.
 
@@ -920,8 +878,6 @@ e) La entidad pública empresarial Enaire.
 10. Depende del Ministerio de Transportes y Movilidad Sostenible, a través de la Secretaría de Estado de Transportes y Movilidad Sostenible, el organismo autónomo Centro de Estudios y Experimentación de Obras Públicas (CEDEX).
 
 11. Corresponde al Ministerio de Transportes y Movilidad Sostenible, a través de la Secretaría de Estado de Transportes y Movilidad Sostenible, ejercer las relaciones que la Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes e Incidentes ferroviarios, marítimos y de aviación civil establezca con el Gobierno en el ejercicio de sus funciones.
-
-Se modifican los apartados 5.d) y 8 por la disposición final 2.3 y 4 del Real Decreto 981/2026, de 11 de noviembre. Ref. BOE-A-2026-23760#df-2 Se añade el apartado 11 por la disposición final 1.1 del Real Decreto 141/2026, de 25 de febrero. Ref. BOE-A-2026-4518#df Se modifican los apartados 5 y 8 por el art. único del Real Decreto 690/2025, de 29 de julio. Ref. BOE-A-2025-15753
 
 ## Ficha `sub_div_026` — Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transpor
 <!-- hash:9a8eed91464e · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
@@ -1323,7 +1279,7 @@ q) La elaboración de la propuesta de anteproyecto de presupuestos y la gestión
 3. Depende directamente de la Dirección General de Estrategias de Movilidad, con el nivel orgánico que se determine en la relación de puestos de trabajo, la División de Estudios y Tecnología del Transporte, a la que corresponde el ejercicio de las funciones descritas en los apartados 1.g), h), i), j), k) y l).
 
 ## Ficha `sub_div_039` — Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transpor
-<!-- hash:d5926e191e65 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:7cbad24683fa · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 12. Subsecretaría de Transportes y Movilidad Sostenible.
 1. Corresponde a la Subsecretaría de Transportes y Movilidad Sostenible el desempeño de las funciones que el artículo 63 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, atribuye a los Subsecretarios, así como la dirección, impulso y supervisión de los órganos directamente dependientes de ella.
@@ -1347,7 +1303,6 @@ b) La Intervención Delegada en el Departamento, dependiente de la Intervención
 6. El Consejo de Obras Públicas queda adscrito al Ministerio de Transportes y Movilidad Sostenible, a través de la Subsecretaría.
 7. Depende del titular de la Subsecretaría, a través de la Dirección General del Instituto Geográfico Nacional, el organismo autónomo Centro Nacional de Información Geográfica (CNIG).
 8. El titular de la Subsecretaría es el presidente del Consejo Superior Geográfico, así como de la Comisión Interministerial para la incorporación de la metodología BIM en la contratación pública.
-Se modifica el apartado 6 por la disposición final 1.2 del Real Decreto 141/2026, de 25 de febrero. Ref. BOE-A-2026-4518#df
 
 ## Ficha `sub_div_040` — Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transpor
 <!-- hash:68918e087300 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
@@ -1601,10 +1556,9 @@ b) Una de las tres vicepresidencias del Consejo Superior Geográfico.
 c) La presidencia de la Comisión Nacional de Astronomía y de la Comisión Española de Geodesia y Geofísica, en los términos establecidos en sus respectivas normas reguladoras.
 
 ## Ficha `sub_div_047` — Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transpor
-<!-- hash:db58e2092841 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
+<!-- hash:3d2606344b20 · fuente: BOE legislación consolidada BOE-A-2024-4865 · ingesta: 2026-12-13T22:50:05.308496 -->
 
 Artículo 17. Defensor/a de Víctimas de Accidentes de Transporte Colectivo.
 1. El Defensor/a de Víctimas de Accidentes de Transporte Colectivo, con rango de Subsecretaría, depende directamente de la persona titular del Ministerio de Transportes y Movilidad Sostenible y ejerce las funciones establecidas en el Real Decreto 981/2026, de 11 de noviembre, por el que se crea el Defensor/a de Víctimas de Accidentes de Transporte Colectivo, y se modifican el Real Decreto 1009/2023, de 5 de diciembre, por el que se establece la estructura orgánica básica de los departamentos ministeriales, y el Real Decreto 253/2024, de 12 de marzo, por el que se desarrolla la estructura orgánica básica del Ministerio de Transportes y Movilidad Sostenible.
 2. Bajo la dependencia del anterior, existirá la Oficina del Defensor/a de Víctimas de Accidentes de Transporte Colectivo, con rango de dirección general, de la que dependerán los órganos con rango de subdirección general previstos en el Real Decreto 981/2026, de 11 de noviembre. El Defensor/a contará, asimismo, con el Gabinete Técnico previsto en dicho real decreto.
 3. La Subsecretaría de Transportes y Movilidad Sostenible prestará los servicios comunes necesarios para el funcionamiento del Defensor/a y de sus órganos dependientes, sin perjuicio de las competencias atribuidas a estos.
-Se añade por la disposición final 2.2 del Real Decreto 981/2026, de 11 de noviembre. Ref. BOE-A-2026-23760#df-2

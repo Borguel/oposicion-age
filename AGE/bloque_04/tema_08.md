@@ -4,18 +4,16 @@
 - Publicado: sí · fichas: 43
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básic
-<!-- hash:d2de94edd48a · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:48:28.814050 -->
+<!-- hash:8670c148f16a · fuente: BOE legislación consolidada BOE-A-2015-11719 · ingesta: 2026-12-12T18:48:28.814050 -->
 
 Artículo 7. Normativa aplicable al personal laboral.
 El personal laboral al servicio de las Administraciones públicas se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan.
 No obstante, en materia de permisos de nacimiento, adopción, del progenitor diferente de la madre biológica, de lactancia y parental, el personal laboral al servicio de las Administraciones públicas se regirá por lo previsto en el presente Estatuto, no siendo de aplicación a este personal, por tanto, las previsiones del texto refundido de la Ley del Estatuto de los Trabajadores sobre las suspensiones de los contratos de trabajo que, en su caso, corresponderían por los mismos supuestos de hecho.
-Se modifica el párrafo segundo por el art. 2.1 del Real Decreto-ley 9/2025, de 29 de julio. Ref. BOE-A-2025-15741 Se modifica por el art. 3.1 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3
 
 Artículo 11. Personal laboral.
 1. Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
 2. Las leyes de Función Pública que se dicten en desarrollo de este Estatuto establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral, respetando en todo caso lo establecido en el artículo 9.2.
 3. Los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito y capacidad. En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad, teniendo por finalidad atender razones expresamente justificadas de necesidad y urgencia.
-Se añade el apartado 3 por el art. 1.2 de la Ley 20/2021, de 28 de diciembre. Ref. BOE-A-2021-21651#a1 Téngase en cuenta que este apartado 3 ya fue añadido por el Real Decreto-ley 14/2021, de 6 de julio. Véase, en cuanto a los efectos, lo establecido en la disposición transitoria segunda de la citada Ley. Se añade el apartado 3 por el art. 1.2 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-A-2021-11233#a1 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
 ## Ficha `sub_div_002` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
 <!-- hash:df2609f06d3e · fuente: BOE legislación consolidada BOE-A-2015-11430 · ingesta: 2026-12-12T18:48:28.814050 -->
@@ -51,7 +49,7 @@ e) Contribuir a la mejora de la productividad.
 f) Cuantos se deriven, en su caso, de los respectivos contratos de trabajo.
 
 ## Ficha `sub_div_003` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:a0824c9791e7 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
+<!-- hash:7b9fcf65d35a · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
 
 Primero.
 Ordenar la inscripción del citado Convenio colectivo en el correspondiente Registro de convenios y acuerdos colectivos de trabajo con funcionamiento a través de medios electrónicos de este centro directivo, con notificación a la Comisión Negociadora.
@@ -92,7 +90,6 @@ Artículo 4. Compensación y sustitución.
 2. Si todo el articulado fuese anulado por la jurisdicción social las partes procederán a negociar un nuevo convenio colectivo. Hasta la vigencia del nuevo convenio colectivo se aplicará el anterior. Cuando la anulación fuese parcial se negociará la parte anulada manteniéndose vigente el resto del Convenio colectivo.
 3. Las condiciones de toda índole pactadas en el presente Convenio colectivo compensan y sustituyen a todas las existentes en el III Convenio único para el personal laboral de la Administración General del Estado, cualquiera que sea su naturaleza, origen o denominación.
 4. (Anulado).
-Se declara la nulidad del apartado 4 por Sentencia de la AN núm. 116/2019, de 10 de octubre de 2019, publicada por Resolución de 5 de noviembre de 2019. Ref. BOE-A-2019-16402
 
 Artículo 5. Principio de igualdad.
 1. La promoción de la igualdad de trato y oportunidades entre todo el personal laboral al servicio de la Administración General del Estado, constituye un principio básico que informa con carácter transversal el contenido del presente convenio y se configura como un criterio interpretativo en la aplicación del mismo.
@@ -169,7 +166,7 @@ Artículo 13. Constitución y composición de la Comisión Negociadora.
 3. Cada Organización Sindical integrante de la Comisión Negociadora podrá designar asesores o asesoras, con voz pero sin voto, hasta un número equivalente al 80% de su representatividad. Asimismo, la Administración podrá designar un número de personas asesoras equivalente al total de las designadas por las Organizaciones Sindicales.
 
 ## Ficha `sub_div_006` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:f54242687c36 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
+<!-- hash:4114c7294a5f · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
 
 Artículo 14. Constitución y composición de la Comisión Paritaria.
 1. Dentro de los quince días siguientes a la fecha de la publicación de este Convenio se constituirá la Comisión Paritaria.
@@ -200,7 +197,6 @@ s) Recibir información de las contrataciones formalizadas fuera de Convenio en 
 t) Recibir información semestral de los reingresos al servicio activo realizados según lo dispuesto en el artículo 96.4 del Convenio.
 u) Los expedientes que hayan de resolver tanto la Comisión Paritaria como la Subcomisión Paritaria deberán resolverse en el plazo máximo de tres meses. Una vez transcurrido dicho plazo sin resolución, se entenderán desestimados y el trabajador podrá acudir a la vía judicial para que el juez resuelva sobre el asunto.
 v) Cualquier otra función que expresamente se le atribuya en el Convenio.
-Se declara la nulidad de la letra q) por Sentencia de la AN núm. 116/2019, de 10 de octubre de 2019, publicada por Resolución de 5 de noviembre de 2019. Ref. BOE-A-2019-16402
 
 Artículo 16. Funcionamiento de la Comisión Paritaria.
 1. La Comisión Paritaria funcionará en Pleno y en Comisión Permanente y en el plazo de dos meses desde su constitución elaborará su propio Reglamento de funcionamiento, que se incorporará al Convenio y permanecerá en vigor hasta que sea sustituido por uno nuevo.
@@ -590,7 +586,7 @@ Artículo 49. Movilidad sin cambio de funciones.
 3. Los representantes legales de los trabajadores tendrán prioridad en cuanto a la permanencia.
 
 ## Ficha `sub_div_020` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:c3e2c2702e5b · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
+<!-- hash:abf8043505f4 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
 
 Artículo 50. Traslado obligatorio a un centro de trabajo en distinta localidad.
 1. El traslado obligatorio de centro de trabajo de un trabajador o trabajadora a una localidad distinta de aquella en que presta habitualmente sus servicios requerirá la existencia de razones técnicas, de eficiencia organizativa o de mejor prestación de los servicios públicos.
@@ -642,7 +638,6 @@ F) Retribución en especie.
 2. El salario base, las pagas extraordinarias, la antigüedad, el complemento personal de antigüedad, el complemento personal de unificación, el complemento personal de encuadramiento, el valor de las horas extraordinarias y el complemento de residencia se actualizarán anualmente, y con efectos de 1 de enero, en el porcentaje de incremento general de retribuciones que se fije para todos los empleados públicos de la Administración General del Estado.
 3. (Anulado).
 4. No se podrán reconocer al personal del presente convenio retribuciones salariales distintas de las expresamente previstas en el presente Convenio.
-Se declara la nulidad del apartado 3 por Sentencia de la AN núm. 116/2019, de 10 de octubre de 2019, publicada por Resolución de 5 de noviembre de 2019. Ref. BOE-A-2019-16402
 
 Artículo 57. Salario base.
 Es la parte de retribución del personal laboral fijada por unidad de tiempo que se percibe en doce mensualidades, según el grupo profesional y cuya cuantía, para el año 2019, aparece determinada para cada uno de los grupos en el anexo III.
@@ -828,7 +823,7 @@ Los puestos de trabajo que tengan asignado el complemento de obra no podrán ten
 El reconocimiento de este complemento será incompatible con el devengo de horas extraordinarias y con los gastos de manutención previstos en el Real Decreto 462/2002, de 24 de mayo, de indemnizaciones por razón del servicio, excepto en los supuestos en los que se realice una comisión de servicios de duración superior a 24 horas, en cuyo caso se devengarán las indemnizaciones previstas en el citado Real Decreto.
 
 ## Ficha `sub_div_025` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
-<!-- hash:dcaccb3d2712 · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
+<!-- hash:72bd63a4c1ba · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->
 
 Igualmente, será incompatible con cualesquiera otras percepciones que pudieran corresponder al amparo de la disposición transitoria novena del Convenio único.
 
@@ -873,8 +868,6 @@ A estos efectos, las cuantías de la indemnización por residencia serán las co
 En el caso de que la aplicación de las cuantías anuales que se establezcan para este complemento fueran inferiores a las que vinieran percibiendo por el mismo concepto retributivo determinados trabajadores, éstos continuarán devengándola sin incremento alguno hasta el momento en que se alcancen las cuantías que se establezcan anualmente para cada correspondiente área del territorio nacional.
 
 Igualmente, en el caso de que algún trabajador o trabajadora de otras áreas territoriales no previstas en la vigente indemnización por residencia, viniera percibiendo este tipo de complemento, lo mantendrá en las cuantías que se derivaron de lo previsto en el artículo 75.6 del I Convenio único y en concepto de complemento personal no absorbible en tanto se mantenga la residencia que causó su devengo, tal como se indicaba en el citado artículo.
-
-Se modifica el apartado 5 por Acuerdo de la Comisión Negociadora publicado por Resolución de 16 de enero de 2023. Ref. BOE-A-2023-2142
 
 ## Ficha `sub_div_026` — Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio co
 <!-- hash:083613570d5e · fuente: BOE legislación consolidada BOE-A-2019-7414 · ingesta: 2026-12-12T18:48:28.814050 -->

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 5
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:2797798f2efc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
+<!-- hash:77a97e7e8fdf · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo 239.
 En los autos o sentencias que pongan término a la causa o a cualquiera de los incidentes deberá resolverse sobre el pago de las costas procesales.
@@ -29,14 +29,12 @@ Cuando se declaren de oficio las costas no habrá lugar al pago de las cantidade
 Los Procuradores y Abogados que hubiesen representado y defendido a cualquiera de las partes, y los Peritos y testigos que hubiesen declarado a su instancia, podrán exigir de aquélla, si no se le hubiere reconocido el derecho a la asistencia jurídica gratuita, el abono de los derechos, honorarios e indemnizaciones que les correspondieren, reclamándolos del Juez o Tribunal que conociese de la causa.
 Se procederá a su exacción por la vía de apremio si, presentadas las respectivas reclamaciones y hechas saber a las partes, no pagasen éstas en el término prudencial que el Secretario judicial señale, ni tacharen aquéllas de indebidas o excesivas. En este último caso se procederá con arreglo a lo dispuesto en la Ley de Enjuiciamiento Civil.
 El Secretario judicial que interviniere en la ejecución de la sentencia hará la tasación de las costas de que habla el número 1 y 2 del artículo anterior. Los honorarios de los Abogados y Peritos se acreditarán por minutas firmadas por los que los hubiesen devengado. Las indemnizaciones de los testigos se computarán por la cantidad que oportunamente se hubiese fijado en la causa. Los demás gastos serán regulados por el Secretario judicial, con vista de los justificantes.
-Se modifica por el art. 2.32 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 243.
 Hechas la tasación y regulación de costas, se dará vista al Ministerio fiscal y a la parte condenada al pago, para que manifiesten lo que tengan por conveniente en el término de tres días.
 
 Artículo 244.
 Transcurrido el plazo establecido en el artículo anterior sin haber sido impugnada la tasación de costas practicada, o tachadas de indebidas o excesivas alguna de las partidas de honorarios, se procederá con arreglo a lo dispuesto en la Ley de Enjuiciamiento Civil.
-Se modifica por el art. 2.33 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 245.
 Aprobadas o reformadas la tasación y regulación, se procederá a hacer efectivas las costas por la vía de apremio establecida en la Ley de Enjuiciamiento Civil con los bienes de los que hubiesen sido condenados a su pago.
@@ -51,29 +49,24 @@ Artículo 984.
 La ejecución de la sentencia en los juicios sobre faltas corresponde al órgano que haya conocido del juicio. Cuando no pudiera practicar por sí mismo todas las diligencias necesarias se dirigirá al órgano judicial de la circunscripción en que deban tener efecto, para que las practique.
 El Juez de Instrucción que haya conocido en apelación de un juicio de faltas mandará remitir los autos originales, acompañándolos con certificación de la sentencia firme, al Juez que haya conocido del juicio en primera instancia para los efectos del párrafo anterior.
 Para la ejecución de la sentencia, en cuanto se refiere a la reparación del daño causado e indemnización de perjuicios, se aplicarán las disposiciones establecidas en la Ley de Enjuiciamiento Civil, si bien será en todo caso promovida de oficio por el Juez que la dictó.
-Se modifica por el art. 2.148 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 985.
 La ejecución de las sentencias en causas por delito corresponde al Tribunal que haya dictado la que sea firme.
 La ejecución de las sentencias recaídas en el proceso por aceptación de decreto, cuando el delito sea leve, corresponde al juzgado que la hubiera dictado.
-Téngase en cuenta que el segundo párrafo, añadido por el art. único.17 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726., entra en vigor el 6 de diciembre de 2015, según establece la disposición final 4 de la citada ley.
-Se añade el segundo párrafo por el art. único.17 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
 Artículo 986.
 Sin embargo de lo dispuesto en el artículo anterior, la sentencia dictada a continuación de la de casación por la Sala segunda del Tribunal Supremo se ejecutará por el Tribunal que hubiese pronunciado la sentencia casada, en vista de la certificación que al efecto le remitirá la referida Sala.
 
 Artículo 987.
 Cuando el Tribunal a quien corresponda la ejecución de la sentencia no pudiere practicar por sí mismo todas las diligencias necesarias, se dirigirá al órgano judicial competente del partido o demarcación en que deban tener efecto para que las practique.
-Se modifica por el art. 2.149 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:ea2816a7ba1f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
+<!-- hash:4cf9109742cd · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo 988.
 Cuando una sentencia sea firme, con arreglo a lo dispuesto en el artículo 141 de esta Ley, lo declarará así el Juez o el Tribunal que la hubiera dictado.
 Hecha esta declaración, se procederá a ejecutar la sentencia aunque el reo esté sometido a otra causa, en cuyo caso se le conducirá, cuando sea necesario, desde el establecimiento penal en que se halle cumpliendo la condena al lugar donde se esté instruyendo la causa pendiente.
 Cuando el culpable de varias infracciones penales haya sido condenado en distintos procesos por hechos que pudieron ser objeto de uno solo, conforme a lo previsto en el artículo 17 de esta Ley, el Juez o Tribunal que hubiera dictado la última sentencia, de oficio, a instancia del Ministerio Fiscal o del condenado, procederá a fijar el límite del cumplimiento de las penas impuestas conforme a lo dispuesto en el artículo 76 del Código Penal. Para ello, el Secretario judicial reclamará la hoja histórico-penal del Registro central de penados y rebeldes y testimonio de las sentencias condenatorias y previo dictamen del Ministerio Fiscal, cuando no sea el solicitante, el Juez o Tribunal dictará auto en el que se relacionarán todas las penas impuestas al reo, determinando el máximo de cumplimiento de las mismas. Contra tal auto podrán el Ministerio Fiscal y el condenado interponer recurso de casación por infracción de Ley.
-Se modifica el párrafo tercero por el art. 2.150 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 988 bis.
 1. El juez o tribunal dará traslado del auto de incoación de la ejecutoria a la representación de cada uno de los condenados para que, en el plazo de diez días, se pronuncien en un mismo escrito sobre las siguientes circunstancias:
@@ -92,29 +85,23 @@ d) el tiempo de cumplimiento.
 A tales efectos, el cómputo se hará por años, meses y días, de acuerdo con las siguientes reglas: los meses completos serán de treinta días y los años completos serán de trescientos sesenta y cinco días.
 De dichas liquidaciones, que se notificarán personalmente al condenado, se dará traslado al Ministerio Fiscal y a las partes, que podrán impugnarlas en el plazo de dos días. Transcurrido el plazo sin impugnación, el letrado o la letrada de la Administración de Justicia la aprobará mediante decreto.
 Si fueran impugnadas por alguna de las partes, se dará traslado al resto para alegaciones por de dos días. Transcurrido el mismo, hubieren o no presentado escrito las demás partes, el juez, la jueza o el tribunal resolverá mediante auto, que será dictado en el plazo de dos días. Una vez firme éste, si corrigiere la liquidación de condena será notificado personalmente al condenado.
-Téngase en cuenta que este artículo, añadido por el art. 20.17 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1.
-Se añade, con efectos desde el 3 de abril de 2025, por el art. 20.17 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e1173ddf32d9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
+<!-- hash:5a32cc4aaebb · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo 989.
 1. Los pronunciamientos sobre responsabilidad civil serán susceptibles de ejecución provisional con arreglo a lo dispuesto en la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 2. En todo lo que no estuviera regulado en el Código Penal o en otra norma penal, sustantiva o procesal, para la ejecución de la responsabilidad civil derivada del delito se aplicarán las disposiciones sobre ejecución de la Ley 1/2000, de 7 de enero. El letrado de la Administración de Justicia podrá encomendar a la Agencia Estatal de Administración Tributaria o, en su caso, a los organismos tributarios de las Haciendas forales, las actuaciones de investigación patrimonial necesarias para poner de manifiesto las rentas y el patrimonio presente y los que vaya adquiriendo el condenado hasta tanto no se haya satisfecho la responsabilidad civil determinada en sentencia.
 Cuando dichas entidades alegaren razones legales o de respeto a los derechos fundamentales para no realizar la entrega o atender a la colaboración que les hubiese sido requerida por el letrado de la Administración de Justicia, éste dará cuenta al juez o tribunal para resolver lo que proceda.
-Téngase en cuenta que esta actualización, establecida por el art. 20.18 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1. Redacción anterior: "1. Los pronunciamientos sobre responsabilidad civil serán susceptibles de ejecución provisional con arreglo a lo dispuesto en la Ley de Enjuiciamiento Civil. 2. A efectos de ejecutar la responsabilidad civil derivada del delito o falta y sin perjuicio de la aplicación de las disposiciones de la Ley de Enjuiciamiento Civil, el Secretario judicial podrá encomendar a la Agencia Estatal de Administración Tributaria o, en su caso, a los organismos tributarios de las haciendas forales las actuaciones de investigación patrimonial necesarias para poner de manifiesto las rentas y el patrimonio presente y los que vaya adquiriendo el condenado hasta tanto no se haya satisfecho la responsabilidad civil determinada en sentencia. Cuando dichas entidades alegaren razones legales o de respeto a los derechos fundamentales para no realizar la entrega o atender a la colaboración que les hubiese sido requerida por el Secretario judicial, éste dará cuenta al Juez o Tribunal para resolver lo que proceda."
-Se modifica, con efectos desde el 3 de abril de 2025, por el art. 20.18 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Se modifica el apartado 2 por el art. 2.151 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se modifica por el art. 4 de la Ley Orgánica 7/2003, de 30 de junio. Ref. BOE-A-2003-13022.
 
 Artículo 990.
 Las penas se ejecutarán en la forma y tiempo prescritos en el Código penal y en los reglamentos.
 Corresponde al Juez o Tribunal a quien el presente Código impone el deber de hacer ejecutar la sentencia adoptar sin dilación las medidas necesarias para que el condenado ingrese en el establecimiento penal destinado al efecto, a cuyo fin requerirá el auxilio de las Autoridades administrativas, que deberán prestárselo sin excusa ni pretexto alguno.
 La competencia del Juez o Tribunal para hacer cumplir la sentencia excluye la de cualquier Autoridad gubernativa hasta que el condenado tenga ingreso en el establecimiento penal o se traslade al lugar en donde deba cumplir la condena.
 En los supuestos de delitos contra la Hacienda pública, contrabando y contra la Seguridad Social, los órganos de recaudación de la Administración Tributaria o, en su caso, de la Seguridad Social, tendrán competencia para investigar, bajo la supervisión de la autoridad judicial, el patrimonio que pueda llegar a resultar afecto al pago de las responsabilidades civiles derivadas del delito, ejercer las facultades previstas en la legislación tributaria o de Seguridad Social, remitir informes sobre la situación patrimonial, y poner en conocimiento del juez o tribunal las posibles modificaciones de las circunstancias de que puedan llegar a tener conocimiento y que sean relevantes para que el juez o tribunal resuelvan sobre la ejecución de la pena, su suspensión o la revocación de la misma.
-Téngase en cuenta que la redacción del nuevo párrafo cuarto añadido por la disposición final 2.18 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. entra en vigor el 1 de julio de 2015.
 Los Tribunales ejercerán además las facultades de inspección que las Leyes y Reglamentos les atribuyan sobre la manera de cumplirse las penas.
 Corresponde al Secretario judicial impulsar el proceso de ejecución de la sentencia dictando al efecto las diligencias necesarias, sin perjuicio de la competencia del Juez o Tribunal para hacer cumplir la pena.
 El Secretario judicial pondrá en conocimiento de los directamente ofendidos y perjudicados por el delito y, en su caso a los testigos, todas aquellas resoluciones relativas al penado que puedan afectar a su seguridad.
-Se añade el párrafo cuarto por la disposición final 2.18 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se añaden los párrafos quinto y sexto por el art. 2.152 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 991.
 Los confinados que se supongan en estado de demencia serán constituidos en observación, instruyéndose al efecto por la Comandancia del presidio en que aquéllos se encuentren un expediente informativo de los hechos y motivos que hayan dado lugar a la sospecha de la demencia, en el que se consigne el primer juicio, o por lo menos la certificación de los facultativos que los hayan examinado y observado.
@@ -123,7 +110,7 @@ Artículo 992.
 Consignada la gravedad de la sospecha, el Comandante del presidio dará cuenta inmediatamente, con copia literal del expediente instruido, al Presidente del Tribunal sentenciador de que procedan los confinados, sin perjuicio de ponerlo en conocimiento de la Dirección General de Establecimientos Penales.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:715cce3d2800 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
+<!-- hash:834e1f33058b · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo 993.
 El Presidente pasará el expediente a que se refiere el artículo anterior al Tribunal sentenciador, el cual, con preferencia, oirá al Fiscal y al acusador particular de la causa, si lo hubiere, y dándose intervención y audiencia al defensor del penado, o nombrándosele de oficio para este caso si no lo tuviese, acordará la instrucción más amplia y formal sobre los hechos y el estado físico y moral de los pacientes, por los mismos medios legales de prueba que se hubieran empleado si el incidente hubiese ocurrido durante el seguimiento de la causa, comisionando al efecto al Juez de instrucción del partido en que se hallen los confinados.
@@ -139,15 +126,13 @@ El Juez de instrucción a quien se hubiere cometido la práctica de algunas dili
 
 Artículo 998.
 Las referidas diligencias se archivarán por el Secretario judicial que en ellas haya intervenido.
-Se modifica por el art. 2.153 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 999.
 1. En la ejecución de sentencias por delitos contra la Hacienda Pública, la disconformidad del obligado al pago con las modificaciones que con arreglo a lo previsto en la Ley General Tributaria lleve a cabo la Administración Pública se pondrá de manifiesto al Tribunal competente para la ejecución, en el plazo de 30 días desde su notificación, que, previa audiencia de la Administración ejecutante y del Ministerio Fiscal por idéntico plazo, resolverá mediante auto si la modificación practicada es conforme a lo declarado en sentencia o si se ha apartado de la misma, en cuyo caso, indicará con claridad los términos en que haya de modificarse la liquidación.
 2. Contra el auto que resuelva este incidente cabrá recurso de apelación en un solo efecto o, en su caso, el correspondiente de súplica.
-Se añade por la disposición final 1.3 de la Ley 34/2015, de 21 de septiembre. Ref. BOE-A-2015-10143#dfprimera.
 
 ## Ficha `sub_div_005` — Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria.
-<!-- hash:50fd4ab4f034 · fuente: BOE legislación consolidada BOE-A-1979-23708 · ingesta: 2026-12-13T23:55:39.606665 -->
+<!-- hash:8ed7c3d96143 · fuente: BOE legislación consolidada BOE-A-1979-23708 · ingesta: 2026-12-13T23:55:39.606665 -->
 
 Artículo setenta y seis
 Uno. El Juez de Vigilancia tendrá atribuciones para hacer cumplir la pena impuesta, resolver los recursos referentes a las modificaciones que pueda experimentar con arreglo a lo prescrito en las Leyes y Reglamentos, salvaguardar los derechos de los internos y corregir los abusos y desviaciones que en el cumplimiento de los preceptos del régimen penitenciario puedan producirse.
@@ -162,7 +147,6 @@ g) Acordar lo que proceda sobre las peticiones o quejas que los internos formule
 h) Realizar las visitas a los establecimientos penitenciarios que prevé la Ley de Enjuiciamiento Criminal, pudiendo el Juez Central de Vigilancia Penitenciaria recabar para el ejercicio de dicha función el auxilio judicial de los Jueces de Vigilancia Penitenciaria del lugar en el que radique el establecimiento que ha de ser visitado.
 i) Autorizar los permisos de salida cuya duración sea superior a dos días, excepto de los clasificados en tercer grado.
 j) Conocer del paso a los establecimientos de régimen cerrado de los reclusos a propuesta del Director del establecimiento.
-Se modifica la letra h) del apartado 2 por el art. 2 de la Ley Orgánica 5/2003, de 27 de marzo. Ref. BOE-A-2003-10614
 
 Artículo setenta y siete
 Los Jueces de Vigilancia podrán dirigirse a la Dirección General de Instituciones Penitenciarias, formulando propuestas referentes a la organización y desarrollo de los servicios de vigilancia, a la ordenación de la convivencia interior en los establecimientos, a la organización y actividades de los talleres, escuela, asistencia médica y religiosa, y en general a las actividades regimentales, económico-administrativas y de tratamiento penitenciario en sentido estricto.

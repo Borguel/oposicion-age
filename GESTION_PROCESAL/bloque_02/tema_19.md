@@ -180,7 +180,7 @@ i) Eliminación de documentos: Consiste en la destrucción física de unidades o
 j) Metadato: Se entiende por metadato cualquier descripción estandarizada de las características de un conjunto de datos. En el contexto del documento electrónico cualquier tipo de información en forma electrónica asociada a los documentos electrónicos, de carácter instrumental e independiente de su contenido, destinada al conocimiento inmediato y automatizable de alguna de sus características, con la finalidad de garantizar la disponibilidad, el acceso, la conservación y la interoperabilidad del propio documento.
 
 ## Ficha `sub_div_007` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
-<!-- hash:12e0ccb066e3 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
+<!-- hash:5ca314e80249 · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 3. El Sistema Español de Archivos.
 1. El Sistema Español de Archivos previsto en el artículo 66 de la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español, comprende el conjunto de órganos, centros, sistemas y medios que, mediante relaciones de cooperación y coordinación, actúan conjuntamente con la finalidad de desarrollar los servicios archivísticos para facilitar el acceso de los ciudadanos a los archivos públicos en los términos establecidos en la normativa general.
@@ -218,7 +218,6 @@ f) El impulso de la cooperación internacional.
 3. Presidirá el Consejo de Cooperación Archivística la persona titular de la Secretaría de Estado de Cultura.
 4. Componen el Consejo de Cooperación Archivística, junto con su Presidente, seis representantes de la Administración General del Estado, con rango de director general o equivalente, designados por los Ministerios de Asuntos Exteriores y de Cooperación, Defensa, Economía y Hacienda, Presidencia, Política Territorial y Administraciones Públicas y Cultura, un representante de cada Comunidad Autónoma, tres representantes de las administraciones locales, designados por la asociación de entidades locales de ámbito estatal con mayor implantación y un representante del Consejo de Universidades.
 5. La Secretaría del Consejo corresponderá a un funcionario del Ministerio de Cultura, que actuará en el Pleno con voz pero sin voto.
-Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 323/2024, de 26 de marzo. Ref. BOE-A-2024-6087#df-2 Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 509/2020, de 5 de mayo, en la redacción dada por el art. 2.10 del Real Decreto 124/2022, de 15 de febrero. Ref. BOE-A-2022-2460 Se modifican los apartados 1 y 3 por la disposición final 2 del Real Decreto 509/2020, de 5 de mayo. Ref. BOE-A-2020-4860#df-2
 
 ## Ficha `sub_div_008` — Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistem
 <!-- hash:2221a312c91f · fuente: BOE legislación consolidada BOE-A-2011-18541 · ingesta: 2026-12-13T23:53:12.713513 -->
@@ -462,7 +461,7 @@ Artículo 32. Régimen de impugnaciones.
 Contra toda resolución, expresa o presunta, recaída en el procedimiento regulado en este Real Decreto podrán interponerse los recursos administrativos y contencioso-administrativos que resulten procedentes de conformidad con la legislación aplicable.
 
 ## Ficha `sub_div_014` — Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español.
-<!-- hash:73669ae03e0d · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T23:53:12.713513 -->
+<!-- hash:ef2cf75fa4fe · fuente: BOE legislación consolidada BOE-A-1985-12534 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo cuarenta y ocho
 1. A los efectos de la presente Ley forma parte del Patrimonio Histórico Español el Patrimonio Documental y Bibliográfico, constituido por cuantos bienes, reunidos o no en Archivos y Bibliotecas, se declaren integrantes del mismo en este capítulo.
@@ -474,7 +473,6 @@ Artículo cuarenta y nueve
 3. Forman igualmente parte del Patrimonio Documental los documentos con una antigüedad superior a los cuarenta años generados, conservados o reunidos en el ejercicio de sus actividades por las entidades y asociaciones de carácter político, sindical o religioso y por las entidades, fundaciones y asociaciones culturales y educativas de carácter privado.
 4. Integran asimismo el Patrimonio Documental los documentos con una antigüedad superior a los cien años generados, conservados o reunidos por cualesquiera otras entidades particulares o personas físicas.
 5. La Administración del Estado podrá declarar constitutivos del Patrimonio Documental aquellos documentos que, sin alcanzar la antigüedad indicada en los apartados anteriores, merezcan dicha consideración.
-Se declara que el apartado 5, no es inconstitucional, interpretado en los términos de fundamento jurídico 11, por Sentencia del TC 17/1991, de 31 de enero, Ref. BOE-T-1991-5257, con corrección de errores publicada en BOE núm. 98, de 24 de abril de 1991. Ref. BOE-T-1991-10096
 
 Artículo cincuenta
 1. Forman parte del Patrimonio Bibliográfico las bibliotecas y colecciones bibliográficas de titularidad pública y las obras literarias, históricas, científicas o artísticas de carácter unitario o seriado, en escritura manuscrita o impresa, de las que no conste la existencia de al menos tres ejemplares en las bibliotecas o servicios públicos. Se presumirá que existe este número de ejemplares en el caso de obras editadas a partir de 1958.
@@ -556,7 +554,7 @@ Artículo sesenta y seis
 Constituyen los Sistemas Españoles de Archivos, de Bibliotecas y de Museos, respectivamente, los Archivos, Bibliotecas y Museos, así como los servicios de carácter técnico o docente directamente relacionados con los mismos, que se incorporen en virtud de lo que se disponga reglamentariamente.
 
 ## Ficha `sub_div_017` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7c7c3ed09374 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->
+<!-- hash:e50f9c7376c3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 145. Fe pública judicial.
 1. Corresponde al Letrado de la Administración de Justicia, con exclusividad y plenitud, el ejercicio de la fe pública judicial en las actuaciones procesales.
@@ -566,10 +564,9 @@ Concretamente, el Letrado de la Administración de Justicia:
 3.º Expedirá certificaciones o testimonios de las actuaciones judiciales no declaradas secretas ni reservadas a las partes, con expresión del destinatario y el fin para el cual se solicitan.
 4.º Autorizará y documentará conforme a lo previsto en el artículo 24 de esta ley el otorgamiento de poderes para pleitos.
 2. En el ejercicio de estas funciones no precisará de la intervención adicional de testigos.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.75 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_018` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:015d30b83dd4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->
+<!-- hash:f107c539c860 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->
 
 Artículo 146. Documentación de las actuaciones.
 1. Las actuaciones procesales que no consistan en escritos y documentos se documentarán por medio de actas y diligencias.
@@ -578,9 +575,7 @@ Cuando se utilicen medios técnicos de grabación o reproducción, estos deberá
 Si se tratase de actuaciones que conforme a esta ley hayan de registrarse en soporte apto para la grabación y reproducción, y el letrado o letrada de la Administración de Justicia dispusiere de firma electrónica u otro sistema de seguridad que conforme a la ley garantice la autenticidad e integridad de lo grabado, el documento electrónico así generado constituirá el acta a todos los efectos. Sin perjuicio de cualesquiera otras medidas de identificación de los intervinientes, estos deberán expresar, bajo su responsabilidad, ante la autoridad que presida el acto su nombre y apellidos de forma que quede constancia en la grabación.
 Si los mecanismos de garantía previstos en el párrafo anterior no se pudiesen utilizar, el letrado o letrada de la Administración de Justicia deberá consignar en el acta los siguientes extremos: número y clase de procedimiento; lugar y fecha de celebración; tiempo de duración; asistentes al acto; peticiones y propuestas de las partes; en caso de proposición de pruebas, declaración de pertinencia y orden en la práctica de las mismas; resoluciones que adopte el juez o Tribunal, así como las circunstancias e incidencias que no pudieran constar en aquel soporte.
 En estos casos, o cuando los medios de registro previstos en este artículo no se pudiesen utilizar por cualquier causa, el acta se extenderá por procedimientos informáticos, sin que pueda ser manuscrita más que en las ocasiones en que la sala en que se esté celebrando la actuación careciera de medios informáticos.
-Téngase en cuenta que esta actualización de los apartados 1 y 2, establecida por el art. 103.20 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Las actuaciones procesales que no consistan en escritos y documentos se documentarán por medio de actas y diligencias. Cuando se utilicen medios técnicos de grabación o reproducción, el Letrado de la Administración de Justicia garantizará la autenticidad de lo grabado o reproducido. 2. Cuando la ley disponga que se levante acta, se recogerá en ella, con la necesaria extensión y detalle, todo lo actuado. Si se tratase de actuaciones que conforme a esta ley hayan de registrarse en soporte apto para la grabación y reproducción, y el Letrado de la Administración de Justicia dispusiere de firma electrónica reconocida u otro sistema de seguridad que conforme a la ley garantice la autenticidad e integridad de lo grabado, el documento electrónico así generado constituirá el acta a todos los efectos. Si los mecanismos de garantía previstos en el párrafo anterior no se pudiesen utilizar el Letrado de la Administración de Justicia deberá consignar en el acta los siguientes extremos: número y clase de procedimiento, lugar y fecha de celebración, tiempo de duración, asistentes al acto, peticiones y propuestas de las partes, en caso de proposición de pruebas, declaración de pertinencia y orden en la práctica de las mismas, resoluciones que adopte el Juez o Tribunal, así como las circunstancias e incidencias que no pudieran constar en aquel soporte. En estos casos, o cuando los medios de registro previstos en este artículo no se pudiesen utilizar por cualquier causa, el acta se extenderá por procedimientos informáticos, sin que pueda ser manuscrita más que en las ocasiones en que la sala en que se esté celebrando la actuación careciera de medios informáticos."
 3. Los tribunales podrán emplear medios técnicos de documentación y archivo de sus actuaciones y de los escritos y documentos que recibieren, con las garantías a que se refiere el apartado 1 del artículo 135 de esta Ley. También podrán emplear medios técnicos de seguimiento del estado de los procesos y de estadística relativa a éstos.
-Se modifican los apartados 1 y 2 por el art. 103.20 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 3 por el art. único.14 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.76 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_019` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:86c74c2d09c3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:12.713513 -->

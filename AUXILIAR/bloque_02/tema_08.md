@@ -1,4 +1,4 @@
-# Procesadores de texto: Word 365
+# Procesadores de texto: Word 365. Principales funciones y utilidades. Creación y estructuración del documento. Gestión, grabación, recuperación e impresión de ficheros. Personalización del entorno de trabajo.
 
 - Oposición: **AUXILIAR** · bloque: `bloque_02` (Actividad Administrativa y Ofimática) · tema: `tema_08`
 - Publicado: sí · fichas: 7
@@ -63,7 +63,7 @@ Los estilos son conjuntos de formatos predefinidos que se aplican a texto o pár
 Matiz: No confundir un estilo con un tema. Un tema es un conjunto de colores, fuentes y efectos que se aplican globalmente, mientras que un estilo es un formato específico para un elemento.
 
 ## Ficha `sub_div_002` — Epígrafe 1
-<!-- hash:cf7ee044c0b2 · fuente: - · ingesta: - -->
+<!-- hash:22a0db439adc · fuente: - · ingesta: - -->
 
 Recuerda: El estilo Normal es el predeterminado para el texto del cuerpo del documento. Se puede restablecer a los valores predeterminados de la plantilla.
 
@@ -101,12 +101,12 @@ Recuerda: Copilot puede generar texto basado en un documento existente, pero sie
 
 Atajos de teclado de Word 365
 
-Word 365 incluye numerosos atajos de teclado para agilizar el trabajo. Los más comunes son: Ctrl + G para guardar, Ctrl + A para abrir, Ctrl + P para imprimir, Ctrl + Z para deshacer, Ctrl + Y para rehacer, Ctrl + C para copiar, Ctrl + X para cortar, Ctrl + V para pegar, Ctrl + B para buscar, Ctrl + L para reemplazar, Ctrl + E para seleccionar todo, Ctrl + N para negrita, Ctrl + K para cursiva, Ctrl + S para subrayado, Ctrl + M para aumentar sangría, Ctrl + Mayús + M para disminuir sangría, Ctrl + T para centrar, Ctrl + Q para alinear a la izquierda, Ctrl + D para alinear a la derecha, Ctrl + J para justificar, Ctrl + 1 para interlineado sencillo, Ctrl + 2 para interlineado doble, Ctrl + 5 para interlineado 1.5, Ctrl + Mayús + > para aumentar tamaño de fuente, Ctrl + Mayús + < para disminuir tamaño de fuente, Ctrl + Mayús + C para copiar formato, Ctrl + Mayús + V para pegar formato, Ctrl + Mayús + N para aplicar estilo Normal, Ctrl + Mayús + S para abrir el panel de estilos, Ctrl + Mayús + L para aplicar viñetas, Ctrl + Mayús + F para abrir el cuadro de diálogo Fuente, Ctrl + Mayús + P para abrir el cuadro de diálogo Párrafo, Ctrl + Mayús + T para aplicar sangría francesa, Ctrl + Mayús + W para subrayar palabras, Ctrl + Mayús + D para subrayado doble, Ctrl + Mayús + A para aplicar mayúsculas, Ctrl + Mayús + K para aplicar versales, Ctrl + Mayús + = para superíndice, Ctrl + = para subíndice, Ctrl + Mayús + 8 para mostrar marcas de formato, Ctrl + Mayús + Enter para salto de columna, Ctrl + Enter para salto de página, Ctrl + Mayús + Enter para salto de sección, Ctrl + Alt + 1 para aplicar Título 1, Ctrl + Alt + 2 para Título 2, Ctrl + Alt + 3 para Título 3, Ctrl + Alt + K para insertar nota al pie, Ctrl + Alt + D para insertar nota al final, Ctrl + Alt + M para insertar comentario, Ctrl + Alt + V para pegado especial, Ctrl + Alt + S para dividir la ventana, Ctrl + Alt + P para cambiar a vista de impresión, Ctrl + Alt + O para vista de esquema, Ctrl + Alt + N para vista de borrador, Ctrl + Alt + L para vista de lectura, Ctrl + F1 para contraer o expandir la cinta, Alt para mostrar sugerencias de teclas de acceso, Win + V para historial del portapapeles de Windows.
+Word 365 incluye numerosos atajos de teclado para agilizar el trabajo. Los más comunes son: Ctrl + G para guardar, Ctrl + A para abrir, Ctrl + P para imprimir, Ctrl + Z para deshacer, Ctrl + Y para rehacer, Ctrl + C para copiar, Ctrl + X para cortar, Ctrl + V para pegar, Ctrl + B para buscar, Ctrl + L para reemplazar, Ctrl + E para seleccionar todo, Ctrl + N para negrita, Ctrl + K para cursiva, Ctrl + S para subrayado, Ctrl + M para aumentar sangría, Ctrl + Mayús + M para disminuir sangría, Ctrl + T para centrar, Ctrl + Q para alinear a la izquierda, Ctrl + D para alinear a la derecha, Ctrl + J para justificar, Ctrl + 1 para interlineado sencillo, Ctrl + 2 para interlineado doble, Ctrl + 5 para interlineado 1.5, Ctrl + Mayús + > para aumentar tamaño de fuente, Ctrl + Mayús + < para disminuir tamaño de fuente, Ctrl + Mayús + C para copiar formato, Ctrl + Mayús + V para pegar formato, Ctrl + Mayús + N para aplicar estilo Normal, Ctrl + Mayús + S para abrir el panel de estilos, Ctrl + Mayús + L para aplicar viñetas, Ctrl + Mayús + F para abrir el cuadro de diálogo Fuente, Ctrl + Mayús + P para abrir el cuadro de diálogo Párrafo, Ctrl + Mayús + T para aplicar sangría francesa, Ctrl + Mayús + W para subrayar palabras, Ctrl + Mayús + D para subrayado doble, Ctrl + Mayús + A para aplicar mayúsculas, Ctrl + Mayús + K para aplicar versales, Ctrl + Mayús + = para superíndice, Ctrl + = para subíndice, Ctrl + Mayús + 8 para mostrar marcas de formato, Ctrl + Mayús + Enter para salto de columna, Ctrl + Enter para salto de página, Ctrl + Alt + 1 para aplicar Título 1, Ctrl + Alt + 2 para Título 2, Ctrl + Alt + 3 para Título 3, Ctrl + Alt + K para insertar nota al pie, Ctrl + Alt + D para insertar nota al final, Ctrl + Alt + M para insertar comentario, Ctrl + Alt + V para pegado especial, Ctrl + Alt + S para dividir la ventana, Ctrl + Alt + P para cambiar a vista de impresión, Ctrl + Alt + O para vista de esquema, Ctrl + Alt + N para vista de borrador, Ctrl + Alt + L para vista de lectura, Ctrl + F1 para contraer o expandir la cinta, Alt para mostrar sugerencias de teclas de acceso, Win + V para historial del portapapeles de Windows.
 
 Matiz: Algunos atajos pueden variar ligeramente según la configuración regional del teclado (por
 
 ## Ficha `sub_div_003` — Epígrafe 2
-<!-- hash:9977bfda29eb · fuente: - · ingesta: - -->
+<!-- hash:8d49406ed6aa · fuente: - · ingesta: - -->
 
 Epígrafe 2 — Creación y estructuración del documento
 
@@ -136,7 +136,7 @@ Recuerda: Para comprimir imágenes y reducir el tamaño del archivo, se seleccio
 
 Ficha Insertar — grupo Vínculos
 
-El grupo Vínculos permite insertar hipervínculos, marcadores y referencias cruzadas. Hipervínculo (Ctrl + K) abre un cuadro de diálogo para enlazar a una página web, una dirección de correo electrónico, un lugar en el mismo documento (como un marcador o un título), o un archivo externo. Marcador asigna un nombre a una ubicación específica del documento para poder saltar a ella rápidamente o referenciarla. Referencia cruzada permite hacer referencia a elementos como títulos, tablas, figuras, ecuaciones o marcadores, y se actualiza automáticamente si el elemento cambia de posición. Es muy útil en documentos largos para evitar referencias manuales.
+El grupo Vínculos permite insertar hipervínculos, marcadores y referencias cruzadas. Hipervínculo (Insertar > Vínculo) abre un cuadro de diálogo para enlazar a una página web, una dirección de correo electrónico, un lugar en el mismo documento (como un marcador o un título), o un archivo externo. Marcador asigna un nombre a una ubicación específica del documento para poder saltar a ella rápidamente o referenciarla. Referencia cruzada permite hacer referencia a elementos como títulos, tablas, figuras, ecuaciones o marcadores, y se actualiza automáticamente si el elemento cambia de posición. Es muy útil en documentos largos para evitar referencias manuales.
 
 Matiz: Los hipervínculos se pueden configurar para que se abran en una nueva ventana o en la misma, y se puede cambiar el texto mostrado (texto alternativo) y la información en pantalla (tooltip).
 

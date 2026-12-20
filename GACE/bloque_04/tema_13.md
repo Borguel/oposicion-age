@@ -1,10 +1,10 @@
-# Jurisdicción contencioso-administrativa: funciones, órganos y competencias. Recurso contencioso-administrativo. Actividad impugnable. Partes procesales.
+# La jurisdicción contencioso-administrativa: funciones, órganos y competencias. El recurso contencioso-administrativo. Actividad administrativa impugnable. Las partes: capacidad, legitimación, representación y defensa.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_13`
 - Publicado: sí · fichas: 52
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:2d6df5a693c7 · fuente: - · ingesta: - -->
+<!-- hash:93214367ba19 · fuente: - · ingesta: - -->
 
 naturaleza materialmente administrativa. Sin intención de inmiscuirse en ningún debate
 
@@ -74,11 +74,7 @@ realice, cualquiera que sean las razones que la determinen, en infracción de lo
 
 generales que han de regir, por imperativo constitucional y del Derecho comunitario europeo,
 
-el comportamiento contractual de los sujetos públicos. La garantía de la necesaria NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2145 –
+el comportamiento contractual de los sujetos públicos. La garantía de la necesaria 
 
 observancia de tales principios, muy distintos de los que rigen la contratación puramente
 
@@ -183,7 +179,7 @@ en la citada Ley Orgánica.
 Ciertamente, la complejidad técnica de muchos de los asuntos y la trascendencia política
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:38e4cf37c376 · fuente: - · ingesta: - -->
+<!-- hash:7fda4c4dee78 · fuente: - · ingesta: - -->
 
 de otros que habrían de enjuiciar a tenor de dicha cláusula ha dado origen a una larga
 
@@ -193,11 +189,7 @@ La presente reforma aborda el problema con decisión y con cautela a la vez. Def
 
 competencia de los Juzgados mediante un sistema de lista tasada. En la elaboración de esta
 
-lista se ha tenido en cuenta la conveniencia de atribuir a estos órganos unipersonales un NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2146 –
+lista se ha tenido en cuenta la conveniencia de atribuir a estos órganos unipersonales un 
 
 conjunto de competencias relativamente uniformes y de menor trascendencia económica y
 
@@ -309,11 +301,7 @@ procurador es potestativo y el abogado obligatorio. Los funcionarios públicos p
 
 comparecer por sí mismos en cuestiones de personal que no impliquen separación de
 
-empleados públicos inamovibles.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2147 –
+empleados públicos inamovibles. 
 
 Por lo que atañe a la representación y defensa de las Administraciones públicas y
 
@@ -362,7 +350,7 @@ Por razón de su objeto se establecen cuatro modalidades de recurso: el tradicio
 dirigido contra actos administrativos, ya sean expresos o presuntos; el que, de manera
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:4d93190993bb · fuente: - · ingesta: - -->
+<!-- hash:1ec5b11a4e09 · fuente: - · ingesta: - -->
 
 Administración, los derechos que las personas y los grupos sociales ostentan frente a ella y,
 
@@ -370,11 +358,7 @@ en definitiva, el sistema de relaciones regido por el Derecho Administrativo.
 
 Todos estos cambios repercuten de una u otra forma sobre la Jurisdicción Contencioso-
 
-administrativa.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2143 –
+administrativa. 
 
 Concebida en origen como jurisdicción especializada en la resolución de un limitado
 
@@ -486,11 +470,7 @@ garantía individual y control del sometimiento de la Administración al derecho
 
 ha querido conservar, conscientemente, todo aquello que en la práctica ha funcionado bien,
 
-de conformidad con los imperativos constitucionales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2144 –
+de conformidad con los imperativos constitucionales. 
 
 No obstante, la trascendencia y amplitud de las transformaciones a las que la institución
 
@@ -535,9 +515,7 @@ de actos y disposiciones emanados de otros órganos públicos que no forman part
 Administración, cuando dichos actos y disposiciones tienen, por su contenido y efectos, una
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:8ad39a4e3a3a · fuente: - · ingesta: - -->
-
-§ 46
+<!-- hash:83bd93704b8c · fuente: - · ingesta: - -->
 
 Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción
 
@@ -550,8 +528,6 @@ Jefatura del Estado
 Última modificación: 3 de enero de 2025
 
 Referencia: BOE-A-1998-16718
-
-Téngase en cuenta que, las referencias realizadas en esta ley a los Juzgados de Primera Instancia e
 
 Instrucción, de Primera Instancia, de lo Mercantil, de Instrucción, de Violencia sobre la Mujer, de lo Penal, de
 
@@ -606,8 +582,6 @@ por la excelencia de su técnica, que combina a la perfección rigor y sencillez
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 2142 –
 
 generalizar el control judicial de la actuación administrativa, aunque con algunas
 
@@ -714,7 +688,7 @@ transformaciones han variado en buena medida y se han diversificado las formas j
 la organización administrativa, los fines, el contenido y las formas de la actividad de la
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:1c5290cf0281 · fuente: - · ingesta: - -->
+<!-- hash:f9c96e38aee6 · fuente: - · ingesta: - -->
 
 directa o indirecta, versa sobre la legalidad de alguna disposición general, que precisa de
 
@@ -780,11 +754,7 @@ normativos y situaciones de inseguridad o interinidad en torno a la validez y vi
 
 normas. Este criterio se plasma, entre otras muchas reglas de detalle, en el tratamiento
 
-procesal que se da al denominado recurso indirecto.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2148 –
+procesal que se da al denominado recurso indirecto. 
 
 Hasta ahora ha existido una cierta confusión en la teoría jurídica y en la práctica judicial
 
@@ -885,7 +855,7 @@ En el caso del recurso contra la inactividad de la Administración, la Ley estab
 reclamación previa en sede administrativa; en el del recurso contra la vía de hecho, un
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:5771ddffa501 · fuente: - · ingesta: - -->
+<!-- hash:a2a9b8a0f39e · fuente: - · ingesta: - -->
 
 requerimiento previo de carácter potestativo, asimismo en sede administrativa. Pero eso no
 
@@ -901,11 +871,7 @@ constituyan auténticos actos administrativos, expresos o presuntos. Lo que se p
 
 sencillamente dar a la Administración la oportunidad de resolver el conflicto y de evitar la
 
-intervención judicial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2149 –
+intervención judicial. 
 
 En caso contrario, lo que se impugna sin más trámites es, directamente, la inactividad o
 
@@ -1017,11 +983,7 @@ creación de los Juzgados de lo Contencioso-administrativo, que conduce a reimpl
 
 recursos de apelación contra sus resoluciones, y otros por la experiencia, breve pero
 
-significativa, derivada de aquella última reforma procesal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2150 –
+significativa, derivada de aquella última reforma procesal. 
 
 El nuevo recurso de apelación ordinario contra las sentencias de los Juzgados no tiene,
 
@@ -1056,7 +1018,7 @@ de trabajo que pesa sobre la Sala de lo Contencioso-administrativo del Tribunal 
 bien las nuevas reglas eliminan la posibilidad de doble instancia en muchos supuestos, la
 
 ## Ficha `sub_div_007` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:812c41ba2eb4 · fuente: - · ingesta: - -->
+<!-- hash:4b7333cab8f4 · fuente: - · ingesta: - -->
 
 Artículo 1.  
 1. Los Juzgados y Tribunales del orden contencioso-administrativo conocerán de las 
@@ -1104,9 +1066,7 @@ producción del daño concurran con particulares o cuenten con un seguro de resp
 f) Las restantes materias que le atribuya expresamente una Ley.
 
 Artículo 3.  
-No corresponden al orden jurisdiccional contencioso-administrativo:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2153 –
+No corresponden al orden jurisdiccional contencioso-administrativo: 
 a) Las cuestiones expresamente atribuidas a los órdenes jurisdiccionales civil, penal y 
 social, aunque estén relacionadas con la actividad de la Administración pública.
 b) El recurso contencioso-disciplinario militar.
@@ -1151,7 +1111,7 @@ d) Sala de lo Contencioso-administrativo de la Audiencia Nacional.
 e) Sala de lo Contencioso-administrativo del Tribunal Supremo.
 
 ## Ficha `sub_div_008` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:2e94ae69065f · fuente: - · ingesta: - -->
+<!-- hash:8057371d6a98 · fuente: - · ingesta: - -->
 
 Además, teniendo en cuenta la experiencia de los últimos años y la mayor amplitud que
 
@@ -1171,11 +1131,7 @@ comparecencia posterior sobre el levantamiento, mantenimiento o modificación de
 
 adoptada-, así como medidas previas a la interposición del recurso en los supuestos de
 
-inactividad o vía de hecho.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2152 –
+inactividad o vía de hecho. 
 
 TÍTULO I
 
@@ -1186,7 +1142,7 @@ CAPÍTULO I
 Ámbito
 
 ## Ficha `sub_div_009` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:52a8cfbf2721 · fuente: - · ingesta: - -->
+<!-- hash:9c9243eec19c · fuente: - · ingesta: - -->
 
 alternativa sería consentir el agravamiento progresivo de aquella carga, ya hoy muy superior
 
@@ -1268,11 +1224,7 @@ ejecuciones aparentes, declarando la nulidad de pleno derecho de los actos contr
 
 pronunciamientos y estableciendo una forma rápida para anularlos, y especifica las formas
 
-posibles de ejecución forzosa de las sentencias que condenan a la Administración a realizar NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2151 –
+posibles de ejecución forzosa de las sentencias que condenan a la Administración a realizar 
 
 una actividad o dictar un acto y otorga a los órganos judiciales potestades sancionadoras
 
@@ -1363,7 +1315,7 @@ recurso, pero siempre sobre la base de una ponderación suficientemente motivada
 los intereses en conflicto.
 
 ## Ficha `sub_div_010` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:2023aca17b39 · fuente: - · ingesta: - -->
+<!-- hash:dbe34447eed9 · fuente: - · ingesta: - -->
 
 Artículo 9.  
 1. Los Juzgados Centrales de lo Contencioso-administrativo conocerán de los recursos 
@@ -1388,7 +1340,6 @@ e) En primera instancia, de las resoluciones que acuerden la inadmisión de las 
 de asilo político.
 f) En única o primera instancia, de las resoluciones que, en vía de fiscalización, sean 
 dictadas por el Comité Español de Disciplina Deportiva en materia de disciplina deportiva.
-Téngase en cuenta que el Comité de Disciplina Deportiva queda suprimido y que todas sus 
 funciones pasan a corresponder al Tribunal Administrativo del Deporte, según se establece en 
 la disposición adicional 4 de la Ley Orgánica 3/2013, de 20, de junio. Ref. BOE-A-2013-6732 .
 2. Corresponderá a los Juzgados Centrales de lo Contencioso-Administrativo, la 
@@ -1403,7 +1354,7 @@ procedimiento previsto en el artículo 12 bis de la Ley Orgánica 6/2002, de 27 
 Partidos Políticos.
 
 ## Ficha `sub_div_011` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:88bbcd5f710c · fuente: - · ingesta: - -->
+<!-- hash:b5e3f5320ed1 · fuente: - · ingesta: - -->
 
 Artículo 11.  
 1. La Sala de lo Contencioso-administrativo de la Audiencia Nacional conocerá en única 
@@ -1412,9 +1363,7 @@ a) De los recursos que se deduzcan en relación con las disposiciones generales 
 actos de los Ministros, aun cuando se adopten previo informe o acuerdo del Consejo de 
 Ministros o de las Comisiones Delegadas del Gobierno, y de los Secretarios de Estado, en 
 general y en materia de personal cuando se refieran al nacimiento o extinción de la relación 
-de servicio de funcionarios de carrera. Asimismo, conocerá de los recursos contra los actos NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2157 –
+de servicio de funcionarios de carrera. Asimismo, conocerá de los recursos contra los actos 
 de cualesquiera órganos centrales del Ministerio de Defensa referidos a ascensos, orden y 
 antigüedad en el escalafón y destinos.
 b) De los recursos contra los actos de los Ministros y Secretarios de Estado cuando 
@@ -1467,9 +1416,7 @@ c) Los recursos de revisión contra sentencias firmes dictadas por las Salas de 
 Contencioso-administrativo de los Tribunales Superiores de Justicia, de la Audiencia 
 Nacional y del Tribunal Supremo, salvo lo dispuesto en el artículo 61.1.1º de la Ley Orgánica 
 del Poder Judicial.
-3. Asimismo conocerá de:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2158 –
+3. Asimismo conocerá de: 
 a) Los recursos que se deduzcan en relación con los actos y disposiciones de la Junta 
 Electoral Central, así como los recursos contencioso-electorales que se deduzcan contra los 
 acuerdos sobre proclamación de electos en los términos previstos en la legislación electoral.
@@ -1494,7 +1441,7 @@ CAPÍTULO III
 Competencia territorial de los Juzgados y Tribunales
 
 ## Ficha `sub_div_012` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:e5d649e3ca97 · fuente: - · ingesta: - -->
+<!-- hash:eb222aeb2aec · fuente: - · ingesta: - -->
 
 Artículo 7.  
 1. Los órganos del orden jurisdiccional contencioso-administrativo que fueren 
@@ -1505,9 +1452,7 @@ prorrogable y deberá ser apreciada por los mismos, incluso de oficio, previa au
 partes y del Ministerio Fiscal por plazo común de diez días.
 3. La declaración de incompetencia adoptará la forma de auto y deberá efectuarse antes 
 de la sentencia, remitiéndose las actuaciones al órgano de la jurisdicción que se estime 
-competente para que ante él siga el curso del proceso, con emplazamiento a las partes para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2154 –
+competente para que ante él siga el curso del proceso, con emplazamiento a las partes para 
 que en el plazo de diez días comparezcan ante el mismo. Si la competencia pudiera 
 corresponder a un tribunal superior en grado, se acompañará una exposición razonada, 
 estándose a lo que resuelva éste.
@@ -1563,14 +1508,12 @@ requiriendo dicho acceso e inspección el consentimiento de su titular, este se 
 exista riesgo de tal oposición.
 Los Juzgados de lo Contencioso-administrativo conocerán también de las autorizaciones 
 para la entrada en domicilios y otros lugares constitucionalmente protegidos, que haya sido 
-acordada por la Administración Tributaria en el marco de una actuación o procedimiento de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2155 –
+acordada por la Administración Tributaria en el marco de una actuación o procedimiento de 
 aplicación de los tributos aún con carácter previo a su inicio formal cuando, requiriendo dicho 
 acceso el consentimiento de su titular, este se oponga a ello o exista riesgo de tal oposición.
 
 ## Ficha `sub_div_013` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:28c26b72e86d · fuente: - · ingesta: - -->
+<!-- hash:fe7e8730619c · fuente: - · ingesta: - -->
 
 Artículo 10.  Competencias de las Salas de lo Contencioso-Administrativo de los Tribunales 
 Superiores de Justicia.
@@ -1582,9 +1525,7 @@ Administrativo.
 b) Las disposiciones generales emanadas de las Comunidades Autónomas y de las 
 Entidades locales.
 c) Los actos y disposiciones de los órganos de gobierno de las asambleas legislativas de 
-las Comunidades Autónomas, y de las instituciones autonómicas análogas al Tribunal de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2156 –
+las Comunidades Autónomas, y de las instituciones autonómicas análogas al Tribunal de 
 Cuentas y al Defensor del Pueblo, en materia de personal, administración y gestión 
 patrimonial.
 d) Los actos y resoluciones dictados por los Tribunales Económico-Administrativos 
@@ -1633,14 +1574,12 @@ formulada por la autoridad de protección de datos de la Comunidad Autónoma res
 8. (Anulado)
 
 ## Ficha `sub_div_014` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:bbed3eae2545 · fuente: - · ingesta: - -->
+<!-- hash:b31932a300d2 · fuente: - · ingesta: - -->
 
 Artículo 28.  
 No es admisible el recurso contencioso-administrativo respecto de los actos que sean 
 reproducción de otros anteriores definitivos y firmes y los confirmatorios de actos 
-consentidos por no haber sido recurridos en tiempo y forma.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2164 –
+consentidos por no haber sido recurridos en tiempo y forma. 
 
 Artículo 29.  
 1. Cuando la Administración, en virtud de una disposición general que no precise de 
@@ -1694,9 +1633,7 @@ expondrá y concederá a los interesados un plazo común de diez días para que 
 alegaciones que estimen oportunas, con suspensión del plazo para pronunciar el fallo. 
 Contra la expresada providencia no cabrá recurso alguno.
 3. Esto mismo se observará si, impugnados directamente determinados preceptos de 
-una disposición general, el Tribunal entendiera necesario extender el enjuiciamiento a otros NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2165 –
+una disposición general, el Tribunal entendiera necesario extender el enjuiciamiento a otros 
 de la misma disposición por razones de conexión o consecuencia con los preceptos 
 recurridos.
 CAPÍTULO III
@@ -1718,7 +1655,7 @@ los recursos en el plazo de treinta días. Si no lo efectuare, el Juez tendrá p
 recurso respecto del cual no se hubiere dado cumplimiento a lo ordenado.
 
 ## Ficha `sub_div_015` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:f82b5e463a40 · fuente: - · ingesta: - -->
+<!-- hash:dc42f8a6593b · fuente: - · ingesta: - -->
 
 Artículo 14.  
 1. La competencia territorial de los Juzgados y de los Tribunales Superiores de Justicia 
@@ -1747,9 +1684,7 @@ Constitución y actuación de las Salas de lo Contencioso-administrativo
 
 Artículo 15.  
 1. La Sala de lo Contencioso-administrativo del Tribunal Supremo actuará dividida en 
-Secciones, cuyo Presidente será el que lo fuere de la Sala o el Magistrado más antiguo de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2159 –
+Secciones, cuyo Presidente será el que lo fuere de la Sala o el Magistrado más antiguo de 
 los que integren la Sección, salvo en el supuesto previsto en el artículo 96.6 en el que la 
 Sección a que se refiere será presidida por el Presidente del Tribunal Supremo.
 2. Para la vista o deliberación y fallo será necesaria la concurrencia del que presida y de 
@@ -1801,9 +1736,7 @@ En caso de resultar alterada la competencia de los distintos Juzgados con sede e
 mismo partido judicial, de las diversas Salas de un mismo Tribunal o de las diversas 
 Secciones de una Sala por razón de una nueva distribución de asuntos, de los procesos en 
 tramitación continuará conociendo y fallará el órgano jurisdiccional que resultare competente 
-al tiempo de la interposición del recurso, según los acuerdos entonces vigentes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2160 –
+al tiempo de la interposición del recurso, según los acuerdos entonces vigentes. 
 TÍTULO II
 Las partes
 CAPÍTULO I
@@ -1827,7 +1760,7 @@ CAPÍTULO II
 Legitimación
 
 ## Ficha `sub_div_017` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:e646dbef929f · fuente: - · ingesta: - -->
+<!-- hash:b35e1101d243 · fuente: - · ingesta: - -->
 
 Artículo 19.  
 1. Están legitimados ante el orden jurisdiccional contencioso-administrativo:
@@ -1861,9 +1794,7 @@ relación con las personas afiliadas o asociadas a los mismos, los partidos pol�
 sindicatos, las asociaciones profesionales de trabajadores autónomos, las organizaciones de 
 personas consumidoras y usuarias y las asociaciones y organizaciones legalmente 
 constituidas que tengan entre sus fines la defensa y promoción de los derechos humanos, de 
-acuerdo con lo establecido en la Ley integral para la igualdad de trato y la no discriminación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2161 –
+acuerdo con lo establecido en la Ley integral para la igualdad de trato y la no discriminación. 
 Cuando las personas afectadas sean una pluralidad indeterminada o de difícil 
 determinación, la legitimación para instar acciones judiciales en defensa de derechos o 
 intereses difusos corresponderá a la Autoridad Independiente para la Igualdad de Trato y la 
@@ -1916,7 +1847,7 @@ artículo 40.4 de la Ley Orgánica de Protección de la Salud del Deportista y L
 Dopaje en la Actividad Deportiva.
 
 ## Ficha `sub_div_018` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:92c44d067af5 · fuente: - · ingesta: - -->
+<!-- hash:754f7ecd192b · fuente: - · ingesta: - -->
 
 Artículo 42.  
 1. Para fijar el valor económico de la pretensión se tendrán en cuenta las normas de la 
@@ -1966,9 +1897,7 @@ Cuando la Administración contratante, el contratista o terceros pretendan recur
 decisiones adoptadas por los órganos administrativos a los que corresponde resolver los 
 recursos especiales y las reclamaciones en materia de contratación a que se refiere la 
 legislación de Contratos del Sector Público interpondrán el recurso directamente y sin 
-necesidad de previo requerimiento o recurso administrativo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2168 –
+necesidad de previo requerimiento o recurso administrativo. 
 2. El requerimiento deberá dirigirse al órgano competente mediante escrito razonado que 
 concretará la disposición, acto, actuación o inactividad, y deberá producirse en el plazo de 
 dos meses contados desde la publicación de la norma o desde que la Administración 
@@ -1979,7 +1908,7 @@ el requerido no lo contestara.
 Sección 2.ª Interposición del recurso y reclamación del expediente
 
 ## Ficha `sub_div_019` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:f7661194eccd · fuente: - · ingesta: - -->
+<!-- hash:f09d57a4681b · fuente: - · ingesta: - -->
 
 Artículo 36.  
 1. Si antes de la sentencia se dictare o se tuviere conocimiento de la existencia de algún 
@@ -2014,9 +1943,7 @@ de alguna de ellas.
 idéntico objeto, el órgano jurisdiccional, si no se hubiesen acumulado, tramitará uno o varios 
 con carácter preferente previa audiencia de las partes por plazo común de cinco días, 
 suspendiendo el curso de los demás, en el estado en que se encuentren, hasta que se dicte 
-sentencia en los primeros.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2166 –
+sentencia en los primeros. 
 En caso de que esa pluralidad de recursos con idéntico objeto pudiera, a su vez, 
 agruparse por categorías o grupos que planteen una controversia sustancialmente análoga, 
 el órgano jurisdiccional, si no se hubieran acumulado, tramitará uno o varios de cada grupo o 
@@ -2066,12 +1993,10 @@ económico de la pretensión objeto del mismo.
 deducida por cada uno de ellos, y no a la suma de todos.
 3. En los supuestos de acumulación o de ampliación, la cuantía vendrá determinada por 
 la suma del valor económico de las pretensiones objeto de aquéllas, pero no comunicará a 
-las de cuantía inferior la posibilidad de casación o apelación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2167 –
+las de cuantía inferior la posibilidad de casación o apelación.
 
 ## Ficha `sub_div_020` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:7dfd9c61ce3d · fuente: - · ingesta: - -->
+<!-- hash:7430eee34123 · fuente: - · ingesta: - -->
 
 Artículo 49.  
 1. La resolución por la que se acuerde remitir el expediente se notificará en los cinco 
@@ -2091,9 +2016,7 @@ hubieran podido practicarse dentro del plazo fijado para la remisión del expedi
 caso éste se enviará sin demora, y la justificación de los emplazamientos una vez se ultimen.
 3. Recibido el expediente, el letrado o letrada de la Administración de Justicia, a la vista 
 del resultado de las actuaciones administrativas y del contenido del escrito de interposición y 
-documentos anejos, comprobará que se han efectuado las debidas notificaciones para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2171 –
+documentos anejos, comprobará que se han efectuado las debidas notificaciones para 
 emplazamiento y, si advirtiere que son incompletas, ordenará a la Administración que se 
 practiquen las necesarias para asegurar la defensa de los interesados que sean 
 identificables.
@@ -2147,9 +2070,7 @@ Artículo 52.
 1. Recibido el expediente administrativo en soporte electrónico en el juzgado o tribunal y 
 comprobados, y en su caso completados, los emplazamientos, por el letrado o letrada de la 
 Administración de Justicia se acordará su incorporación a los autos en ese mismo soporte y 
-su entrega al recurrente para que se deduzca la demanda en el plazo de veinte días, salvo NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2172 –
+su entrega al recurrente para que se deduzca la demanda en el plazo de veinte días, salvo 
 que concurra alguno de los supuestos del artículo 51, en cuyo caso dará cuenta al tribunal 
 para que resuelva lo que proceda. Cuando los recurrentes fuesen varios, y aunque no 
 actuasen bajo una misma dirección, la demanda se formulará simultáneamente por todos 
@@ -2161,7 +2082,7 @@ declarará por auto la caducidad del recurso. No obstante, se admitirá el escri
 y producirá sus efectos legales, si se presentare dentro del día en que se notifique el auto.
 
 ## Ficha `sub_div_021` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:01d6045c6bfd · fuente: - · ingesta: - -->
+<!-- hash:e193208175c0 · fuente: - · ingesta: - -->
 
 Artículo 45.  
 1. El recurso contencioso-administrativo se iniciará por un escrito reducido a citar la 
@@ -2205,9 +2126,7 @@ de este artículo.
 que no existan terceros interesados podrá iniciarse también mediante demanda en que se 
 concretará la disposición, acto o conducta impugnados y se razonará su disconformidad a 
 Derecho. Con la demanda se acompañarán los documentos que procedan de los previstos 
-en el apartado 2 de este artículo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2169 –
+en el apartado 2 de este artículo. 
 
 Artículo 46.  
 1. El plazo para interponer el recurso contencioso-administrativo será de dos meses 
@@ -2234,7 +2153,7 @@ plazo se contará desde el día siguiente a aquel en que se reciba la comunicaci
 acuerdo expreso o se entienda presuntamente rechazado.
 
 ## Ficha `sub_div_022` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:a900ce14d4fa · fuente: - · ingesta: - -->
+<!-- hash:ddeebaaab2c9 · fuente: - · ingesta: - -->
 
 Artículo 53.  
 1. Transcurrido el término para la remisión del expediente administrativo sin que éste 
@@ -2281,9 +2200,7 @@ correspondiente.
 3. El letrado o letrada de la Administración de Justicia resolverá lo pertinente en el plazo 
 de tres días.
 Si acepta la solicitud y esta se hubiera formulado dentro de los diez primeros días del 
-plazo para formular la demanda o la contestación, el plazo se reiniciará una vez el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2173 –
+plazo para formular la demanda o la contestación, el plazo se reiniciará una vez el 
 expediente completo remitido por la Administración se haya puesto a disposición de la parte 
 solicitante. Si rechazara la solicitud o si, aun aceptándola, esta se hubiera presentado una 
 vez transcurridos los diez primeros días antes referidos, el cómputo del plazo simplemente 
@@ -2296,7 +2213,7 @@ La Administración, al remitir de nuevo el expediente, deberá indicar en el ín
 refiere el artículo 48.4 los documentos que se han adicionado.
 
 ## Ficha `sub_div_023` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:48686458302b · fuente: - · ingesta: - -->
+<!-- hash:1f68fe414c1d · fuente: - · ingesta: - -->
 
 Artículo 47.  
 1. Una vez cumplido lo dispuesto en el artículo 45.3, el letrado de la Administración de 
@@ -2328,9 +2245,7 @@ perjuicio de la facultad otorgada por el apartado 5 de este artículo 48.
 desde que la comunicación judicial tenga entrada en el registro general del órgano requerido. 
 La entrada se pondrá en conocimiento del órgano jurisdiccional.
 4. El expediente se enviará completo, en soporte electrónico, foliado, autentificado y 
-acompañado de un índice, asimismo autentificado, de los documentos que contenga. Al NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2170 –
+acompañado de un índice, asimismo autentificado, de los documentos que contenga. Al 
 remitir el expediente, la Administración deberá identificar al órgano responsable del 
 cumplimiento de la resolución judicial.
 Si el expediente fuera reclamado por varios juzgados o tribunales, la Administración 
@@ -2369,7 +2284,7 @@ sistemas de gestión procesal correspondientes.
 Sección 3.ª Emplazamiento de los demandados y admisión del recurso
 
 ## Ficha `sub_div_024` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:c241bf2c4f61 · fuente: - · ingesta: - -->
+<!-- hash:eb0d612f1616 · fuente: - · ingesta: - -->
 
 Artículo 60.  
 1. Solamente se podrá pedir el recibimiento del proceso a prueba por medio de otrosí, en 
@@ -2390,9 +2305,7 @@ proceso civil, siendo el plazo para practicarla de treinta días. No obstante, s
 al proceso las pruebas practicadas fuera de este plazo por causas no imputables a la parte 
 que las propuso.
 5. Las Salas podrán delegar en uno de sus Magistrados o en un Juzgado de lo 
-Contencioso-administrativo la práctica de todas o algunas de las diligencias probatorias, y el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2175 –
+Contencioso-administrativo la práctica de todas o algunas de las diligencias probatorias, y el 
 representante en autos de la Administración podrá, a su vez, delegar en un funcionario 
 público de la misma la facultad de intervenir en la práctica de pruebas.
 6. En el acto de emisión de la prueba pericial, el Juez otorgará, a petición de cualquiera 
@@ -2446,12 +2359,10 @@ cualquiera de las partes; todo ello sin perjuicio de lo dispuesto en el apartado
 61.
 4. Si las partes no hubieran formulado solicitud alguna el Juez o Tribunal, 
 excepcionalmente, atendida la índole del asunto, podrá acordar la celebración de vista o la 
-formulación de conclusiones escritas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2176 –
+formulación de conclusiones escritas.
 
 ## Ficha `sub_div_025` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:3fa9f1a02886 · fuente: - · ingesta: - -->
+<!-- hash:71dd59c2d8f0 · fuente: - · ingesta: - -->
 
 Artículo 56.  
 1. En los escritos de demanda y de contestación se consignarán con la debida 
@@ -2496,9 +2407,7 @@ cuyo caso el juzgado o tribunal resolverá lo procedente.
 Artículo 57.  
 El Secretario judicial declarará concluso el pleito, sin más trámite, para sentencia una 
 vez contestada la demanda, salvo que el Juez o Tribunal haga uso de la facultad que le 
-atribuye el artículo 61 en los siguientes supuestos:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2174 –
+atribuye el artículo 61 en los siguientes supuestos: 
 1.º Si el actor pide por otrosí en su demanda que el recurso se falle sin necesidad de 
 recibimiento a prueba ni tampoco de vista o conclusiones y la parte demandada no se 
 opone.
@@ -2534,7 +2443,7 @@ determinan los artículos 5.3y 7.3.
 Sección 6.ª Prueba
 
 ## Ficha `sub_div_026` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:a11dda99f76e · fuente: - · ingesta: - -->
+<!-- hash:0ff590ae61b5 · fuente: - · ingesta: - -->
 
 Artículo 67.  
 1. La sentencia se dictará en el plazo de diez días desde que el pleito haya sido 
@@ -2559,9 +2468,7 @@ legitimada.
 c) Que tuviera por objeto disposiciones, actos o actuaciones no susceptibles de 
 impugnación.
 d) Que recayera sobre cosa juzgada o existiera litispendencia.
-e) Que se hubiera presentado el escrito inicial del recurso fuera del plazo establecido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2178 –
+e) Que se hubiera presentado el escrito inicial del recurso fuera del plazo establecido. 
 
 Artículo 70.  
 1. La sentencia desestimará el recurso cuando se ajusten a Derecho la disposición, acto 
@@ -2613,7 +2520,7 @@ ejecutadas completamente.
 Sección 9.ª Otros modos de terminación del procedimiento
 
 ## Ficha `sub_div_027` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:6e8d0efb8605 · fuente: - · ingesta: - -->
+<!-- hash:ef1713060760 · fuente: - · ingesta: - -->
 
 Artículo 63.  
 1. Si se acordara la celebración de vista, el Secretario judicial señalará la fecha de la 
@@ -2670,9 +2577,7 @@ Artículo 64.
 alegaciones sucintas acerca de los hechos, la prueba practicada y los fundamentos jurídicos 
 en que apoyen sus pretensiones.
 2. El plazo para formular el escrito será de diez días sucesivos para los demandantes y 
-demandados, siendo simultáneo para cada uno de estos grupos de partes si en alguno de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2177 –
+demandados, siendo simultáneo para cada uno de estos grupos de partes si en alguno de 
 ellos hubiere comparecido más de una persona y no actuaran unidos bajo una misma 
 representación.
 3. El señalamiento de día para votación y fallo se ajustará al orden expresado en el 
@@ -2701,14 +2606,12 @@ de derechos fundamentales.
 Sección 8.ª Sentencia
 
 ## Ficha `sub_div_028` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:693da3962788 · fuente: - · ingesta: - -->
+<!-- hash:78d35ac14e7a · fuente: - · ingesta: - -->
 
 Artículo 74.  
 1. El recurrente podrá desistir del recurso en cualquier momento anterior a la sentencia.
 2. Para que el desistimiento del representante en juicio produzca efectos será necesario 
-que lo ratifique el recurrente o que esté autorizado para ello. Si desistiere la Administración NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2179 –
+que lo ratifique el recurrente o que esté autorizado para ello. Si desistiere la Administración 
 pública, habrá de presentarse testimonio del acuerdo adoptado por el órgano competente 
 con arreglo a los requisitos exigidos por las leyes o reglamentos respectivos.
 3. El letrado o letrada de la Administración de Justicia dará traslado a las demás partes, 
@@ -2763,9 +2666,7 @@ promueva sobre materias susceptibles de transacción y, en particular, cuando ve
 estimación de cantidad.
 Los representantes de las Administraciones públicas demandadas necesitarán la 
 autorización oportuna para llevar a efecto la transacción, con arreglo a las normas que 
-regulan la disposición de la acción por parte de los mismos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2180 –
+regulan la disposición de la acción por parte de los mismos. 
 2. El intento de conciliación no suspenderá el curso de las actuaciones salvo que todas 
 las partes personadas lo solicitasen y podrá producirse en cualquier momento anterior al día 
 en que el pleito haya sido declarado concluso para sentencia.
@@ -2779,7 +2680,7 @@ CAPÍTULO II
 Procedimiento abreviado
 
 ## Ficha `sub_div_029` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:908af77ca32b · fuente: - · ingesta: - -->
+<!-- hash:ebfff98ac4ce · fuente: - · ingesta: - -->
 
 Artículo 78.
 
@@ -2861,11 +2762,7 @@ demanda en el plazo que reste y contra el mismo podrá interponerse recurso de r
 
 Presentada la contestación se abrirá un trámite de conclusiones, por plazo de cinco días
 
-sucesivos, si la parte actora lo hubiese solicitado en su demanda.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2181 –
+sucesivos, si la parte actora lo hubiese solicitado en su demanda. 
 
 4. Recibido el expediente administrativo, el letrado o la letrada de la Administración de
 
@@ -2942,7 +2839,7 @@ conforme a lo reglado en los apartados siguientes, o desestimándola en la misma
 que dicte conforme a lo previsto en el párrafo anterior, antes de resolver sobre el fondo,
 
 ## Ficha `sub_div_030` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:4d59e303e6b3 · fuente: - · ingesta: - -->
+<!-- hash:d169e6a76917 · fuente: - · ingesta: - -->
 
 como especial pronunciamiento.
 
@@ -2982,11 +2879,7 @@ seguidamente.
 
 18. Si el juez o la jueza estimase que alguna prueba relevante no puede practicarse en la
 
-vista, sin mala fe por parte de quien tuviera la carga de aportarla, la suspenderá, señalando NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2182 –
+vista, sin mala fe por parte de quien tuviera la carga de aportarla, la suspenderá, señalando 
 
 el letrado o la letrada de la Administración de Justicia competente, en el acto y sin necesidad
 
@@ -3092,11 +2985,7 @@ normas generales de la presente Ley.
 
 (*) La referencia al "recurso de súplica" se entiende hecha al "recurso de reposición" según establece la
 
-disposición adicional 8 de la presente ley, añadida por el art. 14.67 de la Ley 13/2009, de 3 de noviembre.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2183 –
+disposición adicional 8 de la presente ley, añadida por el art. 14.67 de la Ley 13/2009, de 3 de noviembre. 
 
 CAPÍTULO III
 
@@ -3105,7 +2994,7 @@ Recursos contra resoluciones procesales
 Sección 1.ª Recursos contra providencias y autos
 
 ## Ficha `sub_div_031` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:bd260e54f764 · fuente: - · ingesta: - -->
+<!-- hash:c5a25374ea46 · fuente: - · ingesta: - -->
 
 Artículo 85.  
 1. El recurso de apelación se interpondrá ante el Juzgado que hubiere dictado la 
@@ -3128,9 +3017,7 @@ imputables.
 apelación, deberá hacerlo constar, en cuyo caso el letrado o letrada de la Administración de 
 Justicia dará vista a la apelante, por cinco días, de esta alegación. También podrá el 
 apelado, en el mismo escrito, impugnar la sentencia apelada en lo que le resulte 
-desfavorable, razonando los puntos en que crea que le es perjudicial la sentencia, y en este NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2185 –
+desfavorable, razonando los puntos en que crea que le es perjudicial la sentencia, y en este 
 caso el letrado o letrada de la Administración de Justicia dará traslado al apelante del escrito 
 de oposición por plazo de diez días, al solo efecto de que pueda oponerse a la impugnación.
 5. Transcurridos los plazos a que se refieren los apartados 2 y 4 anteriores, el Juzgado 
@@ -3186,9 +3073,7 @@ y por los Magistrados de la referida Sala o Salas que fueran necesarios para com
 total de cinco miembros.
 Si la Sala o Salas de lo Contencioso-administrativo tuviesen más de una Sección, la Sala 
 de Gobierno del Tribunal Superior de Justicia establecerá para cada año judicial el turno con 
-arreglo al cual los Presidentes de Sección ocuparán los puestos de la regulada en este NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2186 –
+arreglo al cual los Presidentes de Sección ocuparán los puestos de la regulada en este 
 apartado. También lo establecerá entre todos los Magistrados que presten servicio en la Sala 
 o Salas.
 4. Las resoluciones del Tribunal de Cuentas en materia de responsabilidad contable 
@@ -3196,7 +3081,7 @@ serán susceptibles de recurso de casación en los casos establecidos en su Ley 
 Funcionamiento.
 
 ## Ficha `sub_div_032` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:d2d317395423 · fuente: - · ingesta: - -->
+<!-- hash:30acaa171e13 · fuente: - · ingesta: - -->
 
 Artículo 79.  
 1. Contra las providencias y los autos no susceptibles de apelación o casación podrá 
@@ -3244,9 +3129,7 @@ a) Las que declaren la inadmisibilidad del recurso en el caso de la letra a) del
 anterior.
 b) Las dictadas en el procedimiento para la protección de los derechos fundamentales de 
 la persona.
-c) Las que resuelvan litigios entre Administraciones públicas.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2184 –
+c) Las que resuelvan litigios entre Administraciones públicas. 
 d) Las que resuelvan impugnaciones indirectas de disposiciones generales.
 e) Las que, con independencia de la cuantía del procedimiento, sean susceptibles de 
 extensión de efectos.
@@ -3281,7 +3164,7 @@ resolverá sobre la ejecución provisional en el término de los cinco días sig
 exenta de la prestación de caución.
 
 ## Ficha `sub_div_033` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:77ae05719939 · fuente: - · ingesta: - -->
+<!-- hash:897a116a402e · fuente: - · ingesta: - -->
 
 Artículo 94.  
 1. Cuando por la Sección de admisión de la Sala de lo Contencioso-administrativo del 
@@ -3304,9 +3187,7 @@ Por el contrario, si la sentencia impugnada en casación no resulta coincidente,
 y razón de decidir, con lo resuelto por la sentencia o sentencias del Tribunal Supremo, se 
 dictará auto de admisión y se remitirá el conocimiento del asunto a la Sección 
 correspondiente, siempre que el escrito de preparación cumpla las exigencias impuestas en 
-el artículo 89.2 y presente interés casacional objetivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2192 –
+el artículo 89.2 y presente interés casacional objetivo. 
 4. Remitidas las actuaciones, la Sección resolverá si continua con la tramitación prevista 
 en el artículo 92 o si dicta sentencia sin más trámite, remitiéndose a lo acordado en la 
 sentencia de referencia y adoptando los demás pronunciamientos que considere necesarios.
@@ -3355,9 +3236,7 @@ siempre que la violación, por su naturaleza y gravedad, entrañe efectos que pe
 puedan cesar de ningún otro modo que no sea mediante esta revisión, sin que la misma 
 pueda perjudicar los derechos adquiridos de buena fe por terceras personas.
 3. En lo referente a legitimación, plazos, procedimiento y efectos de las sentencias 
-dictadas en este procedimiento de revisión, regirán las disposiciones de la Ley de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2193 –
+dictadas en este procedimiento de revisión, regirán las disposiciones de la Ley de 
 Enjuiciamiento Civil. No obstante, sólo habrá lugar a la celebración de vista cuando lo pidan 
 todas las partes o la Sala lo estime necesario.
 4. La revisión en materia de responsabilidad contable procederá en los casos 
@@ -3365,7 +3244,7 @@ establecidos en la Ley de Funcionamiento del Tribunal de Cuentas.
 Sección 7.ª Recursos contra las resoluciones del Secretario judicial
 
 ## Ficha `sub_div_034` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:73a6a2d0ea00 · fuente: - · ingesta: - -->
+<!-- hash:53500d4b998a · fuente: - · ingesta: - -->
 
 Artículo 87.  
 1. También son susceptibles de recurso de casación los siguientes autos dictados por la 
@@ -3415,9 +3294,7 @@ Contencioso-administrativo del Tribunal Supremo.
 días hábiles contados desde la fecha de notificación del auto impugnado y, con 
 acompañamiento de testimonio de dicho auto, expondrá los requisitos de procedimiento, 
 señalando la cuestión de interés casacional sobre la que se interesa se fije doctrina y las 
-pretensiones relativas al enjuiciamiento del auto recurrido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2187 –
+pretensiones relativas al enjuiciamiento del auto recurrido. 
 4. Si el objeto de la autorización o ratificación hubiera sido una medida adoptada por una 
 autoridad sanitaria de ámbito distinto al estatal en cumplimiento de actuaciones coordinadas 
 en salud pública declaradas por el Ministerio de Sanidad, en su caso previo acuerdo del 
@@ -3440,7 +3317,7 @@ estilo establecidas por la Sala en cumplimiento de lo dispuesto en el artículo 
 presente ley.
 
 ## Ficha `sub_div_035` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:5b10003f72dd · fuente: - · ingesta: - -->
+<!-- hash:9b8c592874b8 · fuente: - · ingesta: - -->
 
 Artículo 88.  
 1. El recurso de casación podrá ser admitido a trámite cuando, invocada una concreta 
@@ -3476,9 +3353,7 @@ a) Cuando en la resolución impugnada se hayan aplicado normas en las que se sus
 la razón de decidir sobre las que no exista jurisprudencia.
 b) Cuando dicha resolución se aparte de la jurisprudencia existente de modo deliberado 
 por considerarla errónea o de modo inmotivado pese a haber sido citada en el debate o ser 
-doctrina asentada.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2188 –
+doctrina asentada. 
 c) Cuando la sentencia recurrida declare nula una disposición de carácter general, salvo 
 que esta, con toda evidencia, carezca de trascendencia suficiente.
 d) Cuando resuelva recursos contra actos o disposiciones de los organismos reguladores 
@@ -3491,7 +3366,7 @@ inadmitirse por auto motivado cuando el Tribunal aprecie que el asunto carece
 manifiestamente de interés casacional objetivo para la formación de jurisprudencia.
 
 ## Ficha `sub_div_036` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:74ce89e86672 · fuente: - · ingesta: - -->
+<!-- hash:dc30ca8a48c4 · fuente: - · ingesta: - -->
 
 Artículo 90.  
 1. Recibidos los autos originales y el expediente administrativo, la Sección de la Sala de 
@@ -3547,9 +3422,7 @@ sentencia recurrida.
 Las partes favorecidas por la sentencia podrán instar su ejecución provisional. Cuando 
 de ésta pudieran derivarse perjuicios de cualquier naturaleza, podrán acordarse las medidas 
 que sean adecuadas para evitar o paliar dichos perjuicios. Igualmente podrá exigirse la 
-presentación de caución o garantía para responder de aquéllos. No podrá llevarse a efecto la NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2190 –
+presentación de caución o garantía para responder de aquéllos. No podrá llevarse a efecto la 
 ejecución provisional hasta que la caución o la medida acordada esté constituida y 
 acreditada en autos.
 2. La constitución de la caución se ajustará a lo establecido en el artículo 133.2 de esta 
@@ -3561,7 +3434,7 @@ Administración de Justicia dejara testimonio bastante de los autos y de la reso
 recurrida a los efectos previstos en este artículo.
 
 ## Ficha `sub_div_037` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:8c7c02184aa5 · fuente: - · ingesta: - -->
+<!-- hash:b4c96c1df8d3 · fuente: - · ingesta: - -->
 
 Artículo 89.  
 1. El recurso de casación se preparará ante la Sala de instancia en el plazo de treinta 
@@ -3605,12 +3478,10 @@ entiende oportuno, emitirá opinión sucinta y fundada sobre el interés objetiv
 para la formación de jurisprudencia, que unirá al oficio de remisión.
 6. Contra el auto en que se tenga por preparado el recurso de casación, la parte 
 recurrida no podrá interponer recurso alguno, pero podrá oponerse a su admisión al tiempo 
-de comparecer ante el Tribunal Supremo, si lo hiciere dentro del término del emplazamiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2189 –
+de comparecer ante el Tribunal Supremo, si lo hiciere dentro del término del emplazamiento.
 
 ## Ficha `sub_div_038` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:30fec93f5777 · fuente: - · ingesta: - -->
+<!-- hash:630d119c5ee1 · fuente: - · ingesta: - -->
 
 Artículo 92.  
 1. Admitido el recurso, el letrado de la Administración de Justicia de la Sección de 
@@ -3656,9 +3527,7 @@ al criterio de mayor antigüedad del recurso, se haya podido establecer.
 7. Cuando la índole del asunto lo aconsejara, el Presidente de la Sala de lo Contencioso-
 administrativo del Tribunal Supremo, de oficio o a petición de la mayoría de los Magistrados 
 de la Sección antes indicada, podrá acordar que los actos de vista pública o de votación y 
-fallo tengan lugar ante el Pleno de la Sala.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2191 –
+fallo tengan lugar ante el Pleno de la Sala. 
 8. La Sección competente, o el Pleno de la Sala en el caso previsto en el apartado 
 anterior, dictará sentencia en el plazo de diez días desde que termine la deliberación para 
 votación y fallo.
@@ -3693,7 +3562,7 @@ motive, que ha actuado con mala fe o temeridad; imposición que podrá limitar a
 ellas o hasta una cifra máxima.
 
 ## Ficha `sub_div_039` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:6087e29b3ca9 · fuente: - · ingesta: - -->
+<!-- hash:09e6b1ba33c8 · fuente: - · ingesta: - -->
 
 Artículo 102 bis.  
 1. Contra las diligencias de ordenación y decretos no definitivos del Secretario judicial 
@@ -3741,9 +3610,7 @@ instancia.
 colaboración requerida por los Jueces y Tribunales de lo Contencioso-administrativo para la 
 debida y completa ejecución de lo resuelto.
 4. Serán nulos de pleno derecho los actos y disposiciones contrarios a los 
-pronunciamientos de las sentencias, que se dicten con la finalidad de eludir su cumplimiento.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2194 –
+pronunciamientos de las sentencias, que se dicten con la finalidad de eludir su cumplimiento. 
 5. El órgano jurisdiccional a quien corresponda la ejecución de la sentencia declarará, a 
 instancia de parte, la nulidad de los actos y disposiciones a que se refiere el apartado 
 anterior, por los trámites previstos en los apartados 2 y 3 del artículo 109, salvo que 
@@ -3763,7 +3630,7 @@ podrá fijar un plazo inferior para el cumplimiento, cuando lo dispuesto en el a
 lo haga ineficaz o cause grave perjuicio.
 
 ## Ficha `sub_div_040` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:333dfc8cf5e8 · fuente: - · ingesta: - -->
+<!-- hash:f6883ad8d9da · fuente: - · ingesta: - -->
 
 Artículo 105.  
 1. No podrá suspenderse el cumplimiento ni declararse la inejecución total o parcial del 
@@ -3802,9 +3669,7 @@ correspondiente dentro de los tres meses siguientes al día de notificación de 
 judicial.
 2. A la cantidad a que se refiere el apartado anterior se añadirá el interés legal del 
 dinero, calculado desde la fecha de notificación de la sentencia dictada en única o primera 
-instancia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2195 –
+instancia. 
 3. No obstante lo dispuesto en el artículo 104.2, transcurridos tres meses desde que la 
 sentencia firme sea comunicada al órgano que deba cumplirla, se podrá instar la ejecución 
 forzosa. En este supuesto, la autoridad judicial, oído el órgano encargado de hacerla 
@@ -3853,7 +3718,7 @@ garantías suficientes para responder del pago de las indemnizaciones debidas a 
 buena fe.
 
 ## Ficha `sub_div_041` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:81e125f81a79 · fuente: - · ingesta: - -->
+<!-- hash:1e8d38ce9426 · fuente: - · ingesta: - -->
 
 Artículo 109.  
 1. La Administración pública, las demás partes procesales y las personas afectadas por 
@@ -3862,9 +3727,7 @@ incidente para decidir, sin contrariar el contenido del fallo, cuantas cuestione
 la ejecución y especialmente las siguientes:
 a) Órgano administrativo que ha de responsabilizarse de realizar las actuaciones.
 b) Plazo máximo para su cumplimiento, en atención a las circunstancias que concurran.
-c) Medios con que ha de llevarse a efecto y procedimiento a seguir.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2196 –
+c) Medios con que ha de llevarse a efecto y procedimiento a seguir. 
 2. Del escrito planteando la cuestión incidental el Secretario judicial dará traslado a las 
 partes para que, en plazo común que no excederá de veinte días, aleguen lo que estimen 
 procedente.
@@ -3918,9 +3781,7 @@ arreglo a lo previsto en el artículo 37.2, una vez declarada la firmeza de la s
 en el pleito que se hubiere tramitado con carácter preferente, el Secretario judicial requerirá 
 a los recurrentes afectados por la suspensión para que en el plazo de cinco días interesen la 
 extensión de los efectos de la sentencia o la continuación del pleito suspendido, o bien 
-manifiesten si desisten del recurso.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2197 –
+manifiesten si desisten del recurso. 
 Si se solicitase la extensión de los efectos de aquella sentencia, el Juez o Tribunal la 
 acordará, salvo que concurra la circunstancia prevista en el artículo 110.5.b) o alguna de las 
 causas de inadmisibilidad del recurso contempladas en el artículo 69 de esta Ley.
@@ -3951,7 +3812,7 @@ CAPÍTULO I
 Procedimiento para la protección de los derechos fundamentales de la persona
 
 ## Ficha `sub_div_042` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:a99386dab6c0 · fuente: - · ingesta: - -->
+<!-- hash:75ceefdcbfa4 · fuente: - · ingesta: - -->
 
 Artículo 114.  
 1. El procedimiento de amparo judicial de las libertades y derechos, previsto en el 
@@ -3972,9 +3833,7 @@ en la inactividad administrativa, o se hubiera interpuesto potestativamente un r
 administrativo, o, tratándose de una actuación en vía de hecho, no se hubiera formulado 
 requerimiento, el plazo de diez días se iniciará transcurridos veinte días desde la 
 reclamación, la presentación del recurso o el inicio de la actuación administrativa en vía de 
-hecho, respectivamente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2198 –
+hecho, respectivamente. 
 2. En el escrito de interposición se expresará con precisión y claridad el derecho o 
 derechos cuya tutela se pretende y, de manera concisa, los argumentos sustanciales que 
 den fundamento al recurso.
@@ -4029,9 +3888,7 @@ de ocho días y acompañen los documentos que estimen oportunos.
 Artículo 120.  
 Evacuado el trámite de alegaciones o transcurrido el plazo para efectuarlas, el órgano 
 jurisdiccional decidirá en el siguiente día sobre el recibimiento a prueba, con arreglo a las 
-normas generales establecidas en la presente Ley, y sin perjuicio de lo dispuesto en el NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2199 –
+normas generales establecidas en la presente Ley, y sin perjuicio de lo dispuesto en el 
 artículo 57. El período probatorio no será en ningún caso superior a veinte días comunes 
 para su proposición y práctica.
 
@@ -4045,7 +3902,7 @@ consecuencia de la misma vulneren un derecho de los susceptibles de amparo.
 siempre la apelación en un solo efecto.
 
 ## Ficha `sub_div_043` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:c0feb6961d74 · fuente: - · ingesta: - -->
+<!-- hash:99fc1f99f475 · fuente: - · ingesta: - -->
 
 Artículo 122 ter.  Procedimiento de autorización judicial de conformidad de una decisión de 
 la Comisión Europea en materia de transferencia internacional de datos.
@@ -4092,10 +3949,7 @@ restricción de derechos fundamentales.
 En la tramitación de las autorizaciones o ratificaciones a que se refieren los artículos 8.6, 
 segundo párrafo, 10.8 y 11.1.i)  de la presente ley será parte el Ministerio fiscal. Esta 
 tramitación tendrá siempre carácter preferente y deberá resolverse por auto en un plazo 
-máximo de tres días naturales.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2201 –
-Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado en 
+máximo de tres días naturales. 
 negrita, en la redacción dada por la disposición final 2.4 de la Ley 3/2020, de 18 de septiembre, 
 por la Sentencia del TC 70/2022, de 2 de junio. Ref. BOE-A-2022-11086
 CAPÍTULO II
@@ -4132,7 +3986,7 @@ alguna prueba de oficio. En estos casos el Secretario judicial acordará oír a 
 plazo común de cinco días sobre el expediente o el resultado de la prueba.
 
 ## Ficha `sub_div_044` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:a974fba16236 · fuente: - · ingesta: - -->
+<!-- hash:40473422e0cd · fuente: - · ingesta: - -->
 
 Artículo 122.  
 1. En el caso de prohibición o de propuesta de modificación de reuniones previstas en la 
@@ -4177,16 +4031,14 @@ Fiscal y a los titulares de los derechos y libertades afectados o a la persona q
 designen como representante para que puedan efectuar alegaciones escritas por plazo 
 común de cinco días.
 Si de las alegaciones escritas efectuadas resultaran nuevos hechos de trascendencia 
-para la resolución, el Juez, atendida la índole del asunto, podrá acordar la celebración de NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2200 –
+para la resolución, el Juez, atendida la índole del asunto, podrá acordar la celebración de 
 vista oral o, en caso contrario, si de las alegaciones escritas efectuadas no resultaran 
 nuevos hechos de trascendencia para la resolución, el Juez resolverá en el plazo 
 improrrogable de dos días mediante auto. La decisión que se adopte únicamente podrá 
 autorizar o denegar la ejecución de la medida.
 
 ## Ficha `sub_div_045` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:388ac393ad4e · fuente: - · ingesta: - -->
+<!-- hash:29ad6eb738e1 · fuente: - · ingesta: - -->
 
 Artículo 126.  
 1. La sentencia estimará o desestimará parcial o totalmente la cuestión, salvo que faltare 
@@ -4199,9 +4051,7 @@ comunicará al Juez o Tribunal que la planteó.
 4. Cuando la cuestión de ilegalidad sea de especial trascendencia para el desarrollo de 
 otros procedimientos, será objeto de tramitación y resolución preferente.
 5. La sentencia que resuelva la cuestión de ilegalidad no afectará a la situación jurídica 
-concreta derivada de la sentencia dictada por el Juez o Tribunal que planteó aquélla.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2202 –
+concreta derivada de la sentencia dictada por el Juez o Tribunal que planteó aquélla. 
 CAPÍTULO III
 Procedimiento en los casos de suspensión administrativa previa de acuerdos
 
@@ -4248,7 +4098,7 @@ de dos meses se computará desde la presentación de la solicitud ante la Comisi
 de los Mercados y la Competencia.
 
 ## Ficha `sub_div_046` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:b02c18963950 · fuente: - · ingesta: - -->
+<!-- hash:7fbae99fd9c1 · fuente: - · ingesta: - -->
 
 Artículo 139.
 
@@ -4320,11 +4170,7 @@ Históricos.
 
 decisiones o resoluciones dictadas por la Comisión Arbitral a que se refiere el artículo 39 del
 
-Estatuto de Autonomía del País Vasco.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2208 –
+Estatuto de Autonomía del País Vasco. 
 
 Disposición adicional segunda.  Actualización de cuantías.
 
@@ -4426,10 +4272,10 @@ El artículo 3 del Texto Refundido de la Ley de Procedimiento Laboral, aprobado 
 
 Decreto Legislativo 2/1995, de 7 de abril, quedará redactado como sigue:
 
-"1. No conocerán los Órganos Jurisdiccionales del Orden Social:NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
+"1. No conocerán los Órganos Jurisdiccionales del Orden Social:
 
 ## Ficha `sub_div_047` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:2189f8ac3b43 · fuente: - · ingesta: - -->
+<!-- hash:a73b0e677c53 · fuente: - · ingesta: - -->
 
 Disposición adicional decimoprimera.  Referencias al expediente administrativo
 
@@ -4461,11 +4307,7 @@ las Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justi
 
 competencia para conocer de los procesos que, conforme a esta Ley, se hayan atribuido a
 
-los Juzgados. En estos casos, el régimen de recursos será el establecido en esta Ley para NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2211 –
+los Juzgados. En estos casos, el régimen de recursos será el establecido en esta Ley para 
 
 las sentencias dictadas en segunda instancia por las Salas de lo Contencioso-administrativo
 
@@ -4557,11 +4399,7 @@ Disposición transitoria octava.  Medidas cautelares.
 
 En los procedimientos pendientes a la entrada en vigor de esta Ley podrán solicitarse y
 
-acordarse las medidas cautelares previstas en el capítulo II del Título VI.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2212 –
+acordarse las medidas cautelares previstas en el capítulo II del Título VI. 
 
 Disposición transitoria novena.  Costas procesales.
 
@@ -4618,7 +4456,7 @@ Al mismo tiempo, el Gobierno elaborará los programas necesarios para la instaur
 Justicia o, en su caso, al órgano competente de la Comunidad Autónoma el desarrollo y
 
 ## Ficha `sub_div_048` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:fdf146ab8298 · fuente: - · ingesta: - -->
+<!-- hash:b09da8ecda14 · fuente: - · ingesta: - -->
 
 Artículo 127 ter.
 
@@ -4634,11 +4472,7 @@ a contar desde la recepción del requerimiento remita el expediente acompañado 
 
 informes y datos que se soliciten en el recurso, con apercibimiento de cuanto se establece
 
-en el artículo 48.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2203 –
+en el artículo 48. 
 
 2. La falta de envío del expediente administrativo dentro del plazo previsto en el apartado
 
@@ -4750,11 +4584,7 @@ Artículo 127 quáter.
 
 1. La Comisión Nacional de los Mercados y la Competencia podrá solicitar en su escrito
 
-de interposición la suspensión de la disposición, acto o resolución impugnados, así como NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2204 –
+de interposición la suspensión de la disposición, acto o resolución impugnados, así como 
 
 cualquier otra medida cautelar que asegure la efectividad de la sentencia. La solicitud de
 
@@ -4787,17 +4617,14 @@ CAPÍTULO V
 Procedimiento para la declaración judicial de extinción de partidos políticos
 
 Artículo 127 quinquies.
-
-1. El procedimiento para la declaración judicial de extinción de un partido político se
-
-regirá por lo dispuesto en el artículo 78, con las siguientes especialidades:
-
-a) En la demanda, deberá especificarse en cuál o cuáles de los motivos recogidos en el
-
-artículo 12 bis.1 de la Ley Orgánica 6/2002, de 27 de junio, de Partidos Políticos, se
+1. El procedimiento para la declaración judicial de extinción de un partido político se regirá por lo dispuesto en el artículo 78, con las siguientes especialidades:
+a) En la demanda, deberá especificarse en cuál o cuáles de los motivos recogidos en el artículo 12 bis.1 de la Ley Orgánica 6/2002, de 27 de junio, de Partidos Políticos, se fundamenta la petición de declaración judicial de extinción.
+b) El plazo de dos meses para la presentación de la demanda se contará a partir del día siguiente al vencimiento del plazo señalado en el artículo 12 bis.2 de la misma ley.
+c) Cuando la sentencia declare la extinción del partido, será notificada al registro para que éste proceda a la cancelación de la inscripción.
+2. El Ministerio Fiscal será parte del proceso.
 
 ## Ficha `sub_div_049` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:b3e90a26028b · fuente: - · ingesta: - -->
+<!-- hash:9aa3e3eaa148 · fuente: - · ingesta: - -->
 
 Artículo 128.  
 1. Los plazos son improrrogables, y una vez transcurridos el Secretario judicial 
@@ -4814,9 +4641,7 @@ partes podrán solicitar al órgano jurisdiccional que habilite los días inháb
 procedimiento para la protección de los derechos fundamentales o en el incidente de 
 suspensión o de adopción de otras medidas cautelares. El Juez o Tribunal oirá a las demás 
 partes y resolverá por auto en el plazo de tres días, acordando en todo caso la habilitación 
-cuando su denegación pudiera causar perjuicios irreversibles.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2205 –
+cuando su denegación pudiera causar perjuicios irreversibles. 
 CAPÍTULO II
 Medidas cautelares
 
@@ -4867,9 +4692,7 @@ acordadas para evitar o paliar los perjuicios a que se refiere el apartado prece
 persona que pretendiere tener derecho a indemnización de los daños sufridos, podrá solicitar 
 ésta ante el propio órgano jurisdiccional por el trámite de los incidentes, dentro del año 
 siguiente a la fecha del alzamiento. Si no se formulase la solicitud dentro de dicho plazo, se 
-renunciase a la misma o no se acreditase el derecho, se cancelará la garantía constituida.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2206 –
+renunciase a la misma o no se acreditase el derecho, se cancelará la garantía constituida. 
 
 Artículo 134.  
 1. El auto que acuerde la medida se comunicará al órgano administrativo 
@@ -4880,7 +4703,7 @@ arreglo a lo dispuesto en el artículo 107.2. Lo mismo se observará cuando la s
 refiera a un acto administrativo que afecte a una pluralidad indeterminada de personas.
 
 ## Ficha `sub_div_050` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:e15a919e6b33 · fuente: - · ingesta: - -->
+<!-- hash:0b2ba3466a1d · fuente: - · ingesta: - -->
 
 Artículo 135.  
 1. Cuando los interesados alegaran la concurrencia de circunstancias de especial 
@@ -4923,9 +4746,7 @@ Incidentes e invalidez de actos procesales
 
 Artículo 137.  
 Todas las cuestiones incidentales que se susciten en el proceso, se sustanciarán en 
-pieza separada y sin suspender el curso de los autos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-– 2207 –
+pieza separada y sin suspender el curso de los autos. 
 
 Artículo 138.  
 1. Cuando se alegue que alguno de los actos de las partes no reúne los requisitos 
@@ -4942,11 +4763,7 @@ CAPÍTULO IV
 Costas procesales
 
 ## Ficha `sub_div_051` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:b2518a4c3d53 · fuente: - · ingesta: - -->
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2209 –
+<!-- hash:a839811b7464 · fuente: - · ingesta: - -->
 
 a) De la tutela de los derechos de libertad sindical y del derecho a huelga relativa
 
@@ -5046,11 +4863,7 @@ proceso contencioso-administrativo tributario.
 
 1. De conformidad con lo dispuesto en el artículo 1 de esta Ley, cuando el recurso
 
-contencioso-administrativo tenga por objeto un acto administrativo que, relativo a una deuda NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 46  Ley reguladora de la Jurisdicción Contencioso-administrativa
-
-– 2210 –
+contencioso-administrativo tenga por objeto un acto administrativo que, relativo a una deuda 
 
 aduanera, esté vinculado a una decisión adoptada por las instituciones de la Unión Europea,
 

@@ -1427,7 +1427,7 @@ Será aplicable a partir del 10 de enero de 2015, con excepción de los artícul
 2012R1215 — ES — 26.02.2015 — 001.001 — 39
 
 ## Ficha `sub_div_014` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fd9b93b64738 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:a947a3351891 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 517. Acción ejecutiva. Títulos ejecutivos.
 1. La acción ejecutiva deberá fundarse en un título que tenga aparejada ejecución.
@@ -1443,14 +1443,12 @@ La protesta de falsedad del título formulada en el acto de la confrontación no
 Instada y despachada la ejecución, no caducarán los certificados a que se refiere el párrafo anterior.
 8.° El auto que establezca la cantidad máxima reclamable en concepto de indemnización, dictado en los supuestos previstos por la ley en procesos penales incoados por hechos cubiertos por el Seguro Obligatorio de Responsabilidad Civil derivada del uso y circulación de vehículos de motor.
 9.º Las demás resoluciones procesales y documentos que, por disposición de esta u otra ley, lleven aparejada ejecución.
-Se modifican los puntos 2º, 4º, 5º y 7º del apartado 2, con efectos de 3 de abril de 2025, por el art. 22.42 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por la disposición final 3.1 de la Ley 6/2023, de 17 de marzo. Ref. BOE-A-2023-7053#df-3 Se modifica el apartado 8 por la disposición final 1 de la Ley 35/2015, de 22 de septiembre. Ref. BOE-A-2015-10197. Se modifica el punto 2 del apartado 2 por la disposición final 3.15 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica el punto 2 del apartado 2 por la disposición final 2.12 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifica el punto 9 del apartado 2 por el art. 4.24 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el punto 2 del apartado 2 por la disposición final 1.1 de la Ley 60/2003, de 23 de diciembre. Ref. BOE-A-2003-23646
 
 Artículo 518. Caducidad de la acción ejecutiva fundada en sentencia judicial, o resolución arbitral o acuerdo de mediación.
 La acción ejecutiva fundada en sentencia, en resolución del tribunal o del Letrado de la Administración de Justicia que apruebe una transacción judicial o un acuerdo alcanzado en el proceso, en resolución arbitral o en acuerdo de mediación caducará si no se interpone la correspondiente demanda ejecutiva dentro de los cinco años siguientes a la firmeza de la sentencia o resolución.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por la disposición final 3.16 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica por la disposición final 2.13 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifica por el art. 15.210 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_015` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fde2df7bdf98 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:35bb947a8c91 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 519. Acción ejecutiva de consumidores y usuarios fundada en sentencia de condena sin determinación individual de los beneficiados. Extensión de efectos de sentencias dictadas en procedimientos en los que se hayan ejercitado acciones individuales relativas a condiciones generales de la contratación.
 1. Cuando las sentencias de condena a que se refiere la regla primera del artículo 221 no hubiesen determinado los consumidores o usuarios individuales beneficiados por aquélla, el tribunal competente para la ejecución, a solicitud de uno o varios interesados y con audiencia del condenado, dictará auto en el que resolverá si, según los datos, características y requisitos establecidos en la sentencia, reconoce a los solicitantes como beneficiarios de la condena. Con testimonio de este auto, los sujetos reconocidos podrán instar la ejecución. El Ministerio Fiscal podrá instar la ejecución de la sentencia en beneficio de los consumidores y usuarios afectados.
@@ -1465,10 +1463,8 @@ En estos casos, la solicitud se planteará por medio de escrito en el que se ind
 4. Sin más trámite, en los cinco días siguientes se dictará auto accediendo en todo o en parte a la solicitud de extensión de efectos, fijándose, en su caso, la cantidad debida, o rechazándola, sin que se pueda reconocer una situación jurídica distinta a la definida en la sentencia firme de que se trate. Si el auto accede total o parcialmente y hubiera habido oposición, se estará a la regulación sobre imposición de costas procesales prevista en el artículo 394. Si se rechaza la solicitud de extensión de efectos no se hará pronunciamiento condenatorio sobre las costas, sin perjuicio de poder acudir al juicio declarativo que proceda.
 5. El auto que resuelva extender efectos en todo o en parte, o que deniegue la extensión, será susceptible de recurso de apelación, el cual será de tramitación preferente.
 6. Si en el término previsto en el artículo 548 no se cumpliera voluntariamente realizando el ingreso en la cuenta designada por el solicitante, la parte interesada podrá instar la ejecución del auto que acuerde la extensión de efectos, para lo que servirá de título ejecutivo el testimonio del auto que acuerde la extensión de efectos.
-Téngase en cuenta que esta actualización, establecida por el art. 103.100 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "
 
 Artículo 519. Acción ejecutiva de consumidores y usuarios fundada en sentencia de condena sin determinación individual de los beneficiados. Cuando las sentencias de condena a que se refiere la regla primera del artículo 221 no hubiesen determinado los consumidores o usuarios individuales beneficiados por aquélla, el tribunal competente para la ejecución, a solicitud de uno o varios interesados y con audiencia del condenado, dictará auto en el que resolverá si, según los datos, características y requisitos establecidos en la sentencia, reconoce a los solicitantes como beneficiarios de la condena. Con testimonio de este auto, los sujetos reconocidos podrán instar la ejecución. El Ministerio Fiscal podrá instar la ejecución de la sentencia en beneficio de los consumidores y usuarios afectados."
-Se modifica por el art. 103.100 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por la disposición final 3 de la Ley 16/2011, de 24 de junio. Ref. BOE-A-2011-10970.
 
 Artículo 520. Acción ejecutiva basada en títulos no judiciales ni arbitrales.
 1. Cuando se trate de los títulos ejecutivos previstos en los números 4.º, 5.º, 6.º y 7.º del apartado 2 del artículo 517, sólo podrá despacharse ejecución por cantidad determinada que exceda de 300 euros:
@@ -1479,15 +1475,13 @@ Artículo 520. Acción ejecutiva basada en títulos no judiciales ni arbitrales.
 Se convierte a euros la cuantía contemplada en el apartado 1 por el Anexo II del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 ## Ficha `sub_div_016` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fe4f93c5a353 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:c5805c2e17e2 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 521. Sentencias meramente declarativas y sentencias constitutivas.
 1. No se despachará ejecución de las sentencias meramente declarativas ni de las constitutivas.
 2. Mediante su certificación y, en su caso, el mandamiento judicial oportuno, las sentencias constitutivas firmes podrán permitir inscripciones y modificaciones en Registros públicos, sin necesidad de que se despache ejecución.
 3. Cuando una sentencia constitutiva contenga también pronunciamientos de condena, éstos se ejecutarán del modo previsto para ellos en esta Ley.
 4. Las sentencias firmes dictadas en acciones colectivas o individuales por las que se declare la nulidad, cesación o retractación en la utilización de condiciones generales abusivas, se remitirán de oficio por el órgano judicial al Registro de Condiciones Generales de la Contratación, para su inscripción.
-Téngase en cuenta que el apartado 4, añadido por la disposición final 5.1 de la Ley 5/2019, de 15 de marzo. Ref. BOE-A-2019-3814#df-5, entra en vigor el 16 de junio de 2019, según establece la disposición final 16 de la citada Ley.
-Se añade el apartado 4, con efectos de 16 de junio de 2019, por la disposición final 5.1 de la Ley 5/2019, de 15 de marzo. Ref. BOE-A-2019-3814#df-5
 
 Artículo 522. Acatamiento y cumplimiento de las sentencias constitutivas. Solicitud de actuaciones judiciales necesarias.
 1. Todas las personas y autoridades, especialmente las encargadas de los Registros públicos, deben acatar y cumplir lo que se disponga en las sentencias constitutivas y atenerse al estado o situación jurídicos que surja de ellas, salvo que existan obstáculos derivados del propio Registro conforme a su legislación específica.
@@ -1503,7 +1497,6 @@ Artículo 524. Ejecución provisional: demanda y contenido.
 3. En la ejecución provisional de las sentencias de condena, las partes dispondrán de los mismos derechos y facultades procesales que en la ordinaria.
 4. Mientras no sean firmes, o aun siéndolo, no hayan transcurrido los plazos indicados por esta Ley para ejercitar la acción de rescisión de la sentencia dictada en rebeldía, sólo procederá la anotación preventiva de las sentencias que dispongan o permitan la inscripción o la cancelación de asientos en Registros públicos.
 5. La ejecución provisional de las sentencias en las que se tutelen derechos fundamentales tendrá carácter preferente.
-Se modifican los apartados 1 y 5 por el art. 15.211 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 525. Sentencias no provisionalmente ejecutables.
 1. No serán en ningún caso susceptibles de ejecución provisional:
@@ -1512,13 +1505,12 @@ Artículo 525. Sentencias no provisionalmente ejecutables.
 3.ª Las sentencias que declaren la nulidad o caducidad de títulos de propiedad industrial.
 2. Tampoco procederá la ejecución provisional de las sentencias extranjeras no firmes, salvo que expresamente se disponga lo contrario en los Tratados internacionales vigentes en España.
 3. No procederá la ejecución provisional de los pronunciamientos de carácter indemnizatorio de las sentencias que declaren la vulneración de los derechos al honor, a la intimidad personal y familiar y a la propia imagen.
-Se modifica el apartado 1.1ª, con efectos de 3 de abril de 2025, por el art. 22.43 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el numeral 1ª del apartado 1 por el art. único.58 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el númeral 1ª del apartado 1 por el art. 4.2 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470#acuao. Se modifica el apartado 1 por la disposición final 3.3 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dftercera. Se añade el apartado 3 por la disposición adicional 12.2 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 526. Ejecución provisional de las sentencias de condena en primera instancia. Legitimación.
 Salvo en los casos a que se refiere el artículo anterior, quien haya obtenido un pronunciamiento a su favor en sentencia de condena dictada en primera instancia podrá, sin simultánea prestación de caución, pedir y obtener su ejecución provisional conforme a lo previsto en los artículos siguientes.
 
 ## Ficha `sub_div_017` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b7a6cecae8a3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:c47bf00950e4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 527. Solicitud de ejecución provisional, despacho de ésta y recursos.
 1. La ejecución provisional podrá pedirse en cualquier momento desde la notificación de la resolución en que se tenga por interpuesto el recurso de apelación, o en su caso, desde el traslado a la parte apelante del escrito del apelado adhiriéndose al recurso, y siempre antes de que haya recaído sentencia en éste.
@@ -1527,8 +1519,6 @@ Si la ejecución provisional se hubiere solicitado antes de la remisión de los 
 3. Solicitada la ejecución provisional, el tribunal la despachará salvo que se tratare de sentencia comprendida en el artículo 525 o que no contuviere pronunciamiento de condena en favor del solicitante.
 4. Contra el auto que deniegue la ejecución provisional se dará recurso de apelación, que se tramitará y resolverá con carácter preferente. Contra el auto que despache la ejecución provisional no se dará recurso alguno, sin perjuicio de la oposición que pueda formular el ejecutado conforme a lo dispuesto en el artículo siguiente.
 5. No serán a cargo del ejecutado las costas del proceso de ejecución provisional siempre y cuando hubiese cumplido con lo dispuesto en el auto que despachó la ejecución dentro del plazo de veinte días desde que le fue notificado.
-Téngase en cuenta que el apartado 5, añadido por el art. 103.101 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
-Se añade el apartado 5 por el art. 103.101 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 4.25 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifican los apartados 1 y 2 por el art. 15.212 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 528. Oposición a la ejecución provisional y a actuaciones ejecutivas concretas.
 1. El ejecutado sólo podrá oponerse a la ejecución provisional una vez que ésta haya sido despachada.
@@ -1539,10 +1529,9 @@ Artículo 528. Oposición a la ejecución provisional y a actuaciones ejecutivas
 Al formular esta oposición a medidas ejecutivas concretas, el ejecutado habrá de indicar otras medidas o actuaciones ejecutivas que sean posibles y no provoquen situaciones similares a las que causaría, a su juicio, la actuación o medida a la que se opone, así como ofrecer caución suficiente para responder de la demora en la ejecución, si las medidas alternativas no fuesen aceptadas por el tribunal y el pronunciamiento de condena dineraria resultare posteriormente confirmado.
 Si el ejecutado no indicara medidas alternativas ni ofreciese prestar caución, no procederá en ningún caso la oposición a la ejecución y así se decretará de inmediato por el Letrado de la Administración de Justicia. Contra dicho decreto cabrá recurso directo de revisión que no producirá efectos suspensivos.
 4. Además de las causas citadas en los apartados que preceden, la oposición podrá estar fundada en el pago o cumplimiento de lo ordenado en la sentencia, que habrá de justificarse documentalmente, así como en la existencia de pactos o transacciones que se hubieran convenido y documentado en el proceso para evitar la ejecución provisional. Estas causas de oposición se tramitarán conforme a lo dispuesto para la ejecución ordinaria o definitiva.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y tercer párrafo del 3 y se añade el apartado 4 por el art. 15.213 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_018` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:218eb9bb9272 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:5881a834bea5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 529. Sustanciación de la oposición a la ejecución provisional o a actuaciones ejecutivas concretas.
 1. El escrito de oposición a la ejecución provisional habrá de presentarse al tribunal de la ejecución dentro de los cinco días siguientes al de la notificación de la resolución que acuerde el despacho de ejecución o las actuaciones concretas a que se oponga.
@@ -1559,7 +1548,6 @@ La estimación de esta oposición únicamente determinará que se deniegue la re
 
 Artículo 531. Suspensión de la ejecución provisional en caso de condenas dinerarias.
 El Letrado de la Administración de Justicia suspenderá mediante decreto la ejecución provisional de pronunciamientos de condena al pago de cantidades de dinero líquidas cuando el ejecutado pusiere a disposición del Juzgado, para su entrega al ejecutante, sin perjuicio de lo dispuesto en la sección siguiente, la cantidad a la que hubiere sido condenado, más los intereses correspondientes y las costas por los que se despachó ejecución. Liquidados aquéllos y tasadas éstas, se decidirá por el Letrado de la Administración de Justicia responsable de la ejecución provisional sobre la continuación o el archivo de la ejecución. El decreto dictado al efecto será susceptible de recurso directo de revisión ante el Tribunal que hubiera autorizado la ejecución.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.214 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 532. Confirmación de la resolución provisionalmente ejecutada.
 Si se dictase sentencia que confirme los pronunciamientos provisionalmente ejecutados, la ejecución continuará si aún no hubiera terminado, salvo desistimiento expreso del ejecutante.
@@ -1570,10 +1558,9 @@ Artículo 533. Revocación de condenas al pago de cantidad de dinero.
 2. Si la revocación de la sentencia fuese parcial, sólo se devolverá la diferencia entre la cantidad percibida por el ejecutante y la que resulte de la confirmación parcial, con el incremento que resulte de aplicar a dicha diferencia, anualmente, desde el momento de la percepción, el tipo del interés legal del dinero.
 3. Si la sentencia revocatoria no fuera firme, la percepción de las cantidades e incrementos previstos en los apartados anteriores de este artículo, podrá pretenderse por vía de apremio ante el tribunal que hubiere sustanciado la ejecución provisional. La liquidación de los daños y perjuicios se hará según lo dispuesto en los artículos 712 y siguientes de esta Ley.
 El obligado a devolver, reintegrar e indemnizar podrá oponerse a actuaciones concretas de apremio, en los términos del apartado 3 del artículo 528.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 15.215 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_019` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:dcc9f95251c9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:786d4e579a38 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 534. Revocación en casos de condenas no dinerarias.
 1. Si la resolución provisionalmente ejecutada que se revocase hubiere condenado a la entrega de un bien determinado, se restituirá éste al ejecutado, en el concepto en que lo hubiere tenido, más las rentas, frutos o productos, o el valor pecuniario de la utilización del bien.
@@ -1586,9 +1573,7 @@ Artículo 535. Ejecución provisional de sentencias dictadas en segunda instanci
 1. La ejecución provisional de sentencias dictadas en segunda instancia, que no sean firmes, así como la oposición a dicha ejecución, se regirán por lo dispuesto en el capítulo anterior de la presente Ley.
 2. En los casos a los que se refiere el apartado anterior la ejecución provisional podrá solicitarse en cualquier momento desde la notificación de la resolución que tenga por interpuesto el recurso de casación y siempre antes de que haya recaído sentencia en este recurso.
 La solicitud se presentará ante el tribunal que haya conocido del proceso en primera instancia, acompañando certificación de la sentencia cuya ejecución provisional se pretenda, así como testimonio de cuantos particulares se estimen necesarios, certificación y testimonio que deberán obtenerse del tribunal que haya dictado la sentencia de apelación o, en su caso, del órgano competente para conocer del recurso que se haya interpuesto contra ésta.
-Téngase en cuenta que esta actualización del apartado 2, establecida por el art. 103.102 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "2. En los casos a los que se refiere el apartado anterior la ejecución provisional podrá solicitarse en cualquier momento desde la notificación de la resolución que tenga por interpuesto el recurso extraordinario por infracción procesal o el recurso de casación y siempre antes de que haya recaído sentencia en estos recursos. La solicitud se presentará ante el tribunal que haya conocido del proceso en primera instancia, acompañando certificación de la sentencia cuya ejecución provisional se pretenda, así como testimonio de cuantos particulares se estimen necesarios, certificación y testimonio que deberán obtenerse del tribunal que haya dictado la sentencia de apelación o, en su caso, del órgano competente para conocer del recurso que se haya interpuesto contra ésta."
 3. La oposición a la ejecución provisional y a medidas ejecutivas concretas, en segunda instancia, se regirá por lo dispuesto en los artículos 528 a 531 de esta Ley.
-Se modifica el apartado 2 por el art. 103.102 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. 4.26 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
 Artículo 536. Confirmación en segunda instancia de la resolución ejecutada provisionalmente.
 Si se confirmare en todos sus pronunciamientos la sentencia de segunda instancia provisionalmente ejecutada, se estará a lo dispuesto en el párrafo segundo del artículo 532.
@@ -1606,7 +1591,7 @@ Artículo 538. Partes y sujetos de la ejecución forzosa.
 4. Si el ejecutante indujera al tribunal a extender la ejecución frente a personas o bienes que el título o la ley no autorizan, será responsable de los daños y perjuicios.
 
 ## Ficha `sub_div_020` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a420ba9a8866 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:d6e7a4b0be98 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 539. Representación y defensa. Costas y gastos de la ejecución.
 1. El ejecutante y el ejecutado deberán estar dirigidos por letrado y representados por procurador, salvo que se trate de la ejecución de resoluciones dictadas en procesos en que no sea preceptiva la intervención de dichos profesionales.
@@ -1616,14 +1601,12 @@ Para la ejecución derivada de procesos monitorios en que no haya habido oposici
 Para la ejecución derivada de un acuerdo de mediación o un laudo arbitral se requerirá la intervención de abogado y procurador siempre que la cantidad por la que se despache ejecución sea superior a 2.000 euros.
 2. En las actuaciones del proceso de ejecución para las que esta ley prevea expresamente pronunciamiento sobre costas, las partes deberán satisfacer los gastos y costas que les correspondan conforme a lo previsto en el artículo 241 de esta ley, sin perjuicio de los reembolsos que procedan tras la decisión del tribunal o, en su caso, del letrado o la letrada de la Administración de Justicia sobre las costas.
 Las costas del proceso de ejecución no comprendidas en el párrafo anterior serán a cargo del ejecutado sin necesidad de expresa imposición, pero, hasta su liquidación, el ejecutante deberá satisfacer los gastos y costas que se vayan produciendo, salvo los que correspondan a actuaciones que se realicen a instancia del ejecutado o de otros sujetos, que deberán ser pagados por quien haya solicitado la actuación de que se trate.
-Se modifica, con efectos de 3 de abril de 2025, por el art. 22.44 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade un párrafo al apartado 1 por la disposición final 3.17 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se añade un párrafo al apartado 1 por la disposición final 2.14 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifica el apartado 1 por el art. 1.4 de la Ley 4/2011, de 24 de marzo. Ref. BOE-A-2011-5392. Se modifica el apartado 2 por el art. 15.216 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se convierte a euros la cuantía contemplada en el apartado 1 por el Anexo I del Real Decreto 1417/2001, de 17 de diciembre. Ref. BOE-A-2001-24625
 
 Artículo 540. Ejecutante y ejecutado en casos de sucesión.
 1. La ejecución podrá despacharse o continuarse a favor de quien acredite ser sucesor del que figure como ejecutante en el título ejecutivo y frente al que se acredite que es el sucesor de quien en dicho título aparezca como ejecutado.
 2. Para acreditar la sucesión, a los efectos del apartado anterior, habrán de presentarse al tribunal los documentos fehacientes en que aquélla conste. Si el tribunal los considera suficientes a tales efectos por concurrir los requisitos exigidos para su validez, procederá, sin más trámites, a despachar la ejecución a favor o frente a quien resulte ser sucesor en razón de los documentos presentados.
 En el caso de que se hubiera despachado ya ejecución, se notificará la sucesión al ejecutado o ejecutante, según proceda, continuándose la ejecución a favor o frente a quien resulte ser sucesor.
 3. Si la sucesión no constara en documentos fehacientes o el tribunal no los considerare suficientes, mandará que el Letrado de la Administración de Justicia dé traslado de la petición que deduzca el ejecutante o ejecutado cuya sucesión se haya producido, a quien conste como ejecutado o ejecutante en el título y a quien se pretenda que es su sucesor, dándoles audiencia por el plazo de 15 días. Presentadas las alegaciones o transcurrido el plazo sin que las hayan efectuado, el tribunal decidirá lo que proceda sobre la sucesión a los solos efectos del despacho o de la prosecución de la ejecución.
-Se modifica por el art. único.59 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 15.217 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_021` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:58e4026ac01b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
@@ -1648,7 +1631,7 @@ En caso de títulos ejecutivos frente a entidades sin personalidad jurídica que
 Lo dispuesto en el párrafo anterior no será de aplicación a las comunidades de propietarios de inmuebles en régimen de propiedad horizontal.
 
 ## Ficha `sub_div_022` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3c60d2f8a7f8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:e71080af18a8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 545. Tribunal competente. Forma de las resoluciones en la ejecución forzosa.
 1. Si el título ejecutivo consistiera en resoluciones judiciales, resoluciones dictadas por Letrados de la Administración de Justicia a las que esta ley reconozca carácter de título ejecutivo o transacciones y acuerdos judicialmente homologados o aprobados, será competente para dictar el auto que contenga la orden general de ejecución y despacho de la misma el Tribunal que conoció del asunto en primera instancia o en el que se homologó o aprobó la transacción o acuerdo.
@@ -1664,7 +1647,6 @@ No obstante lo dispuesto en el párrafo anterior, cuando la ejecución recaiga s
 4.º Aquellas otras que se señalen en esta ley.
 6. Adoptarán la forma de decreto las resoluciones del Letrado de la Administración de Justicia que determinen los bienes del ejecutado a los que ha de extenderse el despacho de la ejecución y aquellas otras que se señalen en esta ley.
 7. El Tribunal decidirá por medio de providencia en los supuestos en que así expresamente se señale, y en los demás casos, las resoluciones que procedan se dictarán por el Letrado de la Administración de Justicia a través de diligencias de ordenación, salvo cuando proceda resolver por decreto.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por la disposición final 3.18 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica el apartado 2 por la disposición final 2.15 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifican los apartados 1, 2 y 4 y se añaden los apartados 5 a 7 por el art. 15.218 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 546. Examen de oficio de la competencia territorial.
 1. Antes de despachar ejecución, el tribunal examinará de oficio su competencia territorial y si, conforme al título ejecutivo y demás documentos que se acompañen a la demanda, entendiera que no es territorialmente competente, dictará auto absteniéndose de despachar ejecución e indicando al demandante el tribunal ante el que ha de presentar la demanda. Esta resolución será recurrible conforme a lo dispuesto en el apartado 2 del artículo 552.
@@ -1676,7 +1658,6 @@ La declinatoria se sustanciará y decidirá conforme a lo previsto en el artícu
 
 Artículo 548. Plazo de espera de la ejecución de resoluciones procesales o arbitrales o de acuerdos de mediación.
 No se despachará ejecución de resoluciones procesales o arbitrales o de acuerdos de mediación, dentro de los veinte días posteriores a aquel en que la resolución de condena sea firme, o la resolución de aprobación del convenio o de firma del acuerdo haya sido notificada al ejecutado.
-Se modifica por la disposición final 3.19 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica por la disposición final 2.16 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifica por el art. 4.27 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica por el art. 15.219 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_023` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:7419d3d588f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
@@ -1696,7 +1677,7 @@ No obstante, cuando se trate de vivienda habitual, con carácter previo al lanza
 Se modifica el apartado 3 por el art. 103.103 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 3 y 4 por la disposición final 5.5 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se modifica el apartado 4 por el art. 3.4 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#at Se deja sin efecto la modificación del apartado 4 por Resolución de 22 de enero de 2019 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2019-799 Se modifica el apartado 4 por el art. 3.2 del Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2018-17293#at Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 2.6 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se añaden los apartados 3 y 4 por el art. 2.17 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.220 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_024` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fdbb21509e92 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:d307f44ed3e1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 550. Documentos que han de acompañar a la demanda ejecutiva.
 1. A la demanda ejecutiva se acompañarán:
@@ -1705,10 +1686,9 @@ Artículo 550. Documentos que han de acompañar a la demanda ejecutiva.
 3.º Los documentos que acrediten los precios o cotizaciones aplicados para el cómputo en dinero de deudas no dinerarias, cuando no se trate de datos oficiales o de público conocimiento.
 4.º Los demás documentos que la ley exija para el despacho de la ejecución.
 2. También podrán acompañarse a la demanda ejecutiva cuantos documentos considere el ejecutante útiles o convenientes para el mejor desarrollo de la ejecución y contengan datos de interés para despacharla.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.45 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el apartado 1 por el art. 103.104 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade un párrafo al punto 1 del apartado 1 por la disposición final 3.20 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se añade un párrafo al punto 1 del apartado 1 por la disposición final 2.17 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifica el apartado 1.1 por el art. 15.221 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se añade un párrafo al punto 1 del apartado 1 por la disposición final 1.2 de la Ley 60/2003, de 23 de diciembre. Ref. BOE-A-2003-23646
 
 ## Ficha `sub_div_025` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:5086fdd96ec3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:c132a6047683 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 551. Orden general de ejecución y despacho de la ejecución.
 1. Presentada la demanda ejecutiva, el tribunal, siempre que concurran los presupuestos y requisitos procesales, el título ejecutivo no adolezca de ninguna irregularidad formal, no considere abusivas las cláusulas contenidas en los títulos extrajudiciales que sirven de fundamento a la ejecución o que determinan la cantidad exigible, y los actos de ejecución que se solicitan sean conformes con la naturaleza y contenido del título, dictará auto conteniendo la orden general de ejecución y despachando la misma.
@@ -1727,13 +1707,11 @@ Con carácter previo el letrado o letrada de la Administración de Justicia llev
 El letrado o letrada de la Administración de Justicia pondrá en conocimiento del Registro Público Concursal la existencia del auto por el que se despacha la ejecución con expresa especificación del número de identificación fiscal del deudor persona física o jurídica contra el que se despache la ejecución. El Registro Público Concursal notificará al juzgado que esté conociendo de la ejecución la práctica de cualquier asiento que se lleve a cabo asociado al número de identificación fiscal notificado a los efectos previstos en la legislación concursal. El letrado o letrada de la Administración de Justicia pondrá en conocimiento del Registro Público Concursal la finalización del procedimiento de ejecución cuando la misma se produzca.
 4. Contra el auto autorizando y despachando la ejecución no se dará recurso alguno, sin perjuicio de la oposición que pueda formular el ejecutado. Cuando se incluya en el auto el examen de abusividad previsto en el numeral 5.º del apartado 2 se indicará expresamente al deudor que puede oponerse a dicha valoración y se le advertirá que en caso de no hacerlo en tiempo y forma no podrá impugnarla en un momento ulterior.
 5. Contra el decreto dictado por el letrado o letrada de la Administración de Justicia cabrá interponer recurso directo de revisión, sin efecto suspensivo, ante el tribunal que hubiere dictado la orden general de ejecución.
-Se añade el punto 6º al apartado 2, con efectos de 3 de abril de 2025, por el art. 22.46 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica por el art. 103.105 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el numeral 3º del apartado 3 por el art. único.60 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 3 por el art. 1.1 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifica por el art. 15.222 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 552. Denegación del despacho de la ejecución. Control de oficio. Recursos.
-Téngase en cuenta que esta actualización de la rúbrica y la adición del apartado 4, establecidas por el art. 103.106 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entran en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "
 
 ## Ficha `sub_div_026` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:832367826f5d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:a271b2ba2253 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 552. Denegación del despacho de la ejecución. Recursos."
 1. Si el tribunal entendiese que no concurren los presupuestos y requisitos legalmente exigidos para el despacho de la ejecución, dictará auto denegando el despacho de la ejecución.
@@ -1741,26 +1719,22 @@ El tribunal examinará de oficio si alguna de las cláusulas incluidas en un tí
 2. El auto que deniegue el despacho de la ejecución será directamente apelable, sustanciándose la apelación sólo con el acreedor. También podrá el acreedor, a su elección, intentar recurso de reposición previo al de apelación.
 3. Una vez firme el auto que deniegue el despacho de la ejecución, el acreedor sólo podrá hacer valer sus derechos en el proceso ordinario correspondiente, si no obsta a éste la cosa juzgada de la sentencia o resolución firme en que se hubiese fundado la demanda de ejecución.
 4. Cuando la ejecución se fundamente en un contrato celebrado entre un empresario o profesional y un consumidor o usuario, y el tribunal en su examen de oficio apreciare que alguna de las cláusulas que constituyen el fundamento de la ejecución o que hayan determinado la cantidad exigible, incluidas en el título ejecutivo de los citados en el artículo 557.1, puede ser calificada como abusiva dará audiencia por quince días a las partes. Oídas estas, acordará lo procedente en el plazo de cinco días hábiles conforme a lo previsto en el artículo 561.1.3.ª Una vez firme el auto que resuelva la controversia, el pronunciamiento sobre la abusividad tendrá eficacia de cosa juzgada.
-Se modifica la rúbrica y se añade un apartado 4 por el art. 103.106 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.61 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, respecto al último párrafo del apartado 1 para los procesos monitorios y ejecución de laudos arbitrales, la disposición transitoria 2 de la citada Ley. Se modifica el segundo párrafo del apartado 1 por la disposición final 4.1 de la Ley 8/2013, de 26 de junio. Ref. BOE-A-2013-6938. Se añade un párrafo al apartado 1 por el art. 7.1 de la Ley 1/2013, de 14 de mayo. Ref. BOE-A-2013-5073. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la Disposición transitoria 4 de la citada Ley.
 
 Artículo 553. Notificación.
 El auto que autorice y despache ejecución así como el decreto que en su caso hubiera dictado el Letrado de la Administración de Justicia, junto con copia de la demanda ejecutiva, serán notificados simultáneamente al ejecutado o, en su caso, al procurador que le represente, sin citación ni emplazamiento, para que en cualquier momento pueda personarse en la ejecución, entendiéndose con él, en tal caso, las ulteriores actuaciones.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.223 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 554. Medidas inmediatas tras el auto de despacho de la ejecución.
 1. En los casos en que no se establezca requerimiento de pago, las medidas a que se refiere el número 2.º del apartado 3 del artículo 551 se llevarán a efecto de inmediato, sin oír previamente al ejecutado ni esperar a la notificación del decreto dictado al efecto.
 2. Aunque deba efectuarse requerimiento de pago, se procederá también en la forma prevista en el apartado anterior cuando así lo solicitare el ejecutante, justificando, a juicio del Letrado de la Administración de Justicia responsable de la ejecución, que cualquier demora en la localización e investigación de bienes podría frustrar el buen fin de la ejecución.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.224 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 555. Acumulación de ejecuciones.
 1. A instancia de cualquiera de las partes, o de oficio, se acordará por el Letrado de la Administración de Justicia la acumulación de los procesos de ejecución pendientes entre el mismo acreedor ejecutante y el mismo deudor ejecutado.
 2. Los procesos de ejecución que se sigan frente al mismo ejecutado podrán acumularse, a instancia de cualquiera de los ejecutantes, si el Letrado de la Administración de Justicia competente en el proceso más antiguo lo considera más conveniente para la satisfacción de todos los acreedores ejecutantes.
 3. La petición de acumulación se sustanciará en la forma prevenida en los artículos 74 y siguientes.
 4. Cuando la ejecución se dirija exclusivamente sobre bienes especialmente hipotecados, sólo podrá acordarse la acumulación a otros procesos de ejecución cuando estos últimos se sigan para hacer efectiva otras garantías hipotecarias sobre los mismos bienes.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 1 y 2 por el art. 15.225 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_027` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:c9dbb593d99d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:1fbf1fc5fa41 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 556. Oposición a la ejecución de resoluciones procesales o arbitrales o de los acuerdos de mediación.
 1. Si el título ejecutivo fuera una resolución procesal o arbitral de condena o un acuerdo de mediación, el ejecutado, dentro de los diez días siguientes a la notificación del auto en que se despache ejecución, podrá oponerse a ella por escrito alegando el pago o cumplimiento de lo ordenado en la sentencia, laudo o acuerdo, que habrá de justificar documentalmente.
@@ -1770,7 +1744,6 @@ También se podrá oponer la caducidad de la acción ejecutiva, y los pactos y t
 1.ª Culpa exclusiva de la víctima.
 2.ª Fuerza mayor extraña a la conducción o al funcionamiento del vehículo.
 3.ª Concurrencia de culpas.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica la rúbrica y el párrafo primero del apartado 1 por la disposición final 3.21 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica la rúbrica y el párrafo primero del apartado 1 por la disposición final 2.18 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se modifica el apartado 1 por el art. 4.28 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica por el art. 15.226 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 557. Oposición a la ejecución fundada en títulos no judiciales ni arbitrales.
 1. Cuando se despache ejecución por los títulos previstos en los números 4.º, 5.º, 6.º y 7.º, así como por otros documentos con fuerza ejecutiva a que se refiere el número 9.º del apartado 2 del artículo 517, el ejecutado sólo podrá oponerse a ella, en el tiempo y en la forma prevista en el artículo anterior, si se funda en alguna de las causas siguientes:
@@ -1782,16 +1755,14 @@ Artículo 557. Oposición a la ejecución fundada en títulos no judiciales ni a
 6.ª Transacción, siempre que conste en documento público.
 7.ª Que el título contenga cláusulas abusivas.
 2. Si se formulare la oposición prevista en el apartado anterior, el Letrado de la Administración de Justicia mediante diligencia de ordenación suspenderá el curso de la ejecución.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se añade la causa 7 al apartado 1 por el art. 7.2 de la Ley 1/2013, de 14 de mayo. Ref. BOE-A-2013-5073. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la Disposición transitoria 4 de la citada Ley. Se modifica el apartado 2 por el art. 15.227 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 558. Oposición por pluspetición. Especialidades.
 1. La oposición fundada exclusivamente en pluspetición o exceso no suspenderá el curso de la ejecución, a no ser que el ejecutado ponga a disposición del Tribunal, para su inmediata entrega por el Letrado de la Administración de Justicia al ejecutante, la cantidad que considere debida. Fuera de este caso, la ejecución continuará su curso, pero el producto de la venta de bienes embargados, en lo que exceda de la cantidad reconocida como debida por el ejecutado, no se entregará al ejecutante mientras la oposición no haya sido resuelta.
 2. En los casos a que se refieren los artículos 572 y 574, sobre saldos de cuentas e intereses variables, el Letrado de la Administración de Justicia encargado de la ejecución, a solicitud del ejecutado, podrá designar mediante diligencia de ordenación perito que, previa provisión de fondos, emita dictamen sobre el importe de la deuda. De este dictamen se dará traslado a ambas partes para que en el plazo común de cinco días presenten sus alegaciones sobre el dictamen emitido. Si ambas partes estuvieran conformes con lo dictaminado o no hubieran presentado alegaciones en el plazo para ello concedido, el Letrado de la Administración de Justicia dictará decreto de conformidad con aquel dictamen. Contra este decreto cabrá interponer recurso directo de revisión, sin efectos suspensivos, ante el Tribunal.
 En caso de controversia o cuando solamente una de las partes hubiera presentado alegaciones, el Letrado de la Administración de Justicia señalará día y hora para la celebración de vista ante el Tribunal que hubiera dictado la orden general de ejecución.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.228 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_028` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2cd8ebb20fcd · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:31fe3be1c6d9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 559. Sustanciación y resolución de la oposición por defectos procesales.
 1. El ejecutado podrá también oponerse a la ejecución alegando los defectos siguientes:
@@ -1801,17 +1772,15 @@ Artículo 559. Sustanciación y resolución de la oposición por defectos proces
 4.º Si el título ejecutivo fuera un laudo arbitral no protocolizado notarialmente, la falta de autenticidad de éste.
 2. Cuando la oposición del ejecutado se fundare, exclusivamente o junto con otros motivos o causas, en defectos procesales, el ejecutante podrá formular alegaciones sobre éstos, en el plazo de cinco días. Si el tribunal entendiere que el defecto es subsanable, concederá mediante providencia al ejecutante un plazo de diez días para subsanarlo.
 Cuando el defecto o falta no sea subsanable o no se subsanare dentro de este plazo, se dictará auto dejando sin efecto la ejecución despachada, con imposición de las costas al ejecutante. Si el tribunal no apreciase la existencia de los defectos procesales a que se limite la oposición, dictará auto desestimándola y mandando seguir la ejecución adelante, e impondrá al ejecutado las costas de la oposición.
-Se modifica el punto 3 del apartado 1 por el art. único.62 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica el punto 3 del apartado 1 por la disposición final 3.22 de la Ley 5/2012, de 6 de julio. Ref. BOE-A-2012-9112. Se modifica el punto 3 del apartado 1 por la disposición final 2.19 del Real Decreto-ley 5/2012, de 5 de marzo. Ref. BOE-A-2012-3152. Se añade el punto 4 al apartado 1 por la disposición final 1.3 de la Ley 60/2003, de 23 de diciembre. Ref. BOE-A-2003-23646
 
 Artículo 560. Sustanciación de la oposición por motivos de fondo.
 Cuando se haya resuelto sobre la oposición a la ejecución por motivos procesales o éstos no se hayan alegado, el ejecutante podrá impugnar la oposición basada en motivos de fondo en el plazo de cinco días, contados desde que se le notifique la resolución sobre aquellos motivos o desde el traslado del escrito de oposición.
 Las partes, en sus respectivos escritos de oposición y de impugnación de ésta, podrán solicitar la celebración de vista, que el Tribunal acordará mediante providencia si la controversia sobre la oposición no pudiere resolverse con los documentos aportados, señalándose por el Letrado de la Administración de Justicia día y hora para su celebración dentro de los diez siguientes a la conclusión del trámite de impugnación.
 Si no se solicitara la vista o si el tribunal no considerase procedente su celebración, se resolverá sin más trámites la oposición conforme a lo dispuesto en el artículo siguiente.
 Cuando se acuerde la celebración de vista, si no compareciere a ella el ejecutado el tribunal le tendrá por desistido de la oposición y adoptará las resoluciones previstas en el artículo 442. Si no compareciere el ejecutante, el tribunal resolverá sin oírle sobre la oposición a la ejecución. Compareciendo ambas partes, se desarrollará la vista con arreglo a lo previsto para el juicio verbal, dictándose a continuación la resolución que proceda conforme a lo dispuesto en el artículo siguiente.
-Se modifica el último párrafo por el art. único.63 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo segundo por el art. 15.229 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_029` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a726e720dfd9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:6f54802ab0fb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 561. Auto resolutorio de la oposición por motivos de fondo.
 1. Oídas las partes sobre la oposición a la ejecución no fundada en defectos procesales y, en su caso, celebrada la vista, el tribunal adoptará, mediante auto, a los solos efectos de la ejecución, alguna de las siguientes resoluciones:
@@ -1822,13 +1791,11 @@ El auto que desestime totalmente la oposición condenará en las costas de ésta
 3. Si se estimara la oposición a la ejecución, se dejará ésta sin efecto y se mandará alzar los embargos y las medidas de garantía de la afección que se hubieren adoptado, reintegrándose al ejecutado a la situación anterior al despacho de la ejecución, conforme a lo dispuesto en los artículos 533 y 534. También se condenará al ejecutante a pagar las costas de la oposición.
 4. Contra el auto que resuelva la oposición podrá interponerse recurso de apelación, que no suspenderá el curso de la ejecución si la resolución recurrida fuera desestimatoria de la oposición.
 Cuando la resolución recurrida sea estimatoria de la oposición el ejecutante podrá solicitar que se mantengan los embargos y medidas de garantía adoptadas y que se adopten las que procedan de conformidad con lo dispuesto en el artículo 700, y el tribunal así lo acordará, mediante providencia, siempre que el ejecutante preste caución suficiente, que se fijará en la propia resolución, para asegurar la indemnización que pueda corresponder al ejecutado en caso de que la estimación de la oposición sea confirmada.
-Téngase en cuenta que esta actualización, establecida por el art. 103.107 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "
 
 Artículo 561. Auto resolutorio de la oposición por motivos de fondo. 1. Oídas las partes sobre la oposición a la ejecución no fundada en defectos procesales y, en su caso, celebrada la vista, el tribunal adoptará, mediante auto, a los solos efectos de la ejecución, alguna de las siguientes resoluciones: 1.ª Declarar procedente que la ejecución siga adelante por la cantidad que se hubiese despachado, cuando la oposición se desestimare totalmente. En caso de que la oposición se hubiese fundado en pluspetición y ésta se desestimare parcialmente, la ejecución se declarará procedente sólo por la cantidad que corresponda. El auto que desestime totalmente la oposición condenará en las costas de ésta al ejecutado, conforme a lo dispuesto en los artículos 394 para la condena en costas en primera instancia. 2.ª Declarar que no procede la ejecución, cuando se estimare alguno de los motivos de oposición enumerados en los artículos 556 y 557 o se considerare enteramente fundada la pluspetición que se hubiere admitido conforme al artículo 558. 3.ª Cuando se apreciase el carácter abusivo de una o varias cláusulas, el auto que se dicte determinará las consecuencias de tal carácter, decretando bien la improcedencia de la ejecución, bien despachando la misma sin aplicación de aquéllas consideradas abusivas. 2. Si se estimara la oposición a la ejecución, se dejará ésta sin efecto y se mandará alzar los embargos y las medidas de garantía de la afección que se hubieren adoptado, reintegrándose al ejecutado a la situación anterior al despacho de la ejecución, conforme a lo dispuesto en los artículos 533 y 534. También se condenará al ejecutante a pagar las costas de la oposición. 3. Contra el auto que resuelva la oposición podrá interponerse recurso de apelación, que no suspenderá el curso de la ejecución si la resolución recurrida fuera desestimatoria de la oposición. Cuando la resolución recurrida sea estimatoria de la oposición el ejecutante podrá solicitar que se mantengan los embargos y medidas de garantía adoptadas y que se adopten las que procedan de conformidad con lo dispuesto en el artículo 697 de esta Ley, y el tribunal así lo acordará, mediante providencia, siempre que el ejecutante preste caución suficiente, que se fijará en la propia resolución, para asegurar la indemnización que pueda corresponder al ejecutado en caso de que la estimación de la oposición sea confirmada."
-Se modifica por el art. 103.107 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se añade el punto 3 al apartado 1 por el art. 7.3 de la Ley 1/2013, de 14 de mayo. Ref. BOE-A-2013-5073. Téngase en cuenta el régimen transitorio en los procesos de ejecución regulado en la Disposición transitoria 4 de la citada Ley.
 
 ## Ficha `sub_div_030` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:2976fe2f9e02 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:3d611844f55f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 562. Impugnación de infracciones legales en el curso de la ejecución.
 1. Con independencia de la oposición a la ejecución por el ejecutado según lo dispuesto en los artículos anteriores, todas las personas a que se refiere el artículo 538 podrán denunciar la infracción de normas que regulen los actos concretos del proceso de ejecución:
@@ -1836,14 +1803,12 @@ Artículo 562. Impugnación de infracciones legales en el curso de la ejecución
 2.º Por medio del recurso de apelación en los casos en que expresamente se prevea en esta Ley.
 3.º Mediante escrito dirigido al Tribunal si no existiera resolución expresa frente a la que recurrir. En el escrito se expresará con claridad la resolución o actuación que se pretende para remediar la infracción alegada.
 2. Si se alegase que la infracción entraña nulidad de actuaciones o el Tribunal lo estimase así, se estará a lo dispuesto en los artículos 225 y siguientes. Cuando dicha nulidad hubiera sido alegada ante el Letrado de la Administración de Justicia o éste entendiere que hay causa para declararla, dará cuenta al Tribunal que autorizó la ejecución para que resuelva sobre ello.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1.1 y 3 y el apartado 2 por el art. 15.230 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 563. Actos de ejecución contradictorios con el título ejecutivo judicial.
 1. Cuando, habiéndose despachado ejecución en virtud de sentencias o resoluciones judiciales, el tribunal competente para la ejecución provea en contradicción con el título ejecutivo, la parte perjudicada podrá interponer recurso de reposición y, si se desestimare, de apelación.
 Si la resolución contraria al título ejecutivo fuere dictada por el Letrado de la Administración de Justicia, previa reposición, cabrá contra ella recurso de revisión ante el tribunal y, si fuera desestimado, recurso de apelación.
 2. En los casos del apartado anterior, la parte que recurra podrá pedir la suspensión de la concreta actividad ejecutiva impugnada, que se concederá si, a juicio del Tribunal, presta caución suficiente para responder de los daños que el retraso pueda causar a la otra parte.
 Podrá constituirse la caución en cualquiera de las formas previstas en el párrafo segundo del apartado 3 del artículo 529.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 1 por el art. 4.29 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica por el art. 15.231 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 564. Defensa jurídica del ejecutado fundada en hechos y actos no comprendidos en las causas de oposición a la ejecución.
 Si, después de precluidas las posibilidades de alegación en juicio o con posterioridad a la producción de un título ejecutivo extrajudicial, se produjesen hechos o actos, distintos de los admitidos por esta Ley como causas de oposición a la ejecución, pero jurídicamente relevantes respecto de los derechos de la parte ejecutante frente al ejecutado o de los deberes del ejecutado para con el ejecutante, la eficacia jurídica de aquellos hechos o actos podrá hacerse valer en el proceso que corresponda.
@@ -1853,10 +1818,9 @@ Artículo 565. Alcance y norma general sobre suspensión de la ejecución.
 En cualquier momento del proceso de ejecución, las partes podrán someterse a mediación o a cualquier otro de los medios adecuados de solución de controversias, en cuyo caso se suspenderá el curso de la ejecución.
 En caso de que la mediación o el medio adecuado de solución de controversias de que se trate finalizara sin acuerdo de las partes, la suspensión se alzará a petición de cualquiera de ellas. Si las partes llegaran a un acuerdo extrajudicial por dichos medios, y este se cumpliera o determinara la innecesaria continuación del proceso de ejecución, la parte ejecutante lo pondrá en conocimiento del órgano judicial, que procederá a su archivo. Las partes podrán pedir, en todo caso, la homologación judicial del acuerdo alcanzado, que determinará igualmente el archivo del procedimiento.
 2. Decretada la suspensión, podrán, no obstante, adoptarse o mantenerse medidas de garantía de los embargos acordados y se practicarán, en todo caso, los que ya hubieren sido acordados.
-Se modifica el apartado 1, con efectos de 3 de abril de 2025, por el art. 22.47 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4
 
 ## Ficha `sub_div_031` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:967e6dc3293b · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:e95f8ce41e8d · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 566. Suspensión, sobreseimiento y reanudación de la ejecución en casos de rescisión y de revisión de sentencia firme.
 1. Si, despachada ejecución, se interpusiera y admitiera demanda de revisión o de rescisión de sentencia firme dictada en rebeldía, el tribunal competente para la ejecución podrá ordenar, a instancia de parte, y si las circunstancias del caso lo aconsejaran, que se suspendan las actuaciones de ejecución de la sentencia. Para acordar la suspensión el tribunal deberá exigir al que la pida caución por el valor de lo litigado y los daños y perjuicios que pudieren irrogarse por la inejecución de la sentencia. Antes de decidir sobre la suspensión de la ejecución de la sentencia objeto de revisión, el tribunal oirá el parecer del Ministerio Fiscal.
@@ -1864,28 +1828,23 @@ La caución a que se refiere el párrafo anterior podrá otorgarse en cualquiera
 2. Se alzará la suspensión de la ejecución y se ordenará que continúe cuando le conste al Letrado de la Administración de Justicia responsable de la ejecución la desestimación de la revisión o de la demanda de rescisión de sentencia dictada en rebeldía.
 3. Se sobreseerá por el Letrado de la Administración de Justicia la ejecución cuando se estime la revisión o cuando, después de rescindida la sentencia dictada en rebeldía, se dicte sentencia absolutoria del demandado.
 4. Cuando, rescindida la sentencia dictada en rebeldía, se dicte sentencia con el mismo contenido que la rescindida o que, aun siendo de distinto contenido, tuviere pronunciamientos de condena, se procederá a su ejecución, considerándose válidos y eficaces los actos de ejecución anteriores en lo que fueren conducentes para lograr la efectividad de los pronunciamientos de dicha sentencia.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifican los apartados 2 y 3 por el art. 15.232 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 567. Interposición de recursos ordinarios y suspensión.
 La interposición de recursos ordinarios no suspenderá, por sí misma, el curso de las actuaciones ejecutivas. Sin embargo, si el ejecutado acredita que la resolución frente a la que recurre le produce daño de difícil reparación podrá solicitar del Tribunal que despachó la ejecución la suspensión de la actuación recurrida, prestando, en las formas permitidas por esta ley, caución suficiente para responder de los perjuicios que el retraso pudiera producir.
-Se modifica por el art. 15.233 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 568. Suspensión en caso de situaciones concursales o preconcursales.
 1. No se dictará auto autorizando y despachando la ejecución cuando conste al Tribunal que el demandado se halla en situación de concurso o se haya efectuado la comunicación a que se refiere el artículo 5 bis de la Ley Concursal y respecto a los bienes determinados en dicho artículo. En este último caso, cuando la ejecución afecte a una garantía real, se tendrá por iniciada la ejecución a los efectos del artículo 57.3 de la Ley Concursal para el caso de que sobrevenga finalmente el concurso a pesar de la falta de despacho de ejecución.
 2. El Letrado de la Administración de Justicia decretará la suspensión de la ejecución en el estado en que se halle en cuanto conste en el procedimiento la declaración del concurso. El inicio de la ejecución y la continuación del procedimiento ya iniciado que se dirija exclusivamente contra bienes hipotecados y pignorados estarán sujetos a cuanto establece la Ley Concursal.
 3. Si existieran varios demandados, y sólo alguno o algunos de ellos se encontraran en el supuesto al que se refieren los dos apartados anteriores, la ejecución no se suspenderá respecto de los demás.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el título y el apartado 1 por la disposición final 1 de la Ley 17/2014, de 30 de septiembre. Ref. BOE-A-2014-9896. Se modifica el título y el apartado 1 por la disposición final 1 del Real Decreto-ley 4/2014, de 7 de marzo. Ref. BOE-A-2014-2485. Se modifica el apartado 2 por la disposición final 3.7 de la Ley 22/2003, de 9 de julio, en la redacción dada por el art. único.116 la Ley 38/2011, de 10 de octubre. Ref. BOE-A-2011-15938. Se modifica por el art. 15.234 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica por la disposición final 3.7 de la Ley 22/2003, de 9 de julio. Ref. BOE-A-2003-13813
 
 Artículo 569. Suspensión por prejudicialidad penal.
 1. La presentación de denuncia o la interposición de querella en que se expongan hechos de apariencia delictiva relacionados con el título ejecutivo o con el despacho de la ejecución forzosa no determinarán, por sí solas, que se decrete la suspensión de ésta.
 Sin embargo, si se encontrase pendiente causa criminal en que se investiguen hechos de apariencia delictiva que, de ser ciertos, determinarían la falsedad o nulidad del título o la invalidez o ilicitud del despacho de la ejecución, el Tribunal que la autorizó, oídas las partes y el Ministerio Fiscal, acordará la suspensión de la ejecución.
 2. Si la causa penal a que se refiere el apartado anterior finalizare por resolución en que se declare la inexistencia del hecho o no ser éste delictivo, el ejecutante podrá pedir indemnización de daños y perjuicios, en los términos del apartado séptimo del artículo 40.
 3. No obstante lo dispuesto en el apartado primero de este artículo, la ejecución podrá seguir adelante si el ejecutante presta, en cualquiera de las formas previstas en el párrafo segundo del apartado 3 del artículo 529, caución suficiente, a juicio del Tribunal que la despachó, para responder de lo que perciba y de los daños y perjuicios que la ejecución produzca al ejecutado.
-Se modifica el segundo párrafo del apartado 1 y el apartado 3 por el art. 15.235 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_032` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:820a742508cc · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
+<!-- hash:b34c3a7a1bc1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:01.441753 -->
 
 Artículo 570. Final de la ejecución.
 La ejecución forzosa sólo terminará con la completa satisfacción del acreedor ejecutante, lo que se acordará por decreto del Letrado de la Administración de Justicia, contra el cual podrá interponerse recurso directo de revisión.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.236 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493

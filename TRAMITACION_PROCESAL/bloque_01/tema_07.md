@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 12
 
 ## Ficha `sub_div_001` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:626b66b82be2 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:ad3cdfbf2929 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 53.
 El Tribunal Supremo, con sede en la villa de Madrid, es el órgano jurisdiccional superior en todos los órdenes, salvo lo dispuesto en materia de garantías Constitucionales. Tendrá jurisdicción en toda España y ningún otro podrá tener el título de Supremo.
@@ -19,18 +19,15 @@ Segunda: De lo Penal.
 Tercera: De lo Contencioso-Administrativo.
 Cuarta: De lo Social.
 Quinta: De lo Militar, que se regirá por su legislación específica y supletoriamente por la presente Ley y por el ordenamiento común a las demás Salas del Tribunal Supremo.
-Se modifica por la disposición adicional 6 de la Ley Orgánica 4/1987, de 15 de julio. Ref. BOE-A-1987-16791
 
 Artículo 55 bis.
 Además de las competencias atribuidas a las Salas de lo Civil y de lo Penal del Tribunal Supremo en los artículos 56 y 57, dichas Salas conocerán de la tramitación y enjuiciamiento de las acciones civiles y penales, respectivamente, dirigidas contra la Reina consorte o el consorte de la Reina, la Princesa o Príncipe de Asturias y su consorte, así como contra el Rey o Reina que hubiere abdicado y su consorte.
-Se añade por el art. único.1 de la Ley Orgánica 4/2014, de 11 de julio. Ref. BOE-A-2014-7368.
 
 Artículo 56.
 La Sala de lo Civil del Tribunal Supremo conocerá:
 1.º De los recursos de casación, revisión y otros extraordinarios en materia civil que establezca la ley.
 2.º De las demandas de responsabilidad civil por hechos realizados en el ejercicio de su cargo, dirigidas contra el Presidente del Gobierno, Presidentes del Congreso y del Senado, Presidente del Tribunal Supremo y del Consejo General del Poder Judicial, Presidente del Tribunal Constitucional, miembros del Gobierno, Diputados y Senadores, Vocales del Consejo General del Poder Judicial, Magistrados del Tribunal Constitucional y del Tribunal Supremo, Presidentes de la Audiencia Nacional y de cualquiera de sus Salas y de los Tribunales Superiores de Justicia, Fiscal General del Estado, Fiscales de Sala del Tribunal Supremo, Presidente y Consejeros del Tribunal de Cuentas, Presidente y Consejeros del Consejo de Estado, Defensor del Pueblo y Presidente y Consejeros de una Comunidad Autónoma, cuando así lo determinen su Estatuto de Autonomía.
 3.º De las demandas de responsabilidad civil dirigidas contra Magistrados de la Audiencia Nacional o de los Tribunales Superiores de Justicia por hechos realizados en el ejercicio de sus cargos.
-Se suprime el apartado 4º por el art. único.4 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 57.
 1. La Sala de lo Penal del Tribunal Supremo conocerá:
@@ -41,10 +38,9 @@ Artículo 57.
 5.º De los procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean competentes.
 2. En las causas a que se refieren los números segundo y tercero del párrafo anterior se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un instructor, que no formará parte de la misma para enjuiciarlas.
 3. En las causas por delitos atribuidos a la Fiscalía Europea, contra las personas a las que se refieren los números 2.º y 3.º del apartado 1, se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un Juez de garantías, que no formará parte de la misma para enjuiciarlas.
-Se modifican los números 2 y 3 del apartado 1 y se añade un apartado 3 por la disposición final 2.2 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade el número 5 al apartado 1 por la disposición final 1.1. de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se añade el número 4 al apartado 1 por el artículo único.2 la Ley Orgánica 1/2014, de 13 de marzo. Ref. BOE-A-2014-2709. Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 1.2 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_002` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0d3528f6fe9f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:4b3ce7a1bda5 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 58.
 La Sala de lo Contencioso-administrativo del Tribunal Supremo conocerá:
@@ -52,7 +48,6 @@ Primero. En única instancia, de los recursos contencioso-administrativos contra
 Segundo. De los recursos de casación y revisión en los términos que establezca la ley.
 Tercero. De la solicitud de autorización para la declaración prevista en la disposición adicional quinta de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, cuando tal solicitud sea formulada por el Consejo General del Poder Judicial.
 Cuarto. De la solicitud del Gobierno prevista en el artículo cuarto de la Ley 11/2022, de 28 de junio, General de Telecomunicaciones, para la convalidación o revocación de los acuerdos de asunción o intervención de la gestión directa del servicio o los de intervención o explotación de redes.
-Se añade el apartado cuarto por el art. único de la Ley Orgánica 5/2022, de 28 de junio. Ref. BOE-A-2022-10756#au Se añade el apartado tercero por la disposición final 4.1 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se modifica por el art. único.2 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 59.
 La Sala de lo Social del Tribunal Supremo conocerá de los recursos de casación y revisión y otros extraordinarios que establezca la ley en materias propias de este orden jurisdiccional.
@@ -72,10 +67,9 @@ Artículo 61.
 2. En las causas a que se refiere el número 4 del apartado anterior se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un instructor que no formará parte de la misma para enjuiciarlos.
 En las causas por delitos atribuidos a la Fiscalía Europea, se designará de entre los miembros de la Sala, conforme a un turno preestablecido, un Juez de garantías que no formará parte de la misma para enjuiciarlas.
 3. Una Sección, formada por el Presidente del Tribunal Supremo, el de la Sala de lo Contencioso-administrativo y cinco Magistrados de esta misma Sala, que serán los dos más antiguos y los tres más modernos, conocerá del recurso de casación para la unificación de doctrina cuando la contradicción se produzca entre sentencias dictadas en única instancia por Secciones distintas de dicha Sala.
-Se añade un párrafo segundo al apartado 2 por la disposición final 2.3 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade el número 6º al apartado 1 por la disposición adicional 1 de la Ley Orgánica 6/2002, de 27 de junio. Ref. BOE-A-2002-12756 Se añade el apartado 3 por el art. único.3 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se añade el apartado 2 y se numera el contenido existente como apartado 1 por el art. 1.3 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:315e618c1d75 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:a647b123b803 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 61 bis.
 1. Al servicio del Tribunal Supremo existirá un Gabinete Técnico, que asistirá a la Presidencia y a sus diferentes Salas en los procesos de admisión de los asuntos de que conozcan y mediante la elaboración de estudios e informes que se le soliciten. También prestará apoyo a las Salas especiales en el despacho de asuntos que les estén atribuidos.
@@ -85,11 +79,9 @@ Los Letrados prestarán sus servicios en las diferentes áreas atendiendo a su e
 4. En cada una de las áreas habrá uno o varios Letrados del Gabinete Técnico que asuman funciones de coordinación de los miembros del Gabinete que formen parte de la misma. Serán designados por el Presidente del Tribunal Supremo, preferentemente de entre los Letrados que pertenezcan a la Carrera Judicial, y deberán tener una antigüedad mínima de diez años en el ejercicio de su respectiva profesión.
 5. El Ministerio de Justicia, oída la Sala de Gobierno del Tribunal Supremo y previo informe del Consejo General del Poder Judicial e informe favorable del Ministerio de Hacienda y Administraciones Públicas, determinará la composición y plantilla del Gabinete Técnico.
 Excepcionalmente, por razones coyunturales y debidamente justificadas, a propuesta del Consejo General del Poder Judicial y oída la Sala de Gobierno del Tribunal Supremo, podrá el Ministerio de Justicia adscribir temporalmente, con el límite máximo de un año, un número adicional de miembros al servicio del Gabinete Técnico.
-Se añade por el art. único.15 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 ter.
 La superior dirección del Gabinete Técnico será ejercida por el Presidente del Tribunal Supremo o, en caso de delegación de éste, por el Vicepresidente del Tribunal Supremo.
-Se añade por el art. único.16 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 quáter.
 1. El Pleno del Consejo General del Poder Judicial nombrará al Director del Gabinete Técnico, a propuesta vinculante del Presidente del Tribunal Supremo, debiendo acreditar los requisitos legalmente exigidos para poder acceder a la categoría de Magistrado del Tribunal Supremo, teniendo dicha consideración, a efectos representativos, mientras desempeñe el cargo.
@@ -98,18 +90,15 @@ Los Letrados que no pertenezcan a la Carrera Judicial o Fiscal deberán ser func
 La Comisión Permanente del Consejo General del Poder Judicial realizará la convocatoria a propuesta del Presidente del Tribunal Supremo, quien oirá previamente, a los efectos de fijar los criterios de selección, a la Sala de Gobierno de dicho Tribunal.
 3. El Presidente del Tribunal Supremo, oídos los Presidentes de Sala y el Director del Gabinete Técnico, someterá a la Sala de Gobierno, para su aprobación, la propuesta de candidatos a cubrir las plazas de Letrado del Gabinete Técnico.
 4. El Presidente del Tribunal Supremo elevará al Pleno del Consejo General del Poder Judicial la propuesta de la Sala de Gobierno del Tribunal Supremo, para que proceda al nombramiento de quienes vayan a ocupar las plazas de Letrado del Gabinete Técnico.
-Se añade por el art. único.17 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 quinquies.
 1. Los Letrados que fueren seleccionados serán nombrados por un año. Una vez cumplido ese plazo, el Presidente del Tribunal Supremo, oídos el Presidente de Sala respectivo y el Director del Gabinete Técnico, propondrá, en su caso, la prórroga en la plaza, de conformidad con el procedimiento establecido para el nombramiento inicial. Los Letrados podrán ser prorrogados por sucesivos periodos de tres años. Sin perjuicio de lo anterior, los Letrados podrán ser cesados por el Presidente del Tribunal Supremo por incumplimiento grave de los deberes de su función.
 2. El Director del Gabinete Técnico y los Letrados serán declarados en situación administrativa de servicios especiales en la Carrera o Cuerpo de procedencia.
 3. A los efectos del cómputo de la antigüedad en la Carrera Judicial, a los Jueces o Magistrados que ocupen plaza de Letrado en el Gabinete Técnico se les tendrán en cuenta los servicios prestados en el orden jurisdiccional correspondiente al área del Gabinete Técnico en que estuvieran adscritos.
 Esta previsión será también de aplicación a los efectos del cómputo de la antigüedad en el Cuerpo a los Letrados de la Administración de Justicia que ocupen plaza de Letrado en el Gabinete Técnico.
-Se añade por el art. único.18 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 61 sexies.
 La Sala de Gobierno, a propuesta del Presidente del Tribunal Supremo, aprobará las normas de funcionamiento del Gabinete Técnico.
-Se añade por el art. único.19 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 62.
 La Audiencia Nacional, con sede en la villa de Madrid, tiene jurisdicción en toda España.
@@ -117,10 +106,9 @@ La Audiencia Nacional, con sede en la villa de Madrid, tiene jurisdicción en to
 Artículo 63.
 1. La Audiencia Nacional se compondrá de su Presidente, los Presidentes de Sala y los magistrados que determine la ley para cada una de sus Salas y Secciones.
 2. El Presidente de la Audiencia Nacional, que tendrá la consideración de Presidente de Sala del Tribunal Supremo, es el Presidente nato de todas sus Salas.
-Se modifica por el art. único.5 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_004` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:fc6646b1e215 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:d61975e83cc6 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 64.
 1. La Audiencia Nacional estará integrada por las siguientes Salas:
@@ -129,16 +117,14 @@ De lo Penal.
 De lo Contencioso-Administrativo.
 De lo Social.
 2. En el caso de que el número de asuntos lo aconseje, podrán crearse dos o más Secciones dentro de una Sala.
-Se modifica por el art. único.6 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 Artículo 64 bis.
 1. La Sala de Apelación de la Audiencia Nacional conocerá de los recursos de esta clase que establezca la ley contra las resoluciones de la Sala de lo Penal.
 2. Cuando la sensible y continuada diferencia en el volumen de trabajo lo aconseje, los magistrados de esta Sala, con el acuerdo favorable de la Sala de Gobierno, previa propuesta del Presidente del Tribunal, podrán ser adscritos por el Consejo General del Poder Judicial, total o parcialmente, y sin que ello signifique incremento retributivo alguno, a otra Sala de diferente orden.
 Para la adscripción se valorarán la antigüedad en el escalafón y la especialidad o experiencia de los magistrados afectados y, a ser posible, sus preferencias.
-Se añade por el art. único.7 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:5725a79de015 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:4f15b9a533a7 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 65.
 La Sala de lo Penal de la Audiencia Nacional conocerá:
@@ -158,10 +144,9 @@ En todo caso, la Sala de lo penal de la Audiencia Nacional extenderá su compete
 6.º De los recursos contra las resoluciones dictadas por la Sección de Vigilancia Penitenciaria del Tribunal Central de Instancia de conformidad con lo previsto en la disposición adicional quinta.
 7.º De los procedimientos de decomiso autónomo por los delitos para cuyo conocimiento sean competentes.
 8.º De cualquier otro asunto que le atribuyan las leyes.
-Se modifican los puntos 1º, 5º y 6º por el art. 1.13 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra b) y se añade la g) por la disposición final 1.1 de la Ley Orgánica 14/2022, de 22 de diciembre. Ref. BOE-A-2022-21800#df Téngase en cuenta que esta modificación entra en vigor el día de su publicación, según establece la disposición final sexta de la citada Ley Orgánica. Se añade la letra f) al número 1 y se modifica el 5 por la disposición final 2.4 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se renumera el número 7 como 8 y se añade el 7 por la disposición final 1.2 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el número 4º por el art. único.1 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica la letra b) del número 1º por la disposición final 3 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953. Se modifica el número 2º por el art. único.1 de la Ley Orgánica 2/2008, de 4 de diciembre. Ref. BOE-A-2008-19660. Se renumera el número 6º como 7º y se añade un nuevo número 6º por el art. 1.1 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica el número 4º por el art. único.1 de la Ley Orgánica 2/2003, de 14 de marzo. Ref. BOE-A-2003-5450 Se modifica el número 5º por el art. 3.1 de la Ley Orgánica 7/2000, de 22 de diciembre. Ref. BOE-A-2000-23659 Se modifica el inciso inicial del número 1º y el número 5º por el art. 1.4 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_006` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:e33201382d4d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:ce3deae6d862 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 66.
 La Sala de lo Contencioso-Administrativo de la Audiencia Nacional conocerá:
@@ -171,7 +156,6 @@ c) De los recursos devolutivos que la ley establezca contra las resoluciones de 
 d) De los recursos no atribuidos a los Tribunales Superiores de Justicia en relación a los convenios entre las Administraciones públicas y a las resoluciones del Tribunal Económico-Administrativo Central.
 e) De las cuestiones de competencia que se puedan plantear entre los magistrados y magistradas de la Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia y de aquellos otros recursos que excepcionalmente le atribuya la ley.
 f) De la solicitud de autorización para la declaración prevista en la disposición adicional quinta de la Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, cuando tal solicitud sea formulada por la Agencia Española de Protección de Datos.
-Se modifican las letras a), c) y e) por el art. 1.14 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade la letra f) por la disposición final 4.2 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se modifica por el art. 1 de la Ley Orgánica 4/2003, de 21 de mayo. Ref. BOE-A-2003-10287 Se modifica por el art. único.4 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se modifica por el art. 13 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 Artículo 67.
 La Sala de lo Social de la Audiencia Nacional conocerá en única instancia:
@@ -196,7 +180,7 @@ Artículo 72.
 2. Se compondrá de un Presidente, que lo será también de su Sala de lo Civil y Penal, y tendrá la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo; de los Presidentes de Sala y de los Magistrados que determine la ley para cada una de las Salas y, en su caso, de las Secciones que puedan dentro de ellas crearse.
 
 ## Ficha `sub_div_007` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:f7ac0814255d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:8516a6b6ce72 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 73.
 1. La Sala de lo Civil y Penal del Tribunal Superior de Justicia conocerá, como Sala de lo Civil:
@@ -218,10 +202,9 @@ En las causas por delitos atribuidos a la Fiscalía Europea, se designará de en
 5. Le corresponde, igualmente, la decisión de las cuestiones de competencia entre Secciones de Menores de Tribunales de Instancia radicados en distintas provincias de la comunidad autónoma.
 6. En el caso de que el número de asuntos lo aconseje, podrán crearse una o más Secciones e incluso Sala de lo Penal con su propia circunscripción territorial en aquellas capitales que ya sean sedes de otras Salas del Tribunal Superior, a los solos efectos de conocer los recursos de apelación a los que se refiere la letra c) del apartado 3 de este artículo y aquellas otras apelaciones atribuidas por las leyes al Tribunal Superior de Justicia.
 Los nombramientos para Magistrados de estas Secciones o Salas, a propuesta del Consejo General del Poder Judicial, recaerán en aquellos Magistrados que, ostentando la condición de especialista en el orden penal obtenida mediante la superación de las pruebas selectivas que reglamentariamente determine el Consejo General del Poder Judicial, tengan mejor puesto en su escalafón. A falta de éstos, recaerá en aquellos Magistrados que habiendo prestado sus servicios en el orden jurisdiccional penal durante diez años dentro de los quince años inmediatamente anteriores a la fecha de la convocatoria, tengan mejor puesto en el escalafón. La antigüedad en órganos mixtos se computará de igual manera a estos efectos. En su defecto, se nombrará a quien ostente mejor puesto en el escalafón.
-Se modifica el apartado 5 por el art. 1.15 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade un párrafo segundo al apartado 4 por la disposición final 2.5 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se añade la letra e) al apartado 3 por la disposición final 1.3 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica el apartado 6 por el art. único.20 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra c) al apartado 1 por el art. único.1 de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica por el art. único.8 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade la letra c) del apartado 3 y se reordena la anterior letra c) como d) por la disposición final 1.1 de la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095 Se renumera el apartado 4 como 5 y se añade un nuevo apartado 4 por el art. 1.5 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621
 
 ## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:d6b29082a326 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:0725457f9b9b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 74.
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia conocerán, en única instancia, de los recursos que se deduzcan en relación con:
@@ -247,7 +230,6 @@ La Sala de lo Social del Tribunal Superior de Justicia conocerá:
 1.º En única instancia, de los procesos que la ley establezca sobre controversias que afecten a intereses de los trabajadores y trabajadoras y empresarios y empresarias en ámbito superior al de una Sección de lo Social del Tribunal de Instancia y no superior al de la comunidad autónoma.
 2.º De los recursos que establezca la ley contra las resoluciones dictadas por las Secciones de lo Social de los Tribunales de Instancia de la comunidad autónoma, así como de los recursos de suplicación y los demás que prevé la ley contra las resoluciones de las Secciones de lo Mercantil de los Tribunales de Instancia de la comunidad autónoma en materia laboral, y las que resuelvan los incidentes concursales que versen sobre la misma materia.
 3.º De las cuestiones de competencia que se susciten entre las Secciones de lo Social de los Tribunales de Instancia de la comunidad autónoma.
-Se modifica por el art. 1.17 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica el apartado 2º por el art. 2.2 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812
 
 Artículo 76.
 Cada una de las Salas del Tribunal Superior de Justicia conocerá de las recusaciones que se formulen contra sus Magistrados cuando la competencia no corresponda a la Sala a que se refiere el artículo siguiente.
@@ -257,7 +239,7 @@ Artículo 77.
 2. El recusado no podrá formar parte de la Sala, produciéndose, en su caso, su sustitución con arreglo a lo previsto en esta ley.
 
 ## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:92c7fe893c02 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:4ba766832dd3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 78.
 Cuando el número de asuntos procedentes de determinadas provincias u otras circunstancias lo requieran podrán crearse, con carácter excepcional, Salas de lo Contencioso-Administrativo o de lo Social con jurisdicción limitada a una o varias provincias de la misma Comunidad Autónoma, en cuya capital tendrán su sede. Dichas Salas estarán formadas, como mínimo, por su Presidente, y se completarán, en su caso, con Magistrados de la Audiencia Provincial de su sede.
@@ -269,14 +251,12 @@ Artículo 80.
 1. Las Audiencias Provinciales, que tendrán su sede en la capital de la provincia, de la que tomarán su nombre, extenderán su jurisdicción a toda ella, sin perjuicio de lo dispuesto en el apartado 4 del artículo 82.
 2. Podrán crearse Secciones de la Audiencia Provincial fuera de la capital de la provincia, a las que quedarán adscritos uno o varios partidos judiciales.
 3. En todo caso, y previo informe de la correspondiente Sala de Gobierno, el Consejo General del Poder Judicial podrá acordar que el conocimiento de determinadas clases de asuntos se atribuya en exclusiva a una sección de la Audiencia Provincial, que extenderá siempre su competencia a todo su ámbito territorial aun cuando existieren secciones desplazadas. Este acuerdo se publicará en el "Boletín Oficial del Estado".
-Se modifica por el art. único.9 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 por el art. 2.3 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812
 
 Artículo 81.
 1. Las Audiencias Provinciales se compondrán de un Presidente y dos o más magistrados. También podrán estar integradas por dos o más Secciones de la misma composición, en cuyo caso el Presidente de la Audiencia presidirá una de las Secciones que determinará al principio de su mandato.
 2. Cuando el escaso número de asuntos de que conozca una Audiencia Provincial lo aconseje, podrá constar su plantilla de uno a dos magistrados, incluido el Presidente. En este caso, la Audiencia Provincial se completará para el enjuiciamiento y fallo, y cuando la naturaleza de la resolución a dictar lo exija, con el número de magistrados que se precisen del Tribunal Superior de Justicia. A estos efectos, la Sala de Gobierno establecerá un turno para cada año judicial.
 3. Del mismo modo, cuando así lo aconseje la mejor Administración de Justicia, las Secciones de la Audiencia podrán estar formadas por cuatro o más magistrados.
 4. La adscripción de los magistrados a las distintas secciones tendrá carácter funcional cuando no estuvieren separadas por orden jurisdiccional o por especialidad. Si lo estuvieren, la adscripción será funcional exclusivamente dentro de las del mismo orden o especialidad.
-Se modifica el apartado 3 por el art. único.1 de la Ley Orgánica 8/2012, de 27 de diciembre. Ref. BOE-A-2012-15648. Se modifica por el art. único.10 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se añade el apartado 3 por el art. 3.1 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:040a48cd875b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
@@ -323,7 +303,7 @@ Para el conocimiento de los recursos contra resoluciones de las Secciones Civile
 Se modifica por el art. 1.18 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 a 4 por el art. único.2 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Téngase en cuenta que la modificación del apartado 2.3º, en relación con los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas que pongan fin a la vía administrativa, entrará en vigor el día 14 de enero de 2023, según se establece en la disposición final 5 de la citada Ley Orgánica. Se modifica el párrafo 2 del número 2 y se añade el número 6 al apartado 1 por la disposición final 1.4 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 2.2 por el art. único.21 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. 1.2 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade el párrafo 4º del apartado 1 y el último párrafo del apartado 4 por el art. 45 y 46 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 4 por el art. 2.4 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el párrafo 3º del apartado 1 por el art. 1.2 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica por el art. 1.6 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 5.b) conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:c30f379e4222 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:4933a57cb279 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 82 bis.
 1. El Consejo General del Poder Judicial, oída la Sala de Gobierno del Tribunal Superior de Justicia, podrá acordar que una o varias secciones de la misma Audiencia Provincial asuman el conocimiento de los recursos que se interpongan contra las resoluciones dictadas por los jueces, las juezas, los magistrados y las magistradas de las Secciones Civiles de los Tribunales de Instancia de la provincia sobre determinadas materias.
@@ -331,9 +311,7 @@ Artículo 82 bis.
 3. El Consejo General del Poder Judicial, oída la Sala de Gobierno del Tribunal Superior de Justicia, podrá acordar que una o varias secciones de la misma Audiencia Provincial asuman el conocimiento de los recursos que se interpongan contra las resoluciones dictadas en primera instancia por los jueces, las juezas, los magistrados y las magistradas de las Secciones de lo Mercantil y de los recursos contra aquellas resoluciones que agoten la vía administrativa dictadas en materia de propiedad industrial por la Oficina Española de Patentes y Marcas. El acuerdo de especialización deberá adoptarse necesariamente cuando el número de plazas de magistrados y magistradas de las Secciones de lo Mercantil existentes en la provincia fuera superior a cinco y podrá tener carácter excluyente del conocimiento de otros recursos atribuidos a la competencia de las secciones de la misma Audiencia Provincial.
 Si las secciones especializadas fueran más de una, el Consejo General del Poder Judicial deberá distribuir el conocimiento de los recursos entre ellas, en atención a las materias atribuidas a la competencia de las Secciones de lo Mercantil de los Tribunales de Instancia.
 4. Los acuerdos a que se refiere el presente artículo serán objeto de publicación en el "Boletín Oficial del Estado" y producirán efectos desde el inicio del año siguiente a aquel en que se adopten, salvo que, por razones de urgencia, razonadamente se establezca otro momento anterior.
-Se modifica por el art. 1.19 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade por el art. único.3 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au
 
 Artículo 83.
 1. El juicio del Jurado se celebrará en el ámbito de la Audiencia Provincial u otros Tribunales y en la forma que establezca la ley.
 2. La composición y competencia del Jurado es la regulada en la Ley Orgánica del Tribunal del Jurado.
-Se modifica el apartado 2 por la disposición final 1.2 de la Ley Orgánica 5/1995, de 22 de mayo. Ref. BOE-A-1995-12095

@@ -129,11 +129,10 @@ Se adiciona un nuevo párrafo al artículo 82.4 en la Ley Orgánica 6/1985, de 1
 «Las Audiencias Provinciales conocerán, asimismo, de los recursos que establezca la ley contra las resoluciones dictadas en materia civil por los Juzgados de Violencia sobre la Mujer de la provincia. A fin de facilitar el conocimiento de estos recursos, y atendiendo al número de asuntos existentes, podrán especializarse una o varias de sus secciones de conformidad con lo previsto en el artículo 98 de la citada Ley Orgánica.»
 
 ## Ficha `sub_div_006` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:fccb9dce5349 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:55:22.137939 -->
+<!-- hash:897d0515c4d6 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:55:22.137939 -->
 
 Artículo 47. Formación.
 El Gobierno, el Consejo General del Poder Judicial y las comunidades autónomas, en el ámbito de sus respectivas competencias, asegurarán una formación específica relativa a la igualdad y no discriminación por razón de sexo y sobre violencia de género en los cursos de formación de Jueces y Magistrados, Fiscales, Secretarios Judiciales, Fuerzas y Cuerpos de Seguridad y Médicos Forenses. En todo caso, en los cursos de formación anteriores se introducirá el enfoque de la discapacidad de las víctimas y se tendrá en cuenta la violencia vicaria.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.12 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9
 
 Artículo 48. Jurisdicción de los Juzgados.
 Se modifica el apartado 1 del artículo 4 de la Ley 38/1988, de 28 de diciembre, de Demarcación y Planta Judicial, que queda redactado de la siguiente forma:
@@ -201,7 +200,7 @@ En estos supuestos no serán de aplicación las restantes normas de esta secció
 Redactados los apartados 1, 2 y 3 conforme a la corrección de errores del BOE núm. 87, del 12 de abril de 2005. Ref. BOE-A-2005-5835
 
 ## Ficha `sub_div_008` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:cc43ee5213a5 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:55:22.137939 -->
+<!-- hash:e7846e037bd0 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:55:22.137939 -->
 
 Artículo 58. Competencias en el orden penal.
 Se modifica el artículo 14 de la Ley de Enjuiciamiento Criminal, que queda redactado de la siguiente forma:
@@ -229,13 +228,12 @@ Se adiciona un nuevo artículo 17 bis en la Ley de Enjuiciamiento Criminal, cuya
 Artículo 61. Disposiciones generales.
 1. Las medidas de protección y seguridad previstas en el presente capítulo serán compatibles con cualesquiera de las medidas cautelares y de aseguramiento que se pueden adoptar en los procesos civiles y penales.
 2. En todos los procedimientos relacionados con la violencia de género, el Juez competente deberá pronunciarse en todo caso, de oficio o a instancia de las víctimas, de los hijos, de las personas que convivan con ellas o se hallen sujetas a su guarda o custodia, del Ministerio Fiscal o de la Administración de la que dependan los servicios de atención a las víctimas o su acogida, sobre la pertinencia de la adopción de las medidas cautelares y de aseguramiento contempladas en este capítulo, especialmente sobre las recogidas en los artículos 64, 65 y 66, determinando su plazo y su régimen de cumplimiento y, si procediera, las medidas complementarias a ellas que fueran precisas.
-Se modifica el apartado 2 por la disposición final 3.2 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 62. De la orden de protección.
 Recibida la solicitud de adopción de una orden de protección, el Juez de Violencia sobre la Mujer y, en su caso, el Juez de Guardia, actuarán de conformidad con lo dispuesto en el artículo 544 ter de la Ley de Enjuiciamiento Criminal.
 
 ## Ficha `sub_div_009` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género.
-<!-- hash:2c243b3dafa2 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:55:22.137939 -->
+<!-- hash:7fd9a88f18c1 · fuente: BOE legislación consolidada BOE-A-2004-21760 · ingesta: 2026-12-13T23:55:22.137939 -->
 
 Artículo 63. De la protección de datos y las limitaciones a la publicidad.
 1. En las actuaciones y procedimientos relacionados con la violencia de género se protegerá la intimidad de las víctimas; en especial, sus datos personales, los de sus descendientes y los de cualquier otra persona que esté bajo su guarda o custodia.
@@ -255,11 +253,9 @@ Redactado el apartado 2 conforme a la corrección de errores del BOE núm. 87, d
 Artículo 65. De las medidas de suspensión de la patria potestad o la custodia de menores.
 El Juez podrá suspender para el inculpado por violencia de género el ejercicio de la patria potestad, guarda y custodia, acogimiento, tutela, curatela o guarda de hecho, respecto de los menores que dependan de él.
 Si no acordara la suspensión, el Juez deberá pronunciarse en todo caso sobre la forma en la que se ejercerá la patria potestad y, en su caso, la guarda y custodia, el acogimiento, la tutela, la curatela o la guarda de hecho de lo menores. Asimismo, adoptará las medidas necesarias para garantizar la seguridad, integridad y recuperación de los menores y de la mujer, y realizará un seguimiento periódico de su evolución.
-Se modifica por la disposición final 3.3 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 66. De la medida de suspensión del régimen de visitas, estancia, relación o comunicación con los menores.
 El Juez ordenará la suspensión del régimen de visitas, estancia, relación o comunicación del inculpado por violencia de género respecto de los menores que dependan de él. Si, en interés superior del menor, no acordara la suspensión, el Juez deberá pronunciarse en todo caso sobre la forma en que se ejercerá el régimen de estancia, relación o comunicación del inculpado por violencia de género respecto de los menores que dependan del mismo. Asimismo, adoptará las medidas necesarias para garantizar la seguridad, integridad y recuperación de los menores y de la mujer, a través de servicios de atención especializada, y realizará un seguimiento periódico de su evolución, en coordinación con dichos servicios.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 9.13 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-9 Se modifica por la disposición final 3.4 de la Ley Orgánica 8/2015, de 22 de julio. Ref. BOE-A-2015-8222#dftercera.
 
 Artículo 67. De la medida de suspensión del derecho a la tenencia, porte y uso de armas.
 El Juez podrá acordar, respecto de los inculpados en delitos relacionados con la violencia a que se refiere esta Ley, la suspensión del derecho a la tenencia, porte y uso de armas, con la obligación de depositarlas en los términos establecidos por la normativa vigente.

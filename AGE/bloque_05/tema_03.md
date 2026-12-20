@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 24
 
 ## Ficha `sub_div_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:0a5dc1a11773 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:869f93474539 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 69. Principios de funcionamiento de la gestión económico-financiera.
 1. Los sujetos que integran el sector público estatal adecuarán su gestión económico-financiera al cumplimiento de la eficacia en la consecución de los objetivos fijados y de la eficiencia en la asignación y utilización de recursos públicos, en un marco de objetividad y transparencia en su actividad administrativa.
@@ -38,10 +38,9 @@ El reconocimiento de obligaciones con cargo a la Hacienda Pública estatal se pr
 5. La persona titular del Ministerio de Hacienda y Función Pública, a propuesta de la Intervención General de la Administración del Estado, con el fin de garantizar el avance en la transformación digital del ciclo de ejecución y control del gasto público, determinará los documentos y requisitos que conforme a cada tipo de gastos correspondan a las diferentes fases del procedimiento de gasto descrito en los párrafos 2, 3 y 4.
 6. De acuerdo con lo establecido en el apartado 1 del artículo 22 de esta ley, las obligaciones de la Administración General del Estado, de sus organismos autónomos y de la Seguridad Social se extinguen por el pago, la compensación, la prescripción o cualquier otro medio en los términos establecidos en esta ley y en las disposiciones especiales que resulten de aplicación.
 7. Cuando la naturaleza de la operación o gasto así lo determinen, se acumularán en un solo acto las fases de ejecución precisas.
-Se modifica por la disposición final 14.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica el apartado 1 por la disposición final 19.2 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 ## Ficha `sub_div_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:ccc6fad463db · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:0abb892058cc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 74. Competencias en materia de gestión de gastos.
 1. Corresponde a los Ministros y a los titulares de los demás órganos del Estado con dotaciones diferenciadas en los Presupuestos Generales del Estado aprobar y comprometer los gastos propios de sus presupuestos, salvo los casos reservados por la Ley a la competencia del Consejo de Ministros, así como reconocer las obligaciones económicas correspondientes, e interesar del Ordenador general de pagos del Estado la realización de los correspondientes pagos.
@@ -55,7 +54,6 @@ Asimismo, las modificaciones de convenios o contratos-programa autorizados por e
 También requerirán la previa autorización del Consejo de Ministros a que hace referencia el presente artículo aquellos acuerdos que tengan por objeto la resolución de convenios o contratos-programa cuya suscripción o modificación hubiera sido autorizada por dicho órgano conforme a lo dispuesto en los párrafos anteriores, con independencia del momento en que dichos negocios jurídicos hubieran sido suscritos.
 La autorización del Consejo de Ministros implicará la aprobación del gasto que se derive del convenio o contrato-programa.
 Con carácter previo a la suscripción de cualquier convenio o contrato-programa se tramitará el oportuno expediente de gasto, en el cual figurará el importe máximo de las obligaciones a adquirir, y en el caso de que se trate de gastos de carácter plurianual, la correspondiente distribución por anualidades. En los supuestos en que, conforme a los párrafos anteriores, resulte preceptiva la autorización del Consejo de Ministros, la tramitación del expediente de gasto se llevará a cabo antes de la elevación del asunto a dicho órgano.
-Se modifica el apartado 5 por la disposición final 17.5 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica, con efectos de 1 de enero de 2017, por la disposición final 12.5 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387 Se modifica el apartado 5 por la disposición final 15.8 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 5, con efectos de 1 de enero de 2007, por la disposición final 9.5 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 75. Ordenación de pagos.
 1. Bajo la superior autoridad del Ministro de Economía, competen al Director General del Tesoro y Política Financiera las funciones de Ordenador General de pagos del Estado.
@@ -64,12 +62,11 @@ Artículo 75. Ordenación de pagos.
 4. Los Ministros de Economía y de Trabajo y Asuntos Sociales, en los ámbitos de sus respectivas competencias, podrán disponer la modificación o eliminación de cualquiera de los procedimientos de pago a través de intermediario señalados en el apartado anterior.
 
 ## Ficha `sub_div_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:bb46d3159bb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:2b8f1ed538ab · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 76. Embargo de derechos de cobro.
 Las providencias y diligencias de embargo, mandamientos de ejecución, acuerdos de inicio de procedimiento administrativo de compensación y actos de contenido análogo, dictados por órganos judiciales o administrativos, en relación con derechos de cobro que los particulares ostenten frente a la Administración General del Estado o frente a la Administración de la Seguridad Social y que sean pagaderos a través de la Ordenación de Pagos del Estado o a través de la Ordenación de pagos de las entidades gestoras y servicios comunes de la Seguridad Social, se comunicarán necesariamente a la Dirección General del Tesoro y Política Financiera o a la Tesorería General de la Seguridad Social para su debida práctica mediante consulta al sistema de información contable y contendrán al menos la identificación del afectado con expresión del nombre o denominación social y su número de identificación fiscal, el importe del embargo, ejecución o retención y la especificación del derecho de cobro afectado con expresión del importe, órgano a quien corresponde la propuesta de pago y obligación a pagar.
 Los órganos de la Administración General del Estado, distintos de la Dirección General del Tesoro y Política Financiera, a los que se comuniquen los actos referidos en el párrafo anterior que recaigan sobre derechos de cobro pagaderos por la Ordenación de Pagos del Estado únicamente deberán remitirlos a la citada Dirección General cuando los mismos reúnan los requisitos especificados en el párrafo anterior. En caso contrario, aquéllos deberán proceder a la devolución motivada de los documentos recibidos al órgano judicial o administrativo que haya dictado el acuerdo.
-Se modifica, con efectos de 1 de enero de 2010, por la disposición final 5.4 de la Ley 26/2009, de 23 de diciembre. Ref. BOE-A-2009-20765
 
 Artículo 77. Pagos indebidos y demás reintegros.
 1. A los efectos de esta Ley se entiende por pago indebido el que se realiza por error material, aritmético o de hecho, en favor de persona en quien no concurra derecho alguno de cobro frente a la Administración con respecto a dicho pago o en cuantía que excede de la consignada en el acto o documento que reconoció el derecho del acreedor.
@@ -77,10 +74,9 @@ Artículo 77. Pagos indebidos y demás reintegros.
 3. La revisión de los actos de los que se deriven reintegros distintos a los correspondientes a los pagos indebidos a que se refiere el apartado 1 anterior se realizará de acuerdo con los procedimientos de revisión de oficio de actos nulos o anulables, previstos en la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, o de conformidad con los procedimientos específicos de reintegro establecidos en las normas reguladoras de los distintos ingresos, según la causa que determine su invalidez. La efectividad de los ingresos por reintegro se someterá a lo establecido en el Capítulo II del Título I de esta Ley.
 4. A salvo de lo establecido por la normativa reguladora de los distintos reintegros, el reintegro de pagos indebidos o declarados inválidos con arreglo a lo establecido en el apartado anterior devengará el interés previsto en el artículo 17 de esta Ley, desde el momento en que se produjo el pago hasta la fecha en que se acuerde la procedencia del reintegro, o, en su caso, hasta la fecha en que el perceptor proceda a la devolución voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.
 Lo dispuesto en el párrafo anterior resultará también de aplicación en los casos en los que proceda el reintegro de las cantidades percibidas de la Hacienda Pública estatal por haber incumplido el perceptor de los fondos las condiciones establecidas para su entrega o por no haberse justificado correctamente su cumplimiento.
-Se modifica por la disposición final 14.6 de la ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651. Se modifican los apartados 2 y 4, con efectos de 1 de enero de 2006, por la disposición adicional 42.2 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
 
 ## Ficha `sub_div_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:419bd387c04b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:87392a9d23a4 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 78. Anticipos de caja fija y fondos de maniobra.
 1. De acuerdo con lo preceptuado en esta Ley y en su desarrollo reglamentario, los ministros y los presidentes o directores de los organismos autónomos, previo informe de su Intervención Delegada en ambos casos, establecerán, en el ámbito de sus respectivas competencias, las normas que regulan los pagos satisfechos mediante anticipos de caja fija, determinando los criterios generales de los gastos que puedan ser satisfechos por tal sistema, los conceptos presupuestarios a los que serán aplicables los límites cuantitativos establecidos para cada uno de ellos, su aplicación al presupuesto y cuantas estimaciones se consideren oportunas.
@@ -92,10 +88,9 @@ El porcentaje indicado en el párrafo primero de este apartado podrá incrementa
 4. Igualmente, la cuantía global de los fondos de maniobra asignados a todos los centros de gestión pertenecientes a una misma entidad de la Seguridad Social no podrá exceder del tres por ciento de los créditos del capítulo destinado a gastos corrientes de bienes y servicios del presupuesto vigente en cada momento.
 Porcentaje que podrá ser elevado hasta un siete por ciento por el Ministro de Trabajo y Asuntos Sociales.
 5. Las unidades administrativas responsables de estos fondos, que formarán parte del Tesoro Público o del patrimonio de la Seguridad Social, según corresponda, justificarán su aplicación y situación conforme se establezca reglamentariamente.
-Se modifica el apartado 1, con efectos de 1 de enero de 2009, por la disposición final 10.4 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 ## Ficha `sub_div_005` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:67fd770a19dc · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:155ea9296d10 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 79. Pagos a justificar.
 1. Cuando, excepcionalmente, no pueda aportarse la documentación justificativa de las obligaciones en el momento previsto en el apartado 4 del artículo 73, podrán tramitarse propuestas de pagos presupuestarios y librarse fondos con el carácter de a justificar.
@@ -108,7 +103,6 @@ En todo caso, la cantidad no invertida de los libramientos en el ejercicio en qu
 4. Los perceptores de estas órdenes de pago a justificar quedan obligados a rendir cuenta justificativa de la aplicación de las cantidades recibidas. El plazo de rendición de las cuentas será de tres meses, excepto las correspondientes a pagos de expropiaciones y pagos en el extranjero que podrán ser rendidas en el plazo de seis meses. El Ministro, o en quien éste delegue, y, en su caso, los presidentes o directores de los organismos autónomos del Estado y de las entidades gestoras y servicios comunes de la Seguridad Social podrán, excepcionalmente, ampliar estos plazos a seis y doce meses respectivamente, a propuesta del órgano gestor del crédito y con informe de sus respectivas Intervenciones.
 5. Los perceptores de las órdenes de pago a justificar son responsables, en los términos previstos en esta ley, de la custodia y uso de los fondos y de la rendición de la cuenta.
 6. En el curso de los dos meses siguientes a la fecha de aportación de los documentos justificativos a que se refieren los apartados anteriores de este artículo, se llevará a cabo la aprobación o reparo de la cuenta por la autoridad competente.
-Se modifica el apartado 3 por la disposición final 17.6 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica el apartado 4, con efectos de 1 de enero de 2009, por la disposición final 10.5 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 80. Gestión de Presupuestos de ingresos.
 1. La gestión del Presupuesto de ingresos se realizará en las siguientes fases sucesivas o simultáneas:
@@ -120,10 +114,9 @@ b) Extinción del derecho.
 Artículo 81. Devoluciones de ingresos.
 En la gestión de devoluciones de ingresos se distinguirá el reconocimiento del derecho a la devolución, cuyo origen será la realización de un ingreso indebido u otra causa legalmente establecida, y el pago de la devolución.
 Sin perjuicio de las especialidades en materia tributaria, en las devoluciones de ingresos indebidos derivadas de la revisión administrativa o judicial del acto del que dimane la obligación de ingreso, el derecho a la devolución integrará, además del importe ingresado, el resultante de aplicar sobre éste el interés legal del dinero fijado en la Ley de Presupuestos vigente en cada período desde la fecha en que se hubiese realizado el ingreso indebido en el Tesoro Público hasta la fecha en que se proponga el pago de la devolución.
-Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.4 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 ## Ficha `sub_div_006` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:9212b9666a2b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:9a1a8a0611a7 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 82. Operaciones de tesorería con la Unión Europea.
 1. Se autoriza al Ministro de Economía a llevar a cabo las operaciones de tesorería que exijan las relaciones financieras con la Unión Europea.
@@ -136,11 +129,9 @@ Tal puesta a disposición se efectuará a medida que se vayan recibiendo los men
 2. De las operaciones de tesorería efectuadas en virtud de lo dispuesto en los párrafos a) y b) del apartado anterior se remitirá a las Cortes Generales, a través de su Oficina Presupuestaria, un informe trimestral. La oficina pondrá dicha documentación a disposición de los Diputados, Senadores y las Comisiones parlamentarias.
 3. En caso de que, excepcionalmente de acuerdo con la normativa en vigor, se produzcan anticipos de fondos como consecuencia de la intermediación del Banco de España en los pagos o por la especial tramitación de las relaciones financieras con la Unión Europea, estos anticipos deberán quedar cancelados antes de finalizar el ejercicio económico en que se hayan producido.
 No obstante, los anticipos para ejecución de acciones y programas financiados o cofinanciados por fondos europeos que estuvieran pendientes de cancelar al finalizar el ejercicio, podrán cancelarse en el ejercicio siguiente.
-Se modifica el apartado 2 por la disposición final 15.9 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se modifica el apartado 1.a), con efectos de 1 de enero de 2007, por la disposición final 9.6 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 Artículo 83. Actuaciones cofinanciadas.
 En el caso de acciones cofínanciadas entre el Presupuesto General de las Comunidades Europeas y el del Estado, el presupuesto de gastos de éste necesariamente ha de recoger, junto con la financiación a cargo del Estado, el importe de la cofínanciación procedente de la Unión Europea. La financiación con cargo al Estado se librará junto con los anticipos de tesorería recogidos en el artículo 82, exceptuando las actuaciones cofinanciadas con FEDER, Fondo de Cohesión y Fondo Social Europeo.
-Se modifica, con efectos de 1 de enero de 2011, por la disposición final 9.5 de la Ley 39/2010, de 22 de diciembre. Ref. BOE-A-2010-19703.
 
 Artículo 84. Reintegro de ayudas y responsabilidad financiera derivados de la gestión de los fondos procedentes de la Unión Europea.
 El reintegro de ayudas y la responsabilidad financiera derivados de la gestión de los fondos procedentes de la Unión Europea se someterá a lo previsto en la Ley General de Subvenciones y en la normativa comunitaria.
@@ -193,7 +184,7 @@ Sexta. Los remanentes de fondos no comprometidos resultantes al finalizar cada e
 Si el gasto o actuación a la que corresponda el remanente resulta suprimida en el presupuesto del ejercicio siguiente, se destinará aquél en primer lugar a hacer efectivas las obligaciones pendientes de pago al fin del ejercicio inmediatamente anterior y el sobrante que no estuviese comprometido se reintegrará al Estado.
 
 ## Ficha `sub_div_008` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:b126d67f813f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:857f619955b9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Séptima. Finalizado el ejercicio económico, y no más tarde del 31 de marzo del ejercicio siguiente, las Comunidades Autónomas remitirán al departamento ministerial correspondiente un estado de ejecución del ejercicio, indicando las cuantías totales de compromisos de créditos, obligaciones reconocidas y pagos realizados en el año, detallado por cada una de las aplicaciones presupuestarias del Presupuesto de Gastos del Estado desde las que se realizaron las transferencias de fondos. La información será puesta en conocimiento de la Conferencia Sectorial y tenida en cuenta en la adopción de los acuerdos de distribución de fondos.
 
@@ -201,10 +192,8 @@ Octava. Las Comunidades Autónomas que gestionen los créditos a que se refiere 
 
 3. En el caso de actuaciones cofinanciadas con el Fondo Europeo Agrícola de Desarrollo Rural (FEADER) que cuenten con una programación aprobada por la Unión Europea y cuya ejecución sea competencia de las Comunidades Autónomas, los créditos que figuren en la Ley de Presupuestos Generales del Estado, como aportación de fondos de la Administración General del Estado (AGE) se librarán con la periodicidad con la que se remitan los importes financiados con los anticipos de tesorería a que se refiere el artículo 82.1.a).
 
-Se modifica por la disposición final 17.7 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18 Se modifica por la disposición final 15.10 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se añade el apartado 3 por la disposición final 5.11 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745. Se modifica el párrafo final de la regla cuarta del apartado 2, con efectos de 1 de enero de 2008, por la disposición final 12.4 de la Ley 51/2007, de 26 de diciembre. Ref. BOE-A-2007-22295 Se modifica el apartado 2, con efectos de 1 de enero de 2006, por la disposición adicional 42.3 de la Ley 30/2005, de 29 de diciembre. Ref. BOE-A-2005-21525
-
 ## Ficha `sub_div_009` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:45b01b4929b5 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:645689665c5f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 87. Participación en tributos del Estado.
 1. Los créditos para hacer efectivas las liquidaciones definitivas de la participación de las corporaciones locales en tributos del Estado, tendrán la consideración de ampliables hasta el importe de las obligaciones que hayan de reconocerse en aplicación de la ley.
@@ -237,16 +226,14 @@ No obstante, cuando de acuerdo con la normativa aplicable, los procedimientos ob
 En todo caso, con carácter previo a la aprobación de las normas reguladoras de los citados procedimientos de gestión, se requerirá la realización de una auditoría previa de la Intervención General de la Administración del Estado, en los términos y forma que determine dicho centro directivo, para verificar que el nuevo procedimiento de gestión incorpora los controles automatizados de gestión necesarios a la naturaleza del mismo, satisface, a efectos de la función interventora, los requerimientos de seguridad que correspondan a la categoría del respectivo sistema de información, de acuerdo con el Esquema Nacional de Seguridad vigente en cada momento, y se ajusta a los términos establecidos en el artículo 39 de la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los servicios públicos.
 Cuando del informe de auditoría se derive el incumplimiento de las especificaciones del sistema de información o la detección de deficiencias graves, estos incumplimientos o deficiencias deberán ser solventados por el órgano u órganos competentes antes de la aprobación de la norma por la que se establezca la actuación automatizada.
 Se efectuarán revisiones de la auditoría inicial, de acuerdo con lo que se prevea al respecto en los planes anuales de auditorías de la Intervención General de la Administración del Estado. Cuando del resultado de la auditoría se deduzca el incumplimiento de las especificaciones aprobadas o la detección de deficiencias graves, el Interventor General concederá un plazo para su adaptación que, en el caso de no ser atendido, suspenderá la utilización de la aplicación. No obstante, el Interventor General, a la vista de la naturaleza del defecto y de las circunstancias concurrentes, podrá acordar la suspensión inmediata de la utilización de la aplicación a los efectos señalados. Todo ello, sin perjuicio de las actuaciones de revisión de los sistemas informáticos de gestión económico-financiera a desarrollar en el ámbito del control financiero permanente y la auditoría pública.
-Se modifica el apartado 2 por la disposición final 8.7 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 ## Ficha `sub_div_010` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:8e7bef8fa627 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:4f41f903d2d0 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 143. Ámbito y ejercicio de control.
 El control a que se refiere este título será ejercido sobre la totalidad de los órganos o entidades del sector público estatal por la Intervención General de la Administración del Estado, a través de sus servicios centrales o de sus Intervenciones Delegadas.
 En todo caso el Interventor General asegurará el ejercicio de esta función de acuerdo con el alcance que corresponda en los respectivos Organismos Públicos a cuyo efecto y en el caso de ausencia de puesto de trabajo específico efectuará las designaciones funcionales que sean precisas.
 En el ámbito del Ministerio de Defensa y de la Seguridad Social, el control se ejercerá, respectivamente a través de la Intervención General de la Defensa, y de la Intervención General de la Seguridad Social, dependientes funcionalmente, a estos efectos, de la Intervención General de la Administración del Estado.
-Se modifica por la disposición final 15.16 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 144. Principios de actuación y prerrogativas.
 1. La Intervención General de la Administración del Estado ejercerá sus funciones de control conforme a los principios de autonomía, ejercicio desconcentrado y jerarquía interna a través de los órganos de control a que se refiere el artículo anterior.
@@ -256,10 +243,9 @@ En el ámbito del control financiero permanente y la auditoría pública, el alc
 4. El Interventor General de la Administración del Estado y sus Interventores Delegados podrán recabar directamente de quien corresponda los asesoramientos jurídicos y los informes técnicos que considere necesarios, así como los antecedentes y documentos precisos para el ejercicio de sus funciones. Cuando los asesoramientos e informes hayan de recabarse de órganos cuya competencia se extiende a la totalidad de la Administración General e Institucional, se solicitarán, en todo caso, por la Intervención General de la Administración del Estado.
 5. El Interventor General de la Administración del Estado y sus interventores delegados podrán interponer los recursos y reclamaciones que autoricen las disposiciones vigentes.
 6. La Intervención General de la Administración del Estado podrá asumir, mediante la formalización del oportuno Convenio y en todo caso valorando la disponibilidad de medios para el ejercicio adecuado de las funciones que se le atribuyen en la presente Ley, la realización de actuaciones encaminadas a la mejora de los procesos de gestión económico-financieros y contabilización o al establecimiento de medidas que refuercen su supervisión, en el ámbito de los organismos, sociedades y demás entidades integradas en el Sector Público Estatal, cuando dichos cometidos no deriven directamente del ejercicio de las funciones de control reguladas en este Título. En dicho Convenio deberá preverse la contraprestación económica que habrá de satisfacer el ente público al Estado, que se ingresará en el Tesoro Público y podrá generar crédito en los servicios correspondientes de la Intervención General de la Administración del Estado, de conformidad con lo dispuesto en la legislación presupuestaria. A tal efecto, y una vez acreditado el ingreso en el Tesoro Público del importe de la referida compensación económica, el Ministerio de Hacienda tramitará el oportuno expediente de modificación presupuestaria por tal concepto.
-Se modifica por la disposición final 5.16 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_div_011` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:fd5303ecd769 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:332a4fa3e87e · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 145. Deberes y facultades del personal controlador, deber de colaboración y asistencia jurídica.
 1. Los funcionarios que desempeñan las funciones de control deberán guardar la confidencialidad y el secreto respecto de los asuntos que conozcan por razón de su trabajo.
@@ -271,7 +257,6 @@ En los demás casos en que proceda legalmente el acceso a los informes de contro
 4. Los servicios jurídicos del Estado prestarán la asistencia que, en su caso, corresponda a los funcionarios que, como consecuencia de su participación en actuaciones de control, sean objeto de citaciones por órganos jurisdiccionales.
 5. La Intervención General de la Administración del Estado conservará y custodiará durante el plazo de cinco años la documentación integrante de las auditorías públicas o de los controles financieros permanentes, incluidos los papeles de trabajo que constituyan las pruebas y el soporte de las conclusiones que consten en los informes indicados y demás documentación, información, archivos y registros. El citado plazo comenzará a contar desde la fecha de emisión del informe de auditoría pública y del informe global a que se refieren los artículos 166.1 y 159. 2 de esta Ley, respectivamente.
 En caso de existir reclamación, juicio o litigio en relación con el informe de auditoría pública o de control financiero permanente o en el que la documentación correspondiente a que se refiere este apartado pudiera constituir elemento de prueba, siempre que la Intervención General de la Administración del Estado tenga conocimiento de tal circunstancia, el plazo se extenderá hasta la resolución o sentencia firme, o finalización del procedimiento, o hasta que hayan transcurrido cinco años desde la última comunicación en relación con el conflicto en cuestión.
-Se modifica el apartado 1 y se añade el 5 por la disposición final 17.14 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
 
 Artículo 146. Informes generales de control.
 1. La Intervención General de la Administración del Estado presentará anualmente al Consejo de Ministros a través del Ministro de Hacienda y Administraciones Públicas un informe general con los resultados más significativos de la ejecución del Plan anual de Control Financiero Permanente y del Plan anual de Auditorías de cada ejercicio.
@@ -279,7 +264,6 @@ El informe general incluirá información sobre la situación de la corrección 
 El contenido del informe podrá incorporar también información sobre los principales resultados obtenidos en otras actuaciones de control, distintas del control financiero permanente y la auditoría pública, llevadas a cabo por la Intervención General de la Administración del Estado.
 2. Los informes generales de control, una vez presentados al Consejo de Ministros, serán objeto de publicación en la página web de la Intervención General de la Administración del Estado.
 3. La Intervención General de la Administración del Estado podrá elevar a la consideración del Consejo de Ministros a través del Ministro de Hacienda y Administraciones Públicas los informes de control financiero permanente y de auditoría que, por razón de sus resultados, estime conveniente anticipar su conocimiento.
-Se modifica por la disposición final 8.8 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 Artículo 147. Control de las entidades que integran el sistema de la Seguridad Social.
 1. El Gobierno a propuesta de la Intervención General de la Administración del Estado, y a iniciativa de la
@@ -289,10 +273,9 @@ Intervención General de la Seguridad Social, aprobará las normas para el ejerc
 Artículo 148. Definición.
 La función interventora tiene por objeto controlar, antes de que sean aprobados, los actos del sector público estatal que den lugar al reconocimiento de derechos o a la realización de gastos, así como los ingresos y pagos que de ellos se deriven, y la inversión o aplicación en general de sus fondos públicos, con el fin de asegurar que su gestión se ajuste a las disposiciones aplicables en cada caso.
 No obstante, la fiscalización previa e intervención de los derechos e ingresos del Tesoro Público se podrá sustituir reglamentariamente por las comprobaciones efectuadas en el ejercicio del control financiero permanente y la auditoría pública, salvo en los actos de ordenación del pago y pago material correspondientes a devoluciones de ingresos indebidos.
-Se modifica el párrafo segundo, con efectos de 1 de enero de 2005, por la disposición adicional 31 de la Ley 2/2004, de 27 de diciembre. Ref. BOE-A-2004-21688
 
 ## Ficha `sub_div_012` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:d82018ab3a30 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:26c35cb83cb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 149. Ámbito de aplicación.
 1. La función interventora se ejercerá por la Intervención General de la Administración del Estado y sus interventores delegados respecto de los actos realizados por la Administración General del Estado, sus organismos autónomos, y las entidades gestoras y servicios comunes de la Seguridad Social.
@@ -300,7 +283,6 @@ Artículo 149. Ámbito de aplicación.
 a) En aquellos tipos de expedientes de gasto y, en su caso, en aquellos órganos y organismos que se determinen.
 b) Respecto de toda la actividad del organismo o de algunas áreas de gestión, en aquellos organismos autónomos en los que la naturaleza de sus actividades lo justifique.
 3. Cuando en los procedimientos de gestión que den lugar a los referidos actos, documentos y expedientes participen diversas Administraciones públicas, la función interventora se limitará a las actuaciones que se produzcan en el ámbito de las Administraciones referidas en el apartado 1.
-Se modifica el apartado 2 por la disposición final 19.8 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 Artículo 150. Modalidades de ejercicio.
 1. La función interventora se ejercerá en sus modalidades de intervención formal y material. La intervención formal consistirá en la verificación del cumplimiento de los requisitos legales necesarios para la adopción del acuerdo, mediante el examen de todos los documentos que, preceptivamente, deban estar incorporados al expediente. En la intervención material se comprobará la real y efectiva aplicación de los fondos públicos.
@@ -313,12 +295,10 @@ d) La intervención material del pago.
 La intervención de la comprobación material de la inversión se realizará, en todo caso, concurriendo el representante de la Intervención General y, en su caso, el asesor designado, al acto de comprobación de la inversión de que se trate.
 La responsabilidad del representante de la Intervención General y, en su caso, asesor designados se valorará de forma proporcional a los medios personales y materiales disponibles para efectuar el acto de comprobación. Dicha responsabilidad no alcanzará a aquellos defectos o faltas de adecuación de la inversión realizada que no den lugar a resultado tangible, susceptible de comprobación, o aquellos vicios o elementos ocultos, imposibles de detectar en el momento de efectuar la comprobación material de la inversión.
 En los supuestos en los que no se haya designado asesor técnico, por no considerarlo necesario o resultar imposible, la responsabilidad exigible al representante designado quedará limitada a los aspectos y deficiencias que se puedan detectar atendiendo a la diligencia media exigida a los profesionales de la Administración que no requieren una cualificación técnica en un sector específico objeto de la inversión para el desempeño de las funciones asignadas a su puesto de trabajo.
-Se añade el apartado 3 por la disposición final 8.9 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 Artículo 150 bis. Competencias.
 La distribución de competencias entre el Interventor General de la Administración del Estado y los interventores delegados se determinará por vía reglamentaria.
 En todo caso, las competencias del Interventor General en materia de función interventora podrán ser delegadas en favor de los interventores delegados. Asimismo, el Interventor General podrá avocar para sí cualquier acto o expediente que considere oportuno.
-Se añade por la disposición final 15.17 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 151. No sujeción a fiscalización previa.
 No estarán sometidos a la fiscalización previa prevista en el apartado 2.a) del artículo anterior:
@@ -330,10 +310,9 @@ e) las subvenciones con asignación nominativa;
 f) los contratos de acceso a bases de datos y de suscripción a publicaciones que no tengan el carácter de contratos sujetos a regulación armonizada.
 g) los gastos correspondientes a las actuaciones objeto del régimen excepcional de emergencia regulado en el artículo 120.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. La no sujeción no comprende la fiscalización previa de la orden de pago a justificar, en el supuesto de que se libren fondos con este carácter para atender los gastos de emergencia.
 Tampoco estarán sometidos a fiscalización previa los gastos menores de 5.000 euros que se realicen con cargo a fondos librados a justificar, cuando los servicios o prestaciones a que se refieran hayan tenido o vayan a tener lugar en territorio extranjero.
-Se añade la letra g) por la disposición final 14.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica, con efectos de 1 de enero de 2009, por la disposición final 10.10 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 ## Ficha `sub_div_013` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:3d8244fbea7c · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:fb1f074278f9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 152. Fiscalización e intervención previa de requisitos básicos.
 1. El Consejo de Ministros, a propuesta de la Intervención General de la Administración del Estado podrá acordar, que la fiscalización e intervención previas a que se refiere el artículo 150, se limiten a comprobar los extremos siguientes:
@@ -349,7 +328,6 @@ En la determinación de estos extremos se atenderá especialmente a aquellos req
 2. No obstante, será aplicable el régimen general de fiscalización previa respecto de gastos que deban ser aprobados por el Consejo de Ministros y el régimen general de fiscalización e intervención previa respecto de aquellos otros en los que el Consejo de Ministros no haya hecho uso de la facultad atribuida en el apartado 1 de este artículo.
 3. En los términos que se determinen por resolución de la persona titular de la Intervención General de la Administración del Estado, podrá acordarse que la comprobación de los extremos objeto de verificación, tanto en régimen general como en régimen de requisitos básicos, se realice mediante validaciones efectuadas de modo automático, a través de las aplicaciones informáticas que dan soporte a los sistemas de control.
 A efectos de lo dispuesto en el artículo 147.2 de esta ley, y por lo que respecta al control de las entidades que integran el sistema de la Seguridad Social, la resolución a que hace referencia el párrafo anterior será de aplicación en lo no previsto en las normas específicas que regulen el control en dichas entidades y con las adaptaciones necesarias a las condiciones y particularidades del sistema de Seguridad Social que se establezcan por resolución de la persona titular de la Intervención General de la Administración del Estado a propuesta de la Intervención General de la Seguridad Social.
-Se modifica por la disposición final 14.3 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se añade el apartado 3 por la disposición final 13.7 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-13
 
 Artículo 153. Fiscalización previa e Intervención de pagos a justificar y anticipos de caja fija.
 Reglamentariamente se determinarán los requisitos a verificar en la fiscalización previa de las órdenes de pagos a justificar y en la constitución o modificación de los anticipos de caja fija y de sus reposiciones de fondos, así como el procedimiento a seguir en la intervención de sus cuentas justificativas.
@@ -369,7 +347,7 @@ Los interventores podrán formular las observaciones complementarias que conside
 En este régimen especial no resultará de aplicación la posibilidad contenida en el párrafo segundo del apartado 2 de este artículo.
 
 ## Ficha `sub_div_014` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:f5656ffc3aea · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:514fed3a8520 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 155. Discrepancias.
 Cuando el órgano gestor no acepte el reparo formulado, planteará a la Intervención General de la Administración del Estado por conducto de la Subsecretaría del departamento, en caso de ministerios y a través de los presidentes o directores de los organismos o entidades en los demás casos, discrepancia motivada por escrito, con cita de los preceptos legales en los que sustente su criterio.
@@ -404,10 +382,9 @@ e) Las entidades gestoras y servicios comunes de la Seguridad Social.
 f) Las mutuas colaboradoras con la Seguridad Social y sus centros mancomunados, cuando se hallen inmersas en alguno de los supuestos previstos en el artículo 100 de la Ley General de la Seguridad Social.
 g) Los organismos y entidades estatales de derecho público contemplados en el artículo 2.2.i) de esta Ley, salvo que su legislación específica disponga lo contrario.
 2. El Consejo de Ministros podrá acordar, a propuesta del Ministerio de Hacienda y Función Pública y a iniciativa de la Intervención General de la Administración del Estado, que en determinadas entidades públicas empresariales y organismos y entidades del párrafo i) del apartado 2 del artículo 2 de esta Ley, el control financiero permanente se sustituya por las actuaciones de auditoría pública que se establezcan en el Plan Anual de Auditorías.
-Se modifica por la disposición 19.9 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 ## Ficha `sub_div_015` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:9b9c4a62144f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:12f09591926f · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 159. Contenido del control financiero permanente.
 1. El control financiero permanente incluirá las siguientes actuaciones:
@@ -421,7 +398,6 @@ g) En los departamentos ministeriales y entidades gestoras y servicios comunes d
 2. Las actuaciones antes referidas se documentarán en informes.
 Anualmente se elaborará un informe comprensivo de los resultados de las actuaciones de control financiero permanente realizadas durante el ejercicio.
 3. Las actuaciones de control financiero permanente a efectuar en cada ejercicio y el alcance específico fijado para las mismas se determinará en el plan anual de control financiero permanente elaborado por la Intervención General de la Administración del Estado, que podrá ser modificado cuando se produzcan circunstancias que lo justifiquen.
-Se añade la letra g) al apartado 1 por la disposición final 5.17 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 160. Informes de control financiero permanente.
 1. Los informes referidos en el párrafo e) del apartado 1 del artículo anterior se ajustarán en su procedimiento de elaboración, contenido y destinatarios a lo establecido en sus normas reguladoras.
@@ -433,17 +409,15 @@ Artículo 161. Planes de acción y seguimiento de medidas correctoras.
 3. La Intervención General de la Administración del Estado valorará la adecuación del Plan de Acción para solventar las deficiencias señaladas y en su caso los resultados obtenidos.
 Si la Intervención General de la Administración del Estado no considerase adecuadas y suficientes las medidas propuestas en el Plan de Acción lo comunicará motivadamente al titular del correspondiente departamento ministerial, el cual dispondrá de un plazo de un mes para modificar el Plan en el sentido manifestado. En caso contrario, y si la Intervención General de la Administración del Estado considerase graves las debilidades, deficiencias, errores o incumplimientos cuyas medidas correctoras no son adecuadas, lo elevará al Consejo de Ministros, a través del Ministro de Hacienda y Función Pública, para su toma de razón. Igualmente, la Intervención General de la Administración del Estado, a través del Ministro de Hacienda y Función Pública, pondrá en conocimiento del Consejo de Ministros para su toma de razón la falta de remisión del correspondiente Plan de Acción dentro del plazo previsto en el apartado anterior.
 Adicionalmente, esta información se incorporará al informe general que se emita en ejecución de lo señalado en el artículo 146.1 de esta Ley.
-Se modifican los apartados 2 y 3 por la disposición final 19.10 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20 Se modifica por la disposición final 8.10 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 Artículo 162. Definición.
 La auditoría pública consistirá en la verificación, realizada con posterioridad y efectuada de forma sistemática, de la actividad económico-financiera del sector público estatal, mediante la aplicación de los procedimientos de revisión selectivos contenidos en las normas de auditoría e instrucciones que dicte la Intervención General de la Administración del Estado.
 
 Artículo 163. Ámbito.
 La auditoría pública se ejercerá, en función de lo previsto en el plan anual de auditorías a que se refiere el artículo 165 de esta Ley, sobre todos los órganos y entidades integrantes del sector público estatal, sin perjuicio de las actuaciones correspondientes al ejercicio de la función interventora y del control financiero permanente, y de las actuaciones sometidas al ejercicio de la auditoría privada de la Ley 22/2015, de 20 de julio, de Auditoría de Cuentas, impuestas a las sociedades mercantiles estatales por la legislación mercantil.
-Se modifica por la disposición final 19.11 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 ## Ficha `sub_div_016` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:27d5c4a48e91 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:987bbcbba821 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 164. Formas de ejercicio.
 1. La auditoría pública adoptará las siguientes modalidades:
@@ -463,17 +437,15 @@ No obstante, cuando los informes se refieran a las Mutuas de Accidentes del Trab
 3. Lo establecido en el artículo 161 sobre la elaboración de planes de acción derivados de las actuaciones de control financiero permanente, será asimismo aplicable a los informes de auditoría pública.
 4. Sin perjuicio de lo establecido en el apartado anterior respecto a la determinación de los destinatarios de los informes, los de auditoría de cuentas anuales se rendirán en todo caso al Tribunal de Cuentas junto con las cuentas anuales, de acuerdo con lo establecido en el artículo 139 de esta ley.
 5. Anualmente la Intervención General de la Administración del Estado remitirá al Consejo de Ministros, de acuerdo con el procedimiento reglamentariamente establecido, un informe resumen de las auditorías de cuentas anuales realizadas, en los que se reflejarán las salvedades contenidas en dichos informes, y se dará información sobre las medidas adoptadas por los órganos gestores para solventar las salvedades puestas de manifiesto en ejercicios anteriores.
-Se modifica por la disposición final 8.11 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 Artículo 167. Definición.
 1. La auditoría de las cuentas anuales es la modalidad de la auditoría de regularidad contable que tiene por finalidad la verificación relativa a si las cuentas anuales representan en todos los aspectos significativos la imagen fiel del patrimonio, de la situación financiera, de los resultados de la entidad y, en su caso, la ejecución del presupuesto de acuerdo con las normas y principios contables y presupuestarios que le son de aplicación y contienen la información necesaria para su interpretación y comprensión adecuada.
 2. Las auditorías realizadas por la Intervención General de la Administración del Estado, de las cuentas anuales de las entidades del sector público estatal sometidas al Plan General de Contabilidad de la empresa española y sus adaptaciones, comprenderán, además de la finalidad prevista en el apartado 1, la revisión de que la información contable incluida en el informe relativo al cumplimiento de las obligaciones de carácter económico-financiero que asumen dichas entidades como consecuencia de su pertenencia al sector público, prevista en el apartado 3 del artículo 129 de esta Ley, concuerda con la contenida en las cuentas anuales.
 3. La auditoría de las cuentas anuales de las fundaciones del sector público estatal, además de la finalidad prevista en los apartados 1 y 2, verificará cuando así se determine en el plan anual de auditorías a que se refiere el artículo 165 de esta ley el cumplimiento de los fines fundacionales y de los principios a los que deberá ajustar su actividad en materia de selección de personal, contratación y disposición dineraria de fondos a favor de los beneficiarios cuando estos recursos provengan del sector público estatal. Asimismo, se extenderá a la verificación de la ejecución de los presupuestos de explotación y capital.
 4. La Intervención General de la Administración del Estado podrá extender el objeto de la auditoría de cuentas anuales a otros aspectos de la gestión de los entes públicos en especial cuando no estén sometidos a función interventora o control financiero permanente.
-Se modifica por la disposición final 5.18 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_div_017` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:777c332ef81a · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:476de766766b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 168. Ámbito de la auditoría de cuentas anuales.
 La Intervención General de la Administración del Estado realizará anualmente la auditoría de las cuentas anuales de:
@@ -489,7 +461,6 @@ El resto de fundaciones del sector público estatal serán sometidas a auditorí
 c) Las sociedades mercantiles estatales no sometidas a la obligación de auditarse que se hubieran incluido en el plan anual de auditorías.
 d) Los consorcios adscritos al sector público estatal obligados a auditarse de acuerdo con lo dispuesto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
 e) Los fondos sin personalidad jurídica, salvo que su legislación específica disponga lo contrario.
-Se modifica por la disposición final 14.4 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica por la disposición final 19.12 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 Artículo 169. Auditoría de cumplimiento.
 La Intervención General de la Administración del Estado realizará la auditoría de cumplimiento de aquellos órganos y entidades del sector público estatal que se incluyan en el Plan anual de Auditorías, y comprenderá la verificación selectiva de la adecuación a la legalidad de la gestión presupuestaria, de contratación, personal, ingresos y gestión de subvenciones, así como de cualquier otro aspecto de la actividad económico financiero de las entidades auditadas.
@@ -515,20 +486,18 @@ Artículo 174. Auditoría de las empresas colaboradoras de la Seguridad Social.
 La auditoría pública de las empresas colaboradoras se ejercerá a través de la Intervención General de la Seguridad Social respecto a la gestión de la acción protectora a la que se refiere el artículo 77 de la Ley General de la Seguridad Social.
 
 ## Ficha `sub_div_018` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:2a3f0640d7d1 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:0f94c0320ab7 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo 175. Auditoría de privatizaciones.
 La Intervención General de la Administración del Estado realizará la auditoría de las operaciones de transmisión de la propiedad de sociedades mercantiles estatales, participaciones, acciones o unidades o ramas de negocio, cuando las mismas representen una participación significativa en el patrimonio de la sociedad, y en todo caso, cuando comporten la pérdida del control político de aquéllas. Dicha auditoría se efectuará sobre la cuenta del resultado económico y contable, así como la memoria explicativa de los aspectos de la operación, que deberán emitirse en cada operación de enajenación antes referida.
-Se modifica por la disposición final 5.19 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_div_019` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:61114822b958 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:7945bcbaeb40 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo primero.
 Uno. El Tribunal de Cuentas es el supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado y del sector público, sin perjuicio de su propia jurisdicción, de acuerdo con la Constitución y la presente Ley Orgánica.
 Asimismo, corresponde al Tribunal de Cuentas la fiscalización de la actividad económico-financiera de los partidos políticos inscritos en el Registro de Partidos Políticos del Ministerio del Interior, así como la de las fundaciones y demás entidades vinculadas o dependientes de ellos.
 Dos. Es único en su orden y extiende su jurisdicción a todo el territorio nacional, sin perjuicio de los órganos fiscalizadores de cuentas que para las Comunidades Autónomas puedan prever sus Estatutos. Depende directamente de las Cortes Generales.
-Se añade un párrafo al apartado 1 por el art. 3.1 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo segundo.
 Son funciones propias del Tribunal de Cuentas:
@@ -539,7 +508,6 @@ Artículo tercero.
 Uno. El Tribunal de Cuentas tiene competencia para todo lo concerniente al gobierno y régimen interior del mismo y al personal a su servicio y podrá dictar reglamentos sobre su propio funcionamiento y organización, así como sobre el estatuto de su personal y servicios dentro del ámbito de la presente ley y de la de ordenación de su funcionamiento.
 Dos. También podrá dictar reglamentos en desarrollo, aplicación y ejecución de su Ley de Funcionamiento para establecer regulaciones de carácter secundario y auxiliar en todo lo relativo al Estatuto del personal a su servicio.
 Tres. Los Reglamentos deberán ser aprobados por el Pleno y se publicarán en el "Boletín Oficial del Estado", autorizados por su Presidente.
-Se modifica por el art. 3.2 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo cuarto.
 Uno. Integran el sector público:
@@ -551,7 +519,6 @@ e) Los Organismos autónomos.
 f) Las Sociedades estatales y demás Empresas públicas.
 Dos. Al Tribunal de Cuentas corresponde la fiscalización de las subvenciones, créditos, avales u otras ayudas del sector público percibidas por personas físicas o jurídicas.
 Tres. Corresponde al Tribunal de Cuentas la fiscalización de la actividad económico-financiera de los partidos políticos inscritos en el Registro de Partidos Políticos del Ministerio del Interior, así como la de las fundaciones y demás entidades vinculadas o dependientes de ellos. Se considera que una fundación o una entidad está vinculada o es dependiente de un partido político cuando concurran las circunstancias previstas en la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.
-Se añade el apartado 3 por el art. 3.3 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo quinto.
 El Tribunal de Cuentas ejercerá sus funciones con plena independencia y sometimiento al ordenamiento jurídico.
@@ -560,7 +527,7 @@ Artículo sexto.
 El Tribunal de Cuentas elaborará su propio presupuesto, que se integrará en los Generales del Estado, en una sección independiente y será aprobado por las Cortes Generales.
 
 ## Ficha `sub_div_020` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:f8320848860b · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:90dce01ec5d7 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo séptimo.
 Uno. El Tribunal de Cuentas podrá exigir la colaboración de todas las personas físicas o jurídicas, públicas o privadas que estarán obligadas a suministrarle cuantos datos, estados, documentos, antecedentes o informes solicite relacionados con el ejercicio de sus funciones fiscalizadora o jurisdiccional.
@@ -573,7 +540,6 @@ Cinco. Las entidades de crédito estarán obligadas a colaborar con el Tribunal 
 En el caso de cuentas en que se ingresen únicamente cuotas en concepto de afiliación, deberán aportarse a solicitud del Tribunal de Cuentas datos sobre saldos y movimientos en las fechas o períodos respecto de los que se solicite. En ningún caso se le facilitarán, en relación a estas cuentas, datos que permitan identificar a personas físicas afiliadas a los partidos políticos.
 Para el caso de las cuentas abiertas en entidades de crédito exclusivamente destinadas a la recepción de donaciones y de las cuentas en las que reciban otras aportaciones, además de la información citada en el párrafo precedente, se aportará información sobre la identidad de quienes realicen las aportaciones si, en este último supuesto, el importe acumulado de las aportaciones en un año natural excede de 3.000 euros.
 Esta información también deberá ser objeto de aportación en relación con las entidades y fundaciones vinculadas a los partidos políticos o dependientes de ellos.
-Se modifica por el art. 3.4 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo octavo.
 Uno. Los conflictos que se susciten sobre las competencias o atribuciones del Tribunal de Cuentas serán resueltos por el Tribunal Constitucional.
@@ -582,7 +548,6 @@ Dos. Los requerimientos de inhibición hechos al Tribunal de Cuentas no producir
 Artículo noveno.
 Uno. La función fiscalizadora del Tribunal de Cuentas se referirá al sometimiento de la actividad económico-financiera del sector público a los principios de legalidad, eficiencia, economía, transparencia, así como a la sostenibilidad ambiental y la igualdad de género.
 Dos. El Tribunal de Cuentas ejercerá su función en relación con la ejecución de los programas de ingresos y gastos públicos.
-Se modifica el apartado 1 por el art. 3.5 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo diez.
 El Tribunal de Cuentas, por delegación, de las Cortes Generales, procederá al examen y comprobación de la Cuenta General del Estado dentro del plazo de seis meses, a partir de la fecha en que se haya rendido. El Pleno, oído el Fiscal, dictará la declaración definitiva que le merezca para elevarla a las Cámaras con la oportuna propuesta, dando traslado al Gobierno.
@@ -599,7 +564,7 @@ Cuando la actividad fiscalizadora se refiera a las Comunidades Autónomas o a En
 Dos. El Tribunal de Cuentas hará constar cuantas infracciones, abusos o prácticas irregulares haya observado, con indicación de la responsabilidad en que, a su juicio, se hubiere incurrido y de las medidas para exigirla.
 
 ## Ficha `sub_div_021` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:fb0c2d5bbd7a · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:65e0c9231f42 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo trece.
 Uno. El Informe o Memoria anual que el Tribunal debe remitir a las Cortes Generales en virtud del artículo ciento treinta y seis, dos, de la Constitución, comprenderá el análisis de la Cuenta General del Estado y de las demás del sector público. Se extenderá, además, a la fiscalización de la gestión económica del Estado y del sector público y, entre otros, a los extremos siguientes:
@@ -663,7 +628,6 @@ b) Plantear los conflictos que afecten a las competencias o atribuciones del Tri
 c) Conocer de los recursos de alzada contra las resoluciones administrativas dictadas por órganos del Tribunal.
 d) Aprobar y modificar los Reglamentos del Tribunal de Cuentas.
 e) Las demás funciones que se determinen en la Ley de Funcionamiento del Tribunal de Cuentas.
-Se modifica por el art. 3.6 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo veintidós.
 Uno. La Comisión de Gobierno quedará constituida por el Presidente y los Consejeros de Cuentas Presidentes de Sección.
@@ -681,7 +645,7 @@ Tres. La Ley de Funcionamiento del Tribunal determinará la estructura interna q
 Cuatro. El Fiscal del Tribunal designará los Abogados Fiscales adscritos al Departamento.
 
 ## Ficha `sub_div_022` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:88ab7d734d50 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:535e1a2b4bd4 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo veinticuatro.
 Uno. La Sección de Enjuiciamiento se organizará en Salas integradas por un Presidente y dos Consejeros de Cuentas, y asistidas por uno o más Secretarios.
@@ -712,7 +676,6 @@ Artículo treinta.
 Uno. Los Consejeros de Cuentas serán designados por las Cortes Generales, seis por el Congreso de los Diputados y seis por el Senado, mediante votación por mayoría de tres quintos de cada una de las Cámaras, por un período de nueve años, entre Censores del Tribunal de Cuentas, Censores Jurados de Cuentas, Magistrados y Fiscales, Profesores de Universidad y funcionarios públicos pertenecientes a Cuerpos para cuyo ingreso se exija titulación académica superior, Abogados, Economistas y Profesores Mercantiles, todos ellos de reconocida competencia, con más de quince años de ejercicio profesional.
 Dos. En la designación de las personas Consejeras de Cuentas, se garantizará el principio de presencia equilibrada de mujeres y hombres de forma que cada uno de los sexos suponga como mínimo el cuarenta por ciento de los designados por cada una de las Cámaras.
 Tres. Los Consejeros de Cuentas del Tribunal son independientes e inamovibles.
-Se renumera el apartado 2 como 3 y se añade un nuevo apartado 2 por el art. 5 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#aq Téngase en cuenta que esta modificación se aplicará a la designación de Consejeros y Consejeras de Cuentas que se produzcan tras la entrada en vigor de la citada Ley Orgánica según establece su disposición transitoria 2.4.
 
 Artículo treinta y uno.
 Los Presidentes de las Secciones de Fiscalización y de Enjuiciamiento serán designados por el Tribunal entre los Consejeros de cuentas, a propuesta del Pleno.
@@ -742,7 +705,7 @@ Artículo treinta y seis.
 El Presidente y los Consejeros de Cuentas del Tribunal no podrán ser removidos de sus cargos sino por agotamiento de su mandato, renuncia aceptada por las Cortes Generales, incapacidad, incompatibilidad o incumplimiento grave de los deberes de su cargo.
 
 ## Ficha `sub_div_023` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:c5afc13500bb · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
+<!-- hash:6f0a3c18666f · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T18:46:31.650918 -->
 
 Artículo treinta y siete.
 Uno. El personal al servicio del Tribunal de Cuentas, integrado por funcionarios con titulación adecuada, sin perjuicio de las normas especiales que les sean de aplicación, estará sujeto al régimen general de la Función Pública y a sus incompatibilidades.
@@ -759,7 +722,6 @@ Artículo treinta y nueve.
 Uno. Quedarán exentos de responsabilidad quienes actuaren en virtud de obediencia debida, siempre que hubieren advertido por escrito la imprudencia o ilegalidad de la correspondiente orden, con las razones en que se funden.
 Dos. Tampoco se exigirá responsabilidad cuando el retraso en la rendición, justificación o examen de las cuentas y en la solvencia de los reparos sea debido al incumplimiento por otros de sus obligaciones específicas, siempre que el responsable así lo haya hecho constar por escrito.
 Tres. Quedarán exentos de responsabilidad quienes hubiesen cometido actos que hayan sido amnistiados en los términos en los que se establezca en la ley.
-Se modifica por la disposición final 1 de la Ley Orgánica 1/2024, de 10 de junio. Ref. BOE-A-2024-11776#df
 
 Artículo cuarenta.
 Uno. No habrá lugar a la exigencia de responsabilidad subsidiaria cuando se pruebe que el presunto responsable no pudo cumplir las obligaciones, cuya omisión es causa de aquélla, con los medios personales y materiales que tuviere a su disposición en el momento de producirse los hechos.

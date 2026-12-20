@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 8
 
 ## Ficha `sub_div_001` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:631ad78170f9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+<!-- hash:41b67a21507a · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 1.
 1. Los Juzgados y Tribunales del orden contencioso-administrativo conocerán de las pretensiones que se deduzcan en relación con la actuación de las Administraciones públicas sujeta al Derecho Administrativo, con las disposiciones generales de rango inferior a la Ley y con los Decretos legislativos cuando excedan los límites de la delegación.
@@ -26,7 +26,6 @@ c) Los actos y disposiciones de las Corporaciones de Derecho público, adoptados
 d) Los actos administrativos de control o fiscalización dictados por la Administración concedente, respecto de los dictados por los concesionarios de los servicios públicos que impliquen el ejercicio de potestades administrativas conferidas a los mismos, así como los actos de los propios concesionarios cuando puedan ser recurridos directamente ante este orden jurisdiccional de conformidad con la legislación sectorial correspondiente.
 e) La responsabilidad patrimonial de las Administraciones públicas, cualquiera que sea la naturaleza de la actividad o el tipo de relación de que derive, no pudiendo ser demandadas aquellas por este motivo ante los órdenes jurisdiccionales civil o social, aun cuando en la producción del daño concurran con particulares o cuenten con un seguro de responsabilidad.
 f) Las restantes materias que le atribuya expresamente una Ley.
-Se modifica la letra e) por la disposición adicional 14.1 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
 Artículo 3.
 No corresponden al orden jurisdiccional contencioso-administrativo:
@@ -34,7 +33,6 @@ a) Las cuestiones expresamente atribuidas a los órdenes jurisdiccionales civil,
 b) El recurso contencioso-disciplinario militar.
 c) Los conflictos de jurisdicción entre los Juzgados y Tribunales y la Administración pública y los conflictos de atribuciones entre órganos de una misma Administración.
 d) Los recursos directos o indirectos que se interpongan contra las Normas Forales fiscales de las Juntas Generales de los Territorios Históricos de Álava, Guipúzcoa y Vizcaya, que corresponderán, en exclusiva, al Tribunal Constitucional en los términos establecidos por la disposición adicional quinta de su Ley Orgánica.
-Se añade la letra d) por la disposición adicional única de la Ley Orgánica 1/2010, de 19 de febrero. Ref. BOE-A-2010-2739.
 
 Artículo 4.
 1. La competencia del orden jurisdiccional contencioso-administrativo se extiende al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden administrativo, directamente relacionadas con un recurso contencioso-administrativo, salvo las de carácter constitucional y penal y lo dispuesto en los Tratados internacionales.
@@ -44,11 +42,9 @@ Artículo 5.
 1. La Jurisdicción Contencioso-administrativa es improrrogable.
 2. Los órganos de este orden jurisdiccional apreciarán de oficio la falta de jurisdicción y resolverán sobre la misma, previa audiencia de las partes y del Ministerio Fiscal por plazo común de diez días.
 3. En el supuesto previsto en el apartado anterior, si la nueva demanda que se formule ante el juzgado o tribunal competente del orden jurisdiccional indicado en la referida resolución se presenta en el plazo de un mes desde que fuera notificada, se entenderá presentada en la fecha en que se inició el plazo para interponer el recurso contencioso-administrativo, si se hubiere formulado éste siguiendo las indicaciones de la notificación del acto o ésta fuese defectuosa. Al objeto de acreditar tales extremos la parte interesada podrá solicitar testimonio de los particulares necesarios al órgano judicial que haya dictado la resolución a que se refiere el apartado anterior.
-Téngase en cuenta que la modificación de este apartado 3, establecida por el art. 102.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "3. En todo caso, esta declaración será fundada y se efectuará indicando siempre el concreto orden jurisdiccional que se estime competente. Si la parte demandante se personare ante el mismo en el plazo de un mes desde la notificación de la resolución que declare la falta de jurisdicción, se entenderá haberlo efectuado en la fecha en que se inició el plazo para interponer el recurso contencioso-administrativo, si hubiere formulado éste siguiendo las indicaciones de la notificación del acto o ésta fuese defectuosa."
-Se modifica el apartado 3 por el art. 102.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_002` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:151c197dbb0d · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+<!-- hash:3f8ab6373bdd · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 6.
 El orden jurisdiccional contencioso-administrativo se halla integrado por los siguientes órganos:
@@ -62,11 +58,9 @@ Artículo 7.
 1. Los órganos del orden jurisdiccional contencioso-administrativo que fueren competentes para conocer de un asunto lo serán también para todas sus incidencias y para hacer ejecutar las sentencias que dictaren en los términos señalados en el artículo 103.1.
 2. La competencia de los Juzgados y Salas de lo Contencioso-administrativo no será prorrogable y deberá ser apreciada por los mismos, incluso de oficio, previa audiencia de las partes y del Ministerio Fiscal por plazo común de diez días.
 3. La declaración de incompetencia adoptará la forma de auto y deberá efectuarse antes de la sentencia, remitiéndose las actuaciones al órgano de la jurisdicción que se estime competente para que ante él siga el curso del proceso, con emplazamiento a las partes para que en el plazo de diez días comparezcan ante el mismo. Si la competencia pudiera corresponder a un tribunal superior en grado, se acompañará una exposición razonada, estándose a lo que resuelva éste.
-Téngase en cuenta que la modificación de este apartado 3, establecida por el art. 102.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14, entra en vigor el 20 de marzo de 2024, según determina su disposición final 9.2. Redacción anterior: "3. La declaración de incompetencia adoptará la forma de auto y deberá efectuarse antes de la sentencia, remitiéndose las actuaciones al órgano de la Jurisdicción que se estime competente para que ante él siga el curso del proceso. Si la competencia pudiera corresponder a un Tribunal superior en grado, se acompañará una exposición razonada, estándose a lo que resuelva éste."
-Se modifica el apartado 3 por el art. 102.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-14 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_003` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:d33f3dffe606 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+<!-- hash:71b58ba31235 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 8.
 1. Los Juzgados de lo Contencioso-administrativo conocerán, en única o primera instancia según lo dispuesto en esta ley, de los recursos que se deduzcan frente a los actos de las entidades locales o de las entidades y corporaciones dependientes o vinculadas a las mismas, excluidas las impugnaciones de cualquier clase de instrumentos de planeamiento urbanístico.
@@ -82,10 +76,9 @@ Se exceptúan los actos de cuantía superior a 60.000 euros dictados por la Admi
 Asimismo, corresponderá a los Juzgados de lo Contencioso-administrativo la autorización o ratificación judicial de las medidas adoptadas con arreglo a la legislación sanitaria que las autoridades sanitarias consideren urgentes y necesarias para la salud pública e impliquen limitación o restricción de derechos fundamentales cuando dichas medidas estén plasmadas en actos administrativos singulares que afecten únicamente a uno o varios particulares concretos e identificados de manera individualizada.
 Además, los Juzgados de lo Contencioso-administrativo conocerán de las autorizaciones para la entrada e inspección de domicilios, locales, terrenos y medios de transporte que haya sido acordada por la Comisión Nacional de los Mercados y la Competencia, cuando, requiriendo dicho acceso e inspección el consentimiento de su titular, este se oponga a ello o exista riesgo de tal oposición.
 Los Juzgados de lo Contencioso-administrativo conocerán también de las autorizaciones para la entrada en domicilios y otros lugares constitucionalmente protegidos, que haya sido acordada por la Administración Tributaria en el marco de una actuación o procedimiento de aplicación de los tributos aún con carácter previo a su inicio formal cuando, requiriendo dicho acceso el consentimiento de su titular, este se oponga a ello o exista riesgo de tal oposición.
-Se modifica el apartado 6 por el art. 12 de la Ley 11/2021, de 9 de julio. Ref. BOE-A-2021-11473#ad-2 Se modifica el apartado 6 por la disposición final 2.1 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-2 Se modifica el apartado 6 por la disposición final 1 de la Ley 26/2015, de 28 de julio. Ref. BOE-A-2015-8470. Se modifica el apartado 4 por el art. 3.1 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 6 por la disposición adicional 7.1 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946. Se modifica por la disposición adicional 14.2 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644. Se añade un segundo párrafo al apartado 5 por la disposición final 14.1 de la Ley 1/2000, de 7 de enero. Ref. BOE-A-2000-323.
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:275a5a20bde6 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+<!-- hash:9181ffdf563c · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 9.
 1. Los Juzgados Centrales de lo Contencioso-administrativo conocerán de los recursos que se deduzcan frente a los actos administrativos que tengan por objeto:
@@ -95,13 +88,11 @@ c) En primera o única instancia de los recursos contencioso-administrativos que
 d) En primera o única instancia, de los recursos contra las resoluciones dictadas por los Ministros y Secretarios de Estado en materia de responsabilidad patrimonial cuando lo reclamado no exceda de 30.050 euros.
 e) En primera instancia, de las resoluciones que acuerden la inadmisión de las peticiones de asilo político.
 f) En única o primera instancia, de las resoluciones que, en vía de fiscalización, sean dictadas por el Comité Español de Disciplina Deportiva en materia de disciplina deportiva.
-Téngase en cuenta que el Comité de Disciplina Deportiva queda suprimido y que todas sus funciones pasan a corresponder al Tribunal Administrativo del Deporte, según se establece en la disposición adicional 4 de la Ley Orgánica 3/2013, de 20, de junio. Ref. BOE-A-2013-6732.
 2. Corresponderá a los Juzgados Centrales de lo Contencioso-Administrativo, la autorización a que se refiere el artículo 8.2 de la Ley 34/2002 así como autorizar la ejecución de los actos adoptados por la Sección Segunda de la Comisión de Propiedad Intelectual para que se interrumpa la prestación de servicios de la sociedad de la información o para que se retiren contenidos que vulneren la propiedad intelectual, en aplicación de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la información y de Comercio Electrónico.
 3. Igualmente conocerán los Juzgados Centrales de lo Contencioso Administrativo del procedimiento previsto en el artículo 12 bis de la Ley Orgánica 6/2002, de 27 de junio, de Partidos Políticos.
-Se añade el apartado 3 por la disposición final 2.1 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441. Se añade el apartado 2 y se numera el anterior como 1 por la disposición final 43.5 de la Ley 2/2011, de 4 de marzo. Ref. BOE-A-2011-4117. Se añade la letra f) por la disposición final 2.1 de la Ley Orgánica 7/2006, de 21 de noviembre. Ref. BOE-A-2006-20263. Se modifica por la disposición adicional 14.3 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644.
 
 ## Ficha `sub_div_005` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:4f0f93a2655a · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+<!-- hash:667b952afc36 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 10. Competencias de las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia.
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia conocerán en única instancia de los recursos que se deduzcan en relación con:
@@ -126,15 +117,13 @@ n) Cualesquiera otras actuaciones administrativas no atribuidas expresamente a l
 6. Conocerán del recurso de casación en interés de la ley previsto en el artículo 101.
 7. Conocerán de la solicitud de autorización al amparo del artículo 122 ter, cuando sea formulada por la autoridad de protección de datos de la Comunidad Autónoma respectiva.
 8. (Anulado)
-Se modifica la letra m) del apartado 1 y se añade la n) por la disposición final 2.1 de la Ley 2/2023, de 20 de febrero. Ref. BOE-A-2023-4513#df-2 Se declara la inconstitucionalidad y nulidad del apartado 8, en la redacción dada por la disposición final 2.2 de la Ley 3/2020, de 18 de septiembre, por la Sentencia del TC 70/2022, de 2 de junio. Ref. BOE-A-2022-11086 Se modifica por la disposición final 2.2 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-2 Se añade el apartado 7 por la disposición final 6.1 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-6 Se renumera la letra K) como m) y se añaden las nuevas letras k) y l) al apartado 1 por el art. 3.1 de la Ley 34/2010, de 5 de agosto. Ref. BOE-A-2010-12765. Se modifica el apartado 1 por la disposición adicional 7.2 de la Ley 15/2007, de 3 de julio. Ref. BOE-A-2007-12946.
 
 ## Ficha `sub_div_006` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:b67a9f1030a9 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+<!-- hash:d867b62db026 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 11.
 1. La Sala de lo Contencioso-administrativo de la Audiencia Nacional conocerá en única instancia:
 a) De los recursos que se deduzcan en relación con las disposiciones generales y los actos de los Ministros, aun cuando se adopten previo informe o acuerdo del Consejo de Ministros o de las Comisiones Delegadas del Gobierno, y de los Secretarios de Estado, en general y en materia de personal cuando se refieran al nacimiento o extinción de la relación de servicio de funcionarios de carrera. Asimismo, conocerá de los recursos contra los actos de cualesquiera órganos centrales del Ministerio de Defensa referidos a ascensos, orden y antigüedad en el escalafón y destinos.
-Téngase en cuenta que esta última actualización de la letra a) del apartado 1, establecida por el art. 21.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3, entra en vigor el 3 de abril de 2025, según determina su disposición final 38.1 Redacción anterior: "a) De los recursos que se deduzcan en relación con las disposiciones generales y los actos de los Ministros y de los Secretarios de Estado en general y en materia de personal cuando se refieran al nacimiento o extinción de la relación de servicio de funcionarios de carrera. Asimismo conocerá de los recursos contra los actos de cualesquiera órganos centrales del Ministerio de Defensa referidos a ascensos, orden y antigüedad en el escalafonamiento y destinos."
 b) De los recursos contra los actos de los Ministros y Secretarios de Estado cuando rectifiquen en vía de recurso o en procedimiento de fiscalización o de tutela los dictados por órganos o entes distintos con competencia en todo el territorio nacional.
 c) De los recursos en relación con los convenios entre Administraciones públicas no atribuidos a los Tribunales Superiores de Justicia.
 d) De los actos de naturaleza económico-administrativa dictados por el Ministro de Economía y Hacienda y por el Tribunal Económico-Administrativo Central, con excepción de lo dispuesto en el artículo 10.1.e).
@@ -147,10 +136,9 @@ i) (Anulado)
 3. Conocerá de los recursos de revisión contra sentencias firmes dictadas por los Juzgados Centrales de lo Contencioso-administrativo.
 4. También conocerá de las cuestiones de competencia que se puedan plantear entre los Juzgados Centrales de lo Contencioso-administrativo.
 5. Conocerá de la solicitud de autorización al amparo del artículo 122 ter, cuando sea formulada por la Agencia Española de Protección de Datos.
-Se modifica la letra a) del apartado 1, con efectos desde el 3 de abril de 2025, por el art. 21.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3 Téngase en cuenta, respecto de la aplicación del apartado 1.a), la disposición transitoria 9.5 de la citada Ley Orgánica. Se declara la inconstitucionalidad y nulidad del apartado 1.i), en la redacción dada por la disposición final 2.3 de la Ley 3/2020, de 18 de septiembre, por la Sentencia del TC 70/2022, de 2 de junio. Ref. BOE-A-2022-11086 Se modifica el apartado 1 por la disposición final 2.3 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-2 Se añade el apartado 5 por la disposición final 6.2 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-6 Se modifica la letra g) del apartado 1 por la disposición final 3 de la Ley 11/2015, de 18 de junio. Ref. BOE-A-2015-6789#dftercera. Se añade la letra h) al apartado 1 por la disposición final 1.1 de la Ley 20/2013, de 9 de diciembre. Ref. BOE-A-2013-12888. Se añade la letra g) al apartado 1 por la disposición final 5 de la Ley 9/2012, de 14 de noviembre. Ref. BOE-A-2012-14062. Téngase en cuenta que la letra g) ya había sido añadida por el Real Decreto-ley 24/2012, de 31 de agosto. Se añade la letra g) al apartado 1 por la disposición final 5 del Real Decreto-ley 24/2012, de 31 de agosto. Ref. BOE-A-2012-11247. Redactado conforme a la corrección de errores publicada en BOE núm. 221, de 13 de septiembre de 2012. Ref. BOE-A-2012-11523. Se añade la letra f) al apartado 1 por el art.3.2 de la Ley 34/2010, de 5 de agosto. Ref. BOE-A-2010-12765. Se añade la letra e) al apartado 1 por el art. 2 de la Ley Orgánica 4/2003, de 21 de mayo. Ref. BOE-A-2003-10287.
 
 ## Ficha `sub_div_007` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:a0bf20885c94 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
+<!-- hash:f4bef46413bc · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-13T23:55:41.289321 -->
 
 Artículo 12.
 1. La Sala de lo Contencioso-administrativo del Tribunal Supremo conocerá en única instancia de los recursos que se deduzcan en relación con:
@@ -165,7 +153,6 @@ c) Los recursos de revisión contra sentencias firmes dictadas por las Salas de 
 a) Los recursos que se deduzcan en relación con los actos y disposiciones de la Junta Electoral Central, así como los recursos contencioso-electorales que se deduzcan contra los acuerdos sobre proclamación de electos en los términos previstos en la legislación electoral.
 b) Los recursos deducidos contra actos de las Juntas Electorales adoptados en el procedimiento para elección de miembros de las Salas de Gobierno de los Tribunales, en los términos de la Ley Orgánica del Poder Judicial.
 4. Conocerá de la solicitud de autorización al amparo del artículo 122 ter, cuando sea formulada por el Consejo General del Poder Judicial.
-Se modifica la letra b) del apartado 1 por la disposición final 4 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#df-4 Se añade el apartado 4 por la disposición final 6.3 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-6
 
 Artículo 13.
 Para aplicar las reglas de distribución de competencia contenidas en los artículos anteriores, se tendrán en cuenta los siguientes criterios:
@@ -180,7 +167,6 @@ Segunda. Cuando el recurso tenga por objeto actos de las Administraciones públi
 Cuando el recurso tenga por objeto actos de las Administraciones de las Comunidades Autónomas o de las entidades de la Administración Local, la elección a que se refiere esta regla segunda se entenderá limitada a la circunscripción del Tribunal Superior de Justicia en que tenga su sede el órgano que hubiere dictado el acto originario impugnado.
 Tercera. La competencia corresponderá al órgano jurisdiccional en cuya circunscripción radiquen los inmuebles afectados cuando se impugnen planes de ordenación urbana y actuaciones urbanísticas, expropiatorias y, en general, las que comporten intervención administrativa en la propiedad privada.
 2. Cuando el acto originario impugnado afectase a una pluralidad de destinatarios y fueran diversos los Juzgados o Tribunales competentes según las reglas anteriores, la competencia vendrá atribuida al órgano jurisdiccional en cuya circunscripción tenga su sede el órgano que hubiere dictado el acto originario impugnado.
-Se modifica el apartado 1, segunda regla por el art. 3.2 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se añade el párrafo segundo a la regla segunda del apartado 1 por el art. 14.1 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 15.
 1. La Sala de lo Contencioso-administrativo del Tribunal Supremo actuará dividida en Secciones, cuyo Presidente será el que lo fuere de la Sala o el Magistrado más antiguo de los que integren la Sección, salvo en el supuesto previsto en el artículo 96.6 en el que la Sección a que se refiere será presidida por el Presidente del Tribunal Supremo.

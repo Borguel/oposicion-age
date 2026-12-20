@@ -21,7 +21,7 @@ Téngase en cuenta que esta actualización, establecida por el art. 103.32 del R
 Se modifica por el art. 103.32 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. 15.94 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_002` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:387caae43070 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:04.770074 -->
+<!-- hash:18d83af96787 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:04.770074 -->
 
 Artículo 171. Exhorto.
 1. El auxilio judicial se solicitará por el Tribunal que lo requiera mediante exhorto dirigido a la Oficina judicial del que deba prestarlo y que contendrá:
@@ -34,8 +34,6 @@ Artículo 171. Exhorto.
 2. La expedición y autorización de los exhortos corresponderá al Letrado de la Administración de Justicia.
 3. Cuando el auxilio judicial tenga por objeto la petición de datos o documentos que obren en expedientes judiciales electrónicos o metadatados en sistemas electrónicos de otros órganos de la Administración de Justicia, siempre que los medios electrónicos a disposición de los órganos implicados lo permitan la solicitud podrá transmitirse y cumplirse, sin necesidad de exhorto, por los medios electrónicos que se habiliten al efecto que, en todo caso, deberán asegurar la identificación del órgano transmisor y receptor, así como del momento y contenido de la solicitud y de la transmisión.
 4. Tampoco será preceptivo el exhorto en el caso de actuaciones procesales que hayan de celebrarse con participación telemática de todos o algunos de los intervinientes desde una oficina judicial.
-Téngase en cuenta que los apartados 3 y 4, añadidos por el art. 103.33 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entran en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
-Se añaden los apartados 3 y 4 por el art. 103.33 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el párrafo primero del apartado 1 por el art. 15.95 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 172. Remisión del exhorto.
 1. Los exhortos se remitirán directamente al órgano exhortado por medio del sistema informático judicial o cualquier otro medio telemático o electrónico, salvo los supuestos en los que deba realizarse en soporte papel por ir el acto acompañado de elementos que no sean susceptibles de conversión en formato electrónico.
@@ -43,12 +41,10 @@ En todo caso, el sistema utilizado deberá garantizar la constancia de la remisi
 2. Sin perjuicio de lo anterior, si la parte a la que interese el cumplimiento del exhorto así lo solicita, se le entregará éste bajo su responsabilidad, para que lo presente en el órgano exhortado dentro de los cinco días siguientes. En este caso, el exhorto expresará la persona que queda encargada de su gestión, que sólo podrá ser el propio litigante o procurador que se designe.
 3. Las demás partes podrán también designar procurador cuando deseen que las resoluciones que se dicten para el cumplimiento del exhorto les sean notificadas. Lo mismo podrá hacer la parte interesada en el cumplimiento del exhorto, cuando no haya solicitado que se le entregue éste a los efectos previstos en el apartado anterior. Tales designaciones se harán constar en la documentación del exhorto.
 4. Cuando el exhorto haya sido remitido a un órgano diferente al que deba prestar el auxilio, el que lo reciba lo enviará directamente al que corresponda, si es que le consta cuál sea éste, dando cuenta de su remisión al exhortante.
-Se modifican los apartados 1 a 3 por el art. único.26 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015.
 
 Artículo 173. Cumplimiento del exhorto.
 El responsable de la Oficina judicial que recibiere el exhorto dispondrá su cumplimiento y lo necesario para que se practiquen las actuaciones que en él se interesen dentro del plazo señalado.
 Cuando no ocurriere así, el Letrado de la Administración de Justicia del órgano exhortante, de oficio o a instancia de parte, recordará al exhortado la urgencia del cumplimiento. Si la situación persistiere, el órgano para el que se haya solicitado el auxilio pondrá los hechos en conocimiento de la Sala de Gobierno correspondiente al Tribunal exhortado.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.96 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 174. Intervención de las partes.
 1. Las partes y sus abogados y procuradores podrán intervenir en las actuaciones que se practiquen para el cumplimiento del exhorto.
@@ -58,10 +54,9 @@ No obstante, las resoluciones que se dicten para el cumplimiento del exhorto só
 Artículo 175. Devolución del exhorto.
 1. Cumplimentado el exhorto, se comunicará al exhortante conforme a lo previsto en el apartado 1 del artículo 172.
 2. Las actuaciones de auxilio judicial practicadas, si no se pudieran enviar telemáticamente, se remitirán por correo certificado o se entregarán al litigante o al procurador al que se hubiere encomendado la gestión del exhorto, que las presentará en el órgano exhortante dentro de los diez días siguientes.
-Se modifica por el art. único.27 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015.
 
 ## Ficha `sub_div_003` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:3439c169f5c5 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:04.770074 -->
+<!-- hash:080fcc0e28ac · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:04.770074 -->
 
 Artículo 176. Falta de diligencia de las partes en el auxilio judicial.
 El litigante que, sin justa causa, demore la presentación al exhortado o la devolución al exhortante de los despachos cuya gestión le haya sido confiada será corregido con multa de 30 euros por cada día de retraso respecto del final del plazo establecido, respectivamente, en el apartado 2 del artículo 172 y en el apartado 2 del artículo anterior.
@@ -70,10 +65,9 @@ Se convierte a euros la cuantía contemplada en este artículo por el Anexo I de
 Artículo 177. Cooperación judicial internacional.
 1. Los despachos para la práctica de actuaciones judiciales en el extranjero se cursarán conforme a lo establecido en las normas comunitarias que resulten de aplicación, en los Tratados internacionales en que España sea parte y, en su defecto, en la legislación interna que resulte aplicable.
 2. A lo dispuesto por dichas normas se estará también cuando las autoridades judiciales extranjeras soliciten la cooperación de los juzgados y tribunales españoles.
-Se modifica el apartado 1 por el art. 15.97 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:ad531fa8c223 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:53:04.770074 -->
+<!-- hash:f03a8cd371cb · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:53:04.770074 -->
 
 Artículo 183.
 Los Jueces y Tribunales se auxiliarán mutuamente para la práctica de todas las diligencias que fueren necesarias en la sustanciación de las causas criminales.
@@ -112,7 +106,6 @@ Artículo 192.
 Cuando se demorare el cumplimiento de un suplicatorio más tiempo del absolutamente necesario para ello, atendidas la distancia y la índole de la diligencia que haya de practicarse, el Juez o Tribunal que lo hubiese expedido remitirá de oficio o a instancia de parte, según los casos, un recuerdo al Juez o Tribunal suplicado.
 Si la demora en el cumplimiento se refiriese a un exhorto, en vez de recuerdo dirigirá suplicatorio al superior inmediato del exhortado, dándole conocimiento de la demora.
 Del mismo apremio se valdrá el que haya expedido una carta-orden, para obligar a su inferior moroso a que la devuelva cumplimentada.
-Se deroga el inciso final del párrafo segundo por la disposición derogatoria única.3 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612.
 
 Artículo 193.
 Los exhortos a Tribunales extranjeros se dirigirán por la vía diplomática, en la forma establecida en los tratados, y a falta de éstos, en la que determinen las disposiciones generales del Gobierno.
@@ -128,20 +121,17 @@ Artículo 196.
 Los Jueces y Tribunales se dirigirán en forma de exposición, por conducto del Ministerio de Gracia y Justicia, a los Cuerpos Colegisladores y a los Ministros de la Corona, tanto para que auxilien a la Administración de Justicia en sus propias funciones como para que obliguen a las Autoridades, sus subordinadas, a que suministren los datos o presten los servicios que se les hubieren pedido.
 
 ## Ficha `sub_div_005` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:039433fd2a06 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:53:04.770074 -->
+<!-- hash:b69ec6ea6e93 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:53:04.770074 -->
 
 Artículo 270.
 Las resoluciones dictadas por jueces y tribunales, así como las que lo sean por letrados de la Administración de Justicia en el ejercicio de las funciones que le son propias, se notificarán a todos los que sean parte en el pleito, causa o expediente, y también a quienes se refieran o puedan parar perjuicios, cuando así se disponga expresamente en aquellas resoluciones, de conformidad con la ley.
-Se modifica la referencia a los "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. único.63 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Redactado conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 Artículo 271.
 Los actos de comunicación se practicarán por medios electrónicos cuando los sujetos intervinientes en un proceso estén obligados al empleo de los sistemas telemáticos o electrónicos existentes en la Administración de Justicia conforme a lo establecido en las leyes procesales y en la forma que estas determinen.
 Cuando los sujetos intervinientes en un proceso no se hallen obligados al empleo de medios electrónicos, o cuando la utilización de los mismos no fuese posible, los actos de comunicación podrán practicarse por cualquier otro medio que permita la constancia de su práctica y de las circunstancias esenciales de la misma según determinen las leyes procesales.
-Se modifica por el art. único.8 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987
 
 Artículo 272.
 Podrá establecerse un local de notificaciones común a los varios juzgados y tribunales de una misma población, aunque sean de distinto orden jurisdiccional. En este supuesto, el Colegio de Procuradores organizará un servicio para recibir las notificaciones que no hayan podido hacerse en aquel local común por incomparecencia del procurador que deba ser notificado. La recepción de la notificación por este servicio producirá plenos efectos.
-Se modifica por el art. único.64 de la Ley Orgánica 19/2003, de 23 de diciembre. Ref. BOE-A-2003-23644 Se modifica el apartado 1 y se añade el 4 por el art. 8.4 y 5 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 Artículo 273.
 Los Jueces y Tribunales cooperarán y se auxiliarán entre sí en el ejercicio de la función jurisdiccional.
@@ -155,11 +145,9 @@ No obstante, podrán los Jueces realizar cualesquiera diligencias de instrucció
 
 Artículo 276.
 Las peticiones de cooperación internacional se tramitarán de conformidad con lo previsto en los tratados internacionales, las normas de la Unión Europea y las leyes españolas que resulten de aplicación.
-Se modifica por el art. único.39 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 277.
 Los Juzgados y Tribunales españoles prestarán a las autoridades judiciales extranjeras la cooperación que les soliciten para el desempeño de su función jurisdiccional, de conformidad con lo establecido en los tratados y convenios internacionales en los que España sea parte, las normas de la Unión Europea y las leyes españolas sobre esta materia.
-Se modifica por el art. único.40 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 Artículo 278.
 1. La prestación de cooperación internacional sólo será denegada por los Juzgados y Tribunales españoles:
@@ -167,10 +155,9 @@ Artículo 278.
 2.º Cuando el proceso de que dimane la solicitud de cooperación sea de la exclusiva competencia de la jurisdicción española.
 3.º Cuando el contenido del acto a realizar no corresponda a las atribuciones propias de la autoridad judicial española requerida. En tal caso, ésta remitirá la solicitud a la autoridad judicial competente, informando de ello a la autoridad judicial requirente.
 4.º Cuando la solicitud de cooperación internacional no reúna el contenido y requisitos mínimos exigidos por las leyes para su tramitación.
-Se modifica por el art. único.41 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico.
 
 ## Ficha `sub_div_006` — Ley 29/2015, de 30 de julio, de cooperación jurídica internacional en materia civil.
-<!-- hash:39aff32b24a8 · fuente: BOE legislación consolidada BOE-A-2015-8564 · ingesta: 2026-12-13T23:53:04.770074 -->
+<!-- hash:cd90af2155e5 · fuente: BOE legislación consolidada BOE-A-2015-8564 · ingesta: 2026-12-13T23:53:04.770074 -->
 
 Artículo 1. Objeto.
 1. La presente ley regula la cooperación jurídica internacional entre las autoridades españolas y extranjeras.
@@ -194,7 +181,6 @@ Artículo 4. Comunicaciones judiciales directas.
 3. En caso de que la comunicación se haga por escrito, y si el juez lo considera necesario, recabará la asistencia de un traductor. Si lo considera conveniente, y con carácter previo a la comunicación, dará audiencia a las partes para que formulen las alegaciones o peticiones que estimen oportunas. En todo caso, una vez terminada la comunicación, se dejará constancia de su contenido en las actuaciones y se dará traslado a las partes.
 4. En caso de que la comunicación se efectúe de manera oral, y si el juez lo considera necesario, recabará la asistencia de un intérprete. Si lo considera conveniente, y con carácter previo a la comunicación, dará audiencia a las partes para que formulen las alegaciones o peticiones que estimen oportunas. De ser posible, y siempre que lo considere adecuado, el juez podrá permitir la presencia de las partes durante el desarrollo de la comunicación. En todo caso, una vez terminada la comunicación, se dejará constancia de su contenido mediante grabación u otro medio, que se incorporará a las actuaciones y del que también se dará traslado a las partes.
 5. En cualquier caso, el juez adoptará las medidas oportunas para preservar la confidencialidad de la información objeto de comunicación que tenga esa naturaleza.
-Se añaden los apartados 2 a 5 y se numera el párrafo anteior como 1 por la disposición final 9 de la Ley 16/2022, de 5 de septiembre. Ref. BOE-A-2022-14580#df-9
 
 Artículo 5. Ámbito de aplicación.
 El presente título se aplica a los actos de cooperación jurídica internacional, en particular a los actos de comunicación y traslado de documentos judiciales y extrajudiciales, tales como notificaciones, citaciones y requerimientos, así como a las comisiones rogatorias que tengan por objeto los actos relativos a la obtención y práctica de pruebas.

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 19
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:fc65c0f14d49 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:e6878dc61e66 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 1º.
 Se aprueba el adjunto proyecto de Código de Enjuiciamiento Criminal redactado con arreglo a la autorización concedida al Gobierno por la Ley sancionada en 11 de febrero de 1881 y publicada en virtud del Real Decreto de 22 de junio de 1882.
@@ -42,7 +42,6 @@ Artículo 4.
 Sin embargo, si la cuestión prejudicial fuese determinante de la culpabilidad o de la inocencia, el Tribunal de lo criminal suspenderá el procedimiento hasta la resolución de aquélla por quien corresponda; pero puede fijar un plazo, que no exceda de dos meses, para que las partes acudan al Juez o Tribunal civil o contencioso-administrativo competente.
 Pasado el plazo sin que el interesado acredite haberlo utilizado, el Secretario judicial, mediante diligencia, alzará la suspensión y continuará el procedimiento.
 En estos juicios será parte el Ministerio Fiscal.
-Se modifica el párrafo segundo por el art. 2.1 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 5.
 No obstante lo dispuesto en los dos artículos anteriores, las cuestiones civiles prejudiciales, referentes a la validez de un matrimonio o a la supresión de estado civil, se deferirán siempre al Juez o Tribunal que deba entender de las mismas, y su decisión servirá de base a la del Tribunal de lo criminal.
@@ -58,7 +57,6 @@ La jurisdicción criminal es siempre improrrogable.
 
 Artículo 9.
 Los Jueces y Tribunales que tengan competencia para conocer de una causa determinada, la tendrán también para todas sus incidencias, para llevar a efecto las providencias de tramitación y para la ejecución de las sentencias, sin perjuicio de lo dispuesto en el artículo 801.
-Se modifica por la disposición adicional 3.1 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823.
 
 Artículo 10.
 Corresponderá a la jurisdicción ordinaria el conocimiento de las causas y juicios criminales, con excepción de los casos reservados por las leyes al Senado, a los Tribunales de Guerra y Marina y a las Autoridades administrativas o de policía.
@@ -67,7 +65,7 @@ Artículo 11.
 El conocimiento de las causas por delitos en que aparezcan a la vez culpables personas sujetas a la jurisdicción ordinaria y otras aforadas corresponderá a la ordinaria, salvo las excepciones consignadas expresamente en las Leyes respecto a la competencia de otra jurisdicción.
 
 ## Ficha `sub_div_002` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:733daac684e0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:628a8aa382fe · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 12.
 Sin embargo de lo dispuesto en el art. anterior, la jurisdicción ordinaria será siempre competente para prevenir las causas por delitos que cometan los aforados.
@@ -79,7 +77,6 @@ Entre tanto que se sustancia y decide el recurso de apelación, se cumplirá lo 
 Artículo 13.
 Se consideran como primeras diligencias la de consignar las pruebas del delito que puedan desaparecer, la de recoger y poner en custodia cuanto conduzca a su comprobación y a la identificación del delincuente, la de detener, en su caso, a los presuntos responsables del delito y la de proteger a los ofendidos o perjudicados por el mismo, a sus familiares o a otras personas, o evitar la reiteración delictiva, pudiendo acordarse a tal efecto las medidas cautelares a las que se refiere el artículo 544 bis o la orden de protección prevista en el artículo 544 ter de esta ley.
 En la instrucción de delitos cometidos a través de internet, del teléfono o de cualquier otra tecnología de la información o de la comunicación, el juzgado podrá acordar, como primeras diligencias, de oficio o a instancia de parte, las medidas cautelares consistentes en la retirada provisional de contenidos ilícitos, en la interrupción provisional de los servicios que ofrezcan dichos contenidos o en el bloqueo provisional de unos y otros cuando radiquen en el extranjero.
-Se modifica por el art. 1.1 de la Ley Orgánica 1/2026, de 8 de abril. Ref. BOE-A-2026-7966#ap Se añade un párrafo segundo, con efectos desde el 7 de octubre de 2022, por la disposición final 1.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df Se modifica por el art. 1 de la Ley 27/2003, de 31 de julio. Ref. BOE-A-2003-15411. Se modifica por el art. 3.1 de la Ley Orgánica 14/1999, de 9 de junio. Ref. BOE-A-1999-12907.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
 <!-- hash:ef37f942c505 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
@@ -151,11 +148,10 @@ Téngase en cuenta que la actualización de este artículo, establecida por el a
 Se modifica por el art. 20.1 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-2 Téngase en cuenta que esta modificación entra en vigor el 3 de octubre de 2025, según establece su disposición final 38.3 Se modifica el apartado 3 por la disposición final 1 de la Ley Orgánica 4/2023, de 27 de abril. Ref. BOE-A-2023-10213#df Téngase en cuenta que esta modificación será de aplicación a los procesos en tramitación a la entrada en vigor de la citada ley orgánica salvo que ya se hubiere dictado auto de apertura de juicio oral, según establece la disposición transitoria 4 de la misma. Se modifica el apartado 3 por el art. único.1 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726. Se modifican los apartados 1 y 5.d) por la disposición final 2.1 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se modifica por el art. 58 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 3 por la disposición adicional 3.2 de la Ley 38/2002, de 24 de octubre. Ref. BOE-A-2002-20823. Se modifica el apartado 1 por el art. 3.2 de la Ley Orgánica 14/1999, de 9 de junio. Ref. BOE-A-1999-12907. Se modifican los apartados 1 y 3 por el art. único.1 y .2 de la Ley 36/1998, de 10 de noviembre. Ref. BOE-A-1998-25933. Téngase en cuenta para su aplicación la disposición transitoria única.
 
 ## Ficha `sub_div_006` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:750d8c5b5a43 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:1af8906f8a90 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 14 bis.
 Cuando de acuerdo con lo dispuesto en el artículo anterior el conocimiento y fallo de una causa por delito dependa de la gravedad de la pena señalada a éste por la ley se atenderá en todo caso a la pena legalmente prevista para la persona física, aun cuando el procedimiento se dirija exclusivamente contra una persona jurídica.
-Se añade por el art. 1.1 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937.
 
 Artículo 15.
 Cuando no conste el lugar en que se haya cometido una falta o delito, serán Jueces y Tribunales competentes en su caso para conocer de la causa o juicio:
@@ -165,11 +161,9 @@ Cuando no conste el lugar en que se haya cometido una falta o delito, serán Jue
 4.º Cualquiera que hubiese tenido noticia del delito.
 Si se suscitase competencia entre estos Jueces o Tribunales, se decidirá dando la preferencia por el orden con que están expresados en los números que preceden.
 Tan luego como conste el lugar en que se hubiese cometido el delito, el Juez o Tribunal que estuviere conociendo de la causa acordará la inhibición en favor del competente, poniendo en su caso los detenidos a disposición del mismo y acordando remitir, en la misma resolución las diligencias y efectos ocupados.
-Se modifica el párrafo último por el art. 2.2 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 15 bis.
 En el caso de que se trate de algunos de los delitos o faltas cuya instrucción o conocimiento corresponda al Juez de Violencia sobre la Mujer, la competencia territorial vendrá determinada por el lugar del domicilio de la víctima, sin perjuicio de la adopción de la orden de protección, o de medidas urgentes del artículo 13 de la presente Ley que pudiera adoptar el Juez del lugar de comisión de los hechos.
-Se añade por el art. 59 de la Ley Orgánica 1/2004, de 28 de diciembre.Ref. BOE-A-2004-21760.
 
 Artículo 16.
 La jurisdicción ordinaria será la competente para juzgar a los reos de delitos conexos, siempre que alguno esté sujeto a ella, aun cuando los demás sean aforados.
@@ -186,15 +180,12 @@ No obstante, los delitos conexos serán investigados y enjuiciados en la misma c
 5.º Los delitos de favorecimiento real y personal y el blanqueo de capitales respecto al delito antecedente.
 6.º Los cometidos por diversas personas cuando se ocasionen lesiones o daños recíprocos.
 3. Los delitos que no sean conexos pero hayan sido cometidos por la misma persona y tengan analogía o relación entre sí, cuando sean de la competencia del mismo órgano judicial, podrán ser enjuiciados en la misma causa, a instancia del Ministerio Fiscal, si la investigación y la prueba en conjunto de los hechos resultan convenientes para su esclarecimiento y para la determinación de las responsabilidades procedentes, salvo que suponga excesiva complejidad o dilación para el proceso.
-Téngase en cuenta que esta última actualización, establecida por el art. único.2 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726., entra en vigor el 6 de diciembre de 2015, según determina la disposición final 4 de la citada ley. Redacción anterior: "Considéranse delitos conexos: 1.º Los cometidos simultáneamente por dos o más personas reunidas, siempre que éstas vengan sujetas a diversos Jueces o Tribunales ordinarios o especiales, o que puedan estarlo por la índole del delito. 2.º Los cometidos por dos o más personas en distintos lugares o tiempos si hubiera precedido concierto para ello. 3.º Los cometidos como medio para perpetrar otros, o facilitar su ejecución. 4.º Los cometidos para procurar la impunidad de otros delitos. 5.º Los diversos delitos que se imputen a una persona al incoarse contra la misma causa por cualquiera de ellos, si tuvieren analogía o relación entre sí, a juicio del Tribunal, y no hubiesen sido hasta entonces sentenciados."
-Se modifica por el art. único.2 de la Ley 41/2015, de 5 de octubre. Ref. BOE-A-2015-10726.
 
 Artículo 17 bis.
 La competencia de los Juzgados de Violencia sobre la Mujer se extenderá a la instrucción y conocimiento de los delitos y faltas conexas siempre que la conexión tenga su origen en alguno de los supuestos previstos en los números 3.º y 4.º del artículo 17 de la presente Ley.
-Se añade por el art. 60 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760.
 
 ## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:0f7b2a97ffde · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:9ef73843648a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 18.
 1. Son Jueces y Tribunales competentes, por su orden, para conocer de las causas por delitos conexos:
@@ -202,7 +193,6 @@ Artículo 18.
 2.º El que primero comenzare la causa en el caso de que a los delitos esté señalada igual pena.
 3.º El que la Audiencia de lo criminal o el Tribunal Supremo en sus casos respectivos designen, cuando las causas hubieren empezado al mismo tiempo, o no conste cuál comenzó primero.
 2. No obstante lo anterior, será competente para conocer de los delitos conexos cometidos por dos o más personas en distintos lugares, si hubiera precedido concierto para ello, con preferencia a los indicados en el apartado anterior, el juez o tribunal del partido judicial sede de la correspondiente Audiencia Provincial, siempre que los distintos delitos se hubieren cometido en el territorio de una misma provincia y al menos uno de ellos se hubiera perpetrado dentro del partido judicial sede de la correspondiente Audiencia Provincial.
-Se añade el apartado 2 y se numera el contenido existente como apartado 1 por la disposición final 1.2.a) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538.
 
 Artículo 19.
 Podrán promover y sostener competencia:
@@ -231,7 +221,6 @@ Artículo 22.
 Cuando dos o más Jueces de instrucción se reputen competentes para actuar en un asunto, si a la primera comunicación no se pusieren de acuerdo sobre la competencia, darán cuenta con remisión de testimonio al superior competente; y éste, en su vista, decidirá de plano y sin ulterior recurso cuál de los Jueces instructores debe actuar.
 Mientras no recaiga decisión, cada uno de los Jueces instructores seguirá practicando las diligencias necesarias para comprobar el delito y aquellas otras que considere de reconocida urgencia.
 Dirimido el conflicto por el superior a quien competa, el Secretario judicial del Juzgado de Instrucción que deje de actuar remitirá las diligencias practicadas y los objetos recogidos al declarado competente, dentro del segundo día, a contar desde aquél en que reciba la orden del superior para que deje de conocer.
-Se modifica el párrafo tercero por el art. 2.3 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 23.
 Si durante el sumario o en cualquier fase de instrucción de un proceso penal el Ministerio Fiscal o cualquiera de las partes entendieran que el Juez instructor no tiene competencia para actuar en la causa, podrán reclamar ante el Tribunal superior a quien corresponda, el cual, previos los informes que estime necesarios, resolverá de plano y sin ulterior recurso.
@@ -245,10 +234,9 @@ El Juez o Tribunal que se considere competente deberá promover la competencia.
 También acordará la inhibición a favor del Juez o Tribunal competente cuando considere que el conocimiento de la causa no le corresponde, aunque sobre ello no haya precedido reclamación de los interesados ni del Ministerio Fiscal.
 Entretanto no recaiga decisión judicial firme resolviendo definitivamente la cuestión promovida o aceptando la competencia, el Juez de instrucción que acuerde la inhibición a favor de otro de la misma clase seguirá practicando todas las diligencias necesarias para comprobar el delito, averiguar e identificar a los posibles culpables y proteger a los ofendidos o perjudicados por el mismo. A tal efecto, la resolución que inicialmente acuerde la inhibición expresará esta circunstancia, y a ella se acompañará únicamente testimonio de las actuaciones. Dirimida la cuestión o aceptada la competencia por resolución firme, el Secretario judicial remitirá los autos originales y las piezas de convicción al Juez que resulte competente.
 Los autos que los Jueces municipales o de instrucción dicten inhibiéndose a favor de otro Juez o jurisdicción serán apelables, observándose en este caso lo dispuesto en el último párrafo del artículo 12. Contra los de las Audiencias podrá interponerse el recurso de casación.
-Se modifica el párrafo tercero por el art. 2.4 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493. Se añade el párrafo tercero y el anterior tercero pasa a ser el último párrafo por la disposición final 1.2.b) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538.
 
 ## Ficha `sub_div_008` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:f60af8218b19 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:bff3e30173b8 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 26.
 El Ministerio Fiscal y las partes promoverán las competencias por inhibitoria o por declinatoria.
@@ -291,7 +279,6 @@ En el escrito expresará el que la proponga que no ha empleado la declinatoria. 
 
 Artículo 34.
 El Secretario del Tribunal ante quien se proponga la inhibitoria dará traslado por término de uno o dos días, según el volumen de la causa, al Ministerio Fiscal, cuando éste no lo haya propuesto, así como a las demás partes que figuren en la causa de que pudiera a la vez estar conociendo el Tribunal a quien se haya instado para que haga el requerimiento y, en su vista, el Tribunal mandará, dentro de los dos días siguientes, librar oficio inhibitorio, o declarará no haber lugar a ello.
-Se modifica por el art. 2.5 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 35.
 Contra el auto en que se deniegue el requerimiento de inhibición sólo habrá lugar al recurso de casación.
@@ -303,11 +290,9 @@ El testimonio se extenderá y remitirá en el plazo improrrogable de uno a tres 
 Artículo 37.
 El Secretario del Tribunal requerido acusará inmediatamente recibo y dará traslado al Ministerio Fiscal, al acusador particular, si lo hubiere, a los referidos en los artículos 118 y 520 que se hubieren personado y a los que figuren como parte civil, por un plazo que no podrá exceder de veinticuatro horas a cada uno, tras lo cual el Tribunal dictará auto inhibiéndose o declarando que no ha lugar a hacerlo.
 Contra el auto en que el Tribunal se inhibiera no se dará otro recurso que el de casación.
-Se modifica el párrafo primero por el art. 2.6 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 38.
 Consentido o ejecutoriado el auto en que el Tribunal se hubiese inhibido, el Secretario judicial remitirá la causa, dentro del plazo de tres días, al Tribunal que hubiera propuesto la inhibitoria, con emplazamiento de las partes y poniendo a disposición de aquél los procesados, las pruebas materiales del delito y los bienes embargados.
-Se modifica por el art. 2.7 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493.
 
 Artículo 39.
 Si se denegare la inhibición se comunicará el auto al Tribunal requirente, con testimonio de lo expuesto por el Ministerio Fiscal y por las partes y de todo lo demás que se crea conducente.
@@ -322,7 +307,7 @@ Artículo 41.
 Consentido o ejecutoriado el auto en que el Tribunal desista de la inhibitoria, lo comunicará en el término de veinticuatro horas al requerido de inhibición, remitiéndole al propio tiempo todo lo actuado para su unión a la causa.
 
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5f295125b146 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:a317eef9121a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 42.
 Si el Tribunal requirente mantiene su competencia, lo comunicará en el término de veinticuatro horas al requerido de inhibición para que remita la causa al Tribunal a quien corresponda la resolución, haciéndolo él de lo actuado ante el mismo.
@@ -335,7 +320,6 @@ Contra los pronunciados por el Tribunal Supremo no se da recurso alguno.
 Artículo 44.
 El Tribunal que resuelva la competencia podrá condenar al pago de las costas causadas en la inhibitoria a las partes que la hubieren sostenido o impugnado con notoria temeridad, determinando en su caso la proporción en que deban pagarlas.
 Cuando no hiciere especial condenación de costas, se entenderán de oficio las causadas en la competencia.
-Se deroga el párrafo tercero por la disposición derogatoria única.3 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612.
 
 Artículo 45.
 Las declinatorias se sustanciarán como artículos de previo pronunciamiento.
@@ -358,7 +342,6 @@ Los responsables civilmente por delito o falta.
 
 Artículo 54.
 La abstención y la recusación se regirán, en cuanto a sus causas, por la Ley Orgánica del Poder Judicial, y en cuanto al procedimiento, por lo dispuesto en la Ley de Enjuiciamiento Civil.
-Se modifica por la disposición final 12.1 de la Ley 1/2000, de 7 de enero. Ref. BOE-A-2000-323.
 
 Artículo 55.
 Los Magistrados y Jueces comprendidos en cualquiera de los casos que expresa el artículo anterior se inhibirán del conocimiento del asunto sin esperar a que se les recuse. Contra esta inhibición no habrá recurso alguno.
@@ -368,7 +351,6 @@ Artículo 56.
 La recusación deberá proponerse tan luego como se tenga conocimiento de la causa en que se funde, pues, en otro caso, no se admitirá a trámite. Concretamente, se inadmitirán las recusaciones:
 1.º Cuando no se propongan al comparecer o intervenir por vez primera en el proceso, en cualquiera de sus fases, si el conocimiento de la concurrencia de la causa de recusación fuese anterior a aquél.
 2.º Cuando se propusieren iniciado ya el proceso, si la causa de recusación se conociese con anterioridad al momento procesal en que la recusación se proponga.
-Se modifica por la disposición final 12.2 de la Ley 1/2000, de 7 de enero. Ref. BOE-A-2000-323.
 
 Artículo 57.
 La recusación se hará en escrito firmado por Letrado, por Procurador y por el recusante si supiere firmar y estuviere en el lugar de la causa. El último deberá ratificarse ante el Juez o Tribunal.
@@ -394,7 +376,7 @@ Artículo 62.
 La recusación no detendrá el curso de la causa. Exceptúase el caso en que el incidente de recusación no se hubiese decidido cuando sean citadas las partes para la vista de alguna cuestión o incidente o para la celebración del juicio oral.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:dae7dcb8bf77 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:c44d3cd70d0f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 63.
 Instruirán los incidentes de recusación:
@@ -404,7 +386,6 @@ c) Cuando se recusare a todos los Magistrados de una Sala de Justicia, el Magist
 d) Cuando se recusare a un Juez Central de lo Penal o a un Juez Central de Instrucción, un Magistrado de la Sala de lo Penal de la Audiencia Nacional, designado en virtud de un turno establecido por orden de antigüedad.
 e) Cuando el recusado sea un Juez de Instrucción o un Juez de lo Penal, un Magistrado de la Audiencia Provincial correspondiente, designado en virtud de un turno establecido por orden de antigüedad.
 f) Cuando el recusado fuere un Juez de Paz, el Juez de Instrucción del partido correspondiente o, si hubiere en él varios Juzgados de Instrucción, el Juez titular designado en virtud de un turno establecido por orden de antigüedad.
-Se modifica por la disposición final 12.3 de la Ley 1/2000, de 7 de enero. Ref. BOE-A-2000-323.
 
 Artículo 64.
 Formada la pieza separada, se oirá a la otra u otras partes que hubiese en la causa, por término de tres días a cada una, que sólo podrá prorrogarse por otros dos cuando a juicio del Tribunal hubiese justa causa para ello.
@@ -430,7 +411,6 @@ g) Cuando el recusado sea Magistrado de una Audiencia Provincial, la Audiencia P
 h) Cuando se recusara a un Juez Central, decidirá la recusación la Sección de la Sala de lo Penal de la Audiencia Nacional a la que corresponda por turno, establecido por la Sala de Gobierno de dicha Audiencia, excluyendo la Sección a la que corresponda conocer de los recursos que dicte el Juzgado del que sea titular el recusado.
 i) Cuando el recusado sea un Juez de lo Penal o de Instrucción, la Audiencia Provincial o, si ésta se compusiere de dos o más Secciones, la Sección Segunda.
 j) Cuando el recusado sea un Juez de paz, resolverá el mismo Juez instructor del incidente de recusación.
-Se modifica por la disposición final 12.4 de la Ley 1/2000, de 7 de enero. Ref. BOE-A-2000-323.
 
 Artículo 69.
 Los autos en que se declare haber o no lugar a la recusación serán siempre fundados.
@@ -557,7 +537,7 @@ Los Fiscales de las Audiencias territoriales decidirán las quejas que se les di
 Si fuere el Fiscal del Tribunal Supremo el que diera motivo a la queja, deberá ésta dirigirse al Ministro de Gracia y Justicia por conducto del Presidente del mismo Tribunal. El Ministro de Gracia y Justicia, oída la Sala de Gobierno del Tribunal Supremo si lo considera oportuno, resolverá lo que estime procedente.
 
 ## Ficha `sub_div_013` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
-<!-- hash:d6b48c1fe98e · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:1e4925915ca4 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 1. Ámbito.
 Las disposiciones de esta Ley serán aplicables, sin perjuicio de lo dispuesto en el artículo 17, a las víctimas de delitos cometidos en España o que puedan ser perseguidos en España, con independencia de su nacionalidad, de si son mayores o menores de edad o de si disfrutan o no de residencia legal.
@@ -574,7 +554,6 @@ Artículo 3. Derechos de las víctimas.
 1. Toda víctima tiene derecho a la protección, información, apoyo, asistencia, atención y reparación, así como a la participación activa en el proceso penal y a recibir un trato respetuoso, profesional, individualizado y no discriminatorio desde su primer contacto con las autoridades o funcionarios, durante la actuación de los servicios de asistencia y apoyo a las víctimas y, en su caso, de justicia restaurativa, a lo largo de todo el proceso penal y por un período de tiempo adecuado después de su conclusión, con independencia de que se conozca o no la identidad del infractor y del resultado del proceso.
 En todo caso estará vedada la mediación y la conciliación en supuestos de violencia sexual y de violencia de género.
 2. El ejercicio de estos derechos se regirá por lo dispuesto en la presente Ley y en las disposiciones reglamentarias que la desarrollen, así como por lo dispuesto en la legislación especial y en las normas procesales que resulten de aplicación.
-Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.1 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 Artículo 4. Derecho a entender y ser entendida.
 Toda víctima tiene el derecho a entender y ser entendida en cualquier actuación que deba llevarse a cabo desde la interposición de una denuncia y durante el proceso penal, incluida la información previa a la interposición de una denuncia.
@@ -599,10 +578,9 @@ k) Servicios de justicia restaurativa disponibles, en los casos en que sea legal
 l) Supuestos en los que pueda obtener el reembolso de los gastos judiciales y, en su caso, procedimiento para reclamarlo.
 m) a ser notificada de las resoluciones a las que se refiere el artículo 7. A estos efectos, la víctima podrá designar una dirección de correo electrónico o, en su defecto, una dirección postal o domicilio, al que serán remitidas las comunicaciones y notificaciones por la autoridad.
 2. Esta información será actualizada en cada fase del procedimiento, para garantizar a la víctima la posibilidad de ejercer sus derechos.
-Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.2 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 ## Ficha `sub_div_014` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
-<!-- hash:6278ff964994 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:130459223866 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 6. Derechos de la víctima como denunciante.
 Toda víctima tiene, en el momento de presentar su denuncia, los siguientes derechos:
@@ -622,7 +600,6 @@ Si la víctima se hubiera personado formalmente en el procedimiento, las resoluc
 2. Las víctimas podrán manifestar en cualquier momento su deseo de no ser informadas de las resoluciones a las que se refiere este artículo, quedando sin efecto la solicitud realizada.
 3. Cuando se trate de víctimas de delitos de violencia de género, les serán notificadas las resoluciones a las que se refieren las letras c) y d) del apartado 1, sin necesidad de que la víctima lo solicite, salvo en aquellos casos en los que manifieste su deseo de no recibir dichas notificaciones.
 4. Asimismo, se le facilitará, cuando lo solicite, información relativa a la situación en que se encuentra el procedimiento, salvo que ello pudiera perjudicar el correcto desarrollo de la causa.
-Se modifica el apartado 1, con efectos desde el 7 de octubre de 2022, por la disposición final 12.3 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 Artículo 8. Período de reflexión en garantía de los derechos de la víctima.
 1. Los Abogados y Procuradores no podrán dirigirse a las víctimas directas o indirectas de catástrofes, calamidades públicas u otros sucesos que hubieran producido un número elevado de víctimas que cumplan los requisitos que se determinen reglamentariamente y que puedan constituir delito, para ofrecerles sus servicios profesionales hasta transcurridos 45 días desde el hecho.
@@ -642,13 +619,12 @@ d) A ser informada, en una lengua que comprenda, de la fecha, hora y lugar de ce
 5. La decisión judicial de no facilitar interpretación o traducción a la víctima podrá ser recurrida en apelación.
 
 ## Ficha `sub_div_015` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
-<!-- hash:88652aff25f2 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:921bb2e20cd5 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 10. Derecho de acceso a los servicios de asistencia y apoyo.
 Toda víctima tiene derecho a acceder, de forma gratuita y confidencial, en los términos que reglamentariamente se determine, a los servicios de asistencia y apoyo facilitados por las Administraciones públicas, así como a los que presten las Oficinas de Asistencia a las Víctimas. Este derecho podrá extenderse a los familiares de la víctima, en los términos que asimismo se establezcan reglamentariamente, cuando se trate de delitos que hayan causado perjuicios de especial gravedad.
 Las autoridades o funcionarios que entren en contacto con las víctimas deberán derivarlas a las Oficinas de Asistencia a las Víctimas cuando resulte necesario en atención a la gravedad del delito o en aquellos casos en los que la víctima lo solicite.
 Los hijos menores y los menores sujetos a tutela, guarda y custodia de las víctimas de violencia de género, de violencia sexual, o de personas víctimas de violencia doméstica tendrán derecho a las medidas de asistencia y protección previstas en los Títulos I y III de esta ley.
-Se modifica el párrafo tercero, con efectos desde el 7 de octubre de 2022, por la disposición final 12.4 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 Artículo 11. Participación activa en el proceso penal.
 Toda víctima tiene derecho:
@@ -728,7 +704,7 @@ Artículo 22. Derecho a la protección de la intimidad.
 Los Jueces, Tribunales, Fiscales y las demás autoridades y funcionarios encargados de la investigación penal, así como todos aquellos que de cualquier modo intervengan o participen en el proceso, adoptarán, de acuerdo con lo dispuesto en la Ley, las medidas necesarias para proteger la intimidad de todas las víctimas y de sus familiares y, en particular, para impedir la difusión de cualquier información que pueda facilitar la identificación de las víctimas menores de edad o de víctimas con discapacidad necesitadas de especial protección.
 
 ## Ficha `sub_div_017` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
-<!-- hash:0d97b0741460 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:aeea6c9d4b65 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 23. Evaluación individual de las víctimas a fin de determinar sus necesidades especiales de protección.
 1. La determinación de qué medidas de protección, reguladas en los artículos siguientes, deben ser adoptadas para evitar a la víctima perjuicios relevantes que, de otro modo, pudieran derivar del proceso, se realizará tras una valoración de sus circunstancias particulares.
@@ -747,7 +723,6 @@ b) La naturaleza del delito y la gravedad de los perjuicios causados a la vícti
 c) Las circunstancias del delito, en particular si se trata de delitos violentos.
 3. A lo largo del proceso penal, la adopción de medidas de protección para víctimas menores de edad tendrá en cuenta su situación personal, necesidades inmediatas, edad, género, discapacidad y nivel de madurez, y respetará plenamente su integridad física, mental y moral.
 4. En el caso de víctimas de algún delito contra la libertad sexual se aplicarán en todo caso las medidas expresadas en los párrafos a), b), c) y d) del artículo 25.1.
-Se modifican los apartados 2.a) y 4, con efectos desde el 7 de octubre de 2022, por la disposición final 12.5 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 Artículo 24. Competencia y procedimiento de evaluación.
 1. La valoración de las necesidades de la víctima y la determinación de las medidas de protección corresponden:
@@ -762,7 +737,7 @@ La víctima podrá renunciar a las medidas de protección que hubieran sido acor
 5. Cualquier modificación relevante de las circunstancias en que se hubiera basado la evaluación individual de las necesidades de protección de la víctima, determinará una actualización de la misma y, en su caso, la modificación de las medidas de protección que hubieran sido acordadas.
 
 ## Ficha `sub_div_018` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
-<!-- hash:411eeb136927 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:a631c1252145 · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 25. Medidas de protección.
 1. Durante la fase de investigación podrán ser adoptadas las siguientes medidas para la protección de las víctimas:
@@ -777,7 +752,6 @@ c) Medidas para evitar que se formulen preguntas relativas a la vida privada de 
 d) Celebración de la vista oral sin presencia de público. En estos casos, el Juez o el Presidente del Tribunal podrán autorizar, sin embargo, la presencia de personas que acrediten un especial interés en la causa.
 Las medidas a las que se refieren las letras a) y c) también podrán ser adoptadas durante la fase de investigación.
 3. Asimismo, también podrá acordarse, para la protección de las víctimas, la adopción de alguna o algunas de las medidas de protección a que se refiere el artículo 2 de la Ley Orgánica 19/1994, de 23 de diciembre, de protección a testigos y peritos en causas criminales.
-Se modifica el apartado 1.b) y d) con efectos desde el 7 de octubre de 2022, por la disposición final 12.6 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 Artículo 26. Medidas de protección para menores, personas con discapacidad necesitadas de especial protección y víctimas de violencias sexuales.
 1. En el caso de las víctimas menores de edad, víctimas con discapacidad necesitadas de especial protección y víctimas de violencias sexuales, además de las medidas previstas en el artículo anterior se adoptarán, de acuerdo con lo dispuesto en la Ley de Enjuiciamiento Criminal, las medidas que resulten necesarias para evitar o limitar, en la medida de lo posible, que el desarrollo de la investigación o la celebración del juicio se conviertan en una nueva fuente de perjuicios para la víctima del delito. En particular, serán aplicables las siguientes:
@@ -788,14 +762,13 @@ a) Cuando valore que los representantes legales de la víctima menor de edad o c
 b) Cuando el conflicto de intereses a que se refiere la letra a) de este apartado exista con uno de los progenitores y el otro no se encuentre en condiciones de ejercer adecuadamente sus funciones de representación y asistencia de la víctima menor o con capacidad judicialmente modificada.
 c) Cuando la víctima menor de edad o con capacidad judicialmente modificada no esté acompañada o se encuentre separada de quienes ejerzan la patria potestad o cargos tutelares.
 3. Cuando existan dudas sobre la edad de la víctima y no pueda ser determinada con certeza, se presumirá que se trata de una persona menor de edad, a los efectos de lo dispuesto en esta Ley.
-Se modifica la rúbrica y el apartado 1), con efectos desde el 7 de octubre de 2022, por la disposición final 12.7 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 Artículo 27. Organización de las Oficinas de Asistencia a las Víctimas.
 1. El Gobierno y las Comunidades Autónomas que hayan asumido competencias en materia de Justicia organizarán, en el ámbito que les es propio, Oficinas de Asistencia a las Víctimas.
 2. El Ministerio de Justicia o las Comunidades Autónomas podrán celebrar convenios de colaboración con entidades públicas y privadas, sin ánimo de lucro, para prestar los servicios de asistencia y apoyo a que se refiere este Título.
 
 ## Ficha `sub_div_019` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.
-<!-- hash:c09e9a871eea · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:093f737ed47d · fuente: BOE legislación consolidada BOE-A-2015-4606 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 28. Funciones de las Oficinas de Asistencia a las Víctimas.
 1. Las Oficinas de Asistencia a las Víctimas prestarán una asistencia que incluirá como mínimo:
@@ -837,7 +810,6 @@ Los poderes públicos promoverán la cooperación con otros Estados y especialme
 
 Artículo 34. Sensibilización.
 Los poderes públicos fomentarán campañas de sensibilización social en favor de las víctimas, así como la autorregulación de los medios de comunicación social de titularidad pública y privada en orden a preservar la intimidad, la imagen, la dignidad y los demás derechos de las víctimas. Estos derechos deberán ser respetados por los medios de comunicación social.
-Se modifica, con efectos desde el 7 de octubre de 2022, por la disposición final 12.8 de la Ley Orgánica 10/2022, de 6 de septiembre. Ref. BOE-A-2022-14630#df-12
 
 Artículo 35. Obligación de reembolso.
 1. La persona que se hubiera beneficiado de subvenciones o ayudas percibidas por su condición de víctima y que hubiera sido objeto de alguna de las medidas de protección reguladas en esta Ley, vendrá obligada a reembolsar las cantidades recibidas en dicho concepto y al abono de los gastos causados a la Administración por sus actuaciones de reconocimiento, información, protección y apoyo, así como por los servicios prestados con un incremento del interés legal del dinero aumentado en un cincuenta por ciento, si fuera condenada por denuncia falsa o simulación de delito.

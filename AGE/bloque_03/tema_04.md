@@ -221,23 +221,21 @@ I. Proyectos de ingeniería hidráulica, irrigación o drenaje, siempre que el v
 II. Eliminación o tratamiento de aguas residuales.
 
 ## Ficha `sub_div_009` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2db0a921a431 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:4880e65a4551 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 20. Contratos de obras, de concesión de obras y de concesión de servicios sujetos a una regulación armonizada: Umbral.
 1. Están sujetos a regulación armonizada los contratos de obras, de concesión de obras y de concesión de servicios cuyo valor estimado sea igual o superior a 5.404.000 euros.
 2. En el supuesto previsto en el artículo 101.12 relativo al cálculo del valor estimado en los contratos de obras que se adjudiquen por lotes separados, cuando el valor acumulado de los lotes en que se divida la obra iguale o supere la cantidad indicada en el apartado anterior, se aplicarán las normas de la regulación armonizada a la adjudicación de cada lote.
 No obstante lo dispuesto en el párrafo anterior, los órganos de contratación podrán exceptuar de estas normas a los lotes cuyo valor estimado sea inferior a un millón de euros, siempre que el importe acumulado de los lotes exceptuados no sobrepase el 20 por 100 del valor acumulado de la totalidad de los mismos.
-Se modifica el apartado 1 por el art. único.1.a) de la Orden HAC/1517/2025, de 18 de diciembre. Ref. BOE-A-2025-26605 Se modifica el apartado 1 por el art. único.1.a) de la Orden HFP/1352/2023, de 15 de diciembre. Ref. BOE-A-2023-25764 Se modifica el apartado 1 por el art. único.1.a) de la Orden HFP/1499/2021, de 28 de diciembre. Ref. BOE-A-2021-21885 Se modifica el apartado 1 por el art. único.1 de la Orden HAC/1272/2019, de 16 de diciembre. Ref. BOE-A-2019-18748 Se modifica el apartado 1 por el art. 2.a) de la Orden HFP/1298/2017, de 26 de diciembre. Ref. BOE-A-2017-15717
 
 Artículo 21. Contratos de suministro sujetos a una regulación armonizada: Umbral.
 1. Están sujetos a regulación armonizada los contratos de suministro cuyo valor estimado sea igual o superior a las siguientes cantidades:
 a) 140.000 euros, cuando se trate de contratos adjudicados por la Administración General del Estado, sus Organismos Autónomos, o las Entidades Gestoras y Servicios Comunes de la Seguridad Social. No obstante, cuando los contratos se adjudiquen por órganos de contratación que pertenezcan al sector de la defensa, este umbral solo se aplicará respecto de los contratos de suministro que tengan por objeto los productos enumerados en el anexo II.
 b) 216.000 euros, cuando se trate de contratos de suministro distintos, por razón del sujeto contratante o por razón de su objeto, de los contemplados en la letra anterior.
 2. En el supuesto previsto en el artículo 101.12 relativo al cálculo del valor estimado en los contratos que se adjudiquen por lotes separados, cuando el valor acumulado de los lotes en que se divida el suministro iguale o supere las cantidades indicadas en el apartado anterior, se aplicarán las normas de la regulación armonizada a la adjudicación de cada lote. No obstante, los órganos de contratación podrán exceptuar de estas normas a los lotes cuyo valor estimado sea inferior a 80.000 euros, siempre que el importe acumulado de los lotes exceptuados no sobrepase el 20 por 100 del valor acumulado de la totalidad de los mismos.
-Se modifica el apartado 1.a) y b) por el art. único.1.b) y c) de la Orden HAC/1517/2025, de 18 de diciembre. Ref. BOE-A-2025-26605 Se modifica el apartado 1.a) y b) por el art. único.1.c) y b) de la Orden HFP/1352/2023, de 15 de diciembre. Ref. BOE-A-2023-25764 Se modifica el apartado 1.b) y a) por el art. único.1.b) y c) de la Orden HFP/1499/2021, de 28 de diciembre. Ref. BOE-A-2021-21885 Se modifica el apartado 1.a) y b) por el art. único.1 de la Orden HAC/1272/2019, de 16 de diciembre. Ref. BOE-A-2019-18748 Se modifica el apartado 1.a) y b) por el art. 2.b) y c) de la Orden HFP/1298/2017, de 26 de diciembre. Ref. BOE-A-2017-15717
 
 ## Ficha `sub_div_010` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3c2a7bc01001 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:b3a15acec064 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 22. Contratos de servicios sujetos a una regulación armonizada: umbral.
 1. Están sujetos a regulación armonizada los contratos de servicios cuyo valor estimado sea igual o superior a las siguientes cantidades:
@@ -245,14 +243,12 @@ a) 140.000 euros, cuando los contratos hayan de ser adjudicados por la Administr
 b) 216.000 euros, cuando los contratos hayan de adjudicarse por entidades del sector público distintas a la Administración General del Estado, sus Organismos Autónomos o las Entidades Gestoras y Servicios Comunes de la Seguridad Social.
 c) 750.000 euros, cuando se trate de contratos que tengan por objeto los servicios sociales y otros servicios específicos enumerados en el anexo IV.
 2. En el supuesto previsto en el artículo 101.12 relativo al cálculo del valor estimado en los contratos que se adjudiquen por lotes separados, cuando el valor acumulado de los lotes en que se divida la contratación de servicios iguale o supere los importes indicados en el apartado anterior, se aplicarán las normas de la regulación armonizada a la adjudicación de cada lote. No obstante, los órganos de contratación podrán exceptuar de estas normas a los lotes cuyo valor estimado sea inferior a 80.000 euros, siempre que el importe acumulado de los lotes exceptuados no sobrepase el 20 por 100 del valor acumulado de la totalidad de los mismos.
-Se modifica el apartado 1.b) y a) por el art. único.1.b) y c) de la Orden HAC/1517/2025, de 18 de diciembre. Ref. BOE-A-2025-26605 Se modifica el apartado 1.b) y a) por el art. único.1.b) y c) de la Orden HFP/1352/2023, de 15 de diciembre. Ref. BOE-A-2023-25764 Se modifica el apartado 1.b) y a) por el art. único.1.b) y c) de la Orden HFP/1499/2021, de 28 de diciembre. Ref. BOE-A-2021-21885 Se modifica el apartado 1.a) y b) por el art. único.1 de la Orden HAC/1272/2019, de 16 de diciembre. Ref. BOE-A-2019-18748 Se modifica el apartado 1.a) y b) por el art. 2.b) y c) de la Orden HFP/1298/2017, de 26 de diciembre. Ref. BOE-A-2017-15717
 
 Artículo 23. Contratos subvencionados sujetos a una regulación armonizada.
 1. Son contratos subvencionados sujetos a una regulación armonizada los contratos de obras y los contratos de servicios definidos conforme a lo previsto en los artículos 13 y 17, respectivamente, que sean subvencionados, de forma directa y en más de un 50 por 100 de su importe, por entidades que tengan la consideración de poderes adjudicadores, siempre que pertenezcan a alguna de las categorías siguientes:
 a) Contratos de obras que tengan por objeto actividades de ingeniería civil de la sección F, división 45, grupo 45.2 de la Nomenclatura General de Actividades Económicas de las Comunidades Europeas (NACE), o la construcción de hospitales, centros deportivos, recreativos o de ocio, edificios escolares o universitarios y edificios de uso administrativo, siempre que su valor estimado sea igual o superior a 5.404.000 euros.
 b) Contratos de servicios vinculados a un contrato de obras de los definidos en la letra a), cuyo valor estimado sea igual o superior a 216.000 euros.
 2. Las normas previstas para los contratos subvencionados se aplicarán a aquellos celebrados por particulares o por entidades del sector público que no tengan la consideración de poderes adjudicadores, en conjunción, en este último caso, con las establecidas en el Título II del Libro Tercero de esta Ley. Cuando el contrato subvencionado se adjudique por entidades del sector público que tengan la consideración de poder adjudicador, se aplicarán las normas de contratación previstas para estas entidades, de acuerdo con su naturaleza, salvo la relativa a la determinación de la competencia para resolver el recurso especial en materia de contratación y para adoptar medidas cautelares en el procedimiento de adjudicación, que se regirá, en todo caso, por la regla establecida en el apartado 2 del artículo 47.
-Se modifica el apartado 1.a) y b) por el art. único.1.a) y b) de la Orden HAC/1517/2025, de 18 de diciembre. Ref. BOE-A-2025-26605 Se modifica el apartado 1.a) y b) por el art. único.1.a) y b) de la Orden HFP/1352/2023, de 15 de diciembre. Ref. BOE-A-2023-25764 Se modifica el apartado 1.a) y b) por el art. único.1.a) y b) de la Orden HFP/1499/2021, de 28 de diciembre. Ref. BOE-A-2021-21885 Se modifica el apartado 1.a) y b) por el art. único.1 de la Orden HAC/1272/2019, de 16 de diciembre. Ref. BOE-A-2019-18748 Se modifica el apartado 1.a) y b) por el art. 2.a) y b) de la Orden HFP/1298/2017, de 26 de diciembre. Ref. BOE-A-2017-15717
 
 Artículo 24. Régimen jurídico aplicable a los contratos del sector público.
 Los contratos del sector público podrán estar sometidos a un régimen jurídico de derecho administrativo o de derecho privado.
@@ -351,7 +347,7 @@ Los plazos fijados en los pliegos de condiciones solo podrán ser ampliados en u
 No se tendrán en cuenta a efectos del cómputo del plazo de duración de la concesión y del establecido para la ejecución de las obras aquellos períodos en los que estas deban suspenderse por una causa imputable a la Administración concedente o debida a fuerza mayor. Si el concesionario fuera responsable del retraso en la ejecución de las obras se estará a lo dispuesto en el régimen de penalidades contenido en el pliego de cláusulas administrativas particulares y en esta Ley, sin que haya lugar a la ampliación del plazo de la concesión.
 
 ## Ficha `sub_div_014` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2630c91a51f7 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:c67fe7b88a6f · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 7. No obstante lo dispuesto anteriormente, los contratos de servicios que sean complementarios de otros contratos de obras o de suministro podrán tener un plazo de vigencia superior al señalado en el apartado 4 que, en ningún caso, excederá del plazo de duración del contrato principal, salvo en los contratos que comprendan trabajos relacionados con la liquidación del contrato principal, cuyo plazo final excederá al del mismo en el tiempo necesario para realizarlos.
 
@@ -362,8 +358,6 @@ Los contratos de servicios complementarios de un contrato menor de obras podrán
 8. Los contratos menores definidos en el apartado primero del artículo 118 no podrán tener una duración superior a un año ni ser objeto de prórroga.
 
 9. El período de recuperación de la inversión a que se refieren los apartados 4 y 6 de este artículo será calculado de acuerdo con lo establecido en el Real Decreto al que se refieren los artículos 4 y 5 de la Ley 2/2015, de 30 de marzo, de desindexación de la economía española.
-
-Se modifica el apartado 4 por la disposición final 27.1 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27 Se modifica el apartado 7 por la disposición final 1.1 de la Ley 9/2022, de 14 de junio de 2022. Ref. BOE-A-2022-9837#df Téngase en cuenta, para su aplicación, la disposición transitoria primera de la citada Ley. Se modifica el segundo párrafo del apartado 4 por la disposición final 7.1 del Real Decreto-ley 11/2020, de 31 de marzo. Ref. BOE-A-2020-4208#df-7
 
 ## Ficha `sub_div_015` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:83e473ab65b8 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -447,7 +441,7 @@ Se entenderá que existe control conjunto cuando se cumplan todas las condicione
 3.º Que el ente destinatario del encargo no persiga intereses contrarios a los intereses de los entes que puedan conferirle encargos.
 
 ## Ficha `sub_div_017` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d285d01225ca · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:4086ed0858e2 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 La compensación se establecerá, por referencia a tarifas aprobadas por la entidad pública de la que depende el medio propio personificado para las actividades objeto de encargo realizadas por el medio propio directamente y, en la forma que reglamentariamente se determine, atendiendo al coste efectivo soportado por el medio propio para las actividades objeto del encargo que se subcontraten con empresarios particulares en los casos en que este coste sea inferior al resultante de aplicar las tarifas a las actividades subcontratadas.
 
@@ -487,10 +481,8 @@ Tampoco será aplicable a los contratos que celebren los medios propios a los qu
 
 Excepcionalmente podrá superarse dicho porcentaje de contratación siempre que el encargo al medio propio se base en razones de seguridad, en la naturaleza de la prestación que requiera un mayor control en la ejecución de la misma, o en razones de urgencia que demanden una mayor celeridad en su ejecución. La justificación de que concurren estas circunstancias se acompañará al documento de formalización del encargo y se publicará en la Plataforma de Contratación correspondiente conjuntamente con éste.
 
-Se modifican los apartados 2 y 4 y se suprime el 5 por la disposición final 40.1 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-41 y se modifica el párrafo tercero de la letra b) del apartado 7 por la disposición final 5.1 del Real Decreto-ley 36/2020, de 30 de diciembre. Ref. BOE-A-2020-17340#df-5 Se modifica el apartado 7 por la disposición final 44.1 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-45
-
 ## Ficha `sub_div_018` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:87d96c44f57d · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:4ab48928b91e · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 33. Encargos de entidades pertenecientes al sector público que no tengan la consideración de poder adjudicador a medios propios personificados.
 1. Las entidades del sector público que no tengan la consideración de poder adjudicador podrán ejecutar de manera directa prestaciones propias de los contratos de obras, suministros, servicios, concesión de obras y concesión de servicios a cambio de una compensación valiéndose de otra persona jurídica distinta a ellos, previo encargo a esta, con sujeción a lo dispuesto en este artículo, siempre y cuando la persona jurídica que utilicen merezca la calificación jurídica de medio propio personificado respecto de ellos, de conformidad con lo dispuesto en el apartado siguiente. El encargo que cumpla estos requisitos no tendrá la consideración de contrato.
@@ -500,7 +492,6 @@ b) Que la totalidad del capital social o patrimonio del ente destinatario del en
 c) Que más del 80 por ciento de las actividades del ente destinatario del encargo se lleven a cabo en el ejercicio de los cometidos que le han sido confiados por la entidad que realiza el encargo y que lo controla o por otras personas jurídicas controladas del mismo modo por la entidad que realiza el encargo.
 3. El apartado 2 del presente artículo también se aplicará en los casos en que una entidad del Sector Público estatal realice un encargo a otra del mismo sector, siempre que la entidad que realiza el encargo y la que lo reciba estén controladas, directa o indirectamente, por la misma entidad de dicho sector y, además, la totalidad del capital social o patrimonio de la entidad destinataria del encargo sea de titularidad pública. En este supuesto, el requisito del apartado 2.c) anterior, cuya acreditación deberá reflejarse en la forma dispuesta en él, se entenderá cumplido por referencia al conjunto de actividades que se hagan en el ejercicio de los cometidos que le hayan sido confiados por la entidad que realiza el encargo, por la entidad que controla directa o indirectamente tanto a la entidad que realiza el encargo como a la que lo recibe, así como por cualquier otra entidad también controlada directa o indirectamente por la anterior. En estos casos, la compensación a percibir por la entidad que reciba el encargo deberá ser aprobada por la entidad pública que controla a la entidad que realiza el encargo y a la que lo recibe, debiendo adecuarse dicha compensación y las demás condiciones del encargo a las generales del mercado de forma que no se distorsione la libre competencia.
 La posibilidad que establece el párrafo anterior también podrá ser utilizada por las Comunidades Autónomas y Ciudades Autónomas dentro de cada uno sus respectivos sectores públicos.
-Se modifica el apartado 2 por la disposición final 40.2 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-41 Se modifican los apartados 2 y 3 por la disposición final 8 del Real Decreto-ley 17/2020, de 5 de mayo. Ref. BOE-A-2020-4832#df-8
 
 Artículo 34. Libertad de pactos.
 1. En los contratos del sector público podrán incluirse cualesquiera pactos, cláusulas y condiciones, siempre que no sean contrarios al interés público, al ordenamiento jurídico y a los principios de buena administración.
@@ -523,10 +514,9 @@ l) El crédito presupuestario o el programa o rúbrica contable con cargo al que
 m) La extensión objetiva y temporal del deber de confidencialidad que, en su caso, se imponga al contratista.
 n) La obligación de la empresa contratista de cumplir durante todo el periodo de ejecución de contrato las normas y condiciones fijadas en el convenio colectivo de aplicación.
 2. El documento contractual no podrá incluir estipulaciones que establezcan derechos y obligaciones para las partes distintos de los previstos en los pliegos, concretados, en su caso, en la forma que resulte de la proposición del adjudicatario, o de los precisados en el acto de adjudicación del contrato de acuerdo con lo actuado en el procedimiento, de no existir aquellos.
-Se modifica la letra d) del apartado 1 por el art. 5.1 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 ## Ficha `sub_div_019` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:578b3ade6107 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:51a9092def52 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 36. Perfección de los contratos.
 1. Los contratos que celebren los poderes adjudicadores, a excepción de los contratos menores y de los contratos basados en un acuerdo marco y los contratos específicos en el marco de un sistema dinámico de adquisición a los que se refiere el apartado 3 de este artículo, se perfeccionan con su formalización.
@@ -558,7 +548,6 @@ e) Haber llevado a efecto la formalización del contrato, en los casos en que se
 f) El incumplimiento de las normas establecidas para la adjudicación de los contratos basados en un acuerdo marco celebrado con varios empresarios o de los contratos específicos basados en un sistema dinámico de adquisición en el que estuviesen admitidos varios empresarios, siempre que dicho incumplimiento hubiera determinado la adjudicación del contrato de que se trate a otro licitador.
 g) El incumplimiento grave de normas de derecho de la Unión Europea en materia de contratación pública que conllevara que el contrato no hubiera debido adjudicarse al contratista, declarado por el TJUE en un procedimiento con arreglo al artículo 260 del Tratado de Funcionamiento de la Unión Europea.
 h) La falta de mención en los pliegos de lo previsto en los párrafos tercero, cuarto y quinto del apartado 2 del artículo 122.
-Se añade la letra h) al apartado 2 por el art. 5.2 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 Artículo 40. Causas de anulabilidad de derecho administrativo.
 Son causas de anulabilidad de derecho administrativo las demás infracciones del ordenamiento jurídico y, en especial, las de las reglas contenidas en la presente Ley, de conformidad con lo establecido en el artículo 48 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
@@ -568,17 +557,15 @@ b) Todas aquellas disposiciones, resoluciones, cláusulas o actos emanados de cu
 c) Los encargos que acuerden los poderes adjudicadores para la ejecución directa de prestaciones a través de medios propios, cuando no observen alguno de los requisitos establecidos en los apartados 2, 3 y 4 del artículo 32, relativos a la condición de medio propio.
 
 ## Ficha `sub_div_020` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:7b5d47416109 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:931a59152bd6 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 41. Revisión de oficio.
 1. La revisión de oficio de los actos preparatorios y de los actos de adjudicación de los contratos se efectuará de conformidad con lo establecido en el Capítulo I del Título V de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 2. A los exclusivos efectos de la presente Ley, tendrán la consideración de actos administrativos los actos preparatorios y los actos de adjudicación de los contratos de las entidades del sector público que no sean Administraciones Públicas, así como los actos preparatorios y los actos de adjudicación de los contratos subvencionados a que se refiere el artículo 23 de la presente Ley. La revisión de oficio de dichos actos se efectuará de conformidad con lo dispuesto en el apartado anterior.
 3. Sin perjuicio de lo que, para el ámbito de las Comunidades Autónomas establezcan sus normas respectivas que, en todo caso, deberán atribuir esta competencia a un órgano cuyas resoluciones agoten la vía administrativa, serán competentes para declarar la nulidad o lesividad de los actos a que se refieren los apartados anteriores el órgano de contratación, cuando se trate de contratos de una Administración Pública, o el titular del departamento, órgano, ente u organismo al que esté adscrita la entidad contratante o al que corresponda su tutela, cuando esta no tenga el carácter de Administración Pública. En este último caso, si la entidad contratante estuviera vinculada a más de una Administración, será competente el órgano correspondiente de la que ostente el control o participación mayoritaria.
 En el supuesto de contratos subvencionados, la competencia corresponderá al titular del departamento, presidente o director de la entidad que hubiese otorgado la subvención, o al que esté adscrita la entidad que la hubiese concedido, cuando esta no tenga el carácter de Administración Pública. En el supuesto de concurrencia de subvenciones por parte de distintos sujetos del sector público, la competencia se determinará atendiendo a la subvención de mayor cuantía y, a igualdad de importe, atendiendo a la subvención primeramente concedida.
-Téngase en cuenta que se declara que el apartado 3 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 9 b), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 4. Salvo determinación expresa en contrario, la competencia para declarar la nulidad o la lesividad se entenderá delegada conjuntamente con la competencia para contratar. No obstante, la facultad de acordar una indemnización por perjuicios en caso de nulidad no será susceptible de delegación, debiendo resolver sobre la misma, en todo caso, el órgano delegante; a estos efectos, si se estimase pertinente reconocer una indemnización, se elevará el expediente al órgano delegante, el cual, sin necesidad de avocación previa y expresa, resolverá lo procedente sobre la declaración de nulidad conforme a lo previsto en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 5. En los supuestos de nulidad y anulabilidad, y en relación con la suspensión de la ejecución de los actos de los órganos de contratación, se estará a lo dispuesto en el artículo 108 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
-Se declara que el apartado 3 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 9 b), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 42. Efectos de la declaración de nulidad y efectos en supuestos de anulabilidad.
 1. La declaración de nulidad de los actos preparatorios del contrato o de la adjudicación, cuando sea firme, llevará en todo caso consigo la del mismo contrato, que entrará en fase de liquidación, debiendo restituirse las partes recíprocamente las cosas que hubiesen recibido en virtud del mismo y si esto no fuese posible se devolverá su valor. La parte que resulte culpable deberá indemnizar a la contraria de los daños y perjuicios que haya sufrido.
@@ -614,7 +601,7 @@ En el caso de actuaciones realizadas por poderes adjudicadores que no tengan la 
 7. La interposición del recurso especial en materia de contratación tendrá carácter potestativo y será gratuito para los recurrentes.
 
 ## Ficha `sub_div_022` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:411c2c200e7b · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:9cb1e89177ed · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 45. Órgano competente para la resolución del recurso en la Administración General del Estado.
 1. En el ámbito de los poderes adjudicadores del sector público estatal, el conocimiento y resolución de los recursos a que se refiere el artículo anterior estará encomendado al Tribunal Administrativo Central de Recursos Contractuales, órgano especializado que actuará con plena independencia funcional en el ejercicio de sus competencias. Dicho órgano estará adscrito al Ministerio de Hacienda y Función Pública, y estará compuesto por un Presidente y un mínimo de cinco vocales. Cuando el volumen de asuntos sometidos a su conocimiento lo requiera, el número de vocales se incrementará mediante Real Decreto.
@@ -637,10 +624,9 @@ La remoción por las causas previstas en las letras c), d), e) y f) anteriores s
 El Tribunal contará con los servicios administrativos precisos para su funcionamiento.
 El nombramiento del Secretario General y el del personal integrante de los servicios administrativos se harán en los términos previstos en la legislación reguladora de la Función Pública.
 8. Serán de aplicación al régimen de constitución y funcionamiento del Tribunal las disposiciones relativas a órganos colegiados contenidas en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-Se modifica el apartado 1 por la disposición final 5.2 del Real Decreto-ley 36/2020, de 30 de diciembre. Ref. BOE-A-2020-17340#df-5
 
 ## Ficha `sub_div_023` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:8fa710e9ba9a · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:4c1af1e3292b · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 46. Órgano competente para la resolución del recurso en las Comunidades Autónomas y Entidades Locales.
 1. En el ámbito de las Comunidades Autónomas, la competencia para resolver los recursos será establecida por sus normas respectivas, debiendo crear un órgano independiente cuyo titular, o en el caso de que fuera colegiado al menos su Presidente, ostente cualificaciones jurídicas y profesionales que garanticen un adecuado conocimiento de las materias que sean de su competencia. El nombramiento de los miembros de esta instancia independiente y la terminación de su mandato estarán sujetos en lo relativo a la autoridad responsable de su nombramiento, la duración de su mandato y su revocabilidad a condiciones que garanticen su independencia e inamovilidad.
@@ -648,10 +634,8 @@ Artículo 46. Órgano competente para la resolución del recurso en las Comunida
 3. Las Ciudades Autónomas de Ceuta y Melilla podrán designar sus propios órganos independientes ajustándose a los requisitos establecidos en este apartado para los órganos de las Comunidades Autónomas, o bien atribuir la competencia al Tribunal Administrativo Central de Recursos Contractuales celebrando al efecto un convenio en los términos previstos en el apartado anterior.
 4. En lo relativo a la contratación en el ámbito de las Corporaciones Locales, la competencia para resolver los recursos será establecida por las normas de las Comunidades Autónomas cuando estas tengan atribuida competencia normativa y de ejecución en materia de régimen local y contratación.
 En el supuesto de que no exista previsión expresa en la legislación autonómica y sin perjuicio de lo dispuesto en el párrafo siguiente, la competencia para resolver los recursos corresponderá al mismo órgano al que las Comunidades Autónomas en cuyo territorio se integran las Corporaciones Locales hayan atribuido la competencia para resolver los recursos de su ámbito.
-Téngase en cuenta que se declara inconstitucional y nulo el párrafo segundo del apartado 4 por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 En todo caso, los Ayuntamientos de los municipios de gran población a los que se refiere el artículo 121 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, y las Diputaciones Provinciales podrán crear un órgano especializado y funcionalmente independiente que ostentará la competencia para resolver los recursos. Su constitución y funcionamiento y los requisitos que deben reunir sus miembros, su nombramiento, remoción y la duración de su mandato se regirá por lo que establezca la legislación autonómica, o, en su defecto, por lo establecido en el artículo 45 de esta Ley. El Pleno de la Corporación será el competente para acordar su creación y nombrar y remover a sus miembros. El resto de los Ayuntamientos podrán atribuir la competencia para resolver el recurso al órgano creado por la Diputación de la provincia a la que pertenezcan.
 5. En lo relativo a la contratación en el ámbito de los Territorios Históricos Forales, la competencia para resolver los recursos podrá corresponder a los órganos y Tribunales administrativos forales de Recursos Contractuales.
-Se declara inconstitucional y nulo el párrafo segundo del apartado 4 por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 47. Recursos contra actos de poderes adjudicadores que no sean Administración Pública y en relación con contratos subvencionados.
 1. Cuando se trate de los recursos interpuestos contra actos de los poderes adjudicadores que no tengan la consideración de Administraciones Públicas, la competencia estará atribuida al órgano independiente que la ostente respecto de la Administración a que esté vinculada la entidad autora del acto recurrido.
@@ -693,7 +677,7 @@ a) Treinta días a contar desde la publicación de la formalización del contrat
 b) En los restantes casos, antes de que transcurran seis meses a contar desde la formalización del contrato.
 
 ## Ficha `sub_div_025` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:6c8681782e50 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:c8ea48a990d6 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 51. Forma y lugar de interposición del recurso especial.
 1. En el escrito de interposición se hará constar el acto recurrido, el motivo que fundamente el recurso, los medios de prueba de que pretenda valerse el recurrente y, en su caso, las medidas de la misma naturaleza que las mencionadas en el artículo 49, cuya adopción solicite, acompañándose también:
@@ -711,8 +695,6 @@ Artículo 52. Acceso al expediente.
 1. Si el interesado desea examinar el expediente de contratación de forma previa a la interposición del recurso especial, deberá solicitarlo al órgano de contratación, el cual tendrá la obligación de ponerlo de manifiesto sin perjuicio de los límites de confidencialidad establecidos en la Ley.
 2. Los interesados podrán hacer la solicitud de acceso al expediente dentro del plazo de interposición del recurso especial, debiendo el órgano de contratación facilitar el acceso en los cinco días hábiles siguientes a la recepción de la solicitud. La presentación de esta solicitud no paralizará en ningún caso el plazo para la interposición del recurso especial.
 3. El incumplimiento de las previsiones contenidas en el apartado 1 anterior no eximirá a los interesados de la obligación de interponer el recurso especial dentro del plazo legalmente establecido. Ello no obstante, el citado incumplimiento podrá ser alegado por el recurrente en su recurso, en cuyo caso el órgano competente para resolverlo deberá conceder al recurrente el acceso al expediente de contratación en sus oficinas por plazo de diez días, con carácter previo al trámite de alegaciones, para que proceda a completar su recurso. En este supuesto concederá un plazo de dos días hábiles al órgano de contratación para que emita el informe correspondiente y cinco días hábiles a los restantes interesados para que efectúen las alegaciones que tuvieran por conveniente.
-Téngase en cuenta que se declara que no son conformes con el orden constitucional de competencias los incisos destacados del apartado 3 [fundamento jurídico 6 E) c)] por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
-Se declara que no son conformes con el orden constitucional de competencias los incisos destacados del apartado 3 [fundamento jurídico 6 E) c)] por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 53. Efectos derivados de la interposición del recurso.
 Una vez interpuesto el recurso quedará en suspenso la tramitación del procedimiento cuando el acto recurrido sea el de adjudicación, salvo en el supuesto de contratos basados en un acuerdo marco o de contratos específicos en el marco de un sistema dinámico de adquisición, sin perjuicio de las medidas cautelares que en relación a estos últimos podrían adoptarse en virtud de lo señalado en el artículo 56.3.
@@ -752,7 +734,7 @@ Artículo 57. Resolución del recurso especial.
 5. Transcurridos dos meses contados desde el siguiente a la interposición del recurso sin que se haya notificado su resolución, el interesado podrá considerarlo desestimado a los efectos de interponer recurso contencioso-administrativo.
 
 ## Ficha `sub_div_027` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4b856d5d3741 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:7dcb37d4e56f · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 58. Indemnizaciones y multas.
 1. El órgano competente para la resolución del recurso, a solicitud del interesado, podrá imponer a la entidad contratante la obligación de indemnizar a la persona interesada por los daños y perjuicios que le haya podido ocasionar la infracción legal que hubiese dado lugar al recurso, resarciéndole, cuando menos, de los gastos ocasionados por la preparación de la oferta o la participación en el procedimiento de contratación. La cuantía de la indemnización se fijará atendiendo en lo posible a los criterios establecidos en el Capítulo IV del Título Preliminar de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
@@ -760,8 +742,6 @@ Artículo 58. Indemnizaciones y multas.
 El importe de la multa será de entre 1.000 y 30.000 euros, determinándose su cuantía en función de la mala fe apreciada y el perjuicio ocasionado al órgano de contratación y a los restantes licitadores, así como del cálculo de los beneficios obtenidos.
 El importe de la multa impuesta se ingresará en todo caso en el Tesoro Público.
 Las cuantías indicadas en este apartado podrán ser actualizadas por Orden del Ministro de Hacienda y Función Pública.
-Téngase en cuenta que se declara que el apartado 2 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 6 E) d), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
-Se declara que el apartado 2 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 6 E) d), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 59. Efectos de la resolución del recurso especial.
 1. Contra la resolución dictada en este procedimiento solo cabrá la interposición de recurso contencioso-administrativo conforme a lo dispuesto en el artículo 10, letras k) y l) del apartado 1 y en el artículo 11, letra f) de su apartado 1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
@@ -833,7 +813,7 @@ Artículo 68. Empresas no comunitarias.
 2. Adicionalmente, el pliego de cláusulas administrativas particulares podrá exigir a las empresas no comunitarias que resulten adjudicatarias de contratos de obras que abran una sucursal en España, con designación de apoderados o representantes para sus operaciones, y que estén inscritas en el Registro Mercantil.
 
 ## Ficha `sub_div_030` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d02294c19071 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:9637f396f371 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 69. Uniones de empresarios.
 1. Podrán contratar con el sector público las uniones de empresarios que se constituyan temporalmente al efecto, sin que sea necesaria la formalización de las mismas en escritura pública hasta que se haya efectuado la adjudicación del contrato a su favor.
@@ -851,7 +831,6 @@ a) Cuando la modificación de la composición de la unión temporal suponga el a
 b) Cuando tenga lugar respecto de alguna o algunas empresas integrantes de la unión temporal operaciones de fusión, escisión o transmisión de rama de actividad, continuará la ejecución del contrato con la unión temporal adjudicataria. En el caso de que la sociedad absorbente, la resultante de la fusión, la beneficiaria de la escisión o la adquirente de la rama de actividad, no sean empresas integrantes de la unión temporal, será necesario que tengan plena capacidad de obrar, no estén incursas en prohibición de contratar y que se mantenga la solvencia, la capacidad o clasificación exigida.
 c) Cuando alguna o algunas de las empresas integrantes de la unión temporal fuesen declaradas en concurso de acreedores y aun cuando se hubiera abierto la fase de liquidación, continuará la ejecución del contrato con la empresa o empresas restantes siempre que estas cumplan los requisitos de solvencia o clasificación exigidos.
 10. La información pública de los contratos adjudicados a estas uniones incluirá los nombres de las empresas participantes y la participación porcentual de cada una de ellas en la Unión Temporal de Empresas, sin perjuicio de la publicación en el Registro Especial de Uniones Temporales de Empresas.
-Se modifica el apartado 2 por la disposición final 27.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27
 
 ## Ficha `sub_div_031` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:eeebe8b138ca · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -897,7 +876,7 @@ g) Estar incursa la persona física o los administradores de la persona jurídic
 La prohibición alcanzará a las personas jurídicas en cuyo capital participen, en los términos y cuantías establecidas en la legislación citada, el personal y los altos cargos a que se refiere el párrafo anterior, así como los cargos electos al servicio de las mismas.
 
 ## Ficha `sub_div_033` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:bda54ae28ae6 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:b22102ae8939 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 La prohibición se extiende igualmente, en ambos casos, a los cónyuges, personas vinculadas con análoga relación de convivencia afectiva, ascendientes y descendientes, así como a parientes en segundo grado por consanguineidad o afinidad de las personas a que se refieren los párrafos anteriores, cuando se produzca conflicto de intereses con el titular del órgano de contratación o los titulares de los órganos en que se hubiere delegado la facultad para contratar o los que ejerzan la sustitución del primero.
 
@@ -915,10 +894,8 @@ d) Haber dado lugar, por causa de la que hubiesen sido declarados culpables, a l
 
 3. Las prohibiciones de contratar afectarán también a aquellas empresas de las que, por razón de las personas que las rigen o de otras circunstancias, pueda presumirse que son continuación o que derivan, por transformación, fusión o sucesión, de otras empresas en las que hubiesen concurrido aquellas.
 
-Se modifica el primer párrafo del apartado 1.d) por la disposición final 2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#df-2 Se modifica la letra b) del apartado 1 por la disposición final 7.1 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-7 Se modifica la letra b) del apartado 1 por la disposición final 17.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-17 Se modifica la letra b) del apartado 1 por la disposición final 6 de la Ley 2/2023, de 20 de febrero. Ref. BOE-A-2023-4513#df-6 Se modifica el párrafo primero de la letra d) del apartado 1 por la disposición final 27.3 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27 Se modifica la letra d) del apartado 2 por el art. 5.3 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
-
 ## Ficha `sub_div_034` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:052d35ea28b4 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:6cc37329cabe · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 72. Apreciación de la prohibición de contratar. Competencia y procedimiento.
 
@@ -936,7 +913,6 @@ En los supuestos previstos en la letra e) del apartado 1 del artículo anterior 
 
 4. La competencia para la declaración de la prohibición de contratar en los casos en que la entidad contratante no tenga el carácter de Administración Pública corresponderá al titular del departamento, presidente o director del organismo al que esté adscrita o del que dependa la entidad contratante o al que corresponda su tutela o control. Si la entidad contratante estuviera vinculada a más de una Administración, será competente el órgano correspondiente de la que ostente el control o participación mayoritaria.
 
-Téngase en cuenta que se declara que el apartado 4 no es conforme con el orden constitucional de competencias, en los términos del fundamento jurídico 6 G) c), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 5. Cuando conforme a lo señalado en este artículo, sea necesaria una declaración previa sobre la concurrencia de la prohibición, el alcance y duración de esta se determinarán siguiendo el procedimiento que en las normas de desarrollo de esta Ley se establezca.
 
@@ -1042,7 +1018,7 @@ a) El número de subgrupos exigibles, salvo casos excepcionales, no podrá ser s
 b) El importe de la obra parcial que por su singularidad dé lugar a la exigencia de clasificación en el subgrupo correspondiente deberá ser superior al 20 por 100 del precio total del contrato, salvo casos excepcionales, que deberán acreditarse razonadamente en los pliegos.
 
 ## Ficha `sub_div_040` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:95399952ec02 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:9b1f750ea576 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 80. Acuerdos o decisiones de clasificación: competencia, eficacia, recurso y clasificaciones divergentes.
 1. Los acuerdos relativos a la clasificación de las empresas se adoptarán, con eficacia general frente a todos los órganos de contratación, por las Comisiones Clasificadoras de la Junta Consultiva de Contratación Pública del Estado y por los órganos equivalentes de las Comunidades Autónomas. En la adopción de estos acuerdos, deberán respetarse, en todo caso, las reglas y criterios establecidos en esta ley y en sus disposiciones de desarrollo.
@@ -1050,23 +1026,20 @@ Artículo 80. Acuerdos o decisiones de clasificación: competencia, eficacia, re
 3. Cuando una empresa que ostente clasificación como Contratista de Obras o como Contratista de Servicios otorgada por la Junta Consultiva de Contratación Pública del Estado o por el órgano competente de una Comunidad Autónoma desee solicitar su clasificación ante un órgano distinto del que concedió su vigente clasificación, deberá previamente comunicar a este último su renuncia a las clasificaciones como Contratista de Obras o como Contratista de Servicios que ostenta, y hacerlo constar en su solicitud de nueva clasificación, renuncia que solo se entenderá aceptada y surtirá efecto desde la fecha de otorgamiento de la nueva clasificación. El órgano que deba otorgar o denegar la nueva clasificación deberá comunicar en el plazo de 15 días el acuerdo adoptado al órgano u órganos que otorgaron las clasificaciones que la nueva clasificación sustituye, quienes practicarán las correspondientes inscripciones registrales.
 4. Cuando por cualquier circunstancia una empresa ostentase simultáneamente clasificación como Contratista de Obras o como Contratista de Servicios otorgada por las Comisiones Clasificadoras de la Junta Consultiva de Contratación Pública del Estado y por una o más Comunidades Autónomas, o por dos o más Comunidades Autónomas, prevalecerá la otorgada en fecha más reciente, careciendo las demás de valor y efectos en la contratación pública.
 5. Mediante Orden de la persona titular del Ministerio de Hacienda y Función Pública, se adoptarán las instrucciones necesarias para regular la práctica por medios electrónicos de las comunicaciones entre el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público y los Registros de licitadores y empresas clasificadas de las Comunidades Autónomas que permitan el intercambio recíproco de la información relativa a la clasificación de los contratistas en ellos inscrita.
-Se modifica por la disposición final 27.4 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27 Se declara inconstitucional y nulo el inciso destacado del apartado 2 por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614 Téngase en cuenta que la parte subsistente de este precepto ha de interpretarse conforme a lo expresado en el fundamento jurídico 6 G) f).
 
 Artículo 81. Inscripción registral de la clasificación.
 Los acuerdos relativos a la clasificación de las empresas adoptados por las Comisiones Clasificadoras de la Junta Consultiva de Contratación Pública del Estado se inscribirán de oficio en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público.
 Los acuerdos relativos a la clasificación de las empresas adoptados por los órganos competentes de las Comunidades Autónomas que hayan asumido dicha competencia serán inscritos de oficio en el Registro de Licitadores de la respectiva Comunidad Autónoma, si dispone de tal Registro, y comunicados por el órgano que los adoptó al Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público para su inscripción.
 
 ## Ficha `sub_div_041` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:0c38e9a642a6 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:1c1bb5053dff · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 82. Plazo de vigencia y revisión de las clasificaciones.
 1. La clasificación de las empresas tendrá una vigencia indefinida en tanto se mantengan por el empresario las condiciones y circunstancias en que se basó su concesión.
 2. No obstante, y sin perjuicio de lo señalado en el apartado 3 de este artículo y en el artículo siguiente, para la conservación de la clasificación deberá justificarse anualmente el mantenimiento de la solvencia económica y financiera y, cada tres años, el de la solvencia técnica y profesional, a cuyo efecto el empresario aportará la correspondiente declaración responsable o en su defecto la documentación actualizada en los términos que se establezcan reglamentariamente.
 La no aportación en los plazos reglamentariamente establecidos de las declaraciones o documentos a los que se refiere el párrafo anterior dará lugar a la suspensión automática de las clasificaciones ostentadas, así como a la apertura de expediente de revisión de clasificación. La suspensión de las clasificaciones se levantará por la aportación de dichas declaraciones o documentos, si aún no se ha comunicado al interesado el inicio del expediente de revisión, o por el acuerdo de revisión de clasificación adoptado por el órgano competente, en caso contrario.
-Téngase en cuenta que se declara que el apartado 2 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 6 G) g), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 3. La clasificación será revisable a petición de los interesados o de oficio por la Administración en cuanto varíen las circunstancias tomadas en consideración para concederla.
 4. En todo caso, el empresario está obligado a poner en conocimiento del órgano competente en materia de clasificación cualquier variación en las circunstancias que hubiesen sido tenidas en cuenta para concederla que pueda dar lugar a una revisión de la misma. La omisión de esta comunicación hará incurrir al empresario en la prohibición de contratar prevista en la letra e) del apartado 1 del artículo 71.
-Se declara que el apartado 2 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 6 G) g), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 83. Comprobación de los elementos de la clasificación.
 Los órganos competentes en materia de clasificación podrán solicitar en cualquier momento de las empresas clasificadas o pendientes de clasificación los documentos que estimen necesarios para comprobar las declaraciones y hechos manifestados por las mismas en los expedientes que tramiten, así como pedir informe a cualquier órgano de las Administraciones Públicas sobre estos extremos.
@@ -1126,7 +1099,7 @@ La acreditación de este requisito se efectuará por medio de certificado expedi
 4. La solvencia económica y financiera requerida deberá resultar proporcional al objeto contractual de conformidad con lo establecido en el artículo 74.2, no debiendo en ningún caso suponer un obstáculo a la participación de las pequeñas y medianas empresas.
 
 ## Ficha `sub_div_044` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d9e1c8fab16f · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:df95928eaef1 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 88. Solvencia técnica en los contratos de obras.
 1. En los contratos de obras, la solvencia técnica del empresario deberá ser acreditada por uno o varios de los medios siguientes, a elección del órgano de contratación:
@@ -1141,7 +1114,6 @@ e) Declaración sobre la plantilla media anual de la empresa y del número de di
 f) Declaración indicando la maquinaria, material y equipo técnico del que se dispondrá para la ejecución de las obras, a la que se adjuntará la documentación acreditativa pertinente cuando le sea requerido por los servicios dependientes del órgano de contratación.
 2. En los contratos cuyo valor estimado sea inferior a 500.000 euros, cuando el contratista sea una empresa de nueva creación, entendiendo por tal aquella que tenga una antigüedad inferior a cinco años, su solvencia técnica se acreditará por uno o varios de los medios a que se refieren las letras b) a f) anteriores, sin que en ningún caso sea aplicable lo establecido en la letra a), relativo a la ejecución de un número determinado de obras.
 3. En el anuncio de licitación o invitación a participar en el procedimiento y en los pliegos del contrato se especificarán los medios, de entre los recogidos en este artículo, admitidos para la acreditación de la solvencia técnica de los empresarios que opten a la adjudicación del contrato, con indicación expresa, en su caso, de los valores mínimos exigidos para cada uno de ellos. En su defecto, y para cuando no sea exigible la clasificación, la acreditación de la solvencia técnica se efectuará mediante la relación de obras ejecutadas en los últimos cinco años, o en los últimos diez años si pertenecen a alguno de los subgrupos incluidos en la relación a la que se refiere el apartado 1.a, que sean del mismo grupo o subgrupo de clasificación que el correspondiente al contrato, o del grupo o subgrupo más relevante para el contrato si este incluye trabajos correspondientes a distintos subgrupos, cuyo importe anual acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media del contrato.
-Se modifica la letra a) del apartado 1 y el apartado 3 por la disposición final 27.5 y 6 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27
 
 ## Ficha `sub_div_045` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:415b6ccf0aa8 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -1396,13 +1368,11 @@ Reglamentariamente se establecerá la relación de componentes básicos de coste
 Los indicadores o reglas de determinación de cada uno de los índices que intervienen en las fórmulas de revisión de precios serán establecidos por Orden del Ministerio de Hacienda y Función Pública, a propuesta del Comité Superior de Precios de Contratos del Estado.
 
 ## Ficha `sub_div_055` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:5c702755eca1 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:1aaed22bb73c · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 9. Cuando resulte aplicable la revisión de precios mediante las fórmulas tipo referidas en el apartado 6 de la presente disposición, el resultado de aplicar las ponderaciones previstas en el apartado 7 a los índices de precios, que se determinen conforme al apartado 8, proporcionará en cada fecha, respecto a la fecha y períodos determinados en el apartado 4, un coeficiente que se aplicará a los importes líquidos de las prestaciones realizadas que tengan derecho a revisión a los efectos de calcular el precio que corresponda satisfacer.
 
 10. Lo establecido en este artículo y en la Ley 2/2015, de 30 de marzo, de desindexación de la economía española, se entenderá, en todo caso, sin perjuicio de la posibilidad de mantener el equilibrio económico en las circunstancias previstas en los artículos 270 y 290.
-
-Se modifican los apartados 2 y 5 por la disposición final 7.2 y 3 de la Ley 11/2023, de 8 de mayo. Ref. BOE-A-2023-11022#df-7
 
 ## Ficha `sub_div_056` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:d9d3a5434d9e · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -1501,7 +1471,7 @@ Con carácter general, el órgano de contratación al elaborar los pliegos deber
 La participación en la consulta no impide la posterior intervención en el procedimiento de contratación que en su caso se tramite.
 
 ## Ficha `sub_div_060` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:363608502b2b · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:a057096d827f · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 116. Expediente de contratación: iniciación y contenido.
 1. La celebración de contratos por parte de las Administraciones Públicas requerirá la previa tramitación del correspondiente expediente, que se iniciará por el órgano de contratación motivando la necesidad del contrato en los términos previstos en el artículo 28 de esta Ley y que deberá ser publicado en el perfil de contratante.
@@ -1518,7 +1488,6 @@ e) La necesidad de la Administración a la que se pretende dar satisfacción med
 f) En los contratos de servicios, el informe de insuficiencia de medios.
 g) La decisión de no dividir en lotes el objeto del contrato, en su caso.
 5. Si la financiación del contrato ha de realizarse con aportaciones de distinta procedencia, aunque se trate de órganos de una misma Administración pública, se tramitará un solo expediente por el órgano de contratación al que corresponda la adjudicación del contrato, debiendo acreditarse en aquel la plena disponibilidad de todas las aportaciones y determinarse el orden de su abono, con inclusión de una garantía para su efectividad.
-Se modifica el apartado 1 por el art. 5.4 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 Artículo 117. Aprobación del expediente.
 1. Completado el expediente de contratación, se dictará resolución motivada por el órgano de contratación aprobando el mismo y disponiendo la apertura del procedimiento de adjudicación. Dicha resolución implicará también la aprobación del gasto, salvo en el supuesto excepcional de que el presupuesto no hubiera podido ser establecido previamente, o que las normas de desconcentración o el acto de delegación hubiesen establecido lo contrario, en cuyo caso deberá recabarse la aprobación del órgano competente. Esta resolución deberá ser objeto de publicación en el perfil de contratante.
@@ -1531,7 +1500,6 @@ Artículo 118. Expediente de contratación en contratos menores.
 4. En el contrato menor de obras, deberá añadirse, además, el presupuesto de las obras, sin perjuicio de que deba existir el correspondiente proyecto cuando sea requerido por las disposiciones vigentes. Deberá igualmente solicitarse el informe de las oficinas o unidades de supervisión a que se refiere el artículo 235 cuando el trabajo afecte a la estabilidad, seguridad o estanqueidad de la obra.
 5. Lo dispuesto en el apartado 2.º de este artículo no será de aplicación en aquellos contratos cuyo pago se verifique a través del sistema de anticipos de caja fija u otro similar para realizar pagos menores, siempre y cuando el valor estimado del contrato no exceda de 5.000 euros.
 6. Los contratos menores se publicarán en la forma prevista en el artículo 63.4.
-Se modifica por la disposición final 1.1 del Real Decreto-ley 3/2020, de 4 de febrero. Ref. BOE-A-2020-1651#df
 
 ## Ficha `sub_div_061` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:55126553b8b6 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -1566,7 +1534,7 @@ Artículo 121. Pliegos de cláusulas administrativas generales.
 2. Las Comunidades Autónomas y las entidades que integran la Administración Local podrán aprobar pliegos de cláusulas administrativas generales, de acuerdo con sus normas específicas, previo dictamen del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma respectiva, si lo hubiera.
 
 ## Ficha `sub_div_062` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:91f8b4649199 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:7e4932581147 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 122. Pliegos de cláusulas administrativas particulares.
 
@@ -1574,7 +1542,6 @@ Artículo 122. Pliegos de cláusulas administrativas particulares.
 
 2. En los pliegos de cláusulas administrativas particulares se incluirán los criterios de solvencia y adjudicación del contrato; las consideraciones sociales, laborales y ambientales que como criterios de solvencia, de adjudicación o como condiciones especiales de ejecución se establezcan; los pactos y condiciones definidores de los derechos y obligaciones de las partes del contrato; la previsión de cesión del contrato salvo en los casos en que la misma no sea posible de acuerdo con lo establecido en el segundo párrafo del artículo 214.1; la obligación del adjudicatario de cumplir las condiciones salariales de los trabajadores conforme al Convenio Colectivo sectorial de aplicación; y las demás menciones requeridas por esta Ley y sus normas de desarrollo. En el caso de contratos mixtos, se detallará el régimen jurídico aplicable a sus efectos, cumplimiento y extinción, atendiendo a las normas aplicables a las diferentes prestaciones fusionadas en ellos.
 
-Téngase en cuenta que se declara que el párrafo primero del apartado 2 no es conforme con el orden constitucional de competencias, salvo los incisos relativos a la necesidad de incluir «los pactos y condiciones definidores de los derechos y obligaciones de las partes del contrato» y «En el caso de contratos mixtos, se detallará el régimen jurídico aplicable a sus efectos, cumplimiento y extinción, atendiendo a las normas aplicables a las diferentes prestaciones fusionadas en ellos», en los términos del fundamento jurídico 7 A) d), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Los pliegos podrán también especificar si va a exigirse la transferencia de derechos de propiedad intelectual o industrial, sin perjuicio de lo establecido en el artículo 308 respecto de los contratos de servicios.
 
@@ -1612,7 +1579,7 @@ En los pliegos correspondientes a los contratos a que se refiere el párrafo ant
 Se añade el apartado 3 bis por la disposición final 17.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-17 Se declara que el párrafo primero del apartado 2 no es conforme con el orden constitucional de competencias, salvo los incisos relativos a la necesidad de incluir «los pactos y condiciones definidores de los derechos y obligaciones de las partes del contrato» y «En el caso de contratos mixtos, se detallará el régimen jurídico aplicable a sus efectos, cumplimiento y extinción, atendiendo a las normas aplicables a las diferentes prestaciones fusionadas en ellos», en los términos del fundamento jurídico 7 A) d), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614 Se modifica el apartado 2 por el art. 5.5 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 ## Ficha `sub_div_064` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:cd937b644c02 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:5873a145b81c · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 123. Pliego de prescripciones técnicas generales.
 Previo informe de la Junta Consultiva de Contratación Pública del Estado, el Consejo de Ministros, a propuesta del Ministro correspondiente, podrá establecer los pliegos de prescripciones técnicas generales a que hayan de ajustarse la Administración General del Estado, sus Organismos Autónomos, Entidades Gestoras y Servicios Comunes de la Seguridad Social y demás entidades que gocen de la condición de Administraciones Públicas integrantes del sector público estatal.
@@ -1625,7 +1592,6 @@ A efectos de la presente Ley se entenderá por:
 1. «Prescripción o especificación técnica»:
 a) Cuando se trate de contratos de obras, el conjunto de las prescripciones técnicas contenidas principalmente en los pliegos de la contratación, en las que se definan las características requeridas de un material, producto o suministro, y que permitan caracterizarlos de manera que respondan a la utilización a que los destine el poder adjudicador; asimismo, los procedimientos de aseguramiento de la calidad, el impacto social, laboral, ambiental y climático de dichos materiales, productos o actividades que se desarrollen durante la elaboración o utilización de los mismos, el diseño para todas las necesidades (incluida la accesibilidad universal y diseño universal o diseño para todas las personas), la terminología, los símbolos, las pruebas y métodos de prueba, el envasado, marcado y etiquetado, las instrucciones de uso y los procesos y métodos de producción en cualquier fase del ciclo de vida de las obras; incluyen asimismo las reglas de elaboración del proyecto y cálculo de las obras, las condiciones de prueba, control y recepción de las obras, así como las técnicas o métodos de construcción y todas las demás condiciones de carácter técnico que el poder adjudicador pueda prescribir, por vía de reglamentación general o específica, en lo referente a obras acabadas y a los materiales o elementos que las constituyan;
 b) Cuando se trate de contratos de suministro o de servicios, aquella especificación que figure en un documento en la que se definan las características exigidas de un producto o de un servicio, como, por ejemplo, los niveles de calidad, los niveles de comportamiento ambiental y climático, el diseño para todas las necesidades (incluida la accesibilidad universal y diseño universal o diseño para todas las personas) y la evaluación de la conformidad, el rendimiento, la utilización del producto, su seguridad, o sus dimensiones; asimismo, los requisitos aplicables al producto en lo referente a la denominación de venta, la terminología, los símbolos, las pruebas y métodos de prueba, el envasado, marcado y etiquetado, las instrucciones de uso, los procesos y métodos de producción en cualquier fase del ciclo de vida del suministro o servicio, así como los procedimientos de evaluación de la conformidad.
-Téngase en cuenta que se declara que el apartado 1 no es conforme con el orden constitucional de competencias, en los términos del fundamento jurídico 7 A) e), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 2. «Norma»: una especificación técnica aprobada por un organismo de normalización reconocido para una aplicación repetida o continuada cuyo cumplimiento no sea obligatorio y que esté incluida en una de las categorías siguientes:
 a) «Norma internacional»: Norma adoptada por un organismo internacional de normalización y puesta a disposición del público.
 b) «Norma europea»: Norma adoptada por un organismo europeo de normalización y puesta a disposición del público.
@@ -1633,7 +1599,6 @@ c) «Norma nacional»: Norma adoptada por un organismo nacional de normalizació
 3. «Evaluación técnica europea»: La evaluación documentada de las prestaciones de un producto de construcción en cuanto a sus características esenciales, con arreglo al correspondiente documento de evaluación europeo, tal como se define en el artículo 2, punto 12, del Reglamento (UE) n.º 305/2011, del Parlamento Europeo y del Consejo.
 4. «Especificación técnica común»: la especificación técnica en el ámbito de las TIC elaborada de conformidad con los artículos 13 y 14 del Reglamento (UE) n.º 1025/2012.
 5. «Referencia técnica»: Cualquier documento elaborado por los organismos europeos de normalización, distinto de las normas europeas, con arreglo a procedimientos adaptados a la evolución de las necesidades del mercado.
-Se declara que el apartado 1 no es conforme con el orden constitucional de competencias, en los términos del fundamento jurídico 7 A) e), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 ## Ficha `sub_div_065` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:7fcfac57f3a9 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -2041,7 +2006,7 @@ En caso de no recibir el informe de la autoridad de competencia en el plazo de 2
 El órgano de contratación comunicará la resolución de adjudicación del contrato a la Comisión Nacional de los Mercados y la Competencia o, en su caso, a la autoridad de competencia autonómica correspondiente, por medios electrónicos el mismo día en que se acuerde. Esta comunicación hará decaer cualquier solicitud de informe que no hubiera sido atendida hasta esa fecha, no pudiendo las autoridades de competencia emitir el informe a partir de ese momento.
 
 ## Ficha `sub_div_081` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:d7c04aba8957 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:b5af1e32d3ef · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 2. Una vez aceptada la propuesta de la mesa por el órgano de contratación, los servicios correspondientes requerirán al licitador que haya presentado la mejor oferta, de conformidad con lo dispuesto en el artículo 145 para que, dentro del plazo de diez días hábiles, a contar desde el siguiente a aquel en que hubiera recibido el requerimiento, presente la documentación justificativa de las circunstancias a las que se refieren las letras a) a c) del apartado 1 del artículo 140 si no se hubiera aportado con anterioridad, tanto del licitador como de aquellas otras empresas a cuyas capacidades se recurra, sin perjuicio de lo establecido en el segundo párrafo del apartado 3 del citado artículo; de disponer efectivamente de los medios que se hubiese comprometido a dedicar o adscribir a la ejecución del contrato conforme al artículo 76.2; y de haber constituido la garantía definitiva que sea procedente. Los correspondientes certificados podrán ser expedidos por medios electrónicos, informáticos o telemáticos, salvo que se establezca otra cosa en los pliegos.
 
@@ -2054,8 +2019,6 @@ En el supuesto señalado en el párrafo anterior, se procederá a recabar la mis
 No podrá declararse desierta una licitación cuando exista alguna oferta o proposición que sea admisible de acuerdo con los criterios que figuren en el pliego.
 
 4. Si como consecuencia del contenido de la resolución de un recurso especial del artículo 44 fuera preciso que el órgano de contratación acordase la adjudicación del contrato a otro licitador, se concederá a este un plazo de diez días hábiles para que cumplimente los trámites que resulten oportunos.
-
-Se modifica el apartado 1 por la disposición final 27.7 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27
 
 ## Ficha `sub_div_082` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:f583c71e206b · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -2092,7 +2055,7 @@ En este caso, el contrato se adjudicará al siguiente licitador por el orden en 
 6. Sin perjuicio de lo establecido en los artículos 36.1 y 131.3 para los contratos menores, y en el artículo 36.3 para los contratos basados en un acuerdo marco y los contratos específicos en el marco de un sistema dinámico de adquisición, y salvo que la tramitación del expediente de contratación sea por emergencia de acuerdo con lo previsto en el artículo 120, no podrá procederse a la ejecución del contrato con carácter previo a su formalización.
 
 ## Ficha `sub_div_084` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ba526121f7fe · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:f1e3242d5361 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 154. Anuncio de formalización de los contratos.
 1. La formalización de los contratos deberá publicarse, junto con el correspondiente contrato, en un plazo no superior a quince días tras el perfeccionamiento del contrato en el perfil de contratante del órgano de contratación. Cuando el contrato esté sujeto a regulación armonizada, el anuncio de formalización deberá publicarse, además, en el «Diario Oficial de la Unión Europea».
@@ -2105,8 +2068,6 @@ Los anuncios de formalización no se publicarán en los lugares indicados en los
 7. Podrán no publicarse determinados datos relativos a la celebración del contrato cuando se considere, justificándose debidamente en el expediente, que la divulgación de esa información puede obstaculizar la aplicación de una norma, resultar contraria al interés público o perjudicar intereses comerciales legítimos de empresas públicas o privadas o la competencia leal entre ellas, o cuando se trate de contratos declarados secretos o reservados o cuya ejecución deba ir acompañada de medidas de seguridad especiales conforme a la legislación vigente, o cuando lo exija la protección de los intereses esenciales de la seguridad del Estado y así se haya declarado de conformidad con lo previsto en la letra c) del apartado 2 del artículo 19.
 En todo caso, previa la decisión de no publicar unos determinados datos relativos a la celebración del contrato, los órganos de contratación deberán solicitar la emisión de informe por el Consejo de Transparencia y Buen Gobierno a que se refiere la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, en el que se aprecie si el derecho de acceso a la información pública prevalece o no frente a los bienes que se pretenden salvaguardar con su no publicación, que será evacuado en un plazo máximo de diez días.
 No obstante lo anterior, no se requerirá dicho informe por el Consejo de Transparencia y Buen Gobierno en caso de que con anterioridad se hubiese efectuado por el órgano de contratación consulta sobre una materia idéntica o análoga, sin perjuicio de la justificación debida de su exclusión en el expediente en los términos establecidos en este apartado.
-Téngase en cuenta que se declara que los párrafos segundo y tercero del apartado 7 no son conformes con el orden constitucional de competencias, en los términos del fundamento jurídico 7 B) e), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
-Se declara que los párrafos segundo y tercero del apartado 7 no son conformes con el orden constitucional de competencias, en los términos del fundamento jurídico 7 B) e), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 155. Comunicación a los candidatos y a los licitadores.
 1. Los órganos de contratación informarán a cada candidato y licitador en el plazo más breve posible de las decisiones tomadas en relación con la celebración de un acuerdo marco, con la adjudicación del contrato o con la admisión a un sistema dinámico de adquisición, incluidos los motivos por los que hayan decidido no celebrar un acuerdo marco, no adjudicar un contrato para el que se haya efectuado una convocatoria de licitación o volver a iniciar el procedimiento, o no aplicar un sistema dinámico de adquisición.
@@ -2199,7 +2160,7 @@ Tras la apertura del sobre o archivo electrónico y en la misma sesión la mesa 
 En el caso de que la oferta del licitador que haya obtenido la mejor puntuación se presuma que es anormalmente baja por darse los supuestos previstos en el artículo 149, la mesa, realizadas las actuaciones recogidas en los puntos 1.º y 2.º anteriores, seguirá el procedimiento previsto en el citado artículo, si bien el plazo máximo para que justifique su oferta el licitador no podrá superar los cinco días hábiles desde el envío de la correspondiente comunicación.
 
 ## Ficha `sub_div_087` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b9c68e99d66d · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:038e28f84b21 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Presentada la garantía definitiva y, en los casos en que resulte preceptiva, previa fiscalización del compromiso del gasto por la Intervención en los términos previstos en la Ley 47/2003, de 26 de noviembre, General Presupuestaria, en un plazo no superior a cinco días se procederá a adjudicar el contrato a favor del licitador propuesto como adjudicatario, procediéndose, una vez adjudicado el mismo, a su formalización.
 
@@ -2232,8 +2193,6 @@ f) No se requerirá la constitución de garantía definitiva.
 g) La formalización del contrato podrá efectuarse mediante la firma de aceptación por el contratista de la resolución de adjudicación.
 
 En todo lo no previsto en este apartado se aplicará la regulación general del procedimiento abierto simplificado prevista en este artículo.
-
-Se modifican la letra a) y el número 3º de la letra f) del apartado 4 por la disposición final 29.1 y 2 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-29 Se modifica la letra a) del apartado 1 y el primer párrafo del apartado 6 por la disposición final 40.3 y 4 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-41 Redactado el apartado 1.a) conforme a la corrección de errores publicada en BOE núm. 94 de 20 de abril de 2021. Ref. BOE-A-2021-6240 Se modifican las letras d) y f) del apartado 4 por la disposición final 7 de la Ley 3/2020, de 18 de septiembre. Ref. BOE-A-2020-10923#df-7 Se modifican las letras d) y f) del apartado 4 por la disposición final 3 del Real Decreto-ley 16/2020, de 28 de abril. Ref. BOE-A-2020-4705#df-3 Se modifica la letra d) del apartado 4 por la disposición final 7 del Real Decreto-ley 15/2020, de 21 de abril. Ref. BOE-A-2020-4554#df-7
 
 ## Ficha `sub_div_088` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:7ba251b5646d · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -2297,7 +2256,7 @@ Se considerarán irregulares, en particular, las ofertas que no correspondan a l
 f) Cuando se trate de contratos de servicios sociales personalísimos que tengan por una de sus características determinantes el arraigo de la persona en el entorno de atención social, siempre que el objeto del contrato consista en dotar de continuidad en la atención a las personas que ya eran beneficiarias de dicho servicio.
 
 ## Ficha `sub_div_090` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:bc1c84497709 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:83ae9deb7c19 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 168. Supuestos de aplicación del procedimiento negociado sin publicidad.
 Los órganos de contratación podrán adjudicar contratos utilizando el procedimiento negociado sin la previa publicación de un anuncio de licitación únicamente en los siguientes casos:
@@ -2317,7 +2276,6 @@ c) En los contratos de suministro, además, en los siguientes casos:
 d) En los contratos de servicios, además, en el supuesto de que el contrato en cuestión sea la consecuencia de un concurso de proyectos y, con arreglo a las normas aplicables deba adjudicarse al ganador. En caso de que existan varios ganadores, se deberá invitar a todos ellos a participar en las negociaciones.
 Asimismo, cuando se trate de un servicio concertado en condiciones especialmente ventajosas con un proveedor que cese definitivamente en sus actividades comerciales, o con los administradores de un concurso, o a través de un acuerdo judicial o un procedimiento de la misma naturaleza.
 e) En los contratos de obras y de servicios, además, cuando las obras o servicios que constituyan su objeto consistan en la repetición de otros similares adjudicados al mismo contratista mediante alguno de los procedimientos de licitación regulados en esta ley previa publicación del correspondiente anuncio de licitación, siempre que se ajusten a un proyecto base que haya sido objeto del contrato inicial adjudicado por dichos procedimientos, que la posibilidad de hacer uso de este procedimiento esté indicada en el anuncio de licitación del contrato inicial, que el importe de las nuevas obras o servicios se haya tenido en cuenta al calcular el valor estimado del contrato inicial, y que no hayan transcurrido más de tres años a partir de la celebración del contrato inicial. En el proyecto base se mencionarán necesariamente el número de posibles obras o servicios adicionales, así como las condiciones en que serán adjudicados estos.
-Se modifica el apartado a) 2º por la disposición final 27.8 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27
 
 ## Ficha `sub_div_091` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:ba2a10a6fdf7 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -2376,7 +2334,7 @@ Una vez determinada la solución o soluciones que hayan de ser adoptadas para la
 Tras declarar cerrado el diálogo por el órgano de contratación e informar de ello a todos los participantes, la mesa invitará a los participantes cuyas soluciones hayan sido ya adoptadas a que presenten su oferta definitiva, basada en su solución o soluciones viables especificadas durante la fase de diálogo, indicando la fecha límite, la dirección a la que deba enviarse y la lengua o lenguas en que puedan estar redactadas.
 
 ## Ficha `sub_div_093` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:14532f6be024 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:30e1dddece76 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 176. Presentación, examen de las ofertas y adjudicación.
 1. Las ofertas deben incluir todos los elementos requeridos y necesarios para la realización del proyecto.
@@ -2392,9 +2350,7 @@ A tal efecto, en los pliegos de cláusulas administrativas particulares, el órg
 El socio o socios habrán sido previamente seleccionados en la forma regulada en los artículos 178 y 179 de esta Ley.
 3. Los contratos que se adjudiquen por este procedimiento se regirán:
 a) En la fase de investigación y desarrollo, por las normas que se establezcan reglamentariamente, así como por las prescripciones contenidas en los correspondientes pliegos, y supletoriamente por las normas del contrato de servicios.
-Téngase en cuenta que se declara que el apartado 3.a) es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 7 B) h), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 b) En la fase de ejecución de las obras, servicios o suministros derivados de este procedimiento, por las normas correspondientes al contrato relativo a la prestación de que se trate.
-Se declara que el apartado 3.a) es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 7 B) h), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 178. Selección de candidatos.
 1. En las asociaciones para la innovación, cualquier empresario podrá presentar una solicitud de participación en respuesta a una convocatoria de licitación, proporcionando la información sobre los criterios objetivos de solvencia que haya solicitado el órgano de contratación.
@@ -2430,7 +2386,7 @@ Artículo 182. Configuración y seguimiento de la asociación para la innovació
 El órgano de contratación velará por que la estructura de la asociación y, en particular, la duración y el valor de las diferentes fases reflejen el grado de innovación de la solución propuesta y la secuencia de las actividades de investigación y de innovación necesarias para el desarrollo de una solución innovadora aún no disponible en el mercado. El valor estimado de los suministros, servicios u obras no será desproporcionado con respecto a la inversión necesaria para su desarrollo.
 
 ## Ficha `sub_div_095` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:733305f37140 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:a6bb5df73d4d · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 183. Ámbito de aplicación.
 1. Son concursos de proyectos los procedimientos encaminados a la obtención de planos o proyectos, principalmente en los campos de la arquitectura, el urbanismo, la ingeniería y el procesamiento de datos, a través de una selección que, tras la correspondiente licitación, se encomienda a un jurado.
@@ -2442,7 +2398,6 @@ b) Concursos de proyectos con premios o pagos a los participantes.
 A efectos de estimar la especial complejidad de un proyecto, el órgano de contratación podrá tomar en consideración la existencia de condicionantes técnicos, medioambientales, paisajísticos, funcionales, urbanísticos o de otra índole que precisen de una especial respuesta, innovación u originalidad en aras a obtener prestaciones de gran calidad.
 4. Se consideran sujetos a regulación armonizada los concursos de proyectos cuyo valor estimado sea igual o superior a los umbrales fijados en las letras a) y b) del apartado 1 del artículo 22 en función del órgano que efectúe la convocatoria.
 El valor estimado de los concursos de proyectos se calculará aplicando las siguientes reglas a los supuestos previstos en el apartado 2 de este artículo: en el caso de la letra a), se tendrá en cuenta el valor estimado del contrato de servicios y los eventuales premios o pagos a los participantes; en el caso previsto en la letra b), se tendrá en cuenta el importe total de los premios y pagos, e incluyendo el valor estimado del contrato de servicios que pudiera adjudicarse ulteriormente con arreglo a la letra d) del artículo 168, si el órgano de contratación hubiere advertido en el anuncio de licitación de su intención de adjudicar dicho contrato.
-Se modifica el apartado 3 por la disposición final 1.2 de la Ley 9/2022, de 14 de junio de 2022. Ref. BOE-A-2022-9837#df Téngase en cuenta, para su aplicación, la disposición transitoria primera de la citada Ley.
 
 Artículo 184. Bases del concurso.
 1. Las normas relativas a la organización de un concurso de proyectos se establecerán de conformidad con lo regulado en la presente Subsección y se pondrán a disposición de quienes estén interesados en participar en el mismo.
@@ -2450,7 +2405,7 @@ Artículo 184. Bases del concurso.
 3. En los concursos de proyectos, la valoración de las propuestas se referirá a la calidad de las mismas, y sus valores técnicos, funcionales, arquitectónicos, culturales y medioambientales.
 
 ## Ficha `sub_div_096` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:587e6792c38f · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:b9e85aa4d247 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 185. Participantes.
 1. El órgano de contratación podrá limitar el número de participantes en el concurso de proyectos. Cuando este fuera el caso, el concurso constará de dos fases: en la primera el órgano de contratación seleccionará a los participantes de entre los candidatos que hubieren presentado solicitud de participación, mediante la aplicación de los criterios a que se refiere el apartado siguiente; y en la segunda el órgano de contratación invitará simultáneamente y por escrito a los candidatos seleccionados para que presenten sus propuestas de proyectos ante el órgano de contratación en el plazo que proceda conforme a lo señalado en el artículo 136.
@@ -2461,9 +2416,7 @@ En una segunda sub-fase los participantes seleccionados serán invitados, tambi�
 En cualquier caso el número de candidatos invitados deberá ser suficiente para garantizar una competencia real. El número mínimo de candidatos será de tres.
 En todo caso los participantes en el concurso de proyectos cuyas ideas hubieran resultado seleccionadas y, por lo tanto, hubieren superado la primera sub-fase, tendrán derecho a percibir la compensación económica por los gastos en que hubieran incurrido, a que se refiere el apartado 2 del artículo anterior.
 En los pliegos, el órgano de contratación indicará si va a hacer uso de esta opción.
-Téngase en cuenta que se declara que los párrafos primero, segundo, tercero, quinto y sexto del apartado 3 no son conformes con el orden constitucional de competencias, en los términos del fundamento jurídico 7 B) i), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 4. En el caso de que el órgano de contratación se proponga adjudicar un contrato de servicios ulterior a un concurso de proyectos, mediante un procedimiento negociado sin publicidad, y deba adjudicarse, con arreglo a las normas previstas en el concurso de proyectos, al ganador o a uno de los ganadores del concurso de proyectos, en este último caso, todos los ganadores del concurso deberán ser invitados a participar en las negociaciones.
-Se declara que los párrafos primero, segundo, tercero, quinto y sexto del apartado 3 no son conformes con el orden constitucional de competencias, en los términos del fundamento jurídico 7 B) i), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 186. Publicidad.
 1. La licitación del concurso de proyectos se publicará en la forma prevista en el artículo 135 y en las demás disposiciones de esta Ley que resulten de aplicación.
@@ -2471,7 +2424,7 @@ Artículo 186. Publicidad.
 3. Los resultados del concurso se publicarán en la forma prevista en el artículo 154. No obstante, el órgano de contratación podrá no publicar la información relativa al resultado del concurso de proyectos cuando prevea que su divulgación dificultaría la aplicación de la ley, sería contraria al interés público, perjudique los intereses comerciales legítimos de empresas públicas o privadas, o podría perjudicar la competencia leal entre proveedores de servicios.
 
 ## Ficha `sub_div_097` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:a79749558cbf · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:1b8932a4df91 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 187. Jurado y decisión del concurso.
 1. Una vez finalizado el plazo de presentación de las propuestas de proyectos, se constituirá un jurado cuyos miembros serán designados de conformidad con lo establecido en las bases del concurso.
@@ -2488,8 +2441,6 @@ A estos efectos se entenderá por proyectos presentados de forma anónima aquell
 A tales efectos, en el expediente de gasto se acreditará la cobertura financiera necesaria para poder hacer frente a dichos premios o pagos.
 10. En lo no previsto por esta Subsección el concurso de los proyectos se regirá por las normas del procedimiento restringido en caso de que se limite el número de participantes, y en caso contrario del procedimiento abierto, en todo aquello en que no resulten incompatibles y, también, por las disposiciones reguladoras de la contratación de servicios.
 11. Las normas relativas a los concursos de proyectos previstas en esta subsección serán objeto de desarrollo reglamentario.
-Téngase en cuenta que se declara que el apartado 11 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 7 B) i), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
-Se modifica el apartado 2 por la disposición final 1.3 de la Ley 9/2022, de 14 de junio de 2022. Ref. BOE-A-2022-9837#df Téngase en cuenta, para su aplicación, la disposición transitoria primera de la citada Ley. Se declara que el apartado 11 es conforme con el orden constitucional de competencias, siempre que se interprete en los términos establecidos en el fundamento jurídico 7 B) i), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 188. Régimen jurídico.
 Los efectos de los contratos administrativos se regirán por las normas a que hace referencia el apartado 2 del artículo 25 y por los pliegos de cláusulas administrativas y de prescripciones técnicas, generales y particulares, o documento descriptivo que sustituya a éstos.
@@ -2566,7 +2517,7 @@ Artículo 199. Procedimiento para hacer efectivas las deudas de las Administraci
 Transcurrido el plazo a que se refiere el apartado 4 del artículo 198 de esta Ley, los contratistas podrán reclamar por escrito a la Administración contratante el cumplimiento de la obligación de pago y, en su caso, de los intereses de demora. Si, transcurrido el plazo de un mes, la Administración no hubiera contestado, se entenderá reconocido el vencimiento del plazo de pago y los interesados podrán formular recurso contencioso-administrativo contra la inactividad de la Administración, pudiendo solicitar como medida cautelar el pago inmediato de la deuda. El órgano judicial adoptará la medida cautelar, salvo que la Administración acredite que no concurren las circunstancias que justifican el pago o que la cuantía reclamada no corresponde a la que es exigible, en cuyo caso la medida cautelar se limitará a esta última. La sentencia condenará en costas a la Administración demandada en el caso de estimación total de la pretensión de cobro.
 
 ## Ficha `sub_div_100` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:5ae0584e00ee · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:003af29e93a2 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 200. Transmisión de los derechos de cobro.
 1. Los contratistas que tengan derecho de cobro frente a la Administración, podrán ceder el mismo conforme a derecho.
@@ -2582,10 +2533,9 @@ El incumplimiento de las obligaciones referidas en el primer párrafo y, en espe
 En particular, los órganos de contratación garantizarán que, durante la ejecución de los contratos y concesiones públicos, los contratistas y subcontratistas cumplan las obligaciones relacionadas con el principio de igualdad de retribución entre mujeres y hombres por un mismo trabajo o un trabajo de igual valor, incluidas las obligaciones de transparencia retributiva que les resulten aplicables.
 A tal efecto, los pliegos de cláusulas administrativas particulares establecerán previsiones destinadas a garantizar el cumplimiento de dichas obligaciones y preverán penalidades proporcionadas a la naturaleza y gravedad de los incumplimientos, de conformidad con lo dispuesto en esta ley.
 Cuando los incumplimientos revistan especial gravedad o sean reiterados, podrá procederse a la resolución del contrato en los términos previstos en el artículo 211.1.
-Se modifica por la disposición final 2.1 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
 
 ## Ficha `sub_div_101` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:585a93da8260 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:77a3961fd798 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 202. Condiciones especiales de ejecución del contrato de carácter social, ético, medioambiental o de otro orden.
 1. Los órganos de contratación podrán establecer condiciones especiales en relación con la ejecución del contrato, siempre que estén vinculadas al objeto del contrato, en el sentido del artículo 145, no sean directa o indirectamente discriminatorias, sean compatibles con el Derecho de la Unión Europea y se indiquen en el anuncio de licitación y en los pliegos.
@@ -2597,7 +2547,6 @@ En particular, se podrán establecer, entre otras, consideraciones de tipo medio
 Las consideraciones de tipo social o relativas al empleo, podrán introducirse, entre otras, con alguna de las siguientes finalidades: hacer efectivos los derechos reconocidos en la Convención de las Naciones Unidas sobre los derechos de las personas con discapacidad; contratar un número de personas con discapacidad superior al que exige la legislación nacional; promover el empleo de personas con especiales dificultades de inserción en el mercado laboral, en particular de las personas con discapacidad o en situación o riesgo de exclusión social a través de Empresas de Inserción; eliminar las desigualdades entre el hombre y la mujer en dicho mercado, favoreciendo la aplicación de medidas que fomenten la igualdad entre mujeres y hombres en el trabajo; favorecer la mayor participación de la mujer en el mercado laboral y la conciliación del trabajo y la vida familiar; combatir el paro, en particular el juvenil, el que afecta a las mujeres y el de larga duración; favorecer la formación en el lugar de trabajo; garantizar la seguridad y la protección de la salud en el lugar de trabajo y el cumplimiento de los convenios colectivos sectoriales y territoriales aplicables; medidas para prevenir la siniestralidad laboral; otras finalidades que se establezcan con referencia a la estrategia coordinada para el empleo, definida en el artículo 145 del Tratado de Funcionamiento de la Unión Europea; o garantizar el respeto a los derechos laborales básicos a lo largo de la cadena de producción mediante la exigencia del cumplimiento de las Convenciones fundamentales de la Organización Internacional del Trabajo, incluidas aquellas consideraciones que busquen favorecer a los pequeños productores de países en desarrollo, con los que se mantienen relaciones comerciales que les son favorables tales como el pago de un precio mínimo y una prima a los productores o una mayor transparencia y trazabilidad de toda la cadena comercial.
 3. Los pliegos podrán establecer penalidades, conforme a lo previsto en el apartado 1 del artículo 192, para el caso de incumplimiento de estas condiciones especiales de ejecución, o atribuirles el carácter de obligaciones contractuales esenciales a los efectos señalados en la letra f) del artículo 211. Cuando el incumplimiento de estas condiciones no se tipifique como causa de resolución del contrato, el mismo podrá ser considerado en los pliegos, en los términos que se establezcan reglamentariamente, como infracción grave a los efectos establecidos en la letra c) del apartado 2 del artículo 71.
 4. Todas las condiciones especiales de ejecución que formen parte del contrato serán exigidas igualmente a todos los subcontratistas que participen de la ejecución del mismo.
-Se añade un párrafo al final del apartado 1 por la disposición final 12 de la Ley 1/2025, de 1 de abril. Ref. BOE-A-2025-6597#df-12 Se modifica el apartado 1 por el art. 5.6 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 ## Ficha `sub_div_102` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:260d7c256c68 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -2649,7 +2598,7 @@ Artículo 206. Obligatoriedad de las modificaciones del contrato.
 2. Cuando de acuerdo con lo dispuesto en el apartado anterior la modificación no resulte obligatoria para el contratista, la misma solo será acordada por el órgano de contratación previa conformidad por escrito del mismo, resolviéndose el contrato, en caso contrario, de conformidad con lo establecido en la letra g) del apartado 1 del artículo 211.
 
 ## Ficha `sub_div_104` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b3d52476ed99 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:c694bf3043c8 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 207. Especialidades procedimentales.
 1. En el caso previsto en el artículo 204 las modificaciones contractuales se acordarán en la forma que se hubiese especificado en los pliegos de cláusulas administrativas particulares.
@@ -2670,7 +2619,6 @@ a) Salvo que el pliego que rija el contrato establezca otra cosa, dicho abono so
 6.º Los gastos correspondientes a las pólizas de seguro suscritas por el contratista previstos en el pliego de cláusulas administrativas vinculados al objeto del contrato.
 b) Solo se indemnizarán los períodos de suspensión que estuvieran documentados en la correspondiente acta. El contratista podrá pedir que se extienda dicha acta. Si la Administración no responde a esta solicitud se entenderá, salvo prueba en contrario, que se ha iniciado la suspensión en la fecha señalada por el contratista en su solicitud.
 c) El derecho a reclamar prescribe en un año contado desde que el contratista reciba la orden de reanudar la ejecución del contrato.
-Se modifica la letra a) del apartado 2 por la disposición final 5.3 del Real Decreto-ley 36/2020, de 30 de diciembre. Ref. BOE-A-2020-17340#df-5
 
 Artículo 209. Extinción de los contratos.
 Los contratos se extinguirán por su cumplimiento o por resolución, acordada de acuerdo con lo regulado en esta Subsección 5.ª
@@ -2682,7 +2630,7 @@ Artículo 210. Cumplimiento de los contratos y recepción de la prestación.
 4. Excepto en los contratos de obras, que se regirán por lo dispuesto en el artículo 243, dentro del plazo de treinta días a contar desde la fecha del acta de recepción o conformidad, deberá acordarse en su caso y cuando la naturaleza del contrato lo exija, y ser notificada al contratista la liquidación correspondiente del contrato, y abonársele, en su caso, el saldo resultante. No obstante, si la Administración Pública recibe la factura con posterioridad a la fecha en que tiene lugar dicha recepción, el plazo de treinta días se contará desde su correcta presentación por el contratista en el registro correspondiente en los términos establecidos en la normativa vigente en materia de factura electrónica. Si se produjera demora en el pago del saldo de liquidación, el contratista tendrá derecho a percibir los intereses de demora y la indemnización por los costes de cobro en los términos previstos en la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la morosidad en las operaciones comerciales.
 
 ## Ficha `sub_div_105` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:7ad544f15687 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:26dbda31f134 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 211. Causas de resolución.
 1. Son causas de resolución del contrato:
@@ -2704,10 +2652,9 @@ a) Que se haya acreditado, mediante resolución administrativa o judicial firme,
 b) Que se haya producido un incumplimiento reiterado de las obligaciones de transparencia retributiva exigibles al contratista, previamente constatado y requerido de subsanación por el órgano de contratación, sin que se haya procedido a su cumplimiento en el plazo establecido.
 La resolución del contrato exigirá, en todo caso, la previa audiencia del contratista y la valoración de la gravedad del incumplimiento, su persistencia, el número de personas trabajadoras afectadas y las medidas adoptadas para corregirlo.
 2. En los casos en que concurran diversas causas de resolución del contrato con diferentes efectos en cuanto a las consecuencias económicas de la extinción, deberá atenderse a la que haya aparecido con prioridad en el tiempo.
-Se añade la letra j) al apartado 1 por la disposición final 2.2 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121
 
 ## Ficha `sub_div_106` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9e4cd2df635a · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:f0c6ae2e651b · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 212. Aplicación de las causas de resolución.
 1. La resolución del contrato se acordará por el órgano de contratación, de oficio o a instancia del contratista, en su caso, siguiendo el procedimiento que en las normas de desarrollo de esta Ley se establezca.
@@ -2725,8 +2672,6 @@ b) El depósito de una cantidad en concepto de fianza, que se realizará de conf
 6. En el supuesto de demora a que se refiere la letra d) del apartado primero del artículo anterior, si las penalidades a que diere lugar la demora en el cumplimiento del plazo alcanzasen un múltiplo del 5 por ciento del precio del contrato, IVA excluido, se estará a lo dispuesto en el apartado 4 del artículo 193.
 7. El incumplimiento de las obligaciones derivadas del contrato por parte de la Administración originará la resolución de aquel solo en los casos previstos en esta Ley.
 8. Los expedientes de resolución contractual deberán ser instruidos y resueltos en el plazo máximo de ocho meses.
-Téngase en cuenta que se declara que el apartado 8 no es conforme con el orden constitucional de competencias, en los términos del fundamento jurídico 7 C) c), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
-Se añade un nuevo párrafo al apartado 1 por la disposición final 2.3 del Real Decreto-ley 39/2026, de 17 de noviembre. Ref. BOE-A-2026-24121 Se declara que el apartado 8 no es conforme con el orden constitucional de competencias, en los términos del fundamento jurídico 7 C) c), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 Artículo 213. Efectos de la resolución.
 1. Cuando la resolución se produzca por mutuo acuerdo, los derechos de las partes se acomodarán a lo válidamente estipulado por ellas.
@@ -2806,7 +2751,7 @@ El conocimiento que tenga la Administración de los subcontratos celebrados en v
 Se modifica el apartado 4 por el art. 5.7 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 ## Ficha `sub_div_110` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2970eeba222b · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:c307a34926c3 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 216. Pagos a subcontratistas y suministradores.
 1. El contratista está obligado a abonar a los subcontratistas o suministradores el precio pactado en los plazos y condiciones que se indican a continuación.
@@ -2818,10 +2763,9 @@ Asimismo, en los contratos sujetos a regulación armonizada y, además, en aquel
 En supuestos distintos de los anteriores, será facultativo para los subcontratistas la utilización de la factura electrónica y su presentación en el Registro referido en el apartado 3 de la disposición adicional trigésima segunda.
 La cuantía de 5.000 euros se podrá modificar mediante Orden del Ministro de Hacienda y Función Pública.
 6. Los subcontratistas no podrán renunciar válidamente, antes o después de su adquisición, a los derechos que tengan reconocidos por este artículo, sin que sea de aplicación a este respecto el artículo 1110 del Código Civil.
-Se modifica el apartado 4 por el art, 10.1 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a1-2
 
 ## Ficha `sub_div_111` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4673a2542e71 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:c24226c851b0 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 217. Comprobación de los pagos a los subcontratistas o suministradores.
 1. Las Administraciones Públicas y demás entes públicos contratantes podrán comprobar el estricto cumplimiento de los pagos que los contratistas adjudicatarios de los contratos públicos, calificados como tales en el artículo 12, han de hacer a todos los subcontratistas o suministradores que participen en los mismos.
@@ -2829,7 +2773,6 @@ En tal caso, los contratistas adjudicatarios remitirán al ente público contrat
 2. Las actuaciones de comprobación y de imposición de penalidades por el incumplimiento previstas en el apartado 1, serán obligatorias para las Administraciones Públicas y demás entes públicos contratantes, en los contratos de obras y en los contratos de servicios cuyo valor estimado supere los 5 millones de euros y en los que el importe de la subcontratación sea igual o superior al 30 por ciento del precio del contrato, en relación a los pagos a subcontratistas que hayan asumido contractualmente con el contratista principal el compromiso de realizar determinadas partes o unidades de obra. A tales efectos, en estos contratos el contratista deberá aportar en cada certificación de obra, certificado de los pagos a los subcontratistas del contrato.
 Mediante Orden del Ministro de Hacienda y Función Pública, a propuesta de la Oficina Independiente de Regulación y Supervisión de la Contratación, previo informe de la Comisión Delegada del Gobierno para Asuntos Económicos, podrá ampliarse el ámbito de los contratos en los que estas actuaciones de comprobación e imposición de penalidades previstas en el apartado 1 sean obligatorias.
 3. Sin perjuicio de lo previsto en los apartados anteriores, procederá en todo caso la imposición de penalidades al contratista cuando, mediante resolución judicial o arbitral firme aportada por el subcontratista o por el suministrador al órgano de contratación quedara acreditado el impago por el contratista a un subcontratista o suministrador vinculado a la ejecución del contrato en los plazos previstos en la Ley 3/2004, de 29 de diciembre, y que dicha demora en el pago no viene motivada por el incumplimiento de alguna de las obligaciones contractuales asumidas por el subcontratista o por el suministrador en la ejecución de la prestación. La penalidad podrá alcanzar hasta el cinco por ciento del precio del contrato, y podrá reiterarse cada mes mientras persista el impago hasta alcanzar el límite conjunto del 50 por ciento de dicho precio. La garantía definitiva responderá de las penalidades que se impongan por este motivo.
-Se modifica por el art, 10.2 de la Ley 18/2022, de 28 de septiembre. Ref. BOE-A-2022-15818#a1-2
 
 Artículo 218. Sistemas para la racionalización de la contratación de las Administraciones Públicas.
 Para racionalizar y ordenar la adjudicación de contratos las Administraciones Públicas podrán concluir acuerdos marco, articular sistemas dinámicos, o centralizar la contratación de obras, servicios y suministros en servicios especializados, conforme a las normas de este capítulo.
@@ -2901,7 +2844,7 @@ a) En los casos en que el periodo de vigencia se modifique sin que se haya termi
 b) En los casos en que haya concluido el sistema, a través del anuncio de adjudicación del contrato.
 
 ## Ficha `sub_div_114` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:3c1115fc0ee6 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:b02207aa1380 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 225. Incorporación de empresas al sistema.
 1. Durante todo el período de vigencia del sistema dinámico de adquisición, cualquier empresario interesado podrá solicitar participar en el sistema en las condiciones expuestas en el artículo anterior.
@@ -2921,7 +2864,6 @@ En aplicación de lo dispuesto en el párrafo anterior, la adjudicación de los 
 Cuando el sistema dinámico de adquisición se hubiera articulado en varias categorías de productos, obras o servicios, los órganos de contratación invitarán a todas las empresas que previamente hubieran sido admitidas en la categoría correspondiente.
 3. El plazo mínimo para la presentación de ofertas será de diez días, contados a partir de la fecha de envío de la invitación escrita.
 4. Los órganos de contratación adjudicarán el contrato específico al licitador que hubiera presentado la mejor oferta, de acuerdo con los criterios de adjudicación detallados en el anuncio de licitación para el sistema dinámico de adquisición. Cuando proceda, estos criterios podrán formularse con más precisión en la invitación a los candidatos. Según lo dispuesto en el artículo 167 letra e), se considerarán irregulares o inaceptables las ofertas que no se ajusten a lo previsto en los pliegos; aquellas que se hayan presentado fuera de plazo; las que muestren indicios de colusión o corrupción; las que hayan sido consideradas anormalmente bajas por el órgano de contratación; o aquellas cuyo precio supere el presupuesto base de licitación.
-Se modifica el apartado 1 por la disposición final 29.3 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-29
 
 Artículo 227. Funcionalidad y principios de actuación.
 1. Las entidades del sector público podrán centralizar la contratación de obras, servicios y suministros, atribuyéndola a servicios especializados.
@@ -2938,7 +2880,7 @@ Artículo 228. Creación de centrales de contratación por las Comunidades Autó
 3. Mediante los correspondientes acuerdos, las Comunidades Autónomas, las Ciudades Autónomas de Ceuta y Melilla y las Entidades locales así como los organismos y entidades dependientes de los anteriores, podrán adherirse a sistemas de adquisición centralizada de otras entidades del sector público incluidas en el ámbito de aplicación de esta Ley. La adhesión al sistema estatal de contratación centralizada, se efectuará de acuerdo con lo dispuesto en los apartados 2, 3 y 4 del artículo 229 de la presente Ley. En ningún caso una misma Administración, ente u organismo podrá contratar la provisión de la misma prestación a través de varias centrales de contratación.
 
 ## Ficha `sub_div_116` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:9d437464057e · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:c504fe574fc6 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 229. Régimen general.
 1. El Ministro de Hacienda y Función Pública podrá declarar de contratación centralizada los suministros, obras y servicios que se contraten de forma general y con características esencialmente homogéneas determinando las condiciones en las que se producirá el proceso de centralización.
@@ -2958,7 +2900,6 @@ En los casos en los que el órgano de contratación de los contratos basados en 
 En el caso de que fueran varios los destinatarios, dichas actuaciones se realizarán por la Dirección General de Racionalización y Centralización de la Contratación o bien por el organismo destinatario designado por esta, en aplicación de los criterios que a tal efecto se hubieran establecido en los pliegos. En su defecto, las actuaciones serán realizadas por la Dirección General de Racionalización y Centralización de la Contratación.
 8. La conclusión por los entes integrados en el ámbito obligatorio del sistema estatal de adquisición centralizada de acuerdos marco que tengan por objeto bienes, servicios u obras no declarados de contratación centralizada y que afecten a más de uno de ellos, o de acuerdos marco cuyo objeto sean bienes, servicios u obras que se contraten de forma general y con características esencialmente homogéneas, requerirá el previo informe favorable de la Dirección General de Racionalización y Centralización de la Contratación del Ministerio de Hacienda y Función Pública, que deberá obtenerse antes de iniciar el procedimiento dirigido a su adjudicación.
 9. La recepción y pago de los bienes y servicios será efectuada por los organismos peticionarios de los mismos en los contratos basados en un acuerdo marco y en los contratos específicos adjudicados en el marco de un sistema dinámico de adquisición.
-Se modifican los apartados 3 y 6 por la disposición final 27.9 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-27
 
 Artículo 230. Adquisición centralizada de equipos y sistemas para el tratamiento de la información.
 1. La competencia para adquirir equipos y sistemas para el tratamiento de la información y sus elementos complementarios o auxiliares en el ámbito obligatorio definido en el apartado 2 del artículo anterior que no hayan sido declarados de adquisición centralizada conforme a lo señalado en el mismo corresponderá, en todo caso, al órgano de contratación del sistema estatal de contratación centralizada, oídos los Departamentos ministeriales u organismos interesados en la compra en cuanto sus necesidades.
@@ -3060,13 +3001,12 @@ En este caso, los licitadores vendrán obligados a presentar un proyecto básico
 El adjudicatario del contrato en el plazo que determine dicho pliego deberá aportar el proyecto de construcción de las variantes ofertadas, para su preceptiva supervisión y aprobación. En ningún caso el precio o el plazo de la adjudicación sufrirá variación como consecuencia de la aprobación de este proyecto.
 
 ## Ficha `sub_div_120` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:cbd9fbce26aa · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:02435e2e1ca1 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 242. Modificación del contrato de obras.
 1. Serán obligatorias para el contratista las modificaciones del contrato de obras que se acuerden de conformidad con lo establecido en el artículo 206. En caso de que la modificación suponga supresión o reducción de unidades de obra, el contratista no tendrá derecho a reclamar indemnización alguna.
 2. Cuando las modificaciones supongan la introducción de unidades de obra no previstas en el proyecto o cuyas características difieran de las fijadas en este, y no sea necesario realizar una nueva licitación, los precios aplicables a las mismas serán fijados por la Administración, previa audiencia del contratista por plazo mínimo de tres días hábiles. Cuando el contratista no aceptase los precios fijados, el órgano de contratación podrá contratarlas con otro empresario en los mismos precios que hubiese fijado, ejecutarlas directamente u optar por la resolución del contrato conforme al artículo 211 de esta Ley.
 3. Cuando la modificación contemple unidades de obra que hayan de quedar posterior y definitivamente ocultas, antes de efectuar la medición parcial de las mismas, deberá comunicarse a la Intervención de la Administración correspondiente, con una antelación mínima de cinco días, para que, si lo considera oportuno, pueda acudir a dicho acto en sus funciones de comprobación material de la inversión, y ello, sin perjuicio de, una vez terminadas las obras, efectuar la recepción, de conformidad con lo dispuesto en el apartado 1 del artículo 243, en relación con el apartado 2 del artículo 210.
-Téngase en cuenta que se declara que no es conforme con el orden constitucional de competencias el inciso destacado del apartado 3 [fundamento jurídico 7 C) e)] por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 4. Cuando el Director facultativo de la obra considere necesaria una modificación del proyecto y se cumplan los requisitos que a tal efecto regula esta Ley, recabará del órgano de contratación autorización para iniciar el correspondiente expediente, que se sustanciará con las siguientes actuaciones:
 a) Redacción de la modificación del proyecto y aprobación técnica de la misma.
 b) Audiencia del contratista y del redactor del proyecto, por plazo mínimo de tres días.
@@ -3086,7 +3026,6 @@ Dentro del citado plazo de ocho meses se ejecutarán preferentemente, de las uni
 La autorización del Ministro para iniciar provisionalmente las obras, que, en su caso, únicamente podrá ser objeto de delegación en los Secretarios de Estado del Departamento Ministerial, implicará en el ámbito de la Administración General del Estado la aprobación del gasto, sin perjuicio de los ajustes que deban efectuarse en el momento de la aprobación de la modificación del contrato.
 Las obras ejecutadas dentro del plazo de ocho meses, serán objeto de certificación y abono en los términos previstos en la presente Ley con la siguiente singularidad:
 Las certificaciones a expedir durante la tramitación del expediente modificado que comprendan unidades no previstas en el proyecto inicial tomarán como referencia los precios que figuren en la propuesta técnica motivada, cuyos abonos tienen el concepto de pagos a cuenta provisionales sujetos a las rectificaciones y variaciones que puedan resultar una vez se apruebe el proyecto modificado, todo ello, sin perjuicio de las rectificaciones y variaciones que se produzcan en la medición final y sin suponer en forma alguna, aprobación y recepción de las obras que comprenden.
-Se declara que no es conforme con el orden constitucional de competencias el inciso destacado del apartado 3 [fundamento jurídico 7 C) e)] por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 ## Ficha `sub_div_121` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:da4c28ae7633 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -3618,7 +3557,7 @@ a) El desistimiento antes de la iniciación del suministro o la suspensión de l
 b) El desistimiento una vez iniciada la ejecución del suministro o la suspensión del suministro por un plazo superior a ocho meses acordada por la Administración, salvo que en el pliego se señale otro menor.
 
 ## Ficha `sub_div_139` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:b7c2fb11cb70 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:cb0ae4a7a391 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 Artículo 307. Efectos de la resolución.
 1. La resolución del contrato dará lugar a la recíproca devolución de los bienes y del importe de los pagos realizados, y, cuando no fuera posible o conveniente para la Administración, habrá de abonar esta el precio de los efectivamente entregados y recibidos de conformidad.
@@ -3633,7 +3572,6 @@ A la extinción de los contratos de servicios, no podrá producirse en ningún c
 Esta definición deberá completarse con referencia a las funcionalidades a desarrollar, cuyo marco deberá quedar determinado inicialmente, sin perjuicio de que puedan concretarse dichas funcionalidades por la Administración atendiendo a consideraciones técnicas, económicas o necesidades del usuario durante el período de ejecución, en los términos en que se prevean en el pliego de cláusulas administrativas particulares.
 La financiación y pago de estos contratos se ajustará al ritmo requerido en la ejecución de los componentes de prestación requeridos, debiendo adoptarse a este fin por el responsable del contrato, las medidas que sean necesarias para la programación de las anualidades y durante el período de ejecución.
 4. Podrá contratarse de forma conjunta la redacción de proyectos y la dirección de obra cuando la contratación separada conllevase una merma en la calidad de las prestaciones objeto del contrato, dificultando la coordinación y continuidad entre la fase de redacción del proyecto y su ejecución en obra. El órgano de contratación motivará debidamente en el expediente que concurren estas circunstancias.
-Se añade el apartado 4 por la disposición final 1.4 de la Ley 9/2022, de 14 de junio de 2022. Ref. BOE-A-2022-9837#df Téngase en cuenta, para su aplicación, la disposición transitoria primera de la citada Ley.
 
 Artículo 309. Determinación del precio.
 1. El pliego de cláusulas administrativas establecerá el sistema de determinación del precio de los contratos de servicios, que podrá estar referido a componentes de la prestación, unidades de ejecución o unidades de tiempo, o fijarse en un tanto alzado cuando no sea posible o conveniente su descomposición, o resultar de la aplicación de honorarios por tarifas o de una combinación de varias de estas modalidades.

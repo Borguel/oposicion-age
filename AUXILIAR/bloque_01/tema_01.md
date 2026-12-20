@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 5
 
 ## Ficha `sub_div_001` — Constitución Española.
-<!-- hash:4c55c8e3fd4f · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T18:13:39.053761 -->
+<!-- hash:239dfa739ac5 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T18:13:39.053761 -->
 
 Artículo 1
 1. España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político.
@@ -58,7 +58,6 @@ Artículo 13
 2. Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales.
 3. La extradición sólo se concederá en cumplimiento de un tratado o de la ley, atendiendo al principio de reciprocidad. Quedan excluidos de la extradición los delitos políticos, no considerándose como tales los actos de terrorismo.
 4. La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España.
-Se modifica el apartado 2 por el art. único de la Reforma de 27 de agosto de 1992. Ref. BOE-A-1992-20403
 
 Artículo 14
 Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.
@@ -197,7 +196,7 @@ Artículo 39
 4. Los niños gozarán de la protección prevista en los acuerdos internacionales que velan por sus derechos.
 
 ## Ficha `sub_div_004` — Constitución Española.
-<!-- hash:8fc416410cff · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T18:13:39.053761 -->
+<!-- hash:33e5db8a21da · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T18:13:39.053761 -->
 
 Artículo 40
 1. Los poderes públicos promoverán las condiciones favorables para el progreso social y económico y para una distribución de la renta regional y personal más equitativa, en el marco de una política de estabilidad económica. De manera especial realizarán una política orientada al pleno empleo.
@@ -235,7 +234,6 @@ Los poderes públicos promoverán las condiciones para la participación libre y
 Artículo 49
 1. Las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas. Se regulará por ley la protección especial que sea necesaria para dicho ejercicio.
 2. Los poderes públicos impulsarán las políticas que garanticen la plena autonomía personal y la inclusión social de las personas con discapacidad, en entornos universalmente accesibles. Asimismo, fomentarán la participación de sus organizaciones, en los términos que la ley establezca. Se atenderán particularmente las necesidades específicas de las mujeres y los menores con discapacidad.
-Se modifica por el art. único de la Reforma de 15 de febrero de 2024. Ref. BOE-A-2024-3099
 
 Artículo 50
 Los poderes públicos garantizarán, mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a los ciudadanos durante la tercera edad. Asimismo, y con independencia de las obligaciones familiares, promoverán su bienestar mediante un sistema de servicios sociales que atenderán sus problemas específicos de salud, vivienda, cultura y ocio.

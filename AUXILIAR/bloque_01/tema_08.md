@@ -4,13 +4,12 @@
 - Publicado: sí · fichas: 14
 
 ## Ficha `sub_div_001` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:3caa07403d36 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T18:14:18.163092 -->
+<!-- hash:31489f028d2c · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T18:14:18.163092 -->
 
 Artículo 54. Principios y competencias de organización y funcionamiento de la Administración General del Estado.
 1. La Administración General del Estado actúa y se organiza de acuerdo con los principios establecidos en el artículo 3, así como los de descentralización funcional y desconcentración funcional y territorial.
 Asimismo, garantizará el principio de presencia equilibrada de mujeres y hombres en los nombramientos y designaciones de las personas titulares de los órganos superiores y directivos y en el personal de alta dirección de las entidades del sector público institucional estatal, de acuerdo con lo establecido en los artículos 55 bis y 84 bis.
 2. Las competencias en materia de organización administrativa, régimen de personal, procedimientos e inspección de servicios, no atribuidas específicamente conforme a una Ley a ningún otro órgano de la Administración General del Estado, ni al Gobierno, corresponderán al Ministerio de Hacienda y Administraciones Públicas.
-Se modifica el apartado 1 por el art. 8.1 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#ao
 
 Artículo 55. Estructura de la Administración General del Estado.
 1. La organización de la Administración General del Estado responde a los principios de división funcional en Departamentos ministeriales y de gestión territorial integrada en Delegaciones del Gobierno en las Comunidades Autónomas, salvo las excepciones previstas por esta Ley.
@@ -39,7 +38,6 @@ b) La sujeción al control y evaluación de la gestión por el órgano superior 
 
 Artículo 55 bis. Presencia equilibrada de mujeres y hombres en los órganos superiores y directivos de la Administración General del Estado.
 Las personas titulares de las Secretarías de Estado y de los órganos directivos de la Administración General del Estado se nombrarán atendiendo al principio de representación equilibrada entre mujeres y hombres, de tal manera que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada departamento ministerial.
-Se añade por el art. 8.2 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#ao Téngase en cuenta para su aplicación lo previsto en la disposición transitoria 1.3 de la citada Ley Orgánica.
 
 Artículo 56. Elementos organizativos básicos.
 1. Las unidades administrativas son los elementos organizativos básicos de las estructuras orgánicas. Las unidades comprenden puestos de trabajo o dotaciones de plantilla vinculados funcionalmente por razón de sus cometidos y orgánicamente por una jefatura común. Pueden existir unidades administrativas complejas, que agrupen dos o más unidades menores.
@@ -114,7 +112,7 @@ j) Administrar los créditos para gastos de los presupuestos del Ministerio por 
 k) Cualesquiera otras competencias que les atribuya la legislación en vigor.
 
 ## Ficha `sub_div_004` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:6c339a2b2f96 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T18:14:18.163092 -->
+<!-- hash:ebcf09d996db · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T18:14:18.163092 -->
 
 Artículo 63. Los Subsecretarios.
 1. Los Subsecretarios ostentan la representación ordinaria del Ministerio, dirigen los servicios comunes, ejercen las competencias correspondientes a dichos servicios comunes y, en todo caso, las siguientes:
@@ -141,7 +139,6 @@ q) Cualesquiera otras que sean inherentes a los servicios comunes del Ministerio
 2. La Subsecretaría del Ministerio de la Presidencia, en coordinación con la Secretaría General de la Presidencia del Gobierno, ejercerá las competencias propias de los servicios comunes de los Departamentos en relación con el área de la Presidencia del Gobierno.
 3. Los Subsecretarios serán nombrados y separados por Real Decreto del Consejo de Ministros a propuesta del titular del Ministerio.
 Los nombramientos habrán de efectuarse entre funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales, pertenecientes al Subgrupo A1, a que se refiere el artículo 76 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto legislativo 5/2015, de 30 de octubre, o entre personas que hubieran perdido tal condición como consecuencia de su jubilación. En todo caso, habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
-Se modifica el apartado 3 por la disposición final 3.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-3
 
 Artículo 64. Los Secretarios generales.
 1. Cuando las normas que regulan la estructura de un Ministerio prevean la existencia de un Secretario general, deberán determinar las competencias que le correspondan sobre un sector de actividad administrativa determinado.
@@ -150,7 +147,7 @@ Artículo 64. Los Secretarios generales.
 Los nombramientos habrán de efectuarse entre personas con cualificación y experiencia en el desempeño de puestos de responsabilidad en la gestión pública o privada. En todo caso, habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
 
 ## Ficha `sub_div_005` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-<!-- hash:0b25524bd725 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T18:14:18.163092 -->
+<!-- hash:a99cdf61bd70 · fuente: BOE legislación consolidada BOE-A-2015-10566 · ingesta: 2026-12-12T18:14:18.163092 -->
 
 Artículo 65. Los Secretarios generales técnicos.
 1. Los Secretarios generales técnicos, bajo la inmediata dependencia del Subsecretario, tendrán las competencias sobre servicios comunes que les atribuya el Real Decreto de estructura del Departamento y, en todo caso, las relativas a producción normativa, asistencia jurídica y publicaciones.
@@ -167,7 +164,6 @@ d) Impulsar y supervisar las actividades que forman parte de la gestión ordinar
 e) Las demás atribuciones que le confieran las leyes y reglamentos.
 2. Los Directores generales serán nombrados y separados por Real Decreto del Consejo de Ministros, a propuesta del titular del Departamento o del Presidente del Gobierno.
 Los nombramientos habrán de efectuarse entre funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales, pertenecientes al Subgrupo A1, a que se refiere el artículo 76 del texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobada por Real Decreto legislativo 5/2015, de 30 de octubre, o entre personas que hubieran perdido tal condición como consecuencia de su jubilación, salvo que el Real Decreto de estructura permita que, en atención a las características específicas de las funciones de la Dirección General, su titular no reúna dicha condición de funcionario, debiendo motivarse mediante memoria razonada la concurrencia de las especiales características que justifiquen esa circunstancia excepcional. En todo caso, habrán de reunir los requisitos de idoneidad establecidos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
-Se modifica el apartado 2 por la disposición final 3.2 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#df-3
 
 Artículo 67. Los Subdirectores generales.
 1. Los Subdirectores generales son los responsables inmediatos, bajo la supervisión del Director general o del titular del órgano del que dependan, de la ejecución de aquellos proyectos, objetivos o actividades que les sean asignados, así como de la gestión ordinaria de los asuntos de la competencia de la Subdirección General.

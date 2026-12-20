@@ -4,9 +4,7 @@
 - Publicado: sí · fichas: 39
 
 ## Ficha `sub_div_039` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:8e1c86aa57fc · fuente: - · ingesta: - -->
-
-§ 73
+<!-- hash:b2130cb69025 · fuente: - · ingesta: - -->
 
 Orden HAP/1724/2015, de 31 de julio, por la que se regula la
 
@@ -89,8 +87,6 @@ público estatal.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-
-– 3136 –
 
 Esta redacción configura a la Cuenta General del Estado como un documento
 
@@ -201,7 +197,7 @@ encomendados, permite una visión global de los mismos y suministra una mejor in
 acerca de la capacidad económica del sector para la prestación de aquellos.
 
 ## Ficha `sub_div_041` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:e7967ac41196 · fuente: - · ingesta: - -->
+<!-- hash:e9a0dacb10c9 · fuente: - · ingesta: - -->
 
 Artículo 1.  Aplicación de las Normas para la formulación de cuentas anuales consolidadas 
 en el ámbito del sector público en la elaboración de la Cuenta General del Estado.
@@ -213,9 +209,7 @@ especialidades previstas en los artículos siguientes de la presente Orden.
 
 Artículo 2.  Contenido de la Cuenta General del Estado.
 La Cuenta General del Estado se formará mediante la consolidación de las cuentas 
-anuales de las entidades que integran el sector público estatal.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-– 3138 –
+anuales de las entidades que integran el sector público estatal. 
 Asimismo, se integrarán en la Cuenta General del Estado las cuentas anuales de las 
 entidades controladas directa o indirectamente por la Administración General del Estado que 
 no forman parte del sector público estatal, las de las entidades multigrupo y las de las 
@@ -271,9 +265,7 @@ entidades de crédito y de seguros.
 2. El procedimiento de puesta en equivalencia modificado se aplicará a las entidades 
 multigrupo, a las asociadas y a las entidades de crédito y de seguros dependientes.
 Este procedimiento consiste en realizar el procedimiento de puesta en equivalencia, es 
-decir, actualizar el valor de la inversión en la entidad al porcentaje de participación en su NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-– 3139 –
+decir, actualizar el valor de la inversión en la entidad al porcentaje de participación en su 
 patrimonio neto, sin efectuar homogeneizaciones previas ni eliminaciones de resultados por 
 operaciones internas.
 La integración en la Cuenta General del Estado de las entidades incluidas por puesta en 
@@ -295,17 +287,13 @@ consolidado de la Cuenta General del Estado son los que se incluyen en el Anexo 
 presente Orden.
 
 ## Ficha `sub_div_042` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:778391816628 · fuente: - · ingesta: - -->
+<!-- hash:be3807e71758 · fuente: - · ingesta: - -->
 
 Por otra parte, la Intervención General de la Administración del Estado ha elaborado
 
 unas Normas sobre Consolidación de Cuentas en el Sector Público, que se aprobaron por la
 
-Orden HAP/1489/2013, de 18 de julio, que constituyen el marco contable para todas las NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3137 –
+Orden HAP/1489/2013, de 18 de julio, que constituyen el marco contable para todas las 
 
 Administraciones Públicas y son de aplicación obligatoria en el sector público estatal, a partir
 
@@ -398,7 +386,7 @@ consolidación de la Cuenta General del Estado.
 En su virtud, de acuerdo con el Consejo de Estado, vengo a disponer:
 
 ## Ficha `sub_div_043` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:f9ed5667fb4a · fuente: - · ingesta: - -->
+<!-- hash:462e25f4329d · fuente: - · ingesta: - -->
 
 Artículo 7.  Información a incluir en la Memoria consolidada.
 La Memoria de la Cuenta General del Estado suministrará la información prevista en la 
@@ -431,9 +419,7 @@ Antigüedad de los saldos.
 carácter estimativo.
 Se incluirá la liquidación de los presupuestos de explotación y de capital de las entidades 
 cuyos presupuestos hayan sido aprobados por la Ley de Presupuestos Generales del Estado 
-de cada ejercicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-– 3140 –
+de cada ejercicio. 
 Esta información se presentará en función del tipo de entidad y de acuerdo con los 
 modelos previstos en la citada Ley de Presupuestos Generales del Estado, con el nivel de 
 agregación que determine la Intervención General de la Administración del Estado.”
@@ -464,7 +450,7 @@ Consejo, de 25 de mayo de 2009, modificado por el Reglamento UE n.º 220/2014 de
 la Comisión, de 7 de mayo de 2014.
 
 ## Ficha `sub_div_044` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:3ff5e5c69457 · fuente: - · ingesta: - -->
+<!-- hash:a4d437ecc9bd · fuente: - · ingesta: - -->
 
 Artículo 8.  Información a remitir a la Intervención General de la Administración del Estado 
 por las entidades a integrar en la Cuenta General del Estado.
@@ -492,9 +478,7 @@ de los siete meses siguientes a la terminación del ejercicio económico, acompa
 caso, del informe de auditoría.
 A los efectos previstos en el apartado 6 del artículo 3 de la presente Orden, cuando 
 estas entidades no hayan remitido sus cuentas aprobadas de acuerdo con lo dispuesto en el 
-párrafo anterior, deberán remitir a la Intervención General de la Administración del Estado NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-– 3141 –
+párrafo anterior, deberán remitir a la Intervención General de la Administración del Estado 
 sus cuentas anuales formuladas, a través del procedimiento que se determine para las 
 cuentas aprobadas.
 Mediante Orden del Ministerio de Hacienda y Administraciones Públicas se determinará 
@@ -524,7 +508,7 @@ Intervención General de la Administración del Estado cualquier información qu
 Directivo considere necesaria para la elaboración de la citada Cuenta General.
 
 ## Ficha `sub_div_045` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:7774357bf382 · fuente: - · ingesta: - -->
+<!-- hash:3b536365a721 · fuente: - · ingesta: - -->
 
 Artículo 9.  Tratamiento de determinadas operaciones.
 
@@ -580,11 +564,7 @@ lo establecido en el artículo 9.3 de la presente Orden, será la que se tenga e
 
 a la hora de calcular las variaciones en el patrimonio neto en las consolidaciones que se
 
-realicen con posterioridad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3142 –
+realicen con posterioridad. 
 
 Las variaciones que se produzcan, en su caso, en el perímetro de consolidación por
 
@@ -694,11 +674,7 @@ incluidos en esta Orden y en la Orden HAP/1489/2013, de 18 de julio, por la que 
 
 aprueban las Normas para la Formulación de Cuentas Anuales consolidadas en el ámbito
 
-del sector público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3143 –
+del sector público. 
 
 Disposición transitoria primera.  Procedimiento de integración de las cuentas anuales de
 
@@ -713,7 +689,7 @@ fundaciones del sector público estatal, de las entidades multigrupo, asociadas,
 entidades de crédito y de seguro y de los Consorcios a los que se refiere el artículo 5.3 de
 
 ## Ficha `sub_div_046` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:d2df543a760f · fuente: - · ingesta: - -->
+<!-- hash:454c624ced59 · fuente: - · ingesta: - -->
 
 esta Orden en las Cuentas Generales del Estado correspondientes a los ejercicios 2014,
 
@@ -795,11 +771,7 @@ La Cuenta General del Estado correspondiente al ejercicio 2014, primer ejercicio
 
 que se elabora como una Cuenta Única Consolidada, no presentará información comparativa
 
-con respecto al ejercicio anterior.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3144 –
+con respecto al ejercicio anterior. 
 
 Disposición transitoria sexta.  Integración de las cuentas de las entidades multigrupo y
 
@@ -900,9 +872,8 @@ B) Activo corriente. II. Deudas a largo plazo.
 I. Activos en estado de venta. III. Deudas con entidades del grupo, multigrupo y asociadas a largo plazo.
 
 ## Ficha `sub_div_047` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:c2809bd68b58 · fuente: - · ingesta: - -->
+<!-- hash:f88cbe26a23b · fuente: - · ingesta: - -->
 
-§ 74
 Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla 
 el régimen del control interno ejercido por la Intervención General de 
 la Administración del Estado
@@ -941,7 +912,6 @@ desarrollen los preceptos de la Ley General Presupuestaria en materia de funció
 interventora y de control financiero, en aras de su mayor eficacia.
 NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
 ADMINISTRACIÓN CIVIL DEL ESTADO
-– 3153 –
 En su virtud, a propuesta del Ministro de Economía y Hacienda, de acuerdo con el 
 Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 28 
 de diciembre de 1995,
@@ -993,12 +963,10 @@ los órganos gestores responsables.
 A estos efectos, los órganos gestores habrán de establecer un sistema de seguimiento 
 de objetivos adaptado a las necesidades propias de su gestión con la finalidad de poder 
 evaluar el cumplimiento de los objetivos que han servido de base en la asignación de 
-recursos.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3154 –
+recursos.
 
 ## Ficha `sub_div_048` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:19d0857d5007 · fuente: - · ingesta: - -->
+<!-- hash:aea393987d03 · fuente: - · ingesta: - -->
 
 A) Cobros de las actividades de gestión de las entidades del sector público administrativo estatal.
 
@@ -1050,11 +1018,7 @@ VIII. Incremento/disminución neta del efectivo y activos líquidos equivalentes
 
 Efectivo y activos líquidos equivalentes al efectivo al inicio del ejercicio.
 
-Efectivo y activos líquidos equivalentes al efectivo al final del ejercicio.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3147 –
+Efectivo y activos líquidos equivalentes al efectivo al final del ejercicio. 
 
 Cuenta General del Estado
 
@@ -1206,11 +1170,7 @@ de cobro a
 
 defecto
 
-previsiónIniciales Modific. DefinitivasNORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3148 –
+previsiónIniciales Modific. Definitivas 
 
 Capítulo 1Impuestos directos y cotizaciones
 
@@ -1337,7 +1297,7 @@ Capítulo 4 Transferencias corrientes.
 Total Operaciones Corrientes.
 
 ## Ficha `sub_div_049` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:464ad0d6aaf7 · fuente: - · ingesta: - -->
+<!-- hash:a884d716bb57 · fuente: - · ingesta: - -->
 
 Artículo 6.  Ambito de aplicación.
 1. La Administración General del Estado y sus organismos autónomos de carácter 
@@ -1357,9 +1317,7 @@ fondos públicos.
 2. La función interventora se ejercerá con ocasión de la autorización o aprobación de 
 gastos, la comprobación de inversiones, la liquidación de gastos o reconocimiento de 
 obligaciones, la ordenación de pagos y el reconocimiento y liquidación de derechos, así 
-como en la realización de los ingresos y pagos que de ellos se deriven.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3156 –
+como en la realización de los ingresos y pagos que de ellos se deriven. 
 3. La función interventora se ejercerá en sus modalidades de intervención formal y 
 material. La intervención formal consistirá en la verificación del cumplimiento de los 
 requisitos legales necesarios para la adopción del acuerdo, mediante el examen de todos los 
@@ -1411,9 +1369,7 @@ económico, aprueben gastos, acuerden movimientos de fondos y valores o aquéllo
 sean susceptibles de producirlos.
 b) La intervención de la liquidación del gasto y de la inversión.
 c) La intervención formal de la ordenación del pago.
-d) La intervención material del pago.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3157 –
+d) La intervención material del pago. 
 
 Artículo 10.  Del contenido de la función interventora.
 1. Se entiende por fiscalización previa la facultad que compete a la Intervención de 
@@ -1438,7 +1394,7 @@ Del procedimiento para el ejercicio de la función interventora sobre los
 derechos e ingresos
 
 ## Ficha `sub_div_050` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:e6dc6d4c6c2a · fuente: - · ingesta: - -->
+<!-- hash:44bead3c1f3d · fuente: - · ingesta: - -->
 
 Artículo 3.  Principios de ejercicio del control interno.
 1. La Intervención General de la Administración del Estado, en el ejercicio de sus 
@@ -1495,9 +1451,7 @@ c) En las restantes infracciones en materia de responsabilidad contable no compr
 en el epígrafe b) anterior, se estará con carácter general a lo dispuesto en el artículo 180, en 
 relación con el 177, de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 d) En el caso de otras posibles infracciones administrativas distintas de las anteriores, se 
-dará traslado de los hechos a la Subsecretaría del Departamento correspondiente y, en su NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3155 –
+dará traslado de los hechos a la Subsecretaría del Departamento correspondiente y, en su 
 caso, a los órganos competentes de los organismos públicos y de las entidades del sector 
 público estatal objeto de control.
 El Interventor dará cuenta a la Intervención General de los informes remitidos al Tribunal 
@@ -1530,13 +1484,9 @@ CAPITULO I
 Disposiciones generales
 
 ## Ficha `sub_div_051` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:38604bb6246b · fuente: - · ingesta: - -->
+<!-- hash:d438f1aa3130 · fuente: - · ingesta: - -->
 
-II. Existencias. IV. Pasivos por impuesto diferido.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3145 –
+II. Existencias. IV. Pasivos por impuesto diferido. 
 
 Activo Patrimonio Neto y Pasivo
 
@@ -1684,11 +1634,7 @@ E. Variaciones del patrimonio neto ejercicio N.
 
 1. Ingresos y gastos consolidados reconocidos en el ejercicio.
 
-2. Operaciones con la entidad o entidades propietarias.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 73  Regulación de la elaboración de la Cuenta General del Estado
-
-– 3146 –
+2. Operaciones con la entidad o entidades propietarias. 
 
 I. Patrimonio
 
@@ -1765,7 +1711,7 @@ Estado de flujos de efectivo consolidado
 I. Flujos de efectivo de las actividades de gestión.
 
 ## Ficha `sub_div_052` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:21a48666b146 · fuente: - · ingesta: - -->
+<!-- hash:258061b45f44 · fuente: - · ingesta: - -->
 
 Artículo 11.  Fiscalización previa de derechos e ingresos.
 La fiscalización previa e intervención de los derechos e ingresos del Tesoro Público se 
@@ -1795,9 +1741,7 @@ extremos exigidos por la normativa vigente, con posterioridad a dicho dictamen �
 constatará su existencia material y su carácter favorable.
 Los documentos electrónicos que formen parte del expediente original deberán 
 incorporar las firmas electrónicas necesarias, que garanticen la identificación del emisor, su 
-autenticidad y la integridad e inalterabilidad del documento. A tales efectos, la firma NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3158 –
+autenticidad y la integridad e inalterabilidad del documento. A tales efectos, la firma 
 electrónica estará basada en certificado electrónico de los previstos en el artículo 13.2.a) y b) 
 de la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los servicios 
 públicos, para documentos firmados por el ciudadano, y en el artículo 21.a) y b) del Real 
@@ -1834,7 +1778,7 @@ suspenderá el plazo de fiscalización previsto en este artículo, y quedará ob
 cuenta de dicha circunstancia al gestor.
 
 ## Ficha `sub_div_053` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:ad3beb5ca676 · fuente: - · ingesta: - -->
+<!-- hash:76d9e44a899c · fuente: - · ingesta: - -->
 
 Artículo 13 bis.  Remisión del expediente a la Intervención a través de sistemas 
 informáticos.
@@ -1855,9 +1799,7 @@ remisión posterior de éste y del expediente, se realizará exclusivamente a tr
 de los siguientes sistemas de información y comunicación:
 a) Mediante la utilización de una aplicación informática desarrollada específicamente por 
 la Intervención General de la Administración del Estado, en la que el órgano gestor genera y 
-tramita el expediente.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3159 –
+tramita el expediente. 
 Esta aplicación informática deberá ser objeto de aprobación mediante resolución de la 
 Intervención General de la Administración del Estado que definirá los aspectos relativos a:
 1. Legalidad de la aplicación: adecuación del funcionamiento de la aplicación a los 
@@ -1913,9 +1855,7 @@ necesidad de motivarla cuando de la verificación de los extremos a los que se e
 función interventora y del resultado de las validaciones efectuadas por la aplicación 
 informática, en los términos que se determinen mediante resolución de la Intervención 
 General de la Administración del Estado, el expediente objeto de fiscalización o intervención 
-se ajuste a la legalidad.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3160 –
+se ajuste a la legalidad.
 
 ## Ficha `sub_div_054` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
 <!-- hash:7f411884f70c · fuente: - · ingesta: - -->
@@ -1968,7 +1908,7 @@ realización de la obra, servicio, suministro o gasto, y que ha sido intervenida
 dicha comprobación.
 
 ## Ficha `sub_div_055` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:1576e5338aa5 · fuente: - · ingesta: - -->
+<!-- hash:3c9fba8d90b5 · fuente: - · ingesta: - -->
 
 Artículo 15.  Reparos.
 1. Si la Intervención se manifestase en desacuerdo con el fondo o con la forma de los 
@@ -2021,9 +1961,7 @@ conducto de la Intervención General, la cual unirá los informes relacionados c
 discrepancia planteada.
 5. La Secretaría del Consejo de Ministros comunicará al Departamento correspondiente 
 y a la Intervención General de la Administración del Estado el acuerdo adoptado sobre la 
-discrepancia.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3161 –
+discrepancia. 
 Sección 2.ª De la fiscalización e intervención previa de la autorización de 
 gastos y de obligaciones del Tesoro Público
 
@@ -2055,7 +1993,7 @@ que, de acuerdo con la normativa vigente, se hagan efectivos a través del siste
 anticipos de caja fija.
 
 ## Ficha `sub_div_056` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:dee21f8db97a · fuente: - · ingesta: - -->
+<!-- hash:07e995ce4c05 · fuente: - · ingesta: - -->
 
 Artículo 19.  Régimen especial de fiscalización limitada previa.
 1. Cuando el Consejo de Ministros haya hecho uso de la facultad atribuida por el artículo 
@@ -2079,9 +2017,7 @@ la subvención, cuando dicho órgano no tenga atribuida la facultad para la apro
 gastos de que se trate.
 c) Aquellos otros extremos que, por su trascendencia en el proceso de gestión, 
 determine el Consejo de Ministros a propuesta del Ministro de Economía y Hacienda, previo 
-informe de la Intervención General de la Administración del Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3162 –
+informe de la Intervención General de la Administración del Estado. 
 2. No obstante, será aplicable el régimen general de fiscalización e intervención previa 
 respecto de las obligaciones y gastos de cuantía indeterminada y aquellos otros que deban 
 ser aprobados por el Consejo de Ministros.
@@ -2132,12 +2068,10 @@ sección motivará la formulación de reparo por la Intervención, en las condic
 efectos previstos en la sección 1.ª del presente capítulo.
 No procederá el reparo por la falta de justificación de libramientos anteriores cuando, 
 para evitar daños en el funcionamiento de los servicios, el Ministro o Presidente o Director 
-del Organismo autónomo autorice la expedición de una orden de pago específica.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3163 –
+del Organismo autónomo autorice la expedición de una orden de pago específica.
 
 ## Ficha `sub_div_057` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:b4cdf9d39cc2 · fuente: - · ingesta: - -->
+<!-- hash:9966f079563b · fuente: - · ingesta: - -->
 
 Artículo 28.  Comprobación material de la inversión.
 
@@ -2147,11 +2081,7 @@ Intervención de verificar materialmente, antes del reconocimiento de la obligac
 
 realización de las obras, servicios y adquisiciones financiadas con fondos públicos y su
 
-adecuación al contenido del correspondiente contrato o encargo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-
-– 3164 –
+adecuación al contenido del correspondiente contrato o encargo. 
 
 2. La intervención de la comprobación material se realizará por el representante
 
@@ -2261,11 +2191,7 @@ material de la inversión con antelación suficiente para su adecuado estudio.
 
 concurriendo el representante de la Intervención General y, en su caso, el asesor designado,
 
-al acto de comprobación de la inversión de que se trate.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-
-– 3165 –
+al acto de comprobación de la inversión de que se trate. 
 
 El asesor designado deberá verificar que los aspectos técnicos de la inversión se ajustan
 
@@ -2318,7 +2244,7 @@ generales y particulares que hubieran sido previamente establecidas.
 intervención hubiera sido acordada por el Interventor General, impedirá que pueda
 
 ## Ficha `sub_div_058` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:ccbdb7af676e · fuente: - · ingesta: - -->
+<!-- hash:07a75cd1c118 · fuente: - · ingesta: - -->
 
 Artículo 32.  De la omisión de intervención.
 1. En los supuestos en los que, con arreglo a lo dispuesto en este Reglamento, la 
@@ -2326,9 +2252,7 @@ función interventora fuera preceptiva y se hubiese omitido, no se podrá recono
 obligación, ni tramitar el pago, ni intervenir favorablemente estas actuaciones hasta que se 
 conozca y resuelva dicha omisión en los términos previstos en el presente artículo.
 2. Si el Interventor general de la Administración del Estado o los interventores delegados 
-al conocer de un expediente observaran alguna de las omisiones indicadas en el número NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3167 –
+al conocer de un expediente observaran alguna de las omisiones indicadas en el número 
 anterior, lo manifestarán a la autoridad que hubiera iniciado aquél y emitirán al mismo tiempo 
 su opinión respecto de la propuesta, a fin de que, uniendo este informe a las actuaciones, 
 pueda el titular del departamento ministerial de que aquélla proceda someter lo actuado a la 
@@ -2379,9 +2303,7 @@ y demás disposiciones reglamentarias.
 procedimientos de gestión económico-financiera, a través de las propuestas que se 
 deduzcan de los resultados del mismo. De los informes de control se podrá extraer 
 información que permita una mejor aplicación de los principios de eficiencia y economía en la 
-programación y ejecución del gasto público.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3168 –
+programación y ejecución del gasto público. 
 
 Artículo 35.  Formas de ejercicio.
 1. El control financiero se ejercerá mediante auditorías u otras técnicas de control, de 
@@ -2421,7 +2343,7 @@ CAPITULO II
 De los informes de control financiero
 
 ## Ficha `sub_div_059` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:5e3f3a39b2a3 · fuente: - · ingesta: - -->
+<!-- hash:d5e94a61d877 · fuente: - · ingesta: - -->
 
 Artículo 36.  Informes de control financiero provisionales y definitivos.
 1. El órgano que haya desarrollado el control deberá emitir informe escrito comprensivo 
@@ -2437,9 +2359,7 @@ medidas necesarias y el calendario previsto para solucionarlas.
 emitirá el informe definitivo. Si no se hubieran recibido alegaciones en el plazo señalado para 
 ello el informe provisional se elevará a definitivo.
 5. El informe definitivo incluirá las alegaciones del gestor y, en su caso, las 
-observaciones del órgano de control sobre dichas alegaciones.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3169 –
+observaciones del órgano de control sobre dichas alegaciones. 
 
 Artículo 37.  Destinatarios de los informes definitivos.
 1. Los informes definitivos de control financiero serán remitidos por la Intervención 
@@ -2494,9 +2414,7 @@ efectos de la elaboración del informe de actuaciones a que se refiere el artíc
 Real Decreto.
 2. En el caso de que en los informes de control financiero se indiquen actuaciones de los 
 órganos gestores que, de acuerdo con la normativa vigente, deban ser realizadas de forma 
-inexcusable e inmediata, para reparar o evitar perjuicios para la Hacienda pública o de los NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3170 –
+inexcusable e inmediata, para reparar o evitar perjuicios para la Hacienda pública o de los 
 entes controlados, dichos órganos deberán comunicar en el plazo máximo de un mes al 
 órgano que haya desarrollado el control las medidas que hayan adoptado al respecto, 
 señalando, en su caso, las discrepancias que puedan surgir con relación al contenido del 
@@ -2514,7 +2432,7 @@ administrativos de responsabilidad contable derivados de las infracciones previs
 Título VII de la Ley General Presupuestaria.
 
 ## Ficha `sub_div_060` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:1dbaae0c28b1 · fuente: - · ingesta: - -->
+<!-- hash:4906c62bc94b · fuente: - · ingesta: - -->
 
 Artículo 39.  Informes al Consejo de Ministros.
 1. La Intervención General de la Administración del Estado elevará al Consejo de 
@@ -2552,9 +2470,7 @@ las operaciones realizadas por los citados organismos.
 
 Artículo 42.  Del control financiero de las sociedades estatales y entes públicos.
 1. El control financiero se ejercera sobre las sociedades estatales de acuerdo con los 
-dispuesto en este Título.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3171 –
+dispuesto en este Título. 
 2. El Consejo de Ministros, a propuesta del Ministro de Economía y Hacienda y a 
 iniciativa de la Intervención General de la Administración del Estado, podrá determinar 
 aquellas entidades y entes a que se refieren los artículos 6.1 b) y 6.5 del texto refundido de 
@@ -2573,7 +2489,7 @@ Artículo 45.  Cofinanciación.
 (Derogado)
 
 ## Ficha `sub_div_061` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:ce5cf4fc975b · fuente: - · ingesta: - -->
+<!-- hash:b6c10493ffa2 · fuente: - · ingesta: - -->
 
 Artículo 29.  De la intervención formal del pago, objeto y contenido.
 Están sometidos a intervención formal de la ordenación del pago los actos por los que se 
@@ -2591,9 +2507,7 @@ texto refundido de la Ley General Presupuestaria.
 En los supuestos de existencia de retenciones judiciales o de compensaciones de 
 deudas del acreedor, las correspondientes minoraciones en el pago se acreditarán mediante 
 los acuerdos que las dispongan. La intervención formal de la ordenación del pago alcanzará 
-a estos acuerdos de minoración.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3166 –
+a estos acuerdos de minoración. 
 
 Artículo 30.  Conformidad y reparo.
 Si la Intervención considerase que las órdenes de pago cumplen los requisitos señalados 
@@ -2666,7 +2580,7 @@ estime oportunas.
 Sección 5.ª De la intervención formal y material del pago
 
 ## Ficha `sub_div_064` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:407fafebf4e1 · fuente: - · ingesta: - -->
+<!-- hash:1d10e82bf9d3 · fuente: - · ingesta: - -->
 
 Artículo 46.  Control de subvenciones.
 (Derogado)
@@ -2695,9 +2609,7 @@ En los casos de organismos o entidades sometidas a control financiero permanente
 acuerdo con lo dispuesto en los artículos 40, 41 y 42 de este Real Decreto, la auditoría 
 financiera anual será efectuada por la correspondiente Intervención Delegada, salvo que 
 expresamente el Interventor general de la Administración del Estado decida su realización 
-directa por el centro directivo.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3172 –
+directa por el centro directivo. 
 Disposición derogatoria única.  Alcance de la derogación normativa.
 Quedan derogadas las disposiciones que a continuación se citan así como todas 
 aquellas normas de igual o inferior rango en la parte en que se opongan a lo dispuesto en 
@@ -2724,12 +2636,10 @@ Por Resolución del Interventor General de la Administración del Estado podrán
 modificados los formatos de firma electrónica que se derivan de los artículos 13 y 13 bis con 
 el fin de ajustarlos a las disposiciones que en cada momento regulen la Política de Firma 
 Electrónica y de Certificados de la Administración General del Estado, así como a las 
-normas relativas al ejercicio de la función interventora.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 74  Régimen del control interno por la Intervención General de la Administración del Estado
-– 3173 –
+normas relativas al ejercicio de la función interventora.
 
 ## Ficha `sub_n_001` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:817766df1fb9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:3c41f74c9606 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 140. Del control de la gestión económico-financiera del sector público estatal.
 1. En su condición de supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado y del sector público, corresponde al Tribunal de Cuentas el control externo del sector público estatal, en los términos establecidos en la Constitución, en su ley orgánica y en las demás leyes que regulen su competencia.
@@ -2749,16 +2659,14 @@ No obstante, cuando de acuerdo con la normativa aplicable, los procedimientos ob
 En todo caso, con carácter previo a la aprobación de las normas reguladoras de los citados procedimientos de gestión, se requerirá la realización de una auditoría previa de la Intervención General de la Administración del Estado, en los términos y forma que determine dicho centro directivo, para verificar que el nuevo procedimiento de gestión incorpora los controles automatizados de gestión necesarios a la naturaleza del mismo, satisface, a efectos de la función interventora, los requerimientos de seguridad que correspondan a la categoría del respectivo sistema de información, de acuerdo con el Esquema Nacional de Seguridad vigente en cada momento, y se ajusta a los términos establecidos en el artículo 39 de la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los servicios públicos.
 Cuando del informe de auditoría se derive el incumplimiento de las especificaciones del sistema de información o la detección de deficiencias graves, estos incumplimientos o deficiencias deberán ser solventados por el órgano u órganos competentes antes de la aprobación de la norma por la que se establezca la actuación automatizada.
 Se efectuarán revisiones de la auditoría inicial, de acuerdo con lo que se prevea al respecto en los planes anuales de auditorías de la Intervención General de la Administración del Estado. Cuando del resultado de la auditoría se deduzca el incumplimiento de las especificaciones aprobadas o la detección de deficiencias graves, el Interventor General concederá un plazo para su adaptación que, en el caso de no ser atendido, suspenderá la utilización de la aplicación. No obstante, el Interventor General, a la vista de la naturaleza del defecto y de las circunstancias concurrentes, podrá acordar la suspensión inmediata de la utilización de la aplicación a los efectos señalados. Todo ello, sin perjuicio de las actuaciones de revisión de los sistemas informáticos de gestión económico-financiera a desarrollar en el ámbito del control financiero permanente y la auditoría pública.
-Se modifica el apartado 2 por la disposición final 8.7 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 Artículo 143. Ámbito y ejercicio de control.
 El control a que se refiere este título será ejercido sobre la totalidad de los órganos o entidades del sector público estatal por la Intervención General de la Administración del Estado, a través de sus servicios centrales o de sus Intervenciones Delegadas.
 En todo caso el Interventor General asegurará el ejercicio de esta función de acuerdo con el alcance que corresponda en los respectivos Organismos Públicos a cuyo efecto y en el caso de ausencia de puesto de trabajo específico efectuará las designaciones funcionales que sean precisas.
 En el ámbito del Ministerio de Defensa y de la Seguridad Social, el control se ejercerá, respectivamente a través de la Intervención General de la Defensa, y de la Intervención General de la Seguridad Social, dependientes funcionalmente, a estos efectos, de la Intervención General de la Administración del Estado.
-Se modifica por la disposición final 15.16 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 ## Ficha `sub_n_002` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:7cbbad8af513 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:850a3686b18e · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 144. Principios de actuación y prerrogativas.
 1. La Intervención General de la Administración del Estado ejercerá sus funciones de control conforme a los principios de autonomía, ejercicio desconcentrado y jerarquía interna a través de los órganos de control a que se refiere el artículo anterior.
@@ -2768,7 +2676,6 @@ En el ámbito del control financiero permanente y la auditoría pública, el alc
 4. El Interventor General de la Administración del Estado y sus Interventores Delegados podrán recabar directamente de quien corresponda los asesoramientos jurídicos y los informes técnicos que considere necesarios, así como los antecedentes y documentos precisos para el ejercicio de sus funciones. Cuando los asesoramientos e informes hayan de recabarse de órganos cuya competencia se extiende a la totalidad de la Administración General e Institucional, se solicitarán, en todo caso, por la Intervención General de la Administración del Estado.
 5. El Interventor General de la Administración del Estado y sus interventores delegados podrán interponer los recursos y reclamaciones que autoricen las disposiciones vigentes.
 6. La Intervención General de la Administración del Estado podrá asumir, mediante la formalización del oportuno Convenio y en todo caso valorando la disponibilidad de medios para el ejercicio adecuado de las funciones que se le atribuyen en la presente Ley, la realización de actuaciones encaminadas a la mejora de los procesos de gestión económico-financieros y contabilización o al establecimiento de medidas que refuercen su supervisión, en el ámbito de los organismos, sociedades y demás entidades integradas en el Sector Público Estatal, cuando dichos cometidos no deriven directamente del ejercicio de las funciones de control reguladas en este Título. En dicho Convenio deberá preverse la contraprestación económica que habrá de satisfacer el ente público al Estado, que se ingresará en el Tesoro Público y podrá generar crédito en los servicios correspondientes de la Intervención General de la Administración del Estado, de conformidad con lo dispuesto en la legislación presupuestaria. A tal efecto, y una vez acreditado el ingreso en el Tesoro Público del importe de la referida compensación económica, el Ministerio de Hacienda tramitará el oportuno expediente de modificación presupuestaria por tal concepto.
-Se modifica por la disposición final 5.16 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 145. Deberes y facultades del personal controlador, deber de colaboración y asistencia jurídica.
 1. Los funcionarios que desempeñan las funciones de control deberán guardar la confidencialidad y el secreto respecto de los asuntos que conozcan por razón de su trabajo.
@@ -2780,10 +2687,9 @@ En los demás casos en que proceda legalmente el acceso a los informes de contro
 4. Los servicios jurídicos del Estado prestarán la asistencia que, en su caso, corresponda a los funcionarios que, como consecuencia de su participación en actuaciones de control, sean objeto de citaciones por órganos jurisdiccionales.
 5. La Intervención General de la Administración del Estado conservará y custodiará durante el plazo de cinco años la documentación integrante de las auditorías públicas o de los controles financieros permanentes, incluidos los papeles de trabajo que constituyan las pruebas y el soporte de las conclusiones que consten en los informes indicados y demás documentación, información, archivos y registros. El citado plazo comenzará a contar desde la fecha de emisión del informe de auditoría pública y del informe global a que se refieren los artículos 166.1 y 159. 2 de esta Ley, respectivamente.
 En caso de existir reclamación, juicio o litigio en relación con el informe de auditoría pública o de control financiero permanente o en el que la documentación correspondiente a que se refiere este apartado pudiera constituir elemento de prueba, siempre que la Intervención General de la Administración del Estado tenga conocimiento de tal circunstancia, el plazo se extenderá hasta la resolución o sentencia firme, o finalización del procedimiento, o hasta que hayan transcurrido cinco años desde la última comunicación en relación con el conflicto en cuestión.
-Se modifica el apartado 1 y se añade el 5 por la disposición final 17.14 de la Ley 11/2020, de 30 de diciembre. Ref. BOE-A-2020-17339#df-18
 
 ## Ficha `sub_n_003` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:6c4a299a29e9 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:bc4b7a7d46f0 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 146. Informes generales de control.
 1. La Intervención General de la Administración del Estado presentará anualmente al Consejo de Ministros a través del Ministro de Hacienda y Administraciones Públicas un informe general con los resultados más significativos de la ejecución del Plan anual de Control Financiero Permanente y del Plan anual de Auditorías de cada ejercicio.
@@ -2791,7 +2697,6 @@ El informe general incluirá información sobre la situación de la corrección 
 El contenido del informe podrá incorporar también información sobre los principales resultados obtenidos en otras actuaciones de control, distintas del control financiero permanente y la auditoría pública, llevadas a cabo por la Intervención General de la Administración del Estado.
 2. Los informes generales de control, una vez presentados al Consejo de Ministros, serán objeto de publicación en la página web de la Intervención General de la Administración del Estado.
 3. La Intervención General de la Administración del Estado podrá elevar a la consideración del Consejo de Ministros a través del Ministro de Hacienda y Administraciones Públicas los informes de control financiero permanente y de auditoría que, por razón de sus resultados, estime conveniente anticipar su conocimiento.
-Se modifica por la disposición final 8.8 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 Artículo 147. Control de las entidades que integran el sistema de la Seguridad Social.
 1. El Gobierno a propuesta de la Intervención General de la Administración del Estado, y a iniciativa de la
@@ -2801,7 +2706,6 @@ Intervención General de la Seguridad Social, aprobará las normas para el ejerc
 Artículo 148. Definición.
 La función interventora tiene por objeto controlar, antes de que sean aprobados, los actos del sector público estatal que den lugar al reconocimiento de derechos o a la realización de gastos, así como los ingresos y pagos que de ellos se deriven, y la inversión o aplicación en general de sus fondos públicos, con el fin de asegurar que su gestión se ajuste a las disposiciones aplicables en cada caso.
 No obstante, la fiscalización previa e intervención de los derechos e ingresos del Tesoro Público se podrá sustituir reglamentariamente por las comprobaciones efectuadas en el ejercicio del control financiero permanente y la auditoría pública, salvo en los actos de ordenación del pago y pago material correspondientes a devoluciones de ingresos indebidos.
-Se modifica el párrafo segundo, con efectos de 1 de enero de 2005, por la disposición adicional 31 de la Ley 2/2004, de 27 de diciembre. Ref. BOE-A-2004-21688
 
 Artículo 149. Ámbito de aplicación.
 1. La función interventora se ejercerá por la Intervención General de la Administración del Estado y sus interventores delegados respecto de los actos realizados por la Administración General del Estado, sus organismos autónomos, y las entidades gestoras y servicios comunes de la Seguridad Social.
@@ -2809,7 +2713,6 @@ Artículo 149. Ámbito de aplicación.
 a) En aquellos tipos de expedientes de gasto y, en su caso, en aquellos órganos y organismos que se determinen.
 b) Respecto de toda la actividad del organismo o de algunas áreas de gestión, en aquellos organismos autónomos en los que la naturaleza de sus actividades lo justifique.
 3. Cuando en los procedimientos de gestión que den lugar a los referidos actos, documentos y expedientes participen diversas Administraciones públicas, la función interventora se limitará a las actuaciones que se produzcan en el ámbito de las Administraciones referidas en el apartado 1.
-Se modifica el apartado 2 por la disposición final 19.8 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 Artículo 150. Modalidades de ejercicio.
 1. La función interventora se ejercerá en sus modalidades de intervención formal y material. La intervención formal consistirá en la verificación del cumplimiento de los requisitos legales necesarios para la adopción del acuerdo, mediante el examen de todos los documentos que, preceptivamente, deban estar incorporados al expediente. En la intervención material se comprobará la real y efectiva aplicación de los fondos públicos.
@@ -2822,15 +2725,13 @@ d) La intervención material del pago.
 La intervención de la comprobación material de la inversión se realizará, en todo caso, concurriendo el representante de la Intervención General y, en su caso, el asesor designado, al acto de comprobación de la inversión de que se trate.
 La responsabilidad del representante de la Intervención General y, en su caso, asesor designados se valorará de forma proporcional a los medios personales y materiales disponibles para efectuar el acto de comprobación. Dicha responsabilidad no alcanzará a aquellos defectos o faltas de adecuación de la inversión realizada que no den lugar a resultado tangible, susceptible de comprobación, o aquellos vicios o elementos ocultos, imposibles de detectar en el momento de efectuar la comprobación material de la inversión.
 En los supuestos en los que no se haya designado asesor técnico, por no considerarlo necesario o resultar imposible, la responsabilidad exigible al representante designado quedará limitada a los aspectos y deficiencias que se puedan detectar atendiendo a la diligencia media exigida a los profesionales de la Administración que no requieren una cualificación técnica en un sector específico objeto de la inversión para el desempeño de las funciones asignadas a su puesto de trabajo.
-Se añade el apartado 3 por la disposición final 8.9 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 ## Ficha `sub_n_004` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:862f86753438 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:db5dc944eb2b · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 150 bis. Competencias.
 La distribución de competencias entre el Interventor General de la Administración del Estado y los interventores delegados se determinará por vía reglamentaria.
 En todo caso, las competencias del Interventor General en materia de función interventora podrán ser delegadas en favor de los interventores delegados. Asimismo, el Interventor General podrá avocar para sí cualquier acto o expediente que considere oportuno.
-Se añade por la disposición final 15.17 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616.
 
 Artículo 151. No sujeción a fiscalización previa.
 No estarán sometidos a la fiscalización previa prevista en el apartado 2.a) del artículo anterior:
@@ -2842,7 +2743,6 @@ e) las subvenciones con asignación nominativa;
 f) los contratos de acceso a bases de datos y de suscripción a publicaciones que no tengan el carácter de contratos sujetos a regulación armonizada.
 g) los gastos correspondientes a las actuaciones objeto del régimen excepcional de emergencia regulado en el artículo 120.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público. La no sujeción no comprende la fiscalización previa de la orden de pago a justificar, en el supuesto de que se libren fondos con este carácter para atender los gastos de emergencia.
 Tampoco estarán sometidos a fiscalización previa los gastos menores de 5.000 euros que se realicen con cargo a fondos librados a justificar, cuando los servicios o prestaciones a que se refieran hayan tenido o vayan a tener lugar en territorio extranjero.
-Se añade la letra g) por la disposición final 14.2 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica, con efectos de 1 de enero de 2009, por la disposición final 10.10 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744
 
 Artículo 152. Fiscalización e intervención previa de requisitos básicos.
 1. El Consejo de Ministros, a propuesta de la Intervención General de la Administración del Estado podrá acordar, que la fiscalización e intervención previas a que se refiere el artículo 150, se limiten a comprobar los extremos siguientes:
@@ -2858,7 +2758,6 @@ En la determinación de estos extremos se atenderá especialmente a aquellos req
 2. No obstante, será aplicable el régimen general de fiscalización previa respecto de gastos que deban ser aprobados por el Consejo de Ministros y el régimen general de fiscalización e intervención previa respecto de aquellos otros en los que el Consejo de Ministros no haya hecho uso de la facultad atribuida en el apartado 1 de este artículo.
 3. En los términos que se determinen por resolución de la persona titular de la Intervención General de la Administración del Estado, podrá acordarse que la comprobación de los extremos objeto de verificación, tanto en régimen general como en régimen de requisitos básicos, se realice mediante validaciones efectuadas de modo automático, a través de las aplicaciones informáticas que dan soporte a los sistemas de control.
 A efectos de lo dispuesto en el artículo 147.2 de esta ley, y por lo que respecta al control de las entidades que integran el sistema de la Seguridad Social, la resolución a que hace referencia el párrafo anterior será de aplicación en lo no previsto en las normas específicas que regulen el control en dichas entidades y con las adaptaciones necesarias a las condiciones y particularidades del sistema de Seguridad Social que se establezcan por resolución de la persona titular de la Intervención General de la Administración del Estado a propuesta de la Intervención General de la Seguridad Social.
-Se modifica por la disposición final 14.3 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se añade el apartado 3 por la disposición final 13.7 de la Ley 22/2021, de 28 de diciembre. Ref. BOE-A-2021-21653#df-13
 
 Artículo 153. Fiscalización previa e Intervención de pagos a justificar y anticipos de caja fija.
 Reglamentariamente se determinarán los requisitos a verificar en la fiscalización previa de las órdenes de pagos a justificar y en la constitución o modificación de los anticipos de caja fija y de sus reposiciones de fondos, así como el procedimiento a seguir en la intervención de sus cuentas justificativas.
@@ -2904,7 +2803,7 @@ Artículo 157. Definición.
 El control financiero permanente se ejercerá en los órganos y entidades establecidos en el artículo siguiente y tendrá por objeto la verificación de una forma continua realizada a través de la correspondiente intervención delegada, de la situación y el funcionamiento de las entidades del sector público estatal en el aspecto económico-financiero, para comprobar el cumplimiento de la normativa y directrices que les rigen y, en general, que su gestión se ajusta a los principios de buena gestión financiera y en particular al cumplimiento del objetivo de estabilidad presupuestaria y de equilibrio financiero.
 
 ## Ficha `sub_n_006` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:c21bdfcb91f2 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:774b8edfa05a · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 158. Ámbito de aplicación.
 1. El control financiero permanente se ejercerá sobre:
@@ -2916,7 +2815,6 @@ e) Las entidades gestoras y servicios comunes de la Seguridad Social.
 f) Las mutuas colaboradoras con la Seguridad Social y sus centros mancomunados, cuando se hallen inmersas en alguno de los supuestos previstos en el artículo 100 de la Ley General de la Seguridad Social.
 g) Los organismos y entidades estatales de derecho público contemplados en el artículo 2.2.i) de esta Ley, salvo que su legislación específica disponga lo contrario.
 2. El Consejo de Ministros podrá acordar, a propuesta del Ministerio de Hacienda y Función Pública y a iniciativa de la Intervención General de la Administración del Estado, que en determinadas entidades públicas empresariales y organismos y entidades del párrafo i) del apartado 2 del artículo 2 de esta Ley, el control financiero permanente se sustituya por las actuaciones de auditoría pública que se establezcan en el Plan Anual de Auditorías.
-Se modifica por la disposición 19.9 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 Artículo 159. Contenido del control financiero permanente.
 1. El control financiero permanente incluirá las siguientes actuaciones:
@@ -2930,7 +2828,6 @@ g) En los departamentos ministeriales y entidades gestoras y servicios comunes d
 2. Las actuaciones antes referidas se documentarán en informes.
 Anualmente se elaborará un informe comprensivo de los resultados de las actuaciones de control financiero permanente realizadas durante el ejercicio.
 3. Las actuaciones de control financiero permanente a efectuar en cada ejercicio y el alcance específico fijado para las mismas se determinará en el plan anual de control financiero permanente elaborado por la Intervención General de la Administración del Estado, que podrá ser modificado cuando se produzcan circunstancias que lo justifiquen.
-Se añade la letra g) al apartado 1 por la disposición final 5.17 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 160. Informes de control financiero permanente.
 1. Los informes referidos en el párrafo e) del apartado 1 del artículo anterior se ajustarán en su procedimiento de elaboración, contenido y destinatarios a lo establecido en sus normas reguladoras.
@@ -2942,17 +2839,15 @@ Artículo 161. Planes de acción y seguimiento de medidas correctoras.
 3. La Intervención General de la Administración del Estado valorará la adecuación del Plan de Acción para solventar las deficiencias señaladas y en su caso los resultados obtenidos.
 Si la Intervención General de la Administración del Estado no considerase adecuadas y suficientes las medidas propuestas en el Plan de Acción lo comunicará motivadamente al titular del correspondiente departamento ministerial, el cual dispondrá de un plazo de un mes para modificar el Plan en el sentido manifestado. En caso contrario, y si la Intervención General de la Administración del Estado considerase graves las debilidades, deficiencias, errores o incumplimientos cuyas medidas correctoras no son adecuadas, lo elevará al Consejo de Ministros, a través del Ministro de Hacienda y Función Pública, para su toma de razón. Igualmente, la Intervención General de la Administración del Estado, a través del Ministro de Hacienda y Función Pública, pondrá en conocimiento del Consejo de Ministros para su toma de razón la falta de remisión del correspondiente Plan de Acción dentro del plazo previsto en el apartado anterior.
 Adicionalmente, esta información se incorporará al informe general que se emita en ejecución de lo señalado en el artículo 146.1 de esta Ley.
-Se modifican los apartados 2 y 3 por la disposición final 19.10 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20 Se modifica por la disposición final 8.10 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 ## Ficha `sub_n_007` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:d1e715c55b76 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:eedcde7ab736 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 162. Definición.
 La auditoría pública consistirá en la verificación, realizada con posterioridad y efectuada de forma sistemática, de la actividad económico-financiera del sector público estatal, mediante la aplicación de los procedimientos de revisión selectivos contenidos en las normas de auditoría e instrucciones que dicte la Intervención General de la Administración del Estado.
 
 Artículo 163. Ámbito.
 La auditoría pública se ejercerá, en función de lo previsto en el plan anual de auditorías a que se refiere el artículo 165 de esta Ley, sobre todos los órganos y entidades integrantes del sector público estatal, sin perjuicio de las actuaciones correspondientes al ejercicio de la función interventora y del control financiero permanente, y de las actuaciones sometidas al ejercicio de la auditoría privada de la Ley 22/2015, de 20 de julio, de Auditoría de Cuentas, impuestas a las sociedades mercantiles estatales por la legislación mercantil.
-Se modifica por la disposición final 19.11 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 Artículo 164. Formas de ejercicio.
 1. La auditoría pública adoptará las siguientes modalidades:
@@ -2972,17 +2867,15 @@ No obstante, cuando los informes se refieran a las Mutuas de Accidentes del Trab
 3. Lo establecido en el artículo 161 sobre la elaboración de planes de acción derivados de las actuaciones de control financiero permanente, será asimismo aplicable a los informes de auditoría pública.
 4. Sin perjuicio de lo establecido en el apartado anterior respecto a la determinación de los destinatarios de los informes, los de auditoría de cuentas anuales se rendirán en todo caso al Tribunal de Cuentas junto con las cuentas anuales, de acuerdo con lo establecido en el artículo 139 de esta ley.
 5. Anualmente la Intervención General de la Administración del Estado remitirá al Consejo de Ministros, de acuerdo con el procedimiento reglamentariamente establecido, un informe resumen de las auditorías de cuentas anuales realizadas, en los que se reflejarán las salvedades contenidas en dichos informes, y se dará información sobre las medidas adoptadas por los órganos gestores para solventar las salvedades puestas de manifiesto en ejercicios anteriores.
-Se modifica por la disposición final 8.11 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612.
 
 ## Ficha `sub_n_008` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:baddc39b5048 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:1d48968f6ad5 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 167. Definición.
 1. La auditoría de las cuentas anuales es la modalidad de la auditoría de regularidad contable que tiene por finalidad la verificación relativa a si las cuentas anuales representan en todos los aspectos significativos la imagen fiel del patrimonio, de la situación financiera, de los resultados de la entidad y, en su caso, la ejecución del presupuesto de acuerdo con las normas y principios contables y presupuestarios que le son de aplicación y contienen la información necesaria para su interpretación y comprensión adecuada.
 2. Las auditorías realizadas por la Intervención General de la Administración del Estado, de las cuentas anuales de las entidades del sector público estatal sometidas al Plan General de Contabilidad de la empresa española y sus adaptaciones, comprenderán, además de la finalidad prevista en el apartado 1, la revisión de que la información contable incluida en el informe relativo al cumplimiento de las obligaciones de carácter económico-financiero que asumen dichas entidades como consecuencia de su pertenencia al sector público, prevista en el apartado 3 del artículo 129 de esta Ley, concuerda con la contenida en las cuentas anuales.
 3. La auditoría de las cuentas anuales de las fundaciones del sector público estatal, además de la finalidad prevista en los apartados 1 y 2, verificará cuando así se determine en el plan anual de auditorías a que se refiere el artículo 165 de esta ley el cumplimiento de los fines fundacionales y de los principios a los que deberá ajustar su actividad en materia de selección de personal, contratación y disposición dineraria de fondos a favor de los beneficiarios cuando estos recursos provengan del sector público estatal. Asimismo, se extenderá a la verificación de la ejecución de los presupuestos de explotación y capital.
 4. La Intervención General de la Administración del Estado podrá extender el objeto de la auditoría de cuentas anuales a otros aspectos de la gestión de los entes públicos en especial cuando no estén sometidos a función interventora o control financiero permanente.
-Se modifica por la disposición final 5.18 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 Artículo 168. Ámbito de la auditoría de cuentas anuales.
 La Intervención General de la Administración del Estado realizará anualmente la auditoría de las cuentas anuales de:
@@ -2998,7 +2891,6 @@ El resto de fundaciones del sector público estatal serán sometidas a auditorí
 c) Las sociedades mercantiles estatales no sometidas a la obligación de auditarse que se hubieran incluido en el plan anual de auditorías.
 d) Los consorcios adscritos al sector público estatal obligados a auditarse de acuerdo con lo dispuesto en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
 e) Los fondos sin personalidad jurídica, salvo que su legislación específica disponga lo contrario.
-Se modifica por la disposición final 14.4 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-14 Se modifica por la disposición final 19.12 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#df-20
 
 Artículo 169. Auditoría de cumplimiento.
 La Intervención General de la Administración del Estado realizará la auditoría de cumplimiento de aquellos órganos y entidades del sector público estatal que se incluyan en el Plan anual de Auditorías, y comprenderá la verificación selectiva de la adecuación a la legalidad de la gestión presupuestaria, de contratación, personal, ingresos y gestión de subvenciones, así como de cualquier otro aspecto de la actividad económico financiero de las entidades auditadas.
@@ -3010,7 +2902,7 @@ La Intervención General de la Administración del Estado realizará la auditor�
 3. Auditoría de economía, eficacia y eficiencia, consistente en la valoración independiente y objetiva del nivel de eficacia, eficiencia y economía alcanzado en la utilización de los recursos públicos.
 
 ## Ficha `sub_n_009` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:aa026e96bc75 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:6fc20b4487f7 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo 171. Auditoría de contratos-programas y de seguimiento de planes de equilibrio financiero.
 1. En los supuestos en que, en virtud de contratos-programa u otros convenios entre el Estado y las entidades a los que se refiere el artículo 68 de esta ley, las aportaciones a realizar por el Estado se encuentren condicionadas en su importe al cumplimiento de determinados objetivos, al importe o evolución de determinadas magnitudes financieras, o al cumplimiento de determinadas hipótesis macroeconómicas, la Intervención General de la Administración del Estado efectuará una auditoría cuya finalidad será verificar la adecuación de la propuesta de liquidación formulada por el órgano previsto en el convenio al cumplimiento de las referidas condiciones.
@@ -3028,16 +2920,14 @@ La auditoría pública de las empresas colaboradoras se ejercerá a través de l
 
 Artículo 175. Auditoría de privatizaciones.
 La Intervención General de la Administración del Estado realizará la auditoría de las operaciones de transmisión de la propiedad de sociedades mercantiles estatales, participaciones, acciones o unidades o ramas de negocio, cuando las mismas representen una participación significativa en el patrimonio de la sociedad, y en todo caso, cuando comporten la pérdida del control político de aquéllas. Dicha auditoría se efectuará sobre la cuenta del resultado económico y contable, así como la memoria explicativa de los aspectos de la operación, que deberán emitirse en cada operación de enajenación antes referida.
-Se modifica por la disposición final 5.19 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
 
 ## Ficha `sub_n_010` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:61114822b958 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:7945bcbaeb40 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo primero.
 Uno. El Tribunal de Cuentas es el supremo órgano fiscalizador de las cuentas y de la gestión económica del Estado y del sector público, sin perjuicio de su propia jurisdicción, de acuerdo con la Constitución y la presente Ley Orgánica.
 Asimismo, corresponde al Tribunal de Cuentas la fiscalización de la actividad económico-financiera de los partidos políticos inscritos en el Registro de Partidos Políticos del Ministerio del Interior, así como la de las fundaciones y demás entidades vinculadas o dependientes de ellos.
 Dos. Es único en su orden y extiende su jurisdicción a todo el territorio nacional, sin perjuicio de los órganos fiscalizadores de cuentas que para las Comunidades Autónomas puedan prever sus Estatutos. Depende directamente de las Cortes Generales.
-Se añade un párrafo al apartado 1 por el art. 3.1 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo segundo.
 Son funciones propias del Tribunal de Cuentas:
@@ -3048,7 +2938,6 @@ Artículo tercero.
 Uno. El Tribunal de Cuentas tiene competencia para todo lo concerniente al gobierno y régimen interior del mismo y al personal a su servicio y podrá dictar reglamentos sobre su propio funcionamiento y organización, así como sobre el estatuto de su personal y servicios dentro del ámbito de la presente ley y de la de ordenación de su funcionamiento.
 Dos. También podrá dictar reglamentos en desarrollo, aplicación y ejecución de su Ley de Funcionamiento para establecer regulaciones de carácter secundario y auxiliar en todo lo relativo al Estatuto del personal a su servicio.
 Tres. Los Reglamentos deberán ser aprobados por el Pleno y se publicarán en el "Boletín Oficial del Estado", autorizados por su Presidente.
-Se modifica por el art. 3.2 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo cuarto.
 Uno. Integran el sector público:
@@ -3060,7 +2949,6 @@ e) Los Organismos autónomos.
 f) Las Sociedades estatales y demás Empresas públicas.
 Dos. Al Tribunal de Cuentas corresponde la fiscalización de las subvenciones, créditos, avales u otras ayudas del sector público percibidas por personas físicas o jurídicas.
 Tres. Corresponde al Tribunal de Cuentas la fiscalización de la actividad económico-financiera de los partidos políticos inscritos en el Registro de Partidos Políticos del Ministerio del Interior, así como la de las fundaciones y demás entidades vinculadas o dependientes de ellos. Se considera que una fundación o una entidad está vinculada o es dependiente de un partido político cuando concurran las circunstancias previstas en la Ley Orgánica 8/2007, de 4 de julio, sobre financiación de los partidos políticos.
-Se añade el apartado 3 por el art. 3.3 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo quinto.
 El Tribunal de Cuentas ejercerá sus funciones con plena independencia y sometimiento al ordenamiento jurídico.
@@ -3069,7 +2957,7 @@ Artículo sexto.
 El Tribunal de Cuentas elaborará su propio presupuesto, que se integrará en los Generales del Estado, en una sección independiente y será aprobado por las Cortes Generales.
 
 ## Ficha `sub_n_011` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:f8320848860b · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:90dce01ec5d7 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo séptimo.
 Uno. El Tribunal de Cuentas podrá exigir la colaboración de todas las personas físicas o jurídicas, públicas o privadas que estarán obligadas a suministrarle cuantos datos, estados, documentos, antecedentes o informes solicite relacionados con el ejercicio de sus funciones fiscalizadora o jurisdiccional.
@@ -3082,7 +2970,6 @@ Cinco. Las entidades de crédito estarán obligadas a colaborar con el Tribunal 
 En el caso de cuentas en que se ingresen únicamente cuotas en concepto de afiliación, deberán aportarse a solicitud del Tribunal de Cuentas datos sobre saldos y movimientos en las fechas o períodos respecto de los que se solicite. En ningún caso se le facilitarán, en relación a estas cuentas, datos que permitan identificar a personas físicas afiliadas a los partidos políticos.
 Para el caso de las cuentas abiertas en entidades de crédito exclusivamente destinadas a la recepción de donaciones y de las cuentas en las que reciban otras aportaciones, además de la información citada en el párrafo precedente, se aportará información sobre la identidad de quienes realicen las aportaciones si, en este último supuesto, el importe acumulado de las aportaciones en un año natural excede de 3.000 euros.
 Esta información también deberá ser objeto de aportación en relación con las entidades y fundaciones vinculadas a los partidos políticos o dependientes de ellos.
-Se modifica por el art. 3.4 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo octavo.
 Uno. Los conflictos que se susciten sobre las competencias o atribuciones del Tribunal de Cuentas serán resueltos por el Tribunal Constitucional.
@@ -3091,7 +2978,6 @@ Dos. Los requerimientos de inhibición hechos al Tribunal de Cuentas no producir
 Artículo noveno.
 Uno. La función fiscalizadora del Tribunal de Cuentas se referirá al sometimiento de la actividad económico-financiera del sector público a los principios de legalidad, eficiencia, economía, transparencia, así como a la sostenibilidad ambiental y la igualdad de género.
 Dos. El Tribunal de Cuentas ejercerá su función en relación con la ejecución de los programas de ingresos y gastos públicos.
-Se modifica el apartado 1 por el art. 3.5 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo diez.
 El Tribunal de Cuentas, por delegación, de las Cortes Generales, procederá al examen y comprobación de la Cuenta General del Estado dentro del plazo de seis meses, a partir de la fecha en que se haya rendido. El Pleno, oído el Fiscal, dictará la declaración definitiva que le merezca para elevarla a las Cámaras con la oportuna propuesta, dando traslado al Gobierno.
@@ -3108,7 +2994,7 @@ Cuando la actividad fiscalizadora se refiera a las Comunidades Autónomas o a En
 Dos. El Tribunal de Cuentas hará constar cuantas infracciones, abusos o prácticas irregulares haya observado, con indicación de la responsabilidad en que, a su juicio, se hubiere incurrido y de las medidas para exigirla.
 
 ## Ficha `sub_n_012` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:fb0c2d5bbd7a · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:65e0c9231f42 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo trece.
 Uno. El Informe o Memoria anual que el Tribunal debe remitir a las Cortes Generales en virtud del artículo ciento treinta y seis, dos, de la Constitución, comprenderá el análisis de la Cuenta General del Estado y de las demás del sector público. Se extenderá, además, a la fiscalización de la gestión económica del Estado y del sector público y, entre otros, a los extremos siguientes:
@@ -3172,7 +3058,6 @@ b) Plantear los conflictos que afecten a las competencias o atribuciones del Tri
 c) Conocer de los recursos de alzada contra las resoluciones administrativas dictadas por órganos del Tribunal.
 d) Aprobar y modificar los Reglamentos del Tribunal de Cuentas.
 e) Las demás funciones que se determinen en la Ley de Funcionamiento del Tribunal de Cuentas.
-Se modifica por el art. 3.6 de la Ley Orgánica 3/2015, de 30 de marzo. Ref. BOE-A-2015-3441.
 
 Artículo veintidós.
 Uno. La Comisión de Gobierno quedará constituida por el Presidente y los Consejeros de Cuentas Presidentes de Sección.
@@ -3190,7 +3075,7 @@ Tres. La Ley de Funcionamiento del Tribunal determinará la estructura interna q
 Cuatro. El Fiscal del Tribunal designará los Abogados Fiscales adscritos al Departamento.
 
 ## Ficha `sub_n_013` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:88ab7d734d50 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:535e1a2b4bd4 · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo veinticuatro.
 Uno. La Sección de Enjuiciamiento se organizará en Salas integradas por un Presidente y dos Consejeros de Cuentas, y asistidas por uno o más Secretarios.
@@ -3221,7 +3106,6 @@ Artículo treinta.
 Uno. Los Consejeros de Cuentas serán designados por las Cortes Generales, seis por el Congreso de los Diputados y seis por el Senado, mediante votación por mayoría de tres quintos de cada una de las Cámaras, por un período de nueve años, entre Censores del Tribunal de Cuentas, Censores Jurados de Cuentas, Magistrados y Fiscales, Profesores de Universidad y funcionarios públicos pertenecientes a Cuerpos para cuyo ingreso se exija titulación académica superior, Abogados, Economistas y Profesores Mercantiles, todos ellos de reconocida competencia, con más de quince años de ejercicio profesional.
 Dos. En la designación de las personas Consejeras de Cuentas, se garantizará el principio de presencia equilibrada de mujeres y hombres de forma que cada uno de los sexos suponga como mínimo el cuarenta por ciento de los designados por cada una de las Cámaras.
 Tres. Los Consejeros de Cuentas del Tribunal son independientes e inamovibles.
-Se renumera el apartado 2 como 3 y se añade un nuevo apartado 2 por el art. 5 de la Ley Orgánica 2/2024, de 1 de agosto. Ref. BOE-A-2024-15936#aq Téngase en cuenta que esta modificación se aplicará a la designación de Consejeros y Consejeras de Cuentas que se produzcan tras la entrada en vigor de la citada Ley Orgánica según establece su disposición transitoria 2.4.
 
 Artículo treinta y uno.
 Los Presidentes de las Secciones de Fiscalización y de Enjuiciamiento serán designados por el Tribunal entre los Consejeros de cuentas, a propuesta del Pleno.
@@ -3251,7 +3135,7 @@ Artículo treinta y seis.
 El Presidente y los Consejeros de Cuentas del Tribunal no podrán ser removidos de sus cargos sino por agotamiento de su mandato, renuncia aceptada por las Cortes Generales, incapacidad, incompatibilidad o incumplimiento grave de los deberes de su cargo.
 
 ## Ficha `sub_n_014` — Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.
-<!-- hash:c5afc13500bb · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
+<!-- hash:6f0a3c18666f · fuente: BOE legislación consolidada BOE-A-1982-11584 · ingesta: 2026-12-12T19:37:58.047022 -->
 
 Artículo treinta y siete.
 Uno. El personal al servicio del Tribunal de Cuentas, integrado por funcionarios con titulación adecuada, sin perjuicio de las normas especiales que les sean de aplicación, estará sujeto al régimen general de la Función Pública y a sus incompatibilidades.
@@ -3268,7 +3152,6 @@ Artículo treinta y nueve.
 Uno. Quedarán exentos de responsabilidad quienes actuaren en virtud de obediencia debida, siempre que hubieren advertido por escrito la imprudencia o ilegalidad de la correspondiente orden, con las razones en que se funden.
 Dos. Tampoco se exigirá responsabilidad cuando el retraso en la rendición, justificación o examen de las cuentas y en la solvencia de los reparos sea debido al incumplimiento por otros de sus obligaciones específicas, siempre que el responsable así lo haya hecho constar por escrito.
 Tres. Quedarán exentos de responsabilidad quienes hubiesen cometido actos que hayan sido amnistiados en los términos en los que se establezca en la ley.
-Se modifica por la disposición final 1 de la Ley Orgánica 1/2024, de 10 de junio. Ref. BOE-A-2024-11776#df
 
 Artículo cuarenta.
 Uno. No habrá lugar a la exigencia de responsabilidad subsidiaria cuando se pruebe que el presunto responsable no pudo cumplir las obligaciones, cuya omisión es causa de aquélla, con los medios personales y materiales que tuviere a su disposición en el momento de producirse los hechos.

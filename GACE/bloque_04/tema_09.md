@@ -1,10 +1,10 @@
-# Responsabilidad patrimonial de las Administraciones públicas. Procedimiento de responsabilidad patrimonial.
+# La responsabilidad patrimonial de las Administraciones públicas. Procedimiento de responsabilidad patrimonial.
 
 - Oposición: **GACE** · bloque: `bloque_04` (Derecho administrativo general) · tema: `tema_09`
 - Publicado: sí · fichas: 5
 
 ## Ficha `sub_div_001` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:f4b6d145b8ee · fuente: - · ingesta: - -->
+<!-- hash:5c52fd48d6f1 · fuente: - · ingesta: - -->
 
 Artículo 65.  Especialidades en el inicio de oficio de los procedimientos de responsabilidad 
 patrimonial.
@@ -42,9 +42,7 @@ contenido y fundamento idéntico o sustancialmente similar, podrán ser formulad
 dispongan otra cosa.
 3. De las solicitudes, comunicaciones y escritos que presenten los interesados 
 electrónicamente o en las oficinas de asistencia en materia de registros de la Administración, 
-podrán éstos exigir el correspondiente recibo que acredite la fecha y hora de presentación.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1612 –
+podrán éstos exigir el correspondiente recibo que acredite la fecha y hora de presentación. 
 4. Las Administraciones Públicas deberán establecer modelos y sistemas de 
 presentación masiva que permitan a los interesados presentar simultáneamente varias 
 solicitudes. Estos modelos, de uso voluntario, estarán a disposición de los interesados en las 
@@ -86,7 +84,7 @@ acompañada de cuantas alegaciones, documentos e informaciones se estimen oportu
 de la proposición de prueba, concretando los medios de que pretenda valerse el reclamante.
 
 ## Ficha `sub_div_002` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:249ddec43ca1 · fuente: - · ingesta: - -->
+<!-- hash:822c77cc0cbe · fuente: - · ingesta: - -->
 
 Artículo 81.  Solicitud de informes y dictámenes en los procedimientos de responsabilidad 
 patrimonial.
@@ -141,9 +139,7 @@ Artículo 83.  Información pública.
 éste lo requiera, podrá acordar un período de información pública.
 2. A tal efecto, se publicará un anuncio en el Diario oficial correspondiente a fin de que 
 cualquier persona física o jurídica pueda examinar el expediente, o la parte del mismo que 
-se acuerde.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1618 –
+se acuerde. 
 El anuncio señalará el lugar de exhibición, debiendo estar en todo caso a disposición de 
 las personas que lo soliciten a través de medios electrónicos en la sede electrónica 
 correspondiente, y determinará el plazo para formular alegaciones, que en ningún caso 
@@ -172,7 +168,7 @@ continuarlo por causas sobrevenidas. La resolución que se dicte deberá ser mot
 todo caso.
 
 ## Ficha `sub_div_003` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas
-<!-- hash:2d0a471e0b88 · fuente: - · ingesta: - -->
+<!-- hash:1610b42bcc0c · fuente: - · ingesta: - -->
 
 Artículo 92.  Competencia para la resolución de los procedimientos de responsabilidad 
 patrimonial.
@@ -191,9 +187,7 @@ Sección 3.ª Desistimiento y renuncia
 
 Artículo 93.  Desistimiento por la Administración.
 En los procedimientos iniciados de oficio, la Administración podrá desistir, 
-motivadamente, en los supuestos y con los requisitos previstos en las Leyes.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 40  Ley del Procedimiento Administrativo Común de las Administraciones Públicas
-– 1622 –
+motivadamente, en los supuestos y con los requisitos previstos en las Leyes. 
 
 Artículo 94.  Desistimiento y renuncia por los interesados.
 1. Todo interesado podrá desistir de su solicitud o, cuando ello no esté prohibido por el 
@@ -236,7 +230,7 @@ CAPÍTULO VI
 De la tramitación simplificada del procedimiento administrativo común
 
 ## Ficha `sub_div_004` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:530f43f3e2de · fuente: - · ingesta: - -->
+<!-- hash:40a15410b77d · fuente: - · ingesta: - -->
 
 Artículo 34.  Indemnización.
 1. Sólo serán indemnizables las lesiones producidas al particular provenientes de daños 
@@ -265,9 +259,7 @@ presupuestarias de las Comunidades Autónomas.
 4. La indemnización procedente podrá sustituirse por una compensación en especie o 
 ser abonada mediante pagos periódicos, cuando resulte más adecuado para lograr la 
 reparación debida y convenga al interés público, siempre que exista acuerdo con el 
-interesado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2077 –
+interesado. 
 
 Artículo 35.  Responsabilidad de Derecho Privado.
 Cuando las Administraciones Públicas actúen, directamente o a través de una entidad de 
@@ -319,14 +311,12 @@ legislación correspondiente.
 2. La exigencia de responsabilidad penal del personal al servicio de las Administraciones 
 Públicas no suspenderá los procedimientos de reconocimiento de responsabilidad 
 patrimonial que se instruyan, salvo que la determinación de los hechos en el orden 
-jurisdiccional penal sea necesaria para la fijación de la responsabilidad patrimonial.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2078 –
+jurisdiccional penal sea necesaria para la fijación de la responsabilidad patrimonial. 
 CAPÍTULO V
 Funcionamiento electrónico del sector público
 
 ## Ficha `sub_div_005` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:5f8424fd26bd · fuente: - · ingesta: - -->
+<!-- hash:8188dcd4b16c · fuente: - · ingesta: - -->
 
 Artículo 32.  Principios de la responsabilidad.
 1. Los particulares tendrán derecho a ser indemnizados por las Administraciones 
@@ -377,9 +367,7 @@ cuando el Tribunal Constitucional haya declarado, a instancia de parte interesad
 existencia de un funcionamiento anormal en la tramitación de los recursos de amparo o de 
 las cuestiones de inconstitucionalidad.
 El procedimiento para fijar el importe de las indemnizaciones se tramitará por el 
-Ministerio de Justicia, con audiencia al Consejo de Estado.NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINISTRACIÓN CIVIL DEL ESTADO
-§ 45  Ley de Régimen Jurídico del Sector Público
-– 2076 –
+Ministerio de Justicia, con audiencia al Consejo de Estado. 
 9. Se seguirá el procedimiento previsto en la Ley de Procedimiento Administrativo 
 Común de las Administraciones Públicas para determinar la responsabilidad de las 
 Administraciones Públicas por los daños y perjuicios causados a terceros durante la 
