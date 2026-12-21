@@ -64,3 +64,22 @@ def test_conserva_notas_con_efecto_pendiente():
     # el comportamiento por defecto (generador, Las Rozas) no cambia: quita ambas
     import boe_texto
     assert "no será de aplicación" not in boe_texto.quitar_notas_consolidadas(texto)
+
+
+def test_nota_con_fecha_ya_pasada_se_limpia_y_con_fecha_futura_se_conserva():
+    import datetime
+    import boe_texto
+    hoy = datetime.date(2026, 12, 21)
+    vencida = ('Téngase en cuenta de esta actualización de los apartados 2 y 3, establecida por el art. 1.1 del Real Decreto-ley 11/2024, de 23 de diciembre. '
+               'Ref. BOE-A-2024-26917, entra en vigor el 1 de abril de 2025, según determina su disposición final 3. Redacción anterior: "2. Cuando se acceda a la pensión, '
+               'hasta que se cumpla el plazo, se reconocerá un complemento."')
+    futura = ("Téngase en cuenta que esta actualización, establecida por la disposición final 1 del Real Decreto 707/2026, de 2 de septiembre, "
+              "Ref. BOE-A-2026-18509#df, entra en vigor el 2 de enero de 2027, según determina su disposición final 8. Redacción anterior: \"")
+    sin_fecha = ("Téngase en cuenta que esta actualización, establecida por el art. único de la Reforma del Reglamento de 23 de julio de 2026. "
+                 "Ref. BOE-A-2026-16353, entra en vigor en la XVI legislatura, según determina su disposición final.")
+    assert not boe_texto.efecto_pendiente(vencida, hoy)   # el «hasta que» está solo dentro de la redacción anterior y la fecha ya pasó
+    assert boe_texto.efecto_pendiente(futura, hoy)
+    assert boe_texto.efecto_pendiente(sin_fecha, hoy)
+    assert boe_texto.es_nota_consolidada(vencida, conservar_efecto_pendiente=True)
+    assert not boe_texto.es_nota_consolidada(futura, conservar_efecto_pendiente=True) or datetime.date.today() >= datetime.date(2027, 1, 2)
+    assert not boe_texto.es_nota_consolidada(sin_fecha, conservar_efecto_pendiente=True)

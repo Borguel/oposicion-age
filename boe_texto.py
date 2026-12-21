@@ -203,16 +203,41 @@ _NOTA_CONSOLIDADA = re.compile(
 
 
 # Notas que avisan de un efecto FUTURO o pendiente («esta modificación no será de aplicación hasta…»): pueden interesar al opositor.
-_EFECTO_PENDIENTE = re.compile(r"no\s+ser[áa]\s+de\s+aplicaci|entrar[áa]\s+en\s+vigor|surtir[áa]\s+efectos|producir[áa]\s+efectos|hasta\s+que\b", re.I)
+# Solo cuenta lo que dice la CABECERA de la nota (lo anterior a «Redacción anterior:»): el texto citado de la redacción antigua puede traer un «hasta que»
+# que no avisa de nada. Y si el aviso lleva fecha, solo es pendiente mientras esa fecha no haya llegado (una reforma «en vigor el 1 de abril de 2025» ya rige).
+_EFECTO_PENDIENTE = re.compile(r"no\s+ser[áa]\s+de\s+aplicaci|entrar[áa]\s+en\s+vigor|entra\s+en\s+vigor|surtir[áa]\s+efectos|producir[áa]\s+efectos|tendr[áa]\s+efectos|"
+                               r"hasta\s+que\b|legislatura|completa\s+entrada\s+en\s+vigor", re.I)
+_REDACCION_ANTERIOR = re.compile(r"Redacci[óo]n\s+anterior\s*:", re.I)
+_MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
+_FECHA_ES = re.compile(r"(\d{1,2})\s+de\s+(" + "|".join(_MESES) + r")\s+de\s+(\d{4})", re.I)
+
+
+def efecto_pendiente(linea, hoy=None):
+    """¿La nota avisa de un efecto que TODAVÍA no se ha producido? Mira solo su cabecera. Cada aviso («entra en vigor…», «surtirá efectos…», «hasta que…») es
+    pendiente salvo que vaya seguido de una fecha (en los 90 caracteres siguientes) que ya haya llegado; sin fecha («en la XVI legislatura»), pendiente.
+    Las fechas de la propia norma que cita la nota («Real Decreto-ley 11/2024, de 23 de diciembre») no cuentan."""
+    import datetime
+    hoy = hoy or datetime.date.today()
+    cabecera = _REDACCION_ANTERIOR.split(linea, 1)[0]
+    for m in _EFECTO_PENDIENTE.finditer(cabecera):
+        f = _FECHA_ES.search(cabecera[m.end():m.end() + 90])
+        if not f:
+            return True
+        try:
+            if datetime.date(int(f.group(3)), _MESES[f.group(2).lower()], int(f.group(1))) > hoy:
+                return True
+        except ValueError:
+            return True
+    return False
 
 
 def es_nota_consolidada(linea, conservar_efecto_pendiente=False):
     """¿La línea es una nota de historia legislativa del BOE? Con `conservar_efecto_pendiente`, las que avisan de un efecto
-    futuro o pendiente NO cuentan como nota (se conservan)."""
+    futuro o pendiente (ver `efecto_pendiente`) NO cuentan como nota (se conservan)."""
     linea = linea.strip()
     if not _NOTA_CONSOLIDADA.match(linea):
         return False
-    return not (conservar_efecto_pendiente and _EFECTO_PENDIENTE.search(linea))
+    return not (conservar_efecto_pendiente and efecto_pendiente(linea))
 
 
 def quitar_notas_consolidadas(texto, conservar_efecto_pendiente=False):
