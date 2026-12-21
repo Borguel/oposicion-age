@@ -171,6 +171,15 @@ def planificar_norma(fichas, boe, ctx, forzar=(), web_de=None):
 _EMPIEZA_CON_CABECERA = re.compile(r"^\s*(?:Disposici[óo]n|Art[íi]culo|ART[ÍI]CULO|DISPOSICI[ÓO]N)\b")
 
 
+def _cabecera_al_final_de_la_anterior(fichas, idx, boe, clave, ventana=700):
+    """¿El título del precepto (p. ej. «Disposición adicional cuadragésima quinta») aparece en el final de la ficha anterior? Entonces el fragmento es SU CUERPO."""
+    if idx == 0 or clave not in boe:
+        return False
+    etiqueta = " ".join(aud.palabras(boe[clave]["texto"].strip().split("\n")[0])[:4])
+    cola = " ".join(aud.palabras(fichas[idx - 1]["texto"][-ventana:]))
+    return bool(etiqueta) and etiqueta in cola
+
+
 def planificar_sueltos(fichas, boe, ctx):
     """Acciones para los FRAGMENTOS SUELTOS (ver auditar_fragmentos_sueltos) de UNA norma. Solo se tocan los de clase «duplicado» y «huerfano» (se retiran) y los
     «incompleto» (se completa el precepto al que pertenecen con el texto del BOE y se retira el fragmento). Nunca una cabeza que empieza por una cabecera de
@@ -181,6 +190,9 @@ def planificar_sueltos(fichas, boe, ctx):
         if r["clase"] not in ("duplicado", "huerfano", "incompleto") or _EMPIEZA_CON_CABECERA.match(cruda):
             continue
         f = fichas[r["_idx"]]
+        if r["clase"] == "huerfano" and _cabecera_al_final_de_la_anterior(fichas, r["_idx"], boe, r["precepto"]):
+            manuales.append({**ctx, "precepto": r["precepto"], "motivo": "la cabecera del precepto está al final de la ficha anterior (numeración no reconocida): es su cuerpo, no se toca"})
+            continue
         retirar = {"ficha": f["id"], "palabras": r["palabras"], "hash_antes": ref._h(cruda), "texto": cruda.strip()[:200], "_ini": 0, "_fin": r["_fin"]}
         if r["clase"] in ("duplicado", "huerfano"):
             acciones.append({**ctx, "ficha": f["id"], "precepto": f"suelto:{r['precepto']}", "hash_antes": retirar["hash_antes"], "antes": cruda.strip()[-200:],

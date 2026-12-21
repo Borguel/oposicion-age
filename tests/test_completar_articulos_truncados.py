@@ -99,3 +99,15 @@ def test_sueltos_retira_un_duplicado_y_completa_un_incompleto_sin_tocar_cabecera
     # una cabeza que empieza por «Disposición…» no se toca nunca
     fichas = _fichas("Artículo 1. Uno.\n" + A1, "Disposición adicional trigésima novena. " + B2 + "\nArtículo 3. Tres.\n" + G3)
     assert c.planificar_sueltos(fichas, b, CTX)[0] == []
+
+
+def test_sueltos_no_retira_el_cuerpo_de_un_precepto_cuya_cabecera_esta_al_final_de_la_ficha_anterior():
+    b = {"art:1": {"titulo": "Artículo 1", "derogado": False, "texto": "Artículo 1. Uno.\n" + " ".join(f"alfa{i}" for i in range(60))},
+         "disp:disposicion adicional cuadragesima quinta": {"titulo": "x", "derogado": False,
+                                                            "texto": "Disposición adicional cuadragésima quinta. Exenciones.\n" + " ".join(f"zeta{i}" for i in range(60))},
+         "art:3": {"titulo": "Artículo 3", "derogado": False, "texto": "Artículo 3. Tres.\n" + " ".join(f"gamma{i}" for i in range(60))}}
+    A1 = " ".join(f"alfa{i}" for i in range(60))
+    fichas = _fichas("Artículo 1. Uno.\n" + A1 + "\nDisposición adicional cuadragésima quinta. Exenciones.",
+                     " ".join(f"zeta{i}" for i in range(60)) + "\nArtículo 3. Tres.\n" + " ".join(f"gamma{i}" for i in range(60)))
+    acc, man = c.planificar_sueltos(fichas, b, CTX)
+    assert acc == [] and man
