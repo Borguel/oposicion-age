@@ -1,6 +1,6 @@
 # Informe de coherencia del temario
 
-_Generado: 2026-12-20T12:43 UTC_ · 294 temas · 9313 fichas · **463 hallazgos**
+_Generado: 2026-12-21T15:54 UTC_ · 294 temas · 9313 fichas · **466 hallazgos**
 
 ## Temas sin fichas (0)
 
@@ -10,11 +10,14 @@ _Sin hallazgos._
 
 _Todas las fichas tienen título._
 
-## Fichas muy cortas (< 150 caracteres) (21)
+## Fichas muy cortas (< 150 caracteres) (24)
 
 - `GACE/bloque_01/tema_08` ficha `sub_div_023` — 127 caracteres
-- `GACE/bloque_03/tema_02` ficha `sub_div_014` — 86 caracteres
+- `GACE/bloque_03/tema_03` ficha `sub_div_038` — 42 caracteres
 - `GACE/bloque_03/tema_10` ficha `sub_div_014` — 141 caracteres
+- `GACE/bloque_03/tema_10` ficha `sub_div_087` — 50 caracteres
+- `GACE/bloque_04/tema_04` ficha `sub_div_165` — 50 caracteres
+- `GACE/bloque_04/tema_08` ficha `sub_div_054` — 1 caracteres
 - `GACE/bloque_06/tema_08` ficha `sub_div_050` — 49 caracteres
 - `METRO/bloque_01/tema_02` ficha `sub_div_006` — 44 caracteres
 - `AUXILIAR_ROZAS/bloque_05/tema_01` ficha `sub_div_011` — 110 caracteres

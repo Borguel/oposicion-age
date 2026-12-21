@@ -37,7 +37,7 @@ Aviso para no confundir: la Orden DSA/819/2020 (fichas oficiales de este tema) r
 Recuerda: Gobierno abierto = transparencia + participación + colaboración (+ rendición de cuentas); OGP (2011); V Plan 2025-2029 (10 compromisos, 218 iniciativas); Foro de Gobierno Abierto: Real Decreto 371/2026.
 
 ## Ficha `sub_div_001` — Ley 27/2022, de 20 de diciembre, de institucionalización de la evaluación de políticas públicas en la Administración Gen
-<!-- hash:819abdc88744 · fuente: - · ingesta: - -->
+<!-- hash:ae69253eb8cd · fuente: - · ingesta: - -->
 
 Ley 27/2022, de 20 de diciembre, de institucionalización de la
 
@@ -105,9 +105,7 @@ A nivel internacional, y pese al consenso existente sobre la relevancia de la ev
 
 en las sociedades más avanzadas, los últimos estudios llevados a cabo indican que no
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 existe un único modelo de institucionalización de la evaluación. Por ejemplo, Estados Unidos
 
@@ -789,7 +787,7 @@ En materia de impugnaciones se crea una reclamación potestativa y previa a la v
 judicial de la que conocerá el Consejo de Transparencia y Buen Gobierno, organismo de
 
 ## Ficha `sub_div_007` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:a9403d4dd9f1 · fuente: - · ingesta: - -->
+<!-- hash:57c203edb3a6 · fuente: - · ingesta: - -->
 
 Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la
 
@@ -859,9 +857,7 @@ exigencia de responsabilidad para todos los que desarrollan actividades de relev
 
 pública–.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 En estas tres vertientes, la Ley supone un importante avance en la materia y establece
 
@@ -1955,15 +1951,7 @@ del mismo.
 c) Cualesquiera otros que legalmente puedan serle atribuidos.
 
 ## Ficha `sub_div_019` — Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno
-<!-- hash:46834d24b719 · fuente: - · ingesta: - -->
-
-y 149.1.18.ª de la Constitución. Se exceptúa lo dispuesto en el segundo párrafo del
-
-apartado 2 del artículo 6, el artículo 9, los apartados 1 y 2 del artículo 10, el artículo 11, el
-
-apartado 2 del artículo 21, el apartado 1 del artículo 25, el título III y la disposición adicional
-
-segunda.
+<!-- hash:3d09a734afa6 · fuente: - · ingesta: - -->
 
 Disposición final novena.  Entrada en vigor.
 
@@ -2298,7 +2286,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_023` — Real Decreto 615/2024, de 2 de julio, por el que se aprueba el Estatuto del Consejo de Transparencia y Buen Gobierno, A.
-<!-- hash:3a9a1d55a293 · fuente: - · ingesta: - -->
+<!-- hash:fe494f35398f · fuente: - · ingesta: - -->
 
 Real Decreto 615/2024, de 2 de julio, por el que se aprueba el
 
@@ -2378,9 +2366,7 @@ capacidad de cumplir con las funciones que tiene encomendadas y sobre los que no
 
 una reserva material de ley. Todo ello sin perjuicio de que, en una etapa posterior, tras la
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 culminación de la programada reforma de la Ley 19/2013, de 9 de diciembre, se haya de
 

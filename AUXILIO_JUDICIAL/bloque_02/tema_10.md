@@ -1295,14 +1295,12 @@ En ningún caso podrá efectuarse la inscripción de defunción sin que se haya 
 Las circunstancias mencionadas en el segundo inciso del párrafo anterior no serán incorporadas a la inscripción de defunción ni serán objeto del régimen de publicidad establecido en esta Ley, siendo su única finalidad la establecida en este artículo.
 
 ## Ficha `sub_div_041` — Ley 20/2011, de 21 de julio, del Registro Civil.
-<!-- hash:5b45ffb1907a · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:13:01.177489 -->
+<!-- hash:253de5ce93b6 · fuente: BOE legislación consolidada BOE-A-2011-12628 · ingesta: 2026-12-13T23:13:01.177489 -->
 
 Artículo 67. Supuestos especiales de inscripción de la defunción.
 1. Cuando el cadáver hubiera desaparecido o se hubiera inhumado antes de la inscripción, será necesaria resolución del Secretario judicial declarando el fallecimiento u orden de la autoridad judicial en la que se acredite legalmente el fallecimiento.
 2. Si hubiera indicios de muerte violenta o en cualquier caso en que deban incoarse diligencias judiciales, la inscripción de la defunción no supondrá por sí misma la concesión de licencia de enterramiento o incineración. Dicha licencia se expedirá cuando se autorice por el órgano judicial competente.
 3. Cuando el fallecimiento hubiere ocurrido con posterioridad a los seis primeros meses de gestación, antes del nacimiento, y siempre que el recién nacido hubiera fallecido antes de recibir el alta médica, después del parto, el certificado médico deberá ser firmado, al menos, por dos facultativos, quienes afirmarán, bajo su responsabilidad que, del parto y, en su caso, de las pruebas realizadas con el material genético de la madre y el hijo, no se desprenden dudas razonables sobre la relación materno filial; haciéndose constar en la inscripción, o en el archivo a que se refiere la disposición adicional cuarta en su caso, la realización de dichas pruebas y el centro sanitario que inicialmente conserve la información relacionada con las mismas, sin perjuicio del traslado de esta información a los archivos definitivos de la Administración correspondiente cuando proceda.
-Téngase en cuenta que el apartado 3, añadido por el art. 2.8 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#asegundo., entra en vigor el 15 de octubre de 2015. El resto del artículo entrará en vigor el 30 de abril de 2021, según establece la disposición final 10 de presente ley.
-Se añade el apartado 3, con efectos de 15 de octubre de 2015, por el art. 2.8 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#asegundo. Téngase en cuenta para su aplicación lo dispuesto en la disposición transitoria 2. El resto del artículo entrará en vigor el 30 de abril de 2021, según establece la disposición final 10 de presente ley. Se modifica el apartado 1 por la disposición final 4.6 de la Ley 15/2015, de 2 de julio. Ref. BOE-A-2015-7391#dfcuaa. Téngase en cuenta que esta modificación tendrá efectos el 30 de junio de 2017 según se establece en la disposición final 4.12.
 
 Artículo 68. Inscripción de la nacionalidad y de la vecindad civil.
 1. La adquisición de la nacionalidad española por residencia, carta de naturaleza y opción, así como su recuperación y las declaraciones de voluntad relativas a la vecindad, se inscribirán en el registro individual. Estas inscripciones tendrán carácter constitutivo.
@@ -1582,7 +1580,7 @@ Interesada de oficio, certificación o nota simple, sobre más de un folio regis
 Redactado el párrafo segundo conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 ## Ficha `sub_div_047` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:d9fceaa91f2b · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:13:01.177489 -->
+<!-- hash:0b67c28c7bd5 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:13:01.177489 -->
 
 Art. 20.
 Los Encargados comunicarán a los órganos oficiales, sin necesidad de petición especial, los datos exigidos por Ley, Real Decreto o por la Dirección General.
@@ -1606,7 +1604,7 @@ No obstante, no requieren autorización especial para obtener certificación:
 3.º Respecto de las causas de privación o suspensión de la patria potestad, el sujeto a ésta o sus ascendientes o descendientes o herederos.
 4.º Respecto de los documentos archivados, las personas antes referidas en los distintos supuestos, y cuando se trate de resolución notificada, el destinatario de la notificación.
 5.º Respecto del legajo de abortos, los padres.
-6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artícu­lo 208, únicamente la persona inscrita.
+6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artículo 208, únicamente la persona inscrita.
 Tampoco requieren autorización los que tienen bajo su guarda las personas antes referidas y los apoderados especialmente por aquéllos o estas. Aunque el apoderamientos escrito o la guarda no consten fehacientemente, el Encargado discrecionalmente podrá estimarlos acreditados.
 En la certificación se expresará, en todos los supuestos de este articulo, el nombre del solicitante.
 

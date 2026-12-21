@@ -244,7 +244,7 @@ reagrupación así como para acreditar, a estos efectos, la relación de afectiv
 conyugal.
 
 ## Ficha `sub_div_004` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:d4f639cc4a1d · fuente: - · ingesta: - -->
+<!-- hash:27194482c3a8 · fuente: - · ingesta: - -->
 
 Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de 
 los extranjeros en España y su integración social
@@ -279,8 +279,7 @@ obtención de la autorización de residencia.
 b) Los representantes, delegados y demás miembros de las Misiones permanentes o de 
 las Delegaciones ante los Organismos intergubernamentales con sede en España o en 
 Conferencias internacionales que se celebren en España, así como sus familiares.
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 c) Los funcionarios destinados en Organizaciones internacionales o 
 intergubernamentales con sede en España, así como sus familiares, a quienes los Tratados 
 en los que sea parte España eximan de las obligaciones mencionadas en el párrafo a) de 
@@ -804,47 +803,7 @@ género o sexual, se incoará el expediente administrativo sancionador por infra
 artículo 53.1.a) o se continuará, en el supuesto de que se hubiera suspendido inicialmente.
 
 ## Ficha `sub_div_011` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:0ad785b55d08 · fuente: - · ingesta: - -->
-
-minoría de edad no pudiera ser establecida con seguridad al que se refiere el apartado 2, se
-
-practicarán en la comunidad o ciudad autónoma de destino las actuaciones del expediente 
-
-de determinación de edad a que se refiere el artículo 35.3, en su caso, y las restantes que
-
-procedan conforme a la normativa de aplicación y al Protocolo Marco.
-
-6. En lo no previsto en este artículo se aplicará, en cuanto a las actuaciones a realizar
-
-tras la localización de personas extranjeras no acompañadas que sean indubitadamente
-
-menores de edad, o personas que no porten documentación cuya minoría de edad no pueda
-
-ser establecida con seguridad, el Protocolo Marco. Las entidades cuyo objeto se refiera total
-
-o parcialmente a la atención de personas menores extranjeras no acompañadas, así como
-
-las personas que actúen en su representación o encuadradas en su actividad de manera
-
-habitual, estarán obligadas a poner en conocimiento de la autoridad correspondiente la
-
-localización de personas menores de edad extranjeras no acompañadas a fin de que pueda
-
-procederse en los términos del referido Protocolo Marco respecto de las mismas.
-
-7. En los criterios de aplicación del Plan de respuesta solidaria se incluirán las medidas
-
-que se estimen necesarias para establecer una financiación suficiente para el mismo.
-
-8. Se entregará a las personas menores de edad extranjeras no acompañadas si su
-
-grado de madurez lo permite, o a sus representantes legales en otro caso, una certificación
-
-de los datos que consten en el Registro de Menores Extranjeros No Acompañados que les
-
-afecten, incluyendo los datos correspondientes a su identidad y la comunidad o ciudad
-
-autónoma a la que se encuentren asignados.
+<!-- hash:b2abc24b10db · fuente: - · ingesta: - -->
 
 Artículo 35 quinquies.  Criterios de aplicación del Plan de respuesta solidaria ante la
 
@@ -963,7 +922,7 @@ edad extranjera no acompañada, en cada caso, en los términos previstos en los 
 ter y 35 quáter.
 
 ## Ficha `sub_div_013` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:f8dfbf0cb186 · fuente: - · ingesta: - -->
+<!-- hash:407be49dd479 · fuente: - · ingesta: - -->
 
 Artículo 35 ter.  Modelo de gestión de contingencias migratorias extraordinarias para la
 
@@ -1053,93 +1012,18 @@ Islas Baleares del -100 % para atender a su situación de insularidad.
 
 h) Un 2 por ciento atendiendo a la dispersión de la población.
 
-Artículo 35 quáter.  Plan de respuesta solidaria ante la situación de contingencia migratoria
-
-extraordinaria para la protección del interés superior de la infancia y la adolescencia
-
-migrante no acompañada.
-
-1. El Plan de respuesta solidaria ante una situación de contingencia migratoria
-
-extraordinaria para la protección del interés superior de la infancia y la adolescencia
-
-migrante no acompañada (Plan de respuesta solidaria) recogerá el conjunto de actuaciones
-
-a desarrollar ante la declaración de una situación de esta naturaleza, y comprenderá las que
-
-se regulan en este artículo, las previstas en los criterios de aplicación del Plan de respuesta
-
-solidaria a que se refiere el artículo siguiente, las establecidas en el Protocolo Marco de
-
-Menores Extranjeros No Acompañados previsto en el reglamento de desarrollo de esta ley
-
-(Protocolo Marco), así como aquellas contempladas en la restante normativa de aplicación.
-
-2. Declarada la situación de contingencia migratoria extraordinaria recogida en el artículo
-
-35 bis, si se localiza a una persona menor extranjera no acompañada se realizarán las
-
-actuaciones contenidas en el Protocolo Marco con las especialidades y plazos recogidos en
-
-este artículo. Tanto si su minoría de edad es indubitada, como si se trata de personas
-
-menores de edad extranjeras no acompañadas indocumentadas cuya minoría de edad no
-
-pudiera ser establecida con seguridad, se procederá a realizar su reseña inmediata o a la
-
-mayor brevedad posible, y a su inscripción, si no estuvieran ya inscritos, en el Registro de
-
-Menores Extranjeros No Acompañados dentro de las veinticuatro horas siguientes desde
-
-que se realice esta reseña en la que se refleje la minoría de edad de la persona extranjera
-
-no acompañada, acreditada esta o no.
-
-3. Mientras se mantenga la situación de contingencia migratoria extraordinaria recogida
-
-en el artículo 35 bis, la persona extranjera no acompañada, con independencia de que su
-
-minoría de edad sea indubitada o no pudiera ser establecida con seguridad, será trasladada
-
-en el plazo máximo de quince días naturales a contar desde la fecha de inscripción en el
-
-Registro de Menores Extranjeros No Acompañados, a la comunidad o ciudad autónoma de
-
-destino, que será la que corresponda de acuerdo con lo establecido en el artículo 35
-
-quinquies.
-
-La propuesta de ubicación en una comunidad o ciudad autónoma se adoptará por el
-
-órgano competente de la Administración General del Estado de forma simultánea a su
-
-inscripción en el Registro de Menores Extranjeros No Acompañados.
-
-4. La resolución de ubicación y traslado a una concreta comunidad o ciudad autónoma
-
-por el órgano competente de la Administración General del Estado será dictada dentro del
-
-plazo de quince días naturales desde su inscripción en el Registro de Menores Extranjeros
-
-No Acompañados, dentro de los cuales la persona menor afectada y la comunidad o ciudad
-
-autónoma de destino habrán de ser oídas, dando conocimiento al Ministerio Fiscal en
-
-garantía del interés superior del menor y de los derechos que le confiere el ordenamiento
-
-jurídico.
-
-Asimismo, se garantiza la intervención del Ministerio Fiscal cuando así lo aprecie de
-
-oficio en cualesquiera de las actuaciones previstas en este artículo.
-
-En todo caso, dicha resolución de ubicación y traslado deberá inscribirse en el Registro
-
-de Menores Extranjeros No Acompañados indicando la comunidad o ciudad autónoma de
-
-destino en la que será ubicada la persona menor extranjera.
-
-5. En el supuesto de la persona menor extranjera no acompañada indocumentada cuya
+Artículo 35 quáter. Plan de respuesta solidaria ante la situación de contingencia migratoria extraordinaria para la protección del interés superior de la infancia y la adolescencia migrante no acompañada.
+1. El Plan de respuesta solidaria ante una situación de contingencia migratoria extraordinaria para la protección del interés superior de la infancia y la adolescencia migrante no acompañada (Plan de respuesta solidaria) recogerá el conjunto de actuaciones a desarrollar ante la declaración de una situación de esta naturaleza, y comprenderá las que se regulan en este artículo, las previstas en los criterios de aplicación del Plan de respuesta solidaria a que se refiere el artículo siguiente, las establecidas en el Protocolo Marco de Menores Extranjeros No Acompañados previsto en el reglamento de desarrollo de esta ley (Protocolo Marco), así como aquellas contempladas en la restante normativa de aplicación.
+2. Declarada la situación de contingencia migratoria extraordinaria recogida en el artículo 35 bis, si se localiza a una persona menor extranjera no acompañada se realizarán las actuaciones contenidas en el Protocolo Marco con las especialidades y plazos recogidos en este artículo. Tanto si su minoría de edad es indubitada, como si se trata de personas menores de edad extranjeras no acompañadas indocumentadas cuya minoría de edad no pudiera ser establecida con seguridad, se procederá a realizar su reseña inmediata o a la mayor brevedad posible, y a su inscripción, si no estuvieran ya inscritos, en el Registro de Menores Extranjeros No Acompañados dentro de las veinticuatro horas siguientes desde que se realice esta reseña en la que se refleje la minoría de edad de la persona extranjera no acompañada, acreditada esta o no.
+3. Mientras se mantenga la situación de contingencia migratoria extraordinaria recogida en el artículo 35 bis, la persona extranjera no acompañada, con independencia de que su minoría de edad sea indubitada o no pudiera ser establecida con seguridad, será trasladada en el plazo máximo de quince días naturales a contar desde la fecha de inscripción en el Registro de Menores Extranjeros No Acompañados, a la comunidad o ciudad autónoma de destino, que será la que corresponda de acuerdo con lo establecido en el artículo 35 quinquies.
+La propuesta de ubicación en una comunidad o ciudad autónoma se adoptará por el órgano competente de la Administración General del Estado de forma simultánea a su inscripción en el Registro de Menores Extranjeros No Acompañados.
+4. La resolución de ubicación y traslado a una concreta comunidad o ciudad autónoma por el órgano competente de la Administración General del Estado será dictada dentro del plazo de quince días naturales desde su inscripción en el Registro de Menores Extranjeros No Acompañados, dentro de los cuales la persona menor afectada y la comunidad o ciudad autónoma de destino habrán de ser oídas, dando conocimiento al Ministerio Fiscal en garantía del interés superior del menor y de los derechos que le confiere el ordenamiento jurídico.
+Asimismo, se garantiza la intervención del Ministerio Fiscal cuando así lo aprecie de oficio en cualesquiera de las actuaciones previstas en este artículo.
+En todo caso, dicha resolución de ubicación y traslado deberá inscribirse en el Registro de Menores Extranjeros No Acompañados indicando la comunidad o ciudad autónoma de destino en la que será ubicada la persona menor extranjera.
+5. En el supuesto de la persona menor extranjera no acompañada indocumentada cuya minoría de edad no pudiera ser establecida con seguridad al que se refiere el apartado 2, se practicarán en la comunidad o ciudad autónoma de destino las actuaciones del expediente de determinación de edad a que se refiere el artículo 35.3, en su caso, y las restantes que procedan conforme a la normativa de aplicación y al Protocolo Marco.
+6. En lo no previsto en este artículo se aplicará, en cuanto a las actuaciones a realizar tras la localización de personas extranjeras no acompañadas que sean indubitadamente menores de edad, o personas que no porten documentación cuya minoría de edad no pueda ser establecida con seguridad, el Protocolo Marco. Las entidades cuyo objeto se refiera total o parcialmente a la atención de personas menores extranjeras no acompañadas, así como las personas que actúen en su representación o encuadradas en su actividad de manera habitual, estarán obligadas a poner en conocimiento de la autoridad correspondiente la localización de personas menores de edad extranjeras no acompañadas a fin de que pueda procederse en los términos del referido Protocolo Marco respecto de las mismas.
+7. En los criterios de aplicación del Plan de respuesta solidaria se incluirán las medidas que se estimen necesarias para establecer una financiación suficiente para el mismo.
+8. Se entregará a las personas menores de edad extranjeras no acompañadas si su grado de madurez lo permite, o a sus representantes legales en otro caso, una certificación de los datos que consten en el Registro de Menores Extranjeros No Acompañados que les afecten, incluyendo los datos correspondientes a su identidad y la comunidad o ciudad autónoma a la que se encuentren asignados.
 
 ## Ficha `sub_div_014` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
 <!-- hash:42eade2a8504 · fuente: - · ingesta: - -->
@@ -2686,65 +2570,7 @@ estudio y análisis, y con capacidad para elevar propuestas de actuación, en ma
 contra el racismo y la xenofobia.
 
 ## Ficha `sub_div_036` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:03d883758afd · fuente: - · ingesta: - -->
-
-b) Presentación de la solicitud fuera del plazo legalmente establecido.
-
-c) Cuando se trate de reiteración de una solicitud ya denegada, siempre que las
-
-circunstancias que motivaron la denegación no hayan variado.
-
-d) Cuando conste un procedimiento administrativo sancionador contra el solicitante en el
-
-que pueda proponerse la expulsión o cuando se haya decretado en contra del mismo una
-
-orden de expulsión, judicial o administrativa salvo que, en este último caso, la orden de
-
-expulsión hubiera sido revocada o se hallase en uno de los supuestos regulados por los
-
-artículos 31 bis, 59, 59 bis o 68.3 de esta ley.
-
-e) Cuando el solicitante tenga prohibida su entrada en España.
-
-f) Cuando se trate de solicitudes manifiestamente carentes de fundamento.
-
-g) Cuando se refieran a extranjeros que se encontrasen en España en situación irregular,
-
-salvo que pueda encontrarse en uno de los supuestos del artículo 31, apartado 3.
-
-h) Cuando dicha solicitud no sea realizada personalmente y dicha circunstancia sea
-
-exigida por ley.
-
-2. En los procedimientos relativos a solicitudes de visado de tránsito o estancia, la
-
-autoridad competente para resolver inadmitirá a trámite las solicitudes, en los siguientes
-
-supuestos:
-
-a) Presentación de la solicitud fuera del plazo de los tres meses anteriores al comienzo
-
-del viaje.
-
-b) Presentación de la solicitud en documento distinto al modelo oficialmente establecido
-
-a los efectos.
-
-c) No aportación de documento de viaje válido al menos hasta tres meses después de la
-
-fecha (en su caso, última fecha) prevista de salida del territorio de los Estados miembros de
-
-la Unión Europea; en el que figuren al menos dos páginas en blanco; y expedido dentro de
-
-los diez años anteriores a la presentación de la solicitud de visado. 
-
-d) Cuando no se aporte fotografía del solicitante, acorde a lo dispuesto en la normativa
-
-reguladora del Sistema de Información de Visados (VIS) de la Unión Europea.
-
-e) Cuando no se hayan tomado los datos biométricos del solicitante.
-
-f) Cuando no se haya abonado la tasa de visado.
+<!-- hash:1b46c46b1f5d · fuente: - · ingesta: - -->
 
 Disposición adicional quinta.  Acceso a la información, colaboración entre
 
@@ -2867,7 +2693,7 @@ análisis e intercambio de la información cualitativa y cuantitativa relacionad
 movimientos migratorios al servicio de las entidades responsables de gestionar las políticas
 
 ## Ficha `sub_div_037` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:704eb43e695d · fuente: - · ingesta: - -->
+<!-- hash:dabd5a16d84a · fuente: - · ingesta: - -->
 
 Artículo 72.  Comisión Laboral Tripartita de Inmigración.
 
@@ -3034,37 +2860,25 @@ contratación colectiva de trabajadores, en los supuestos contemplados en un con
 acuerdo internacional, en cuyo caso se estará a lo dispuesto en el mismo.
 
 Disposición adicional cuarta.
-
-1. La autoridad competente para resolver inadmitirá a trámite las solicitudes relativas a
-
-los procedimientos regulados en esta ley, en los siguientes supuestos:
-
+1. La autoridad competente para resolver inadmitirá a trámite las solicitudes relativas a los procedimientos regulados en esta ley, en los siguientes supuestos:
 a) Falta de legitimación del solicitante, o insuficiente acreditación de la representación.
+b) Presentación de la solicitud fuera del plazo legalmente establecido.
+c) Cuando se trate de reiteración de una solicitud ya denegada, siempre que las circunstancias que motivaron la denegación no hayan variado.
+d) Cuando conste un procedimiento administrativo sancionador contra el solicitante en el que pueda proponerse la expulsión o cuando se haya decretado en contra del mismo una orden de expulsión, judicial o administrativa salvo que, en este último caso, la orden de expulsión hubiera sido revocada o se hallase en uno de los supuestos regulados por los artículos 31 bis, 59, 59 bis o 68.3 de esta ley.
+e) Cuando el solicitante tenga prohibida su entrada en España.
+f) Cuando se trate de solicitudes manifiestamente carentes de fundamento.
+g) Cuando se refieran a extranjeros que se encontrasen en España en situación irregular, salvo que pueda encontrarse en uno de los supuestos del artículo 31, apartado 3.
+h) Cuando dicha solicitud no sea realizada personalmente y dicha circunstancia sea exigida por ley.
+2. En los procedimientos relativos a solicitudes de visado de tránsito o estancia, la autoridad competente para resolver inadmitirá a trámite las solicitudes, en los siguientes supuestos:
+a) Presentación de la solicitud fuera del plazo de los tres meses anteriores al comienzo del viaje.
+b) Presentación de la solicitud en documento distinto al modelo oficialmente establecido a los efectos.
+c) No aportación de documento de viaje válido al menos hasta tres meses después de la fecha (en su caso, última fecha) prevista de salida del territorio de los Estados miembros de la Unión Europea; en el que figuren al menos dos páginas en blanco; y expedido dentro de los diez años anteriores a la presentación de la solicitud de visado.
+d) Cuando no se aporte fotografía del solicitante, acorde a lo dispuesto en la normativa reguladora del Sistema de Información de Visados (VIS) de la Unión Europea.
+e) Cuando no se hayan tomado los datos biométricos del solicitante.
+f) Cuando no se haya abonado la tasa de visado.
 
 ## Ficha `sub_div_038` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:e0e4af144d9f · fuente: - · ingesta: - -->
-
-prorrogarse un año, mediante real decreto y previo informe de la Conferencia Sectorial de
-
-Infancia y Adolescencia. Posteriormente, se requerirá el acuerdo unánime de la Conferencia
-
-Sectorial de Infancia y Adolescencia o, en su defecto, el acuerdo por mayoría absoluta del
-
-Congreso de los Diputados, previa remisión de la propuesta elaborada por el Gobierno.
-
-A partir de transcurrido el primer año de prórroga, sin Acuerdo unánime de la
-
-Conferencia Sectorial sobre la capacidad ordinaria de los sistemas de protección y tutela de
-
-personas menores de edad extranjeras no acompañadas actualizada anualmente, las
-
-resoluciones derivadas de la aplicación de esta ley que pueda establecer la Administración
-
-General del Estado sobre la reubicación de las personas menores de edad extranjeras no 
-
-acompañadas no resultarán de cumplimiento obligatorio para las comunidades y ciudades
-
-autónomas.
+<!-- hash:c3fbfd5ec5ac · fuente: - · ingesta: - -->
 
 Disposición adicional duodécima.  Alcance de las decisiones de la Administración General
 
@@ -3193,7 +3007,7 @@ Esta Ley Orgánica entrará en vigor a los veinte días de su completa publicaci
 «Boletín Oficial del Estado».
 
 ## Ficha `sub_div_039` — Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social
-<!-- hash:90ced40512c2 · fuente: - · ingesta: - -->
+<!-- hash:ea320714b231 · fuente: - · ingesta: - -->
 
 públicas en dichas materias.
 
@@ -3275,99 +3089,15 @@ efecto en los pasos fronterizos y se tramitarán conforme a lo establecido en la
 
 materia de protección internacional. 
 
-Disposición adicional undécima.  Capacidad ordinaria de los sistemas para la adecuada
-
-protección y tutela de las personas menores de edad extranjeras no acompañadas.
-
-1. En defecto del acuerdo unánime de la Conferencia Sectorial de Infancia y
-
-Adolescencia a que se refiere el artículo 35 bis, la capacidad ordinaria del sistema de
-
-protección y tutela de menores se obtendrá de dividir la población total de cada comunidad
-
-autónoma a 31 de diciembre del año anterior, por el cociente resultante de dividir la
-
-población total de España a 31 de diciembre del año anterior entre el número máximo de
-
-personas menores de edad extranjeras no acompañadas atendidas por el conjunto del
-
-sistema de protección español, según los datos que envíen las comunidades autónomas
-
-antes del 31 de marzo de 2025, y previa inscripción en el registro de menores y certificación
-
-del Ministerio de Juventud e Infancia.
-
-2. Mediante real decreto, previa información a la Conferencia Sectorial de Infancia y
-
-Adolescencia, se aprobará anualmente cuál es la capacidad ordinaria del sistema de
-
-protección y tutela de personas menores de edad extranjeras no acompañadas, en los
-
-términos recogidos en la presente disposición adicional.
-
-3. A tal efecto las ciudades y comunidades autónomas deberán remitir a la persona
-
-titular de la Presidencia de la Conferencia Sectorial de Infancia y Adolescencia antes del 15
-
-de enero de cada año certificación del titular de la Consejería competente del número
-
-máximo de personas menores de edad extranjeras no acompañadas atendidas por el
-
-sistema de protección de la ciudad o comunidad autónoma en el año anterior, recogiendo la
-
-identidad de los menores y la fecha considerada, y excluyendo las comunidades o ciudades
-
-autónomas de origen a los efectos de esta certificación el cómputo de los menores que
-
-hayan sido efectivamente trasladados a otra comunidad o ciudad autónoma, dentro del año
-
-considerado, en razón a la declaración de una situación de contingencia migratoria
-
-extraordinaria en la comunidad o ciudad autónoma de origen.
-
-4. Mediante el Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban
-
-medidas urgentes para la garantía del interés superior de la infancia y la adolescencia ante
-
-situaciones de contingencias migratorias extraordinarias, se crea un Fondo adscrito al
-
-Ministerio con competencia en materia de infancia para compensar íntegramente a las
-
-comunidades y ciudades autónomas por los costes ocasionados por la sobreocupación por
-
-menores extranjeros no acompañados trasladados desde otra comunidad o ciudad
-
-autónoma, entendiendo que excede la ocupación la capacidad ordinaria de su sistema de
-
-protección y tutela de menores extranjeros no acompañados en los términos del apartado 1,
-
-y siempre que acredite un número de plazas de acogida por encima de la media del total de
-
-las plazas existentes en el conjunto del Estado por cada 100.000 habitantes, mientras dicha
-
-situación perdure.
-
-Para dotar dicho fondo en el año 2025 se concede un crédito extraordinario en el
-
-presupuesto de la sección 31 “Ministerio de Juventud e Infancia”, servicio 04 “Dirección
-
-General de Derechos de la Infancia y la Adolescencia”, programa 231G “Atención a la
-
-Infancia y a las Familias”, concepto 452 “Fondo para la atención a niños, niñas y
-
-adolescentes migrantes no acompañados para cubrir los costes ocasionados por la
-
-sobreocupación y/o traslado de menores”, por un importe de 100.000.000 de euros.
-
-El crédito extraordinario que se concede en el párrafo anterior de este apartado se
-
-financiará de conformidad con el artículo 59 de la Ley 47/2003, de 26 de noviembre, General
-
-Presupuestaria.
-
-5. La capacidad ordinaria de los sistemas de protección y tutela de personas menores de
-
-edad extranjeras no acompañadas establecida en esta disposición adicional, solo podrá
+Disposición adicional undécima. Capacidad ordinaria de los sistemas para la adecuada protección y tutela de las personas menores de edad extranjeras no acompañadas.
+1. En defecto del acuerdo unánime de la Conferencia Sectorial de Infancia y Adolescencia a que se refiere el artículo 35 bis, la capacidad ordinaria del sistema de protección y tutela de menores se obtendrá de dividir la población total de cada comunidad autónoma a 31 de diciembre del año anterior, por el cociente resultante de dividir la población total de España a 31 de diciembre del año anterior entre el número máximo de personas menores de edad extranjeras no acompañadas atendidas por el conjunto del sistema de protección español, según los datos que envíen las comunidades autónomas antes del 31 de marzo de 2025, y previa inscripción en el registro de menores y certificación del Ministerio de Juventud e Infancia.
+2. Mediante real decreto, previa información a la Conferencia Sectorial de Infancia y Adolescencia, se aprobará anualmente cuál es la capacidad ordinaria del sistema de protección y tutela de personas menores de edad extranjeras no acompañadas, en los términos recogidos en la presente disposición adicional.
+3. A tal efecto las ciudades y comunidades autónomas deberán remitir a la persona titular de la Presidencia de la Conferencia Sectorial de Infancia y Adolescencia antes del 15 de enero de cada año certificación del titular de la Consejería competente del número máximo de personas menores de edad extranjeras no acompañadas atendidas por el sistema de protección de la ciudad o comunidad autónoma en el año anterior, recogiendo la identidad de los menores y la fecha considerada, y excluyendo las comunidades o ciudades autónomas de origen a los efectos de esta certificación el cómputo de los menores que hayan sido efectivamente trasladados a otra comunidad o ciudad autónoma, dentro del año considerado, en razón a la declaración de una situación de contingencia migratoria extraordinaria en la comunidad o ciudad autónoma de origen.
+4. Mediante el Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban medidas urgentes para la garantía del interés superior de la infancia y la adolescencia ante situaciones de contingencias migratorias extraordinarias, se crea un Fondo adscrito al Ministerio con competencia en materia de infancia para compensar íntegramente a las comunidades y ciudades autónomas por los costes ocasionados por la sobreocupación por menores extranjeros no acompañados trasladados desde otra comunidad o ciudad autónoma, entendiendo que excede la ocupación la capacidad ordinaria de su sistema de protección y tutela de menores extranjeros no acompañados en los términos del apartado 1, y siempre que acredite un número de plazas de acogida por encima de la media del total de las plazas existentes en el conjunto del Estado por cada 100.000 habitantes, mientras dicha situación perdure.
+Para dotar dicho fondo en el año 2025 se concede un crédito extraordinario en el presupuesto de la sección 31 “Ministerio de Juventud e Infancia”, servicio 04 “Dirección General de Derechos de la Infancia y la Adolescencia”, programa 231G “Atención a la Infancia y a las Familias”, concepto 452 “Fondo para la atención a niños, niñas y adolescentes migrantes no acompañados para cubrir los costes ocasionados por la sobreocupación y/o traslado de menores”, por un importe de 100.000.000 de euros.
+El crédito extraordinario que se concede en el párrafo anterior de este apartado se financiará de conformidad con el artículo 59 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+5. La capacidad ordinaria de los sistemas de protección y tutela de personas menores de edad extranjeras no acompañadas establecida en esta disposición adicional, solo podrá prorrogarse un año, mediante real decreto y previo informe de la Conferencia Sectorial de Infancia y Adolescencia. Posteriormente, se requerirá el acuerdo unánime de la Conferencia Sectorial de Infancia y Adolescencia o, en su defecto, el acuerdo por mayoría absoluta del Congreso de los Diputados, previa remisión de la propuesta elaborada por el Gobierno.
+A partir de transcurrido el primer año de prórroga, sin Acuerdo unánime de la Conferencia Sectorial sobre la capacidad ordinaria de los sistemas de protección y tutela de personas menores de edad extranjeras no acompañadas actualizada anualmente, las resoluciones derivadas de la aplicación de esta ley que pueda establecer la Administración General del Estado sobre la reubicación de las personas menores de edad extranjeras no acompañadas no resultarán de cumplimiento obligatorio para las comunidades y ciudades autónomas.
 
 ## Ficha `sub_div_040` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
 <!-- hash:beb41d7c40a2 · fuente: - · ingesta: - -->
@@ -3445,7 +3175,7 @@ f) actos de naturaleza sexual que afecten a adultos o a niños.
 con los motivos mencionados en el artículo siguiente.
 
 ## Ficha `sub_div_041` — Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria
-<!-- hash:0a8778e9e68e · fuente: - · ingesta: - -->
+<!-- hash:b86a7abfbc3c · fuente: - · ingesta: - -->
 
 Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de
 
@@ -3519,9 +3249,7 @@ internacional y al contenido de la protección concedida; la Directiva 2005/85/C
 
 Consejo, de 1 de diciembre, sobre normas mínimas para los procedimientos que deben
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 aplicar los Estados miembros para conceder o retirar la condición de refugiado; y el Capítulo
 

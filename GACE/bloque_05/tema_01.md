@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 5
 
 ## Ficha `sub_div_012` — Resolución de 9 de mayo de 2022, de la Secretaría de Estado de Función Pública, por la que se dictan instrucciones de ge
-<!-- hash:1eaffe44f092 · fuente: - · ingesta: - -->
+<!-- hash:31accb4186fa · fuente: - · ingesta: - -->
 
 Resolución de 9 de mayo de 2022, de la Secretaría de Estado de
 
@@ -84,9 +84,7 @@ y se modifica el Real Decreto 139/2020, de 28 de enero, por el que se establece 
 
 estructura orgánica básica de los departamentos ministeriales, ha resuelto:
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Primero.  Objeto y competencia.
 

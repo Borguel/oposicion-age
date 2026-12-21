@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 115
 
 ## Ficha `sub_div_001` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:b7e8a324a273 · fuente: - · ingesta: - -->
+<!-- hash:27d1c090ba69 · fuente: - · ingesta: - -->
 
 Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la
 
@@ -76,9 +76,7 @@ específica a nivel internacional dirigida al conjunto de espacios naturales pro
 
 el mundo. En la misma línea, el Plan de Acción de la Cumbre Mundial de Desarrollo
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Sostenible de Johannesburgo, 2002, avalado por la Asamblea General de las Naciones
 
@@ -873,308 +871,61 @@ exigencias ecológicas, científicas y culturales, habida cuenta de las exigenci
 recreativas.
 
 ## Ficha `sub_div_007` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:f7d7de7546c5 · fuente: - · ingesta: - -->
+<!-- hash:e3b0c44298fc · fuente: - · ingesta: - -->
 
-diversidad biológica y geológica, que tienen un valor relevante medioambiental, paisajístico,
 
-científico o cultural. 
-
-28. Recursos biológicos: los recursos genéticos, los organismos o partes de ellos, las
-
-poblaciones, o cualquier otro tipo del componente biótico de los ecosistemas de valor o
-
-utilidad real o potencial para la humanidad.
-
-29. Recursos genéticos: material genético de valor real o potencial.
-
-29 bis. Recursos zoogenéticos para la agricultura y la alimentación: Aquellas especies de
-
-animales que se utilizan, o se pueden utilizar, para la producción de alimentos, la agricultura,
-
-la ganadería o la alimentación y que sean declaradas como tal, mediante orden, por el
-
-Ministerio de Agricultura y Pesca, Alimentación y Medio Ambiente o que tengan reconocida
-
-dicha consideración por convenios u organismos internacionales de carácter oficial.
-
-29 ter. Especie naturalizada: Especie exótica establecida en el ecosistema con carácter
-
-permanente, introducida legalmente antes de la entrada en vigor de la presente Ley, y
-
-respecto de la que no existan indicios ni evidencias de efectos significativos en el medio
-
-natural en que habita, presentando además un especial interés, social o económico.
-
-30. Recursos naturales: todo componente de la naturaleza, susceptible de ser
-
-aprovechado por el ser humano para la satisfacción de sus necesidades y que tenga un
-
-valor actual o potencial, tales como: el paisaje natural, las aguas, superficiales y
-
-subterráneas; el suelo, subsuelo y las tierras por su capacidad de uso mayor: agrícolas,
-
-pecuarias, forestales, cinegética y de protección; la biodiversidad; la geodiversidad; los
-
-recursos genéticos, y los ecosistemas que dan soporte a la vida; los hidrocarburos; los
-
-recursos hidroenergéticos, eólicos, solares, geotérmicos y similares; la atmósfera y el
-
-espectro radioeléctrico, los minerales, las rocas y otros recursos geológicos renovables y no
-
-renovables.
-
-31. Reservas de Biosfera: territorios declarados como tales en el seno del Programa
-
-MaB, de la UNESCO, al que está adherido el Reino de España, de gestión integrada,
-
-participativa y sostenible del patrimonio y de los recursos naturales.
-
-32. Restauración de ecosistemas: conjunto de actividades orientadas a reestablecer la
-
-funcionalidad y capacidad de evolución de los ecosistemas hacia un estado maduro.
-
-33. Taxón: grupo de organismos con características comunes.
-
-34. Taxón extinguido: taxón autóctono desaparecido en el pasado de su área de
-
-distribución natural.
-
-35. Taxones autóctonos: taxones existentes de forma natural en un lugar determinado,
-
-incluidos los extinguidos, en su caso.
-
-36. Uso sostenible del patrimonio natural: utilización de sus componentes de un modo y
-
-a un ritmo que no ocasione su reducción a largo plazo, con lo cual se mantienen las
-
-posibilidades de su aportación a la satisfacción de las necesidades de las generaciones
-
-actuales y futuras.
-
-37. Entidad de custodia del territorio: organización pública o privada, sin ánimo de lucro,
-
-que lleva a cabo iniciativas que incluyan la realización de acuerdos de custodia del territorio
-
-para la conservación del patrimonio natural y la biodiversidad.
-
-38. Patrimonio Geológico: conjunto de recursos naturales geológicos de valor científico,
-
-cultural y/o educativo, ya sean formaciones y estructuras geológicas, formas del terreno,
-
-minerales, rocas, meteoritos, fósiles, suelos y otras manifestaciones geológicas que permiten
-
-conocer, estudiar e interpretar: a) el origen y evolución de la Tierra, b) los procesos que la
-
-han modelado, c) los climas y paisajes del pasado y presente y d) el origen y evolución de la
-
-vida.
-
-39. Medio marino: aguas marinas sometidas a soberanía o jurisdicción española, y su
-
-lecho, subsuelo y recursos naturales.
-
-40. Situación crítica de una especie: situación en que una especie, de acuerdo con un
-
-análisis de viabilidad demográfico o de hábitat, o un diagnóstico realizado con base en la
-
-mejor información científica disponible, se encuentra en riesgo inminente de extinción en
-
-estado silvestre.
-
-41. Jardín botánico: institución (pública, privada o mixta) o instalación de conservación
-
-ex situ, que exhibe colecciones científicas de plantas vivas, mantenidas, cultivadas y
-
-propagadas para el logro simultáneo de objetivos de estudio, divulgación, enseñanza y
-
-conservación de la diversidad vegetal.
-
-42. Suelta: Liberación de ejemplares de especies en el medio natural. 
-
-43. Utilización de recursos genéticos: la realización de actividades de investigación y
-
-desarrollo sobre la composición genética y/o bioquímica de recursos genéticos, incluso
-
-mediante la aplicación de biotecnología, conforme a la definición que se estipula en el
-
-artículo 2 del Convenio sobre la Diversidad Biológica.
 
 ## Ficha `sub_div_008` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:329eab534783 · fuente: - · ingesta: - -->
+<!-- hash:4bf4d961dc56 · fuente: - · ingesta: - -->
 
-Artículo 3.  Definiciones.
-
+Artículo 3. Definiciones.
 A efectos de esta ley se entenderá por:
-
-1. Áreas de montaña: territorios continuos y extensos, con altimetría elevada y sostenida
-
-respecto a los territorios circundantes, cuyas características físicas causan la aparición de
-
-gradientes ecológicos que condicionan la organización de los ecosistemas y afectan a los
-
-seres vivos y a las sociedades humanas que en ellas se desarrollan.
-
-2. Área crítica para una especie: aquellos sectores incluidos en el área de distribución
-
-que contengan hábitats esenciales para la conservación favorable de la especie o que por su
-
-situación estratégica para la misma requieran su adecuado mantenimiento.
-
-3. Biodiversidad o diversidad biológica: variabilidad de los organismos vivos de cualquier
-
-fuente, incluidos entre otras cosas, los ecosistemas terrestres y marinos y otros ecosistemas
-
-acuáticos y los complejos ecológicos de los que forman parte; comprende la diversidad
-
-dentro de cada especie, entre las especies y de los ecosistemas.
-
-4. Conocimiento tradicional: el conocimiento, las innovaciones y prácticas de las
-
-poblaciones locales ligados al patrimonio natural y la biodiversidad, desarrolladas desde la
-
-experiencia y adaptadas a la cultura y el medio ambiente local.
-
-5. Conservación: mantenimiento o restablecimiento en estado favorable del patrimonio
-
-natural y la biodiversidad, en particular, de los hábitats naturales y seminaturales de las
-
-poblaciones de especies de fauna y de flora silvestres, así como el conjunto de medidas
-
-necesarias para conseguirlo.
-
-6. Conservación in situ: conservación de los ecosistemas y los hábitats naturales y
-
-seminaturales el mantenimiento y recuperación de poblaciones viables de especies
-
-silvestres en sus entornos naturales y, en el caso de las especies domesticadas y cultivadas,
-
-en los entornos en que hayan desarrollado sus propiedades específicas.
-
-7. Conservación ex situ: conservación de componentes de la diversidad biológica fuera
-
-de sus hábitats naturales.
-
-8. Corredor ecológico: territorio, de extensión y configuración variables, que, debido a su
-
-disposición y a su estado de conservación, conecta funcionalmente espacios naturales de
-
-singular relevancia para la flora o la fauna silvestres, separados entre sí, permitiendo, entre
-
-otros procesos ecológicos, el intercambio genético entre poblaciones de especies silvestres
-
-o la migración de especímenes de esas especies.
-
-9. Custodia del territorio: conjunto de estrategias o técnicas jurídicas a través de las
-
-cuales se implican a los propietarios y usuarios del territorio en la conservación y uso de los
-
-valores y los recursos naturales, culturales y paisajísticos. 
-
-10. Ecosistema: complejo dinámico de comunidades vegetales, animales y de
-
-microorganismos y su medio no viviente que interactúan como una unidad funcional.
-
+1. Áreas de montaña: territorios continuos y extensos, con altimetría elevada y sostenida respecto a los territorios circundantes, cuyas características físicas causan la aparición de gradientes ecológicos que condicionan la organización de los ecosistemas y afectan a los seres vivos y a las sociedades humanas que en ellas se desarrollan.
+2. Área crítica para una especie: aquellos sectores incluidos en el área de distribución que contengan hábitats esenciales para la conservación favorable de la especie o que por su situación estratégica para la misma requieran su adecuado mantenimiento.
+3. Biodiversidad o diversidad biológica: variabilidad de los organismos vivos de cualquier fuente, incluidos entre otras cosas, los ecosistemas terrestres y marinos y otros ecosistemas acuáticos y los complejos ecológicos de los que forman parte; comprende la diversidad dentro de cada especie, entre las especies y de los ecosistemas.
+4. Conocimiento tradicional: el conocimiento, las innovaciones y prácticas de las poblaciones locales ligados al patrimonio natural y la biodiversidad, desarrolladas desde la experiencia y adaptadas a la cultura y el medio ambiente local.
+5. Conservación: mantenimiento o restablecimiento en estado favorable del patrimonio natural y la biodiversidad, en particular, de los hábitats naturales y seminaturales de las poblaciones de especies de fauna y de flora silvestres, así como el conjunto de medidas necesarias para conseguirlo.
+6. Conservación in situ: conservación de los ecosistemas y los hábitats naturales y seminaturales el mantenimiento y recuperación de poblaciones viables de especies silvestres en sus entornos naturales y, en el caso de las especies domesticadas y cultivadas, en los entornos en que hayan desarrollado sus propiedades específicas.
+7. Conservación ex situ: conservación de componentes de la diversidad biológica fuera de sus hábitats naturales.
+8. Corredor ecológico: territorio, de extensión y configuración variables, que, debido a su disposición y a su estado de conservación, conecta funcionalmente espacios naturales de singular relevancia para la flora o la fauna silvestres, separados entre sí, permitiendo, entre otros procesos ecológicos, el intercambio genético entre poblaciones de especies silvestres o la migración de especímenes de esas especies.
+9. Custodia del territorio: conjunto de estrategias o técnicas jurídicas a través de las cuales se implican a los propietarios y usuarios del territorio en la conservación y uso de los valores y los recursos naturales, culturales y paisajísticos.
+10. Ecosistema: complejo dinámico de comunidades vegetales, animales y de microorganismos y su medio no viviente que interactúan como una unidad funcional.
 11. Especie autóctona: la existente dentro de su área de distribución natural.
-
-12. Especie autóctona extinguida: especie autóctona desaparecida en el pasado de su
-
-área de distribución natural.
-
-13. Especie exótica invasora: la que se introduce o establece en un ecosistema o hábitat
-
-natural o seminatural y que es un agente de cambio y amenaza para la diversidad biológica
-
-nativa, ya sea por su comportamiento invasor, o por el riesgo de contaminación genética.
-
-14. Estado de conservación de un hábitat: situación derivada del conjunto de las
-
-influencias que actúan sobre el hábitat natural o seminatural de que se trate y sobre las
-
-especies típicas asentadas en el mismo y que pueden afectar a largo plazo a su distribución
-
-natural, su estructura y funciones, así como a la supervivencia de sus especies típicas en el
-
-territorio.
-
-15. Estado de conservación favorable de un hábitat natural: cuando su área de
-
-distribución natural es estable o se amplía; la estructura y funciones específicas necesarias
-
-para su mantenimiento a largo plazo existen y pueden seguir existiendo en un futuro
-
-previsible; y el estado de conservación de sus especies es favorable.
-
-16. Estado de conservación favorable de una especie: cuando su dinámica poblacional
-
-indica que sigue y puede seguir constituyendo a largo plazo un elemento vital de los hábitats
-
-a los que pertenece; el área de distribución natural no se está reduciendo ni haya amenazas
-
-de reducción en un futuro previsible; existe y probablemente siga existiendo un hábitat de
-
-extensión suficiente para mantener sus poblaciones a largo plazo.
-
-17. Externalidad: todo efecto producido por una acción, que no era buscado en los
-
-objetivos de la misma.
-
-18. Geodiversidad o diversidad geológica: variedad de elementos geológicos, incluidos
-
-rocas, minerales, fósiles, suelos, formas del relieve, formaciones y unidades geológicas y
-
-paisajes que son el producto y registro de la evolución de la Tierra.
-
-19. Geoparques o parques geológicos: territorios delimitados que presentan formas
-
-geológicas únicas, de especial importancia científica, singularidad o belleza y que son
-
-representativos de la historia evolutiva geológica y de los eventos y procesos que las han
-
-formado. También lugares que destacan por sus valores arqueológicos, ecológicos o
-
-culturales relacionados con la gea.
-
-20. Hábitats naturales: zonas terrestres o acuáticas diferenciadas por sus características
-
-geográficas, abióticas y bióticas, tanto si son enteramente naturales como seminaturales.
-
-21. Hábitat de una especie: medio definido por factores abióticos y bióticos específicos
-
-donde vive la especie en una de las fases de su ciclo biológico.
-
-22. Instrumentos de gestión: bajo esta denominación se incluye cualquier técnica de
-
-gestión de un espacio natural y de sus usos, que haya sido sometido a un proceso de
-
-información pública, haya sido objeto de una aprobación formal y haya sido publicado.
-
-22 bis. Introducción: Se refiere al movimiento por acción humana, voluntaria o accidental,
-
-de una especie fuera de su área de distribución natural. Este movimiento puede realizarse
-
-dentro de un país, o entre países o zonas fuera de la jurisdicción nacional.
-
-23. Material genético: todo material de origen vegetal, fúngico, animal, microbiano o de
-
-otro tipo que contenga unidades funcionales de la herencia.
-
-24. Medidas compensatorias: son medidas específicas incluidas en un plan o proyecto,
-
-que tienen por objeto compensar, lo más exactamente posible, su impacto negativo sobre la
-
-especie o el hábitat afectado.
-
-25. Objetivo de conservación de un lugar: niveles poblacionales de las diferentes
-
-especies así como superficie y calidad de los hábitats que debe tener un espacio para
-
-alcanzar un estado de conservación favorable.
-
-26. Paisaje: cualquier parte del territorio cuyo carácter sea el resultado de la acción y la
-
-interacción de factores naturales y/o humanos, tal como la percibe la población.
-
-27. Patrimonio Natural: conjunto de bienes y recursos de la naturaleza fuente de
+12. Especie autóctona extinguida: especie autóctona desaparecida en el pasado de su área de distribución natural.
+13. Especie exótica invasora: la que se introduce o establece en un ecosistema o hábitat natural o seminatural y que es un agente de cambio y amenaza para la diversidad biológica nativa, ya sea por su comportamiento invasor, o por el riesgo de contaminación genética.
+14. Estado de conservación de un hábitat: situación derivada del conjunto de las influencias que actúan sobre el hábitat natural o seminatural de que se trate y sobre las especies típicas asentadas en el mismo y que pueden afectar a largo plazo a su distribución natural, su estructura y funciones, así como a la supervivencia de sus especies típicas en el territorio.
+15. Estado de conservación favorable de un hábitat natural: cuando su área de distribución natural es estable o se amplía; la estructura y funciones específicas necesarias para su mantenimiento a largo plazo existen y pueden seguir existiendo en un futuro previsible; y el estado de conservación de sus especies es favorable.
+16. Estado de conservación favorable de una especie: cuando su dinámica poblacional indica que sigue y puede seguir constituyendo a largo plazo un elemento vital de los hábitats a los que pertenece; el área de distribución natural no se está reduciendo ni haya amenazas de reducción en un futuro previsible; existe y probablemente siga existiendo un hábitat de extensión suficiente para mantener sus poblaciones a largo plazo.
+17. Externalidad: todo efecto producido por una acción, que no era buscado en los objetivos de la misma.
+18. Geodiversidad o diversidad geológica: variedad de elementos geológicos, incluidos rocas, minerales, fósiles, suelos, formas del relieve, formaciones y unidades geológicas y paisajes que son el producto y registro de la evolución de la Tierra.
+19. Geoparques o parques geológicos: territorios delimitados que presentan formas geológicas únicas, de especial importancia científica, singularidad o belleza y que son representativos de la historia evolutiva geológica y de los eventos y procesos que las han formado. También lugares que destacan por sus valores arqueológicos, ecológicos o culturales relacionados con la gea.
+20. Hábitats naturales: zonas terrestres o acuáticas diferenciadas por sus características geográficas, abióticas y bióticas, tanto si son enteramente naturales como seminaturales.
+21. Hábitat de una especie: medio definido por factores abióticos y bióticos específicos donde vive la especie en una de las fases de su ciclo biológico.
+22. Instrumentos de gestión: bajo esta denominación se incluye cualquier técnica de gestión de un espacio natural y de sus usos, que haya sido sometido a un proceso de información pública, haya sido objeto de una aprobación formal y haya sido publicado.
+22 bis. Introducción: Se refiere al movimiento por acción humana, voluntaria o accidental, de una especie fuera de su área de distribución natural. Este movimiento puede realizarse dentro de un país, o entre países o zonas fuera de la jurisdicción nacional.
+23. Material genético: todo material de origen vegetal, fúngico, animal, microbiano o de otro tipo que contenga unidades funcionales de la herencia.
+24. Medidas compensatorias: son medidas específicas incluidas en un plan o proyecto, que tienen por objeto compensar, lo más exactamente posible, su impacto negativo sobre la especie o el hábitat afectado.
+25. Objetivo de conservación de un lugar: niveles poblacionales de las diferentes especies así como superficie y calidad de los hábitats que debe tener un espacio para alcanzar un estado de conservación favorable.
+26. Paisaje: cualquier parte del territorio cuyo carácter sea el resultado de la acción y la interacción de factores naturales y/o humanos, tal como la percibe la población.
+27. Patrimonio Natural: conjunto de bienes y recursos de la naturaleza fuente de diversidad biológica y geológica, que tienen un valor relevante medioambiental, paisajístico, científico o cultural.
+28. Recursos biológicos: los recursos genéticos, los organismos o partes de ellos, las poblaciones, o cualquier otro tipo del componente biótico de los ecosistemas de valor o utilidad real o potencial para la humanidad.
+29. Recursos genéticos: material genético de valor real o potencial.
+29 bis. Recursos zoogenéticos para la agricultura y la alimentación: Aquellas especies de animales que se utilizan, o se pueden utilizar, para la producción de alimentos, la agricultura, la ganadería o la alimentación y que sean declaradas como tal, mediante orden, por el Ministerio de Agricultura y Pesca, Alimentación y Medio Ambiente o que tengan reconocida dicha consideración por convenios u organismos internacionales de carácter oficial.
+29 ter. Especie naturalizada: Especie exótica establecida en el ecosistema con carácter permanente, introducida legalmente antes de la entrada en vigor de la presente Ley, y respecto de la que no existan indicios ni evidencias de efectos significativos en el medio natural en que habita, presentando además un especial interés, social o económico.
+30. Recursos naturales: todo componente de la naturaleza, susceptible de ser aprovechado por el ser humano para la satisfacción de sus necesidades y que tenga un valor actual o potencial, tales como: el paisaje natural, las aguas, superficiales y subterráneas; el suelo, subsuelo y las tierras por su capacidad de uso mayor: agrícolas, pecuarias, forestales, cinegética y de protección; la biodiversidad; la geodiversidad; los recursos genéticos, y los ecosistemas que dan soporte a la vida; los hidrocarburos; los recursos hidroenergéticos, eólicos, solares, geotérmicos y similares; la atmósfera y el espectro radioeléctrico, los minerales, las rocas y otros recursos geológicos renovables y no renovables.
+31. Reservas de Biosfera: territorios declarados como tales en el seno del Programa MaB, de la UNESCO, al que está adherido el Reino de España, de gestión integrada, participativa y sostenible del patrimonio y de los recursos naturales.
+32. Restauración de ecosistemas: conjunto de actividades orientadas a reestablecer la funcionalidad y capacidad de evolución de los ecosistemas hacia un estado maduro.
+33. Taxón: grupo de organismos con características comunes.
+34. Taxón extinguido: taxón autóctono desaparecido en el pasado de su área de distribución natural.
+35. Taxones autóctonos: taxones existentes de forma natural en un lugar determinado, incluidos los extinguidos, en su caso.
+36. Uso sostenible del patrimonio natural: utilización de sus componentes de un modo y a un ritmo que no ocasione su reducción a largo plazo, con lo cual se mantienen las posibilidades de su aportación a la satisfacción de las necesidades de las generaciones actuales y futuras.
+37. Entidad de custodia del territorio: organización pública o privada, sin ánimo de lucro, que lleva a cabo iniciativas que incluyan la realización de acuerdos de custodia del territorio para la conservación del patrimonio natural y la biodiversidad.
+38. Patrimonio Geológico: conjunto de recursos naturales geológicos de valor científico, cultural y/o educativo, ya sean formaciones y estructuras geológicas, formas del terreno, minerales, rocas, meteoritos, fósiles, suelos y otras manifestaciones geológicas que permiten conocer, estudiar e interpretar: a) el origen y evolución de la Tierra, b) los procesos que la han modelado, c) los climas y paisajes del pasado y presente y d) el origen y evolución de la vida.
+39. Medio marino: aguas marinas sometidas a soberanía o jurisdicción española, y su lecho, subsuelo y recursos naturales.
+40. Situación crítica de una especie: situación en que una especie, de acuerdo con un análisis de viabilidad demográfico o de hábitat, o un diagnóstico realizado con base en la mejor información científica disponible, se encuentra en riesgo inminente de extinción en estado silvestre.
+41. Jardín botánico: institución (pública, privada o mixta) o instalación de conservación ex situ, que exhibe colecciones científicas de plantas vivas, mantenidas, cultivadas y propagadas para el logro simultáneo de objetivos de estudio, divulgación, enseñanza y conservación de la diversidad vegetal.
+42. Suelta: Liberación de ejemplares de especies en el medio natural.
+43. Utilización de recursos genéticos: la realización de actividades de investigación y desarrollo sobre la composición genética y/o bioquímica de recursos genéticos, incluso mediante la aplicación de biotecnología, conforme a la definición que se estipula en el artículo 2 del Convenio sobre la Diversidad Biológica.
 
 ## Ficha `sub_div_009` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
 <!-- hash:cf5e71f2458d · fuente: - · ingesta: - -->
@@ -3173,173 +2924,35 @@ superficiales y subterráneos.
 d) La recarga de acuíferos y la prevención de riesgos geológicos.
 
 ## Ficha `sub_div_034` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:bf56b27f0b0e · fuente: - · ingesta: - -->
+<!-- hash:d151c8a3277c · fuente: - · ingesta: - -->
 
-Artículo 78.  El Fondo de restauración ecológica y resiliencia (FRER) (FCPJ).
-
-1. De conformidad con lo previsto en el artículo 137 de la Ley 40/2015, de 1 de octubre,
-
-de Régimen Jurídico del Sector Público, se crea el Fondo de restauración ecológica y
-
-resiliencia (FCPJ), en adelante FRER, con objeto de poner en práctica aquellas medidas
-
-destinadas a apoyar la consecución de los objetivos para lograr la transición a un modelo
-
-productivo y social más ecológico del Plan de recuperación, transformación y resiliencia en el
-
-ámbito de competencias del Ministerio para la Transición Ecológica y el Reto Demográfico,
-
-en materia de:
-
+Artículo 78. El Fondo de restauración ecológica y resiliencia (FRER) (FCPJ).
+1. De conformidad con lo previsto en el artículo 137 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, se crea el Fondo de restauración ecológica y resiliencia (FCPJ), en adelante FRER, con objeto de poner en práctica aquellas medidas destinadas a apoyar la consecución de los objetivos para lograr la transición a un modelo productivo y social más ecológico del Plan de recuperación, transformación y resiliencia en el ámbito de competencias del Ministerio para la Transición Ecológica y el Reto Demográfico, en materia de:
 a) Aguas y dominio público hidráulico.
-
 b) Costas, protección y conservación del mar y del dominio público marítimo-terrestre.
-
-c) Cambio climático, su mitigación y adaptación y el fortalecimiento de la resiliencia
-
-climática
-
-d) Prevención de la contaminación, fomento del uso de tecnologías limpias y hábitos de
-
-consumo menos contaminantes y más sostenibles, de acuerdo con la política de economía
-
-circular.
-
+c) Cambio climático, su mitigación y adaptación y el fortalecimiento de la resiliencia climática
+d) Prevención de la contaminación, fomento del uso de tecnologías limpias y hábitos de consumo menos contaminantes y más sostenibles, de acuerdo con la política de economía circular.
 e) Protección del patrimonio natural, de la biodiversidad y de los bosques.
-
 f) Meteorología y climatología.
-
-g) Cualesquiera otras que tenga atribuido el Ministerio a través de la Secretaría de
-
-Estado de Medio Ambiente y de sus organismos públicos.
-
-Asimismo, respecto de las materias relacionadas anteriormente, podrá poner en práctica
-
-medidas que se financien con cargo a otros fondos europeos, de acuerdo con lo que
-
-prevean las disposiciones aplicables a los mismos.
-
-2. El FRER podrá financiar acciones de naturaleza anual y plurianual. Asimismo, podrá
-
-actuar como instrumento de cofinanciación destinado a asegurar la cohesión territorial
-
-3. El FRER se dotará con el presupuesto de explotación y capital que figure en los
-
-Presupuestos Generales del Estado. En los supuestos en los que así se prevea, podrán
-
-establecerse dotaciones que sean objeto de cofinanciación por aquellos instrumentos
-
-financieros comunitarios destinados a los mismos fines y, en su caso, podrá dotarse
-
-igualmente con otras fuentes de financiación que puedan establecerse reglamentariamente.
-
-4. La ejecución de las acciones que se financien con cargo al FRER corresponderá, en
-
-sus respectivos ámbitos de competencia, a la Administración General del Estado y a las
-
-comunidades autónomas, de acuerdo con el procedimiento que se establezca
-
-reglamentariamente.
-
-5. Con cargo al FRER, se concederán subvenciones encuadrables en su objeto definido
-
-en el apartado 1.
-
-6. En ningún caso, con cargo al FRER, se podrán conceder subvenciones que puedan
-
-tener por efecto el otorgamiento, a una o más entidades, independientemente de su forma
-
-jurídica que ejerza una actividad económica de ventajas que puedan dar lugar al
-
-falseamiento de la competencia en el mercado interior y que sean susceptibles de afectar a
-
-los intercambios comerciales entre los Estados miembros.
-
-7. Asimismo, se podrán realizar proyectos de inversión competencia de la Administración
-
-General del Estado y sus organismos públicos encuadrables en su objeto.
-
-El FRER realizará las contrataciones a través de los órganos colegiados o de los
-
-organismos que actuarán como órganos de contratación y que se definirán
-
-reglamentariamente. 
-
-8. El FRER tiene la naturaleza jurídica propia de los fondos carentes de personalidad
-
-jurídica, de acuerdo con lo dispuesto en los artículos 84, 137, 138 y 139 de la Ley 40/2015,
-
-de 1 de octubre, de Régimen Jurídico del Sector Público, y estará adscrito al Ministerio para
-
-la Transición Ecológica y el Reto Demográfico, a través de la Secretaría de Estado de Medio
-
-Ambiente, pudiendo, en su caso, corresponder la gestión de su administración financiera a la
-
-entidad del sector público institucional que se determine reglamentariamente por el
-
-Gobierno.
-
-9. El régimen presupuestario, económico-financiero, contable y de control del Fondo será
-
-el previsto en la Ley 47/2003, de 26 de noviembre, General Presupuestaria, para los fondos
-
-carentes de personalidad jurídica del artículo 2.2.f) de la Ley 47/2003, de 26 de noviembre.
-
-10. La supervisión y control del Fondo corresponderá a un Consejo rector adscrito al
-
-Ministerio para la Transición Ecológica y el Reto Demográfico, a través de la Secretaría de
-
-Estado de Medio Ambiente. Su presidente tendrá la consideración de cuentadante a que se
-
-refiere el artículo 138 de la Ley 47/2003, de 26 de diciembre. Reglamentariamente se
-
-determinará su composición, funciones y normas de funcionamiento.
-
-11. En el caso de que correspondiera la gestión de la administración financiera del FRER
-
-a una entidad del sector público institucional determinada reglamentariamente:
-
-a) Será remunerada al tipo de interés que se establezca mediante convenio suscrito
-
-entre el Ministerio para la Transición Ecológica y el Reto Demográfico y dicho administrador,
-
-en función del coste que represente para éste la captación de recursos en el mercado.
-
-Este convenio recogerá como causas de resolución del mismo, entre otras, la
-
-vulneración de las prohibiciones o el incumplimiento de las obligaciones recogidas en este
-
-artículo y en su desarrollo reglamentario. De acuerdo con lo dispuesto en el artículo 49.f) de
-
-la Ley 40/2015, de 1 de octubre, el convenio deberá incluir una comisión mixta u órgano
-
-similar a la que se le atribuirá el seguimiento, vigilancia y control de la ejecución del convenio
-
-y los compromisos adquiridos por los firmantes y la resolución de los problemas de
-
-interpretación y cumplimiento que puedan plantearse respecto a él.
-
-b) Liquidará el coste de gestión que conlleve la administración del FRER, con base en
-
-las cuantías dispuestas en las líneas de financiación del mismo, y cuyo importe será
-
-establecido en el convenio previsto en el párrafo a) anterior.
-
-12. La gestión del FRER podrá articularse, en los supuestos en que se estime
-
-conveniente, a través de encomiendas de gestión, de acuerdo con lo previsto en el artículo
-
-11 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
-
-Asimismo, el FRER podrá realizar encargos a medios propios personificados, de acuerdo
-
-con el artículo 33 de la Ley 9/2017, de 8 de noviembre.
-
-13. Conforme al artículo 90 de la Ley 47/2003, de 26 de noviembre, este Fondo sin
-
-personalidad jurídica estará integrado en el concepto de Tesoro Público. Cuando se cumpla
-
-alguna de las circunstancias que justifique la extinción del FRER, el gestor responsable de la
+g) Cualesquiera otras que tenga atribuido el Ministerio a través de la Secretaría de Estado de Medio Ambiente y de sus organismos públicos.
+Asimismo, respecto de las materias relacionadas anteriormente, podrá poner en práctica medidas que se financien con cargo a otros fondos europeos, de acuerdo con lo que prevean las disposiciones aplicables a los mismos.
+2. El FRER podrá financiar acciones de naturaleza anual y plurianual. Asimismo, podrá actuar como instrumento de cofinanciación destinado a asegurar la cohesión territorial
+3. El FRER se dotará con el presupuesto de explotación y capital que figure en los Presupuestos Generales del Estado. En los supuestos en los que así se prevea, podrán establecerse dotaciones que sean objeto de cofinanciación por aquellos instrumentos financieros comunitarios destinados a los mismos fines y, en su caso, podrá dotarse igualmente con otras fuentes de financiación que puedan establecerse reglamentariamente.
+4. La ejecución de las acciones que se financien con cargo al FRER corresponderá, en sus respectivos ámbitos de competencia, a la Administración General del Estado y a las comunidades autónomas, de acuerdo con el procedimiento que se establezca reglamentariamente.
+5. Con cargo al FRER, se concederán subvenciones encuadrables en su objeto definido en el apartado 1.
+6. En ningún caso, con cargo al FRER, se podrán conceder subvenciones que puedan tener por efecto el otorgamiento, a una o más entidades, independientemente de su forma jurídica que ejerza una actividad económica de ventajas que puedan dar lugar al falseamiento de la competencia en el mercado interior y que sean susceptibles de afectar a los intercambios comerciales entre los Estados miembros.
+7. Asimismo, se podrán realizar proyectos de inversión competencia de la Administración General del Estado y sus organismos públicos encuadrables en su objeto.
+El FRER realizará las contrataciones a través de los órganos colegiados o de los organismos que actuarán como órganos de contratación y que se definirán reglamentariamente.
+8. El FRER tiene la naturaleza jurídica propia de los fondos carentes de personalidad jurídica, de acuerdo con lo dispuesto en los artículos 84, 137, 138 y 139 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, y estará adscrito al Ministerio para la Transición Ecológica y el Reto Demográfico, a través de la Secretaría de Estado de Medio Ambiente, pudiendo, en su caso, corresponder la gestión de su administración financiera a la entidad del sector público institucional que se determine reglamentariamente por el Gobierno.
+9. El régimen presupuestario, económico-financiero, contable y de control del Fondo será el previsto en la Ley 47/2003, de 26 de noviembre, General Presupuestaria, para los fondos carentes de personalidad jurídica del artículo 2.2.f) de la Ley 47/2003, de 26 de noviembre.
+10. La supervisión y control del Fondo corresponderá a un Consejo rector adscrito al Ministerio para la Transición Ecológica y el Reto Demográfico, a través de la Secretaría de Estado de Medio Ambiente. Su presidente tendrá la consideración de cuentadante a que se refiere el artículo 138 de la Ley 47/2003, de 26 de diciembre. Reglamentariamente se determinará su composición, funciones y normas de funcionamiento.
+11. En el caso de que correspondiera la gestión de la administración financiera del FRER a una entidad del sector público institucional determinada reglamentariamente:
+a) Será remunerada al tipo de interés que se establezca mediante convenio suscrito entre el Ministerio para la Transición Ecológica y el Reto Demográfico y dicho administrador, en función del coste que represente para éste la captación de recursos en el mercado.
+Este convenio recogerá como causas de resolución del mismo, entre otras, la vulneración de las prohibiciones o el incumplimiento de las obligaciones recogidas en este artículo y en su desarrollo reglamentario. De acuerdo con lo dispuesto en el artículo 49.f) de la Ley 40/2015, de 1 de octubre, el convenio deberá incluir una comisión mixta u órgano similar a la que se le atribuirá el seguimiento, vigilancia y control de la ejecución del convenio y los compromisos adquiridos por los firmantes y la resolución de los problemas de interpretación y cumplimiento que puedan plantearse respecto a él.
+b) Liquidará el coste de gestión que conlleve la administración del FRER, con base en las cuantías dispuestas en las líneas de financiación del mismo, y cuyo importe será establecido en el convenio previsto en el párrafo a) anterior.
+12. La gestión del FRER podrá articularse, en los supuestos en que se estime conveniente, a través de encomiendas de gestión, de acuerdo con lo previsto en el artículo 11 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+Asimismo, el FRER podrá realizar encargos a medios propios personificados, de acuerdo con el artículo 33 de la Ley 9/2017, de 8 de noviembre.
+13. Conforme al artículo 90 de la Ley 47/2003, de 26 de noviembre, este Fondo sin personalidad jurídica estará integrado en el concepto de Tesoro Público. Cuando se cumpla alguna de las circunstancias que justifique la extinción del FRER, el gestor responsable de la administración de su tesorería reintegrará sus remanentes al Tesoro Público, encargado de la gestión de la tesorería del Estado.
 
 ## Ficha `sub_div_035` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
 <!-- hash:17d654b6aa24 · fuente: - · ingesta: - -->
@@ -3474,11 +3087,7 @@ de los mismos intereses públicos protegidos, si bien deberán exigirse las dem�
 responsabilidades que se deduzcan de otros hechos o infracciones concurrentes.
 
 ## Ficha `sub_div_038` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:cd8f63794058 · fuente: - · ingesta: - -->
-
-administración de su tesorería reintegrará sus remanentes al Tesoro Público, encargado de
-
-la gestión de la tesorería del Estado.
+<!-- hash:14f523468006 · fuente: - · ingesta: - -->
 
 TÍTULO VI
 
@@ -4092,12 +3701,8 @@ rocosas ( Berberidion  p.p.).
 (Astrag
 
 ## Ficha `sub_div_046` — Ley 42/2007, de 13 de diciembre, del Patrimonio Natural y de la Biodiversidad
-<!-- hash:d2d266288164 · fuente: - · ingesta: - -->
+<!-- hash:092439c2d2db · fuente: - · ingesta: - -->
 
-a.  Potestades reglamentarias en Ceuta y Melilla.
-Las Ciudades de Ceuta y Melilla ejercerán las potestades normativas reglamentarias que 
-tienen atribuidas por las Leyes Orgánicas 1/1995 y 2/1995, de 13 de marzo, dentro del 
-marco de esta Ley y de las que el Estado promulgue a tal efecto. 
 Disposición final décima.  Entrada en vigor.
 La presente ley entrará en vigor el día siguiente al de su publicación en el Boletín Oficial 
 del Estado.
@@ -6487,7 +6092,7 @@ Sabed: Que las Cortes Generales han aprobado y Yo vengo en sancionar la siguient
 ley:
 
 ## Ficha `sub_div_060` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:082180aa2031 · fuente: - · ingesta: - -->
+<!-- hash:716c65266a9a · fuente: - · ingesta: - -->
 
 PREÁMBULO
 I
@@ -6513,8 +6118,7 @@ todos los ámbitos y circunstancias de la vida de las personas y del funcionamie
 sociedad en general.
 En efecto, la movilidad aparece también esencialmente vinculada a las políticas de 
 protección del medio ambiente y el clima, así como, en general, al desarrollo económico y 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 social de los territorios, resultando fundamental para el logro de los objetivos de cohesión de 
 los diferentes estados y regiones.
 De acuerdo con estas ideas preliminares, la movilidad se debe entender como un nuevo 
@@ -10314,7 +9918,7 @@ gestores de las infraestructuras y las autoridades estatales competentes para ad
 medidas en relación con las actividades que se ejecutan en las infraestructuras de interés
 
 ## Ficha `sub_div_105` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:138ae19d7ce6 · fuente: - · ingesta: - -->
+<!-- hash:506710585e34 · fuente: - · ingesta: - -->
 
 general deberán disponer de un protocolo de actuación que contemple, en el marco de sus
 
@@ -10440,206 +10044,14 @@ calidad. Asimismo, impulsará el uso de dichos criterios con el objeto de conseg
 
 circulación ciclista segura.
 
-Disposición adicional séptima.  Información para el repostaje y la recarga eléctrica de
-
-vehículos.
-
-1. En desarrollo de la Directiva 2010/40/UE, del Parlamento Europeo y del Consejo de 7
-
-de julio de 2010 por la que establece el marco para la implantación de los sistemas de
-
-transporte inteligentes en el sector del transporte por carretera y para las interfaces con otros
-
-modos de transporte, en lo relativo a las acciones prioritarias a) y b) de su artículo 3, el
-
-Gobierno central pondrá a libre disposición la información sobre la localización de las
-
-grandes estaciones e infraestructuras de acceso público vinculadas con la recarga eléctrica,
-
-así como las características del servicio que prestan. Asimismo, se establecerán
-
-indicaciones físicas en las vías de comunicación de titularidad estatal que indiquen la
-
-ubicación de los puntos de recarga en las estaciones que estén operativas, así como las
-
-distancias hasta las mismas y hasta las próximas más cercanas. Los datos sobre la
-
-localización y funcionamiento de las estaciones de recarga eléctrica se publicarán también
-
-en formato digital, a efectos de que los usuarios de vehículos eléctricos puedan disponer de
-
-información en tiempo real sobre aquellos puntos de recarga que se encuentren operativos
-
-en el conjunto del territorio nacional.
-
-2. Según lo dispuesto en el artículo 15 de la Ley 7/2021, de 20 de mayo, de cambio
-
-climático y transición energética, el Ministerio para la Transición Ecológica y el Reto
-
-Demográfico regulará el contenido y la forma de remisión de la información sobre los puntos
-
-de acceso público para recarga eléctrica por parte de los proveedores de dichos servicios, al
-
-objeto de su integración en:
-
-a) El Punto de acceso nacional de información de tráfico en tiempo real, contemplado en
-
-el Reglamento Delegado (UE) 2015/962, relativo al suministro de servicios de información de
-
-tráfico en tiempo real, creado por la Resolución de 22 de febrero de 2021, de la Dirección
-
-General de Tráfico, y gestionado por la Jefatura Central de Tráfico.
-
-b) El Punto de acceso nacional de transporte multimodal, contemplado en el artículo 90
+Disposición adicional séptima. Información para el repostaje y la recarga eléctrica de vehículos.
+1. En desarrollo de la Directiva 2010/40/UE, del Parlamento Europeo y del Consejo de 7 de julio de 2010 por la que establece el marco para la implantación de los sistemas de transporte inteligentes en el sector del transporte por carretera y para las interfaces con otros modos de transporte, en lo relativo a las acciones prioritarias a) y b) de su artículo 3, el Gobierno central pondrá a libre disposición la información sobre la localización de las grandes estaciones e infraestructuras de acceso público vinculadas con la recarga eléctrica, así como las características del servicio que prestan. Asimismo, se establecerán indicaciones físicas en las vías de comunicación de titularidad estatal que indiquen la ubicación de los puntos de recarga en las estaciones que estén operativas, así como las distancias hasta las mismas y hasta las próximas más cercanas. Los datos sobre la localización y funcionamiento de las estaciones de recarga eléctrica se publicarán también en formato digital, a efectos de que los usuarios de vehículos eléctricos puedan disponer de información en tiempo real sobre aquellos puntos de recarga que se encuentren operativos en el conjunto del territorio nacional.
+2. Según lo dispuesto en el artículo 15 de la Ley 7/2021, de 20 de mayo, de cambio climático y transición energética, el Ministerio para la Transición Ecológica y el Reto Demográfico regulará el contenido y la forma de remisión de la información sobre los puntos de acceso público para recarga eléctrica por parte de los proveedores de dichos servicios, al objeto de su integración en:
+a) El Punto de acceso nacional de información de tráfico en tiempo real, contemplado en el Reglamento Delegado (UE) 2015/962, relativo al suministro de servicios de información de tráfico en tiempo real, creado por la Resolución de 22 de febrero de 2021, de la Dirección General de Tráfico, y gestionado por la Jefatura Central de Tráfico.
+b) El Punto de acceso nacional de transporte multimodal, contemplado en el artículo 90 de esta ley y en el Reglamento Delegado (UE) 2017/1926, de la Comisión, de 31 de mayo de 2017, relativo a los servicios de información sobre desplazamientos multimodales, y gestionado por el Ministerio de Transportes y Movilidad Sostenible.
 
 ## Ficha `sub_div_106` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:fa241137ba53 · fuente: - · ingesta: - -->
-
-i. Contar con capacidad adjudicada cuando se haya producido la restricción temporal de
-
-capacidad. 
-
-ii. En el caso de no contar con capacidad adjudicada, debe acreditarse que se han
-
-realizado servicios ferroviarios con regularidad por el itinerario afectado por la restricción
-
-temporal de capacidad durante los tres meses anteriores al inicio de la restricción temporal
-
-de capacidad y los tres meses posteriores a la finalización de la misma. En caso de que la
-
-restricción temporal de capacidad afecte a varios horarios de servicio consecutivos, se
-
-entenderá satisfecho dicho requisito con la acreditación de los servicios ferroviarios durante
-
-los tres meses anteriores a la restricción temporal de capacidad, en el horario de servicio en
-
-el que esta se inició, y con la acreditación de los servicios ferroviarios durante los tres meses
-
-posteriores a la restricción temporal de capacidad, en el horario de servicio en el que esta
-
-finalizó.
-
-2.º Desvío: se deberá realizar el tráfico ferroviario por un recorrido que implique una
-
-distancia adicional cuya magnitud se considere impacto significativo, de conformidad con lo
-
-previsto en esta disposición.
-
-3.º Reducción de carga neta transportada: se deberá realizar el tráfico ferroviario
-
-afectado por una reducción de la carga neta transportada cuya magnitud sea considerada
-
-impacto significativo, de conformidad con lo previsto en esta disposición.
-
-c) Que se trate de restricciones de capacidad con impacto significativo existentes y que
-
-puedan acreditarse a la entrada en vigor de esta ley y en todas aquellas que pudieran
-
-generarse hasta el 31 de diciembre de 2026.
-
-3. La aportación total a solicitar para un servicio de transporte ferroviario afectado por
-
-una restricción temporal de capacidad (RTC) se establecerá como el valor mínimo entre los
-
-costes adicionales de transporte y el límite de la ayuda total a percibir, según la metodología
-
-que, en desarrollo de lo dispuesto en esta disposición, se apruebe por el Administrador de
-
-Infraestructuras Ferroviarias.
-
-4. En la forma y plazos que determine el Administrador de Infraestructuras Ferroviarias,
-
-las empresas ferroviarias que se consideren afectadas por restricciones temporales de
-
-capacidad con impacto significativo debidas a la ejecución de obras de inversión en la Red
-
-Ferroviaria de Interés General deberán acreditar el cumplimiento de los requisitos previstos
-
-en esta disposición y solicitar la aportación.
-
-5. Mediante resolución del Administrador de Infraestructuras Ferroviarias se aprobará o
-
-denegará la aportación solicitada.
-
-La resolución pondrá fin a la vía administrativa, y en caso de ser afirmativa, recogerá la
-
-aprobación de los gastos y autorización los compromisos, la ordenación del procedimiento,
-
-los reconocimientos de obligaciones y propuestas de pago que procedan, así como la
-
-expedición de los documentos contables derivados de dichas operaciones.
-
-El Administrador de Infraestructuras Ferroviarias será igualmente competente para instar
-
-y resolver los reintegros que procedan.
-
-6. En la forma que determine el Administrador de Infraestructuras Ferroviarias, los
-
-beneficiarios de las aportaciones previstas en esta disposición deben comprometerse a
-
-mantener, durante veinticuatro meses a contar desde la finalización de los trabajos
-
-extraordinarios, un volumen de tráfico no inferior a la media del transporte alcanzado durante
-
-los tres años anteriores, o en su defecto, desde la fecha de inicio de la operación del tráfico
-
-en las condiciones y volúmenes de tráfico que fueran consideradas para la prestación de la
-
-ayuda, con un margen del 25 %.
-
-7. Las aportaciones serán financiadas con cargo a los presupuestos del Administrador de
-
-Infraestructuras Ferroviarias (ADIF) y tendrán la consideración de mayor valor de las
-
-inversiones que hayan motivado la restricción significativa de capacidad a todos los efectos.
-
-En consecuencia, todos los costes que se ocasionen al Administrador de Infraestructuras
-
-Ferroviarias como consecuencia de la tramitación de las aportaciones serán liquidados junto
-
-con las inversiones de acuerdo con lo previsto en el Convenio entre la Administración
-
-General del Estado y el Administrador de Infraestructuras Ferroviarias (ADIF), para la
-
-sostenibilidad económica de las infraestructuras ferroviarias que integran su red.
-
-8. Las aportaciones previstas en esta disposición son incompatibles con la percepción de
-
-otras ayudas o subvenciones por la misma restricción temporal de capacidad durante el
-
-ejercicio de la convocatoria correspondiente, procedentes de cualquier Administración o ente
-
-público, nacional, de la Unión Europea o de organismos internacionales. 
-
-Asimismo, estas aportaciones son incompatibles con la obtención de cualquier
-
-indemnización derivada de una reclamación motivada por el incremento de los costes del
-
-transporte ferroviario ocasionados por una determinada restricción temporal de capacidad,
-
-sin perjuicio de las indemnizaciones que pudieran proceder a consecuencia de otros posibles
-
-daños de naturaleza distinta a los motivados por la referida restricción temporal de
-
-capacidad.
-
-9. Estas aportaciones se rigen por lo dispuesto en este precepto, y supletoriamente, por
-
-lo previsto en la Ley 38/2003, de 17 de noviembre, General de Subvenciones y en su
-
-Reglamento de desarrollo, aprobado por Real Decreto 887/2006, de 21 de julio, así como en
-
-la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
-
-Administraciones Públicas y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del
-
-Sector Público.
-
-10. La concesión de las aportaciones reguladas en la presente disposición estará
-
-supeditada a su aprobación por la Comisión Europea en lo relativo al cumplimiento del
-
-régimen de ayudas de Estado, en su caso.
+<!-- hash:84aebbd2eadb · fuente: - · ingesta: - -->
 
 Disposición adicional vigesimosexta.  Electrificación del transporte ferroviario.
 
@@ -10651,32 +10063,12 @@ así como en sus diferentes actualizaciones y modificaciones de aspectos puntual
 
 impulse el desarrollo del transporte ferroviario electrificado.
 
-Disposición adicional vigesimoséptima.  Subvenciones para el impulso de los planes de
-
-movilidad sostenible al trabajo.
-
-Con objeto de incentivar la implantación de planes de movilidad sostenible al trabajo, el
-
-Ministerio de Transportes y Movilidad Sostenible aprobará convocatorias de subvenciones
-
-para la financiación de planes de movilidad sostenible al trabajo a empresas que dispongan
-
-de centros de trabajo con más de 100 personas trabajadoras o 50 por turno, con criterios de
-
-concurrencia competitiva.
-
-Mediante orden del Ministerio de Transportes y Movilidad Sostenible se aprobarán las
-
-bases reguladoras de las subvenciones reguladas en esta disposición, que tendrán en
+Disposición adicional vigesimoséptima. Subvenciones para el impulso de los planes de movilidad sostenible al trabajo.
+Con objeto de incentivar la implantación de planes de movilidad sostenible al trabajo, el Ministerio de Transportes y Movilidad Sostenible aprobará convocatorias de subvenciones para la financiación de planes de movilidad sostenible al trabajo a empresas que dispongan de centros de trabajo con más de 100 personas trabajadoras o 50 por turno, con criterios de concurrencia competitiva.
+Mediante orden del Ministerio de Transportes y Movilidad Sostenible se aprobarán las bases reguladoras de las subvenciones reguladas en esta disposición, que tendrán en cuenta los principios y objetivos de esta ley. Las ayudas se tramitarán por el procedimiento ordinario establecido en la Ley 38/2003, de 17 de noviembre, General de Subvenciones.
 
 ## Ficha `sub_div_107` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:103503f117c0 · fuente: - · ingesta: - -->
-
-de esta ley y en el Reglamento Delegado (UE) 2017/1926, de la Comisión, de 31 de mayo de
-
-2017, relativo a los servicios de información sobre desplazamientos multimodales, y
-
-gestionado por el Ministerio de Transportes y Movilidad Sostenible.
+<!-- hash:b1290934467a · fuente: - · ingesta: - -->
 
 Disposición adicional octava.  Evaluación ex post de los principales corredores puestos en
 
@@ -11022,7 +10414,7 @@ adquisición de vehículos de ocasión o usados cuya motorización sea de Euro 6
 Disposición adicional vigesimosegunda.  Movilidad en los territorios ultraperiféricos,
 
 ## Ficha `sub_div_109` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:80b3827f9671 · fuente: - · ingesta: - -->
+<!-- hash:4efdd4143005 · fuente: - · ingesta: - -->
 
 insulares y Ceuta y Melilla.
 
@@ -11132,94 +10524,38 @@ tendrá en consideración el carácter de sistema ferroviario local no perteneci
 
 Ferroviaria de Interés General.
 
-Disposición adicional vigesimoquinta.  Régimen transitorio de aportaciones al fomento del
-
-transporte ferroviario de mercancías por perturbaciones con impacto significativo en el
-
-transporte ferroviario de mercancías por inversiones en la Red Ferroviaria de Interés
-
-General.
-
-1. Con el fin de mitigar los efectos económicos de las restricciones de capacidad con
-
-impacto significativo que sean consecuencia de las obras de inversión en la Red Ferroviaria
-
-de Interés General generadas hasta el 31 de diciembre de 2028, el Administrador de
-
-Infraestructuras Ferroviarias podrá otorgar las aportaciones que se prevén en esta
-
-disposición.
-
-Se entenderá que una restricción de capacidad tiene impacto significativo en los tráficos
-
-ferroviarios de mercancías cuando su duración supere los siete días naturales consecutivos
-
-y tenga como consecuencia alguno de los supuestos siguientes:
-
+Disposición adicional vigesimoquinta. Régimen transitorio de aportaciones al fomento del transporte ferroviario de mercancías por perturbaciones con impacto significativo en el transporte ferroviario de mercancías por inversiones en la Red Ferroviaria de Interés General.
+1. Con el fin de mitigar los efectos económicos de las restricciones de capacidad con impacto significativo que sean consecuencia de las obras de inversión en la Red Ferroviaria de Interés General generadas hasta el 31 de diciembre de 2028, el Administrador de Infraestructuras Ferroviarias podrá otorgar las aportaciones que se prevén en esta disposición.
+Se entenderá que una restricción de capacidad tiene impacto significativo en los tráficos ferroviarios de mercancías cuando su duración supere los siete días naturales consecutivos y tenga como consecuencia alguno de los supuestos siguientes:
 a) La supresión del servicio previsto.
-
-b) El desvío del servicio por un itinerario alternativo, que implique una distancia adicional
-
-a recorrer superior a los valores reflejados en la siguiente tabla:
-
-Longitud original del recorrido d0 [km] Distancia adicional a recorrer
-
-d0 ≤ 250 km 25 [km]
-
-d0 > 250 km 0,10∙d0 [km]
-
-c) Una reducción de carga neta transportada mayor o igual al 10 % de la carga neta a
-
-transportar originalmente.
-
-Estas aportaciones se instrumentarán como entrega dineraria sin contraprestación por la
-
-actividad objeto de la ayuda.
-
-2. Podrán beneficiarse de las aportaciones previstas en esta disposición las empresas
-
-ferroviarias con capacidad de infraestructura adjudicada afectadas por restricciones
-
-temporales de capacidad con impacto significativo debidas a la ejecución de obras de
-
-inversión en la Red Ferroviaria de Interés General, siempre que se refieran a servicios de
-
-transporte ferroviario de mercancías en los que concurran los tres requisitos siguientes:
-
-a) Que los servicios ferroviarios inicialmente planificados se vean condicionados por
-
-impactos significativos ocasionados por alguna restricción temporal de capacidad debida a la
-
-inversión en el ámbito de la Red Ferroviaria de Interés General.
-
-b) Que los servicios inicialmente planificados se realicen efectivamente a pesar de haber
-
-sufrido la restricción temporal de capacidad encuadrándose en alguno de los siguientes
-
-supuestos:
-
-1.º Supresión del servicio: se deberán realizar los tráficos que se vieron suprimidos por la
-
-restricción temporal de capacidad, una vez finalizada ésta, por el mismo itinerario.
-
-En este supuesto, la empresa ferroviaria se deberá encontrar en alguna de las siguientes
-
-circunstancias:
+b) El desvío del servicio por un itinerario alternativo, que implique una distancia adicional a recorrer superior a los valores reflejados en la siguiente tabla:
+c) Una reducción de carga neta transportada mayor o igual al 10 % de la carga neta a transportar originalmente.
+Estas aportaciones se instrumentarán como entrega dineraria sin contraprestación por la actividad objeto de la ayuda.
+2. Podrán beneficiarse de las aportaciones previstas en esta disposición las empresas ferroviarias con capacidad de infraestructura adjudicada afectadas por restricciones temporales de capacidad con impacto significativo debidas a la ejecución de obras de inversión en la Red Ferroviaria de Interés General, siempre que se refieran a servicios de transporte ferroviario de mercancías en los que concurran los tres requisitos siguientes:
+a) Que los servicios ferroviarios inicialmente planificados se vean condicionados por impactos significativos ocasionados por alguna restricción temporal de capacidad debida a la inversión en el ámbito de la Red Ferroviaria de Interés General.
+b) Que los servicios inicialmente planificados se realicen efectivamente a pesar de haber sufrido la restricción temporal de capacidad encuadrándose en alguno de los siguientes supuestos:
+1.º Supresión del servicio: se deberán realizar los tráficos que se vieron suprimidos por la restricción temporal de capacidad, una vez finalizada ésta, por el mismo itinerario.
+En este supuesto, la empresa ferroviaria se deberá encontrar en alguna de las siguientes circunstancias:
+i. Contar con capacidad adjudicada cuando se haya producido la restricción temporal de capacidad.
+ii. En el caso de no contar con capacidad adjudicada, debe acreditarse que se han realizado servicios ferroviarios con regularidad por el itinerario afectado por la restricción temporal de capacidad durante los tres meses anteriores al inicio de la restricción temporal de capacidad y los tres meses posteriores a la finalización de la misma. En caso de que la restricción temporal de capacidad afecte a varios horarios de servicio consecutivos, se entenderá satisfecho dicho requisito con la acreditación de los servicios ferroviarios durante los tres meses anteriores a la restricción temporal de capacidad, en el horario de servicio en el que esta se inició, y con la acreditación de los servicios ferroviarios durante los tres meses posteriores a la restricción temporal de capacidad, en el horario de servicio en el que esta finalizó.
+2.º Desvío: se deberá realizar el tráfico ferroviario por un recorrido que implique una distancia adicional cuya magnitud se considere impacto significativo, de conformidad con lo previsto en esta disposición.
+3.º Reducción de carga neta transportada: se deberá realizar el tráfico ferroviario afectado por una reducción de la carga neta transportada cuya magnitud sea considerada impacto significativo, de conformidad con lo previsto en esta disposición.
+c) Que se trate de restricciones de capacidad con impacto significativo existentes y que puedan acreditarse a la entrada en vigor de esta ley y en todas aquellas que pudieran generarse hasta el 31 de diciembre de 2026.
+3. La aportación total a solicitar para un servicio de transporte ferroviario afectado por una restricción temporal de capacidad (RTC) se establecerá como el valor mínimo entre los costes adicionales de transporte y el límite de la ayuda total a percibir, según la metodología que, en desarrollo de lo dispuesto en esta disposición, se apruebe por el Administrador de Infraestructuras Ferroviarias.
+4. En la forma y plazos que determine el Administrador de Infraestructuras Ferroviarias, las empresas ferroviarias que se consideren afectadas por restricciones temporales de capacidad con impacto significativo debidas a la ejecución de obras de inversión en la Red Ferroviaria de Interés General deberán acreditar el cumplimiento de los requisitos previstos en esta disposición y solicitar la aportación.
+5. Mediante resolución del Administrador de Infraestructuras Ferroviarias se aprobará o denegará la aportación solicitada.
+La resolución pondrá fin a la vía administrativa, y en caso de ser afirmativa, recogerá la aprobación de los gastos y autorización los compromisos, la ordenación del procedimiento, los reconocimientos de obligaciones y propuestas de pago que procedan, así como la expedición de los documentos contables derivados de dichas operaciones.
+El Administrador de Infraestructuras Ferroviarias será igualmente competente para instar y resolver los reintegros que procedan.
+6. En la forma que determine el Administrador de Infraestructuras Ferroviarias, los beneficiarios de las aportaciones previstas en esta disposición deben comprometerse a mantener, durante veinticuatro meses a contar desde la finalización de los trabajos extraordinarios, un volumen de tráfico no inferior a la media del transporte alcanzado durante los tres años anteriores, o en su defecto, desde la fecha de inicio de la operación del tráfico en las condiciones y volúmenes de tráfico que fueran consideradas para la prestación de la ayuda, con un margen del 25 %.
+7. Las aportaciones serán financiadas con cargo a los presupuestos del Administrador de Infraestructuras Ferroviarias (ADIF) y tendrán la consideración de mayor valor de las inversiones que hayan motivado la restricción significativa de capacidad a todos los efectos.
+En consecuencia, todos los costes que se ocasionen al Administrador de Infraestructuras Ferroviarias como consecuencia de la tramitación de las aportaciones serán liquidados junto con las inversiones de acuerdo con lo previsto en el Convenio entre la Administración General del Estado y el Administrador de Infraestructuras Ferroviarias (ADIF), para la sostenibilidad económica de las infraestructuras ferroviarias que integran su red.
+8. Las aportaciones previstas en esta disposición son incompatibles con la percepción de otras ayudas o subvenciones por la misma restricción temporal de capacidad durante el ejercicio de la convocatoria correspondiente, procedentes de cualquier Administración o ente público, nacional, de la Unión Europea o de organismos internacionales.
+Asimismo, estas aportaciones son incompatibles con la obtención de cualquier indemnización derivada de una reclamación motivada por el incremento de los costes del transporte ferroviario ocasionados por una determinada restricción temporal de capacidad, sin perjuicio de las indemnizaciones que pudieran proceder a consecuencia de otros posibles daños de naturaleza distinta a los motivados por la referida restricción temporal de capacidad.
+9. Estas aportaciones se rigen por lo dispuesto en este precepto, y supletoriamente, por lo previsto en la Ley 38/2003, de 17 de noviembre, General de Subvenciones y en su Reglamento de desarrollo, aprobado por Real Decreto 887/2006, de 21 de julio, así como en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
+10. La concesión de las aportaciones reguladas en la presente disposición estará supeditada a su aprobación por la Comisión Europea en lo relativo al cumplimiento del régimen de ayudas de Estado, en su caso.
 
 ## Ficha `sub_div_110` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:76e4d36dc9ef · fuente: - · ingesta: - -->
-
-los actos de servicio y en los actos motivados por estos, actuarán como personal habilitado y
-
-con autoridad decisiva en relación con el ejercicio de sus funciones de vigilancia inmediata
-
-de la observancia en el control de la posesión por los viajeros de un título válido de
-
-transporte.
-
-Dichas personas deberán ejercer las correspondientes funciones inspectoras y habrán
-
-de dar cuenta de las infracciones detectadas a los órganos administrativos competentes.
+<!-- hash:d068254d82f8 · fuente: - · ingesta: - -->
 
 Disposición transitoria cuarta.  Metodologías de evaluación.
 
@@ -11367,32 +10703,14 @@ referencia plurianual de la política general de infraestructuras de transporte 
 
 movilidad y transporte de competencia estatal.
 
-Disposición transitoria décima.  Servicios ferroviarios traspasados a las comunidades
-
-autónomas.
-
-La prestación de los servicios de transporte de viajeros por ferrocarril de cercanías y
-
-regionales sobre la red de ancho ibérico de la red ferroviaria de interés general, de
-
-competencia de las comunidades autónomas en el marco de los traspasos correspondientes,
-
-e iniciada con anterioridad a la entrada en vigor de esta ley se ajustará, con carácter
-
-transitorio, a las siguientes reglas:
-
-a) Las relaciones de servicio público establecidas originariamente entre la Administración
-
-del Estado y RENFE Viajeros SME, mediante contratos otorgados entre el 24 de diciembre
-
-de 2017 y 2 de diciembre de 2019 y actualmente en vigor, continuarán hasta la expiración de
-
-su plazo.
-
-b) Las relaciones de servicio público diferentes de las anteriores que traigan causa de
+Disposición transitoria décima. Servicios ferroviarios traspasados a las comunidades autónomas.
+La prestación de los servicios de transporte de viajeros por ferrocarril de cercanías y regionales sobre la red de ancho ibérico de la red ferroviaria de interés general, de competencia de las comunidades autónomas en el marco de los traspasos correspondientes, e iniciada con anterioridad a la entrada en vigor de esta ley se ajustará, con carácter transitorio, a las siguientes reglas:
+a) Las relaciones de servicio público establecidas originariamente entre la Administración del Estado y RENFE Viajeros SME, mediante contratos otorgados entre el 24 de diciembre de 2017 y 2 de diciembre de 2019 y actualmente en vigor, continuarán hasta la expiración de su plazo.
+b) Las relaciones de servicio público diferentes de las anteriores que traigan causa de procedimientos distintos del procedimiento de licitación competitiva, que estuvieran vigentes antes de 24 de diciembre de 2017 y que mantengan su efectividad a la entrada en vigor de esta ley tendrán una duración limitada cuyo plazo no superará en ningún caso el 24 de diciembre de 2032, sin perjuicio de que la Administración titular del servicio y la entidad prestadora del mismo acordaran proceder a su extinción con anterioridad a dicha fecha.
+En el plazo máximo de tres meses desde la entrada en vigor de esta ley, las Administraciones competentes y las entidades prestadoras de los servicios formalizarán por escrito las relaciones de servicio público anteriormente descritas. El documento de formalización reflejará, en todo caso, el régimen económico de la relación, los servicios prestados y los medios materiales adscritos y su ámbito temporal.
 
 ## Ficha `sub_div_111` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:6ff242cb8bd3 · fuente: - · ingesta: - -->
+<!-- hash:b292ff527e64 · fuente: - · ingesta: - -->
 
 En el plazo de seis meses de la entrada en vigor de esta ley, el Gobierno debe elaborar
 
@@ -11490,100 +10808,27 @@ en la negociación de los convenios colectivos cuya comisión negociadora se con
 
 partir de la fecha de entrada en vigor de la presente ley.
 
-Disposición transitoria segunda.  Adaptación al nuevo mapa concesional de competencia
-
-estatal.
-
-1. En el plazo de un año desde la entrada en vigor de esta ley, mediante acuerdo del
-
-Consejo de Ministros, deberá estar aprobado el nuevo mapa concesional, que incluirá la
-
-relación de todos los servicios de transporte público regular de personas de uso general por
-
-carretera de ámbito estatal, de acuerdo con los criterios establecidos en el artículo 48. El
-
-establecimiento de dichos servicios se tramitará con carácter previo de conformidad con lo
-
-dispuesto en los artículos 70 y siguientes de la Ley 16/1987, de 30 de julio, de Ordenación 
-
-de los Transportes Terrestres y 61 y siguientes de su Reglamento de desarrollo, aprobado
-
-por Real Decreto 1211/1990, de 28 de septiembre.
-
-2. Si como consecuencia de la aplicación de los criterios establecidos en el artículo 48
-
-existieran tráficos íntegramente comprendidos en el territorio de una comunidad autónoma
-
-que se dejaran de prestar en el entorno de servicios de transporte público regular de
-
-personas de uso general por carretera de ámbito estatal, se solicitará informe a la
-
-comunidad autónoma competente acerca de si acepta la segregación de dichos tráficos
-
-como servicio independiente de competencia autonómica, y en su caso, de los posibles
-
-nodos de intercambio de su red concesional con el mapa concesional estatal con objeto de
-
-optimizar el servicio al viajero.
-
-En caso de que la comunidad autónoma acepte la segregación, el Ministerio de
-
-Transportes y Movilidad Sostenible, previa solicitud de la comunidad autónoma competente,
-
-podrá destinar créditos a la financiación de los servicios indicados en el párrafo anterior de
-
-acuerdo a lo recogido en el artículo 48 de esta ley. La formalización de los compromisos
-
-financieros se establecerá mediante convenio con las comunidades autónomas afectadas. El
-
-convenio incorporará el cálculo de la financiación, de acuerdo a los siguientes criterios
-
-objetivos:
-
-a) Establecimiento de un coste medio por viajero-km, tomando como referencia un
-
-contrato de servicio público de transporte regular de viajeros de uso general de ámbito
-
-estatal equivalente.
-
-b) Establecimiento de un coste medio por vehículo-km, tomando como referencia un
-
-contrato de servicio público de transporte regular de viajeros de uso general de ámbito
-
-estatal equivalente.
-
-c) Media ponderada de ambas estimaciones aplicando un factor de ponderación que
-
-tenga en cuenta la densidad y distribución de población en las comunidades autónomas
-
-afectadas.
-
-La gestión de los fondos por parte de las comunidades autónomas quedará sometida a
-
-las siguientes condiciones:
-
-a) Los importes percibidos de acuerdo a lo establecido en esta disposición deberán
-
-destinarse exclusivamente a financiar servicios de transporte público de viajeros que
-
-anteriormente estaban cubiertos por servicios de transporte público regular de personas de
-
-uso general por carretera de ámbito estatal.
-
-b) Los nuevos servicios podrán comprender cualquiera de los regulados en el artículo 41
-
-de esta ley.
-
-La gestión, justificación y el resto de las actuaciones relacionadas con los gastos
-
-derivados de la ejecución de los compromisos originados para ambas administraciones en
+Disposición transitoria segunda. Adaptación al nuevo mapa concesional de competencia estatal.
+1. En el plazo de un año desde la entrada en vigor de esta ley, mediante acuerdo del Consejo de Ministros, deberá estar aprobado el nuevo mapa concesional, que incluirá la relación de todos los servicios de transporte público regular de personas de uso general por carretera de ámbito estatal, de acuerdo con los criterios establecidos en el artículo 48. El establecimiento de dichos servicios se tramitará con carácter previo de conformidad con lo dispuesto en los artículos 70 y siguientes de la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres y 61 y siguientes de su Reglamento de desarrollo, aprobado por Real Decreto 1211/1990, de 28 de septiembre.
+2. Si como consecuencia de la aplicación de los criterios establecidos en el artículo 48 existieran tráficos íntegramente comprendidos en el territorio de una comunidad autónoma que se dejaran de prestar en el entorno de servicios de transporte público regular de personas de uso general por carretera de ámbito estatal, se solicitará informe a la comunidad autónoma competente acerca de si acepta la segregación de dichos tráficos como servicio independiente de competencia autonómica, y en su caso, de los posibles nodos de intercambio de su red concesional con el mapa concesional estatal con objeto de optimizar el servicio al viajero.
+En caso de que la comunidad autónoma acepte la segregación, el Ministerio de Transportes y Movilidad Sostenible, previa solicitud de la comunidad autónoma competente, podrá destinar créditos a la financiación de los servicios indicados en el párrafo anterior de acuerdo a lo recogido en el artículo 48 de esta ley. La formalización de los compromisos financieros se establecerá mediante convenio con las comunidades autónomas afectadas. El convenio incorporará el cálculo de la financiación, de acuerdo a los siguientes criterios objetivos:
+a) Establecimiento de un coste medio por viajero-km, tomando como referencia un contrato de servicio público de transporte regular de viajeros de uso general de ámbito estatal equivalente.
+b) Establecimiento de un coste medio por vehículo-km, tomando como referencia un contrato de servicio público de transporte regular de viajeros de uso general de ámbito estatal equivalente.
+c) Media ponderada de ambas estimaciones aplicando un factor de ponderación que tenga en cuenta la densidad y distribución de población en las comunidades autónomas afectadas.
+La gestión de los fondos por parte de las comunidades autónomas quedará sometida a las siguientes condiciones:
+a) Los importes percibidos de acuerdo a lo establecido en esta disposición deberán destinarse exclusivamente a financiar servicios de transporte público de viajeros que anteriormente estaban cubiertos por servicios de transporte público regular de personas de uso general por carretera de ámbito estatal.
+b) Los nuevos servicios podrán comprender cualquiera de los regulados en el artículo 41 de esta ley.
+La gestión, justificación y el resto de las actuaciones relacionadas con los gastos derivados de la ejecución de los compromisos originados para ambas administraciones en los citados convenios se ajustarán a lo establecido en la legislación presupuestaria.
+3. En el plazo de dos años a contar desde la aprobación del nuevo mapa concesional, deberán estar licitados los contratos de concesión de servicios de todas las concesiones estatales incluidas en aquél, incluyendo en su caso los tráficos que no hayan sido aceptados por la comunidad autónoma según lo recogido en el apartado 2.
+En todo caso, la administración está obligada a iniciar los procedimientos de licitación de los contratos de concesión de servicios del nuevo mapa concesional en el plazo máximo de 6 meses desde la fecha de su aprobación. Este plazo podrá prorrogarse una sola vez por un período de 6 meses más, si concurren circunstancias excepcionales.
+Los nuevos contratos de concesión de servicios podrán incluir tráficos que se encuentren afectados por contratos en vigor en el momento de la licitación, en cuyo caso el pliego de cláusulas administrativas particulares incluirá las prescripciones necesarias para la incorporación de tales tráficos al nuevo servicio adjudicado desde la fecha de finalización del contrato preexistente.
+4. En las concesiones de servicios de transporte regular de personas de uso general otorgadas o prorrogadas tras de la entrada en vigor de la Ley 16/1987, de 30 de julio, de Ordenación de Transporte Terrestre, en las que se ha superado el plazo de duración del contrato sin que la administración haya adjudicado un nuevo contrato de concesión de servicios, se aplicarán las siguientes reglas:
+a) El concesionario podrá continuar explotando el servicio por un período máximo de 18 meses a contar desde la aprobación del mapa concesional o desde la fecha de publicación del anuncio de licitación, si éste fuera anterior a la aprobación del mapa concesional.
+b) Transcurrido el plazo máximo de 18 meses anterior, en caso de que no se hubiera adjudicado el nuevo contrato, se extinguirá la concesión prorrogada, sin perjuicio de la posibilidad de la administración de adjudicar provisionalmente el servicio, de conformidad con los sistemas de adjudicación directa previstos en la Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres y en la normativa europea, durante el período imprescindible para la licitación y adjudicación del nuevo contrato y, en ningún caso, por tiempo superior a nueve meses.
+c) Los expedientes correspondientes a los nuevos contratos de concesión de servicios podrán ser objeto de tramitación urgente, siempre que se cumplan los requisitos exigidos en el artículo 119 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.
 
 ## Ficha `sub_div_112` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:139170d49a6d · fuente: - · ingesta: - -->
-
-cuenta los principios y objetivos de esta ley. Las ayudas se tramitarán por el procedimiento
-
-ordinario establecido en la Ley 38/2003, de 17 de noviembre, General de Subvenciones.
+<!-- hash:492f99fabbcd · fuente: - · ingesta: - -->
 
 Disposición adicional vigesimoctava.  Mapa estatal de capacidad de la red eléctrica.
 
@@ -12100,27 +11345,7 @@ información por parte del Ministerio de Transportes y Movilidad Sostenible.
 servicio del transporte y la movilidad.
 
 ## Ficha `sub_div_115` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:bff1eb0d75c0 · fuente: - · ingesta: - -->
-
-procedimientos distintos del procedimiento de licitación competitiva, que estuvieran vigentes
-
-antes de 24 de diciembre de 2017 y que mantengan su efectividad a la entrada en vigor de
-
-esta ley tendrán una duración limitada cuyo plazo no superará en ningún caso el 24 de
-
-diciembre de 2032, sin perjuicio de que la Administración titular del servicio y la entidad
-
-prestadora del mismo acordaran proceder a su extinción con anterioridad a dicha fecha. 
-
-En el plazo máximo de tres meses desde la entrada en vigor de esta ley, las
-
-Administraciones competentes y las entidades prestadoras de los servicios formalizarán por
-
-escrito las relaciones de servicio público anteriormente descritas. El documento de
-
-formalización reflejará, en todo caso, el régimen económico de la relación, los servicios
-
-prestados y los medios materiales adscritos y su ámbito temporal.
+<!-- hash:67a1c426e52f · fuente: - · ingesta: - -->
 
 Disposición derogatoria única.
 

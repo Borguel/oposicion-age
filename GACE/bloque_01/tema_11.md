@@ -310,7 +310,7 @@ En el tramo postrero del Antiguo Régimen, la organización municipal que los Au
 habían recibido, conservado y exportado a América, fue objeto de reformas inspiradas en los
 
 ## Ficha `sub_div_003` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:3729701018c1 · fuente: - · ingesta: - -->
+<!-- hash:d265f6cc61e7 · fuente: - · ingesta: - -->
 
 Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen
 
@@ -378,9 +378,7 @@ engrandecimiento de España, pero tan expuestas a sufrir los males que puedan de
 
 una abusiva limitación de su capacidad de actuación en los asuntos que son del pro-común
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 de las villas, pueblos, parroquias, alfoces, comunidades y otros lugares que con distintos
 
@@ -4418,73 +4416,7 @@ o de las entidades locales, a los que se exija para su ingreso el título de doc
 ingeniero, arquitecto o equivalente.
 
 ## Ficha `sub_div_052` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:e306db723047 · fuente: - · ingesta: - -->
-
-territorio los procesos de provisión para las plazas vacantes en el mismo, la facultad de
-
-nombramiento del personal funcionario en dichos procesos de provisión, la asignación del
-
-primer destino y las situaciones administrativas.
-
-8. El porcentaje de baremo reservado al Estado en el artículo 92 bis.6 se establece en el
-
-65 por 100, atribuyéndose un 30 por 100 del total posible a las instituciones competentes de
-
-la Comunidad Autónoma del País Vasco para que fije los méritos que correspondan al
-
-conocimiento de las especialidades jurídicas y económico-administrativas que se derivan de
-
-sus derechos históricos y especialmente del Concierto Económico.
-
-Dentro del 5 por 100 restante, la Corporación Local interesada podrá establecer
-
-libremente los méritos específicos que estime convenientes en razón a las características
-
-locales.
-
-9. En el convenio que se establecerá entre Instituciones que tengan encomendada la
-
-formación de este personal en el ámbito nacional y el Instituto Vasco de Administración
-
-Pública (IVAP) para la formación por este último de los funcionarios a que se refiere el
-
-artículo 92 bis de esta Ley, la Comunidad Autónoma del País Vasco podrá incluir materias o
-
-disciplinas propias de sus específicas peculiaridades, con la única condición del
-
-cumplimiento de los requisitos mínimos de orden académico que con carácter general estén
-
-establecidos para las cuestiones de exigencia común en todo el Estado, nunca superiores a
-
-los que rijan para el propio Instituto Nacional de Administración Pública.
-
-10. El control y la fiscalización interna de la gestión económico-financiera y
-
-presupuestaria y la contabilidad, tesorería y recaudación de las Diputaciones Forales se
-
-organizará libremente por éstas en el marco del Concierto Económico sin que sea de
-
-aplicación lo dispuesto en el artículo 92 bis de la presente Ley.
-
-11. En el marco de los objetivos de estabilidad presupuestaria y en virtud de las
-
-competencias y facultades que en materia de régimen local y financiación local les confiere
-
-la disposición adicional primera de la Constitución Española, el Estatuto de Autonomía, la
-
-Ley del Concierto Económico y la disposición adicional segunda de la Ley de Bases de
-
-Régimen Local, los órganos forales de los Territorios Históricos vascos determinarán los
-
-límites máximos totales del conjunto de las retribuciones y asistencias de los miembros de
-
-las Corporaciones Locales, del personal eventual y del resto de personal al servicio de las
-
-Corporaciones Locales y su sector público y de los funcionarios con habilitación de carácter
-
-nacional. La determinación de tales retribuciones atenderá a los principios y estructura
-
-establecidos, en su caso, por la legislación estatal.
+<!-- hash:5d700a13b472 · fuente: - · ingesta: - -->
 
 Disposición adicional tercera.
 
@@ -4583,12 +4515,16 @@ todo el territorio ostentarán la representación institucional de la Administra
 relaciones con la Administración General del Estado.
 
 Disposición adicional sexta.
-
-1. El régimen especial del Municipio de Madrid, contenido en el Texto articulado
-
-aprobado por Decreto 1674/1963, de 11 de julio, modificado por Decreto 2482/1970, de 22
-
-de agosto, continuará vigente, hasta tanto se dicte la Ley prevista en el artículo 6.º de la Ley
+1. El régimen especial del Municipio de Madrid, contenido en el Texto articulado aprobado por Decreto 1674/1963, de 11 de julio, modificado por Decreto 2482/1970, de 22 de agosto, continuará vigente, hasta tanto se dicte la Ley prevista en el artículo 6.º de la Ley Orgánica 3/1983, de 25 de febrero, del Estatuto de Autonomía de la Comunidad de Madrid, salvo en lo que se oponga, contradiga o resulte incompatible con lo establecido en la presente Ley. En particular, quedan expresamente derogados los artículos 2.º, apartado c); 4.º, párrafo 2, inciso final; 11, 12, 13 y 39, párrafo 2, de la mencionada Ley especial, así como todos aquellos que configuren un sistema de relaciones interadministrativas distinto al previsto en esta Ley.
+2. El régimen especial del Municipio de Barcelona, contenido en el texto articulado aprobado por Decreto 1166/1960, de 23 de mayo; el Decreto-ley 5/1974, de 24 de agosto, y el Decreto 3276/1974, de 28 de noviembre, de constitución y desarrollo de la Entidad Metropolitana de Barcelona y sus disposiciones concordantes continuarán vigentes salvo en lo que se oponga, contradiga o resulte incompatible con lo establecido en la presente Ley.
+3. Sin perjuicio de lo establecido en los apartados anteriores, mediante ley de las Comunidades Autónomas respectivas, se podrán actualizar dichos regímenes especiales, a cuyo efecto, respetando el principio de autonomía local y a instancia de los correspondientes Ayuntamientos, podrán establecerse las siguientes especialidades al régimen general de organización municipal previsto en la presente Ley:
+1.ª Se podrá modificar la denominación de los órganos necesarios contemplados en el artículo 20.1 de esta Ley.
+2.ª El Pleno u órgano equivalente podrá funcionar también mediante Comisiones. Corresponde, en este caso, a las Comisiones, además de las funciones previstas en el artículo 20.1.c) de esta Ley para los órganos complementarios que tengan como función el estudio, informe o consulta de los asuntos que hayan de ser sometidos a la decisión del Pleno, aquéllas que les atribuya o delegue dicho Pleno, salvo las contenidas en los apartados 2 y 3 del artículo 47 y las atribuciones contenidas en el apartado 3 del artículo 22 de esta Ley.
+3.ª Se podrán atribuir a la Comisión de Gobierno prevista en el artículo 23 de esta Ley, como propias, competencias en las siguientes materias:
+a) Aquéllas que la presente Ley no reserve en exclusiva al Pleno, por ser delegables o por no requerir una mayoría específica para la adopción de acuerdos.
+b) Las que esta Ley atribuye al Alcalde en relación con el urbanismo, contratación, personal y adquisición y enajenación de bienes.
+c) La aprobación de proyectos de reglamentos y ordenanzas y el proyecto de Presupuesto.
+4.ª Se podrán atribuir al Alcalde, como propias, aquellas competencias que la presente Ley no reserva en exclusiva al Pleno, por ser delegables o por no requerir una mayoría específica para la adopción de acuerdos.
 
 ## Ficha `sub_div_053` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
 <!-- hash:450c9f11a3ea · fuente: - · ingesta: - -->
@@ -4723,79 +4659,7 @@ limitaciones contenidos en las correspondientes ordenanzas, de acuerdo con los c
 establecidos en los artículos siguientes.
 
 ## Ficha `sub_div_055` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:e477b4fc1cb6 · fuente: - · ingesta: - -->
-
-Orgánica 3/1983, de 25 de febrero, del Estatuto de Autonomía de la Comunidad de Madrid,
-
-salvo en lo que se oponga, contradiga o resulte incompatible con lo establecido en la
-
-presente Ley. En particular, quedan expresamente derogados los artículos 2.º, apartado c);
-
-4.º, párrafo 2, inciso final; 11, 12, 13 y 39, párrafo 2, de la mencionada Ley especial, así
-
-como todos aquellos que configuren un sistema de relaciones interadministrativas distinto al
-
-previsto en esta Ley.
-
-2. El régimen especial del Municipio de Barcelona, contenido en el texto articulado
-
-aprobado por Decreto 1166/1960, de 23 de mayo; el Decreto-ley 5/1974, de 24 de agosto, y
-
-el Decreto 3276/1974, de 28 de noviembre, de constitución y desarrollo de la Entidad
-
-Metropolitana de Barcelona y sus disposiciones concordantes continuarán vigentes salvo en
-
-lo que se oponga, contradiga o resulte incompatible con lo establecido en la presente Ley.
-
-3. Sin perjuicio de lo establecido en los apartados anteriores, mediante ley de las
-
-Comunidades Autónomas respectivas, se podrán actualizar dichos regímenes especiales, a
-
-cuyo efecto, respetando el principio de autonomía local y a instancia de los correspondientes 
-
-Ayuntamientos, podrán establecerse las siguientes especialidades al régimen general de
-
-organización municipal previsto en la presente Ley:
-
-1.ª Se podrá modificar la denominación de los órganos necesarios contemplados en el
-
-artículo 20.1 de esta Ley.
-
-2.ª El Pleno u órgano equivalente podrá funcionar también mediante Comisiones.
-
-Corresponde, en este caso, a las Comisiones, además de las funciones previstas en el
-
-artículo 20.1.c) de esta Ley para los órganos complementarios que tengan como función el
-
-estudio, informe o consulta de los asuntos que hayan de ser sometidos a la decisión del
-
-Pleno, aquéllas que les atribuya o delegue dicho Pleno, salvo las contenidas en los
-
-apartados 2 y 3 del artículo 47 y las atribuciones contenidas en el apartado 3 del artículo 22
-
-de esta Ley.
-
-3.ª Se podrán atribuir a la Comisión de Gobierno prevista en el artículo 23 de esta Ley,
-
-como propias, competencias en las siguientes materias:
-
-a) Aquéllas que la presente Ley no reserve en exclusiva al Pleno, por ser delegables o
-
-por no requerir una mayoría específica para la adopción de acuerdos.
-
-b) Las que esta Ley atribuye al Alcalde en relación con el urbanismo, contratación,
-
-personal y adquisición y enajenación de bienes.
-
-c) La aprobación de proyectos de reglamentos y ordenanzas y el proyecto de
-
-Presupuesto.
-
-4.ª Se podrán atribuir al Alcalde, como propias, aquellas competencias que la presente
-
-Ley no reserva en exclusiva al Pleno, por ser delegables o por no requerir una mayoría
-
-específica para la adopción de acuerdos.
+<!-- hash:04f167bbd384 · fuente: - · ingesta: - -->
 
 Disposición adicional séptima.  Acceso a los datos del padrón.
 
@@ -4891,22 +4755,20 @@ Administración del Estado y a la de la comunidad autónoma copia o, en su caso,
 
 los actos y acuerdos de los órganos decisorios del ayuntamiento.
 
-Disposición adicional novena.  Redimensionamiento del sector público local.
+Disposición adicional novena. Redimensionamiento del sector público local.
+1. Las Entidades Locales del artículo 3.1 de esta Ley y los organismos autónomos de ellas dependientes no podrán adquirir, constituir o participar en la constitución, directa o indirectamente, de nuevos organismos, entidades, sociedades, consorcios, fundaciones, unidades y demás entes durante el tiempo de vigencia de su plan económico-financiero o de su plan de ajuste.
+Las entidades mencionadas en el párrafo anterior durante el tiempo de vigencia de su plan económico-financiero o de su plan de ajuste no podrán realizar aportaciones patrimoniales ni suscribir ampliaciones de capital de entidades públicas empresariales o de sociedades mercantiles locales que tengan necesidades de financiación. Excepcionalmente las Entidades Locales podrán realizar las citadas aportaciones patrimoniales si, en el ejercicio presupuestario inmediato anterior, hubieren cumplido con los objetivos de estabilidad presupuestaria y deuda pública y su período medio de pago a proveedores no supere en más de treinta días el plazo máximo previsto en la normativa de morosidad.
+2. Aquellas entidades que a la entrada en vigor de la presente Ley desarrollen actividades económicas, estén adscritas a efectos del Sistema Europeo de Cuentas a cualesquiera de las Entidades Locales del artículo 3.1 de esta Ley o de sus organismos autónomos, y se encuentren en desequilibrio financiero, dispondrán del plazo de dos meses desde la entrada en vigor de esta Ley para aprobar, previo informe del órgano interventor de la Entidad Local, un plan de corrección de dicho desequilibrio. A estos efectos, y como parte del mencionado plan de corrección, la Entidad Local de la que dependa podrá realizar aportaciones patrimoniales o suscribir ampliaciones de capital de sus entidades solo si, en el ejercicio presupuestario inmediato anterior, esa Entidad Local hubiere cumplido con los objetivos de estabilidad presupuestaria y deuda pública y su período medio de pago a proveedores no supere en más de treinta días el plazo máximo previsto en la normativa de morosidad.
+Si esta corrección no se cumpliera a 31 diciembre de 2014, la Entidad Local en el plazo máximo de los seis meses siguientes a contar desde la aprobación de las cuentas anuales o de la liquidación del presupuesto del ejercicio 2014 de la entidad, según proceda, disolverá cada una de las entidades que continúe en situación de desequilibrio. De no hacerlo, dichas entidades quedarán automáticamente disueltas el 1 de diciembre de 2015.
+Los plazos citados en el párrafo anterior de este apartado 2 se ampliarán hasta el 31 de diciembre de 2015 y el 1 de diciembre de 2016, respectivamente, cuando las entidades en desequilibrio estén prestando alguno de los siguientes servicios esenciales: abastecimiento domiciliario y depuración de aguas, recogida, tratamiento y aprovechamiento de residuos, y transporte público de viajeros.
+Esta situación de desequilibrio financiero se referirá, para los entes que tengan la consideración de Administración pública a efectos del Sistema Europeo de Cuentas, a su necesidad de financiación en términos del Sistema Europeo de Cuentas, mientras que para los demás entes se entenderá como la situación de desequilibrio financiero manifestada en la existencia de resultados negativos de explotación en dos ejercicios contables consecutivos.
+3. Los organismos, entidades, sociedades, consorcios, fundaciones, unidades y demás entes que estén adscritos, vinculados o sean dependientes, a efectos del Sistema Europeo de Cuentas, a cualquiera de las Entidades Locales del artículo 3.1 de esta Ley o de sus organismos autónomos, no podrán constituir, participar en la constitución ni adquirir nuevos entes de cualquier tipología, independientemente de su clasificación sectorial en términos de contabilidad nacional.
+4. Aquellos organismos, entidades, sociedades, consorcios, fundaciones, unidades y demás entes que a la entrada en vigor de esta Ley no estén en situación de superávit, equilibrio o resultados positivos de explotación, estuvieran controlados exclusivamente por unidades adscritas, vinculadas o dependientes, a efectos del Sistema Europeo de Cuentas, de cualquiera de las Entidades Locales del artículo 3.1 de esta Ley, o de sus organismos autónomos deberán estar adscritos, vinculados o dependientes directamente a las Entidades Locales del artículo 3.1 de esta Ley, o bien ser disueltos, en ambos casos, en el plazo de tres meses desde la entrada en vigor de esta Ley e iniciar, si se disuelve, el proceso de liquidación en el plazo de tres meses a contar desde la fecha de disolución. De no hacerlo, dichas entidades quedarán automáticamente disueltas transcurridos seis meses desde la entrada en vigor de esta Ley.
+En el caso de que aquel control no se ejerza con carácter exclusivo las citadas unidades dependientes deberán proceder a la transmisión de su participación en el plazo de tres meses desde la entrada en vigor de esta Ley.
+Los plazos para el cambio de adscripción, vinculación o dependencia, la disolución y para proceder a la transmisión de la correspondiente participación citados en los dos párrafos anteriores de este apartado 4 se ampliarán en un año más, cuando las entidades en desequilibrio estén prestando alguno de los siguientes servicios esenciales: abastecimiento domiciliario y depuración de aguas, recogida, tratamiento y aprovechamiento de residuos, y transporte público de viajeros.
 
 ## Ficha `sub_div_056` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:ce7cce55bf52 · fuente: - · ingesta: - -->
-
-2. El régimen previsto en el artículo 75.7 de esta Ley será de aplicación al personal
-
-directivo local y a los funcionarios de las Corporaciones Locales con habilitación de carácter
-
-estatal que, conforme a lo previsto en el artículo 5.2 de la disposición adicional segunda de
-
-la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, desempeñen en las
-
-Entidades locales puestos que hayan sido provistos mediante libre designación en atención
-
-al carácter directivo de sus funciones o a la especial responsabilidad que asuman.
+<!-- hash:9308c90a61b7 · fuente: - · ingesta: - -->
 
 Disposición adicional decimosexta.  Mayoría requerida para la adopción de acuerdos en
 
@@ -5075,105 +4937,12 @@ Administración Local y el Consejo Rector del Instituto de Estudios de Administr
 de acuerdo con sus previsiones y con lo dispuesto en esta Ley.
 
 Disposición transitoria séptima.
-
-1. En tanto no se desarrolle lo dispuesto en esta Ley para los funcionarios públicos que
+1. En tanto no se desarrolle lo dispuesto en esta Ley para los funcionarios públicos que precisen habilitación nacional, será de aplicación a quienes integran los actuales Cuerpos Nacionales de Administración Local el régimen estatutario vigente en todo aquello que sea compatible y no quede derogado por la presente Ley y por la legislación general del Estado en materia de Función Pública. Los actuales miembros de los Cuerpos Nacionales de Secretarios, Interventores y Depositarios tendrán a todos los efectos la habilitación de carácter nacional regulada en esta Ley.
+2. Se autoriza al Gobierno para que, a iniciativa del Ministro de Administración Territorial y a propuesta del Ministro de la Presidencia, declare a extinguir determinados Cuerpos cuando lo exija el proceso general de racionalización o el debido cumplimiento de la presente Ley, estableciendo los criterios, requisitos y condiciones para que los funcionarios de estos Cuerpos se integren en otros.
+3. Los funcionarios del actual Cuerpo Nacional de Directores de Bandas de Música Civiles, que queda suprimido en virtud de lo dispuesto en esta Ley, pasarán a formar parte de la plantilla de la respectiva Corporación como funcionarios propios de la misma, con respeto íntegro de sus derechos y situación jurídica surgidos al amparo de la legislación anterior, incluido el de traslado a otras Corporaciones locales, para lo cual gozarán de preferencia absoluta en los concursos que éstas convoquen para cubrir plazas de esa naturaleza.
 
 ## Ficha `sub_div_057` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:10a2f6aff1a9 · fuente: - · ingesta: - -->
-
-1. Las retribuciones a fijar en los contratos mercantiles o de alta dirección suscritos por
-
-los entes, consorcios, sociedades, organismos y fundaciones que conforman el sector
-
-público local se clasifican, exclusivamente, en básicas y complementarias.
-
-Las retribuciones básicas lo serán en función de las características de la entidad e
-
-incluyen la retribución mínima obligatoria asignada a cada máximo responsable, directivo o
-
-personal contratado.
-
-Las retribuciones complementarias, comprenden un complemento de puesto y un
-
-complemento variable. El complemento de puesto retribuiría las características específicas
-
-de las funciones o puestos directivos y el complemento variable retribuiría la consecución de
-
-unos objetivos previamente establecidos. 
-
-2. Corresponde al Pleno de la Corporación local la clasificación de las entidades
-
-vinculadas o dependientes de la misma que integren el sector público local, en tres grupos,
-
-atendiendo a las siguientes características: volumen o cifra de negocio, número de
-
-trabajadores, necesidad o no de financiación pública, volumen de inversión y características
-
-del sector en que desarrolla su actividad.
-
-Esta clasificación determinará el nivel en que la entidad se sitúa a efectos de:
-
-a) Número máximo de miembros del consejo de administración y de los órganos
-
-superiores de gobierno o administración de las entidades, en su caso.
-
-b) Estructura organizativa, con fijación del número mínimo y máximo de directivos, así
-
-como la cuantía máxima de la retribución total, con determinación del porcentaje máximo del
-
-complemento de puesto y variable.
-
-3. Las retribuciones en especie que, en su caso, se perciban computarán a efectos de
-
-cumplir los límites de la cuantía máxima de la retribución total. La cuantía máxima de la
-
-retribución total no podrá superar los límites fijados anualmente en la Ley de presupuestos
-
-generales del Estado.
-
-4. El número máximo de miembros del consejo de administración y órganos superiores
-
-de gobierno o administración de las citadas entidades no podrá exceder de:
-
-a) 15 miembros en las entidades del grupo 1.
-
-b) 12 miembros en las entidades del grupo 2.
-
-c) 9 miembros en las entidades del grupo 3.
-
-5. Sin perjuicio de la publicidad legal a que estén obligadas, las entidades incluidas en el
-
-sector público local difundirán a través de su página web la composición de sus órganos de
-
-administración, gestión, dirección y control, incluyendo los datos y experiencia profesional de
-
-sus miembros.
-
-Las retribuciones que perciban los miembros de los citados órganos se recogerán
-
-anualmente en la memoria de actividades de la entidad.
-
-6. El contenido de los contratos mercantiles o de alta dirección celebrados, con
-
-anterioridad a la entrada en vigor de esta Ley, deberá ser adaptados a la misma en el plazo
-
-de dos meses desde la entrada en vigor.
-
-La adaptación no podrá producir ningún incremento, en relación a su situación anterior.
-
-Las entidades adoptarán las medidas necesarias para adaptar sus estatutos o normas
-
-de funcionamiento interno a lo previsto en esta Ley en el plazo máximo de tres meses
-
-contados desde la comunicación de la clasificación.
-
-7. La extinción de los contratos mercantiles o de alta dirección no generará derecho
-
-alguno a integrarse en la estructura de la Administración Local de la que dependa la entidad
-
-del sector público en la que se prestaban tales servicios, fuera de los sistemas ordinarios de
-
-acceso.
+<!-- hash:5cb16a3e7315 · fuente: - · ingesta: - -->
 
 Disposición adicional decimotercera.
 
@@ -5231,40 +5000,14 @@ nombramiento de los titulares de la Asesoría Jurídica y de los Órganos Direct
 
 efectuará teniendo en cuenta los requisitos exigidos en los artículos 129 y 130.
 
-Disposición adicional decimoquinta.  Régimen de incompatibilidades y declaraciones de
-
-actividades y bienes de los Directivos locales y otro personal al servicio de las Entidades
-
-locales.
-
-1. Los titulares de los órganos directivos quedan sometidos al régimen de
-
-incompatibilidades establecido en la Ley 53/1984, de 26 de diciembre, de Incompatibilidades
-
-del Personal al Servicio de las Administraciones Públicas, y en otras normas estatales o
-
-autonómicas que resulten de aplicación.
-
-No obstante, les serán de aplicación las limitaciones al ejercicio de actividades privadas
-
-establecidas en el artículo 15 de la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del
-
-alto cargo de la Administración General del Estado, en los términos en que establece el
-
-artículo 75.8 de esta Ley.
-
-A estos efectos, tendrán la consideración de personal directivo los titulares de órganos
-
-que ejerzan funciones de gestión o ejecución de carácter superior, ajustándose a las
-
-directrices generales fijadas por el órgano de gobierno de la Corporación, adoptando al
-
-efecto las decisiones oportunas y disponiendo para ello de un margen de autonomía, dentro
-
-de esas directrices generales.
+Disposición adicional decimoquinta. Régimen de incompatibilidades y declaraciones de actividades y bienes de los Directivos locales y otro personal al servicio de las Entidades locales.
+1. Los titulares de los órganos directivos quedan sometidos al régimen de incompatibilidades establecido en la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones Públicas, y en otras normas estatales o autonómicas que resulten de aplicación.
+No obstante, les serán de aplicación las limitaciones al ejercicio de actividades privadas establecidas en el artículo 15 de la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado, en los términos en que establece el artículo 75.8 de esta Ley.
+A estos efectos, tendrán la consideración de personal directivo los titulares de órganos que ejerzan funciones de gestión o ejecución de carácter superior, ajustándose a las directrices generales fijadas por el órgano de gobierno de la Corporación, adoptando al efecto las decisiones oportunas y disponiendo para ello de un margen de autonomía, dentro de esas directrices generales.
+2. El régimen previsto en el artículo 75.7 de esta Ley será de aplicación al personal directivo local y a los funcionarios de las Corporaciones Locales con habilitación de carácter estatal que, conforme a lo previsto en el artículo 5.2 de la disposición adicional segunda de la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, desempeñen en las Entidades locales puestos que hayan sido provistos mediante libre designación en atención al carácter directivo de sus funciones o a la especial responsabilidad que asuman.
 
 ## Ficha `sub_div_058` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:89e90484a67d · fuente: - · ingesta: - -->
+<!-- hash:1bd312a03d4e · fuente: - · ingesta: - -->
 
 Artículo 141.  Límites de las sanciones económicas.
 
@@ -5304,266 +5047,26 @@ legislación estatal que ha de dictarse conforme a lo establecido en la disposic
 
 primera de la misma.
 
-Disposición adicional segunda.  Régimen foral vasco.
-
-Las disposiciones de la presente Ley, de acuerdo con la Constitución y el Estatuto de
-
-Autonomía para el País Vasco, se aplicarán en los Territorios Históricos de Araba/Álava,
-
-Gipuzkoa y Bizkaia, sin perjuicio de las siguientes peculiaridades:
-
-1. De acuerdo con la disposición adicional primera de la Constitución y con lo dispuesto
-
-en los artículos 3, 24.2 y 37 del Estatuto Vasco, los Territorios Históricos de Araba/Álava,
-
-Gipuzkoa y Bizkaia organizarán libremente sus propias instituciones y dictarán las normas
-
-necesarias para su funcionamiento, amparando y garantizando, asimismo, las peculiaridades
-
-históricas de las Entidades Locales de sus territorios, sin que les sean de aplicación las
-
-contenidas en la presente Ley en materia de organización provincial.
-
-2. Los Territorios Históricos de Araba/Álava, Gipuzkoa y Bizkaia ejercerán las
-
-competencias que les atribuyen el Estatuto Vasco y la legislación interna de la Comunidad
-
-Autónoma que se dicte en su desarrollo y aplicación, así como las que la presente Ley
-
-asigna con carácter general a las Diputaciones provinciales.
-
-3. En el ejercicio de las competencias que el Estatuto y la legislación de la Comunidad
-
-Autónoma que se dicte en su desarrollo y aplicación les asignen, corresponde a las
-
-Instituciones Forales de los Territorios Históricos el desarrollo normativo y ejecución de la
-
-legislación básica del Estado en las materias correspondientes, cuando así se les atribuyan.
-
-4. Cuando las Instituciones Forales de los Territorios Históricos realicen actividades en
-
-campos cuya titularidad competencial corresponde a la Administración del Estado o a la
-
-Comunidad Autónoma, les serán de aplicación las normas de esta Ley que disciplinen las
-
-relaciones de las Diputaciones provinciales con la Administración del Estado y la
-
-Administración Autónoma, en su caso, siempre y cuando dichas actividades las ejerciten en
-
-calidad de Diputaciones provinciales ordinarias, y no como Instituciones Forales de acuerdo
-
-con su régimen especial privativo, en cuyo caso solo serán de aplicación tales normas
-
-cuando desarrollen o apliquen la legislación básica del Estado o invadan las competencias
-
-de éste.
-
-5. En materia de Hacienda las relaciones de los Territorios Históricos con la
-
-Administración del Estado se ajustarán a lo dispuesto en la Ley 12/2002, de 23 de mayo, por
-
-la que se aprueba el concierto económico con la Comunidad Autónoma del País Vasco. Las
-
-funciones que los artículos 7.4 y 26.2 atribuyen a la Administración que ejerza la tutela
-
-financiera, serán ejercidas en el País Vasco por sus Instituciones competentes de
-
-conformidad con el artículo 48.5 de la mencionada Ley 12/2002, de 23 de mayo.
-
-6. Los Territorios Históricos del País Vasco continuarán conservando su régimen especial
-
-en materia municipal en lo que afecta al régimen económico-financiero en los términos de la
-
-Ley del Concierto Económico, sin que ello pueda significar un nivel de autonomía de las
-
-Corporaciones Locales vascas inferior al que tengan las demás Corporaciones Locales, sin
-
-perjuicio de la aplicación de lo dispuesto en el artículo 115 de la presente Ley y de las
-
-competencias que a este respecto puedan corresponder a la Comunidad Autónoma.
-
-A dichos efectos, las Diputaciones Forales desarrollarán los criterios de cálculo de
-
-conformidad con lo establecido en el artículo 116 ter de esta Ley recibiendo la comunicación
-
-del coste efectivo de los servicios que prestan las Entidades Locales de sus respectivos
-
-territorios.
-
-Asimismo, en relación con el artículo 116 bis de esta Ley, en ejercicio de las facultades
-
-de tutela financiera, corresponderá a las Diputaciones Forales la aprobación, concretando
-
-las reglas necesarias para su formulación, de los planes económico-financieros de sus
-
-respectivas corporaciones, de conformidad con la normativa dictada al efecto por el Estado.
-
-Igualmente, de acuerdo con lo previsto en la disposición transitoria cuarta de la Ley
-
-27/2013 de racionalización y sostenibilidad de la Administración Local, las entidades de
-
-ámbito territorial inferior al municipio comunicarán a las Instituciones Forales sus cuentas y
-
-serán estas Instituciones Forales quienes acuerden su disolución si así procede en
-
-aplicación de la mencionada disposición. 
-
-7. En el ámbito de la Comunidad Autónoma del País Vasco, la normativa reguladora de
-
-los funcionarios de Administración local con habilitación de carácter nacional prevista en el
-
-artículo 92.bis y concordantes de esta Ley, se aplicará de conformidad con la disposición
-
-adicional primera de la Constitución, con el artículo 149.1.18.ª de la misma y con la Ley
-
-Orgánica 3/1979, de 18 de diciembre, por la que se aprueba el Estatuto de Autonomía para
-
-el País Vasco, teniendo en cuenta que todas las facultades previstas en el citado artículo
-
-92.bis respecto a dicho personal serán asumidas en los términos que establezca la
-
-normativa autonómica, incluyendo entre las mismas la facultad de selección, la aprobación
-
-de la oferta pública de empleo para cubrir las vacantes existentes de las plazas
-
-correspondientes a las mismas en su ámbito territorial, convocar exclusivamente para su
+Disposición adicional segunda. Régimen foral vasco.
+Las disposiciones de la presente Ley, de acuerdo con la Constitución y el Estatuto de Autonomía para el País Vasco, se aplicarán en los Territorios Históricos de Araba/Álava, Gipuzkoa y Bizkaia, sin perjuicio de las siguientes peculiaridades:
+1. De acuerdo con la disposición adicional primera de la Constitución y con lo dispuesto en los artículos 3, 24.2 y 37 del Estatuto Vasco, los Territorios Históricos de Araba/Álava, Gipuzkoa y Bizkaia organizarán libremente sus propias instituciones y dictarán las normas necesarias para su funcionamiento, amparando y garantizando, asimismo, las peculiaridades históricas de las Entidades Locales de sus territorios, sin que les sean de aplicación las contenidas en la presente Ley en materia de organización provincial.
+2. Los Territorios Históricos de Araba/Álava, Gipuzkoa y Bizkaia ejercerán las competencias que les atribuyen el Estatuto Vasco y la legislación interna de la Comunidad Autónoma que se dicte en su desarrollo y aplicación, así como las que la presente Ley asigna con carácter general a las Diputaciones provinciales.
+3. En el ejercicio de las competencias que el Estatuto y la legislación de la Comunidad Autónoma que se dicte en su desarrollo y aplicación les asignen, corresponde a las Instituciones Forales de los Territorios Históricos el desarrollo normativo y ejecución de la legislación básica del Estado en las materias correspondientes, cuando así se les atribuyan.
+4. Cuando las Instituciones Forales de los Territorios Históricos realicen actividades en campos cuya titularidad competencial corresponde a la Administración del Estado o a la Comunidad Autónoma, les serán de aplicación las normas de esta Ley que disciplinen las relaciones de las Diputaciones provinciales con la Administración del Estado y la Administración Autónoma, en su caso, siempre y cuando dichas actividades las ejerciten en calidad de Diputaciones provinciales ordinarias, y no como Instituciones Forales de acuerdo con su régimen especial privativo, en cuyo caso solo serán de aplicación tales normas cuando desarrollen o apliquen la legislación básica del Estado o invadan las competencias de éste.
+5. En materia de Hacienda las relaciones de los Territorios Históricos con la Administración del Estado se ajustarán a lo dispuesto en la Ley 12/2002, de 23 de mayo, por la que se aprueba el concierto económico con la Comunidad Autónoma del País Vasco. Las funciones que los artículos 7.4 y 26.2 atribuyen a la Administración que ejerza la tutela financiera, serán ejercidas en el País Vasco por sus Instituciones competentes de conformidad con el artículo 48.5 de la mencionada Ley 12/2002, de 23 de mayo.
+6. Los Territorios Históricos del País Vasco continuarán conservando su régimen especial en materia municipal en lo que afecta al régimen económico-financiero en los términos de la Ley del Concierto Económico, sin que ello pueda significar un nivel de autonomía de las Corporaciones Locales vascas inferior al que tengan las demás Corporaciones Locales, sin perjuicio de la aplicación de lo dispuesto en el artículo 115 de la presente Ley y de las competencias que a este respecto puedan corresponder a la Comunidad Autónoma.
+A dichos efectos, las Diputaciones Forales desarrollarán los criterios de cálculo de conformidad con lo establecido en el artículo 116 ter de esta Ley recibiendo la comunicación del coste efectivo de los servicios que prestan las Entidades Locales de sus respectivos territorios.
+Asimismo, en relación con el artículo 116 bis de esta Ley, en ejercicio de las facultades de tutela financiera, corresponderá a las Diputaciones Forales la aprobación, concretando las reglas necesarias para su formulación, de los planes económico-financieros de sus respectivas corporaciones, de conformidad con la normativa dictada al efecto por el Estado.
+Igualmente, de acuerdo con lo previsto en la disposición transitoria cuarta de la Ley 27/2013 de racionalización y sostenibilidad de la Administración Local, las entidades de ámbito territorial inferior al municipio comunicarán a las Instituciones Forales sus cuentas y serán estas Instituciones Forales quienes acuerden su disolución si así procede en aplicación de la mencionada disposición.
+7. En el ámbito de la Comunidad Autónoma del País Vasco, la normativa reguladora de los funcionarios de Administración local con habilitación de carácter nacional prevista en el artículo 92.bis y concordantes de esta Ley, se aplicará de conformidad con la disposición adicional primera de la Constitución, con el artículo 149.1.18.ª de la misma y con la Ley Orgánica 3/1979, de 18 de diciembre, por la que se aprueba el Estatuto de Autonomía para el País Vasco, teniendo en cuenta que todas las facultades previstas en el citado artículo 92.bis respecto a dicho personal serán asumidas en los términos que establezca la normativa autonómica, incluyendo entre las mismas la facultad de selección, la aprobación de la oferta pública de empleo para cubrir las vacantes existentes de las plazas correspondientes a las mismas en su ámbito territorial, convocar exclusivamente para su territorio los procesos de provisión para las plazas vacantes en el mismo, la facultad de nombramiento del personal funcionario en dichos procesos de provisión, la asignación del primer destino y las situaciones administrativas.
+8. El porcentaje de baremo reservado al Estado en el artículo 92 bis.6 se establece en el 65 por 100, atribuyéndose un 30 por 100 del total posible a las instituciones competentes de la Comunidad Autónoma del País Vasco para que fije los méritos que correspondan al conocimiento de las especialidades jurídicas y económico-administrativas que se derivan de sus derechos históricos y especialmente del Concierto Económico.
+Dentro del 5 por 100 restante, la Corporación Local interesada podrá establecer libremente los méritos específicos que estime convenientes en razón a las características locales.
+9. En el convenio que se establecerá entre Instituciones que tengan encomendada la formación de este personal en el ámbito nacional y el Instituto Vasco de Administración Pública (IVAP) para la formación por este último de los funcionarios a que se refiere el artículo 92 bis de esta Ley, la Comunidad Autónoma del País Vasco podrá incluir materias o disciplinas propias de sus específicas peculiaridades, con la única condición del cumplimiento de los requisitos mínimos de orden académico que con carácter general estén establecidos para las cuestiones de exigencia común en todo el Estado, nunca superiores a los que rijan para el propio Instituto Nacional de Administración Pública.
+10. El control y la fiscalización interna de la gestión económico-financiera y presupuestaria y la contabilidad, tesorería y recaudación de las Diputaciones Forales se organizará libremente por éstas en el marco del Concierto Económico sin que sea de aplicación lo dispuesto en el artículo 92 bis de la presente Ley.
+11. En el marco de los objetivos de estabilidad presupuestaria y en virtud de las competencias y facultades que en materia de régimen local y financiación local les confiere la disposición adicional primera de la Constitución Española, el Estatuto de Autonomía, la Ley del Concierto Económico y la disposición adicional segunda de la Ley de Bases de Régimen Local, los órganos forales de los Territorios Históricos vascos determinarán los límites máximos totales del conjunto de las retribuciones y asistencias de los miembros de las Corporaciones Locales, del personal eventual y del resto de personal al servicio de las Corporaciones Locales y su sector público y de los funcionarios con habilitación de carácter nacional. La determinación de tales retribuciones atenderá a los principios y estructura establecidos, en su caso, por la legislación estatal.
 
 ## Ficha `sub_div_059` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:1407d250bef5 · fuente: - · ingesta: - -->
-
-1. Las Entidades Locales del artículo 3.1 de esta Ley y los organismos autónomos de
-
-ellas dependientes no podrán adquirir, constituir o participar en la constitución, directa o
-
-indirectamente, de nuevos organismos, entidades, sociedades, consorcios, fundaciones,
-
-unidades y demás entes durante el tiempo de vigencia de su plan económico-financiero o de
-
-su plan de ajuste.
-
-Las entidades mencionadas en el párrafo anterior durante el tiempo de vigencia de su
-
-plan económico-financiero o de su plan de ajuste no podrán realizar aportaciones
-
-patrimoniales ni suscribir ampliaciones de capital de entidades públicas empresariales o de
-
-sociedades mercantiles locales que tengan necesidades de financiación. Excepcionalmente
-
-las Entidades Locales podrán realizar las citadas aportaciones patrimoniales si, en el
-
-ejercicio presupuestario inmediato anterior, hubieren cumplido con los objetivos de
-
-estabilidad presupuestaria y deuda pública y su período medio de pago a proveedores no
-
-supere en más de treinta días el plazo máximo previsto en la normativa de morosidad.
-
-2. Aquellas entidades que a la entrada en vigor de la presente Ley desarrollen
-
-actividades económicas, estén adscritas a efectos del Sistema Europeo de Cuentas a
-
-cualesquiera de las Entidades Locales del artículo 3.1 de esta Ley o de sus organismos
-
-autónomos, y se encuentren en desequilibrio financiero, dispondrán del plazo de dos meses
-
-desde la entrada en vigor de esta Ley para aprobar, previo informe del órgano interventor de
-
-la Entidad Local, un plan de corrección de dicho desequilibrio. A estos efectos, y como parte
-
-del mencionado plan de corrección, la Entidad Local de la que dependa podrá realizar
-
-aportaciones patrimoniales o suscribir ampliaciones de capital de sus entidades solo si, en el
-
-ejercicio presupuestario inmediato anterior, esa Entidad Local hubiere cumplido con los
-
-objetivos de estabilidad presupuestaria y deuda pública y su período medio de pago a
-
-proveedores no supere en más de treinta días el plazo máximo previsto en la normativa de
-
-morosidad.
-
-Si esta corrección no se cumpliera a 31 diciembre de 2014, la Entidad Local en el plazo
-
-máximo de los seis meses siguientes a contar desde la aprobación de las cuentas anuales o
-
-de la liquidación del presupuesto del ejercicio 2014 de la entidad, según proceda, disolverá
-
-cada una de las entidades que continúe en situación de desequilibrio. De no hacerlo, dichas
-
-entidades quedarán automáticamente disueltas el 1 de diciembre de 2015.
-
-Los plazos citados en el párrafo anterior de este apartado 2 se ampliarán hasta el 31 de
-
-diciembre de 2015 y el 1 de diciembre de 2016, respectivamente, cuando las entidades en
-
-desequilibrio estén prestando alguno de los siguientes servicios esenciales: abastecimiento
-
-domiciliario y depuración de aguas, recogida, tratamiento y aprovechamiento de residuos, y
-
-transporte público de viajeros.
-
-Esta situación de desequilibrio financiero se referirá, para los entes que tengan la
-
-consideración de Administración pública a efectos del Sistema Europeo de Cuentas, a su
-
-necesidad de financiación en términos del Sistema Europeo de Cuentas, mientras que para
-
-los demás entes se entenderá como la situación de desequilibrio financiero manifestada en 
-
-la existencia de resultados negativos de explotación en dos ejercicios contables
-
-consecutivos.
-
-3. Los organismos, entidades, sociedades, consorcios, fundaciones, unidades y demás
-
-entes que estén adscritos, vinculados o sean dependientes, a efectos del Sistema Europeo
-
-de Cuentas, a cualquiera de las Entidades Locales del artículo 3.1 de esta Ley o de sus
-
-organismos autónomos, no podrán constituir, participar en la constitución ni adquirir nuevos
-
-entes de cualquier tipología, independientemente de su clasificación sectorial en términos de
-
-contabilidad nacional.
-
-4. Aquellos organismos, entidades, sociedades, consorcios, fundaciones, unidades y
-
-demás entes que a la entrada en vigor de esta Ley no estén en situación de superávit,
-
-equilibrio o resultados positivos de explotación, estuvieran controlados exclusivamente por
-
-unidades adscritas, vinculadas o dependientes, a efectos del Sistema Europeo de Cuentas,
-
-de cualquiera de las Entidades Locales del artículo 3.1 de esta Ley, o de sus organismos
-
-autónomos deberán estar adscritos, vinculados o dependientes directamente a las Entidades
-
-Locales del artículo 3.1 de esta Ley, o bien ser disueltos, en ambos casos, en el plazo de
-
-tres meses desde la entrada en vigor de esta Ley e iniciar, si se disuelve, el proceso de
-
-liquidación en el plazo de tres meses a contar desde la fecha de disolución. De no hacerlo,
-
-dichas entidades quedarán automáticamente disueltas transcurridos seis meses desde la
-
-entrada en vigor de esta Ley.
-
-En el caso de que aquel control no se ejerza con carácter exclusivo las citadas unidades
-
-dependientes deberán proceder a la transmisión de su participación en el plazo de tres
-
-meses desde la entrada en vigor de esta Ley.
-
-Los plazos para el cambio de adscripción, vinculación o dependencia, la disolución y
-
-para proceder a la transmisión de la correspondiente participación citados en los dos
-
-párrafos anteriores de este apartado 4 se ampliarán en un año más, cuando las entidades en
-
-desequilibrio estén prestando alguno de los siguientes servicios esenciales: abastecimiento
-
-domiciliario y depuración de aguas, recogida, tratamiento y aprovechamiento de residuos, y
-
-transporte público de viajeros.
+<!-- hash:b09015434c34 · fuente: - · ingesta: - -->
 
 Disposición adicional décima.  Policías locales.
 
@@ -5591,48 +5094,28 @@ prevalecerán respecto de las demás normas de igual o inferior rango en lo que 
 
 contradigan o resulten incompatibles.
 
-Disposición adicional duodécima.  Retribuciones en los contratos mercantiles y de alta
-
-dirección del sector público local y número máximo de miembros de los órganos de gobierno.
+Disposición adicional duodécima. Retribuciones en los contratos mercantiles y de alta dirección del sector público local y número máximo de miembros de los órganos de gobierno.
+1. Las retribuciones a fijar en los contratos mercantiles o de alta dirección suscritos por los entes, consorcios, sociedades, organismos y fundaciones que conforman el sector público local se clasifican, exclusivamente, en básicas y complementarias.
+Las retribuciones básicas lo serán en función de las características de la entidad e incluyen la retribución mínima obligatoria asignada a cada máximo responsable, directivo o personal contratado.
+Las retribuciones complementarias, comprenden un complemento de puesto y un complemento variable. El complemento de puesto retribuiría las características específicas de las funciones o puestos directivos y el complemento variable retribuiría la consecución de unos objetivos previamente establecidos.
+2. Corresponde al Pleno de la Corporación local la clasificación de las entidades vinculadas o dependientes de la misma que integren el sector público local, en tres grupos, atendiendo a las siguientes características: volumen o cifra de negocio, número de trabajadores, necesidad o no de financiación pública, volumen de inversión y características del sector en que desarrolla su actividad.
+Esta clasificación determinará el nivel en que la entidad se sitúa a efectos de:
+a) Número máximo de miembros del consejo de administración y de los órganos superiores de gobierno o administración de las entidades, en su caso.
+b) Estructura organizativa, con fijación del número mínimo y máximo de directivos, así como la cuantía máxima de la retribución total, con determinación del porcentaje máximo del complemento de puesto y variable.
+3. Las retribuciones en especie que, en su caso, se perciban computarán a efectos de cumplir los límites de la cuantía máxima de la retribución total. La cuantía máxima de la retribución total no podrá superar los límites fijados anualmente en la Ley de presupuestos generales del Estado.
+4. El número máximo de miembros del consejo de administración y órganos superiores de gobierno o administración de las citadas entidades no podrá exceder de:
+a) 15 miembros en las entidades del grupo 1.
+b) 12 miembros en las entidades del grupo 2.
+c) 9 miembros en las entidades del grupo 3.
+5. Sin perjuicio de la publicidad legal a que estén obligadas, las entidades incluidas en el sector público local difundirán a través de su página web la composición de sus órganos de administración, gestión, dirección y control, incluyendo los datos y experiencia profesional de sus miembros.
+Las retribuciones que perciban los miembros de los citados órganos se recogerán anualmente en la memoria de actividades de la entidad.
+6. El contenido de los contratos mercantiles o de alta dirección celebrados, con anterioridad a la entrada en vigor de esta Ley, deberá ser adaptados a la misma en el plazo de dos meses desde la entrada en vigor.
+La adaptación no podrá producir ningún incremento, en relación a su situación anterior.
+Las entidades adoptarán las medidas necesarias para adaptar sus estatutos o normas de funcionamiento interno a lo previsto en esta Ley en el plazo máximo de tres meses contados desde la comunicación de la clasificación.
+7. La extinción de los contratos mercantiles o de alta dirección no generará derecho alguno a integrarse en la estructura de la Administración Local de la que dependa la entidad del sector público en la que se prestaban tales servicios, fuera de los sistemas ordinarios de acceso.
 
 ## Ficha `sub_div_060` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:c90217a6525c · fuente: - · ingesta: - -->
-
-precisen habilitación nacional, será de aplicación a quienes integran los actuales Cuerpos
-
-Nacionales de Administración Local el régimen estatutario vigente en todo aquello que sea
-
-compatible y no quede derogado por la presente Ley y por la legislación general del Estado
-
-en materia de Función Pública. Los actuales miembros de los Cuerpos Nacionales de
-
-Secretarios, Interventores y Depositarios tendrán a todos los efectos la habilitación de
-
-carácter nacional regulada en esta Ley.
-
-2. Se autoriza al Gobierno para que, a iniciativa del Ministro de Administración Territorial
-
-y a propuesta del Ministro de la Presidencia, declare a extinguir determinados Cuerpos
-
-cuando lo exija el proceso general de racionalización o el debido cumplimiento de la
-
-presente Ley, estableciendo los criterios, requisitos y condiciones para que los funcionarios
-
-de estos Cuerpos se integren en otros.
-
-3. Los funcionarios del actual Cuerpo Nacional de Directores de Bandas de Música
-
-Civiles, que queda suprimido en virtud de lo dispuesto en esta Ley, pasarán a formar parte
-
-de la plantilla de la respectiva Corporación como funcionarios propios de la misma, con
-
-respeto íntegro de sus derechos y situación jurídica surgidos al amparo de la legislación
-
-anterior, incluido el de traslado a otras Corporaciones locales, para lo cual gozarán de
-
-preferencia absoluta en los concursos que éstas convoquen para cubrir plazas de esa
-
-naturaleza.
+<!-- hash:a1b973eb7f46 · fuente: - · ingesta: - -->
 
 Disposición transitoria octava.
 

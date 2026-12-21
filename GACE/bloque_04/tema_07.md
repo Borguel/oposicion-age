@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 38
 
 ## Ficha `sub_div_001` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:f3527cc40a4f · fuente: - · ingesta: - -->
+<!-- hash:b9d03244d6c5 · fuente: - · ingesta: - -->
 
 Ley de 16 de diciembre de 1954 sobre expropiación forzosa
 Jefatura del Estado
@@ -45,8 +45,7 @@ evitar que la utilización de mecanismos legales fuera de fase pusiera trabas o 
 acción administrativa impulsada al ritmo exigido por la urgencia de la reconstrucción 
 nacional. Pero la Ley de mil novecientos treinta y nueve, que de cualquier modo ha sido un 
 acierto innegable de política legislativa que aún puede dar buenos frutos, eludió 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 conscientemente los problemas capitales que la expropiación plantea, no sólo cuando se 
 pretende la actualización del interés político, sin otras demoras que las inevitables, sino, 
 sobre todo, cuando una concepción más justa desde el punto de vista social de la estructura 
@@ -609,46 +608,8 @@ defiende a la Administración, frente a los interdictos, es a su vez objeto de e
 dentro d
 
 ## Ficha `sub_div_008` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:40954b4901c1 · fuente: - · ingesta: - -->
+<!-- hash:991d622c4380 · fuente: - · ingesta: - -->
 
-de reversión, sin embargo, en los casos siguientes:
-a) Cuando simultáneamente a la desafectación del fin que justificó la expropiación se 
-acuerde justificadamente una nueva afectación a otro fin que haya sido declarado de utilidad 
-pública o interés social. En este supuesto la Administración dará publicidad a la sustitución, 
-pudiendo el primitivo dueño o sus causahabientes alegar cuanto estimen oportuno en 
-defensa de su derecho a la reversión, si consideran que no concurren los requisitos exigidos 
-por la ley, así como solicitar la actualización del justiprecio si no se hubiera ejecutado la obra 
-o establecido el servicio inicialmente previstos.
-b) Cuando la afectación al fin que justificó la expropiación o a otro declarado de utilidad 
-pública o interés social se prolongue durante diez años desde la terminación de la obra o el 
-establecimiento del servicio.
-3. Cuando de acuerdo con lo establecido en los apartados anteriores de este artículo 
-proceda la reversión, el plazo para que el dueño primitivo o sus causahabientes puedan 
-solicitarla será el de tres meses, a contar desde la fecha en que la Administración hubiera 
-notificado el exceso de expropiación, la desafectación del bien o derecho expropiados o su 
-propósito de no ejecutar la obra o de no implantar el servicio.
-En defecto de esta notificación, el derecho de reversión podrá ejercitarse por el 
-expropiado y sus causahabientes en los casos y con las condiciones siguientes:
-a) Cuando se hubiera producido un exceso de expropiación o la desafectación del bien o 
-derecho expropiados y no hubieran transcurrido veinte años desde la toma de posesión de 
-aquéllos.
-b) Cuando hubieran transcurrido cinco años desde la toma de posesión del bien o 
-derecho expropiados sin iniciarse la ejecución de la obra o la implantación del servicio.
-c) Cuando la ejecución de la obra o las actuaciones para el establecimiento del servicio 
-estuvieran suspendidas más de dos años por causas imputables a la Administración o al 
-beneficiario de la expropiación sin que se produjera por parte de éstos ningún acto expreso 
-para su reanudación.
-4. La competencia para resolver sobre la reversión corresponderá a la Administración en 
-cuya titularidad se halle el bien o derecho en el momento en que se solicite aquélla o a la 
-que se encuentre vinculado el beneficiario de la expropiación, en su caso, titular de los 
-mismos.
-5. En las inscripciones en el Registro de la Propiedad del dominio y demás derechos 
-reales sobre bienes inmuebles adquiridos por expropiación forzosa se hará constar el 
-derecho preferente de los reversionistas frente a terceros posibles adquirentes para 
-recuperar el bien o derecho expropiados de acuerdo con lo dispuesto en este artículo y en el 
-siguiente, sin cuya constancia registral el derecho de reversión no será oponible a los 
-terceros adquirentes que hayan inscrito los títulos de sus respectivos derechos conforme a lo 
-previsto en la Ley Hipotecaria.
 Artículo cincuenta y cinco.  
 1. Es presupuesto del ejercicio del derecho de reversión la restitución de la 
 indemnización expropiatoria percibida por el expropiado, actualizada conforme a la evolución 
@@ -705,17 +666,12 @@ Artículo sesenta.
 Por el acuerdo del Consejo de Ministros a que se refiere el artículo anterior, se entenderá 
 cumplido el trámite de declaración de la necesidad de la ocupación de los bienes que hayan 
 de ser expropiados según el proyecto y replanteo aprobados, y los reformados posteriores.
-Artículo sesenta y uno.  
-A efectos del justiprecio, la Administración formulará un proyecto de clasificación de las 
-zonas o clases de bienes a expropiar en polígonos o grupos determinados, según la 
-diferente naturaleza económica de los mismos
+Artículo sesenta y uno.
+A efectos del justiprecio, la Administración formulará un proyecto de clasificación de las zonas o clases de bienes a expropiar en polígonos o grupos determinados, según la diferente naturaleza económica de los mismos, asignando precios máximos y mínimos de valoración para cada uno de estos polígonos o grupos así distinguidos, con módulos de aplicación en su caso.
 
 ## Ficha `sub_div_009` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:b4259ce5e7dc · fuente: - · ingesta: - -->
+<!-- hash:d5f2a47bc987 · fuente: - · ingesta: - -->
 
-El expediente será único en los casos en que el objeto de la expropiación 
-pertenezca en comunidad a varias personas, o cuando varios bienes constituyan una unidad 
-económica. 
 Artículo veintisiete.  
 Se entenderá que existe unidad económica, a los efectos del artículo anterior:
 1. Si se trata de fincas rústicas o urbanas, cuando se hallen inscritas o fueren 
@@ -816,7 +772,7 @@ Las obligaciones, acciones, cuotas y demás modalidades de participación en el 
 en los beneficios de empresas mercantiles se estimarán en la med
 
 ## Ficha `sub_div_010` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:e8aef15de753 · fuente: - · ingesta: - -->
+<!-- hash:8bb70325e945 · fuente: - · ingesta: - -->
 
 ia aritmética que resulte 
 de aplicar los siguientes criterios valorativos:
@@ -911,14 +867,10 @@ Tribunal competente.
 pendiente, la indemnización hasta el límite en que exista conformidad entre aquél y la 
 Administración, quedando en todo caso subordinada dicha entrega provisional al resultado 
 del litigio. 
-Artículo cincuenta y uno.  
-Hecho efectivo el justo precio, o consignado en la forma prevista en el artículo anterior, 
-podrá ocuparse la finca por vía administrativa o hacer ejercicio del derecho expropiado, 
-siempre que no se hubiera hecho ya en virtud del procedimiento excepcional regulado en el 
-artículo siguiente.
-A los efectos de lo dispuesto en el artículo 91.2 de la Ley Orgánica 6/1985, de 1 de julio, 
-del Poder Judicial, y 8.5 de la Ley 29/1998, de 13 de julio, de la Jurisdicción Contencioso-
-Administrativa, únicamente tendrán la consideración de lugares cuyo
+Artículo cincuenta y uno.
+Hecho efectivo el justo precio, o consignado en la forma prevista en el artículo anterior, podrá ocuparse la finca por vía administrativa o hacer ejercicio del derecho expropiado, siempre que no se hubiera hecho ya en virtud del procedimiento excepcional regulado en el artículo siguiente.
+A los efectos de lo dispuesto en el artículo 91.2 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, y 8.5 de la Ley 29/1998, de 13 de julio, de la Jurisdicción Contencioso-Administrativa, únicamente tendrán la consideración de lugares cuyo acceso depende del consentimiento del titular, en relación con la ocupación de los bienes inmuebles expropiados, además del domicilio de las personas físicas y jurídicas en los términos del artículo 18.2 de la Constitución Española, los locales cerrados sin acceso al público.
+Respecto de los demás inmuebles o partes de los mismos en los que no concurran las condiciones expresadas en el párrafo anterior, la Administración expropiante podrá entrar y tomar posesión directamente de ellos, una vez cumplidas las formalidades establecidas en esta Ley, recabando del Delegado del Gobierno, si fuera preciso, el auxilio de las Fuerzas y Cuerpos de Seguridad del Estado para proceder a su ocupación.
 
 ## Ficha `sub_div_011` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
 <!-- hash:7b0f412cd9c5 · fuente: - · ingesta: - -->
@@ -1025,7 +977,7 @@ siempre que no se trate de los que con arreglo a esta Ley se regulan por disposi
 especial, la declaración de utilidad
 
 ## Ficha `sub_div_012` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:2fc89e9da9a8 · fuente: - · ingesta: - -->
+<!-- hash:3c2b225388a1 · fuente: - · ingesta: - -->
 
 pública deberá hacerse mediante Ley aprobada en 
 Cortes.
@@ -1124,24 +1076,13 @@ dicho mutuo acuerdo.
 Artículo veinticinco.  
 Una vez firme el acuerdo por el que se declara la necesidad de ocupación de bienes o 
 adquisición de derechos expropiables, se procederá a determinar su justo precio.
-Artículo veintiséis.  
-1. La fijación del justo precio se tramitará como pieza separada, encabezada por la 
-exacta descripción del bien concreto que haya de expropiarse.
-2. A tal fin se abrirá un expediente individual a cada uno de los propietarios de bienes 
-expropiables.
+Artículo veintiséis.
+1. La fijación del justo precio se tramitará como pieza separada, encabezada por la exacta descripción del bien concreto que haya de expropiarse.
+2. A tal fin se abrirá un expediente individual a cada uno de los propietarios de bienes expropiables. El expediente será único en los casos en que el objeto de la expropiación pertenezca en comunidad a varias personas, o cuando varios bienes constituyan una unidad económica.
 
 ## Ficha `sub_div_013` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:ef7eee35ef3e · fuente: - · ingesta: - -->
+<!-- hash:0020de1eb19a · fuente: - · ingesta: - -->
 
-acceso depende del 
-consentimiento del titular, en relación con la ocupación de los bienes inmuebles expropiados, 
-además del domicilio de las personas físicas y jurídicas en los términos del artículo 18.2 de 
-la Constitución Española, los locales cerrados sin acceso al público.
-Respecto de los demás inmuebles o partes de los mismos en los que no concurran las 
-condiciones expresadas en el párrafo anterior, la Administración expropiante podrá entrar y 
-tomar posesión directamente de ellos, una vez cumplidas las formalidades establecidas en 
-esta Ley, recabando del Delegado del Gobierno, si fuera preciso, el auxilio de las Fuerzas y 
-Cuerpos de Seguridad del Estado para proceder a su ocupación.
 Artículo cincuenta y dos.  
 Excepcionalmente y mediante acuerdo del Consejo de Ministros, podrá declararse 
 urgente la ocupación de los bienes afectados por la expropiación a que dé lugar la 
@@ -1214,20 +1155,22 @@ El acta de ocupación, acompañada del justificante de la consignación del prec
 correspondiente resguardo de depósito, surtirá iguales efectos.
 Los expresados documentos serán también títulos de inmatriculación en el Registro de la 
 Propiedad.
-Artículo cincuenta y cuatro.  
-1. En el caso de no ejecutarse la obra o no establecerse el servicio que motivó la 
-expropiación, así como si hubiera alguna parte sobrante de los bienes expropiados, o 
-desapareciese la afectación, el primitivo dueño o sus causahabientes podrán recobrar la 
-totalidad o la parte sobrante de lo expropiado, mediante el abono a quien fuera su titular de 
-la indemnización que se determina en el artículo siguiente.
-2. No habrá derecho
+Artículo cincuenta y cuatro.
+1. En el caso de no ejecutarse la obra o no establecerse el servicio que motivó la expropiación, así como si hubiera alguna parte sobrante de los bienes expropiados, o desapareciese la afectación, el primitivo dueño o sus causahabientes podrán recobrar la totalidad o la parte sobrante de lo expropiado, mediante el abono a quien fuera su titular de la indemnización que se determina en el artículo siguiente.
+2. No habrá derecho de reversión, sin embargo, en los casos siguientes:
+a) Cuando simultáneamente a la desafectación del fin que justificó la expropiación se acuerde justificadamente una nueva afectación a otro fin que haya sido declarado de utilidad pública o interés social. En este supuesto la Administración dará publicidad a la sustitución, pudiendo el primitivo dueño o sus causahabientes alegar cuanto estimen oportuno en defensa de su derecho a la reversión, si consideran que no concurren los requisitos exigidos por la ley, así como solicitar la actualización del justiprecio si no se hubiera ejecutado la obra o establecido el servicio inicialmente previstos.
+b) Cuando la afectación al fin que justificó la expropiación o a otro declarado de utilidad pública o interés social se prolongue durante diez años desde la terminación de la obra o el establecimiento del servicio.
+3. Cuando de acuerdo con lo establecido en los apartados anteriores de este artículo proceda la reversión, el plazo para que el dueño primitivo o sus causahabientes puedan solicitarla será el de tres meses, a contar desde la fecha en que la Administración hubiera notificado el exceso de expropiación, la desafectación del bien o derecho expropiados o su propósito de no ejecutar la obra o de no implantar el servicio.
+En defecto de esta notificación, el derecho de reversión podrá ejercitarse por el expropiado y sus causahabientes en los casos y con las condiciones siguientes:
+a) Cuando se hubiera producido un exceso de expropiación o la desafectación del bien o derecho expropiados y no hubieran transcurrido veinte años desde la toma de posesión de aquéllos.
+b) Cuando hubieran transcurrido cinco años desde la toma de posesión del bien o derecho expropiados sin iniciarse la ejecución de la obra o la implantación del servicio.
+c) Cuando la ejecución de la obra o las actuaciones para el establecimiento del servicio estuvieran suspendidas más de dos años por causas imputables a la Administración o al beneficiario de la expropiación sin que se produjera por parte de éstos ningún acto expreso para su reanudación.
+4. La competencia para resolver sobre la reversión corresponderá a la Administración en cuya titularidad se halle el bien o derecho en el momento en que se solicite aquélla o a la que se encuentre vinculado el beneficiario de la expropiación, en su caso, titular de los mismos.
+5. En las inscripciones en el Registro de la Propiedad del dominio y demás derechos reales sobre bienes inmuebles adquiridos por expropiación forzosa se hará constar el derecho preferente de los reversionistas frente a terceros posibles adquirentes para recuperar el bien o derecho expropiados de acuerdo con lo dispuesto en este artículo y en el siguiente, sin cuya constancia registral el derecho de reversión no será oponible a los terceros adquirentes que hayan inscrito los títulos de sus respectivos derechos conforme a lo previsto en la Ley Hipotecaria.
 
 ## Ficha `sub_div_014` — Ley de 16 de diciembre de 1954 sobre expropiación forzosa
-<!-- hash:ccb45b75b06f · fuente: - · ingesta: - -->
+<!-- hash:99be023076e8 · fuente: - · ingesta: - -->
 
-, asignando precios máximos y mínimos de 
-valoración para cada uno de estos polígonos o grupos así distinguidos, con módulos de 
-aplicación en su caso.
 Artículo sesenta y dos.  
 Sobre este proyecto de precios máximos y mínimos por polígonos o grupos debidamente 
 razonados, se abrirá información pública por el plazo de un mes, a cuyo efecto la 
@@ -1882,7 +1825,7 @@ de expropiación.
 oficio o a instancia de parte, con arreglo a lo dispuesto en el artículo siguiente.
 
 ## Ficha `sub_div_021` — Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa
-<!-- hash:d50f664626eb · fuente: - · ingesta: - -->
+<!-- hash:11b858a50784 · fuente: - · ingesta: - -->
 
 Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento 
 de la Ley de Expropiación Forzosa
@@ -1915,8 +1858,7 @@ a la misma.
 intereses patrimoniales legítimos que hace el artículo primero de la Ley, tiene carácter 
 enunciativo y no excluye la posibilidad de otros distintos, a los fines de la calificación del 
 párrafo anterior.
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 3. En las excepciones del párrafo segundo del artículo primero de la Ley, se comprenden 
 las relativas a ventas forzosas de cualquier artículo objeto de intervención económica.
 

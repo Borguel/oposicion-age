@@ -170,7 +170,7 @@ Artículo 6.
 2. Sin perjuicio de lo previsto en el artículo 5 de esta Ley, en caso de que el número de funcionarios fuere inferior a 50, estos se agregarán al Censo de la unidad electoral correspondiente al Organismo del que dependan o al que estén adscritos.
 
 ## Ficha `sub_div_006` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:3ef1d1723aa3 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:52:27.416285 -->
+<!-- hash:807ce9800cd2 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:52:27.416285 -->
 
 Artículo 7.
 Se constituirá una Junta de Personal en cada una de las siguientes Unidades Electorales:
@@ -192,7 +192,7 @@ Se constituirá una Junta de Personal en cada una de las siguientes Unidades Ele
 De no alcanzarse dicho mínimo los funcionarios ejercerán su representación a través de las Juntas previstas en los apartados 3.1.1, 3.1.2 y 3.2.1 de este artículo.
 4. En la Administración Local
 Una en cada uno de los Ayuntamientos, Diputaciones provinciales, Cabildos, Consejos insulares y demás Entidades Locales.
-5. Previa negociación y acuerdo con las Organizaciones Sindicales legitimadas según lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, los órganos de gobierno de las Administraciones Públicas podrán modificar o establecer Juntas de Personal en razón al número o peculiarida­des de sus colectivos, adecuando las mismas a las estructuras administrativas y/o a los ámbitos de negociación constituidos o que se constituyan.
+5. Previa negociación y acuerdo con las Organizaciones Sindicales legitimadas según lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, los órganos de gobierno de las Administraciones Públicas podrán modificar o establecer Juntas de Personal en razón al número o peculiaridades de sus colectivos, adecuando las mismas a las estructuras administrativas y/o a los ámbitos de negociación constituidos o que se constituyan.
 
 Artículo 8.
 La Junta de Personal se compone de un número de representantes de acuerdo con la siguiente escala:
@@ -391,7 +391,7 @@ El laudo será notificado por el árbitro a los interesados y a la oficina públ
 Dicho laudo arbitral podrá ser impugnado ante el orden Jurisdiccional Social, a través de la modalidad procesal establecida en el Libro II, Título II, capítulo V, sección segunda, subsección primera del texto articulado de la Ley de Procedimiento Laboral.
 
 ## Ficha `sub_div_013` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:acf3a004a6aa · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:52:27.416285 -->
+<!-- hash:104757b68dc8 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:52:27.416285 -->
 
 Artículo 30.
 La negociación colectiva y la participación en la determinación de las condiciones de trabajo de los funcionarios públicos se efectuará mediante la capacidad representativa reconocida a las Organizaciones Sindicales en los artículos 6.3, c); 7.1 y 7.2 de la Ley Orgánica de Libertad Sindical y lo previsto en este Capítulo.
@@ -432,10 +432,10 @@ El proceso de negociación se abrirá, con carácter anual, en la fecha que en c
 
 Artículo 34.
 1. Quedan excluidas de la obligatoriedad de la negociación, en su caso, las decisiones de las Administraciones Públicas que afecten a sus potestades de organización, al ejercicio del derecho de los ciudadanos ante los funcionarios públicos y al procedimiento de formación de los actos y disposiciones administrativos.
-2. Cuando las consecuencias de las decisiones de las Administracio­nes Públicas que afecten a sus potestades de organización puedan tener repercusión sobre las condiciones de trabajo de los funcionarios públicos, procederá la consulta a las Organizaciones Sindicales y Sindicatos a que hacen referencia los artículos 30 y 31.2 de la presente Ley.
+2. Cuando las consecuencias de las decisiones de las Administraciones Públicas que afecten a sus potestades de organización puedan tener repercusión sobre las condiciones de trabajo de los funcionarios públicos, procederá la consulta a las Organizaciones Sindicales y Sindicatos a que hacen referencia los artículos 30 y 31.2 de la presente Ley.
 
 ## Ficha `sub_div_014` — Ley 9/1987, de 12 de junio, de Organos de Representación, Determinación de las Condiciones de Trabajo y Participación de
-<!-- hash:a2ac24c6de0c · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:52:27.416285 -->
+<!-- hash:da2838a7e733 · fuente: BOE legislación consolidada BOE-A-1987-14115 · ingesta: 2026-12-13T23:52:27.416285 -->
 
 Artículo 35.
 Los representantes de la Administración del Estado, de las Comunidades Autónomas o de las Entidades Locales y de las Organizaciones Sindicales o Sindicatos a que hacen referencia los artículos 30 y 31.2 de la presente Ley podrán llegar a Acuerdos y Pactos para la determinación de las condiciones de trabajo de los funcionarios públicos.
@@ -449,7 +449,7 @@ Los Acuerdos aprobados y los Pactos celebrados se remitirán a la oficina públi
 
 Artículo 37.
 1. El Gobierno, los Consejos de Gobierno de las Comunidades Autónomas o el órgano correspondiente de las Entidades Locales podrán determinar, respectivamente, las instrucciones a que deberán atenerse sus representantes cuando proceda la negociación con la representación sindical establecida en este Capítulo.
-2. Corresponderá al Gobierno, en los términos del artículo 3.2, b), de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, y a los órganos de gobierno de las demás Administra­ciones Públicas en sus respectivos ámbitos, establecer las condiciones de trabajo de los funcionarios públicos en los casos en que no se produzca acuerdo en su negociación o no se alcance la aprobación expresa y formal a que alude el artículo 35.
+2. Corresponderá al Gobierno, en los términos del artículo 3.2, b), de la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, y a los órganos de gobierno de las demás Administraciones Públicas en sus respectivos ámbitos, establecer las condiciones de trabajo de los funcionarios públicos en los casos en que no se produzca acuerdo en su negociación o no se alcance la aprobación expresa y formal a que alude el artículo 35.
 
 Artículo 38.
 1. Las Administraciones Públicas y los Sindicatos a que se refieren los artículos 30 y 31.2 podrán nombrar de mutuo acuerdo un mediador o mediadores cuando no resulte posible llegar a acuerdo en la negociación o surjan conflictos en el cumplimiento de los Acuerdos o Pactos.

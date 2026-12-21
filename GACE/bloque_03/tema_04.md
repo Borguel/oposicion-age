@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 14
 
 ## Ficha `sub_div_001` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:34aed4355274 · fuente: - · ingesta: - -->
+<!-- hash:39f46ec44aba · fuente: - · ingesta: - -->
 
 Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se 
 aprueba el texto refundido de la Ley General de la Seguridad Social. 
@@ -42,8 +42,7 @@ Seguridad Social, a efectos de las prestaciones no contributivas, todos los espa
 residentes en territorio español.
 También estarán comprendidos en el campo de aplicación del sistema de la Seguridad 
 Social, a efectos de las prestaciones no contributivas, los extranjeros que residan legalmente 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 en territorio español, en los términos previstos en la Ley Orgánica 4/2000, de 11 de enero, 
 sobre derechos y libertades de los extranjeros en España y su integración social y, en su 
 caso, en los tratados, convenios, acuerdos o instrumentos internacionales aprobados, 
@@ -1255,35 +1254,7 @@ meses, en alguno de los regímenes del sistema de la Seguridad Social.
 b) Que la extinción se produzca después de esa fecha como consecuencia de decisiones
 
 ## Ficha `sub_div_013` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:ca4bb377f2ca · fuente: - · ingesta: - -->
-
-establecidas en relación a las exenciones en las cotizaciones de la Seguridad Social.
-
-A tales efectos, la Inspección de Trabajo y Seguridad Social desarrollará acciones de
-
-control sobre la correcta aplicación de las exenciones en el pago de las cuotas de la
-
-Seguridad Social, pudiendo iniciarse en caso de incumplimiento de la normativa los
-
-correspondientes expedientes sancionadores y liquidatarios de cuotas.
-
-En particular, vigilará la veracidad, inexactitud u omisión de datos o declaraciones
-
-responsables proporcionadas por las empresas o por cualquier otra información que haya
-
-sido utilizada para el cálculo de las correspondientes liquidaciones de cuotas, y sobre la
-
-indebida existencia de actividad laboral durante los períodos comunicados por la empresa de
-
-suspensión de la relación laboral o reducción de la jornada de trabajo, en los que se hayan
-
-aplicado exenciones en la cotización. 
-
-2. Sin perjuicio de las competencias que tiene atribuidas la Inspección de Trabajo y
-
-Seguridad Social en relación con la vigilancia en el cumplimiento de la normativa en materia
-
-de seguridad social, que incluye la correcta aplicación de las reducciones a que se refiere la
+<!-- hash:5db9dd510cfb · fuente: - · ingesta: - -->
 
 Disposición adicional 47.ª, la Tesorería General de la Seguridad Social realizará sus
 
@@ -1384,7 +1355,7 @@ Meses Anticipo 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033
 3 0,80 1,10 1,41 1,71 2,01 2,31 2,61 2,92 3,22 3,52
 
 ## Ficha `sub_div_014` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:b07f9ec6b4c1 · fuente: - · ingesta: - -->
+<!-- hash:2e42bdc70203 · fuente: - · ingesta: - -->
 
 ón al Régimen de Clases Pasivas 
 del Estado, en función de los años cotizados a los demás regímenes de la Seguridad Social.
@@ -1450,7 +1421,7 @@ docentes públicos no hubieran ejercido, o la hayan ejercido por un periodo infe
 señalado en el artículo 136.1 de esta Ley, estarán exentos de la parte de la formación inicial 
 que determinen las Comunidades Autónomas.
 Disposición transitoria octava. Formación pedagógica y didáctica.
-Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica que a la entrada en vigor de esta Ley hubieran organizado las universidades al amparo de lo establecido en la Ley Orgá­nica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones que el Gobierno pueda establecer serán equivalentes a la formación establecida en el artícu­lo 100.2 de esta Ley, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y quienes estén en posesión de licenciatura o titulación equivalente que incluya formación pedagógica y didáctica.
+Los títulos Profesionales de Especialización Didáctica y el Certificado de Cualificación Pedagógica que a la entrada en vigor de esta Ley hubieran organizado las universidades al amparo de lo establecido en la Ley Orgánica 1/1990, de 3 de octubre, de Ordenación General del Sistema Educativo, el Certificado de Aptitud Pedagógica y otras certificaciones que el Gobierno pueda establecer serán equivalentes a la formación establecida en el artículo 100.2 de esta Ley, hasta tanto se regule para cada enseñanza. Estarán exceptuados de la exigencia de este título los maestros y los licenciados en pedagogía y psicopedagogía y quienes estén en posesión de licenciatura o titulación equivalente que incluya formación pedagógica y didáctica.
 
 Disposición transitoria novena.  Adaptación de los centros.
 Los centros que atiendan a niños menores de tres años y que a la entrada en vigor de 

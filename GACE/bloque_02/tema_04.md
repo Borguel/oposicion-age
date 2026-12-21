@@ -105,11 +105,10 @@ Cumplidas estas formalidades a instancia del interesado, éste podrá promover l
 La ejecución forzosa sólo podrá ser suspendida en virtud de una decisión del Tribunal de Justicia de la Unión Europea. No obstante, el control de la conformidad a Derecho de las medidas de ejecución será competencia de las jurisdicciones nacionales.
 
 ## Ficha `sub_div_003` — Protocolo (n.º 2) sobre la aplicación de los principios de subsidiariedad y proporcionalidad (TUE)
-<!-- hash:cc4df12a7b86 · fuente: - · ingesta: - -->
+<!-- hash:30f6c3763d37 · fuente: - · ingesta: - -->
 
 Artículo 1  
-Cada institución deberá velar de manera permanente por el respeto de los principios de subsidiarie ­
-dad y de proporcionalidad definidos en el artículo 5 del Tratado de la Unión Europea.
+Cada institución deberá velar de manera permanente por el respeto de los principios de subsidiarie dad y de proporcionalidad definidos en el artículo 5 del Tratado de la Unión Europea.
 
 Artículo 2  
 Antes de proponer un acto legislativo, la Comisión procederá a amplias consultas. Estas consultas 
@@ -120,8 +119,7 @@ su propuesta.
 Artículo 3  
 A los efectos del presente Protocolo, se entenderá por «proyecto de acto legislativo» las propuestas de 
 la Comisión, las iniciativas de un grupo de Estados miembros, las iniciativas del Parlamento Europeo, 
-las peticiones del Tribunal de Justicia, las recomendaciones del Banco Central Europeo y las peticio ­
-nes del Banco Europeo de Inversiones, destinadas a la adopción de un acto legislativo.
+las peticiones del Tribunal de Justicia, las recomendaciones del Banco Central Europeo y las peticio nes del Banco Europeo de Inversiones, destinadas a la adopción de un acto legislativo.
 
 Artículo 4  
 La Comisión transmitirá sus proyectos de actos legislativos, así como sus proyectos modificados, a 
@@ -145,8 +143,7 @@ proceda, la legislación regional. Las razones que justifiquen la conclusión de
 Unión puede alcanzarse mejor en el plano de ésta se sustentarán en indicadores cualitativos y, 
 cuando sea posible, cuantitativos. Los proyectos de actos legislativos tendrán debidamente en cuenta 
 la necesidad de que cualquier carga, tanto financiera como administrativa, que recaiga sobre la Unión, 
-los Gobiernos nacionales, las autoridades regionales o locales, los agentes económicos o los ciuda ­
-danos sea lo más reducida posible y proporcional al objetivo que se desea alcanzar.
+los Gobiernos nacionales, las autoridades regionales o locales, los agentes económicos o los ciuda danos sea lo más reducida posible y proporcional al objetivo que se desea alcanzar.
 
 Artículo 6  
 Todo Parlamento nacional o toda cámara de uno de estos Parlamentos podrá, en un plazo de ocho 
@@ -154,8 +151,7 @@ semanas a partir de la fecha de transmisión de un proyecto de acto legislativo 
 de la Unión, dirigir a los Presidentes del Parlamento Europeo, del Consejo y de la Comisión un 
 dictamen motivado que exponga las razones por las que considera que el proyecto no se ajusta al 
 principio de subsidiariedad. Incumbirá a cada Parlamento nacional o a cada cámara de un Parlamento 
-nacional consultar, cuando proceda, a los Parlamentos regionales que posean competencias legisla ­
-tivas.  
+nacional consultar, cuando proceda, a los Parlamentos regionales que posean competencias legisla tivas.  
 Si el proyecto de acto legislativo tiene su origen en un grupo de Estados miembros, el Presidente del 
 Consejo transmitirá el dictamen a los Gobiernos de esos Estados miembros.  
 Si el proyecto de acto legislativo tiene su origen en el Tribunal de Justicia, el Banco Central Europeo 
@@ -182,9 +178,7 @@ Europeo, el Tribunal de Justicia, el Banco Central Europ eo o el Banco Europeo d
 proyecto de acto legislativo tiene su origen en ellos, podrá decidir mantener el proyecto, modificarlo 
 o retirarlo. Esta decisión deberá motivarse.  
 3. Además, en el marco del procedimiento legislativo ordinario, cuando los dictámenes motivados 
-que indiquen que una propuesta de acto legislativo no respeta el principio de subsidiariedad repre ­
-senten al menos la mayoría simple de los votos atribuidos a los Parlamentos nacionales de confor ­
-midad con el párrafo segundo del apartado 1, la propuesta deberá volverse a estudiar. Tras este 
+que indiquen que una propuesta de acto legislativo no respeta el principio de subsidiariedad repre senten al menos la mayoría simple de los votos atribuidos a los Parlamentos nacionales de confor midad con el párrafo segundo del apartado 1, la propuesta deberá volverse a estudiar. Tras este 
 nuevo estudio, la Comisión podrá decidir mantener, modificar, o retirar la propuesta.  
 Si decide mantenerla, la Comisión deberá justificar, mediante dictamen motivado, por qué considera 
 que la propuesta de que se trate respeta el principio de subsidiariedad. Dicho dictamen motivado, así 
@@ -205,8 +199,7 @@ los procedimientos establecidos en el artículo 263 del Tratado de Funcionamient
 Europea por un Estado miembro, o transmitidos por éste de conformidad con su ordenamiento 
 jurídico en nombre de su Parlamento nacional o de una cámara del mismo.  
 De conformidad con los procedimientos establecidos en dicho artículo, el Comité de las Regiones 
-también podrá interponer recursos contra actos legislativos para cuya adopción el Tratado de Fun ­
-cionamiento de la Unión Europea requiera su consulta.ES C 202/208 Diario Oficial de la Unión Europea 7.6.2016
+también podrá interponer recursos contra actos legislativos para cuya adopción el Tratado de Fun cionamiento de la Unión Europea requiera su consulta.ES C 202/208 Diario Oficial de la Unión Europea 7.6.2016
 
 Artículo 9  
 La Comisión presentará al Consejo Europeo, al Parlamento Europeo, al Consejo y a los Parlamentos 

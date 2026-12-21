@@ -515,7 +515,7 @@ de actos y disposiciones emanados de otros órganos públicos que no forman part
 Administración, cuando dichos actos y disposiciones tienen, por su contenido y efectos, una
 
 ## Ficha `sub_div_004` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:83bd93704b8c · fuente: - · ingesta: - -->
+<!-- hash:7e019e41372f · fuente: - · ingesta: - -->
 
 Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción
 
@@ -579,9 +579,7 @@ Dicha Ley, en efecto, universalmente apreciada por los principios en los que se 
 
 por la excelencia de su técnica, que combina a la perfección rigor y sencillez, acertó a
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 generalizar el control judicial de la actuación administrativa, aunque con algunas
 
@@ -4098,7 +4096,7 @@ de dos meses se computará desde la presentación de la solicitud ante la Comisi
 de los Mercados y la Competencia.
 
 ## Ficha `sub_div_046` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:7fbae99fd9c1 · fuente: - · ingesta: - -->
+<!-- hash:b5ebf102fab2 · fuente: - · ingesta: - -->
 
 Artículo 139.
 
@@ -4264,15 +4262,16 @@ estratégicas directamente, en única instancia, ante la Sala de lo Contencioso-
 
 de la Audiencia Nacional.
 
-Disposición adicional quinta.  Modificación del Texto Refundido de la Ley de
-
-Procedimiento Laboral.
-
-El artículo 3 del Texto Refundido de la Ley de Procedimiento Laboral, aprobado por Real
-
-Decreto Legislativo 2/1995, de 7 de abril, quedará redactado como sigue:
-
+Disposición adicional quinta. Modificación del Texto Refundido de la Ley de Procedimiento Laboral.
+El artículo 3 del Texto Refundido de la Ley de Procedimiento Laboral, aprobado por Real Decreto Legislativo 2/1995, de 7 de abril, quedará redactado como sigue:
 "1. No conocerán los Órganos Jurisdiccionales del Orden Social:
+a) De la tutela de los derechos de libertad sindical y del derecho a huelga relativa a los funcionarios públicos y al personal al que se refiere el artículo 1.3.a) del texto refundido de la Ley del Estatuto de los Trabajadores.
+b) De las resoluciones dictadas por la Tesorería General de la Seguridad Social en materia de gestión recaudatoria o, en su caso, por las Entidades Gestoras en el supuesto de cuotas de recaudación conjunta, así como de las relativas a las actas de liquidación y de infracción.
+c) De las pretensiones que versen sobre la impugnación de las disposiciones generales y actos de las Administraciones Públicas sujetos al Derecho Administrativo en materia laboral, salvo los que se expresan en el apartado siguiente.
+2. Los Órganos Jurisdiccionales del Orden Social conocerán de las pretensiones sobre:
+a) Las resoluciones administrativas relativas a la imposición de cualesquiera sanciones por todo tipo de infracciones de orden social, con las excepciones previstas en la letra b) del apartado 1 de este artículo.
+b) Las resoluciones administrativas relativas a regulación de empleo y actuación administrativa en materia de traslados colectivos.
+3. En el plazo de nueve meses desde la entrada en vigor de esta Ley, el Gobierno remitirá a las Cortes Generales un Proyecto de Ley para incorporar a la Ley de Procedimiento Laboral las modalidades y especialidades procesales correspondientes a los supuestos del anterior número 2. Dicha Ley determinará la fecha de entrada en vigor de la atribución a la Jurisdicción del Orden Social de las materias comprendidas en el número 2 de este artículo."
 
 ## Ficha `sub_div_047` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
 <!-- hash:a73b0e677c53 · fuente: - · ingesta: - -->
@@ -4763,53 +4762,7 @@ CAPÍTULO IV
 Costas procesales
 
 ## Ficha `sub_div_051` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa
-<!-- hash:a839811b7464 · fuente: - · ingesta: - -->
-
-a) De la tutela de los derechos de libertad sindical y del derecho a huelga relativa
-
-a los funcionarios públicos y al personal al que se refiere el artículo 1.3.a) del texto
-
-refundido de la Ley del Estatuto de los Trabajadores.
-
-b) De las resoluciones dictadas por la Tesorería General de la Seguridad Social
-
-en materia de gestión recaudatoria o, en su caso, por las Entidades Gestoras en el
-
-supuesto de cuotas de recaudación conjunta, así como de las relativas a las actas de
-
-liquidación y de infracción.
-
-c) De las pretensiones que versen sobre la impugnación de las disposiciones
-
-generales y actos de las Administraciones Públicas sujetos al Derecho Administrativo
-
-en materia laboral, salvo los que se expresan en el apartado siguiente.
-
-2. Los Órganos Jurisdiccionales del Orden Social conocerán de las pretensiones
-
-sobre:
-
-a) Las resoluciones administrativas relativas a la imposición de cualesquiera
-
-sanciones por todo tipo de infracciones de orden social, con las excepciones
-
-previstas en la letra b) del apartado 1 de este artículo.
-
-b) Las resoluciones administrativas relativas a regulación de empleo y actuación
-
-administrativa en materia de traslados colectivos.
-
-3. En el plazo de nueve meses desde la entrada en vigor de esta Ley, el
-
-Gobierno remitirá a las Cortes Generales un Proyecto de Ley para incorporar a la Ley
-
-de Procedimiento Laboral las modalidades y especialidades procesales
-
-correspondientes a los supuestos del anterior número 2. Dicha Ley determinará la
-
-fecha de entrada en vigor de la atribución a la Jurisdicción del Orden Social de las
-
-materias comprendidas en el número 2 de este artículo."
+<!-- hash:79c9a3408a99 · fuente: - · ingesta: - -->
 
 Disposición adicional sexta.  Modificación del texto articulado de la Ley de Bases sobre el
 

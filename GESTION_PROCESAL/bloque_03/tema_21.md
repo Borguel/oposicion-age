@@ -497,7 +497,7 @@ Téngase en cuenta que esta última actualización establecida por la disposici�
 Se modifica por la disposición final 2.7 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se añade por la disposición final 1.3 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953.
 
 ## Ficha `sub_div_017` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:a6924759e660 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
+<!-- hash:7d26a2784b98 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
 
 Artículo 368.
 Cuantos dirijan cargo a determinada persona deberán reconocerla judicialmente, si el Juez instructor, los acusadores o el mismo inculpado conceptúan fundadamente precisa la diligencia para la identificación de este último, con relación a los designantes, a fin de que no ofrezca duda quién es la persona a que aquéllos se refieren.
@@ -524,7 +524,7 @@ El Juez hará constar, con la minuciosidad posible, las señas personales del pr
 
 Artículo 375.
 Para acreditar la edad del procesado y comprobar la identidad de su persona, el Secretario judicial traerá al sumario certificación de su inscripción de nacimiento en el Registro civil o de su partida de bautismo, si no estuviere inscrito en el Registro.
-En todo caso, cuando no fuere posible averiguar el Registro civil o parroquia en que deba constar el nacimiento o el bautismo del procesado, o no existiesen su inscripción y partida; y cuando por manifestar el procesado haber nacido en punto lejano hubiere necesidad de emplear mucho tiempo en traer a la causa la certificación oportuna, no se detendrá el sumario, y se suplirá el documento del ar­tículo anterior por informes que acerca de la edad del procesado, y previo su examen físico, dieren los Médicos forenses o los nombrados por el Juez.
+En todo caso, cuando no fuere posible averiguar el Registro civil o parroquia en que deba constar el nacimiento o el bautismo del procesado, o no existiesen su inscripción y partida; y cuando por manifestar el procesado haber nacido en punto lejano hubiere necesidad de emplear mucho tiempo en traer a la causa la certificación oportuna, no se detendrá el sumario, y se suplirá el documento del artículo anterior por informes que acerca de la edad del procesado, y previo su examen físico, dieren los Médicos forenses o los nombrados por el Juez.
 
 Artículo 376.
 Cuando no ofreciere duda la identidad del procesado, y conocidamente tuviese la edad que el Código penal requiere para poderle exigir la responsabilidad criminal en toda su extensión, podrá prescindirse de la justificación expresada en el artículo anterior, si su práctica ofreciese alguna dificultad u ocasionase dilaciones extraordinarias.
@@ -708,7 +708,7 @@ Artículo 415.
 Serán invitadas a prestar su declaración por escrito las personas mencionadas en el párrafo segundo del artículo 411 y en el apartado 7 del artículo 412, remitiéndose al efecto al Ministerio de Justicia, con atenta comunicación para el de Asuntos Exteriores, un interrogatorio que comprenda todos los extremos a que deban contestar, a fin de que puedan hacerlo por vía diplomática.
 
 ## Ficha `sub_div_021` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:e793ceea83a7 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
+<!-- hash:7c7c3738ae27 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
 
 Artículo 416.
 Están dispensados de la obligación de declarar:
@@ -745,7 +745,7 @@ El Juez de instrucción o municipal en su caso, hará concurrir a su presencia y
 Se procurará, no obstante, omitir la evacuación de citas impertinentes o inútiles.
 
 Artículo 422.
-Si el testigo residiere fuera del partido o término municipal del Juez que instruye el sumario, éste se abstendrá de mandarle comparecer a su presencia, a no ser que lo considere absolutamente necesario para la comprobación del delito o para el reco­nocimiento de la persona del delincuente, ordenándolo en este caso por auto motivado.
+Si el testigo residiere fuera del partido o término municipal del Juez que instruye el sumario, éste se abstendrá de mandarle comparecer a su presencia, a no ser que lo considere absolutamente necesario para la comprobación del delito o para el reconocimiento de la persona del delincuente, ordenándolo en este caso por auto motivado.
 También deberá evitar la comparecencia de los empleados de vigilancia pública que tengan su residencia en punto distinto de la capital del Juzgado, de los jefes de estación, maquinistas, fogoneros, conductores, telegrafistas, factores, recaudadores, guardagujas u otros agentes que desempeñen funciones análogas, a los cuales citará por conducto de sus jefes inmediatos cuando sea absolutamente indispensable su comparecencia.
 
 Artículo 423.
@@ -949,7 +949,7 @@ El actor o el procesado que intente recusar al perito o peritos nombrados por el
 Para la presentación de este escrito no estará obligado a valerse de Procurador.
 
 ## Ficha `sub_div_026` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:0772631bbdc1 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
+<!-- hash:da06cfa777cc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
 
 Artículo 470.
 El Juez, sin levantar mano, examinará los documentos que produzca el recusante y oirá a los testigos que presente en el acto, resolviendo lo que estime justo respecto de la recusación.
@@ -969,7 +969,7 @@ Si las partes hicieren uso de la facultad que se les concede en el artículo ant
 En ningún caso podrán hacer uso de dicha facultad después de empezada la operación de reconocimiento.
 
 Artículo 473.
-El Juez resolverá sobre la admisión de dichos peritos en la forma determinada en el artículo 470 para las recusa­ciones.
+El Juez resolverá sobre la admisión de dichos peritos en la forma determinada en el artículo 470 para las recusaciones.
 
 Artículo 474.
 Antes de darse principio al acto pericial, todos los peritos, así los nombrados por el Juez como los que lo hubieren sido por las partes, prestarán juramento, conforme al artículo 434, de proceder bien y fielmente en sus operaciones y de no proponerse otro fin más que el de descubrir y declarar la verdad.

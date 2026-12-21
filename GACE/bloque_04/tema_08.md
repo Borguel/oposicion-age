@@ -173,7 +173,7 @@ que el régimen patrimonial no constituye sino una parcela, y la "legislación b
 contratos y concesiones administrativas".
 
 ## Ficha `sub_div_002` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:c4e0b2a3251f · fuente: - · ingesta: - -->
+<!-- hash:a8081fe8bdb7 · fuente: - · ingesta: - -->
 
 Ley 33/2003, de 3 de noviembre, del Patrimonio de las
 
@@ -245,9 +245,7 @@ experimentado un notable crecimiento y diversificación tipológica, adquiriendo
 
 progresiva complejidad el marco de sus relaciones con la Administración General del Estado.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 La adaptación de la legislación patrimonial a este nuevo escenario se ha tratado de llevar
 
@@ -4116,31 +4114,7 @@ previsto en el Reglamento del procedimiento para el ejercicio de la potestad san
 aprobado por Real Decreto 1398/1993, de 4 de agosto.
 
 ## Ficha `sub_div_049` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:a1d9cf8f786f · fuente: - · ingesta: - -->
-
-Patrimonio Sindical Acumulado y a las Entidades Gestoras y Servicios Comunes de la
-
-Seguridad Social.
-
-9. El Ministerio de Hacienda y Función Pública podrá acordar la delimitación de ámbitos
-
-de gestión integral referidos a bienes y derechos del Patrimonio del Estado para su ejecución
-
-a través de SEGIPSA, que podrá comprender la realización de cualesquiera actuaciones
-
-previstas en esta ley. Estas actuaciones le serán encargadas conforme al procedimiento
-
-previsto en los apartados anteriores.
-
-10. Las resoluciones por las que se aprueben las tarifas, a las que se refiere el apartado
-
-5 anterior, serán objeto de publicación en el “Boletín Oficial del Estado”, cuando las tarifas
-
-aprobadas resulten aplicables a encargos que puedan ser atribuidos por distintos órganos,
-
-organismos o entidades del sector público estatal, o cuando por su relevancia así lo estime
-
-necesario la autoridad que aprueba las tarifas.
+<!-- hash:adf54daa316b · fuente: - · ingesta: - -->
 
 Disposición adicional undécima.  Actualización de cuantías.
 
@@ -4186,273 +4160,45 @@ legislación especial.
 
 preceptivo el informe del Ministerio de Educación, Cultura y Deporte.
 
-Disposición adicional decimoquinta.  Sistemas especiales de gestión.
-
-1. La adquisición, enajenación y administración de los bienes se podrán encomendar a
-
-sociedades o entidades de carácter público o privado, seleccionadas en la forma prevista por
-
-el Real Decreto Legislativo 2/2000, de 16 de junio, por el que se aprueba el texto refundido
-
-de la Ley de Contratos de las Administraciones Públicas.
-
-Quedarán en todo caso excluidas de la encomienda las actuaciones que supongan el
-
-ejercicio de potestades administrativas.
-
-2. En el caso de enajenación de bienes, se podrá prever que la sociedad a quien se
-
-encomiende la gestión adelante la totalidad o parte del precio fijado para la venta, a reserva
-
-de la liquidación que proceda en el momento en que se consume la operación.
-
-3. En la forma prevista en esta ley para el correspondiente negocio podrán concluirse
-
-acuerdos marco en los que se determinen las condiciones que han de regir las concretas
-
-operaciones de adquisición, enajenación o arrendamiento de bienes que se prevea realizar
-
-durante un período de tiempo determinado. Las operaciones patrimoniales que se realicen al
-
-amparo del acuerdo marco no se someterán a los trámites ya cumplimentados al concluirse
-
-aquél.
-
-4. La adquisición y el arrendamiento de inmuebles podrán efectuarse mediante una
-
-licitación competitiva entre operadores preseleccionados, mediante un procedimiento basado
-
-en la formación de una bolsa permanente de ofertas y la realización de procesos restringidos
-
-de selección entre las incorporadas al sistema. La articulación del sistema y la selección de
-
-ofertas en el seno del mismo se regirán por las siguientes normas:
-
-a) La implementación del sistema se acordará por Orden del Ministro de Hacienda y
-
-Administraciones Públicas en la que se especificarán el tipo de operaciones patrimoniales a
-
-que se refiere; las condiciones particulares de las mismas, de ser procedente; la duración del
-
-sistema, que podrá ser indefinida; y las características y condiciones técnicas, urbanísticas y
-
-jurídicas de los inmuebles susceptibles de incorporarse al sistema y su ubicación.
-
-b) La Orden se publicará en el ''Boletín Oficial del Estado'' y en la sede electrónica del
-
-Ministerio de Hacienda y Administraciones Públicas, sin perjuicio de la posibilidad de utilizar
-
-otros medios de difusión, facilitándose en el anuncio toda la información necesaria para
-
-incorporarse al sistema. El sistema se articulará por medios electrónicos, accediendo al
-
-mismo a través de la sede electrónica del Ministerio de Hacienda y Administraciones
-
-Públicas, y en la Orden Ministerial se facilitarán los datos relativos al equipo electrónico
-
-utilizado y las especificaciones técnicas de conexión, así como los programas y aplicaciones
-
-necesarios para hacer uso del sistema, que serán de descarga gratuita.
-
-c) Durante la vigencia del sistema, y a efectos de ser incluido en él, todo interesado
-
-podrá presentar ofertas indicativas. Sólo se admitirá una oferta por cada inmueble o parte del
-
-mismo susceptible de aprovechamiento independiente y la presentación deberá hacerse por
-
-quien tenga su disponibilidad y capacidad jurídica suficiente para concluir el negocio de que
-
-se trate. El sistema deberá garantizar la confidencialidad de las ofertas presentadas. 
-
+Disposición adicional decimoquinta. Sistemas especiales de gestión.
+1. La adquisición, enajenación y administración de los bienes se podrán encomendar a sociedades o entidades de carácter público o privado, seleccionadas en la forma prevista por el Real Decreto Legislativo 2/2000, de 16 de junio, por el que se aprueba el texto refundido de la Ley de Contratos de las Administraciones Públicas.
+Quedarán en todo caso excluidas de la encomienda las actuaciones que supongan el ejercicio de potestades administrativas.
+2. En el caso de enajenación de bienes, se podrá prever que la sociedad a quien se encomiende la gestión adelante la totalidad o parte del precio fijado para la venta, a reserva de la liquidación que proceda en el momento en que se consume la operación.
+3. En la forma prevista en esta ley para el correspondiente negocio podrán concluirse acuerdos marco en los que se determinen las condiciones que han de regir las concretas operaciones de adquisición, enajenación o arrendamiento de bienes que se prevea realizar durante un período de tiempo determinado. Las operaciones patrimoniales que se realicen al amparo del acuerdo marco no se someterán a los trámites ya cumplimentados al concluirse aquél.
+4. La adquisición y el arrendamiento de inmuebles podrán efectuarse mediante una licitación competitiva entre operadores preseleccionados, mediante un procedimiento basado en la formación de una bolsa permanente de ofertas y la realización de procesos restringidos de selección entre las incorporadas al sistema. La articulación del sistema y la selección de ofertas en el seno del mismo se regirán por las siguientes normas:
+a) La implementación del sistema se acordará por Orden del Ministro de Hacienda y Administraciones Públicas en la que se especificarán el tipo de operaciones patrimoniales a que se refiere; las condiciones particulares de las mismas, de ser procedente; la duración del sistema, que podrá ser indefinida; y las características y condiciones técnicas, urbanísticas y jurídicas de los inmuebles susceptibles de incorporarse al sistema y su ubicación.
+b) La Orden se publicará en el ''Boletín Oficial del Estado'' y en la sede electrónica del Ministerio de Hacienda y Administraciones Públicas, sin perjuicio de la posibilidad de utilizar otros medios de difusión, facilitándose en el anuncio toda la información necesaria para incorporarse al sistema. El sistema se articulará por medios electrónicos, accediendo al mismo a través de la sede electrónica del Ministerio de Hacienda y Administraciones Públicas, y en la Orden Ministerial se facilitarán los datos relativos al equipo electrónico utilizado y las especificaciones técnicas de conexión, así como los programas y aplicaciones necesarios para hacer uso del sistema, que serán de descarga gratuita.
+c) Durante la vigencia del sistema, y a efectos de ser incluido en él, todo interesado podrá presentar ofertas indicativas. Sólo se admitirá una oferta por cada inmueble o parte del mismo susceptible de aprovechamiento independiente y la presentación deberá hacerse por quien tenga su disponibilidad y capacidad jurídica suficiente para concluir el negocio de que se trate. El sistema deberá garantizar la confidencialidad de las ofertas presentadas.
 La participación en el sistema de licitación restringida será gratuita para los interesados.
-
-d) Las ofertas indicativas serán evaluadas, a efectos de comprobar su conformidad con
-
-las bases del sistema, en un plazo máximo de quince días a partir de su presentación,
-
-comunicándose al interesado la admisión o el rechazo de la misma.
-
-e) Las ofertas indicativas podrán modificarse, siempre que sigan siendo conformes a las
-
-especificaciones requeridas, o retirarse en cualquier momento, sin penalización.
-
-Cada adquisición o arrendamiento que se pretenda adjudicar será objeto de una
-
-licitación específica dentro del sistema. A estos efectos, deberán definirse las características
-
-concretas del inmueble que se pretende adquirir, las condiciones especiales del contrato, en
-
-su caso, el precio máximo considerado admisible, y los criterios que se aplicarán en la
-
-valoración de las ofertas.
+d) Las ofertas indicativas serán evaluadas, a efectos de comprobar su conformidad con las bases del sistema, en un plazo máximo de quince días a partir de su presentación, comunicándose al interesado la admisión o el rechazo de la misma.
+e) Las ofertas indicativas podrán modificarse, siempre que sigan siendo conformes a las especificaciones requeridas, o retirarse en cualquier momento, sin penalización.
+Cada adquisición o arrendamiento que se pretenda adjudicar será objeto de una licitación específica dentro del sistema. A estos efectos, deberán definirse las características concretas del inmueble que se pretende adquirir, las condiciones especiales del contrato, en su caso, el precio máximo considerado admisible, y los criterios que se aplicarán en la valoración de las ofertas.
+f) Todos los interesados admitidos en el sistema y cuyas ofertas indicativas respondan a los requerimientos definidos para la licitación serán invitados a presentar una oferta para el contrato específico de adquisición o arrendamiento que se pretenda adjudicar, a cuyo efecto se les concederá un plazo de cinco días, con indicación de los criterios que se tomarán en cuenta para la adjudicación y su ponderación.
+g) En todo lo no previsto específicamente, se aplicarán las normas que regulan la celebración de concursos para la adquisición y arrendamiento de inmuebles, salvo lo establecido en cuanto la apertura pública de las ofertas.
 
 ## Ficha `sub_div_050` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:33d2f4ffc3a1 · fuente: - · ingesta: - -->
-
-importe neto que corresponda, una vez deducida la comisión pactada.
+<!-- hash:f9cb02e8ea80 · fuente: - · ingesta: - -->
 
 según establece la disposición final 14 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-
 
 A-2013-13616 .
 
-Disposición adicional décima.  Régimen jurídico de la Sociedad Mercantil Estatal de
-
-Gestión Inmobiliaria de Patrimonio, M.P., S.A.
-
-1. La «Sociedad Mercantil Estatal de Gestión Inmobiliaria de Patrimonio, M.P., S.A.»
-
-(SEGIPSA), cuyo capital social deberá ser íntegramente de titularidad pública, tendrá la
-
-consideración de medio propio instrumental y servicio técnico de la Administración General
-
-del Estado, de los poderes adjudicadores dependientes de ella, de las entidades
-
-pertenecientes al Sector Público estatal que no tengan la consideración de poder
-
-adjudicador, así como de las personas jurídicas de derecho público o privado del sector
-
-público estatal, controladas del mismo modo por la Administración General del Estado,
-
-siempre y cuando se cumplan las condiciones previstas en los artículo 32 y 33 de la Ley
-
-9/2017 y la totalidad del capital o patrimonio de éstas últimas sea totalmente de titularidad
-
-pública. Dicha condición de Medio Propio personificado se establece para la realización de
-
-cualesquiera trabajos o servicios que le sean encargados relativos a la gestión,
-
-administración, explotación, mantenimiento y conservación, transporte, provisión y
-
-sustitución de cajas, custodia, catalogación, tratamiento, consulta, digitalización, retirada y
-
-destrucción certificada de documentación, investigación, inventario, regularización, mejora y
-
-optimización, valoración, tasación, adquisición, enajenación y realización de otros negocios
-
-jurídicos de naturaleza patrimonial sobre cualesquiera bienes y derechos integrantes o
-
-susceptibles de integración en el Patrimonio del Estado o en otros patrimonios del sector
-
-público, así como para la construcción y reforma de inmuebles patrimoniales o de uso
-
-administrativo.
-
-2. Igualmente SEGIPSA tendrá la consideración de medio propio instrumental y servicio
-
-técnico para la realización de los trabajos de formación y mantenimiento del Catastro
-
-Inmobiliario que corresponden a la Dirección General del Catastro en virtud del Real Decreto
-
-Legislativo 1/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley del
-
-Catastro Inmobiliario, cuyo encargo y realización se efectuarán de acuerdo con lo
-
-establecido en esta disposición y en la Ley 9/2017.
-
-Para la realización de los trabajos que se le encarguen encomienden de acuerdo con la
-
-presente disposición, SEGIPSA podrá recabar de la Dirección General del Catastro, en los
-
-términos previstos en el artículo 64 de esta Ley del Catastro Inmobiliario, la información de
-
-que disponga en relación con los bienes o derechos objeto de las actuaciones que se le
-
-hayan encargado sin que sea necesario el consentimiento de los afectados.
-
-3. En virtud de dicho carácter de medio propio, SEGIPSA estará obligada a realizar los
-
-trabajos, servicios, estudios, proyectos, asistencias técnicas, obras y cuantas actuaciones le
-
-encarguen directamente la Administración General del Estado, y las demás entidades
-
-mencionadas en el apartado 1 de esta disposición, en la forma establecida en la presente
-
-disposición. La actuación de SEGIPSA no podrá suponer el ejercicio de potestades
-
-administrativas.
-
-4. El encargo, que en su otorgamiento y ejecución se regirá por lo establecido en esta
-
-disposición y por los artículos 32 y 33 de la Ley de Contratos del Sector Público, establecerá
-
-la forma, términos y condiciones de realización de los trabajos, que se efectuarán por
-
-SEGIPSA con libertad de pactos y sujeción al Derecho privado. Se podrá prever en dicho
-
-encargo que SEGIPSA actúe en nombre y por cuenta de quien le efectúe el encargo que, en 
-
-todo momento, podrá supervisar la correcta realización del objeto del encargo. Cuando tenga
-
-por objeto la enajenación de bienes, el encargo determinará la forma de adjudicación del
-
-contrato, y podrá permitir la adjudicación directa en los casos previstos en esta ley. En caso
-
-de que su otorgamiento corresponda a un órgano o entidad que no sea el Ministerio de
-
-Hacienda y Función Pública, requerirá el previo informe favorable de la Dirección General del
-
-Patrimonio del Estado.
-
-5. El importe a pagar por los trabajos, servicios, estudios, proyectos y demás
-
-actuaciones realizadas por medio de SEGIPSA se determinará aplicando a las unidades
-
-ejecutadas las tarifas que hayan sido aprobadas por resolución de la Subsecretaría de
-
-Hacienda y Función Pública, a propuesta de la Dirección General del Patrimonio del Estado.
-
-Dichas tarifas se calcularán conforme a lo previsto en los artículos 32 y 33 de la Ley 9/2017,
-
-según proceda, de manera que representen los costes reales de realización. La
-
-compensación que proceda en los casos en los que no exista tarifa se establecerá,
-
-asimismo, por resolución de la Subsecretaría de Hacienda y Función Pública.
-
-6. Respecto de las materias señaladas en el apartado 1 de esta disposición adicional,
-
-SEGIPSA no podrá participar en los procedimientos para la adjudicación de contratos
-
-convocados por la Administración General del Estado y las demás entidades mencionadas
-
-en dicho apartado 1 de esta disposición, de las que sea medio propio. No obstante, cuando
-
-no concurra ningún licitador, podrá encargarse a SEGIPSA la actividad objeto de licitación
-
-pública.
-
-7. La ejecución mediante encargo de las actividades a que se refiere el apartado 1 de
-
-esta disposición, se realizará por SEGIPSA bien mediante la utilización de sus medios
-
-personales y técnicos, o bien adjudicando cuantos contratos de obras, suministros y
-
-servicios sean necesarios para proporcionar eficazmente las prestaciones que le han sido
-
-encargadas, recurriendo, en este caso, a la contratación externa, sin más limitaciones que
-
-las que deriven de la sujeción de estos contratos a lo previsto en esta disposición adicional y
-
-en los artículos 32.7 y 316 a 320 de la Ley 9/2017, de 8 de noviembre, de Contratos del
-
-Sector Público.
-
-Serán susceptibles de recurso especial en materia de contratación, previo a la
-
-interposición del contencioso-administrativo, la formalización del encargo a SEGIPSA como
-
-medio propio, y los actos y decisiones relacionados en el apartado 2 del artículo 44 de la Ley
-
-9/2017, de 8 de noviembre, de Contratos del sector Público, cuando se refieran a alguno de
-
-los tipos de contratos relacionados en el apartado 1 del mismo artículo.
-
-8. Lo establecido en los apartados anteriores será también de aplicación a los Ministerios
-
-de Trabajo y Economía Social, y de Inclusión, Seguridad Social y Migraciones respecto del
+Disposición adicional décima. Régimen jurídico de la Sociedad Mercantil Estatal de Gestión Inmobiliaria de Patrimonio, M.P., S.A.
+1. La «Sociedad Mercantil Estatal de Gestión Inmobiliaria de Patrimonio, M.P., S.A.» (SEGIPSA), cuyo capital social deberá ser íntegramente de titularidad pública, tendrá la consideración de medio propio instrumental y servicio técnico de la Administración General del Estado, de los poderes adjudicadores dependientes de ella, de las entidades pertenecientes al Sector Público estatal que no tengan la consideración de poder adjudicador, así como de las personas jurídicas de derecho público o privado del sector público estatal, controladas del mismo modo por la Administración General del Estado, siempre y cuando se cumplan las condiciones previstas en los artículo 32 y 33 de la Ley 9/2017 y la totalidad del capital o patrimonio de éstas últimas sea totalmente de titularidad pública. Dicha condición de Medio Propio personificado se establece para la realización de cualesquiera trabajos o servicios que le sean encargados relativos a la gestión, administración, explotación, mantenimiento y conservación, transporte, provisión y sustitución de cajas, custodia, catalogación, tratamiento, consulta, digitalización, retirada y destrucción certificada de documentación, investigación, inventario, regularización, mejora y optimización, valoración, tasación, adquisición, enajenación y realización de otros negocios jurídicos de naturaleza patrimonial sobre cualesquiera bienes y derechos integrantes o susceptibles de integración en el Patrimonio del Estado o en otros patrimonios del sector público, así como para la construcción y reforma de inmuebles patrimoniales o de uso administrativo.
+2. Igualmente SEGIPSA tendrá la consideración de medio propio instrumental y servicio técnico para la realización de los trabajos de formación y mantenimiento del Catastro Inmobiliario que corresponden a la Dirección General del Catastro en virtud del Real Decreto Legislativo 1/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley del Catastro Inmobiliario, cuyo encargo y realización se efectuarán de acuerdo con lo establecido en esta disposición y en la Ley 9/2017.
+Para la realización de los trabajos que se le encarguen encomienden de acuerdo con la presente disposición, SEGIPSA podrá recabar de la Dirección General del Catastro, en los términos previstos en el artículo 64 de esta Ley del Catastro Inmobiliario, la información de que disponga en relación con los bienes o derechos objeto de las actuaciones que se le hayan encargado sin que sea necesario el consentimiento de los afectados.
+3. En virtud de dicho carácter de medio propio, SEGIPSA estará obligada a realizar los trabajos, servicios, estudios, proyectos, asistencias técnicas, obras y cuantas actuaciones le encarguen directamente la Administración General del Estado, y las demás entidades mencionadas en el apartado 1 de esta disposición, en la forma establecida en la presente disposición. La actuación de SEGIPSA no podrá suponer el ejercicio de potestades administrativas.
+4. El encargo, que en su otorgamiento y ejecución se regirá por lo establecido en esta disposición y por los artículos 32 y 33 de la Ley de Contratos del Sector Público, establecerá la forma, términos y condiciones de realización de los trabajos, que se efectuarán por SEGIPSA con libertad de pactos y sujeción al Derecho privado. Se podrá prever en dicho encargo que SEGIPSA actúe en nombre y por cuenta de quien le efectúe el encargo que, en todo momento, podrá supervisar la correcta realización del objeto del encargo. Cuando tenga por objeto la enajenación de bienes, el encargo determinará la forma de adjudicación del contrato, y podrá permitir la adjudicación directa en los casos previstos en esta ley. En caso de que su otorgamiento corresponda a un órgano o entidad que no sea el Ministerio de Hacienda y Función Pública, requerirá el previo informe favorable de la Dirección General del Patrimonio del Estado.
+5. El importe a pagar por los trabajos, servicios, estudios, proyectos y demás actuaciones realizadas por medio de SEGIPSA se determinará aplicando a las unidades ejecutadas las tarifas que hayan sido aprobadas por resolución de la Subsecretaría de Hacienda y Función Pública, a propuesta de la Dirección General del Patrimonio del Estado. Dichas tarifas se calcularán conforme a lo previsto en los artículos 32 y 33 de la Ley 9/2017, según proceda, de manera que representen los costes reales de realización. La compensación que proceda en los casos en los que no exista tarifa se establecerá, asimismo, por resolución de la Subsecretaría de Hacienda y Función Pública.
+6. Respecto de las materias señaladas en el apartado 1 de esta disposición adicional, SEGIPSA no podrá participar en los procedimientos para la adjudicación de contratos convocados por la Administración General del Estado y las demás entidades mencionadas en dicho apartado 1 de esta disposición, de las que sea medio propio. No obstante, cuando no concurra ningún licitador, podrá encargarse a SEGIPSA la actividad objeto de licitación pública.
+7. La ejecución mediante encargo de las actividades a que se refiere el apartado 1 de esta disposición, se realizará por SEGIPSA bien mediante la utilización de sus medios personales y técnicos, o bien adjudicando cuantos contratos de obras, suministros y servicios sean necesarios para proporcionar eficazmente las prestaciones que le han sido encargadas, recurriendo, en este caso, a la contratación externa, sin más limitaciones que las que deriven de la sujeción de estos contratos a lo previsto en esta disposición adicional y en los artículos 32.7 y 316 a 320 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.
+Serán susceptibles de recurso especial en materia de contratación, previo a la interposición del contencioso-administrativo, la formalización del encargo a SEGIPSA como medio propio, y los actos y decisiones relacionados en el apartado 2 del artículo 44 de la Ley 9/2017, de 8 de noviembre, de Contratos del sector Público, cuando se refieran a alguno de los tipos de contratos relacionados en el apartado 1 del mismo artículo.
+8. Lo establecido en los apartados anteriores será también de aplicación a los Ministerios de Trabajo y Economía Social, y de Inclusión, Seguridad Social y Migraciones respecto del Patrimonio Sindical Acumulado y a las Entidades Gestoras y Servicios Comunes de la Seguridad Social.
+9. El Ministerio de Hacienda y Función Pública podrá acordar la delimitación de ámbitos de gestión integral referidos a bienes y derechos del Patrimonio del Estado para su ejecución a través de SEGIPSA, que podrá comprender la realización de cualesquiera actuaciones previstas en esta ley. Estas actuaciones le serán encargadas conforme al procedimiento previsto en los apartados anteriores.
+10. Las resoluciones por las que se aprueben las tarifas, a las que se refiere el apartado 5 anterior, serán objeto de publicación en el “Boletín Oficial del Estado”, cuando las tarifas aprobadas resulten aplicables a encargos que puedan ser atribuidos por distintos órganos, organismos o entidades del sector público estatal, o cuando por su relevancia así lo estime necesario la autoridad que aprueba las tarifas.
 
 ## Ficha `sub_div_051` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:a44d3299b2f4 · fuente: - · ingesta: - -->
+<!-- hash:da3d6c3d1ffa · fuente: - · ingesta: - -->
 
 Artículo 197.  Ejecución de las sanciones.
 
@@ -4600,62 +4346,11 @@ de bienes inmuebles afectados al Ministerio del Interior establecido en las norm
 
 reguladoras del organismo se extinguirá transcurridos 15 años desde el 1 de enero de 2018.
 
-Disposición adicional novena.  Ejecución del programa para la puesta en valor de los
-
-activos inmobiliarios del Estado.
-
-A efectos de activar el cumplimiento de los objetivos definidos por la Comisión para la
-
-Reforma de las Administraciones Públicas que se concretan en la ejecución del Programa
-
-para la Puesta en Valor de los Activos Inmobiliarios del Estado, en los negocios e
-
-instrumentos jurídicos por los que la Dirección General del Patrimonio del Estado encargue a 
-
-un tercero la venta, administración o puesta en explotación de bienes patrimoniales, la
-
-retribución de aquél podrá fijarse por referencia a un porcentaje o comisión calculados sobre
-
-el precio de venta que se obtenga o sobre la renta o canon estipulado dentro de los límites e
-
-importes máximos que, en su caso, estuvieran legalmente establecidos. En este caso, la
-
-liquidación que deba practicarse para su ingreso en el Tesoro Público podrá realizarse por el
+Disposición adicional novena. Ejecución del programa para la puesta en valor de los activos inmobiliarios del Estado.
+A efectos de activar el cumplimiento de los objetivos definidos por la Comisión para la Reforma de las Administraciones Públicas que se concretan en la ejecución del Programa para la Puesta en Valor de los Activos Inmobiliarios del Estado, en los negocios e instrumentos jurídicos por los que la Dirección General del Patrimonio del Estado encargue a un tercero la venta, administración o puesta en explotación de bienes patrimoniales, la retribución de aquél podrá fijarse por referencia a un porcentaje o comisión calculados sobre el precio de venta que se obtenga o sobre la renta o canon estipulado dentro de los límites e importes máximos que, en su caso, estuvieran legalmente establecidos. En este caso, la liquidación que deba practicarse para su ingreso en el Tesoro Público podrá realizarse por el importe neto que corresponda, una vez deducida la comisión pactada.
 
 ## Ficha `sub_div_052` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:01d40684a49e · fuente: - · ingesta: - -->
-
-Discapacidad un programa dirigido a promover la mejora de las condiciones educativas de
-
-las personas con discapacidad, con especial atención a los aspectos relacionados con su
-
-desarrollo profesional y a la innovación y la investigación aplicadas a estas políticas, a través
-
-de ayudas directas a los beneficiarios.
-
-En la concesión de estas ayudas, sometidas a los principios de publicidad,
-
-transparencia, concurrencia, objetividad y no discriminación, se tendrán en cuenta
-
-especialmente las necesidades de los solicitantes, así como su idoneidad para obtener el
-
-mayor aprovechamiento posible en términos de vida autónoma, participación social e
-
-inclusión en la comunidad.
-
-El efectivo y los saldos de cuentas corrientes, libretas de ahorro y otros depósitos en
-
-efectivo a que hace referencia el apartado 2 del artículo 18 de esta ley se aplicarán a un
-
-concepto específico del Presupuesto de Ingresos del Estado, pudiéndose generar crédito, de
-
-conformidad con lo establecido en la Ley General Presupuestaria, en el Ministerio de
-
-Derechos Sociales y Agenda 2030 con destino al Real Patronato sobre Discapacidad para
-
-financiar tanto el desarrollo del Programa para la Mejora de Condiciones Educativas de las
-
-Personas con Discapacidad, como para intervenciones de accesibilidad universal.
+<!-- hash:149aeb7c562f · fuente: - · ingesta: - -->
 
 Disposición transitoria primera.  Régimen transitorio de las concesiones demaniales
 
@@ -4733,36 +4428,20 @@ b) La disposición adicional segunda de la Ley 53/1999, de 28 de diciembre, por 
 
 modifica la Ley 13/1995, de 18 de mayo, de Contratos de las Administraciones Públicas.
 
-Disposición final primera.  Modificación de los artículos 48 y 56 y disposición adicional
-
-duodécima de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la
-
-Administración General del Estado.
-
-1. El artículo 48 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de
-
-la Administración General del Estado queda redactado como sigue:
-
-"
+Disposición final primera. Modificación de los artículos 48 y 56 y disposición adicional duodécima de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado.
+1. El artículo 48 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado queda redactado como sigue:
+"Artículo 48. Patrimonio de los Organismos autónomos.
+El régimen patrimonial de los Organismos autónomos será el establecido en la Ley del Patrimonio de las Administraciones Públicas."
+2. El artículo 56 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado queda redactado como sigue:
+"Artículo 56. Patrimonio de las entidades públicas empresariales.
+El régimen patrimonial de las entidades públicas empresariales será el establecido en la Ley del Patrimonio de las Administraciones Públicas."
+3. La disposición adicional duodécima de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado queda redactada como sigue:
+"Disposición adicional duodécima. Sociedades mercantiles estatales.
+1. Las sociedades mercantiles estatales se regirán íntegramente, cualquiera que sea su forma jurídica, por el ordenamiento jurídico privado, salvo en las materias en que les sean de aplicación la normativa presupuestaria, contable, patrimonial, de control financiero y contratación. En ningún caso podrán disponer de facultades que impliquen el ejercicio de autoridad pública.
+2. Las sociedades mercantiles estatales, con forma de sociedad anónima, cuyo capital sea en su totalidad de titularidad, directa o indirecta, de la Administración General del Estado o de sus Organismos públicos, se regirán por el título VII de la Ley del Patrimonio de las Administraciones Públicas y por el ordenamiento jurídico privado, salvo en las materias en que les sean de aplicación la normativa presupuestaria, contable, de control financiero y de contratación."
 
 ## Ficha `sub_div_053` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:6cbd6b42eb35 · fuente: - · ingesta: - -->
-
-f) Todos los interesados admitidos en el sistema y cuyas ofertas indicativas respondan a
-
-los requerimientos definidos para la licitación serán invitados a presentar una oferta para el
-
-contrato específico de adquisición o arrendamiento que se pretenda adjudicar, a cuyo efecto
-
-se les concederá un plazo de cinco días, con indicación de los criterios que se tomarán en
-
-cuenta para la adjudicación y su ponderación.
-
-g) En todo lo no previsto específicamente, se aplicarán las normas que regulan la
-
-celebración de concursos para la adquisición y arrendamiento de inmuebles, salvo lo
-
-establecido en cuanto la apertura pública de las ofertas.
+<!-- hash:6176fab92763 · fuente: - · ingesta: - -->
 
 Disposición adicional decimosexta.  Informes de la Dirección General del Patrimonio del
 
@@ -4835,13 +4514,8 @@ Esta limitación se extenderá a las sucesivas transmisiones, debiendo incorpora
 En el caso de viviendas que sean calificadas con algún régimen de protección pública de conformidad con la legislación autonómica aplicable, dicha limitación comenzará a regir finalizado el plazo de protección.
 
 ## Ficha `sub_div_054` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
-<!-- hash:8c144aeaa74c · fuente: - · ingesta: - -->
+<!-- hash:2ca4557ad550 · fuente: - · ingesta: - -->
 
-Artículo 48.  Patrimonio de los Organismos autónomos.
-El régimen patrimonial de los Organismos autónomos será el establecido en la 
-Ley del Patrimonio de las Administraciones Públicas."
-2. El artículo 56 de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de 
-la Administración General del Estado queda redactado como sigue:
 "
 
 ## Ficha `sub_div_055` — Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas
@@ -5339,31 +5013,7 @@ a los compromisos de financiación de las actividades del mismo.
 d) Causas de disolución.
 
 ## Ficha `sub_div_060` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público
-<!-- hash:68f5e634d9aa · fuente: - · ingesta: - -->
-
-bienes y derechos incautados en aplicación de la normativa sobre responsabilidades
-
-políticas.
-
-El reconocimiento de los derechos previstos en la Ley 50/2007, de 26 de diciembre, de
-
-modificación de la Ley 43/1998, de 15 de diciembre, de restitución o compensación a los
-
-partidos políticos de bienes y derechos incautados en aplicación de la normativa sobre
-
-responsabilidades políticas del periodo 1936-1939, así como la tramitación y resolución de
-
-los procedimientos iniciados al amparo de dicha Ley, seguirán suspendidos hasta que se
-
-verifiquen las condiciones que permitan atender las prestaciones que la Ley reconoce sin
-
-menoscabo de la financiación de otras actuaciones públicas prioritarias.
-
-Una vez se constate la concurrencia de las expresadas condiciones, el Gobierno
-
-aprobará el Reglamento de desarrollo de la Ley, el cual fijará un nuevo plazo para la
-
-presentación de las solicitudes de restitución o compensación.
+<!-- hash:c827a8c5c70f · fuente: - · ingesta: - -->
 
 Disposición final decimotercera.  Referencias normativas.
 

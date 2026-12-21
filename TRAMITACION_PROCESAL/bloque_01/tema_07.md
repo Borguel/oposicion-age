@@ -204,7 +204,7 @@ En las causas por delitos atribuidos a la Fiscalía Europea, se designará de en
 Los nombramientos para Magistrados de estas Secciones o Salas, a propuesta del Consejo General del Poder Judicial, recaerán en aquellos Magistrados que, ostentando la condición de especialista en el orden penal obtenida mediante la superación de las pruebas selectivas que reglamentariamente determine el Consejo General del Poder Judicial, tengan mejor puesto en su escalafón. A falta de éstos, recaerá en aquellos Magistrados que habiendo prestado sus servicios en el orden jurisdiccional penal durante diez años dentro de los quince años inmediatamente anteriores a la fecha de la convocatoria, tengan mejor puesto en el escalafón. La antigüedad en órganos mixtos se computará de igual manera a estos efectos. En su defecto, se nombrará a quien ostente mejor puesto en el escalafón.
 
 ## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0725457f9b9b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
+<!-- hash:ddaaa60fe0cc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
 
 Artículo 74.
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia conocerán, en única instancia, de los recursos que se deduzcan en relación con:
@@ -223,7 +223,6 @@ k) De la solicitud de autorización para la declaración prevista en la disposic
 3. También les corresponde, con arreglo a lo establecido en esta ley, el conocimiento de los recursos de revisión contra las sentencias firmes dictadas en las Secciones de lo Contencioso-Administrativo de los Tribunales de Instancia.
 4. Conocerán de las cuestiones de competencia entre las Secciones de lo Contencioso-Administrativo de los Tribunales de Instancia con sede en la comunidad autónoma.
 5. Corresponde a las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia autorizar, mediante auto, el requerimiento de información por parte de autoridades autonómicas de protección de datos a los operadores que presten servicios de comunicaciones electrónicas disponibles al público y de los prestadores de servicios de la sociedad de la información, cuando ello sea necesario de acuerdo con la legislación específica.
-Se modifica por el art. 1.16 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra i) del apartado 1, por el art. único.1 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Téngase en cuenta que esta modificación, en relación con los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas que pongan fin a la vía administrativa, entrará en vigor el día 14 de enero de 2023, según se establece en la disposición final 5 de la citada Ley Orgánica. Se añade la letra k) al apartado 1 y el apartado 7 por la disposición final 4.3 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se modifica por el art. único.5 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 75.
 La Sala de lo Social del Tribunal Superior de Justicia conocerá:

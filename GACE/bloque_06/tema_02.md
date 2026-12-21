@@ -297,7 +297,7 @@ Ajustes.
 Capacidad (+) o Necesidad (-) de financiación (PDE).
 
 ## Ficha `sub_div_006` — Resolución de 20 de enero de 2014, de la Dirección General de Presupuestos, por la que se establecen los códigos que def
-<!-- hash:c8dea6f6e17a · fuente: - · ingesta: - -->
+<!-- hash:676687f7d421 · fuente: - · ingesta: - -->
 
 Resolución de 20 de enero de 2014, de la Dirección General de
 
@@ -371,9 +371,7 @@ En el capítulo 8 «Activos Financieros» se han recogido nuevas rubricas para l
 
 suscripción de acciones y aportación de fondos a organismos y programas internacionales.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Respecto de la clasificación económica del ingreso se han incluido los nuevos impuestos
 

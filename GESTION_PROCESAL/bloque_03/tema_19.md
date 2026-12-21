@@ -428,7 +428,7 @@ Artículo 72.
 En los juicios de faltas se propondrá la recusación en el mismo acto de la comparecencia.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:49be5d337fa6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:a37f2528df10 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 73.
 En vista de la recusación, si la causa alegada fuese de las expresadas en el artículo 54 y cierta, el Juez municipal se dará por recusado, pasando el conocimiento de la falta a su suplente.
@@ -506,10 +506,10 @@ Artículo 92.
 No podrán los Auxiliares ser recusados después de citadas las partes para sentencia, ni durante la práctica de alguna diligencia de que estuvieren encargados, ni después de comenzada la celebración del juicio oral.
 
 Artículo 93.
-Es aplicable a los actuales Relatores y Escribanos de Cámara: 1.º, lo dispuesto en los artículos anteriores respecto a las recusaciones de los Secretarios de Sala, y 2.º, lo prevenido en los ar­tículos 90 y 91 referente al abono de derechos.
+Es aplicable a los actuales Relatores y Escribanos de Cámara: 1.º, lo dispuesto en los artículos anteriores respecto a las recusaciones de los Secretarios de Sala, y 2.º, lo prevenido en los artículos 90 y 91 referente al abono de derechos.
 
 ## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5b38253fbd48 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
+<!-- hash:306e0fa324b9 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:43.303125 -->
 
 Artículo 94.
 Los Asesores de los Jueces municipales cuando éstos desempeñen accidentalmente funciones de Jueces de instrucción, se excusarán si concurrieren en ellos algunas de las causas enumeradas en el artículo 54 de esta Ley.
@@ -521,10 +521,10 @@ La recusación se hará por medio de escrito dirigido al Juez municipal.
 Contra las decisiones del Juzgado municipal desestimando la recusación, procederá igualmente el recurso de queja ante la Audiencia respectiva.
 
 Artículo 96.
-Los representantes del Ministerio Fiscal no podrán ser recusados, pero se abstendrán de intervenir en los actos judiciales cuando concurra en ellos alguna de las causas señaladas en el ar­tículo 54 de esta Ley.
+Los representantes del Ministerio Fiscal no podrán ser recusados, pero se abstendrán de intervenir en los actos judiciales cuando concurra en ellos alguna de las causas señaladas en el artículo 54 de esta Ley.
 
 Artículo 97.
-Si concurriese en el Fiscal del Tribunal Supremo o en los Fiscales de las Audiencias alguna de las causas por razón de las cuales deban abstenerse de conformidad con lo dispuesto en el ar­tículo anterior, designarán para que los reemplacen al Teniente fiscal, y en su defecto a los Abogados fiscales por el orden de categoría y antigüedad.
+Si concurriese en el Fiscal del Tribunal Supremo o en los Fiscales de las Audiencias alguna de las causas por razón de las cuales deban abstenerse de conformidad con lo dispuesto en el artículo anterior, designarán para que los reemplacen al Teniente fiscal, y en su defecto a los Abogados fiscales por el orden de categoría y antigüedad.
 Lo dispuesto en el párrafo anterior es aplicable a los Tenientes o Abogados fiscales cuando ejerzan las funciones de su jefe respectivo.
 
 Artículo 98.
@@ -533,7 +533,7 @@ Los Tenientes y Abogados fiscales del Tribunal Supremo y de las Audiencias hará
 Artículo 99.
 Cuando los representantes del Ministerio Fiscal no se excusaren a pesar de comprenderles alguna de las causas expresadas en el artículo 54, podrán los que se consideren agraviados acudir en queja al superior inmediato.
 Éste oirá al subordinado que hubiese sido objeto de la queja y, encontrándola fundada, decidirá su sustitución. Si no la encontrare fundada, podrá acordar que intervenga en el proceso. Contra esta determinación no se da recurso alguno.
-Los Fiscales de las Audiencias territoriales decidirán las quejas que se les dirijan contra los Fiscales de las Audiencias de lo cri­minal.
+Los Fiscales de las Audiencias territoriales decidirán las quejas que se les dirijan contra los Fiscales de las Audiencias de lo criminal.
 Si fuere el Fiscal del Tribunal Supremo el que diera motivo a la queja, deberá ésta dirigirse al Ministro de Gracia y Justicia por conducto del Presidente del mismo Tribunal. El Ministro de Gracia y Justicia, oída la Sala de Gobierno del Tribunal Supremo si lo considera oportuno, resolverá lo que estime procedente.
 
 ## Ficha `sub_div_013` — Ley 4/2015, de 27 de abril, del Estatuto de la víctima del delito.

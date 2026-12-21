@@ -449,7 +449,7 @@ d) Suspender o modificar el régimen de visitas o comunicación con el no conviv
 3. Una vez concluido el procedimiento, el Juez o Tribunal, valorando exclusivamente el interés de la persona afectada, ratificará o alzará las medidas de protección que hubieran sido adoptadas. El Ministerio Fiscal y las partes afectadas por la medida podrán solicitar al Juez su modificación o alzamiento conforme al procedimiento previsto en el artículo 770 Ley de Enjuiciamiento Civil.
 
 ## Ficha `sub_div_015` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:dacf65076818 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
+<!-- hash:c2711126c47f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:00.061438 -->
 
 Artículo 545.
 Nadie podrá entrar en el domicilio de un español o extranjero residente en España sin su consentimiento, excepto en los casos y en la forma expresamente previstos en las leyes.
@@ -480,7 +480,7 @@ Artículo 552.
 Al practicar los registros deberán evitarse las inspecciones inútiles, procurando no perjudicar ni importunar al interesado más de lo necesario, y se adoptarán todo género de precauciones para no comprometer su reputación, respetando sus secretos si no interesaren a la instrucción.
 
 Artículo 553.
-Los Agentes de policía podrán asimismo proceder de propia autoridad a la inmediata detención de las personas cuando haya mandamiento de prisión contra ellas, cuando sean sorprendidas en flagrante delito, cuando un delincuente, inmediatamente perseguido por los Agentes de la autoridad, se oculte o refugie en alguna casa o, en casos de excepcional o urgente necesidad, cuando se trate de presuntos responsables de las acciones a que se refiere el artícu­lo 384 bis, cualquiera que fuese el lugar o domicilio donde se ocultasen o refugiasen, así como al registro que, con ocasión de aquélla, se efectúe en dichos lugares y a la ocupación de los efectos e instrumentos que en ellos se hallasen y que pudieran guardar relación con el delito perseguido.
+Los Agentes de policía podrán asimismo proceder de propia autoridad a la inmediata detención de las personas cuando haya mandamiento de prisión contra ellas, cuando sean sorprendidas en flagrante delito, cuando un delincuente, inmediatamente perseguido por los Agentes de la autoridad, se oculte o refugie en alguna casa o, en casos de excepcional o urgente necesidad, cuando se trate de presuntos responsables de las acciones a que se refiere el artículo 384 bis, cualquiera que fuese el lugar o domicilio donde se ocultasen o refugiasen, así como al registro que, con ocasión de aquélla, se efectúe en dichos lugares y a la ocupación de los efectos e instrumentos que en ellos se hallasen y que pudieran guardar relación con el delito perseguido.
 Del registro efectuado, conforme a lo establecido en el párrafo anterior, se dará cuenta inmediata al Juez competente, con indicación de las causas que lo motivaron y de los resultados obtenidos en el mismo, con especial referencia a las detenciones que, en su caso, se hubieran practicado. Asimismo, se indicarán las personas que hayan intervenido y los incidentes ocurridos.
 
 Artículo 554.

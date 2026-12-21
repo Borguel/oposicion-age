@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 31
 
 ## Ficha `sub_div_001` — Orden HFP/688/2017, de 20 de julio, por la que se establecen las bases comunes que regirán los procesos selectivos para
-<!-- hash:77fa411f1ae6 · fuente: - · ingesta: - -->
+<!-- hash:bab998149d90 · fuente: - · ingesta: - -->
 
 Orden HFP/688/2017, de 20 de julio, por la que se establecen las
 
@@ -84,9 +84,7 @@ Función Pública en los plazos y condiciones que establezca el Real Decreto de 
 
 empleo público correspondiente, por el órgano competente, esto es, la Subsecretaría del
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Departamento ministerial de adscripción del Cuerpo o Escala, y la Secretaría de Estado de
 
@@ -984,7 +982,7 @@ Igualmente, en el marco del diálogo social, la propuesta se ha negociado con la
 organizaciones sindicales presentes en la Mesa General de Negociación de las
 
 ## Ficha `sub_div_047` — Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público
-<!-- hash:564fdc07a3a1 · fuente: - · ingesta: - -->
+<!-- hash:0ed3623d97a6 · fuente: - · ingesta: - -->
 
 Ley 20/2021, de 28 de diciembre, de medidas urgentes para la
 
@@ -1054,9 +1052,7 @@ permanente, que cubran las necesidades reales de los servicios y limiten la temp
 
 la atención de necesidades de carácter estrictamente coyuntural.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 La consolidación del Estado del bienestar y el intenso proceso de descentralización
 

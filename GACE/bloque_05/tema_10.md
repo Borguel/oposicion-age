@@ -424,7 +424,7 @@ Seguridad Social. Se intregran en él los funcionarios de la Administración de 
 Social que, ostentando a la fecha de entrada en vigor de la presente Ley, titulación de
 
 ## Ficha `sub_div_004` — Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de
-<!-- hash:c3509698d6ec · fuente: - · ingesta: - -->
+<!-- hash:ddb45526da1e · fuente: - · ingesta: - -->
 
 Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el 
 acceso al empleo público y la provisión de puestos de trabajo de las 
@@ -465,8 +465,7 @@ combatir la discriminación por motivos de discapacidad en la esfera del empleo 
 En los procesos de acceso a personal funcionario, se da preferencia en la elección de 
 destino a los aspirantes con discapacidad, siempre que se justifique por razones territoriales, 
 de dependencia personal o análogas. Se evitará así que la inadecuación de un destino a los 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 condicionamientos que la discapacidad provoca tenga como resultado la no incorporación 
 del candidato que haya superado las pruebas a un puesto de trabajo.
 Se prevé la obligación que tiene la Administración de proceder a la adaptación de los 
@@ -507,7 +506,7 @@ CAPÍTULO II
 Reserva de plazas para personas con discapacidad
 
 ## Ficha `sub_div_005` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:5966a4fd3ae7 · fuente: - · ingesta: - -->
+<!-- hash:a3f1466ede52 · fuente: - · ingesta: - -->
 
 Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se
 
@@ -585,9 +584,7 @@ En este sentido, la Ley 13/1982, de 7 de abril, de integración social de las pe
 
 discapacidad, fue la primera ley aprobada en España dirigida a regular la atención y los
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 apoyos a las personas con discapacidad y sus familias, en el marco de los artículos 9, 10, 14
 
@@ -1999,7 +1996,7 @@ proyecten en un ámbito territorial superior al de una comunidad autónoma.
 Sección 1.ª Infracciones y sanciones
 
 ## Ficha `sub_div_027` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:aac45eb388d1 · fuente: - · ingesta: - -->
+<!-- hash:04233fdab001 · fuente: - · ingesta: - -->
 
 Artículo 105.  Autoridades competentes.
 
@@ -2166,19 +2163,9 @@ asociaciones de utilidad pública más representativas en el ámbito estatal de 
 
 con discapacidad y sus familias.
 
-Disposición adicional quinta.  Memoria de accesibilidad en las infraestructuras de
-
-titularidad estatal.
-
-Los proyectos sobre las infraestructuras de interés general de transporte, como
-
-carreteras, ferrocarriles, aeropuertos y puertos promovidos por la Administración General del
-
-Estado, incorporarán una memoria de accesibilidad que examine las alternativas y determine
-
-las soluciones técnicas necesarias para garantizar la accesibilidad universal y no
-
-discriminación a todos los ciudadanos con discapacidad.
+Disposición adicional quinta. Memoria de accesibilidad en las infraestructuras de titularidad estatal.
+Los proyectos sobre las infraestructuras de interés general de transporte, como carreteras, ferrocarriles, aeropuertos y puertos promovidos por la Administración General del Estado, incorporarán una memoria de accesibilidad que examine las alternativas y determine las soluciones técnicas necesarias para garantizar la accesibilidad universal y no discriminación a todos los ciudadanos con discapacidad.
+Sin perjuicio de lo señalado en el párrafo anterior, cuando a la vista de las características del proyecto, éste no incida en la accesibilidad, no será necesaria dicha memoria, circunstancia que se acreditará mediante certificación del órgano de contratación.
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
 <!-- hash:a6665873b433 · fuente: - · ingesta: - -->
@@ -2323,13 +2310,7 @@ Estas actuaciones se realizarán en todo caso de conformidad con lo establecido 
 Sección 3.ª Órganos competentes
 
 ## Ficha `sub_div_030` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:13c2cd09a9b9 · fuente: - · ingesta: - -->
-
-Sin perjuicio de lo señalado en el párrafo anterior, cuando a la vista de las características
-
-del proyecto, éste no incida en la accesibilidad, no será necesaria dicha memoria,
-
-circunstancia que se acreditará mediante certificación del órgano de contratación.
+<!-- hash:6ccee48415df · fuente: - · ingesta: - -->
 
 Disposición adicional sexta.  Prevención de deficiencias y de intensificación de
 
@@ -2590,15 +2571,7 @@ sea de aplicación.
 Sección 3.ª Garantías del régimen sancionador
 
 ## Ficha `sub_div_032` — Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derec
-<!-- hash:79b9eb46a4da · fuente: - · ingesta: - -->
-
-En el diseño de las titulaciones de Formación Profesional y en el desarrollo de los
-
-correspondientes currículos se incluirá la formación en «diseño para todas las personas».
-
-Asimismo, en el caso de las enseñanzas universitarias, el Gobierno fomentará que las
-
-universidades contemplen medidas semejantes en el diseño de sus titulaciones.
+<!-- hash:9855f0670053 · fuente: - · ingesta: - -->
 
 Disposición final tercera.  Desarrollo reglamentario.
 
@@ -2666,39 +2639,7 @@ de accesibilidad, ajustes razonables y otros apoyos, en los puestos de trabajo p
 personas con discapacidad puedan desempeñar adecuadamente sus tareas profesionales.
 
 ## Ficha `sub_div_034` — Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recup
-<!-- hash:ce3786111f90 · fuente: - · ingesta: - -->
-
-1. Las entidades del sector público institucional estatal que no dispongan de relaciones
-
-de puestos de trabajo u otros instrumentos organizativos similares estructurarán su
-
-organización mediante la elaboración de un catálogo de puestos de trabajo que será público.
-
-En este catálogo se identificarán los puestos, funciones o categorías que, de acuerdo con
-
-sus estructuras salariales, perciban complemento que retribuya el factor de incompatibilidad. 
-
-2. El catálogo de puestos de trabajo se elaborará en el plazo de un año desde la entrada
-
-en vigor del libro segundo de este real decreto-ley y para su confección se partirá de los
-
-efectivos existentes, incluido el personal directivo, destinados a cubrir las necesidades de
-
-recursos humanos de carácter permanente de la entidad.
-
-Deberá comunicarse al departamento ministerial competente en materia de función
-
-pública.
-
-3. Del mismo modo, las entidades y consorcios que ya dispusieran de un instrumento
-
-organizativo de sus recursos humanos deberán adaptarlo a lo dispuesto en el primer
-
-apartado de esta disposición adicional, y comunicarlo al departamento ministerial
-
-competente en materia de función pública, excepto los que ya formen parte de la relación de
-
-puestos de trabajo de la Administración del Estado.
+<!-- hash:765aa4c76d5d · fuente: - · ingesta: - -->
 
 Disposición adicional decimoquinta.  Unidades de inclusión del personal con
 
@@ -2849,7 +2790,7 @@ Disposición final séptima. Títulos competenciales.
 4. El libro cuarto y la disposición adicional decimosexta del presente real decreto-ley se dictan al amparo de lo contemplado en el artículo 149.1.14.ª de la Constitución Española, que atribuye al Estado competencia exclusiva sobre Hacienda general y Deuda del Estado.
 
 ## Ficha `sub_div_035` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:536f675f4cab · fuente: - · ingesta: - -->
+<!-- hash:2c48e8bb053f · fuente: - · ingesta: - -->
 
 Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de
 
@@ -2921,9 +2862,7 @@ y de la médula espinal, a las que va matando progresivamente, provocando la atr
 
 muscular hasta dejar al paciente totalmente inmóvil, sin poder comer, hablar o respirar, pero
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 con las facultades mentales y cognitivas intactas, siendo plenamente consciente de su
 
@@ -3036,7 +2975,7 @@ disposiciones finales.
 El artículo 1 expone la finalidad y objeto de la norma que es mejorar la calidad de vida y
 
 ## Ficha `sub_div_036` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:5be649fd1887 · fuente: - · ingesta: - -->
+<!-- hash:3f66e41eff2f · fuente: - · ingesta: - -->
 
 Artículo 5.  Procedimiento para la calificación y revisión del grado de dependencia y del
 
@@ -3138,71 +3077,19 @@ serán consideradas colectivo de atención prioritaria para la política de empl
 
 términos previstos en el artículo 50 de la Ley 3/2023, de 28 de febrero, de Empleo.
 
-Disposición adicional cuarta.  Actualizaciones normativas específicas para la efectividad
-
-de los derechos de las personas afectadas por ELA y enfermedades o procesos de alta
-
-complejidad y curso irreversible.
-
-El Gobierno, en el plazo de doce meses desde la entrada en vigor de esta ley, adoptará
-
-las siguientes medidas:
-
-a) Promoverá un acuerdo en el pleno del Consejo Interterritorial del Sistema Nacional de
-
-Salud para homogeneizar las ayudas por gastos de desplazamiento, manutención y
-
-alojamiento de los pacientes, y en su caso los acompañantes, que sean derivados para
-
-recibir asistencia sanitaria a un centro o servicio del Sistema Nacional de Salud de otra
-
-comunidad autónoma distinta a la de su lugar de residencia. 
-
-b) Actualizará la cartera de servicios del Sistema Nacional de Salud en el ámbito de la
-
-rehabilitación para incorporar aquellos servicios de fisioterapia, incluyendo la modalidad a
-
-domicilio, que puedan beneficiar, entre otras, a personas con enfermedades o procesos de
-
-alta complejidad y curso irreversible, como la ELA, previo acuerdo del Consejo Interterritorial
-
-del Sistema Nacional de Salud, y según lo dispuesto en el Real Decreto 1030/2006, de 15 de
-
-septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de
-
-Salud y el procedimiento para su actualización.
-
-c) Integrará en el Instituto de Salud Carlos III (ISCIII) una estructura que incluirá
-
-programas de investigación en ELA que tenga como objeto el fomento de la investigación, el
-
-desarrollo, la innovación y la divulgación y prestación de servicios documentales sobre la
-
-propia ELA, así como la coordinación, seguimiento y promoción de avances científicos y
-
-sanitarios para la mejora de su diagnóstico y su tratamiento.
-
-d) Creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas, según lo
-
-dispuesto en la Ley 14/1986, de 25 de abril, General de Sanidad y en la Ley 16/2003, de 28
-
-de mayo, de cohesión y calidad del Sistema Nacional de Salud, con el objetivo de
-
-proporcionar información epidemiológica sobre la incidencia, la prevalencia y los factores
-
-determinantes asociados a la enfermedad, así como para facilitar información con la que
-
-orientar la planificación, la gestión sanitaria y la evaluación de las actividades asistenciales, y
-
-para proveer los indicadores básicos que permitan la comparación entre comunidades
-
-autónomas y con otros países.
-
-e) Actualizará el documento de Abordaje de la Esclerosis Lateral Amiotrófica de la
-
-Estrategia en Enfermedades Neurodegenerativas del Sistema Nacional de Salud, para
-
-incorporar nuevos hitos y acciones en la atención de las personas con ELA en el Sistema
+Disposición adicional cuarta. Actualizaciones normativas específicas para la efectividad de los derechos de las personas afectadas por ELA y enfermedades o procesos de alta complejidad y curso irreversible.
+El Gobierno, en el plazo de doce meses desde la entrada en vigor de esta ley, adoptará las siguientes medidas:
+a) Promoverá un acuerdo en el pleno del Consejo Interterritorial del Sistema Nacional de Salud para homogeneizar las ayudas por gastos de desplazamiento, manutención y alojamiento de los pacientes, y en su caso los acompañantes, que sean derivados para recibir asistencia sanitaria a un centro o servicio del Sistema Nacional de Salud de otra comunidad autónoma distinta a la de su lugar de residencia.
+b) Actualizará la cartera de servicios del Sistema Nacional de Salud en el ámbito de la rehabilitación para incorporar aquellos servicios de fisioterapia, incluyendo la modalidad a domicilio, que puedan beneficiar, entre otras, a personas con enfermedades o procesos de alta complejidad y curso irreversible, como la ELA, previo acuerdo del Consejo Interterritorial del Sistema Nacional de Salud, y según lo dispuesto en el Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización.
+c) Integrará en el Instituto de Salud Carlos III (ISCIII) una estructura que incluirá programas de investigación en ELA que tenga como objeto el fomento de la investigación, el desarrollo, la innovación y la divulgación y prestación de servicios documentales sobre la propia ELA, así como la coordinación, seguimiento y promoción de avances científicos y sanitarios para la mejora de su diagnóstico y su tratamiento.
+d) Creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas, según lo dispuesto en la Ley 14/1986, de 25 de abril, General de Sanidad y en la Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud, con el objetivo de proporcionar información epidemiológica sobre la incidencia, la prevalencia y los factores determinantes asociados a la enfermedad, así como para facilitar información con la que orientar la planificación, la gestión sanitaria y la evaluación de las actividades asistenciales, y para proveer los indicadores básicos que permitan la comparación entre comunidades autónomas y con otros países.
+e) Actualizará el documento de Abordaje de la Esclerosis Lateral Amiotrófica de la Estrategia en Enfermedades Neurodegenerativas del Sistema Nacional de Salud, para incorporar nuevos hitos y acciones en la atención de las personas con ELA en el Sistema Nacional de Salud, con especial atención en el desarrollo de un plan de cuidados específico vertebrado en Atención Primaria y en enfermería y unidades específicas, en su caso.
+f) Elevará las siguientes propuestas al Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia:
+– Adaptar los servicios prestados desde la prestación de asistencia personal y del Servicio de Ayuda a Domicilio previstos en los artículos 19 y 23 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia a las necesidades de las personas destinatarias de esta ley.
+– Incluir formación específica en los cursos para los cuidadores y cuidadoras profesionales que trabajan en el Sistema de Dependencia, para dotarlos de las herramientas necesarias para atender a personas con enfermedades o procesos de alta complejidad y curso irreversible como la ELA.
+– Desarrollo de un marco de referencia en coordinación e integración sociosanitaria que, entre otras cuestiones, aborde la atención integrada de cuidados y servicios prestados a los pacientes con enfermedades de alta complejidad como la ELA por parte de los servicios sociales y de los servicios asistenciales del Sistema Nacional de Salud. Dicho marco deberá ser elevado, posteriormente, al Consejo Interterritorial del Sistema Nacional de Salud.
+Estas propuestas incorporarán medidas dirigidas a asegurar una garantía pública de supervisión y atención continuada especializada 24 horas que se puede requerir para prevenir el riesgo de muerte evitable de personas diagnosticadas con ELA u otras enfermedades o procesos de alta complejidad y curso irreversible, en aquella fase avanzada de la enfermedad que determina una dependencia completa para actividades básicas de la vida diaria, así como asistencia instrumental y personal derivada de problemas respiratorios y disfagia.
+Los derechos, prestaciones y recursos de carácter social derivados de la presente ley serán financiados cumpliendo lo establecido en los artículos 9 y 32 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia.
 
 ## Ficha `sub_div_037` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
 <!-- hash:e1d09c3f134b · fuente: - · ingesta: - -->
@@ -3296,7 +3183,7 @@ habilitación reglamentaria, al desarrollo reglamentario para la determinación 
 aplicación de la ley y a su entrada en vigor.
 
 ## Ficha `sub_div_038` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:3b7b8e3fe655 · fuente: - · ingesta: - -->
+<!-- hash:af514f76f788 · fuente: - · ingesta: - -->
 
 Artículo 1.  Finalidad y objeto de la norma.
 1. La presente norma tiene como finalidad mejorar la calidad de vida y el acceso a 
@@ -3348,72 +3235,13 @@ permanente para el servicio o inutilidad.
 grado igual o superior al 33 por ciento las personas incluidas en el ámbito de aplicación de 
 esta ley que tengan reconocida la situación de dependencia en cualquiera de sus grados.
 
-Artículo 4.  Procedimiento de urgencia para la revisión del grado de discapacidad en el caso 
-de personas con ELA y otras enfermedades o procesos de alta complejidad y curso 
-irreversible.
-1. La revisión del grado de discapacidad podrá solicitarse en cualquier momento a 
-instancia de la persona interesada incluida en el ámbito de aplicación de esta norma.
-2. En el supuesto al que se refiere el apartado anterior, se establece un plazo máximo de 
-tres meses para la resolución de la revisión del grado de discapacidad.
+Artículo 4. Procedimiento de urgencia para la revisión del grado de discapacidad en el caso de personas con ELA y otras enfermedades o procesos de alta complejidad y curso irreversible.
+1. La revisión del grado de discapacidad podrá solicitarse en cualquier momento a instancia de la persona interesada incluida en el ámbito de aplicación de esta norma.
+2. En el supuesto al que se refiere el apartado anterior, se establece un plazo máximo de tres meses para la resolución de la revisión del grado de discapacidad.
+3. El procedimiento de revisión del grado de discapacidad no suspenderá ni retrasará el acceso efectivo a los derechos, prestaciones y servicios reconocidos en esta ley.
 
 ## Ficha `sub_div_039` — Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de personas con Esclerosis Lateral Amiotrófica y otras enf
-<!-- hash:4d27a32a96df · fuente: - · ingesta: - -->
-
-Nacional de Salud, con especial atención en el desarrollo de un plan de cuidados específico
-
-vertebrado en Atención Primaria y en enfermería y unidades específicas, en su caso.
-
-f) Elevará las siguientes propuestas al Consejo Territorial de Servicios Sociales y del
-
-Sistema para la Autonomía y Atención a la Dependencia:
-
-– Adaptar los servicios prestados desde la prestación de asistencia personal y del
-
-Servicio de Ayuda a Domicilio previstos en los artículos 19 y 23 de la Ley 39/2006, de 14 de
-
-diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación
-
-de dependencia a las necesidades de las personas destinatarias de esta ley.
-
-– Incluir formación específica en los cursos para los cuidadores y cuidadoras
-
-profesionales que trabajan en el Sistema de Dependencia, para dotarlos de las herramientas
-
-necesarias para atender a personas con enfermedades o procesos de alta complejidad y
-
-curso irreversible como la ELA.
-
-– Desarrollo de un marco de referencia en coordinación e integración sociosanitaria que,
-
-entre otras cuestiones, aborde la atención integrada de cuidados y servicios prestados a los
-
-pacientes con enfermedades de alta complejidad como la ELA por parte de los servicios
-
-sociales y de los servicios asistenciales del Sistema Nacional de Salud. Dicho marco deberá
-
-ser elevado, posteriormente, al Consejo Interterritorial del Sistema Nacional de Salud.
-
-Estas propuestas incorporarán medidas dirigidas a asegurar una garantía pública de
-
-supervisión y atención continuada especializada 24 horas que se puede requerir para
-
-prevenir el riesgo de muerte evitable de personas diagnosticadas con ELA u otras
-
-enfermedades o procesos de alta complejidad y curso irreversible, en aquella fase avanzada
-
-de la enfermedad que determina una dependencia completa para actividades básicas de la
-
-vida diaria, así como asistencia instrumental y personal derivada de problemas respiratorios
-
-y disfagia.
-
-Los derechos, prestaciones y recursos de carácter social derivados de la presente ley
-
-serán financiados cumpliendo lo establecido en los artículos 9 y 32 de la Ley 39/2006, de 14
-
-de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en
-
-situación de dependencia.
+<!-- hash:83661cd746c5 · fuente: - · ingesta: - -->
 
 Disposición adicional quinta.  Capacitación y especialización de los profesionales
 
@@ -3658,7 +3486,7 @@ La presente ley entrará en vigor el día siguiente al de su publicación en el 
 del Estado».
 
 ## Ficha `sub_div_042` — Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos
-<!-- hash:31b75463dd15 · fuente: - · ingesta: - -->
+<!-- hash:5a94616fdb82 · fuente: - · ingesta: - -->
 
 Orden PJC/804/2025, de 23 de julio, por la que se establecen
 
@@ -3736,9 +3564,7 @@ formación o períodos de prácticas, se establecerán para las personas con dis
 
 grado de discapacidad igual o superior al 33 por ciento que lo soliciten las adaptaciones y
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 ajustes razonables necesarios de tiempo y medios para su realización, para asegurar que las
 

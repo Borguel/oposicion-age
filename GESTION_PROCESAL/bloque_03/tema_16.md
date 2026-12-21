@@ -722,7 +722,7 @@ Interesada de oficio, certificación o nota simple, sobre más de un folio regis
 Redactado el párrafo segundo conforme a la corrección de erratas publicada en BOE núm. 18, de 21 de enero de 1959. Ref. BOE-A-1959-1071.
 
 ## Ficha `sub_div_016` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:d9fceaa91f2b · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
+<!-- hash:0b67c28c7bd5 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:29.078341 -->
 
 Art. 20.
 Los Encargados comunicarán a los órganos oficiales, sin necesidad de petición especial, los datos exigidos por Ley, Real Decreto o por la Dirección General.
@@ -746,7 +746,7 @@ No obstante, no requieren autorización especial para obtener certificación:
 3.º Respecto de las causas de privación o suspensión de la patria potestad, el sujeto a ésta o sus ascendientes o descendientes o herederos.
 4.º Respecto de los documentos archivados, las personas antes referidas en los distintos supuestos, y cuando se trate de resolución notificada, el destinatario de la notificación.
 5.º Respecto del legajo de abortos, los padres.
-6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artícu­lo 208, únicamente la persona inscrita.
+6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artículo 208, únicamente la persona inscrita.
 Tampoco requieren autorización los que tienen bajo su guarda las personas antes referidas y los apoderados especialmente por aquéllos o estas. Aunque el apoderamientos escrito o la guarda no consten fehacientemente, el Encargado discrecionalmente podrá estimarlos acreditados.
 En la certificación se expresará, en todos los supuestos de este articulo, el nombre del solicitante.
 

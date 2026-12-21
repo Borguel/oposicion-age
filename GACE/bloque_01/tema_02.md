@@ -423,7 +423,7 @@ Los poderes públicos promoverán las condiciones para la participación libre y
 la juventud en el desarrollo político, social, económico y cultural.
 
 ## Ficha `sub_div_005` — Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
-<!-- hash:63114e8d3eca · fuente: - · ingesta: - -->
+<!-- hash:9d56c35d85cc · fuente: - · ingesta: - -->
 
 Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo
 
@@ -489,9 +489,7 @@ días al Pleno del Congreso para que proceda a su elección. Será designado qui
 
 una votación favorable de las tres quintas partes de los miembros del Congreso y
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 posteriormente, en un plazo máximo de veinte días, fuese ratificado por esta misma mayoría
 

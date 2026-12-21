@@ -25,7 +25,7 @@ Matiz: los ODS no son una norma jurídica vinculante, sino un compromiso políti
 Recuerda: Agenda 2030 = ONU, 25-9-2015; 17 ODS y 169 metas; horizonte 2030; cinco «P»; en España, Estrategia de Desarrollo Sostenible 2030 (2021), revisada en 2026 con 4 Retos País.
 
 ## Ficha `sub_div_001` — Ley 9/2014, de 9 de mayo, General de Telecomunicaciones. [Inclusión parcial]
-<!-- hash:919c8f3c7e84 · fuente: - · ingesta: - -->
+<!-- hash:f7ea843c40d8 · fuente: - · ingesta: - -->
 
 Ley 9/2014, de 9 de mayo, General de Telecomunicaciones.
 
@@ -95,9 +95,7 @@ a) La gestión del registro de los nombres y direcciones de dominio de internet 
 
 código de país correspondiente a España (.es), de acuerdo con la política de registros que
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 se determine por el Ministerio de Industria, Energía y Turismo y en la normativa
 
@@ -496,7 +494,7 @@ undécima.
 [ . . . ]
 
 ## Ficha `sub_div_004` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:4e0b711bc70a · fuente: - · ingesta: - -->
+<!-- hash:ae5b63859eb0 · fuente: - · ingesta: - -->
 
 Ley 11/2022, de 28 de junio, General de Telecomunicaciones
 
@@ -566,9 +564,7 @@ en España se situó en torno a los 28.337 millones de euros en 2020, suponiendo
 
 las Tecnologías de la Información y el Conocimiento el 3,23 por ciento del PIB nacional y
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 dando empleo a 446.881 personas. Además, según datos de evolución del mercado de la
 
@@ -7575,191 +7571,45 @@ derechos de uso, en el ámbito territorial correspondiente, no hayan sido otorga
 satélite;
 
 ## Ficha `sub_div_085` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:3c750d0db210 · fuente: - · ingesta: - -->
-
-Artículo 100.  La Comisión Nacional de los Mercados y la Competencia.
-
-1. La naturaleza, funciones, estructura, personal, presupuesto y demás materias que
-
-configuran la Comisión Nacional de los Mercados y la Competencia están reguladas en la
-
-Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la
-
-Competencia.
-
-2. En particular, en las materias reguladas por la presente ley, la Comisión Nacional de
-
-los Mercados y la Competencia ejercerá las siguientes funciones:
-
-a) definir y analizar los mercados de referencia relativos a redes y servicios de
-
-comunicaciones electrónicas y el ámbito geográfico de los mismos, cuyas características
-
-pueden justificar la imposición de obligaciones específicas, en los términos establecidos en
-
-los artículos 15 y 16 y su normativa de desarrollo;
-
-b) identificar el operador u operadores que poseen un peso significativo en el mercado
-
-cuando del análisis de los mercados de referencia se constate que no se desarrollan en un
-
-entorno de competencia efectiva;
-
-c) establecer, cuando proceda, las obligaciones específicas que correspondan a los
-
-operadores con peso significativo en mercados de referencia, incluidos los operadores
-
-exclusivamente mayoristas, en los términos establecidos en el capítulo III del título II y su
-
-normativa de desarrollo;
-
-d) decidir la imposición, como medida excepcional, a los operadores con peso
-
-significativo en el mercado integrados verticalmente, de la obligación de separación funcional
-
-de acuerdo con los requisitos y procedimientos indicados en el artículo 25;
-
-e) imponer obligaciones de interconexión de redes a los operadores que controlen el
-
-acceso a los usuarios finales, en la medida en que sea necesario garantizar la posibilidad de
-
-conexión de extremo a extremo, en los términos indicados en el artículo 14.7;
-
-f) imponer obligaciones a los operadores para que faciliten acceso a los interfaces de
-
-programa de aplicaciones (API) y guías electrónicas de programación (EPG), en condiciones
-
-justas, razonables y no discriminatorias. en la medida en que sea necesario para garantizar
-
-el acceso de los usuarios finales a los servicios digitales de comunicación audiovisual
-
-televisivos y radiofónicos y los servicios complementarios conexos, en los términos indicados
-
-en el artículo 14.7;
-
-g) adoptar decisiones por las que otorgue carácter vinculante a los compromisos que en
-
-materia de acceso y coinversión, incluyendo las redes de muy alta capacidad, hayan sido
-
-ofrecidos por los operadores con peso significativo en el mercado, así como asumir el control
-
-y supervisión de las mismas y velar por la ejecución de los compromisos a los que haya
-
-otorgado carácter vinculante;
-
-h) velar por la adecuación y el cumplimiento del proceso de migración desde una
-
-infraestructura heredada que quieran realizar operadores que hayan sido declarados con
-
-peso significativo en uno o varios mercados pertinentes, consistente en el desmantelamiento
-
-y cierre o sustitución de partes de la red por una infraestructura nueva;
-
-i) evaluar y, en su caso, imponer tarifas máximas de terminación de llamadas de voz en
-
-redes fijas y en redes móviles, o ambas, así como supervisar y velar por el cumplimiento de 
-
-la aplicación de las tarifas de terminación de llamadas de voz establecidas a escala europea,
-
-en los términos establecidos en el artículo 23;
-
-j) resolver los conflictos en los mercados de comunicaciones electrónicas a los que se
-
-refieren los artículos 28 y 29 y la Ley 3/2013, de 4 de junio, de creación de la Comisión
-
-Nacional de los Mercados y la Competencia.
-
-En particular, le corresponderá resolver conflictos entre operadores relativos a la
-
-determinación de las condiciones concretas para la puesta en práctica de la obligación
-
-impuesta por el Ministerio de Asuntos Económicos y Transformación Digital de la utilización
-
-compartida del dominio público o la propiedad privada, o de la ubicación compartida de
-
-infraestructuras y recursos asociados, de acuerdo con el procedimiento regulado en el
-
-artículo 46, así como resolver conflictos sobre el acceso a infraestructuras susceptibles de
-
-alojar redes públicas de comunicaciones electrónicas, la coordinación de obras civiles y el
-
-acceso o uso de las redes de comunicaciones electrónicas titularidad de los órganos o entes
-
-gestores de infraestructuras de transporte de competencia estatal, en los términos
-
-establecidos por los artículos 52 a 54;
-
-k) fijar las características y condiciones para garantizar el cambio de operador y la
-
-conservación de los números, así como el cambio de proveedor de los servicios de acceso a
-
-internet, en aplicación de los aspectos técnicos y administrativos que mediante real decreto
-
-se establezcan para que ésta se lleve a cabo;
-
-l) determinar si la obligación de la prestación del servicio universal puede implicar una
-
-carga injusta para los operadores obligados a su prestación, así como determinar la cuantía
-
-que supone el coste neto en la prestación del servicio universal, a que se refiere al artículo
-
-42;
-
-m) definir y revisar la metodología para determinar el coste neto del servicio universal,
-
-tanto en lo que respecta a la imputación de costes como a la atribución de ingresos, que
-
-deberá basarse en procedimientos y criterios objetivos, transparentes, no discriminatorios y
-
-proporcionales y tener carácter público;
-
-n) establecer el procedimiento para cuantificar los beneficios no monetarios obtenidos
-
-por el operador u operadores encargados de la prestación del servicio universal;
-
-ñ) determinar las aportaciones que correspondan a cada uno de los operadores con
-
-obligaciones de contribución a la financiación del servicio universal y la gestión del Fondo
-
-nacional del servicio universal;
-
-o) supervisar la evolución y el nivel de la tarificación al público de los servicios incluidos
-
-en el servicio universal de telecomunicaciones y garantizar la asequibilidad del servicio
-
-universal de telecomunicaciones, en coordinación con el Ministerio de Asuntos Económicos y
-
-Transformación Digital;
-
-p) determinar los parámetros de calidad de servicio que habrán de cuantificarse y los
-
-métodos de medición aplicables, así como el contenido y formato de la información que
-
-deberá hacerse pública, incluidos posibles mecanismos de certificación de la calidad;
-
-q) suministrar gratuitamente a las entidades mencionadas en el artículo 72, los datos
-
-sobre números de abonados que le faciliten los operadores de comunicaciones electrónicas,
-
-así como imponer obligaciones y condiciones a las empresas que controlan el acceso a los
-
-usuarios finales para que éstos puedan acceder a los servicios de información sobre
-
-números de abonados;
-
-r) imponer obligaciones relativas al acceso o utilización compartida del cableado y
-
-recursos asociados de los tramos finales de las redes de acceso en el interior de los edificios
-
-o hasta el primer punto de concentración o distribución, o más allá del primer punto de
-
-concentración o distribución, en los términos indicados en el artículo 55.8;
-
+<!-- hash:8e35ee81ed71 · fuente: - · ingesta: - -->
+
+Artículo 100. La Comisión Nacional de los Mercados y la Competencia.
+1. La naturaleza, funciones, estructura, personal, presupuesto y demás materias que configuran la Comisión Nacional de los Mercados y la Competencia están reguladas en la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia.
+2. En particular, en las materias reguladas por la presente ley, la Comisión Nacional de los Mercados y la Competencia ejercerá las siguientes funciones:
+a) definir y analizar los mercados de referencia relativos a redes y servicios de comunicaciones electrónicas y el ámbito geográfico de los mismos, cuyas características pueden justificar la imposición de obligaciones específicas, en los términos establecidos en los artículos 15 y 16 y su normativa de desarrollo;
+b) identificar el operador u operadores que poseen un peso significativo en el mercado cuando del análisis de los mercados de referencia se constate que no se desarrollan en un entorno de competencia efectiva;
+c) establecer, cuando proceda, las obligaciones específicas que correspondan a los operadores con peso significativo en mercados de referencia, incluidos los operadores exclusivamente mayoristas, en los términos establecidos en el capítulo III del título II y su normativa de desarrollo;
+d) decidir la imposición, como medida excepcional, a los operadores con peso significativo en el mercado integrados verticalmente, de la obligación de separación funcional de acuerdo con los requisitos y procedimientos indicados en el artículo 25;
+e) imponer obligaciones de interconexión de redes a los operadores que controlen el acceso a los usuarios finales, en la medida en que sea necesario garantizar la posibilidad de conexión de extremo a extremo, en los términos indicados en el artículo 14.7;
+f) imponer obligaciones a los operadores para que faciliten acceso a los interfaces de programa de aplicaciones (API) y guías electrónicas de programación (EPG), en condiciones justas, razonables y no discriminatorias. en la medida en que sea necesario para garantizar el acceso de los usuarios finales a los servicios digitales de comunicación audiovisual televisivos y radiofónicos y los servicios complementarios conexos, en los términos indicados en el artículo 14.7;
+g) adoptar decisiones por las que otorgue carácter vinculante a los compromisos que en materia de acceso y coinversión, incluyendo las redes de muy alta capacidad, hayan sido ofrecidos por los operadores con peso significativo en el mercado, así como asumir el control y supervisión de las mismas y velar por la ejecución de los compromisos a los que haya otorgado carácter vinculante;
+h) velar por la adecuación y el cumplimiento del proceso de migración desde una infraestructura heredada que quieran realizar operadores que hayan sido declarados con peso significativo en uno o varios mercados pertinentes, consistente en el desmantelamiento y cierre o sustitución de partes de la red por una infraestructura nueva;
+i) evaluar y, en su caso, imponer tarifas máximas de terminación de llamadas de voz en redes fijas y en redes móviles, o ambas, así como supervisar y velar por el cumplimiento de la aplicación de las tarifas de terminación de llamadas de voz establecidas a escala europea, en los términos establecidos en el artículo 23;
+j) resolver los conflictos en los mercados de comunicaciones electrónicas a los que se refieren los artículos 28 y 29 y la Ley 3/2013, de 4 de junio, de creación de la Comisión Nacional de los Mercados y la Competencia.
+En particular, le corresponderá resolver conflictos entre operadores relativos a la determinación de las condiciones concretas para la puesta en práctica de la obligación impuesta por el Ministerio de Asuntos Económicos y Transformación Digital de la utilización compartida del dominio público o la propiedad privada, o de la ubicación compartida de infraestructuras y recursos asociados, de acuerdo con el procedimiento regulado en el artículo 46, así como resolver conflictos sobre el acceso a infraestructuras susceptibles de alojar redes públicas de comunicaciones electrónicas, la coordinación de obras civiles y el acceso o uso de las redes de comunicaciones electrónicas titularidad de los órganos o entes gestores de infraestructuras de transporte de competencia estatal, en los términos establecidos por los artículos 52 a 54;
+k) fijar las características y condiciones para garantizar el cambio de operador y la conservación de los números, así como el cambio de proveedor de los servicios de acceso a internet, en aplicación de los aspectos técnicos y administrativos que mediante real decreto se establezcan para que ésta se lleve a cabo;
+l) determinar si la obligación de la prestación del servicio universal puede implicar una carga injusta para los operadores obligados a su prestación, así como determinar la cuantía que supone el coste neto en la prestación del servicio universal, a que se refiere al artículo 42;
+m) definir y revisar la metodología para determinar el coste neto del servicio universal, tanto en lo que respecta a la imputación de costes como a la atribución de ingresos, que deberá basarse en procedimientos y criterios objetivos, transparentes, no discriminatorios y proporcionales y tener carácter público;
+n) establecer el procedimiento para cuantificar los beneficios no monetarios obtenidos por el operador u operadores encargados de la prestación del servicio universal;
+ñ) determinar las aportaciones que correspondan a cada uno de los operadores con obligaciones de contribución a la financiación del servicio universal y la gestión del Fondo nacional del servicio universal;
+o) supervisar la evolución y el nivel de la tarificación al público de los servicios incluidos en el servicio universal de telecomunicaciones y garantizar la asequibilidad del servicio universal de telecomunicaciones, en coordinación con el Ministerio de Asuntos Económicos y Transformación Digital;
+p) determinar los parámetros de calidad de servicio que habrán de cuantificarse y los métodos de medición aplicables, así como el contenido y formato de la información que deberá hacerse pública, incluidos posibles mecanismos de certificación de la calidad;
+q) suministrar gratuitamente a las entidades mencionadas en el artículo 72, los datos sobre números de abonados que le faciliten los operadores de comunicaciones electrónicas, así como imponer obligaciones y condiciones a las empresas que controlan el acceso a los usuarios finales para que éstos puedan acceder a los servicios de información sobre números de abonados;
+r) imponer obligaciones relativas al acceso o utilización compartida del cableado y recursos asociados de los tramos finales de las redes de acceso en el interior de los edificios o hasta el primer punto de concentración o distribución, o más allá del primer punto de concentración o distribución, en los términos indicados en el artículo 55.8;
 s) determinar la localización del punto de terminación de la red;
-
-t) asesorar sobre la configuración del mercado y sobre elementos relativos a la
-
-competencia en los procesos de otorgamiento de los derechos de uso del dominio público
+t) asesorar sobre la configuración del mercado y sobre elementos relativos a la competencia en los procesos de otorgamiento de los derechos de uso del dominio público radioeléctrico para las redes y servicios de comunicaciones electrónicas;
+u) contribuir a la protección de los derechos del usuario final en el sector de las comunicaciones electrónicas, en coordinación, en su caso, con otras autoridades competentes;
+v) evaluar y supervisar las cuestiones de configuración del mercado y de competencia en relación con el acceso abierto a internet;
+w) verificar el cumplimiento de los requisitos y las condiciones establecidas en el Reglamento (UE) 531/2012 del Parlamento Europeo y del Consejo, de 13 de junio de 2012, relativo a la itinerancia en las redes públicas de comunicaciones móviles en la Unión, en materia de acceso mayorista a los servicios de comunicaciones electrónicas de voz, SMS y datos en itinerancia en la Unión Europea, de sostenibilidad de la supresión de los recargos por itinerancia, de la correcta aplicación de las tarifas al por mayor de servicios regulados de itinerancia, de la publicación de la información actualizada relativa a la aplicación del citado Reglamento y de la resolución de conflictos entre operadores;
+x) ser consultada por el Gobierno y el Ministerio de Asuntos Económicos y Transformación Digital en materia de comunicaciones electrónicas, particularmente en aquellas materias que puedan afectar al desarrollo libre y competitivo del mercado. Igualmente podrá ser consultada en materia de comunicaciones electrónicas por las Comunidades Autónomas y las Corporaciones Locales.
+En el ejercicio de esta función, participará, mediante informe, en el proceso de elaboración de normas que afecten a su ámbito de competencias en materia de comunicaciones electrónicas;
+y) realizar las funciones de arbitraje, tanto de derecho como de equidad, que le sean sometidas por los operadores de comunicaciones electrónicas en aplicación de la Ley 60/2003, de 23 de diciembre, de Arbitraje;
+z) realizar las funciones atribuidas de manera expresa por la normativa europea, la presente ley y su normativa de desarrollo;
+aa) realizar cualesquiera otras funciones que le sean atribuidas por ley o por real decreto;
+ab) gestionar el Registro de operadores, conforme a lo establecido en el artículo 7;
+ac) llevar a cabo la asignación de los derechos de uso de los recursos públicos regulados en los planes nacionales de numeración en los términos indicados en el capítulo VII del título II;
+ad) gestionar en período voluntario las tasas en materia de telecomunicaciones a que se refiere la presente ley que no correspondan al Ministerio de Asuntos Económicos y Transformación Digital;
+ae) velar por la sostenibilidad del modelo nacional de tarificación del operador y supervisar la evolución del mercado y de los precios de las comunicaciones intracomunitarias reguladas en los términos establecidos en el Reglamento (UE) 2015/2120 del Parlamento Europeo y del Consejo de 25 de noviembre de 2015.
 
 ## Ficha `sub_div_086` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
 <!-- hash:ba02938052bf · fuente: - · ingesta: - -->
@@ -7793,87 +7643,7 @@ presente ley y su normativa de desarrollo;
 r) realizar cualesquiera otras funciones que le sean atribuidas por ley o por real decreto.
 
 ## Ficha `sub_div_087` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:7c9bd17a9e01 · fuente: - · ingesta: - -->
-
-radioeléctrico para las redes y servicios de comunicaciones electrónicas;
-
-u) contribuir a la protección de los derechos del usuario final en el sector de las
-
-comunicaciones electrónicas, en coordinación, en su caso, con otras autoridades
-
-competentes;
-
-v) evaluar y supervisar las cuestiones de configuración del mercado y de competencia en
-
-relación con el acceso abierto a internet; 
-
-w) verificar el cumplimiento de los requisitos y las condiciones establecidas en el
-
-Reglamento (UE) 531/2012 del Parlamento Europeo y del Consejo, de 13 de junio de 2012,
-
-relativo a la itinerancia en las redes públicas de comunicaciones móviles en la Unión, en
-
-materia de acceso mayorista a los servicios de comunicaciones electrónicas de voz, SMS y
-
-datos en itinerancia en la Unión Europea, de sostenibilidad de la supresión de los recargos
-
-por itinerancia, de la correcta aplicación de las tarifas al por mayor de servicios regulados de
-
-itinerancia, de la publicación de la información actualizada relativa a la aplicación del citado
-
-Reglamento y de la resolución de conflictos entre operadores;
-
-x) ser consultada por el Gobierno y el Ministerio de Asuntos Económicos y
-
-Transformación Digital en materia de comunicaciones electrónicas, particularmente en
-
-aquellas materias que puedan afectar al desarrollo libre y competitivo del mercado.
-
-Igualmente podrá ser consultada en materia de comunicaciones electrónicas por las
-
-Comunidades Autónomas y las Corporaciones Locales.
-
-En el ejercicio de esta función, participará, mediante informe, en el proceso de
-
-elaboración de normas que afecten a su ámbito de competencias en materia de
-
-comunicaciones electrónicas;
-
-y) realizar las funciones de arbitraje, tanto de derecho como de equidad, que le sean
-
-sometidas por los operadores de comunicaciones electrónicas en aplicación de la Ley
-
-60/2003, de 23 de diciembre, de Arbitraje;
-
-z) realizar las funciones atribuidas de manera expresa por la normativa europea, la
-
-presente ley y su normativa de desarrollo;
-
-aa) realizar cualesquiera otras funciones que le sean atribuidas por ley o por real
-
-decreto;
-
-ab) gestionar el Registro de operadores, conforme a lo establecido en el artículo 7;
-
-ac) llevar a cabo la asignación de los derechos de uso de los recursos públicos
-
-regulados en los planes nacionales de numeración en los términos indicados en el capítulo
-
-VII del título II;
-
-ad) gestionar en período voluntario las tasas en materia de telecomunicaciones a que se
-
-refiere la presente ley que no correspondan al Ministerio de Asuntos Económicos y
-
-Transformación Digital;
-
-ae) velar por la sostenibilidad del modelo nacional de tarificación del operador y
-
-supervisar la evolución del mercado y de los precios de las comunicaciones
-
-intracomunitarias reguladas en los términos establecidos en el Reglamento (UE) 2015/2120
-
-del Parlamento Europeo y del Consejo de 25 de noviembre de 2015.
+<!-- hash:909f65fab3cf · fuente: - · ingesta: - -->
 
 TÍTULO VII
 
@@ -8769,7 +8539,7 @@ Frecuencia central (MHz) Anchura de banda de canal (kHz) Densidad espectral de f
 b) para la protección de las instalaciones de observatorios de astrofísica, la limitación de
 
 ## Ficha `sub_div_096` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:4b31e9efd836 · fuente: - · ingesta: - -->
+<!-- hash:c53d68d512f8 · fuente: - · ingesta: - -->
 
 la intensidad de campo eléctrico, en cualquier frecuencia, será de 88,8 dB (µV/m) en la
 
@@ -8859,109 +8629,22 @@ El importe de las multas coercitivas previstas en esta disposición se ingresar�
 
 Tesoro Público. 
 
-Disposición adicional séptima.  Obligaciones en materia de acceso condicional, acceso a
-
-determinados servicios de comunicación audiovisual televisivos y radiofónicos y obligaciones
-
-de transmisión.
-
-1. En el acceso condicional a los servicios digitales de comunicación audiovisual
-
-televisivos y radiofónicos difundidos a los telespectadores y oyentes, deberán cumplirse los
-
-requisitos siguientes, con independencia del medio de transmisión utilizado:
-
-a) con independencia de los medios de transmisión, todas las empresas proveedoras de
-
-servicios de acceso condicional que prestan servicios de acceso a los servicios digitales de
-
-comunicación audiovisual televisivos y radiofónicos y de cuyos servicios de acceso
-
-dependen los prestadores del servicio de comunicación audiovisual para llegar a cualquier
-
-grupo de telespectadores u oyentes potenciales estarán obligados a:
-
-1.º proponer a todos los prestadores del servicio de comunicación audiovisual, en
-
-condiciones equitativas, razonables y no discriminatorias que resulten compatibles con el
-
-Derecho de la competencia, servicios técnicos que permitan que sus servicios digitales de
-
-comunicación audiovisual televisivos y radiofónicos sean recibidos por los telespectadores u
-
-oyentes autorizados, mediante descodificadores gestionados por los operadores de
-
-servicios, así como a respetar el Derecho de la competencia;
-
-2.º llevar una contabilidad financiera separada en lo que se refiere a su actividad de
-
-suministro de servicios de acceso condicional;
-
-b) cuando concedan licencias a los fabricantes de equipos de consumo, los titulares de
-
-los derechos de propiedad industrial relativos a los sistemas y productos de acceso
-
-condicional, deberán hacerlo en condiciones equitativas, razonables y no discriminatorias. La
-
-concesión de licencias, que tendrá en cuenta los factores técnicos y comerciales, no podrá
-
-estar subordinada por los propietarios de los derechos a condiciones que prohíban, disuadan
-
-o desalienten la inclusión en el mismo producto de:
-
+Disposición adicional séptima. Obligaciones en materia de acceso condicional, acceso a determinados servicios de comunicación audiovisual televisivos y radiofónicos y obligaciones de transmisión.
+1. En el acceso condicional a los servicios digitales de comunicación audiovisual televisivos y radiofónicos difundidos a los telespectadores y oyentes, deberán cumplirse los requisitos siguientes, con independencia del medio de transmisión utilizado:
+a) con independencia de los medios de transmisión, todas las empresas proveedoras de servicios de acceso condicional que prestan servicios de acceso a los servicios digitales de comunicación audiovisual televisivos y radiofónicos y de cuyos servicios de acceso dependen los prestadores del servicio de comunicación audiovisual para llegar a cualquier grupo de telespectadores u oyentes potenciales estarán obligados a:
+1.º proponer a todos los prestadores del servicio de comunicación audiovisual, en condiciones equitativas, razonables y no discriminatorias que resulten compatibles con el Derecho de la competencia, servicios técnicos que permitan que sus servicios digitales de comunicación audiovisual televisivos y radiofónicos sean recibidos por los telespectadores u oyentes autorizados, mediante descodificadores gestionados por los operadores de servicios, así como a respetar el Derecho de la competencia;
+2.º llevar una contabilidad financiera separada en lo que se refiere a su actividad de suministro de servicios de acceso condicional;
+b) cuando concedan licencias a los fabricantes de equipos de consumo, los titulares de los derechos de propiedad industrial relativos a los sistemas y productos de acceso condicional, deberán hacerlo en condiciones equitativas, razonables y no discriminatorias. La concesión de licencias, que tendrá en cuenta los factores técnicos y comerciales, no podrá estar subordinada por los propietarios de los derechos a condiciones que prohíban, disuadan o desalienten la inclusión en el mismo producto de:
 1.º bien una interfaz común que permita la conexión con varios sistemas de acceso;
-
-2.º bien medios específicos de otro sistema de acceso, siempre que el beneficiario de la
-
-licencia respete las condiciones razonables y apropiadas que garanticen, por lo que a él se
-
-refiere, la seguridad de las transacciones de los operadores de sistemas de acceso
-
-condicional.
-
-2. En el caso de que en el mercado involucrado en el acceso condicional a los servicios
-
-digitales de comunicación audiovisual televisivos y radiofónicos no se hubiera designado
-
-operador con peso significativo en el mercado, la Comisión Nacional de los Mercados y la
-
-Competencia podrá modificar o suprimir las condiciones con respecto a los operadores de
-
-dicho mercado, siempre y cuando:
-
-a) dicha modificación o supresión no incida negativamente en el acceso de los usuarios
-
-finales a las emisiones de los servicios de comunicación audiovisual televisivos y
-
-radiofónicos, y
-
-b) dicha modificación o supresión no incida negativamente en las perspectivas de
-
-competencia efectiva en los siguientes mercados:
-
-1.º los mercados de servicios de comunicación audiovisual al por menor de radio y
-
-televisión digital;
-
+2.º bien medios específicos de otro sistema de acceso, siempre que el beneficiario de la licencia respete las condiciones razonables y apropiadas que garanticen, por lo que a él se refiere, la seguridad de las transacciones de los operadores de sistemas de acceso condicional.
+2. En el caso de que en el mercado involucrado en el acceso condicional a los servicios digitales de comunicación audiovisual televisivos y radiofónicos no se hubiera designado operador con peso significativo en el mercado, la Comisión Nacional de los Mercados y la Competencia podrá modificar o suprimir las condiciones con respecto a los operadores de dicho mercado, siempre y cuando:
+a) dicha modificación o supresión no incida negativamente en el acceso de los usuarios finales a las emisiones de los servicios de comunicación audiovisual televisivos y radiofónicos, y
+b) dicha modificación o supresión no incida negativamente en las perspectivas de competencia efectiva en los siguientes mercados:
+1.º los mercados de servicios de comunicación audiovisual al por menor de radio y televisión digital;
 2.º los mercados de sistemas de acceso condicional y otros recursos asociados.
-
-3. Mediante orden de la persona titular del Ministerio de Asuntos Económicos y
-
-Transformación Digital se podrá imponer exigencias razonables de transmisión de
-
-determinados canales de servicios de comunicación audiovisual televisivos y radiofónicos,
-
-así como exigencias de transmisión de servicios complementarios para posibilitar el acceso
-
-adecuado de los usuarios con discapacidad, a los operadores que exploten redes de
-
-comunicaciones electrónicas utilizadas para la distribución de servicios de comunicación
-
-audiovisual al público, si un número significativo de usuarios finales de dichas redes las
-
-utiliza como medio principal de recepción de programas de servicios de comunicación
-
-audiovisual, cuando resulte necesario para alcanzar objetivos de interés general claramente
+3. Mediante orden de la persona titular del Ministerio de Asuntos Económicos y Transformación Digital se podrá imponer exigencias razonables de transmisión de determinados canales de servicios de comunicación audiovisual televisivos y radiofónicos, así como exigencias de transmisión de servicios complementarios para posibilitar el acceso adecuado de los usuarios con discapacidad, a los operadores que exploten redes de comunicaciones electrónicas utilizadas para la distribución de servicios de comunicación audiovisual al público, si un número significativo de usuarios finales de dichas redes las utiliza como medio principal de recepción de programas de servicios de comunicación audiovisual, cuando resulte necesario para alcanzar objetivos de interés general claramente definidos y de forma proporcionada, transparente y periódicamente revisable.
+Asimismo, podrán establecerse mediante real decreto condiciones a los proveedores de servicios y equipos de televisión digital, para que cooperen en la prestación de servicios de comunicación audiovisual televisiva interoperables para los usuarios finales con discapacidad.
+4. Mediante orden de la persona titular del Ministerio de Asuntos Económicos y Transformación Digital se regulará el establecimiento de las obligaciones y requisitos para los gestores de múltiples digitales de la televisión digital terrestre y la creación y regulación del Registro de parámetros de información de los servicios de televisión digital terrestre. La gestión, asignación y control de los parámetros de información de los servicios de televisión digital terrestre y la llevanza de dicho Registro corresponde a la Comisión Nacional de los Mercados y la Competencia.
 
 ## Ficha `sub_div_097` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
 <!-- hash:b45821a80795 · fuente: - · ingesta: - -->
@@ -9039,31 +8722,7 @@ procedimiento de ejecución, volviendo a correr el plazo si aquél está paraliz
 de un mes por causa no imputable al infractor.
 
 ## Ficha `sub_div_098` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:74ae7466108c · fuente: - · ingesta: - -->
-
-definidos y de forma proporcionada, transparente y periódicamente revisable. 
-
-Asimismo, podrán establecerse mediante real decreto condiciones a los proveedores de
-
-servicios y equipos de televisión digital, para que cooperen en la prestación de servicios de
-
-comunicación audiovisual televisiva interoperables para los usuarios finales con
-
-discapacidad.
-
-4. Mediante orden de la persona titular del Ministerio de Asuntos Económicos y
-
-Transformación Digital se regulará el establecimiento de las obligaciones y requisitos para
-
-los gestores de múltiples digitales de la televisión digital terrestre y la creación y regulación
-
-del Registro de parámetros de información de los servicios de televisión digital terrestre. La
-
-gestión, asignación y control de los parámetros de información de los servicios de televisión
-
-digital terrestre y la llevanza de dicho Registro corresponde a la Comisión Nacional de los
-
-Mercados y la Competencia.
+<!-- hash:fa494e0e1244 · fuente: - · ingesta: - -->
 
 Disposición adicional octava.  Interoperabilidad de receptores de servicios de
 
@@ -9205,36 +8864,13 @@ artículo 23 del Código Europeo de Comunicaciones Electrónicas y las normas di
 
 efecto en desarrollo del mismo por la Unión Europea.
 
-Disposición adicional undécima.  Informe sobre las obligaciones a imponer a operadores
-
-de redes públicas o de servicios de comunicaciones electrónicas disponibles al público.
-
-Cualquier medida normativa que vaya a aprobarse con posterioridad a la entrada en
-
-vigor de la presente ley o acto administrativo en ejecución de dicha medida normativa que
-
-tramite cualquier Administración Pública y que persiga imponer con carácter generalizado a
-
-los operadores de redes públicas o de servicios de comunicaciones electrónicas disponibles
-
-al público o a un grupo específico de los mismos obligaciones de servicio público distintas de
-
-las previstas en el artículo 43, obligaciones de supervisión de la información tratada o
-
-gestionada en dichas redes o servicios o de colaboración con los agentes facultados
+Disposición adicional undécima. Informe sobre las obligaciones a imponer a operadores de redes públicas o de servicios de comunicaciones electrónicas disponibles al público.
+Cualquier medida normativa que vaya a aprobarse con posterioridad a la entrada en vigor de la presente ley o acto administrativo en ejecución de dicha medida normativa que tramite cualquier Administración Pública y que persiga imponer con carácter generalizado a los operadores de redes públicas o de servicios de comunicaciones electrónicas disponibles al público o a un grupo específico de los mismos obligaciones de servicio público distintas de las previstas en el artículo 43, obligaciones de supervisión de la información tratada o gestionada en dichas redes o servicios o de colaboración con los agentes facultados respecto al tráfico gestionado, requerirá el informe preceptivo del Ministerio de Asuntos Económicos y Transformación Digital.
+Dicha medida normativa o acto administrativo deberá contemplar de manera expresa los mecanismos de financiación de los costes derivados de las obligaciones de servicio público distintas de las previstas en el artículo 43, obligaciones de carácter público o cualquier otra carga administrativa que se imponga, que no podrá ser a cargo de los operadores de redes públicas o de servicios de comunicaciones electrónicas disponibles al público cuando se traten de obligaciones o cargas que no deriven directamente del marco normativo de las comunicaciones electrónicas sino que respondan a otras razones de políticas públicas, salvo que concurran motivos de interés público que lleven a la conclusión de que dichos operadores deban asumir dichos costes, aun cuando sea parcialmente.
+La solicitud del preceptivo informe del Ministerio de Asuntos Económicos y Transformación Digital se considera un requisito esencial en la tramitación de la norma o acto administrativo.
 
 ## Ficha `sub_div_099` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:850db6297c79 · fuente: - · ingesta: - -->
-
-competencias y funciones asignadas en las materias a que se refiere la presente ley y que
-
-pudieran tener por destinatario a una pluralidad indeterminada de personas o cuando estime
-
-que la notificación efectuada a un solo interesado es insuficiente para garantizar la
-
-notificación a todos, deberán ser publicados en el «Boletín Oficial del Estado», de
-
-conformidad con lo previsto en el artículo 45.1.a) de la Ley 39/2015, de 1 de octubre.
+<!-- hash:690bd8e9eb25 · fuente: - · ingesta: - -->
 
 Disposición adicional decimonovena.  Estaciones radioeléctricas de radioaficionado.
 
@@ -9765,35 +9401,7 @@ diez días desde su solicitud.»
 Dos. El artículo 10.2.c) queda redactado como sigue:
 
 ## Ficha `sub_div_102` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
-<!-- hash:984ac8747e61 · fuente: - · ingesta: - -->
-
-respecto al tráfico gestionado, requerirá el informe preceptivo del Ministerio de Asuntos
-
-Económicos y Transformación Digital.
-
-Dicha medida normativa o acto administrativo deberá contemplar de manera expresa los
-
-mecanismos de financiación de los costes derivados de las obligaciones de servicio público
-
-distintas de las previstas en el artículo 43, obligaciones de carácter público o cualquier otra
-
-carga administrativa que se imponga, que no podrá ser a cargo de los operadores de redes
-
-públicas o de servicios de comunicaciones electrónicas disponibles al público cuando se
-
-traten de obligaciones o cargas que no deriven directamente del marco normativo de las
-
-comunicaciones electrónicas sino que respondan a otras razones de políticas públicas, salvo
-
-que concurran motivos de interés público que lleven a la conclusión de que dichos
-
-operadores deban asumir dichos costes, aun cuando sea parcialmente.
-
-La solicitud del preceptivo informe del Ministerio de Asuntos Económicos y
-
-Transformación Digital se considera un requisito esencial en la tramitación de la norma o
-
-acto administrativo. 
+<!-- hash:42b594fd7498 · fuente: - · ingesta: - -->
 
 Disposición adicional duodécima.  Creación de la Comisión sobre radiofrecuencias y
 
@@ -9925,25 +9533,8 @@ el empleo digital y todos los nuevos servicios digitales que las nuevas redes de
 
 alta capacidad permiten, garantizando la cohesión social y territorial.
 
-Disposición adicional decimoctava.  Publicación de actos.
-
-Los actos que formen parte de las distintas fases de los procedimientos que tramite el
-
-Ministerio de Asuntos Económicos y Transformación Digital y la Comisión Nacional de los
-
-Mercados y la Competencia en el ejercicio de las competencias y funciones asignadas en las
-
-materias a que se refiere la presente ley se podrán publicar en el «Boletín Oficial del
-
-Estado», de conformidad con lo previsto en el artículo 45 y disposición adicional tercera de la
-
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las
-
-Administraciones Públicas. En particular, todas aquellas resoluciones, actos administrativos
-
-o actos de trámite dictados por el Ministerio de Asuntos Económicos y Transformación Digital
-
-y la Comisión Nacional de los Mercados y la Competencia en el ejercicio de las
+Disposición adicional decimoctava. Publicación de actos.
+Los actos que formen parte de las distintas fases de los procedimientos que tramite el Ministerio de Asuntos Económicos y Transformación Digital y la Comisión Nacional de los Mercados y la Competencia en el ejercicio de las competencias y funciones asignadas en las materias a que se refiere la presente ley se podrán publicar en el «Boletín Oficial del Estado», de conformidad con lo previsto en el artículo 45 y disposición adicional tercera de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En particular, todas aquellas resoluciones, actos administrativos o actos de trámite dictados por el Ministerio de Asuntos Económicos y Transformación Digital y la Comisión Nacional de los Mercados y la Competencia en el ejercicio de las competencias y funciones asignadas en las materias a que se refiere la presente ley y que pudieran tener por destinatario a una pluralidad indeterminada de personas o cuando estime que la notificación efectuada a un solo interesado es insuficiente para garantizar la notificación a todos, deberán ser publicados en el «Boletín Oficial del Estado», de conformidad con lo previsto en el artículo 45.1.a) de la Ley 39/2015, de 1 de octubre.
 
 ## Ficha `sub_div_103` — Ley 11/2022, de 28 de junio, General de Telecomunicaciones
 <!-- hash:560e5e6a87f1 · fuente: - · ingesta: - -->
@@ -11298,7 +10889,7 @@ real que proporciona transferencia bidireccional simétrica en tiempo real de v�
 movimiento, texto en tiempo real y voz entre usuarios de dos o más ubicaciones.
 
 ## Ficha `sub_div_111` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:0ad712a19c9c · fuente: - · ingesta: - -->
+<!-- hash:fe7703358dcf · fuente: - · ingesta: - -->
 
 Ley Orgánica 2/2006, de 3 de mayo, de Educación
 
@@ -11366,9 +10957,7 @@ necesidades y a las demandas que plantean las personas y los grupos sociales no 
 
 Tanto aquéllas como éstos han depositado históricamente en la educación sus esperanzas
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 de progreso y de desarrollo. La concepción de la educación como un instrumento de mejora
 
@@ -12299,7 +11888,7 @@ CAPÍTULO VIII
 Enseñanzas deportivas
 
 ## Ficha `sub_div_122` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:feb326443455 · fuente: - · ingesta: - -->
+<!-- hash:dc2b24ca81f3 · fuente: - · ingesta: - -->
 
 Artículo 47.  Correspondencia con otras enseñanzas.
 1. Las Administraciones educativas facilitarán la posibilidad de cursar simultáneamente 
@@ -12345,7 +11934,7 @@ Sección segunda. Enseñanzas profesionales de artes plásticas y diseño
 
 Artículo 51. Organización.
 1. Las enseñanzas de artes plásticas y diseño se organizarán en ciclos de formación específica, según lo dispuesto al efecto en el capítulo V del título I de la presente Ley, con las salvedades que se establecen en los artículos siguientes.
-2. Los ciclos formativos a los que se refiere este artícu­lo incluirán fases de formación práctica en empresas, estudios y talleres.
+2. Los ciclos formativos a los que se refiere este artículo incluirán fases de formación práctica en empresas, estudios y talleres.
 
 Artículo 52.  Requisitos de acceso.
 1. Para acceder al grado medio de las enseñanzas de artes plásticas y diseño será 

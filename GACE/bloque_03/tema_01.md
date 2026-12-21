@@ -1289,7 +1289,7 @@ Organización de la información administrativa
 Sección 1.ª Las unidades de información administrativa
 
 ## Ficha `sub_div_025` — Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al
-<!-- hash:e35ceeb975a0 · fuente: - · ingesta: - -->
+<!-- hash:57def4f5cfab · fuente: - · ingesta: - -->
 
 Real Decreto 208/1996, de 9 de febrero, por el que se regulan los 
 servicios de información administrativa y atención al ciudadano
@@ -1330,8 +1330,7 @@ Consumo, que deberá regular la información y atención de los ciudadanos en lo
 e instituciones sanitarias del Instituto Nacional de la Salud.
 Estos aspectos constituyen el eje de los dos primeros capítulos de que consta la norma. 
 El capítulo I regula las funciones de información administrativa y de atención al ciudadano, 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 comenzando por distinguir los tipos de información que ha de ser ofrecida a los ciudadanos, 
 atendiendo a su contenido y a sus destinatarios; a continuación, determina las funciones que 
 comprende la atención personalizada, cuya finalidad última no es otra que facilitar a los 
@@ -1581,7 +1580,7 @@ información especializada o sectorial en los edificios donde se ubiquen los ser
 dependencias.
 
 ## Ficha `sub_div_030` — Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Admin
-<!-- hash:f79c8369fe86 · fuente: - · ingesta: - -->
+<!-- hash:71cf7fca6a47 · fuente: - · ingesta: - -->
 
 Real Decreto 951/2005, de 29 de julio, por el que se establece el
 
@@ -1661,9 +1660,7 @@ anteriormente, de los principios recogidos en los artículos 3 y 4 de la Ley 6/1
 
 abril, de Organización y Funcionamiento de la Administración General del Estado. Esta ley,
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 en el capítulo I de su título II, asigna a los órganos superiores y directivos de los ministerios
 
@@ -2921,36 +2918,8 @@ CAPÍTULO IV
 Centros privados concertados
 
 ## Ficha `sub_div_082` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:4ed6b8b5c420 · fuente: - · ingesta: - -->
+<!-- hash:b1048d202f6b · fuente: - · ingesta: - -->
 
-e gestión a plazas de 
-otras Administraciones educativas y, en su caso, si procede, la adjudicación de aquellas que 
-resulten del propio concurso. En estos concursos podrán participar todos los funcionarios 
-públicos docentes, cualquiera que sea la Administración educativa de la que dependan o por 
-la que hayan ingresado, siempre que reúnan los requisitos generales y los específicos que, 
-de acuerdo con las respectivas plantillas o relaciones de puestos de trabajo, establezcan 
-dichas convocatorias.
-Estas convocatorias se harán públicas a través del Boletín Oficial del Estado y de los 
-Diarios Oficiales de las Comunidades Autónomas convocantes. Incluirán un único baremo de 
-méritos, entre los que se tendrán en cuenta los cursos de formación y perfeccionamiento 
-superados, los méritos académicos y profesionales, la antigüedad, la pertenencia a alguno 
-de los cuerpos de catedráticos y la evaluación voluntaria de la función docente.
-A los efectos de los concursos de traslados de ámbito estatal y del reconocimiento de la 
-movilidad entre los cuerpos docentes, las actividades de formación organizadas por 
-cualesquiera de las Administraciones educativas surtirán sus efectos en todo el territorio 
-nacional.
-4. Durante los cursos escolares en los que no se celebren los concursos de ámbito 
-estatal a los que se refiere esta disposición, las diferentes Administraciones educativas 
-podrán organizar procedimientos de provisión referidos al ámbito territorial cuya gestión les 
-corresponda y destinados a la cobertura de sus plazas, todo ello sin perjuicio de que en 
-cualquier momento puedan realizar procesos de redistribución o de recolocación de sus 
-efectivos.
-5. La provisión de plazas por funcionarios docentes en los centros superiores de 
-enseñanzas artísticas se realizará por concurso específico, de acuerdo con lo que 
-determinen las Administraciones educativas.
-6. Los funcionarios docentes que obtengan una plaza por concurso deberán permanecer 
-en la misma un mínimo de dos años para poder participar en sucesivos concursos de 
-provisión de puestos de trabajo.
 Disposición adicional séptima.  Ordenación de la función pública docente y funciones de 
 los cuerpos docentes.
 1. La función pública docente se ordena en los siguientes cuerpos:
@@ -3016,10 +2985,18 @@ correspondientes a otra especialidad, de acuerdo con lo establecido en el aparta
 artículo 26.
 No obstante, los procesos selectivos y concursos de traslados de ámbito estatal tendrán 
 en cuenta únicamente las especialidades docentes.
-Disposición adicional octava.  Cuerpos de catedráticos.
-1. El profesorado perteneciente a los Cuerpos de Catedráticos de Enseñanza 
-Secundaria, de Enseñanzas Artísticas Profesionales, de Escuelas Oficiales de idiomas, y de 
-los Cuerpos a extinguir d
+Disposición adicional octava. Cuerpos de catedráticos.
+1. El profesorado perteneciente a los Cuerpos de Catedráticos de Enseñanza Secundaria, de Enseñanzas Artísticas Profesionales, de Escuelas Oficiales de idiomas, y de los Cuerpos a extinguir de Catedráticos de Música y Artes Escénicas y de Artes Plásticas y Diseño, realizarán las funciones que se les encomiendan en esta ley y las que reglamentariamente se determinen. Los funcionarios de los Cuerpos de Catedráticos y Catedráticas de Enseñanzas Artísticas Superiores realizarán las funciones que se dispongan en su normativa específica.
+2. Con carácter preferente se atribuyen a los funcionarios de los cuerpos citados en el apartado anterior, las siguientes funciones:
+a) La dirección de proyectos de innovación e investigación didáctica de la propia especialidad que se realicen en el centro.
+b) El ejercicio de la jefatura de los departamentos de coordinación didáctica, así como, en su caso, del departamento de orientación.
+c) La dirección de la formación en prácticas de los profesores de nuevo ingreso que se incorporen al departamento.
+d) La coordinación de los programas de formación continua del profesorado que se desarrollen dentro del departamento.
+e) La presidencia de los tribunales de acceso y en su caso ingreso a los respectivos cuerpos de catedráticos.
+3. En el momento de hacerse efectiva la integración en los cuerpos de catedráticos de enseñanza secundaria, de catedráticos de escuelas oficiales de idiomas y de catedráticos de artes plásticas y diseño, los funcionarios de los respectivos cuerpos con la condición de catedrático se incorporarán con la antigüedad que tuvieran en dicha condición y se les respetarán los derechos de que vinieran disfrutando en el momento de hacerse efectiva la integración, incluidos los derechos económicos reconocidos a los funcionarios provenientes del cuerpo de catedráticos numerarios de bachillerato. La integración en los distintos cuerpos de catedráticos se hará efectiva en los mismos puestos que tuvieran asignados en el momento de la misma.
+4. La habilitación prevista en la disposición adicional primera de la Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación profesional, se extenderá a los funcionarios de los cuerpos de catedráticos de enseñanza secundaria en las condiciones y con los requisitos establecidos en dicha Ley.
+5. Los funcionarios de los correspondientes Cuerpos de Catedráticos de Enseñanza Secundaria, Enseñanzas Artísticas Superiores, Enseñanzas Artísticas Profesionales, Escuelas Oficiales de Idiomas y de Artes Plásticas y Diseño a extinguir, participarán en los concursos de provisión de puestos conjuntamente con los funcionarios de los cuerpos de profesores de los niveles correspondientes, a las mismas vacantes, sin perjuicio de los méritos específicos que les sean de aplicación por su pertenencia a los mencionados cuerpos de catedráticos.
+6. La pertenencia a alguno de los cuerpos de catedráticos se valorará, a todos los efectos, como mérito docente específico.
 
 ## Ficha `sub_div_083` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
 <!-- hash:0e5ec6c258ac · fuente: - · ingesta: - -->

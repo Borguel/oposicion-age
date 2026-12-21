@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 13
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:bd5f7ce07132 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:17c0ffd32b8a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 649.
 Cuando se mande abrir el juicio oral, el Secretario judicial comunicará la causa al Fiscal, o al acusador privado si versa sobre delito que no pueda ser perseguido de oficio, para que en el término de cinco días califiquen por escrito los hechos.
@@ -30,7 +30,7 @@ Seguidamente el Secretario judicial comunicará la causa a los procesados y a la
 Por el Secretario judicial se interesará la designación al efecto de Abogado y Procurador, si no los tuviesen.
 
 Artículo 653.
-Las partes podrán presentar, sobre cada uno de los pun­tos que han de ser objeto de la calificación, dos o más conclusiones en forma alternativa, para que si no resultare del juicio la procedencia de la primera, pueda estimarse cualquiera de las demás en la sentencia.
+Las partes podrán presentar, sobre cada uno de los puntos que han de ser objeto de la calificación, dos o más conclusiones en forma alternativa, para que si no resultare del juicio la procedencia de la primera, pueda estimarse cualquiera de las demás en la sentencia.
 
 Artículo 654.
 El Secretario judicial, al dar traslado de la causa a las partes en cumplimiento de lo dispuesto en los artículos anteriores, dispondrá lo que considere conveniente para que éstas puedan examinar la correspondencia, libros, papeles y demás piezas de convicción, sin peligro de alteración en su estado.
@@ -58,7 +58,7 @@ El Ministerio Fiscal y las partes manifestarán en sus respectivos escritos de c
 En las listas de peritos y testigos se expresarán sus nombres y apellidos, el apodo, si por él fueren conocidos, y su domicilio o residencia; manifestando además la parte que los presente si los peritos y testigos han de ser citados judicialmente o si se encarga de hacerles concurrir.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:98bc79dedd1f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:1cdfc1b8a475 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 657.
 Cada parte presentará tantas copias de las listas de peritos y testigos cuantas sean las demás personadas en la causa, a cada una de las cuales se entregará una de dichas copias en el mismo día en que fueren presentadas.
@@ -94,7 +94,7 @@ Si vueltos a citar dejaren también de comparecer, serán procesados por el deli
 
 Artículo 662.
 Las partes podrán recusar a los peritos expresados en las listas por cualquiera de las causas mencionadas en el artículo 468.
-La recusación se hará dentro de los tres días siguientes al de la entrega al recusante de la lista que contenga el nombre del recu­sado.
+La recusación se hará dentro de los tres días siguientes al de la entrega al recusante de la lista que contenga el nombre del recusado.
 Alegada la recusación, el Secretario judicial dará traslado del escrito por igual término a la parte que intente valerse del perito recusado.
 Transcurrido el término y devueltos o recogidos los autos, se recibirán a prueba por seis días, durante los cuales cada una de las partes practicará la que le convenga.
 Transcurrido el término de prueba, el Secretario judicial señalará día para la vista, a la que podrán asistir las partes y sus defensores, y dentro del término legal el Tribunal resolverá el incidente.
@@ -175,7 +175,7 @@ Artículo 680.
 Los debates del juicio oral serán públicos, bajo pena de nulidad, sin perjuicio de lo dispuesto en el artículo siguiente.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:04912ee6b324 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:88e5b2260cde · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 681.
 1. El Juez o Tribunal podrá acordar, de oficio o a instancia de cualquiera de las partes, previa audiencia a las mismas, que todos o alguno de los actos o las sesiones del juicio se celebren a puerta cerrada, cuando así lo exijan razones de seguridad u orden público, o la adecuada protección de los derechos fundamentales de los intervinientes, en particular, el derecho a la intimidad de la víctima, el respeto debido a la misma o a su familia, o resulte necesario para evitar a las víctimas perjuicios relevantes que, de otro modo, podrían derivar del desarrollo ordinario del proceso. Sin embargo, el Juez o el Presidente del Tribunal podrán autorizar la presencia de personas que acrediten un especial interés en la causa. La anterior restricción, sin perjuicio de lo dispuesto en el artículo 707, no será aplicable al Ministerio Fiscal, a las personas lesionadas por el delito, a los procesados, al acusador privado, al actor civil y a los respectivos defensores.
@@ -204,7 +204,7 @@ Toda persona interrogada o que dirija la palabra al Tribunal deberá hablar de p
 Se exceptúan el Ministerio Fiscal, los defensores de las partes y las personas a quienes el Presidente dispense de esta obligación por razones especiales.
 
 Artículo 686.
-Se prohíben las muestras de aprobación o desapro­bación.
+Se prohíben las muestras de aprobación o desaprobación.
 
 Artículo 687.
 Cuando el acusado altere el orden con una conducta inconveniente y persista en ella a pesar de las advertencias del Presidente y del apercibimiento de hacerle abandonar el local, el Tribunal podrá decidir que sea expulsado por cierto tiempo o por toda la duración de las sesiones, continuando éstas en su ausencia.
@@ -260,14 +260,14 @@ Si persistiere en su negativa, se le declarará confeso, y la causa se fallará 
 Lo mismo se hará cuando el procesado, después de haber confesado su responsabilidad criminal, se negare a contestar sobre la civil.
 
 ## Ficha `sub_div_007` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:2b08fd1c7929 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:a4d1e1187ca8 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 701.
 Cuando el juicio deba continuar, por falta de conformidad de los acusados con la acusación, se procederá del modo siguiente: Se dará cuenta del hecho que haya motivado la formación del sumario y del día en que éste se comenzó a instruir, expresando además si el procesado está en prisión o en libertad provisional, con o sin fianza. Se dará lectura a los escritos de calificación y a las listas de peritos y testigos que se hubiesen presentado oportunamente, haciendo relación de las pruebas propuestas y admitidas. Acto continuo se pasará a la práctica de las diligencias de prueba y al examen de los testigos, empezando por la que hubiere ofrecido el Ministerio Fiscal, continuando con la propuesta por los demás actores, y por último con la de los procesados.
 Las pruebas de cada parte se practicarán según el orden con que hayan sido propuestas en el escrito correspondiente. Los testigos serán examinados también por el orden con que figuren sus nombres en las listas. No obstante lo anterior, si a propuesta de su defensa el acusado solicitara declarar en último lugar, el Presidente así lo acordará expresamente. Sin perjuicio de lo previsto en el párrafo anterior, el Presidente, podrá alterar el orden a instancia de parte y aun de oficio cuando así lo considere conveniente para el mayor esclarecimiento de los hechos o para el más seguro descubrimiento de la verdad, sin revocar el derecho del acusado a testificar en último lugar.
 
 Artículo 702.
-Todos los que, con arreglo a lo dispuesto en los ar­tículos 410 a 412, inclusive están obligados a declarar, lo harán concurriendo ante el Tribunal, sin otra excepción que las personas mencionadas en el apartado 1, del artículo 412, las cuales podrán hacerlo por escrito.
+Todos los que, con arreglo a lo dispuesto en los artículos 410 a 412, inclusive están obligados a declarar, lo harán concurriendo ante el Tribunal, sin otra excepción que las personas mencionadas en el apartado 1, del artículo 412, las cuales podrán hacerlo por escrito.
 
 Artículo 703.
 Sin embargo de lo dispuesto en el artículo anterior, si las personas mencionadas en el apartado 2 del artículo 412 hubieren tenido conocimiento por razón de su cargo de los hechos de que se trate, podrán consignarlo por medio de informe escrito, de que se dará lectura inmediatamente antes de proceder al examen de los demás testigos.
@@ -334,7 +334,7 @@ Artículo 717.
 Las declaraciones de las Autoridades y funcionarios de Policía judicial tendrán el valor de declaraciones testificales, apreciables como éstas según las reglas del criterio racional.
 
 ## Ficha `sub_div_009` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:7aebbba0821a · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:72a0188742e5 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 718.
 Cuando el testigo no hubiere comparecido por imposibilidad y el Tribunal considere de importancia su declaración para el éxito del juicio, el Presidente designará a uno de los individuos del mismo para que, constituyéndose en la residencia del testigo, si la tuviere en el lugar del juicio, puedan las partes hacerle las preguntas que consideren oportunas.
@@ -342,7 +342,7 @@ El Secretario extenderá diligencia, haciendo constar las preguntas y repregunta
 
 Artículo 719.
 Si el testigo imposibilitado de concurrir a la sesión no residiere en el punto en que la misma se celebre, el Secretario judicial librará exhorto o mandamiento para que sea examinado ante el Juez correspondiente, con sujeción a las prescripciones contenidas en esta sección.
-Cuando la parte o las partes prefieran que en el exhorto o mandamiento se consignen por escrito las preguntas o repreguntas, el Presidente accederá a ello si no fueren capciosas, sugestivas o imper­tinentes.
+Cuando la parte o las partes prefieran que en el exhorto o mandamiento se consignen por escrito las preguntas o repreguntas, el Presidente accederá a ello si no fueren capciosas, sugestivas o impertinentes.
 
 Artículo 720.
 Lo dispuesto en los artículos anteriores tendrá también aplicación al caso en que el Tribunal ordene que el testigo declare o practique cualquier reconocimiento en un lugar determinado, fuera de aquel en que se celebre la audiencia.
@@ -458,7 +458,7 @@ Artículo 745.
 No obstante lo dispuesto en el artículo anterior, el Presidente del Tribunal podrá suspender la apertura de las sesiones cuando las partes, por motivos independientes de su voluntad, no tuvieren preparadas las pruebas ofrecidas en sus respectivos escritos.
 
 ## Ficha `sub_div_012` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:4965d044ff01 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
+<!-- hash:dac129e9fae6 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:07.044425 -->
 
 Artículo 746.
 Procederá además la suspensión del juicio oral en los casos siguientes:
@@ -475,7 +475,6 @@ La suspensión no se acordará por esta causa sino después de haber oído a los
 No se suspenderá el juicio por la enfermedad o incomparecencia de alguno de los procesados citados personalmente, siempre que el Tribunal estimare, con audiencia de las partes y haciendo constar en el acta del juicio las razones de la decisión, que existen elementos suficientes para juzgarles con independencia.
 Cuando el procesado sea una persona jurídica, se estará a lo dispuesto en el artículo 786 bis de esta Ley.
 7.º Si se trata de un proceso en el que la persona profesional de la abogacía ha sido designada por el turno de oficio, solo se suspenderá el procedimiento por el tiempo que demore el Colegio profesional correspondiente en proveer la designación de nuevo profesional para evitar causar indefensión a la parte. Si la suspensión se solicita por haberse producido o iniciado el parto de manera repentina, o sin tiempo suficiente como para que otro abogado o abogada pueda hacerse cargo del asunto y prepararlo, se suspenderá el señalamiento por el tiempo mínimo imprescindible en atención a su complejidad.
-Téngase en cuenta que esta actualización, establecida por el art. 223.1 del Real Decreto-ley 5/2023, de 28 de junio, Ref. BOE-A-2023-15135#a2-35, entra en vigor el 29 de julio de 2023, según establece su disposición final 9. Redacción anterior: "Procederá además la suspensión del juicio oral en los casos siguientes: 1.º Cuando el Tribunal tuviere que resolver durante los debates alguna cuestión incidental que por cualquier causa fundada no pueda decidirse en el acto. 2.º Cuando con arreglo a este Código el Tribunal o alguno de sus individuos tuviere que practicar alguna diligencia fuera del lugar de las sesiones y no pudiere verificarse en el tiempo intermedio entre una y otra sesión. 3.º Cuando no comparezcan los testigos de cargo y de descargo ofrecidos por las partes y el Tribunal considere necesaria la declaración de los mismos. Podrá, sin embargo, el Tribunal acordar en este caso la continuación del juicio y la práctica de las demás pruebas; y después que se hayan hecho, suspenderlo hasta que comparezcan los testigos ausentes. Si la no comparecencia del testigo fuere por el motivo expuesto en el artículo 718, se procederá como se determina en el mismo y en los dos siguientes. 4.º Cuando algún individuo del Tribunal o el defensor de cualquiera de las partes enfermare repentinamente hasta el punto de que no pueda continuar tomando parte en el juicio ni pueda ser reemplazado el último sin grave inconveniente para la defensa del interesado. Lo dispuesto en este número respecto a los defensores de las partes se entiende aplicable al Fiscal. 5.º Cuando alguno de los procesados se halle en el caso del número anterior, en términos de que no pueda estar presente en el juicio. La suspensión no se acordará por esta causa sino después de haber oído a los facultativos nombrados de oficio para el reconocimiento del enfermo. 6.º Cuando revelaciones o retractaciones inesperadas produzcan alteraciones sustanciales en los juicios, haciendo necesarios nuevos elementos de prueba o alguna sumaria instrucción suplementaria. No se suspenderá el juicio por la enfermedad o incomparecencia de alguno de los procesados citados personalmente, siempre que el Tribunal estimare, con audiencia de las partes y haciendo constar en el acta del juicio las razones de la decisión, que existen elementos suficientes para juzgarles con independencia. Cuando el procesado sea una persona jurídica, se estará a lo dispuesto en el artículo 786 bis de esta Ley."
 
 Artículo 747.
 En los casos 1.º, 2.º, 4.º y 5.º, del artículo anterior, el Tribunal podrá decretar de oficio la suspensión. En los demás casos la decretará siendo procedente, a instancia de parte.

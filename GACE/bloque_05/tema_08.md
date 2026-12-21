@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 32
 
 ## Ficha `sub_div_012` — Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
-<!-- hash:128b740b3ded · fuente: - · ingesta: - -->
+<!-- hash:d8182b401fe5 · fuente: - · ingesta: - -->
 
 Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo
 
@@ -82,9 +82,7 @@ como es obvio, la necesidad del preaviso.
 
 En el aspecto sustantivo se resaltan como modificaciones más trascendentes:
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 – El reconocimiento de la posibilidad de huelga de Empresas encargadas de servicios
 
@@ -1862,63 +1860,7 @@ expresamente se sometan a ellos.
 Sección 2.ª Adhesión y extensión
 
 ## Ficha `sub_div_031` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:1ecee35e12c2 · fuente: - · ingesta: - -->
-
-supuesto de extensión de un convenio colectivo regulado en el artículo 92.
-
-b) El estudio, información y elaboración de documentación sobre la negociación
-
-colectiva, así como la difusión de la misma mediante el Observatorio de la Negociación
-
-Colectiva.
-
-c) La intervención en los procedimientos de solución de discrepancias en los casos de
-
-desacuerdo en el periodo de consultas para la inaplicación de las condiciones de trabajo
-
-establecidas en los convenios colectivos de acuerdo con el artículo 82.3.
-
-2. Reglamentariamente se establecerá la composición y organización de la Comisión
-
-Consultiva Nacional de Convenios Colectivos, así como sus procedimientos de actuación.
-
-3. El funcionamiento y las decisiones de la Comisión Consultiva Nacional de Convenios
-
-Colectivos se entenderán siempre sin perjuicio de las atribuciones que correspondan a la
-
-jurisdicción y a la autoridad laboral en los términos establecidos por las leyes.
-
-4. Para el desarrollo de las funciones establecidas en esta ley, la Comisión Consultiva
-
-Nacional de Convenios Colectivos será reforzada en sus actuaciones por la Dirección
-
-General de Empleo de acuerdo con las medidas de apoyo que se establezcan en las normas
-
-de desarrollo reglamentario, previa consulta con las organizaciones sindicales y
-
-empresariales más representativas.
-
-5. Si alguna comunidad autónoma no tuviera constituido y en funcionamiento un órgano
-
-tripartito equivalente a la Comisión Consultiva Nacional de Convenios Colectivos ni
-
-mantuviera convenio de colaboración en vigor con el Ministerio de Empleo y Seguridad
-
-Social acordando la actuación de la Comisión en el ámbito territorial de esa comunidad, la
-
-Comisión Consultiva Nacional de Convenios Colectivos podrá, subsidiariamente y en tanto
-
-en cuanto no se constituyan y estén en funcionamiento dichos órganos tripartitos
-
-equivalentes, conocer de las solicitudes presentadas por las empresas y los representantes
-
-legales de los trabajadores para dar solución a las discrepancias surgidas por falta de
-
-acuerdo sobre la inaplicación de las condiciones de trabajo, presentes en el convenio
-
-colectivo de aplicación, cuando dicha inaplicación afecte a centros de trabajo de la empresa
-
-situados en el territorio de dicha comunidad autónoma.
+<!-- hash:a48fa95242e6 · fuente: - · ingesta: - -->
 
 Disposición adicional décima.  Cláusulas de los convenios colectivos referidas al
 

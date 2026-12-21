@@ -105,7 +105,7 @@ las circunstancias del hecho insular.
 podrán implicar, en ningún caso, privilegios económicos o sociales.
 
 ## Ficha `sub_div_015` — Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. [Inclusión parcial]
-<!-- hash:4315a054b544 · fuente: - · ingesta: - -->
+<!-- hash:9360938edb13 · fuente: - · ingesta: - -->
 
 Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector 
 Público. [Inclusión parcial]
@@ -142,8 +142,7 @@ por esta Ley.
 a) La Organización Central, que integra los Ministerios y los servicios comunes.
 b) La Organización Territorial.
 c) La Administración General del Estado en el exterior.
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 3. En la organización central son órganos superiores y órganos directivos:
 a) Órganos superiores:
 1.º Los Ministros.
@@ -1031,7 +1030,7 @@ representantes permanentes ante organizaciones internacionales y recibirá las c
 de los representantes diplomáticos extranjeros.
 
 ## Ficha `sub_div_027` — Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado
-<!-- hash:b33321b354d5 · fuente: - · ingesta: - -->
+<!-- hash:dd4b4bbc6af4 · fuente: - · ingesta: - -->
 
 Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del
 
@@ -1101,9 +1100,7 @@ Asimismo, la Constitución de 1978 creó el marco jurídico necesario para el
 
 reconocimiento a diversos sujetos, entre ellos las Comunidades Autónomas a través de sus
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 respectivos Estatutos de Autonomía, de competencias en materia de Acción Exterior, tanto
 

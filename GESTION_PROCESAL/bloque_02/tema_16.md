@@ -508,7 +508,7 @@ Los decretos serán siempre motivados y contendrán, en párrafos separados y nu
 Todas las resoluciones del Secretario judicial incluirán la mención de si son firmes o si cabe algún recurso contra ellas, con expresión, en este último caso, del recurso que proceda, del órgano ante el que debe interponerse y del plazo para recurrir.
 
 ## Ficha `sub_div_021` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:b848b7f6abdf · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:53:00.282272 -->
+<!-- hash:d9eba5856fbc · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:53:00.282272 -->
 
 Artículo 145.
 Para dictar autos en los asuntos de que conozca el Tribunal Supremo bastarán tres Magistrados y para el dictado de sentencias serán necesarios siete, salvo que la Ley disponga otra cosa.
@@ -543,7 +543,7 @@ Artículo 151.
 Discutida la sentencia propuesta por el Ponente votará éste primero, y después de él los demás Magistrados, por orden inverso de su antigüedad.
 
 Artículo 152.
-Cuando la importancia de la discusión lo exija, deberá el que presida hacer un breve resumen de ella, antes de la vo­tación.
+Cuando la importancia de la discusión lo exija, deberá el que presida hacer un breve resumen de ella, antes de la votación.
 
 Artículo 153.
 Las providencias, los autos y las sentencias se dictarán por mayoría absoluta de votos, excepto en los casos en que la Ley exigiese expresamente mayor número.

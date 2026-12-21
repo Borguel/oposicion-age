@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 39
 
 ## Ficha `sub_div_039` — Orden HAP/1724/2015, de 31 de julio, por la que se regula la elaboración de la Cuenta General del Estado
-<!-- hash:b2130cb69025 · fuente: - · ingesta: - -->
+<!-- hash:78d098db25d6 · fuente: - · ingesta: - -->
 
 Orden HAP/1724/2015, de 31 de julio, por la que se regula la
 
@@ -84,9 +84,7 @@ financiera, del resultado económico patrimonial y de la ejecución del presupue
 
 público estatal.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Esta redacción configura a la Cuenta General del Estado como un documento
 
@@ -872,7 +870,7 @@ B) Activo corriente. II. Deudas a largo plazo.
 I. Activos en estado de venta. III. Deudas con entidades del grupo, multigrupo y asociadas a largo plazo.
 
 ## Ficha `sub_div_047` — Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla el régimen del control interno ejercido por la Inte
-<!-- hash:f88cbe26a23b · fuente: - · ingesta: - -->
+<!-- hash:32cdf679ca49 · fuente: - · ingesta: - -->
 
 Real Decreto 2188/1995, de 28 de diciembre, por el que se desarrolla 
 el régimen del control interno ejercido por la Intervención General de 
@@ -910,8 +908,7 @@ Es interés del Gobierno la continua mejora en los mecanismos de gestión y cont
 interno del sector público estatal, a cuyo efecto se hace necesario dictar normas que 
 desarrollen los preceptos de la Ley General Presupuestaria en materia de función 
 interventora y de control financiero, en aras de su mayor eficacia.
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 En su virtud, a propuesta del Ministro de Economía y Hacienda, de acuerdo con el 
 Consejo de Estado y previa deliberación del Consejo de Ministros en su reunión del día 28 
 de diciembre de 1995,

@@ -202,7 +202,7 @@ deroga cuantas normas se opongan al texto constitucional o la que regula los pro
 de declaración de inconstitucionalidad, completan el efecto del citado párrafo 1 del
 
 ## Ficha `sub_div_003` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:038818376bc9 · fuente: - · ingesta: - -->
+<!-- hash:7c2770b71bf5 · fuente: - · ingesta: - -->
 
 Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
 
@@ -266,9 +266,7 @@ se ocupa el título VI de nuestra Constitución, configurándolo como uno de los
 
 del Estado y encomendándole, con exclusividad, el ejercicio de la potestad jurisdiccional en
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 todo tipo de procesos, juzgando y haciendo ejecutar lo juzgado, según las normas de
 
@@ -13161,57 +13159,7 @@ cuando se refieran a las competencias que estos tengan en materia jurisdiccional
 otra que les venga atribuida por la legislación. Las referencias hechas a los Juzgados de
 
 ## Ficha `sub_div_144` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:7cd9a36492f0 · fuente: - · ingesta: - -->
-
-apelación y queja, siempre que no se haya dictado resolviendo un recurso de apelación
-
-contra resolución administrativa, corresponderá a la Sala de lo Penal de la Audiencia
-
-Nacional.
-
-7. Contra el auto por el que se determine el máximo de cumplimiento o se deniegue su
-
-fijación, cabrá recurso de casación por infracción de ley ante la Sala de lo Penal del Tribunal
-
-Supremo, que se sustanciará conforme a lo prevenido en la Ley de Enjuiciamiento Criminal.
-
-8. Contra los autos de las Audiencias Provinciales y, en su caso, de la Audiencia
-
-Nacional, resolviendo recursos de apelación, que no sean susceptibles de casación
-
-ordinaria, podrán interponer, el Ministerio Fiscal y el letrado del penado, recurso de casación
-
-para la unificación de doctrina ante la Sala de lo Penal del Tribunal Supremo, el cual se
-
-sustanciará conforme a lo prevenido en la Ley de Enjuiciamiento Criminal para el recurso de
-
-casación ordinario, con las particularidades que de su finalidad se deriven. Los
-
-pronunciamientos del Tribunal Supremo al resolver los recursos de casación para la
-
-unificación de doctrina en ningún caso afectarán a las situaciones jurídicas creadas por las
-
-sentencias precedentes a la impugnada.
-
-9. El recurso de apelación a que se refiere esta disposición se tramitará conforme a lo
-
-dispuesto en la Ley de Enjuiciamiento Criminal para el procedimiento abreviado. Estarán
-
-legitimados para interponerlo el Ministerio Fiscal y el interno o liberado condicional. En el
-
-recurso de apelación será necesaria la defensa de letrado y, si no se designa procurador, el
-
-abogado tendrá también habilitación legal para la representación de su defendido. En todo
-
-caso, debe quedar garantizado siempre el derecho a la defensa de los internos en sus
-
-reclamaciones judiciales. 
-
-10. En aquellas Audiencias donde haya más de una sección, mediante las normas de
-
-reparto, se atribuirá el conocimiento de los recursos que les correspondan según esta
-
-disposición, con carácter exclusivo, a una o dos secciones.
+<!-- hash:77e1fd40e83f · fuente: - · ingesta: - -->
 
 Disposición adicional sexta.
 
@@ -13519,7 +13467,7 @@ de los recursos de suplicación o de casación en el orden jurisdiccional social
 en el orden jurisdiccional civil, que continuarán regulándose por lo previsto, respectivamente,
 
 ## Ficha `sub_div_146` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:088257c9252b · fuente: - · ingesta: - -->
+<!-- hash:082a69142afc · fuente: - · ingesta: - -->
 
 Artículo 642.
 
@@ -13636,99 +13584,21 @@ día siguiente, las competencias que la Ley de Conflictos Jurisdiccionales, de 1
 que se hallaren en tramitación.
 
 Disposición adicional quinta.
-
-1. El recurso de reforma podrá interponerse contra todos los autos del Juez de Vigilancia
-
-Penitenciaria.
-
-2. Las resoluciones del Juez de Vigilancia Penitenciaria en materia de ejecución de
-
-penas serán recurribles en apelación y queja ante el tribunal sentenciador, excepto cuando
-
-se hayan dictado resolviendo un recurso de apelación contra resolución administrativa que
-
-no se refiera a la clasificación del penado.
-
-En el caso de que el penado se halle cumpliendo varias penas, la competencia para
-
-resolver el recurso corresponderá al juzgado o tribunal que haya impuesto la pena privativa
-
-de libertad más grave, y en el supuesto de que coincida que varios juzgados o tribunales
-
-hubieran impuesto pena de igual gravedad, la competencia corresponderá al que de ellos la
-
-hubiera impuesto en último lugar.
-
-3. Las resoluciones del Juez de Vigilancia Penitenciaria en lo referente al régimen
-
-penitenciario y demás materias no comprendidas en el apartado anterior serán recurribles en
-
-apelación o queja siempre que no se hayan dictado resolviendo un recurso de apelación
-
-contra resolución administrativa. Conocerá de la apelación o de la queja la Audiencia
-
-Provincial que corresponda, por estar situado dentro de su demarcación el establecimiento
-
-penitenciario.
-
-4. El recurso de queja a que se refieren los apartados anteriores sólo podrá interponerse
-
-contra las resoluciones en que se deniegue la admisión de un recurso de apelación.
-
-5. Cuando la resolución objeto del recurso de apelación se refiera a materia de
-
-clasificación de penados o concesión de la libertad condicional y pueda dar lugar a la
-
-excarcelación del interno, siempre y cuando se trate de condenados por delitos graves, el
-
-recurso tendrá efecto suspensivo que impedirá la puesta en libertad del condenado hasta la
-
-resolución del recurso o, en su caso, hasta que la Audiencia Provincial o la Audiencia
-
-Nacional se haya pronunciado sobre la suspensión.
-
-Los recursos de apelación a que se refiere el párrafo anterior se tramitarán con carácter
-
-preferente y urgente.
-
-6. Cuando quien haya dictado la resolución recurrida sea la Sección de Vigilancia
-
-Penitenciaria del Tribunal Central de Instancia, tanto en materia de ejecución de penas como
-
-de régimen penitenciario y demás materias, la competencia para conocer del recurso de
+1. El recurso de reforma podrá interponerse contra todos los autos del Juez de Vigilancia Penitenciaria.
+2. Las resoluciones del Juez de Vigilancia Penitenciaria en materia de ejecución de penas serán recurribles en apelación y queja ante el tribunal sentenciador, excepto cuando se hayan dictado resolviendo un recurso de apelación contra resolución administrativa que no se refiera a la clasificación del penado.
+En el caso de que el penado se halle cumpliendo varias penas, la competencia para resolver el recurso corresponderá al juzgado o tribunal que haya impuesto la pena privativa de libertad más grave, y en el supuesto de que coincida que varios juzgados o tribunales hubieran impuesto pena de igual gravedad, la competencia corresponderá al que de ellos la hubiera impuesto en último lugar.
+3. Las resoluciones del Juez de Vigilancia Penitenciaria en lo referente al régimen penitenciario y demás materias no comprendidas en el apartado anterior serán recurribles en apelación o queja siempre que no se hayan dictado resolviendo un recurso de apelación contra resolución administrativa. Conocerá de la apelación o de la queja la Audiencia Provincial que corresponda, por estar situado dentro de su demarcación el establecimiento penitenciario.
+4. El recurso de queja a que se refieren los apartados anteriores sólo podrá interponerse contra las resoluciones en que se deniegue la admisión de un recurso de apelación.
+5. Cuando la resolución objeto del recurso de apelación se refiera a materia de clasificación de penados o concesión de la libertad condicional y pueda dar lugar a la excarcelación del interno, siempre y cuando se trate de condenados por delitos graves, el recurso tendrá efecto suspensivo que impedirá la puesta en libertad del condenado hasta la resolución del recurso o, en su caso, hasta que la Audiencia Provincial o la Audiencia Nacional se haya pronunciado sobre la suspensión.
+Los recursos de apelación a que se refiere el párrafo anterior se tramitarán con carácter preferente y urgente.
+6. Cuando quien haya dictado la resolución recurrida sea la Sección de Vigilancia Penitenciaria del Tribunal Central de Instancia, tanto en materia de ejecución de penas como de régimen penitenciario y demás materias, la competencia para conocer del recurso de apelación y queja, siempre que no se haya dictado resolviendo un recurso de apelación contra resolución administrativa, corresponderá a la Sala de lo Penal de la Audiencia Nacional.
+7. Contra el auto por el que se determine el máximo de cumplimiento o se deniegue su fijación, cabrá recurso de casación por infracción de ley ante la Sala de lo Penal del Tribunal Supremo, que se sustanciará conforme a lo prevenido en la Ley de Enjuiciamiento Criminal.
+8. Contra los autos de las Audiencias Provinciales y, en su caso, de la Audiencia Nacional, resolviendo recursos de apelación, que no sean susceptibles de casación ordinaria, podrán interponer, el Ministerio Fiscal y el letrado del penado, recurso de casación para la unificación de doctrina ante la Sala de lo Penal del Tribunal Supremo, el cual se sustanciará conforme a lo prevenido en la Ley de Enjuiciamiento Criminal para el recurso de casación ordinario, con las particularidades que de su finalidad se deriven. Los pronunciamientos del Tribunal Supremo al resolver los recursos de casación para la unificación de doctrina en ningún caso afectarán a las situaciones jurídicas creadas por las sentencias precedentes a la impugnada.
+9. El recurso de apelación a que se refiere esta disposición se tramitará conforme a lo dispuesto en la Ley de Enjuiciamiento Criminal para el procedimiento abreviado. Estarán legitimados para interponerlo el Ministerio Fiscal y el interno o liberado condicional. En el recurso de apelación será necesaria la defensa de letrado y, si no se designa procurador, el abogado tendrá también habilitación legal para la representación de su defendido. En todo caso, debe quedar garantizado siempre el derecho a la defensa de los internos en sus reclamaciones judiciales.
+10. En aquellas Audiencias donde haya más de una sección, mediante las normas de reparto, se atribuirá el conocimiento de los recursos que les correspondan según esta disposición, con carácter exclusivo, a una o dos secciones.
 
 ## Ficha `sub_div_147` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:d01d9879d9ca · fuente: - · ingesta: - -->
-
-entender de los civiles o de los penales que les correspondieren, por reparto o por el servicio
-
-de guardia.
-
-2.ª Los Juzgados de Distrito convertidos en Juzgados de Primera Instancia e Instrucción,
-
-cuando existieren otro u otros de esta clase, seguirán conociendo igualmente hasta su
-
-terminación de los procedimientos civiles y penales pendientes, y en la fecha de la
-
-conversión, asumirán el conocimiento de los asuntos civiles y penales que, por reparto o
-
-servicio de guardia, les correspondiere.
-
-3.ª Los asuntos pendientes en los Juzgados de Distrito convertidos en Juzgados de Paz
-
-pasarán a conocimiento del respectivo Juzgado de Primera Instancia e Instrucción, excepto
-
-en aquello que con arreglo a esta ley corresponda al Juzgado de Paz.
-
-4.ª Las apelaciones civiles y penales interpuestas contra las resoluciones de los
-
-Juzgados de Distrito con anterioridad a la fecha de la conversión, seguirán sustanciándose
-
-ante los Juzgados de Primera Instancia e Instrucción. Las que se promuevan con
-
-posterioridad a aquella fecha se tramitarán ante la Audiencia Provincial, de conformidad con
-
-lo dispuesto en esta Ley.
+<!-- hash:be3479ee59ae · fuente: - · ingesta: - -->
 
 Disposición transitoria cuarta.  Juzgados de Menores.
 
@@ -13806,70 +13676,19 @@ directivos del Centro de Estudios Judiciales.
 
 Judiciales, que desarrollará también los siguientes hasta que se promulgue su Reglamento.
 
-Disposición transitoria octava.  Situaciones de Jueces y Magistrados.
-
-1. Los Jueces y Magistrados que se hallaren en situación de excedencia especial o
-
-supernumerario y les correspondiere, con arreglo a esta ley, la de excedencia voluntaria,
-
-deberán solicitar el reingreso al servicio activo dentro del plazo de tres meses contados a
-
-partir de la entrada en vigor de la Ley de Planta. Si no formularen petición en el indicado
-
-plazo, pasarán automáticamente a la situación de excedencia voluntaria por interés
-
-particular, con efectos desde la fecha de entrada en vigor de la presente ley.
-
-2. Los que se encontraren en situación de supernumerario o de excedencia voluntaria y
-
-les correspondiere la de servicios especiales, en aquel último supuesto, se considerarán en
-
-la situación que corresponda a partir de la entrada en vigor de la presente ley, contándoles
-
-como servicios efectivos en la Carrera el tiempo que permanecieron en excedencia
-
-voluntaria, correspondiendo la de servicios especiales, según lo dispuesto en esta Ley.
-
-3. Cuando cesen en la situación de excedencia especial, a menos que hubiesen
-
-obtenido plaza, quedarán adscritos con carácter provisional a las Salas del Tribunal
-
-Supremo, a las de los Tribunales Superiores de Justicia o de la Audiencia, o a los Juzgados
-
-de la población en los que se encontraban destinados al cesar en el servicio activo que
-
-designe la Sala de Gobierno respectiva, en función de su categoría y orden jurisdiccional en
-
-que servían.
-
-4. Esta adscripción se mantendrá hasta que se produzca la primera vacante de su
-
-categoría y, en su caso, turno en el Tribunal Supremo, Tribunales Superiores de Justicia,
-
-Audiencias o Juzgados a que estuvieren adscritos, la que se les adjudicará fuera de
-
-concurso con carácter preferente.
-
-5. El plazo de diez años a que se refiere el apartado 3 del artículo 357 comenzará a
-
-contarse, para los Jueces y Magistrados que se encontraran en situación de excedencia
-
-voluntaria el día de la entrada en vigor de la presente ley, a partir de esta última fecha.
-
-6. Los miembros de la Carrera Judicial que, a la fecha de aprobación de los apartados 6,
-
-7 y 8 de la presente disposición transitoria, se encontraren en situación de excedencia
-
-voluntaria por la causa prevista en la letra f) del artículo 356, serán considerados, cuando así
-
-lo soliciten, en situación de servicios especiales desde la fecha de su nombramiento o
-
-aceptación del cargo, computándose como servicios efectivos en la Carrera Judicial el
-
-tiempo que hayan permanecido en dicha excedencia voluntaria.
+Disposición transitoria octava. Situaciones de Jueces y Magistrados.
+1. Los Jueces y Magistrados que se hallaren en situación de excedencia especial o supernumerario y les correspondiere, con arreglo a esta ley, la de excedencia voluntaria, deberán solicitar el reingreso al servicio activo dentro del plazo de tres meses contados a partir de la entrada en vigor de la Ley de Planta. Si no formularen petición en el indicado plazo, pasarán automáticamente a la situación de excedencia voluntaria por interés particular, con efectos desde la fecha de entrada en vigor de la presente ley.
+2. Los que se encontraren en situación de supernumerario o de excedencia voluntaria y les correspondiere la de servicios especiales, en aquel último supuesto, se considerarán en la situación que corresponda a partir de la entrada en vigor de la presente ley, contándoles como servicios efectivos en la Carrera el tiempo que permanecieron en excedencia voluntaria, correspondiendo la de servicios especiales, según lo dispuesto en esta Ley.
+3. Cuando cesen en la situación de excedencia especial, a menos que hubiesen obtenido plaza, quedarán adscritos con carácter provisional a las Salas del Tribunal Supremo, a las de los Tribunales Superiores de Justicia o de la Audiencia, o a los Juzgados de la población en los que se encontraban destinados al cesar en el servicio activo que designe la Sala de Gobierno respectiva, en función de su categoría y orden jurisdiccional en que servían.
+4. Esta adscripción se mantendrá hasta que se produzca la primera vacante de su categoría y, en su caso, turno en el Tribunal Supremo, Tribunales Superiores de Justicia, Audiencias o Juzgados a que estuvieren adscritos, la que se les adjudicará fuera de concurso con carácter preferente.
+5. El plazo de diez años a que se refiere el apartado 3 del artículo 357 comenzará a contarse, para los Jueces y Magistrados que se encontraran en situación de excedencia voluntaria el día de la entrada en vigor de la presente ley, a partir de esta última fecha.
+6. Los miembros de la Carrera Judicial que, a la fecha de aprobación de los apartados 6, 7 y 8 de la presente disposición transitoria, se encontraren en situación de excedencia voluntaria por la causa prevista en la letra f) del artículo 356, serán considerados, cuando así lo soliciten, en situación de servicios especiales desde la fecha de su nombramiento o aceptación del cargo, computándose como servicios efectivos en la Carrera Judicial el tiempo que hayan permanecido en dicha excedencia voluntaria.
+Este régimen, y lo dispuesto en las letras f) de los artículos 351 y 356, es aplicable a los miembros de la Carrera Fiscal y del Cuerpo de Secretarios, cualquiera que fuera su categoría.
+7. Cuando cesen en la situación de servicios especiales, salvo que hubiesen obtenido nueva plaza por concurso, quedarán adscritos con carácter provisional a las Salas del Tribunal Supremo, a las de los Tribunales Superiores de Justicia o de la Audiencia o a los Juzgados de la población en los que se encontraban destinados al cesar en el servicio activo, en función de la categoría y orden jurisdiccional en que servían.
+8. Esta adscripción se mantendrá hasta que se produzca la primera vacante de su categoría y, en su caso, turno en el Tribunal Supremo, Tribunales Superiores de Justicia, Audiencia o Juzgados a que estuvieren adscritos, la que se les adjudicará fuera de concurso y con carácter preferente.
 
 ## Ficha `sub_div_148` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:f947221cdc03 · fuente: - · ingesta: - -->
+<!-- hash:2a3505f5dfb0 · fuente: - · ingesta: - -->
 
 Paz, en todos los demás casos, se entenderán realizadas a las Oficinas de Justicia en los
 
@@ -13935,120 +13754,26 @@ Territoriales, cuando éstas sean suprimidas, se integrarán en las Salas de lo 
 
 Administrativo de los Tribunales Superiores de Justicia.
 
-Disposición transitoria tercera.  Juzgados de Primera Instancia e Instrucción y Juzgados
-
-de Distrito.
-
-1. El Gobierno, dentro del año siguiente a la promulgación de la Ley de Demarcación,
-
-oído el Consejo General del Poder Judicial, efectuará la conversión de los actuales Juzgados
-
-de Distrito en Juzgados de Primera Instancia e Instrucción, o, en su caso, de Paz, con
-
-arreglo a las siguientes reglas:
-
-1.ª En las poblaciones donde estuvieran separados los órdenes civil y penal, los
-
-Juzgados de Distrito pasarán a ser Juzgados de Primera Instancia o de Instrucción, servidos
-
-por el mismo personal que tienen en la actualidad, excepto los encargados con exclusividad
-
-del Registro Civil, que pasarán a ser Juzgados de Primera Instancia.
-
-2.ª En las demás poblaciones, cuyos Juzgados de Primera Instancia e Instrucción se
-
-hallaren servidos por Magistrados, los Juzgados de Distrito se convertirán en Juzgados de
-
-Primera Instancia e Instrucción y continuarán prestando servicio en los mismos los Jueces
-
-titulares y demás personal en ellos destinados.
-
-3.ª En los Juzgados de Distrito a convertir según la regla anterior, los Jueces titulares a
-
-quienes por antigüedad correspondiera ascender, durante el plazo previsto para la
-
-conversión, permanecerán con la categoría de Magistrados, conservando su número en el
-
-escalafón en el mismo Juzgado, no surtiendo efectos económicos el ascenso hasta que la
-
-conversión se efectúe. El ascendido podrá optar por la efectividad inmediata del ascenso,
-
-con cambio de destino.
-
-4.ª En las poblaciones con Juzgados de Primera Instancia e Instrucción servidos por
-
-Jueces se aplicará lo dispuesto en la norma anterior, salvo que, por el escaso volumen de
-
-trabajo, resulte procedente la supresión del Juzgado o Juzgados de Distrito existentes.
-
-En este último supuesto, el Juez y Secretario destinados en el Juzgado que se suprima
-
-gozarán, por una sola vez, de preferencia para ocupar las vacantes existentes en el Juzgado
-
-o Juzgados de Primera Instancia e Instrucción de la localidad, al que, en otro caso, quedarán
-
-adscritos en la forma y con las funciones que, con carácter general, establezca el Consejo
-
-General del Poder Judicial, hasta tanto ocupen otra plaza en propiedad en su propio Cuerpo
-
-o Carrera, en los concursos que reglamentariamente se convoquen y a los que
-
-necesariamente habrán de concurrir, reconociéndoseles preferencia para ocupar las
-
-vacantes que se produzcan dentro de la misma provincia.
-
-Si no obtuvieren destino en los tres primeros concursos que se convoquen, podrán ser
-
-destinados con carácter forzoso a las vacantes existentes.
-
-El personal asistencial y colaborador quedará adscrito al Juzgado o Juzgados de
-
-Primera Instancia e Instrucción al que pertenezca el de Distrito, y gozará de preferencia para
-
-ocupar las vacantes que en ellos se produzcan.
-
-5.ª Los Juzgados de Distrito que radiquen en poblaciones que no sean cabeza de partido
-
-judicial se convertirán en Juzgados de Primera Instancia e Instrucción cuando las
-
-necesidades del servicio lo aconsejaren, y continuarán servidos por los Jueces y demás
-
-personal en ellos destinados. 
-
-Los restantes Juzgados de Distrito serán sustituidos por Juzgados de Paz, y el Juez,
-
-Secretario y el personal que en aquéllos prestaban servicios gozarán, en su caso, de la
-
-adscripción provisional y preferencias establecidas en la regla 4.ª
-
-6.ª En aquellas poblaciones en las que en la actualidad hubiese dos o más Juzgados de
-
-Distrito y no estuviese unificado el Registro Civil, se determinará el Juzgado de Primera
-
-Instancia o de Primera Instancia e Instrucción encargado de llevar aquel servicio.
-
-2. Producida la conversión de Juzgados a que se refiere la norma anterior, se observarán
-
-las reglas siguientes:
-
-1.ª Los Juzgados de Distrito convertidos en Juzgados de Primera Instancia o en
-
-Juzgados de Instrucción continuarán conociendo hasta su terminación de cuantos asuntos
-
-civiles y penales tuvieran en trámite, y, desde la fecha de la conversión, comenzarán a
+Disposición transitoria tercera. Juzgados de Primera Instancia e Instrucción y Juzgados de Distrito.
+1. El Gobierno, dentro del año siguiente a la promulgación de la Ley de Demarcación, oído el Consejo General del Poder Judicial, efectuará la conversión de los actuales Juzgados de Distrito en Juzgados de Primera Instancia e Instrucción, o, en su caso, de Paz, con arreglo a las siguientes reglas:
+1.ª En las poblaciones donde estuvieran separados los órdenes civil y penal, los Juzgados de Distrito pasarán a ser Juzgados de Primera Instancia o de Instrucción, servidos por el mismo personal que tienen en la actualidad, excepto los encargados con exclusividad del Registro Civil, que pasarán a ser Juzgados de Primera Instancia.
+2.ª En las demás poblaciones, cuyos Juzgados de Primera Instancia e Instrucción se hallaren servidos por Magistrados, los Juzgados de Distrito se convertirán en Juzgados de Primera Instancia e Instrucción y continuarán prestando servicio en los mismos los Jueces titulares y demás personal en ellos destinados.
+3.ª En los Juzgados de Distrito a convertir según la regla anterior, los Jueces titulares a quienes por antigüedad correspondiera ascender, durante el plazo previsto para la conversión, permanecerán con la categoría de Magistrados, conservando su número en el escalafón en el mismo Juzgado, no surtiendo efectos económicos el ascenso hasta que la conversión se efectúe. El ascendido podrá optar por la efectividad inmediata del ascenso, con cambio de destino.
+4.ª En las poblaciones con Juzgados de Primera Instancia e Instrucción servidos por Jueces se aplicará lo dispuesto en la norma anterior, salvo que, por el escaso volumen de trabajo, resulte procedente la supresión del Juzgado o Juzgados de Distrito existentes.
+En este último supuesto, el Juez y Secretario destinados en el Juzgado que se suprima gozarán, por una sola vez, de preferencia para ocupar las vacantes existentes en el Juzgado o Juzgados de Primera Instancia e Instrucción de la localidad, al que, en otro caso, quedarán adscritos en la forma y con las funciones que, con carácter general, establezca el Consejo General del Poder Judicial, hasta tanto ocupen otra plaza en propiedad en su propio Cuerpo o Carrera, en los concursos que reglamentariamente se convoquen y a los que necesariamente habrán de concurrir, reconociéndoseles preferencia para ocupar las vacantes que se produzcan dentro de la misma provincia.
+Si no obtuvieren destino en los tres primeros concursos que se convoquen, podrán ser destinados con carácter forzoso a las vacantes existentes.
+El personal asistencial y colaborador quedará adscrito al Juzgado o Juzgados de Primera Instancia e Instrucción al que pertenezca el de Distrito, y gozará de preferencia para ocupar las vacantes que en ellos se produzcan.
+5.ª Los Juzgados de Distrito que radiquen en poblaciones que no sean cabeza de partido judicial se convertirán en Juzgados de Primera Instancia e Instrucción cuando las necesidades del servicio lo aconsejaren, y continuarán servidos por los Jueces y demás personal en ellos destinados.
+Los restantes Juzgados de Distrito serán sustituidos por Juzgados de Paz, y el Juez, Secretario y el personal que en aquéllos prestaban servicios gozarán, en su caso, de la adscripción provisional y preferencias establecidas en la regla 4.ª
+6.ª En aquellas poblaciones en las que en la actualidad hubiese dos o más Juzgados de Distrito y no estuviese unificado el Registro Civil, se determinará el Juzgado de Primera Instancia o de Primera Instancia e Instrucción encargado de llevar aquel servicio.
+2. Producida la conversión de Juzgados a que se refiere la norma anterior, se observarán las reglas siguientes:
+1.ª Los Juzgados de Distrito convertidos en Juzgados de Primera Instancia o en Juzgados de Instrucción continuarán conociendo hasta su terminación de cuantos asuntos civiles y penales tuvieran en trámite, y, desde la fecha de la conversión, comenzarán a entender de los civiles o de los penales que les correspondieren, por reparto o por el servicio de guardia.
+2.ª Los Juzgados de Distrito convertidos en Juzgados de Primera Instancia e Instrucción, cuando existieren otro u otros de esta clase, seguirán conociendo igualmente hasta su terminación de los procedimientos civiles y penales pendientes, y en la fecha de la conversión, asumirán el conocimiento de los asuntos civiles y penales que, por reparto o servicio de guardia, les correspondiere.
+3.ª Los asuntos pendientes en los Juzgados de Distrito convertidos en Juzgados de Paz pasarán a conocimiento del respectivo Juzgado de Primera Instancia e Instrucción, excepto en aquello que con arreglo a esta ley corresponda al Juzgado de Paz.
+4.ª Las apelaciones civiles y penales interpuestas contra las resoluciones de los Juzgados de Distrito con anterioridad a la fecha de la conversión, seguirán sustanciándose ante los Juzgados de Primera Instancia e Instrucción. Las que se promuevan con posterioridad a aquella fecha se tramitarán ante la Audiencia Provincial, de conformidad con lo dispuesto en esta Ley.
 
 ## Ficha `sub_div_149` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:1dd7538c8eac · fuente: - · ingesta: - -->
-
-de plazas de especialistas en las Salas de lo Contencioso-Administrativo y de las plazas en
-
-los Juzgados especializados en dicho orden jurisdiccional en los términos previstos en los
-
-artículos 329-2 y 330-2.
-
-4. Los Magistrados de lo contencioso-administrativo por oposición procedentes de la
-
-Carrera Fiscal quedarán en la misma en situación de excedencia voluntaria.
+<!-- hash:48e1c7eda96b · fuente: - · ingesta: - -->
 
 Disposición transitoria decimosexta.  Magistrados suplentes.
 
@@ -14211,31 +13936,7 @@ tercera categoría del Cuerpo de Letrados de la Administración de Justicia, de 
 ingreso y de ascenso.
 
 ## Ficha `sub_div_150` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:9ca562ba9442 · fuente: - · ingesta: - -->
-
-Este régimen, y lo dispuesto en las letras f) de los artículos 351 y 356, es aplicable a los
-
-miembros de la Carrera Fiscal y del Cuerpo de Secretarios, cualquiera que fuera su
-
-categoría.
-
-7. Cuando cesen en la situación de servicios especiales, salvo que hubiesen obtenido
-
-nueva plaza por concurso, quedarán adscritos con carácter provisional a las Salas del
-
-Tribunal Supremo, a las de los Tribunales Superiores de Justicia o de la Audiencia o a los
-
-Juzgados de la población en los que se encontraban destinados al cesar en el servicio
-
-activo, en función de la categoría y orden jurisdiccional en que servían.
-
-8. Esta adscripción se mantendrá hasta que se produzca la primera vacante de su
-
-categoría y, en su caso, turno en el Tribunal Supremo, Tribunales Superiores de Justicia,
-
-Audiencia o Juzgados a que estuvieren adscritos, la que se les adjudicará fuera de concurso
-
-y con carácter preferente. 
+<!-- hash:fe75f631cf7e · fuente: - · ingesta: - -->
 
 Disposición transitoria novena.  Comisiones de servicio.
 
@@ -14353,35 +14054,11 @@ el plazo de dos meses. Si no fueren elegidos o nombrados para el cargo, serán a
 
 su caso, a la Audiencia de la respectiva capital hasta que obtengan destino en propiedad.
 
-Disposición transitoria decimoquinta.  Magistrados por oposición de lo Contencioso-
-
-Administrativo.
-
-1. Los Magistrados que hubieran ingresado por oposición en el orden Contencioso-
-
-Administrativo tendrán derecho a ser promovidos por el turno de la letra a) del artículo 344 y
-
-conservarán la reserva a su favor de dos de cada cinco plazas de Magistrado de la Sala de
-
-lo Contencioso-Administrativo del Tribunal Supremo. Ello no obstante, el Consejo General
-
-del Poder Judicial gozará de libertad de criterio, en la promoción, cuando no hubiese
-
-Magistrados de esta clase que reunieren las condiciones legales, o ninguno de ellos
-
-ostentare méritos suficientes para la promoción. Los que sean promovidos en virtud del
-
-párrafo anterior, se entenderán comprendidos, a efectos de la proporción en la composición
-
-de la Sala, en el turno de la letra a) del artículo 344 de la presente ley.
-
-2. Los Magistrados a que se refiere el apartado anterior conservarán los derechos
-
-reconocidos en la disposición final primera de la Ley 17/1980, de 24 de abril, que establece
-
-el régimen retributivo de los funcionarios al servicio del Poder Judicial.
-
-3. Tendrán preferencia sobre los demás miembros de la Carrera Judicial para la provisión
+Disposición transitoria decimoquinta. Magistrados por oposición de lo Contencioso-Administrativo.
+1. Los Magistrados que hubieran ingresado por oposición en el orden Contencioso- Administrativo tendrán derecho a ser promovidos por el turno de la letra a) del artículo 344 y conservarán la reserva a su favor de dos de cada cinco plazas de Magistrado de la Sala de lo Contencioso-Administrativo del Tribunal Supremo. Ello no obstante, el Consejo General del Poder Judicial gozará de libertad de criterio, en la promoción, cuando no hubiese Magistrados de esta clase que reunieren las condiciones legales, o ninguno de ellos ostentare méritos suficientes para la promoción. Los que sean promovidos en virtud del párrafo anterior, se entenderán comprendidos, a efectos de la proporción en la composición de la Sala, en el turno de la letra a) del artículo 344 de la presente ley.
+2. Los Magistrados a que se refiere el apartado anterior conservarán los derechos reconocidos en la disposición final primera de la Ley 17/1980, de 24 de abril, que establece el régimen retributivo de los funcionarios al servicio del Poder Judicial.
+3. Tendrán preferencia sobre los demás miembros de la Carrera Judicial para la provisión de plazas de especialistas en las Salas de lo Contencioso-Administrativo y de las plazas en los Juzgados especializados en dicho orden jurisdiccional en los términos previstos en los artículos 329-2 y 330-2.
+4. Los Magistrados de lo contencioso-administrativo por oposición procedentes de la Carrera Fiscal quedarán en la misma en situación de excedencia voluntaria.
 
 ## Ficha `sub_div_151` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
 <!-- hash:b89b42709288 · fuente: - · ingesta: - -->
@@ -14553,79 +14230,7 @@ Disposición transitoria vigésima séptima.  Juzgados de Peligrosidad y Rehabil
 Social.
 
 ## Ficha `sub_div_152` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial
-<!-- hash:e261e5b7d91a · fuente: - · ingesta: - -->
-
-julio, del Registro Civil, serán considerados en situación de servicios especiales desde la
-
-fecha de pase a la situación de excedencia voluntaria, computándose como servicios
-
-efectivos en la Carrera Judicial el tiempo que hayan permanecido en dicha situación.
-
-Disposición derogatoria.
-
-1. Quedan derogadas las siguientes leyes y disposiciones:
-
-Ley Provisional sobre Organización del Poder Judicial de 15 de septiembre de 1870.
-
-Ley Adicional a la Orgánica del Poder Judicial de 14 de octubre de 1882.
-
-Ley Orgánica de las Magistraturas de Trabajo de 17 de octubre de 1940.
-
-Ley de Bases de la Justicia Municipal de 19 de julio de 1944.
-
-Ley de 17 de julio de 1947, Orgánica del Cuerpo Nacional de Médicos Forenses.
-
-Ley de la Jurisdicción Contencioso-Administrativa, de 27 de diciembre de 1956, en los
-
-particulares que regulan aquella jurisdicción y la estructura de sus órganos.
-
-Ley 11/1966, de 18 de marzo, sobre ordenación orgánica de los Funcionarios de la
-
-Administración de Justicia.
-
-Ley 33/1966, de 31 de mayo, sobre reforma orgánica de los Cuerpos de la Jurisdicción
-
-de Trabajo.
-
-Las disposiciones de la Ley 42/1974, de 28 de noviembre, de Bases, Orgánica de la
-
-Justicia, declaradas en vigor por el Real Decreto-ley 24/1976, de 26 de noviembre, por el
-
-que se prorroga el plazo para la articulación de la Ley 42/1974, de 28 de noviembre, de
-
-Bases, Orgánica de la Justicia.
-
-Real Decreto-ley 1/1977, de 4 de enero, por el que se crea la Audiencia Nacional.
-
-Real Decreto 2104/1977, de 29 de julio, por el que se aprueba el texto articulado parcial
-
-de la Ley de Bases, Orgánica de la Justicia, de 28 de noviembre de 1974, sobre Juzgados
-
-de Distrito y otros extremos.
-
-Ley Orgánica 1/1980, de 10 de enero, del Consejo General del Poder Judicial.
-
-La disposición adicional primera de la Ley 17/1980, de 24 de abril, por la que se
-
-establece el régimen retributivo de los funcionarios al servicio del Poder Judicial.
-
-La Ley Orgánica 5/1981, de 16 de noviembre, sobre integración de la Carrera Judicial y
-
-del Secretariado de la Administración de Justicia.
-
-Ley Orgánica 12/1983, de 16 de noviembre, de modificación de competencias de la
-
-Audiencia Nacional.
-
-Ley Orgánica 4/1984, de 30 de abril, por la que se modifica la 5/1981, de 16 de
-
-noviembre.
-
-Cuantas otras leyes y disposiciones se opongan a lo establecido por esta Ley Orgánica.
-
-2. Queda, no obstante, en vigor la Ley Orgánica 6/1984, de 24 de mayo, reguladora del
-
-procedimiento de «habeas corpus».
+<!-- hash:0b39b9ea81cc · fuente: - · ingesta: - -->
 
 Disposición final primera.
 

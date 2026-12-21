@@ -2781,11 +2781,11 @@ Artículo 6. Finalidad del Sistema.
 3. La integración en el Sistema para la Autonomía y Atención a la Dependencia de los centros y servicios a que se refiere este artículo no supondrá alteración alguna en el régimen jurídico de su titularidad, administración, gestión y dependencia orgánica.
 
 ## Ficha `sub_div_086` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:16a141c7ea38 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:034f7841f6eb · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 7. Niveles de protección del Sistema.
 La protección de la situación de dependencia por parte del Sistema se prestará en los términos establecidos en esta Ley y de acuerdo con los siguientes niveles:
-1.º El nivel de protección mínimo establecido por la Administración General del Estado en aplicación del artícu­lo 9.
+1.º El nivel de protección mínimo establecido por la Administración General del Estado en aplicación del artículo 9.
 2.º El nivel de protección que se acuerde entre la Administración General del Estado y la Administración de cada una de las Comunidades Autónomas a través de los Convenios previstos en el artículo 10.
 3.º El nivel adicional de protección que pueda establecer cada Comunidad Autónoma.
 Se suspende para el año 2018 la aplicación del apartado 2 por la disposición adicional 104 de la Ley 6/2018, de 3 de julio. Ref. BOE-A-2018-9268#da-105 Se suspende para el año 2017 la aplicación del apartado 2 por la disposición adicional 91 de la Ley 3/2017, de 27 de junio. Ref. BOE-A-2017-7387#da-92 Se suspende para el año 2016 la aplicación del apartado 2 por la disposición adicional 76 de la Ley 48/2015, de 29 de octubre. Ref. BOE-A-2015-11644. Se suspende para el año 2015 la aplicación del apartado 2 por la disposición adicional 73 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se suspende para el año 2014 la aplicacion del apartado 2 por la disposición adicional 28 de la Ley 22/2013, de 23 de diciembre. Ref. BOE-A-2013-13616. Se suspende para el año 2013 la aplicación del apartado 2 por la disposición adicional 84 de la Ley 17/2012, de 27 de diciembre. Ref. BOE-A-2012-15651#octogesimacuarta. Se suspende para el año 2012 la aplicación del apartado 2 por la disposición adicional 40 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745.
@@ -3063,7 +3063,7 @@ Se atenderá, de manera específica, a la evaluación del impacto de los cuidado
 4. Los centros residenciales habrán de disponer de una guía de convivencia y funcionamiento que contendrá, entre otras cuestiones, la forma de organización y funcionamiento de la prestación del servicio; los derechos y obligaciones de las personas en situación de dependencia y la forma de participación de estas, siguiendo con lo estipulado en el marco de las competencias de las comunidades autónomas respecto a centros residenciales.
 
 ## Ficha `sub_div_097` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:e178c5d0200f · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:a7293ee8b57e · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 35 bis. Garantía de calidad en el empleo.
 1. Dentro de los criterios y estándares comunes de acreditación de calidad recogidos en el artículo 34, el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia incluirá, de manera específica, los relativos a la calidad en el empleo de quienes prestan los servicios del Sistema, incluyendo lo referente a la suficiencia de profesionales en todos los servicios atendiendo al grado de dependencia, asegurando la atención integral y continuada, así como a la cualificación, competencias y formación y su actualización del personal de atención directa. Las Administraciones públicas promoverán la profesionalidad, potenciarán la formación y facilitarán la acreditación de las competencias profesionales.
@@ -3071,7 +3071,7 @@ Artículo 35 bis. Garantía de calidad en el empleo.
 3. El Comité Consultivo del Sistema para la Autonomía y Atención a la Dependencia deberá ser informado de la evolución de los indicadores de calidad del empleo, sin perjuicio de lo dispuesto en el artículo 35.2.
 
 Artículo 36. Formación y cualificación de profesionales y cuidadores.
-1. Se atenderá a la formación básica y permanente de los profesionales y cuidadores que atiendan a las personas en situación de dependencia. Para ello, los poderes públicos determinarán las cualificaciones profesionales idóneas para el ejercicio de las funciones que se correspondan con el Catálogo de servicios regulado en el artícu­lo 15.
+1. Se atenderá a la formación básica y permanente de los profesionales y cuidadores que atiendan a las personas en situación de dependencia. Para ello, los poderes públicos determinarán las cualificaciones profesionales idóneas para el ejercicio de las funciones que se correspondan con el Catálogo de servicios regulado en el artículo 15.
 2. Los poderes públicos promoverán los programas y las acciones formativas que sean necesarios para la implantación de los servicios que establece la Ley.
 3. Con el objetivo de garantizar la calidad del Sistema, se fomentará la colaboración entre las distintas Administraciones Públicas competentes en materia educativa, sanitaria, laboral y de asuntos sociales, así como de éstas con las universidades, sociedades científicas y organizaciones profesionales y sindicales, patronales y del tercer sector.
 
@@ -3142,7 +3142,7 @@ c) Que supongan reincidencia de falta grave.
 5. Se produce reincidencia cuando, al cometer la infracción, el sujeto hubiera sido ya sancionado por esa misma falta, o por otra de gravedad igual o mayor o por dos o más infracciones de gravedad inferior, durante los dos últimos años.
 
 ## Ficha `sub_div_099` — Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de depende
-<!-- hash:6eccf6cc6f21 · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
+<!-- hash:4d4768b0e8cc · fuente: BOE legislación consolidada BOE-A-2006-21990 · ingesta: 2026-12-12T18:15:54.554962 -->
 
 Artículo 45. Sanciones.
 1. Las infracciones a la presente Ley serán sancionadas por las administraciones competentes con pérdida de las prestaciones y subvenciones para las personas beneficiarias; con multa para los cuidadores no profesionales; y con multa y, en su caso, pérdida de subvenciones, cese temporal de la actividad o cierre del establecimiento, local o empresa para las empresas proveedoras de servicios. En todo caso, la sanción implicará el reintegro de las cantidades indebidamente percibidas.
@@ -3173,7 +3173,7 @@ c) A los cuatro años, las muy graves.
 Artículo 47. Competencias.
 1. Las Comunidades Autónomas desarrollarán el cuadro de infracciones y sanciones previstas en la presente Ley.
 2. La incoación e instrucción de los expedientes sancionadores, así como la imposición de las correspondientes sanciones, corresponderá a cada Administración Pública en el ámbito de sus respectivas competencias.
-3. En el ámbito de la Administración General del Estado será órgano competente para imponer las sanciones por conductas previstas como infracciones en el artícu­lo 43:
+3. En el ámbito de la Administración General del Estado será órgano competente para imponer las sanciones por conductas previstas como infracciones en el artículo 43:
 a) El titular de la Dirección General del Instituto de Mayores y Servicios Sociales, cuando se trate de sanciones por la comisión de infracciones leves.
 b) El titular de la Secretaría de Estado de Servicios Sociales, Familias y Discapacidad, cuando se trate de sanciones por la comisión de infracciones graves.
 c) El titular del Ministerio de Trabajo y Asuntos Sociales, cuando se trate de sanciones por la comisión de infracciones muy graves, si bien se requerirá el acuerdo previo del Consejo de Ministros cuando las sanciones sean de cuantía superior a 300.000 euros o en los supuestos de cierre de la empresa o clausura del servicio o establecimiento.

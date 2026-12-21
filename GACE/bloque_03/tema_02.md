@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 22
 
 ## Ficha `sub_div_001` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:ec2abe8d1648 · fuente: - · ingesta: - -->
+<!-- hash:f8db5c593815 · fuente: - · ingesta: - -->
 
 Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
 
@@ -74,9 +74,7 @@ competencia y a la inversión, facilitando que los agentes económicos puedan be
 
 las ganancias de una mayor dimensión en términos de productividad y costes, en favor de la
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 creación de empleo y de crecimiento, y en beneficio último de los consumidores y usuarios
 
@@ -973,179 +971,30 @@ Artículo 19.  Libre iniciativa económica en todo el territorio nacional.
 (Anulado).
 
 ## Ficha `sub_div_010` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:4b9e3f8e14ff · fuente: - · ingesta: - -->
+<!-- hash:33e9eb35612b · fuente: - · ingesta: - -->
 
-Artículo 26.  Procedimiento en defensa de la libertad de establecimiento y de circulación por
-
-las autoridades competentes.
-
-1. Cuando exista alguna disposición de carácter general, acto, actuación, inactividad o
-
-vía de hecho que pueda ser incompatible con la libertad de establecimiento o de circulación,
-
-en los términos previstos en esta ley, cualquier persona física o jurídica podrá dirigir
-
-reclamación a la Secretaría para la Unidad de Mercado en el plazo de un mes, a través de la
-
-ventanilla que al efecto se establezca. En el caso de actuaciones constitutivas de vía de
-
-hecho, el plazo será de veinte días contados desde aquel en que se iniciaron.
-
-En concreto, podrá dirigirse la reclamación regulada por este artículo frente a toda
-
-actuación que, agotando o no la vía administrativa, sea susceptible de recurso administrativo
-
-ordinario. También podrá dirigirse frente a las disposiciones de carácter general y demás
-
-actuaciones que, de conformidad con lo dispuesto por el capítulo I del título III de la Ley
-
-29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, puede ser
-
-objeto de recurso contencioso-administrativo.
-
-No podrá interponerse esta reclamación contra actuaciones que sean susceptibles de
-
-recurso administrativo especial en materia de contratación o en el caso de que los
-
-interesados hayan manifestado su conformidad con una resolución sancionadora.
-
-2. Las organizaciones representativas de los operadores económicos y de los
-
-consumidores y usuarios, incluidas las Cámaras Oficiales de Comercio y las asociaciones 
-
-profesionales y empresariales, podrán acudir al procedimiento previsto en el apartado
-
-anterior en defensa de los intereses colectivos que representan.
-
-3. El procedimiento previsto en este artículo tiene carácter alternativo de manera que no
-
-se podrá hacer uso de este procedimiento cuando se hayan interpuesto los recursos
-
-administrativos o jurisdiccionales que procedan contra la disposición, acto o actuación de
-
-que se trate.
-
-4. Para la resolución de esta reclamación, las autoridades competentes actuarán y
-
-cooperarán a través de la red de puntos de contacto para la unidad de mercado. Serán
-
-puntos de contacto:
-
+Artículo 26. Procedimiento en defensa de la libertad de establecimiento y de circulación por las autoridades competentes.
+1. Cuando exista alguna disposición de carácter general, acto, actuación, inactividad o vía de hecho que pueda ser incompatible con la libertad de establecimiento o de circulación, en los términos previstos en esta ley, cualquier persona física o jurídica podrá dirigir reclamación a la Secretaría para la Unidad de Mercado en el plazo de un mes, a través de la ventanilla que al efecto se establezca. En el caso de actuaciones constitutivas de vía de hecho, el plazo será de veinte días contados desde aquel en que se iniciaron.
+En concreto, podrá dirigirse la reclamación regulada por este artículo frente a toda actuación que, agotando o no la vía administrativa, sea susceptible de recurso administrativo ordinario. También podrá dirigirse frente a las disposiciones de carácter general y demás actuaciones que, de conformidad con lo dispuesto por el capítulo I del título III de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, puede ser objeto de recurso contencioso-administrativo.
+No podrá interponerse esta reclamación contra actuaciones que sean susceptibles de recurso administrativo especial en materia de contratación o en el caso de que los interesados hayan manifestado su conformidad con una resolución sancionadora.
+2. Las organizaciones representativas de los operadores económicos y de los consumidores y usuarios, incluidas las Cámaras Oficiales de Comercio y las asociaciones profesionales y empresariales, podrán acudir al procedimiento previsto en el apartado anterior en defensa de los intereses colectivos que representan.
+3. El procedimiento previsto en este artículo tiene carácter alternativo de manera que no se podrá hacer uso de este procedimiento cuando se hayan interpuesto los recursos administrativos o jurisdiccionales que procedan contra la disposición, acto o actuación de que se trate.
+4. Para la resolución de esta reclamación, las autoridades competentes actuarán y cooperarán a través de la red de puntos de contacto para la unidad de mercado. Serán puntos de contacto:
 a) La Secretaría para la Unidad de Mercado.
-
 b) La Comisión Nacional de los Mercados y la Competencia.
-
 c) Cada departamento ministerial.
-
-d) La autoridad que designe cada Comunidad Autónoma o Ciudad con Estatuto de
-
-Autonomía.
-
-5. La Secretaría revisará la reclamación para comprobar que se trata de una actuación
-
-que pueda ser analizada en aplicación de lo establecido en esta ley, pudiendo inadmitirla
-
-cuando no concurriesen tales requisitos. En cualquier caso, el inicio del procedimiento por
-
-parte de la Secretaría no supondrá una predeterminación en relación con el fondo de la
-
-cuestión, ni será interpretado como un indicio de afectación a la libertad de establecimiento o
-
-circulación. Una vez iniciado el procedimiento, la remitirá al punto de contacto
-
-correspondiente a la autoridad competente afectada. A estos efectos se considerará
-
-autoridad competente:
-
-a) Cuando se trate de disposiciones de carácter general y actuaciones que pongan fin a
-
-la vía administrativa, la autoridad que la haya adoptado.
-
-b) Cuando se trate de actuaciones que no pongan fin a la vía administrativa, aquella que,
-
-de no aplicarse el procedimiento previsto en este artículo, hubiera conocido del recurso
-
-contra la actuación objeto de reclamación. En estos casos, dicha autoridad solicitará del
-
-órgano administrativo autor del acto la remisión del expediente administrativo, así como de
-
-un informe sobre la reclamación en un plazo de cinco días.
-
-Asimismo, la reclamación será distribuida entre todos los puntos de contacto, que podrán
-
-remitir al punto de contacto de la autoridad competente afectada, informando a la Secretaría
-
-para la Unidad de Mercado, las aportaciones que consideren oportunas en el plazo de cinco
-
-días. La Secretaría deberá elaborar un informe de valoración sobre la reclamación recibida
-
-en un plazo de diez días. Este informe no vinculante deberá ser tenido en cuenta por la
-
-autoridad competente a la hora de decidir. Los informes emitidos y remitidos al punto de
-
-contacto de la autoridad competente afectada se incorporarán al expediente administrativo.
-
-6. Los informes elaborados en el marco de este procedimiento podrán hacerse públicos.
-
-Ello sin perjuicio de lo establecido en las normas de protección de datos de carácter
-
-personal.
-
-7. Transcurridos quince días desde la presentación de la reclamación, el punto de
-
-contacto correspondiente a la autoridad competente afectada informará de la resolución
-
-adoptada por esta a la Secretaría para la Unidad de Mercado y a la red de puntos de
-
-contacto, indicando las medidas que se hayan adoptado para dar solución a la reclamación.
-
-De no adoptarse resolución en el citado plazo, se entenderá desestimada por silencio
-
-administrativo negativo y que, por tanto, la autoridad competente mantiene su criterio
-
-respecto a la actuación objeto de la reclamación.
-
-8. La Secretaría notificará al interesado la resolución adoptada, así como los demás
-
-informes emitidos, dentro del día hábil siguiente a la recepción de la resolución. La autoridad
-
-competente afectada podrá igualmente comunicar la resolución adoptada al interesado. No
-
-obstante, el inicio del cómputo de los plazos a los que se refieren los apartados 9, 10 y 11 se
-
-producirá desde la notificación efectuada por la Secretaría para la Unidad de Mercado.
-
-9. Si a la vista de la decisión de la autoridad competente, el interesado no considerase
-
-satisfechos sus derechos o intereses legítimos, podrá dirigir su solicitud a la Comisión
-
-Nacional de los Mercados y la Competencia, conforme a lo establecido en el artículo
-
-siguiente en un plazo de cinco días. 
-
-10. Cuando existiesen motivos de impugnación distintos de la vulneración de la libertad
-
-de establecimiento o de circulación, los interesados que hayan presentado la reclamación
-
-regulada en este artículo podrán hacerlos valer, de forma separada, a través de los recursos
-
-administrativos o jurisdiccionales que procedan frente a la disposición o actuación de que se
-
-trate. No obstante, el plazo para su interposición se iniciará cuando se produzca la
-
-inadmisión por parte de la Secretaría para la Unidad de Mercado o la notificación por parte
-
-de dicha Secretaría de la eventual desestimación de la reclamación por la autoridad
-
-competente.
-
-11. Cuando se trate de actuaciones administrativas que no agoten la vía administrativa,
-
-la conclusión de este procedimiento pondrá fin a dicha vía. El plazo para la interposición de
-
-los recursos jurisdiccionales que procedan se iniciará cuando se produzca la inadmisión por
-
-parte de la Secretaría para la Unidad de Mercado o la notificación por parte de dicha
+d) La autoridad que designe cada Comunidad Autónoma o Ciudad con Estatuto de Autonomía.
+5. La Secretaría revisará la reclamación para comprobar que se trata de una actuación que pueda ser analizada en aplicación de lo establecido en esta ley, pudiendo inadmitirla cuando no concurriesen tales requisitos. En cualquier caso, el inicio del procedimiento por parte de la Secretaría no supondrá una predeterminación en relación con el fondo de la cuestión, ni será interpretado como un indicio de afectación a la libertad de establecimiento o circulación. Una vez iniciado el procedimiento, la remitirá al punto de contacto correspondiente a la autoridad competente afectada. A estos efectos se considerará autoridad competente:
+a) Cuando se trate de disposiciones de carácter general y actuaciones que pongan fin a la vía administrativa, la autoridad que la haya adoptado.
+b) Cuando se trate de actuaciones que no pongan fin a la vía administrativa, aquella que, de no aplicarse el procedimiento previsto en este artículo, hubiera conocido del recurso contra la actuación objeto de reclamación. En estos casos, dicha autoridad solicitará del órgano administrativo autor del acto la remisión del expediente administrativo, así como de un informe sobre la reclamación en un plazo de cinco días.
+Asimismo, la reclamación será distribuida entre todos los puntos de contacto, que podrán remitir al punto de contacto de la autoridad competente afectada, informando a la Secretaría para la Unidad de Mercado, las aportaciones que consideren oportunas en el plazo de cinco días. La Secretaría deberá elaborar un informe de valoración sobre la reclamación recibida en un plazo de diez días. Este informe no vinculante deberá ser tenido en cuenta por la autoridad competente a la hora de decidir. Los informes emitidos y remitidos al punto de contacto de la autoridad competente afectada se incorporarán al expediente administrativo.
+6. Los informes elaborados en el marco de este procedimiento podrán hacerse públicos. Ello sin perjuicio de lo establecido en las normas de protección de datos de carácter personal.
+7. Transcurridos quince días desde la presentación de la reclamación, el punto de contacto correspondiente a la autoridad competente afectada informará de la resolución adoptada por esta a la Secretaría para la Unidad de Mercado y a la red de puntos de contacto, indicando las medidas que se hayan adoptado para dar solución a la reclamación.
+De no adoptarse resolución en el citado plazo, se entenderá desestimada por silencio administrativo negativo y que, por tanto, la autoridad competente mantiene su criterio respecto a la actuación objeto de la reclamación.
+8. La Secretaría notificará al interesado la resolución adoptada, así como los demás informes emitidos, dentro del día hábil siguiente a la recepción de la resolución. La autoridad competente afectada podrá igualmente comunicar la resolución adoptada al interesado. No obstante, el inicio del cómputo de los plazos a los que se refieren los apartados 9, 10 y 11 se producirá desde la notificación efectuada por la Secretaría para la Unidad de Mercado.
+9. Si a la vista de la decisión de la autoridad competente, el interesado no considerase satisfechos sus derechos o intereses legítimos, podrá dirigir su solicitud a la Comisión Nacional de los Mercados y la Competencia, conforme a lo establecido en el artículo siguiente en un plazo de cinco días.
+10. Cuando existiesen motivos de impugnación distintos de la vulneración de la libertad de establecimiento o de circulación, los interesados que hayan presentado la reclamación regulada en este artículo podrán hacerlos valer, de forma separada, a través de los recursos administrativos o jurisdiccionales que procedan frente a la disposición o actuación de que se trate. No obstante, el plazo para su interposición se iniciará cuando se produzca la inadmisión por parte de la Secretaría para la Unidad de Mercado o la notificación por parte de dicha Secretaría de la eventual desestimación de la reclamación por la autoridad competente.
+11. Cuando se trate de actuaciones administrativas que no agoten la vía administrativa, la conclusión de este procedimiento pondrá fin a dicha vía. El plazo para la interposición de los recursos jurisdiccionales que procedan se iniciará cuando se produzca la inadmisión por parte de la Secretaría para la Unidad de Mercado o la notificación por parte de dicha Secretaría de la eventual desestimación de la reclamación por la autoridad competente.
 
 ## Ficha `sub_div_011` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
 <!-- hash:82cc253a60fc · fuente: - · ingesta: - -->
@@ -1227,7 +1076,7 @@ características dirigidas al desarrollo de las actividades económicas o a la c
 resultados.
 
 ## Ficha `sub_div_012` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:313d52943f63 · fuente: - · ingesta: - -->
+<!-- hash:012da547def8 · fuente: - · ingesta: - -->
 
 Artículo 28.  Mecanismos adicionales de eliminación de obstáculos o barreras detectados
 
@@ -1401,7 +1250,9 @@ voluntario de normas de calidad por parte de los operadores que mejoren los nive
 
 calidad y seguridad de los productos y servicios.
 
-Disposición adicional quinta.  Acción popular y derecho de petición.
+Disposición adicional quinta. Acción popular y derecho de petición.
+Será pública la acción para exigir ante los órganos administrativos y, a través de la Comisión Nacional de los Mercados y la Competencia, ante los Tribunales, el cumplimiento de lo establecido en esta ley y en las disposiciones que se dicten para su desarrollo y ejecución, para la defensa de la unidad de mercado.
+En particular, se reconoce la acción popular para el inicio de los procedimientos establecidos en los artículos 26 y 28 y la legitimación de las corporaciones de derecho público, asociaciones y grupos de afectados para ejercer el derecho de petición a que se refiere el artículo 27 y para personarse en el procedimiento para la garantía de la unidad de mercado regulado en el capítulo IV del título V de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
 
 ## Ficha `sub_div_013` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
 <!-- hash:9509725196c4 · fuente: - · ingesta: - -->
@@ -1436,32 +1287,12 @@ Competencia sin perjuicio del derecho de personación regulado en el artículo 1
 Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
 
 ## Ficha `sub_div_014` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:aa8612188277 · fuente: - · ingesta: - -->
+<!-- hash:e3b0c44298fc · fuente: - · ingesta: - -->
 
-Secretaría de la eventual desestimación de la reclamación por la autoridad competente.
+
 
 ## Ficha `sub_div_015` — Ley 20/2013, de 9 de diciembre, de garantía de la unidad de mercado
-<!-- hash:cd18199742e3 · fuente: - · ingesta: - -->
-
-Será pública la acción para exigir ante los órganos administrativos y, a través de la
-
-Comisión Nacional de los Mercados y la Competencia, ante los Tribunales, el cumplimiento
-
-de lo establecido en esta ley y en las disposiciones que se dicten para su desarrollo y
-
-ejecución, para la defensa de la unidad de mercado.
-
-En particular, se reconoce la acción popular para el inicio de los procedimientos
-
-establecidos en los artículos 26 y 28 y la legitimación de las corporaciones de derecho
-
-público, asociaciones y grupos de afectados para ejercer el derecho de petición a que se
-
-refiere el artículo 27 y para personarse en el procedimiento para la garantía de la unidad de
-
-mercado regulado en el capítulo IV del título V de la Ley 29/1998, de 13 de julio, reguladora
-
-de la Jurisdicción Contencioso-administrativa.
+<!-- hash:e3cba20ed2a8 · fuente: - · ingesta: - -->
 
 Disposición adicional sexta.  Evaluación normativa de unidad de mercado.
 
@@ -2068,71 +1899,7 @@ Transportes y Movilidad Sostenible, con arreglo al procedimiento establecido en 
 el apartado 1.
 
 ## Ficha `sub_div_022` — Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible
-<!-- hash:9b047d5443c8 · fuente: - · ingesta: - -->
-
-los citados convenios se ajustarán a lo establecido en la legislación presupuestaria.
-
-3. En el plazo de dos años a contar desde la aprobación del nuevo mapa concesional,
-
-deberán estar licitados los contratos de concesión de servicios de todas las concesiones
-
-estatales incluidas en aquél, incluyendo en su caso los tráficos que no hayan sido aceptados
-
-por la comunidad autónoma según lo recogido en el apartado 2.
-
-En todo caso, la administración está obligada a iniciar los procedimientos de licitación de
-
-los contratos de concesión de servicios del nuevo mapa concesional en el plazo máximo de
-
-6 meses desde la fecha de su aprobación. Este plazo podrá prorrogarse una sola vez por un
-
-período de 6 meses más, si concurren circunstancias excepcionales.
-
-Los nuevos contratos de concesión de servicios podrán incluir tráficos que se encuentren
-
-afectados por contratos en vigor en el momento de la licitación, en cuyo caso el pliego de
-
-cláusulas administrativas particulares incluirá las prescripciones necesarias para la
-
-incorporación de tales tráficos al nuevo servicio adjudicado desde la fecha de finalización del
-
-contrato preexistente.
-
-4. En las concesiones de servicios de transporte regular de personas de uso general
-
-otorgadas o prorrogadas tras de la entrada en vigor de la Ley 16/1987, de 30 de julio, de
-
-Ordenación de Transporte Terrestre, en las que se ha superado el plazo de duración del
-
-contrato sin que la administración haya adjudicado un nuevo contrato de concesión de
-
-servicios, se aplicarán las siguientes reglas: 
-
-a) El concesionario podrá continuar explotando el servicio por un período máximo de 18
-
-meses a contar desde la aprobación del mapa concesional o desde la fecha de publicación
-
-del anuncio de licitación, si éste fuera anterior a la aprobación del mapa concesional.
-
-b) Transcurrido el plazo máximo de 18 meses anterior, en caso de que no se hubiera
-
-adjudicado el nuevo contrato, se extinguirá la concesión prorrogada, sin perjuicio de la
-
-posibilidad de la administración de adjudicar provisionalmente el servicio, de conformidad
-
-con los sistemas de adjudicación directa previstos en la Ley 16/1987, de 30 de julio, de
-
-Ordenación de los Transportes Terrestres y en la normativa europea, durante el período
-
-imprescindible para la licitación y adjudicación del nuevo contrato y, en ningún caso, por
-
-tiempo superior a nueve meses.
-
-c) Los expedientes correspondientes a los nuevos contratos de concesión de servicios
-
-podrán ser objeto de tramitación urgente, siempre que se cumplan los requisitos exigidos en
-
-el artículo 119 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.
+<!-- hash:f793685194cb · fuente: - · ingesta: - -->
 
 Disposición transitoria tercera. Instrumentos de mejora de la calidad del gasto en la financiación de las obligaciones de servicio público ferroviarias.
 1. Durante el tiempo que esté vigente el Contrato entre la Administración General del Estado y la Sociedad Mercantil Estatal Renfe Viajeros, S.M.E., S.A., para la Prestación de los Servicios Públicos de Transporte de Viajeros por Ferrocarril de «Cercanías», «Media Distancia Convencional», «Alta Velocidad Media Distancia (Avant)» y «Ancho Métrico», Competencia de la Administración General del Estado, Sujetos a obligaciones de servicio público en el Periodo 2018-2027 las Comunidades Autónomas, con el acuerdo de los municipios afectados, antes del 30 de junio de cada año, podrán solicitar al Ministerio de Transportes y Movilidad Sostenible la modificación que implique una rebaja de costes, la reducción o supresión de un servicio ferroviario declarado obligación de servicio público así como la implementación de alternativas de gestión ferroviaria más eficientes que conlleven un mejor servicio y, en su caso, proponer la implantación de unos servicios de movilidad alternativos que supongan una mejora en la adaptación a las necesidades de las personas usuarias, continuidad, regularidad, capacidad o precios.

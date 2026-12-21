@@ -1173,7 +1173,7 @@ Artículo 8. Objeto y naturaleza jurídica.
 3. Las Comunidades Autónomas y las Entidades Locales podrán instar de la Junta Consultiva de Subvenciones la emisión de informes en los términos establecidos en los artículos siguientes, sin perjuicio de que tales Comunidades Autónomas puedan crear Juntas Consultivas de Subvenciones, con competencias en sus respectivos ámbitos territoriales.
 
 ## Ficha `sub_div_042` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:5115b8de7c63 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
+<!-- hash:d50dca7d0147 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
 
 Artículo 9. Composición, funcionamiento y competencias.
 1. Mediante Orden Ministerial conjunta se determinará la composición de la Junta Consultiva de Subvenciones, de la que formarán parte, entre otros, los Departamentos ministeriales, organismos y entidades del sector público estatal con mayor actividad en este ámbito. En dicha Orden se determinará, asimismo, su régimen de funcionamiento.
@@ -1193,7 +1193,7 @@ e) Los Presidentes de las Corporaciones Locales, en aquellos supuestos en que te
 Artículo 10. Principios directores.
 1. Los planes estratégicos de subvenciones a que se hace referencia en el artículo 8 de la Ley General de Subvenciones, se configuran como un instrumento de planificación de las políticas públicas que tengan por objeto el fomento de una actividad de utilidad pública o interés social o de promoción de una finalidad pública.
 2. La Administración General del Estado promoverá, a través de las correspondientes Conferencias Sectoriales, que las medidas contenidas en los planes se coordinen con las políticas de las demás Administraciones Públicas, debiendo guardar la coherencia necesaria para garantizar la máxima efectividad de la acción pública que se desarrolle a través de subvenciones.
-3. Los planes estratégicos de subvenciones deberán ser coherentes con los programas plurianuales ministeriales en la Administración del Estado previstos en el artícu­lo 29 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria y deberán ajustarse, en todo caso, a las restricciones que en orden al cumplimiento de los objetivos de política económica y de estabilidad presupuestaria se determinen para cada ejercicio.
+3. Los planes estratégicos de subvenciones deberán ser coherentes con los programas plurianuales ministeriales en la Administración del Estado previstos en el artículo 29 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria y deberán ajustarse, en todo caso, a las restricciones que en orden al cumplimiento de los objetivos de política económica y de estabilidad presupuestaria se determinen para cada ejercicio.
 
 Artículo 11. Ámbito de los planes estratégicos.
 1. Se aprobará un plan estratégico para cada Ministerio, que abarcará las subvenciones tanto de sus órganos como de los organismos y demás entes públicos a él vinculados.
@@ -1202,7 +1202,7 @@ Artículo 11. Ámbito de los planes estratégicos.
 4. Los planes estratégicos contendrán previsiones para un periodo de vigencia de tres años, salvo que por la especial naturaleza del sector afectado, sea conveniente establecer un plan estratégico de duración diferente.
 
 ## Ficha `sub_div_043` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:c0070d71fe9c · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
+<!-- hash:5085fdd9bc38 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
 
 Artículo 12. Contenido del plan estratégico.
 1. Los planes estratégicos tendrán el siguiente contenido:
@@ -1234,7 +1234,7 @@ Artículo 15. Efectos del incumplimiento del plan estratégico de subvenciones.
 Si como resultado de los informes de seguimiento emitidos por los Ministerios y de los informes emitidos por la Intervención General de la Administración del Estado, existen líneas de subvenciones que no alcanzan el nivel de consecución de objetivos deseado, o el que resulta adecuado al nivel de recursos invertidos, podrán ser modificadas o sustituidas por otras más eficaces y eficientes o, en su caso, podrán ser eliminadas.
 
 Artículo 16. Comunicación a la Unión Europea de proyectos de establecimiento, concesión o modificación de una subvención.
-1. Para las subvenciones a que se refiere el artícu­lo 9.1 de la Ley General de Subvenciones, no podrá iniciarse ningún procedimiento de concesión de subvenciones sin que se haya producido la comunicación de los proyectos para su establecimiento, concesión o modificación a los órganos competentes de la Unión Europea.
+1. Para las subvenciones a que se refiere el artículo 9.1 de la Ley General de Subvenciones, no podrá iniciarse ningún procedimiento de concesión de subvenciones sin que se haya producido la comunicación de los proyectos para su establecimiento, concesión o modificación a los órganos competentes de la Unión Europea.
 2. El pago de la subvención estará en todo caso condicionado a que los órganos competentes de la Unión Europea hayan adoptado una decisión de no formular objeciones a la misma o hayan declarado la subvención compatible con el mercado común y en los términos en los que dicha declaración se realice, extremo éste que deberá constar en el acto administrativo de concesión.
 3. Igualmente, cuando los órganos de la Unión Europea hubieran condicionado la decisión de compatibilidad estableciendo exigencias o requisitos cuyo cumplimiento pudiera verse afectado por la actuación del beneficiario, las condiciones establecidas deberán trasladarse al beneficiario, entendiendo que son asumidas por éste si en el plazo de quince días desde su notificación, no se hubiera producido la renuncia a la subvención concedida.
 
@@ -1301,7 +1301,7 @@ Artículo 23. Efectos de las certificaciones.
 3. Una vez expedidas las certificaciones del artículo 22, tendrán validez durante el plazo de seis meses a contar desde la fecha de expedición.
 
 ## Ficha `sub_div_046` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:f5a5bbd08b87 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
+<!-- hash:43defb678cac · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
 
 Artículo 24. Simplificación de la acreditación del cumplimiento de obligaciones tributarias y con la Seguridad Social.
 La presentación de declaración responsable sustituirá a la presentación de las certificaciones previstas en los apartados 2 y 3 del artículo 22 en los siguientes casos:
@@ -1320,7 +1320,7 @@ Artículo 26. Acreditación del cumplimiento de otras obligaciones establecidas 
 En los casos no previstos en los artículos anteriores, el beneficiario o la entidad colaboradora acreditarán que no están incursos en ninguna de las prohibiciones previstas en el artículo 13 de la Ley, mediante la presentación de declaración responsable ante el órgano concedente de la subvención.
 
 Artículo 27. Apreciación de la prohibición de obtener la condición de beneficiario o de entidad colaboradora.
-Las prohibiciones para obtener la condición de beneficiario o de entidad colaboradora contenidas en los párrafos a), b), d), e), f), g) y h) del apartado 2 del artícu­lo 13 de la Ley, se apreciarán directamente, y subsistirán mientras concurran las circunstancias que en cada caso las determinen o durante el tiempo que se haya dispuesto en la sentencia o resolución firme.
+Las prohibiciones para obtener la condición de beneficiario o de entidad colaboradora contenidas en los párrafos a), b), d), e), f), g) y h) del apartado 2 del artículo 13 de la Ley, se apreciarán directamente, y subsistirán mientras concurran las circunstancias que en cada caso las determinen o durante el tiempo que se haya dispuesto en la sentencia o resolución firme.
 
 Artículo 28. Alcance y duración de la prohibición cuando derive de la resolución de contratos.
 1. Cuando la prohibición derive de la resolución firme de cualquier contrato celebrado con la Administración por causa de la que hubiesen sido declarados culpables, el alcance y la duración de la prohibición para obtener la condición de beneficiario o de entidad colaboradora serán los mismos que los que se acuerden para la prohibición de contratar.
@@ -1415,7 +1415,7 @@ Artículo 39. Suministro de la información.
 2. La información relativa a cada trimestre natural, junto con cualquier otra no facilitada anteriormente, deberá ser suministrada a la base de datos nacional de subvenciones dentro de los treinta días naturales siguientes a la finalización del mismo. No obstante lo anterior, la información podrá suministrarse tan pronto como se conozca.
 
 ## Ficha `sub_div_049` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:eb1fa02c051f · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
+<!-- hash:2f68ba7dac60 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
 
 Artículo 40. Responsabilidades por incumplimiento de la obligación de suministro de información.
 1. Las Administraciones Públicas están obligadas a facilitar la información prevista en este Reglamento, en cumplimiento de lo establecido en el artículo 4 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, en el artículo 20 de la Ley General de Subvenciones, y en las demás normas nacionales o comunitarias que impongan este deber de cooperación y asistencia recíproca.
@@ -1424,7 +1424,7 @@ Artículo 40. Responsabilidades por incumplimiento de la obligación de suminist
 
 Artículo 41. Acceso a la base de datos nacional de subvenciones.
 1. Los usuarios autorizados de los órganos obligados a los que se refieren los apartados 1 y 2 del artículo 36 de este Reglamento, podrán consultar, respecto a cada potencial beneficiario, la información disponible en la base de datos sobre
-a) Las personas o entidades en quienes concurran alguna de las circunstancias contempladas en el artícu­lo 13.2, párrafos a), c) y h) de la Ley General de Subvenciones.
+a) Las personas o entidades en quienes concurran alguna de las circunstancias contempladas en el artículo 13.2, párrafos a), c) y h) de la Ley General de Subvenciones.
 b) La convocatoria, el programa y crédito presupuestario, la cantidad otorgada y la efectivamente percibida y la finalidad de las subvenciones de las que hayan sido beneficiarios.
 c) Las entregas dinerarias sin contraprestación recibidas.
 2. Igualmente, los usuarios autorizados de cada uno de los órganos obligados a los que se refieren los apartados 1 y 2 del artículo 36 de este Reglamento, podrán consultar la información por ellos suministrada.
@@ -1436,7 +1436,7 @@ La puesta de esta información a disposición de los órganos del apartado 4.a) 
 6. La Intervención General de la Administración del Estado atenderá los requerimientos de cesión de datos que tengan por objeto la colaboración con los diferentes poderes del Estado en los términos establecidos en el artículo 20.4 de la Ley General de Subvenciones. A tal fin, se podrán autorizar accesos directos a la base de datos nacional de subvenciones en las condiciones y de acuerdo con el procedimiento establecido para el acceso a las bases de datos de la Intervención General de la Administración del Estado.
 
 ## Ficha `sub_div_050` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:0f54f12ac565 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
+<!-- hash:ceef3ad3798c · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
 
 Artículo 42. Régimen general de garantías.
 1. Procederá la constitución de garantías en los supuestos en los que las bases reguladoras así lo impongan, y en la forma que se determine en las mismas de acuerdo con lo establecido en esta Sección.
@@ -1455,7 +1455,7 @@ Las bases reguladoras de la subvención podrán exigir la constitución de garan
 3. Cuando se considere necesario para asegurar el cumplimiento de los compromisos asumidos por beneficiarios y entidades colaboradoras.
 
 Artículo 44. Garantías en los procedimientos de selección de entidades colaboradoras.
-1. Cuando en virtud de lo establecido en el artícu­lo 16.5 de la Ley, la colaboración se vaya a formalizar mediante un contrato, el régimen de garantías será el previsto en la normativa reguladora de la contratación administrativa.
+1. Cuando en virtud de lo establecido en el artículo 16.5 de la Ley, la colaboración se vaya a formalizar mediante un contrato, el régimen de garantías será el previsto en la normativa reguladora de la contratación administrativa.
 2. En los demás casos, cuando por aplicación de lo dispuesto en el artículo 16.5 de la Ley las entidades colaboradoras deban seleccionarse mediante un procedimiento sometido a los principios de publicidad, concurrencia, igualdad y no discriminación, las bases reguladoras, junto con las condiciones de solvencia y eficacia que, en su caso, se establezcan, podrán fijar la garantía que, con carácter provisional, deberá aportarse por los participantes en el procedimiento de selección.
 Los medios de constitución y depósito y la extensión de las garantías serán, salvo previsión expresa en las bases reguladoras, los previstos en la normativa reguladora de la contratación administrativa.
 La autoridad administrativa a cuya disposición se hayan constituido las garantías acordará su cancelación en el plazo de quince días desde la finalización del procedimiento de selección, sin perjuicio de que la garantía constituida por la entidad seleccionada pueda retenerse hasta la formalización de la colaboración, momento en el que, en su caso, deberá completarse con la extensión prevista en el artículo 53 de este Reglamento.
@@ -1652,7 +1652,7 @@ La justificación por el beneficiario del cumplimiento de las condiciones impues
 3) Presentación de estados contables.
 
 ## Ficha `sub_div_056` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:4c95b97375d6 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
+<!-- hash:be486fa8b922 · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
 
 Artículo 70. Ampliación del plazo de justificación.
 1. El órgano concedente de la subvención podrá otorgar, salvo precepto en contra contenido en las bases reguladoras, una ampliación del plazo establecido para la presentación de la justificación, que no exceda de la mitad de mismo y siempre que con ello no se perjudiquen derechos de tercero.
@@ -1672,7 +1672,7 @@ b) Las facturas o documentos de valor probatorio equivalente en el tráfico jur�
 c) Certificado de tasador independiente debidamente acreditado e inscrito en el correspondiente registro oficial, en el caso de adquisición de bienes inmuebles.
 d) Indicación, en su caso, de los criterios de reparto de los costes generales y/o indirectos incorporados en la relación a que se hace referencia en el apartado a), excepto en aquellos casos en que las bases reguladoras de la subvención hayan previsto su compensación mediante un tanto alzado sin necesidad de justificación.
 e) Una relación detallada de otros ingresos o subvenciones que hayan financiado la actividad subvencionada con indicación del importe y su procedencia.
-f) Los tres presupuestos que, en aplicación del artícu­lo 31.3 de la Ley General de Subvenciones, deba de haber solicitado el beneficiario.
+f) Los tres presupuestos que, en aplicación del artículo 31.3 de la Ley General de Subvenciones, deba de haber solicitado el beneficiario.
 g) En su caso, la carta de pago de reintegro en el supuesto de remanentes no aplicados así como de los intereses derivados de los mismos.
 3. No obstante lo anterior, cuando por razón del objeto o de la naturaleza de la subvención, no fuera preciso presentar la documentación prevista en el apartado anterior, las bases reguladoras determinarán el contenido de la cuenta justificativa.
 
@@ -1780,7 +1780,7 @@ Cuando no exista colegio, asociación o corporación profesional competente por 
 Entregada en la Administración la valoración por el perito tercero, se comunicará al beneficiario y, de resultar obligado al pago de los honorarios conforme a lo previsto en el artículo 33 de la Ley General de Subvenciones se le concederá un plazo de 15 días para justificar el cumplimiento de dicha obligación De haberse efectuado una provisión de fondos en virtud de lo previsto en el párrafo anterior el órgano concedente autorizará su disposición. Cuando los honorarios sean de cuenta de la Administración, el beneficiario tendrá derecho al reintegro de la cantidad depositada por él y al resarcimiento de los gastos que dicho depósito haya podido ocasionar.
 
 ## Ficha `sub_div_060` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:18b0a434bcab · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
+<!-- hash:fc8f5b59bc4b · fuente: BOE legislación consolidada BOE-A-2006-13371 · ingesta: 2026-12-12T18:47:22.304307 -->
 
 Artículo 88. Pago de la subvención.
 1. El pago de la subvención se realizará previa justificación, por el beneficiario, y en la parte proporcional a la cuantía de la subvención justificada, de la realización de la actividad, proyecto, objetivo o adopción del comportamiento para el que se concedió, en los términos establecidos en la normativa reguladora de la subvención, salvo que en atención a la naturaleza de aquélla, dicha normativa prevea la posibilidad de realizar pagos anticipados, de acuerdo con lo previsto en el artículo 34.4 de la Ley General de Subvenciones. Cuando la subvención se conceda en atención a la concurrencia de una determinada situación en el perceptor no se requerirá otra justificación que la acreditación conforme a los medios que establezca la normativa reguladora.
@@ -1804,7 +1804,7 @@ Cuando se produzca la devolución voluntaria, la Administración calculará los 
 Artículo 91. Reintegro por incumplimiento de las obligaciones establecidas con motivo de la concesión de la subvención.
 1. El beneficiario deberá cumplir todos y cada uno de los objetivos, actividades, y proyectos, adoptar los comportamientos que fundamentaron la concesión de la subvención y cumplir los compromisos asumidos con motivo de la misma. En otro caso procederá el reintegro total o parcial, atendiendo a los criterios establecidos en las bases reguladoras de la subvención.
 2. Cuando la subvención se hubiera concedido para financiar inversiones o gastos de distinta naturaleza, la ejecución deberá ajustarse a la distribución acordada en la resolución de concesión y, salvo que las bases reguladoras o la resolución de concesión establezcan otra cosa, no podrán compensarse unos conceptos con otros.
-3. En los casos previstos en el apartado 1 del artícu­lo 32 de este Reglamento, procederá el reintegro proporcional si el coste efectivo final de la actividad resulta inferior al presupuestado.
+3. En los casos previstos en el apartado 1 del artículo 32 de este Reglamento, procederá el reintegro proporcional si el coste efectivo final de la actividad resulta inferior al presupuestado.
 
 Artículo 92. Reintegro por incumplimiento de la obligación de justificación.
 1. Cuando transcurrido el plazo otorgado para la presentación de la justificación, ésta no se hubiera efectuado, se acordará el reintegro de la subvención, previo requerimiento establecido en el apartado 3 del artículo 70 de este Reglamento.

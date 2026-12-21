@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 55
 
 ## Ficha `sub_div_001` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:2222cfe33f1b · fuente: - · ingesta: - -->
+<!-- hash:be3ea48efdf5 · fuente: - · ingesta: - -->
 
 Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema
 
@@ -80,9 +80,7 @@ Electrónica. A continuación, el artículo 41 se refiere a la aplicación por p
 
 Administraciones públicas de las medidas informáticas, tecnológicas y organizativas, y de
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 seguridad, que garanticen un adecuado nivel de interoperabilidad técnica, semántica y
 
@@ -777,13 +775,7 @@ CAPÍTULO XII
 Actualización
 
 ## Ficha `sub_div_010` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:c2676d1d7166 · fuente: - · ingesta: - -->
-
-necesarias para la aplicación y desarrollo de lo establecido en el presente real decreto, sin
-
-perjuicio de las competencias de las comunidades autónomas de desarrollo y ejecución de la
-
-legislación básica del Estado.
+<!-- hash:4b925501d4ee · fuente: - · ingesta: - -->
 
 Disposición final tercera.  Entrada en vigor.
 
@@ -1163,7 +1155,7 @@ funcionales y técnicos para la plena interoperabilidad de los registros electr�
 apoderamientos pertenecientes a las Administraciones, así como la interconexión de estos a
 
 ## Ficha `sub_div_012` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
-<!-- hash:932f20c5177b · fuente: - · ingesta: - -->
+<!-- hash:ba66a39fb4cf · fuente: - · ingesta: - -->
 
 las sedes electrónicas, A los registros mercantiles, de la propiedad, y a los protocolos
 
@@ -1347,9 +1339,8 @@ Constitución, que atribuye al Estado la competencia sobre las bases del régime
 
 las Administraciones Públicas.
 
-Disposición final segunda.  Desarrollo normativo.
-
-Se autoriza al titular del Ministerio de la Presidencia, para dictar las disposiciones
+Disposición final segunda. Desarrollo normativo.
+Se autoriza al titular del Ministerio de la Presidencia, para dictar las disposiciones necesarias para la aplicación y desarrollo de lo establecido en el presente real decreto, sin perjuicio de las competencias de las comunidades autónomas de desarrollo y ejecución de la legislación básica del Estado.
 
 ## Ficha `sub_div_013` — Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Adm
 <!-- hash:fb88a37a537d · fuente: - · ingesta: - -->
@@ -1809,7 +1800,7 @@ progreso de las tecnologías y sistemas de comunicaciones electrónicas, para ga
 tanto la independencia en la elección de las alternativas tecnológicas necesarias para
 
 ## Ficha `sub_div_016` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:80e579357389 · fuente: - · ingesta: - -->
+<!-- hash:ddeee8b16892 · fuente: - · ingesta: - -->
 
 Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el
 
@@ -1889,9 +1880,7 @@ que las relaciones de las Administraciones entre sí y con sus órganos, organis
 
 entidades vinculados o dependientes se realizará a través de medios electrónicos, y se
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 establece la obligatoriedad de relacionarse electrónicamente con la Administración para las
 
@@ -1988,7 +1977,7 @@ tanto a nivel transversal como en ámbitos estratégicos, que actúe como tracto
 cambios tecnológicos. El último hito en estrategia transformadora lo constituye el Plan de
 
 ## Ficha `sub_div_017` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:69fb6aabb947 · fuente: - · ingesta: - -->
+<!-- hash:fd34c6a206be · fuente: - · ingesta: - -->
 
 El título IV finaliza con el capítulo II, que regula la transferencia y uso compartido de
 
@@ -2126,33 +2115,13 @@ Disposición transitoria primera.  Destrucción de documentos en soporte no elec
 
 (Anulada) 
 
-Disposición transitoria segunda.  Portales de internet existentes y aplicaciones específicas
-
-en el ámbito estatal.
-
-1. La supresión de los portales de internet creados en el ámbito estatal antes de la
-
-entrada en vigor de este real decreto se regirá por las reglas aplicables en el momento de su
-
-creación.
-
-2. En el plazo de seis meses desde la entrada en vigor de este real decreto, en el ámbito
-
-de cada ministerio se analizará la oportunidad del mantenimiento de sus portales de internet
-
-existentes y los de sus organismos públicos o entidades de derecho público vinculados o
-
-dependientes respectivos, así como de las páginas web promocionales («microsites»). Para
-
-ese análisis se aplicarán los mismos criterios previstos en el artículo 6 para la creación de
-
-nuevos portales y se decidirá acerca de su mantenimiento o su supresión.
-
-En caso de que se decida la supresión, se valorará si es pertinente o no incorporar en el
-
-PAGe de la Administración General del Estado la información que se ha contenido en dichos
-
-portales hasta la supresión.
+Disposición transitoria segunda. Portales de internet existentes y aplicaciones específicas en el ámbito estatal.
+1. La supresión de los portales de internet creados en el ámbito estatal antes de la entrada en vigor de este real decreto se regirá por las reglas aplicables en el momento de su creación.
+2. En el plazo de seis meses desde la entrada en vigor de este real decreto, en el ámbito de cada ministerio se analizará la oportunidad del mantenimiento de sus portales de internet existentes y los de sus organismos públicos o entidades de derecho público vinculados o dependientes respectivos, así como de las páginas web promocionales («microsites»). Para ese análisis se aplicarán los mismos criterios previstos en el artículo 6 para la creación de nuevos portales y se decidirá acerca de su mantenimiento o su supresión.
+En caso de que se decida la supresión, se valorará si es pertinente o no incorporar en el PAGe de la Administración General del Estado la información que se ha contenido en dichos portales hasta la supresión.
+3. Realizado el proceso previsto en el apartado anterior, en el plazo máximo de un año desde la entrada en vigor de este real decreto se publicará en el PAGe de la Administración General del Estado una Resolución del Secretario General de Función Pública, en la que figurará el listado de portales de internet activos de la Administración General del Estado y de los organismos públicos o entidades de derecho público vinculados o dependientes de esta.
+4. En el plazo máximo de un año desde la entrada en vigor de este real decreto, y a partir de la información facilitada por los ministerios, la Secretaría General de Administración Digital realizará el censo de aplicaciones específicas diseñadas para dispositivos móviles («app») para su utilización en los procedimientos de la Administración General del Estado.
+5. En el ámbito de la Administración General del Estado, los portales de internet muy reconocidos e identificables por los usuarios, creados antes de la entrada en vigor de este real decreto se regirán por las reglas aplicables en el momento de su creación en cuanto a nomenclatura, sin necesidad de que modifiquen el nombre del dominio de segundo nivel.
 
 ## Ficha `sub_div_018` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
 <!-- hash:5dfc8cb6f0d3 · fuente: - · ingesta: - -->
@@ -2243,35 +2212,7 @@ TÍTULO I
 Portales de internet, Punto de Acceso General electrónico y sedes electrónicas
 
 ## Ficha `sub_div_019` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:c9ffd994c302 · fuente: - · ingesta: - -->
-
-3. Realizado el proceso previsto en el apartado anterior, en el plazo máximo de un año
-
-desde la entrada en vigor de este real decreto se publicará en el PAGe de la Administración
-
-General del Estado una Resolución del Secretario General de Función Pública, en la que
-
-figurará el listado de portales de internet activos de la Administración General del Estado y
-
-de los organismos públicos o entidades de derecho público vinculados o dependientes de
-
-esta.
-
-4. En el plazo máximo de un año desde la entrada en vigor de este real decreto, y a
-
-partir de la información facilitada por los ministerios, la Secretaría General de Administración
-
-Digital realizará el censo de aplicaciones específicas diseñadas para dispositivos móviles
-
-(«app») para su utilización en los procedimientos de la Administración General del Estado.
-
-5. En el ámbito de la Administración General del Estado, los portales de internet muy
-
-reconocidos e identificables por los usuarios, creados antes de la entrada en vigor de este
-
-real decreto se regirán por las reglas aplicables en el momento de su creación en cuanto a
-
-nomenclatura, sin necesidad de que modifiquen el nombre del dominio de segundo nivel.
+<!-- hash:aa0d795b6da9 · fuente: - · ingesta: - -->
 
 Disposición derogatoria única.  Derogación normativa.
 
@@ -3816,7 +3757,7 @@ administrativas a las sedes electrónicas y sedes electrónicas asociadas y sist
 notificaciones electrónicas aplicables.
 
 ## Ficha `sub_div_039` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:7679c4aaf36a · fuente: - · ingesta: - -->
+<!-- hash:89224849958d · fuente: - · ingesta: - -->
 
 De acuerdo con lo previsto en el artículo 2.2.b) de la Ley 39/2015, de 1 de octubre, y el
 
@@ -3966,27 +3907,9 @@ mantendrán su naturaleza de sede electrónica. Las subsedes electrónicas de es
 
 a tener naturaleza de sedes electrónicas asociadas.
 
-Disposición adicional séptima.  Interoperabilidad de los registros electrónicos de
-
-apoderamientos.
-
-1. En aplicación de lo previsto en el artículo 6 de la Ley 39/2015, de 1 de octubre, y el
-
-Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de
-
-Interoperabilidad en el ámbito de la Administración Electrónica, la Norma Técnica de
-
-Interoperabilidad establecerá el modelo de datos y las condiciones de interoperabilidad de
-
-los registros electrónicos de apoderamientos, abordando los aspectos funcionales y técnicos
-
-para la plena interoperabilidad de los registros electrónicos de apoderamientos
-
-pertenecientes a las Administraciones, así como la interconexión de estos a las sedes
-
-electrónicas, a los registros mercantiles, de la propiedad y a los protocolos notariales.
-
-2. En el ámbito de la Administración General del Estado, el cumplimiento de las
+Disposición adicional séptima. Interoperabilidad de los registros electrónicos de apoderamientos.
+1. En aplicación de lo previsto en el artículo 6 de la Ley 39/2015, de 1 de octubre, y el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica, la Norma Técnica de Interoperabilidad establecerá el modelo de datos y las condiciones de interoperabilidad de los registros electrónicos de apoderamientos, abordando los aspectos funcionales y técnicos para la plena interoperabilidad de los registros electrónicos de apoderamientos pertenecientes a las Administraciones, así como la interconexión de estos a las sedes electrónicas, a los registros mercantiles, de la propiedad y a los protocolos notariales.
+2. En el ámbito de la Administración General del Estado, el cumplimiento de las previsiones del artículo 33.2 del Reglamento sobre el acceso al Registro Electrónico de Apoderamientos de la Administración General del Estado está vinculado a la aprobación y aplicación de la Norma Técnica a que se refiere el apartado 1 anterior.
 
 ## Ficha `sub_div_040` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
 <!-- hash:e10ddc8744cf · fuente: - · ingesta: - -->
@@ -4473,7 +4396,7 @@ de su producción, pudiendo determinar en qué fase y por quién se han producid
 caso, las modificaciones del documento original.
 
 ## Ficha `sub_div_045` — Orden HAP/1949/2014, de 13 de octubre, por la que se regula el Punto de Acceso General de la Administración General del
-<!-- hash:986658ed6be9 · fuente: - · ingesta: - -->
+<!-- hash:a31bcc1772d9 · fuente: - · ingesta: - -->
 
 Orden HAP/1949/2014, de 13 de octubre, por la que se regula el 
 Punto de Acceso General de la Administración General del Estado y 
@@ -4514,8 +4437,7 @@ procedimientos e informaciones accesibles de la Administración General del Esta
 organismos públicos vinculados o dependientes de la misma.
 Las funciones principales del citado Punto, como posibilitar el acceso a la información y 
 servicios de la Administración General del Estado, Comunidades Autónomas y Entidades 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 Locales, han venido realizándose parcialmente en los últimos años a través del sitio web 
 Portal 060 (www.060.es), establecido en el ámbito de la Red 060 de Atención al Ciudadano, 
 creada al amparo del Acuerdo de Consejo de Ministros de 15 julio de 2005 y, por ende, 
@@ -4556,13 +4478,7 @@ CAPÍTULO II
 Punto de Acceso General
 
 ## Ficha `sub_div_046` — Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector públ
-<!-- hash:70568648ab29 · fuente: - · ingesta: - -->
-
-previsiones del artículo 33.2 del Reglamento sobre el acceso al Registro Electrónico de
-
-Apoderamientos de la Administración General del Estado está vinculado a la aprobación y
-
-aplicación de la Norma Técnica a que se refiere el apartado 1 anterior.
+<!-- hash:017351bfdba8 · fuente: - · ingesta: - -->
 
 Disposición adicional octava.  Supletoriedad en Registro Civil.
 

@@ -65,7 +65,7 @@ Cámaras.
 ratificación.
 
 ## Ficha `sub_div_002` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:530c1687a5cb · fuente: - · ingesta: - -->
+<!-- hash:8bde27d1da09 · fuente: - · ingesta: - -->
 
 Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
 
@@ -131,9 +131,7 @@ e) bis. Del control previo de inconstitucionalidad en el supuesto previsto en el
 
 setenta y nueve de la presente Ley.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 f) De las impugnaciones previstas en el número dos del artículo ciento sesenta y uno de
 
@@ -263,16 +261,28 @@ que incumbe sustituir al Presidente en caso de vacante, ausencia u otro motivo l
 
 presidir la Sala Segunda.
 
-Artículo diez.
-
+Artículo diez
 1. El Tribunal en Pleno conoce de los siguientes asuntos:
-
 a) De la constitucionalidad o inconstitucionalidad de los tratados internacionales.
-
-b) De los recursos de inconstitucionalidad contra las leyes y demás disposiciones con
+b) De los recursos de inconstitucionalidad contra las leyes y demás disposiciones con valor de ley, excepto los de mera aplicación de doctrina, cuyo conocimiento podrá atribuirse a las Salas en el trámite de admisión. Al atribuir a la Sala el conocimiento del recurso, el Pleno deberá señalar la doctrina constitucional de aplicación.
+c) De las cuestiones de constitucionalidad que reserve para sí; las demás deberán deferirse a las Salas según un turno objetivo.
+d) De los conflictos constitucionales de competencia entre el Estado y las Comunidades Autónomas o de los de éstas entre sí.
+d) bis. De los recursos previos de inconstitucionalidad contra Proyectos de Estatutos de Autonomía y contra Propuestas de Reforma de los Estatutos de Autonomía.
+e) De las impugnaciones previstas en el apartado 2 del artículo 161 de la Constitución.
+f) De los conflictos en defensa de la autonomía local.
+g) De los conflictos entre los órganos constitucionales del Estado.
+h) De las anulaciones en defensa de la jurisdicción del Tribunal previstas en el artículo 4.3.
+i) De la verificación del cumplimiento de los requisitos exigidos para el nombramiento de Magistrado del Tribunal Constitucional.
+j) Del nombramiento de los Magistrados que han de integrar cada una de las Salas.
+k) De la recusación de los Magistrados del Tribunal Constitucional.
+l) Del cese de los Magistrados del Tribunal Constitucional en los casos previstos en el artículo 23.
+m) De la aprobación y modificación de los reglamentos del Tribunal.
+n) De cualquier otro asunto que sea competencia del Tribunal pero recabe para sí el Pleno, a propuesta del Presidente o de tres Magistrados, así como de los demás asuntos que le puedan ser atribuidos expresamente por una ley orgánica.
+2. En los casos previstos en los párrafos d), e) y f) del apartado anterior, en el trámite de admisión la decisión de fondo podrá atribuirse a la Sala que corresponda según un turno objetivo, lo que se comunicará a las partes.
+3. El Tribunal en Pleno, en ejercicio de su autonomía como órgano constitucional, elabora su presupuesto, que se integra como una sección independiente dentro de los Presupuestos Generales del Estado.
 
 ## Ficha `sub_div_003` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:f798cff282c7 · fuente: - · ingesta: - -->
+<!-- hash:db47cfb93170 · fuente: - · ingesta: - -->
 
 Artículo veintinueve.
 
@@ -420,52 +430,13 @@ CAPÍTULO III
 
 De la cuestión de inconstitucionalidad promovida por Jueces o Tribunales
 
-Artículo treinta y cinco.
-
-Uno. Cuando un Juez o Tribunal, de oficio o a instancia de parte, considere que una
-
-norma con rango de Ley aplicable al caso y de cuya validez dependa el fallo pueda ser
-
-contraria a la Constitución, planteará la cuestión al Tribunal Constitucional con sujeción a lo
-
-dispuesto en esta Ley. 
-
-Dos. El órgano judicial sólo podrá plantear la cuestión una vez concluso el procedimiento
-
-y dentro del plazo para dictar sentencia, o la resolución jurisdiccional que procediese, y
-
-deberá concretar la ley o norma con fuerza de ley cuya constitucionalidad se cuestiona, el
-
-precepto constitucional que se supone infringido y especificar o justificar en qué medida la
-
-decisión del proceso depende de la validez de la norma en cuestión. Antes de adoptar
-
-mediante auto su decisión definitiva, el órgano judicial oirá a las partes y al Ministerio Fiscal
-
-para que en el plazo común e improrrogable de 10 días puedan alegar lo que deseen sobre
-
-la pertinencia de plantear la cuestión de inconstitucionalidad, o sobre el fondo de ésta;
-
-seguidamente y sin más trámite, el juez resolverá en el plazo de tres días. Dicho auto no
-
-será susceptible de recurso de ninguna clase. No obstante, la cuestión de
-
-inconstitucionalidad podrá ser intentada de nuevo en las sucesivas instancias o grados en
-
-tanto no se llegue a sentencia firme.
+Artículo treinta y cinco
+Uno. Cuando un Juez o Tribunal, de oficio o a instancia de parte, considere que una norma con rango de Ley aplicable al caso y de cuya validez dependa el fallo pueda ser contraria a la Constitución, planteará la cuestión al Tribunal Constitucional con sujeción a lo dispuesto en esta Ley.
+Dos. El órgano judicial sólo podrá plantear la cuestión una vez concluso el procedimiento y dentro del plazo para dictar sentencia, o la resolución jurisdiccional que procediese, y deberá concretar la ley o norma con fuerza de ley cuya constitucionalidad se cuestiona, el precepto constitucional que se supone infringido y especificar o justificar en qué medida la decisión del proceso depende de la validez de la norma en cuestión. Antes de adoptar mediante auto su decisión definitiva, el órgano judicial oirá a las partes y al Ministerio Fiscal para que en el plazo común e improrrogable de 10 días puedan alegar lo que deseen sobre la pertinencia de plantear la cuestión de inconstitucionalidad, o sobre el fondo de ésta; seguidamente y sin más trámite, el juez resolverá en el plazo de tres días. Dicho auto no será susceptible de recurso de ninguna clase. No obstante, la cuestión de inconstitucionalidad podrá ser intentada de nuevo en las sucesivas instancias o grados en tanto no se llegue a sentencia firme.
+Tres. El planteamiento de la cuestión de constitucionalidad originará la suspensión provisional de las actuaciones en el proceso judicial hasta que el Tribunal Constitucional se pronuncie sobre su admisión. Producida ésta el proceso judicial permanecerá suspendido hasta que el Tribunal Constitucional resuelva definitivamente sobre la cuestión.
 
 ## Ficha `sub_div_004` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:4cb4b231d28b · fuente: - · ingesta: - -->
-
-c) Al Gobierno con el Congreso de los Diputados, el Senado o el Consejo General del
-
-Poder Judicial; o a cualquiera de estos órganos constitucionales entre sí.
-
-2. El Tribunal Constitucional entenderá también de los conflictos en defensa de la
-
-autonomía local que planteen los municipios y provincias frente al Estado o a una
-
-Comunidad Autónoma.
+<!-- hash:1d736d3a2e40 · fuente: - · ingesta: - -->
 
 CAPÍTULO II
 
@@ -646,67 +617,7 @@ defensa de la competencia ejercida se invocare la existencia de la norma legal h
 la forma prevista para el recurso de inconstitucionalidad.
 
 ## Ficha `sub_div_005` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:2d0ddf889a11 · fuente: - · ingesta: - -->
-
-valor de ley, excepto los de mera aplicación de doctrina, cuyo conocimiento podrá atribuirse
-
-a las Salas en el trámite de admisión. Al atribuir a la Sala el conocimiento del recurso, el
-
-Pleno deberá señalar la doctrina constitucional de aplicación.
-
-c) De las cuestiones de constitucionalidad que reserve para sí; las demás deberán
-
-deferirse a las Salas según un turno objetivo.
-
-d) De los conflictos constitucionales de competencia entre el Estado y las Comunidades
-
-Autónomas o de los de éstas entre sí.
-
-d) bis. De los recursos previos de inconstitucionalidad contra Proyectos de Estatutos de
-
-Autonomía y contra Propuestas de Reforma de los Estatutos de Autonomía.
-
-e) De las impugnaciones previstas en el apartado 2 del artículo 161 de la Constitución.
-
-f) De los conflictos en defensa de la autonomía local.
-
-g) De los conflictos entre los órganos constitucionales del Estado.
-
-h) De las anulaciones en defensa de la jurisdicción del Tribunal previstas en el artículo
-
-4.3.
-
-i) De la verificación del cumplimiento de los requisitos exigidos para el nombramiento de
-
-Magistrado del Tribunal Constitucional.
-
-j) Del nombramiento de los Magistrados que han de integrar cada una de las Salas.
-
-k) De la recusación de los Magistrados del Tribunal Constitucional.
-
-l) Del cese de los Magistrados del Tribunal Constitucional en los casos previstos en el
-
-artículo 23.
-
-m) De la aprobación y modificación de los reglamentos del Tribunal.
-
-n) De cualquier otro asunto que sea competencia del Tribunal pero recabe para sí el
-
-Pleno, a propuesta del Presidente o de tres Magistrados, así como de los demás asuntos
-
-que le puedan ser atribuidos expresamente por una ley orgánica.
-
-2. En los casos previstos en los párrafos d), e) y f) del apartado anterior, en el trámite de
-
-admisión la decisión de fondo podrá atribuirse a la Sala que corresponda según un turno
-
-objetivo, lo que se comunicará a las partes.
-
-3. El Tribunal en Pleno, en ejercicio de su autonomía como órgano constitucional,
-
-elabora su presupuesto, que se integra como una sección independiente dentro de los
-
-Presupuestos Generales del Estado. 
+<!-- hash:c187ea3efa89 · fuente: - · ingesta: - -->
 
 Artículo once.
 
@@ -1034,13 +945,7 @@ reservadas a Ley Orgánica o impliquen modificación o derogación de una Ley ap
 tal carácter, cualquiera que sea su contenido.
 
 ## Ficha `sub_div_007` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:e350574c797b · fuente: - · ingesta: - -->
-
-cumplimentará el envío dentro del plazo señalado y emplazará a quienes fueron parte en el
-
-procedimiento antecedente para que puedan comparecer en el proceso constitucional en el
-
-plazo de diez días.
+<!-- hash:d5a070897f5a · fuente: - · ingesta: - -->
 
 Artículo cincuenta y dos.
 
@@ -1208,30 +1113,15 @@ CAPÍTULO I
 
 Disposiciones generales
 
-Artículo cincuenta y nueve.
-
-1. El Tribunal Constitucional entenderá de los conflictos que se susciten sobre las
-
-competencias o atribuciones asignadas directamente por la Constitución, los Estatutos de
-
-Autonomía o las leyes orgánicas u ordinarias dictadas para delimitar los ámbitos propios del
-
-Estado y las Comunidades Autónomas y que opongan:
-
+Artículo cincuenta y nueve
+1. El Tribunal Constitucional entenderá de los conflictos que se susciten sobre las competencias o atribuciones asignadas directamente por la Constitución, los Estatutos de Autonomía o las leyes orgánicas u ordinarias dictadas para delimitar los ámbitos propios del Estado y las Comunidades Autónomas y que opongan:
 a) Al Estado con una o más Comunidades Autónomas.
-
 b) A dos o más Comunidades Autónomas entre sí.
+c) Al Gobierno con el Congreso de los Diputados, el Senado o el Consejo General del Poder Judicial; o a cualquiera de estos órganos constitucionales entre sí.
+2. El Tribunal Constitucional entenderá también de los conflictos en defensa de la autonomía local que planteen los municipios y provincias frente al Estado o a una Comunidad Autónoma.
 
 ## Ficha `sub_div_008` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:a86f71457251 · fuente: - · ingesta: - -->
-
-Tres. El planteamiento de la cuestión de constitucionalidad originará la suspensión
-
-provisional de las actuaciones en el proceso judicial hasta que el Tribunal Constitucional se
-
-pronuncie sobre su admisión. Producida ésta el proceso judicial permanecerá suspendido
-
-hasta que el Tribunal Constitucional resuelva definitivamente sobre la cuestión.
+<!-- hash:da2f84fbf74f · fuente: - · ingesta: - -->
 
 Artículo treinta y seis.
 
@@ -1559,7 +1449,7 @@ mismo al órgano requerido y le fijará el plazo de un mes para formular las ale
 estime procedentes. Idénticos traslados y emplazamientos se harán a todos los demás
 
 ## Ficha `sub_div_010` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:c9192edaeb46 · fuente: - · ingesta: - -->
+<!-- hash:e4f3cef7b326 · fuente: - · ingesta: - -->
 
 órganos legitimados para plantear este género de conflictos, los cuales podrán comparecer
 
@@ -1743,22 +1633,13 @@ TÍTULO VI
 
 De la declaración sobre la constitucionalidad de los tratados internacionales
 
-Artículo setenta y ocho.
-
-Uno. El Gobierno o cualquiera de ambas Cámaras podrán requerir al Tribunal
+Artículo setenta y ocho
+Uno. El Gobierno o cualquiera de ambas Cámaras podrán requerir al Tribunal Constitucional para que se pronuncie sobre la existencia o inexistencia de contradicción entre la Constitución y las estipulaciones de un tratado internacional cuyo texto estuviera ya definitivamente fijado, pero al que no se hubiere prestado aún el consentimiento del Estado.
+Dos. Recibido el requerimiento, el Tribunal Constitucional emplazará al solicitante y a los restantes órganos legitimados, según lo previsto en el apartado anterior, a fin de que, en el término de un mes, expresen su opinión fundada sobre la cuestión. Dentro del mes siguiente al transcurso de este plazo y salvo lo dispuesto en el apartado siguiente, el Tribunal Constitucional emitirá su declaración, que, de acuerdo con lo establecido en el artículo noventa y cinco de la Constitución, tendrá carácter vinculante.
+Tres. En cualquier momento podrá el Tribunal Constitucional solicitar de los órganos mencionados en el apartado anterior o de otras personas físicas o jurídicas u otros órganos del Estado o de las Comunidades Autónomas, cuantas aclaraciones, ampliaciones o precisiones estimen necesarias, alargando el plazo de un mes antes citado en el mismo tiempo que hubiese concedido para responder a sus consultas, que no podrá exceder de treinta días.
 
 ## Ficha `sub_div_011` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:850ff0546ab6 · fuente: - · ingesta: - -->
-
-comparecidos en el proceso constitucional la eventual existencia de otros motivos distintos
-
-de los alegados, con relevancia para acordar lo procedente sobre la admisión o inadmisión y,
-
-en su caso, sobre la estimación o desestimación de la pretensión constitucional. La
-
-audiencia será común, por plazo no superior al de diez días con suspensión del término para
-
-dictar la resolución que procediere.
+<!-- hash:2c36ada6db19 · fuente: - · ingesta: - -->
 
 Artículo ochenta y cinco.
 
@@ -2134,37 +2015,7 @@ El Tribunal Constitucional adscribirá a su servicio el personal de la Administr
 Justicia y demás funcionarios en las condiciones que fije su reglamento. Podrá, asimismo,
 
 ## Ficha `sub_div_013` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:8f0abe385c97 · fuente: - · ingesta: - -->
-
-Constitucional para que se pronuncie sobre la existencia o inexistencia de contradicción
-
-entre la Constitución y las estipulaciones de un tratado internacional cuyo texto estuviera ya
-
-definitivamente fijado, pero al que no se hubiere prestado aún el consentimiento del Estado.
-
-Dos. Recibido el requerimiento, el Tribunal Constitucional emplazará al solicitante y a los
-
-restantes órganos legitimados, según lo previsto en el apartado anterior, a fin de que, en el
-
-término de un mes, expresen su opinión fundada sobre la cuestión. Dentro del mes siguiente
-
-al transcurso de este plazo y salvo lo dispuesto en el apartado siguiente, el Tribunal
-
-Constitucional emitirá su declaración, que, de acuerdo con lo establecido en el artículo
-
-noventa y cinco de la Constitución, tendrá carácter vinculante. 
-
-Tres. En cualquier momento podrá el Tribunal Constitucional solicitar de los órganos
-
-mencionados en el apartado anterior o de otras personas físicas o jurídicas u otros órganos
-
-del Estado o de las Comunidades Autónomas, cuantas aclaraciones, ampliaciones o
-
-precisiones estimen necesarias, alargando el plazo de un mes antes citado en el mismo
-
-tiempo que hubiese concedido para responder a sus consultas, que no podrá exceder de
-
-treinta días.
+<!-- hash:1d68615c2649 · fuente: - · ingesta: - -->
 
 TÍTULO VI BIS
 
@@ -2312,9 +2163,8 @@ aquellos procesos con objetos conexos que justifiquen la unidad de tramitación 
 
 La audiencia se hará por plazo que no exceda de diez días.
 
-Artículo ochenta y cuatro.
-
-El Tribunal, en cualquier tiempo anterior a la decisión, podrá comunicar a los
+Artículo ochenta y cuatro
+El Tribunal, en cualquier tiempo anterior a la decisión, podrá comunicar a los comparecidos en el proceso constitucional la eventual existencia de otros motivos distintos de los alegados, con relevancia para acordar lo procedente sobre la admisión o inadmisión y, en su caso, sobre la estimación o desestimación de la pretensión constitucional. La audiencia será común, por plazo no superior al de diez días con suspensión del término para dictar la resolución que procediere.
 
 ## Ficha `sub_div_014` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
 <!-- hash:1af6b61856f6 · fuente: - · ingesta: - -->
@@ -2356,17 +2206,7 @@ Los referidos conflictos se tramitarán y resolverán con arreglo al procedimien
 establecido en los artículos 63 y siguientes de esta Ley.
 
 ## Ficha `sub_div_015` — Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional
-<!-- hash:4d8b3bbbdec7 · fuente: - · ingesta: - -->
-
-contratar personal en régimen laboral para el desempeño de puestos que no impliquen
-
-participación directa ni indirecta en el ejercicio de las atribuciones del Tribunal Constitucional,
-
-y cuyas funciones sean propias de oficios, auxiliares de carácter instrumental o de apoyo
-
-administrativo. La contratación de este personal laboral se realizará mediante procesos de
-
-selección ajustados a los principios de igualdad, mérito y capacidad.
+<!-- hash:d093206ad72c · fuente: - · ingesta: - -->
 
 Disposición transitoria primera.
 

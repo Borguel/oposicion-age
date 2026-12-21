@@ -1528,7 +1528,7 @@ El Gobierno, en el informe anual al que hace referencia el artículo 147 de esta
 incluirá los datos relativos al gasto público en educación.
 
 ## Ficha `sub_div_017` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:d1a8991ef0eb · fuente: - · ingesta: - -->
+<!-- hash:7bf574c89880 · fuente: - · ingesta: - -->
 
 Artículo 157.  Recursos para la mejora de los aprendizajes y apoyo al profesorado.
 1. Corresponde a las Administraciones educativas proveer los recursos necesarios para 
@@ -1605,65 +1605,19 @@ contenidos en la Constitución y a lo dispuesto en la presente ley.
 Disposición adicional quinta.  Calendario escolar.
 El calendario escolar, que fijarán anualmente las Administraciones educativas, 
 comprenderá un mínimo de 175 días lectivos para las enseñanzas obligatorias.
-Disposición adicional sexta.  Bases del régimen estatutario de la función pública docente.
-1. Son bases del régimen estatutario de los funcionarios públicos docentes, además de 
-las recogidas, con tal carácter, en la Ley 30/1984, de 2 de agosto, de Medidas para la 
-Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, las reguladas 
-por esta Ley y la normativa que la desarrolle, para el ingreso, la movilidad entre los cuerpos 
-docentes, la reordenación de los cuerpos y escalas, y la provisión de plazas mediante 
-concursos de traslados de ámbito estatal. El Gobierno desarrollará reglamentariamente 
-dichas bases en aquellos aspectos básicos que sean necesarios para garantizar el marco 
-común básico de la función pública docente.
-2. Las Comunidades Autónomas ordenarán su función pública docente en el marco de 
-sus competencias, respetando, en todo caso, las normas básicas a que se hace referencia 
-en el apartado anterior.
-3. Periódicamente, las Administraciones educativas convocarán concursos de traslado 
-de ámbito estatal, a efectos de proceder a la provisión de las plazas vacantes que 
-determinen en los centros docentes de enseñanza dependientes de aquéllas, así como para 
-garantizar la posible concurrencia de los funcionarios de su ámbito d
+Disposición adicional sexta. Bases del régimen estatutario de la función pública docente.
+1. Son bases del régimen estatutario de los funcionarios públicos docentes, además de las recogidas, con tal carácter, en la Ley 30/1984, de 2 de agosto, de Medidas para la Reforma de la Función Pública, modificada por la Ley 23/1988, de 28 de julio, las reguladas por esta Ley y la normativa que la desarrolle, para el ingreso, la movilidad entre los cuerpos docentes, la reordenación de los cuerpos y escalas, y la provisión de plazas mediante concursos de traslados de ámbito estatal. El Gobierno desarrollará reglamentariamente dichas bases en aquellos aspectos básicos que sean necesarios para garantizar el marco común básico de la función pública docente.
+2. Las Comunidades Autónomas ordenarán su función pública docente en el marco de sus competencias, respetando, en todo caso, las normas básicas a que se hace referencia en el apartado anterior.
+3. Periódicamente, las Administraciones educativas convocarán concursos de traslado de ámbito estatal, a efectos de proceder a la provisión de las plazas vacantes que determinen en los centros docentes de enseñanza dependientes de aquéllas, así como para garantizar la posible concurrencia de los funcionarios de su ámbito de gestión a plazas de otras Administraciones educativas y, en su caso, si procede, la adjudicación de aquellas que resulten del propio concurso. En estos concursos podrán participar todos los funcionarios públicos docentes, cualquiera que sea la Administración educativa de la que dependan o por la que hayan ingresado, siempre que reúnan los requisitos generales y los específicos que, de acuerdo con las respectivas plantillas o relaciones de puestos de trabajo, establezcan dichas convocatorias.
+Estas convocatorias se harán públicas a través del Boletín Oficial del Estado y de los Diarios Oficiales de las Comunidades Autónomas convocantes. Incluirán un único baremo de méritos, entre los que se tendrán en cuenta los cursos de formación y perfeccionamiento superados, los méritos académicos y profesionales, la antigüedad, la pertenencia a alguno de los cuerpos de catedráticos y la evaluación voluntaria de la función docente.
+A los efectos de los concursos de traslados de ámbito estatal y del reconocimiento de la movilidad entre los cuerpos docentes, las actividades de formación organizadas por cualesquiera de las Administraciones educativas surtirán sus efectos en todo el territorio nacional.
+4. Durante los cursos escolares en los que no se celebren los concursos de ámbito estatal a los que se refiere esta disposición, las diferentes Administraciones educativas podrán organizar procedimientos de provisión referidos al ámbito territorial cuya gestión les corresponda y destinados a la cobertura de sus plazas, todo ello sin perjuicio de que en cualquier momento puedan realizar procesos de redistribución o de recolocación de sus efectivos.
+5. La provisión de plazas por funcionarios docentes en los centros superiores de enseñanzas artísticas se realizará por concurso específico, de acuerdo con lo que determinen las Administraciones educativas.
+6. Los funcionarios docentes que obtengan una plaza por concurso deberán permanecer en la misma un mínimo de dos años para poder participar en sucesivos concursos de provisión de puestos de trabajo.
 
 ## Ficha `sub_div_018` — Ley Orgánica 2/2006, de 3 de mayo, de Educación
-<!-- hash:960fc83cf2f7 · fuente: - · ingesta: - -->
+<!-- hash:77b53602e576 · fuente: - · ingesta: - -->
 
-e Catedráticos de Música y Artes Escénicas y de Artes Plásticas y 
-Diseño, realizarán las funciones que se les encomiendan en esta ley y las que 
-reglamentariamente se determinen. Los funcionarios de los Cuerpos de Catedráticos y 
-Catedráticas de Enseñanzas Artísticas Superiores realizarán las funciones que se dispongan 
-en su normativa específica.
-2. Con carácter preferente se atribuyen a los funcionarios de los cuerpos citados en el 
-apartado anterior, las siguientes funciones:
-a) La dirección de proyectos de innovación e investigación didáctica de la propia 
-especialidad que se realicen en el centro.
-b) El ejercicio de la jefatura de los departamentos de coordinación didáctica, así como, 
-en su caso, del departamento de orientación.
-c) La dirección de la formación en prácticas de los profesores de nuevo ingreso que se 
-incorporen al departamento.
-d) La coordinación de los programas de formación continua del profesorado que se 
-desarrollen dentro del departamento.
-e) La presidencia de los tribunales de acceso y en su caso ingreso a los respectivos 
-cuerpos de catedráticos.
-3. En el momento de hacerse efectiva la integración en los cuerpos de catedráticos de 
-enseñanza secundaria, de catedráticos de escuelas oficiales de idiomas y de catedráticos de 
-artes plásticas y diseño, los funcionarios de los respectivos cuerpos con la condición de 
-catedrático se incorporarán con la antigüedad que tuvieran en dicha condición y se les 
-respetarán los derechos de que vinieran disfrutando en el momento de hacerse efectiva la 
-integración, incluidos los derechos económicos reconocidos a los funcionarios provenientes 
-del cuerpo de catedráticos numerarios de bachillerato. La integración en los distintos cuerpos 
-de catedráticos se hará efectiva en los mismos puestos que tuvieran asignados en el 
-momento de la misma.
-4. La habilitación prevista en la disposición adicional primera de la Ley Orgánica 5/2002, 
-de 19 de junio, de las Cualificaciones y de la Formación profesional, se extenderá a los 
-funcionarios de los cuerpos de catedráticos de enseñanza secundaria en las condiciones y 
-con los requisitos establecidos en dicha Ley.
-5. Los funcionarios de los correspondientes Cuerpos de Catedráticos de Enseñanza 
-Secundaria, Enseñanzas Artísticas Superiores, Enseñanzas Artísticas Profesionales, 
-Escuelas Oficiales de Idiomas y de Artes Plásticas y Diseño a extinguir, participarán en los 
-concursos de provisión de puestos conjuntamente con los funcionarios de los cuerpos de 
-profesores de los niveles correspondientes, a las mismas vacantes, sin perjuicio de los 
-méritos específicos que les sean de aplicación por su pertenencia a los mencionados 
-cuerpos de catedráticos.
-6. La pertenencia a alguno de los cuerpos de catedráticos se valorará, a todos los 
-efectos, como mérito docente específico.
 Disposición adicional novena.  Requisitos para el ingreso en los cuerpos de funcionarios 
 docentes.
 1. Para el ingreso en el cuerpo de maestros serán requisitos indispensables estar en 
@@ -1901,7 +1855,7 @@ Disposición adicional decimosexta. Denominación de las etapas educativas.
 Las referencias, contenidas en la Ley Orgánica 8/1985, de 3 de julio, Reguladora del Derecho a la Educación, a los niveles educativos se entienden sustituidas por las denominaciones que, para los distintos niveles y etapas educativas y para los respectivos centros, se establecen en esta Ley.
 
 ## Ficha `sub_div_021` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:92e1cae36d81 · fuente: - · ingesta: - -->
+<!-- hash:b3fa4fff2b3a · fuente: - · ingesta: - -->
 
 Ley 3/2023, de 28 de febrero, de Empleo
 
@@ -1973,9 +1927,7 @@ encuadrado en el área política VIII «Nueva economía de los cuidados y polít
 
 tiene como reto y objetivo impulsar, en el marco del diálogo social, la reforma del mercado
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 laboral español para adecuarlo a la realidad y necesidades actuales y de manera que
 
@@ -5263,13 +5215,7 @@ presentación de los resultados. Al igual que estos, dichas recomendaciones tend
 público.
 
 ## Ficha `sub_div_056` — Ley 3/2023, de 28 de febrero, de Empleo
-<!-- hash:158c4a9632f4 · fuente: - · ingesta: - -->
-
-establezca su regulación específica, considerando en todo caso la distribución de 
-
-competencias entre el Ministerio de Trabajo y Economía Social y el Ministerio de Educación
-
-y Formación Profesional.
+<!-- hash:ac5978edb6e6 · fuente: - · ingesta: - -->
 
 Disposición adicional undécima.  Comunidad Autónoma del País Vasco.
 
@@ -5438,7 +5384,7 @@ herramientas tecnológicas que podrán especificarse en cada momento mediante de
 reglamentarios.
 
 ## Ficha `sub_div_057` — Real Decreto Legislativo 3/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley de Empleo. [Inclus
-<!-- hash:31b7e0a87035 · fuente: - · ingesta: - -->
+<!-- hash:d85fb50f95e2 · fuente: - · ingesta: - -->
 
 Real Decreto Legislativo 3/2015, de 23 de octubre, por el que se 
 aprueba el texto refundido de la Ley de Empleo. [Inclusión parcial]
@@ -5472,8 +5418,7 @@ funciones, patrimonio y tesorería propios, así como autonomía de gestión, ri
 establecido en la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la 
 Administración General del Estado, la Ley 30/1992, de 26 de noviembre, de Régimen 
 Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, la Ley 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 47/2003, de 26 de noviembre, General Presupuestaria y por las demás disposiciones de 
 aplicación a los organismos autónomos de la Administración General del Estado.
 

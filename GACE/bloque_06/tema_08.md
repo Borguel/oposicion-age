@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 92
 
 ## Ficha `sub_div_023` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:e162ac7b2d3f · fuente: - · ingesta: - -->
+<!-- hash:8e201ab8216e · fuente: - · ingesta: - -->
 
 Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se
 
@@ -68,9 +68,7 @@ en el texto refundido que se aprueba, se entenderán realizadas a los preceptos
 
 correspondientes del texto refundido.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Disposición derogatoria única.  Derogación normativa.
 
@@ -1270,7 +1268,7 @@ general, ya sea por sectores laborales en los que la prolongación de la jornada
 característica de su actividad.
 
 ## Ficha `sub_div_036` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:38e394cc4a82 · fuente: - · ingesta: - -->
+<!-- hash:3605ca3df72b · fuente: - · ingesta: - -->
 
 Artículo 142.  Sujeto responsable.
 1. El empresario es sujeto responsable del cumplimiento de la obligación de cotizar e 
@@ -1307,39 +1305,14 @@ de pagar total o parcialmente la prima o parte de cuota a cargo del empresario.
 Igualmente, será nulo todo pacto que pretenda alterar las bases de cotización que se 
 fijan en el artículo 147.
 
-Artículo 144.  Duración de la obligación de cotizar.
-1. La obligación de cotizar nacerá con el inicio de la prestación del trabajo, incluido el 
-período de prueba. La mera solicitud de la afiliación o alta del trabajador al organismo 
-competente de la Administración de la Seguridad Social surtirá en todo caso idéntico efecto.
-2. La obligación de cotizar se mantendrá por todo el período en que el trabajador esté en 
-alta en el Régimen General o preste sus servicios, aunque estos revistan carácter 
-discontinuo. Dicha obligación subsistirá asimismo respecto a los trabajadores que se 
-encuentren cumpliendo deberes de carácter público o desempeñando cargos de 
-representación sindical, siempre que ello no dé lugar a la excedencia en el trabajo.
-3. Dicha obligación solo se extinguirá con la solicitud en regla de la baja en el Régimen 
-General al organismo competente de la Administración de la Seguridad Social. Sin embargo, 
-dicha comunicación no extinguirá la obligación de cotizar si continuase la prestación de 
-trabajo.
-4. La obligación de cotizar continuará en la situación de incapacidad temporal, cualquiera 
-que sea su causa, incluidas las situaciones especiales de incapacidad temporal por 
-menstruación incapacitante secundaria, interrupción del embarazo, sea voluntaria o no, 
-gestación desde el día primero de la semana trigésima novena y aquella en la que se 
-encuentren las personas donantes de órganos o tejidos para su trasplante; en la de 
-nacimiento y cuidado de menor; en la de riesgo durante el embarazo y en la de riesgo 
-durante la lactancia natural; así como en las demás situaciones previstas en el artículo 166 
-en que así se establezca reglamentariamente. 
-Sin perjuicio de lo dispuesto en el párrafo anterior, las empresas tendrán derecho a una 
-reducción del 75 por ciento de las cuotas empresariales a la Seguridad Social por 
-contingencias comunes durante la situación de incapacidad temporal de aquellos 
-trabajadores que hubieran cumplido la edad de 62 años. A estas reducciones de cuotas no 
-les resultará de aplicación lo establecido en el artículo 20.1.
-5. La obligación de cotizar se suspenderá durante las situaciones de huelga y cierre 
-patronal.
-6. La obligación de cotizar por las contingencias de accidentes de trabajo y 
-enfermedades profesionales existirá aunque la empresa, con infracción de lo dispuesto en 
-esta ley, no tuviera establecida la protección de su personal, o de parte de él, respecto a 
-dichas contingencias. En tal caso, las primas debidas se devengarán a favor de la Tesorería 
-General de la Seguridad Social.
+Artículo 144. Duración de la obligación de cotizar.
+1. La obligación de cotizar nacerá con el inicio de la prestación del trabajo, incluido el período de prueba. La mera solicitud de la afiliación o alta del trabajador al organismo competente de la Administración de la Seguridad Social surtirá en todo caso idéntico efecto.
+2. La obligación de cotizar se mantendrá por todo el período en que el trabajador esté en alta en el Régimen General o preste sus servicios, aunque estos revistan carácter discontinuo. Dicha obligación subsistirá asimismo respecto a los trabajadores que se encuentren cumpliendo deberes de carácter público o desempeñando cargos de representación sindical, siempre que ello no dé lugar a la excedencia en el trabajo.
+3. Dicha obligación solo se extinguirá con la solicitud en regla de la baja en el Régimen General al organismo competente de la Administración de la Seguridad Social. Sin embargo, dicha comunicación no extinguirá la obligación de cotizar si continuase la prestación de trabajo.
+4. La obligación de cotizar continuará en la situación de incapacidad temporal, cualquiera que sea su causa, incluidas las situaciones especiales contenidas en la letra a) del artículo 169.1; en la de nacimiento y cuidado de menor; en la de riesgo durante el embarazo y en la de riesgo durante la lactancia natural; así como en las demás situaciones previstas en el artículo 166 en que así se establezca reglamentariamente.
+Sin perjuicio de lo dispuesto en el párrafo anterior, las empresas tendrán derecho a una reducción del 75 por ciento de las cuotas empresariales a la Seguridad Social por contingencias comunes durante la situación de incapacidad temporal de aquellos trabajadores que hubieran cumplido la edad de 62 años. A estas reducciones de cuotas no les resultará de aplicación lo establecido en el artículo 20.1.
+5. La obligación de cotizar se suspenderá durante las situaciones de huelga y cierre patronal.
+6. La obligación de cotizar por las contingencias de accidentes de trabajo y enfermedades profesionales existirá aunque la empresa, con infracción de lo dispuesto en esta ley, no tuviera establecida la protección de su personal, o de parte de él, respecto a dichas contingencias. En tal caso, las primas debidas se devengarán a favor de la Tesorería General de la Seguridad Social.
 
 Artículo 145.  Tipo de cotización.
 1. El tipo de cotización tendrá carácter único para todo el ámbito de protección de este 
@@ -4119,101 +4092,7 @@ CAPÍTULO III
 Disposiciones comunes a las prestaciones no contributivas
 
 ## Ficha `sub_div_078` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:4b0b348eb7f8 · fuente: - · ingesta: - -->
-
-cotizada, el tipo de cotización previsto en la normativa reguladora del convenio especial. De
-
-la cantidad resultante se deducirá la cotización, a cargo del Servicio Público de Empleo
-
-Estatal, correspondiente al periodo en el que el trabajador pueda tener derecho a la
-
-percepción del subsidio de desempleo, cuando corresponda cotizar por la contingencia de
-
-jubilación, calculándola en función de la base y tipo aplicable en la fecha de suscripción del
-
-convenio especial.
-
-Las cotizaciones correspondientes al convenio serán a cargo del empresario hasta la
-
-fecha en que el trabajador cumpla los sesenta y tres años, salvo en los casos de
-
-expedientes de despido colectivo por causas económicas, en los que dicha obligación se
-
-extenderá hasta el cumplimiento, por parte del trabajador, de los sesenta y un años.
-
-Dichas cotizaciones se ingresarán en la Tesorería General de la Seguridad Social, bien
-
-de una sola vez, dentro del mes siguiente al de la notificación por parte del citado servicio
-
-común de la cantidad a ingresar, bien de manera fraccionada garantizando el importe
-
-pendiente mediante aval solidario o a través de la sustitución del empresario en el
-
-cumplimiento de la obligación por parte de una entidad financiera o aseguradora, previo
-
-consentimiento de la Tesorería General de la Seguridad Social, en los términos que
-
-establezca el Ministerio de Empleo y Seguridad Social.
-
-A partir del cumplimiento por parte del trabajador de la edad de sesenta y tres o, en su
-
-caso, sesenta y un años, las aportaciones al convenio especial serán obligatorias y a su
-
-exclusivo cargo, debiendo ser ingresadas, en los términos previstos en la normativa
-
-reguladora del convenio especial, hasta el cumplimiento de la edad a que se refiere el
-
-artículo 205.1.a), o hasta la fecha en que, en su caso, acceda a la pensión de jubilación
-
-anticipada, sin perjuicio de lo previsto en el apartado 4.
-
-3. En caso de fallecimiento del trabajador o de reconocimiento de una pensión de
-
-incapacidad permanente durante el período de cotización correspondiente al empresario,
-
-este tendrá derecho al reintegro de las cuotas que, en su caso, se hubieran ingresado por el
-
-convenio especial correspondientes al período posterior a la fecha en que tuviera lugar el
-
-fallecimiento o el reconocimiento de la pensión, previa regularización anual y en los términos
-
-que reglamentariamente se establezcan.
-
-4. Si durante el período de cotización a cargo del empresario el trabajador realizase
-
-alguna actividad por la que se efectúen cotizaciones al sistema de la Seguridad Social, las
-
-cuotas coincidentes con las correspondientes a la actividad realizada, hasta la cuantía de
-
-estas últimas, se aplicarán al pago del convenio especial durante el período a cargo del 
-
-trabajador recogido en el último párrafo del apartado 2, en los términos que
-
-reglamentariamente se determinen y sin perjuicio del derecho del empresario al reintegro de
-
-las cuotas que procedan, de existir remanente en la fecha en que aquel cause la pensión de
-
-jubilación.
-
-5. Los reintegros a que se refieren los apartados 3 y 4 devengarán el interés legal del
-
-dinero vigente en la fecha en que se produzca su hecho causante, calculado desde el
-
-momento en que tenga lugar hasta la propuesta de pago.
-
-A tal efecto, el hecho causante del reintegro tendrá lugar en la fecha del fallecimiento del
-
-trabajador o en aquella en la que este hubiera causado pensión de incapacidad permanente
-
-para los supuestos previstos en el apartado 3, y en la fecha en que el trabajador hubiera
-
-causado pensión de jubilación, para el supuesto previsto en el apartado 4.
-
-6. En lo no previsto en los apartados precedentes, este convenio especial se regirá por lo
-
-dispuesto en las normas reglamentarias reguladoras del convenio especial en el sistema de
-
-la Seguridad Social.
+<!-- hash:863d52bfdac8 · fuente: - · ingesta: - -->
 
 Disposición adicional decimocuarta.  Régimen jurídico de los convenios especiales de los
 
@@ -4283,50 +4162,11 @@ supuesto de que los tipos de cotización generales se hayan modificado, al objet
 
 los objetivos expresados en el párrafo anterior.
 
-Disposición adicional decimosexta.  Cónyuge del titular de la explotación agraria.
-
-Las referencias al cónyuge del titular de la explotación agraria contenidas en el capítulo
-
-IV del título IV de esta ley se entenderán también realizadas a la persona ligada de forma
-
-estable con aquel por una relación de afectividad análoga a la conyugal una vez que se
+Disposición adicional decimosexta. Cónyuge del titular de la explotación agraria.
+Las referencias al cónyuge del titular de la explotación agraria contenidas en el capítulo IV del título IV de esta ley se entenderán también realizadas a la persona ligada de forma estable con aquel por una relación de afectividad análoga a la conyugal una vez que se regule, en el ámbito del campo de aplicación del sistema de la Seguridad Social y de los regímenes que conforman el mismo, el alcance del encuadramiento de la pareja de hecho del empresario o del titular del negocio industrial o mercantil o de la explotación agraria o marítimo-pesquera.
 
 ## Ficha `sub_div_079` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:e04da7a9443f · fuente: - · ingesta: - -->
-
-alta por dicha actividad hasta la fecha en que se produzca el hecho causante de la pensión
-
-de jubilación. 
-
-Asimismo, mantendrán el derecho a estos mismos beneficios quienes habiendo
-
-alcanzado la edad de acceso a la jubilación que en cada caso resulte de la aplicación de lo
-
-establecido en el apartado 1 de esta disposición adicional cesen en su actividad como
-
-miembro de dicho cuerpo, pero permanezcan en alta por razón del desempeño de una
-
-actividad laboral diferente, cualquiera que sea el régimen de la Seguridad Social en el que
-
-por razón de ésta queden encuadrados.
-
-3. En relación con el colectivo al que se refiere esta disposición, procederá aplicar un tipo
-
-de cotización adicional sobre la base de cotización por contingencias comunes, tanto para la
-
-empresa como para el trabajador.
-
-4. El sistema establecido en la presente disposición adicional será de aplicación a partir
-
-de la entrada en vigor de esta ley y, en ejercicios posteriores, en el marco de la Comisión
-
-Bilateral Generalidad-Estado se ajustarán los tipos de cotización y se actualizará el cálculo
-
-de la transferencia nominativa con la que la Administración General del Estado financiará a
-
-la Generalitat de Catalunya el coste de la jubilación anticipada de la Policía de la Generalitat-
-
-Mossos d’Esquadra.
+<!-- hash:60644d3c8804 · fuente: - · ingesta: - -->
 
 Disposición adicional vigésima ter.  Coeficientes reductores de la edad de jubilación de
 
@@ -4461,7 +4301,7 @@ los Montepíos de las Administraciones Públicas de Navarra.
 La presente disposición no será de aplicación en relación al Régimen Especial de la
 
 ## Ficha `sub_div_080` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:a838e9c19968 · fuente: - · ingesta: - -->
+<!-- hash:ae6b2014032c · fuente: - · ingesta: - -->
 
 de los Trabajadores por Cuenta Propia o Autónomos con respecto a profesionales
 
@@ -4593,43 +4433,14 @@ de jubilación anticipada de los miembros de los Cuerpos y Fuerzas de Seguridad 
 
 en el Régimen de Clases Pasivas.
 
-Disposición adicional vigésima bis.  Coeficientes reductores de la edad de jubilación de
-
-los miembros del Cuerpo de Mossos d’Esquadra.
-
-1. La edad ordinaria exigida para el acceso a la pensión de jubilación conforme al
-
-artículo 205.1.a), se reducirá en un período equivalente al que resulte de aplicar el
-
-coeficiente reductor del 0,20 a los años completos efectivamente trabajados como miembros
-
-del Cuerpo de Mossos d’Esquadra.
-
-La aplicación de la reducción de la edad de jubilación prevista en el párrafo anterior en
-
-ningún caso dará ocasión a que el interesado pueda acceder a la pensión de jubilación con
-
-una edad inferior a los sesenta años, o a la de cincuenta y nueve años en los supuestos en
-
-que se acrediten treinta y cinco o más años de actividad efectiva y cotización en el Cuerpo
-
-de Mossos d’Esquadra sin cómputo de la parte proporcional correspondiente por pagas
-
-extraordinarias, por el ejercicio de la actividad a que se refiere el párrafo anterior.
-
-2. El período de tiempo en que resulte reducida la edad de jubilación del trabajador, de
-
-acuerdo con lo establecido en el apartado anterior, se computará como cotizado al exclusivo
-
-efecto de determinar el porcentaje aplicable a la correspondiente base reguladora para
-
-calcular el importe de la pensión de jubilación.
-
-Tanto la reducción de la edad como el cómputo, a efectos de cotización, del tiempo en
-
-que resulte reducida aquélla, que se establecen en el apartado anterior, serán de aplicación
-
-a los miembros del Cuerpo de Mossos d’Esquadra que hayan permanecido en situación de
+Disposición adicional vigésima bis. Coeficientes reductores de la edad de jubilación de los miembros del Cuerpo de Mossos d’Esquadra.
+1. La edad ordinaria exigida para el acceso a la pensión de jubilación conforme al artículo 205.1.a), se reducirá en un período equivalente al que resulte de aplicar el coeficiente reductor del 0,20 a los años completos efectivamente trabajados como miembros del Cuerpo de Mossos d’Esquadra.
+La aplicación de la reducción de la edad de jubilación prevista en el párrafo anterior en ningún caso dará ocasión a que el interesado pueda acceder a la pensión de jubilación con una edad inferior a los sesenta años, o a la de cincuenta y nueve años en los supuestos en que se acrediten treinta y cinco o más años de actividad efectiva y cotización en el Cuerpo de Mossos d’Esquadra sin cómputo de la parte proporcional correspondiente por pagas extraordinarias, por el ejercicio de la actividad a que se refiere el párrafo anterior.
+2. El período de tiempo en que resulte reducida la edad de jubilación del trabajador, de acuerdo con lo establecido en el apartado anterior, se computará como cotizado al exclusivo efecto de determinar el porcentaje aplicable a la correspondiente base reguladora para calcular el importe de la pensión de jubilación.
+Tanto la reducción de la edad como el cómputo, a efectos de cotización, del tiempo en que resulte reducida aquélla, que se establecen en el apartado anterior, serán de aplicación a los miembros del Cuerpo de Mossos d’Esquadra que hayan permanecido en situación de alta por dicha actividad hasta la fecha en que se produzca el hecho causante de la pensión de jubilación.
+Asimismo, mantendrán el derecho a estos mismos beneficios quienes habiendo alcanzado la edad de acceso a la jubilación que en cada caso resulte de la aplicación de lo establecido en el apartado 1 de esta disposición adicional cesen en su actividad como miembro de dicho cuerpo, pero permanezcan en alta por razón del desempeño de una actividad laboral diferente, cualquiera que sea el régimen de la Seguridad Social en el que por razón de ésta queden encuadrados.
+3. En relación con el colectivo al que se refiere esta disposición, procederá aplicar un tipo de cotización adicional sobre la base de cotización por contingencias comunes, tanto para la empresa como para el trabajador.
+4. El sistema establecido en la presente disposición adicional será de aplicación a partir de la entrada en vigor de esta ley y, en ejercicios posteriores, en el marco de la Comisión Bilateral Generalidad-Estado se ajustarán los tipos de cotización y se actualizará el cálculo de la transferencia nominativa con la que la Administración General del Estado financiará a la Generalitat de Catalunya el coste de la jubilación anticipada de la Policía de la Generalitat-Mossos d’Esquadra.
 
 ## Ficha `sub_div_081` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
 <!-- hash:65b98e73dea4 · fuente: - · ingesta: - -->
@@ -5682,7 +5493,7 @@ las bases de cotización de los últimos 318 meses entre 371, cuando dicho cálc
 más favorable que el vigente en la fecha en que se cause la pensión.
 
 ## Ficha `sub_div_087` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:9b01dca176b2 · fuente: - · ingesta: - -->
+<!-- hash:6ae43d4c2d1e · fuente: - · ingesta: - -->
 
 Menos de 36 años. 65 años y 4 meses.
 
@@ -5848,18 +5659,20 @@ produzca a partir del cumplimiento de los cincuenta y cinco años de edad.
 
 Social.
 
-Disposición transitoria novena.  Aplicación de los porcentajes a atribuir a los años
-
-cotizados para calcular la pensión de jubilación.
-
+Disposición transitoria novena. Aplicación de los porcentajes a atribuir a los años cotizados para calcular la pensión de jubilación.
 Los porcentajes a que se refiere el artículo 210.1.b) serán sustituidos por los siguientes:
-
-Durante los años 2013 a 2019. Por cada mes adicional de cotización entre los meses 1 y 163, el 0,21 por ciento y por cada uno de los 83 meses siguientes, el 0,19 por ciento.
-
-Durante los años 2020 a 2022. Por cada mes adicional de cotización entre los meses 1 y 106, el 0,21 por ciento y por cada uno de los 146 meses siguientes, el 0,19 por ciento.
+Durante los años 2013 a 2019.
+Por cada mes adicional de cotización entre los meses 1 y 163, el 0,21 por ciento y por cada uno de los 83 meses siguientes, el 0,19 por ciento.
+Durante los años 2020 a 2022.
+Por cada mes adicional de cotización entre los meses 1 y 106, el 0,21 por ciento y por cada uno de los 146 meses siguientes, el 0,19 por ciento.
+Durante los años 2023 a 2026.
+Por cada mes adicional de cotización entre los meses 1 y 49, el 0,21 por ciento y por cada uno de los 209 meses siguientes, el 0,19 por ciento.
+A partir del año 2027.
+Por cada mes adicional de cotización entre los meses 1 y 248, el 0,19 por ciento y por cada uno de los 16 meses siguientes, el 0,18 por ciento.
+Los indicados porcentajes serán también de aplicación en el supuesto previsto en el artículo 248.3 segundo párrafo.
 
 ## Ficha `sub_div_088` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:59dc652c5c55 · fuente: - · ingesta: - -->
+<!-- hash:4d28055213b8 · fuente: - · ingesta: - -->
 
 A partir de 2044, se aplicará lo previsto en el artículo 209.1 en la redacción vigente
 
@@ -5995,134 +5808,43 @@ a efectos de lo previsto en el apartado anterior, podrán equipararse, a efectos
 
 recaudación, a las cuotas de la Seguridad Social.
 
-Disposición transitoria séptima.  Aplicación paulatina de la edad de jubilación y de los
-
-años de cotización.
-
-Las edades de jubilación y el período de cotización a que se refiere el artículo 205.1.a),
-
-así como las referencias a la edad que se contienen en los artículos 152.1, 207.1.a) y 2, 
-
-208.1.a) y 2, 214.1.a) y 311.1 se aplicarán de forma gradual, en los términos que resultan del
-
-siguiente cuadro:
-
-Año Períodos cotizados Edad exigida
-
-201335 años y 3 meses o más. 65 años.
-
-Menos de 35 años y 3 meses. 65 años y 1 mes.
-
-201435 años y 6 meses o más. 65 años.
-
-Menos de 35 años y 6 meses. 65 años y 2 meses.
-
-201535 años y 9 meses o más. 65 años.
-
-Menos de 35 años y 9 meses. 65 años y 3 meses.
-
-201636 o más años. 65 años.
+Disposición transitoria séptima. Aplicación paulatina de la edad de jubilación y de los años de cotización.
+Las edades de jubilación y el período de cotización a que se refiere el artículo 205.1.a), así como las referencias a la edad que se contienen en los artículos 152.1, 207.1.a) y 2, 208.1.a) y 2, 214.1.a) y 311.1 se aplicarán de forma gradual, en los términos que resultan del siguiente cuadro:
+Año | Períodos cotizados | Edad exigida
+2013 | 35 años y 3 meses o más. | 65 años.
+Menos de 35 años y 3 meses. | 65 años y 1 mes.
+2014 | 35 años y 6 meses o más. | 65 años.
+Menos de 35 años y 6 meses. | 65 años y 2 meses.
+2015 | 35 años y 9 meses o más. | 65 años.
+Menos de 35 años y 9 meses. | 65 años y 3 meses.
+2016 | 36 o más años. | 65 años.
+Menos de 36 años. | 65 años y 4 meses.
+2017 | 36 años y 3 meses o más. | 65 años.
+Menos de 36 años y 3 meses. | 65 años y 5 meses.
+2018 | 36 años y 6 meses o más. | 65 años.
+Menos de 36 años y 6 meses. | 65 años y 6 meses.
+2019 | 36 años y 9 meses o más. | 65 años.
+Menos de 36 años y 9 meses. | 65 años y 8 meses.
+2020 | 37 o más años. | 65 años.
+Menos de 37 años. | 65 años y 10 meses.
+2021 | 37 años y 3 meses o más. | 65 años.
+Menos de 37 años y 3 meses. | 66 años.
+2022 | 37 años y 6 meses o más. | 65 años.
+Menos de 37 años y 6 meses. | 66 años y 2 meses.
+2023 | 37 años y 9 meses o más. | 65 años.
+Menos de 37 años y 9 meses. | 66 años y 4 meses.
+2024 | 38 o más años. | 65 años.
+Menos de 38 años. | 66 años y 6 meses.
+2025 | 38 años y 3 meses o más. | 65 años.
+Menos de 38 años y 3 meses. | 66 años y 8 meses.
+2026 | 38 años y 3 meses o más. | 65 años.
+Menos de 38 años y 3 meses. | 66 años y 10 meses.
+A partir del año 2027 | 38 años y 6 meses o más. | 65 años.
+Menos de 38 años y 6 meses. | 67 años.
+La edad de sesenta y siete años a que se refieren los artículos 196.5 y 200.4 se aplicará gradualmente teniendo en cuenta la más elevada de las establecidas para cada año en el cuadro anterior.
 
 ## Ficha `sub_div_089` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:1a207dc048cb · fuente: - · ingesta: - -->
-
-2.º Hasta el año 2022, las retribuciones mensuales y las bases de cotización de la escala
-
-se actualizarán en idéntica proporción al incremento que experimente el salario mínimo
-
-interprofesional.
-
-3.º En el año 2023, las retribuciones mensuales y las bases de cotización serán las
-
-contenidas en la siguiente escala:
-
-TramoRetribución mensual
-
-Euros/mesBase de cotización
-
-Euros/mes
-
-1.° Hasta 269,00   250,00
-
-2.° Desde 269,01 Hasta 418,00 357,00
-
-3.° Desde 418,01 Hasta 568,00 493,00
-
-4.° Desde 568,01 Hasta 718,00 643,00
-
-5.° Desde 718,01 Hasta 869,00 794,00
-
-6.° Desde 869,01 Hasta 1.017,00 943,00
-
-7.° Desde 1.017,01 Hasta 1.166,669 1.166,70
-
-8.° Desde 1.166,67   Retribución mensual
-
-Los intervalos de retribuciones, así como las bases de cotización se actualizarán en la
-
-misma proporción que lo haga el salario mínimo interprofesional para el año 2023.
-
-4.º A partir del año 2024, las bases de cotización por contingencias comunes y
-
-profesionales se determinarán conforme a lo establecido en el artículo 147 de esta ley, sin
-
-que la cotización pueda ser inferior a la base mínima que se establezca legalmente.
-
-establecido en el apartado 1.a).4º por la disposición transitoria 8 del Real Decreto-ley 8/2023, de
-
-27 de diciembre. Ref. BOE-A-2023-26452
-
-b) Tipos de cotización aplicables:
-
-1.º Para la cotización por contingencias comunes, sobre la base de cotización que
-
-corresponda según lo indicado en el apartado a) se aplicará, a partir del 1 de enero de 2019,
-
-el tipo de cotización y su distribución entre empleador y empleado que se establezca con
-
-carácter general, en la respectiva Ley de Presupuestos Generales del Estado, para el
-
-Régimen General de la Seguridad Social.
-
-2.º Para la cotización por contingencias profesionales, sobre la base de cotización que
-
-corresponda según lo indicado en el apartado a) se aplicará el tipo de cotización previsto en 
-
-la tarifa de primas establecidas legalmente, siendo la cuota resultante a cargo exclusivo del
-
-empleador.
-
-3.º Para la cotización por desempleo y al Fondo de Garantía Salarial se aplicarán los
-
-tipos de cotización y su distribución que se establezcan en la correspondiente Ley de
-
-Presupuestos Generales del Estado.
-
-2. Desde el año 2012 hasta el año 2023, a efectos de determinar el coeficiente de
-
-parcialidad a que se refiere la regla a) del artículo 247, aplicable a este Sistema Especial
-
-para Empleados de Hogar, las horas efectivamente trabajadas en el mismo se determinarán
-
-en función de las bases de cotización a que se refieren los números 1.º, 2.º y 3.º del
-
-apartado 1.a) de esta disposición, divididas por el importe fijado para la base mínima horaria
-
-del Régimen General de la Seguridad Social por la Ley de Presupuestos Generales del
-
-Estado para cada uno de dichos ejercicios.
-
-3. Lo previsto en el artículo 251.a) será de aplicación a partir de 1 de enero de 2012.
-
-4. Desde el año 2012 hasta el año 2023, para el cálculo de la base reguladora de las
-
-pensiones de incapacidad permanente derivada de contingencias comunes y de jubilación
-
-causadas en dicho período por los empleados de hogar respecto de los periodos cotizados
-
-en este sistema especial solo se tendrán en cuenta los periodos realmente cotizados, no
-
-resultando de aplicación lo previsto en los artículos 197.4 y 209.1.b).
+<!-- hash:93075c5e7cf9 · fuente: - · ingesta: - -->
 
 Disposición transitoria decimoséptima.  Trabajadores por cuenta ajena procedentes del
 
@@ -6176,40 +5898,94 @@ protectora de dicho Régimen General a las que puedan acceder aquellos trabajado
 
 acuerdo con lo previsto en esta ley.
 
-Disposición transitoria decimoctava.  Aplicación paulatina de las bases y tipos de
+Disposición transitoria decimoctava. Aplicación paulatina de las bases y tipos de cotización y de reducciones en el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios.
+1. Sin perjuicio de lo establecido en la sección segunda del capítulo II del título II de esta ley y, en particular, en el artículo 255 la cotización durante los períodos de actividad en el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios se someterá a las siguientes condiciones:
+A) A partir del año 2012, las bases de cotización por todas las contingencias y conceptos de recaudación conjunta se determinarán conforme a lo establecido en el artículo 147 según lo previsto en el artículo 255.
+En el citado ejercicio, la base máxima de cotización aplicable será de 1.800 euros mensuales o 78,26 euros por jornada realizada. Las futuras Leyes de Presupuestos Generales del Estado, en un plazo de cuatro años a contar desde 2012, aumentarán la base máxima de cotización para equipararla a la existente en el Régimen General, estableciendo un incremento porcentual de las reducciones previstas en la letra C) de este apartado, de forma que los incrementos de cotización no superen, en términos anuales, los máximos previstos para las bases de cotización, situados en 1.800 euros.
+B) Respecto a los trabajadores incluidos en los grupos de cotización 2 a 11, el tipo de cotización aplicable a cargo del empresario será del 15,95 por ciento en el año 2012, incrementándose anualmente en 0,45 puntos porcentuales durante el periodo 2013-2021, en 0,24 puntos porcentuales durante el periodo 2022-2026 y en 0,48 puntos porcentuales durante el periodo 2027-2031, alcanzándose en 2031 el tipo del 23,60 por ciento, con arreglo a la siguiente escala:
+2012 - 15,95 %
+2013 - 16,40 %
+2014 - 16,85 %
+2015 - 17,30 %
+2016 - 17,75 %
+2017 - 18,20 %
+2018 - 18,65 %
+2019 - 19,10 %
+2020 - 19,55 %
+2021 - 20,00 %
+2022 - 20,24 %
+2023 - 20,48 %
+2024 - 20,72 %
+2025 - 20,96 %
+2026 - 21,20 %
+2027 - 21,68 %
+2028 - 22,16 %
+2029 - 22,64 %
+2030 - 23,12 %
+2031 - 23,60 %
+C) A partir del año 2012, se aplicarán las siguientes reducciones en la aportación empresarial a la cotización por contingencias comunes:
+a) Respecto a los trabajadores incluidos en el grupo 1 de cotización se aplicará, durante el período 2012-2031, una reducción de 8,10 puntos porcentuales de la base de cotización, resultando un tipo efectivo de cotización por contingencias comunes del 15,50 por ciento para dicho período.
+b) Respecto a los trabajadores incluidos en los grupos de cotización 2 a 11, la reducción se ajustará a las siguientes reglas:
+1.ª Para bases de cotización iguales o inferiores a 986,70 € mensuales o a 42,90 € por jornada realizada, las reducciones a aplicar, en puntos porcentuales de la base de cotización, serán las establecidas en la siguiente tabla:
+2012 - 6,15%
+2013 - 6,33%
+2014 - 6,50%
+2015 - 6,68%
+2016 - 6,83%
+2017 - 6,97%
+2018 - 7,11%
+2019 - 7,20%
+2020 - 7,29%
+2021 - 7,36%
+2022 - 7,40%
+2023 - 7,40%
+2024 - 7,40%
+2025 - 7,40%
+2026 - 7,40%
+2027 - 7,60%
+2028 - 7,75%
+2029 - 7,90%
+2030 - 8,00%
+2031 - 8,10%
+2.ª Para bases de cotización superiores a las cuantías indicadas en la regla anterior y hasta 1.800 euros mensuales o 78,26 euros por jornada realizada, les será de aplicación, durante el período 2012-2021, el porcentaje resultante de aplicar las siguientes fórmulas:
+Para bases mensuales de cotización la fórmula a aplicar será:
 
-cotización y de reducciones en el Sistema Especial para Trabajadores por Cuenta Ajena
+X = año natural entre 2012 y 2021 para el que se calcula la reducción.
+Para bases de cotización por jornadas reales la fórmula a aplicar será:
 
-Agrarios.
+X = año natural entre 2012 y 2021 para el que se calcula la reducción.
+Para el período 2022-2030, las reducciones a aplicar en puntos porcentuales de la base de cotización serán las resultantes de la siguiente fórmula:
 
-1. Sin perjuicio de lo establecido en la sección segunda del capítulo II del título II de esta
-
-ley y, en particular, en el artículo 255 la cotización durante los períodos de actividad en el
-
-Sistema Especial para Trabajadores por Cuenta Ajena Agrarios se someterá a las siguientes
-
-condiciones: 
-
-A) A partir del año 2012, las bases de cotización por todas las contingencias y conceptos
-
-de recaudación conjunta se determinarán conforme a lo establecido en el artículo 147 según
-
-lo previsto en el artículo 255.
-
-En el citado ejercicio, la base máxima de cotización aplicable será de 1.800 euros
-
-mensuales o 78,26 euros por jornada realizada. Las futuras Leyes de Presupuestos
+X = año natural entre 2022 y 2030 para el que se calcula la reducción.
+Las reducciones para el año 2031 serán del 8,10 por ciento en todos los casos.
+En los supuestos de cotización por bases mensuales, cuando los trabajadores inicien o finalicen su actividad sin coincidir con el principio o fin de un mes natural, las reducciones a que se refiere esta letra C) serán proporcionales a los días trabajados en el mes.
+2. Durante las situaciones de incapacidad temporal, riesgo durante el embarazo y riesgo durante la lactancia natural, así como de maternidad y paternidad causadas durante los períodos de actividad, la aportación empresarial a la cotización será objeto de las siguientes reducciones:
+a) En la cotización por contingencias comunes, una reducción en el año 2012 de 13,20 puntos porcentuales de la base de cotización que se incrementará anualmente en 0,45 puntos porcentuales durante el periodo 2013-2021, en 0,24 puntos porcentuales durante el periodo 2022-2026 y en 0,48 puntos porcentuales durante el periodo 2027-2031, alcanzándose en 2031 una reducción de 20,85 puntos porcentuales, con arreglo a la siguiente escala:
+2012 - 13,20
+2013 - 13,65
+2014 - 14,10
+2015 - 14,55
+2016 - 15,00
+2017 - 15,45
+2018 - 15,90
+2019 - 16,35
+2020 - 16,80
+2021 - 17,25
+2022 - 17,49
+2023 - 17,73
+2024 - 17,97
+2025 - 18,21
+2026 - 18,45
+2027 - 18,93
+2028 - 19,41
+2029 - 19,89
+2030 - 20,37
+2031 - 20,85
+b) En la cotización por desempleo, una reducción en la cuota equivalente a 2,75 puntos porcentuales de la base de cotización.
+3. Las reducciones en la cotización establecidas en esta disposición podrán actualizarse cada tres años mediante las futuras Leyes de Presupuestos Generales del Estado, en función de la evolución del Índice de Precios de Consumo experimentado en tales períodos de tiempo.
 
 ## Ficha `sub_div_090` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:a7e3a4bec4eb · fuente: - · ingesta: - -->
-
-Durante los años 2023 a 2026. Por cada mes adicional de cotización entre los meses 1 y 49, el 0,21 por ciento y por cada uno de los 209 meses siguientes, el 0,19 por ciento.
-
-A partir del año 2027. Por cada mes adicional de cotización entre los meses 1 y 248, el 0,19 por ciento y por cada uno de los 16 meses siguientes, el 0,18 por ciento.
-
-Los indicados porcentajes serán también de aplicación en el supuesto previsto en el
-
-artículo 248.3 segundo párrafo.
+<!-- hash:d51d9102bb62 · fuente: - · ingesta: - -->
 
 Disposición transitoria décima.  Normas transitorias sobre jubilación parcial.
 
@@ -6300,34 +6076,34 @@ revalorización de las pensiones previsto en el artículo 58, el valor del pará
 
 expresión matemática recogida en su apartado 2 será 0,25 .
 
-Disposición transitoria decimosexta.  Bases y tipos de cotización y acción protectora en el
-
-Sistema Especial para Empleados de Hogar.
-
-1. Sin perjuicio de lo establecido en la sección segunda del capítulo II del título II de esta
-
-ley, la cotización a la Seguridad Social en el Sistema Especial para Empleados de Hogar
-
-establecido en el Régimen General de la Seguridad Social se efectuará conforme a las
-
-siguientes reglas:
-
+Disposición transitoria decimosexta. Bases y tipos de cotización y acción protectora en el Sistema Especial para Empleados de Hogar.
+1. Sin perjuicio de lo establecido en la sección segunda del capítulo II del título II de esta ley, la cotización a la Seguridad Social en el Sistema Especial para Empleados de Hogar establecido en el Régimen General de la Seguridad Social se efectuará conforme a las siguientes reglas:
 a) Cálculo de las bases de cotización:
-
-1.º Las bases de cotización por contingencias comunes y profesionales se determinarán
-
-con arreglo a la escala, en función de la retribución percibida por los empleados de hogar,
-
-prevista anualmente en la Ley de Presupuestos Generales del Estado.
+1.º Las bases de cotización por contingencias comunes y profesionales se determinarán con arreglo a la escala, en función de la retribución percibida por los empleados de hogar, prevista anualmente en la Ley de Presupuestos Generales del Estado.
+2.º Hasta el año 2022, las retribuciones mensuales y las bases de cotización de la escala se actualizarán en idéntica proporción al incremento que experimente el salario mínimo interprofesional.
+3.º En el año 2023, las retribuciones mensuales y las bases de cotización serán las contenidas en la siguiente escala:
+Tramo | Retribución mensual Euros/mes | Base de cotización Euros/mes
+1.° | Hasta | 269,00 | 250,00
+2.° | Desde | 269,01 | Hasta | 418,00 | 357,00
+3.° | Desde | 418,01 | Hasta | 568,00 | 493,00
+4.° | Desde | 568,01 | Hasta | 718,00 | 643,00
+5.° | Desde | 718,01 | Hasta | 869,00 | 794,00
+6.° | Desde | 869,01 | Hasta | 1.017,00 | 943,00
+7.° | Desde | 1.017,01 | Hasta | 1.166,669 | 1.166,70
+8.° | Desde | 1.166,67 | Retribución mensual
+Los intervalos de retribuciones, así como las bases de cotización se actualizarán en la misma proporción que lo haga el salario mínimo interprofesional para el año 2023.
+4.º A partir del año 2024, las bases de cotización por contingencias comunes y profesionales se determinarán conforme a lo establecido en el artículo 147 de esta ley, sin que la cotización pueda ser inferior a la base mínima que se establezca legalmente.
+b) Tipos de cotización aplicables:
+1.º Para la cotización por contingencias comunes, sobre la base de cotización que corresponda según lo indicado en el apartado a) se aplicará, a partir del 1 de enero de 2019, el tipo de cotización y su distribución entre empleador y empleado que se establezca con carácter general, en la respectiva Ley de Presupuestos Generales del Estado, para el Régimen General de la Seguridad Social.
+2.º Para la cotización por contingencias profesionales, sobre la base de cotización que corresponda según lo indicado en el apartado a) se aplicará el tipo de cotización previsto en la tarifa de primas establecidas legalmente, siendo la cuota resultante a cargo exclusivo del empleador.
+3.º Para la cotización por desempleo y al Fondo de Garantía Salarial se aplicarán los tipos de cotización y su distribución que se establezcan en la correspondiente Ley de Presupuestos Generales del Estado.
+2. Desde el año 2012 hasta el año 2023, a efectos de determinar el coeficiente de parcialidad a que se refiere la regla a) del artículo 247, aplicable a este Sistema Especial para Empleados de Hogar, las horas efectivamente trabajadas en el mismo se determinarán en función de las bases de cotización a que se refieren los números 1.º, 2.º y 3.º del apartado 1.a) de esta disposición, divididas por el importe fijado para la base mínima horaria del Régimen General de la Seguridad Social por la Ley de Presupuestos Generales del Estado para cada uno de dichos ejercicios.
+3. Lo previsto en el artículo 251.a) será de aplicación a partir de 1 de enero de 2012.
+4. Desde el año 2012 hasta el año 2023, para el cálculo de la base reguladora de las pensiones de incapacidad permanente derivada de contingencias comunes y de jubilación causadas en dicho período por los empleados de hogar respecto de los periodos cotizados en este sistema especial solo se tendrán en cuenta los periodos realmente cotizados, no resultando de aplicación lo previsto en los artículos 197.4 y 209.1.b).
+Se suspende el apartado 1.a).4º por la disposición transitoria 8 del Real Decreto-ley 8/2023, de 27 de diciembre. Ref. BOE-A-2023-26452
 
 ## Ficha `sub_div_091` — Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Segu
-<!-- hash:dc7d453e2d4e · fuente: - · ingesta: - -->
-
-No obstante, si dichas cooperativas modificaran el régimen de encuadramiento de sus
-
-socios de trabajo, para su incorporación como trabajadores por cuenta ajena, en el régimen
-
-que corresponda, no podrán volver a ejercitar el derecho de opción.
+<!-- hash:1f8aeaab8060 · fuente: - · ingesta: - -->
 
 Disposición transitoria vigésima.  Validez a efectos de prestaciones de cuotas anteriores
 

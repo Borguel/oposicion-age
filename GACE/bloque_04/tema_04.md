@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 204
 
 ## Ficha `sub_div_001` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:071444433fce · fuente: - · ingesta: - -->
+<!-- hash:4f8f82dfdfec · fuente: - · ingesta: - -->
 
 Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por
 
@@ -72,9 +72,7 @@ sostenible e integrador, garantizando al mismo tiempo un uso con mayor racionali
 
 económica de los fondos públicos.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Con este fin, aparecen las tres nuevas Directivas comunitarias, como son la
 
@@ -13552,399 +13550,67 @@ atendido con los medios personales, técnicos y presupuestarios asignados a la J
 Consultiva de Contratación Pública del Estado.
 
 ## Ficha `sub_div_164` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:59c2fdecd1d6 · fuente: - · ingesta: - -->
-
-Artículo 333.  La Oficina Nacional de Evaluación.
-
-1. La Oficina Nacional de Evaluación, órgano colegiado integrado en la Oficina
-
-Independiente de Regulación y Supervisión de la Contratación, tiene como finalidad analizar
-
-la sostenibilidad financiera de los contratos de concesiones de obras y contratos de
-
-concesión de servicios, sin perjuicio de lo establecido en el segundo párrafo de la letra b) del
-
-apartado 3.
-
-2. La Oficina Nacional de Evaluación estará presidida por el Presidente de la Oficina
-
-Independiente de Regulación y Supervisión de la Contratación.
-
-Formarán parte de la misma el Vocal de la Oficina Independiente de Regulación y
-
-Supervisión de la Contratación que se determine; y un representante con rango de
-
-Subdirector General o equivalente de la Intervención General de la Administración del
-
-Estado, de la Dirección General del Patrimonio del Estado, y de la Dirección General de
-
-Fondos Comunitarios del Ministerio de Hacienda y Función Pública. Asimismo, formará parte 
-
-de la misma, dos vocales, uno nombrado a propuesta de las organizaciones empresariales
-
-representativas de los sectores afectados por la contratación administrativa, y otro,
-
-designado entre académicos, profesionales y técnicos, de reconocido conocimiento y
-
-competencia en la materia de la contratación pública, sin relación directa o indirecta con las
-
-empresas contratistas a las que se refiere el primer apartado de este artículo. Estos vocales
-
-contarán con voz pero no así con voto.
-
-A las reuniones de la Oficina Nacional de Evaluación en que se traten informes referidos
-
-a una Comunidad Autónoma que se hubiera adherido a la Oficina Nacional de Evaluación en
-
-virtud de lo dispuesto en el apartado siguiente, asistirá un representante de la misma. En el
-
-caso de reuniones en que se traten informes de las Corporaciones Locales, asistirá a las
-
-mismas un representante de la Federación de Entidades Locales con mayor implantación,
-
-junto con un representante de la propia Corporación en el caso de que se tratara de
-
-Municipios de gran población a los que se refiere el Título X de la Ley 7/1985, de 2 de abril,
-
-Reguladora de las Bases del Régimen Local.
-
-Mediante Orden del Ministro de Hacienda y Función Pública, a propuesta de la Oficina
-
-Independiente de Regulación y Supervisión de la Contratación, previo informe de la
-
-Comisión Delegada del Gobierno para Asuntos Económicos, se determinará la organización
-
-y funcionamiento de la misma, sin perjuicio de la utilización de medios especializados
-
-complementarios que sean aportados por los órganos representados en la Oficina Nacional
-
-de Evaluación.
-
-Los miembros de la Oficina Nacional de Evaluación y el personal a su servicio no
-
-podrán, en el ejercicio de sus funciones, solicitar ni aceptar instrucciones de ninguna entidad
-
-pública o privada.
-
-3. La Oficina Nacional de Evaluación, con carácter previo a la licitación de los contratos
-
-de concesión de obras y de concesión de servicios a celebrar por los poderes adjudicadores
-
-y entidades adjudicadoras, así como por otros entes, organismos y entidades dependientes
-
-de la Administración General del Estado y de las Corporaciones Locales, evacuará informe
-
-preceptivo en los siguientes casos:
-
-a) Cuando el valor estimado del contrato sea superior a un millón de euros y se realicen
-
-aportaciones públicas a la construcción o a la explotación de la concesión, así como
-
-cualquier medida de apoyo a la financiación del concesionario.
-
-b) Las concesiones de obras y concesiones de servicios en las que la tarifa sea asumida
-
-total o parcialmente por el poder adjudicador concedente, cuando el importe de las obras o
-
-los gastos de primer establecimiento superen un millón de euros.
-
-Asimismo, informará los acuerdos de restablecimiento del equilibrio del contrato, en los
-
-casos previstos en los artículos 270.2 y 290.4 respecto de las concesiones de obras y
-
-concesiones de servicios que hayan sido informadas previamente de conformidad con las
-
-letras a) y b) anteriores o que, sin haber sido informadas, supongan la incorporación en el
-
-contrato de alguno de los elementos previstos en estas, siempre y cuando el valor estimado
-
-del contrato sea superior a un millón de euros.
-
-La Oficina Nacional de Evaluación podrá proponer, en atención a los resultados
-
-obtenidos de las actuaciones previstas en la Estrategia Nacional de Contratación Pública, la
-
-ampliación del ámbito de aplicación de este artículo a contratos distintos de los recogidos en
-
-los párrafos anteriores. La ampliación del ámbito, se aprobará mediante Orden del Ministro
-
-de Hacienda y Función Pública, a propuesta de la Oficina Independiente de Regulación y
-
-Supervisión de la Contratación, previo informe de la Comisión Delegada del Gobierno para
-
-Asuntos Económicos.
-
-Cada Comunidad Autónoma podrá adherirse a la Oficina Nacional de Evaluación para
-
-que realice dichos informes o si hubiera creado un órgano u organismo equivalente solicitará
-
-estos informes preceptivos al mismo cuando afecte a sus contratos de concesión.
-
-Por el Comité de Cooperación en materia de contratación pública se fijarán las
-
-directrices apropiadas para asegurar que la elaboración de los informes se realiza con
-
-criterios suficientemente homogéneos.
-
-4. Los informes previstos en el apartado anterior evaluarán si la rentabilidad del proyecto,
-
-obtenida en función del valor de la inversión, las ayudas otorgadas, los flujos de caja
-
-esperados y la tasa de descuento establecida, es razonable en atención al riesgo de 
-
-demanda que asuma el concesionario. En dicha evaluación se tendrá en cuenta la mitigación
-
-que las ayudas otorgadas puedan suponer sobre otros riesgos distintos del de demanda, que
-
-habitualmente deban ser soportados por los operadores económicos.
-
-En los contratos de concesión de obras en los que el abono de la tarifa concesional se
-
-realice por el poder adjudicador, la Oficina evaluará previamente la transferencia del riesgo
-
-de demanda al concesionario. Si este no asume completamente dicho riesgo, el informe
-
-evaluará la razonabilidad de la rentabilidad en los términos previstos en el párrafo anterior.
-
-En los acuerdos de restablecimiento del equilibrio del contrato, el informe evaluará si las
-
-compensaciones financieras establecidas mantienen una rentabilidad razonable según lo
-
-dispuesto en el primer párrafo de este apartado.
-
-5. Los informes preceptivos serán evacuados en el plazo de treinta días hábiles desde la
-
-solicitud del poder adjudicador u otra entidad contratante o nueva aportación de información
-
-a que se refiere el párrafo siguiente. Este plazo podrá reducirse a la mitad siempre que se
-
-justifique en la solicitud las razones de urgencia. Estos informes serán publicados a través
-
-de la central de información económico-financiera de las Administraciones Públicas
+<!-- hash:866be479c4ab · fuente: - · ingesta: - -->
+
+Artículo 333. La Oficina Nacional de Evaluación.
+1. La Oficina Nacional de Evaluación, órgano colegiado integrado en la Oficina Independiente de Regulación y Supervisión de la Contratación, tiene como finalidad analizar la sostenibilidad financiera de los contratos de concesiones de obras y contratos de concesión de servicios, sin perjuicio de lo establecido en el segundo párrafo de la letra b) del apartado 3.
+2. La Oficina Nacional de Evaluación estará presidida por el Presidente de la Oficina Independiente de Regulación y Supervisión de la Contratación.
+Formarán parte de la misma el Vocal de la Oficina Independiente de Regulación y Supervisión de la Contratación que se determine; y un representante con rango de Subdirector General o equivalente de la Intervención General de la Administración del Estado, de la Dirección General del Patrimonio del Estado, y de la Dirección General de Fondos Comunitarios del Ministerio de Hacienda y Función Pública. Asimismo, formará parte de la misma, dos vocales, uno nombrado a propuesta de las organizaciones empresariales representativas de los sectores afectados por la contratación administrativa, y otro, designado entre académicos, profesionales y técnicos, de reconocido conocimiento y competencia en la materia de la contratación pública, sin relación directa o indirecta con las empresas contratistas a las que se refiere el primer apartado de este artículo. Estos vocales contarán con voz pero no así con voto.
+A las reuniones de la Oficina Nacional de Evaluación en que se traten informes referidos a una Comunidad Autónoma que se hubiera adherido a la Oficina Nacional de Evaluación en virtud de lo dispuesto en el apartado siguiente, asistirá un representante de la misma. En el caso de reuniones en que se traten informes de las Corporaciones Locales, asistirá a las mismas un representante de la Federación de Entidades Locales con mayor implantación, junto con un representante de la propia Corporación en el caso de que se tratara de Municipios de gran población a los que se refiere el Título X de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local.
+Mediante Orden del Ministro de Hacienda y Función Pública, a propuesta de la Oficina Independiente de Regulación y Supervisión de la Contratación, previo informe de la Comisión Delegada del Gobierno para Asuntos Económicos, se determinará la organización y funcionamiento de la misma, sin perjuicio de la utilización de medios especializados complementarios que sean aportados por los órganos representados en la Oficina Nacional de Evaluación.
+Los miembros de la Oficina Nacional de Evaluación y el personal a su servicio no podrán, en el ejercicio de sus funciones, solicitar ni aceptar instrucciones de ninguna entidad pública o privada.
+3. La Oficina Nacional de Evaluación, con carácter previo a la licitación de los contratos de concesión de obras y de concesión de servicios a celebrar por los poderes adjudicadores y entidades adjudicadoras, así como por otros entes, organismos y entidades dependientes de la Administración General del Estado y de las Corporaciones Locales, evacuará informe preceptivo en los siguientes casos:
+a) Cuando el valor estimado del contrato sea superior a un millón de euros y se realicen aportaciones públicas a la construcción o a la explotación de la concesión, así como cualquier medida de apoyo a la financiación del concesionario.
+b) Las concesiones de obras y concesiones de servicios en las que la tarifa sea asumida total o parcialmente por el poder adjudicador concedente, cuando el importe de las obras o los gastos de primer establecimiento superen un millón de euros.
+Asimismo, informará los acuerdos de restablecimiento del equilibrio del contrato, en los casos previstos en los artículos 270.2 y 290.4 respecto de las concesiones de obras y concesiones de servicios que hayan sido informadas previamente de conformidad con las letras a) y b) anteriores o que, sin haber sido informadas, supongan la incorporación en el contrato de alguno de los elementos previstos en estas, siempre y cuando el valor estimado del contrato sea superior a un millón de euros.
+La Oficina Nacional de Evaluación podrá proponer, en atención a los resultados obtenidos de las actuaciones previstas en la Estrategia Nacional de Contratación Pública, la ampliación del ámbito de aplicación de este artículo a contratos distintos de los recogidos en los párrafos anteriores. La ampliación del ámbito, se aprobará mediante Orden del Ministro de Hacienda y Función Pública, a propuesta de la Oficina Independiente de Regulación y Supervisión de la Contratación, previo informe de la Comisión Delegada del Gobierno para Asuntos Económicos.
+Cada Comunidad Autónoma podrá adherirse a la Oficina Nacional de Evaluación para que realice dichos informes o si hubiera creado un órgano u organismo equivalente solicitará estos informes preceptivos al mismo cuando afecte a sus contratos de concesión.
+Por el Comité de Cooperación en materia de contratación pública se fijarán las directrices apropiadas para asegurar que la elaboración de los informes se realiza con criterios suficientemente homogéneos.
+4. Los informes previstos en el apartado anterior evaluarán si la rentabilidad del proyecto, obtenida en función del valor de la inversión, las ayudas otorgadas, los flujos de caja esperados y la tasa de descuento establecida, es razonable en atención al riesgo de demanda que asuma el concesionario. En dicha evaluación se tendrá en cuenta la mitigación que las ayudas otorgadas puedan suponer sobre otros riesgos distintos del de demanda, que habitualmente deban ser soportados por los operadores económicos.
+En los contratos de concesión de obras en los que el abono de la tarifa concesional se realice por el poder adjudicador, la Oficina evaluará previamente la transferencia del riesgo de demanda al concesionario. Si este no asume completamente dicho riesgo, el informe evaluará la razonabilidad de la rentabilidad en los términos previstos en el párrafo anterior.
+En los acuerdos de restablecimiento del equilibrio del contrato, el informe evaluará si las compensaciones financieras establecidas mantienen una rentabilidad razonable según lo dispuesto en el primer párrafo de este apartado.
+5. Los informes preceptivos serán evacuados en el plazo de treinta días hábiles desde la solicitud del poder adjudicador u otra entidad contratante o nueva aportación de información a que se refiere el párrafo siguiente. Este plazo podrá reducirse a la mitad siempre que se justifique en la solicitud las razones de urgencia. Estos informes serán publicados a través de la central de información económico-financiera de las Administraciones Públicas dependiente del Ministerio de Hacienda y Función Pública y estarán disponibles para su consulta pública a través de medios electrónicos.
+La entidad que formule la solicitud remitirá la información necesaria a la Oficina, quien evacuará su informe sobre la base de la información recibida. Si dicha Oficina considera que la información remitida no es suficiente, no es completa o requiriere alguna aclaración, se dirigirá al poder adjudicador peticionario para que le facilite la información requerida dentro del plazo que esta señale al efecto. La información que reciba la Oficina deberá ser tratada respetando los límites que rigen el acceso a la información confidencial.
+6. Si la Administración o la entidad destinataria del informe se apartara de las recomendaciones contenidas en un informe preceptivo de la Oficina, deberá motivarlo en un informe que se incorporará al expediente del correspondiente contrato y que será objeto de publicación en su perfil de contratante y en la Plataforma de Contratación del Sector Público. En el caso de la Administración General del Estado esta publicación se hará, además, a través de la central de información económico-financiera de las Administraciones Públicas.
+7. La Oficina publicará anualmente una memoria de actividad.
 
 ## Ficha `sub_div_165` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:302600ffea72 · fuente: - · ingesta: - -->
-
-la Contratación y a la Junta Consultiva de Contratación Pública del Estado que lo remitirá a
-
-la Comisión Europea y lo pondrá en conocimiento de la Comisión Nacional de los Mercados
-
-y la Competencia, haciendo público su contenido en el plazo de un mes desde dicha
-
-remisión.
-
-Por su parte, el Consejo de Ministros, a propuesta del Ministerio de Hacienda y Función
-
-Pública, tomará conocimiento del informe y lo elevará para conocimiento a las Cortes
-
-Generales.
-
-El informe servirá para la definición y aprobación de una nueva Estrategia Nacional de
-
-Contratación, por el mismo procedimiento y con las mismas características y duración
-
-mencionadas en este artículo. La nueva Estrategia será aprobada en el plazo de seis meses
-
-contados desde la adopción del informe.
-
-7. La primera Estrategia se aprobará por la Oficina Independiente de Regulación y
-
-Supervisión de la Contratación en el plazo de nueve meses desde la publicación de la
-
-presente Ley en el «Boletín Oficial del Estado.»
-
-8. En el ámbito de las Comunidades Autónomas y de las Ciudades Autónomas de Ceuta
-
-y Melilla podrá elaborarse una estrategia de contratación pública que deberá ser coherente
-
-con la estrategia nacional de contratación.
+<!-- hash:87f0a5cccb01 · fuente: - · ingesta: - -->
 
 CAPÍTULO IV
 
 Elaboración y remisión de información
 
 ## Ficha `sub_div_166` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:7f1d99c471dc · fuente: - · ingesta: - -->
+<!-- hash:776092fe5aa5 · fuente: - · ingesta: - -->
 
-Artículo 334.  Estrategia Nacional de Contratación Pública.
-
-1. La Estrategia Nacional de Contratación Pública a la que se refieren el artículo 332
-
-apartado 7 en su letra a) y el artículo 333 apartado 3, es el instrumento jurídico vinculante,
-
-aprobado por la Oficina Independiente de Regulación y Supervisión de la Contratación, que
-
-se basará en el análisis de actuaciones de contratación realizadas por todo el sector público
-
-incluyendo todos los poderes adjudicadores y entidades adjudicadoras comprendidas en el
-
-sector público estatal, autonómico o local, así como las de otros entes, organismos y
-
-entidades pertenecientes a los mismos que no tengan la naturaleza de poderes
-
-adjudicadores.
-
-Tendrá un horizonte temporal de cuatro años y abordará, entre otros, los siguientes
-
-aspectos:
-
-a) El análisis de los datos disponibles, en las distintas fuentes de información cualitativas
-
-y cuantitativas: plataformas de contratación nacionales, información abierta de la Unión
-
-Europea en materia de contratación pública (TED), informes de órganos de supervisión y
-
-control y de asesoramiento legal, para elaborar un diagnóstico de la situación de la
-
-contratación pública y proponer medidas prioritarias para la corrección de las disfunciones
-
-que se identifiquen.
-
-A tales efectos, las indicadas bases de datos nacionales y los correspondientes órganos
-
-de supervisión, control y asesoramiento deberán facilitar la información necesaria para la
-
-elaboración, aprobación y ejecución de la mencionada Estrategia.
-
-La Comisión Nacional de los Mercados y la Competencia podrá remitir a la Oficina
-
-Independiente de Regulación y Supervisión de la Contratación sus propuestas en materia de
-
-contratación pública que afecten a la competencia, para su posible inclusión en la Estrategia
-
-Nacional de Contratación Pública. 
-
-b) La mejora de la supervisión de la contratación pública, coordinando criterios y
-
-metodologías comunes para la realización de las actuaciones de supervisión, y
-
-garantizando, en todo caso, el cumplimiento de las obligaciones de supervisión impuestas
-
-por las Directivas de contratación pública y por las instituciones comunitarias.
-
-Contemplará, asimismo, la coherencia de las actuaciones de seguimiento precisas para
-
-garantizar la sostenibilidad financiera de los contratos previstos por el artículo 333, para lo
-
-que incluirá las estrategias y metodología adecuada para realizar la evaluación con criterios
-
-homogéneos y las reglas que deben informar los acuerdos de establecimiento del equilibrio
-
-económico de estos contratos.
-
-c) El análisis de los mecanismos de control de legalidad ex-ante y ex-post de los
-
-procedimientos de adjudicación de contratos públicos y concesiones en todo el sector
-
-público. Se preverán actuaciones con vistas a reforzar dichos mecanismos de control entre
-
-otras, mediante la definición de objetivos y prioridades, así como la propuesta de
-
-reasignación de efectivos encargados de dichos controles. Igualmente, se analizarán los
-
-procedimientos establecidos para identificar las irregularidades en las que se pudiera incurrir
-
-y el desarrollo de las medidas correctoras que deban aplicarse por los responsables de la
-
-gestión.
-
-d) La elaboración de manuales de buenas prácticas o guías que establezcan
-
-recomendaciones para aplicar en los procedimientos de contratación, que permitan
-
-preventivamente evitar la posible realización de malas prácticas en los mismos.
-
-e) Promover la profesionalización en contratación pública mediante actuaciones de
-
-formación del personal del sector público, especialmente en aquellas entidades que carecen
-
-de personal especializado, mediante el diseño de un plan específico en materia de formación
-
-en contratación pública y otras actuaciones complementarias de promoción de la
-
-profesionalización en la contratación pública.
-
-2. La Estrategia Nacional de Contratación Pública se diseñará para establecer medidas
-
-que permitan cumplir los siguientes objetivos:
-
-a) Combatir la corrupción y las irregularidades en la aplicación de la legislación sobre
-
-contratación pública.
-
-b) Incrementar la profesionalización de los agentes públicos que participan en los
-
-procesos de contratación.
-
-c) Promover la eficiencia económica en los procesos de obtención de bienes, servicios y
-
-suministros para el sector público, estimulando la agregación de la demanda y la adecuada
-
-utilización de criterios de adjudicación.
-
+Artículo 334. Estrategia Nacional de Contratación Pública.
+1. La Estrategia Nacional de Contratación Pública a la que se refieren el artículo 332 apartado 7 en su letra a) y el artículo 333 apartado 3, es el instrumento jurídico vinculante, aprobado por la Oficina Independiente de Regulación y Supervisión de la Contratación, que se basará en el análisis de actuaciones de contratación realizadas por todo el sector público incluyendo todos los poderes adjudicadores y entidades adjudicadoras comprendidas en el sector público estatal, autonómico o local, así como las de otros entes, organismos y entidades pertenecientes a los mismos que no tengan la naturaleza de poderes adjudicadores.
+Tendrá un horizonte temporal de cuatro años y abordará, entre otros, los siguientes aspectos:
+a) El análisis de los datos disponibles, en las distintas fuentes de información cualitativas y cuantitativas: plataformas de contratación nacionales, información abierta de la Unión Europea en materia de contratación pública (TED), informes de órganos de supervisión y control y de asesoramiento legal, para elaborar un diagnóstico de la situación de la contratación pública y proponer medidas prioritarias para la corrección de las disfunciones que se identifiquen.
+A tales efectos, las indicadas bases de datos nacionales y los correspondientes órganos de supervisión, control y asesoramiento deberán facilitar la información necesaria para la elaboración, aprobación y ejecución de la mencionada Estrategia.
+La Comisión Nacional de los Mercados y la Competencia podrá remitir a la Oficina Independiente de Regulación y Supervisión de la Contratación sus propuestas en materia de contratación pública que afecten a la competencia, para su posible inclusión en la Estrategia Nacional de Contratación Pública.
+b) La mejora de la supervisión de la contratación pública, coordinando criterios y metodologías comunes para la realización de las actuaciones de supervisión, y garantizando, en todo caso, el cumplimiento de las obligaciones de supervisión impuestas por las Directivas de contratación pública y por las instituciones comunitarias.
+Contemplará, asimismo, la coherencia de las actuaciones de seguimiento precisas para garantizar la sostenibilidad financiera de los contratos previstos por el artículo 333, para lo que incluirá las estrategias y metodología adecuada para realizar la evaluación con criterios homogéneos y las reglas que deben informar los acuerdos de establecimiento del equilibrio económico de estos contratos.
+c) El análisis de los mecanismos de control de legalidad ex-ante y ex-post de los procedimientos de adjudicación de contratos públicos y concesiones en todo el sector público. Se preverán actuaciones con vistas a reforzar dichos mecanismos de control entre otras, mediante la definición de objetivos y prioridades, así como la propuesta de reasignación de efectivos encargados de dichos controles. Igualmente, se analizarán los procedimientos establecidos para identificar las irregularidades en las que se pudiera incurrir y el desarrollo de las medidas correctoras que deban aplicarse por los responsables de la gestión.
+d) La elaboración de manuales de buenas prácticas o guías que establezcan recomendaciones para aplicar en los procedimientos de contratación, que permitan preventivamente evitar la posible realización de malas prácticas en los mismos.
+e) Promover la profesionalización en contratación pública mediante actuaciones de formación del personal del sector público, especialmente en aquellas entidades que carecen de personal especializado, mediante el diseño de un plan específico en materia de formación en contratación pública y otras actuaciones complementarias de promoción de la profesionalización en la contratación pública.
+2. La Estrategia Nacional de Contratación Pública se diseñará para establecer medidas que permitan cumplir los siguientes objetivos:
+a) Combatir la corrupción y las irregularidades en la aplicación de la legislación sobre contratación pública.
+b) Incrementar la profesionalización de los agentes públicos que participan en los procesos de contratación.
+c) Promover la eficiencia económica en los procesos de obtención de bienes, servicios y suministros para el sector público, estimulando la agregación de la demanda y la adecuada utilización de criterios de adjudicación.
 d) Generalizar el uso de la contratación electrónica en todas las fases del procedimiento.
-
-e) Utilizar las posibilidades de la contratación pública para apoyar políticas ambientales,
-
-sociales y de innovación.
-
+e) Utilizar las posibilidades de la contratación pública para apoyar políticas ambientales, sociales y de innovación.
 f) Promover la participación de las PYME, en el mercado de la contratación pública.
-
-3. Los funcionarios que realicen las funciones de supervisión previstas en las letras b) y
-
-c) del apartado primero de este artículo gozarán de independencia funcional respecto de los
-
-titulares de los órganos cuyos contratos supervisen.
-
-Las autoridades, cualquiera que sea su naturaleza, los jefes o directores de oficinas
-
-públicas, los de las entidades integrantes del sector público y quienes en general, ejerzan
-
-funciones públicas o desarrollen su trabajo en dichas entidades deberán prestar a los
-
-funcionarios encargados de la supervisión de los contratos el apoyo, concurso, auxilio y
-
-colaboración que les sean precisos, facilitando la documentación e información necesaria
-
-para dicha supervisión.
-
-4. Tras la elevación de su propuesta de Estrategia Nacional de Contratación Pública por
-
-el Comité de cooperación en materia de contratación pública y su aprobación por la Oficina
-
-Independiente de Regulación y Supervisión de la Contratación, se remitirá a la Comisión
-
-Europea. Por su parte, el Consejo de Ministros, a propuesta del Ministerio de Hacienda y
-
-Función Pública, tomará conocimiento de la misma y la elevará para conocimiento a las
-
-Cortes Generales. Transcurrido un mes desde la remisión a la Comisión Europea de la
-
-Estrategia aprobada por la Oficina Independiente de Regulación y Supervisión de la
-
-Contratación se hará público su contenido en la Plataforma de Contratación del Sector
-
-Público. 
-
-5. El Comité de cooperación en materia de contratación pública, transcurridos los dos
-
-primeros años de la aprobación de la Estrategia, hará una primera valoración de la
-
-aplicación de la misma, pudiéndose modificar o ajustar aquellos aspectos de la Estrategia
-
-que resultaran necesarios al objeto de conseguir los objetivos perseguidos por la misma.
-
-Tras ello, elevará tales modificaciones o ajustes a la Oficina Independiente de Regulación y
-
-Supervisión de la Contratación para su aprobación. Dichas modificaciones o ajustes serán
-
-objeto de publicación dentro del mes siguiente a su aprobación.
-
-6. Finalizado el ámbito temporal de la Estrategia, el Comité de cooperación en materia
-
-de contratación pública elaborará un informe sobre los resultados de la aplicación de la
-
-misma. El informe se comunicará a la Oficina Independiente de Regulación y Supervisión de
+3. Los funcionarios que realicen las funciones de supervisión previstas en las letras b) y c) del apartado primero de este artículo gozarán de independencia funcional respecto de los titulares de los órganos cuyos contratos supervisen.
+Las autoridades, cualquiera que sea su naturaleza, los jefes o directores de oficinas públicas, los de las entidades integrantes del sector público y quienes en general, ejerzan funciones públicas o desarrollen su trabajo en dichas entidades deberán prestar a los funcionarios encargados de la supervisión de los contratos el apoyo, concurso, auxilio y colaboración que les sean precisos, facilitando la documentación e información necesaria para dicha supervisión.
+4. Tras la elevación de su propuesta de Estrategia Nacional de Contratación Pública por el Comité de cooperación en materia de contratación pública y su aprobación por la Oficina Independiente de Regulación y Supervisión de la Contratación, se remitirá a la Comisión Europea. Por su parte, el Consejo de Ministros, a propuesta del Ministerio de Hacienda y Función Pública, tomará conocimiento de la misma y la elevará para conocimiento a las Cortes Generales. Transcurrido un mes desde la remisión a la Comisión Europea de la Estrategia aprobada por la Oficina Independiente de Regulación y Supervisión de la Contratación se hará público su contenido en la Plataforma de Contratación del Sector Público.
+5. El Comité de cooperación en materia de contratación pública, transcurridos los dos primeros años de la aprobación de la Estrategia, hará una primera valoración de la aplicación de la misma, pudiéndose modificar o ajustar aquellos aspectos de la Estrategia que resultaran necesarios al objeto de conseguir los objetivos perseguidos por la misma. Tras ello, elevará tales modificaciones o ajustes a la Oficina Independiente de Regulación y Supervisión de la Contratación para su aprobación. Dichas modificaciones o ajustes serán objeto de publicación dentro del mes siguiente a su aprobación.
+6. Finalizado el ámbito temporal de la Estrategia, el Comité de cooperación en materia de contratación pública elaborará un informe sobre los resultados de la aplicación de la misma. El informe se comunicará a la Oficina Independiente de Regulación y Supervisión de la Contratación y a la Junta Consultiva de Contratación Pública del Estado que lo remitirá a la Comisión Europea y lo pondrá en conocimiento de la Comisión Nacional de los Mercados y la Competencia, haciendo público su contenido en el plazo de un mes desde dicha remisión.
+Por su parte, el Consejo de Ministros, a propuesta del Ministerio de Hacienda y Función Pública, tomará conocimiento del informe y lo elevará para conocimiento a las Cortes Generales.
+El informe servirá para la definición y aprobación de una nueva Estrategia Nacional de Contratación, por el mismo procedimiento y con las mismas características y duración mencionadas en este artículo. La nueva Estrategia será aprobada en el plazo de seis meses contados desde la adopción del informe.
+7. La primera Estrategia se aprobará por la Oficina Independiente de Regulación y Supervisión de la Contratación en el plazo de nueve meses desde la publicación de la presente Ley en el «Boletín Oficial del Estado.»
+8. En el ámbito de las Comunidades Autónomas y de las Ciudades Autónomas de Ceuta y Melilla podrá elaborarse una estrategia de contratación pública que deberá ser coherente con la estrategia nacional de contratación.
 
 ## Ficha `sub_div_167` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:9d40e1eb03ce · fuente: - · ingesta: - -->
@@ -14094,37 +13760,9 @@ y supervisión de la contratación. También podrá cooperar con las autoridades
 de la contratación independientes de otros estados miembros.
 
 ## Ficha `sub_div_168` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:75ba3647f702 · fuente: - · ingesta: - -->
+<!-- hash:e3b0c44298fc · fuente: - · ingesta: - -->
 
-dependiente del Ministerio de Hacienda y Función Pública y estarán disponibles para su
 
-consulta pública a través de medios electrónicos.
-
-La entidad que formule la solicitud remitirá la información necesaria a la Oficina, quien
-
-evacuará su informe sobre la base de la información recibida. Si dicha Oficina considera que
-
-la información remitida no es suficiente, no es completa o requiriere alguna aclaración, se
-
-dirigirá al poder adjudicador peticionario para que le facilite la información requerida dentro
-
-del plazo que esta señale al efecto. La información que reciba la Oficina deberá ser tratada
-
-respetando los límites que rigen el acceso a la información confidencial.
-
-6. Si la Administración o la entidad destinataria del informe se apartara de las
-
-recomendaciones contenidas en un informe preceptivo de la Oficina, deberá motivarlo en un
-
-informe que se incorporará al expediente del correspondiente contrato y que será objeto de
-
-publicación en su perfil de contratante y en la Plataforma de Contratación del Sector Público.
-
-En el caso de la Administración General del Estado esta publicación se hará, además, a
-
-través de la central de información económico-financiera de las Administraciones Públicas.
-
-7. La Oficina publicará anualmente una memoria de actividad.
 
 ## Ficha `sub_div_169` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:1cfa63cc3ad4 · fuente: - · ingesta: - -->
@@ -14288,7 +13926,7 @@ reglamentariamente.
 de dichos datos y circunstancias.
 
 ## Ficha `sub_div_171` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:15d64b9664d7 · fuente: - · ingesta: - -->
+<!-- hash:4d3b41646c1d · fuente: - · ingesta: - -->
 
 Artículo 347.  Plataforma de Contratación del Sector Público.
 
@@ -14412,57 +14050,29 @@ Plataforma de Contratación del Sector Público.
 
 8. La información se publicará en estándares abiertos y reutilizables.
 
-Disposición adicional primera.  Contratación en el extranjero.
-
-1. Los contratos que se formalicen y ejecuten en el extranjero, sin perjuicio de tener en
-
-cuenta los principios de esta Ley para resolver las dudas y lagunas que, en su aplicación,
-
-puedan presentarse, se regirán por las siguientes normas:
-
-a) En la Administración General del Estado, la formalización de estos contratos
-
-corresponderá al Jefe de Misión o Representación Permanente, orgánica y funcionalmente
-
-dependiente del Ministerio de Asuntos Exteriores y de Cooperación, que podrá delegarla en
-
-favor de otros órganos, funcionarios o personas particulares. Sin embargo, en el ámbito del
-
-Ministerio de Defensa, la formalización de los mismos corresponderá al titular de este
-
-Departamento, que podrá delegar esta competencia y, cuando se trate de contratos
-
-necesarios para el cumplimiento de misiones de paz en las que participen las Fuerzas y
-
-Cuerpos de Seguridad españoles, su formalización corresponderá al Ministro del Interior.
-
-En los Organismos Autónomos, Entidades Gestoras y Servicios Comunes de la
-
-Seguridad Social la formalización de estos contratos corresponde a sus representantes
-
-legales o a las personas en quienes los mismos deleguen.
-
-En los demás organismos y entidades sujetos a esta Ley, la formalización de los
-
-contratos corresponderá a sus representantes legales.
-
+Disposición adicional primera. Contratación en el extranjero.
+1. Los contratos que se formalicen y ejecuten en el extranjero, sin perjuicio de tener en cuenta los principios de esta Ley para resolver las dudas y lagunas que, en su aplicación, puedan presentarse, se regirán por las siguientes normas:
+a) En la Administración General del Estado, la formalización de estos contratos corresponderá al Jefe de Misión o Representación Permanente, orgánica y funcionalmente dependiente del Ministerio de Asuntos Exteriores y de Cooperación, que podrá delegarla en favor de otros órganos, funcionarios o personas particulares. Sin embargo, en el ámbito del Ministerio de Defensa, la formalización de los mismos corresponderá al titular de este Departamento, que podrá delegar esta competencia y, cuando se trate de contratos necesarios para el cumplimiento de misiones de paz en las que participen las Fuerzas y Cuerpos de Seguridad españoles, su formalización corresponderá al Ministro del Interior.
+En los Organismos Autónomos, Entidades Gestoras y Servicios Comunes de la Seguridad Social la formalización de estos contratos corresponde a sus representantes legales o a las personas en quienes los mismos deleguen.
+En los demás organismos y entidades sujetos a esta Ley, la formalización de los contratos corresponderá a sus representantes legales.
 Los artículos 323 a 325 de la presente Ley serán de aplicación a estos contratos.
-
-b) Sin perjuicio de los requisitos de capacidad que puedan exigir las Leyes del Estado en
-
-que se celebre el contrato, para empresas de Estados miembros de la Unión Europea o de
-
-Estados signatarios del Acuerdo sobre el Espacio Económico Europeo se estará a lo
-
-dispuesto en esta Ley.
-
-c) El pliego de cláusulas administrativas particulares podrá ser sustituido por el propio
-
-clausulado del contrato.
-
-d) Sin perjuicio de lo establecido para los contratos menores, los contratos podrán
-
-adjudicarse por procedimiento negociado, debiendo conseguirse, siempre que sea posible, al
+b) Sin perjuicio de los requisitos de capacidad que puedan exigir las Leyes del Estado en que se celebre el contrato, para empresas de Estados miembros de la Unión Europea o de Estados signatarios del Acuerdo sobre el Espacio Económico Europeo se estará a lo dispuesto en esta Ley.
+c) El pliego de cláusulas administrativas particulares podrá ser sustituido por el propio clausulado del contrato.
+d) Sin perjuicio de lo establecido para los contratos menores, los contratos podrán adjudicarse por procedimiento negociado, debiendo conseguirse, siempre que sea posible, al menos tres ofertas de empresas capaces de cumplir los mismos.
+e) La formalización se llevará a cabo mediante documento fehaciente, remitiendo los datos de estos contratos al Ministerio de Hacienda y Función Pública a los efectos previstos en el artículo 346 relativo al Registro de Contratos del Sector Público, sin perjuicio de la obligación de remisión al Tribunal de Cuentas prevista en el artículo 335. En cuanto a los contratos menores se estará a lo dispuesto con carácter general para los mismos en esta Ley.
+f) Al adjudicatario se le podrán exigir unas garantías análogas a las previstas en esta Ley para asegurar la ejecución del contrato, siempre que ello sea posible y adecuado a las condiciones del Estado en que se efectúa la contratación y, en su defecto, las que sean usuales y autorizadas en dicho Estado o resulten conformes con las prácticas comerciales internacionales.
+En la Administración General del Estado, las garantías se constituirán en la Misión Diplomática, Representación Permanente u Oficina Consular correspondiente. En el caso de que se trate de Organismos Autónomos, Entidades Gestoras y Servicios Comunes de la Seguridad Social y demás entidades públicas del sector público estatal, las garantías se constituirán en el propio organismo, de contar el mismo con representación en el exterior, o, en su defecto, en la Misión Diplomática, Representación Permanente u Oficina Consular correspondiente.
+g) El pago del precio se condicionará a la entrega por el contratista de la prestación convenida, salvo que se oponga a ello el derecho o las costumbres del Estado, en cuyo supuesto se deberá exigir garantía que cubra el anticipo, prestada en la forma prevista en la letra e) anterior.
+Excepcionalmente, por resolución motivada del órgano de contratación, y cuando las circunstancias así lo impongan, podrá eximirse de la prestación de esta garantía, siempre que ello sea conforme con las prácticas comerciales internacionales.
+h) En estos contratos se procurará incluir estipulaciones tendentes a preservar los intereses de la Administración ante posibles incumplimientos del contratista y, sin perjuicio de los establecido en el apartado cuarto del presente artículo, a autorizar las modificaciones del contrato que puedan hacerse convenientes.
+i) Por el órgano de contratación podrá establecerse en la documentación contractual un régimen de revisión de precios diferente al previsto con carácter general en esta Ley, atendiendo a la legislación del país en que haya de ejecutarse el contrato y a sus circunstancias socioeconómicas. En cualquier caso, el régimen de revisión de precios que se establezca se basará en parámetros objetivos y, a ser posible, públicos o, cuando menos, fácilmente medibles, pudiendo utilizarse a estos efectos los calculados por Organismos Internacionales.
+2. En los contratos con empresas españolas se incluirán cláusulas de sumisión a los Tribunales españoles.
+3. En los contratos con empresas extranjeras se procurará la incorporación de cláusulas de sumisión a los Tribunales españoles para resolver las discrepancias que puedan surgir. Cuando no sea posible, se procurará la incorporación de cláusulas de arbitraje. En estos contratos se podrá transigir previa autorización del Consejo de Ministros o del órgano competente de las Comunidades Autónomas y entidades locales.
+4. Las reglas contenidas en este artículo no obstan para que, en los contratos sujetos a regulación armonizada que se formalicen y ejecuten en los restantes Estados miembros de la Unión Europea o en un Estado signatario del Acuerdo sobre el Espacio Económico Europeo, deban cumplirse las normas de esta Ley referentes a la publicidad comunitaria; los procedimientos de adjudicación de los contratos; régimen de modificaciones contractuales; subcontratación; control del cumplimiento de las obligaciones sociales, medioambientales y laborales aplicables; la resolución como consecuencia de una modificación esencial durante la ejecución del contrato y a la declaración de nulidad del contrato como consecuencia de hallarse incurso el adjudicatario en causa de prohibición para contratar cuando celebró el contrato o como consecuencia de un incumplimiento grave del derecho de la Unión Europea.
+5. Los contratos formalizados en el extranjero que deban ejecutarse total o parcialmente en España y que estén vinculados directamente a la realización de programas o proyectos de cooperación en materia cultural o de investigación o de cooperación al desarrollo, podrán adjudicarse por procedimiento negociado sin publicidad y con sujeción a las condiciones libremente pactadas por la Administración con el contratista extranjero, cuando la intervención de este sea absolutamente indispensable para la ejecución del proyecto o programa, por requerirlo así las condiciones de participación en los programas o proyectos de cooperación, y así se acredite en el expediente.
+6. Los documentos contractuales y toda la documentación necesaria para la preparación, adjudicación y ejecución de los contratos deberá estar redactada en castellano o lengua cooficial correspondiente, a las que, en su caso, deberán traducirse desde el idioma local que corresponda. No obstante, por el órgano de contratación y bajo su responsabilidad podrán aceptarse, sin necesidad de traducción al castellano, los documentos redactados en otras lenguas. En estos casos, el Ministerio de Asuntos Exteriores y de Cooperación garantizará la disponibilidad de la traducción al castellano de los documentos redactados en lengua extranjera, a efectos de la fiscalización del contrato.
+7. En los casos en los que un poder adjudicador se presente a una licitación internacional acompañado por medios propios personificados, para los que resulte obligatorio participar en el proceso de licitación en los términos definidos por el poder adjudicador, las relaciones jurídicas entre el poder adjudicador y sus medios propios se regirán por lo dispuesto en el artículo 32 de esta Ley, considerándose a todos los efectos que estas relaciones constituyen encargos a dichos medios propios personificados.
+Igualmente será de aplicación lo previsto en el párrafo anterior cuando las actuaciones del poder adjudicador en el extranjero se realicen en el marco de tratados internacionales, acuerdos internacionales administrativos o acuerdos internacionales no normativos.
 
 ## Ficha `sub_div_172` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:c5532e02375f · fuente: - · ingesta: - -->
@@ -14534,179 +14144,27 @@ Gestión de la publicidad contractual por medios electrónicos, informáticos y
 telemáticos
 
 ## Ficha `sub_div_173` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:ef08363a2f19 · fuente: - · ingesta: - -->
-
-menos tres ofertas de empresas capaces de cumplir los mismos.
-
-e) La formalización se llevará a cabo mediante documento fehaciente, remitiendo los
-
-datos de estos contratos al Ministerio de Hacienda y Función Pública a los efectos previstos
-
-en el artículo 346 relativo al Registro de Contratos del Sector Público, sin perjuicio de la
-
-obligación de remisión al Tribunal de Cuentas prevista en el artículo 335. En cuanto a los 
-
-contratos menores se estará a lo dispuesto con carácter general para los mismos en esta
-
-Ley.
-
-f) Al adjudicatario se le podrán exigir unas garantías análogas a las previstas en esta Ley
-
-para asegurar la ejecución del contrato, siempre que ello sea posible y adecuado a las
-
-condiciones del Estado en que se efectúa la contratación y, en su defecto, las que sean
-
-usuales y autorizadas en dicho Estado o resulten conformes con las prácticas comerciales
-
-internacionales.
-
-En la Administración General del Estado, las garantías se constituirán en la Misión
-
-Diplomática, Representación Permanente u Oficina Consular correspondiente. En el caso de
-
-que se trate de Organismos Autónomos, Entidades Gestoras y Servicios Comunes de la
-
-Seguridad Social y demás entidades públicas del sector público estatal, las garantías se
-
-constituirán en el propio organismo, de contar el mismo con representación en el exterior, o,
-
-en su defecto, en la Misión Diplomática, Representación Permanente u Oficina Consular
-
-correspondiente.
-
-g) El pago del precio se condicionará a la entrega por el contratista de la prestación
-
-convenida, salvo que se oponga a ello el derecho o las costumbres del Estado, en cuyo
-
-supuesto se deberá exigir garantía que cubra el anticipo, prestada en la forma prevista en la
-
-letra e) anterior.
-
-Excepcionalmente, por resolución motivada del órgano de contratación, y cuando las
-
-circunstancias así lo impongan, podrá eximirse de la prestación de esta garantía, siempre
-
-que ello sea conforme con las prácticas comerciales internacionales.
-
-h) En estos contratos se procurará incluir estipulaciones tendentes a preservar los
-
-intereses de la Administración ante posibles incumplimientos del contratista y, sin perjuicio
-
-de los establecido en el apartado cuarto del presente artículo, a autorizar las modificaciones
-
-del contrato que puedan hacerse convenientes.
-
-i) Por el órgano de contratación podrá establecerse en la documentación contractual un
-
-régimen de revisión de precios diferente al previsto con carácter general en esta Ley,
-
-atendiendo a la legislación del país en que haya de ejecutarse el contrato y a sus
-
-circunstancias socioeconómicas. En cualquier caso, el régimen de revisión de precios que se
-
-establezca se basará en parámetros objetivos y, a ser posible, públicos o, cuando menos,
-
-fácilmente medibles, pudiendo utilizarse a estos efectos los calculados por Organismos
-
-Internacionales.
-
-2. En los contratos con empresas españolas se incluirán cláusulas de sumisión a los
-
-Tribunales españoles.
-
-3. En los contratos con empresas extranjeras se procurará la incorporación de cláusulas
-
-de sumisión a los Tribunales españoles para resolver las discrepancias que puedan surgir.
-
-Cuando no sea posible, se procurará la incorporación de cláusulas de arbitraje. En estos
-
-contratos se podrá transigir previa autorización del Consejo de Ministros o del órgano
-
-competente de las Comunidades Autónomas y entidades locales.
-
-4. Las reglas contenidas en este artículo no obstan para que, en los contratos sujetos a
-
-regulación armonizada que se formalicen y ejecuten en los restantes Estados miembros de
-
-la Unión Europea o en un Estado signatario del Acuerdo sobre el Espacio Económico
-
-Europeo, deban cumplirse las normas de esta Ley referentes a la publicidad comunitaria; los
-
-procedimientos de adjudicación de los contratos; régimen de modificaciones contractuales;
-
-subcontratación; control del cumplimiento de las obligaciones sociales, medioambientales y
-
-laborales aplicables; la resolución como consecuencia de una modificación esencial durante
-
-la ejecución del contrato y a la declaración de nulidad del contrato como consecuencia de
-
-hallarse incurso el adjudicatario en causa de prohibición para contratar cuando celebró el
-
-contrato o como consecuencia de un incumplimiento grave del derecho de la Unión Europea.
-
-5. Los contratos formalizados en el extranjero que deban ejecutarse total o parcialmente
-
-en España y que estén vinculados directamente a la realización de programas o proyectos
-
-de cooperación en materia cultural o de investigación o de cooperación al desarrollo, podrán
-
-adjudicarse por procedimiento negociado sin publicidad y con sujeción a las condiciones
-
-libremente pactadas por la Administración con el contratista extranjero, cuando la
-
-intervención de este sea absolutamente indispensable para la ejecución del proyecto o
-
-programa, por requerirlo así las condiciones de participación en los programas o proyectos
-
-de cooperación, y así se acredite en el expediente. 
-
-6. Los documentos contractuales y toda la documentación necesaria para la preparación,
-
-adjudicación y ejecución de los contratos deberá estar redactada en castellano o lengua
-
-cooficial correspondiente, a las que, en su caso, deberán traducirse desde el idioma local
-
-que corresponda. No obstante, por el órgano de contratación y bajo su responsabilidad
-
-podrán aceptarse, sin necesidad de traducción al castellano, los documentos redactados en
-
-otras lenguas. En estos casos, el Ministerio de Asuntos Exteriores y de Cooperación
-
-garantizará la disponibilidad de la traducción al castellano de los documentos redactados en
-
-lengua extranjera, a efectos de la fiscalización del contrato.
-
-7. En los casos en los que un poder adjudicador se presente a una licitación
-
-internacional acompañado por medios propios personificados, para los que resulte
-
-obligatorio participar en el proceso de licitación en los términos definidos por el poder
-
-adjudicador, las relaciones jurídicas entre el poder adjudicador y sus medios propios se
-
-regirán por lo dispuesto en el artículo 32 de esta Ley, considerándose a todos los efectos
-
-que estas relaciones constituyen encargos a dichos medios propios personificados.
-
-Igualmente será de aplicación lo previsto en el párrafo anterior cuando las actuaciones
-
-del poder adjudicador en el extranjero se realicen en el marco de tratados internacionales,
-
-acuerdos internacionales administrativos o acuerdos internacionales no normativos.
-
-Disposición adicional segunda.  Competencias en materia de contratación en las
-
-Entidades Locales.
-
-1. Corresponden a los Alcaldes y a los Presidentes de las Entidades Locales las
-
-competencias como órgano de contratación respecto de los contratos de obras, de
-
-suministro, de servicios, los contratos de concesión de obras, los contratos de concesión de
-
-servicios y los contratos administrativos especiales, cuando su valor estimado no supere el
-
-10 por ciento de los recursos ordinarios del presupuesto ni, en cualquier caso, la cuantía de
+<!-- hash:5fdd79020cef · fuente: - · ingesta: - -->
+
+Disposición adicional segunda. Competencias en materia de contratación en las Entidades Locales.
+1. Corresponden a los Alcaldes y a los Presidentes de las Entidades Locales las competencias como órgano de contratación respecto de los contratos de obras, de suministro, de servicios, los contratos de concesión de obras, los contratos de concesión de servicios y los contratos administrativos especiales, cuando su valor estimado no supere el 10 por ciento de los recursos ordinarios del presupuesto ni, en cualquier caso, la cuantía de seis millones de euros, incluidos los de carácter plurianual cuando su duración no sea superior a cuatro años, eventuales prórrogas incluidas siempre que el importe acumulado de todas sus anualidades no supere ni el porcentaje indicado, referido a los recursos ordinarios del presupuesto del primer ejercicio, ni la cuantía señalada.
+2. Corresponden al Pleno las competencias como órgano de contratación respecto de los contratos mencionados en el apartado anterior que celebre la Entidad Local, cuando por su valor o duración no correspondan al Alcalde o Presidente de la Entidad Local, conforme al apartado anterior. Asimismo, corresponde al Pleno la aprobación de los pliegos de cláusulas administrativas generales a los que se refiere el artículo 121 de esta Ley.
+3. En los municipios de población inferior a 5.000 habitantes es igualmente competencia del Pleno autorizar la redacción y licitación de proyectos independientes relativos a cada una de las partes de una obra cuyo periodo de ejecución exceda al de un presupuesto anual, siempre que estas sean susceptibles de utilización separada en el sentido del uso general o del servicio, o puedan ser sustancialmente definidas.
+4. En los municipios de gran población a que se refiere el artículo 121 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las competencias del órgano de contratación que se describen en los apartados anteriores se ejercerán por la Junta de Gobierno Local, cualquiera que sea el importe del contrato o la duración del mismo, siendo el Pleno el competente para aprobar los pliegos de cláusulas administrativas generales.
+5. En las Entidades Locales será potestativa la constitución de Juntas de Contratación que actuarán como órganos de contratación en los contratos de obras que tengan por objeto trabajos de reparación simple, de conservación y de mantenimiento, en los contratos de suministro que se refieran a bienes consumibles o de fácil deterioro por el uso, y en los contratos de servicios cuando su valor estimado no supere el 10 por ciento de los recursos ordinarios de la Entidad, o cuando superen este importe las acciones estén previstas en el presupuesto del ejercicio a que corresponda y se realicen de acuerdo con lo dispuesto en las bases de ejecución de este.
+Corresponde al Pleno acordar la constitución de las Juntas de Contratación y determinar su composición, debiendo formar parte de las mismas necesariamente el Secretario o el titular del órgano que tenga atribuida la función de asesoramiento jurídico de la Corporación, y el Interventor de la misma. Los límites cuantitativos, que podrán ser inferiores a los señalados en el párrafo anterior, o los referentes a las características de los contratos en los que intervendrá la Junta de Contratación como órgano de contratación, se determinarán, en los municipios de gran población por la Junta de Gobierno Local y en las restantes entidades locales, por el Pleno, a propuesta del Alcalde o del Presidente cuando sea, el órgano que tenga atribuida la competencia sobre dichos contratos, de acuerdo con el apartado 2.
+En los casos de actuación de las Juntas de Contratación se prescindirá de la intervención de la Mesa de contratación.
+6. En los municipios de población inferior a 5.000 habitantes las competencias en materia de contratación podrán ser ejercidas por los órganos que, con carácter de centrales de contratación, se constituyan en la forma prevista en el artículo 228 de la presente Ley, mediante acuerdos al efecto.
+Asimismo podrán concertarse convenios en virtud de los cuales se encomiende la gestión del procedimiento de contratación a las Diputaciones provinciales o a las Comunidades Autónomas de carácter uniprovincial.
+7. La Mesa de contratación estará presidida por un miembro de la Corporación o un funcionario de la misma, y formarán parte de ella, como vocales, el Secretario o, en su caso, el titular del órgano que tenga atribuida la función de asesoramiento jurídico, y el Interventor, o, en su caso, el titular del órgano que tenga atribuidas la función de control económico-presupuestario, así como aquellos otros que se designen por el órgano de contratación entre el personal funcionario de carrera o personal laboral al servicio de la Corporación, o miembros electos de la misma, sin que su número, en total, sea inferior a tres. Los miembros electos que, en su caso, formen parte de la Mesa de contratación no podrán suponer más de un tercio del total de miembros de la misma. Actuará como Secretario un funcionario de la Corporación.
+En las Entidades locales municipales, mancomunidades y consorcios locales, podrán integrarse en la Mesa personal al servicio de las correspondientes Diputaciones Provinciales o Comunidades Autónomas uniprovinciales.
+En ningún caso podrá formar parte de las Mesas de contratación ni emitir informes de valoración de las ofertas, personal eventual. Podrá formar parte de la Mesa personal funcionario interino únicamente cuando no existan funcionarios de carrera suficientemente cualificados y así se acredite en el expediente.
+La composición de la Mesa se publicará en el perfil de contratante del órgano de contratación correspondiente. Se podrán constituir Mesas de Contratación permanentes.
+8. El comité de expertos a que se refiere la letra a) del apartado 2 del artículo 146 de la presente Ley, para la valoración de los criterios que dependan de un juicio de valor, podrá estar integrado en las Entidades locales por cualquier personal funcionario de carrera o laboral fijo con cualificación apropiada que no haya participado en la redacción de la documentación técnica del contrato de que se trate. En todo caso, entre este personal deberá formar parte un técnico jurista especializado en contratación pública.
+9. En las entidades locales corresponde a los Alcaldes y a los Presidentes de las Entidades Locales la competencia para la celebración de los contratos privados, así como la adjudicación de concesiones sobre los bienes de las mismas y la adquisición de bienes inmuebles y derechos sujetos a la legislación patrimonial cuando el presupuesto base de licitación, en los términos definidos en el artículo 100.1, no supere el 10 por ciento de los recursos ordinarios del presupuesto ni el importe de tres millones de euros, así como la enajenación del patrimonio, cuando su valor no supere el porcentaje ni la cuantía indicados.
+10. Corresponde al Pleno la competencia para celebrar contratos privados, la adjudicación de concesiones sobre los bienes de la Corporación y la adquisición de bienes inmuebles y derechos sujetos a la legislación patrimonial así como la enajenación del patrimonio cuando no estén atribuidas al Alcalde o al Presidente, y de los bienes declarados de valor histórico o artístico cualquiera que sea su valor.
+11. En los municipios de gran población a que se refiere el artículo 121 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las competencias que se describen en los apartados anteriores se ejercerán por la Junta de Gobierno Local, cualquiera que sea el importe del contrato o la duración del mismo.
+12. Las referencias a las Diputaciones provinciales contenidas en esta Ley también se entenderán efectuadas a los entes locales supramunicipales previstos en los correspondientes Estatutos de Autonomía con competencias en materia de asistencia y de cooperación a los municipios, y de prestación de servicios públicos locales.
 
 ## Ficha `sub_div_174` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:8f457a03ed3d · fuente: - · ingesta: - -->
@@ -14795,75 +14253,7 @@ de empresas clasificadas en determinados grupos, subgrupos y categorías sea lo
 suficientemente reducido para dar lugar a un riesgo de colusión entre ellas.
 
 ## Ficha `sub_div_175` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:4e95f16e0ae1 · fuente: - · ingesta: - -->
-
-legislación vigente sobre procedimientos de contratación en los sectores del agua, la
-
-energía, los transportes y los servicios postales, se regirá por la presente ley, resultando de
-
-aplicación la mencionada legislación vigente únicamente para determinar qué contratos
-
-tendrán la consideración de contratos sujetos a regulación armonizada. No obstante, será de
-
-aplicación a la adjudicación de dichos contratos el artículo 70 del Real Decreto-ley 3/2020,
-
-de 4 de febrero, de medidas urgentes por el que se incorporan al ordenamiento jurídico
-
-español diversas directivas de la Unión Europea en el ámbito de la contratación pública en
-
-determinados sectores; de seguros privados; de planes y fondos de pensiones; del ámbito
-
-tributario y de litigios fiscales. 
-
-2. La adjudicación por las entidades del sector público que no tengan el carácter de
-
-Administraciones Públicas de contratos que tengan por objeto alguna de las actividades
-
-enumeradas en el ámbito de aplicación objetiva de la legislación vigente sobre
-
-procedimientos de contratación en los sectores del agua, la energía, los transportes y los
-
-servicios postales, se regirá por dicha legislación, salvo que una Ley sujete estos contratos
-
-al régimen previsto en la presente Ley, en cuyo caso se les aplicarán las normas previstas
-
-para los contratos sujetos a regulación armonizada.
-
-A los contratos destinados a la realización de varias actividades en los que al menos una
-
-de ellas esté comprendida en el ámbito de la Ley sobre procedimientos de contratación en
-
-los sectores del agua, la energía, los transportes y los servicios postales, se les aplicará el
-
-régimen jurídico de la actividad a la que se destinen principalmente.
-
-En el supuesto de que no fuera objetivamente posible determinar a qué actividad se
-
-destina principalmente el contrato, se aplicará la presente Ley.
-
-Los contratos excluidos de la aplicación de la legislación vigente sobre procedimientos
-
-de contratación en los sectores del agua, la energía, los transportes y los servicios postales,
-
-que se celebren en los sectores del agua, la energía, los transportes y los servicios postales
-
-por las entidades del sector público que no tengan el carácter de Administraciones Públicas,
-
-se regirán por las disposiciones pertinentes de la presente Ley, sin que les sean aplicables,
-
-en ningún caso, las normas que en esta se establecen exclusivamente para los contratos
-
-sujetos a regulación armonizada.
-
-3. La adjudicación de los contratos que celebren las entidades a que se refiere el
-
-apartado anterior, que no tengan por objeto alguna de las actividades enumeradas en el
-
-ámbito de aplicación objetiva de la legislación vigente sobre procedimientos de contratación
-
-en los sectores del agua, la energía, los transportes y los servicios postales, se regirán por lo
-
-establecido en la presente Ley, en los términos establecidos en la misma.
+<!-- hash:f496b94cebbb · fuente: - · ingesta: - -->
 
 Disposición adicional novena.  Normas especiales para la contratación del acceso a bases
 
@@ -14951,17 +14341,27 @@ contratación letrados habilitados específicamente para ello en sustitución de
 
 atribuido legal o reglamentariamente el asesoramiento jurídico del órgano de contratación.
 
-Disposición adicional decimoquinta.  Normas relativas a los medios de comunicación
-
-utilizables en los procedimientos regulados en esta Ley.
-
-1. Las notificaciones a las que se refiere la presente Ley se podrán realizar mediante
-
-dirección electrónica habilitada o mediante comparecencia electrónica.
-
-Los plazos a contar desde la notificación se computarán desde la fecha de envío de la
-
-misma o del aviso de notificación, si fuera mediante comparecencia electrónica, siempre que
+Disposición adicional decimoquinta. Normas relativas a los medios de comunicación utilizables en los procedimientos regulados en esta Ley.
+1. Las notificaciones a las que se refiere la presente Ley se podrán realizar mediante dirección electrónica habilitada o mediante comparecencia electrónica.
+Los plazos a contar desde la notificación se computarán desde la fecha de envío de la misma o del aviso de notificación, si fuera mediante comparecencia electrónica, siempre que el acto objeto de notificación se haya publicado el mismo día en el Perfil de contratante del órgano de contratación. En caso contrario los plazos se computarán desde la recepción de la notificación por el interesado.
+No obstante lo anterior, el requisito de publicidad en el perfil de contratante no resultará aplicable a las notificaciones practicadas con motivo del procedimiento de recurso especial por los órganos competentes para su resolución computando los plazos desde la fecha de envío de la misma o del aviso de notificación, si fuera mediante comparecencia electrónica.
+2. La tramitación de los procedimientos de adjudicación de contratos regulados en la presente Ley conllevará la práctica de las notificaciones y comunicaciones derivadas de los mismos por medios exclusivamente electrónicos.
+No obstante lo dispuesto en el párrafo anterior, podrá utilizarse la comunicación oral para comunicaciones distintas de las relativas a los elementos esenciales de un procedimiento de contratación, siempre que el contenido de la comunicación oral esté suficientemente documentado. A este respecto, los elementos esenciales de un procedimiento de contratación incluyen: los pliegos de la contratación, las solicitudes de participación y las ofertas. En particular, las comunicaciones orales con los licitadores que puedan incidir sustancialmente en el contenido y la evaluación de las ofertas estarán documentadas de modo suficiente y a través de los medios adecuados, tales como los archivos o resúmenes escritos o sonoros de los principales elementos de la comunicación.
+3. La presentación de ofertas y solicitudes de participación se llevará a cabo utilizando medios electrónicos, de conformidad con los requisitos establecidos en la presente disposición adicional.
+No obstante lo dispuesto en el párrafo anterior, los órganos de contratación no estarán obligados a exigir el empleo de medios electrónicos en el procedimiento de presentación de ofertas en los siguientes casos:
+a) Cuando, debido al carácter especializado de la contratación, el uso de medios electrónicos requeriría herramientas, dispositivos o formatos de archivo específicos que no están en general disponibles o no aceptan los programas generalmente disponibles.
+b) Cuando las aplicaciones que soportan formatos de archivo adecuados para la descripción de las ofertas utilizan formatos de archivo que no pueden ser procesados por otros programas abiertos o generalmente disponibles o están sujetas a un régimen de licencias de uso privativo y el órgano de contratación no pueda ofrecerlas para su descarga o utilización a distancia.
+c) Cuando la utilización de medios electrónicos requiera equipos ofimáticos especializados de los que no disponen generalmente los órganos de contratación.
+d) Cuando los pliegos de la contratación requieran la presentación de modelos físicos o a escala que no pueden ser transmitidos utilizando medios electrónicos.
+Con respecto a los intercambios de información para los que no se utilicen medios electrónicos con arreglo al presente apartado, el envío de información se realizará por correo o por cualquier otro medio apropiado o mediante una combinación de correo o de cualquier otro medio apropiado y de medios electrónicos. En este caso, los órganos de contratación indicarán en un informe específico las razones por las que se haya considerado necesario utilizar medios distintos de los electrónicos.
+4. Los órganos de contratación tampoco estarán obligados a exigir medios electrónicos en el proceso de presentación de ofertas cuando el uso de medios no electrónicos sea necesario bien por una violación de la seguridad de los antedichos medios electrónicos o para proteger información especialmente delicada que requiera un nivel tan alto de protección que no se pueda garantizar adecuadamente utilizando dispositivos y herramientas electrónicos de los que disponen en general los operadores económicos o de los que se pueda disponer a través de otros medios de acceso alternativos en el sentido expresado en el apartado 7 de la presente disposición adicional. En este caso, los órganos de contratación indicarán en un informe específico las razones por las que se haya considerado necesario utilizar medios distintos de los electrónicos.
+5. Los órganos de contratación y los servicios dependientes de los mismos velarán por que en todas las comunicaciones, intercambios de información y operaciones de almacenamiento y custodia de información se preserven la integridad de los datos y la confidencialidad de las ofertas y las solicitudes de participación. Además, deberán garantizar que el contenido de las ofertas y de las solicitudes de participación no será conocido hasta después de finalizado el plazo para su presentación y hasta el momento fijado para su apertura.
+6. Para contratos públicos de obras, de concesión de obras, de servicios y concursos de proyectos, y en contratos mixtos que combinen elementos de los mismos, los órganos de contratación podrán exigir el uso de herramientas electrónicas específicas, tales como herramientas de modelado digital de la información de la construcción (BIM) o herramientas similares. En esos casos, ofrecerán medios de acceso alternativos según lo dispuesto en el apartado 7 de la presente Disposición adicional hasta el momento en que dichas herramientas estén generalmente disponibles para los operadores económicos.
+7. Cuando sea necesario, los órganos de contratación podrán exigir la utilización de herramientas y dispositivos que no estén disponibles de forma general, a condición de que ofrezcan medios de acceso alternativos. Se considerará que los órganos de contratación ofrecen medios de acceso alternativos apropiados cuando:
+a) ofrezcan gratuitamente un acceso completo y directo por medios electrónicos a dichas herramientas y dispositivos a partir de la fecha de publicación del anuncio correspondiente o a partir de la fecha de envío de la invitación, en su caso. El texto del anuncio o de la invitación especificará la dirección de Internet en la que puede accederse a dichas herramientas y dispositivos, o bien,
+b) garanticen que los licitadores que no tienen acceso a las herramientas y dispositivos de que se trate, o que no tienen la posibilidad de obtenerlos en el plazo fijado, siempre que la falta de acceso no pueda atribuirse al licitador en cuestión, pueden tener acceso al procedimiento de contratación utilizando mecanismos de acceso provisionales disponibles gratuitamente en línea; o bien,
+c) admitan un canal alternativo para la presentación electrónica de ofertas.
+8. Los medios electrónicos, informáticos y telemáticos utilizables deberán cumplir, además, los requisitos establecidos en la Disposición adicional decimosexta de la presente Ley.
 
 ## Ficha `sub_div_176` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:881dcf07186d · fuente: - · ingesta: - -->
@@ -15131,367 +14531,37 @@ patrimonio cuando no estén atribuidas al Alcalde o al Presidente, y de los bien
 de valor histórico o artístico cualquiera que sea su valor.
 
 ## Ficha `sub_div_177` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:52cbffcad45e · fuente: - · ingesta: - -->
-
-11. En los municipios de gran población a que se refiere el artículo 121 de la Ley 7/1985,
-
-de 2 de abril, Reguladora de las Bases del Régimen Local, las competencias que se
-
-describen en los apartados anteriores se ejercerán por la Junta de Gobierno Local,
-
-cualquiera que sea el importe del contrato o la duración del mismo.
-
-12. Las referencias a las Diputaciones provinciales contenidas en esta Ley también se
-
-entenderán efectuadas a los entes locales supramunicipales previstos en los 
-
-correspondientes Estatutos de Autonomía con competencias en materia de asistencia y de
-
-cooperación a los municipios, y de prestación de servicios públicos locales.
-
-Disposición adicional tercera.  Normas específicas de contratación pública en las
-
-Entidades Locales.
-
-1. Las Administraciones Públicas locales aplicarán las reglas contenidas en esta Ley, con
-
-las especialidades que se recogen en la disposición adicional anterior y en la presente.
-
-2. Se podrán tramitar anticipadamente los contratos cuya ejecución material haya de
-
-comenzar en el ejercicio siguiente o aquellos cuya financiación dependa de un préstamo, un
-
-crédito o una subvención solicitada a otra entidad pública o privada, sometiendo la
-
-adjudicación a la condición suspensiva de la efectiva consolidación de los recursos que han
-
-de financiar el contrato correspondiente.
-
-3. Los actos de fiscalización se ejercen por el órgano Interventor de la Entidad local. Esta
-
-fiscalización recaerá también sobre la valoración que se incorpore al expediente de
-
-contratación sobre las repercusiones de cada nuevo contrato, excepto los contratos
-
-menores, en el cumplimiento por la Entidad local de los principios de estabilidad
-
-presupuestaria y sostenibilidad financiera que exige el artículo 7.3 de la Ley Orgánica
-
-2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera. El órgano
-
-interventor realizará la comprobación material de la inversión en el ejercicio de la función
-
-señalada en el artículo 214.2.d) del Real Decreto Legislativo 2/2004, de 5 de marzo, por el
-
-que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, en los
-
-términos desarrollados en el artículo 20 del Real Decreto 424/2017, de 28 de abril, por el que
-
-se regula el régimen jurídico del control interno en las entidades del Sector Público Local. A
-
-efectos de la designación de representante en aquellas inversiones cuyo objeto sea
-
-susceptible de comprobación, el órgano interventor podrá aplicar técnicas de muestreo.
-
-Podrá estar asistido en la recepción por un técnico especializado en el objeto del contrato,
-
-que deberá ser diferente del director de obra y del responsable del contrato. Los servicios de
-
-asistencia de las Diputaciones Provinciales asistirán a los pequeños Municipios a estos
-
-efectos y los demás previstos en la Ley.
-
-4. En los contratos celebrados en los municipios de menos de 5.000 habitantes, la
-
-aprobación del gasto podrá ser sustituida por una certificación de existencia de crédito que
-
-se expedirá por el Secretario Interventor o, en su caso, por el Interventor de la Corporación.
-
-5. En los contratos de concesión de obras y de servicios, el expediente acreditativo de la
-
-conveniencia y oportunidad de la medida que exige el artículo 86.1 de la Ley 7/1985, de 2 de
-
-abril, Reguladora de las Bases del Régimen Local, con el contenido reglamentariamente
-
-determinado, se tramitará conjuntamente con el estudio de viabilidad regulado en esta Ley.
-
-6. Serán de aplicación a los contratos de obras las normas sobre supervisión de
-
-proyectos establecidas en el artículo 235. La supervisión podrá efectuarse por las oficinas o
-
-unidades competentes de la propia entidad contratante o, en el caso de municipios que
-
-carezcan de ellas, por las de la correspondiente Diputación provincial o Administración
-
-autonómica uniprovincial. En el acuerdo de aprobación de los proyectos se recogerá
-
-expresamente la referencia a la supervisión favorable del mismo.
-
-7. En los municipios de población inferior a 5.000 habitantes, en los contratos de obras
-
-cuya financiación exceda de un presupuesto anual, podrán redactarse proyectos
-
-independientes relativos a cada una de las partes de la obra, siempre que estas sean
-
-susceptibles de utilización separada en el sentido del uso general o del servicio, o puedan
-
-ser sustancialmente definidas. La ejecución de cada uno de los proyectos podrá ser objeto
-
-de un contrato diferente, sin perjuicio de la aplicación de los artículos 99 y 101.
-
-8. Los informes que la Ley asigna a los servicios jurídicos se evacuarán por el
-
-Secretario. Será también preceptivo el informe jurídico del Secretario en la aprobación de
-
-expedientes de contratación, modificación de contratos, revisión de precios, prórrogas,
-
-mantenimiento del equilibrio económico, interpretación y resolución de los contratos.
-
-Corresponderá también al Secretario la coordinación de las obligaciones de publicidad e
-
-información que se establecen en la Ley 19/2013, de 9 de diciembre, de Transparencia,
-
-Acceso a la Información Pública y Buen Gobierno.
-
-Conforme a lo dispuesto en la letra e) de la disposición adicional octava de la
-
-Ley 7/1985, de 2 de abril, Reguladoras de las Bases del Régimen Local, en los municipios 
-
-acogidos al régimen regulado en su Título X, corresponderá al titular de la asesoría jurídica
-
-la emisión de los informes atribuidos al Secretario en el presente apartado. La coordinación
-
-de las obligaciones de publicidad e información antedichas corresponderá al titular del
-
-Órgano de Apoyo a la Junta de Gobierno.
-
-9. En los contratos que tengan por objeto la adquisición de bienes inmuebles, el importe
-
-de la adquisición podrá ser objeto de un aplazamiento de hasta cuatro años, con sujeción a
-
-los trámites previstos en la normativa reguladora de las Haciendas Locales para los
-
-compromisos de gastos futuros. Este aplazamiento también podrá ser utilizado para la
-
-adquisición de títulos representativos de la titularidad del capital de entidades que formen
-
-parte del sector público de la Entidad local para su reestructuración.
-
-10. Las Entidades Locales, sin perjuicio de la posibilidad de adherirse al sistema estatal
-
-de contratación centralizada y a las centrales de contratación de las Comunidades
-
-Autónomas y de otras Entidades Locales, tal y como prevé el apartado 3 del artículo 228,
-
-podrán adherirse también a las centrales de contratación que creen conforme a esta Ley las
-
-asociaciones de entidades locales a que se refiere la disposición adicional quinta de la Ley
-
-7/1985, de 2 de abril, así como a las creadas por la Administración General del Estado.
+<!-- hash:5c6e4eb91b09 · fuente: - · ingesta: - -->
+
+Disposición adicional tercera. Normas específicas de contratación pública en las Entidades Locales.
+1. Las Administraciones Públicas locales aplicarán las reglas contenidas en esta Ley, con las especialidades que se recogen en la disposición adicional anterior y en la presente.
+2. Se podrán tramitar anticipadamente los contratos cuya ejecución material haya de comenzar en el ejercicio siguiente o aquellos cuya financiación dependa de un préstamo, un crédito o una subvención solicitada a otra entidad pública o privada, sometiendo la adjudicación a la condición suspensiva de la efectiva consolidación de los recursos que han de financiar el contrato correspondiente.
+3. Los actos de fiscalización se ejercen por el órgano Interventor de la Entidad local. Esta fiscalización recaerá también sobre la valoración que se incorpore al expediente de contratación sobre las repercusiones de cada nuevo contrato, excepto los contratos menores, en el cumplimiento por la Entidad local de los principios de estabilidad presupuestaria y sostenibilidad financiera que exige el artículo 7.3 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera. El órgano interventor realizará la comprobación material de la inversión en el ejercicio de la función señalada en el artículo 214.2.d) del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, en los términos desarrollados en el artículo 20 del Real Decreto 424/2017, de 28 de abril, por el que se regula el régimen jurídico del control interno en las entidades del Sector Público Local. A efectos de la designación de representante en aquellas inversiones cuyo objeto sea susceptible de comprobación, el órgano interventor podrá aplicar técnicas de muestreo. Podrá estar asistido en la recepción por un técnico especializado en el objeto del contrato, que deberá ser diferente del director de obra y del responsable del contrato. Los servicios de asistencia de las Diputaciones Provinciales asistirán a los pequeños Municipios a estos efectos y los demás previstos en la Ley.
+4. En los contratos celebrados en los municipios de menos de 5.000 habitantes, la aprobación del gasto podrá ser sustituida por una certificación de existencia de crédito que se expedirá por el Secretario Interventor o, en su caso, por el Interventor de la Corporación.
+5. En los contratos de concesión de obras y de servicios, el expediente acreditativo de la conveniencia y oportunidad de la medida que exige el artículo 86.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, con el contenido reglamentariamente determinado, se tramitará conjuntamente con el estudio de viabilidad regulado en esta Ley.
+6. Serán de aplicación a los contratos de obras las normas sobre supervisión de proyectos establecidas en el artículo 235. La supervisión podrá efectuarse por las oficinas o unidades competentes de la propia entidad contratante o, en el caso de municipios que carezcan de ellas, por las de la correspondiente Diputación provincial o Administración autonómica uniprovincial. En el acuerdo de aprobación de los proyectos se recogerá expresamente la referencia a la supervisión favorable del mismo.
+7. En los municipios de población inferior a 5.000 habitantes, en los contratos de obras cuya financiación exceda de un presupuesto anual, podrán redactarse proyectos independientes relativos a cada una de las partes de la obra, siempre que estas sean susceptibles de utilización separada en el sentido del uso general o del servicio, o puedan ser sustancialmente definidas. La ejecución de cada uno de los proyectos podrá ser objeto de un contrato diferente, sin perjuicio de la aplicación de los artículos 99 y 101.
+8. Los informes que la Ley asigna a los servicios jurídicos se evacuarán por el Secretario. Será también preceptivo el informe jurídico del Secretario en la aprobación de expedientes de contratación, modificación de contratos, revisión de precios, prórrogas, mantenimiento del equilibrio económico, interpretación y resolución de los contratos. Corresponderá también al Secretario la coordinación de las obligaciones de publicidad e información que se establecen en la Ley 19/2013, de 9 de diciembre, de Transparencia, Acceso a la Información Pública y Buen Gobierno.
+Conforme a lo dispuesto en la letra e) de la disposición adicional octava de la Ley 7/1985, de 2 de abril, Reguladoras de las Bases del Régimen Local, en los municipios acogidos al régimen regulado en su Título X, corresponderá al titular de la asesoría jurídica la emisión de los informes atribuidos al Secretario en el presente apartado. La coordinación de las obligaciones de publicidad e información antedichas corresponderá al titular del Órgano de Apoyo a la Junta de Gobierno.
+9. En los contratos que tengan por objeto la adquisición de bienes inmuebles, el importe de la adquisición podrá ser objeto de un aplazamiento de hasta cuatro años, con sujeción a los trámites previstos en la normativa reguladora de las Haciendas Locales para los compromisos de gastos futuros. Este aplazamiento también podrá ser utilizado para la adquisición de títulos representativos de la titularidad del capital de entidades que formen parte del sector público de la Entidad local para su reestructuración.
+10. Las Entidades Locales, sin perjuicio de la posibilidad de adherirse al sistema estatal de contratación centralizada y a las centrales de contratación de las Comunidades Autónomas y de otras Entidades Locales, tal y como prevé el apartado 3 del artículo 228, podrán adherirse también a las centrales de contratación que creen conforme a esta Ley las asociaciones de entidades locales a que se refiere la disposición adicional quinta de la Ley 7/1985, de 2 de abril, así como a las creadas por la Administración General del Estado.
+11. Los Municipios de población inferior a 20.000 habitantes podrán licitar contratos no sujetos a regulación armonizada de concesión de servicios que se refieran a la gestión de dos o más servicios públicos diferentes siempre y cuando la anualidad media del contrato no supere los 200.000 euros, y el órgano de contratación justifique en el expediente de contratación esta decisión en base a la necesidad objetiva de proceder a la gestión unificada de dichos servicios. En todo caso, el pliego de cláusulas administrativas particulares precisará el ámbito funcional y territorial del contrato de concesión de servicios.
 
 ## Ficha `sub_div_178` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:7dddf532df0e · fuente: - · ingesta: - -->
-
-electrónicos, así como sus características técnicas, serán no discriminatorios, estarán
-
-disponibles de forma general y serán compatibles con los productos informáticos de uso
-
-general, y no restringirán el acceso de los operadores económicos al procedimiento de
-
-contratación.
-
-b) La información y las especificaciones técnicas necesarias para la presentación
-
-electrónica de las ofertas, solicitudes de participación, así como de los planos y proyectos en
-
-los concursos de proyectos, incluido el cifrado y la validación de la fecha, deberán estar a
-
-disposición de todas las partes interesadas, no ser discriminatorios y ser conformes con
-
-estándares abiertos, de uso general y amplia implantación.
-
-c) Los programas y aplicaciones necesarios para la presentación electrónica de las
-
-ofertas y solicitudes de participación deberán ser de amplio uso, fácil acceso y no
-
-discriminatorios, o deberán ponerse a disposición de los interesados por el órgano de
-
-contratación.
-
-d) Los sistemas de comunicaciones y para el intercambio y almacenamiento de
-
-información deberán poder garantizar de forma razonable, según el estado de la técnica, la
-
-integridad de los datos transmitidos y que solo los órganos competentes, en la fecha
-
-señalada para ello, puedan tener acceso a los mismos, o que en caso de quebrantamiento
-
-de esta prohibición de acceso, la violación pueda detectarse con claridad. Estos sistemas
-
-deberán asimismo ofrecer suficiente seguridad, de acuerdo con el estado de la técnica,
-
-frente a los virus informáticos y otro tipo de programas o códigos nocivos, pudiendo
-
-establecerse reglamentariamente otras medidas que, respetando los principios de
-
-confidencialidad e integridad de las ofertas e igualdad entre los licitadores, se dirijan a
-
-minimizar su incidencia en los procedimientos.
-
-e) Las aplicaciones que se utilicen para efectuar las comunicaciones y, notificaciones
-
-entre el órgano de contratación y el licitador o contratista deberán poder acreditar la fecha y
-
-hora de su envío o puesta a disposición y la de la recepción o acceso por el interesado, la
-
-integridad de su contenido y la identidad del remitente de la misma.
-
-f) Los órganos de contratación deberán especificar el nivel de seguridad exigido para los
-
-medios de comunicación electrónicos utilizados en las diferentes fases de cada
-
-procedimiento de contratación que deberá ser proporcional a los riesgos asociados a los
-
-intercambios de información a realizar.
-
-Mediante Orden del Ministerio de Hacienda y Función Pública se establecerán las
-
-condiciones de utilización de las firmas electrónicas en los procedimientos de contratación
-
-del Sector Público.
-
-g) Las referencias de esta Ley a la presentación de documentos escritos no obstarán a la
-
-presentación de los mismos por medios electrónicos ni, en su caso, a la generación de
-
-soportes físicos electrónicos y su posterior presentación, de acuerdo con las normas fijadas
-
-en el presente artículo y en sus disposiciones de desarrollo.
-
-h) En los procedimientos de adjudicación de contratos, el envío por medios electrónicos
-
-de las ofertas podrá hacerse en dos fases, transmitiendo primero la huella electrónica de la
-
-oferta, con cuya recepción se considerará efectuada su presentación a todos los efectos, y
-
-después la oferta propiamente dicha en un plazo máximo de 24 horas. De no efectuarse esta
-
-segunda remisión en el plazo indicado, se considerará que la oferta ha sido retirada.
-
-Se entiende por huella electrónica de la oferta el conjunto de datos cuyo proceso de
-
-generación garantiza que se relacionan de manera inequívoca con el contenido de la oferta
-
-propiamente dicha, y que permiten detectar posibles alteraciones del contenido de esta
-
-garantizando su integridad. Las copias electrónicas de los documentos que deban
-
-incorporarse al expediente, deberán cumplir con lo establecido a tal efecto en la legislación
-
-vigente en materia de procedimiento administrativo común, surtiendo los efectos
-
-establecidos en la misma. 
-
-i) Los licitadores o candidatos que presenten sus documentos de forma electrónica
-
-podrán presentar al órgano de contratación, en soporte físico electrónico, una copia de
-
-seguridad de dichos documentos de acuerdo con los términos fijados mediante Orden del
-
-Ministro de Hacienda y Función Pública, y siempre de acuerdo con lo establecido a tal efecto
-
-por el órgano de contratación.
-
-j) Los formatos de los documentos electrónicos que integran los expedientes de
-
-contratación deberán ajustarse a especificaciones públicamente disponibles y de uso no
-
-sujeto a restricciones, que garanticen la libre y plena accesibilidad a los mismos por el
-
-órgano de contratación, los órganos de fiscalización y control, los órganos jurisdiccionales y
-
-los interesados, durante el plazo por el que deba conservarse el expediente. En los
-
-procedimientos de adjudicación de contratos, los formatos admisibles deberán indicarse en
-
-el anuncio o en los pliegos.
-
-k) Como requisito para la tramitación de procedimientos de adjudicación de contratos por
-
-medios electrónicos, los órganos de contratación podrán exigir a los licitadores la previa
-
-inscripción en el Registro de Licitadores que corresponda de los datos necesarios.
-
-Cuando a la licitación se presenten empresarios extranjeros de un Estado Miembro de la
-
-Unión Europea o signatario del Espacio Económico Europeo, la acreditación de su
-
-capacidad, solvencia y ausencia de prohibiciones de contratar se podrá realizar bien
-
-mediante consulta en la correspondiente lista oficial de empresarios autorizados para
-
-contratar establecida por un Estado Miembro de la Unión Europea, o bien mediante la
-
-aportación de la documentación acreditativa de los citados extremos, que deberá presentar,
-
-en este último caso, en el plazo concedido para la presentación de la garantía definitiva.
-
-2. Mediante Orden del Ministerio de Hacienda y Función Pública se definirán las
-
-especificaciones técnicas para la utilización de medios electrónicos en los procedimientos de
-
-contratación del Sector Público.
-
-Disposición adicional decimoséptima.  Requisitos específicos relativos a las herramientas
-
-y los dispositivos de recepción electrónica de documentos.
-
-Las herramientas y los dispositivos de recepción electrónica de las ofertas, de las
-
-solicitudes de participación, así como de los planos y proyectos en los concursos de
-
-proyectos y de cuanta documentación deba presentarse ante el órgano de contratación
-
-deberán garantizar, como mínimo y por los medios técnicos y procedimientos adecuados,
-
-que:
-
-a) Pueda determinarse con precisión la hora y la fecha exactas de la recepción de las
-
-ofertas, de las solicitudes de participación, de la documentación asociada a estas y las del
-
-envío de los planos y proyectos.
-
-b) Pueda garantizarse razonablemente que nadie tenga acceso a los datos y
-
-documentos transmitidos a tenor de los presentes requisitos antes de que finalicen los
-
-plazos especificados.
-
-c) Únicamente las personas autorizadas puedan fijar o modificar las fechas de apertura
-
-de los datos y documentos recibidos.
-
-d) En las diferentes fases del procedimiento de contratación o del concurso de proyectos,
-
-solo las personas autorizadas puedan acceder a la totalidad o a parte de los datos y
+<!-- hash:f654fdd05e20 · fuente: - · ingesta: - -->
+
+Disposición adicional decimoséptima. Requisitos específicos relativos a las herramientas y los dispositivos de recepción electrónica de documentos.
+Las herramientas y los dispositivos de recepción electrónica de las ofertas, de las solicitudes de participación, así como de los planos y proyectos en los concursos de proyectos y de cuanta documentación deba presentarse ante el órgano de contratación deberán garantizar, como mínimo y por los medios técnicos y procedimientos adecuados, que:
+a) Pueda determinarse con precisión la hora y la fecha exactas de la recepción de las ofertas, de las solicitudes de participación, de la documentación asociada a estas y las del envío de los planos y proyectos.
+b) Pueda garantizarse razonablemente que nadie tenga acceso a los datos y documentos transmitidos a tenor de los presentes requisitos antes de que finalicen los plazos especificados.
+c) Únicamente las personas autorizadas puedan fijar o modificar las fechas de apertura de los datos y documentos recibidos.
+d) En las diferentes fases del procedimiento de contratación o del concurso de proyectos, solo las personas autorizadas puedan acceder a la totalidad o a parte de los datos y documentos presentados.
+e) Solo las personas autorizadas puedan dar acceso a los datos y documentos transmitidos, y solo después de la fecha especificada.
+f) Los datos y documentos recibidos y abiertos en aplicación de los presentes requisitos solo sean accesibles a las personas autorizadas a tener conocimiento de los mismos.
+g) En caso de que se infrinjan o se intenten infringir las prohibiciones o condiciones de acceso a que se refieren las letras b) a f) anteriores, pueda garantizarse razonablemente que las infracciones o tentativas sean claramente detectables.
 
 ## Ficha `sub_div_179` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:2b2ba2559801 · fuente: - · ingesta: - -->
-
-11. Los Municipios de población inferior a 20.000 habitantes podrán licitar contratos no
-
-sujetos a regulación armonizada de concesión de servicios que se refieran a la gestión de
-
-dos o más servicios públicos diferentes siempre y cuando la anualidad media del contrato no
-
-supere los 200.000 euros, y el órgano de contratación justifique en el expediente de
-
-contratación esta decisión en base a la necesidad objetiva de proceder a la gestión unificada
-
-de dichos servicios. En todo caso, el pliego de cláusulas administrativas particulares
-
-precisará el ámbito funcional y territorial del contrato de concesión de servicios.
+<!-- hash:928c0bd7abcf · fuente: - · ingesta: - -->
 
 Disposición adicional cuarta.  Contratos reservados.
 
@@ -15635,215 +14705,37 @@ La adquisición de bienes muebles integrantes del Patrimonio Histórico Español
 
 regulará por su normativa específica.
 
-Disposición adicional octava.  Contratos celebrados en los sectores del agua, de la
-
-energía, de los transportes y de los servicios postales.
-
-1. La adjudicación de los contratos de las Administraciones Públicas que tengan por
-
-objeto alguna de las actividades enumeradas en el ámbito de aplicación objetiva de la
+Disposición adicional octava. Contratos celebrados en los sectores del agua, de la energía, de los transportes y de los servicios postales.
+1. La adjudicación de los contratos de las Administraciones Públicas que tengan por objeto alguna de las actividades enumeradas en el ámbito de aplicación objetiva de la legislación vigente sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales, se regirá por la presente ley, resultando de aplicación la mencionada legislación vigente únicamente para determinar qué contratos tendrán la consideración de contratos sujetos a regulación armonizada. No obstante, será de aplicación a la adjudicación de dichos contratos el artículo 70 del Real Decreto-ley 3/2020, de 4 de febrero, de medidas urgentes por el que se incorporan al ordenamiento jurídico español diversas directivas de la Unión Europea en el ámbito de la contratación pública en determinados sectores; de seguros privados; de planes y fondos de pensiones; del ámbito tributario y de litigios fiscales.
+2. La adjudicación por las entidades del sector público que no tengan el carácter de Administraciones Públicas de contratos que tengan por objeto alguna de las actividades enumeradas en el ámbito de aplicación objetiva de la legislación vigente sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales, se regirá por dicha legislación, salvo que una Ley sujete estos contratos al régimen previsto en la presente Ley, en cuyo caso se les aplicarán las normas previstas para los contratos sujetos a regulación armonizada.
+A los contratos destinados a la realización de varias actividades en los que al menos una de ellas esté comprendida en el ámbito de la Ley sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales, se les aplicará el régimen jurídico de la actividad a la que se destinen principalmente.
+En el supuesto de que no fuera objetivamente posible determinar a qué actividad se destina principalmente el contrato, se aplicará la presente Ley.
+Los contratos excluidos de la aplicación de la legislación vigente sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales, que se celebren en los sectores del agua, la energía, los transportes y los servicios postales por las entidades del sector público que no tengan el carácter de Administraciones Públicas, se regirán por las disposiciones pertinentes de la presente Ley, sin que les sean aplicables, en ningún caso, las normas que en esta se establecen exclusivamente para los contratos sujetos a regulación armonizada.
+3. La adjudicación de los contratos que celebren las entidades a que se refiere el apartado anterior, que no tengan por objeto alguna de las actividades enumeradas en el ámbito de aplicación objetiva de la legislación vigente sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales, se regirán por lo establecido en la presente Ley, en los términos establecidos en la misma.
 
 ## Ficha `sub_div_180` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:599627f3e78c · fuente: - · ingesta: - -->
-
-el acto objeto de notificación se haya publicado el mismo día en el Perfil de contratante del
-
-órgano de contratación. En caso contrario los plazos se computarán desde la recepción de la
-
-notificación por el interesado.
-
-No obstante lo anterior, el requisito de publicidad en el perfil de contratante no resultará
-
-aplicable a las notificaciones practicadas con motivo del procedimiento de recurso especial
-
-por los órganos competentes para su resolución computando los plazos desde la fecha de
-
-envío de la misma o del aviso de notificación, si fuera mediante comparecencia electrónica.
-
-2. La tramitación de los procedimientos de adjudicación de contratos regulados en la
-
-presente Ley conllevará la práctica de las notificaciones y comunicaciones derivadas de los
-
-mismos por medios exclusivamente electrónicos.
-
-No obstante lo dispuesto en el párrafo anterior, podrá utilizarse la comunicación oral para
-
-comunicaciones distintas de las relativas a los elementos esenciales de un procedimiento de
-
-contratación, siempre que el contenido de la comunicación oral esté suficientemente
-
-documentado. A este respecto, los elementos esenciales de un procedimiento de
-
-contratación incluyen: los pliegos de la contratación, las solicitudes de participación y las
-
-ofertas. En particular, las comunicaciones orales con los licitadores que puedan incidir
-
-sustancialmente en el contenido y la evaluación de las ofertas estarán documentadas de
-
-modo suficiente y a través de los medios adecuados, tales como los archivos o resúmenes
-
-escritos o sonoros de los principales elementos de la comunicación.
-
-3. La presentación de ofertas y solicitudes de participación se llevará a cabo utilizando
-
-medios electrónicos, de conformidad con los requisitos establecidos en la presente
-
-disposición adicional.
-
-No obstante lo dispuesto en el párrafo anterior, los órganos de contratación no estarán
-
-obligados a exigir el empleo de medios electrónicos en el procedimiento de presentación de
-
-ofertas en los siguientes casos:
-
-a) Cuando, debido al carácter especializado de la contratación, el uso de medios
-
-electrónicos requeriría herramientas, dispositivos o formatos de archivo específicos que no
-
-están en general disponibles o no aceptan los programas generalmente disponibles.
-
-b) Cuando las aplicaciones que soportan formatos de archivo adecuados para la
-
-descripción de las ofertas utilizan formatos de archivo que no pueden ser procesados por
-
-otros programas abiertos o generalmente disponibles o están sujetas a un régimen de 
-
-licencias de uso privativo y el órgano de contratación no pueda ofrecerlas para su descarga
-
-o utilización a distancia.
-
-c) Cuando la utilización de medios electrónicos requiera equipos ofimáticos
-
-especializados de los que no disponen generalmente los órganos de contratación.
-
-d) Cuando los pliegos de la contratación requieran la presentación de modelos físicos o a
-
-escala que no pueden ser transmitidos utilizando medios electrónicos.
-
-Con respecto a los intercambios de información para los que no se utilicen medios
-
-electrónicos con arreglo al presente apartado, el envío de información se realizará por correo
-
-o por cualquier otro medio apropiado o mediante una combinación de correo o de cualquier
-
-otro medio apropiado y de medios electrónicos. En este caso, los órganos de contratación
-
-indicarán en un informe específico las razones por las que se haya considerado necesario
-
-utilizar medios distintos de los electrónicos.
-
-4. Los órganos de contratación tampoco estarán obligados a exigir medios electrónicos
-
-en el proceso de presentación de ofertas cuando el uso de medios no electrónicos sea
-
-necesario bien por una violación de la seguridad de los antedichos medios electrónicos o
-
-para proteger información especialmente delicada que requiera un nivel tan alto de
-
-protección que no se pueda garantizar adecuadamente utilizando dispositivos y herramientas
-
-electrónicos de los que disponen en general los operadores económicos o de los que se
-
-pueda disponer a través de otros medios de acceso alternativos en el sentido expresado en
-
-el apartado 7 de la presente disposición adicional. En este caso, los órganos de contratación
-
-indicarán en un informe específico las razones por las que se haya considerado necesario
-
-utilizar medios distintos de los electrónicos.
-
-5. Los órganos de contratación y los servicios dependientes de los mismos velarán por
-
-que en todas las comunicaciones, intercambios de información y operaciones de
-
-almacenamiento y custodia de información se preserven la integridad de los datos y la
-
-confidencialidad de las ofertas y las solicitudes de participación. Además, deberán garantizar
-
-que el contenido de las ofertas y de las solicitudes de participación no será conocido hasta
-
-después de finalizado el plazo para su presentación y hasta el momento fijado para su
-
-apertura.
-
-6. Para contratos públicos de obras, de concesión de obras, de servicios y concursos de
-
-proyectos, y en contratos mixtos que combinen elementos de los mismos, los órganos de
-
-contratación podrán exigir el uso de herramientas electrónicas específicas, tales como
-
-herramientas de modelado digital de la información de la construcción (BIM) o herramientas
-
-similares. En esos casos, ofrecerán medios de acceso alternativos según lo dispuesto en el
-
-apartado 7 de la presente Disposición adicional hasta el momento en que dichas
-
-herramientas estén generalmente disponibles para los operadores económicos.
-
-7. Cuando sea necesario, los órganos de contratación podrán exigir la utilización de
-
-herramientas y dispositivos que no estén disponibles de forma general, a condición de que
-
-ofrezcan medios de acceso alternativos. Se considerará que los órganos de contratación
-
-ofrecen medios de acceso alternativos apropiados cuando:
-
-a) ofrezcan gratuitamente un acceso completo y directo por medios electrónicos a dichas
-
-herramientas y dispositivos a partir de la fecha de publicación del anuncio correspondiente o
-
-a partir de la fecha de envío de la invitación, en su caso. El texto del anuncio o de la
-
-invitación especificará la dirección de Internet en la que puede accederse a dichas
-
-herramientas y dispositivos, o bien,
-
-b) garanticen que los licitadores que no tienen acceso a las herramientas y dispositivos
-
-de que se trate, o que no tienen la posibilidad de obtenerlos en el plazo fijado, siempre que
-
-la falta de acceso no pueda atribuirse al licitador en cuestión, pueden tener acceso al
-
-procedimiento de contratación utilizando mecanismos de acceso provisionales disponibles
-
-gratuitamente en línea; o bien,
-
-c) admitan un canal alternativo para la presentación electrónica de ofertas.
-
-8. Los medios electrónicos, informáticos y telemáticos utilizables deberán cumplir,
-
-además, los requisitos establecidos en la Disposición adicional decimosexta de la presente
-
-Ley. 
-
-Disposición adicional decimosexta.  Uso de medios electrónicos, informáticos y
-
-telemáticos en los procedimientos regulados en la Ley.
-
-1. El empleo de medios electrónicos, informáticos y telemáticos en los procedimientos
-
-contemplados en esta Ley se ajustará a las normas siguientes:
-
-a) Las herramientas y dispositivos que deban utilizarse para la comunicación por medios
+<!-- hash:368bb3d18a0d · fuente: - · ingesta: - -->
+
+Disposición adicional decimosexta. Uso de medios electrónicos, informáticos y telemáticos en los procedimientos regulados en la Ley.
+1. El empleo de medios electrónicos, informáticos y telemáticos en los procedimientos contemplados en esta Ley se ajustará a las normas siguientes:
+a) Las herramientas y dispositivos que deban utilizarse para la comunicación por medios electrónicos, así como sus características técnicas, serán no discriminatorios, estarán disponibles de forma general y serán compatibles con los productos informáticos de uso general, y no restringirán el acceso de los operadores económicos al procedimiento de contratación.
+b) La información y las especificaciones técnicas necesarias para la presentación electrónica de las ofertas, solicitudes de participación, así como de los planos y proyectos en los concursos de proyectos, incluido el cifrado y la validación de la fecha, deberán estar a disposición de todas las partes interesadas, no ser discriminatorios y ser conformes con estándares abiertos, de uso general y amplia implantación.
+c) Los programas y aplicaciones necesarios para la presentación electrónica de las ofertas y solicitudes de participación deberán ser de amplio uso, fácil acceso y no discriminatorios, o deberán ponerse a disposición de los interesados por el órgano de contratación.
+d) Los sistemas de comunicaciones y para el intercambio y almacenamiento de información deberán poder garantizar de forma razonable, según el estado de la técnica, la integridad de los datos transmitidos y que solo los órganos competentes, en la fecha señalada para ello, puedan tener acceso a los mismos, o que en caso de quebrantamiento de esta prohibición de acceso, la violación pueda detectarse con claridad. Estos sistemas deberán asimismo ofrecer suficiente seguridad, de acuerdo con el estado de la técnica, frente a los virus informáticos y otro tipo de programas o códigos nocivos, pudiendo establecerse reglamentariamente otras medidas que, respetando los principios de confidencialidad e integridad de las ofertas e igualdad entre los licitadores, se dirijan a minimizar su incidencia en los procedimientos.
+e) Las aplicaciones que se utilicen para efectuar las comunicaciones y, notificaciones entre el órgano de contratación y el licitador o contratista deberán poder acreditar la fecha y hora de su envío o puesta a disposición y la de la recepción o acceso por el interesado, la integridad de su contenido y la identidad del remitente de la misma.
+f) Los órganos de contratación deberán especificar el nivel de seguridad exigido para los medios de comunicación electrónicos utilizados en las diferentes fases de cada procedimiento de contratación que deberá ser proporcional a los riesgos asociados a los intercambios de información a realizar.
+Mediante Orden del Ministerio de Hacienda y Función Pública se establecerán las condiciones de utilización de las firmas electrónicas en los procedimientos de contratación del Sector Público.
+g) Las referencias de esta Ley a la presentación de documentos escritos no obstarán a la presentación de los mismos por medios electrónicos ni, en su caso, a la generación de soportes físicos electrónicos y su posterior presentación, de acuerdo con las normas fijadas en el presente artículo y en sus disposiciones de desarrollo.
+h) En los procedimientos de adjudicación de contratos, el envío por medios electrónicos de las ofertas podrá hacerse en dos fases, transmitiendo primero la huella electrónica de la oferta, con cuya recepción se considerará efectuada su presentación a todos los efectos, y después la oferta propiamente dicha en un plazo máximo de 24 horas. De no efectuarse esta segunda remisión en el plazo indicado, se considerará que la oferta ha sido retirada.
+Se entiende por huella electrónica de la oferta el conjunto de datos cuyo proceso de generación garantiza que se relacionan de manera inequívoca con el contenido de la oferta propiamente dicha, y que permiten detectar posibles alteraciones del contenido de esta garantizando su integridad. Las copias electrónicas de los documentos que deban incorporarse al expediente, deberán cumplir con lo establecido a tal efecto en la legislación vigente en materia de procedimiento administrativo común, surtiendo los efectos establecidos en la misma.
+i) Los licitadores o candidatos que presenten sus documentos de forma electrónica podrán presentar al órgano de contratación, en soporte físico electrónico, una copia de seguridad de dichos documentos de acuerdo con los términos fijados mediante Orden del Ministro de Hacienda y Función Pública, y siempre de acuerdo con lo establecido a tal efecto por el órgano de contratación.
+j) Los formatos de los documentos electrónicos que integran los expedientes de contratación deberán ajustarse a especificaciones públicamente disponibles y de uso no sujeto a restricciones, que garanticen la libre y plena accesibilidad a los mismos por el órgano de contratación, los órganos de fiscalización y control, los órganos jurisdiccionales y los interesados, durante el plazo por el que deba conservarse el expediente. En los procedimientos de adjudicación de contratos, los formatos admisibles deberán indicarse en el anuncio o en los pliegos.
+k) Como requisito para la tramitación de procedimientos de adjudicación de contratos por medios electrónicos, los órganos de contratación podrán exigir a los licitadores la previa inscripción en el Registro de Licitadores que corresponda de los datos necesarios.
+Cuando a la licitación se presenten empresarios extranjeros de un Estado Miembro de la Unión Europea o signatario del Espacio Económico Europeo, la acreditación de su capacidad, solvencia y ausencia de prohibiciones de contratar se podrá realizar bien mediante consulta en la correspondiente lista oficial de empresarios autorizados para contratar establecida por un Estado Miembro de la Unión Europea, o bien mediante la aportación de la documentación acreditativa de los citados extremos, que deberá presentar, en este último caso, en el plazo concedido para la presentación de la garantía definitiva.
+2. Mediante Orden del Ministerio de Hacienda y Función Pública se definirán las especificaciones técnicas para la utilización de medios electrónicos en los procedimientos de contratación del Sector Público.
 
 ## Ficha `sub_div_181` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:0c170543096a · fuente: - · ingesta: - -->
-
-documentos presentados.
-
-e) Solo las personas autorizadas puedan dar acceso a los datos y documentos
-
-transmitidos, y solo después de la fecha especificada.
-
-f) Los datos y documentos recibidos y abiertos en aplicación de los presentes requisitos
-
-solo sean accesibles a las personas autorizadas a tener conocimiento de los mismos.
-
-g) En caso de que se infrinjan o se intenten infringir las prohibiciones o condiciones de
-
-acceso a que se refieren las letras b) a f) anteriores, pueda garantizarse razonablemente que
-
-las infracciones o tentativas sean claramente detectables.
+<!-- hash:db3e91232afd · fuente: - · ingesta: - -->
 
 Disposición adicional decimoctava.  Garantía de accesibilidad para personas con
 
@@ -16871,99 +15763,7 @@ de las necesidades.
 En los contratos de suministros y de servicios que tramiten las Administraciones Públicas
 
 ## Ficha `sub_div_187` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:0dd58ca3d574 · fuente: - · ingesta: - -->
-
-Administraciones Públicas». Por su parte, los restantes artículos de la presente Ley
-
-constituyen legislación básica dictada al amparo del artículo 149.1.18.ª de la Constitución en
-
-materia de legislación básica sobre contratos y concesiones administrativas y, en
-
-consecuencia, son de aplicación general a todas las Administraciones Públicas y organismos
-
-y entidades dependientes de ellas.
-
-orden constitucional de competencias, siempre que se interprete en los términos establecidos
-
-en el fundamento jurídico 10, por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-
-
-A-2021-6614
-
-No obstante, no tendrán carácter básico los siguientes artículos o partes de los mismos:
-
-Letra a) del apartado 1 del artículo 21; letra a) del apartado 1 del artículo 22; artículo 30; la
-
-letra c) del apartado 6 del artículo 32; artículos 45 y 46.1 a 46.3; artículo 69.3; artículo 71.1.f);
-
-artículo 76; artículo 83; artículo 95; artículo 104; artículo 105; párrafo segundo del apartado 1
-
-del artículo 107; segundo párrafo del apartado 3 y apartado 5 del artículo 116; artículo 118.4;
-
-letras a) y c) del apartado 2 del artículo 119; letra b) del artículo 120.1; apartado 1 del artículo
-
-121; apartados 5, 6 y 7 del artículo 122; artículos 123 y 124; cuarto párrafo del apartado 4
-
-del artículo 149; artículo 153; apartado 2 del artículo 154; artículo 191.2; artículo 192.2 y 3;
-
-artículo 193.2 a 5; artículo 194; apartados 2 y 5 del artículo 212; apartado 8 del artículo 215;
-
-artículo 228; apartados 1, 2, 5; el párrafo segundo del apartado 6, y apartados 7 y 8 del
-
-artículo 229; artículo 230; apartados 1.e) y 4 del artículo 233; artículo 234; artículo 235;
-
-artículo 236; artículo 237; artículo 238.2; artículo 240; apartado 1 del artículo 241; el
-
-apartado 4, salvo la previsión de la letra b) del primer párrafo y el segundo párrafo, y 5 del
-
-artículo 242; artículo 243; artículo 253; artículo 256; artículo 260; apartados 2 y 3 del artículo
-
-263; artículo 266; apartado 5 del artículo 267; artículo 268; artículo 272.6; artículo 273.2;
-
-artículo 294.b); artículo 298; apartados 2 y 3 del artículo 300; artículo 302; artículo 303;
-
-artículo 304; artículo 305; apartados 2 y 3 del artículo 307; apartados 2 y 3 del artículo 313;
-
-apartados 3, 4, 5 y 6 del artículo 314; artículo 315; artículo 323; artículo 324; artículo 325;
-
-artículos 326 y 327; artículo 328, salvo el apartado 4; artículo 335.4; apartados 1, 2 y 7 del
-
-artículo 347; letra a) y segundo párrafo de la letra f) del apartado 1 de la disposición adicional
-
-primera; el párrafo tercero, apartado 1, de la disposición adicional cuarta; disposición
-
-adicional decimocuarta; disposición adicional decimonovena; disposición adicional vigésima;
-
-disposición adicional vigésima cuarta; disposición adicional vigésima novena; disposición
-
-adicional trigésima; disposición transitoria primera; disposición final séptima, y disposición
-
-final octava.
-
-A los mismos efectos previstos en el párrafo anterior tendrán la consideración de
-
-mínimas las exigencias que para los contratos menores se establecen en el artículo 118.1 y
-
-tendrán la consideración de máximos los siguientes porcentajes, cuantías o plazos:
-
-El porcentaje del 3 por 100 del artículo 106.2.
-
-El porcentaje del 5 por 100 del artículo 107.1 y 2.
-
-Las cuantías del artículo 131.4.
-
-Los plazos de un mes establecidos en los apartados 2 y 4 del artículo 210.
-
-4. Las previsiones de esta Ley serán de aplicación a las Comunidades Autónomas de
-
-acuerdo con lo establecido en los apartados 1, 2 y 3 anteriores, sin perjuicio de las
-
-posiciones singulares que en materia de sistema institucional, y en lo que respecta a las
-
-competencias exclusivas y compartidas, en materia de función pública y de auto
-
-organización, en cada caso resulten de aplicación en virtud de lo dispuesto en la
-
-Constitución Española y en los Estatutos de Autonomía. 
+<!-- hash:11e48b84967b · fuente: - · ingesta: - -->
 
 Disposición final segunda.  Comunidad Foral de Navarra.
 
@@ -17017,22 +15817,11 @@ previsto en la presente Ley, resultará de aplicación lo establecido en la Ley 
 
 octubre, de Régimen Jurídico del Sector Público.
 
-Disposición final quinta.  Incorporación de derecho comunitario.
+Disposición final quinta. Incorporación de derecho comunitario.
+Mediante la presente Ley se incorpora al ordenamiento jurídico la Directiva 2014/24/UE, del Parlamento Europeo y del Consejo, de 26 de febrero de 2014, sobre contratación pública y por la que se deroga la Directiva 2004/18/CE; así como la Directiva 2014/23/UE, del Parlamento Europeo y del Consejo, de 26 de febrero de 2014, relativa a la adjudicación de contratos de concesión, sin perjuicio de lo incorporado respecto a esta última Directiva a través de la Ley sobre procedimientos de contratación en los sectores del agua, la energía, los transportes y los servicios postales.
 
 ## Ficha `sub_div_188` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:27e9962ab1cb · fuente: - · ingesta: - -->
-
-ministeriales respecto de las entidades que tengan la consideración de poder adjudicador y
-
-que estén adscritos a los primeros.
-
-Hasta el momento en que los Secretarios de Estado, o en su defecto, los titulares de los
-
-departamentos ministeriales fijen la cuantía para la autorización establecida en el apartado 5
-
-del artículo 324 será de aplicación la cantidad, calculada de conformidad con el artículo 101,
-
-de 900.000 euros.
+<!-- hash:c1c3c32b0c3f · fuente: - · ingesta: - -->
 
 Disposición transitoria tercera.  Inscripción en el Registro de Licitadores en el
 
@@ -17174,30 +15963,20 @@ por Real Decreto Legislativo 3/2011 de 14 de noviembre, así como cuantas dispos
 
 igual o inferior rango se opongan a lo dispuesto en la presente Ley.
 
-Disposición final primera.  Títulos competenciales.
-
-1. El artículo 27 se dicta al amparo de la regla 6.ª del artículo 149.1 de la Constitución,
-
-que atribuye al Estado la competencia sobre «legislación procesal, sin perjuicio de las
-
-necesarias especialidades que en este orden se deriven de las particularidades del derecho
-
-sustantivo de las Comunidades Autónomas».
-
-2. Los artículos que se indican a continuación se dictan al amparo de las competencias
-
-exclusivas que corresponden al Estado para dictar la legislación civil y mercantil en virtud de 
-
-lo dispuesto en el artículo 149.1.6.ª y 8.ª de la Constitución, artículo 271.1, artículo 272.1 y 2,
-
-artículo 273.1, artículo 274, artículo 275 y artículo 276.
-
-3. El apartado 3 del artículo 347 constituye legislación básica y se dicta al amparo del
-
-artículo 149.1.18 de la Constitución en materia de «bases del régimen jurídico de las
+Disposición final primera. Títulos competenciales.
+1. El artículo 27 se dicta al amparo de la regla 6.ª del artículo 149.1 de la Constitución, que atribuye al Estado la competencia sobre «legislación procesal, sin perjuicio de las necesarias especialidades que en este orden se deriven de las particularidades del derecho sustantivo de las Comunidades Autónomas».
+2. Los artículos que se indican a continuación se dictan al amparo de las competencias exclusivas que corresponden al Estado para dictar la legislación civil y mercantil en virtud de lo dispuesto en el artículo 149.1.6.ª y 8.ª de la Constitución, artículo 271.1, artículo 272.1 y 2, artículo 273.1, artículo 274, artículo 275 y artículo 276.
+3. El apartado 3 del artículo 347 constituye legislación básica y se dicta al amparo del artículo 149.1.18 de la Constitución en materia de «bases del régimen jurídico de las Administraciones Públicas». Por su parte, los restantes artículos de la presente Ley constituyen legislación básica dictada al amparo del artículo 149.1.18.ª de la Constitución en materia de legislación básica sobre contratos y concesiones administrativas y, en consecuencia, son de aplicación general a todas las Administraciones Públicas y organismos y entidades dependientes de ellas.
+No obstante, no tendrán carácter básico los siguientes artículos o partes de los mismos: Letra a) del apartado 1 del artículo 21; letra a) del apartado 1 del artículo 22; artículo 30; la letra c) del apartado 6 del artículo 32; artículos 45 y 46.1 a 46.3; artículo 69.3; artículo 71.1.f); artículo 76; artículo 83; artículo 95; artículo 104; artículo 105; párrafo segundo del apartado 1 del artículo 107; segundo párrafo del apartado 3 y apartado 5 del artículo 116; artículo 118.4; letras a) y c) del apartado 2 del artículo 119; letra b) del artículo 120.1; apartado 1 del artículo 121; apartados 5, 6 y 7 del artículo 122; artículos 123 y 124; cuarto párrafo del apartado 4 del artículo 149; artículo 153; apartado 2 del artículo 154; artículo 191.2; artículo 192.2 y 3; artículo 193.2 a 5; artículo 194; apartados 2 y 5 del artículo 212; apartado 8 del artículo 215; artículo 228; apartados 1, 2, 5; el párrafo segundo del apartado 6, y apartados 7 y 8 del artículo 229; artículo 230; apartados 1.e) y 4 del artículo 233; artículo 234; artículo 235; artículo 236; artículo 237; artículo 238.2; artículo 240; apartado 1 del artículo 241; el apartado 4, salvo la previsión de la letra b) del primer párrafo y el segundo párrafo, y 5 del artículo 242; artículo 243; artículo 253; artículo 256; artículo 260; apartados 2 y 3 del artículo 263; artículo 266; apartado 5 del artículo 267; artículo 268; artículo 272.6; artículo 273.2; artículo 294.b); artículo 298; apartados 2 y 3 del artículo 300; artículo 302; artículo 303; artículo 304; artículo 305; apartados 2 y 3 del artículo 307; apartados 2 y 3 del artículo 313; apartados 3, 4, 5 y 6 del artículo 314; artículo 315; artículo 323; artículo 324; artículo 325; artículos 326 y 327; artículo 328, salvo el apartado 4; artículo 335.4; apartados 1, 2 y 7 del artículo 347; letra a) y segundo párrafo de la letra f) del apartado 1 de la disposición adicional primera; el párrafo tercero, apartado 1, de la disposición adicional cuarta; disposición adicional decimocuarta; disposición adicional decimonovena; disposición adicional vigésima; disposición adicional vigésima cuarta; disposición adicional vigésima novena; disposición adicional trigésima; disposición transitoria primera; disposición final séptima, y disposición final octava.
+A los mismos efectos previstos en el párrafo anterior tendrán la consideración de mínimas las exigencias que para los contratos menores se establecen en el artículo 118.1 y tendrán la consideración de máximos los siguientes porcentajes, cuantías o plazos:
+El porcentaje del 3 por 100 del artículo 106.2.
+El porcentaje del 5 por 100 del artículo 107.1 y 2.
+Las cuantías del artículo 131.4.
+Los plazos de un mes establecidos en los apartados 2 y 4 del artículo 210.
+4. Las previsiones de esta Ley serán de aplicación a las Comunidades Autónomas de acuerdo con lo establecido en los apartados 1, 2 y 3 anteriores, sin perjuicio de las posiciones singulares que en materia de sistema institucional, y en lo que respecta a las competencias exclusivas y compartidas, en materia de función pública y de auto organización, en cada caso resulten de aplicación en virtud de lo dispuesto en la Constitución Española y en los Estatutos de Autonomía.
 
 ## Ficha `sub_div_189` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:960f1c698637 · fuente: - · ingesta: - -->
+<!-- hash:4da3f84cff24 · fuente: - · ingesta: - -->
 
 supuestos y con el alcance subjetivo que determine, podrá realizarle encargos de forma
 
@@ -17359,7 +16138,8 @@ presente Ley ya se encontraran aprobados por las Comunidades Autónomas, dispond
 
 un plazo de seis meses para su adaptación a lo previsto en el apartado 2 del artículo 121.
 
-Disposición transitoria segunda.  Determinación de cuantías por los departamentos
+Disposición transitoria segunda. Determinación de cuantías por los departamentos ministeriales respecto de las entidades que tengan la consideración de poder adjudicador y que estén adscritos a los primeros.
+Hasta el momento en que los Secretarios de Estado, o en su defecto, los titulares de los departamentos ministeriales fijen la cuantía para la autorización establecida en el apartado 5 del artículo 324 será de aplicación la cantidad, calculada de conformidad con el artículo 101, de 900.000 euros.
 
 ## Ficha `sub_div_190` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:579d4993f623 · fuente: - · ingesta: - -->
@@ -17706,21 +16486,7 @@ Local particular.
 Adicionalmente, la persona titular del Ministerio de Hacienda y Función Pública, en los
 
 ## Ficha `sub_div_192` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:27c933537b4b · fuente: - · ingesta: - -->
-
-Mediante la presente Ley se incorpora al ordenamiento jurídico la Directiva 2014/24/UE,
-
-del Parlamento Europeo y del Consejo, de 26 de febrero de 2014, sobre contratación pública
-
-y por la que se deroga la Directiva 2004/18/CE; así como la Directiva 2014/23/UE, del
-
-Parlamento Europeo y del Consejo, de 26 de febrero de 2014, relativa a la adjudicación de
-
-contratos de concesión, sin perjuicio de lo incorporado respecto a esta última Directiva a
-
-través de la Ley sobre procedimientos de contratación en los sectores del agua, la energía,
-
-los transportes y los servicios postales.
+<!-- hash:aef675dae524 · fuente: - · ingesta: - -->
 
 Disposición final sexta.  Habilitación normativa en materia de uso de medios electrónicos,
 

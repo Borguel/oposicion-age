@@ -678,7 +678,7 @@ En las causas por delitos atribuidos a la Fiscalía Europea, se designará de en
 Los nombramientos para Magistrados de estas Secciones o Salas, a propuesta del Consejo General del Poder Judicial, recaerán en aquellos Magistrados que, ostentando la condición de especialista en el orden penal obtenida mediante la superación de las pruebas selectivas que reglamentariamente determine el Consejo General del Poder Judicial, tengan mejor puesto en su escalafón. A falta de éstos, recaerá en aquellos Magistrados que habiendo prestado sus servicios en el orden jurisdiccional penal durante diez años dentro de los quince años inmediatamente anteriores a la fecha de la convocatoria, tengan mejor puesto en el escalafón. La antigüedad en órganos mixtos se computará de igual manera a estos efectos. En su defecto, se nombrará a quien ostente mejor puesto en el escalafón.
 
 ## Ficha `sub_div_019` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:0725457f9b9b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:ddaaa60fe0cc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 74.
 1. Las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia conocerán, en única instancia, de los recursos que se deduzcan en relación con:
@@ -697,7 +697,6 @@ k) De la solicitud de autorización para la declaración prevista en la disposic
 3. También les corresponde, con arreglo a lo establecido en esta ley, el conocimiento de los recursos de revisión contra las sentencias firmes dictadas en las Secciones de lo Contencioso-Administrativo de los Tribunales de Instancia.
 4. Conocerán de las cuestiones de competencia entre las Secciones de lo Contencioso-Administrativo de los Tribunales de Instancia con sede en la comunidad autónoma.
 5. Corresponde a las Salas de lo Contencioso-Administrativo de los Tribunales Superiores de Justicia autorizar, mediante auto, el requerimiento de información por parte de autoridades autonómicas de protección de datos a los operadores que presten servicios de comunicaciones electrónicas disponibles al público y de los prestadores de servicios de la sociedad de la información, cuando ello sea necesario de acuerdo con la legislación específica.
-Se modifica por el art. 1.16 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica la letra i) del apartado 1, por el art. único.1 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Téngase en cuenta que esta modificación, en relación con los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas que pongan fin a la vía administrativa, entrará en vigor el día 14 de enero de 2023, según se establece en la disposición final 5 de la citada Ley Orgánica. Se añade la letra k) al apartado 1 y el apartado 7 por la disposición final 4.3 de la Ley Orgánica 3/2018, de 5 de diciembre. Ref. BOE-A-2018-16673#df-4 Se modifica por el art. único.5 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712
 
 Artículo 75.
 La Sala de lo Social del Tribunal Superior de Justicia conocerá:
@@ -1020,7 +1019,7 @@ a) Que se trate de un proceso civil que tenga por objeto alguna de las materias 
 b) Que alguna de las partes del proceso civil sea víctima de actos de violencia de género, en los términos a que hace referencia el apartado 5. a), o de actos de violencia sexual, en los términos a que hace referencia el apartado 5.h) del presente artículo.
 
 ## Ficha `sub_div_032` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:c89879b669fc · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:668fd3d7670e · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 c) Que alguna de las partes del proceso civil sea imputado como autor, inductor o cooperador necesario en la realización de actos de violencia de género o de violencia sexual.
 
@@ -1042,13 +1041,10 @@ La información estadística obtenida en aplicación de este apartado deberá po
 
 Igualmente, permitirá establecer un registro estadístico de las menores víctimas de violencia de género, que permita también la desagregación con indicador de discapacidad.
 
-Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer prevista en este artículo, actualizado por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero, Ref. BOE-A-2025-76#a1, entrará en vigor el 3 de octubre de 2025, según establece su disposición final 38.3. Redacción anterior: "
-
 ## Ficha `sub_div_033` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:3fb46c4851be · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:921d638e7471 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 89. La Ley de planta y demarcación puede establecer, como órganos distintos, en aquellos partidos en que fuere conveniente, los Juzgados de Primera Instancia y los Juzgados de Instrucción."
-Se modifica por el art. 1.28 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Téngase en cuenta que la atribución de competencias en materia de violencia sexual a los Juzgados de Violencia sobre la Mujer, prevista en este artículo, entrará en vigor el 3 de octubre de 2025, según establece la disposición final 38.3 de la citada Ley Orgánica.
 
 Artículo 89 bis.
 1. El Consejo General del Poder Judicial, previo informe de las Salas de Gobierno, podrá acordar que, en aquellos Tribunales de Instancia donde no hubiere una Sección de Violencia contra la Infancia y la Adolescencia y sea conveniente por razón de la carga de trabajo existente, el conocimiento de los asuntos referidos en este artículo corresponda a uno de los jueces o juezas de la Sección de Instrucción, o de Civil y de Instrucción que constituya una Sección Única, determinándose en esta situación que uno solo de estos jueces o juezas conozca de todos estos asuntos dentro del partido judicial, ya sea de forma exclusiva o conociendo también de otras materias.

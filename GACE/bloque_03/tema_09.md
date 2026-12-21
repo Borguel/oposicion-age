@@ -2071,7 +2071,7 @@ La jubilación o renuncia de los funcionarios a que se refiere el párrafo anter
 8. Antes de la finalización, del periodo de implantación de la presente Ley, establecido en la disposición adicional primera, el Gobierno, previa consulta a las Comunidades Autónomas, procederá a la revisión del tiempo referido al régimen de jubilación voluntaria así como de los requisitos exigidos.
 
 ## Ficha `sub_div_022` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:1efd340e6f0c · fuente: - · ingesta: - -->
+<!-- hash:28568432aa9c · fuente: - · ingesta: - -->
 
 Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de
 
@@ -2141,9 +2141,7 @@ igualdad de trato entre hombres y mujeres en lo que se refiere al acceso al empl
 
 formación y a la promoción profesionales, y a las condiciones de trabajo; y la Directiva
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 2004/113/CE, sobre aplicación del principio de igualdad de trato entre hombres y mujeres en
 
@@ -3450,15 +3448,7 @@ TÍTULO VI
 Igualdad de trato en el acceso a bienes y servicios y su suministro
 
 ## Ficha `sub_div_034` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:7a6f8715991a · fuente: - · ingesta: - -->
-
-seis meses desde la publicación del Real Decreto, unas directrices sobre evaluación del
-
-riesgo.
-
-3. El Gobierno podrá fijar, antes del 21 de diciembre de 2007 y mediante Real Decreto,
-
-los supuestos a que se refiere el párrafo segundo del artículo 71.1 de la presente Ley.
+<!-- hash:7b88ec881fb3 · fuente: - · ingesta: - -->
 
 Disposición final cuarta.  Transposición de Directivas.
 
@@ -3794,7 +3784,7 @@ artículo 124 y la disposición adicional cuadragésimo cuarta del texto refundi
 General de la Seguridad Social, aprobado por Real Decreto Legislativo 1/1994, de 20 de
 
 ## Ficha `sub_div_037` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:56764c255159 · fuente: - · ingesta: - -->
+<!-- hash:5a5438a89bed · fuente: - · ingesta: - -->
 
 Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección
 
@@ -3864,9 +3854,7 @@ En la realidad española, las agresiones sobre las mujeres tienen una especial i
 
 existiendo hoy una mayor conciencia que en épocas anteriores sobre ésta, gracias, en
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 buena medida, al esfuerzo realizado por las organizaciones de mujeres en su lucha contra
 
@@ -3975,7 +3963,7 @@ civiles, incluyendo la debida formación de los operadores sanitarios, policiale
 responsables de la obtención de pruebas y de la aplicación de la ley.
 
 ## Ficha `sub_div_038` — Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres
-<!-- hash:1a3532567427 · fuente: - · ingesta: - -->
+<!-- hash:b8a3213221aa · fuente: - · ingesta: - -->
 
 junio, será de aplicación para las prestaciones que se causen a partir de la entrada en vigor
 
@@ -4125,29 +4113,12 @@ esta Ley tienen carácter orgánico. El resto de los preceptos contenidos en est
 
 tal carácter.
 
-Disposición final tercera.  Habilitaciones reglamentarias.
-
-1. Se autoriza al Gobierno a dictar cuantas disposiciones sean necesarias para la
-
-aplicación y el desarrollo de la presente Ley en las materias que sean de la competencia del
-
-Estado.
-
-2. Reglamentariamente, en el plazo de seis meses a partir de la entrada en vigor de esta
-
-Ley:
-
-Se llevará a efecto la regulación del distintivo empresarial en materia de igualdad
-
-establecido en el Capítulo IV del Título IV de esta Ley.
-
-Se integrará el contenido de los Anexos de la Directiva 92/85, del Consejo Europeo, de
-
-19 de octubre de 1992, sobre aplicación de medidas para promover la mejora de la
-
-seguridad y salud en el trabajo de la trabajadora embarazada, que haya dado a luz o en
-
-período de lactancia. El Ministerio de Trabajo y Asuntos Sociales elaborará, en el plazo de
+Disposición final tercera. Habilitaciones reglamentarias.
+1. Se autoriza al Gobierno a dictar cuantas disposiciones sean necesarias para la aplicación y el desarrollo de la presente Ley en las materias que sean de la competencia del Estado.
+2. Reglamentariamente, en el plazo de seis meses a partir de la entrada en vigor de esta Ley:
+Se llevará a efecto la regulación del distintivo empresarial en materia de igualdad establecido en el Capítulo IV del Título IV de esta Ley.
+Se integrará el contenido de los Anexos de la Directiva 92/85, del Consejo Europeo, de 19 de octubre de 1992, sobre aplicación de medidas para promover la mejora de la seguridad y salud en el trabajo de la trabajadora embarazada, que haya dado a luz o en período de lactancia. El Ministerio de Trabajo y Asuntos Sociales elaborará, en el plazo de seis meses desde la publicación del Real Decreto, unas directrices sobre evaluación del riesgo.
+3. El Gobierno podrá fijar, antes del 21 de diciembre de 2007 y mediante Real Decreto, los supuestos a que se refiere el párrafo segundo del artículo 71.1 de la presente Ley.
 
 ## Ficha `sub_div_039` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
 <!-- hash:54924a75d9b8 · fuente: - · ingesta: - -->
@@ -4901,7 +4872,7 @@ Este programa incluirá medidas para favorecer el inicio de una nueva actividad 
 cuenta propia.
 
 ## Ficha `sub_div_046` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:3c2b48460ab8 · fuente: - · ingesta: - -->
+<!-- hash:22901b96ef6f · fuente: - · ingesta: - -->
 
 Artículo 69.  Mantenimiento de las medidas de protección y seguridad.
 
@@ -5067,11 +5038,9 @@ violencia sobre la mujer.
 
 [ . . . ]
 
-Disposición adicional decimonovena.  Fondo de garantía de pensiones de alimentos.
-
-En el marco de la protección contra la violencia económica en los términos previstos en
-
-esta ley, el Estado garantizará el pago de alimentos reconocidos e impagados a favor de los
+Disposición adicional decimonovena. Fondo de garantía de pensiones de alimentos.
+En el marco de la protección contra la violencia económica en los términos previstos en esta ley, el Estado garantizará el pago de alimentos reconocidos e impagados a favor de los hijos e hijas menores de edad en convenio judicialmente aprobado o en resolución judicial, a través de una legislación específica que concretará el sistema de cobertura en dichos supuestos y que, en todo caso, tendrá en cuenta las circunstancias de las víctimas de violencia de género.
+Para reforzar las medidas de apoyo a las víctimas de violencia económica, el Gobierno modificará la regulación actual del Fondo de Garantía de Pensiones en el sentido de mejorar su accesibilidad, su eficacia y su dotación económica, a través de la modificación del Real Decreto 1618/ 2007, de 7 de diciembre, sobre organización y funcionamiento del Fondo de Garantía del Pago de Alimentos.
 
 ## Ficha `sub_div_047` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
 <!-- hash:7604fde85d7a · fuente: - · ingesta: - -->
@@ -6365,27 +6334,7 @@ nacional 14 421»  NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA ADMINIS
 – 1374 –
 
 ## Ficha `sub_div_053` — Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género
-<!-- hash:996b6e8d7e9a · fuente: - · ingesta: - -->
-
-hijos e hijas menores de edad en convenio judicialmente aprobado o en resolución judicial, a
-
-través de una legislación específica que concretará el sistema de cobertura en dichos
-
-supuestos y que, en todo caso, tendrá en cuenta las circunstancias de las víctimas de
-
-violencia de género.
-
-Para reforzar las medidas de apoyo a las víctimas de violencia económica, el Gobierno
-
-modificará la regulación actual del Fondo de Garantía de Pensiones en el sentido de mejorar
-
-su accesibilidad, su eficacia y su dotación económica, a través de la modificación del Real
-
-Decreto 1618/ 2007, de 7 de diciembre, sobre organización y funcionamiento del Fondo de
-
-Garantía del Pago de Alimentos.
-
-[ . . . ]
+<!-- hash:e196dfbd525a · fuente: - · ingesta: - -->
 
 Disposición adicional vigesimoprimera.  Macroencuesta de violencia contra la mujer.
 
@@ -6634,7 +6583,7 @@ Jaén.
 5 – 1
 
 ## Ficha `sub_div_054` — Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación
-<!-- hash:6c7452eb3640 · fuente: - · ingesta: - -->
+<!-- hash:b05bee34be35 · fuente: - · ingesta: - -->
 
 Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no
 
@@ -6704,9 +6653,7 @@ evitar la discriminación en distintos campos, tales como la Convención Interna
 
 Eliminación de todas las Formas de Discriminación Racial de 1965, la Declaración sobre la
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Eliminación de todas las Formas de Intolerancia y Discriminación fundadas en la Religión o
 
@@ -9107,7 +9054,7 @@ los servicios públicos para reconocer y garantizar la igualdad de trato de las 
 LGTBI, el reconocimiento y apoyo institucional de la diversidad en materia de orientación e
 
 ## Ficha `sub_div_078` — Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos
-<!-- hash:410d39ee08a3 · fuente: - · ingesta: - -->
+<!-- hash:a94add950d7b · fuente: - · ingesta: - -->
 
 Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las
 
@@ -9179,9 +9126,7 @@ política o de cualquier otra índole, origen nacional o social, posición econ�
 
 cualquier otra condición.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 En el ámbito de la Organización de Naciones Unidas, se han adoptado diferentes
 
@@ -11389,7 +11334,7 @@ CAPÍTULO I
 Disposiciones generales
 
 ## Ficha `sub_div_104` — Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el conjunto planificado de las medidas para la igualda
-<!-- hash:ac248fede8cf · fuente: - · ingesta: - -->
+<!-- hash:ab5c78800930 · fuente: - · ingesta: - -->
 
 Real Decreto 1026/2024, de 8 de octubre, por el que se desarrolla el
 
@@ -11469,9 +11414,7 @@ La Ley 4/2023, de 28 de febrero, establece en el capítulo II del título I un c
 
 políticas públicas para promover la igualdad efectiva de las personas LGTBI, incluyéndose
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 medidas para eliminar la discriminación existente que afectan a distintos ámbitos, entre ellos,
 

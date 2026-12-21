@@ -83,7 +83,7 @@ que se refieran hayan tenido lugar en territorio extranjero, en los mismos térm
 en el apartado anterior, salvo lo relativo al régimen de control aplicable a estos pagos.
 
 ## Ficha `sub_div_015` — Real Decreto 612/1997, de 25 de abril, de desarrollo del artículo 63 del texto refundido de la Ley General Presupuestari
-<!-- hash:aa18541fd2cc · fuente: - · ingesta: - -->
+<!-- hash:d2fad2370572 · fuente: - · ingesta: - -->
 
 Real Decreto 612/1997, de 25 de abril, de desarrollo del artículo 63 
 del texto refundido de la Ley General Presupuestaria, en su 
@@ -123,8 +123,7 @@ reconocimiento de la obligación y expedición de la correspondiente orden de pa
 al presupuesto, deberá acreditarse documentalmente ante el órgano competente la 
 realización de la prestación o el derecho del acreedor, como consecuencia de la denominada 
 regla del «servicio hecho» contenida en el artículo 43.
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 Este último precepto, regulador de la exigibilidad de las obligaciones, establece que en el 
 supuesto de obligaciones recíprocas, la contraprestación a cargo de la Hacienda Pública 
 únicamente resultará exigible cuando el acreedor haya cumplido o garantizado su correlativa 
@@ -160,7 +159,7 @@ reunión del día 25 de abril de 1997,
 DISPONGO:
 
 ## Ficha `sub_div_018` — Orden HFP/147/2022, de 2 de marzo, sobre documentación y tramitación de expedientes de modificaciones presupuestarias y
-<!-- hash:c29a4411e885 · fuente: - · ingesta: - -->
+<!-- hash:2ef56e602168 · fuente: - · ingesta: - -->
 
 Orden HFP/147/2022, de 2 de marzo, sobre documentación y 
 tramitación de expedientes de modificaciones presupuestarias y de 
@@ -201,8 +200,7 @@ Por otra parte, los Presupuestos Generales del Estado (PGE) constituyen el instr
 a través del cual se están canalizando los fondos europeos destinados a financiar el Plan de 
 Recuperación, Transformación y Resiliencia. El Mecanismo de Recuperación y Resiliencia, 
 establecido por Reglamento (UE) 2021/241, del Parlamento Europeo y del Consejo de 12 de 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 febrero de 2021, está configurado como un instrumento en el que los pagos se realizarán por 
 la Comisión Europea tras el cumplimiento de los hitos y objetivos previamente fijados.
 A los efectos de garantizar una implementación y consecución eficaz de los objetivos 

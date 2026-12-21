@@ -359,7 +359,7 @@ Formada la nota, se unirá al rollo, y pasarán los autos al Magistrado ponente 
 Previo informe del Ponente, la Sala dictará la resolución que proceda sobre la admisión o inadmisión del recurso.
 
 ## Ficha `sub_div_010` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:65d4e08ab830 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
+<!-- hash:aad4bb741439 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 884.
 El recurso será inadmisible:
@@ -404,13 +404,13 @@ Si se decidiera la celebración de vista, el Secretario judicial hará el señal
 
 Artículo 893 bis a)
 La Sala podrá decidir el fondo del recurso, sin celebración de vista, señalando día para fallo, salvo cuando las partes solicitaran la celebración de aquélla y la duración de la pena impuesta o que pueda imponerse fuese superior a seis años o cuando el Tribunal, de oficio o a instancia de parte, estime necesaria la vista.
-El Tribunal acordará en todo caso la vista cuando las circunstancias concurrentes o la trascendencia del asunto hagan aconsejable la publicidad de los debates o cuando, cualquiera que sea la pena, se trate de delitos comprendidos en los títulos I, II, IV o VII del li­bro II del Código Penal.
+El Tribunal acordará en todo caso la vista cuando las circunstancias concurrentes o la trascendencia del asunto hagan aconsejable la publicidad de los debates o cuando, cualquiera que sea la pena, se trate de delitos comprendidos en los títulos I, II, IV o VII del libro II del Código Penal.
 
 Artículo 893 bis b)
 Si la Sala hiciere uso de la facultad que le otorga el artículo anterior, dictará sentencia en los términos que prescriben los artículos 899 y 900.
 
 ## Ficha `sub_div_011` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:806e2f7f33b0 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
+<!-- hash:2a17e3335c60 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:36.661371 -->
 
 Artículo 894.
 Admitido el recurso y señalado día para la vista por el Secretario judicial, se verificará ésta en audiencia pública, con asistencia del Ministerio fiscal y de los defensores de las partes.
@@ -428,7 +428,7 @@ Informará primero el Abogado del recurrente; después, el de la parte que se ha
 Artículo 897.
 El Ministerio fiscal y los Letrados podrán rectificar brevemente, por el orden mismo en que hayan usado de la palabra.
 El Presidente, por propia iniciativa o a requerimiento de cualquier Magistrado, podrá solicitar del Ministerio fiscal y de los Letrados un mayor esclarecimiento de la cuestión debatida, formulando concretamente la tesis que ofrezca duda al Tribunal.
-No permitirá el Presidente discusión alguna sobre la existencia de los hechos consignados en la resolución recurrida, salvo cuando el recurso se hubiere interpuesto por el motivo del párrafo 2.º del ar­tículo 849, y llamará al orden al que intente discutirlos, pudiendo llegar a retirarle la palabra.
+No permitirá el Presidente discusión alguna sobre la existencia de los hechos consignados en la resolución recurrida, salvo cuando el recurso se hubiere interpuesto por el motivo del párrafo 2.º del artículo 849, y llamará al orden al que intente discutirlos, pudiendo llegar a retirarle la palabra.
 
 Artículo 898.
 Constituirán la Sala tres Magistrados, salvo cuando la duración de la pena impuesta o la que pudiere imponerse, caso de que prosperasen los motivos articulados por las partes acusadoras, sea superior a doce años, en cuyo caso se formará por cinco.

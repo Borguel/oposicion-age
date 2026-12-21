@@ -106,7 +106,7 @@ Cuando en el caso a que se refiere el artículo anterior fuere desconocido el pa
 Transcurrido el término de emplazamiento sin comparecer los interesados, se procederá como previene el artículo anterior.
 
 ## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:5eb9175de064 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:62f3ecfc6cb2 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 644.
 Cuando el Tribunal conceptúe improcedente la petición del Ministerio fiscal relativa al sobreseimiento y no hubiere querellante particular que sostenga la acción, antes de acceder al sobreseimiento podrá determinar que se remita la causa al Fiscal de la Audiencia Territorial respectiva si se sigue en una Audiencia de lo criminal, o al del Supremo si se sustancia ante una Audiencia territorial, para que, con conocimiento de su resultado, resuelvan uno u otro funcionario si procede o no sostener la acusación. El Fiscal consultado pondrá la resolución en conocimiento del Tribunal consultante, con devolución de la causa.
@@ -149,7 +149,7 @@ Seguidamente el Secretario judicial comunicará la causa a los procesados y a la
 Por el Secretario judicial se interesará la designación al efecto de Abogado y Procurador, si no los tuviesen.
 
 Artículo 653.
-Las partes podrán presentar, sobre cada uno de los pun­tos que han de ser objeto de la calificación, dos o más conclusiones en forma alternativa, para que si no resultare del juicio la procedencia de la primera, pueda estimarse cualquiera de las demás en la sentencia.
+Las partes podrán presentar, sobre cada uno de los puntos que han de ser objeto de la calificación, dos o más conclusiones en forma alternativa, para que si no resultare del juicio la procedencia de la primera, pueda estimarse cualquiera de las demás en la sentencia.
 
 Artículo 654.
 El Secretario judicial, al dar traslado de la causa a las partes en cumplimiento de lo dispuesto en los artículos anteriores, dispondrá lo que considere conveniente para que éstas puedan examinar la correspondencia, libros, papeles y demás piezas de convicción, sin peligro de alteración en su estado.
@@ -177,7 +177,7 @@ El Ministerio Fiscal y las partes manifestarán en sus respectivos escritos de c
 En las listas de peritos y testigos se expresarán sus nombres y apellidos, el apodo, si por él fueren conocidos, y su domicilio o residencia; manifestando además la parte que los presente si los peritos y testigos han de ser citados judicialmente o si se encarga de hacerles concurrir.
 
 ## Ficha `sub_div_005` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:98bc79dedd1f · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
+<!-- hash:1cdfc1b8a475 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:55:05.523150 -->
 
 Artículo 657.
 Cada parte presentará tantas copias de las listas de peritos y testigos cuantas sean las demás personadas en la causa, a cada una de las cuales se entregará una de dichas copias en el mismo día en que fueren presentadas.
@@ -213,7 +213,7 @@ Si vueltos a citar dejaren también de comparecer, serán procesados por el deli
 
 Artículo 662.
 Las partes podrán recusar a los peritos expresados en las listas por cualquiera de las causas mencionadas en el artículo 468.
-La recusación se hará dentro de los tres días siguientes al de la entrega al recusante de la lista que contenga el nombre del recu­sado.
+La recusación se hará dentro de los tres días siguientes al de la entrega al recusante de la lista que contenga el nombre del recusado.
 Alegada la recusación, el Secretario judicial dará traslado del escrito por igual término a la parte que intente valerse del perito recusado.
 Transcurrido el término y devueltos o recogidos los autos, se recibirán a prueba por seis días, durante los cuales cada una de las partes practicará la que le convenga.
 Transcurrido el término de prueba, el Secretario judicial señalará día para la vista, a la que podrán asistir las partes y sus defensores, y dentro del término legal el Tribunal resolverá el incidente.

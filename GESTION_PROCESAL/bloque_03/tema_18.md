@@ -141,7 +141,7 @@ El Encargado del Registro podrá prescindir de dichos medios cuando conociere su
 2. La falta de acreditación del contenido y vigencia del ordenamiento extranjero supondrá la denegación de la inscripción.
 
 ## Ficha `sub_div_004` — Decreto de 14 de noviembre de 1958 por el que se aprueba el Reglamento de la Ley del Registro Civil.
-<!-- hash:94a31084d192 · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
+<!-- hash:d6007bb874fa · fuente: BOE legislación consolidada BOE-A-1958-18486 · ingesta: 2026-12-13T23:54:41.715193 -->
 
 Art. 17.
 El Encargado y, por su delegación, el Secretario son los únicos funcionarios que pueden certificar de los asientos del Registro. Están, además, obligados a informar a los interesados para facilitarles la publicidad registral.
@@ -177,7 +177,7 @@ No obstante, no requieren autorización especial para obtener certificación:
 3.º Respecto de las causas de privación o suspensión de la patria potestad, el sujeto a ésta o sus ascendientes o descendientes o herederos.
 4.º Respecto de los documentos archivados, las personas antes referidas en los distintos supuestos, y cuando se trate de resolución notificada, el destinatario de la notificación.
 5.º Respecto del legajo de abortos, los padres.
-6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artícu­lo 208, únicamente la persona inscrita.
+6.º Respecto de los cambios de apellido autorizados conforme a lo previsto en el párrafo tercero del artículo 208, únicamente la persona inscrita.
 Tampoco requieren autorización los que tienen bajo su guarda las personas antes referidas y los apoderados especialmente por aquéllos o estas. Aunque el apoderamientos escrito o la guarda no consten fehacientemente, el Encargado discrecionalmente podrá estimarlos acreditados.
 En la certificación se expresará, en todos los supuestos de este articulo, el nombre del solicitante.
 

@@ -4,7 +4,7 @@
 - Publicado: sí · fichas: 170
 
 ## Ficha `sub_div_015` — Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan General de Contabilidad Pública
-<!-- hash:d3d50efb9dee · fuente: - · ingesta: - -->
+<!-- hash:1dcac43d5ad1 · fuente: - · ingesta: - -->
 
 Orden EHA/1037/2010, de 13 de abril, por la que se aprueba el Plan 
 General de Contabilidad Pública
@@ -45,8 +45,7 @@ En el ámbito de las normas internacionales, una de las novedades más important
 los últimos años ha sido la elaboración de las Normas Internacionales aplicables a la 
 Contabilidad del Sector Público (NIC-SP), elaboradas por la Federación Internacional de 
 Contables (IFAC), a través del IPSASB, «Junta de Normas Contables Internacionales para el 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA 
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 Sector Público». Aunque en el ámbito de la contabilidad pública no existe una norma de la 
 Unión Europea que obligue a los Estados miembros a aplicar las NIC-SP, por parte de la 
 IFAC se recomienda su adopción, con el fin de lograr una información consistente y 
@@ -10077,7 +10076,7 @@ a.2) La cuenta 007, «Presupuesto de ingresos: modificación de previsiones», p
 importe de las modificaciones que
 
 ## Ficha `sub_div_111` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:77b598180ecd · fuente: - · ingesta: - -->
+<!-- hash:5f5a978fde25 · fuente: - · ingesta: - -->
 
 Ley 38/2003, de 17 de noviembre, General de Subvenciones
 
@@ -10149,9 +10148,7 @@ La austeridad en el gasto corriente, la mejor selección de las políticas públ
 
 el énfasis en las prioridades de gasto, así como el incremento del control y de la evaluación,
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 han reducido paulatinamente las necesidades de financiación del sector público y han
 
@@ -13105,7 +13102,7 @@ administrativas en materia de subvenciones que se regirán, respectivamente, por
 establecido en los títulos III y IV de esta ley.
 
 ## Ficha `sub_div_143` — Ley 38/2003, de 17 de noviembre, General de Subvenciones
-<!-- hash:bc6f8cfe817b · fuente: - · ingesta: - -->
+<!-- hash:6fc220d492f0 · fuente: - · ingesta: - -->
 
 Sin perjuicio de lo anterior, los órganos competentes en materia de incentivos regionales,
 
@@ -13275,10 +13272,11 @@ b) Que su patrimonio fundacional, con un carácter de permanencia, esté formado
 
 de un 50 por ciento por bienes o derechos aportados o cedidos por las referidas entidades.
 
-Disposición adicional decimoséptima.  Control y evaluación de objetivos.
+Disposición adicional decimoséptima. Control y evaluación de objetivos.
+El control y evaluación de resultados derivados de la aplicación de los planes estratégicos a que se hace referencia en el artículo 8 de esta ley será realizado por la Intervención General de la Administración del Estado, y sin perjuicio de las competencias que atribuye la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado, a los departamentos ministeriales, organismos y demás entes públicos.
 
 ## Ficha `sub_div_144` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:1ce90b4550d7 · fuente: - · ingesta: - -->
+<!-- hash:dae2ee4fafe9 · fuente: - · ingesta: - -->
 
 Real Decreto 887/2006, de 21 de julio, por el que se aprueba el
 
@@ -13350,9 +13348,7 @@ a la que ha de procederse en aplicación de la disposición final cuarta de la L
 
 26 de noviembre, General Presupuestaria.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 III
 
@@ -15427,7 +15423,7 @@ Sección 2.ª De la cuenta justificativa
 Subsección 1.ª Cuenta justificativa con aportación de justificantes de gasto
 
 ## Ficha `sub_div_166` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:c0ee94bd8963 · fuente: - · ingesta: - -->
+<!-- hash:0ed99889ffb2 · fuente: - · ingesta: - -->
 
 Artículo 88.  Pago de la subvención.
 1. El pago de la subvención se realizará previa justificación, por el beneficiario, y en la 
@@ -15490,7 +15486,7 @@ Disposiciones generales
 Artículo 91. Reintegro por incumplimiento de las obligaciones establecidas con motivo de la concesión de la subvención.
 1. El beneficiario deberá cumplir todos y cada uno de los objetivos, actividades, y proyectos, adoptar los comportamientos que fundamentaron la concesión de la subvención y cumplir los compromisos asumidos con motivo de la misma. En otro caso procederá el reintegro total o parcial, atendiendo a los criterios establecidos en las bases reguladoras de la subvención.
 2. Cuando la subvención se hubiera concedido para financiar inversiones o gastos de distinta naturaleza, la ejecución deberá ajustarse a la distribución acordada en la resolución de concesión y, salvo que las bases reguladoras o la resolución de concesión establezcan otra cosa, no podrán compensarse unos conceptos con otros.
-3. En los casos previstos en el apartado 1 del artícu­lo 32 de este Reglamento, procederá el reintegro proporcional si el coste efectivo final de la actividad resulta inferior al presupuestado.
+3. En los casos previstos en el apartado 1 del artículo 32 de este Reglamento, procederá el reintegro proporcional si el coste efectivo final de la actividad resulta inferior al presupuestado.
 
 Artículo 92.  Reintegro por incumplimiento de la obligación de justificación.
 1. Cuando transcurrido el plazo otorgado para la presentación de la justificación, ésta no 
@@ -15980,21 +15976,7 @@ informes en que se documenten las actuaciones de control financiero a que se ref
 artículo 50 de la Ley General de Subvenciones.
 
 ## Ficha `sub_div_173` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:589afcdff0e9 · fuente: - · ingesta: - -->
-
-Autónomas y las Entidades Locales, a fin de que éstas últimas puedan justificar las
-
-subvenciones concedidas por el Estado a través de un certificado emitido por el titular del
-
-órgano que ha percibido la subvención por el que se acredite la realización de la actividad y
-
-el cumplimiento de la finalidad de la subvención, así como del informe emitido por la
-
-Intervención u órgano de control equivalente de la Comunidad Autónoma o de la Entidad 
-
-Local, que acredite la veracidad y la regularidad de la documentación justificativa de la
-
-subvención.
+<!-- hash:a4b01535850a · fuente: - · ingesta: - -->
 
 Disposición adicional décima.  Régimen especial de las subvenciones a formaciones
 
@@ -16155,7 +16137,7 @@ considerará parte integrante de las funciones del puesto de trabajo de los ases
 debiendo colaborar sus superiores jerárquicos en la adecuada prestación de este servicio.
 
 ## Ficha `sub_div_174` — Real Decreto 887/2006, de 21 de julio, por el que se aprueba el Reglamento de la Ley 38/2003, de 17 de noviembre, Genera
-<!-- hash:4390c32f91fd · fuente: - · ingesta: - -->
+<!-- hash:b92f8696ea85 · fuente: - · ingesta: - -->
 
 6. El asesor o perito deberá guardar la debida confidencialidad y sigilo de las
 
@@ -16240,7 +16222,7 @@ modifican las especificaciones técnicas y la estructura lógica de la informaci
 intercambio de información con los órganos gestores de subvenciones y ayudas públicas.
 
 Disposición transitoria cuarta. Aplicación del régimen de la base de datos nacional de subvenciones en el ámbito de las Comunidades Autónomas.
-En el ámbito de las Comunidades Autónomas, los órganos a que se refieren los apartados 1 y 2 del artícu­lo 36 de este Reglamento que no pudieran habilitar los procedimientos necesarios para el suministro de la información en los términos establecidos por el Ministro de Economía y Hacienda en desarrollo de lo dispuesto en la Sección 6.ª del Capítulo III del Título Preliminar de este Reglamento, podrán solicitar justificadamente a la Intervención General de la Administración del Estado, a través de los órganos previstos en el artículo 36.4.a) de este Reglamento, un aplazamiento de sus obligaciones hasta el 1 de enero de 2008, si bien este aplazamiento del momento del envío de información no exonera de la obligación de suministrar toda la información sobre las subvenciones a las que resulte de aplicación el presente Reglamento desde la fecha de su entrada en vigor.
+En el ámbito de las Comunidades Autónomas, los órganos a que se refieren los apartados 1 y 2 del artículo 36 de este Reglamento que no pudieran habilitar los procedimientos necesarios para el suministro de la información en los términos establecidos por el Ministro de Economía y Hacienda en desarrollo de lo dispuesto en la Sección 6.ª del Capítulo III del Título Preliminar de este Reglamento, podrán solicitar justificadamente a la Intervención General de la Administración del Estado, a través de los órganos previstos en el artículo 36.4.a) de este Reglamento, un aplazamiento de sus obligaciones hasta el 1 de enero de 2008, si bien este aplazamiento del momento del envío de información no exonera de la obligación de suministrar toda la información sobre las subvenciones a las que resulte de aplicación el presente Reglamento desde la fecha de su entrada en vigor.
 
 Disposición transitoria quinta.  Aplicación del régimen de la base de datos nacional de
 

@@ -54,193 +54,53 @@ La resolución a instancia empresarial será nula en el caso de las trabajadoras
 Las situaciones de incapacidad temporal, nacimiento, adopción, guarda con fines de adopción, acogimiento, riesgo durante el embarazo, riesgo durante la lactancia, violencia de género, que afecten a la persona trabajadora durante el periodo de prueba, interrumpen el cómputo del mismo siempre que se produzca acuerdo entre ambas partes.
 
 ## Ficha `sub_div_027` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:cd0e66cfb2a5 · fuente: - · ingesta: - -->
-
-Artículo 11.  Contrato formativo.
-
-1. El contrato formativo tendrá por objeto la formación en alternancia con el trabajo
-
-retribuido por cuenta ajena en los términos establecidos en el apartado 2, o el desempeño de
-
-una actividad laboral destinada a adquirir una práctica profesional adecuada a los
-
-correspondientes niveles de estudios, en los términos establecidos en el apartado 3.
-
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
-
-2. El contrato de formación en alternancia, que tendrá por objeto compatibilizar la
-
-actividad laboral retribuida con los correspondientes procesos formativos en el ámbito de la
-
-formación profesional, los estudios universitarios o del Catálogo de especialidades
-
-formativas del Sistema Nacional de Empleo, se realizará de acuerdo con las siguientes
-
-reglas:
-
-a) Se podrá celebrar con personas que carezcan de la cualificación profesional
-
-reconocida por las titulaciones o certificados requeridos para concertar un contrato formativo
-
-para la obtención de práctica profesional regulada en el apartado 3.
-
-Sin perjuicio de lo anterior, se podrán realizar contratos vinculados a estudios de
-
-formación profesional o universitaria con personas que posean otra titulación siempre que no
-
-haya tenido otro contrato formativo previo en una formación del mismo nivel formativo y del
-
-mismo sector productivo.
-
-b) En el supuesto de que el contrato se suscriba en el marco de certificados de
-
-profesionalidad de nivel 1 y 2, y programas públicos o privados de formación en alternancia
-
-de empleo–formación, que formen parte del Catálogo de especialidades formativas del
-
-Sistema Nacional de Empleo, el contrato solo podrá ser concertado con personas de hasta
-
-treinta años.
-
-c) La actividad desempeñada por la persona trabajadora en la empresa deberá estar
-
-directamente relacionada con las actividades formativas que justifican la contratación laboral,
-
-coordinándose e integrándose en un programa de formación común, elaborado en el marco
-
-de los acuerdos y convenios de cooperación suscritos por las autoridades laborales o
-
-educativas de formación profesional o Universidades con empresas y entidades
-
-colaboradoras.
-
-d) La persona contratada contará con una persona tutora designada por el centro o
-
-entidad de formación y otra designada por la empresa. Esta última, que deberá contar con la
-
-formación o experiencia adecuadas para tales tareas, tendrá como función dar seguimiento
-
-al plan formativo individual en la empresa, según lo previsto en el acuerdo de cooperación
-
-concertado con el centro o entidad formativa. Dicho centro o entidad deberá, a su vez,
-
-garantizar la coordinación con la persona tutora en la empresa.
-
-e) Los centros de formación profesional, las entidades formativas acreditadas o inscritas
-
-y los centros universitarios, en el marco de los acuerdos y convenios de cooperación,
-
-elaborarán, con la participación de la empresa, los planes formativos individuales donde se
-
-especifique el contenido de la formación, el calendario y las actividades y los requisitos de
-
-tutoría para el cumplimiento de sus objetivos.
-
-f) Son parte sustancial de este contrato tanto la formación teórica dispensada por el
-
-centro o entidad de formación o la propia empresa, cuando así se establezca, como la
-
-correspondiente formación práctica dispensada por la empresa y el centro.
-
-Reglamentariamente se desarrollarán el sistema de impartición y las características de la
-
-formación, así como los aspectos relacionados con la financiación de la actividad formativa.
-
-g) La duración del contrato será la prevista en el correspondiente plan o programa
-
-formativo, con un mínimo de tres meses y un máximo de dos años, y podrá desarrollarse al
-
-amparo de un solo contrato de forma no continuada, a lo largo de diversos periodos anuales
-
-coincidentes con los estudios, de estar previsto en el plan o programa formativo. En caso de
-
-que el contrato se hubiera concertado por una duración inferior a la máxima legal establecida
-
-y no se hubiera obtenido el título, certificado, acreditación o diploma asociado al contrato
-
-formativo, podrá prorrogarse mediante acuerdo de las partes, hasta la obtención de dicho
-
-título, certificado, acreditación o diploma sin superar nunca la duración máxima de dos años.
-
-h) Solo podrá celebrarse un contrato de formación en alternancia por cada ciclo
-
-formativo de formación profesional y titulación universitaria, certificado de profesionalidad o
-
-itinerario de especialidades formativas del Catálogo de Especialidades Formativas del
-
-Sistema Nacional de Empleo.
-
-No obstante, podrán formalizarse contratos de formación en alternancia con varias
-
-empresas en base al mismo ciclo, certificado de profesionalidad o itinerario de
-
-especialidades del Catálogo citado, siempre que dichos contratos respondan a distintas
-
-actividades vinculadas al ciclo, al plan o al programa formativo y sin que la duración máxima
-
-de todos los contratos pueda exceder el límite previsto en el apartado anterior. 
-
-i) El tiempo de trabajo efectivo, que habrá de ser compatible con el tiempo dedicado a las
-
-actividades formativas en el centro de formación, no podrá ser superior al 65 por ciento,
-
-durante el primer año, o al 85 por ciento, durante el segundo, de la jornada máxima prevista
-
-en el convenio colectivo de aplicación en la empresa, o, en su defecto, de la jornada máxima
-
-legal.
-
-j) No se podrán celebrar contratos formativos en alternancia cuando la actividad o puesto
-
-de trabajo correspondiente al contrato haya sido desempeñado con anterioridad por la
-
-persona trabajadora en la misma empresa bajo cualquier modalidad por tiempo superior a
-
-seis meses.
-
-k) Las personas contratadas con contrato de formación en alternancia no podrán realizar
-
-horas complementarias ni horas extraordinarias, salvo en el supuesto previsto en el artículo
-
-35.3. Tampoco podrán realizar trabajos nocturnos ni trabajo a turnos.
-
-Excepcionalmente, podrán realizarse actividades laborales en los citados periodos
-
-cuando las actividades formativas para la adquisición de los aprendizajes previstos en el
-
-plan formativo no puedan desarrollarse en otros periodos, debido a la naturaleza de la
-
-actividad.
-
+<!-- hash:8f323ff7a584 · fuente: - · ingesta: - -->
+
+Artículo 11. Contrato formativo.
+1. El contrato formativo tendrá por objeto la formación en alternancia con el trabajo retribuido por cuenta ajena en los términos establecidos en el apartado 2, o el desempeño de una actividad laboral destinada a adquirir una práctica profesional adecuada a los correspondientes niveles de estudios, en los términos establecidos en el apartado 3.
+2. El contrato de formación en alternancia, que tendrá por objeto compatibilizar la actividad laboral retribuida con los correspondientes procesos formativos en el ámbito de la formación profesional, los estudios universitarios o del Catálogo de especialidades formativas del Sistema Nacional de Empleo, se realizará de acuerdo con las siguientes reglas:
+a) Se podrá celebrar con personas que carezcan de la cualificación profesional reconocida por las titulaciones o certificados requeridos para concertar un contrato formativo para la obtención de práctica profesional regulada en el apartado 3.
+Sin perjuicio de lo anterior, se podrán realizar contratos vinculados a estudios de formación profesional o universitaria con personas que posean otra titulación siempre que no haya tenido otro contrato formativo previo en una formación del mismo nivel formativo y del mismo sector productivo.
+b) En el supuesto de que el contrato se suscriba en el marco de certificados de profesionalidad de nivel 1 y 2, y programas públicos o privados de formación en alternancia de empleo–formación, que formen parte del Catálogo de especialidades formativas del Sistema Nacional de Empleo, el contrato solo podrá ser concertado con personas de hasta treinta años.
+c) La actividad desempeñada por la persona trabajadora en la empresa deberá estar directamente relacionada con las actividades formativas que justifican la contratación laboral, coordinándose e integrándose en un programa de formación común, elaborado en el marco de los acuerdos y convenios de cooperación suscritos por las autoridades laborales o educativas de formación profesional o Universidades con empresas y entidades colaboradoras.
+d) La persona contratada contará con una persona tutora designada por el centro o entidad de formación y otra designada por la empresa. Esta última, que deberá contar con la formación o experiencia adecuadas para tales tareas, tendrá como función dar seguimiento al plan formativo individual en la empresa, según lo previsto en el acuerdo de cooperación concertado con el centro o entidad formativa. Dicho centro o entidad deberá, a su vez, garantizar la coordinación con la persona tutora en la empresa.
+e) Los centros de formación profesional, las entidades formativas acreditadas o inscritas y los centros universitarios, en el marco de los acuerdos y convenios de cooperación, elaborarán, con la participación de la empresa, los planes formativos individuales donde se especifique el contenido de la formación, el calendario y las actividades y los requisitos de tutoría para el cumplimiento de sus objetivos.
+f) Son parte sustancial de este contrato tanto la formación teórica dispensada por el centro o entidad de formación o la propia empresa, cuando así se establezca, como la correspondiente formación práctica dispensada por la empresa y el centro. Reglamentariamente se desarrollarán el sistema de impartición y las características de la formación, así como los aspectos relacionados con la financiación de la actividad formativa.
+g) La duración del contrato será la prevista en el correspondiente plan o programa formativo, con un mínimo de tres meses y un máximo de dos años, y podrá desarrollarse al amparo de un solo contrato de forma no continuada, a lo largo de diversos periodos anuales coincidentes con los estudios, de estar previsto en el plan o programa formativo. En caso de que el contrato se hubiera concertado por una duración inferior a la máxima legal establecida y no se hubiera obtenido el título, certificado, acreditación o diploma asociado al contrato formativo, podrá prorrogarse mediante acuerdo de las partes, hasta la obtención de dicho título, certificado, acreditación o diploma sin superar nunca la duración máxima de dos años.
+h) Solo podrá celebrarse un contrato de formación en alternancia por cada ciclo formativo de formación profesional y titulación universitaria, certificado de profesionalidad o itinerario de especialidades formativas del Catálogo de Especialidades Formativas del Sistema Nacional de Empleo.
+No obstante, podrán formalizarse contratos de formación en alternancia con varias empresas en base al mismo ciclo, certificado de profesionalidad o itinerario de especialidades del Catálogo citado, siempre que dichos contratos respondan a distintas actividades vinculadas al ciclo, al plan o al programa formativo y sin que la duración máxima de todos los contratos pueda exceder el límite previsto en el apartado anterior.
+i) El tiempo de trabajo efectivo, que habrá de ser compatible con el tiempo dedicado a las actividades formativas en el centro de formación, no podrá ser superior al 65 por ciento, durante el primer año, o al 85 por ciento, durante el segundo, de la jornada máxima prevista en el convenio colectivo de aplicación en la empresa, o, en su defecto, de la jornada máxima legal.
+j) No se podrán celebrar contratos formativos en alternancia cuando la actividad o puesto de trabajo correspondiente al contrato haya sido desempeñado con anterioridad por la persona trabajadora en la misma empresa bajo cualquier modalidad por tiempo superior a seis meses.
+k) Las personas contratadas con contrato de formación en alternancia no podrán realizar horas complementarias ni horas extraordinarias, salvo en el supuesto previsto en el artículo 35.3. Tampoco podrán realizar trabajos nocturnos ni trabajo a turnos.
+Excepcionalmente, podrán realizarse actividades laborales en los citados periodos cuando las actividades formativas para la adquisición de los aprendizajes previstos en el plan formativo no puedan desarrollarse en otros periodos, debido a la naturaleza de la actividad.
 l) No podrá establecerse periodo de prueba en estos contratos.
-
-m) La retribución será la establecida para estos contratos en el convenio colectivo de
-
-aplicación. En defecto de previsión convencional, la retribución no podrá ser inferior al
-
-sesenta por ciento el primer año ni al setenta y cinco por ciento el segundo, respecto de la
-
-fijada en convenio para el grupo profesional y nivel retributivo correspondiente a las
-
-funciones desempeñadas, en proporción al tiempo de trabajo efectivo. En ningún caso la
-
-retribución podrá ser inferior al salario mínimo interprofesional en proporción al tiempo de
-
-trabajo efectivo.
-
-3. El contrato formativo para la obtención de la práctica profesional adecuada al nivel de
-
-estudios se regirá por las siguientes reglas:
-
-a) Podrá concertarse con quienes estuviesen en posesión de un título universitario o de
-
-un título de grado medio o superior, especialista, máster profesional o certificado del sistema
-
-de formación profesional, de acuerdo con lo previsto en la Ley Orgánica 5/2002, de 19 de
-
-junio, de las Cualificaciones y de la Formación Profesional, así como con quienes posean un
+m) La retribución será la establecida para estos contratos en el convenio colectivo de aplicación. En defecto de previsión convencional, la retribución no podrá ser inferior al sesenta por ciento el primer año ni al setenta y cinco por ciento el segundo, respecto de la fijada en convenio para el grupo profesional y nivel retributivo correspondiente a las funciones desempeñadas, en proporción al tiempo de trabajo efectivo. En ningún caso la retribución podrá ser inferior al salario mínimo interprofesional en proporción al tiempo de trabajo efectivo.
+3. El contrato formativo para la obtención de la práctica profesional adecuada al nivel de estudios se regirá por las siguientes reglas:
+a) Podrá concertarse con quienes estuviesen en posesión de un título universitario o de un título de grado medio o superior, especialista, máster profesional o certificado del sistema de formación profesional, de acuerdo con lo previsto en la Ley Orgánica 5/2002, de 19 de junio, de las Cualificaciones y de la Formación Profesional, así como con quienes posean un título equivalente de enseñanzas artísticas o deportivas del sistema educativo, que habiliten o capaciten para el ejercicio de la actividad laboral.
+b) El contrato de trabajo para la obtención de práctica profesional deberá concertarse dentro de los tres años, o de los cinco años si se concierta con una persona con discapacidad, siguientes a la terminación de los correspondientes estudios. No podrá suscribirse con quien ya haya obtenido experiencia profesional o realizado actividad formativa en la misma actividad dentro de la empresa por un tiempo superior a tres meses, sin que se computen a estos efectos los periodos de formación o prácticas que formen parte del currículo exigido para la obtención de la titulación o certificado que habilita esta contratación.
+c) La duración de este contrato no podrá ser inferior a seis meses ni exceder de un año. Dentro de estos límites los convenios colectivos de ámbito sectorial estatal o autonómico, o en su defecto, los convenios colectivos sectoriales de ámbito inferior podrán determinar su duración, atendiendo a las características del sector y de las prácticas profesionales a realizar.
+d) Ninguna persona podrá ser contratada en la misma o distinta empresa por tiempo superior a los máximos previstos en el apartado anterior en virtud de la misma titulación o certificado profesional. Tampoco se podrá estar contratado en formación en la misma empresa para el mismo puesto de trabajo por tiempo superior a los máximos previstos en el apartado anterior, aunque se trate de distinta titulación o distinto certificado.
+A los efectos de este artículo, los títulos de grado, máster y doctorado correspondientes a los estudios universitarios no se considerarán la misma titulación, salvo que al ser contratado por primera vez mediante un contrato para la realización de práctica profesional la persona trabajadora estuviera ya en posesión del título superior de que se trate.
+e) Se podrá establecer un periodo de prueba que en ningún caso podrá exceder de un mes, salvo lo dispuesto en convenio colectivo.
+f) El puesto de trabajo deberá permitir la obtención de la práctica profesional adecuada al nivel de estudios o de formación objeto del contrato. La empresa elaborará el plan formativo individual en el que se especifique el contenido de la práctica profesional, y asignará tutor o tutora que cuente con la formación o experiencia adecuadas para el seguimiento del plan y el correcto cumplimiento del objeto del contrato.
+g) A la finalización del contrato la persona trabajadora tendrá derecho a la certificación del contenido de la práctica realizada.
+h) Las personas contratadas con contrato de formación para la obtención de práctica profesional no podrán realizar horas extraordinarias, salvo en el supuesto previsto en el artículo 35.3.
+i) La retribución por el tiempo de trabajo efectivo será la fijada en el convenio colectivo aplicable en la empresa para estos contratos o en su defecto la del grupo profesional y nivel retributivo correspondiente a las funciones desempeñadas. En ningún caso la retribución podrá ser inferior a la retribución mínima establecida para el contrato para la formación en alternancia ni al salario mínimo interprofesional en proporción al tiempo de trabajo efectivo.
+j) Reglamentariamente se desarrollará el alcance de la formación correspondiente al contrato de formación para la obtención de prácticas profesionales, particularmente, en el caso de acciones formativas específicas dirigidas a la digitalización, la innovación o la sostenibilidad, incluyendo la posibilidad de microacreditaciones de los sistemas de formación profesional o universitaria.
+4. Son normas comunes del contrato formativo las siguientes:
+a) La acción protectora de la Seguridad Social de las personas que suscriban un contrato formativo comprenderá todas las contingencias protegibles y prestaciones, incluido el desempleo y la cobertura del Fondo de Garantía Salarial.
+b) Las situaciones de incapacidad temporal, nacimiento, adopción, guarda con fines de adopción, acogimiento, riesgo durante el embarazo, riesgo durante la lactancia, violencia de género, interrumpirán el cómputo de la duración del contrato.
+c) El contrato, que deberá formalizarse por escrito de conformidad con lo establecido en el artículo 8, incluirá obligatoriamente el texto del plan formativo individual al que se refieren los apartados 2. b), c), d), e), g), h) y k) y 3.e) y f), en el que se especifiquen el contenido de las prácticas o la formación y las actividades de tutoría para el cumplimiento de sus objetivos. Igualmente, incorporará el texto de los acuerdos y convenios a los que se refiere el apartado 2.e).
+d) Los límites de edad y en la duración máxima del contrato formativo no serán de aplicación cuando se concierte con personas con discapacidad o con los colectivos en situación de exclusión social previstos en el artículo 2 de la Ley 44/2007, de 13 de diciembre, para la regulación del régimen de las empresas de inserción, en los casos en que sean contratados por parte de empresas de inserción que estén cualificadas y activas en el registro administrativo correspondiente. Reglamentariamente se establecerán dichos límites para adecuarlos a los estudios, al plan o programa formativo y al grado de discapacidad y características de estas personas.
+e) Mediante convenio colectivo de ámbito sectorial estatal, autonómico o, en su defecto, en los convenios colectivos sectoriales de ámbito inferior, se podrán determinar los puestos de trabajo, actividades, niveles o grupos profesionales que podrán desempeñarse por medio de contrato formativo.
+f) Las empresas que estén aplicando algunas de las medidas de flexibilidad interna reguladas en los artículos 47 y 47 bis podrán concertar contratos formativos siempre que las personas contratadas bajo esta modalidad no sustituyan funciones o tareas realizadas habitualmente por las personas afectadas por las medidas de suspensión o reducción de jornada.
+g) Si al término del contrato la persona continuase en la empresa, no podrá concertarse un nuevo periodo de prueba, computándose la duración del contrato formativo a efectos de antigüedad en la empresa.
+h) Los contratos formativos celebrados en fraude de ley o aquellos respecto de los cuales la empresa incumpla sus obligaciones formativas se entenderán concertados como contratos indefinidos de carácter ordinario.
+i) Reglamentariamente se establecerán, previa consulta con las administraciones competentes en la formación objeto de realización mediante contratos formativos, los requisitos que deben cumplirse para la celebración de los mismos, tales como el número de contratos por tamaño de centro de trabajo, las personas en formación por tutor o tutora, o las exigencias en relación con la estabilidad de la plantilla.
+5. La empresa pondrá en conocimiento de la representación legal de las personas trabajadoras los acuerdos de cooperación educativa o formativa que contemplen la contratación formativa, incluyendo la información relativa a los planes o programas formativos individuales, así como a los requisitos y las condiciones en las que se desarrollará la actividad de tutorización.
+Asimismo, en el supuesto de diversos contratos vinculados a un único ciclo, certificado o itinerario en los términos referidos en el apartado 2.h), la empresa deberá trasladar a la representación legal de las personas trabajadoras toda la información de la que disponga al respecto de dichas contrataciones.
+6. En la negociación colectiva se fijarán criterios y procedimientos tendentes a conseguir una presencia equilibrada de hombres y mujeres vinculados a la empresa mediante contratos formativos. Asimismo, podrán establecerse compromisos de conversión de los contratos formativos en contratos por tiempo indefinido.
+7. Las empresas que pretendan suscribir contratos formativos, podrán solicitar por escrito al servicio público de empleo competente, información relativa a si las personas a las que pretenden contratar han estado previamente contratadas bajo dicha modalidad y la duración de estas contrataciones. Dicha información deberá ser trasladada a la representación legal de las personas trabajadoras y tendrá valor liberatorio a efectos de no exceder la duración máxima de este contrato.
 
 ## Ficha `sub_div_028` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
 <!-- hash:16c1393d8ee1 · fuente: - · ingesta: - -->
@@ -1681,185 +1541,54 @@ injustificados.
 despido improcedente.
 
 ## Ficha `sub_div_042` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:5438451db19c · fuente: - · ingesta: - -->
+<!-- hash:1c3b3b7de9da · fuente: - · ingesta: - -->
 
-Artículo 51.  Despido colectivo.
-
-1. A efectos de lo dispuesto en esta ley se entenderá por despido colectivo la extinción
-
-de contratos de trabajo fundada en causas económicas, técnicas, organizativas o de
-
-producción cuando, en un periodo de noventa días, la extinción afecte al menos a:
-
+Artículo 51. Despido colectivo.
+1. A efectos de lo dispuesto en esta ley se entenderá por despido colectivo la extinción de contratos de trabajo fundada en causas económicas, técnicas, organizativas o de producción cuando, en un periodo de noventa días, la extinción afecte al menos a:
 a) Diez trabajadores, en las empresas que ocupen menos de cien trabajadores.
-
-b) El diez por ciento del número de trabajadores de la empresa en aquellas que ocupen
-
-entre cien y trescientos trabajadores. 
-
+b) El diez por ciento del número de trabajadores de la empresa en aquellas que ocupen entre cien y trescientos trabajadores.
 c) Treinta trabajadores en las empresas que ocupen más de trescientos trabajadores.
-
-Se entiende que concurren causas económicas cuando de los resultados de la empresa
-
-se desprenda una situación económica negativa, en casos tales como la existencia de
-
-pérdidas actuales o previstas, o la disminución persistente de su nivel de ingresos ordinarios
-
-o ventas. En todo caso, se entenderá que la disminución es persistente si durante tres
-
-trimestres consecutivos el nivel de ingresos ordinarios o ventas de cada trimestre es inferior
-
-al registrado en el mismo trimestre del año anterior.
-
-Se entiende que concurren causas técnicas cuando se produzcan cambios, entre otros,
-
-en el ámbito de los medios o instrumentos de producción; causas organizativas cuando se
-
-produzcan cambios, entre otros, en el ámbito de los sistemas y métodos de trabajo del
-
-personal o en el modo de organizar la producción y causas productivas cuando se
-
-produzcan cambios, entre otros, en la demanda de los productos o servicios que la empresa
-
-pretende colocar en el mercado.
-
-Se entenderá igualmente como despido colectivo la extinción de los contratos de trabajo
-
-que afecten a la totalidad de la plantilla de la empresa, siempre que el número de
-
-trabajadores afectados sea superior a cinco, cuando aquel se produzca como consecuencia
-
-de la cesación total de su actividad empresarial fundada en las mismas causas
-
-anteriormente señaladas.
-
-Para el cómputo del número de extinciones de contratos a que se refiere el párrafo
-
-primero de este apartado, se tendrán en cuenta asimismo cualesquiera otras producidas en
-
-el periodo de referencia por iniciativa del empresario en virtud de otros motivos no inherentes
-
-a la persona del trabajador distintos de los previstos en el artículo 49.1.c), siempre que su
-
-número sea, al menos, de cinco.
-
-Cuando en periodos sucesivos de noventa días y con el objeto de eludir las previsiones
-
-contenidas en este artículo, la empresa realice extinciones de contratos al amparo de lo
-
-dispuesto en el artículo 52.c) en un número inferior a los umbrales señalados, y sin que
-
-concurran causas nuevas que justifiquen tal actuación, dichas nuevas extinciones se
-
-considerarán efectuadas en fraude de ley, y serán declaradas nulas y sin efecto.
-
-2. El despido colectivo deberá ir precedido de un periodo de consultas con los
-
-representantes legales de los trabajadores de una duración no superior a treinta días
-
-naturales, o de quince en el caso de empresas de menos de cincuenta trabajadores. La
-
-consulta con los representantes legales de los trabajadores deberá versar, como mínimo,
-
-sobre las posibilidades de evitar o reducir los despidos colectivos y de atenuar sus
-
-consecuencias mediante el recurso a medidas sociales de acompañamiento, tales como
-
-medidas de recolocación o acciones de formación o reciclaje profesional para la mejora de la
-
-empleabilidad. La consulta se llevará a cabo en una única comisión negociadora, si bien, de
-
-existir varios centros de trabajo, quedará circunscrita a los centros afectados por el
-
-procedimiento. La comisión negociadora estará integrada por un máximo de trece miembros
-
-en representación de cada una de las partes.
-
-La intervención como interlocutores ante la dirección de la empresa en el procedimiento
-
-de consultas corresponderá a los sujetos indicados en el artículo 41.4, en el orden y
-
-condiciones señalados en el mismo.
-
-La comisión representativa de los trabajadores deberá quedar constituida con carácter
-
-previo a la comunicación empresarial de apertura del periodo de consultas. A estos efectos,
-
-la dirección de la empresa deberá comunicar de manera fehaciente a los trabajadores o a
-
-sus representantes su intención de iniciar el procedimiento de despido colectivo. El plazo
-
-máximo para la constitución de la comisión representativa será de siete días desde la fecha
-
-de la referida comunicación, salvo que alguno de los centros de trabajo que vaya a estar
-
-afectado por el procedimiento no cuente con representantes legales de los trabajadores, en
-
-cuyo caso el plazo será de quince días.
-
-Transcurrido el plazo máximo para la constitución de la comisión representativa, la
-
-dirección de la empresa podrá comunicar formalmente a los representantes de los
-
-trabajadores y a la autoridad laboral el inicio del periodo de consultas. La falta de
-
-constitución de la comisión representativa no impedirá el inicio y transcurso del periodo de
-
-consultas, y su constitución con posterioridad al inicio del mismo no comportará, en ningún
-
-caso, la ampliación de su duración. 
-
-La comunicación de la apertura del periodo de consultas se realizará mediante escrito
-
-dirigido por el empresario a los representantes legales de los trabajadores, una copia del
-
-cual se hará llegar a la autoridad laboral. En dicho escrito se consignarán los siguientes
-
-extremos:
-
-a) La especificación de las causas del despido colectivo conforme a lo establecido en el
-
-apartado 1.
-
+Se entiende que concurren causas económicas cuando de los resultados de la empresa se desprenda una situación económica negativa, en casos tales como la existencia de pérdidas actuales o previstas, o la disminución persistente de su nivel de ingresos ordinarios o ventas. En todo caso, se entenderá que la disminución es persistente si durante tres trimestres consecutivos el nivel de ingresos ordinarios o ventas de cada trimestre es inferior al registrado en el mismo trimestre del año anterior.
+Se entiende que concurren causas técnicas cuando se produzcan cambios, entre otros, en el ámbito de los medios o instrumentos de producción; causas organizativas cuando se produzcan cambios, entre otros, en el ámbito de los sistemas y métodos de trabajo del personal o en el modo de organizar la producción y causas productivas cuando se produzcan cambios, entre otros, en la demanda de los productos o servicios que la empresa pretende colocar en el mercado.
+Se entenderá igualmente como despido colectivo la extinción de los contratos de trabajo que afecten a la totalidad de la plantilla de la empresa, siempre que el número de trabajadores afectados sea superior a cinco, cuando aquel se produzca como consecuencia de la cesación total de su actividad empresarial fundada en las mismas causas anteriormente señaladas.
+Para el cómputo del número de extinciones de contratos a que se refiere el párrafo primero de este apartado, se tendrán en cuenta asimismo cualesquiera otras producidas en el periodo de referencia por iniciativa del empresario en virtud de otros motivos no inherentes a la persona del trabajador distintos de los previstos en el artículo 49.1.c), siempre que su número sea, al menos, de cinco.
+Cuando en periodos sucesivos de noventa días y con el objeto de eludir las previsiones contenidas en este artículo, la empresa realice extinciones de contratos al amparo de lo dispuesto en el artículo 52.c) en un número inferior a los umbrales señalados, y sin que concurran causas nuevas que justifiquen tal actuación, dichas nuevas extinciones se considerarán efectuadas en fraude de ley, y serán declaradas nulas y sin efecto.
+2. El despido colectivo deberá ir precedido de un periodo de consultas con los representantes legales de los trabajadores de una duración no superior a treinta días naturales, o de quince en el caso de empresas de menos de cincuenta trabajadores. La consulta con los representantes legales de los trabajadores deberá versar, como mínimo, sobre las posibilidades de evitar o reducir los despidos colectivos y de atenuar sus consecuencias mediante el recurso a medidas sociales de acompañamiento, tales como medidas de recolocación o acciones de formación o reciclaje profesional para la mejora de la empleabilidad. La consulta se llevará a cabo en una única comisión negociadora, si bien, de existir varios centros de trabajo, quedará circunscrita a los centros afectados por el procedimiento. La comisión negociadora estará integrada por un máximo de trece miembros en representación de cada una de las partes.
+La intervención como interlocutores ante la dirección de la empresa en el procedimiento de consultas corresponderá a los sujetos indicados en el artículo 41.4, en el orden y condiciones señalados en el mismo.
+La comisión representativa de los trabajadores deberá quedar constituida con carácter previo a la comunicación empresarial de apertura del periodo de consultas. A estos efectos, la dirección de la empresa deberá comunicar de manera fehaciente a los trabajadores o a sus representantes su intención de iniciar el procedimiento de despido colectivo. El plazo máximo para la constitución de la comisión representativa será de siete días desde la fecha de la referida comunicación, salvo que alguno de los centros de trabajo que vaya a estar afectado por el procedimiento no cuente con representantes legales de los trabajadores, en cuyo caso el plazo será de quince días.
+Transcurrido el plazo máximo para la constitución de la comisión representativa, la dirección de la empresa podrá comunicar formalmente a los representantes de los trabajadores y a la autoridad laboral el inicio del periodo de consultas. La falta de constitución de la comisión representativa no impedirá el inicio y transcurso del periodo de consultas, y su constitución con posterioridad al inicio del mismo no comportará, en ningún caso, la ampliación de su duración.
+La comunicación de la apertura del periodo de consultas se realizará mediante escrito dirigido por el empresario a los representantes legales de los trabajadores, una copia del cual se hará llegar a la autoridad laboral. En dicho escrito se consignarán los siguientes extremos:
+a) La especificación de las causas del despido colectivo conforme a lo establecido en el apartado 1.
 b) Número y clasificación profesional de los trabajadores afectados por el despido.
-
-c) Número y clasificación profesional de los trabajadores empleados habitualmente en el
-
-último año.
-
+c) Número y clasificación profesional de los trabajadores empleados habitualmente en el último año.
 d) Periodo previsto para la realización de los despidos.
-
-e) Criterios tenidos en cuenta para la designación de los trabajadores afectados por los
-
-despidos.
-
-f) Copia de la comunicación dirigida a los trabajadores o a sus representantes por la
-
-dirección de la empresa de su intención de iniciar el procedimiento de despido colectivo.
-
-g) Representantes de los trabajadores que integrarán la comisión negociadora o, en su
-
-caso, indicación de la falta de constitución de esta en los plazos legales.
-
-La comunicación a los representantes legales de los trabajadores y a la autoridad laboral
-
-deberá ir acompañada de una memoria explicativa de las causas del despido colectivo y de
-
-los restantes aspectos señalados en el párrafo anterior, así como de la documentación
-
-contable y fiscal y los informes técnicos, todo ello en los términos que reglamentariamente se
-
-establezcan.
-
-Recibida la comunicación, la autoridad laboral dará traslado de la misma a la entidad
-
-gestora de las prestaciones por desempleo y recabará, con carácter preceptivo, informe de
-
-la Inspección de Trabajo y Seguridad Social que deberá ser evacuado en el improrrogable
-
-plazo de quince días desde la notificación a la autoridad laboral de la finalización del periodo
-
-de consultas y quedará incorporado al procedimiento.
+e) Criterios tenidos en cuenta para la designación de los trabajadores afectados por los despidos.
+f) Copia de la comunicación dirigida a los trabajadores o a sus representantes por la dirección de la empresa de su intención de iniciar el procedimiento de despido colectivo.
+g) Representantes de los trabajadores que integrarán la comisión negociadora o, en su caso, indicación de la falta de constitución de esta en los plazos legales.
+La comunicación a los representantes legales de los trabajadores y a la autoridad laboral deberá ir acompañada de una memoria explicativa de las causas del despido colectivo y de los restantes aspectos señalados en el párrafo anterior, así como de la documentación contable y fiscal y los informes técnicos, todo ello en los términos que reglamentariamente se establezcan.
+Recibida la comunicación, la autoridad laboral dará traslado de la misma a la entidad gestora de las prestaciones por desempleo y recabará, con carácter preceptivo, informe de la Inspección de Trabajo y Seguridad Social que deberá ser evacuado en el improrrogable plazo de quince días desde la notificación a la autoridad laboral de la finalización del periodo de consultas y quedará incorporado al procedimiento.
+El informe de la inspección, además de comprobar los extremos de la comunicación y el desarrollo del periodo de consultas, se pronunciará sobre la concurrencia de las causas especificadas por la empresa en la comunicación inicial, y constatará que la documentación presentada por esta se ajusta a la exigida en función de la causa concreta alegada para despedir.
+Durante el periodo de consultas, las partes deberán negociar de buena fe, con vistas a la consecución de un acuerdo.
+Dicho acuerdo requerirá la conformidad de la mayoría de los representantes legales de los trabajadores o, en su caso, de la mayoría de los miembros de la comisión representativa de los trabajadores siempre que, en ambos casos, representen a la mayoría de los trabajadores del centro o centros de trabajo afectados.
+El empresario y la representación de los trabajadores podrán acordar en cualquier momento la sustitución del periodo de consultas por el procedimiento de mediación o arbitraje que sea de aplicación en el ámbito de la empresa, que deberá desarrollarse dentro del plazo máximo señalado para dicho periodo.
+La autoridad laboral velará por la efectividad del periodo de consultas pudiendo remitir, en su caso, advertencias y recomendaciones a las partes que no supondrán, en ningún caso, la paralización ni la suspensión del procedimiento. Igualmente y sin perjuicio de lo establecido en el párrafo anterior, la autoridad laboral podrá realizar durante el periodo de consultas, a petición conjunta de las partes, las actuaciones de mediación que resulten convenientes con el fin de buscar soluciones a los problemas planteados por el despido colectivo. Con la misma finalidad también podrá realizar funciones de asistencia a petición de cualquiera de las partes o por propia iniciativa.
+Transcurrido el periodo de consultas el empresario comunicará a la autoridad laboral el resultado del mismo. Si se hubiera alcanzado acuerdo, trasladará copia íntegra del mismo. En caso contrario, remitirá a los representantes de los trabajadores y a la autoridad laboral la decisión final de despido colectivo que haya adoptado y las condiciones del mismo.
+Si en el plazo de quince días desde la fecha de la última reunión celebrada en el periodo de consultas, el empresario no hubiera comunicado a los representantes de los trabajadores y a la autoridad laboral su decisión sobre el despido colectivo, se producirá la caducidad del procedimiento de despido colectivo en los términos que reglamentariamente se establezcan.
+3. Cuando la extinción afectase a más del cincuenta por ciento de los trabajadores, se dará cuenta por el empresario de la venta de los bienes de la empresa, excepto de aquellos que constituyen el tráfico normal de la misma, a los representantes legales de los trabajadores y, asimismo, a la autoridad competente.
+4. Alcanzado el acuerdo o comunicada la decisión a los representantes de los trabajadores, el empresario podrá notificar los despidos individualmente a los trabajadores afectados, lo que deberá realizar conforme a lo establecido en el artículo 53.1. En todo caso, deberán haber transcurrido como mínimo treinta días entre la fecha de la comunicación de la apertura del periodo de consultas a la autoridad laboral y la fecha de efectos del despido.
+5. Los representantes legales de los trabajadores tendrán prioridad de permanencia en la empresa en los supuestos a que se refiere este artículo. Mediante convenio colectivo o acuerdo alcanzado durante el periodo de consultas se podrán establecer prioridades de permanencia a favor de otros colectivos, tales como trabajadores con cargas familiares, mayores de determinada edad o personas con discapacidad.
+6. La decisión empresarial podrá impugnarse a través de las acciones previstas para este despido. La interposición de la demanda por los representantes de los trabajadores paralizará la tramitación de las acciones individuales iniciadas, hasta la resolución de aquella.
+La autoridad laboral podrá impugnar los acuerdos adoptados en el periodo de consultas cuando estime que estos se han alcanzado mediante fraude, dolo, coacción o abuso de derecho a efectos de su posible declaración de nulidad, así como cuando la entidad gestora de las prestaciones por desempleo hubiese informado de que la decisión extintiva empresarial pudiera tener por objeto la obtención indebida de las prestaciones por parte de los trabajadores afectados por inexistencia de la causa motivadora de la situación legal de desempleo.
+7. La existencia de fuerza mayor, como causa motivadora de la extinción de los contratos de trabajo, deberá ser constatada por la autoridad laboral, cualquiera que sea el número de los trabajadores afectados, previo procedimiento tramitado conforme a lo dispuesto en este apartado y en sus disposiciones de desarrollo reglamentario.
+El procedimiento se iniciará mediante solicitud de la empresa, acompañada de los medios de prueba que estime necesarios y simultánea comunicación a los representantes legales de los trabajadores, quienes ostentarán la condición de parte interesada en la totalidad de la tramitación del procedimiento.
+La resolución de la autoridad laboral se dictará, previas las actuaciones e informes indispensables, en el plazo de cinco días desde la solicitud y deberá limitarse, en su caso, a constatar la existencia de la fuerza mayor alegada por la empresa, correspondiendo a esta la decisión sobre la extinción de los contratos, que surtirá efectos desde la fecha del hecho causante de la fuerza mayor. La empresa deberá dar traslado de dicha decisión a los representantes de los trabajadores y a la autoridad laboral.
+La autoridad laboral que constate la fuerza mayor podrá acordar que la totalidad o una parte de la indemnización que corresponda a los trabajadores afectados por la extinción de sus contratos sea satisfecha por el Fondo de Garantía Salarial, sin perjuicio del derecho de este a resarcirse del empresario.
+8. Las obligaciones de información y documentación previstas en este artículo se aplicarán con independencia de que la decisión relativa a los despidos colectivos haya sido tomada por el empresario o por la empresa que ejerza el control sobre él. Cualquier justificación del empresario basada en el hecho de que la empresa que tomó la decisión no le ha facilitado la información necesaria no podrá ser tomada en consideración a tal efecto.
+9. Cuando se trate de procedimientos de despidos colectivos de empresas no incursas en procedimiento concursal, que incluyan trabajadores con cincuenta y cinco o más años de edad que no tuvieren la condición de mutualistas el 1 de enero de 1967, existirá la obligación de abonar las cuotas destinadas a la financiación de un convenio especial respecto de los trabajadores anteriormente señalados en los términos previstos en el texto refundido de la Ley General de la Seguridad Social.
+10. La empresa que lleve a cabo un despido colectivo que afecte a más de cincuenta trabajadores deberá ofrecer a los trabajadores afectados un plan de recolocación externa a través de empresas de recolocación autorizadas. Dicho plan, diseñado para un periodo mínimo de seis meses, deberá incluir medidas de formación y orientación profesional, atención personalizada al trabajador afectado y búsqueda activa de empleo. En todo caso, lo anterior no será de aplicación en las empresas que se hubieran sometido a un procedimiento concursal. El coste de la elaboración e implantación de dicho plan no recaerá en ningún caso sobre los trabajadores.
+La autoridad laboral, a través del servicio público de empleo competente, verificará la acreditación del cumplimiento de esta obligación y, en su caso, requerirá a la empresa para que proceda a su cumplimiento.
+Sin perjuicio de lo establecido en el párrafo anterior y de las responsabilidades administrativas correspondientes, el incumplimiento de la obligación establecida en este apartado o de las medidas sociales de acompañamiento asumidas por el empresario, podrá dar lugar a la reclamación de su cumplimiento por parte de los trabajadores.
+11. Las empresas que realicen despidos colectivos de acuerdo con lo establecido en este artículo, y que incluyan a trabajadores de cincuenta o más años de edad, deberán efectuar una aportación económica al Tesoro Público de acuerdo con lo establecido legalmente.
 
 ## Ficha `sub_div_043` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
 <!-- hash:02fbd98aea89 · fuente: - · ingesta: - -->
@@ -1931,177 +1660,9 @@ Cuando la extinción afecte a un número de trabajadores igual o superior al est
 en el artículo 51.1 se deberá seguir el procedimiento previsto en dicho artículo.
 
 ## Ficha `sub_div_045` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:0b12c7f2edbb · fuente: - · ingesta: - -->
+<!-- hash:e3b0c44298fc · fuente: - · ingesta: - -->
 
-El informe de la inspección, además de comprobar los extremos de la comunicación y el
 
-desarrollo del periodo de consultas, se pronunciará sobre la concurrencia de las causas
-
-especificadas por la empresa en la comunicación inicial, y constatará que la documentación
-
-presentada por esta se ajusta a la exigida en función de la causa concreta alegada para
-
-despedir.
-
-Durante el periodo de consultas, las partes deberán negociar de buena fe, con vistas a la
-
-consecución de un acuerdo.
-
-Dicho acuerdo requerirá la conformidad de la mayoría de los representantes legales de
-
-los trabajadores o, en su caso, de la mayoría de los miembros de la comisión representativa
-
-de los trabajadores siempre que, en ambos casos, representen a la mayoría de los
-
-trabajadores del centro o centros de trabajo afectados.
-
-El empresario y la representación de los trabajadores podrán acordar en cualquier
-
-momento la sustitución del periodo de consultas por el procedimiento de mediación o
-
-arbitraje que sea de aplicación en el ámbito de la empresa, que deberá desarrollarse dentro
-
-del plazo máximo señalado para dicho periodo.
-
-La autoridad laboral velará por la efectividad del periodo de consultas pudiendo remitir,
-
-en su caso, advertencias y recomendaciones a las partes que no supondrán, en ningún
-
-caso, la paralización ni la suspensión del procedimiento. Igualmente y sin perjuicio de lo
-
-establecido en el párrafo anterior, la autoridad laboral podrá realizar durante el periodo de
-
-consultas, a petición conjunta de las partes, las actuaciones de mediación que resulten
-
-convenientes con el fin de buscar soluciones a los problemas planteados por el despido
-
-colectivo. Con la misma finalidad también podrá realizar funciones de asistencia a petición
-
-de cualquiera de las partes o por propia iniciativa.
-
-Transcurrido el periodo de consultas el empresario comunicará a la autoridad laboral el
-
-resultado del mismo. Si se hubiera alcanzado acuerdo, trasladará copia íntegra del mismo.
-
-En caso contrario, remitirá a los representantes de los trabajadores y a la autoridad laboral la
-
-decisión final de despido colectivo que haya adoptado y las condiciones del mismo.
-
-Si en el plazo de quince días desde la fecha de la última reunión celebrada en el periodo
-
-de consultas, el empresario no hubiera comunicado a los representantes de los trabajadores 
-
-y a la autoridad laboral su decisión sobre el despido colectivo, se producirá la caducidad del
-
-procedimiento de despido colectivo en los términos que reglamentariamente se establezcan.
-
-3. Cuando la extinción afectase a más del cincuenta por ciento de los trabajadores, se
-
-dará cuenta por el empresario de la venta de los bienes de la empresa, excepto de aquellos
-
-que constituyen el tráfico normal de la misma, a los representantes legales de los
-
-trabajadores y, asimismo, a la autoridad competente.
-
-4. Alcanzado el acuerdo o comunicada la decisión a los representantes de los
-
-trabajadores, el empresario podrá notificar los despidos individualmente a los trabajadores
-
-afectados, lo que deberá realizar conforme a lo establecido en el artículo 53.1. En todo caso,
-
-deberán haber transcurrido como mínimo treinta días entre la fecha de la comunicación de la
-
-apertura del periodo de consultas a la autoridad laboral y la fecha de efectos del despido.
-
-5. Los representantes legales de los trabajadores tendrán prioridad de permanencia en la
-
-empresa en los supuestos a que se refiere este artículo. Mediante convenio colectivo o
-
-acuerdo alcanzado durante el periodo de consultas se podrán establecer prioridades de
-
-permanencia a favor de otros colectivos, tales como trabajadores con cargas familiares,
-
-mayores de determinada edad o personas con discapacidad.
-
-6. La decisión empresarial podrá impugnarse a través de las acciones previstas para
-
-este despido. La interposición de la demanda por los representantes de los trabajadores
-
-paralizará la tramitación de las acciones individuales iniciadas, hasta la resolución de
-
-aquella.
-
-La autoridad laboral podrá impugnar los acuerdos adoptados en el periodo de consultas
-
-cuando estime que estos se han alcanzado mediante fraude, dolo, coacción o abuso de
-
-derecho a efectos de su posible declaración de nulidad, así como cuando la entidad gestora
-
-de las prestaciones por desempleo hubiese informado de que la decisión extintiva
-
-empresarial pudiera tener por objeto la obtención indebida de las prestaciones por parte de
-
-los trabajadores afectados por inexistencia de la causa motivadora de la situación legal de
-
-desempleo.
-
-7. La existencia de fuerza mayor, como causa motivadora de la extinción de los contratos
-
-de trabajo, deberá ser constatada por la autoridad laboral, cualquiera que sea el número de
-
-los trabajadores afectados, previo procedimiento tramitado conforme a lo dispuesto en este
-
-apartado y en sus disposiciones de desarrollo reglamentario.
-
-El procedimiento se iniciará mediante solicitud de la empresa, acompañada de los
-
-medios de prueba que estime necesarios y simultánea comunicación a los representantes
-
-legales de los trabajadores, quienes ostentarán la condición de parte interesada en la
-
-totalidad de la tramitación del procedimiento.
-
-La resolución de la autoridad laboral se dictará, previas las actuaciones e informes
-
-indispensables, en el plazo de cinco días desde la solicitud y deberá limitarse, en su caso, a
-
-constatar la existencia de la fuerza mayor alegada por la empresa, correspondiendo a esta la
-
-decisión sobre la extinción de los contratos, que surtirá efectos desde la fecha del hecho
-
-causante de la fuerza mayor. La empresa deberá dar traslado de dicha decisión a los
-
-representantes de los trabajadores y a la autoridad laboral.
-
-La autoridad laboral que constate la fuerza mayor podrá acordar que la totalidad o una
-
-parte de la indemnización que corresponda a los trabajadores afectados por la extinción de
-
-sus contratos sea satisfecha por el Fondo de Garantía Salarial, sin perjuicio del derecho de
-
-este a resarcirse del empresario.
-
-8. Las obligaciones de información y documentación previstas en este artículo se
-
-aplicarán con independencia de que la decisión relativa a los despidos colectivos haya sido
-
-tomada por el empresario o por la empresa que ejerza el control sobre él. Cualquier
-
-justificación del empresario basada en el hecho de que la empresa que tomó la decisión no
-
-le ha facilitado la información necesaria no podrá ser tomada en consideración a tal efecto.
-
-9. Cuando se trate de procedimientos de despidos colectivos de empresas no incursas
-
-en procedimiento concursal, que incluyan trabajadores con cincuenta y cinco o más años de
-
-edad que no tuvieren la condición de mutualistas el 1 de enero de 1967, existirá la obligación
-
-de abonar las cuotas destinadas a la financiación de un convenio especial respecto de los
-
-trabajadores anteriormente señalados en los términos previstos en el texto refundido de la
-
-Ley General de la Seguridad Social.
 
 ## Ficha `sub_div_046` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
 <!-- hash:5f47fbc6b914 · fuente: - · ingesta: - -->
@@ -2258,7 +1819,7 @@ Tales comités intercentros no podrán arrogarse otras funciones que las que
 expresamente se les conceda en el convenio colectivo en que se acuerde su creación.
 
 ## Ficha `sub_div_048` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:63ec7333870b · fuente: - · ingesta: - -->
+<!-- hash:5cb609b64ef4 · fuente: - · ingesta: - -->
 
 Artículo 92.  Adhesión y extensión.
 
@@ -2414,30 +1975,18 @@ las disposiciones generales laborales mediante el procedimiento que se fije por 
 
 en cuanto a la técnica de incorporación, según el rango de las normas incorporadas. 
 
-Disposición adicional novena.  Comisión Consultiva Nacional de Convenios Colectivos.
-
-1. La Comisión Consultiva Nacional de Convenios Colectivos, como órgano colegiado,
-
-adscrito al Ministerio de Empleo y Seguridad Social a través de la Dirección General de
-
-Empleo, de carácter tripartito y paritario e integrado por representantes de la Administración
-
-General del Estado, así como de las organizaciones empresariales y sindicales más
-
-representativas, tendrá las siguientes funciones:
-
-a) El asesoramiento y consulta sobre el ámbito funcional de los convenios colectivos y
-
-sobre el convenio colectivo de aplicación a una empresa, así como la consulta en el
+Disposición adicional novena. Comisión Consultiva Nacional de Convenios Colectivos.
+1. La Comisión Consultiva Nacional de Convenios Colectivos, como órgano colegiado, adscrito al Ministerio de Empleo y Seguridad Social a través de la Dirección General de Empleo, de carácter tripartito y paritario e integrado por representantes de la Administración General del Estado, así como de las organizaciones empresariales y sindicales más representativas, tendrá las siguientes funciones:
+a) El asesoramiento y consulta sobre el ámbito funcional de los convenios colectivos y sobre el convenio colectivo de aplicación a una empresa, así como la consulta en el supuesto de extensión de un convenio colectivo regulado en el artículo 92.
+b) El estudio, información y elaboración de documentación sobre la negociación colectiva, así como la difusión de la misma mediante el Observatorio de la Negociación Colectiva.
+c) La intervención en los procedimientos de solución de discrepancias en los casos de desacuerdo en el periodo de consultas para la inaplicación de las condiciones de trabajo establecidas en los convenios colectivos de acuerdo con el artículo 82.3.
+2. Reglamentariamente se establecerá la composición y organización de la Comisión Consultiva Nacional de Convenios Colectivos, así como sus procedimientos de actuación.
+3. El funcionamiento y las decisiones de la Comisión Consultiva Nacional de Convenios Colectivos se entenderán siempre sin perjuicio de las atribuciones que correspondan a la jurisdicción y a la autoridad laboral en los términos establecidos por las leyes.
+4. Para el desarrollo de las funciones establecidas en esta ley, la Comisión Consultiva Nacional de Convenios Colectivos será reforzada en sus actuaciones por la Dirección General de Empleo de acuerdo con las medidas de apoyo que se establezcan en las normas de desarrollo reglamentario, previa consulta con las organizaciones sindicales y empresariales más representativas.
+5. Si alguna comunidad autónoma no tuviera constituido y en funcionamiento un órgano tripartito equivalente a la Comisión Consultiva Nacional de Convenios Colectivos ni mantuviera convenio de colaboración en vigor con el Ministerio de Empleo y Seguridad Social acordando la actuación de la Comisión en el ámbito territorial de esa comunidad, la Comisión Consultiva Nacional de Convenios Colectivos podrá, subsidiariamente y en tanto en cuanto no se constituyan y estén en funcionamiento dichos órganos tripartitos equivalentes, conocer de las solicitudes presentadas por las empresas y los representantes legales de los trabajadores para dar solución a las discrepancias surgidas por falta de acuerdo sobre la inaplicación de las condiciones de trabajo, presentes en el convenio colectivo de aplicación, cuando dicha inaplicación afecte a centros de trabajo de la empresa situados en el territorio de dicha comunidad autónoma.
 
 ## Ficha `sub_div_049` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:e512f701603f · fuente: - · ingesta: - -->
-
-establecido, conforme al artículo 83, órganos o procedimientos no judiciales de solución de
-
-conflictos en el ámbito territorial correspondiente, quienes sean parte en dichos periodos de
-
-consultas podrán someter de común acuerdo su controversia a dichos órganos. 
+<!-- hash:c36e18d3508e · fuente: - · ingesta: - -->
 
 Disposición adicional decimocuarta.  Consideración de víctimas del terrorismo a efectos
 
@@ -2599,16 +2148,13 @@ condiciones de trabajo, a través de una plataforma digital.
 
 Esta presunción no afecta a lo previsto en el artículo 1.3 de la presente norma.
 
-Disposición adicional vigesimocuarta.  Compromiso de reducción de la tasa de
-
-temporalidad.
-
-1. El Gobierno efectuará una evaluación de los resultados obtenidos por las medidas
-
-previstas en el Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la
+Disposición adicional vigesimocuarta. Compromiso de reducción de la tasa de temporalidad.
+1. El Gobierno efectuará una evaluación de los resultados obtenidos por las medidas previstas en el Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad en el empleo y la transformación del mercado de trabajo, mediante el análisis de los datos de contratación temporal e indefinida en enero del año 2025, procediendo a la publicación oficial, a estos efectos, de la tasa de temporalidad general y por sectores.
+Dicha evaluación deberá repetirse cada dos años.
+2. En el caso de que los resultados de la evaluación anterior demuestren que no se avanza en la reducción de la tasa de temporalidad, ya sea en la general o en la de los diferentes sectores, el Gobierno elevará a la mesa de diálogo social una propuesta de medidas adicionales que permitan la consecución de dicho objetivo, general o sectorial, para su discusión y eventual acuerdo con los interlocutores sociales.
 
 ## Ficha `sub_div_050` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:2a0fd01adb83 · fuente: - · ingesta: - -->
+<!-- hash:a91d38b3ffb6 · fuente: - · ingesta: - -->
 
 Disposición transitoria cuarta.  Negociación colectiva y modalidades contractuales.
 
@@ -2750,56 +2296,23 @@ Estado de salarios de tramitación en los que no hubiera recaído sentencia firm
 
 el 15 de julio de 2012.
 
-Disposición transitoria decimotercera.  Aplicación paulatina del artículo 48 en la redacción
-
-por el Real Decreto-ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la
-
-igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación.
-
-1. Los apartados 4, 5, y 6 del artículo 48, en la redacción dada por el Real Decreto-ley
-
-6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de
-
-oportunidades entre mujeres y hombres en el empleo y la ocupación, serán de aplicación
-
-gradual conforme a las siguientes reglas: 
-
-a) En el caso de nacimiento, la madre biológica disfrutará completamente de los periodos
-
-de suspensión regulados en el Real Decreto-ley 6/2019, de 1 de marzo, desde su entrada en
-
-vigor.
-
-b) A partir de la entrada en vigor del Real Decreto-ley 6/2019, de 1 de marzo, en el caso
-
-de nacimiento, el otro progenitor contará con un periodo de suspensión total de ocho
-
-semanas, de las cuales las dos primeras, deberá disfrutarlas de forma ininterrumpida
-
-inmediatamente tras el parto.
+Disposición transitoria decimotercera. Aplicación paulatina del artículo 48 en la redacción por el Real Decreto-ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación.
+1. Los apartados 4, 5, y 6 del artículo 48, en la redacción dada por el Real Decreto-ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación, serán de aplicación gradual conforme a las siguientes reglas:
+a) En el caso de nacimiento, la madre biológica disfrutará completamente de los periodos de suspensión regulados en el Real Decreto-ley 6/2019, de 1 de marzo, desde su entrada en vigor.
+b) A partir de la entrada en vigor del Real Decreto-ley 6/2019, de 1 de marzo, en el caso de nacimiento, el otro progenitor contará con un periodo de suspensión total de ocho semanas, de las cuales las dos primeras, deberá disfrutarlas de forma ininterrumpida inmediatamente tras el parto.
+La madre biológica podrá ceder al otro progenitor un periodo de hasta cuatro semanas de su periodo de suspensión de disfrute no obligatorio. El disfrute de este periodo por el otro progenitor, así como el de las restantes seis semanas, se adecuará a lo dispuesto en el artículo 48.4.
+c) A partir de la entrada en vigor del Real Decreto-ley 6/2019, de 1 de marzo, en el caso de adopción, guarda con fines de adopción o acogimiento, cada progenitor dispondrá de un periodo de suspensión de seis semanas a disfrutar a tiempo completo de forma obligatoria e ininterrumpida inmediatamente después de la resolución judicial por la que se constituye la adopción o bien de la decisión administrativa de guarda con fines de adopción o de acogimiento. Junto a las seis semanas de disfrute obligatorio, los progenitores/as podrán disponer de un total de doce semanas de disfrute voluntario que deberán disfrutar de forma ininterrumpida dentro de los doce meses siguientes a la resolución judicial por la que se constituya la adopción o bien a la decisión administrativa de guarda con fines de adopción o de acogimiento, de conformidad con lo previsto en el artículo 48.5. Cada progenitor podrá disfrutar individualmente de un máximo de diez semanas sobre las doce semanas totales de disfrute voluntario, quedando las restantes sobre el total de las doce semanas a disposición del otro progenitor. Cuando los dos progenitores que ejerzan este derecho trabajen para la misma empresa, ésta podrá limitar el disfrute simultáneo de las doce semanas voluntarias por razones fundadas y objetivas, debidamente motivadas por escrito.
+d) A partir de 1 de enero de 2020, en el caso de nacimiento, el otro progenitor contará con un periodo de suspensión total de doce semanas, de las cuales las cuatro primeras deberá disfrutarlas de forma ininterrumpida inmediatamente tras el parto. La madre biológica podrá ceder al otro progenitor un periodo de hasta dos semanas de su periodo de suspensión de disfrute no obligatorio El disfrute de este periodo por el otro progenitor, así como el de las restantes ocho semanas, se adecuará a lo dispuesto en el artículo 48.4.
+e) A partir de 1 de enero de 2020, en el caso de adopción, guarda con fines de adopción o acogimiento, cada progenitor dispondrá de un periodo de suspensión de seis semanas a disfrutar a tiempo completo de forma obligatoria e ininterrumpida inmediatamente después de la resolución judicial por la que se constituye la adopción o bien de la decisión administrativa de guarda con fines de adopción o de acogimiento. Junto a las seis semanas de disfrute obligatorio, los progenitores/as podrán disponer de un total de dieciséis semanas de disfrute voluntario que deberán disfrutar de forma ininterrumpida dentro de los doce meses siguientes a la resolución judicial por la que se constituya la adopción o bien a la decisión administrativa de guarda con fines de adopción o de acogimiento, de conformidad con lo previsto en el artículo 48.5. Cada progenitor podrá disfrutar individualmente de un máximo de diez semanas sobre las dieciséis semanas totales de disfrute voluntario, quedando las restantes sobre el total de las dieciséis semanas a disposición del otro progenitor. Cuando los dos progenitores que ejerzan este derecho trabajen para la misma empresa, ésta podrá limitar el disfrute simultáneo de las dieciséis semanas voluntarias por razones fundadas y objetivas, debidamente motivadas por escrito.
+f) A partir de 1 de enero de 2021, cada progenitor disfrutará de igual periodo de suspensión del contrato de trabajo, incluyendo seis semanas de permiso obligatorio para cada uno de ellos, siendo de aplicación íntegra la nueva regulación dispuesta en el Real Decreto-ley 6/2019, de 1 de marzo.
+2. En tanto no se produzca la total equiparación en los periodos de suspensión de ambos progenitores, y en el periodo de aplicación paulatina, el nuevo sistema se aplicará con las siguientes particularidades:
+a) En caso de fallecimiento de la madre biológica, con independencia de que ésta realizara o no algún trabajo, el otro progenitor tendrá derecho a la totalidad de 16 semanas de suspensión previstas para la madre biológica de conformidad con el artículo 48.4.
+b) En el caso de nacimiento, el otro progenitor podrá seguir haciendo uso del periodo de suspensión inicialmente cedido por la madre biológica aunque, en el momento previsto para la reincorporación de la madre al trabajo, ésta se encuentre en situación de incapacidad temporal.
+c) En el caso de que un progenitor no tuviese derecho a suspender su actividad profesional con derecho a prestaciones de acuerdo con las normas que regulen dicha actividad, el otro progenitor tendrá derecho a suspender su contrato de trabajo por la totalidad de 16 semanas, sin que le sea aplicable ninguna limitación del régimen transitorio.
+d) En los supuestos de adopción, de guarda con fines de adopción y de acogimiento, de acuerdo con el artículo 45.1.d), en caso de que ambos progenitores trabajen, el periodo de suspensión se distribuirá a opción de los interesados, que podrán disfrutarlo de forma simultánea o sucesiva, dentro de los límites de disfrute compartido establecidos para cada año del periodo transitorio. Los periodos a los que se refieren dichos apartados podrán disfrutarse en régimen de jornada completa o a tiempo parcial, previo acuerdo entre los empresarios y los trabajadores afectados, en los términos que reglamentariamente se determinen.
 
 ## Ficha `sub_div_051` — Real Decreto Legislativo 2/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de lo
-<!-- hash:fbf391496cbb · fuente: - · ingesta: - -->
-
-reforma laboral, la garantía de la estabilidad en el empleo y la transformación del mercado
-
-de trabajo, mediante el análisis de los datos de contratación temporal e indefinida en enero
-
-del año 2025, procediendo a la publicación oficial, a estos efectos, de la tasa de
-
-temporalidad general y por sectores.
-
-Dicha evaluación deberá repetirse cada dos años.
-
-2. En el caso de que los resultados de la evaluación anterior demuestren que no se
-
-avanza en la reducción de la tasa de temporalidad, ya sea en la general o en la de los
-
-diferentes sectores, el Gobierno elevará a la mesa de diálogo social una propuesta de
-
-medidas adicionales que permitan la consecución de dicho objetivo, general o sectorial, para
-
-su discusión y eventual acuerdo con los interlocutores sociales.
+<!-- hash:66c089e2d9dc · fuente: - · ingesta: - -->
 
 Disposición adicional vigesimoquinta.  Acciones formativas en los expedientes de
 
@@ -2956,7 +2469,7 @@ A efectos de lo establecido los artículos 12.6 y 7, se tendrán en cuenta las e
 previstas en el texto refundido de la Ley General de la Seguridad Social.
 
 ## Ficha `sub_div_052` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:2a8c6eea075a · fuente: - · ingesta: - -->
+<!-- hash:6d08fc39cda1 · fuente: - · ingesta: - -->
 
 Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes
 
@@ -3032,9 +2545,7 @@ de la crisis sanitaria originada por la COVID-19 ha permitido, gracias al decidi
 
 diálogo social, abandonar parcialmente esta dinámica.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 La reforma que contiene este real decreto-ley pretende corregir de forma decidida esta
 
@@ -3312,7 +2823,7 @@ inversiones en las empresas en capital tecnológico y humano y fomenta una auté
 capacidad de adaptación de las mismas, haciéndolas menos volátiles y sensibles a los
 
 ## Ficha `sub_div_054` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
-<!-- hash:ef45f074bd88 · fuente: - · ingesta: - -->
+<!-- hash:79ab4b1264df · fuente: - · ingesta: - -->
 
 Es eficaz y proporcional, ya que regula los aspectos imprescindibles para posibilitar el
 
@@ -3454,33 +2965,10 @@ establecidos en la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la 
 
 de la temporalidad en el empleo público.
 
-Disposición adicional quinta.  Contratación en el marco del Plan de Recuperación,
-
-Transformación y Resiliencia y Fondos de la Unión Europea.
-
-Se podrán suscribir contratos de duración determinada por parte de las entidades que
-
-integran el sector público, reguladas en el artículo 2 del Real Decreto-ley 36/2020, de 30 de
-
-diciembre, por el que se aprueban medidas urgentes para la modernización de la
-
-Administración Pública y para la ejecución del Plan de Recuperación, Transformación y
-
-Resiliencia, siempre que dichos contratos se encuentren asociados a la estricta ejecución de
-
-Plan de Recuperación, Transformación y Resiliencia y solo por el tiempo necesario para la
-
-ejecución de los citados proyectos.
-
-Lo dispuesto en el párrafo anterior será también de aplicación para la suscripción de
-
-contratos de duración determinada que resulten necesarios para la ejecución de programas
-
-de carácter temporal cuya financiación provenga de fondos de la Unión Europea.
-
-Los citados contratos se realizarán de acuerdo con los principios constitucionales de
-
-igualdad, mérito y capacidad y en los términos establecidos en la Ley 20/2021, de 28 de
+Disposición adicional quinta. Contratación en el marco del Plan de Recuperación, Transformación y Resiliencia y Fondos de la Unión Europea.
+Se podrán suscribir contratos de duración determinada por parte de las entidades que integran el sector público, reguladas en el artículo 2 del Real Decreto-ley 36/2020, de 30 de diciembre, por el que se aprueban medidas urgentes para la modernización de la Administración Pública y para la ejecución del Plan de Recuperación, Transformación y Resiliencia, siempre que dichos contratos se encuentren asociados a la estricta ejecución de Plan de Recuperación, Transformación y Resiliencia y solo por el tiempo necesario para la ejecución de los citados proyectos.
+Lo dispuesto en el párrafo anterior será también de aplicación para la suscripción de contratos de duración determinada que resulten necesarios para la ejecución de programas de carácter temporal cuya financiación provenga de fondos de la Unión Europea.
+Los citados contratos se realizarán de acuerdo con los principios constitucionales de igualdad, mérito y capacidad y en los términos establecidos en la Ley 20/2021, de 28 de diciembre, de medidas urgentes para la reducción de la temporalidad en el empleo público.
 
 ## Ficha `sub_div_055` — Real Decreto-ley 32/2021, de 28 de diciembre, de medidas urgentes para la reforma laboral, la garantía de la estabilidad
 <!-- hash:2dee21a7947a · fuente: - · ingesta: - -->

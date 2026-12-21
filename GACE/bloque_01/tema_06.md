@@ -502,7 +502,7 @@ CAPÍTULO I
 Del Gobierno, su composición, organización y funciones
 
 ## Ficha `sub_div_006` — Ley 50/1997, de 27 de noviembre, del Gobierno
-<!-- hash:0a7e168b95e9 · fuente: - · ingesta: - -->
+<!-- hash:fe4d8327939c · fuente: - · ingesta: - -->
 
 Ley 50/1997, de 27 de noviembre, del Gobierno
 
@@ -576,9 +576,7 @@ Por otra parte, el Gobierno no puede ser privado de sus características propias
 
 constitucional si no es a través de una reforma de la Constitución («garantía institucional»).
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Ahora bien, la potestad legislativa puede y debe operar autónomamente siempre y cuando
 
@@ -1241,45 +1239,7 @@ Incompatibilidades de los miembros del Gobierno de la Nación y de los altos car
 Administración General del Estado.
 
 ## Ficha `sub_div_013` — Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
-<!-- hash:9cccfe636912 · fuente: - · ingesta: - -->
-
-podrán manifestar al Presidente del Consejo de Estado su voluntad de incorporarse a él.
-
-Además de formar parte del Pleno del Consejo de Estado, podrán desempeñar las
-
-funciones y cometidos que se prevean en el reglamento orgánico, el cual incluirá las
-
-disposiciones pertinentes respecto de su eventual cese, renuncia o suspensión en el
-
-ejercicio efectivo del cargo de Consejero nato.
-
-Su estatuto personal y económico será el de los Consejeros permanentes, sin perjuicio
-
-del que les corresponda como ex Presidentes del Gobierno.
-
-2. Serán Consejeros natos de Estado:
-
-a) El Director de la Real Academia Española y los Presidentes de las Reales Academias
-
-de Ciencias Morales y Políticas y de Jurisprudencia y Legislación.
-
-b) El Presidente del Consejo Económico y Social.
-
-c) El Fiscal General del Estado.
-
-d) El Jefe del Estado Mayor de la Defensa.
-
-e) El Presidente del Consejo General de la Abogacía.
-
-f) El Presidente de la Comisión General de Codificación o el Presidente de su Sección
-
-Primera si aquel fuera Ministro del Gobierno.
-
-g) El Abogado General del Estado-Director del Servicio Jurídico del Estado.
-
-h) El Director del Centro de Estudios Políticos y Constitucionales.
-
-i) El Gobernador del Banco de España 
+<!-- hash:bf0169aed5c2 · fuente: - · ingesta: - -->
 
 Artículo noveno.
 
@@ -1434,19 +1394,11 @@ especiales y participación en comisiones de estudio sobre cuestiones de singula
 o interés público, siempre que resulten adecuadas a su formación.
 
 Artículo quince.
-
-1. Las plazas vacantes en el Cuerpo de Letrados del Consejo de Estado se proveerán
-
-mediante oposición entre Licenciados universitarios en Derecho. El ascenso a Letrado Mayor
-
-se llevará a cabo entre Letrados por riguroso orden de antigüedad en el Cuerpo.
-
-2. Los Letrados del Consejo de Estado tendrán las incompatibilidades establecidas con
-
-carácter general para los funcionarios de la Administración Civil del Estado, salvo por lo que
+1. Las plazas vacantes en el Cuerpo de Letrados del Consejo de Estado se proveerán mediante oposición entre Licenciados universitarios en Derecho. El ascenso a Letrado Mayor se llevará a cabo entre Letrados por riguroso orden de antigüedad en el Cuerpo.
+2. Los Letrados del Consejo de Estado tendrán las incompatibilidades establecidas con carácter general para los funcionarios de la Administración Civil del Estado, salvo por lo que respecta a las funciones de carácter docente, que serán compatibles cuando no perjudiquen al buen servicio del Consejo, y siempre previa autorización del Presidente del Consejo de Estado.
 
 ## Ficha `sub_div_014` — Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
-<!-- hash:d4f369e155ce · fuente: - · ingesta: - -->
+<!-- hash:f4c5506ba18f · fuente: - · ingesta: - -->
 
 Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
 
@@ -1512,9 +1464,7 @@ que hubiera dictaminado la Comisión Permanente, solo podrá informar el Consejo
 
 en Pleno.
 
-NORMATIVA PARA INGRESO EN EL CUERPO DE GESTIÓN DE LA
-
-ADMINISTRACIÓN CIVIL DEL ESTADO
+ 
 
 Corresponderá en todo caso al Consejo de Ministros resolver en aquellos asuntos en
 
@@ -1661,19 +1611,22 @@ presencia equilibrada de mujeres y hombres de forma que cada uno de los sexos su
 como mínimo el cuarenta por ciento de aquéllos.
 
 Artículo octavo.
-
-1. Quienes hayan desempeñado el cargo de Presidente del Gobierno adquirirán la
-
-condición de Consejeros natos de Estado con carácter vitalicio, y en cualquier momento
+1. Quienes hayan desempeñado el cargo de Presidente del Gobierno adquirirán la condición de Consejeros natos de Estado con carácter vitalicio, y en cualquier momento podrán manifestar al Presidente del Consejo de Estado su voluntad de incorporarse a él.
+Además de formar parte del Pleno del Consejo de Estado, podrán desempeñar las funciones y cometidos que se prevean en el reglamento orgánico, el cual incluirá las disposiciones pertinentes respecto de su eventual cese, renuncia o suspensión en el ejercicio efectivo del cargo de Consejero nato.
+Su estatuto personal y económico será el de los Consejeros permanentes, sin perjuicio del que les corresponda como ex Presidentes del Gobierno.
+2. Serán Consejeros natos de Estado:
+a) El Director de la Real Academia Española y los Presidentes de las Reales Academias de Ciencias Morales y Políticas y de Jurisprudencia y Legislación.
+b) El Presidente del Consejo Económico y Social.
+c) El Fiscal General del Estado.
+d) El Jefe del Estado Mayor de la Defensa.
+e) El Presidente del Consejo General de la Abogacía.
+f) El Presidente de la Comisión General de Codificación o el Presidente de su Sección Primera si aquel fuera Ministro del Gobierno.
+g) El Abogado General del Estado-Director del Servicio Jurídico del Estado.
+h) El Director del Centro de Estudios Políticos y Constitucionales.
+i) El Gobernador del Banco de España
 
 ## Ficha `sub_div_015` — Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado
-<!-- hash:45a77c804275 · fuente: - · ingesta: - -->
-
-respecta a las funciones de carácter docente, que serán compatibles cuando no perjudiquen
-
-al buen servicio del Consejo, y siempre previa autorización del Presidente del Consejo de
-
-Estado.
+<!-- hash:1e05cc427d36 · fuente: - · ingesta: - -->
 
 Artículo quince bis.
 
