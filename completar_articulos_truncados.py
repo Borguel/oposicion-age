@@ -10,11 +10,13 @@ USO:  python completar_articulos_truncados.py --preview|--aplicar [--oposiciones
 """
 import argparse
 import json
+import re
 import sys
 import time
 from datetime import datetime
 
 import auditar_cobertura_temario as aud
+import auditar_fragmentos_sueltos as frag
 import boe_texto
 import boe_web
 import cargar_temario_gace_iii1 as base
@@ -166,7 +168,38 @@ def planificar_norma(fichas, boe, ctx, forzar=(), web_de=None):
     return acciones, manuales
 
 
-def planificar(temas, descargar_xml=None, buscar=None, forzar=(), web_de=None):
+_EMPIEZA_CON_CABECERA = re.compile(r"^\s*(?:Disposici[óo]n|Art[íi]culo|ART[ÍI]CULO|DISPOSICI[ÓO]N)\b")
+
+
+def planificar_sueltos(fichas, boe, ctx):
+    """Acciones para los FRAGMENTOS SUELTOS (ver auditar_fragmentos_sueltos) de UNA norma. Solo se tocan los de clase «duplicado» y «huerfano» (se retiran) y los
+    «incompleto» (se completa el precepto al que pertenecen con el texto del BOE y se retira el fragmento). Nunca una cabeza que empieza por una cabecera de
+    precepto (puede ser un precepto guardado con una numeración que no se reconoce, p. ej. «Disposición adicional trigésima novena»)."""
+    acciones, manuales = [], []
+    for r in frag.analizar_norma(fichas, boe):
+        cruda = r["_cabeza_cruda"]
+        if r["clase"] not in ("duplicado", "huerfano", "incompleto") or _EMPIEZA_CON_CABECERA.match(cruda):
+            continue
+        f = fichas[r["_idx"]]
+        retirar = {"ficha": f["id"], "palabras": r["palabras"], "hash_antes": ref._h(cruda), "texto": cruda.strip()[:200], "_ini": 0, "_fin": r["_fin"]}
+        if r["clase"] in ("duplicado", "huerfano"):
+            acciones.append({**ctx, "ficha": f["id"], "precepto": f"suelto:{r['precepto']}", "hash_antes": retirar["hash_antes"], "antes": cruda.strip()[-200:],
+                             "palabras_guardadas": r["palabras"], "palabras_boe": 0, "_ini": 0, "_fin": r["_fin"], "_nuevo": "", "retirar": None, "clase": r["clase"]})
+            continue
+        # incompleto: el precepto debe estar guardado UNA sola vez en la norma para poder completarlo sin ambigüedad
+        sitios = [(j, a, b) for j, g in enumerate(fichas) for a, b, k in ref.segmentos(g["texto"]) if k == r["precepto"]]
+        if len(sitios) != 1:
+            manuales.append({**ctx, "precepto": r["precepto"], "motivo": f"fragmento suelto «incompleto» pero el precepto aparece {len(sitios)} veces: revisar a mano"})
+            continue
+        j, a, b = sitios[0]
+        antes = fichas[j]["texto"][a:b]
+        acciones.append({**ctx, "ficha": fichas[j]["id"], "precepto": r["precepto"], "hash_antes": ref._h(antes), "antes": antes.strip()[-200:],
+                         "palabras_guardadas": len(aud.palabras(antes)), "palabras_boe": len(aud.palabras(boe[r["precepto"]]["texto"])),
+                         "_ini": a, "_fin": b, "_nuevo": boe[r["precepto"]]["texto"].strip() + "\n\n", "retirar": retirar, "clase": "incompleto"})
+    return acciones, manuales
+
+
+def planificar(temas, descargar_xml=None, buscar=None, forzar=(), web_de=None, modo="truncados"):
     descargar_xml = descargar_xml or aud._descargar_xml
     ids, xmls = {}, {}
     acciones, manuales = [], []
@@ -188,7 +221,7 @@ def planificar(temas, descargar_xml=None, buscar=None, forzar=(), web_de=None):
             if not xmls[boe_id]:
                 continue
             ctx = {"op": t["op"], "bloque": t["bloque"], "tema": t["tema"], "norma": titulo[:150], "boe_id": boe_id}
-            a, m = planificar_norma(fichas, xmls[boe_id], ctx, forzar, web_de)
+            a, m = (planificar_sueltos(fichas, xmls[boe_id], ctx) if modo == "sueltos" else planificar_norma(fichas, xmls[boe_id], ctx, forzar, web_de))
             acciones += a
             manuales += m
     return acciones, manuales
@@ -245,6 +278,7 @@ def main():
     ap.add_argument("--aplicar", action="store_true")
     ap.add_argument("--oposiciones", default="")
     ap.add_argument("--export", default="")
+    ap.add_argument("--modo", choices=("truncados", "sueltos"), default="truncados", help="truncados: artículos cortados; sueltos: fragmentos sueltos al principio de una ficha")
     ap.add_argument("--forzar", default="", help="«OP/bloque/tema/art:N» o «OP/bloque/tema/art:N=ancla_web» separados por comas: sustituir por el texto vigente (del XML, o de la web del BOE si hay ancla, con sus tablas) aunque no esté cortado")
     args = ap.parse_args()
     if not (args.preview or args.aplicar):
@@ -264,7 +298,7 @@ def main():
     for e in (x.strip() for x in args.forzar.split(",") if x.strip()):
         clave, _, ancla = e.partition("=")
         forzar[clave.strip()] = ancla.strip()
-    acciones, manuales = planificar(temas, forzar=forzar)
+    acciones, manuales = planificar(temas, forzar=forzar, modo=args.modo)
     print(f"{len(acciones)} artículos a completar, {sum(1 for a in acciones if a.get('retirar'))} con continuación desplazada que se retira, {len(manuales)} avisos")
     with open("preview_completar_articulos_truncados.json", "w", encoding="utf-8") as f:
         json.dump({"acciones": [_publico(a) for a in acciones], "manuales": manuales}, f, ensure_ascii=False, indent=1)

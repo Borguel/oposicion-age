@@ -59,7 +59,7 @@ def analizar_norma(fichas, boe):
                 clase, clave = clasificar_cabeza(cabeza, prev_clave, boe, guardados)
                 if clase != "continuacion":
                     salida.append({"ficha": f["id"], "palabras": len(aud.palabras(cabeza)), "clase": clase, "precepto": clave,
-                                   "empieza": " ".join(cabeza.split())[:90]})
+                                   "empieza": " ".join(cabeza.split())[:90], "_idx": i, "_fin": cortes[0][0], "_cabeza_cruda": texto[:cortes[0][0]]})
         if cortes:
             prev_clave = cortes[-1][2]
     return salida

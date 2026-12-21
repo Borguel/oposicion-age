@@ -80,3 +80,22 @@ def test_forzar_con_ancla_web_trae_la_tabla_y_retira_la_cabeza_desplazada():
     nuevo0, _, _ = c.aplicar_texto(fichas[0]["texto"], ed[("AGE", "b", "t", "f0")])
     nuevo1, _, _ = c.aplicar_texto(fichas[1]["texto"], ed[("AGE", "b", "t", "f1")])
     assert "2020 | 65 años y 10 meses." in nuevo0 and nuevo1.strip().startswith("Artículo 2")
+
+
+def test_sueltos_retira_un_duplicado_y_completa_un_incompleto_sin_tocar_cabeceras():
+    import auditar_fragmentos_sueltos as fr
+    b = {"art:1": {"titulo": "Artículo 1", "derogado": False, "texto": "Artículo 1. Uno.\n" + " ".join(f"alfa{i}" for i in range(60))},
+         "art:2": {"titulo": "Artículo 2", "derogado": False, "texto": "Artículo 2. Dos.\n" + " ".join(f"beta{i}" for i in range(60))},
+         "art:3": {"titulo": "Artículo 3", "derogado": False, "texto": "Artículo 3. Tres.\n" + " ".join(f"gamma{i}" for i in range(60))}}
+    A1 = " ".join(f"alfa{i}" for i in range(60))
+    B2 = " ".join(f"beta{i}" for i in range(60))
+    G3 = " ".join(f"gamma{i}" for i in range(60))
+    # duplicado: el art. 2 está entero en su sitio y su texto vuelve a aparecer suelto antes del art. 3
+    fichas = _fichas("Artículo 1. Uno.\n" + A1, "Artículo 2. Dos.\n" + B2 + "\nArtículo 3. Tres.\n" + G3, B2 + "\nArtículo 1. Uno.\n" + A1)
+    acc, _ = c.planificar_sueltos(fichas, b, CTX)
+    assert [a["clase"] for a in acc] == ["duplicado"]
+    nuevo, n, _ = c.aplicar_texto(fichas[2]["texto"], c._ediciones(acc)[("AGE", "b", "t", "f2")])
+    assert nuevo.strip().startswith("Artículo 1") and "beta5" not in nuevo
+    # una cabeza que empieza por «Disposición…» no se toca nunca
+    fichas = _fichas("Artículo 1. Uno.\n" + A1, "Disposición adicional trigésima novena. " + B2 + "\nArtículo 3. Tres.\n" + G3)
+    assert c.planificar_sueltos(fichas, b, CTX)[0] == []

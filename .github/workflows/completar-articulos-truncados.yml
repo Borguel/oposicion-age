@@ -13,6 +13,14 @@ on:
         options:
           - preview
           - aplicar
+      modo:
+        description: "truncados (artículos cortados) o sueltos (fragmentos sueltos al principio de una ficha)"
+        required: false
+        default: "truncados"
+        type: choice
+        options:
+          - truncados
+          - sueltos
       forzar:
         description: "Opcional: OP/bloque/tema/precepto[=ancla_web] (separados por comas) a sustituir por el texto vigente (con ancla: de la web del BOE, con sus tablas)"
         required: false
@@ -39,7 +47,8 @@ jobs:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           OPOS: ${{ github.event.inputs.oposiciones }}
           FORZAR: ${{ github.event.inputs.forzar }}
-        run: python completar_articulos_truncados.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"} ${FORZAR:+--forzar "$FORZAR"}
+          MODO: ${{ github.event.inputs.modo }}
+        run: python completar_articulos_truncados.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"} ${FORZAR:+--forzar "$FORZAR"} --modo "${MODO:-truncados}"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
