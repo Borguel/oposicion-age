@@ -1,0 +1,28 @@
+name: Auditar fragmentos sueltos del temario (solo lectura)
+
+# Busca texto al principio de una ficha que no continúa el precepto anterior (texto de otro precepto desplazado al cargar el PDF) y lo clasifica. No escribe nada.
+on:
+  workflow_dispatch:
+    inputs:
+      oposiciones:
+        description: "Opcional: claves separadas por comas (p. ej. GACE). Vacío = todas menos Metro"
+        required: false
+        default: ""
+
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Auditar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          OPOS: ${{ github.event.inputs.oposiciones }}
+        run: python auditar_fragmentos_sueltos.py ${OPOS:+--oposiciones "$OPOS"}
