@@ -132,10 +132,21 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
   `conftest.py` lee ahora la respuesta entera dentro de la llamada); la suite pasa también con el retraso artificial. Producción: sin errores en Render en 36 h; Sentry solo
   tiene una incidencia de Stripe (webhook, «No such subscription», 1 evento, 19-12) que no se ha tocado.
 
+## Séptima ronda: notas vencidas y fragmentos sueltos (21-12-2026)
+- **Notas del BOE ya vencidas.** El limpiador conservaba las notas «Téngase en cuenta…» que contenían «hasta que», «entrará en vigor»… aunque esa expresión estuviera solo dentro del
+  texto citado de la «Redacción anterior» y aunque la fecha ya hubiera pasado (caso del art. 210 LGSS). Ahora el aviso se juzga por la cabecera de la nota y, si lleva fecha de entrada
+  en vigor, solo es pendiente mientras esa fecha no haya llegado (`boe_texto.efecto_pendiente`; siguen conservándose las futuras como el RD 707/2026 → 2-1-2027 y las sin fecha como la
+  reforma del Reglamento del Congreso «en la XVI legislatura»). En vivo había solo 36 líneas en 36 fichas (el resto ya se limpió el 19-12): quitadas con `backup_limpieza_notas_temario`.
+- **Fragmentos sueltos.** Nuevo barrido de solo lectura (`auditar_fragmentos_sueltos.py`): texto al principio de una ficha que no continúa el precepto anterior. Resultado inicial: 64
+  casos (18 «incompleto», 17 «huérfano», 5 «duplicado», 24 «desconocido»). Corregidos 57 (completar el precepto con el BOE y retirar el fragmento, o retirar el duplicado/huérfano; 57
+  ediciones, `backup_completar_articulos_truncados`). Tras corregir: quedan 24 «desconocido» (preámbulos, exposiciones de motivos y cabeceras de norma, que son texto legítimo) y 1
+  «huérfano» que en realidad es una disposición con numeración de dos palabras («trigésima novena») cuyo título el detector no reconoce. Alterados en la auditoría: 6 (los falsos
+  positivos conocidos).
+
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
 2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). Quedan las ~200 fichas que solo contienen notas de artículos derogados.
-3. Depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
+3. (Cerrado el 21-12) Notas vencidas y fragmentos sueltos. Queda depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
 4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
    comprobó la cobertura de epígrafes y las versiones (Windows 11/Microsoft 365).
 5. (Cerrado el 20-12) Atención al público contrastada con la Carta de Servicios 2026-2029, el RD 208/1996 y la Guía de acceso.
