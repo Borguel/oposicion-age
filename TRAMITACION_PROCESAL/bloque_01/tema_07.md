@@ -1,7 +1,7 @@
 # Examen de la organización y competencia del Tribunal Supremo, de la Audiencia Nacional, de los Tribunales Superiores y de las Audiencias Provinciales.
 
 - Oposición: **TRAMITACION_PROCESAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_07`
-- Publicado: sí · fichas: 12
+- Publicado: sí · fichas: 11
 
 ## Ficha `sub_div_001` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:ad3cdfbf2929 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
@@ -295,11 +295,6 @@ Para el conocimiento de los recursos contra resoluciones de las Secciones Civile
 1.º De las cuestiones de competencia en materia civil y penal que se susciten entre los jueces, las juezas, los magistrados y las magistradas de un mismo o distinto Tribunal de Instancia de la provincia.
 
 2.º De las recusaciones de sus magistrados y magistradas, cuando la competencia no esté atribuida a la Sala especial existente a estos efectos en los Tribunales Superiores de Justicia.
-
-## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:7ed564569393 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->
-
-Se modifica por el art. 1.18 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 a 4 por el art. único.2 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Téngase en cuenta que la modificación del apartado 2.3º, en relación con los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas que pongan fin a la vía administrativa, entrará en vigor el día 14 de enero de 2023, según se establece en la disposición final 5 de la citada Ley Orgánica. Se modifica el párrafo 2 del número 2 y se añade el número 6 al apartado 1 por la disposición final 1.4 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 2.2 por el art. único.21 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. 1.2 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade el párrafo 4º del apartado 1 y el último párrafo del apartado 4 por el art. 45 y 46 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 4 por el art. 2.4 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el párrafo 3º del apartado 1 por el art. 1.2 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica por el art. 1.6 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 5.b) conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 ## Ficha `sub_div_012` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:4933a57cb279 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:37.560650 -->

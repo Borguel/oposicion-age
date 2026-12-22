@@ -1,7 +1,7 @@
 # De los Tribunales de Instancia y del Tribunal Central de Instancia. Examen de la organización y competencia de los Tribunales de Instancia: Sección Única, Secciones Civil, De Instrucción, De Familia, Infancia y Capacidad, De lo Mercantil, De Violencia sobre la Mujer, De Violencia contra la Infancia y la Adolescencia, De lo Penal, De Menores, De Vigilancia Penitenciaria, De lo Contencioso-Administrativo y De lo Social. La Sección de lo Mercantil del Tribunal de Instancia de Alicante: Tribunal de Marca de la Unión Europea. Los jueces o juezas de Paz, Oficina de Justicia en el Municipio, las Agrupaciones de Oficinas de Justicia: Organización y competencias, elección del Juez o Jueza de Paz, la Secretaría de las Oficinas de Justicia.
 
 - Oposición: **TRAMITACION_PROCESAL** · bloque: `bloque_01` (Organización del Estado y de la Administración de Justicia) · tema: `tema_08`
-- Publicado: sí · fichas: 18
+- Publicado: sí · fichas: 17
 
 ## Ficha `sub_div_001` — Reglamento 3/1995 de los Jueces de Paz (CGPJ). Título I: nombramiento (arts. 1 a 12)
 <!-- hash:09d9d7de4139 · fuente: Acuerdo de 7 de junio de 1995 del Pleno del Consejo General del Poder Judicial (BOE núm. 166, de 13-07-1995, BOE-A-1995-17001), Anexo III, con la corrección de errores BOE-A-1996-3685 (art. 23). Texto del articulado transcrito del BOE. · ingesta: 2026-12-13T22:50:40.795405 -->
@@ -333,17 +333,11 @@ e) La jurisdicción del juez o jueza del concurso se extiende a todas las cuesti
 
 A los solos efectos de la competencia específica a que se refiere el párrafo anterior, dicha Sección se denominará Tribunal de Marca de la Unión Europea y tendrá también competencia exclusiva para conocer de aquellas demandas civiles en las que se ejerciten acumuladas acciones relativas a marcas de la Unión y a marcas nacionales o internacionales idénticas o similares; y de aquellas en las que existiera cualquier otra conexión entre las acciones ejercitadas si al menos una de ellas estuviera basada en un registro o solicitud de marca de la Unión.
 
-## Ficha `sub_div_008` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8b597e5b581c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
-
-Se modifica por el art. 1.25 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade el apartado 3 por el art. único.1 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifica la letra b) y se añade la h) al apartado 1 por la disposición final 1.5 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica la letra g) del apartado 1 por el art. único.2 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica el apartado 2 por la disposición adicional 4 de la Ley Orgánica 2/2009, de 11 de diciembre. Ref. BOE-A-2009-19949. Se añade la letra g) del apartado 1 por el art. único de la Ley Orgánica 5/2006, de 5 de junio. Ref. BOE-A-2006-9957. Se modifica el apartado 1 por la disposición adicional 10.3 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se añade el párrafo segundo al apartado 1.a) por el art. 2.1 de la Ley Orgánica 8/2002, de 24 de octubre. Ref. BOE-A-2002-20822 Se suprime el apartado 2 por el art. único.6 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se modifica el apartado 1 por el art. 2.2 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactada la letra c) del apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
-
 ## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:85ec455c7698 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
+<!-- hash:c4179eab5e56 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->
 
 Artículo 87 ter.
 (Suprimido)
-Se suprime por el art. 1.26 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade la letra h) al apartado 2 por el art. 1 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#ap Se añade el apartado 6 por el art. único.2 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifican las letras a) y d) y se añade la g) al apartado 1 por el art. único.25 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra f) al apartado 1 por el art. único.3 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade la letra e) del apartado 1 por la disposición final 1 de la Ley Orgánica 3/2005, de 8 de julio. Ref. BOE-A-2005-11863. Se añade por el art. 44 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760.
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:f6f923f0e321 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T22:50:40.795405 -->

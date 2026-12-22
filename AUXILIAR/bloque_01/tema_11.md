@@ -1,7 +1,7 @@
 # Las Leyes del Procedimiento Administrativo Común de las Administraciones Públicas y del Régimen Jurídico del Sector Público. El procedimiento administrativo común y sus fases. La revisión de los actos en vía administrativa: revisión de oficio y recursos administrativos. El recurso contencioso-administrativo. Actividad administrativa impugnable. Las partes: capacidad, legitimación, representación y defensa.
 
 - Oposición: **AUXILIAR** · bloque: `bloque_01` (Organización Pública) · tema: `tema_11`
-- Publicado: sí · fichas: 54
+- Publicado: sí · fichas: 53
 
 ## Ficha `sub_div_001` — Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.
 <!-- hash:9c1853d3af40 · fuente: BOE legislación consolidada BOE-A-2015-10565 · ingesta: 2026-12-12T18:14:49.171468 -->
@@ -1680,11 +1680,6 @@ k) Los sindicatos estarán también legitimados para actuar, en nombre interés 
 4. Las Administraciones públicas y los particulares podrán interponer recurso contencioso-administrativo contra las decisiones adoptadas por los órganos administrativos a los que corresponde resolver los recursos especiales y las reclamaciones en materia de contratación a que se refiere la legislación de Contratos del Sector Público sin necesidad, en el primer caso, de declaración de lesividad.
 
 5. Tendrán legitimación para recurrir ante el orden jurisdiccional contencioso-administrativo las resoluciones del Tribunal Administrativo del Deporte que se dicten en asuntos de disciplina deportiva en materia de dopaje, todas las personas mencionadas en el artículo 40.4 de la Ley Orgánica de Protección de la Salud del Deportista y Lucha contra el Dopaje en la Actividad Deportiva.
-
-## Ficha `sub_div_051` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
-<!-- hash:8ddc32a38fa5 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T18:14:49.171468 -->
-
-Se añade la letra k) al apartado 1, con efectos desde el 3 de abril de 2025, por el art. 21.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-3 Se añade la letra j) del apartado 1 por la disposición final 4.1 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-4 Se modifica la letra i) del apartado 1 por la disposición final 3.1 de la Ley 15/2022, de 12 de julio. Ref. BOE-A-2022-11589#df-3 Se añade el apartado 5 por la disposición final 5 de la Ley Orgánica 3/2013, de 20 de junio. Ref. BOE-A-2013-6732. Se añade el apartado 4 por el art. 3.3 de la Ley 34/2010, de 5 de agosto. Ref. BOE-A-2010-12765. Se añade la letra i) al apartado 1 por la disposición adicional 6.1 de la Ley Orgánica 3/2007, de 22 de marzo. Ref. BOE-A-2007-6115.
 
 ## Ficha `sub_div_052` — Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.
 <!-- hash:09edd26a6ce5 · fuente: BOE legislación consolidada BOE-A-1998-16718 · ingesta: 2026-12-12T18:14:49.171468 -->

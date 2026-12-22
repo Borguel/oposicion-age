@@ -1,6 +1,6 @@
 # Índice del temario
 
-_Generado: 2026-12-21T15:54 UTC_
+_Generado: 2026-12-22T14:26 UTC_
 
 ## AGE — Cuerpo General Administrativo del Estado (AGE, C1)
 
@@ -9,13 +9,13 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_01 | [tema_01](AGE/bloque_01/tema_01.md) La Constitución Española de 1978: estructura y contenido. Derechos y d | 14 | 78.630 | sí |
 | bloque_01 | [tema_02](AGE/bloque_01/tema_02.md) La Jefatura del Estado. La Corona: funciones constitucionales del Rey. | 3 | 10.346 | sí |
 | bloque_01 | [tema_03](AGE/bloque_01/tema_03.md) Las Cortes Generales: composición. atribuciones y funcionamiento del C | 39 | 180.274 | sí |
-| bloque_01 | [tema_04](AGE/bloque_01/tema_04.md) El Poder Judicial. El Consejo General del Poder Judicial. El Tribunal  | 46 | 192.350 | sí |
+| bloque_01 | [tema_04](AGE/bloque_01/tema_04.md) El Poder Judicial. El Consejo General del Poder Judicial. El Tribunal  | 43 | 186.356 | sí |
 | bloque_01 | [tema_05](AGE/bloque_01/tema_05.md) El Gobierno y la Administración. El Presidente del Gobierno. El Consej | 14 | 61.707 | sí |
 | bloque_01 | [tema_06](AGE/bloque_01/tema_06.md) El Gobierno Abierto: concepto y principios informadores. La Agenda 203 | 20 | 95.682 | sí |
 | bloque_01 | [tema_07](AGE/bloque_01/tema_07.md) La Ley 19/2013. de 9 de diciembre. de transparencia. acceso a la infor | 10 | 59.567 | sí |
 | bloque_01 | [tema_08](AGE/bloque_01/tema_08.md) La Administración General del Estado. Órganos centrales. Órganos super | 14 | 83.095 | sí |
 | bloque_01 | [tema_09](AGE/bloque_01/tema_09.md) La organización territorial del Estado: las Comunidades Autónomas. Con | 5 | 23.204 | sí |
-| bloque_01 | [tema_10](AGE/bloque_01/tema_10.md) La Administración local: entidades que la integran. La provincia. el m | 19 | 79.773 | sí |
+| bloque_01 | [tema_10](AGE/bloque_01/tema_10.md) La Administración local: entidades que la integran. La provincia. el m | 18 | 79.311 | sí |
 | bloque_01 | [tema_11](AGE/bloque_01/tema_11.md) La organización de la Unión Europea. El Consejo Europeo. el Consejo. e | 12 | 60.452 | sí |
 | bloque_02 | [tema_01](AGE/bloque_02/tema_01.md) Atención al público. Atención de personas con discapacidad. Los servic | 20 | 82.362 | sí |
 | bloque_02 | [tema_02](AGE/bloque_02/tema_02.md) Concepto de documento. registro y archivo. Funciones del registro y de | 16 | 81.378 | sí |
@@ -23,9 +23,9 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_02 | [tema_04](AGE/bloque_02/tema_04.md) La protección de datos personales y su régimen jurídico: principios. d | 48 | 255.116 | sí |
 | bloque_03 | [tema_01](AGE/bloque_03/tema_01.md) Las fuentes del derecho administrativo. La jerarquía de las fuentes. L | 11 | 47.686 | sí |
 | bloque_03 | [tema_02](AGE/bloque_03/tema_02.md) El acto administrativo: concepto. clases y elementos. Eficacia y valid | 4 | 20.950 | sí |
-| bloque_03 | [tema_03](AGE/bloque_03/tema_03.md) Las leyes del Procedimiento Administrativo Común de las Administracion | 54 | 296.685 | sí |
-| bloque_03 | [tema_04](AGE/bloque_03/tema_04.md) Los contratos del sector público: concepto y clases. Preparación. adju | 141 | 726.055 | sí |
-| bloque_03 | [tema_05](AGE/bloque_03/tema_05.md) Procedimientos y formas de la actividad administrativa. La actividad d | 39 | 173.979 | sí |
+| bloque_03 | [tema_03](AGE/bloque_03/tema_03.md) Las leyes del Procedimiento Administrativo Común de las Administracion | 53 | 295.924 | sí |
+| bloque_03 | [tema_04](AGE/bloque_03/tema_04.md) Los contratos del sector público: concepto y clases. Preparación. adju | 139 | 724.711 | sí |
+| bloque_03 | [tema_05](AGE/bloque_03/tema_05.md) Procedimientos y formas de la actividad administrativa. La actividad d | 39 | 171.132 | sí |
 | bloque_03 | [tema_06](AGE/bloque_03/tema_06.md) La responsabilidad patrimonial de las Administraciones públicas. Conce | 5 | 19.304 | sí |
 | bloque_03 | [tema_07](AGE/bloque_03/tema_07.md) Políticas de igualdad y contra la violencia de género. Políticas de ig | 99 | 561.492 | sí |
 | bloque_04 | [tema_01](AGE/bloque_04/tema_01.md) El personal al servicio de las Administraciones públicas: concepto y c | 9 | 48.309 | sí |
@@ -34,15 +34,15 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_04 | [tema_04](AGE/bloque_04/tema_04.md) Adquisición y pérdida de la condición de funcionario. Situaciones admi | 11 | 54.482 | sí |
 | bloque_04 | [tema_05](AGE/bloque_04/tema_05.md) Provisión de puestos de trabajo en la función pública. Los deberes y d | 17 | 106.444 | sí |
 | bloque_04 | [tema_06](AGE/bloque_04/tema_06.md) Las incompatibilidades. Régimen disciplinario: faltas. sanciones y pro | 16 | 86.746 | sí |
-| bloque_04 | [tema_07](AGE/bloque_04/tema_07.md) El régimen de la Seguridad Social de los funcionarios. La MUFACE y las | 66 | 328.742 | sí |
+| bloque_04 | [tema_07](AGE/bloque_04/tema_07.md) El régimen de la Seguridad Social de los funcionarios. La MUFACE y las | 65 | 315.187 | sí |
 | bloque_04 | [tema_08](AGE/bloque_04/tema_08.md) El personal laboral al servicio de las Administraciones públicas. Sele | 43 | 245.662 | sí |
-| bloque_04 | [tema_09](AGE/bloque_04/tema_09.md) El régimen de la Seguridad Social del personal laboral. La acción prot | 42 | 188.171 | sí |
+| bloque_04 | [tema_09](AGE/bloque_04/tema_09.md) El régimen de la Seguridad Social del personal laboral. La acción prot | 40 | 173.736 | sí |
 | bloque_05 | [tema_01](AGE/bloque_05/tema_01.md) El presupuesto: concepto. Los principios presupuestarios. El ciclo pre | 18 | 95.162 | sí |
-| bloque_05 | [tema_02](AGE/bloque_05/tema_02.md) El presupuesto del Estado en España: concepto y estructura. Los crédit | 12 | 55.221 | sí |
+| bloque_05 | [tema_02](AGE/bloque_05/tema_02.md) El presupuesto del Estado en España: concepto y estructura. Los crédit | 11 | 53.589 | sí |
 | bloque_05 | [tema_03](AGE/bloque_05/tema_03.md) El procedimiento administrativo de ejecución del presupuesto de gasto. | 24 | 120.071 | sí |
 | bloque_05 | [tema_04](AGE/bloque_05/tema_04.md) Las retribuciones e indemnizaciones de los funcionarios públicos y del | 18 | 91.087 | sí |
 | bloque_05 | [tema_05](AGE/bloque_05/tema_05.md) Gastos para la compra de bienes y servicios. Gastos de inversión. Gast | 11 | 46.736 | sí |
-| bloque_05 | [tema_06](AGE/bloque_05/tema_06.md) Gestión económica y financiera de los contratos del sector público. Ge | 62 | 326.718 | sí |
+| bloque_05 | [tema_06](AGE/bloque_05/tema_06.md) Gestión económica y financiera de los contratos del sector público. Ge | 62 | 323.871 | sí |
 | bloque_06 | [tema_01](AGE/bloque_06/tema_01.md) Informática básica: conceptos fundamentales sobre el hardware y el sof | 8 | 47.557 | sí |
 | bloque_06 | [tema_02](AGE/bloque_06/tema_02.md) Introducción al sistema operativo: el entorno Windows. Fundamentos. Tr | 4 | 27.420 | sí |
 | bloque_06 | [tema_03](AGE/bloque_06/tema_03.md) El explorador de Windows. Gestión de carpetas y archivos. Operaciones  | 9 | 55.564 | sí |
@@ -88,7 +88,7 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_04 | [tema_03](GACE/bloque_04/tema_03.md) El acto administrativo: concepto. clases y elementos. Eficacia y valid | 13 | 66.211 | sí |
 | bloque_04 | [tema_04](GACE/bloque_04/tema_04.md) Los contratos del sector público (I): concepto. clases y elementos. Pr | 204 | 1.084.436 | sí |
 | bloque_04 | [tema_05](GACE/bloque_04/tema_05.md) Los contratos regulados por la Ley de Contratos del Sector Público (II | 8 | 31.665 | sí |
-| bloque_04 | [tema_06](GACE/bloque_04/tema_06.md) Procedimientos y formas de la actividad administrativa. La actividad d | 39 | 173.979 | sí |
+| bloque_04 | [tema_06](GACE/bloque_04/tema_06.md) Procedimientos y formas de la actividad administrativa. La actividad d | 39 | 171.132 | sí |
 | bloque_04 | [tema_07](GACE/bloque_04/tema_07.md) La expropiación forzosa: concepto. naturaleza y elementos. Procedimien | 38 | 225.800 | sí |
 | bloque_04 | [tema_08](GACE/bloque_04/tema_08.md) El régimen patrimonial de las Administraciones públicas. El dominio pú | 60 | 328.082 | sí |
 | bloque_04 | [tema_09](GACE/bloque_04/tema_09.md) La responsabilidad patrimonial de las Administraciones públicas. Proce | 5 | 26.894 | sí |
@@ -104,11 +104,11 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_05 | [tema_06](GACE/bloque_05/tema_06.md) El sistema de retribuciones de los funcionarios. Retribuciones básicas | 11 | 63.950 | sí |
 | bloque_05 | [tema_07](GACE/bloque_05/tema_07.md) El personal laboral al servicio de las Administraciones públicas: su r | 74 | 426.569 | sí |
 | bloque_05 | [tema_08](GACE/bloque_05/tema_08.md) Negociación colectiva. representación y participación institucional de | 32 | 172.839 | sí |
-| bloque_05 | [tema_09](GACE/bloque_05/tema_09.md) El régimen especial de la Seguridad Social de los funcionarios civiles | 66 | 328.742 | sí |
+| bloque_05 | [tema_09](GACE/bloque_05/tema_09.md) El régimen especial de la Seguridad Social de los funcionarios civiles | 65 | 315.187 | sí |
 | bloque_05 | [tema_10](GACE/bloque_05/tema_10.md) Acceso al empleo público y provisión de puestos de trabajo de las pers | 46 | 255.590 | sí |
 | bloque_06 | [tema_01](GACE/bloque_06/tema_01.md) El presupuesto. Concepto y clases. La Ley General Presupuestaria: prin | 18 | 95.162 | sí |
 | bloque_06 | [tema_02](GACE/bloque_06/tema_02.md) Las leyes anuales de presupuestos. Su contenido. El presupuesto del Es | 9 | 44.730 | sí |
-| bloque_06 | [tema_03](GACE/bloque_06/tema_03.md) Gastos plurianuales. Modificaciones de los créditos iniciales. Transfe | 29 | 146.319 | sí |
+| bloque_06 | [tema_03](GACE/bloque_06/tema_03.md) Gastos plurianuales. Modificaciones de los créditos iniciales. Transfe | 28 | 144.687 | sí |
 | bloque_06 | [tema_04](GACE/bloque_06/tema_04.md) Control del gasto público en España. La Intervención General de la Adm | 39 | 208.556 | sí |
 | bloque_06 | [tema_05](GACE/bloque_06/tema_05.md) El procedimiento administrativo de ejecución del presupuesto de gasto. | 170 | 1.021.166 | sí |
 | bloque_06 | [tema_06](GACE/bloque_06/tema_06.md) Gastos para la compra de bienes y servicios. Gastos de inversión. Gast | 27 | 148.927 | sí |
@@ -122,18 +122,18 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_01 | [tema_01](AUXILIAR/bloque_01/tema_01.md) La Constitución Española de 1978. Características. Los principios cons | 5 | 26.721 | sí |
 | bloque_01 | [tema_02](AUXILIAR/bloque_01/tema_02.md) El Tribunal Constitucional. La reforma de la Constitución. La Corona:  | 6 | 34.414 | sí |
 | bloque_01 | [tema_03](AUXILIAR/bloque_01/tema_03.md) Las Cortes Generales: composición. atribuciones y funcionamiento del C | 7 | 41.274 | sí |
-| bloque_01 | [tema_04](AUXILIAR/bloque_01/tema_04.md) El Poder Judicial. El Consejo General del Poder Judicial. El Tribunal  | 46 | 192.350 | sí |
+| bloque_01 | [tema_04](AUXILIAR/bloque_01/tema_04.md) El Poder Judicial. El Consejo General del Poder Judicial. El Tribunal  | 43 | 186.356 | sí |
 | bloque_01 | [tema_05](AUXILIAR/bloque_01/tema_05.md) El Gobierno y la Administración. El Presidente del Gobierno. El Consej | 14 | 61.707 | sí |
 | bloque_01 | [tema_06](AUXILIAR/bloque_01/tema_06.md) El Gobierno Abierto: concepto y principios informadores. La Agenda 203 | 20 | 95.682 | sí |
 | bloque_01 | [tema_07](AUXILIAR/bloque_01/tema_07.md) La Ley 19/2013. de 9 de diciembre. de transparencia. acceso a la infor | 10 | 59.567 | sí |
 | bloque_01 | [tema_08](AUXILIAR/bloque_01/tema_08.md) La Administración General del Estado. Órganos centrales. Órganos super | 14 | 83.095 | sí |
-| bloque_01 | [tema_09](AUXILIAR/bloque_01/tema_09.md) La organización territorial del Estado. Las Comunidades Autónomas: Con | 23 | 101.495 | sí |
+| bloque_01 | [tema_09](AUXILIAR/bloque_01/tema_09.md) La organización territorial del Estado. Las Comunidades Autónomas: Con | 22 | 101.033 | sí |
 | bloque_01 | [tema_10](AUXILIAR/bloque_01/tema_10.md) La organización de la Unión Europea. El Consejo Europeo. el Consejo. e | 6 | 23.279 | sí |
-| bloque_01 | [tema_11](AUXILIAR/bloque_01/tema_11.md) Las Leyes del Procedimiento Administrativo Común de las Administracion | 54 | 296.685 | sí |
+| bloque_01 | [tema_11](AUXILIAR/bloque_01/tema_11.md) Las Leyes del Procedimiento Administrativo Común de las Administracion | 53 | 295.924 | sí |
 | bloque_01 | [tema_12](AUXILIAR/bloque_01/tema_12.md) La protección de datos personales y su régimen jurídico: principios. d | 27 | 150.379 | sí |
 | bloque_01 | [tema_13](AUXILIAR/bloque_01/tema_13.md) El personal funcionario al servicio de las Administraciones públicas:  | 37 | 211.548 | sí |
-| bloque_01 | [tema_14](AUXILIAR/bloque_01/tema_14.md) Derechos y deberes de los funcionarios. La carrera administrativa. Pro | 37 | 189.285 | sí |
-| bloque_01 | [tema_15](AUXILIAR/bloque_01/tema_15.md) El presupuesto del Estado en España. Contenido. elaboración y estructu | 28 | 131.924 | sí |
+| bloque_01 | [tema_14](AUXILIAR/bloque_01/tema_14.md) Derechos y deberes de los funcionarios. La carrera administrativa. Pro | 35 | 185.947 | sí |
+| bloque_01 | [tema_15](AUXILIAR/bloque_01/tema_15.md) El presupuesto del Estado en España. Contenido. elaboración y estructu | 27 | 130.292 | sí |
 | bloque_01 | [tema_16](AUXILIAR/bloque_01/tema_16.md) Políticas de igualdad y contra la violencia de género. Políticas de ig | 99 | 561.492 | sí |
 | bloque_02 | [tema_01](AUXILIAR/bloque_02/tema_01.md) Atención al público: acogida e información al ciudadano. Atención de p | 12 | 45.213 | sí |
 | bloque_02 | [tema_02](AUXILIAR/bloque_02/tema_02.md) Los servicios de información administrativa. Información general y par | 8 | 37.149 | sí |
@@ -197,29 +197,29 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_01 | [tema_01](AUXILIO_JUDICIAL/bloque_01/tema_01.md) La Constitución española de 1978: Estructura y contenido. Las atribuci | 21 | 125.450 | sí |
 | bloque_01 | [tema_02](AUXILIO_JUDICIAL/bloque_01/tema_02.md) Derecho de igualdad y no discriminación por razón de género: especial  | 57 | 334.701 | sí |
 | bloque_01 | [tema_03](AUXILIO_JUDICIAL/bloque_01/tema_03.md) El Gobierno y la Administración. El Presidente del Gobierno. El Consej | 47 | 221.855 | sí |
-| bloque_01 | [tema_04](AUXILIO_JUDICIAL/bloque_01/tema_04.md) Organización territorial del Estado en la Constitución. Las Comunidade | 23 | 101.495 | sí |
+| bloque_01 | [tema_04](AUXILIO_JUDICIAL/bloque_01/tema_04.md) Organización territorial del Estado en la Constitución. Las Comunidade | 22 | 101.033 | sí |
 | bloque_01 | [tema_05](AUXILIO_JUDICIAL/bloque_01/tema_05.md) La Unión Europea. Competencias de la Unión Europea. Instituciones y ór | 12 | 62.991 | sí |
-| bloque_01 | [tema_06](AUXILIO_JUDICIAL/bloque_01/tema_06.md) El Poder Judicial. El Consejo General del Poder Judicial: composición  | 64 | 272.811 | sí |
-| bloque_01 | [tema_07](AUXILIO_JUDICIAL/bloque_01/tema_07.md) Organización y competencia del Tribunal Supremo. de la Audiencia Nacio | 12 | 43.506 | sí |
-| bloque_01 | [tema_08](AUXILIO_JUDICIAL/bloque_01/tema_08.md) De los Tribunales de Instancia y del Tribunal Central de Instancia. Or | 18 | 76.780 | sí |
+| bloque_01 | [tema_06](AUXILIO_JUDICIAL/bloque_01/tema_06.md) El Poder Judicial. El Consejo General del Poder Judicial: composición  | 64 | 266.901 | sí |
+| bloque_01 | [tema_07](AUXILIO_JUDICIAL/bloque_01/tema_07.md) Organización y competencia del Tribunal Supremo. de la Audiencia Nacio | 11 | 41.966 | sí |
+| bloque_01 | [tema_08](AUXILIO_JUDICIAL/bloque_01/tema_08.md) De los Tribunales de Instancia y del Tribunal Central de Instancia. Or | 17 | 74.598 | sí |
 | bloque_01 | [tema_09](AUXILIO_JUDICIAL/bloque_01/tema_09.md) La carta de Derechos de los Ciudadanos ante la Justicia. Derechos de i | 39 | 178.658 | sí |
 | bloque_01 | [tema_10](AUXILIO_JUDICIAL/bloque_01/tema_10.md) La modernización de la oficina judicial: Nuevo modelo de organización  | 107 | 538.684 | sí |
 | bloque_01 | [tema_11](AUXILIO_JUDICIAL/bloque_01/tema_11.md) El Letrado de la Administración de Justicia en la Ley Orgánica del Pod | 62 | 330.507 | sí |
 | bloque_01 | [tema_12](AUXILIO_JUDICIAL/bloque_01/tema_12.md) Cuerpos de Funcionarios al servicio de la Administración de Justicia.  | 28 | 125.080 | sí |
-| bloque_01 | [tema_13](AUXILIO_JUDICIAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 69 | 346.907 | sí |
+| bloque_01 | [tema_13](AUXILIO_JUDICIAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 343.569 | sí |
 | bloque_01 | [tema_14](AUXILIO_JUDICIAL/bloque_01/tema_14.md) Los Cuerpos Generales (II): Situaciones administrativas. Ordenación de | 57 | 291.966 | sí |
 | bloque_01 | [tema_15](AUXILIO_JUDICIAL/bloque_01/tema_15.md) Libertad sindical. El Sindicato en la Constitución Española. Eleccione | 41 | 222.111 | sí |
-| bloque_02 | [tema_01](AUXILIO_JUDICIAL/bloque_02/tema_01.md) Los procedimientos declarativos en la Ley de Enjuiciamiento Civil 1/20 | 176 | 786.047 | sí |
-| bloque_02 | [tema_02](AUXILIO_JUDICIAL/bloque_02/tema_02.md) Los procedimientos de ejecución en la Ley de Enjuiciamiento Civil. La  | 74 | 309.344 | sí |
-| bloque_02 | [tema_03](AUXILIO_JUDICIAL/bloque_02/tema_03.md) Los procedimientos penales en la Ley de Enjuiciamiento Criminal: ordin | 123 | 583.367 | sí |
-| bloque_02 | [tema_04](AUXILIO_JUDICIAL/bloque_02/tema_04.md) Los procedimientos contencioso-administrativos: ordinario. abreviado y | 60 | 229.512 | sí |
-| bloque_02 | [tema_05](AUXILIO_JUDICIAL/bloque_02/tema_05.md) El proceso laboral. Procedimiento ordinario. Procedimiento por despido | 108 | 502.805 | sí |
-| bloque_02 | [tema_06](AUXILIO_JUDICIAL/bloque_02/tema_06.md) Los actos procesales. Requisitos de los actos procesales: a) lugar; b) | 33 | 165.876 | sí |
-| bloque_02 | [tema_07](AUXILIO_JUDICIAL/bloque_02/tema_07.md) Las resoluciones de los órganos judiciales. Clases de resoluciones jud | 26 | 109.337 | sí |
-| bloque_02 | [tema_08](AUXILIO_JUDICIAL/bloque_02/tema_08.md) Los actos de comunicación con otros Tribunales y Autoridades: oficios  | 13 | 68.294 | sí |
-| bloque_02 | [tema_09](AUXILIO_JUDICIAL/bloque_02/tema_09.md) Actos de comunicación a las partes y otros intervinientes en el proces | 22 | 97.259 | sí |
+| bloque_02 | [tema_01](AUXILIO_JUDICIAL/bloque_02/tema_01.md) Los procedimientos declarativos en la Ley de Enjuiciamiento Civil 1/20 | 171 | 768.262 | sí |
+| bloque_02 | [tema_02](AUXILIO_JUDICIAL/bloque_02/tema_02.md) Los procedimientos de ejecución en la Ley de Enjuiciamiento Civil. La  | 73 | 306.543 | sí |
+| bloque_02 | [tema_03](AUXILIO_JUDICIAL/bloque_02/tema_03.md) Los procedimientos penales en la Ley de Enjuiciamiento Criminal: ordin | 121 | 574.188 | sí |
+| bloque_02 | [tema_04](AUXILIO_JUDICIAL/bloque_02/tema_04.md) Los procedimientos contencioso-administrativos: ordinario. abreviado y | 59 | 203.877 | sí |
+| bloque_02 | [tema_05](AUXILIO_JUDICIAL/bloque_02/tema_05.md) El proceso laboral. Procedimiento ordinario. Procedimiento por despido | 105 | 490.088 | sí |
+| bloque_02 | [tema_06](AUXILIO_JUDICIAL/bloque_02/tema_06.md) Los actos procesales. Requisitos de los actos procesales: a) lugar; b) | 32 | 159.384 | sí |
+| bloque_02 | [tema_07](AUXILIO_JUDICIAL/bloque_02/tema_07.md) Las resoluciones de los órganos judiciales. Clases de resoluciones jud | 26 | 106.262 | sí |
+| bloque_02 | [tema_08](AUXILIO_JUDICIAL/bloque_02/tema_08.md) Los actos de comunicación con otros Tribunales y Autoridades: oficios  | 13 | 65.717 | sí |
+| bloque_02 | [tema_09](AUXILIO_JUDICIAL/bloque_02/tema_09.md) Actos de comunicación a las partes y otros intervinientes en el proces | 19 | 83.173 | sí |
 | bloque_02 | [tema_10](AUXILIO_JUDICIAL/bloque_02/tema_10.md) El Registro Civil. Estructura del Registro Civil. Las Oficinas del Reg | 84 | 443.947 | sí |
-| bloque_02 | [tema_11](AUXILIO_JUDICIAL/bloque_02/tema_11.md) Conceptos de archivo judicial y de documentación judicial en relación  | 19 | 102.895 | sí |
+| bloque_02 | [tema_11](AUXILIO_JUDICIAL/bloque_02/tema_11.md) Conceptos de archivo judicial y de documentación judicial en relación  | 19 | 99.189 | sí |
 
 ## TRAMITACION_PROCESAL — Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia (C1)
 
@@ -228,34 +228,34 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_01 | [tema_01](TRAMITACION_PROCESAL/bloque_01/tema_01.md) La Constitución española de 1978: Estructura y contenido. Las atribuci | 21 | 125.450 | sí |
 | bloque_01 | [tema_02](TRAMITACION_PROCESAL/bloque_01/tema_02.md) Derecho de igualdad y no discriminación por razón de género: especial  | 57 | 334.701 | sí |
 | bloque_01 | [tema_03](TRAMITACION_PROCESAL/bloque_01/tema_03.md) El Gobierno y la Administración. El Presidente del Gobierno. El Consej | 47 | 221.855 | sí |
-| bloque_01 | [tema_04](TRAMITACION_PROCESAL/bloque_01/tema_04.md) Organización territorial del Estado en la Constitución. El Estado de l | 23 | 101.495 | sí |
+| bloque_01 | [tema_04](TRAMITACION_PROCESAL/bloque_01/tema_04.md) Organización territorial del Estado en la Constitución. El Estado de l | 22 | 101.033 | sí |
 | bloque_01 | [tema_05](TRAMITACION_PROCESAL/bloque_01/tema_05.md) La Unión Europea. Competencias de la UE. Instituciones y órganos de la | 12 | 62.991 | sí |
-| bloque_01 | [tema_06](TRAMITACION_PROCESAL/bloque_01/tema_06.md) El Poder Judicial. El Consejo General del Poder Judicial: composición  | 64 | 272.811 | sí |
-| bloque_01 | [tema_07](TRAMITACION_PROCESAL/bloque_01/tema_07.md) Examen de la organización y competencia del Tribunal Supremo. de la Au | 12 | 43.506 | sí |
-| bloque_01 | [tema_08](TRAMITACION_PROCESAL/bloque_01/tema_08.md) De los Tribunales de Instancia y del Tribunal Central de Instancia. Ex | 18 | 76.780 | sí |
+| bloque_01 | [tema_06](TRAMITACION_PROCESAL/bloque_01/tema_06.md) El Poder Judicial. El Consejo General del Poder Judicial: composición  | 64 | 266.901 | sí |
+| bloque_01 | [tema_07](TRAMITACION_PROCESAL/bloque_01/tema_07.md) Examen de la organización y competencia del Tribunal Supremo. de la Au | 11 | 41.966 | sí |
+| bloque_01 | [tema_08](TRAMITACION_PROCESAL/bloque_01/tema_08.md) De los Tribunales de Instancia y del Tribunal Central de Instancia. Ex | 17 | 74.598 | sí |
 | bloque_01 | [tema_09](TRAMITACION_PROCESAL/bloque_01/tema_09.md) La carta de Derechos de los Ciudadanos ante la Justicia. Derechos de i | 63 | 348.400 | sí |
 | bloque_01 | [tema_10](TRAMITACION_PROCESAL/bloque_01/tema_10.md) La modernización de la oficina judicial. Nuevo modelo de organización  | 107 | 538.684 | sí |
 | bloque_01 | [tema_11](TRAMITACION_PROCESAL/bloque_01/tema_11.md) El Letrado de la Administración de Justicia en la Ley Orgánica del Pod | 62 | 330.507 | sí |
 | bloque_01 | [tema_12](TRAMITACION_PROCESAL/bloque_01/tema_12.md) Cuerpos de Funcionarios al servicio de la Administración de Justicia.  | 28 | 125.080 | sí |
-| bloque_01 | [tema_13](TRAMITACION_PROCESAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 69 | 346.907 | sí |
+| bloque_01 | [tema_13](TRAMITACION_PROCESAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 343.569 | sí |
 | bloque_01 | [tema_14](TRAMITACION_PROCESAL/bloque_01/tema_14.md) Los Cuerpos Generales (II): Situaciones administrativas. Ordenación de | 57 | 291.966 | sí |
 | bloque_01 | [tema_15](TRAMITACION_PROCESAL/bloque_01/tema_15.md) Libertad sindical: El Sindicato en la Constitución Española. Eleccione | 41 | 222.111 | sí |
-| bloque_02 | [tema_01](TRAMITACION_PROCESAL/bloque_02/tema_01.md) Medios adecuados de solución de controversias en vía no jurisdiccional | 176 | 786.047 | sí |
-| bloque_02 | [tema_02](TRAMITACION_PROCESAL/bloque_02/tema_02.md) Los procedimientos de ejecución en la Ley de Enjuiciamiento Civil. Cla | 74 | 309.344 | sí |
-| bloque_02 | [tema_03](TRAMITACION_PROCESAL/bloque_02/tema_03.md) Procesos especiales en la Ley de Enjuiciamiento Civil. Especial consid | 37 | 145.246 | sí |
-| bloque_02 | [tema_04](TRAMITACION_PROCESAL/bloque_02/tema_04.md) La jurisdicción voluntaria: Naturaleza y clases de procedimientos. Esp | 40 | 185.307 | sí |
-| bloque_02 | [tema_05](TRAMITACION_PROCESAL/bloque_02/tema_05.md) Los procedimientos penales en la Ley de Enjuiciamiento Criminal; ordin | 123 | 583.367 | sí |
-| bloque_02 | [tema_06](TRAMITACION_PROCESAL/bloque_02/tema_06.md) Procedimiento de juicio sobre delitos leves. Juicios Rápidos. La ejecu | 22 | 90.196 | sí |
-| bloque_02 | [tema_07](TRAMITACION_PROCESAL/bloque_02/tema_07.md) Recurso contencioso-administrativo. Procedimientos ordinarios. abrevia | 60 | 229.512 | sí |
-| bloque_02 | [tema_08](TRAMITACION_PROCESAL/bloque_02/tema_08.md) El proceso laboral. Procedimiento ordinario. Procedimiento por despido | 108 | 502.805 | sí |
-| bloque_02 | [tema_09](TRAMITACION_PROCESAL/bloque_02/tema_09.md) Recursos. Cuestiones generales sobre el derecho al recurso. El depósit | 34 | 142.376 | sí |
-| bloque_02 | [tema_10](TRAMITACION_PROCESAL/bloque_02/tema_10.md) Los actos procesales. Requisitos de los actos procesales: a) lugar; b) | 33 | 165.876 | sí |
-| bloque_02 | [tema_11](TRAMITACION_PROCESAL/bloque_02/tema_11.md) Las resoluciones de los órganos judiciales. Clases de resoluciones jud | 26 | 109.337 | sí |
-| bloque_02 | [tema_12](TRAMITACION_PROCESAL/bloque_02/tema_12.md) Los actos de comunicación con otros Tribunales y Autoridades: oficios  | 13 | 68.294 | sí |
-| bloque_02 | [tema_13](TRAMITACION_PROCESAL/bloque_02/tema_13.md) Actos de comunicación a las partes y otros intervinientes en el proces | 22 | 97.259 | sí |
+| bloque_02 | [tema_01](TRAMITACION_PROCESAL/bloque_02/tema_01.md) Medios adecuados de solución de controversias en vía no jurisdiccional | 171 | 768.262 | sí |
+| bloque_02 | [tema_02](TRAMITACION_PROCESAL/bloque_02/tema_02.md) Los procedimientos de ejecución en la Ley de Enjuiciamiento Civil. Cla | 73 | 306.543 | sí |
+| bloque_02 | [tema_03](TRAMITACION_PROCESAL/bloque_02/tema_03.md) Procesos especiales en la Ley de Enjuiciamiento Civil. Especial consid | 36 | 142.183 | sí |
+| bloque_02 | [tema_04](TRAMITACION_PROCESAL/bloque_02/tema_04.md) La jurisdicción voluntaria: Naturaleza y clases de procedimientos. Esp | 39 | 185.144 | sí |
+| bloque_02 | [tema_05](TRAMITACION_PROCESAL/bloque_02/tema_05.md) Los procedimientos penales en la Ley de Enjuiciamiento Criminal; ordin | 121 | 574.188 | sí |
+| bloque_02 | [tema_06](TRAMITACION_PROCESAL/bloque_02/tema_06.md) Procedimiento de juicio sobre delitos leves. Juicios Rápidos. La ejecu | 22 | 86.872 | sí |
+| bloque_02 | [tema_07](TRAMITACION_PROCESAL/bloque_02/tema_07.md) Recurso contencioso-administrativo. Procedimientos ordinarios. abrevia | 59 | 203.877 | sí |
+| bloque_02 | [tema_08](TRAMITACION_PROCESAL/bloque_02/tema_08.md) El proceso laboral. Procedimiento ordinario. Procedimiento por despido | 105 | 490.088 | sí |
+| bloque_02 | [tema_09](TRAMITACION_PROCESAL/bloque_02/tema_09.md) Recursos. Cuestiones generales sobre el derecho al recurso. El depósit | 34 | 120.035 | sí |
+| bloque_02 | [tema_10](TRAMITACION_PROCESAL/bloque_02/tema_10.md) Los actos procesales. Requisitos de los actos procesales: a) lugar; b) | 32 | 159.384 | sí |
+| bloque_02 | [tema_11](TRAMITACION_PROCESAL/bloque_02/tema_11.md) Las resoluciones de los órganos judiciales. Clases de resoluciones jud | 26 | 106.262 | sí |
+| bloque_02 | [tema_12](TRAMITACION_PROCESAL/bloque_02/tema_12.md) Los actos de comunicación con otros Tribunales y Autoridades: oficios  | 13 | 65.717 | sí |
+| bloque_02 | [tema_13](TRAMITACION_PROCESAL/bloque_02/tema_13.md) Actos de comunicación a las partes y otros intervinientes en el proces | 19 | 83.173 | sí |
 | bloque_02 | [tema_14](TRAMITACION_PROCESAL/bloque_02/tema_14.md) El Registro Civil. Estructura del Registro Civil. las Oficinas del Reg | 22 | 131.071 | sí |
 | bloque_02 | [tema_15](TRAMITACION_PROCESAL/bloque_02/tema_15.md) Las inscripciones: Inscripción de nacimiento y filiación; inscripcione | 59 | 289.079 | sí |
-| bloque_02 | [tema_16](TRAMITACION_PROCESAL/bloque_02/tema_16.md) Conceptos de archivo judicial y de documentación judicial en relación  | 19 | 102.895 | sí |
+| bloque_02 | [tema_16](TRAMITACION_PROCESAL/bloque_02/tema_16.md) Conceptos de archivo judicial y de documentación judicial en relación  | 19 | 99.189 | sí |
 | bloque_03 | [tema_01](TRAMITACION_PROCESAL/bloque_03/tema_01.md) Informática básica: conceptos fundamentales sobre el hardware y el sof | 8 | 47.557 | sí |
 | bloque_03 | [tema_02](TRAMITACION_PROCESAL/bloque_03/tema_02.md) Introducción al sistema operativo: el entorno Windows. Fundamentos. Tr | 4 | 27.420 | sí |
 | bloque_03 | [tema_03](TRAMITACION_PROCESAL/bloque_03/tema_03.md) El explorador de Windows. Gestión de carpetas y archivos. Operaciones  | 9 | 55.564 | sí |
@@ -270,68 +270,68 @@ _Generado: 2026-12-21T15:54 UTC_
 | bloque_01 | [tema_01](GESTION_PROCESAL/bloque_01/tema_01.md) La Constitución española de 1978: Estructura y contenido. Las atribuci | 21 | 125.450 | sí |
 | bloque_01 | [tema_02](GESTION_PROCESAL/bloque_01/tema_02.md) Derecho de igualdad y no discriminación por razón de género: especial  | 57 | 334.701 | sí |
 | bloque_01 | [tema_03](GESTION_PROCESAL/bloque_01/tema_03.md) El Gobierno y la Administración. El Presidente del Gobierno. El Consej | 47 | 221.855 | sí |
-| bloque_01 | [tema_04](GESTION_PROCESAL/bloque_01/tema_04.md) Organización territorial del Estado en la Constitución. El Estado de l | 23 | 101.495 | sí |
+| bloque_01 | [tema_04](GESTION_PROCESAL/bloque_01/tema_04.md) Organización territorial del Estado en la Constitución. El Estado de l | 22 | 101.033 | sí |
 | bloque_01 | [tema_05](GESTION_PROCESAL/bloque_01/tema_05.md) La Unión Europea. Competencias de la UE. Instituciones y órganos de la | 12 | 62.991 | sí |
-| bloque_02 | [tema_01](GESTION_PROCESAL/bloque_02/tema_01.md) El Poder Judicial. El Consejo General del Poder Judicial: composición  | 64 | 272.811 | sí |
-| bloque_02 | [tema_02](GESTION_PROCESAL/bloque_02/tema_02.md) Examen de la organización y competencia del Tribunal Supremo. de la Au | 12 | 43.506 | sí |
-| bloque_02 | [tema_03](GESTION_PROCESAL/bloque_02/tema_03.md) De los Tribunales de Instancia y del Tribunal Central de Instancia. Ex | 15 | 61.109 | sí |
+| bloque_02 | [tema_01](GESTION_PROCESAL/bloque_02/tema_01.md) El Poder Judicial. El Consejo General del Poder Judicial: composición  | 64 | 266.901 | sí |
+| bloque_02 | [tema_02](GESTION_PROCESAL/bloque_02/tema_02.md) Examen de la organización y competencia del Tribunal Supremo. de la Au | 11 | 41.966 | sí |
+| bloque_02 | [tema_03](GESTION_PROCESAL/bloque_02/tema_03.md) De los Tribunales de Instancia y del Tribunal Central de Instancia. Ex | 14 | 58.927 | sí |
 | bloque_02 | [tema_04](GESTION_PROCESAL/bloque_02/tema_04.md) La Justicia de Paz. El Juez o Jueza de Paz. la Oficina de Justicia en  | 8 | 41.842 | sí |
 | bloque_02 | [tema_05](GESTION_PROCESAL/bloque_02/tema_05.md) La carta de Derechos de los Ciudadanos ante la Justicia. Derechos de i | 63 | 348.400 | sí |
 | bloque_02 | [tema_06](GESTION_PROCESAL/bloque_02/tema_06.md) La modernización de la oficina judicial. Nuevo modelo de organización  | 107 | 538.684 | sí |
 | bloque_02 | [tema_07](GESTION_PROCESAL/bloque_02/tema_07.md) El Letrado de la Administración de Justicia en la Ley Orgánica del Pod | 62 | 330.507 | sí |
 | bloque_02 | [tema_08](GESTION_PROCESAL/bloque_02/tema_08.md) Cuerpos de Funcionarios al servicio de la Administración de Justicia.  | 28 | 125.080 | sí |
-| bloque_02 | [tema_09](GESTION_PROCESAL/bloque_02/tema_09.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 69 | 346.907 | sí |
+| bloque_02 | [tema_09](GESTION_PROCESAL/bloque_02/tema_09.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 343.569 | sí |
 | bloque_02 | [tema_10](GESTION_PROCESAL/bloque_02/tema_10.md) Los Cuerpos Generales (II): Situaciones administrativas. Ordenación de | 57 | 291.966 | sí |
 | bloque_02 | [tema_11](GESTION_PROCESAL/bloque_02/tema_11.md) Libertad sindical: El Sindicato en la Constitución Española. Eleccione | 41 | 222.111 | sí |
-| bloque_02 | [tema_12](GESTION_PROCESAL/bloque_02/tema_12.md) Cuestiones generales sobre el proceso civil: Las partes en el proceso  | 10 | 45.495 | sí |
-| bloque_02 | [tema_13](GESTION_PROCESAL/bloque_02/tema_13.md) La representación y sus clases. Legitimación en el proceso civil. Asis | 45 | 217.519 | sí |
-| bloque_02 | [tema_14](GESTION_PROCESAL/bloque_02/tema_14.md) Jurisdicción y competencia. Acumulación de acciones y de procedimiento | 19 | 82.940 | sí |
-| bloque_02 | [tema_15](GESTION_PROCESAL/bloque_02/tema_15.md) Los actos procesales. Requisitos de los actos procesales: a) lugar; b) | 33 | 165.876 | sí |
-| bloque_02 | [tema_16](GESTION_PROCESAL/bloque_02/tema_16.md) Las resoluciones de los órganos judiciales. Clases de resoluciones jud | 26 | 109.337 | sí |
-| bloque_02 | [tema_17](GESTION_PROCESAL/bloque_02/tema_17.md) Los actos de comunicación con otros Tribunales y Autoridades: Oficios  | 13 | 68.294 | sí |
-| bloque_02 | [tema_18](GESTION_PROCESAL/bloque_02/tema_18.md) Actos de comunicación a las partes y otros intervinientes en el proces | 22 | 97.259 | sí |
-| bloque_02 | [tema_19](GESTION_PROCESAL/bloque_02/tema_19.md) Conceptos de archivo judicial y de documentación judicial en relación  | 19 | 102.895 | sí |
-| bloque_03 | [tema_01](GESTION_PROCESAL/bloque_03/tema_01.md) Los procedimientos declarativos en la Ley de Enjuiciamiento Civil 1/20 | 62 | 304.120 | sí |
-| bloque_03 | [tema_02](GESTION_PROCESAL/bloque_03/tema_02.md) Juicio ordinario. Procesos que se sustancian por los trámites del juic | 31 | 131.996 | sí |
-| bloque_03 | [tema_03](GESTION_PROCESAL/bloque_03/tema_03.md) El juicio verbal. Procesos que se sustancian por el trámite del juicio | 22 | 89.359 | sí |
+| bloque_02 | [tema_12](GESTION_PROCESAL/bloque_02/tema_12.md) Cuestiones generales sobre el proceso civil: Las partes en el proceso  | 9 | 43.475 | sí |
+| bloque_02 | [tema_13](GESTION_PROCESAL/bloque_02/tema_13.md) La representación y sus clases. Legitimación en el proceso civil. Asis | 44 | 216.389 | sí |
+| bloque_02 | [tema_14](GESTION_PROCESAL/bloque_02/tema_14.md) Jurisdicción y competencia. Acumulación de acciones y de procedimiento | 18 | 82.186 | sí |
+| bloque_02 | [tema_15](GESTION_PROCESAL/bloque_02/tema_15.md) Los actos procesales. Requisitos de los actos procesales: a) lugar; b) | 32 | 159.384 | sí |
+| bloque_02 | [tema_16](GESTION_PROCESAL/bloque_02/tema_16.md) Las resoluciones de los órganos judiciales. Clases de resoluciones jud | 26 | 106.262 | sí |
+| bloque_02 | [tema_17](GESTION_PROCESAL/bloque_02/tema_17.md) Los actos de comunicación con otros Tribunales y Autoridades: Oficios  | 13 | 65.717 | sí |
+| bloque_02 | [tema_18](GESTION_PROCESAL/bloque_02/tema_18.md) Actos de comunicación a las partes y otros intervinientes en el proces | 19 | 83.173 | sí |
+| bloque_02 | [tema_19](GESTION_PROCESAL/bloque_02/tema_19.md) Conceptos de archivo judicial y de documentación judicial en relación  | 19 | 99.189 | sí |
+| bloque_03 | [tema_01](GESTION_PROCESAL/bloque_03/tema_01.md) Los procedimientos declarativos en la Ley de Enjuiciamiento Civil 1/20 | 60 | 293.837 | sí |
+| bloque_03 | [tema_02](GESTION_PROCESAL/bloque_03/tema_02.md) Juicio ordinario. Procesos que se sustancian por los trámites del juic | 29 | 117.889 | sí |
+| bloque_03 | [tema_03](GESTION_PROCESAL/bloque_03/tema_03.md) El juicio verbal. Procesos que se sustancian por el trámite del juicio | 19 | 75.808 | sí |
 | bloque_03 | [tema_04](GESTION_PROCESAL/bloque_03/tema_04.md) Procesos especiales: Procedimientos para la división judicial de patri | 10 | 36.598 | sí |
-| bloque_03 | [tema_05](GESTION_PROCESAL/bloque_03/tema_05.md) Procesos especiales: El proceso monitorio. Concepto y características. | 9 | 51.217 | sí |
-| bloque_03 | [tema_06](GESTION_PROCESAL/bloque_03/tema_06.md) Los procesos matrimoniales y sus clases. Competencia. Procedimientos:  | 23 | 91.492 | sí |
-| bloque_03 | [tema_07](GESTION_PROCESAL/bloque_03/tema_07.md) Procedimientos de jurisdicción voluntaria: la Ley 15/2015. de 2 de jul | 40 | 185.307 | sí |
-| bloque_03 | [tema_08](GESTION_PROCESAL/bloque_03/tema_08.md) Los recursos. Concepto. Clases de recursos. Efectos de los recursos y  | 10 | 44.440 | sí |
-| bloque_03 | [tema_09](GESTION_PROCESAL/bloque_03/tema_09.md) El recurso de casación. Características. Resoluciones recurribles. Mot | 11 | 42.154 | sí |
-| bloque_03 | [tema_10](GESTION_PROCESAL/bloque_03/tema_10.md) La ejecución forzosa. El papel del Letrado de la Administración de Jus | 32 | 175.627 | sí |
+| bloque_03 | [tema_05](GESTION_PROCESAL/bloque_03/tema_05.md) Procesos especiales: El proceso monitorio. Concepto y características. | 9 | 50.206 | sí |
+| bloque_03 | [tema_06](GESTION_PROCESAL/bloque_03/tema_06.md) Los procesos matrimoniales y sus clases. Competencia. Procedimientos:  | 22 | 88.429 | sí |
+| bloque_03 | [tema_07](GESTION_PROCESAL/bloque_03/tema_07.md) Procedimientos de jurisdicción voluntaria: la Ley 15/2015. de 2 de jul | 39 | 185.144 | sí |
+| bloque_03 | [tema_08](GESTION_PROCESAL/bloque_03/tema_08.md) Los recursos. Concepto. Clases de recursos. Efectos de los recursos y  | 10 | 26.809 | sí |
+| bloque_03 | [tema_09](GESTION_PROCESAL/bloque_03/tema_09.md) El recurso de casación. Características. Resoluciones recurribles. Mot | 11 | 35.914 | sí |
+| bloque_03 | [tema_10](GESTION_PROCESAL/bloque_03/tema_10.md) La ejecución forzosa. El papel del Letrado de la Administración de Jus | 32 | 173.349 | sí |
 | bloque_03 | [tema_11](GESTION_PROCESAL/bloque_03/tema_11.md) Ejecución dineraria. Supuestos en que procede. Integración del título. | 14 | 67.525 | sí |
-| bloque_03 | [tema_12](GESTION_PROCESAL/bloque_03/tema_12.md) El procedimiento de apremio. Valoración de los bienes embargados. La s | 31 | 116.809 | sí |
+| bloque_03 | [tema_12](GESTION_PROCESAL/bloque_03/tema_12.md) El procedimiento de apremio. Valoración de los bienes embargados. La s | 30 | 116.286 | sí |
 | bloque_03 | [tema_13](GESTION_PROCESAL/bloque_03/tema_13.md) Ejecuciones no dinerarias. Ejecuciones de dar. de hacer y de no hacer. | 6 | 21.731 | sí |
 | bloque_03 | [tema_14](GESTION_PROCESAL/bloque_03/tema_14.md) Las medidas cautelares: Concepto. Tipos de medidas cautelares. Tramita | 6 | 27.239 | sí |
-| bloque_03 | [tema_15](GESTION_PROCESAL/bloque_03/tema_15.md) Costas y gastos procesales. La condena en costas. La tasación de costa | 43 | 198.214 | sí |
+| bloque_03 | [tema_15](GESTION_PROCESAL/bloque_03/tema_15.md) Costas y gastos procesales. La condena en costas. La tasación de costa | 43 | 196.466 | sí |
 | bloque_03 | [tema_16](GESTION_PROCESAL/bloque_03/tema_16.md) El Registro Civil: legislación vigente. Naturaleza. contenido y compet | 22 | 131.071 | sí |
 | bloque_03 | [tema_17](GESTION_PROCESAL/bloque_03/tema_17.md) Los asientos registrales y sus clases: reglas generales para su prácti | 59 | 289.079 | sí |
 | bloque_03 | [tema_18](GESTION_PROCESAL/bloque_03/tema_18.md) Publicidad del Registro Civil: medios de publicidad. Las certificacion | 6 | 30.119 | sí |
-| bloque_03 | [tema_19](GESTION_PROCESAL/bloque_03/tema_19.md) El sistema procesal penal de la Ley de Enjuiciamiento Criminal: Princi | 19 | 102.006 | sí |
+| bloque_03 | [tema_19](GESTION_PROCESAL/bloque_03/tema_19.md) El sistema procesal penal de la Ley de Enjuiciamiento Criminal: Princi | 18 | 95.846 | sí |
 | bloque_03 | [tema_20](GESTION_PROCESAL/bloque_03/tema_20.md) Las partes en el proceso penal: Ministerio Fiscal; acusador particular | 43 | 218.292 | sí |
-| bloque_03 | [tema_21](GESTION_PROCESAL/bloque_03/tema_21.md) El Sumario: Incoación del proceso. Las actuaciones de la Policía Judic | 26 | 122.210 | sí |
+| bloque_03 | [tema_21](GESTION_PROCESAL/bloque_03/tema_21.md) El Sumario: Incoación del proceso. Las actuaciones de la Policía Judic | 25 | 119.570 | sí |
 | bloque_03 | [tema_22](GESTION_PROCESAL/bloque_03/tema_22.md) Las medidas cautelares personales en el proceso penal. La citación jud | 28 | 132.803 | sí |
 | bloque_03 | [tema_23](GESTION_PROCESAL/bloque_03/tema_23.md) El denominado período intermedio; auto de conclusión del sumario; even | 6 | 33.048 | sí |
 | bloque_03 | [tema_24](GESTION_PROCESAL/bloque_03/tema_24.md) La prueba en el proceso penal. Medios de prueba. Proposición. admisión | 13 | 55.991 | sí |
-| bloque_03 | [tema_25](GESTION_PROCESAL/bloque_03/tema_25.md) El procedimiento abreviado: Información de derechos. prueba anticipada | 20 | 87.258 | sí |
+| bloque_03 | [tema_25](GESTION_PROCESAL/bloque_03/tema_25.md) El procedimiento abreviado: Información de derechos. prueba anticipada | 19 | 80.719 | sí |
 | bloque_03 | [tema_26](GESTION_PROCESAL/bloque_03/tema_26.md) Procedimiento para el enjuiciamiento rápido de determinados delitos: Á | 11 | 48.313 | sí |
 | bloque_03 | [tema_27](GESTION_PROCESAL/bloque_03/tema_27.md) El proceso ante el Tribunal del Jurado. Competencia. Composición y con | 13 | 63.273 | sí |
-| bloque_03 | [tema_28](GESTION_PROCESAL/bloque_03/tema_28.md) La tutela judicial ante los Tribunales de Instancia –Secciones de viol | 25 | 146.980 | sí |
+| bloque_03 | [tema_28](GESTION_PROCESAL/bloque_03/tema_28.md) La tutela judicial ante los Tribunales de Instancia –Secciones de viol | 24 | 144.798 | sí |
 | bloque_03 | [tema_29](GESTION_PROCESAL/bloque_03/tema_29.md) El procedimiento de Responsabilidad Penal del Menor. Principios regula | 43 | 247.401 | sí |
-| bloque_03 | [tema_30](GESTION_PROCESAL/bloque_03/tema_30.md) Tramitación del juicio sobre delitos leves. Convocatoria de la vista d | 9 | 31.313 | sí |
+| bloque_03 | [tema_30](GESTION_PROCESAL/bloque_03/tema_30.md) Tramitación del juicio sobre delitos leves. Convocatoria de la vista d | 9 | 27.989 | sí |
 | bloque_03 | [tema_31](GESTION_PROCESAL/bloque_03/tema_31.md) Régimen general de recursos en el proceso penal. Los recursos no devol | 12 | 57.314 | sí |
 | bloque_03 | [tema_32](GESTION_PROCESAL/bloque_03/tema_32.md) La ejecución de sentencias penales. Los Tribunales sentenciadores; el  | 5 | 19.735 | sí |
 | bloque_03 | [tema_33](GESTION_PROCESAL/bloque_03/tema_33.md) Breve referencia del recurso contencioso-administrativo. Organización  | 8 | 27.887 | sí |
-| bloque_03 | [tema_34](GESTION_PROCESAL/bloque_03/tema_34.md) Recurso contencioso-administrativo: Capacidad procesal. legitimación.  | 7 | 26.322 | sí |
+| bloque_03 | [tema_34](GESTION_PROCESAL/bloque_03/tema_34.md) Recurso contencioso-administrativo: Capacidad procesal. legitimación.  | 6 | 25.561 | sí |
 | bloque_03 | [tema_35](GESTION_PROCESAL/bloque_03/tema_35.md) Recurso contencioso-administrativo: Diligencias preliminares. Interpos | 5 | 18.794 | sí |
 | bloque_03 | [tema_36](GESTION_PROCESAL/bloque_03/tema_36.md) Recurso contencioso-administrativo: Demanda y contestación. Alegacione | 9 | 30.841 | sí |
-| bloque_03 | [tema_37](GESTION_PROCESAL/bloque_03/tema_37.md) El procedimiento abreviado en el ámbito contencioso-administrativo. | 3 | 15.287 | sí |
-| bloque_03 | [tema_38](GESTION_PROCESAL/bloque_03/tema_38.md) Los recursos en el proceso contencioso administrativo. Los recursos co | 17 | 60.765 | sí |
+| bloque_03 | [tema_37](GESTION_PROCESAL/bloque_03/tema_37.md) El procedimiento abreviado en el ámbito contencioso-administrativo. | 3 | 11.850 | sí |
+| bloque_03 | [tema_38](GESTION_PROCESAL/bloque_03/tema_38.md) Los recursos en el proceso contencioso administrativo. Los recursos co | 17 | 39.328 | sí |
 | bloque_03 | [tema_39](GESTION_PROCESAL/bloque_03/tema_39.md) Procedimientos especiales: Procedimientos para la protección de los de | 7 | 25.409 | sí |
 | bloque_03 | [tema_40](GESTION_PROCESAL/bloque_03/tema_40.md) Disposiciones comunes a los procedimientos contencioso-administrativos | 6 | 24.203 | sí |
 | bloque_03 | [tema_41](GESTION_PROCESAL/bloque_03/tema_41.md) El proceso laboral: Principios que lo informan. Competencia objetiva y | 42 | 176.682 | sí |
-| bloque_03 | [tema_42](GESTION_PROCESAL/bloque_03/tema_42.md) La evitación del proceso: Conciliación previa y reclamación administra | 40 | 174.097 | sí |
+| bloque_03 | [tema_42](GESTION_PROCESAL/bloque_03/tema_42.md) La evitación del proceso: Conciliación previa y reclamación administra | 37 | 163.919 | sí |
 | bloque_03 | [tema_43](GESTION_PROCESAL/bloque_03/tema_43.md) Procesos especiales: Despidos. Seguridad Social. Conflictos Colectivos | 24 | 122.530 | sí |
 | bloque_03 | [tema_44](GESTION_PROCESAL/bloque_03/tema_44.md) El Concurso de acreedores. Concepto de concurso sus clases. la compete | 121 | 665.866 | sí |

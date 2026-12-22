@@ -1,7 +1,7 @@
 # Procedimientos de jurisdicción voluntaria: la Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria. Disposiciones generales y normas comunes en materia de tramitación de los expedientes de jurisdicción voluntaria. Expedientes de jurisdicción voluntaria en materia de personas. Expedientes en materia de familia. Expedientes relativos al Derecho sucesorio. Expedientes relativos al Derecho de obligaciones. Expedientes relativos a los derechos reales. Expedientes de subastas voluntarias. Expedientes en materia mercantil. La conciliación.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_07`
-- Publicado: sí · fichas: 40
+- Publicado: sí · fichas: 39
 
 ## Ficha `sub_div_001` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:56670f214cbb · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
@@ -412,11 +412,6 @@ También podrá con posterioridad, de oficio o a instancia de parte interesada, 
 6. La resolución que se dicte será recurrible en apelación sin que produzca efectos suspensivos.
 
 Durante la sustanciación del recurso, e incluso si se instara un proceso ordinario posterior sobre el mismo objeto, quedará a cargo del tutor o curador electo, en su caso, el cuidado del menor o persona con discapacidad y la administración de su caudal, según proceda, bajo las garantías que parecieren suficientes al Juez.
-
-## Ficha `sub_div_017` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
-<!-- hash:b262ced8bd50 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->
-
-Se modifican los apartados 1, 2, 4, 5 y 6, con efectos desde el 3 de septiembre de 2021, por el art. 7.6 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#as-3
 
 ## Ficha `sub_div_018` — Ley 15/2015, de 2 de julio, de la Jurisdicción Voluntaria.
 <!-- hash:aca046977d09 · fuente: BOE legislación consolidada BOE-A-2015-7391 · ingesta: 2026-12-13T23:53:45.551436 -->

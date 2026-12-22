@@ -1,7 +1,7 @@
 # Los actos procesales. Requisitos de los actos procesales: a) lugar; b) tiempo: Términos y plazos: Cómputo de los plazos; c) forma (consideración de la lengua oficial). Defectos de los actos: Nulidad, anulabilidad, irregularidad; subsanación de defectos.
 
 - Oposición: **TRAMITACION_PROCESAL** · bloque: `bloque_02` (Derecho procesal) · tema: `tema_10`
-- Publicado: sí · fichas: 33
+- Publicado: sí · fichas: 32
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:9b62ac8d0465 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
@@ -86,11 +86,6 @@ En caso de presentación de escritos y documentos en soporte papel, el funcionar
 5. La presentación de escritos y documentos, cualquiera que fuera la forma, si estuviere sujeta a plazo, procesal o sustantivo, podrá efectuarse hasta las quince horas del día hábil siguiente al del vencimiento del plazo.
 
 En las actuaciones ante los tribunales civiles, no se admitirá la presentación de escritos en el juzgado que preste el servicio de guardia.
-
-## Ficha `sub_div_004` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:58a31f58250f · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
-
-Se modifican los apartados 2 y 5 por el art. 103.18 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica por el art. único.13 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta, para su aplicación, lo dispuesto en la disposición final 12.2 de la citada Ley 42/2015. Se modifica por la disposición final 6.1.1 de la Ley 41/2007, de 7 de diciembre. Ref. BOE-A-2007-21086
 
 ## Ficha `sub_div_005` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:2906eedd6dc7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
@@ -182,7 +177,7 @@ En estos casos, o cuando los medios de registro previstos en este artículo no s
 3. Los tribunales podrán emplear medios técnicos de documentación y archivo de sus actuaciones y de los escritos y documentos que recibieren, con las garantías a que se refiere el apartado 1 del artículo 135 de esta Ley. También podrán emplear medios técnicos de seguimiento del estado de los procesos y de estadística relativa a éstos.
 
 ## Ficha `sub_div_009` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:86c74c2d09c3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
+<!-- hash:15f6a66d70b8 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
 
 Artículo 147. Documentación de las actuaciones mediante sistemas de grabación y reproducción de la imagen y el sonido.
 Las actuaciones orales en vistas, audiencias y comparecencias celebradas ante los jueces o magistrados o, en su caso, ante los letrados de la Administración de Justicia, se registrarán en soporte apto para la grabación y reproducción del sonido y la imagen.
@@ -191,14 +186,10 @@ Las actuaciones orales y vistas grabadas y documentadas en soporte digital no po
 La oficina judicial deberá asegurar la correcta incorporación de la grabación al expediente judicial electrónico.
 Si los sistemas no proveen expediente judicial electrónico, el letrado o letrada de la Administración de Justicia deberá custodiar el documento electrónico que sirva de soporte a la grabación.
 Las partes podrán pedir, a su costa, copia o acceso electrónico de las grabaciones originales.
-Téngase en cuenta que esta actualización, establecida por el art. 103.21 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Las actuaciones orales en vistas, audiencias y comparecencias celebradas ante los jueces o magistrados o, en su caso, ante los letrados de la Administración de Justicia, se registrarán en soporte apto para la grabación y reproducción del sonido y la imagen y no podrán transcribirse. Siempre que se cuente con los medios tecnológicos necesarios, el Letrado de la Administración de Justicia garantizará la autenticidad e integridad de lo grabado o reproducido mediante la utilización de la firma electrónica reconocida u otro sistema de seguridad que conforme a la ley ofrezca tales garantías. En este caso, la celebración del acto no requerirá la presencia en la sala del Letrado de la Administración de Justicia salvo que lo hubieran solicitado las partes, al menos dos días antes de la celebración de la vista, o que excepcionalmente lo considere necesario el Letrado de la Administración de Justicia atendiendo a la complejidad del asunto, al número y naturaleza de las pruebas a practicar, al número de intervinientes, a la posibilidad de que se produzcan incidencias que no pudieran registrarse, o a la concurrencia de otras circunstancias igualmente excepcionales que lo justifiquen. En estos casos, el Letrado de la Administración de Justicia extenderá acta sucinta en los términos previstos en el artículo anterior. Las actuaciones orales y vistas grabadas y documentadas en soporte digital no podrán transcribirse, salvo en aquellos casos en que una ley así lo determine. El Letrado de la Administración de Justicia deberá custodiar el documento electrónico que sirva de soporte a la grabación. Las partes podrán pedir, a su costa, copia de las grabaciones originales."
-Se modifica por el art. 103.21 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el párrafo primero por el art. único.15 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifica por la disposición final 4.8 y la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#dfcuaa. Se modifica por el art. 15.77 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 148. Formación, custodia y conservación de los autos.
 Los letrados de la Administración de Justicia responderán de la debida formación de los autos, dejando constancia de las resoluciones que dicten los tribunales, o ellos mismos cuando así lo autorice la ley. Igualmente responderán de la conservación y custodia de los mismos, salvo el tiempo en que estuvieren en poder del juez o magistrado ponente u otros magistrados integrantes del Tribunal.
 En los casos en que el órgano judicial cuente con expediente judicial electrónico, responderán de su debida formación, aplicando u ordenando la aplicación, dentro del ámbito de su competencia, de la normativa sobre archivo judicial electrónico.
-Téngase en cuenta que esta actualización, establecida por el art. 103.22 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "Los Letrados de la Administración de Justicia responderán de la debida formación de los autos dejando constancia de las resoluciones que dicten los Tribunales, o ellos mismos cuando así lo autorice la ley. Igualmente responderán de la conservación y custodia de los mismos, salvo el tiempo en que estuvieren en poder del Juez o Magistrado ponente u otros Magistrados integrantes del Tribunal."
-Se modifica por el art. 103.22 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.78 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:52dcab9cd444 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
@@ -237,11 +228,10 @@ Artículo 230. Conservación de los actos.
 La nulidad de un acto no implicará la de los sucesivos que fueren independientes de aquél ni la de aquéllos cuyo contenido hubiese permanecido invariado aún sin haberse cometido la infracción que dio lugar a la nulidad.
 
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:66ca3501c96c · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
+<!-- hash:4a0898cd8ba4 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:54:21.357594 -->
 
 Artículo 231. Subsanación.
 El Tribunal y el Letrado de la Administración de Justicia cuidarán de que puedan ser subsanados los defectos en que incurran los actos procesales de las partes.
-Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 15.130 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 236. Impulso del procedimiento por las partes y caducidad.
 La falta de impulso del procedimiento por las partes o interesados no originará la caducidad de la instancia o del recurso.
@@ -250,8 +240,6 @@ Artículo 237. Caducidad de la instancia.
 1. Se tendrán por abandonadas las instancias y recursos en toda clase de pleitos si, pese al impulso de oficio de las actuaciones, no se produce actividad procesal alguna en el plazo de dos años, cuando el pleito se hallare en primera instancia; y de uno, si estuviere en segunda instancia o pendiente de recurso de casación.
 Estos plazos se contarán desde la última notificación a las partes.
 2. Contra el decreto que declare la caducidad solo cabrá recurso de revisión.
-Téngase en cuenta que esta actualización, establecida por el art. 103.41 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Se tendrán por abandonadas las instancias y recursos en toda clase de pleitos si, pese al impulso de oficio de las actuaciones, no se produce actividad procesal alguna en el plazo de dos años, cuando el pleito se hallare en primera instancia; y de uno, si estuviere en segunda instancia o pendiente de recurso extraordinario por infracción procesal o de recurso de casación. Estos plazos se contarán desde la última notificación a las partes. 2. Contra el decreto que declare la caducidad sólo cabrá recurso de revisión."
-Se modifica por el art. 103.41 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifica el apartado 2 por el art. 15.136 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 Artículo 238. Exclusión de la caducidad por fuerza mayor o contra la voluntad de las partes.
 No se producirá caducidad de la instancia o del recurso si el procedimiento hubiere quedado paralizado por fuerza mayor o por cualquiera otra causa contraria o no imputable a la voluntad de las partes o interesados.
@@ -262,10 +250,8 @@ Estas actuaciones se podrán proseguir hasta obtener el cumplimiento de lo juzga
 
 Artículo 240. Efectos de la caducidad de la instancia.
 1. Si la caducidad se produjere en la segunda instancia o en el recurso de casación, se tendrá por desistida la apelación o el recurso de casación y por firme la resolución recurrida y se devolverán las actuaciones al tribunal del que procedieren.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.42 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. Si la caducidad se produjere en la segunda instancia o en los recursos extraordinarios mencionados en el artículo 237, se tendrá por desistida la apelación o dichos recursos y por firme la resolución recurrida y se devolverán las actuaciones al tribunal del que procedieren."
 2. Si la caducidad se produjere en la primera instancia, se entenderá producido el desistimiento en dicha instancia, por lo que podrá interponerse nueva demanda, sin perjuicio de la caducidad de la acción.
 3. La declaración de caducidad no contendrá imposición de costas, debiendo pagar cada parte las causadas a su instancia y las comunes por mitad.
-Se modifica el apartado 1 por el art. 103.42 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_012` — Acuerdo de 15 de septiembre de 2005, del Pleno del Consejo General del Poder Judicial, por el que se aprueba el Reglamen
 <!-- hash:f6968de05563 · fuente: BOE legislación consolidada BOE-A-2005-15939 · ingesta: 2026-12-13T22:54:21.357594 -->

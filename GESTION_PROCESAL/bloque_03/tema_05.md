@@ -517,14 +517,12 @@ En todo caso, no serán de aplicación las normas sobre sumisión expresa o tác
 Si, tras la realización de las correspondientes averiguaciones por el Letrado de la Administración de Justicia sobre el domicilio o residencia, éstas son infructuosas o el deudor es localizado en otro partido judicial, el juez dictará auto dando por terminado el proceso, haciendo constar tal circunstancia y reservando al acreedor el derecho a instar de nuevo el proceso ante el Juzgado competente.
 
 ## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:a1203b9a70ee · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:38.854974 -->
+<!-- hash:b9aebf695cfe · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:38.854974 -->
 
 Artículo 814. Petición inicial del procedimiento monitorio.
 1. El procedimiento monitorio comenzará por petición del acreedor en la que se expresarán la identidad del deudor, el domicilio o domicilios del acreedor y del deudor o el lugar en que residieran o pudieran ser hallados y el origen y cuantía de la deuda, acompañándose el documento o documentos a que se refiere el artículo 812.
 La petición podrá extenderse en impreso o formulario obtenido en papel o a través de la sede electrónica, que facilite la expresión de los extremos a que se refiere el apartado anterior.
-Téngase en cuenta que esta actualización del apartado 1, establecida por el art. 103.126 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "1. El procedimiento monitorio comenzará por petición del acreedor en la que se expresarán la identidad del deudor, el domicilio o domicilios del acreedor y del deudor o el lugar en que residieran o pudieran ser hallados y el origen y cuantía de la deuda, acompañándose el documento o documentos a que se refiere el artículo 812. La petición podrá extenderse en impreso o formulario que facilite la expresión de los extremos a que se refiere el apartado anterior."
 2. Para la presentación de la petición inicial del procedimiento monitorio no será preciso valerse de procurador y abogado.
-Se modifica el apartado 1 por el art. 103.126 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley.
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:1263c1a84de3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:53:38.854974 -->

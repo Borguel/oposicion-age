@@ -1,7 +1,7 @@
 # La representación y sus clases. Legitimación en el proceso civil. Asistencia letrada y representación procesal, estatuto jurídico, derechos y deberes. Intervención no preceptiva de estos profesionales. La intervención en los procesos civiles del Ministerio Fiscal y del Abogado del Estado.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_02` (Organización y funcionamiento de la Administración de Justicia) · tema: `tema_13`
-- Publicado: sí · fichas: 45
+- Publicado: sí · fichas: 44
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:38ab57119cb7 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
@@ -188,11 +188,6 @@ De estimar el carácter abusivo de alguna de las cláusulas contractuales, el au
 Si el tribunal no estimase la existencia de cláusulas abusivas, lo declarará así y el letrado o letrada de la Administración de Justicia procederá a requerir al deudor en los términos previstos en el apartado 2.
 
 El auto que se dicte será directamente apelable en todo caso. El pronunciamiento, una vez firme, tendrá fuerza de cosa juzgada.
-
-## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:72adfca0c1c9 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:38.616361 -->
-
-Se modifica el apartado 2 y se añade el 4 por el art. 103.6 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se declara la inconstitucionalidad y nulidad del inciso destacado del párrafo segundo y el párrafo cuarto del apartado 2, en la redacción dada por la Ley 13/2009, de 3 de noviembre, cuyo texto coincide con la redacción actual, por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727 Se modifica por el art. único.7 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 2 por el art. 15.18 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Téngase en cuenta que se declara la inconstitucionalidad y nulidad del inciso destacado del párrafo segundo y el párrafo cuarto del apartado 2 por Sentencia del TC 34/2019, de 14 de marzo. Ref. BOE-A-2019-5727
 
 ## Ficha `sub_div_011` — Ley Orgánica 5/2024, de 11 de noviembre, del Derecho de Defensa.
 <!-- hash:1782d2cda63c · fuente: BOE legislación consolidada BOE-A-2024-23630 · ingesta: 2026-12-13T23:52:38.616361 -->

@@ -1,7 +1,7 @@
 # El Sumario: Incoación del proceso. Las actuaciones de la Policía Judicial. Comprobación del delito: Cuerpo del delito. Identificación del presunto delincuente. La inspección ocular. Declaraciones testificales. Prueba pericial y su valor. Prueba documental. Piezas de convicción.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_21`
-- Publicado: sí · fichas: 26
+- Publicado: sí · fichas: 25
 
 ## Ficha `sub_div_001` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
 <!-- hash:2015f6a0bea7 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
@@ -68,11 +68,6 @@ Para poder proceder penalmente contra el mismo por las actuaciones realizadas a 
 El agente encubierto informático, con autorización específica para ello, podrá intercambiar o enviar por sí mismo archivos ilícitos por razón de su contenido y analizar los resultados de los algoritmos aplicados para la identificación de dichos archivos ilícitos.
 
 7. En el curso de una investigación llevada a cabo mediante agente encubierto, el juez competente podrá autorizar la obtención de imágenes y la grabación de las conversaciones que puedan mantenerse en los encuentros previstos entre el agente y el investigado, aun cuando se desarrollen en el interior de un domicilio.
-
-## Ficha `sub_div_003` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:6dd786034296 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
-
-Se añaden los apartados 6 y 7 por el art. único.2 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 4 por la disposición final 1.2 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953. Se añade la letra d) al apartado 4 y se reordenan las antiguas letras como e), f), g), h), i), j), k) y l) por la disposición final 1.1.a) de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538. Se añade por el art. 2 de la Ley Orgánica 5/1999, de 13 de enero. Ref. BOE-A-1999-846.
 
 ## Ficha `sub_div_004` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
 <!-- hash:1dc5110cf996 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
@@ -488,13 +483,11 @@ b) Cuando se trate de efectos especialmente idóneos para la prestación de un s
 3. Corresponderá a la Oficina de Recuperación y Gestión de activos resolver, conforme a lo previsto legal y reglamentariamente, sobre la adjudicación del uso de los efectos decomisados cautelarmente y sobre las medidas de conservación que deban ser adoptadas. La oficina informará al juez o tribunal, y al Fiscal, de lo que hubiera acordado.
 
 ## Ficha `sub_div_016` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
-<!-- hash:7a600623f301 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
+<!-- hash:3d6ea6b68d62 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->
 
 Artículo 367 septies.
 El juez o tribunal, de oficio o a instancia del Ministerio Fiscal o de la propia Oficina de Recuperación y Gestión de activos, podrá encomendar la localización, la conservación y la administración de los efectos, bienes, instrumentos y ganancias procedentes de actividades delictivas cometidas en el marco de una organización criminal a la Oficina de Recuperación y Gestión de Activos.
 La organización y funcionamiento de dicha Oficina se regularán reglamentariamente.
-Téngase en cuenta que esta última actualización establecida por la disposición final 2.7 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. entra en vigor el 1 de julio de 2015. Redacción anterior: "El Juez o Tribunal, a instancia del Ministerio Fiscal, podrá encomendar la localización, conservación, administración y realización de los efectos, bienes, instrumentos y ganancias procedentes de actividades delictivas cometidas en el marco de una organización criminal a una Oficina de Recuperación de Activos. Dicha Oficina tendrá la consideración de Policía Judicial, y su organización y funcionamiento, así como sus facultades para desempeñar por sí o con la colaboración de otras entidades o personas las funciones de conservación, administración y realización mencionadas en el párrafo anterior, se regularán reglamentariamente. Asimismo, la autoridad judicial podrá acordar que, con las debidas garantías para su conservación y mientras se sustancia el procedimiento, el objeto del decomiso, si fuese de lícito comercio, pueda ser utilizado provisionalmente por la Oficina de Recuperación de Activos o, a través de ella, por cualquier otra unidad de la Policía Judicial encargada de la represión de la criminalidad organizada. El producto de la realización de los efectos, bienes, instrumentos y ganancias a los que se refiere este apartado podrá asignarse total o parcialmente de manera definitiva, en los términos y por el procedimiento que reglamentariamente se establezcan, a la Oficina de Recuperación de Activos y a los órganos del Ministerio Fiscal encargados de la represión de las actividades de las organizaciones criminales. El Plan Nacional sobre Drogas actuará como oficina de recuperación de activos en el ámbito de su competencia, de acuerdo con lo dispuesto en esta Ley, en el Código Penal y en las demás disposiciones legales y reglamentarias que lo regulan."
-Se modifica por la disposición final 2.7 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439. Se añade por la disposición final 1.3 de la Ley Orgánica 5/2010, de 22 de junio. Ref. BOE-A-2010-9953.
 
 ## Ficha `sub_div_017` — Real Decreto de 14 de septiembre de 1882 por el que se aprueba la Ley de Enjuiciamiento Criminal.
 <!-- hash:7d26a2784b98 · fuente: BOE legislación consolidada BOE-A-1882-6036 · ingesta: 2026-12-13T23:54:53.840414 -->

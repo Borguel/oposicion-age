@@ -1,7 +1,7 @@
 # Jurisdicción y competencia. Acumulación de acciones y de procedimientos, concepto. La tramitación de las cuestiones de jurisdicción y competencia. La competencia de los Tribunales Civiles: Objetiva, funcional y territorial, los fueros legales disponibles e indisponibles. Concepto y tramitación.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_02` (Organización y funcionamiento de la Administración de Justicia) · tema: `tema_14`
-- Publicado: sí · fichas: 19
+- Publicado: sí · fichas: 18
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:adedda33f3db · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
@@ -144,11 +144,6 @@ Artículo 52. Competencia territorial en casos especiales.
 2. Cuando las normas del apartado anterior no fueren de aplicación a los litigios en materia de seguros, ventas a plazos de bienes muebles corporales y contratos destinados a su financiación, así como en materia de contratos de prestación de servicios o relativos a bienes muebles cuya celebración hubiera sido precedida de oferta pública, será competente el tribunal del domicilio del asegurado, comprador o prestatario o el del domicilio de quien hubiere aceptado la oferta, respectivamente, o el que corresponda conforme a las normas de los artículos 50 y 51, a elección del demandante.
 
 3. Cuando las normas de los apartados anteriores no fueren de aplicación a los litigios derivados del ejercicio de acciones individuales de consumidores o usuarios será competente, a elección del consumidor o usuario, el tribunal de su domicilio o el tribunal correspondiente conforme a los artículos 50 y 51.
-
-## Ficha `sub_div_006` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:cb28f4efcb07 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->
-
-Se modifica el apartado 1.13º y se añade el 1.13 bis, por la disposición final 1.2 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#df Se modifica el apartado 1.5º, con efectos desde el 3 de septiembre de 2021, por el art. 4.3 de la Ley 8/2021, de 2 de junio. Ref. BOE-A-2021-9233#ac Se modifica el apartado 2 y se añade el 3 por el art. único.8 de la Ley 42/2015, de 5 de octubre. Ref. BOE-A-2015-10727#aunico. Téngase en cuenta que el punto 17 del apartado 1 entra en vigor el 30 de junio de 2020. Se añade el punto 17 al apartado 1 por la disposición final 4.1 de la Ley 20/2011, de 21 de julio. Ref. BOE-A-2011-12628#dfcuaa. Se añade el punto 16 al apartado 1 por el art. 1.4 de la Ley 39/2002, de 28 de octubre. Ref. BOE-A-2002-20855
 
 ## Ficha `sub_div_007` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:a8e3fcd9566e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:48.072827 -->

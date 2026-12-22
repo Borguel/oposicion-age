@@ -1,6 +1,6 @@
 # Informe de coherencia del temario
 
-_Generado: 2026-12-21T15:54 UTC_ · 294 temas · 9313 fichas · **466 hallazgos**
+_Generado: 2026-12-22T14:27 UTC_ · 294 temas · 9218 fichas · **477 hallazgos**
 
 ## Temas sin fichas (0)
 
@@ -10,8 +10,10 @@ _Sin hallazgos._
 
 _Todas las fichas tienen título._
 
-## Fichas muy cortas (< 150 caracteres) (24)
+## Fichas muy cortas (< 150 caracteres) (41)
 
+- `AGE/bloque_01/tema_04` ficha `sub_div_025` — 28 caracteres
+- `AGE/bloque_01/tema_04` ficha `sub_div_029` — 28 caracteres
 - `GACE/bloque_01/tema_08` ficha `sub_div_023` — 127 caracteres
 - `GACE/bloque_03/tema_03` ficha `sub_div_038` — 42 caracteres
 - `GACE/bloque_03/tema_10` ficha `sub_div_014` — 141 caracteres
@@ -19,30 +21,43 @@ _Todas las fichas tienen título._
 - `GACE/bloque_04/tema_04` ficha `sub_div_165` — 50 caracteres
 - `GACE/bloque_04/tema_08` ficha `sub_div_054` — 1 caracteres
 - `GACE/bloque_06/tema_08` ficha `sub_div_050` — 49 caracteres
+- `AUXILIAR/bloque_01/tema_04` ficha `sub_div_025` — 28 caracteres
+- `AUXILIAR/bloque_01/tema_04` ficha `sub_div_029` — 28 caracteres
 - `METRO/bloque_01/tema_02` ficha `sub_div_006` — 44 caracteres
 - `AUXILIAR_ROZAS/bloque_05/tema_01` ficha `sub_div_011` — 110 caracteres
+- `AUXILIO_JUDICIAL/bloque_01/tema_08` ficha `sub_div_009` — 28 caracteres
 - `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_026` — 68 caracteres
 - `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_065` — 79 caracteres
 - `AUXILIO_JUDICIAL/bloque_01/tema_10` ficha `sub_div_076` — 142 caracteres
 - `AUXILIO_JUDICIAL/bloque_02/tema_01` ficha `sub_div_013` — 79 caracteres
+- `AUXILIO_JUDICIAL/bloque_02/tema_04` ficha `sub_div_043` — 50 caracteres
+- `AUXILIO_JUDICIAL/bloque_02/tema_04` ficha `sub_div_044` — 50 caracteres
+- `AUXILIO_JUDICIAL/bloque_02/tema_04` ficha `sub_div_045` — 52 caracteres
 - `AUXILIO_JUDICIAL/bloque_02/tema_10` ficha `sub_div_037` — 120 caracteres
+- `TRAMITACION_PROCESAL/bloque_01/tema_08` ficha `sub_div_009` — 28 caracteres
 - `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_026` — 68 caracteres
 - `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_065` — 79 caracteres
 - `TRAMITACION_PROCESAL/bloque_01/tema_10` ficha `sub_div_076` — 142 caracteres
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_013` — 79 caracteres
+- `TRAMITACION_PROCESAL/bloque_02/tema_07` ficha `sub_div_043` — 50 caracteres
+- `TRAMITACION_PROCESAL/bloque_02/tema_07` ficha `sub_div_044` — 50 caracteres
+- `TRAMITACION_PROCESAL/bloque_02/tema_07` ficha `sub_div_045` — 52 caracteres
 - `TRAMITACION_PROCESAL/bloque_02/tema_15` ficha `sub_div_024` — 120 caracteres
+- `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_007` — 28 caracteres
 - `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_026` — 68 caracteres
 - `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_065` — 79 caracteres
 - `GESTION_PROCESAL/bloque_02/tema_06` ficha `sub_div_076` — 142 caracteres
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_026` — 79 caracteres
 - `GESTION_PROCESAL/bloque_03/tema_17` ficha `sub_div_024` — 120 caracteres
+- `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_004` — 28 caracteres
+- `GESTION_PROCESAL/bloque_03/tema_38` ficha `sub_div_013` — 50 caracteres
+- `GESTION_PROCESAL/bloque_03/tema_38` ficha `sub_div_014` — 50 caracteres
+- `GESTION_PROCESAL/bloque_03/tema_38` ficha `sub_div_015` — 52 caracteres
 
-## Texto duplicado en varias fichas de la misma oposición (420)
+## Texto duplicado en varias fichas de la misma oposición (414)
 
 - `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_004` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_001`
 - `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_005` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_002`
-- `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_006` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_003`
-- `GESTION_PROCESAL/bloque_02/tema_03` ficha `sub_div_007` = `GESTION_PROCESAL/bloque_03/tema_28` ficha `sub_div_004`
 - `AGE/bloque_01/tema_05` ficha `sub_div_012` = `AGE/bloque_03/tema_01` ficha `sub_div_009`
 - `AGE/bloque_01/tema_05` ficha `sub_div_013` = `AGE/bloque_03/tema_01` ficha `sub_div_010`
 - `AUXILIO_JUDICIAL/bloque_01/tema_01` ficha `sub_div_014` = `AUXILIO_JUDICIAL/bloque_01/tema_04` ficha `sub_div_003`
@@ -350,9 +365,7 @@ _Todas las fichas tienen título._
 - `GESTION_PROCESAL/bloque_02/tema_09` ficha `sub_div_052` = `GESTION_PROCESAL/bloque_02/tema_10` ficha `sub_div_045`
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_001` = `GESTION_PROCESAL/bloque_03/tema_02` ficha `sub_div_001` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_001`
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_002` = `GESTION_PROCESAL/bloque_03/tema_02` ficha `sub_div_002` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_002`
-- `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_003` = `GESTION_PROCESAL/bloque_03/tema_02` ficha `sub_div_003` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_003`
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_004` = `GESTION_PROCESAL/bloque_03/tema_02` ficha `sub_div_004` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_004`
-- `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_005` = `GESTION_PROCESAL/bloque_03/tema_02` ficha `sub_div_005` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_005`
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_006` = `GESTION_PROCESAL/bloque_03/tema_02` ficha `sub_div_006` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_006`
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_007` = `GESTION_PROCESAL/bloque_03/tema_02` ficha `sub_div_007` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_007`
 - `GESTION_PROCESAL/bloque_03/tema_01` ficha `sub_div_008` = `GESTION_PROCESAL/bloque_03/tema_03` ficha `sub_div_008`
@@ -367,7 +380,6 @@ _Todas las fichas tienen título._
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_110` = `TRAMITACION_PROCESAL/bloque_02/tema_03` ficha `sub_div_011`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_111` = `TRAMITACION_PROCESAL/bloque_02/tema_03` ficha `sub_div_012`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_112` = `TRAMITACION_PROCESAL/bloque_02/tema_03` ficha `sub_div_013`
-- `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_113` = `TRAMITACION_PROCESAL/bloque_02/tema_03` ficha `sub_div_014`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_114` = `TRAMITACION_PROCESAL/bloque_02/tema_03` ficha `sub_div_015`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_115` = `TRAMITACION_PROCESAL/bloque_02/tema_03` ficha `sub_div_016`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_116` = `TRAMITACION_PROCESAL/bloque_02/tema_03` ficha `sub_div_017`
@@ -407,7 +419,6 @@ _Todas las fichas tienen título._
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_150` = `TRAMITACION_PROCESAL/bloque_02/tema_04` ficha `sub_div_014`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_151` = `TRAMITACION_PROCESAL/bloque_02/tema_04` ficha `sub_div_015`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_152` = `TRAMITACION_PROCESAL/bloque_02/tema_04` ficha `sub_div_016`
-- `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_153` = `TRAMITACION_PROCESAL/bloque_02/tema_04` ficha `sub_div_017`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_154` = `TRAMITACION_PROCESAL/bloque_02/tema_04` ficha `sub_div_018`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_155` = `TRAMITACION_PROCESAL/bloque_02/tema_04` ficha `sub_div_019`
 - `TRAMITACION_PROCESAL/bloque_02/tema_01` ficha `sub_div_156` = `TRAMITACION_PROCESAL/bloque_02/tema_04` ficha `sub_div_020`
@@ -487,5 +498,5 @@ _Todas las fichas tienen título._
 
 ## Solo informativo
 
-- 2009 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
+- 1980 textos se repiten entre distintas oposiciones (normal: comparten leyes y ofimática).
 - 100 fichas mencionan artículos «derogados»: el texto consolidado del BOE conserva el marcador (Derogado) de los artículos derogados, así que es normal y no se cuenta como hallazgo.

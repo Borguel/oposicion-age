@@ -270,26 +270,22 @@ Artículo 113.
 2. El Pleno de cada Cámara elegirá cuatro Vocales, por mayoría de tres quintos de sus miembros, en la misma sesión en que se proceda a la elección de los seis Vocales a los que se refiere el artículo anterior e inmediatamente a continuación de ésta.
 
 ## Ficha `sub_div_009` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:a6952358202d · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+<!-- hash:3f4f94f15d9f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 114.
 El Consejo General del Poder Judicial se renovará en su totalidad cada cinco años, computados desde la fecha de su constitución. A tal efecto, y con seis meses de antelación a la expiración del mandato del Consejo, su Presidente se dirigirá a los de las Cámaras, interesando que por éstas se proceda a la elección de los nuevos Vocales y poniendo en su conocimiento los datos del escalafón y del Registro de asociaciones profesionales de Jueces y Magistrados obrantes en dicha fecha en el Consejo, que serán los determinantes para la presentación de candidaturas conforme a lo dispuesto en el artículo 112.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se suspende la vigencia del inciso "interesando que por éstas se proceda a la elección de los nuevos Vocales y", hasta la fecha en la que se produzca la expiración del mandato del actual Consejo General del Poder Judicial, por el art. único.2 y 3 de la Ley Orgánica 1/2013, de 11 de abril. Ref. BOE-A-2013-3860. Téngase en cuenta que se deroga la Ley Orgánica 1/2013, de 11 de abril, por la que se suspende parcialmente la vigencia de este artículo, por la disposición derogatoria.3 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
 
 Artículo 115.
 1. La sesión constitutiva del Consejo General del Poder Judicial será presidida por el Vocal de mayor edad, y se celebrará una vez nombrados los veinte Vocales del mismo, que tomarán posesión de su cargo prestando juramento o promesa ante el Rey.
 2. El Consejo saliente continuará en funciones hasta la toma de posesión del nuevo Consejo.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
 
 Artículo 116.
 1. El cese anticipado de un Vocal del Consejo General del Poder Judicial dará lugar a su sustitución. A tal efecto, el Presidente del Consejo pondrá esta circunstancia en conocimiento de la Cámara que hubiera elegido al Vocal cesante, al objeto de que proceda a efectuar nueva propuesta por idéntica mayoría que la requerida para la elección inicial.
 2. El que fuese propuesto para sustituir al Vocal cesante deberá reunir los requisitos exigidos para su elección, según el caso, en los artículos 112 y 113 de la presente Ley Orgánica.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se modifica por el art. único de la Ley Orgánica 2/2001, de 28 de junio. Ref. BOE-A-2001-12535
 
 Artículo 117.
 1. Los miembros del Consejo General del Poder Judicial desarrollarán su actividad con dedicación absoluta, siendo su cargo incompatible con cualquier otro puesto, profesión o actividad, públicos o privados, por cuenta propia o ajena, retribuidos o no, a excepción de la mera administración del patrimonio personal o familiar. Les serán de aplicación, además, las incompatibilidades específicas de los Jueces y Magistrados enunciadas expresamente en el artículo 389, apartado 2.º, de la presente Ley Orgánica.
 2. La situación administrativa para los que sean funcionarios públicos, tanto judiciales como no judiciales, será la de servicios especiales.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
 
 ## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:d11fd5f523c0 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
@@ -440,36 +436,30 @@ Artículo 138.
 Los acuerdos de los órganos del Consejo General serán documentados por el Secretario general y suscritos por quien haya presidido.
 
 ## Ficha `sub_div_015` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:47e8513511ed · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+<!-- hash:60db53293e3b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 Artículo 139.
 1. Adoptarán la forma de Real Decreto, firmado por el Rey y que deberá refrendar el Ministro de Justicia, los acuerdos del Consejo General sobre el nombramiento de Presidentes y Magistrados. Los nombramientos de Jueces se efectuarán por el Consejo mediante Orden. Todos ellos se publicarán en el «Boletín Oficial del Estado».
 2. Los Reglamentos aprobados por el Consejo General del Poder Judicial se publicarán en la forma prevista en el artículo 110.4 de la Ley.
 3. Los restantes acuerdos, debidamente documentados e incorporados los votos particulares, si los hubiere, serán comunicados a las personas y órganos que deban cumplirlos o conocerlos. Estos acuerdos se publicarán en los casos y con las modalidades establecidas por las normas generales que les sean aplicables.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Se renumera el apartado 2 como 3 y se añade un nuevo apartado 2 por el art. 10.2 y 3 de la Ley Orgánica 16/1994, de 8 de noviembre. Ref. BOE-A-1994-24612
 
 Artículo 140.
 1. Los actos de los distintos órganos del Consejo General del Poder Judicial serán inmediatamente ejecutivos, sin perjuicio del régimen de impugnación previsto en esta Ley.
 2. No obstante, cuando se interponga recurso contra los mismos, la Autoridad competente para resolverlo podrá acordar, de oficio o a instancia de parte, la suspensión de la ejecución, cuando la misma pudiera causar perjuicios de imposible o difícil reparación, o cuando esté así establecido por la ley.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
 
 Artículo 141.
 Corresponderá al Consejo General la ejecución de sus propios actos, que llevarán a cabo los órganos técnicos a su servicio con la colaboración, si fuere necesaria, de la Administración del Estado y de las Comunidades Autónomas.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
 
 Artículo 142.
 1. En todo cuanto no se hallare previsto en esta Ley, se observarán, en materia de procedimiento, recursos y forma de los actos del Consejo General, en cuanto sean aplicables, las disposiciones de la Ley de Procedimiento Administrativo, sin que, en ningún caso, sea necesaria la intervención del Consejo de Estado.
 2. Tratándose de actos declarativos de derechos, la revisión de oficio y, en su caso, la previa declaración de lesividad, se adoptarán por el Pleno del Consejo por mayoría absoluta de sus miembros.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio. Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
 
 Artículo 143.
 1. Los actos de trámite que determinen la imposibilidad de continuar un procedimiento o produzcan indefensión y las resoluciones definitivas de la Comisión Permanente y de la Comisión Disciplinaria, serán impugnables en alzada ante el Pleno del Consejo General.
 2. Los actos, resoluciones y disposiciones emanados del Pleno serán recurribles en vía contencioso-administrativa ante la Sala correspondiente del Tribunal Supremo.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
 
 Artículo 144.
 El Reglamento de organización y funcionamiento del Consejo General del Poder Judicial determinará la estructura, funciones y competencias de sus órganos técnicos.
-Se deroga por la disposición derogatoria.1 y 2 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061. Téngase en cuenta que la derogación tiene efectos en lo relativo a la renovación, designación y elección de los Vocales del Consejo y a la constitución del mismo desde el 30 de junio de 2013 y en el resto desde el día en que se constituya el primer Consejo elegido de conformidad con la citada Ley Orgánica 4/2013, de 28 de junio.
 
 ## Ficha `sub_div_016` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:139c14f073b3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
@@ -1025,11 +1015,9 @@ El Ministerio Fiscal será oído cuando le afecte la materia sobre la que verse 
 3. (Suprimido)
 
 ## Ficha `sub_div_032` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2782ea5a2a5b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
+<!-- hash:e8333a8ef2a3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->
 
 4. Cuando en el ejercicio de las atribuciones legalmente previstas en este artículo el Consejo General del Poder Judicial adopte medidas que comporten un incremento de gasto, será preciso informe favorable de la Administración competente que deba soportar dicho gasto.
-
-Se modifica el apartado 1.19ª por la disposición final 3.14 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-3 Se modifica el apartado 1 y se suprime el 3 por el art. único.44 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_033` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:52dee241bd73 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-13T23:06:26.525346 -->

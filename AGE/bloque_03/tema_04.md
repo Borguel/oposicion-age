@@ -1,7 +1,7 @@
 # Los contratos del sector público: concepto y clases. Preparación, adjudicación, efectos, cumplimiento y extinción. La revisión de precios y otras alteraciones contractuales. Régimen de invalidez y recursos.
 
 - Oposición: **AGE** · bloque: `bloque_03` (DERECHO ADMINISTRATIVO GENERAL) · tema: `tema_04`
-- Publicado: sí · fichas: 141
+- Publicado: sí · fichas: 139
 
 ## Ficha `sub_div_001` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:a245bdc902fe · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -937,11 +937,9 @@ c) Desde la fecha en que fuese firme la resolución del contrato, en el caso pre
 d) En los casos previstos en la letra a) del apartado 2 del artículo anterior, desde la fecha en que se hubiese procedido a la adjudicación del contrato, si la causa es la retirada indebida de proposiciones o candidaturas; o desde la fecha en que hubiese debido procederse a la adjudicación, si la prohibición se fundamenta en el incumplimiento de lo establecido en el apartado segundo del artículo 150;
 
 ## Ficha `sub_div_035` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:37a754c1991d · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
+<!-- hash:ac86eba381f9 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
 
 e) Desde que la entidad contratante tuvo conocimiento del incumplimiento de las condiciones especiales de ejecución del contrato en los casos previstos en la letra c) del apartado segundo del artículo 71.
-
-Se declara que el apartado 4 no es conforme con el orden constitucional de competencias, en los términos del fundamento jurídico 6 G) c), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614
 
 ## Ficha `sub_div_036` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:e9078822daa7 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -1572,11 +1570,6 @@ En los pliegos correspondientes a los contratos a que se refiere el párrafo ant
 6. La Junta Consultiva de Contratación Pública del Estado deberá informar con carácter previo todos los pliegos de cláusulas administrativas particulares en que se proponga la inclusión de estipulaciones contrarias a los correspondientes pliegos generales.
 
 7. En la Administración General del Estado, sus Organismos Autónomos, Entidades Gestoras y Servicios Comunes de la Seguridad Social y demás Administraciones Públicas integrantes del sector público estatal, la aprobación de los pliegos y de los modelos requerirá el informe previo del Servicio Jurídico respectivo. Este informe no será necesario cuando el pliego de cláusulas administrativas particulares se ajuste a un modelo de pliego que haya sido previamente objeto de este informe.
-
-## Ficha `sub_div_063` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:1724a142281e · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
-
-Se añade el apartado 3 bis por la disposición final 17.2 de la Ley 4/2023, de 28 de febrero. Ref. BOE-A-2023-5366#df-17 Se declara que el párrafo primero del apartado 2 no es conforme con el orden constitucional de competencias, salvo los incisos relativos a la necesidad de incluir «los pactos y condiciones definidores de los derechos y obligaciones de las partes del contrato» y «En el caso de contratos mixtos, se detallará el régimen jurídico aplicable a sus efectos, cumplimiento y extinción, atendiendo a las normas aplicables a las diferentes prestaciones fusionadas en ellos», en los términos del fundamento jurídico 7 A) d), por la Sentencia del TC 68/2021, de 18 de marzo. Ref. BOE-A-2021-6614 Se modifica el apartado 2 por el art. 5.5 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 ## Ficha `sub_div_064` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:5873a145b81c · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
@@ -2744,11 +2737,6 @@ El conocimiento que tenga la Administración de los subcontratos celebrados en v
 7. Los subcontratos y los contratos de suministro a que se refieren los artículos 215 a 217 tendrán en todo caso naturaleza privada.
 
 8. Sin perjuicio de lo establecido en la disposición adicional quincuagésima primera los subcontratistas no tendrán acción directa frente a la Administración contratante por las obligaciones contraídas con ellos por el contratista como consecuencia de la ejecución del contrato principal y de los subcontratos.
-
-## Ficha `sub_div_109` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
-<!-- hash:f0ebe15c3768 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->
-
-Se modifica el apartado 4 por el art. 5.7 del Real Decreto-ley 14/2019, de 31 de octubre. Ref. BOE-A-2019-15790#a5 Téngase en cuenta para su aplicación la disposición transitoria tercera del citado Real Decreto-ley.
 
 ## Ficha `sub_div_110` — Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico españo
 <!-- hash:c307a34926c3 · fuente: BOE legislación consolidada BOE-A-2017-12902 · ingesta: 2026-12-12T19:05:59.922827 -->

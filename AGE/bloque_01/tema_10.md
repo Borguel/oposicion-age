@@ -1,7 +1,7 @@
 # La Administración local: entidades que la integran. La provincia, el municipio y la isla.
 
 - Oposición: **AGE** · bloque: `bloque_01` (Organización del Estado y de la Administración) · tema: `tema_10`
-- Publicado: sí · fichas: 19
+- Publicado: sí · fichas: 18
 
 ## Ficha `sub_div_001` — Constitución Española.
 <!-- hash:5a7e74bce1b3 · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T19:04:30.337400 -->
@@ -136,11 +136,6 @@ f) El nuevo municipio aprobará un nuevo presupuesto para el ejercicio presupues
 5. Las Diputaciones provinciales o entidades equivalentes, en colaboración con la Comunidad Autónoma, coordinarán y supervisarán la integración de los servicios resultantes del proceso de fusión.
 
 6. El convenio de fusión deberá ser aprobado por mayoría simple de cada uno de los plenos de los municipios fusionados. La adopción de los acuerdos previstos en el artículo 47.2, siempre que traigan causa de una fusión, será por mayoría simple de los miembros de la corporación.
-
-## Ficha `sub_div_005` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
-<!-- hash:b33b8fb703fa · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:04:30.337400 -->
-
-Se modifica el apartado 2 por el art. 128.1 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-40 Téngase en cuenta, para los procedimientos de desanexión iniciados o en tramitación, lo que establece la disposición transitoria 11 de el citado Real Decreto-ley. Se modifica por el art. 1.5 de la Ley 27/2013, de 27 de diciembre. Ref. BOE-A-2013-13756. Se modifica por el art. 1.1 de la Ley 57/2003, de 16 de diciembre. Ref. BOE-A-2003-23103
 
 ## Ficha `sub_div_006` — Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local
 <!-- hash:f0edfc17d042 · fuente: BOE legislación consolidada BOE-A-1985-5392 · ingesta: 2026-12-12T19:04:30.337400 -->

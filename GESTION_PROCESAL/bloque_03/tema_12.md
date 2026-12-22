@@ -1,7 +1,7 @@
 # El procedimiento de apremio. Valoración de los bienes embargados. La subasta de los bienes trabados. Alternativas a la subasta judicial: El convenio de realización y la realización por persona o entidad especializada. La administración para pago. Tercería de mejor derecho. Especialidades de la ejecución sobre bienes hipotecados, pignorados o con garantía real.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_03` (Derecho procesal) · tema: `tema_12`
-- Publicado: sí · fichas: 31
+- Publicado: sí · fichas: 30
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:8de994753e1e · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
@@ -161,11 +161,6 @@ Si no hubiera habido mejora, o ésta finalmente no se hubiera llevado a efecto, 
 5. En cualquier momento anterior a la aprobación del remate o de la adjudicación al ejecutante podrá el ejecutado liberar sus bienes pagando íntegramente lo que se deba al ejecutante por principal, intereses y costas. En este supuesto, el letrado o letrada de la Administración de Justicia acordará mediante decreto la cancelación de la subasta o dejar sin efecto la misma si ya hubiera concluido.
 
 6. Consignada, cuando proceda, en la cuenta de depósitos y consignaciones, la diferencia entre lo depositado y el precio total del remate, se ordenará al Portal de Subastas la devolución de los depósitos de los postores que han reservado postura. También se ordenará la devolución de esos depósitos cuando el mejor postor haya sido el ejecutante, cuando la persona presentada por el ejecutado para mejorar postura haya ingresado el depósito requerido para ello, o cuando por cualquier otra causa hubiera quedado sin efecto la subasta con posterioridad a su celebración.
-
-## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fc52ec2079fb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->
-
-Se modifica, con efectos de 3 de abril de 2025, por el art. 22.61 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.9 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifican los apartados 1 y 4 y se añade el apartado 6 por el art. 15.279 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_012` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:6a1e1217c293 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:54:11.713720 -->

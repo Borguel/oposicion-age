@@ -1,7 +1,7 @@
 # El Poder Judicial. El Consejo General del Poder Judicial. El Tribunal Supremo. La organización judicial española.
 
 - Oposición: **AUXILIAR** · bloque: `bloque_01` (Organización Pública) · tema: `tema_04`
-- Publicado: sí · fichas: 46
+- Publicado: sí · fichas: 43
 
 ## Ficha `sub_div_001` — Constitución Española.
 <!-- hash:d6c27f9e759a · fuente: BOE legislación consolidada BOE-A-1978-31229 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -410,11 +410,6 @@ A fin de determinar la incapacidad para investigar o enjuiciar en un asunto dete
 
 6. Los delitos a los que se refieren los apartados 3 y 4 solamente serán perseguibles en España previa interposición de querella por el agraviado o por el Ministerio Fiscal.
 
-## Ficha `sub_div_010` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:d70a451e90d8 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
-
-Se modifica la letra b) del apartado 2 por la disposición final 2.1 de la Ley Orgánica 9/2021, de 1 de julio. Ref. BOE-A-2021-10957#df-2 Se modifica el apartado 4.e) por la disposición final 1 de la Ley Orgánica 2/2015, de 30 de marzo. Ref. BOE-A-2015-3440. Se modifican los apartados 2, 4 y 5, y se añade el 6 por el art. único.1 de la Ley Orgánica 1/2014, de 13 de marzo. Ref. BOE-A-2014-2709. Se modifican los apartados 4 y 5 por el art. 1.1 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se modifica el apartado 4 por el art. 1.1 de la Ley Orgánica 13/2007, de 19 de noviembre. Ref. BOE-A-2007-19879. Se reordena la letra g) como h) y se añade la letra g) del apartado 4 por el art. único de la Ley Orgánica 3/2005, de 8 de julio. Ref. BOE-A-2005-11863. Se modifican los apartados 2.a) y 4.e) por la disposición final única de la Ley Orgánica 11/1999, de 30 de abril. Ref. BOE-A-1999-9744 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
-
 ## Ficha `sub_div_011` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:9b8d82d13a25 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
@@ -770,11 +765,6 @@ Para el conocimiento de los recursos contra resoluciones de las Secciones Civile
 
 2.º De las recusaciones de sus magistrados y magistradas, cuando la competencia no esté atribuida a la Sala especial existente a estos efectos en los Tribunales Superiores de Justicia.
 
-## Ficha `sub_div_022` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:7ed564569393 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
-
-Se modifica por el art. 1.18 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifican los apartados 2 a 4 por el art. único.2 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Téngase en cuenta que la modificación del apartado 2.3º, en relación con los recursos contra las resoluciones de la Oficina Española de Patentes y Marcas que pongan fin a la vía administrativa, entrará en vigor el día 14 de enero de 2023, según se establece en la disposición final 5 de la citada Ley Orgánica. Se modifica el párrafo 2 del número 2 y se añade el número 6 al apartado 1 por la disposición final 1.4 de la Ley Orgánica 13/2015, de 5 de octubre. Ref. BOE-A-2015-10725. Se modifica el apartado 2.2 por el art. único.21 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifica por el art. 1.2 de la Ley Orgánica 1/2009, de 3 de noviembre. Ref. BOE-A-2009-17492. Se añade el párrafo 4º del apartado 1 y el último párrafo del apartado 4 por el art. 45 y 46 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se modifica el apartado 4 por el art. 2.4 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812 Se modifica el párrafo 3º del apartado 1 por el art. 1.2 de la Ley Orgánica 5/2003, de 27 de mayo. Ref. BOE-A-2003-10614 Se modifica por el art. 1.6 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactado el apartado 5.b) conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
-
 ## Ficha `sub_div_023` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:596a46337179 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
@@ -844,11 +834,10 @@ m) Los procesos para la efectividad de los derechos reconocidos en el artículo 
 n) Cualesquiera otras materias civiles relativas a la familia o la protección de la infancia o las personas con discapacidad.
 
 ## Ficha `sub_div_025` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:34ab9d5cdf78 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:19ee20d2e09f · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 86 ter.
 (Suprimido)
-Se suprime por el art. 1.24 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se modifica por el art. único.7 de la Ley Orgánica 7/2022, de 27 de julio. Ref. BOE-A-2022-12578#au Se modifican los apartados 1 y 2 por el art. único.23 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se modifican los apartados 1.4º y 3 y se deroga el 2.g) por el art. único.3 y disposición derogatoria de la Ley Orgánica 5/2011, de 20 de mayo. Ref. BOE-A-2011-8846. Se modifica la letra f) del apartado 2 y se añade el apartado 3 por la disposición final 1.1 y 2 de la Ley Orgánica 13/2007, de 19 de noviembre. Ref. BOE-A-2007-19879. Se modifica la letra g) del apartado 2 por el art. 1 de la Ley Orgánica 20/2003, de 23 de diciembre. Ref. BOE-A-2003-23645. Se añade por el art. 2.7 de la Ley Orgánica 8/2003, de 9 de julio. Ref. BOE-A-2003-13812
 
 ## Ficha `sub_div_026` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:31f31c47ed6e · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -922,17 +911,11 @@ e) La jurisdicción del juez o jueza del concurso se extiende a todas las cuesti
 
 A los solos efectos de la competencia específica a que se refiere el párrafo anterior, dicha Sección se denominará Tribunal de Marca de la Unión Europea y tendrá también competencia exclusiva para conocer de aquellas demandas civiles en las que se ejerciten acumuladas acciones relativas a marcas de la Unión y a marcas nacionales o internacionales idénticas o similares; y de aquellas en las que existiera cualquier otra conexión entre las acciones ejercitadas si al menos una de ellas estuviera basada en un registro o solicitud de marca de la Unión.
 
-## Ficha `sub_div_028` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:8b597e5b581c · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
-
-Se modifica por el art. 1.25 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade el apartado 3 por el art. único.1 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifica la letra b) y se añade la h) al apartado 1 por la disposición final 1.5 de la Ley Orgánica 13/2015, de 5 de octubre Ref. BOE-A-2015-10725. Se modifica la letra g) del apartado 1 por el art. único.2 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se modifica el apartado 2 por la disposición adicional 4 de la Ley Orgánica 2/2009, de 11 de diciembre. Ref. BOE-A-2009-19949. Se añade la letra g) del apartado 1 por el art. único de la Ley Orgánica 5/2006, de 5 de junio. Ref. BOE-A-2006-9957. Se modifica el apartado 1 por la disposición adicional 10.3 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760. Se añade el párrafo segundo al apartado 1.a) por el art. 2.1 de la Ley Orgánica 8/2002, de 24 de octubre. Ref. BOE-A-2002-20822 Se suprime el apartado 2 por el art. único.6 de la Ley Orgánica 6/1998, de 13 de julio. Ref. BOE-A-1998-16712 Se modifica el apartado 1 por el art. 2.2 de la Ley Orgánica 7/1988, de 28 de diciembre. Ref. BOE-A-1988-29621 Redactada la letra c) del apartado 1 conforme a la corrección de errores publicada en BOE núm. 264, de 4 de noviembre de 1985. Ref. BOE-A-1985-22752
-
 ## Ficha `sub_div_029` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:85ec455c7698 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:c4179eab5e56 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 Artículo 87 ter.
 (Suprimido)
-Se suprime por el art. 1.26 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a1 Se añade la letra h) al apartado 2 por el art. 1 de la Ley Orgánica 2/2022, de 21 de marzo. Ref. BOE-A-2022-4516#ap Se añade el apartado 6 por el art. único.2 de la Ley Orgánica 5/2018, de 28 de diciembre. Ref. BOE-A-2018-17988#au Se modifican las letras a) y d) y se añade la g) al apartado 1 por el art. único.25 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#aunico. Se añade la letra f) al apartado 1 por el art. único.3 de la Ley Orgánica 6/2014, de 29 de octubre. Ref. BOE-A-2014-11063. Se añade la letra e) del apartado 1 por la disposición final 1 de la Ley Orgánica 3/2005, de 8 de julio. Ref. BOE-A-2005-11863. Se añade por el art. 44 de la Ley Orgánica 1/2004, de 28 de diciembre. Ref. BOE-A-2004-21760.
 
 ## Ficha `sub_div_030` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:f6f923f0e321 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
@@ -1266,11 +1249,9 @@ El Ministerio Fiscal será oído cuando le afecte la materia sobre la que verse 
 3. (Suprimido)
 
 ## Ficha `sub_div_040` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
-<!-- hash:2782ea5a2a5b · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
+<!-- hash:e8333a8ef2a3 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->
 
 4. Cuando en el ejercicio de las atribuciones legalmente previstas en este artículo el Consejo General del Poder Judicial adopte medidas que comporten un incremento de gasto, será preciso informe favorable de la Administración competente que deba soportar dicho gasto.
-
-Se modifica el apartado 1.19ª por la disposición final 3.14 de la Ley Orgánica 7/2021, de 26 de mayo. Ref. BOE-A-2021-8806#df-3 Se modifica el apartado 1 y se suprime el 3 por el art. único.44 de la Ley Orgánica 4/2018, de 28 de diciembre. Ref. BOE-A-2018-17987 Se añade por el art. único.1 de la Ley Orgánica 4/2013, de 28 de junio. Ref. BOE-A-2013-7061.
 
 ## Ficha `sub_div_041` — Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.
 <!-- hash:52dee241bd73 · fuente: BOE legislación consolidada BOE-A-1985-12666 · ingesta: 2026-12-12T18:13:48.536359 -->

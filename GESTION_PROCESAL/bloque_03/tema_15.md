@@ -187,7 +187,7 @@ Artículo 6. Base imponible de la tasa.
 3. En los supuestos de acumulación de acciones o en los casos en que se reclamen distintas pretensiones en una misma demanda, reconvención o interposición de recurso, para el cálculo de la tasa se tendrá en cuenta la suma de las cuantías correspondientes a las pretensiones ejercitadas o las distintas acciones acumuladas. En el caso de que alguna de las pretensiones o acciones acumuladas no fuera susceptible de valoración económica, se aplicará a ésta la regla señalada en el apartado anterior.
 
 ## Ficha `sub_div_009` — Ley 10/2012, de 20 de noviembre, por la que se regulan determinadas tasas en el ámbito de la Administración de Justicia
-<!-- hash:25c890fb8b95 · fuente: BOE legislación consolidada BOE-A-2012-14301 · ingesta: 2026-12-13T23:54:22.975746 -->
+<!-- hash:433b25856633 · fuente: BOE legislación consolidada BOE-A-2012-14301 · ingesta: 2026-12-13T23:54:22.975746 -->
 
 Artículo 7. Determinación de la cuota tributaria.
 1. Sin perjuicio de su modificación en la forma prevista en el artículo 8, será exigible la cantidad fija que, en función de cada clase de proceso, se determina en la siguiente tabla:
@@ -201,8 +201,6 @@ En el orden social:
 Suplicación Casación 500 € 750 €
 2. Deberá satisfacerse, además, la cantidad que resulte de aplicar a la base imponible determinada con arreglo a lo dispuesto en el artículo anterior, el tipo de gravamen que corresponda, según la siguiente escala:
 De A Tipo – % Máximo variable 0 1.000.000 € 0,5 10.000 € Resto 0,25
-Téngase en cuenta que se declara la inconstitucionalidad y nulidad de las tasas destacadas en negrilla del apartado 1 y el apartado 2, con los efectos indicados en el fundamento jurídico 15, por Sentencia del TC 140/2016, de 21 de julio. Ref. BOE-A-2016-7905. Véase también la Sentencia del TC 227/2016, de 22 de diciembre. Ref. BOE-A-2017-909, la Sentencia 47/2017, de 27 de abril de 2017. Ref. BOE-A-2017-5904 y la Sentencia 92/2017, de 6 de julio. Ref. BOE-A-2017-9651
-Se declara la inconstitucionalidad y nulidad de las tasas destacadas en negrilla del apartado 1 y de todo el apartado 2, con los efectos indicados en el fundamento jurídico 15, por Sentencia del TC 140/2016, de 21 de julio. Ref. BOE-A-2016-7905. Véase también las Sentencias del TC 227/2016, de 22 de diciembre. Ref. BOE-A-2017-909, 47/2017, de 27 de abril de 2017. Ref. BOE-A-2017-5904, 55/2017, de 11 de mayo, Ref. BOE-A-2017-6851 y 92/2017, de 6 de julio. Ref. BOE-A-2017-9651 Se modifica el apartado 2 y se suprime el apartado 3 por el art.10.3 de la Ley 25/2015, de 28 de julio. Ref. BOE-A-2015-8469#a10. Téngase en cuenta que esta modificación ya se llevó a cabo por el art. 11.3 del Real Decreto-ley 1/2015, de 27 de febrero. Se modifica el apartado 2 y se suprime el apartado 3 por el art. 11.3 del Real Decreto-ley 1/2015, de 27 de febrero. Ref. BOE-A-2015-2109#a11. Se modifican los apartados 1 y 2 y se añade el 3 por el art. 1.6 a 8 del Real Decreto-Ley 3/2013, de 22 de febrero. Ref. BOE-A-2013-2029. Téngase en cuenta que se declara la inconstitucionalidad y nulidad del apartado 3 en la redacción dada por el citado Real Decreto-ley, con los efectos señalados en el fundamento jurídico 6, por Sentencia del TC 227/2016, de 22 de diciembre. Ref. BOE-A-2017-909.
 
 ## Ficha `sub_div_010` — Ley 10/2012, de 20 de noviembre, por la que se regulan determinadas tasas en el ámbito de la Administración de Justicia
 <!-- hash:e9cca9faaef7 · fuente: BOE legislación consolidada BOE-A-2012-14301 · ingesta: 2026-12-13T23:54:22.975746 -->

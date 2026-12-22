@@ -1,7 +1,7 @@
 # Cuestiones generales sobre el proceso civil: Las partes en el proceso civil: Capacidad procesal y capacidad para ser parte. Pluralidad de partes. Litisconsorcio activo y pasivo, su tratamiento procesal.
 
 - Oposición: **GESTION_PROCESAL** · bloque: `bloque_02` (Organización y funcionamiento de la Administración de Justicia) · tema: `tema_12`
-- Publicado: sí · fichas: 10
+- Publicado: sí · fichas: 9
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:705f053c9d86 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
@@ -224,8 +224,3 @@ La enervación extraordinaria prevista en este apartado podrá producirse aunque
 La Administración General de Estado compensará los gastos en los que incurran las Comunidades Autónomas en aplicación de lo dispuesto en este apartado, con excepción de los posibles intereses que pudieran devengarse como consecuencia del retraso en el cumplimiento en la obligación de enervación.
 
 En la Comunidad Autónoma del País Vasco y en la Comunidad Foral de Navarra la instrumentación financiera se acordará bilateralmente con arreglo a sus respectivos regímenes económicos y financieros.
-
-## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:b7bc98de9d15 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T23:52:35.791459 -->
-
-Se añade el apartado 6 por el art. 5.2 del Real Decreto-ley 29/2026, de 6 de octubre. Ref. BOE-A-2026-20823#a5 Téngase en cuenta para su aplicación la disposición transitoria segunda del citado Real Decrerto-ley. Se deja sin efecto la adición del apartado 6 por Resolución de 2 de octubre de 2026 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 26/2026, de 29 de septiembre. Ref. BOE-A-2026-20526 Se añade el apartado 6 por el art 5.2 del Real Decreto-ley 26/2026, de 29 de septiembre. Ref. BOE-A-2026-20266#a5 Téngase en cuenta para su aplicación la disposición transitoria segunda del citado Real Decrerto-ley. Se modifica el apartado 2, con efectos de 3 de abril de 2025, por el art. 22.2 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifica el párrafo primero del apartado 4 por el art. 103.3 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 4 por el art. 2.1 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se modifica el apartado 4 por el art. 4.1 de la Ley 37/2011, de 10 de octubre. Ref. BOE-A-2011-15937. Se modifica el apartado 4 y se añade el apartado 5 por el art. 2.2 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 1 y el párrafo primero del apartado 2 entran en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifican el apartado 1, el párrafo primero del apartado 2 y el párrafo primero del apartado 4 por el art. 15.9 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493 Se modifica el segundo párrafo del apartado 4 por la disposición final 3.1 de la Ley 23/2003, de 10 de julio. Ref. BOE-A-2003-13863

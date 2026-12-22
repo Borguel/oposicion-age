@@ -1,7 +1,7 @@
 # Los procedimientos de ejecución en la Ley de Enjuiciamiento Civil. Clases de ejecución: disposiciones generales de cada una de ellas. Especial referencia a la libranza de mandamientos, efectividad de los embargos acordados en el decreto acordando medidas ejecutivas concretas para llevar a cabo lo dispuesto por la orden general de ejecución y en los decretos de mejora, averiguación patrimonial, preparación procesal de la vía de apremio de muebles e inmuebles, actas de celebración de subastas y trámite de depósito judicial. Las medidas cautelares.
 
 - Oposición: **TRAMITACION_PROCESAL** · bloque: `bloque_02` (Derecho procesal) · tema: `tema_02`
-- Publicado: sí · fichas: 74
+- Publicado: sí · fichas: 73
 
 ## Ficha `sub_div_001` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:a947a3351891 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:43.222430 -->
@@ -237,7 +237,7 @@ Artículo 548. Plazo de espera de la ejecución de resoluciones procesales o arb
 No se despachará ejecución de resoluciones procesales o arbitrales o de acuerdos de mediación, dentro de los veinte días posteriores a aquel en que la resolución de condena sea firme, o la resolución de aprobación del convenio o de firma del acuerdo haya sido notificada al ejecutado.
 
 ## Ficha `sub_div_010` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:7419d3d588f3 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:43.222430 -->
+<!-- hash:51711c101564 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:43.222430 -->
 
 Artículo 549. Demanda ejecutiva. Contenido.
 1. Sólo se despachará ejecución a petición de parte, en forma de demanda, en la que se expresarán:
@@ -248,10 +248,8 @@ Artículo 549. Demanda ejecutiva. Contenido.
 5.º La persona o personas, con expresión de sus circunstancias identificativas, frente a las que se pretenda el despacho de la ejecución, por aparecer en el título como deudores o por estar sujetos a la ejecución según lo dispuesto en los artículos 538 a 544 de esta Ley.
 2. Cuando el título ejecutivo sea una resolución del Letrado de la Administración de Justicia o una sentencia o resolución dictada por el Tribunal competente para conocer de la ejecución, la demanda ejecutiva podrá limitarse a la solicitud de que se despache la ejecución, identificando la sentencia o resolución cuya ejecución se pretenda.
 3. En la sentencia condenatoria de todos los tipos de desahucio, o en los decretos que pongan fin al referido desahucio si no hubiera oposición al requerimiento, la solicitud de su ejecución en la demanda de desahucio será suficiente para la ejecución directa de dichas resoluciones, sin necesidad de ningún otro trámite para proceder al lanzamiento en el día y hora exacta señalados en la propia sentencia o en el día y hora exacta que se hubiera fijado al ordenar la realización del requerimiento al demandado.
-Téngase en cuenta que esta actualización del apartado 3, establecida por el art. 103.103 del Real Decreto-ley 6/2023, de 19 de diciembre, Ref. BOE-A-2023-25758#a1-15, entra en vigor el 20 de marzo de 2024, según determina la disposición final 9.2 del citado Real Decreto-ley. Redacción anterior: "3. En la sentencia condenatoria de todos los tipos de desahucio, o en los decretos que pongan fin al referido desahucio si no hubiera oposición al requerimiento, la solicitud de su ejecución en la demanda de desahucio será suficiente para la ejecución directa de dichas resoluciones, sin necesidad de ningún otro trámite para proceder al lanzamiento en el día y hora exacta señalados en la propia sentencia o en el día y hora exacta que se hubiera fijado al ordenar la realización del requerimiento al demandado, todo ello según el apartado 5 del artículo 440."
 4. El plazo de espera legal al que se refiere el artículo anterior no será de aplicación en la ejecución de resoluciones de condena de desahucio por falta de pago de rentas o cantidades debidas, o por expiración legal o contractual del plazo, que se regirá por lo previsto en tales casos.
 No obstante, cuando se trate de vivienda habitual, con carácter previo al lanzamiento deberá haberse procedido en los términos de los apartados 5, 6 y 7 del artículo 441 de esta ley.
-Se modifica el apartado 3 por el art. 103.103 del Real Decreto-ley 6/2023, de 19 de diciembre. Ref. BOE-A-2023-25758#a1-15 Esta modificación entra en vigor el 20 de marzo de 2024, según establece la disposición final 9.2 del citado Real Decreto-ley. Se modifican los apartados 3 y 4 por la disposición final 5.5 de la Ley 12/2023, de 24 de mayo. Ref. BOE-A-2023-12203#df-5 Se modifica el apartado 4 por el art. 3.4 del Real Decreto-ley 7/2019, de 1 de marzo. Ref. BOE-A-2019-3108#at Se deja sin efecto la modificación del apartado 4 por Resolución de 22 de enero de 2019 que publica el Acuerdo del Congreso de los Diputados por el que se deroga el Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2019-799 Se modifica el apartado 4 por el art. 3.2 del Real Decreto-ley 21/2018, de 14 de diciembre. Ref. BOE-A-2018-17293#at Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica el apartado 3 por el art. 2.6 de la Ley 4/2013, de 4 de junio. Ref. BOE-A-2013-5941. Se añaden los apartados 3 y 4 por el art. 2.17 de la Ley 19/2009, de 23 de noviembre. Ref. BOE-A-2009-18733 Téngase en cuenta que el apartado 2 entra en vigor el 4 de mayo de 2010, según la redacción dada por la Ley 13/2009. Se modifica el apartado 2 por el art. 15.220 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_011` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:d307f44ed3e1 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:43.222430 -->
@@ -966,11 +964,6 @@ Si no hubiera habido mejora, o ésta finalmente no se hubiera llevado a efecto, 
 5. En cualquier momento anterior a la aprobación del remate o de la adjudicación al ejecutante podrá el ejecutado liberar sus bienes pagando íntegramente lo que se deba al ejecutante por principal, intereses y costas. En este supuesto, el letrado o letrada de la Administración de Justicia acordará mediante decreto la cancelación de la subasta o dejar sin efecto la misma si ya hubiera concluido.
 
 6. Consignada, cuando proceda, en la cuenta de depósitos y consignaciones, la diferencia entre lo depositado y el precio total del remate, se ordenará al Portal de Subastas la devolución de los depósitos de los postores que han reservado postura. También se ordenará la devolución de esos depósitos cuando el mejor postor haya sido el ejecutante, cuando la persona presentada por el ejecutado para mejorar postura haya ingresado el depósito requerido para ello, o cuando por cualquier otra causa hubiera quedado sin efecto la subasta con posterioridad a su celebración.
-
-## Ficha `sub_div_043` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
-<!-- hash:fc52ec2079fb · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:43.222430 -->
-
-Se modifica, con efectos de 3 de abril de 2025, por el art. 22.61 de la Ley Orgánica 1/2025, de 2 de enero. Ref. BOE-A-2025-76#a2-4 Se modifican las referencias a "Secretarios judiciales" por la disposición adicional 1 de la Ley Orgánica 7/2015, de 21 de julio. Ref. BOE-A-2015-8167#daprimera Se modifica por el art. 1.9 de la Ley 19/2015, de 13 de julio. Ref. BOE-A-2015-7851#aprimero. Se modifican los apartados 1 y 4 y se añade el apartado 6 por el art. 15.279 de la Ley 13/2009, de 3 de noviembre. Ref. BOE-A-2009-17493
 
 ## Ficha `sub_div_044` — Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil.
 <!-- hash:6a1e1217c293 · fuente: BOE legislación consolidada BOE-A-2000-323 · ingesta: 2026-12-13T22:52:43.222430 -->

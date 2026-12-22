@@ -1,7 +1,7 @@
 # Gastos plurianuales. Modificaciones de los créditos iniciales. Transferencias de crédito. Créditos extraordinarios. Suplementos de crédito. Ampliaciones de créditos. Incorporaciones de créditos. Generaciones de créditos.
 
 - Oposición: **GACE** · bloque: `bloque_06` (Gestión financiera y Seguridad Social) · tema: `tema_03`
-- Publicado: sí · fichas: 29
+- Publicado: sí · fichas: 28
 
 ## Ficha `sub_div_014` — Real Decreto 612/1997, de 25 de abril, de desarrollo del artículo 63 del texto refundido de la Ley General Presupuestari
 <!-- hash:dcdac9339d3e · fuente: - · ingesta: - -->
@@ -2147,11 +2147,6 @@ En el caso de que la financiación propuesta para la modificación del presupues
 La financiación de las ampliaciones de crédito en el Presupuesto de las Entidades de la Seguridad Social podrá realizarse con cargo a la parte del remanente de tesorería al fin del ejercicio anterior que no haya sido aplicada en el presupuesto, con mayores ingresos sobre los previstos inicialmente o con baja en otros créditos del presupuesto. Si los ingresos proceden de aportaciones del Estado mayores a las inicialmente previstas en el presupuesto, la ampliación de crédito podrá autorizarse una vez efectuado el reconocimiento del derecho por parte de la correspondiente entidad.
 
 4. No podrán ampliarse créditos que hayan sido previamente minorados, salvo en el ámbito de las entidades que integran el sistema de la Seguridad Social y en el de la sección 06 "Deuda Pública" siempre que su aprobación no reduzca la capacidad de financiación del Estado en el ejercicio, computada en la forma establecida en el artículo 27 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera o cuando la minoración resulte de un traspaso de competencias a las Comunidades Autónomas.
-
-## Ficha `sub_n_006` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
-<!-- hash:889af6700e84 · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:44.880878 -->
-
-Se modifica el apartado 2.a) por la disposición final 2 de la Ley 19/2021, de 20 de diciembre. Ref. BOE-A-2021-21007#df-2 Se añade la letra h) al apartado 2 por la disposición final 4 de la Ley 10/2021, de 9 de julio. Ref. BOE-A-2021-11472#df-4 Se añade la letra h) al apartado 2 por la disposición final 4 del Real Decreto-ley 28/2020, de 22 de septiembre. Ref. BOE-A-2020-11043#df-4 Se deja sin efecto la modificación por la que se añade la letra h) al apartado 2, por Resolución de 10 de septiembre de 2020 que publica el Acuerdo del Congreso de los Diputados por el que deroga el Real Decreto-ley 27/2020, de 4 de agosto. Ref. BOE-A-2020-10491 Se añade la letra h) al apartado 2 por la disposición final 9 del Real Decreto-ley 27/2020, de 4 de agosto. Ref. BOE-A-2020-9131#df-9 Se modifica el apartado 2.a) por la disposición final 2 del Real Decreto-ley 20/2020, de 29 de mayo. Ref. BOE-A-2020-5493#df-2 Se modifica el párrafo 2 del apartado 3 por la disposición final 8.3 de la Ley 36/2014, de 26 de diciembre. Ref. BOE-A-2014-13612. Se modifican los apartados 2.a), 3 y 4 por la disposición final 5.6 y 7 de la Ley 2/2012, de 29 de junio. Ref. BOE-A-2012-8745. Se modifica el apartado 2.d) y e), con efectos de 1 de enero de 2009, por la disposición final 10.2 de la Ley 2/2008, de 23 de diciembre. Ref. BOE-A-2008-20744 Se modifica el apartado 2, con efectos de 1 de enero de 2008, por la disposición final 12.1 de la Ley 51/2007, de 26 de diciembre. Ref. BOE-A-2007-22295 Se modifica el apartado 4, con efectos de 1 de enero de 2007, por la disposición final 9.2 de la Ley 42/2006, de 28 de diciembre. Ref. BOE-A-2006-22865
 
 ## Ficha `sub_n_007` — Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 <!-- hash:fb5ae2bfcccd · fuente: BOE legislación consolidada BOE-A-2003-21614 · ingesta: 2026-12-12T19:37:44.880878 -->
