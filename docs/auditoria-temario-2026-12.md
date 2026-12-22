@@ -143,9 +143,20 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
   «huérfano» que en realidad es una disposición con numeración de dos palabras («trigésima novena») cuyo título el detector no reconoce. Alterados en la auditoría: 6 (los falsos
   positivos conocidos).
 
+## Octava ronda: fichas «solo notas» (22-12-2026)
+- **Qué eran.** 218 fichas que el limpiador de notas se saltaba por su guarda del 50 %: (A) 95 fichas formadas SOLO por notas de historia legislativa (restos de las notas del último
+  artículo de la ficha anterior, sin articulado), (B) fichas de artículos suprimidos («Artículo 98. (Suprimido)») con muchas notas y (C) artículos con tantas reformas que las notas
+  superaban la mitad de la ficha (LEC, LGSS, LJCA…). El articulado de B y C estaba intacto.
+- **Qué se hizo.** `limpiar_notas_temario.py` ahora admite `--max-reduccion` (umbral, 0,995 en esta pasada, exigiendo ≥ 3 palabras de texto restante) y `--retirar-vacias` (borra la ficha
+  que solo tiene notas si no es la única de su tema y ninguna pregunta del banco la tiene en `fichas_origen`; copia íntegra previa en `backup_fichas_solo_notas`). Aplicado a las seis
+  oposiciones (sin Metro): **93 fichas retiradas** (AGE 11, GACE 2, Auxiliar 8, Auxilio 21, Tramitación 23, Gestión 28) y unas 120 fichas con notas pesadas limpiadas (`backup_limpieza_notas_temario`).
+  Dos fichas de solo notas de Gestión (`bloque_03/tema_02/sub_div_003` y `bloque_03/tema_03/sub_div_003`) se dejan porque alguna pregunta del banco las usa como origen: hay que revisar
+  esas preguntas (nacidas del texto de una nota, no del articulado) antes de retirarlas.
+- **Comprobación posterior en vivo.** Limpiador: 0 notas pendientes en las seis oposiciones; cobertura: alterados = 6 (los falsos positivos conocidos), 9.131 fichas; fragmentos sueltos: sin cambios (24 «desconocido» legítimos + 1 «huérfano» válido).
+
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
-2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). Quedan las ~200 fichas que solo contienen notas de artículos derogados.
+2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). (Cerrado el 22-12) Las ~200 fichas de solo notas: limpiadas o retiradas (ver «Octava ronda»); quedan 2 de Gestión con preguntas ligadas.
 3. (Cerrado el 21-12) Notas vencidas y fragmentos sueltos. Queda depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
 4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
    comprobó la cobertura de epígrafes y las versiones (Windows 11/Microsoft 365).
