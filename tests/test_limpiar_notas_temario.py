@@ -159,3 +159,13 @@ def test_sin_retirar_vacias_no_se_borra_nada(monkeypatch):
     monkeypatch.setattr(ln, "recorrer", lambda d, c: fichas)
     ln.procesar(db, "Temario X", aplicar=True, max_reduccion=0.95, oposicion="AGE")
     assert not borradas and "f2" in store
+
+
+def test_permitir_con_preguntas_solo_afecta_a_la_ruta_indicada(monkeypatch):
+    store = {"f1": {"titulo": "ley", "texto": "Artículo 3. Texto del artículo de ejemplo con varias palabras."}, "f2": {"titulo": "ley", "texto": NOTA},
+             "f3": {"titulo": "ley", "texto": NOTA}}
+    borradas = []
+    fichas, db = _montar(store, borradas, {}, usadas={"b-t-f2", "b-t-f3"})
+    monkeypatch.setattr(ln, "recorrer", lambda d, c: fichas)
+    ln.procesar(db, "Temario X", aplicar=True, retirar_vacias=True, oposicion="AGE", permitir_con_preguntas={"b/t/f2"})
+    assert borradas == ["f2"] and set(store) == {"f1", "f3"}

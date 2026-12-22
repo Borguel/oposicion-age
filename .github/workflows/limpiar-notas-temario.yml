@@ -22,6 +22,10 @@ on:
         description: "Fracción máxima de texto que puede perder una ficha (0.5 normal; 0.95 para las fichas con articulado y más de la mitad de notas)"
         required: false
         default: "0.5"
+      permitir_con_preguntas:
+        description: "Rutas bloque/tema/sub (comas) de fichas solo-notas que se retiran aunque alguna pregunta las cite (solo tras revisar esas preguntas)"
+        required: false
+        default: ""
       retirar_vacias:
         description: "si = borrar (con copia en backup_fichas_solo_notas) las fichas que solo contienen notas y no usa ninguna pregunta; no = dejarlas"
         required: false
@@ -48,7 +52,8 @@ jobs:
           OPOS: ${{ github.event.inputs.oposiciones }}
           MAXRED: ${{ github.event.inputs.max_reduccion }}
           RETIRAR: ${{ github.event.inputs.retirar_vacias }}
-        run: python limpiar_notas_temario.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"} --max-reduccion "${MAXRED:-0.5}" $([ "$RETIRAR" = "si" ] && echo --retirar-vacias)
+          PERMITIR: ${{ github.event.inputs.permitir_con_preguntas }}
+        run: python limpiar_notas_temario.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"} --max-reduccion "${MAXRED:-0.5}" $([ "$RETIRAR" = "si" ] && echo --retirar-vacias) ${PERMITIR:+--permitir-con-preguntas "$PERMITIR"}
       - uses: actions/upload-artifact@v7
         if: always()
         with:

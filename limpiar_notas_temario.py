@@ -27,6 +27,7 @@ from oposiciones import OPOSICIONES
 COL_BACKUP = "backup_limpieza_notas_temario"
 COL_BACKUP_VACIAS = "backup_fichas_solo_notas"
 MAX_REDUCCION = 0.5  # una ficha que perdería más de esta fracción de su texto se deja sin tocar (revisión manual)
+MOTIVO_PREGUNTAS = "alguna pregunta del banco la usa como origen"
 MIN_PALABRAS_RESTANTES = 3  # con umbral alto, lo que queda tras limpiar debe ser al menos esto (no un residuo)
 
 
@@ -64,7 +65,7 @@ def motivo_no_retirable(db, oposicion, coleccion, bloque, tema, fid, n_fichas_te
         from banco_preguntas_ia import coleccion_banco_preguntas
         consulta = db.collection(coleccion_banco_preguntas(oposicion)).where("fichas_origen", "array_contains", etiqueta).limit(1)
         if any(True for _ in consulta.stream()):
-            return "alguna pregunta del banco la usa como origen"
+            return MOTIVO_PREGUNTAS
     except Exception as e:  # sin poder comprobarlo, no se borra
         return f"no se pudo comprobar las preguntas ({type(e).__name__})"
     return None
@@ -80,7 +81,7 @@ def recorrer(db, coleccion):
                 yield bloque.id, tema.id, ficha.reference, ficha.id, ficha.to_dict() or {}
 
 
-def procesar(db, coleccion, aplicar=False, max_reduccion=MAX_REDUCCION, retirar_vacias=False, oposicion=None):
+def procesar(db, coleccion, aplicar=False, max_reduccion=MAX_REDUCCION, retirar_vacias=False, oposicion=None, permitir_con_preguntas=()):
     informe = {"fichas": 0, "afectadas": 0, "lineas": 0, "caracteres": 0, "omitidas_por_seguridad": [], "ejemplos": [], "conservadas": 0, "ejemplos_conservadas": [], "por_tema": {}, "abiertas": 0, "ejemplos_abiertas": [],
                "solo_notas_vacias": 0, "solo_notas_retiradas": 0, "solo_notas_no_retirables": [], "ejemplos_vacias": [], "ejemplos_parciales_altas": [], "parciales_altas": 0}
     fecha = datetime.utcnow().isoformat()
@@ -117,6 +118,8 @@ def procesar(db, coleccion, aplicar=False, max_reduccion=MAX_REDUCCION, retirar_
                 informe["omitidas_por_seguridad"].append({"ficha": ruta, "antes": len(original), "despues": 0})
                 continue
             motivo = motivo_no_retirable(db, oposicion, coleccion, bloque, tema, fid, por_tema[(bloque, tema)])
+            if motivo == MOTIVO_PREGUNTAS and ruta in permitir_con_preguntas:
+                motivo = None  # decisión expresa del dueño tras revisar esas preguntas contra el BOE (las preguntas NO se tocan)
             if motivo:
                 informe["solo_notas_no_retirables"].append({"ficha": ruta, "motivo": motivo})
                 continue
@@ -154,6 +157,7 @@ def main():
     ap.add_argument("--aplicar", action="store_true")
     ap.add_argument("--oposiciones", default="", help="Claves separadas por comas (por defecto todas)")
     ap.add_argument("--max-reduccion", type=float, default=MAX_REDUCCION, help="fracción máxima de texto que puede perder una ficha (0-1; defecto 0,5)")
+    ap.add_argument("--permitir-con-preguntas", default="", help="rutas bloque/tema/sub (separadas por comas) de fichas solo-notas que se retiran aunque alguna pregunta las cite, tras revisarlas")
     ap.add_argument("--retirar-vacias", action="store_true", help="borrar (con copia en backup_fichas_solo_notas) las fichas que solo contienen notas")
     args = ap.parse_args()
     if not 0 < args.max_reduccion <= 1:
@@ -172,7 +176,8 @@ def main():
     informe = {}
     for clave in claves:
         coleccion = OPOSICIONES[clave]["coleccion_temario"]
-        informe[clave] = {"coleccion": coleccion, **procesar(db, coleccion, aplicar=args.aplicar, max_reduccion=args.max_reduccion, retirar_vacias=args.retirar_vacias, oposicion=clave)}
+        informe[clave] = {"coleccion": coleccion, **procesar(db, coleccion, aplicar=args.aplicar, max_reduccion=args.max_reduccion, retirar_vacias=args.retirar_vacias, oposicion=clave,
+                                                          permitir_con_preguntas={r.strip() for r in args.permitir_con_preguntas.split(",") if r.strip()})}
         r = informe[clave]
         print(f"{clave}: {r['fichas']} fichas, {r['afectadas']} con notas ({r['lineas']} líneas, {r['caracteres']} caracteres), "
               f"{len(r['omitidas_por_seguridad'])} omitidas por seguridad, {r['conservadas']} notas conservadas por efecto pendiente, {r['abiertas']} acaban en «Redacción anterior: \"», "
