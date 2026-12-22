@@ -83,3 +83,79 @@ def test_nota_con_fecha_ya_pasada_se_limpia_y_con_fecha_futura_se_conserva():
     assert boe_texto.es_nota_consolidada(vencida, conservar_efecto_pendiente=True)
     assert not boe_texto.es_nota_consolidada(futura, conservar_efecto_pendiente=True) or datetime.date.today() >= datetime.date(2027, 1, 2)
     assert not boe_texto.es_nota_consolidada(sin_fecha, conservar_efecto_pendiente=True)
+
+
+def _montar(store, borradas, copias, usadas=()):
+    """Falso Firestore: fichas en `store`; `usadas` = etiquetas que alguna pregunta del banco tiene en fichas_origen."""
+    class Ref:
+        def __init__(self, k): self.k = k
+        def update(self, d): store[self.k].update(d)
+        def delete(self): borradas.append(self.k); del store[self.k]
+    fichas = [("b", "t", Ref(k), k, dict(v)) for k, v in list(store.items())]
+
+    class Cons:
+        def __init__(self, etiqueta): self.etiqueta = etiqueta
+        def limit(self, _n): return self
+        def stream(self): return iter([object()] if self.etiqueta in usadas else [])
+
+    class Col:
+        def __init__(self, nombre): self.nombre = nombre
+        def document(self, i):
+            class D:
+                def set(_s, datos): copias[(self.nombre, i)] = datos
+            return D()
+        def where(self, _campo, _op, valor): return Cons(valor)
+
+    class DB:
+        def collection(self, n): return Col(n)
+    return fichas, DB()
+
+
+def test_umbral_alto_limpia_ficha_con_articulado_y_mas_de_la_mitad_de_notas(monkeypatch):
+    texto = "Artículo 5. Los plazos se cuentan por días hábiles salvo disposición en contrario.\n" + "\n".join([NOTA] * 6)
+    store = {"f1": {"texto": texto}}
+    fichas, db = _montar(store, [], {})
+    monkeypatch.setattr(ln, "recorrer", lambda d, c: fichas)
+    informe = ln.procesar(db, "Temario X", aplicar=False)  # umbral por defecto 0,5: se salta
+    assert informe["afectadas"] == 0 and len(informe["omitidas_por_seguridad"]) == 1
+    informe = ln.procesar(db, "Temario X", aplicar=True, max_reduccion=0.95)
+    assert informe["afectadas"] == 1 and informe["parciales_altas"] == 1
+    assert store["f1"]["texto"].startswith("Artículo 5.") and "Ref. BOE" not in store["f1"]["texto"]
+
+
+def test_es_seguro_con_umbral_alto_exige_algo_de_texto():
+    assert ln.es_seguro("a " * 100, "Artículo 98 (Suprimido)", 0.95)
+    assert not ln.es_seguro("a " * 100, "Artículo", 0.95)
+    assert not ln.es_seguro("a " * 100, "", 0.95)
+
+
+def test_retirar_vacias_borra_con_copia_y_respeta_ficha_unica_y_preguntas(monkeypatch):
+    store = {"f1": {"titulo": "ley", "texto": "Artículo 3. Texto del artículo de ejemplo con varias palabras."}, "f2": {"titulo": "ley", "texto": NOTA},
+             "f3": {"titulo": "ley", "texto": NOTA}}
+    borradas, copias = [], {}
+    fichas, db = _montar(store, borradas, copias, usadas={"b-t-f3"})
+    monkeypatch.setattr(ln, "recorrer", lambda d, c: fichas)
+    informe = ln.procesar(db, "Temario X", aplicar=False, max_reduccion=0.95, retirar_vacias=True, oposicion="AGE")
+    assert informe["solo_notas_vacias"] == 2 and informe["solo_notas_retiradas"] == 1 and not borradas
+    assert [x["ficha"] for x in informe["solo_notas_no_retirables"]] == ["b/t/f3"]
+    ln.procesar(db, "Temario X", aplicar=True, max_reduccion=0.95, retirar_vacias=True, oposicion="AGE")
+    assert borradas == ["f2"] and ("backup_fichas_solo_notas", "Temario_X__b__t__f2") in copias
+    assert set(store) == {"f1", "f3"}
+
+
+def test_no_retira_la_unica_ficha_del_tema(monkeypatch):
+    store = {"f1": {"titulo": "ley", "texto": NOTA}}
+    borradas = []
+    fichas, db = _montar(store, borradas, {})
+    monkeypatch.setattr(ln, "recorrer", lambda d, c: fichas)
+    informe = ln.procesar(db, "Temario X", aplicar=True, retirar_vacias=True, oposicion="AGE")
+    assert not borradas and informe["solo_notas_no_retirables"][0]["motivo"] == "es la única ficha del tema"
+
+
+def test_sin_retirar_vacias_no_se_borra_nada(monkeypatch):
+    store = {"f1": {"texto": "Artículo 1. Algo de texto suficiente para esta prueba."}, "f2": {"texto": NOTA}}
+    borradas = []
+    fichas, db = _montar(store, borradas, {})
+    monkeypatch.setattr(ln, "recorrer", lambda d, c: fichas)
+    ln.procesar(db, "Temario X", aplicar=True, max_reduccion=0.95, oposicion="AGE")
+    assert not borradas and "f2" in store

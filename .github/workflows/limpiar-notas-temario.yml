@@ -18,6 +18,18 @@ on:
         description: "Opcional: claves separadas por comas (p. ej. AGE,GACE). Vacío = todas"
         required: false
         default: ""
+      max_reduccion:
+        description: "Fracción máxima de texto que puede perder una ficha (0.5 normal; 0.95 para las fichas con articulado y más de la mitad de notas)"
+        required: false
+        default: "0.5"
+      retirar_vacias:
+        description: "si = borrar (con copia en backup_fichas_solo_notas) las fichas que solo contienen notas y no usa ninguna pregunta; no = dejarlas"
+        required: false
+        default: "no"
+        type: choice
+        options:
+          - "no"
+          - "si"
 
 jobs:
   limpiar:
@@ -34,7 +46,9 @@ jobs:
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           OPOS: ${{ github.event.inputs.oposiciones }}
-        run: python limpiar_notas_temario.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"}
+          MAXRED: ${{ github.event.inputs.max_reduccion }}
+          RETIRAR: ${{ github.event.inputs.retirar_vacias }}
+        run: python limpiar_notas_temario.py --${{ github.event.inputs.accion }} ${OPOS:+--oposiciones "$OPOS"} --max-reduccion "${MAXRED:-0.5}" $([ "$RETIRAR" = "si" ] && echo --retirar-vacias)
       - uses: actions/upload-artifact@v7
         if: always()
         with:
