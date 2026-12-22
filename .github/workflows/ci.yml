@@ -65,8 +65,11 @@ jobs:
       - name: bandit (seguridad, Python)
         run: bandit -r . -c pyproject.toml
 
+      # GHSA-rr9w-vmjp-9cg9 / CVE-2026-137940 (22-12-2026): Pillow 13.0.0 (la última versión, sin parche publicado) falla al
+      # dividir con ImageMath un entero INT32_MIN entre -1. El código NO usa PIL.ImageMath (grep sin resultados), así que no es
+      # alcanzable. REVISAR cuando salga Pillow > 13.0.0 y quitar esta excepción.
       - name: pip-audit (vulnerabilidades conocidas en dependencias)
-        run: pip-audit -r requirements.txt
+        run: pip-audit -r requirements.txt --ignore-vuln GHSA-rr9w-vmjp-9cg9
 
   lighthouse:
     name: Lighthouse (informativo, no bloquea el PR)
