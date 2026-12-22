@@ -100,6 +100,15 @@ Pendiente conocido del extractor: Tramitación JUS/1166/2017 ordinario ej1 (#104
 - **Cómo repetirlo** (p. ej. cuando salga la lista de aprobados con nota final): descargar los PDF de la página oficial a una carpeta local y ejecutar
   `python resumir_notas_justicia.py <carpeta> <plazas.json>` (imprime solo agregados; `tests/test_resumir_notas_justicia.py`), copiar el resultado a `resultados` y regenerar con
   `python -c "import blog_justicia as b; b.generar()"` + `python generar_sitemap.py`.
+
+### Notas de Gestión Procesal (PJC/1549/2025), ejercicios 1 y 2 — publicadas el 22-12-2026
+- El Tribunal acordó el 18-12-2026 y el Ministerio publicó el 21-12-2026 las relaciones de aptos (12 ámbitos × 2 ejercicios) y los listados anonimizados de no aptos
+  ([página oficial](https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/gesti%C3%B3n-pa-pjc15492025)). Cifras agregadas del pack de la otra IA, recontadas por nosotros sobre los 27 PDF
+  (2.223 aptos E1, 1.914 aptos E2 = 1.914 que superan ambos para 725 plazas; 30 aptos de reserva para 73 plazas).
+- **Aún no hay nota de corte**: falta el tercer ejercicio (desarrollo, sobre 25, mínimo 12,5). La página solo da una referencia orientativa por ámbito (subtotal E1+E2 de la última plaza), marcada como estimación propia.
+- Datos en `datos_justicia_blog/notas_corte.json` (clave `resultados` del proceso PJC/1549/2025 de Gestión) y `calendario.json`; generador `blog_justicia_extra.blog_notas_gestion`;
+  artículo `blog/notas-gestion-procesal-pjc-1549-2025-resultados-y-nota-de-corte/`. Páginas actualizadas: `nota-de-corte-gestion-procesal` y `convocatoria-gestion-procesal-orden-pjc-1549-2025`.
+- **Pendiente**: fecha y notas del tercer ejercicio, relación de aprobados (BOE, base 7.7) y nota de corte real; al salir, sustituir la referencia orientativa por los cortes oficiales.
 - La **nota de corte orientativa** es una estimación propia (puesto N entre quienes superan ambos ejercicios en cada ámbito y cupo general); no incluye reserva de discapacidad,
   llamamientos ni puntuación de lenguas. Hay que sustituirla por la oficial cuando se publique la relación de aprobados.
 
