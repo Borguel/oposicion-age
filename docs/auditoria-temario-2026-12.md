@@ -152,11 +152,14 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
   oposiciones (sin Metro): **93 fichas retiradas** (AGE 11, GACE 2, Auxiliar 8, Auxilio 21, Tramitación 23, Gestión 28) y unas 120 fichas con notas pesadas limpiadas (`backup_limpieza_notas_temario`).
   Dos fichas de solo notas de Gestión (`bloque_03/tema_02/sub_div_003` y `bloque_03/tema_03/sub_div_003`) se dejan porque alguna pregunta del banco las usa como origen: hay que revisar
   esas preguntas (nacidas del texto de una nota, no del articulado) antes de retirarlas.
+- **Las 2 fichas con preguntas.** `bloque_03/tema_02/sub_div_003` y `bloque_03/tema_03/sub_div_003` eran la misma ficha de notas de la LEC repetida en dos temas. Cada una tenía 1 pregunta del banco
+  como origen (art. 413 LEC y plazo de impugnaciones del art. 438.9 LEC): se comprobaron contra el texto consolidado del BOE y son correctas, así que se conservan; las fichas se retiraron
+  (`--permitir-con-preguntas`, copia en `backup_fichas_solo_notas`). Esas dos preguntas ya no se marcarán automáticamente si cambia el art. 413 o el 438.
 - **Comprobación posterior en vivo.** Limpiador: 0 notas pendientes en las seis oposiciones; cobertura: alterados = 6 (los falsos positivos conocidos), 9.131 fichas; fragmentos sueltos: sin cambios (24 «desconocido» legítimos + 1 «huérfano» válido).
 
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
-2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). (Cerrado el 22-12) Las ~200 fichas de solo notas: limpiadas o retiradas (ver «Octava ronda»); quedan 2 de Gestión con preguntas ligadas.
+2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). (Cerrado el 22-12) Las ~200 fichas de solo notas: limpiadas o retiradas (ver «Octava ronda»); las 2 de Gestión con preguntas ligadas también se retiraron el 22-12 tras revisar esas preguntas contra el BOE.
 3. (Cerrado el 21-12) Notas vencidas y fragmentos sueltos. Queda depurar versiones antiguas duplicadas dentro de una ficha (p. ej. Ley 50/1997 arts. 20-25).
 4. Lectura completa del contenido propio restante (ofimática ≈330.000 caracteres, atención al público, Registro Civil, documentos de Justicia): hasta ahora solo se
    comprobó la cobertura de epígrafes y las versiones (Windows 11/Microsoft 365).
