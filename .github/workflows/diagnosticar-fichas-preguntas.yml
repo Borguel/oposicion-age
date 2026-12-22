@@ -1,0 +1,31 @@
+name: Diagnosticar fichas del temario y las preguntas que las usan (solo lectura)
+
+# Muestra el texto de unas fichas y las preguntas del banco de IA que las tienen como origen. No escribe nada.
+on:
+  workflow_dispatch:
+    inputs:
+      op:
+        description: "Clave de la oposición (p. ej. GESTION_PROCESAL)"
+        required: true
+      fichas:
+        description: "Fichas separadas por comas: bloque_03/tema_02/sub_div_003,bloque_03/tema_03/sub_div_003"
+        required: true
+
+jobs:
+  diagnosticar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Diagnosticar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          OP: ${{ github.event.inputs.op }}
+          FICHAS: ${{ github.event.inputs.fichas }}
+        run: python diagnosticar_fichas_preguntas.py "$OP" "$FICHAS"
