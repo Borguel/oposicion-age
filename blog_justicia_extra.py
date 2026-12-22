@@ -167,7 +167,9 @@ def blog_nota_de_corte(slug):
         f"Procesos con listas publicadas: {', '.join(p['clave'] for p in cien)}.",
         "Ninguna convocatoria publica una cifra oficial de «presentados»: los datos de esta página son <strong>conteos exactos sobre las listas oficiales</strong> de aptos y no aptos, etiquetados como tales.",
         ("Auxilio Judicial: el Tribunal publicó el 18-12-2026 las notas de los ejercicios 1 y 2 de la Orden PJC/1549/2025, con una <strong>nota de corte orientativa</strong> por ámbito en esta página; aún no hay lista de aprobados con la nota final."
-         if k == "AUXILIO" else f"El proceso de la Orden PJC/1549/2025 sigue en curso: a {HOY_NOTAS} solo hay plantillas, sin notas ni lista de aprobados."),
+         if k == "AUXILIO" else
+         ("Gestión Procesal: el Tribunal publicó el 21-12-2026 las notas de los ejercicios 1 y 2 de la Orden PJC/1549/2025; <strong>aún no hay nota de corte</strong> porque falta el tercer ejercicio."
+          if k == "GESTION" else f"El proceso de la Orden PJC/1549/2025 sigue en curso: a {HOY_NOTAS} solo hay plantillas, sin notas ni lista de aprobados.")),
     ])
     h += aviso(f"Datos del informe de resultados elaborado a partir de los documentos oficiales del BOE y del Ministerio de Justicia (cada lista enlazada), a {HOY_NOTAS}. Una «nota de corte» no es una nota mínima: la mínima para aprobar cada ejercicio la fija la convocatoria (30/60 en el primero).")
     h += h2("lista", "Cómo se calcula y qué puntúa")
@@ -177,9 +179,9 @@ def blog_nota_de_corte(slug):
           '      <li><strong>Cupo de discapacidad</strong>: las plazas de reserva desiertas no se acumulan al cupo general, por eso su corte puede ser muy inferior.</li>\n    </ul>\n')
     for p in en_curso:
         if p.get("resultados"):
-            h += resumen_nota_corte_auxilio(p["resultados"])
+            h += resumen_nota_corte_gestion(p["resultados"]) if k == "GESTION" else resumen_nota_corte_auxilio(p["resultados"])
             h += h2("calendario", f"{p['clave']}: proceso en curso")
-            h += (f'    <p>Plazas: {e(p["plazas"])}. Examen: {e(p["examen"])}. Estado a {HOY_NOTAS}: {e(p["estado"])}.</p>\n'
+            h += (f'    <p>Plazas: {e(p["plazas"])}. Examen: {e(p["examen"])}. Estado a {HOY_NOTAS_GESTION if k == "GESTION" else HOY_NOTAS}: {e(p["estado"])}.</p>\n'
                   f'    <p>Notas mínimas fijadas en la convocatoria: {e(p["minimos"])}.</p>\n')
             continue
         h += h2("calendario", f"{p['clave']}: proceso en curso")
@@ -403,6 +405,199 @@ def blog_notas_auxilio():
         SLUG_NOTAS_AUXILIO, "Notas de Auxilio Judicial 2026 (PJC/1549/2025): aptos, no aptos y nota de corte orientativa",
         f"Notas de Auxilio Judicial publicadas el 18-12-2026: {num(r['aptos1'])} aptos en el primer ejercicio, {num(r['aptos_ambos'])} superan los dos y nota de corte orientativa por ámbito.",
         "Resultados", "Resultados del primer y segundo ejercicio de Auxilio Judicial (Orden PJC/1549/2025): cifras, tramos, aspirantes por plaza y nota de corte orientativa por ámbito.", h, faqs)
+
+
+# ---------------------------------------------------------------------------
+# 2 ter) Notas publicadas del primer y segundo ejercicio de Gestión Procesal (PJC/1549/2025)
+# ---------------------------------------------------------------------------
+SLUG_NOTAS_GESTION = "notas-gestion-procesal-pjc-1549-2025-resultados-y-nota-de-corte"
+GESTION = "gestion-procesal"
+HOY_NOTAS_GESTION = "22-12-2026"  # fecha en que se leyó la web oficial de Gestión Procesal con las notas publicadas
+
+
+def resultados_gestion():
+    """Resultados publicados (agregados, sin datos personales) del proceso PJC/1549/2025 de Gestión Procesal."""
+    proceso = next(p for p in cargar("notas_corte.json")["procesos"]["gestion"] if p["clave"] == "PJC/1549/2025")
+    return proceso["resultados"]
+
+
+def _tramos_gestion(tramos, cabecera):
+    return tabla_md([cabecera, "Aspirantes"], [(f"{k} puntos", num(v)) for k, v in tramos])
+
+
+def _fila_ambito_gestion(a):
+    gen, res = a["general"], a["reserva"]
+    por_plaza = f"{gen['aptos_ambos'] / gen['plazas']:.2f}".replace(".", ",") if gen["plazas"] else "—"
+    return (a["ambito"], f"{gen['plazas']} + {res['plazas']}", num(gen["aptos1"] + res["aptos1"]), num(gen["aptos2"] + res["aptos2"]),
+            f"{num(gen['aptos_ambos'])} + {num(res['aptos_ambos'])}", por_plaza)
+
+
+def tabla_subtotal_orientativo(r):
+    filas = []
+    for a in r["ambitos"]:
+        g_ = a["general"]
+        u = nota_es(g_["umbral"]) if g_.get("umbral") is not None else "—"
+        filas.append((a["ambito"], g_["plazas"], num(g_["aptos_ambos"]), u))
+    return tabla_md(["Ámbito (cupo general)", "Plazas", "Aptos en los dos ejercicios", "Subtotal de E1+E2 en la posición de la última plaza (sobre 75)"], filas)
+
+
+def tabla_reserva_gestion(r):
+    filas = [(a["ambito"], a["reserva"]["plazas"], num(a["reserva"]["aptos1"]), num(a["reserva"]["aptos_ambos"]),
+              "No" if a["reserva"]["aptos_ambos"] < a["reserva"]["plazas"] else ("Sí" if a["reserva"]["plazas"] else "—")) for a in r["ambitos"]]
+    return tabla_md(["Ámbito (reserva de discapacidad)", "Plazas", "Aptos en el 1.er ejercicio", "Aptos en los dos ejercicios", "¿Podrían cubrirse todas?"], filas)
+
+
+def bloque_aviso_subtotal_gestion():
+    return aviso(
+        "<strong>Estimación propia, no oficial, y no es la nota de corte.</strong> Es el subtotal de los ejercicios 1 y 2 (sobre 75) de quien ocupa la posición de la última plaza de su ámbito "
+        "entre quienes han superado los dos ejercicios. Falta el <strong>tercer ejercicio</strong> (de desarrollo, sobre 25 y mínimo 12,5), que reordenará la clasificación y eliminará a quien no lo supere; "
+        "además se aplicarán la reserva de discapacidad, las plazas desiertas y la puntuación de las lenguas cooficiales. No se calcula en el cupo de reserva, donde los aptos en los dos ejercicios son menos que las plazas.")
+
+
+def aviso_reserva_gestion(r):
+    plazas = r["plazas_reserva"]
+    aptos = sum(a["reserva"]["aptos_ambos"] for a in r["ambitos"])
+    return aviso(
+        f"<strong>Cupo de reserva de discapacidad:</strong> solo {num(aptos)} aspirantes superan los dos ejercicios frente a {plazas} plazas, y las plazas de reserva que queden desiertas "
+        "<strong>no se acumulan</strong> al cupo general (base 1 de la convocatoria). En varios ámbitos no se podrá cubrir ni aunque todos superen el tercer ejercicio "
+        "(Cataluña, 2 aptos para 12 plazas; Madrid, 6 para 17; Aragón, La Rioja y País Vasco, ninguno).")
+
+
+def bloque_enlaces_oficiales_gestion(r):
+    doc = r["documentos"]
+    return enlaces([("Página oficial del proceso (Ministerio de Justicia)", r["pagina"]),
+                    ("Acuerdo del Tribunal de 18-12-2026", doc["acuerdo_notas"]),
+                    ("Listado anonimizado de no aptos, ejercicio 1", doc["no_aptos1"]), ("Listado anonimizado de no aptos, ejercicio 2", doc["no_aptos2"]),
+                    ("Orden PJC/1549/2025 (BOE-A-2025-27053)", "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf")])
+
+
+def bloque_listas_por_ambito_gestion(r):
+    filas = [(a["ambito"], f"[Ejercicio 1]({a['ej1']})", f"[Ejercicio 2]({a['ej2']})") for a in r["documentos"]["listas"]]
+    return tabla_md(["Ámbito", "Relación de aptos del 1.er ejercicio", "Relación de aptos del 2.º ejercicio"], filas)
+
+
+def resumen_nota_corte_gestion(r):
+    """Bloque para el artículo general de nota de corte de Gestión: cifras clave, aviso de que aún no hay nota de corte y enlace al artículo completo."""
+    por_plaza = f"{r['aptos_ambos'] / r['plazas']:.2f}".replace(".", ",")
+    h = h2("grafico", "PJC/1549/2025: notas publicadas y todavía sin nota de corte")
+    h += tabla_md(["Dato", "Valor"], [
+        ("Notas publicadas", "Ejercicios 1 y 2: acuerdo del Tribunal de 18-12-2026, publicado el 21-12-2026"),
+        ("1.er ejercicio (test, sobre 60)", f"{num(r['calificados1'])} calificados: {num(r['aptos1'])} aptos y {num(r['no_aptos1'])} no aptos; mínimo para aprobar 30"),
+        ("2.º ejercicio (caso práctico, sobre 15)", f"{num(r['calificados2'])} calificados: {num(r['aptos2'])} aptos y {num(r['no_aptos2'])} no aptos; mínimo para aprobar 7,5"),
+        ("Superan los dos ejercicios", f"{num(r['aptos_ambos'])} aspirantes para {r['plazas']} plazas ({r['plazas_general']} de cupo general y {r['plazas_reserva']} de reserva): {por_plaza} por plaza"),
+        ("Subtotal medio de los ejercicios 1 y 2 de quienes superan ambos", f"{nota_es(r['total']['media'])} sobre 75 (mediana {nota_es(r['total']['mediana'])})"),
+        ("Nota de corte", "Todavía no existe: falta el tercer ejercicio (sobre 25, mínimo 12,5)")])
+    h += aviso("<strong>Aún no hay nota de corte de Gestión Procesal en 2026.</strong> La nota total (sobre 100) suma los tres ejercicios y solo se conocerá con el tercero. "
+               "En el artículo de resultados tienes, por ámbito, una referencia orientativa con los ejercicios 1 y 2.")
+    h += f'    <p><a href="/borrador-oposiciones/blog/{SLUG_NOTAS_GESTION}/">Todas las notas de Gestión Procesal 2026: tramos, aspirantes por plaza y enlaces oficiales →</a></p>\n'
+    h += bloque_enlaces_oficiales_gestion(r)
+    return h
+
+
+def blog_notas_gestion():
+    r = resultados_gestion()
+    cu = CUERPOS[GESTION]
+    e1, e2, tot = r["ej1"], r["ej2"], r["total"]
+    por_plaza = f"{r['aptos_ambos'] / r['plazas']:.2f}".replace(".", ",")
+    aptos_reserva = sum(a["reserva"]["aptos_ambos"] for a in r["ambitos"])
+    h = esencial([
+        "<strong>El Tribunal acordó el 18-12-2026 y el Ministerio publicó el 21-12-2026 las notas de los ejercicios 1 y 2</strong> de Gestión Procesal y Administrativa, acceso libre (Orden PJC/1549/2025): "
+        "relaciones de aptos por ámbito territorial y cupo, y listados anonimizados de no aptos.",
+        f"<strong>Primer ejercicio:</strong> {num(r['calificados1'])} calificados, {num(r['aptos1'])} aptos ({porcentaje(r['aptos1'], r['calificados1'])}) y {num(r['no_aptos1'])} no aptos. Nota mínima para aprobar: 30 sobre 60.",
+        f"<strong>Segundo ejercicio:</strong> {num(r['calificados2'])} calificados (todos los aptos del primero), {num(r['aptos2'])} aptos ({porcentaje(r['aptos2'], r['calificados2'])}) y {num(r['no_aptos2'])} no aptos. Nota mínima: 7,5 sobre 15.",
+        f"<strong>Superan los dos ejercicios {num(r['aptos_ambos'])} aspirantes</strong> para {r['plazas']} plazas: {por_plaza} aspirantes por plaza.",
+        "<strong>No hay nota de corte todavía:</strong> falta el tercer ejercicio (de desarrollo, sobre 25 y con mínimo de 12,5) y la nota final suma los tres. Lo que ves aquí por ámbito es solo una referencia orientativa.",
+        f"<strong>Cupo de reserva de discapacidad:</strong> {num(aptos_reserva)} aptos en los dos ejercicios frente a {r['plazas_reserva']} plazas, y las desiertas no se acumulan al cupo general.",
+    ])
+    h += aviso(f"Cifras calculadas por Domina tu Opo sobre las listas oficiales publicadas por el Ministerio de Justicia (leídas el {HOY_NOTAS_GESTION}); todo cálculo propio se señala como estimación propia, no oficial. "
+               "No se reproduce ningún nombre ni DNI: para consultar tu nota entra en la web oficial del proceso con los enlaces de esta página.")
+
+    h += h2("calendario", "Qué ha publicado el Tribunal")
+    h += ('    <p>El Tribunal Calificador Único del Cuerpo de Gestión Procesal y Administrativa (turno libre) acordó el 18-12-2026, tras calificar los dos primeros ejercicios del examen del 3 de octubre '
+          'y del examen de incidencias del 19 de noviembre, hacer públicas las relaciones de aspirantes de cada ámbito territorial que han alcanzado el mínimo (base 7.2 de la Orden PJC/1549/2025), '
+          'con su puntuación, y los listados anonimizados de las personas no aptas con su calificación. Quien no aparece en las relaciones de aptos es no apto y queda excluido del proceso. '
+          'El Ministerio las publicó en su web el 21-12-2026. El acuerdo no abre ningún plazo de alegaciones ni de elección de destino y no anuncia fecha para el siguiente paso.</p>\n')
+    h += bloque_enlaces_oficiales_gestion(r)
+
+    h += h2("grafico", "Primer ejercicio: aptos, no aptos y notas")
+    h += tabla_md(["Dato", "Valor"], [
+        ("Calificados", num(r["calificados1"])), ("Aptos (30 puntos o más)", f"{num(r['aptos1'])} ({porcentaje(r['aptos1'], r['calificados1'])})"),
+        ("No aptos", f"{num(r['no_aptos1'])} ({porcentaje(r['no_aptos1'], r['calificados1'])})"),
+        ("Aptos por cupo", f"{num(r['aptos1_general'])} del cupo general y {num(r['aptos1_reserva'])} de la reserva de discapacidad"),
+        ("Nota mediana de los aptos", f"{nota_es(e1['aptos']['mediana'])} sobre 60"), ("Nota media de los aptos", f"{nota_es(e1['aptos']['media'])} sobre 60"),
+        ("Nota máxima", f"{nota_es(e1['aptos']['maxima'])} sobre 60"),
+        ("Nota media de los no aptos", f"{nota_es(e1['no_aptos']['media'])} sobre 60 (la máxima fue {nota_es(e1['no_aptos']['maxima'])})")])
+    h += _tramos_gestion(e1["tramos"], "Tramo de nota (aptos)")
+    h += ('    <p>El test tiene 100 preguntas: cada acierto suma 0,60 y cada error resta 0,15 (las respuestas en blanco no puntúan), con un máximo de 60 y un mínimo de 30. '
+          '<a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cuántos aciertos necesitas →</a></p>\n')
+
+    h += h2("grafico", "Segundo ejercicio: caso práctico")
+    h += tabla_md(["Dato", "Valor"], [
+        ("Calificados", num(r["calificados2"])), ("Aptos (7,5 puntos o más)", f"{num(r['aptos2'])} ({porcentaje(r['aptos2'], r['calificados2'])})"),
+        ("No aptos", f"{num(r['no_aptos2'])} ({porcentaje(r['no_aptos2'], r['calificados2'])})"),
+        ("Aptos por cupo", f"{num(r['aptos2_general'])} del cupo general y {num(r['aptos2_reserva'])} de la reserva de discapacidad"),
+        ("Nota mediana de los aptos", f"{nota_es(e2['aptos']['mediana'])} sobre 15"), ("Nota media de los aptos", f"{nota_es(e2['aptos']['media'])} sobre 15"),
+        ("Nota máxima", f"{nota_es(e2['aptos']['maxima'])} sobre 15"),
+        ("Nota media de los no aptos", f"{nota_es(e2['no_aptos']['media'])} sobre 15 (la máxima fue {nota_es(e2['no_aptos']['maxima'])})")])
+    h += _tramos_gestion(e2["tramos"], "Tramo de nota (aptos)")
+    h += ('    <p>Es un caso práctico de 10 preguntas tipo test: cada acierto suma 1,5 y cada error resta 0,3, con un máximo de 15 y un mínimo de 7,5. '
+          f'Solo se calificó el segundo ejercicio a quienes habían superado el primero: {num(r["calificados2"])} personas, de las que {num(r["aptos2"])} lo superaron y {num(r["no_aptos2"])} no.</p>\n')
+
+    h += h2("grafico", "Suma de los ejercicios 1 y 2 (sobre 75)")
+    h += tabla_md(["Dato", "Valor"], [
+        ("Superan los dos ejercicios", f"{num(r['aptos_ambos'])} aspirantes"), ("Subtotal mínimo", f"{nota_es(tot['minima'])} sobre 75"),
+        ("Subtotal mediano", f"{nota_es(tot['mediana'])} sobre 75"), ("Subtotal medio", f"{nota_es(tot['media'])} sobre 75"), ("Subtotal máximo", f"{nota_es(tot['maxima'])} sobre 75")])
+    h += _tramos_gestion(tot["tramos"], "Tramo de subtotal E1+E2")
+    h += ('    <p>Este subtotal <strong>no es la nota final</strong>: el tercer ejercicio aporta hasta 25 puntos más (mínimo 12,5), de modo que la nota total del proceso es sobre 100.</p>\n')
+
+    h += h2("lista", "Quién sigue en el proceso, por ámbito territorial")
+    h += tabla_md(["Ámbito", "Plazas (general + reserva)", "Aptos 1.er ejercicio", "Aptos 2.º ejercicio", "Aptos en los dos (general + reserva)", "Aptos por plaza (cupo general)"],
+                  [_fila_ambito_gestion(a) for a in r["ambitos"]])
+    h += ('    <p>Cada aspirante concurre por un único ámbito territorial. Donde hay muchos aptos por plaza (Andalucía, con más de cinco por plaza) la competencia por el tercer ejercicio será mayor; '
+          'en La Rioja (1,67) y Navarra (1,77) hay menos de dos aptos por plaza y en Aragón y Canarias, alrededor de dos.</p>\n')
+    h += aviso_reserva_gestion(r)
+    h += tabla_reserva_gestion(r)
+
+    h += h2("grafico", "Referencia orientativa por ámbito (no es la nota de corte)")
+    h += tabla_subtotal_orientativo(r)
+    h += bloque_aviso_subtotal_gestion()
+
+    h += h2("informacion", "Cómo consultar tu nota")
+    h += ('    <ol>\n      <li>Entra en la <a href="' + r["pagina"] + '" target="_blank" rel="noopener">página oficial del proceso</a> y localiza las relaciones publicadas el 21 de diciembre de 2026.</li>\n'
+          '      <li>Abre la relación de aptos de <strong>tu ámbito territorial</strong> (ejercicio 1 y ejercicio 2): aparece tu DNI parcial, tus aciertos, errores, omisiones y tu nota.</li>\n'
+          '      <li>Si no estás en la relación de aptos, mira el listado anonimizado de no aptos: figura tu número de justificante de inscripción, tus aciertos y tu nota.</li>\n'
+          '      <li>Compara tu nota con las plantillas definitivas para revisar tus fallos.</li>\n    </ol>\n')
+    h += bloque_listas_por_ambito_gestion(r)
+
+    h += h2("calendario", "Qué ocurre ahora")
+    h += ('    <p>El siguiente hito es el <strong>tercer ejercicio</strong>, de desarrollo por escrito (cinco preguntas de contenido procesal, sobre 25 y con mínimo de 12,5), cuya fecha no se ha publicado. '
+          'Con sus notas el Tribunal elaborará la relación de personas que superan el proceso, que se publica en el BOE (base 7.7); después, el ejercicio optativo de lengua cooficial o de Derecho civil vasco '
+          'en el plazo máximo de un mes desde que se disponga de la relación de aprobados (base 7.5). El plazo de recurso contra la publicación de estas notas no consta en el acuerdo ni en las bases. '
+          '<a href="/borrador-oposiciones/blog/que-pasa-despues-de-aprobar-oposicion-justicia/">Qué pasa después de aprobar →</a></p>\n')
+    h += ('    <p>Fechas de cada hito y comparación con convocatorias anteriores: '
+          f'<a href="/borrador-oposiciones/blog/{slug_calendario(GESTION)}/">calendario de las convocatorias de Gestión Procesal →</a>. '
+          f'Notas de corte de convocatorias resueltas: <a href="/borrador-oposiciones/blog/{slug_nota(GESTION)}/">nota de corte de Gestión Procesal →</a>. '
+          f'La convocatoria: <a href="/borrador-oposiciones/blog/{g_slug_convocatoria(GESTION)}/">Orden PJC/1549/2025 →</a>.</p>\n')
+    h += enlaces_cuerpo(GESTION, SLUG_NOTAS_GESTION)
+    faqs = [
+        ("¿Cuándo se han publicado las notas de Gestión Procesal 2026?", "El Tribunal Calificador Único acordó el 18-12-2026 publicar las relaciones de aptos y no aptos de los ejercicios 1 y 2 de la Orden PJC/1549/2025, y el Ministerio las publicó en su web el 21-12-2026."),
+        ("¿Cuántos aspirantes han aprobado el primer ejercicio de Gestión Procesal?", f"{num(r['aptos1'])} de {num(r['calificados1'])} calificados ({porcentaje(r['aptos1'], r['calificados1'])}) alcanzaron el mínimo de 30 puntos sobre 60."),
+        ("¿Cuántos han superado el segundo ejercicio?", f"{num(r['aptos2'])} de {num(r['calificados2'])} calificados alcanzaron el mínimo de 7,5 puntos sobre 15. Como todos habían superado el primero, son {num(r['aptos_ambos'])} los aspirantes que superan los dos ejercicios."),
+        ("¿Cuál es la nota de corte de Gestión Procesal 2026?", "Todavía no existe: falta el tercer ejercicio (sobre 25, mínimo 12,5) y la nota final suma los tres. En esta página hay solo una referencia orientativa por ámbito con los ejercicios 1 y 2, que es una estimación propia y no oficial."),
+        ("¿Cuántas plazas hay y cuántos aspirantes por plaza?", f"Hay {r['plazas']} plazas ({r['plazas_general']} de cupo general y {r['plazas_reserva']} de reserva de discapacidad). Con {num(r['aptos_ambos'])} aspirantes que superan los dos ejercicios salen {por_plaza} por plaza, con grandes diferencias entre ámbitos."),
+        ("¿Qué pasa con las plazas de reserva de discapacidad?", f"Solo {num(aptos_reserva)} aspirantes superan los dos ejercicios en el cupo de reserva frente a {r['plazas_reserva']} plazas, y las plazas de reserva que queden desiertas no se acumulan al cupo general (base 1 de la convocatoria)."),
+        ("¿Cómo sé si estoy en la lista de aptos?", "En la web oficial del proceso, abre la relación de aptos de tu ámbito territorial. Si no apareces, estás en el listado anonimizado de no aptos, que se identifica con el número de justificante de inscripción."),
+        ("¿Cuándo es el tercer ejercicio?", "El Tribunal aún no ha publicado la fecha. El tercer ejercicio es de desarrollo por escrito, se puntúa sobre 25 y exige un mínimo de 12,5."),
+    ]
+    return SLUG_NOTAS_GESTION, articulo_faq(
+        SLUG_NOTAS_GESTION, "Notas de Gestión Procesal 2026 (PJC/1549/2025): aptos, no aptos y estado de la nota de corte",
+        f"Notas de Gestión Procesal publicadas el 21-12-2026: {num(r['aptos1'])} aptos en el primer ejercicio, {num(r['aptos_ambos'])} superan los dos y aún no hay nota de corte (falta el tercer ejercicio).",
+        "Resultados", "Resultados del primer y segundo ejercicio de Gestión Procesal (Orden PJC/1549/2025): cifras, tramos, aspirantes por plaza y referencia orientativa por ámbito.", h, faqs)
+
+
+def g_slug_convocatoria(slug):
+    from blog_justicia import slug_convocatoria
+    return slug_convocatoria(slug)
 
 
 # ---------------------------------------------------------------------------
@@ -773,6 +968,8 @@ def registro_extra():
         add(slug_funciones(s), k, "Funciones", f"Qué hace un funcionario de {cu['corto']}: funciones, destinos y carrera", "Funciones según la LOPJ, destinos posibles, traslados y promoción.")
     add(SLUG_NOTAS_AUXILIO, "AUXILIO", "Resultados", "Notas de Auxilio Judicial 2026 (PJC/1549/2025): aptos, no aptos y nota de corte orientativa",
         "Notas publicadas el 18-12-2026 del primer y segundo ejercicio, tramos, aspirantes por plaza, nota de corte orientativa por ámbito y enlaces oficiales.")
+    add(SLUG_NOTAS_GESTION, "GESTION", "Resultados", "Notas de Gestión Procesal 2026 (PJC/1549/2025): aptos, no aptos y estado de la nota de corte",
+        "Notas publicadas el 21-12-2026 del primer y segundo ejercicio, tramos, aspirantes por plaza, referencia orientativa por ámbito y enlaces oficiales.")
     gen = "GESTION TRAMITACION AUXILIO"
     add("oferta-empleo-publico-2026-justicia-plazas-y-convocatoria", gen, "Plazas", "Oferta de Empleo Público 2026 de Justicia: plazas de Gestión, Tramitación y Auxilio y convocatoria", "Plazas de la OEP 2026 y qué dice el BOE sobre cuándo se convoca.")
     add("promocion-interna-oposiciones-justicia-tramitacion-gestion", gen, "Promoción interna", "Promoción interna en Justicia: de Auxilio a Tramitación y de Tramitación a Gestión", "Requisitos, plazas, examen y concurso de méritos.")
@@ -787,4 +984,5 @@ def generar_articulos():
     for s in SLUGS:
         arts += [blog_sueldo(s), blog_nota_de_corte(s), blog_calendario(s), blog_funciones(s)]
     arts.append(blog_notas_auxilio())
+    arts.append(blog_notas_gestion())
     return arts

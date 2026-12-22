@@ -8,18 +8,444 @@
     "escala": "100",
     "plazas": "725 (652 general + 73 reserva discapacidad)",
     "examen": "03-10-2026 (incidencias 19-11-2026)",
-    "presentados": null,
+    "presentados": "5.142 calificados en el primer ejercicio (2.223 aptos y 2.919 no aptos), contado sobre las listas oficiales del Tribunal",
     "aprobados": null,
-    "estado": "en curso: a 19-12-2026 solo se han publicado las plantillas (ordinario: provisional 06-10-2026, definitiva 29-10-2026; incidencias: definitiva 04-12-2026); no hay notas ni lista de aprobados",
+    "estado": "en curso: publicadas las notas y las relaciones de aptos y no aptos de los ejercicios 1 y 2 (acuerdo del Tribunal de 18-12-2026, publicado el 21-12-2026) y las plantillas definitivas (ordinario 29-10-2026; incidencias 04-12-2026); falta el tercer ejercicio y la relación de aprobados con la nota final",
     "tabla": null,
     "minimos": "Primer ejercicio 30/60, segundo 7,5/15, tercero 12,5/25 (fijados en la Orden, anexo III)",
-    "lista": null,
+    "lista": "Notas de los ejercicios 1 y 2: acuerdo de 18-12-2026. Tercer ejercicio y lista final de aprobados: pendientes",
     "fuentes": [
      [
       "Orden PJC/1549/2025 (BOE-A-2025-27053)",
       "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf"
+     ],
+     [
+      "Página oficial del proceso (Ministerio de Justicia)",
+      "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/gesti%C3%B3n-pa-pjc15492025"
+     ],
+     [
+      "Acuerdo del Tribunal de 18-12-2026",
+      "https://www.mjusticia.gob.es/documents/696939/2864331/Acuerdo_publicaci%C3%B3n_E1_E2_Gest_Libre_1549_25.pdf/dcf98bcb-f0bc-8cd5-3c17-f64c2484bf11?t=1797861240911"
      ]
-    ]
+    ],
+    "resultados": {
+     "fecha": "22-12-2026",
+     "acuerdo": "18-12-2026",
+     "publicacion": "21-12-2026",
+     "pagina": "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/gesti%C3%B3n-pa-pjc15492025",
+     "plazas": 725,
+     "plazas_general": 652,
+     "plazas_reserva": 73,
+     "calificados1": 5142,
+     "aptos1": 2223,
+     "no_aptos1": 2919,
+     "calificados2": 2223,
+     "aptos2": 1914,
+     "no_aptos2": 309,
+     "aptos_ambos": 1914,
+     "aptos1_general": 2188,
+     "aptos1_reserva": 35,
+     "aptos2_general": 1884,
+     "aptos2_reserva": 30,
+     "ej1": {
+      "aptos": {
+       "media": 38.66,
+       "mediana": 37.95,
+       "maxima": 60.0
+      },
+      "no_aptos": {
+       "media": 18.73,
+       "mediana": 19.35,
+       "maxima": 29.85
+      },
+      "tramos": [
+       [
+        "30 a <35",
+        691
+       ],
+       [
+        "35 a <40",
+        677
+       ],
+       [
+        "40 a <45",
+        505
+       ],
+       [
+        "45 a <50",
+        275
+       ],
+       [
+        "50 a <55",
+        70
+       ],
+       [
+        "55 o más",
+        5
+       ]
+      ]
+     },
+     "ej2": {
+      "aptos": {
+       "media": 11.42,
+       "mediana": 11.4,
+       "maxima": 15.0
+      },
+      "no_aptos": {
+       "media": 5.22,
+       "mediana": 6.0,
+       "maxima": 7.2
+      },
+      "tramos": [
+       [
+        "7,5 a <9",
+        295
+       ],
+       [
+        "9 a <10,5",
+        422
+       ],
+       [
+        "10,5 a <12",
+        471
+       ],
+       [
+        "12 a <13,5",
+        406
+       ],
+       [
+        "13,5 o más",
+        320
+       ]
+      ]
+     },
+     "total": {
+      "minima": 37.8,
+      "mediana": 49.95,
+      "media": 50.66,
+      "maxima": 75.0,
+      "tramos": [
+       [
+        "37,5 a <45",
+        444
+       ],
+       [
+        "45 a <50",
+        530
+       ],
+       [
+        "50 a <55",
+        411
+       ],
+       [
+        "55 a <60",
+        311
+       ],
+       [
+        "60 a <65",
+        178
+       ],
+       [
+        "65 o más",
+        40
+       ]
+      ]
+     },
+     "ambitos": [
+      {
+       "ambito": "Andalucía",
+       "general": {
+        "plazas": 84,
+        "aptos1": 507,
+        "aptos2": 441,
+        "aptos_ambos": 441,
+        "umbral": 57.6,
+        "subtotal_mediano": 50.55
+       },
+       "reserva": {
+        "plazas": 10,
+        "aptos1": 8,
+        "aptos2": 7,
+        "aptos_ambos": 7,
+        "umbral": null,
+        "subtotal_mediano": 51.75
+       }
+      },
+      {
+       "ambito": "Aragón",
+       "general": {
+        "plazas": 20,
+        "aptos1": 52,
+        "aptos2": 40,
+        "aptos_ambos": 40,
+        "umbral": 51.6,
+        "subtotal_mediano": 51.6
+       },
+       "reserva": {
+        "plazas": 2,
+        "aptos1": 0,
+        "aptos2": 0,
+        "aptos_ambos": 0,
+        "umbral": null
+       }
+      },
+      {
+       "ambito": "Asturias",
+       "general": {
+        "plazas": 23,
+        "aptos1": 85,
+        "aptos2": 72,
+        "aptos_ambos": 72,
+        "umbral": 55.2,
+        "subtotal_mediano": 52.2
+       },
+       "reserva": {
+        "plazas": 3,
+        "aptos1": 4,
+        "aptos2": 2,
+        "aptos_ambos": 2,
+        "umbral": null,
+        "subtotal_mediano": 56.25
+       }
+      },
+      {
+       "ambito": "Canarias",
+       "general": {
+        "plazas": 39,
+        "aptos1": 87,
+        "aptos2": 79,
+        "aptos_ambos": 79,
+        "umbral": 50.55,
+        "subtotal_mediano": 50.1
+       },
+       "reserva": {
+        "plazas": 4,
+        "aptos1": 2,
+        "aptos2": 2,
+        "aptos_ambos": 2,
+        "umbral": null,
+        "subtotal_mediano": 43.5
+       }
+      },
+      {
+       "ambito": "Cantabria",
+       "general": {
+        "plazas": 4,
+        "aptos1": 16,
+        "aptos2": 14,
+        "aptos_ambos": 14,
+        "umbral": 55.95,
+        "subtotal_mediano": 50.62
+       },
+       "reserva": {
+        "plazas": 0,
+        "aptos1": 0,
+        "aptos2": 0,
+        "aptos_ambos": 0,
+        "umbral": null
+       }
+      },
+      {
+       "ambito": "Cataluña",
+       "general": {
+        "plazas": 112,
+        "aptos1": 310,
+        "aptos2": 275,
+        "aptos_ambos": 275,
+        "umbral": 51.75,
+        "subtotal_mediano": 50.1
+       },
+       "reserva": {
+        "plazas": 12,
+        "aptos1": 3,
+        "aptos2": 2,
+        "aptos_ambos": 2,
+        "umbral": null,
+        "subtotal_mediano": 46.95
+       }
+      },
+      {
+       "ambito": "Comunidad Valenciana",
+       "general": {
+        "plazas": 74,
+        "aptos1": 284,
+        "aptos2": 253,
+        "aptos_ambos": 253,
+        "umbral": 54.45,
+        "subtotal_mediano": 49.2
+       },
+       "reserva": {
+        "plazas": 8,
+        "aptos1": 5,
+        "aptos2": 5,
+        "aptos_ambos": 5,
+        "umbral": null,
+        "subtotal_mediano": 51.45
+       }
+      },
+      {
+       "ambito": "La Rioja",
+       "general": {
+        "plazas": 9,
+        "aptos1": 23,
+        "aptos2": 15,
+        "aptos_ambos": 15,
+        "umbral": 42.3,
+        "subtotal_mediano": 42.75
+       },
+       "reserva": {
+        "plazas": 1,
+        "aptos1": 0,
+        "aptos2": 0,
+        "aptos_ambos": 0,
+        "umbral": null
+       }
+      },
+      {
+       "ambito": "Madrid",
+       "general": {
+        "plazas": 142,
+        "aptos1": 406,
+        "aptos2": 341,
+        "aptos_ambos": 341,
+        "umbral": 51.75,
+        "subtotal_mediano": 49.5
+       },
+       "reserva": {
+        "plazas": 17,
+        "aptos1": 7,
+        "aptos2": 6,
+        "aptos_ambos": 6,
+        "umbral": null,
+        "subtotal_mediano": 47.7
+       }
+      },
+      {
+       "ambito": "Navarra",
+       "general": {
+        "plazas": 26,
+        "aptos1": 54,
+        "aptos2": 46,
+        "aptos_ambos": 46,
+        "umbral": 49.5,
+        "subtotal_mediano": 50.47
+       },
+       "reserva": {
+        "plazas": 3,
+        "aptos1": 1,
+        "aptos2": 1,
+        "aptos_ambos": 1,
+        "umbral": null,
+        "subtotal_mediano": 75.0
+       }
+      },
+      {
+       "ambito": "País Vasco",
+       "general": {
+        "plazas": 20,
+        "aptos1": 67,
+        "aptos2": 63,
+        "aptos_ambos": 63,
+        "umbral": 51.6,
+        "subtotal_mediano": 49.35
+       },
+       "reserva": {
+        "plazas": 2,
+        "aptos1": 0,
+        "aptos2": 0,
+        "aptos_ambos": 0,
+        "umbral": null
+       }
+      },
+      {
+       "ambito": "Ministerio de Justicia",
+       "general": {
+        "plazas": 99,
+        "aptos1": 297,
+        "aptos2": 245,
+        "aptos_ambos": 245,
+        "umbral": 51.9,
+        "subtotal_mediano": 49.95
+       },
+       "reserva": {
+        "plazas": 11,
+        "aptos1": 5,
+        "aptos2": 5,
+        "aptos_ambos": 5,
+        "umbral": null,
+        "subtotal_mediano": 42.45
+       }
+      }
+     ],
+     "documentos": {
+      "acuerdo_notas": "https://www.mjusticia.gob.es/documents/696939/2864331/Acuerdo_publicaci%C3%B3n_E1_E2_Gest_Libre_1549_25.pdf/dcf98bcb-f0bc-8cd5-3c17-f64c2484bf11?t=1797861240911",
+      "no_aptos1": "https://www.mjusticia.gob.es/documents/696939/2864331/zNO_APTOS_E1_Gest_Libre_1549_25.pdf/e898e869-1aad-61b3-cb40-1b0332dded35?t=1797861239462",
+      "no_aptos2": "https://www.mjusticia.gob.es/documents/696939/2864331/zNO_APTOS_E2_Gest_Libre_1549_25.pdf/c3d6eef6-b808-4a2f-1aee-b8a3f1f9652f?t=1797861240494",
+      "listas": [
+       {
+        "ambito": "Andalucía",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/ANDALUCIA_E1_Gest_Libre_1549_25.pdf/d6210734-09c3-5176-9625-c9f5c4d4065d?t=1797861241293",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/ANDALUCIA_E2_Gest_Libre_1549_25.pdf/ad60b62b-1bbb-7846-acdb-c7c155d2735b?t=1797861241789"
+       },
+       {
+        "ambito": "Aragón",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/ARAGON_E1_Gest_Libre_1549_25.pdf/c8667fee-119f-1b61-43c1-c903a6bf8dbd?t=1797861242237",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/ARAGON_E2_Gest_Libre_1549_25.pdf/27f5a4b8-430a-f5c8-b45d-760333798a5a?t=1797861242625"
+       },
+       {
+        "ambito": "Asturias",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/ASTURIAS_E1_Gest_Libre_1549_25.pdf/2de1c81f-bfc9-617d-afb3-fed481063a4d?t=1797861242969",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/ASTURIAS_E2_Gest_Libre_1549_25.pdf/92da11f8-744a-2871-ddbc-ed18b599f38b?t=1797861243385"
+       },
+       {
+        "ambito": "Canarias",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/CANARIAS_E1_Gest_Libre_1549_25.pdf/42141cf7-9b85-1566-1a4f-3840d201482d?t=1797861245032",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/CANARIAS_E2_Gest_Libre_1549_25.pdf/c5a9eb2b-89c1-5fb7-ea24-aab062ad88d6?t=1797861245431"
+       },
+       {
+        "ambito": "Cantabria",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/CANTABRIA_E1_Gest_Libre_1549_25.pdf/96a8a01e-8682-510a-ac44-6e25133cb604?t=1797861233707",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/CANTABRIA_E2_Gest_Libre_1549_25.pdf/c22ea230-ac86-ce4c-8768-d59815b730ae?t=1797861234066"
+       },
+       {
+        "ambito": "Cataluña",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/CATALU%C3%91A_E1_Gest_Libre_1549_25.pdf/0ce0269c-66db-2f44-a56a-d161f57f676f?t=1797861234521",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/CATALU%C3%91A_E2_Gest_Libre_1549_25.pdf/93ffef9d-ee5f-aa7c-16bb-ab3402b78321?t=1797861234925"
+       },
+       {
+        "ambito": "Comunidad Valenciana",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/C_VALENCIANA_E1_Gest_Libre_1549_25.pdf/30900a9b-7cc6-adfc-5dc5-805d39db3466?t=1797861244413",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/C.VALENCIANA_E2_Gest_Libre_1549_25.pdf/05851934-7777-054c-3721-aeab8bf3d997?t=1797861243991"
+       },
+       {
+        "ambito": "La Rioja",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/LA_RIOJA_E1_Gest_Libre_1549_25.pdf/c792ea4e-4ac0-ac75-b0e3-f39f5d353fd9?t=1797861235353",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/LA_RIOJA_E2_Gest_Libre_1549_25.pdf/7d949276-69ae-87b8-0e5f-dfb790b8ae2e?t=1797861235700"
+       },
+       {
+        "ambito": "Madrid",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/MADRID_E1_Gest_Libre_1549_25.pdf/cebae3f8-0591-db0a-c8a2-f8b1737c26a1?t=1797861236038",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/MADRID_E2_Gest_Libre_1549_25.pdf/422a4493-284a-3a0b-fc33-c66c96cc20ae?t=1797861236564"
+       },
+       {
+        "ambito": "Navarra",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/NAVARRA_E1_Gest_Libre_1549_25.pdf/86392885-e8e2-2701-c9d7-e7ebfa2c2ce5?t=1797861236999",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/NAVARRA_E2_Gest_Libre_1549_25.pdf/c8f9346f-bb98-99a9-2c10-c89211b35ee6?t=1797861237407"
+       },
+       {
+        "ambito": "País Vasco",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/PAIS_VASCO_E1_Gest_Libre_1549_25.pdf/dfcdc998-75e8-289f-f3ba-75e2c235348f?t=1797861237763",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/PAIS_VASCO_E2_Gest_Libre_1549_25.pdf/9721c67e-fce9-19dd-763b-77ae4914bf11?t=1797861238156"
+       },
+       {
+        "ambito": "Ministerio de Justicia",
+        "ej1": "https://www.mjusticia.gob.es/documents/696939/2864331/zMIN_JUSTICIA_E1_Gest_Libre_1549_25.pdf/51701192-b78c-dff5-e3da-b3a796dfb3c3?t=1797861239024",
+        "ej2": "https://www.mjusticia.gob.es/documents/696939/2864331/xMIN.JUSTICIA_E2_Gest_Libre_1549_25.pdf/31d2e4fa-a6ff-d25b-4df4-50a0ed0b8877?t=1797861238546"
+       }
+      ]
+     },
+     "metodo": "Recuentos y estadísticas propias sobre los 27 PDF oficiales (relaciones de aptos por ámbito y cupo y listados anonimizados de no aptos); no se reproduce ningún nombre, DNI ni justificante. El subtotal de quien ocupa la última plaza de cada ámbito es una estimación propia y no es la nota de corte: falta el tercer ejercicio."
+    }
    },
    {
     "clave": "PJC/1437/2024",
@@ -1077,7 +1503,7 @@
     "escala": "100",
     "plazas": "425 (382 + 43)",
     "examen": "03-10-2026 (incidencias 19-11-2026)",
-    "presentados": "7.609 calificados en el primer ejercicio (1.365 aptos y 6.244 no aptos). contado sobre las listas oficiales del Tribunal",
+    "presentados": "7.609 calificados en el primer ejercicio (1.365 aptos y 6.244 no aptos), contado sobre las listas oficiales del Tribunal",
     "aprobados": null,
     "estado": "en curso: publicadas las notas y las relaciones de aptos y no aptos de los ejercicios 1 y 2 (acuerdo del Tribunal de 18-12-2026) y las plantillas definitivas (ordinario 29-10-2026; incidencias 11-12-2026); falta la relación de aprobados con la nota final",
     "tabla": null,

@@ -217,6 +217,11 @@ AVISO_BORRADOR = ""  # las páginas ya son públicas (14-12-2026); se mantiene e
 # Novedades destacadas (arriba de /blog/, /blog/justicia/ y de la guía del cuerpo): lo último y más buscado, para que no quede
 # enterrado entre decenas de tarjetas. La más reciente va primero. «guia» = slug del cuerpo cuya guía la muestra.
 NOVEDADES = [
+    {"slug": "notas-gestion-procesal-pjc-1549-2025-resultados-y-nota-de-corte", "cuerpo": "GESTION", "guia": "gestion-procesal",
+     "fecha": "21-12-2026", "etiqueta": "Resultados",
+     "titulo": "Notas de Gestión Procesal 2026: aptos, no aptos y estado de la nota de corte",
+     "resumen": "El Tribunal ha publicado las notas de los ejercicios 1 y 2: 2.223 aptos en el primero y 1.914 que superan los dos. Cifras, tramos, aspirantes por plaza, "
+                "aviso del cupo de reserva y enlaces a las listas oficiales. Aún no hay nota de corte: falta el tercer ejercicio."},
     {"slug": "notas-auxilio-judicial-pjc-1549-2025-resultados-y-nota-de-corte", "cuerpo": "AUXILIO", "guia": "auxilio-judicial",
      "fecha": "18-12-2026", "etiqueta": "Resultados",
      "titulo": "Notas de Auxilio Judicial 2026: aptos, no aptos y nota de corte orientativa",

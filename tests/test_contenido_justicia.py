@@ -23,7 +23,7 @@ def _paginas():
 
 def test_todas_las_paginas_de_justicia_son_publicas_e_indexables():
     rutas = list(_paginas())
-    assert len(rutas) == 45
+    assert len(rutas) == 46
     for r in rutas:
         t = open(r, encoding="utf-8").read()
         assert "noindex" not in t, r
@@ -300,6 +300,50 @@ def test_el_articulo_de_notas_de_auxilio_enlaza_a_lo_oficial_y_no_publica_datos_
             c = a.get(cupo)
             if c and c.get("corte") is not None:
                 assert c["aptos_ambos"] >= max(5, c["plazas"])
+
+
+def test_el_articulo_de_notas_de_gestion_es_coherente_enlaza_a_lo_oficial_y_no_presenta_nota_de_corte():
+    """Gestión PJC/1549/2025 (ejercicios 1 y 2): cifras agregadas coherentes, sin datos personales y sin hacer pasar la referencia por nota de corte."""
+    import blog_justicia_extra as x
+
+    r = x.resultados_gestion()
+    slug, html_ = x.blog_notas_gestion()
+    assert slug == x.SLUG_NOTAS_GESTION
+    assert r["aptos1"] + r["no_aptos1"] == r["calificados1"] and r["aptos2"] + r["no_aptos2"] == r["calificados2"]
+    assert r["calificados2"] == r["aptos1"] and r["aptos_ambos"] == r["aptos2"] <= r["aptos1"] <= r["calificados1"]
+    ambitos = r["ambitos"]
+    assert len(ambitos) == 12
+    assert sum(a[k]["plazas"] for a in ambitos for k in ("general", "reserva")) == r["plazas"] == 725
+    assert sum(a["general"]["plazas"] for a in ambitos) == r["plazas_general"] == 652
+    assert sum(a["reserva"]["plazas"] for a in ambitos) == r["plazas_reserva"] == 73
+    for campo in ("aptos1", "aptos2", "aptos_ambos"):
+        assert sum(a[k][campo] for a in ambitos for k in ("general", "reserva")) == r[{"aptos1": "aptos1", "aptos2": "aptos2", "aptos_ambos": "aptos_ambos"}[campo]]
+    assert sum(a[k]["aptos_ambos"] for a in ambitos for k in ("general", "reserva")) == r["aptos_ambos"]
+    for tramos, total in ((r["ej1"]["tramos"], r["aptos1"]), (r["ej2"]["tramos"], r["aptos2"]), (r["total"]["tramos"], r["aptos_ambos"])):
+        assert sum(n for _, n in tramos) == total
+    # enlaces oficiales (solo redirige) y listas de los 12 ámbitos
+    assert "https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/gesti%C3%B3n-pa-pjc15492025" in html_
+    assert len(r["documentos"]["listas"]) == 12 and all(d["ej1"].startswith("https://www.mjusticia.gob.es/") for d in r["documentos"]["listas"])
+    assert html_.count("mjusticia.gob.es/documents/") >= 26
+    # sin datos de personas
+    assert "***" not in html_ and not re.search(r"\b7900\d{10,}\b", html_)
+    texto_datos = json.dumps(r, ensure_ascii=False)
+    assert "***" not in texto_datos and not re.search(r"\b7900\d{10,}\b", texto_datos)
+    # falta el tercer ejercicio: lo orientativo se marca como estimación propia y NO se presenta como nota de corte
+    assert "No hay nota de corte todavía" in html_ and "Estimación propia, no oficial, y no es la nota de corte" in html_
+    assert "tercer ejercicio" in html_ and "12,5" in html_
+    # el aviso del cupo de reserva
+    assert "no se acumulan" in html_ and "73 plazas" in html_
+    # el resumen de la página general de nota de corte remite al artículo y no inventa un corte
+    resumen = x.resumen_nota_corte_gestion(r)
+    assert x.SLUG_NOTAS_GESTION in resumen and "Todavía no existe" in resumen
+
+
+def test_las_paginas_de_gestion_ya_no_dicen_que_solo_hay_plantillas():
+    for pagina in ("nota-de-corte-gestion-procesal", "convocatoria-gestion-procesal-orden-pjc-1549-2025"):
+        t = open(os.path.join(FRONT, "blog", pagina, "index.html"), encoding="utf-8").read()
+        assert "solo hay plantillas" not in t and "solo se han publicado las plantillas" not in t, pagina
+        assert "notas-gestion-procesal-pjc-1549-2025-resultados-y-nota-de-corte" in t, pagina
 
 
 def test_las_novedades_se_destacan_en_el_selector_el_listado_y_la_guia_del_cuerpo():
