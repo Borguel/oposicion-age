@@ -359,3 +359,11 @@ def test_las_novedades_se_destacan_en_el_selector_el_listado_y_la_guia_del_cuerp
         assert "Nuevo · " in listado
         guia = open(os.path.join(FRONT, f"oposicion-{n['guia']}", "index.html"), encoding="utf-8").read()
         assert url in guia
+
+
+def test_tramitacion_ya_no_dice_que_falta_la_plantilla_definitiva_de_incidencias():
+    """La definitiva de incidencias de Tramitación (acuerdo de 9-12-2026) se publicó en la web el 22-12-2026."""
+    for pagina in ("nota-de-corte-tramitacion-procesal", "calendario-convocatorias-tramitacion-procesal"):
+        t = open(os.path.join(FRONT, "blog", pagina, "index.html"), encoding="utf-8").read()
+        assert "aún no estaba publicada" not in t and "definitiva: no consta a 14-12-2026" not in t, pagina
+        assert "22-12-2026" in t, pagina
