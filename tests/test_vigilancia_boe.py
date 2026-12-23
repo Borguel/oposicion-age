@@ -966,6 +966,18 @@ class TestDetectarAvisosInap:
         d = list(db.collection("avisos_oficiales").stream())[0].to_dict()
         assert d["titulo"] == "Auxiliar: relación de aprobados del ejercicio único"
 
+    def test_enlace_de_portal_no_oficial_se_marca_en_el_resumen(self, db):
+        respuesta_ia = (
+            '{"resultados": [{"indice": 0, "relevante": true, "duplicado": false, "oposiciones": ["GACE"], '
+            '"tipo": "aprobados", "fecha_publicacion": null, "titulo_descriptivo": null, "motivo": "Superan el 2.º ejercicio"}]}'
+        )
+        with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[
+            [self._resultado("https://www.informateoposiciones.es/noticias/gace-segundo", titulo="Cuerpo de Gestión del Estado: superan el segundo ejercicio", snippet=self.SNIPPET_LARGO)], [], [],
+        ]), patch("vigilancia_boe.call_deepseek_api", return_value=respuesta_ia):
+            assert vigilancia_boe.detectar_avisos_inap(db) == 1
+        resumen = list(db.collection("avisos_oficiales").stream())[0].to_dict()["resumen"]
+        assert "Fuente NO oficial (informateoposiciones.es)" in resumen
+
     def test_titulo_generico_sin_titulo_descriptivo_no_crea_aviso(self, db):
         respuesta_ia = '{"resultados": [{"indice": 0, "relevante": true, "oposiciones": ["AUXILIAR"], "tipo": "aprobados", "motivo": "m"}]}'
         with patch("vigilancia_boe.buscar_web_deepseek", side_effect=[
@@ -1182,3 +1194,11 @@ def test_el_sumario_del_boe_reconoce_los_cuerpos_de_justicia(db):
     assert creados == 1
     aviso = [d.to_dict() for d in db.collection("avisos_oficiales").stream()][0]
     assert set(aviso["oposiciones"]) == {"GESTION_PROCESAL", "TRAMITACION_PROCESAL", "AUXILIO_JUDICIAL"}
+
+
+def test_dominio_oficial_distingue_sedes_de_portales_de_noticias():
+    assert vigilancia_boe._dominio_oficial("https://sede.inap.gob.es/es/procedimientos/x")
+    assert vigilancia_boe._dominio_oficial("https://www.boe.es/diario_boe/x")
+    assert vigilancia_boe._dominio_oficial("https://www.mjusticia.gob.es/ciudadania/x")
+    assert not vigilancia_boe._dominio_oficial("https://www.informateoposiciones.es/noticias/x")
+    assert not vigilancia_boe._dominio_oficial("https://falsoinap.es.example.com/x")

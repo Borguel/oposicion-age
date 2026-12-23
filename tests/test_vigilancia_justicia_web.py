@@ -49,7 +49,10 @@ def test_extrae_fecha_titulo_y_documentos_sin_datos_personales():
 
 
 def test_tipos_de_aviso():
-    assert v.tipo_de_aviso("Acuerdo ... relaciones de aptos y no aptos") == "aprobados"
+    # resultados parciales de un ejercicio: NO son «relación de aprobados» (aún no hay aprobados hasta el final del proceso)
+    assert v.tipo_de_aviso("Acuerdo ... relaciones de aptos y no aptos") == "otro"
+    assert v.tipo_de_aviso("Notas de los ejercicios 1 y 2") == "otro"
+    assert v.tipo_de_aviso("Relación de personas aprobadas") == "aprobados"
     assert v.tipo_de_aviso("Listado de admitidos y excluidos") == "lista_admitidos"
     assert v.tipo_de_aviso("Convocatoria examen incidencias") == "convocatoria"
     assert v.tipo_de_aviso("Sedes del examen") == "fecha_examen"
@@ -62,7 +65,7 @@ def test_primera_vez_solo_avisa_de_lo_reciente_y_marca_lo_viejo_como_visto(db):
     assert creados == 1
     avisos = _avisos(db)
     assert len(avisos) == 1 and avisos[0]["estado"] == "pendiente" and avisos[0]["oposiciones"] == ["AUXILIO_JUDICIAL"]
-    assert avisos[0]["tipo"] == "aprobados" and avisos[0]["fecha_boe"] == "20261218" and "mjusticia.gob.es" in avisos[0]["url_inap"]
+    assert avisos[0]["tipo"] == "otro" and avisos[0]["fecha_boe"] == "20261218" and "mjusticia.gob.es" in avisos[0]["url_inap"]
     # segunda ejecución sin cambios: nada nuevo
     assert v.detectar_avisos_justicia_web(db, get=_get_con({"auxilio_libre_1549": pagina}), ahora=AHORA) == 0
     # aparece una publicación nueva: un aviso más (aunque la primera vez ya hubiese pasado)
@@ -86,3 +89,16 @@ def test_pagina_de_proceso_nuevo_en_el_indice_avisa_solo_para_los_tres_cuerpos_y
     assert v.detectar_avisos_justicia_web(db, get=_get_con({}, {"acceso-libre": indice2}), ahora=AHORA) == 1
     aviso = _avisos(db)[0]
     assert aviso["oposiciones"] == ["GESTION_PROCESAL"] and aviso["tipo"] == "convocatoria" and aviso["estado"] == "pendiente"
+
+
+def test_publicacion_colgada_en_la_pagina_de_otro_cuerpo_se_asigna_al_cuerpo_del_titulo(db):
+    """22-12-2026: el Ministerio colgó las plantillas definitivas de Tramitación en la página de Auxilio Judicial."""
+    assert v.oposiciones_del_titulo("Plantillas definitivas del proceso PJC/1549/2025, de Tramitación, examen de incidencias", ["AUXILIO_JUDICIAL"]) \
+        == (["TRAMITACION_PROCESAL"], True)
+    assert v.oposiciones_del_titulo("Acuerdo de aptos y no aptos", ["AUXILIO_JUDICIAL"]) == (["AUXILIO_JUDICIAL"], False)
+    assert v.oposiciones_del_titulo("Listados de aspirantes Gestión 1549 Acceso Libre", ["GESTION_PROCESAL"]) == (["GESTION_PROCESAL"], False)
+    pagina = _pagina(_tarjeta("22 de diciembre de 2026", "Plantillas definitivas del proceso PJC/1549/2025, de Tramitación, examen de incidencias"))
+    assert v.detectar_avisos_justicia_web(db, get=_get_con({"auxilio_libre_1549": pagina}), ahora=AHORA) == 1
+    aviso = _avisos(db)[0]
+    assert aviso["oposiciones"] == ["TRAMITACION_PROCESAL"] and aviso["titulo"].startswith("Tramitación Procesal (acceso libre")
+    assert "otro cuerpo" in aviso["resumen"]

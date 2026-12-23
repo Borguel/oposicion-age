@@ -97,8 +97,11 @@ def clave_entrada(proceso, entrada):
 
 
 def tipo_de_aviso(titulo):
+    """Tipo del aviso según el título de la publicación. «aprobados» SOLO si el título habla de aprobados; las notas, calificaciones y
+    relaciones de aptos/no aptos de un ejercicio son resultados PARCIALES (no hay aprobados hasta el final del proceso) y se
+    etiquetan «otro» (Aviso oficial) para no dar a entender que ya hay lista de aprobados."""
     t = (titulo or "").lower()
-    if any(p in t for p in ("aptos", "aprobad", "calificaciones", "notas")):
+    if "aprobad" in t:
         return "aprobados"
     if any(p in t for p in ("admitidos", "excluidos")):
         return "lista_admitidos"
@@ -107,6 +110,33 @@ def tipo_de_aviso(titulo):
     if "convocatoria" in t or "convoca" in t:
         return "convocatoria"
     return "otro"
+
+
+# Nombre de cada cuerpo tal como puede aparecer en el título de una publicación -> oposición. El Ministerio a veces cuelga los
+# documentos de un cuerpo en la página de otro (22-12-2026: las plantillas definitivas de Tramitación en la página de Auxilio).
+_CUERPOS_EN_TITULO = (
+    (re.compile(r"auxilio", re.IGNORECASE), "AUXILIO_JUDICIAL"),
+    (re.compile(r"tramitaci[oó]n", re.IGNORECASE), "TRAMITACION_PROCESAL"),
+    (re.compile(r"gesti[oó]n(?! de )", re.IGNORECASE), "GESTION_PROCESAL"),
+)
+
+
+def oposiciones_del_titulo(titulo, oposiciones_pagina):
+    """Oposiciones a las que asignar una publicación: las de la página, salvo que el título nombre OTRO cuerpo y no el de la
+    página (publicación mal colgada). Devuelve (oposiciones, reasignada)."""
+    mencionadas = [op for patron, op in _CUERPOS_EN_TITULO if patron.search(titulo or "")]
+    if mencionadas and not any(op in oposiciones_pagina for op in mencionadas):
+        return mencionadas, True
+    return list(oposiciones_pagina), False
+
+
+def _nombre_proceso(clave_pagina, oposicion):
+    """Nombre legible del proceso del mismo tipo (acceso libre 1549…) para la oposición reasignada; None si no hay."""
+    sufijo = clave_pagina.split("_", 1)[1] if "_" in clave_pagina else clave_pagina
+    for clave, (_url, ops, nombre) in PROCESOS.items():
+        if ops == [oposicion] and clave.split("_", 1)[-1] == sufijo:
+            return nombre
+    return None
 
 
 def _descargar(url, get):
@@ -159,8 +189,13 @@ def detectar_avisos_justicia_web(db, get=requests.get, ahora=None):
                 continue  # histórico: se marca como visto sin avisar
             docs = entrada["documentos"]
             resumen = f"{len(docs)} documento{'s' if len(docs) != 1 else ''} en la web del Ministerio" if docs else ""
+            ops_aviso, reasignada = oposiciones_del_titulo(entrada["titulo"], oposiciones)
+            nombre_aviso = nombre
+            if reasignada:
+                nombre_aviso = _nombre_proceso(proceso, ops_aviso[0]) or nombre
+                resumen = (f"Publicada en la página de otro cuerpo del Ministerio; por el título es de {', '.join(ops_aviso)}. " + resumen).strip()
             vigilancia_boe._guardar_aviso_oficial(
-                db, f"{nombre}: {entrada['titulo']}", oposiciones, tipo_de_aviso(entrada["titulo"]), entrada["fecha"] or hoy,
+                db, f"{nombre_aviso}: {entrada['titulo']}", ops_aviso, tipo_de_aviso(entrada["titulo"]), entrada["fecha"] or hoy,
                 url=url, campo_url="url_inap", motivo_ia=resumen or None, fecha_confirmada=bool(entrada["fecha"]))
             creados += 1
 

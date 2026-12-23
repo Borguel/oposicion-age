@@ -927,7 +927,8 @@ def _prompt_relevancia_inap(resultados, existentes=None):
         "otro portal o con otra URL: administracion.gob.es suele volver a listar lo que ya publicó el INAP), "
         "devuelve relevante=false y duplicado=true. Si es una fase distinta (p. ej. la relación DEFINITIVA "
         "de aprobados tras la provisional) o una convocatoria nueva, sí es relevante.\n\n"
-        "Además: \"fecha_publicacion\" (AAAAMMDD) SOLO si el título o el resumen la dicen explícitamente; "
+        "\"motivo\" es una frase breve que leerá el dueño de la web para decidir si publica: di QUÉ se publica y para qué cuerpo, "
+        "sin hablar de los avisos ya registrados ni de tu propio análisis. Además: \"fecha_publicacion\" (AAAAMMDD) SOLO si el título o el resumen la dicen explícitamente; "
         "si no, null -- nunca la deduzcas ni uses la de hoy. \"titulo_descriptivo\": si el título original es "
         "pobre o genérico (p. ej. \"Detalle de convocatoria\"), un título claro de una línea que diga qué "
         "se publica y para qué cuerpo, basado SOLO en el resumen; si ya es descriptivo, null.\n\n"
@@ -1014,6 +1015,17 @@ _TITULOS_GENERICOS = {
     "ficha de convocatoria", "ficha", "busqueda de convocatorias",
 }
 _SUFIJOS_PORTAL = re.compile(r"\s*[-|–—·]\s*(administracion\.gob\.es|inap\.es|inap|punto de acceso general|administraci[oó]n\.gob\.es)\s*$", re.IGNORECASE)
+
+
+# Dominios de sedes oficiales: un aviso cuyo enlace no es de uno de ellos (portales de noticias, academias…) se marca para
+# comprobarlo en la sede del INAP antes de publicarlo (visto el 21-12-2026 con un portal de noticias sobre GACE).
+_DOMINIOS_OFICIALES = ("inap.gob.es", "inap.es", "administracion.gob.es", "boe.es", "run.gob.es", "mjusticia.gob.es", "hacienda.gob.es",
+                       "politicaterritorial.gob.es", "mpr.gob.es", "mpt.gob.es", "sede.mpr.gob.es", "gob.es")
+
+
+def _dominio_oficial(url):
+    host = (urlparse(url).hostname or "").lower()
+    return any(host == d or host.endswith("." + d) for d in _DOMINIOS_OFICIALES)
 
 
 def _titulo_generico(titulo):
@@ -1115,9 +1127,12 @@ def detectar_avisos_inap(db):
                     continue
                 titulo = resultado["titulo_descriptivo"]
             fecha_real = resultado.get("fecha_publicacion")
+            motivo = resultado["motivo"]
+            if not _dominio_oficial(candidato["url"]):
+                motivo = f"⚠ Fuente NO oficial ({urlparse(candidato['url']).netloc.removeprefix('www.')}): comprobar en la sede del INAP antes de publicar. {motivo}"[:300]
             _guardar_aviso_oficial(
                 db, _titulo_o_respaldo(titulo, candidato["url"]), resultado["oposiciones"], resultado["tipo"],
-                fecha_real or hoy, url=candidato["url"], campo_url="url_inap", motivo_ia=resultado["motivo"],
+                fecha_real or hoy, url=candidato["url"], campo_url="url_inap", motivo_ia=motivo,
                 fecha_confirmada=bool(fecha_real),
             )
             creados += 1
