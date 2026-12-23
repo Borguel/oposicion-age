@@ -102,3 +102,63 @@ def test_publicacion_colgada_en_la_pagina_de_otro_cuerpo_se_asigna_al_cuerpo_del
     aviso = _avisos(db)[0]
     assert aviso["oposiciones"] == ["TRAMITACION_PROCESAL"] and aviso["titulo"].startswith("Tramitación Procesal (acceso libre")
     assert "otro cuerpo" in aviso["resumen"]
+
+
+def _aviso(db, titulo, fecha, estado="pendiente", ops=("AUXILIO_JUDICIAL",), url="https://www.mjusticia.gob.es/ciudadania/empleo-publico/acceso-libre/x", tipo="otro"):
+    from datetime import datetime as _dt
+    ref = db.collection("avisos_oficiales").document()
+    ref.set({"titulo": titulo, "oposiciones": list(ops), "tipo": tipo, "fecha_boe": fecha, "estado": estado, "url_inap": url,
+             "fecha_deteccion": _dt.utcnow().isoformat()})
+    return ref.id
+
+
+def _estado(db, aid):
+    return db.collection("avisos_oficiales").document(aid).get().to_dict()
+
+
+PROC = "Auxilio Judicial (acceso libre, Orden PJC/1549/2025)"
+
+
+def test_la_plantilla_superada_por_las_notas_posteriores_se_descarta_sola_y_sin_publicar_nada(db):
+    """Caso real (dic-2026): plantilla definitiva de incidencias de Auxilio (11-12) y notas de los ejercicios 1 y 2 (18-12)."""
+    plantilla = _aviso(db, f"{PROC}: Acuerdo del TCU, plantillas definitivas del examen de incidencias", "20261211")
+    notas = _aviso(db, f"{PROC}: Acuerdo por el que se publican las relaciones de aptos y no aptos", "20261218")
+    descartados = v.descartar_avisos_superados(db, AHORA)
+    assert len(descartados) == 1
+    d = _estado(db, plantilla)
+    assert d["estado"] == "descartado" and d["descartado_automaticamente"] is True and "20261218" in d["motivo_descarte"]
+    assert d["revisado_por_email"] == "sistema (vigilancia)"
+    assert _estado(db, notas)["estado"] == "pendiente"  # lo importante no se toca
+    assert v.descartar_avisos_superados(db, AHORA) == []  # idempotente
+
+
+def test_no_descarta_si_no_se_cumplen_todas_las_condiciones(db):
+    plantilla = _aviso(db, f"{PROC}: Plantillas definitivas", "20261211")
+    # notas ANTERIORES, de otro proceso, de otro cuerpo, descartadas, o que no son de la web del Ministerio: no superan nada
+    _aviso(db, f"{PROC}: Notas de los ejercicios", "20261201")
+    _aviso(db, "Tramitación Procesal (acceso libre, Orden PJC/1549/2025): Notas de los ejercicios", "20261218", ops=("TRAMITACION_PROCESAL",))
+    _aviso(db, "Auxilio Judicial (promoción interna, otra orden): Notas de los ejercicios", "20261218")
+    _aviso(db, f"{PROC}: Notas de los ejercicios (descartado a mano)", "20261218", estado="descartado")
+    _aviso(db, f"{PROC}: Notas de los ejercicios", "20261218", url="https://www.inap.es/algo")
+    assert v.descartar_avisos_superados(db, AHORA) == []
+    assert _estado(db, plantilla)["estado"] == "pendiente"
+
+
+def test_solo_se_descartan_plantillas_pendientes_nunca_otros_avisos_ni_publicados(db):
+    otro = _aviso(db, f"{PROC}: Convocatoria del tercer ejercicio", "20261211")  # no es plantilla
+    publicada = _aviso(db, f"{PROC}: Plantillas definitivas", "20261211", estado="publicado")
+    _aviso(db, f"{PROC}: Notas de los ejercicios", "20261218")
+    assert v.descartar_avisos_superados(db, AHORA) == []
+    assert _estado(db, otro)["estado"] == "pendiente" and _estado(db, publicada)["estado"] == "publicado"
+
+
+def test_publicado_tambien_supera_y_la_alerta_no_cuenta_los_avisos_que_nacen_descartados(db):
+    plantilla_vieja = _aviso(db, f"{PROC}: Plantillas definitivas", "20261211")
+    _aviso(db, f"{PROC}: Relaciones de aptos y no aptos", "20261218", estado="publicado")
+    assert len(v.descartar_avisos_superados(db, AHORA)) == 1
+    assert _estado(db, plantilla_vieja)["estado"] == "descartado"
+    # la web trae la plantilla (11-12) y las notas (18-12) a la vez: se crean 2 avisos, pero solo las notas merecen alerta
+    pagina = _pagina(_tarjeta("18 de diciembre de 2026", "Acuerdo de aptos y no aptos"), _tarjeta("11 de diciembre de 2026", "Plantillas definitivas del examen"))
+    assert v.detectar_avisos_justicia_web(db, get=_get_con({"tramitacion_libre_1549": pagina}), ahora=AHORA) == 1
+    tramitacion = [a for a in _avisos(db) if a["oposiciones"] == ["TRAMITACION_PROCESAL"]]
+    assert sorted(a["estado"] for a in tramitacion) == ["descartado", "pendiente"]

@@ -3067,6 +3067,7 @@ async function cargarAvisosOficiales() {
         ${a.url_boe ? `<a href="${escapeHtml(a.url_boe)}" target="_blank" rel="noopener">Ver la resolución ↗</a>` : ""}
         ${a.url_inap ? `<a href="${escapeHtml(a.url_inap)}" target="_blank" rel="noopener">Ver la página encontrada ↗</a>` : ""}
       </p>` : `<p class="admin-reporte-meta admin-reporte-sin-fuente">⚠️ Sin enlace a la fuente -- revisa con cuidado antes de publicar.</p>`}
+      ${a.descartado_automaticamente ? `<p class="admin-reporte-meta">🤖 Descartado automáticamente: ${escapeHtml(a.motivo_descarte || "superado por un aviso posterior")}. Puedes publicarlo si lo necesitas.</p>` : ""}
       ${a.revisado_por_email ? `<p class="admin-reporte-meta boe-revisado">Aplicado por: ${escapeHtml(a.revisado_por_email)} · Fecha: ${escapeHtml(fechaCorta(a.fecha_revision))}</p>` : ""}
       <div class="admin-reporte-acciones">
         ${a.estado !== "publicado" ? `<button class="age-btn age-btn-primary admin-mini" data-publicar="${escapeHtml(a.id)}">Publicar</button>` : ""}
@@ -3134,6 +3135,7 @@ function _textoParaClaudeAviso(a, ctx) {
     l.push("- ATENCIÓN: los avisos detectados por búsqueda web son los más propensos a errores (título genérico, fecha equivocada, o repetir algo ya publicado en otro portal). Desconfía y compáralo con los avisos ya publicados.");
   }
   l.push(`- Estado actual: ${a.estado}${a.revisado_por_email ? ` (revisado por ${a.revisado_por_email})` : ""}`);
+  if (a.descartado_automaticamente) l.push(`- Descartado automáticamente: ${a.motivo_descarte || "superado por un aviso posterior"}`);
   if (ctx) l.push(`- Cómo se detectó: ${ctx.origen}${ctx.boe_id ? ` (${ctx.boe_id})` : ""}`);
   l.push(`- Resumen / motivo que dio la detección: ${a.resumen || "-"}`);
   l.push(`- Enlace a la resolución (BOE): ${a.url_boe || "(no hay)"}`);

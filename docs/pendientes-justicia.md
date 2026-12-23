@@ -120,3 +120,11 @@ promoción interna (aparece una página nueva de Gestión/Tramitación/Auxilio =
 llega el correo de «avisos pendientes» al dueño. Primera ejecución: avisa de lo publicado en los últimos 21 días y marca el resto como visto. Si la web cambia de formato o no se
 puede leer, queda en los problemas de ejecución de la vigilancia (aparece en el estado de salud del panel admin).
 
+
+
+### Vigilancia de la web del Ministerio: descarte automático de plantillas superadas (23-12-2026)
+- `vigilancia_justicia_web.descartar_avisos_superados` pasa a «descartado» (sin publicar ni enviar nada; reversible desde el panel) los avisos **pendientes** de plantillas
+  cuando hay un aviso posterior del **mismo proceso** y de las mismas oposiciones sobre notas/aptos/calificaciones/aprobados (pendiente o publicado). Deja
+  `descartado_automaticamente` y `motivo_descarte`, que el panel muestra. No toca avisos publicados, de otras vías (BOE/INAP) ni que no sean plantillas.
+- La alerta por correo de avisos nuevos no cuenta los que nacen ya descartados. Además, `tipo_de_aviso` ya no etiqueta como «aprobados» los resultados parciales y las publicaciones
+  mal colgadas se reasignan al cuerpo que nombra el título (ver commit de la vigilancia del 23-12-2026).

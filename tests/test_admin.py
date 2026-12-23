@@ -2411,6 +2411,20 @@ def test_avisos_oficiales_listar_incluye_tipo_personalizado_y_url_inap(client, d
     assert d["avisos"][0]["url_inap"] == "https://run.gob.es/algo"
 
 
+def test_avisos_oficiales_listar_muestra_el_descarte_automatico_y_su_motivo(client, db):
+    db.sembrar(("avisos_oficiales", "a1"), {
+        "oposiciones": ["AUXILIO_JUDICIAL"], "tipo": "otro", "titulo": "Auxilio: Plantillas", "estado": "descartado",
+        "descartado_automaticamente": True, "motivo_descarte": "Superado por el aviso del 20261218: notas",
+    })
+    db.sembrar(("avisos_oficiales", "a2"), {"oposiciones": ["AGE"], "tipo": "otro", "titulo": "Normal", "estado": "descartado"})
+    with _como():
+        d = client.get("/admin/api/avisos-oficiales?estado=descartado", headers=_AUTH).get_json()
+    por_titulo = {a["titulo"]: a for a in d["avisos"]}
+    assert por_titulo["Auxilio: Plantillas"]["descartado_automaticamente"] is True
+    assert "20261218" in por_titulo["Auxilio: Plantillas"]["motivo_descarte"]
+    assert por_titulo["Normal"]["descartado_automaticamente"] is False and por_titulo["Normal"]["motivo_descarte"] == ""
+
+
 def test_avisos_oficiales_editar_requiere_permiso_reportes(client, db):
     db.sembrar(("avisos_oficiales", "a1"), {"oposicion": "AGE", "tipo": "convocatoria", "titulo": "x", "estado": "pendiente"})
     with _como(admin=False, uid="mod1", permisos=["temario"]):

@@ -3003,6 +3003,8 @@ def avisos_oficiales_listar():
             "fecha_deteccion": d.get("fecha_deteccion", ""),
             "revisado_por_email": d.get("revisado_por_email", ""),
             "fecha_revision": d.get("fecha_revision", ""),
+            "descartado_automaticamente": bool(d.get("descartado_automaticamente")),
+            "motivo_descarte": d.get("motivo_descarte", ""),
         })
     avisos.sort(key=lambda a: a.get("fecha_deteccion", ""), reverse=True)
     return jsonify({"avisos": avisos})

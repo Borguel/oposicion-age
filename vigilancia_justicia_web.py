@@ -157,10 +157,62 @@ def _oposiciones_de_url(ruta):
     return ops[:1]  # un proceso de un solo cuerpo: la primera coincidencia
 
 
+def _proceso_y_asunto(titulo):
+    """«Tramitación Procesal (acceso libre, Orden PJC/1549/2025): Plantillas…» -> (proceso, asunto en minúsculas)."""
+    proceso, _, asunto = (titulo or "").partition(":")
+    return proceso.strip().lower(), asunto.strip().lower()
+
+
+def _de_la_web_del_ministerio(aviso):
+    return "mjusticia.gob.es" in (aviso.get("url_inap") or "")
+
+
+def es_superado(a, b):
+    """¿El aviso pendiente `a` (una plantilla) ha quedado superado por `b` (notas/aptos/aprobados del MISMO proceso, más reciente)?
+    Regla conservadora: ambos de la web del Ministerio, mismo proceso y mismas oposiciones, `b` estrictamente posterior y vigente
+    (pendiente o publicado), `a` pendiente y con «plantilla» en el asunto, y `b` sin «plantilla» y con notas/aptos/calificaciones/aprobados."""
+    if a.get("estado") != "pendiente" or b.get("estado") not in ("pendiente", "publicado"):
+        return False
+    if not (_de_la_web_del_ministerio(a) and _de_la_web_del_ministerio(b)):
+        return False
+    proceso_a, asunto_a = _proceso_y_asunto(a.get("titulo"))
+    proceso_b, asunto_b = _proceso_y_asunto(b.get("titulo"))
+    if not proceso_a or proceso_a != proceso_b or set(a.get("oposiciones") or []) != set(b.get("oposiciones") or []):
+        return False
+    if "plantilla" not in asunto_a or "plantilla" in asunto_b:
+        return False
+    if not any(p in asunto_b for p in ("notas", "aptos", "calificaci", "aprobad")):
+        return False
+    return bool(a.get("fecha_boe") and b.get("fecha_boe") and b["fecha_boe"] > a["fecha_boe"])
+
+
+def descartar_avisos_superados(db, ahora=None):
+    """Pasa a «descartado» (sin publicar ni enviar nada; reversible desde el panel) los avisos pendientes de plantillas que ya han
+    quedado superados por las notas posteriores del mismo proceso. Devuelve la lista de avisos descartados (dicts)."""
+    ahora = ahora or datetime.utcnow()
+    docs = [(d, d.to_dict() or {}) for d in db.collection("avisos_oficiales").stream()]
+    candidatos = [(d, x) for d, x in docs if x.get("estado") == "pendiente" and "plantilla" in (x.get("titulo") or "").lower()]
+    descartados = []
+    for doc, a in candidatos:
+        superior = next((b for _d, b in docs if _d.id != doc.id and es_superado(a, b)), None)
+        if not superior:
+            continue
+        doc.reference.set({
+            "estado": "descartado", "descartado_automaticamente": True,
+            "motivo_descarte": f"Superado por el aviso del {superior['fecha_boe']}: {superior.get('titulo', '')}"[:300],
+            "revisado_por_email": "sistema (vigilancia)", "fecha_revision": ahora.isoformat(),
+        }, merge=True)
+        descartados.append(a)
+    if descartados:
+        logger.info("Vigilancia web de Justicia: %s avisos de plantillas descartados por estar superados por las notas", len(descartados))
+    return descartados
+
+
 def detectar_avisos_justicia_web(db, get=requests.get, ahora=None):
     """Crea avisos «pendiente» por cada publicación nueva en las páginas de los procesos de Justicia y por cada página de
     proceso nueva en los índices. Devuelve cuántos avisos ha creado. Un fallo de red en una página no corta las demás."""
     ahora = ahora or datetime.utcnow()
+    ciclo_desde = datetime.utcnow().replace(microsecond=0).isoformat()  # fecha_deteccion de los avisos de ESTE ciclo es >= esto
     hoy = ahora.strftime("%Y%m%d")
     limite_primera_vez = (ahora - timedelta(days=VENTANA_PRIMERA_VEZ_DIAS)).strftime("%Y%m%d")
     ref = vigilancia_boe._doc_estado(db)
@@ -221,5 +273,9 @@ def detectar_avisos_justicia_web(db, get=requests.get, ahora=None):
 
     if paginas_leidas:  # si todo falló (p. ej. sin red) no se toca el estado
         ref.set({"justicia_web_entradas_vistas": sorted(vistas)[-1500:], "justicia_web_paginas_vistas": sorted(paginas_vistas)[-3000:]}, merge=True)
+    descartados = descartar_avisos_superados(db, ahora)
+    # un aviso que nace ya superado (p. ej. la plantilla de hace semanas detectada junto con las notas) no cuenta como «nuevo» para la alerta por correo
+    nacidos_descartados = sum(1 for a in descartados if (a.get("fecha_deteccion") or "") >= ciclo_desde)
+    creados = max(0, creados - nacidos_descartados)
     logger.info("Vigilancia web de Justicia: %s páginas leídas, %s avisos nuevos (primera vez: %s)", paginas_leidas, creados, primera_vez)
     return creados
