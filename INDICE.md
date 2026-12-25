@@ -1,6 +1,6 @@
 # Índice del temario
 
-_Generado: 2026-12-24T14:10 UTC_
+_Generado: 2026-12-25T14:08 UTC_
 
 ## AGE — Cuerpo General Administrativo del Estado (AGE, C1)
 
@@ -102,7 +102,7 @@ _Generado: 2026-12-24T14:10 UTC_
 | bloque_05 | [tema_04](GACE/bloque_05/tema_04.md) Formas de provisión de puestos de trabajo y movilidad en la Administra | 16 | 97.336 | sí |
 | bloque_05 | [tema_05](GACE/bloque_05/tema_05.md) Situaciones administrativas del personal al servicio de las administra | 20 | 102.001 | sí |
 | bloque_05 | [tema_06](GACE/bloque_05/tema_06.md) El sistema de retribuciones de los funcionarios. Retribuciones básicas | 11 | 63.950 | sí |
-| bloque_05 | [tema_07](GACE/bloque_05/tema_07.md) El personal laboral al servicio de las Administraciones públicas: su r | 74 | 426.569 | sí |
+| bloque_05 | [tema_07](GACE/bloque_05/tema_07.md) El personal laboral al servicio de las Administraciones públicas: su r | 74 | 429.487 | sí |
 | bloque_05 | [tema_08](GACE/bloque_05/tema_08.md) Negociación colectiva. representación y participación institucional de | 32 | 172.839 | sí |
 | bloque_05 | [tema_09](GACE/bloque_05/tema_09.md) El régimen especial de la Seguridad Social de los funcionarios civiles | 65 | 315.187 | sí |
 | bloque_05 | [tema_10](GACE/bloque_05/tema_10.md) Acceso al empleo público y provisión de puestos de trabajo de las pers | 46 | 255.590 | sí |
@@ -132,7 +132,7 @@ _Generado: 2026-12-24T14:10 UTC_
 | bloque_01 | [tema_11](AUXILIAR/bloque_01/tema_11.md) Las Leyes del Procedimiento Administrativo Común de las Administracion | 53 | 295.924 | sí |
 | bloque_01 | [tema_12](AUXILIAR/bloque_01/tema_12.md) La protección de datos personales y su régimen jurídico: principios. d | 27 | 150.379 | sí |
 | bloque_01 | [tema_13](AUXILIAR/bloque_01/tema_13.md) El personal funcionario al servicio de las Administraciones públicas:  | 37 | 211.548 | sí |
-| bloque_01 | [tema_14](AUXILIAR/bloque_01/tema_14.md) Derechos y deberes de los funcionarios. La carrera administrativa. Pro | 35 | 185.947 | sí |
+| bloque_01 | [tema_14](AUXILIAR/bloque_01/tema_14.md) Derechos y deberes de los funcionarios. La carrera administrativa. Pro | 35 | 197.928 | sí |
 | bloque_01 | [tema_15](AUXILIAR/bloque_01/tema_15.md) El presupuesto del Estado en España. Contenido. elaboración y estructu | 27 | 130.292 | sí |
 | bloque_01 | [tema_16](AUXILIAR/bloque_01/tema_16.md) Políticas de igualdad y contra la violencia de género. Políticas de ig | 99 | 561.492 | sí |
 | bloque_02 | [tema_01](AUXILIAR/bloque_02/tema_01.md) Atención al público: acogida e información al ciudadano. Atención de p | 12 | 45.213 | sí |
@@ -206,7 +206,7 @@ _Generado: 2026-12-24T14:10 UTC_
 | bloque_01 | [tema_10](AUXILIO_JUDICIAL/bloque_01/tema_10.md) La modernización de la oficina judicial: Nuevo modelo de organización  | 107 | 538.684 | sí |
 | bloque_01 | [tema_11](AUXILIO_JUDICIAL/bloque_01/tema_11.md) El Letrado de la Administración de Justicia en la Ley Orgánica del Pod | 62 | 330.507 | sí |
 | bloque_01 | [tema_12](AUXILIO_JUDICIAL/bloque_01/tema_12.md) Cuerpos de Funcionarios al servicio de la Administración de Justicia.  | 28 | 125.080 | sí |
-| bloque_01 | [tema_13](AUXILIO_JUDICIAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 343.569 | sí |
+| bloque_01 | [tema_13](AUXILIO_JUDICIAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 355.550 | sí |
 | bloque_01 | [tema_14](AUXILIO_JUDICIAL/bloque_01/tema_14.md) Los Cuerpos Generales (II): Situaciones administrativas. Ordenación de | 57 | 291.966 | sí |
 | bloque_01 | [tema_15](AUXILIO_JUDICIAL/bloque_01/tema_15.md) Libertad sindical. El Sindicato en la Constitución Española. Eleccione | 41 | 222.111 | sí |
 | bloque_02 | [tema_01](AUXILIO_JUDICIAL/bloque_02/tema_01.md) Los procedimientos declarativos en la Ley de Enjuiciamiento Civil 1/20 | 171 | 768.262 | sí |
@@ -237,7 +237,7 @@ _Generado: 2026-12-24T14:10 UTC_
 | bloque_01 | [tema_10](TRAMITACION_PROCESAL/bloque_01/tema_10.md) La modernización de la oficina judicial. Nuevo modelo de organización  | 107 | 538.684 | sí |
 | bloque_01 | [tema_11](TRAMITACION_PROCESAL/bloque_01/tema_11.md) El Letrado de la Administración de Justicia en la Ley Orgánica del Pod | 62 | 330.507 | sí |
 | bloque_01 | [tema_12](TRAMITACION_PROCESAL/bloque_01/tema_12.md) Cuerpos de Funcionarios al servicio de la Administración de Justicia.  | 28 | 125.080 | sí |
-| bloque_01 | [tema_13](TRAMITACION_PROCESAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 343.569 | sí |
+| bloque_01 | [tema_13](TRAMITACION_PROCESAL/bloque_01/tema_13.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 355.550 | sí |
 | bloque_01 | [tema_14](TRAMITACION_PROCESAL/bloque_01/tema_14.md) Los Cuerpos Generales (II): Situaciones administrativas. Ordenación de | 57 | 291.966 | sí |
 | bloque_01 | [tema_15](TRAMITACION_PROCESAL/bloque_01/tema_15.md) Libertad sindical: El Sindicato en la Constitución Española. Eleccione | 41 | 222.111 | sí |
 | bloque_02 | [tema_01](TRAMITACION_PROCESAL/bloque_02/tema_01.md) Medios adecuados de solución de controversias en vía no jurisdiccional | 171 | 768.262 | sí |
@@ -280,7 +280,7 @@ _Generado: 2026-12-24T14:10 UTC_
 | bloque_02 | [tema_06](GESTION_PROCESAL/bloque_02/tema_06.md) La modernización de la oficina judicial. Nuevo modelo de organización  | 107 | 538.684 | sí |
 | bloque_02 | [tema_07](GESTION_PROCESAL/bloque_02/tema_07.md) El Letrado de la Administración de Justicia en la Ley Orgánica del Pod | 62 | 330.507 | sí |
 | bloque_02 | [tema_08](GESTION_PROCESAL/bloque_02/tema_08.md) Cuerpos de Funcionarios al servicio de la Administración de Justicia.  | 28 | 125.080 | sí |
-| bloque_02 | [tema_09](GESTION_PROCESAL/bloque_02/tema_09.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 343.569 | sí |
+| bloque_02 | [tema_09](GESTION_PROCESAL/bloque_02/tema_09.md) Los Cuerpos Generales (I): Funciones. Formas de acceso. Promoción inte | 67 | 355.550 | sí |
 | bloque_02 | [tema_10](GESTION_PROCESAL/bloque_02/tema_10.md) Los Cuerpos Generales (II): Situaciones administrativas. Ordenación de | 57 | 291.966 | sí |
 | bloque_02 | [tema_11](GESTION_PROCESAL/bloque_02/tema_11.md) Libertad sindical: El Sindicato en la Constitución Española. Eleccione | 41 | 222.111 | sí |
 | bloque_02 | [tema_12](GESTION_PROCESAL/bloque_02/tema_12.md) Cuestiones generales sobre el proceso civil: Las partes en el proceso  | 9 | 43.475 | sí |
