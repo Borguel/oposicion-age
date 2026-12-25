@@ -220,6 +220,9 @@ def detectar_avisos_justicia_web(db, get=requests.get, ahora=None):
     primera_vez = "justicia_web_entradas_vistas" not in estado
     vistas = set(estado.get("justicia_web_entradas_vistas") or [])
     paginas_vistas = set(estado.get("justicia_web_paginas_vistas") or [])
+    # documentos (ruta sin querystring) ya vistos en cualquier página: el Ministerio a veces cuelga el mismo PDF en la página de dos
+    # procesos (22-12-2026: plantillas de Tramitación en la de Auxilio y, al día siguiente, en la de Tramitación) y no debe haber dos avisos
+    documentos_vistos = dict.fromkeys(estado.get("justicia_web_documentos_vistos") or [])
     creados, paginas_leidas = 0, 0
 
     for proceso, (url, oposiciones, nombre) in PROCESOS.items():
@@ -234,12 +237,19 @@ def detectar_avisos_justicia_web(db, get=requests.get, ahora=None):
             vigilancia_boe._registrar_problema(f"web del Ministerio de Justicia ({proceso}): la página no tiene publicaciones reconocibles (¿cambió el formato?)")
         for entrada in reversed(entradas):  # de la más antigua a la más reciente
             clave = clave_entrada(proceso, entrada)
+            docs = entrada["documentos"]
+            claves_docs = {u for _texto, u in docs}
             if clave in vistas:
+                documentos_vistos.update(dict.fromkeys(sorted(claves_docs)))
                 continue
             vistas.add(clave)
             if primera_vez and (entrada["fecha"] or hoy) < limite_primera_vez:
+                documentos_vistos.update(dict.fromkeys(sorted(claves_docs)))
                 continue  # histórico: se marca como visto sin avisar
-            docs = entrada["documentos"]
+            if claves_docs and all(u in documentos_vistos for u in claves_docs):
+                logger.info("Vigilancia web de Justicia: «%s» (%s) repite documentos ya vistos en otra publicación: no se crea aviso", entrada["titulo"], proceso)
+                continue
+            documentos_vistos.update(dict.fromkeys(sorted(claves_docs)))
             resumen = f"{len(docs)} documento{'s' if len(docs) != 1 else ''} en la web del Ministerio" if docs else ""
             ops_aviso, reasignada = oposiciones_del_titulo(entrada["titulo"], oposiciones)
             nombre_aviso = nombre
@@ -272,7 +282,8 @@ def detectar_avisos_justicia_web(db, get=requests.get, ahora=None):
         paginas_vistas |= set(clave_estado)
 
     if paginas_leidas:  # si todo falló (p. ej. sin red) no se toca el estado
-        ref.set({"justicia_web_entradas_vistas": sorted(vistas)[-1500:], "justicia_web_paginas_vistas": sorted(paginas_vistas)[-3000:]}, merge=True)
+        ref.set({"justicia_web_entradas_vistas": sorted(vistas)[-1500:], "justicia_web_paginas_vistas": sorted(paginas_vistas)[-3000:],
+                 "justicia_web_documentos_vistos": list(documentos_vistos)[-3000:]}, merge=True)
     descartados = descartar_avisos_superados(db, ahora)
     # un aviso que nace ya superado (p. ej. la plantilla de hace semanas detectada junto con las notas) no cuenta como «nuevo» para la alerta por correo
     nacidos_descartados = sum(1 for a in descartados if (a.get("fecha_deteccion") or "") >= ciclo_desde)

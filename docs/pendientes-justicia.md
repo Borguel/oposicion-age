@@ -128,3 +128,5 @@ puede leer, queda en los problemas de ejecución de la vigilancia (aparece en el
   `descartado_automaticamente` y `motivo_descarte`, que el panel muestra. No toca avisos publicados, de otras vías (BOE/INAP) ni que no sean plantillas.
 - La alerta por correo de avisos nuevos no cuenta los que nacen ya descartados. Además, `tipo_de_aviso` ya no etiqueta como «aprobados» los resultados parciales y las publicaciones
   mal colgadas se reasignan al cuerpo que nombra el título (ver commit de la vigilancia del 23-12-2026).
+- **Sin avisos duplicados por documento (25-12-2026).** La vigilancia recuerda las rutas de los PDF ya vistos (`justicia_web_documentos_vistos` en `config/vigilancia_boe`): si una publicación nueva
+  repite documentos ya vistos en otra página o publicación (p. ej. el Ministerio cuelga lo mismo en la página de dos procesos), no se crea un segundo aviso.

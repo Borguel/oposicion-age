@@ -1,4 +1,5 @@
 """Vigilancia de la web del Ministerio de Justicia: avisos «pendiente» por publicación nueva, sin publicar nada por sí sola."""
+import re
 from datetime import datetime
 from unittest.mock import MagicMock
 
@@ -7,7 +8,9 @@ import vigilancia_justicia_web as v
 AHORA = datetime(2026, 12, 20, 11, 0)
 
 
-def _tarjeta(fecha, titulo, docs=("A.pdf",)):
+def _tarjeta(fecha, titulo, docs=None):
+    if docs is None:  # un documento propio por publicación (si no, la deduplicación por documento las confundiría)
+        docs = (re.sub(r"[^a-z0-9]+", "-", f"{fecha}-{titulo}".lower())[:60] + ".pdf",)
     enlaces = "".join(
         f'<li><a class="related-links__link" href="https://www.mjusticia.gob.es/documents/1/2/{d}/uuid?t=123">{d}</a></li>' for d in docs)
     return (f'<div class="empleo empleo__card"><p class="empleo__date">{fecha}</p>'
@@ -162,3 +165,46 @@ def test_publicado_tambien_supera_y_la_alerta_no_cuenta_los_avisos_que_nacen_des
     assert v.detectar_avisos_justicia_web(db, get=_get_con({"tramitacion_libre_1549": pagina}), ahora=AHORA) == 1
     tramitacion = [a for a in _avisos(db) if a["oposiciones"] == ["TRAMITACION_PROCESAL"]]
     assert sorted(a["estado"] for a in tramitacion) == ["descartado", "pendiente"]
+
+
+def test_el_mismo_documento_en_la_pagina_de_otro_proceso_no_crea_un_segundo_aviso(db):
+    """22/23-12-2026: las plantillas de Tramitación salen en la página de Auxilio y, al día siguiente, en la de Tramitación."""
+    docs = ("PLANTILLAS+TR+1549.pdf", "ACUERDO+TR+1549.pdf")
+    titulo = "Plantillas definitivas del proceso PJC/1549/2025, de Tramitación, examen de incidencias"
+    en_auxilio = _pagina(_tarjeta("22 de diciembre de 2026", titulo, docs))
+    assert v.detectar_avisos_justicia_web(db, get=_get_con({"auxilio_libre_1549": en_auxilio}), ahora=AHORA) == 1
+    en_los_dos = {"auxilio_libre_1549": en_auxilio, "tramitacion_libre_1549": _pagina(_tarjeta("23 de diciembre de 2026", titulo, docs))}
+    assert v.detectar_avisos_justicia_web(db, get=_get_con(en_los_dos), ahora=AHORA) == 0
+    assert len(_avisos(db)) == 1 and _avisos(db)[0]["oposiciones"] == ["TRAMITACION_PROCESAL"]
+    # y el siguiente ciclo, ya con la entrada marcada como vista, tampoco crea nada
+    assert v.detectar_avisos_justicia_web(db, get=_get_con(en_los_dos), ahora=AHORA) == 0
+
+
+def test_dos_entradas_con_los_mismos_documentos_en_una_misma_ejecucion_dan_un_aviso(db):
+    docs = ("X.pdf", "Y.pdf")
+    pagina_a = _pagina(_tarjeta("20 de diciembre de 2026", "Plantillas definitivas A", docs))
+    pagina_b = _pagina(_tarjeta("20 de diciembre de 2026", "Plantillas definitivas B", docs))
+    assert v.detectar_avisos_justicia_web(db, get=_get_con({"auxilio_libre_1549": pagina_a, "tramitacion_libre_1549": pagina_b}), ahora=AHORA) == 1
+
+
+def test_documentos_distintos_o_sin_documentos_si_crean_aviso(db):
+    pagina = _pagina(_tarjeta("20 de diciembre de 2026", "Notas del ejercicio 1", ("N1.pdf",)),
+                     _tarjeta("20 de diciembre de 2026", "Notas del ejercicio 2", ("N2.pdf", "N3.pdf")),
+                     _tarjeta("20 de diciembre de 2026", "Aviso sin documentos", ()))
+    assert v.detectar_avisos_justicia_web(db, get=_get_con({"gestion_libre_1549": pagina}), ahora=AHORA) == 3
+
+
+def test_la_primera_ejecucion_registra_los_documentos_de_lo_viejo_sin_avisar(db):
+    vieja = _pagina(_tarjeta("11 de octubre de 2026", "Antiguo", ("VIEJO.pdf",)))
+    assert v.detectar_avisos_justicia_web(db, get=_get_con({"auxilio_libre_1549": vieja}), ahora=AHORA) == 0
+    estado = db.collection("config").document("vigilancia_boe").get().to_dict()
+    assert estado["justicia_web_documentos_vistos"]  # quedó registrado
+    # el mismo PDF en la página de otro proceso, ya como publicación nueva: no es nada nuevo
+    otra = _pagina(_tarjeta("21 de diciembre de 2026", "Antiguo republicado", ("VIEJO.pdf",)))
+    assert v.detectar_avisos_justicia_web(db, get=_get_con({"auxilio_libre_1549": vieja, "tramitacion_libre_1549": otra}), ahora=AHORA) == 0
+
+
+def test_el_estado_de_documentos_vistos_tiene_un_tope(db):
+    muchas = _pagina(*[_tarjeta("20 de diciembre de 2026", f"Publicación {i}", (f"D{i}.pdf",)) for i in range(5)])
+    v.detectar_avisos_justicia_web(db, get=_get_con({"auxilio_libre_1549": muchas}), ahora=AHORA)
+    assert len(db.collection("config").document("vigilancia_boe").get().to_dict()["justicia_web_documentos_vistos"]) == 5
