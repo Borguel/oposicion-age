@@ -157,6 +157,14 @@ Revisados uno a uno. No eran 50 fallos iguales, y el análisis destapó dos defe
   (`--permitir-con-preguntas`, copia en `backup_fichas_solo_notas`). Esas dos preguntas ya no se marcarán automáticamente si cambia el art. 413 o el 438.
 - **Comprobación posterior en vivo.** Limpiador: 0 notas pendientes en las seis oposiciones; cobertura: alterados = 6 (los falsos positivos conocidos), 9.131 fichas; fragmentos sueltos: sin cambios (24 «desconocido» legítimos + 1 «huérfano» válido).
 
+## Novedad: Real Decreto-ley 42/2026 (25-12-2026)
+- El RDL 42/2026, de 24-11 (publicado el 25-11, en vigor el 26-11; convalidado por el Congreso el 22-12, BOE 24-12) reforma el Estatuto de los Trabajadores (arts. 34.8, 37.3 y 6, 48.4 y 5), el EBEP
+  (arts. 48 y 49) y la LGSS (art. 177). El BOE incorporó los cambios del ET y el EBEP al texto consolidado después de nuestro refresco del 20-12, y el refresco automático no los tocó
+  (reforma grande: el texto guardado se parecía poco). Se sustituyeron por el texto vigente (web del BOE, `completar_articulos_truncados` con `forzar` y ancla): ET art. 48 en GACE bloque_05/tema_07
+  (nacimiento: 20 semanas, 34 en monoparentalidad; reparto 6+11/22+3/6) y EBEP art. 49 en Auxiliar bloque_01/tema_14 y en los temarios de Justicia (Tramitación, Auxilio, Gestión). 5 ediciones con backup;
+  una segunda vista previa no deja diferencias. Sin cambios necesarios: EBEP art. 48 y LGSS art. 177 (ya al día) ni ET arts. 34 y 37 (no están en el temario). Ninguna pregunta del banco de IA usaba esas fichas.
+- El aviso de la vigilancia (resolución de convalidación) es solo formal: se descarta como aviso (no es convocatoria, lista ni fecha), pero el contenido del RDL sí se reflejó en el temario.
+
 ## Pendiente (lo que sigue sin revisar)
 1. (Cerrado el 20-12) Textos de la UE y Carta de Derechos: cotejados y corregidos.
 2. (Cerrado el 21-12) Los 50 casos a mano: corregidos o explicados (ver «Quinta ronda»). (Cerrado el 22-12) Las ~200 fichas de solo notas: limpiadas o retiradas (ver «Octava ronda»); las 2 de Gestión con preguntas ligadas también se retiraron el 22-12 tras revisar esas preguntas contra el BOE.
