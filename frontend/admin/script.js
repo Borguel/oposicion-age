@@ -3587,6 +3587,20 @@ async function renderSistema() {
   });
 }
 
+// Enlaces directos a una sección (los usa el widget del móvil): /admin/#avisos-oficiales, /admin/#soporte, /admin/#reportes,
+// /admin/#usuarios. Solo valen los de esta lista; cualquier otra cosa abre el panel como siempre. Devuelve la pestaña o null.
+function pestanaDelEnlace() {
+  const destino = {
+    "avisos-oficiales": () => { vistaBoe = "avisos"; return "boe"; },
+    soporte: () => { vistaReportes = "soporte"; return "reportes"; },
+    reportes: () => { vistaReportes = "preguntas"; return "reportes"; },
+    usuarios: () => "usuarios",
+  };
+  const clave = location.hash.slice(1);
+  const pestana = Object.hasOwn(destino, clave) ? destino[clave]() : null;
+  return pestana && puedeVer(pestana) ? pestana : null;
+}
+
 // ===== init =====
 document.addEventListener("DOMContentLoaded", async () => {
   inyectarIconosEstaticos();
@@ -3629,6 +3643,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (pedirOposicion(pestanaActual)) return;
     RENDERS[pestanaActual]();
   });
-  activarPestana(primeraPestanaVisible || "dashboard");
+  activarPestana(pestanaDelEnlace() || primeraPestanaVisible || "dashboard");
   marcarContenidoListo();
 });

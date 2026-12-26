@@ -1,4 +1,4 @@
-"""GET /widget-stats: estado del panda y tres cifras anónimas con caché de cinco minutos; guardado de la última visita; imágenes."""
+"""GET /widget-stats: estado del panda y recuentos anónimos con caché de cinco minutos; guardado de la última visita; imágenes."""
 from datetime import datetime, timedelta
 from unittest.mock import MagicMock, patch
 
@@ -41,7 +41,7 @@ def test_calcular_cuenta_registrados_activos_y_de_pago(db, monkeypatch):
     sembrar(db)
     monkeypatch.setattr(widget_stats, "_es_cuenta_admin", lambda uid: uid == "admin")
     r = widget_stats.calcular(db)
-    assert r == {"estado": "registro",  # «nuevo» se creó hace 12 h
+    assert {k: r[k] for k in ("estado", "registrados", "activos_7d", "de_pago")} == {"estado": "registro",  # «nuevo» se creó hace 12 h
                  "registrados": 8,
                  # activo (visita hace 2 d), antiguo (solo ultima_actividad hace 3 d), prueba (visita hace 1 d, alta hace 5 d)
                  "activos_7d": 3,
@@ -56,18 +56,21 @@ def test_registrado_hace_menos_de_un_dia_no_cuenta_como_activo(db):
     assert widget_stats.calcular(db)["activos_7d"] == 1
 
 
-def test_la_ruta_devuelve_solo_el_estado_y_las_tres_cifras(client, db):
+def test_la_ruta_devuelve_solo_el_estado_y_recuentos(client, db):
     sembrar(db)
     r = client.get("/widget-stats")
     assert r.status_code == 200
     cuerpo = r.get_json()
-    assert set(cuerpo) == {"estado", "registrados", "activos_7d", "de_pago"}
+    cifras = ("registrados", "activos_7d", "de_pago", "nuevos_7d", "nuevos_7d_antes", "tests_7d", "sin_test", "pruebas_acaban")
+    assert set(cuerpo) == {"estado", "altas_14d", "pendientes", *cifras}
     assert cuerpo["estado"] in widget_stats.ESTADOS
-    assert all(isinstance(cuerpo[k], int) for k in ("registrados", "activos_7d", "de_pago"))
+    assert all(isinstance(cuerpo[k], int) for k in cifras)
+    assert len(cuerpo["altas_14d"]) == 14 and all(isinstance(n, int) for n in cuerpo["altas_14d"])
+    assert set(cuerpo["pendientes"]) == {"avisos", "soporte", "reportes"}
     assert "max-age=300" in r.headers["Cache-Control"]
     # nada personal en la respuesta
     texto = r.get_data(as_text=True)
-    for dato in ("inactivo", "antiguo", "prueba", "regalado", "admin", "@", "uid", "email"):
+    for dato in ("inactivo", "antiguo", "en_prueba", "regalado", "admin", "@", "uid", "email"):
         assert dato not in texto
 
 
@@ -210,6 +213,53 @@ def test_dormido_respeta_el_horario_de_verano(db):
     # 14-07-2026 22:30 UTC = 00:30 en España (CEST): ya es de noche; a las 23:30 UTC del invierno sería 00:30 CET también
     assert estado(db, datetime(2026, 7, 14, 22, 30)) == "dormido"
     assert estado(db, datetime(2026, 7, 14, 21, 30)) == "reposo"  # 23:30 en España
+
+
+# ---- novedades, uso, pruebas y pendientes ----
+def test_nuevos_de_la_semana_la_anterior_y_altas_por_dia(db):
+    for i, dias in enumerate((0, 2, 2, 6, 8, 13, 20)):
+        db.sembrar(("usuarios", f"u{i}"), {"fecha_creacion": haceA(DIA, days=dias)})
+    db.sembrar(("usuarios", "sin_fecha"), {})
+    r = widget_stats.calcular(db, DIA)
+    assert (r["nuevos_7d"], r["nuevos_7d_antes"]) == (4, 2)
+    assert r["altas_14d"] == [1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 2, 0, 1]
+
+
+def test_las_altas_por_dia_usan_el_dia_de_espana(db):
+    # 15-12 a las 23:30 UTC ya es día 16 en España
+    db.sembrar(("usuarios", "u"), {"fecha_creacion": datetime(2026, 12, 15, 23, 30).isoformat()})
+    assert widget_stats.calcular(db, DIA)["altas_14d"][-2:] == [0, 1]
+
+
+def test_tests_de_la_semana_y_registrados_que_nunca_han_hecho_uno(db):
+    db.sembrar(("usuarios", "a"), {"estadisticas": {
+        "AGE": {"historial_tests": [{"fecha": haceA(DIA, days=1)}, {"fecha": haceA(DIA, days=9)}]},
+        "GACE": {"historial_tests": [{"fecha": haceA(DIA, days=3)}]}}})
+    db.sembrar(("usuarios", "test_sin_fecha"), {"estadisticas": {"AGE": {"historial_tests": [{}]}}})
+    db.sembrar(("usuarios", "vacio"), {"estadisticas": {"AGE": {"historial_tests": []}}})
+    db.sembrar(("usuarios", "nada"), {})
+    r = widget_stats.calcular(db, DIA)
+    assert (r["tests_7d"], r["sin_test"]) == (2, 2)
+
+
+def test_pruebas_que_acaban_pronto(db):
+    def prueba(**kw):
+        return {"plan": "gratis", "prueba_fin": (DIA + timedelta(**kw)).isoformat()}
+    db.sembrar(("usuarios", "pronto"), {"suscripciones": {"AGE": prueba(days=2)}})
+    db.sembrar(("usuarios", "lejos"), {"suscripciones": {"AGE": prueba(days=5)}})
+    db.sembrar(("usuarios", "acabada"), {"suscripciones": {"AGE": prueba(days=-1)}})
+    db.sembrar(("usuarios", "le_queda_otra"), {"suscripciones": {"AGE": prueba(days=1), "GACE": prueba(days=6)}})
+    db.sembrar(("usuarios", "ya_paga"), {"suscripciones": {"AGE": prueba(days=1), "GACE": sub()}})
+    assert widget_stats.calcular(db, DIA)["pruebas_acaban"] == 1
+
+
+def test_pendientes_por_bandeja(db):
+    db.sembrar(("avisos_oficiales", "a"), {"estado": "pendiente"})
+    db.sembrar(("avisos_oficiales", "b"), {"estado": "pendiente"})
+    db.sembrar(("mensajes_soporte", "c"), {"estado": "resuelto"})
+    db.sembrar(("errores_generacion", "d"), {"fuente": "usuario_admin"})
+    r = widget_stats.calcular(db, DIA)
+    assert r["pendientes"] == {"avisos": 2, "soporte": 0, "reportes": 1} and r["estado"] == "alerta"
 
 
 # ---- imágenes del panda ----
