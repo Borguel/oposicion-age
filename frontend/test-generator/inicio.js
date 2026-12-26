@@ -24,7 +24,7 @@ document.querySelectorAll("[data-icon]").forEach((el) => {
     if (!token) return;
     const { obtenerOposicionActual } = await import("/assets/oposicion.js");
     const oposicionActual = obtenerOposicionActual();
-    const res = await fetch("https://oposicion-age.onrender.com/oposiciones-disponibles", {
+    const res = await fetch(`https://oposicion-age.onrender.com/oposiciones-disponibles?datos_de=${encodeURIComponent(oposicionActual)}`, {
       headers: { "Authorization": "Bearer " + token }
     });
     const datos = await res.json();

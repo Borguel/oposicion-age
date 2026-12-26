@@ -165,15 +165,15 @@ async function obtenerAuthHeaders() {
     // utils.calcular_pesos_reales_por_bloque/tiene_preguntas_psicotecnicas,
     // pero triplicar la petición en el mismo instante seguía siendo
     // desperdicio).
-    let promesaInfoOposiciones = null;
+    const promesasInfoOposicion = new Map(); // una por oposición: el selector de la cabecera permite cambiarla
     async function obtenerInfoOposicionActual() {
-      if (!promesaInfoOposiciones) {
-        promesaInfoOposiciones = fetch("https://oposicion-age.onrender.com/oposiciones-disponibles")
-          .then((res) => res.json());
-      }
-      const datos = await promesaInfoOposiciones;
       const { obtenerOposicionActual } = await import("/assets/oposicion.js");
       const oposicionActualId = obtenerOposicionActual();
+      if (!promesasInfoOposicion.has(oposicionActualId)) {
+        promesasInfoOposicion.set(oposicionActualId,
+          fetch(`https://oposicion-age.onrender.com/oposiciones-disponibles?datos_de=${encodeURIComponent(oposicionActualId)}`).then((res) => res.json()));
+      }
+      const datos = await promesasInfoOposicion.get(oposicionActualId);
       return (datos.oposiciones || []).find((o) => o.id === oposicionActualId);
     }
 

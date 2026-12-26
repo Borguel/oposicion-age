@@ -149,10 +149,10 @@ async function obtenerAuthHeaders() {
     // note ninguna diferencia.
     async function iniciarSelectorRepartoRealista() {
       try {
-        const res = await fetch("https://oposicion-age.onrender.com/oposiciones-disponibles");
-        const datos = await res.json();
         const { obtenerOposicionActual } = await import("/assets/oposicion.js");
         const oposicionActualId = obtenerOposicionActual();
+        const res = await fetch(`https://oposicion-age.onrender.com/oposiciones-disponibles?datos_de=${encodeURIComponent(oposicionActualId)}`);
+        const datos = await res.json();
         const infoOposicion = (datos.oposiciones || []).find((o) => o.id === oposicionActualId);
         if (infoOposicion && infoOposicion.tiene_pesos_reales) return;
         if (testYaIniciado) return; // el usuario ya empezó el test mientras se esperaba esta respuesta

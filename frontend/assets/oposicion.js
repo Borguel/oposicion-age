@@ -182,7 +182,7 @@ export async function obtenerOposicionesVisiblesConDetalleToken(token) {
   for (let intento = 0; intento < 2; intento++) {
     if (intento > 0) await new Promise((resolve) => setTimeout(resolve, 800));
     try {
-      const res = await fetch(`${BACKEND_URL}/oposiciones-disponibles`, {
+      const res = await fetch(`${BACKEND_URL}/oposiciones-disponibles?datos_de=ninguna`, {
         headers: { Authorization: `Bearer ${token}` }
       });
       if (!res.ok) continue;

@@ -72,38 +72,48 @@ def _oposiciones_visibles_para_la_peticion():
 
 @bp.route("/oposiciones-disponibles", methods=["GET"])
 def obtener_oposiciones_disponibles():
+    """Oposiciones que ve quien hace la petición.
+
+    ?datos_de=ninguna -- solo la lista (id, nombre, simulacro).
+    ?datos_de=<ID>    -- además, los tres campos "tiene_*" de esa oposición.
+    Sin el parámetro  -- los "tiene_*" de todas.
+
+    Los "tiene_*" salen de contar las preguntas de examen en Firestore, y sin
+    caché tardan segundos por oposición: la zona opositor llegó a esperar más
+    de 20 por un dato que no usa. Que cada página pida solo lo suyo."""
     ids_visibles, alguna_activada = _oposiciones_visibles_para_la_peticion()
+    datos_de = request.args.get("datos_de")
+
+    def _describir(oid, datos):
+        salida = {"id": oid, "nombre": datos["nombre"], "simulacro_oficial": datos.get("simulacro_oficial")}
+        if datos_de is None or datos_de == oid:
+            salida.update(_datos_de_examen(oid))
+        return salida
+
     return jsonify({
         "alguna_activada": alguna_activada,
-        "oposiciones": [
-            {
-                "id": oid,
-                "nombre": datos["nombre"],
-                "simulacro_oficial": datos.get("simulacro_oficial"),
-                # Si hay exámenes oficiales cargados y etiquetados con
-                # tema_id para esta oposición, el frontend puede ofrecer el
-                # reparto "realista" (ver utils.calcular_pesos_reales_por_bloque)
-                # en Test Personalizado/Test Oficial -- si no (p. ej.
-                # Auxiliar, sin exámenes cargados todavía), solo tiene
-                # sentido el reparto equitativo.
-                "tiene_pesos_reales": bool(calcular_pesos_reales_por_bloque(db, oid)),
-                # Solo Auxiliar tiene preguntas psicotécnicas en su examen
-                # oficial (ver cargar_examen_oficial_auxiliar.py) -- el
-                # frontend usa esta flag para ofrecer el filtro "excluir
-                # psicotécnicas" únicamente donde tiene sentido.
-                "tiene_psicotecnicas": tiene_preguntas_psicotecnicas(db, oid),
-                # Oposiciones con una prueba psicotécnica PROPIA y separada
-                # (hoy, solo Metro -- ver oposiciones.coleccion_psicotecnico):
-                # el frontend usa esta flag para mostrar la tarjeta
-                # "Psicotécnico" en /test-generator/, distinta de
-                # "tiene_psicotecnicas" (que es el filtro dentro de Test
-                # Oficial, solo para Auxiliar).
-                "tiene_prueba_psicotecnica": tiene_prueba_psicotecnica(db, oid),
-            }
-            for oid, datos in OPOSICIONES.items()
-            if oid in ids_visibles
-        ]
+        "oposiciones": [_describir(oid, datos) for oid, datos in OPOSICIONES.items() if oid in ids_visibles],
     })
+
+
+def _datos_de_examen(oid):
+    return {
+        # Si hay exámenes oficiales cargados y etiquetados con tema_id para
+        # esta oposición, el frontend puede ofrecer el reparto "realista" (ver
+        # utils.calcular_pesos_reales_por_bloque) en Test Personalizado/Test
+        # Oficial -- si no, solo tiene sentido el reparto equitativo.
+        "tiene_pesos_reales": bool(calcular_pesos_reales_por_bloque(db, oid)),
+        # Solo Auxiliar tiene preguntas psicotécnicas en su examen oficial
+        # (ver cargar_examen_oficial_auxiliar.py) -- el frontend usa esta flag
+        # para ofrecer el filtro "excluir psicotécnicas" únicamente donde
+        # tiene sentido.
+        "tiene_psicotecnicas": tiene_preguntas_psicotecnicas(db, oid),
+        # Oposiciones con una prueba psicotécnica PROPIA y separada (hoy, solo
+        # Metro -- ver oposiciones.coleccion_psicotecnico): el frontend usa
+        # esta flag para mostrar la tarjeta "Psicotécnico" en /test-generator/,
+        # distinta de "tiene_psicotecnicas" (el filtro dentro de Test Oficial).
+        "tiene_prueba_psicotecnica": tiene_prueba_psicotecnica(db, oid),
+    }
 
 
 @bp.route("/activar-oposicion", methods=["POST"])

@@ -258,3 +258,36 @@ def test_un_usuario_normal_con_solo_age_no_ve_justicia_ni_metro(client, db, usua
     sembrar_usuario_activo(db, "u1", plan="premium", oposicion="AGE")
     ids = {o["id"] for o in client.get("/oposiciones-disponibles", headers={"Authorization": "Bearer x"}).get_json()["oposiciones"]}
     assert ids == {"AGE"}
+
+
+def _con_recuentos():
+    from unittest.mock import patch
+    return (patch("blueprints.temario.calcular_pesos_reales_por_bloque", return_value={"bloque_01": 1}),
+            patch("blueprints.temario.tiene_preguntas_psicotecnicas", return_value=False),
+            patch("blueprints.temario.tiene_prueba_psicotecnica", return_value=False))
+
+
+def test_la_lista_sola_no_cuenta_las_preguntas_de_examen(client):
+    # La zona opositor solo necesita saber qué oposiciones hay: contarlas en
+    # Firestore la dejaba más de 20 segundos en "Cargando".
+    pesos, psico, prueba = _con_recuentos()
+    with pesos as a, psico as b, prueba as c:
+        datos = client.get("/oposiciones-disponibles?datos_de=ninguna").get_json()
+    assert {"AGE", "GACE", "AUXILIAR"} <= {o["id"] for o in datos["oposiciones"]}
+    assert set(datos["oposiciones"][0]) == {"id", "nombre", "simulacro_oficial"}
+    for m in (a, b, c):
+        m.assert_not_called()
+
+
+def test_los_datos_de_examen_se_calculan_solo_para_la_oposicion_pedida(client):
+    pesos, psico, prueba = _con_recuentos()
+    with pesos as a, psico, prueba:
+        datos = client.get("/oposiciones-disponibles?datos_de=GACE").get_json()
+    assert [c.args[1] for c in a.call_args_list] == ["GACE"]
+    por_id = {o["id"]: o for o in datos["oposiciones"]}
+    assert por_id["GACE"]["tiene_pesos_reales"] is True and "tiene_pesos_reales" not in por_id["AGE"]
+
+
+def test_datos_de_una_oposicion_privada_no_la_muestra(client):
+    ids = {o["id"] for o in client.get("/oposiciones-disponibles?datos_de=METRO").get_json()["oposiciones"]}
+    assert "METRO" not in ids
