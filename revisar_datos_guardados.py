@@ -8,6 +8,7 @@ USO:  python revisar_datos_guardados.py                    # solo lectura
 import argparse
 import collections
 import re
+from datetime import datetime, timedelta, timezone
 
 from saneado_entrada import id_seguro, imagen_segura
 
@@ -67,6 +68,49 @@ def revisar(db):
     return leidos, senales, len(cuentas)
 
 
+def describir_marcado(texto):
+    """Qué lleva dentro un texto con marcado: etiquetas, eventos, funciones y dominios a los que apunta (sin mostrar el texto)."""
+    texto = str(texto or "")
+    return {
+        "caracteres": len(texto),
+        "etiquetas": sorted(set(re.findall(r"<\s*([a-zA-Z]+)", texto)))[:10],
+        "eventos": sorted(set(re.findall(r"\b(on[a-z]+)\s*=", texto, re.IGNORECASE)))[:10],
+        "funciones": sorted(set(re.findall(r"\b(alert|prompt|confirm|print|fetch|eval|atob|import|XMLHttpRequest|sendBeacon|cookie|indexedDB|localStorage)\b",
+                                          texto)))[:10],
+        "dominios": sorted(set(re.findall(r"(?:https?:)?//([\w.-]+)", texto)))[:10],
+    }
+
+
+def detallar(db):
+    """Contexto de cada documento con marcado, sin identificar la cuenta: tipo de cuenta, fechas y actividad posterior en el panel."""
+    from firebase_admin import auth
+    acciones = [d.to_dict() or {} for d in db.collection("admin_auditoria").stream()]
+    for ref in db.collection("usuarios").list_documents():
+        for nombre in ("documentos", "resumenes_pdf", "esquemas_pdf", "tests_pdf", "tarjetas_pdf"):
+            for doc in ref.collection(nombre).select(("nombre_archivo", "titulo", "fecha", "fecha_subida", "num_paginas")).stream():
+                d = doc.to_dict() or {}
+                if not ACTIVO.search(f"{d.get('nombre_archivo')} {d.get('titulo')}"):
+                    continue
+                fecha = str(d.get("fecha_subida") or d.get("fecha"))[:16]
+                print(f"DETALLE {nombre} {fecha} páginas={d.get('num_paginas')} nombre={describir_marcado(d.get('nombre_archivo'))} "
+                      f"título={describir_marcado(d.get('titulo'))}")
+                try:
+                    u = auth.get_user(ref.id)
+                    claims = u.custom_claims or {}
+                    tipo = "administrador" if claims.get("admin") is True else "equipo" if claims.get("permisos") else "cliente"
+                    alta = str(datetime.fromtimestamp(u.user_metadata.creation_timestamp / 1000, timezone.utc))[:16]
+                    print(f"DETALLE cuenta: {tipo} | alta {alta} | proveedores {[p.provider_id for p in u.provider_data]} | "
+                          f"verificada {u.email_verified} | bloqueada {u.disabled}")
+                except auth.UserNotFoundError:
+                    print("DETALLE cuenta: ya no existe")
+                despues = collections.Counter(a.get("accion") for a in acciones if fecha <= str(a.get("fecha")) < _mas_dias(fecha, 14))
+                print("DETALLE acciones del panel en los 14 días siguientes:", dict(despues))
+
+
+def _mas_dias(fecha, dias):
+    return (datetime.fromisoformat(fecha) + timedelta(days=dias)).isoformat()
+
+
 def quitar_correos(db, aplicar):
     con_correo = [d.reference for d in db.collection("pruebas_gratuitas_concedidas").stream() if "email" in (d.to_dict() or {})]
     if aplicar:
@@ -89,9 +133,13 @@ def administradores():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quitar-correos", action="store_true")
+    ap.add_argument("--detalle", action="store_true", help="contexto de los documentos con marcado (sin identificar la cuenta)")
     args = ap.parse_args()
     from diagnosticar_usuario import conectar_firestore
     db = conectar_firestore()
+    if args.detalle:
+        detallar(db)
+        return
     leidos, senales, cuentas = revisar(db)
     print("Leído:", dict(leidos))
     print("Señales:", dict(senales) or "ninguna", "| cuentas distintas:", cuentas)

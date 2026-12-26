@@ -13,6 +13,14 @@ on:
         options:
           - "no"
           - "si"
+      detalle:
+        description: "Solo el contexto de los documentos con marcado (solo lectura)"
+        required: true
+        default: "no"
+        type: choice
+        options:
+          - "no"
+          - "si"
 
 permissions:
   contents: read
@@ -33,4 +41,5 @@ jobs:
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           QUITAR: ${{ github.event.inputs.quitar_correos }}
-        run: python revisar_datos_guardados.py $([ "$QUITAR" = "si" ] && echo --quitar-correos)
+          DETALLE: ${{ github.event.inputs.detalle }}
+        run: python revisar_datos_guardados.py $([ "$QUITAR" = "si" ] && echo --quitar-correos) $([ "$DETALLE" = "si" ] && echo --detalle)
