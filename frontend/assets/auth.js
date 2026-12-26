@@ -1320,7 +1320,7 @@ function inyectarFooter() {
   footer.className = "age-footer";
   const anio = new Date().getFullYear();
   footer.innerHTML = `
-    <span>© ${anio} Domina tu Opo</span>
+    <span>© ${anio} Domina tu Opo. Todos los derechos reservados.</span>
     <a href="/blog/">Blog</a>
     <a href="/avisos-oficiales/">Avisos oficiales</a>
     <a href="/aviso-legal/">Aviso legal</a>
