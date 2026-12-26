@@ -1,6 +1,7 @@
 import logging
 import random
 import re
+import threading
 import time
 import tiktoken
 from typing import List, Dict, Tuple
@@ -121,6 +122,16 @@ def obtener_contexto_por_temas(db, temas, token_limit=3000, coleccion="Temario A
 # /temas-disponibles.
 _CACHE_TEMARIO = {}
 _TTL_CACHE_TEMARIO_SEGUNDOS = 300
+_CERROJOS_CACHE = {}   # clave -> cerrojo: dos peticiones a la vez no repiten la misma lectura
+_REFRESCANDO = set()   # claves con un refresco en segundo plano en marcha
+# Cuántas veces se ha vaciado la caché entera y cada clave. Un cálculo que
+# empezó antes de un vaciado trae datos anteriores al cambio: no se guarda.
+_vaciados_totales = 0
+_VACIADOS_POR_CLAVE = {}
+
+
+def _version_cache(clave):
+    return _vaciados_totales, _VACIADOS_POR_CLAVE.get(clave, 0)
 
 
 def _limpiar_cache_temario():
@@ -129,6 +140,8 @@ def _limpiar_cache_temario():
     test siga viendo datos frescos del FakeFirestore, que sí se resetea
     por test -- sin esto, el primer test que llenase la caché dejaría
     datos obsoletos para los siguientes."""
+    global _vaciados_totales
+    _vaciados_totales += 1
     _CACHE_TEMARIO.clear()
 
 
@@ -139,6 +152,7 @@ def invalidar_cache(clave):
     IA de una oposición) sin forzar un recálculo innecesario de todo lo
     demás cacheado (temario, pesos por bloque, exámenes oficiales de otras
     oposiciones...), que es lo que haría _limpiar_cache_temario()."""
+    _VACIADOS_POR_CLAVE[clave] = _VACIADOS_POR_CLAVE.get(clave, 0) + 1
     _CACHE_TEMARIO.pop(clave, None)
 
 
@@ -161,17 +175,55 @@ def limpiar_cache_preguntas_banco_ia(oposicion):
     invalidar_cache(("preguntas_banco_ia", oposicion))
 
 
-def _desde_cache_o_calcular(clave, calcular, ttl_segundos=None):
-    ttl = ttl_segundos if ttl_segundos is not None else _TTL_CACHE_TEMARIO_SEGUNDOS
-    ahora = time.time()
-    en_cache = _CACHE_TEMARIO.get(clave)
-    if en_cache is not None:
-        timestamp, valor = en_cache
-        if ahora - timestamp < ttl:
-            return valor
+def _calcular_y_guardar(clave, calcular):
+    version = _version_cache(clave)
     valor = calcular()
-    _CACHE_TEMARIO[clave] = (ahora, valor)
+    if _version_cache(clave) == version:
+        _CACHE_TEMARIO[clave] = (time.time(), valor)
     return valor
+
+
+def _refrescar_en_segundo_plano(clave, calcular):
+    if clave in _REFRESCANDO:
+        return
+    _REFRESCANDO.add(clave)
+
+    def _refrescar():
+        try:
+            _calcular_y_guardar(clave, calcular)
+        except Exception:
+            # Se conserva lo que había: la siguiente petición lo reintenta.
+            logger.warning("No se pudo refrescar la caché %s", clave, exc_info=True)
+        finally:
+            _REFRESCANDO.discard(clave)
+
+    threading.Thread(target=_refrescar, daemon=True).start()
+
+
+def _desde_cache_o_calcular(clave, calcular, ttl_segundos=None, servir_caducado_hasta=None):
+    """Valor de la caché en memoria, o el resultado de `calcular()`.
+
+    `servir_caducado_hasta` (segundos): pasado el TTL, y hasta esa antigüedad,
+    se devuelve lo guardado y se refresca por detrás, para que nadie espere
+    una lectura larga. Solo para datos en los que da igual ver durante una
+    petición la versión anterior."""
+    ttl = ttl_segundos if ttl_segundos is not None else _TTL_CACHE_TEMARIO_SEGUNDOS
+
+    def _guardado(maximo):
+        en_cache = _CACHE_TEMARIO.get(clave)
+        return en_cache if en_cache is not None and time.time() - en_cache[0] < maximo else None
+
+    vigente = _guardado(ttl)
+    if vigente is None and servir_caducado_hasta:
+        vigente = _guardado(servir_caducado_hasta)
+        if vigente is not None:
+            _refrescar_en_segundo_plano(clave, calcular)
+    if vigente is not None:
+        return vigente[1]
+    with _CERROJOS_CACHE.setdefault(clave, threading.RLock()):
+        # Otra petición puede haberlo calculado mientras esta esperaba.
+        vigente = _guardado(ttl)
+        return vigente[1] if vigente is not None else _calcular_y_guardar(clave, calcular)
 
 
 # ✅ Catálogo (bloque + tema, con sus títulos) de una oposición, para poder
@@ -419,45 +471,28 @@ def calcular_pesos_reales_por_bloque(db, oposicion):
     examen oficial cargado (p. ej. Auxiliar), devuelve {} y quien la use
     debe caer de vuelta a un reparto equitativo.
 
-    Se cachea con el mismo TTL que el resto del temario (ver
-    _desde_cache_o_calcular) porque los exámenes oficiales solo cambian al
-    cargar una convocatoria nueva a mano."""
-    def _calcular():
-        coleccion = coleccion_examenes_oficiales(oposicion)
-        contador = {}
-        # Filtro "tipo"=="pregunta" ya en la propia consulta (07/08/2026,
-        # igual que en tiene_preguntas_psicotecnicas): sigue habiendo que
-        # traer todas las preguntas para contar por bloque, pero al menos no
-        # se transfieren los documentos que no son de tipo "pregunta".
-        for doc in db.collection(coleccion).where("tipo", "==", "pregunta").stream():
-            d = doc.to_dict() or {}
-            tema_id = d.get("tema_id") or ""
-            if "-" not in tema_id:
-                continue
-            bloque_id = tema_id.split("-")[0]
-            contador[bloque_id] = contador.get(bloque_id, 0) + 1
-        total = sum(contador.values())
-        if not total:
-            return {}
-        return {b: c / total for b, c in contador.items()}
-    # TTL más largo que el resto del temario (30 min en vez de 5): esta
-    # cuenta recorre TODA la colección de exámenes oficiales de la
-    # oposición (cientos de documentos ya, con varios años cargados), y
-    # /oposiciones-disponibles la calcula para las 3 oposiciones en cada
-    # petición sin caché -- con el TTL corto, cualquier rato sin tráfico
-    # bastaba para que la siguiente visita disparase de nuevo ese barrido
-    # completo y la carga de "Test Oficial" se notase lenta.
-    return _desde_cache_o_calcular(("pesos_bloque", oposicion), _calcular, ttl_segundos=1800)
+    Sale de obtener_preguntas_examenes_oficiales, que ya está en memoria:
+    antes recorría por su cuenta la misma colección entera, así que abrir
+    Test Oficial y generar un test la leían dos veces."""
+    contador = {}
+    for d in obtener_preguntas_examenes_oficiales(db, oposicion):
+        tema_id = d.get("tema_id") or ""
+        if "-" not in tema_id:
+            continue
+        bloque_id = tema_id.split("-")[0]
+        contador[bloque_id] = contador.get(bloque_id, 0) + 1
+    total = sum(contador.values())
+    return {b: c / total for b, c in contador.items()} if total else {}
 
 
 def obtener_preguntas_examenes_oficiales(db, oposicion):
     """Todas las preguntas (tipo "pregunta") de examenes_oficiales_<oposicion>,
-    ya convertidas a dict -- se cachea con el mismo TTL largo que
-    calcular_pesos_reales_por_bloque/tiene_preguntas_psicotecnicas porque
-    recorre la misma colección completa y por el mismo motivo: la usa
-    /generar-test-oficial en cada petición, y sin caché cualquier rato sin
-    tráfico bastaba para que la siguiente visita disparase de nuevo ese
-    barrido completo."""
+    ya convertidas a dict. Única lectura de esa colección completa (cientos
+    de documentos): de aquí salen también calcular_pesos_reales_por_bloque y
+    tiene_preguntas_psicotecnicas. TTL largo (30 min) y, pasado ese tiempo, se
+    sirve lo guardado mientras se refresca por detrás (hasta 6 h): con poco
+    tráfico, si no, casi toda visita a Test Oficial era la que esperaba. Lo
+    que se cambia desde el panel vacía la caché y se ve al momento."""
     def _calcular():
         coleccion = coleccion_examenes_oficiales(oposicion)
         # "tipo"=="pregunta" ya en la consulta (07/08/2026); "activa" se
@@ -469,7 +504,8 @@ def obtener_preguntas_examenes_oficiales(db, oposicion):
             d for d in (doc.to_dict() or {} for doc in db.collection(coleccion).where("tipo", "==", "pregunta").stream())
             if d.get("activa", True) is not False
         ]
-    return _desde_cache_o_calcular(("preguntas_oficiales", oposicion), _calcular, ttl_segundos=1800)
+    return _desde_cache_o_calcular(
+        ("preguntas_oficiales", oposicion), _calcular, ttl_segundos=1800, servir_caducado_hasta=6 * 3600)
 
 
 def obtener_preguntas_psicotecnico(db, oposicion):
@@ -616,25 +652,7 @@ def tiene_preguntas_psicotecnicas(db, oposicion):
     que calcular_pesos_reales_por_bloque, para que el frontend solo ofrezca
     el filtro "excluir psicotécnicas" cuando de verdad hay alguna que
     excluir."""
-    def _calcular():
-        coleccion = coleccion_examenes_oficiales(oposicion)
-        # Consulta filtrada + limit(1) en vez de traer la colección entera y
-        # mirar documento a documento en Python (07/08/2026: para AGE y GACE,
-        # que hoy no tienen ninguna psicotécnica, esto recorría TODA la
-        # colección -- cientos de documentos -- solo para concluir "no hay
-        # ninguna"). Dos filtros de igualdad no requieren índice compuesto en
-        # Firestore.
-        docs = (
-            db.collection(coleccion)
-            .where("tipo", "==", "pregunta")
-            .where("psicotecnico", "==", True)
-            .limit(1)
-            .stream()
-        )
-        return next(docs, None) is not None
-    # Mismo TTL largo que calcular_pesos_reales_por_bloque y por el mismo
-    # motivo: recorre toda la colección de exámenes oficiales.
-    return _desde_cache_o_calcular(("tiene_psicotecnicas", oposicion), _calcular, ttl_segundos=1800)
+    return any(d.get("psicotecnico") is True for d in obtener_preguntas_examenes_oficiales(db, oposicion))
 
 
 def _repartir_por_peso(ids, cantidad, pesos_norm):
