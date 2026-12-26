@@ -72,7 +72,7 @@ def filas_ambitos(slug):
 # ---------------------------------------------------------------------------
 # Plantilla de artículo con FAQ
 # ---------------------------------------------------------------------------
-def articulo_faq(slug, titulo, descripcion, etiqueta, intro, cuerpo_html, faqs=(), cta_href="/borrador-oposiciones/"):
+def articulo_faq(slug, titulo, descripcion, etiqueta, intro, cuerpo_html, faqs=(), cta_href="/borrador-oposiciones/", demo=None):
     ld = breadcrumb([("Inicio", f"{SITIO}/"), ("Blog", f"{SITIO}/blog/"), (titulo, f"{SITIO}/borrador-oposiciones/blog/{slug}/")])
     ld += g.article_ld(slug, titulo, descripcion)
     if faqs:
@@ -87,11 +87,17 @@ def articulo_faq(slug, titulo, descripcion, etiqueta, intro, cuerpo_html, faqs=(
     <h1>{e(titulo)}</h1>
     <p class="guia-intro">{intro}</p>
 '''
+    if demo:  # clave de la oposición: probar sin registro es la acción principal
+        botones = (f'    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/demo/?oposicion={demo}">Pruébalo ahora, sin registrarte</a> '
+                   '<a class="age-btn age-btn-outline" href="/login/?modo=registro">Crear cuenta gratis</a></div>\n')
+        h += botones
     h += g.AVISO_BORRADOR + cuerpo_html
     if faqs:
         h += h2("informacion", "Preguntas frecuentes")
         for q, a in faqs:
             h += f"    <h3>{e(q)}</h3>\n    <p>{a}</p>\n"
+    if demo:
+        return h + botones + g.PIE
     h += (f'    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/?modo=registro">Empezar gratis</a> '
           f'<a class="age-btn age-btn-outline" href="{cta_href}">Ver las oposiciones</a></div>\n')
     return h + g.PIE
@@ -299,7 +305,8 @@ def blog_examen(slug):
         slug_examen(slug), f"Examen {corto} (PJC/1549/2025): preguntas y solucionario",
         f"{len(muestra)} preguntas reales del primer ejercicio de {cu['nombre']} con la respuesta de la plantilla oficial y el tema al que corresponde.",
         "Examen resuelto",
-        f"Las preguntas reales del último examen de {e(cu['nombre'])}, con la respuesta correcta y el tema del programa, para que veas cómo pregunta el Tribunal.", h, faqs)
+        f"Las preguntas reales del último examen de {e(cu['nombre'])}, con la respuesta correcta y el tema del programa, para que veas cómo pregunta el Tribunal.", h, faqs,
+        demo=g.CLAVE_DEMO[slug])
 
 
 # ---------------------------------------------------------------------------

@@ -122,6 +122,7 @@ jobs:
               npx --yes lighthouse@13.4.1 "http://localhost:8123${ruta}" \
                 --output=json --output-path="lighthouse-reports/${nombre}.json" \
                 --chrome-flags="--headless=new --no-sandbox" \
+                --blocked-url-patterns="https://oposicion-age.onrender.com/*" \
                 --only-categories=performance,accessibility,best-practices,seo \
                 --quiet && break
               sleep 20

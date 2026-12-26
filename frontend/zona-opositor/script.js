@@ -652,7 +652,11 @@ function renderBotonAnadirOposicion() {
 // oposición recién añadida.
 function renderElegirOposicion(candidatas, { permitirCancelar = false } = {}) {
   const grid = document.getElementById("zona-elige-oposicion-grid");
-  grid.innerHTML = candidatas.map((o) => `
+  // La que probó sin registrarse (demo o artículo de examen), la primera.
+  let interes = null;
+  try { interes = localStorage.getItem("age_oposicion_interes"); } catch (e) { /* sin almacenamiento */ }
+  const ordenadas = [...candidatas].sort((a, b) => (b.id === interes) - (a.id === interes));
+  grid.innerHTML = ordenadas.map((o) => `
     <div class="age-card zona-elige-oposicion-item">
       <strong>${o.nombre}</strong>
       <button type="button" class="age-btn age-btn-primary age-btn-block" data-activar="${o.id}">Empezar prueba gratis</button>
@@ -666,6 +670,7 @@ function renderElegirOposicion(candidatas, { permitirCancelar = false } = {}) {
         const token = await idToken();
         await activarOposicion(token, boton.dataset.activar);
         establecerOposicionActual(boton.dataset.activar);
+        try { localStorage.removeItem("age_oposicion_interes"); } catch (e) { /* sin almacenamiento */ }
         sessionStorage.clear();
         window.location.reload();
       } catch (e) {

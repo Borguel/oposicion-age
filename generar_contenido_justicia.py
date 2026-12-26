@@ -82,6 +82,10 @@ def e(t):
 # ---------------------------------------------------------------------------
 # Datos de cada cuerpo
 # ---------------------------------------------------------------------------
+# Clave de cada cuerpo en la app (oposiciones.py), para enlazar con /demo/.
+CLAVE_DEMO = {
+    "gestion-procesal": "GESTION_PROCESAL", "tramitacion-procesal": "TRAMITACION_PROCESAL", "auxilio-judicial": "AUXILIO_JUDICIAL",
+}
 CUERPOS = {
     "gestion-procesal": {
         "clave": "GESTION", "nombre": "Gestión Procesal y Administrativa", "corto": "Gestión Procesal", "grupo": "A2",
@@ -408,7 +412,9 @@ def guia(slug):
           '      <li><strong>Tests por tema</strong> generados a partir de la propia ley, con explicación de cada opción.</li>\n'
           '      <li><strong>Test Oficial</strong> con las preguntas reales de convocatorias anteriores.</li>\n'
           '      <li><strong>Vigilancia del BOE</strong>: te avisamos si cambia una norma de tu temario.</li>\n    </ul>\n')
-    h += '    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/?modo=registro">Empezar gratis</a> <a class="age-btn age-btn-outline" href="/planes/">Ver planes</a></div>\n'
+    h += '    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/?modo=registro">Empezar gratis</a> '
+    h += f'<a class="age-btn age-btn-outline" href="/demo/?oposicion={CLAVE_DEMO[slug]}">Probar un test sin registrarte</a> '
+    h += '<a class="age-btn age-btn-outline" href="/planes/">Ver planes</a></div>\n'
     return h + PIE
 
 

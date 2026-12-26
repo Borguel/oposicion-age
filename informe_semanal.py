@@ -121,6 +121,14 @@ def construir_informe(db):
     except Exception:
         logger.warning("No se pudo contar los suscriptores de avisos", exc_info=True)
 
+    # --- Visitantes que prueban sin registrarse
+    try:
+        from pruebas_visitantes import resumen_semana
+
+        datos.append(resumen_semana(db))
+    except Exception:
+        logger.warning("No se pudo leer el contador de pruebas sin registro", exc_info=True)
+
     # --- Usuarios nuevos
     try:
         nuevos = sum(1 for _ in db.collection("usuarios").where("fecha_creacion", ">=", hace_7d).stream())

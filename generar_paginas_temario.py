@@ -285,7 +285,7 @@ def html_pagina(slug, cfg, bloques, hoy):
       <p>Tests oficiales, generador con IA por tema, tarjetas de memoria y seguimiento de tu progreso, todo en un mismo sitio.</p>
       <div class="guia-cta-fila">
         <a class="age-btn age-btn-primary" href="/login/?modo=registro">Crear cuenta gratis</a>
-        <a class="age-btn age-btn-outline" href="/demo/">Probar un test sin registrarte</a>
+        <a class="age-btn age-btn-outline" href="/demo/?oposicion={cfg['clave']}">Probar un test sin registrarte</a>
       </div>
     </div>
 

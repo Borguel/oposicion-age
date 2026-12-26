@@ -82,3 +82,70 @@
   color: var(--age-ink-soft);
   line-height: 1.55;
 }
+
+/* Preguntas que se contestan en el propio artículo (examen-interactivo.js) */
+button.examen-opcion {
+  width: 100%;
+  margin: 0;
+  font-family: inherit;
+  text-align: left;
+  color: var(--age-ink);
+  background: var(--age-card);
+}
+button.examen-opcion--pulsable { cursor: pointer; }
+button.examen-opcion--pulsable:hover { border-color: var(--age-primary); }
+button.examen-opcion:focus-visible { outline: 3px solid var(--age-primary); outline-offset: 2px; }
+button.examen-opcion.examen-opcion--correcta {
+  border-color: var(--age-success);
+  background: var(--age-success-bg);
+  color: var(--age-success);
+}
+button.examen-opcion.examen-opcion--fallada {
+  border-color: var(--age-danger);
+  background: var(--age-danger-bg);
+  color: var(--age-danger);
+}
+.examen-pregunta .examen-veredicto { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--age-danger); }
+.examen-pregunta .examen-veredicto:empty { display: none; }
+.examen-pregunta .examen-veredicto--bien { color: var(--age-success); }
+
+.examen-interactivo-barra {
+  position: sticky;
+  top: calc(var(--age-nav-height) + 8px);
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin: 24px 0 14px;
+  padding: 10px 16px;
+  border: 1px solid var(--age-border);
+  border-radius: var(--age-radius-md);
+  background: var(--age-card);
+}
+.examen-interactivo-marcador { margin: 0; font-size: 14px; font-weight: 600; color: var(--age-ink); }
+.examen-interactivo-ver {
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  color: var(--age-ink-soft);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.examen-interactivo-resultado {
+  margin: 24px 0;
+  padding: 24px 16px;
+  border: 1px solid var(--age-primary);
+  border-radius: var(--age-radius-lg);
+  background: var(--age-card);
+  text-align: center;
+}
+.examen-interactivo-resultado[hidden], .examen-interactivo-ver[hidden], .examen-explicacion[hidden] { display: none; }
+.examen-interactivo-resultado h2 { display: block; margin: 0 0 6px; text-align: center; }
+.examen-interactivo-resultado .age-btn { max-width: 100%; white-space: normal; }
+.examen-interactivo-resultado p { margin: 0 0 16px; color: var(--age-ink-soft); }
+.examen-interactivo-resultado .guia-cta-fila { justify-content: center; margin: 0; }
+#preguntas { scroll-margin-top: 150px; }

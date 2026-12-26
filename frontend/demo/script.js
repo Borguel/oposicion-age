@@ -10,6 +10,7 @@ import { icono } from "/assets/icons.js";
 import { escaparHtml, renderizarResultadosTest } from "/assets/resultados-test.js";
 import { renderizarNavegadorPreguntas } from "/assets/navegador-preguntas.js";
 import { activarAtajosTeclado } from "/assets/atajos-test.js";
+import { contarPrueba } from "/assets/contador-pruebas.js";
 
 activarAtajosTeclado();
 
@@ -24,6 +25,11 @@ const contTest = document.getElementById("contenedor-test");
 const contResultados = document.getElementById("contenedor-resultados");
 const btnDescargarPdf = document.getElementById("btn-descargar-pdf");
 const selectorOposicion = document.getElementById("demo-oposicion");
+
+// /demo/?oposicion=GACE: los artículos y guías enlazan con la suya. Una clave
+// que no está en el selector se ignora y queda la primera.
+const pedida = new URLSearchParams(window.location.search).get("oposicion");
+if ([...selectorOposicion.options].some((o) => o.value === pedida)) selectorOposicion.value = pedida;
 
 let preguntas = [];
 let indicePreguntaActual = 0;
@@ -114,6 +120,7 @@ function mostrarPregunta(i) {
         respuestasUsuario[i] = null;
       } else {
         respuestasUsuario[i] = this.value;
+        contarPrueba("demo", "empezada", selectorOposicion.value);
       }
       actualizarNavegador();
     });
@@ -149,6 +156,7 @@ function confirmarFinalizar() {
 
 function mostrarResultados() {
   mostrarSolo(contResultados);
+  contarPrueba("demo", "terminada", selectorOposicion.value);
 
   ultimasEstadisticas = renderizarResultadosTest({
     contenedor: contResultados,
@@ -166,7 +174,7 @@ function mostrarResultados() {
   cta.className = "demo-registro-cta";
   cta.innerHTML = `
     <h2>${icono("destellos", 20)} ¿Qué tal ha ido?</h2>
-    <p>Esto es solo una muestra de 5 preguntas. Con una cuenta gratis tienes tests ilimitados sobre todo el temario, herramientas de IA para tus propios apuntes y estadísticas de tu progreso — y empiezas con 7 días de Premium sin tarjeta.</p>
+    <p>Esto es solo una muestra de 5 preguntas. Al crear tu cuenta gratis tienes 7 días de Premium sin tarjeta: tests de todo el temario, exámenes oficiales completos, herramientas de IA para tus apuntes y estadísticas de tu progreso.</p>
     <div class="demo-registro-ctas">
       <a href="/login/?modo=registro&next=/zona-opositor/" class="age-btn age-btn-primary">Crear cuenta gratis</a>
       <a href="/planes/" class="age-btn age-btn-outline">Ver planes</a>
@@ -175,6 +183,10 @@ function mostrarResultados() {
   `;
   contResultados.insertBefore(cta, contResultados.firstChild);
   document.getElementById("btn-demo-repetir").addEventListener("click", cargarPreguntas);
+  cta.querySelector('a[href^="/login/"]').addEventListener("click", () => {
+    // La zona opositor la ofrece la primera al elegir oposición.
+    try { localStorage.setItem("age_oposicion_interes", selectorOposicion.value); } catch (e) { /* sin almacenamiento */ }
+  });
 
   btnDescargarPdf.style.display = "block";
   btnDescargarPdf.onclick = async () => {
@@ -189,6 +201,9 @@ function mostrarResultados() {
   };
 }
 
-selectorOposicion.addEventListener("change", cargarPreguntas);
+selectorOposicion.addEventListener("change", () => {
+  history.replaceState(null, "", `/demo/?oposicion=${encodeURIComponent(selectorOposicion.value)}`);
+  cargarPreguntas();
+});
 
 cargarPreguntas();

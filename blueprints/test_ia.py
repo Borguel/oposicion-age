@@ -14,6 +14,7 @@ from auth_utils import requiere_plan, obtener_oposicion_solicitada
 from rate_limiter import limiter
 from limites_uso import verificar_limite_uso, registrar_uso, devolver_uso, reservar_uso, reservar_uso_multiple
 from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, coleccion_temario, coleccion_examenes_oficiales, coleccion_psicotecnico, es_oculta, oposicion_valida
+from pruebas_visitantes import contar_prueba_visitante
 from saneado_entrada import preguntas_seguras, respuestas_seguras
 from utils import seleccionar_preguntas_con_cuota, obtener_titulos_temas_reales, calcular_pesos_reales_por_bloque, obtener_preguntas_examenes_oficiales, obtener_preguntas_psicotecnico
 from generador_preguntas_verificado import generar_test_verificado
@@ -179,6 +180,18 @@ def demo_test_oficial():
         "explicacion": d.get("explicacion", ""),
     } for d in seleccionadas]
     return jsonify({"oposicion": oposicion, "test": test})
+
+
+@bp.route("/demo/contador", methods=["POST"])
+@limiter.limit("30 per hour")
+def demo_contador():
+    """Cuántas pruebas sin registro se empiezan y se terminan, por oposición.
+    Solo se suma uno a un número del día: no se guarda nada de quien la hace."""
+    datos = request.get_json(silent=True)
+    datos = datos if isinstance(datos, dict) else {}
+    if contar_prueba_visitante(db, datos.get("origen"), datos.get("paso"), datos.get("oposicion")):
+        return "", 204
+    return jsonify({"error": "Datos no válidos"}), 400
 
 
 @bp.route("/generar-test-oficial", methods=["POST"])
