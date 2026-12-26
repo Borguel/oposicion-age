@@ -6,6 +6,9 @@ name: Listar temas vacíos del temario
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   listar:
     runs-on: ubuntu-latest

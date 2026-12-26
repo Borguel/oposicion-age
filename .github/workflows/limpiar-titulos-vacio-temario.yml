@@ -20,6 +20,9 @@ on:
           - preview
           - subir
 
+permissions:
+  contents: read
+
 jobs:
   limpiar:
     runs-on: ubuntu-latest

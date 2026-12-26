@@ -24,6 +24,9 @@ on:
           - subir
           - reactivar
 
+permissions:
+  contents: read
+
 jobs:
   desactivar:
     runs-on: ubuntu-latest

@@ -23,6 +23,9 @@ on:
           - simular   # solo lectura: muestra a quién afectaría
           - aplicar   # escribe prueba_fin en quien corresponda
 
+permissions:
+  contents: read
+
 jobs:
   migrar:
     runs-on: ubuntu-latest

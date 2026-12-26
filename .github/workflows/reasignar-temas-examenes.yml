@@ -22,6 +22,9 @@ on:
           - dump      # solo lectura: vuelca el texto completo de las AGE sin tema + catálogo
           - aplicar   # escribe los tema_id que falten
 
+permissions:
+  contents: read
+
 jobs:
   reasignar:
     runs-on: ubuntu-latest

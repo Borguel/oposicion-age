@@ -26,6 +26,9 @@ on:
         required: false
         default: "no"
 
+permissions:
+  contents: read
+
 jobs:
   migrar:
     runs-on: ubuntu-latest

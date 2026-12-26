@@ -13,6 +13,9 @@ name: Comprobación de salud del backend
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   comprobar:
     runs-on: ubuntu-latest

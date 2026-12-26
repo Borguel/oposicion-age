@@ -21,6 +21,9 @@ on:
           - preview
           - aplicar
 
+permissions:
+  contents: read
+
 jobs:
   conceder:
     runs-on: ubuntu-latest
@@ -36,6 +39,9 @@ jobs:
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
           OPOSICION: ${{ github.event.inputs.oposicion }}
-          EMAILS: ${{ github.event.inputs.emails }}
           ACCION: ${{ github.event.inputs.accion }}
-        run: python conceder_oposicion_privada.py "$OPOSICION" "$EMAILS" $([ "$ACCION" = "aplicar" ] && echo --aplicar)
+        # Los correos se leen del evento, no de env ni de la orden: así no salen en el registro.
+        run: |
+          EMAILS=$(jq -r .inputs.emails "$GITHUB_EVENT_PATH")
+          echo "$EMAILS" | tr ',' '\n' | sed 's/^ *//; s/ *$//' | while read -r c; do [ -n "$c" ] && echo "::add-mask::$c"; done || true
+          python conceder_oposicion_privada.py "$OPOSICION" "$EMAILS" $([ "$ACCION" = "aplicar" ] && echo --aplicar)

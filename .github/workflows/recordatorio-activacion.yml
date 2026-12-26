@@ -6,6 +6,9 @@ on:
     - cron: "0 19 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   enviar-recordatorios:
     runs-on: ubuntu-latest

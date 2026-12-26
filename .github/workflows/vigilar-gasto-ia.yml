@@ -8,6 +8,9 @@ on:
     - cron: "30 23 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   vigilar-gasto:
     runs-on: ubuntu-latest

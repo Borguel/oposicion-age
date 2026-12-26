@@ -32,6 +32,9 @@ on:
           - preview
           - subir
 
+permissions:
+  contents: read
+
 jobs:
   cargar:
     runs-on: ubuntu-latest

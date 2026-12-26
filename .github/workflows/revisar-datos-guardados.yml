@@ -1,0 +1,36 @@
+name: Revisar la forma de los datos guardados
+
+# Recuentos de lo guardado por los usuarios (sin datos de nadie). Con «quitar_correos = si» borra además el correo en claro de las marcas
+# de prueba gratuita; la huella que las identifica se conserva.
+on:
+  workflow_dispatch:
+    inputs:
+      quitar_correos:
+        description: "Borrar el correo en claro de las marcas de prueba gratuita"
+        required: true
+        default: "no"
+        type: choice
+        options:
+          - "no"
+          - "si"
+
+permissions:
+  contents: read
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Revisar
+        env:
+          FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
+          QUITAR: ${{ github.event.inputs.quitar_correos }}
+        run: python revisar_datos_guardados.py $([ "$QUITAR" = "si" ] && echo --quitar-correos)

@@ -11,6 +11,9 @@ on:
         description: "Email de la cuenta a investigar"
         required: true
 
+permissions:
+  contents: read
+
 jobs:
   diagnosticar:
     runs-on: ubuntu-latest
@@ -29,4 +32,8 @@ jobs:
       - name: Diagnosticar cuenta
         env:
           FIREBASE_CREDENTIALS_JSON: ${{ secrets.FIREBASE_CREDENTIALS_JSON }}
-        run: python diagnosticar_usuario.py "${{ github.event.inputs.email }}"
+        # El correo se lee del evento, no de env ni de la orden: así no sale en el registro.
+        run: |
+          EMAIL=$(jq -r .inputs.email "$GITHUB_EVENT_PATH")
+          echo "::add-mask::$EMAIL"
+          python diagnosticar_usuario.py "$EMAIL"

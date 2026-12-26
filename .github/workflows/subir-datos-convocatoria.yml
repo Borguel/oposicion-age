@@ -16,6 +16,9 @@ on:
         required: true
         default: "GACE"
 
+permissions:
+  contents: read
+
 jobs:
   subir:
     runs-on: ubuntu-latest

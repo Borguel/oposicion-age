@@ -1,13 +1,26 @@
 name: CI
 
+# Solo main y los PR: las ramas de trabajo se suben a la vez que main y lanzaban
+# todo dos veces. Lo informativo (estilo y Lighthouse), una vez por semana.
 on:
   push:
-    branches: ["**"]
+    branches: [main]
   pull_request:
+  schedule:
+    - cron: "41 4 * * 6"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
 
 jobs:
   lint:
     name: Lint (informativo, no bloquea el PR)
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:
@@ -73,6 +86,7 @@ jobs:
 
   lighthouse:
     name: Lighthouse (informativo, no bloquea el PR)
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:

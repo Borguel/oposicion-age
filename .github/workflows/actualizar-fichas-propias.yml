@@ -19,6 +19,9 @@ on:
           - preview
           - aplicar
 
+permissions:
+  contents: read
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest

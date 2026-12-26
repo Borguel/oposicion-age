@@ -6,6 +6,9 @@ name: Inventario de impacto de la renumeración de GACE (solo lectura)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   inventario:
     runs-on: ubuntu-latest

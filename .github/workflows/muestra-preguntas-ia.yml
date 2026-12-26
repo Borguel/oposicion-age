@@ -19,6 +19,9 @@ on:
         required: true
         default: "12"
 
+permissions:
+  contents: read
+
 jobs:
   muestra:
     runs-on: ubuntu-latest

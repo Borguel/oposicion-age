@@ -27,6 +27,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from politica_seguridad_web import ETIQUETA as CSP
+
 RAIZ = Path(__file__).resolve().parent
 FRONTEND = RAIZ / "frontend"
 BASE_URL = "https://www.dominatuopo.com"
@@ -202,6 +204,7 @@ def html_pagina(slug, cfg, bloques, hoy):
 <head>
   <script src="/assets/arranque.js"></script>
   <meta charset="UTF-8" />
+  {CSP}
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />

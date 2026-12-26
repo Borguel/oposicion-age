@@ -28,6 +28,9 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent
 FRONTEND = RAIZ / "frontend"
 BASE_URL = "https://www.dominatuopo.com"
+# Un commit con esta marca en el mensaje toca las páginas sin cambiar su
+# contenido (p. ej. una etiqueta en todas a la vez): no cuenta para lastmod.
+MARCA_SOLO_TECNICO = "[sin cambio de contenido]"
 
 # Mismos valores que ya tenía frontend/sitemap.xml antes de automatizarlo
 # -- para no perder el ajuste fino ya hecho a mano. Clave = ruta tal cual
@@ -117,7 +120,8 @@ def _lastmod(archivo):
         # de recorrer los propios ficheros del repo -- no de ninguna
         # entrada externa que alguien pudiera controlar.
         salida = subprocess.run(
-            ["git", "log", "-1", "--format=%cd", "--date=short", "--", str(archivo)],
+            ["git", "log", "-1", "--invert-grep", "--fixed-strings", f"--grep={MARCA_SOLO_TECNICO}",
+             "--format=%cd", "--date=short", "--", str(archivo)],
             cwd=RAIZ, capture_output=True, text=True, check=True,
         ).stdout.strip()  # nosec B603 B607
         if salida:

@@ -5,6 +5,9 @@ name: Contar preguntas oficiales (solo lectura)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   contar:
     runs-on: ubuntu-latest

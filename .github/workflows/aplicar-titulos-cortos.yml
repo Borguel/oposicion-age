@@ -14,6 +14,9 @@ on:
           - preview
           - subir
 
+permissions:
+  contents: read
+
 jobs:
   titulos:
     runs-on: ubuntu-latest

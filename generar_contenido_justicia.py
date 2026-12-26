@@ -24,6 +24,7 @@ import re
 
 from especificaciones_temario import justicia_comun as c
 from especificaciones_temario import titulos_cortos as tc
+from politica_seguridad_web import ETIQUETA as CSP
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 DESTINO = os.path.join(RAIZ, "frontend")
@@ -179,6 +180,7 @@ def cabecera(titulo, descripcion, ruta, extra_ld=""):
 <head>
   <script src="/assets/arranque.js"></script>
   <meta charset="UTF-8" />
+  {CSP}
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />

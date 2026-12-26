@@ -18,6 +18,9 @@ on:
         description: "Descargar cada PDF y contar temas (si/no)"
         required: false
         default: "si"
+permissions:
+  contents: read
+
 jobs:
   descubrir:
     runs-on: ubuntu-latest
@@ -30,11 +33,17 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - name: Buscar
+        env:
+          FECHAS: ${{ inputs.fechas }}
+          BASES: ${{ inputs.bases }}
+          PROGRAMA: ${{ inputs.programa }}
+          PDF: ${{ inputs.pdf }}
         run: |
-          if [ -n "${{ inputs.bases }}" ]; then
-            python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} --bases "${{ inputs.bases }}"
-          elif [ -n "${{ inputs.programa }}" ]; then
-            python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} --programa "${{ inputs.programa }}"
+          read -ra FECHAS_LISTA <<< "$FECHAS"
+          if [ -n "$BASES" ]; then
+            python descubrir_convocatorias_justicia.py "${FECHAS_LISTA[@]}" --bases "$BASES"
+          elif [ -n "$PROGRAMA" ]; then
+            python descubrir_convocatorias_justicia.py "${FECHAS_LISTA[@]}" --programa "$PROGRAMA"
           else
-            python descubrir_convocatorias_justicia.py ${{ inputs.fechas }} $([ "${{ inputs.pdf }}" = "si" ] && echo --pdf)
+            python descubrir_convocatorias_justicia.py "${FECHAS_LISTA[@]}" $([ "$PDF" = "si" ] && echo --pdf)
           fi

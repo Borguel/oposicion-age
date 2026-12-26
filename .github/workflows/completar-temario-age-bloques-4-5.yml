@@ -22,6 +22,9 @@ on:
           - preview
           - subir
 
+permissions:
+  contents: read
+
 jobs:
   completar:
     runs-on: ubuntu-latest

@@ -10,6 +10,9 @@ on:
         required: true
         default: "BOE-A-2000-323"
 
+permissions:
+  contents: read
+
 jobs:
   estructura:
     runs-on: ubuntu-latest

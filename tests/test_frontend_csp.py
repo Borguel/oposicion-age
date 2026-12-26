@@ -33,6 +33,6 @@ def test_ninguna_pagina_tiene_atributos_de_evento_inline():
 
 def test_la_csp_no_vuelve_a_permitir_scripts_inline():
     render = (FRONTEND.parent / "render.yaml").read_text(encoding="utf-8")
-    csp = next(l for l in render.splitlines() if "default-src 'self'" in l and "script-src" in l)
+    csp = next(l for l in render.splitlines() if "value:" in l and "script-src" in l)
     script_src = re.search(r"script-src ([^;]*);", csp).group(1)
-    assert "'unsafe-inline'" not in script_src
+    assert "'self'" in script_src and "unsafe" not in script_src and "*" not in script_src

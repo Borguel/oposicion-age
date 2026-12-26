@@ -26,6 +26,9 @@ on:
           - auxilio
           - tramitacion
 
+permissions:
+  contents: read
+
 jobs:
   aplicar:
     runs-on: ubuntu-latest

@@ -49,6 +49,9 @@ on:
           - auxilio
           - tramitacion
 
+permissions:
+  contents: read
+
 jobs:
   cargar:
     runs-on: ubuntu-latest

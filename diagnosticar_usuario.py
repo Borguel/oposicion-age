@@ -13,6 +13,7 @@ Variables de entorno necesarias:
 import argparse
 import json
 import os
+import re
 
 import firebase_admin
 from firebase_admin import auth as firebase_auth, credentials, firestore
@@ -29,9 +30,16 @@ def conectar_firestore():
     return firestore.client()
 
 
+def _sin_personales(valor):
+    """JSON legible, tapando correos e identificadores de Stripe."""
+    texto = json.dumps(valor, indent=2, ensure_ascii=False, default=str)
+    texto = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "(correo)", texto)
+    return re.sub(r"\b(cus|sub|pi|in|price)_\w+", r"\1_…", texto)
+
+
 def diagnosticar(db, email):
     print(f"📦 Proyecto Firebase conectado: {firebase_admin.get_app().project_id}")
-    print(f"🔎 Buscando \"{email}\"...")
+    print("🔎 Buscando la cuenta indicada...")
     print()
 
     # ---- Firebase Auth: identidad, admin, estado de la cuenta ----
@@ -61,12 +69,14 @@ def diagnosticar(db, email):
 
     datos = doc.to_dict() or {}
     print("== Firestore (usuarios/{}) ==".format(registro.uid))
-    print(f"  email guardado: {datos.get('email')}")
-    print(f"  nombre: {datos.get('nombre')!r}  apellidos: {datos.get('apellidos')!r}")
-    print(f"  suscripciones: {json.dumps(datos.get('suscripciones', {}), indent=2, ensure_ascii=False)}")
+    # Los registros de las tareas no llevan datos personales: solo si constan.
+    coincide = (datos.get("email") or "").strip().lower() == email.strip().lower()
+    print(f"  email guardado coincide con el buscado: {coincide}")
+    print(f"  nombre: {bool(datos.get('nombre'))}  apellidos: {bool(datos.get('apellidos'))}")
+    print(f"  suscripciones: {_sin_personales(datos.get('suscripciones', {}))}")
     print(f"  prueba_fin: {datos.get('prueba_fin')}")
-    print(f"  stripe_customer_id: {datos.get('stripe_customer_id')}")
-    print(f"  admin_override (último cambio de soporte): {datos.get('admin_override')}")
+    print(f"  tiene stripe_customer_id: {bool(datos.get('stripe_customer_id'))}")
+    print(f"  admin_override (último cambio de soporte): {_sin_personales(datos.get('admin_override'))}")
     print()
 
     print("== Historial de auditoría relevante (admin_auditoria) ==")
@@ -81,7 +91,7 @@ def diagnosticar(db, email):
     if not entradas:
         print("  (sin entradas de auditoría con este uid como objetivo)")
     for e in entradas[:20]:
-        print(f"  {e.get('fecha')} · {e.get('accion')} · {e.get('detalle')} · por {e.get('email_admin') or e.get('por')}")
+        print(f"  {e.get('fecha')} · {e.get('accion')} · {e.get('detalle')}")
 
 
 def main():

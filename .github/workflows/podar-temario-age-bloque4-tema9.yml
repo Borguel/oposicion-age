@@ -21,6 +21,9 @@ on:
           - preview
           - subir
 
+permissions:
+  contents: read
+
 jobs:
   podar:
     runs-on: ubuntu-latest

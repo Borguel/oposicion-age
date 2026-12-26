@@ -52,6 +52,9 @@ on:
         required: false
         default: ""
 
+permissions:
+  contents: read
+
 jobs:
   regenerar:
     runs-on: ubuntu-latest

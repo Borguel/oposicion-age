@@ -35,6 +35,9 @@ on:
           - "no"
           - "si"
 
+permissions:
+  contents: read
+
 jobs:
   limpiar:
     runs-on: ubuntu-latest

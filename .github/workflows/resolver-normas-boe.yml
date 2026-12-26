@@ -1,6 +1,9 @@
 name: Resolver identificadores de normas en el BOE (solo lectura)
 on:
   workflow_dispatch:
+permissions:
+  contents: read
+
 jobs:
   resolver:
     runs-on: ubuntu-latest

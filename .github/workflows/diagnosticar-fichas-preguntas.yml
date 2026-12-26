@@ -11,6 +11,9 @@ on:
         description: "Fichas separadas por comas: bloque_03/tema_02/sub_div_003,bloque_03/tema_03/sub_div_003"
         required: true
 
+permissions:
+  contents: read
+
 jobs:
   diagnosticar:
     runs-on: ubuntu-latest

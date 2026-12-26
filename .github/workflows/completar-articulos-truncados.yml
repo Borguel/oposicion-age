@@ -30,6 +30,9 @@ on:
         required: false
         default: ""
 
+permissions:
+  contents: read
+
 jobs:
   completar:
     runs-on: ubuntu-latest

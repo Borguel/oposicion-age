@@ -10,6 +10,9 @@ on:
         required: true
         default: "BOE-A-2000-323:815"
 
+permissions:
+  contents: read
+
 jobs:
   volcar:
     runs-on: ubuntu-latest

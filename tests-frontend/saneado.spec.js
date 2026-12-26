@@ -63,3 +63,30 @@ test("el destino tras el login nunca sale de la web", async ({ page }) => {
   const defecto = "/zona-opositor/";
   expect(destinos).toEqual(["/planes/?plan=premium&oposicion=AGE#x", ...Array(7).fill(defecto)]);
 });
+
+test("la política de seguridad bloquea código en línea y deja cargar los servicios que usa la web", async ({ page }) => {
+  await page.route(/google\.com|recaptcha|gstatic|posthog|jsdelivr|cdnjs|otro\.com/, (r) =>
+    r.fulfill({ contentType: "text/javascript", body: "window.__cargados = (window.__cargados || 0) + 1;" }));
+  await page.goto("/cookies/");
+  const r = await page.evaluate(async () => {
+    const bloqueados = [];
+    document.addEventListener("securitypolicyviolation", (e) => bloqueados.push(e.blockedURI));
+    const cargar = (src) => new Promise((ok) => {
+      const s = document.createElement("script");
+      s.src = src; s.onload = () => ok(true); s.onerror = () => ok(false);
+      document.head.appendChild(s);
+    });
+    const cargas = [];
+    for (const src of ["https://www.gstatic.com/firebasejs/10.13.0/firebase-auth.js", "https://www.google.com/recaptcha/api.js?render=x",
+      "https://www.gstatic.com/recaptcha/releases/x/recaptcha__es.js", "https://apis.google.com/js/api.js?onload=x",
+      "https://us-assets.i.posthog.com/static/recorder.js", "https://otro.com/x.js", "https://cdn.jsdelivr.net/npm/otro@1/x.js"]) {
+      cargas.push(await cargar(src));
+    }
+    const c = document.createElement("div");
+    c.innerHTML = "<img src='x' onerror='window.__mal=1'>";
+    document.body.appendChild(c);
+    await new Promise((ok) => setTimeout(ok, 400));
+    return { cargas, mal: window.__mal, enLinea: bloqueados.includes("inline") };
+  });
+  expect(r).toEqual({ cargas: [true, true, true, true, true, false, false], mal: undefined, enLinea: true });
+});

@@ -45,6 +45,9 @@ on:
           - preview
           - subir
 
+permissions:
+  contents: read
+
 jobs:
   regenerar:
     runs-on: ubuntu-latest

@@ -5,6 +5,9 @@ name: Auditoría del temario (solo lectura)
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   auditoria:
     runs-on: ubuntu-latest
