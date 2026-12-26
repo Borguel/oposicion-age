@@ -2,6 +2,7 @@
 // preguntas-falladas: cada bloque tiene su propio checkbox para marcar
 // todos sus temas de golpe (con estado indeterminado si solo hay algunos
 // marcados) y se puede plegar/desplegar para no ocupar tanto espacio.
+import { escaparHtml } from "/assets/escapar.js";
 export async function renderizarSelectorTemas(contenedor, temas, preseleccionados = new Set()) {
   const { agruparTemasPorBloque } = await import("/assets/temas-numeracion.js");
   const grupos = agruparTemasPorBloque(temas);
@@ -9,9 +10,9 @@ export async function renderizarSelectorTemas(contenedor, temas, preseleccionado
 
   contenedor.innerHTML = grupos.map(({ bloqueId, numeroRomano, titulo, temas: temasBloque }) => {
     const temasHTML = temasBloque.map((t) => `
-      <label class="tema-check-label"${t.titulo_oficial && t.titulo_oficial !== t.titulo ? ` title="${String(t.titulo_oficial).replace(/"/g, "&quot;")}"` : ""}>
-        <input type="checkbox" name="tema" value="${t.id}" data-bloque="${bloqueId}" ${preseleccionados.has(t.id) ? "checked" : ""}>
-        ${t.numeroTema}. ${t.titulo}
+      <label class="tema-check-label"${t.titulo_oficial && t.titulo_oficial !== t.titulo ? ` title="${escaparHtml(t.titulo_oficial)}"` : ""}>
+        <input type="checkbox" name="tema" value="${escaparHtml(t.id)}" data-bloque="${bloqueId}" ${preseleccionados.has(t.id) ? "checked" : ""}>
+        ${t.numeroTema}. ${escaparHtml(t.titulo)}
       </label>
     `).join("");
     // Los bloques empiezan plegados para que la lista se vea limpia de
@@ -24,7 +25,7 @@ export async function renderizarSelectorTemas(contenedor, temas, preseleccionado
         <div class="bloque-header">
           <label class="bloque-check-label">
             <input type="checkbox" data-bloque-check="${bloqueId}">
-            <strong>${numeroRomano}. ${titulo}</strong>
+            <strong>${numeroRomano}. ${escaparHtml(titulo)}</strong>
           </label>
           <button type="button" class="bloque-toggle${abierto ? "" : " bloque-toggle-cerrado"}" data-bloque-toggle="${bloqueId}" aria-label="Desplegar o plegar bloque">▾</button>
         </div>

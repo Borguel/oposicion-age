@@ -295,7 +295,7 @@ document.getElementById("form-generar-test").addEventListener("submit", async fu
     clearInterval(intervalCarga);
     const contenedorTest = document.getElementById('contenedor-test');
     contenedorTest.innerHTML = `
-      <p>Error al generar el test: ${error.message}</p>
+      <p>Error al generar el test: ${escaparHtml(error.message)}</p>
       <button type="button" class="btn btn-primary" id="btn-volver-a-intentar">Volver a intentar</button>
     `;
     document.getElementById('btn-volver-a-intentar').addEventListener('click', () => location.reload());
@@ -345,8 +345,8 @@ async function mostrarPregunta(i) {
     const checked = respuestasUsuario[i] === letra ? "checked" : "";
     html += `
       <label class="opcion-respuesta">
-        <input type="radio" name="respuesta" value="${letra}" ${checked}>
-        <span class="opcion-letra">${letra}</span>
+        <input type="radio" name="respuesta" value="${escaparHtml(letra)}" ${checked}>
+        <span class="opcion-letra">${escaparHtml(letra)}</span>
         <span class="opcion-texto">${opcion}</span>
       </label>`;
   }

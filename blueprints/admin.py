@@ -33,6 +33,7 @@ from banco_fallos import _id_pregunta
 from cambios_temario import revisar_propuesta
 from coste_ia import resumen_coste_usuario
 from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, coleccion_temario, coleccion_examenes_oficiales, oposicion_valida
+from saneado_entrada import url_http_segura
 from blueprints.pagos import MOTIVOS_BAJA_VALIDOS
 from limites_uso import cargar_limites_config, guardar_limites_config, TIPOS_META, limites_efectivos, _clave_periodo
 from utils import _desde_cache_o_calcular, _limpiar_cache_temario, invalidar_cache, ejecutar_en_transaccion
@@ -3072,8 +3073,8 @@ def avisos_oficiales_crear():
         "tipo_personalizado": (data.get("tipo_personalizado") or "").strip()[:100],
         "titulo": titulo[:300],
         "resumen": (data.get("resumen") or titulo)[:500],
-        "url_boe": data.get("url_boe", ""),
-        "url_inap": data.get("url_inap", ""),
+        "url_boe": url_http_segura(data.get("url_boe")),
+        "url_inap": url_http_segura(data.get("url_inap")),
         "fecha_boe": data.get("fecha_boe") or datetime.utcnow().strftime("%Y%m%d"),
         "fecha_deteccion": datetime.utcnow().isoformat(),
         "estado": "pendiente",
@@ -3180,8 +3181,8 @@ def avisos_oficiales_editar(aid):
         "tipo_personalizado": (data.get("tipo_personalizado", aviso_antes.get("tipo_personalizado", "")) or "").strip()[:100],
         "titulo": titulo[:300],
         "resumen": (data.get("resumen", aviso_antes.get("resumen", "")) or titulo)[:500],
-        "url_boe": data.get("url_boe", aviso_antes.get("url_boe", "")),
-        "url_inap": data.get("url_inap", aviso_antes.get("url_inap", "")),
+        "url_boe": url_http_segura(data.get("url_boe", aviso_antes.get("url_boe", ""))),
+        "url_inap": url_http_segura(data.get("url_inap", aviso_antes.get("url_inap", ""))),
         "fecha_boe": data.get("fecha_boe", aviso_antes.get("fecha_boe", "")),
         "editado_por": g.uid,
         "fecha_edicion": datetime.utcnow().isoformat(),

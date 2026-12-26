@@ -40,8 +40,9 @@ def _marcar_prueba_gratuita_concedida(db, email, oposicion):
     if not email:
         return
     ref = db.collection(_COLECCION_PRUEBAS_CONCEDIDAS).document(_clave_prueba_gratuita(email, oposicion))
+    # Sin el correo: este registro sobrevive al borrado de la cuenta, y para
+    # reconocer una prueba ya gastada basta la huella que hace de id.
     ref.set({
-        "email": email.strip().lower(),
         "oposicion": oposicion,
         "fecha": datetime.utcnow().isoformat(),
     })

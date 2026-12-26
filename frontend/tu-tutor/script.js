@@ -1,3 +1,4 @@
+import { escaparHtml as escapeHtml } from "/assets/escapar.js";
 import { icono } from "/assets/icons.js";
 import { leerStreamConTimeout } from "/assets/stream-utils.js";
 import { marcarContenidoListo } from "/assets/auth.js";
@@ -33,10 +34,6 @@ function acortarTitulo(titulo) {
   return base.length > 55 ? base.slice(0, 55).trim() + "…" : base;
 }
 
-function escapeHtml(text) {
-  const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
-  return text.replace(/[&<>"']/g, m => map[m]);
-}
 
 // Markdown ligero para las respuestas de la IA: escapa todo el HTML primero
 // (nunca se inyecta HTML crudo del modelo) y luego traduce solo la sintaxis

@@ -1,3 +1,4 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { icono } from "/assets/icons.js";
 import { marcarContenidoListo } from "/assets/auth.js";
 
@@ -117,8 +118,8 @@ async function obtenerLista(tipo) {
 
 function tarjetaHTML(pregunta, tipo, indice) {
   const opcionesHTML = Object.entries(pregunta.opciones || {}).map(([letra, texto]) => `
-    <div class="rp-opcion" data-letra="${letra}">
-      <span class="rp-opcion-letra">${letra}</span>
+    <div class="rp-opcion" data-letra="${escaparHtml(letra)}">
+      <span class="rp-opcion-letra">${escaparHtml(letra)}</span>
       <span class="rp-opcion-texto">${escaparHtml(texto)}</span>
     </div>
   `).join("");
@@ -169,11 +170,6 @@ function tarjetaHTML(pregunta, tipo, indice) {
   `;
 }
 
-function escaparHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto ?? "";
-  return div.innerHTML;
-}
 
 async function pintarPestaña() {
   ocultarAviso();

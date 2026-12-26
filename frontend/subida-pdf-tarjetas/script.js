@@ -1,3 +1,4 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { icono } from "/assets/icons.js";
 import { marcarContenidoListo } from "/assets/auth.js";
 
@@ -322,11 +323,6 @@ async function obtenerAuthHeaders() {
     // Las tarjetas las genera la IA a partir de un PDF subido por el
     // usuario: se escapan antes de pintarlas para que un documento con
     // "<script>" o similar como texto plano no se ejecute al mostrarlas.
-    function escaparHtml(texto) {
-      const div = document.createElement('div');
-      div.textContent = texto ?? '';
-      return div.innerHTML;
-    }
     function mostrarListaTarjetas() {
       let html = '';
       tarjetas.forEach((tarjeta, index) => {

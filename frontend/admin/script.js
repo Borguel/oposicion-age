@@ -1,5 +1,6 @@
 // Panel de administración. El backend (requiere_admin) es la barrera real;
 // aquí solo se comprueba esAdmin para no montar la UI a quien no lo es.
+import { escaparHtml as escapeHtml, urlSegura } from "/assets/escapar.js";
 import { esAdmin, obtenerPermisos, obtenerAuthHeaders, marcarContenidoListo } from "/assets/auth.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { icono } from "/assets/icons.js";
@@ -29,11 +30,6 @@ function puedeVer(pestana) {
 }
 
 // ===== utilidades =====
-function escapeHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto == null ? "" : String(texto);
-  return div.innerHTML;
-}
 
 // Oposiciones que se pueden gestionar, agrupadas como en el resto de la web
 // (Administración del Estado / Justicia). El admin las ve TODAS, también las
@@ -3064,8 +3060,8 @@ async function cargarAvisosOficiales() {
       ${a.resumen ? `<p class="admin-reporte-motivo">${escapeHtml(a.resumen)}</p>` : ""}
       ${a.tipo === "posible_relevancia_temario" ? `<p class="admin-reporte-meta">📚 Puede cambiar el temario, no solo ser un aviso: usa «Preguntar a Claude» para que se analice el texto completo del BOE.</p>` : ""}
       ${(a.url_boe || a.url_inap) ? `<p class="admin-reporte-meta admin-reporte-enlaces">
-        ${a.url_boe ? `<a href="${escapeHtml(a.url_boe)}" target="_blank" rel="noopener">Ver la resolución ↗</a>` : ""}
-        ${a.url_inap ? `<a href="${escapeHtml(a.url_inap)}" target="_blank" rel="noopener">Ver la página encontrada ↗</a>` : ""}
+        ${a.url_boe ? `<a href="${urlSegura(a.url_boe)}" target="_blank" rel="noopener">Ver la resolución ↗</a>` : ""}
+        ${a.url_inap ? `<a href="${urlSegura(a.url_inap)}" target="_blank" rel="noopener">Ver la página encontrada ↗</a>` : ""}
       </p>` : `<p class="admin-reporte-meta admin-reporte-sin-fuente">⚠️ Sin enlace a la fuente -- revisa con cuidado antes de publicar.</p>`}
       ${a.descartado_automaticamente ? `<p class="admin-reporte-meta">🤖 Descartado automáticamente: ${escapeHtml(a.motivo_descarte || "superado por un aviso posterior")}. Puedes publicarlo si lo necesitas.</p>` : ""}
       ${a.revisado_por_email ? `<p class="admin-reporte-meta boe-revisado">Aplicado por: ${escapeHtml(a.revisado_por_email)} · Fecha: ${escapeHtml(fechaCorta(a.fecha_revision))}</p>` : ""}

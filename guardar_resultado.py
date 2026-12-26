@@ -6,6 +6,9 @@ from oposiciones import OPOSICION_POR_DEFECTO
 from documentos_pdf import marcar_generado
 from banco_fallos import actualizar_banco_fallos, _id_pregunta
 from banco_favoritas import marcar_repasadas
+from saneado_entrada import (
+    etiqueta_segura, id_seguro, nombre_archivo_seguro, numero_seguro, preguntas_seguras, respuestas_seguras, temas_seguros,
+)
 from utils import calcular_resultado_test, obtener_preguntas_examenes_oficiales, obtener_preguntas_psicotecnico, obtener_preguntas_banco_ia
 
 logger = logging.getLogger(__name__)
@@ -143,13 +146,22 @@ def _actualizar_contadores_preguntas(db, oposicion, contenido, respuestas, exclu
 
 
 def guardar_resultado_en_firestore(db, tipo, contenido, usuario_id="usuario_prueba", metadatos=None, oposicion=OPOSICION_POR_DEFECTO, test_id=None, marcadas_duda=None):
-    metadatos = metadatos or {}
+    metadatos = dict(metadatos) if isinstance(metadatos, dict) else {}
+    # Todo esto lo manda el navegador: se guarda solo con la forma esperada
+    # (ver saneado_entrada.py).
+    test_id = id_seguro(test_id)
+    metadatos["documento_id"] = id_seguro(metadatos.get("documento_id"))
+    metadatos["nombre_archivo"] = nombre_archivo_seguro(metadatos.get("nombre_archivo"))
+    metadatos["temas"] = temas_seguros(metadatos.get("temas"))
+    metadatos["tiempo"] = numero_seguro(metadatos.get("tiempo"))
+    if tipo in ("test", "test_pdf"):
+        contenido = preguntas_seguras(contenido)
     doc_user = db.collection("usuarios").document(usuario_id)
     registrar_actividad_racha(db, usuario_id)
 
     if tipo == "test":
-        respuestas = metadatos.get("respuestas", [])
-        tipo_test = metadatos.get("tipo", "personalizado")
+        respuestas = respuestas_seguras(metadatos.get("respuestas"))
+        tipo_test = etiqueta_segura(metadatos.get("tipo"), 40) or "personalizado"
         contenido = _corregir_con_banco_verificado(db, oposicion, tipo_test, contenido)
         actualizar_banco_fallos(db, usuario_id, oposicion, tipo_test, contenido, respuestas)
         if tipo_test == "favoritas":

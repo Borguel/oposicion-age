@@ -1,3 +1,4 @@
+import { escaparHtml as escapeHtml } from "/assets/escapar.js";
 import { obtenerAuthHeaders, marcarContenidoListo } from "/assets/auth.js";
 import { protegerPagina } from "/assets/plan.js";
 import { icono } from "/assets/icons.js";
@@ -274,10 +275,6 @@ async function enviarMensajePdf() {
   historialChat.push({ role: 'assistant', content: textoAcumulado });
 }
 
-function escapeHtml(texto) {
-  const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
-  return String(texto).replace(/[&<>"']/g, m => map[m]);
-}
 
 function aplicarEnfasis(texto) {
   return texto

@@ -1,3 +1,4 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { icono } from "/assets/icons.js";
 import { marcarContenidoListo } from "/assets/auth.js";
 import { activarPopover } from "/assets/popover.js";
@@ -622,7 +623,7 @@ document.addEventListener("DOMContentLoaded", async function () {
       const li = document.createElement("li");
       li.innerHTML = `
         <div class="tema-flojo-info">
-          <span class="tema-flojo-nombre" title="${nombre}">${nombre}</span>
+          <span class="tema-flojo-nombre" title="${escaparHtml(nombre)}">${escaparHtml(nombre)}</span>
           <span class="tema-flojo-porcentaje">${t.porcentaje}% de acierto</span>
         </div>
         <a class="btn-repasar-tema" href="/test-personalizado/?temas=${encodeURIComponent(t.id)}">Repasar</a>
@@ -676,9 +677,9 @@ document.addEventListener("DOMContentLoaded", async function () {
         // con el mismo patrón de activarPopover() que el resto del sitio.
         return `
           <div class="mapa-temario-celda-root">
-            <button type="button" class="${clases}" data-popover-toggle aria-label="Tema ${t.numeroTema}: ${t.titulo}, ${detalle}">${t.numeroTema}</button>
+            <button type="button" class="${clases}" data-popover-toggle aria-label="Tema ${t.numeroTema}: ${escaparHtml(t.titulo)}, ${detalle}">${t.numeroTema}</button>
             <div class="age-popover mapa-temario-celda-panel" data-popover-panel>
-              <p class="mapa-temario-celda-panel-titulo">Tema ${t.numeroTema}: ${t.titulo}</p>
+              <p class="mapa-temario-celda-panel-titulo">Tema ${t.numeroTema}: ${escaparHtml(t.titulo)}</p>
               <p class="mapa-temario-celda-panel-detalle">${detalle}</p>
               <a class="mapa-temario-celda-panel-cta" href="${href}">Practicar este tema →</a>
             </div>
@@ -688,7 +689,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 
       return `
         <div class="mapa-temario-bloque">
-          <div class="mapa-temario-bloque-titulo">Bloque ${grupo.numeroRomano}: ${grupo.titulo}</div>
+          <div class="mapa-temario-bloque-titulo">Bloque ${grupo.numeroRomano}: ${escaparHtml(grupo.titulo)}</div>
           <div class="mapa-temario-grid">${celdas}</div>
         </div>
       `;

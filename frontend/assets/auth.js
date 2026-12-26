@@ -1,6 +1,8 @@
 // Firebase Authentication (email + contraseña) + construcción dinámica de la
 // barra de navegación compartida (.age-nav) y su menú de cuenta. Se importa
 // como módulo en cada página del frontend.
+import { escaparHtml as escapeHtmlBuscador, urlSegura } from "/assets/escapar.js";
+export { escapeHtmlBuscador };
 import { firebaseConfig, BACKEND_URL, RECAPTCHA_SITE_KEY } from "/assets/firebase-config.js";
 import { inyectarSelectorOposicion, obtenerOposicionActual, OPOSICIONES } from "/assets/oposicion.js";
 import { icono } from "/assets/icons.js";
@@ -499,11 +501,6 @@ function actualizarEnlacesNav(user) {
 // sin volver a pedirlos al backend.
 let cacheBusquedaGlobal = null;
 
-export function escapeHtmlBuscador(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto == null ? "" : String(texto);
-  return div.innerHTML;
-}
 
 function normalizarBusqueda(texto) {
   return (texto || "").toString().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -815,7 +812,7 @@ function renderizarNotificaciones(lista, notis) {
   const pendientes = notis.filter((n) => n.categoria !== "oficial" || !vistas.has(n.id));
   const cuerpo = pendientes.length
     ? pendientes.slice(0, TOPE_NOTIFICACIONES_EN_MENU).map((n) => `
-      <a class="age-notificaciones-item" href="${n.href}"${atributosEnlace(n.href)}>
+      <a class="age-notificaciones-item" href="${urlSegura(n.href)}"${atributosEnlace(n.href)}>
         <span class="age-notificaciones-item-icono">${icono(n.iconoNombre, 17)}</span>
         <span>${escapeHtmlBuscador(n.texto)}</span>
       </a>
@@ -942,7 +939,7 @@ function construirBannerVerificacion(user) {
   const banner = document.createElement("div");
   banner.className = "age-verificacion-banner";
   banner.innerHTML = `
-    <p>${icono("correo", 16)} Confirma tu correo electrónico (<strong>${user.email}</strong>) para proteger tu cuenta. Revisa tu bandeja de entrada (y la carpeta de spam).</p>
+    <p>${icono("correo", 16)} Confirma tu correo electrónico (<strong>${escapeHtmlBuscador(user.email)}</strong>) para proteger tu cuenta. Revisa tu bandeja de entrada (y la carpeta de spam).</p>
     <div class="age-verificacion-banner-acciones">
       <button type="button" class="age-btn age-btn-outline" id="age-verificacion-reenviar">Reenviar correo</button>
       <button type="button" class="age-verificacion-banner-cerrar" id="age-verificacion-cerrar" aria-label="Cerrar aviso">${icono("cruz", 15)}</button>

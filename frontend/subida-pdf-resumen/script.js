@@ -1,3 +1,4 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { icono } from "/assets/icons.js";
 import { marcarContenidoListo } from "/assets/auth.js";
 
@@ -475,11 +476,6 @@ async function obtenerAuthHeaders() {
     // El resumen lo genera la IA a partir de un PDF subido por el usuario:
     // se escapa antes de aplicar el formato Markdown para que un documento
     // con "<script>" o similar como texto plano no se ejecute al pintarlo.
-    function escaparHtml(texto) {
-      const div = document.createElement('div');
-      div.textContent = texto ?? '';
-      return div.innerHTML;
-    }
 
     // Con un documento largo, el resumen completo en pantalla se hace
     // kilométrico. Se muestra solo un primer tramo y, si hay más, un botón

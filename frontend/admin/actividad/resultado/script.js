@@ -5,6 +5,7 @@
 // /admin/actividad/ para coleccion="tests", que reventaba con un
 // TypeError sin capturar (p.opciones es un objeto por letra, no un
 // array) y se quedaba colgado en "Cargando…" para siempre.
+import { escaparHtml as escapeHtml } from "/assets/escapar.js";
 import { obtenerPermisos, obtenerAuthHeaders, marcarContenidoListo } from "/assets/auth.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { icono } from "/assets/icons.js";
@@ -25,11 +26,6 @@ function tipoInfo(tipo) {
   return TIPO_INFO[tipo] || { iconoHtml: icono("matraz", 26), label: tipo || "Test" };
 }
 
-function escapeHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto == null ? "" : String(texto);
-  return div.innerHTML;
-}
 
 function formatearFecha(iso) {
   if (!iso) return "";

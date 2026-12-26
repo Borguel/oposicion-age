@@ -1,3 +1,4 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { idToken, marcarContenidoListo } from "/assets/auth.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { icono } from "/assets/icons.js";
@@ -108,7 +109,7 @@ async function inicializar() {
     document.getElementById("resultado-contenido").classList.remove("hidden");
   } catch (e) {
     document.getElementById("resultado-cargando").innerHTML = `
-      <p>${e.message || "No se pudieron cargar los resultados."}</p>
+      <p>${escaparHtml(e.message || "No se pudieron cargar los resultados.")}</p>
       <a href="/mis-tests/" class="age-btn age-btn-outline">Ir a Mis Tests</a>
     `;
   } finally {

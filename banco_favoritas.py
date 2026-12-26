@@ -15,9 +15,11 @@ import random
 from datetime import datetime
 
 from banco_preguntas_comun import id_pregunta as _id_pregunta
+from saneado_entrada import preguntas_seguras
 
 
 def marcar_favorita(db, usuario_id, oposicion, pregunta):
+    pregunta = preguntas_seguras([pregunta])[0]
     ref = db.collection("usuarios").document(usuario_id).collection("preguntas_favoritas") \
         .document(_id_pregunta(oposicion, pregunta.get("pregunta", "")))
     ref.set({

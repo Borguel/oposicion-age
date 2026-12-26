@@ -6,6 +6,8 @@
 //
 // Requiere que la página ya tenga cargado jsPDF (para la descarga) via
 // <script> normal antes de este módulo.
+import { escaparHtml } from "/assets/escapar.js";
+export { escaparHtml };
 import { icono } from "/assets/icons.js";
 import { obtenerOposicionActual, penalizacionFallo } from "/assets/oposicion.js";
 import anime from "/assets/vendor/anime.esm.js";
@@ -75,11 +77,6 @@ function quitarNumeracion(texto) {
 // temario o de un PDF subido por el usuario) y se interpola en innerHTML:
 // se escapa para que un documento con "<script>" o similar como texto plano
 // no pueda ejecutarse en el navegador de quien lo generó.
-export function escaparHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto ?? "";
-  return div.innerHTML;
-}
 
 /**
  * Si la explicación viene con el patrón "A) ... B) ... C) ... D) ..." (el
@@ -290,7 +287,7 @@ export function renderizarResultadosTest({ contenedor, preguntas, respuestasUsua
         tipoRespuesta = "detalle-opcion incorrecta";
         iconoOpcion = `<span class="icono-incorrecto">${icono("cruz", 15)}</span>`;
       }
-      detalleHTML += `<div class="${tipoRespuesta}">${iconoOpcion}${letra}) ${escaparHtml(p.opciones[letra])}</div>`;
+      detalleHTML += `<div class="${tipoRespuesta}">${iconoOpcion}${escaparHtml(letra)}) ${escaparHtml(p.opciones[letra])}</div>`;
     }
     const idExp = `exp-${i}-${Math.random().toString(36).slice(2, 6)}`;
     detalleHTML += `<div class="detalle-acciones-fila">`;
@@ -593,7 +590,7 @@ export function renderizarResultadosTest({ contenedor, preguntas, respuestasUsua
           headers: { "Authorization": "Bearer " + token }
         });
         const datos = await res.json();
-        destino.innerHTML = `<p>${datos.analisis || datos.mensaje || "No se ha podido generar el análisis ahora mismo."}</p>`;
+        destino.innerHTML = `<p>${escaparHtml(datos.analisis || datos.mensaje || "No se ha podido generar el análisis ahora mismo.")}</p>`;
         exito = res.ok && !!datos.analisis;
       } catch (err) {
         destino.innerHTML = `<p>No se ha podido generar el análisis ahora mismo.</p>`;

@@ -93,7 +93,15 @@ function siguienteDestino() {
   // una URL absoluta o protocol-relative ("//dominio-ajeno.com") permitiría
   // usar nuestro propio dominio de confianza para redirigir tras el login a
   // un sitio de phishing externo (open redirect).
-  if (next && next.startsWith("/") && !next.startsWith("//")) return next;
+  // Se compara el destino YA interpretado por el navegador, no el texto: para
+  // él "/\otro.com" equivale a "//otro.com".
+  if (next && next.startsWith("/")) {
+    try {
+      const destino = new URL(next, window.location.origin);
+      const interno = destino.origin === window.location.origin && !destino.pathname.startsWith("//");
+      if (interno) return destino.pathname + destino.search + destino.hash;
+    } catch { /* dirección mal formada: destino por defecto */ }
+  }
   return "/zona-opositor/";
 }
 

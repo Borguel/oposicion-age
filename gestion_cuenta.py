@@ -49,6 +49,15 @@ def exportar_datos_usuario(db, uid):
     JSON descargable (derecho de acceso/portabilidad)."""
     usuario_ref = db.collection("usuarios").document(uid)
     perfil = usuario_ref.get().to_dict() or {}
+    # Fuera de la descarga automática: notas de trabajo del equipo y quién hizo
+    # cada cambio de soporte (identifica a otra persona). Si alguien ejerce su
+    # derecho de acceso por escrito, las notas sobre él se valoran a mano.
+    for campo in ("notas_admin", "notas_lista"):
+        perfil.pop(campo, None)
+    if isinstance(perfil.get("admin_override"), dict):
+        perfil["admin_override"] = {
+            k: v for k, v in perfil["admin_override"].items() if k in ("cambio", "motivo", "fecha")
+        }
 
     datos = {"perfil": perfil}
     for coleccion in COLECCIONES_USUARIO:

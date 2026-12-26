@@ -72,7 +72,7 @@ def test_token_vapid_tiene_los_claims_correctos():
         assert claims["sub"] == "mailto:soporte@oposicion-age.com"
 
 
-SUSCRIPCION = {"endpoint": "https://push.example.com/abc", "keys": {"p256dh": "x", "auth": "y"}}
+SUSCRIPCION = {"endpoint": "https://fcm.googleapis.com/fcm/send/abc", "keys": {"p256dh": "x", "auth": "y"}}
 
 
 def test_suscribir_guarda_la_suscripcion(client, db, usuario_autenticado):
@@ -161,7 +161,7 @@ def _suscripcion_valida():
     clave_navegador = ec.generate_private_key(ec.SECP256R1())
     clave_publica = clave_navegador.public_key().public_bytes(Encoding.X962, PublicFormat.UncompressedPoint)
     return {
-        "endpoint": "https://push.example.com/abc",
+        "endpoint": "https://fcm.googleapis.com/fcm/send/abc",
         "keys": {"p256dh": _b64url(clave_publica), "auth": _b64url(os.urandom(16))},
     }
 

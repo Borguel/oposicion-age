@@ -71,7 +71,7 @@ async function obtenerAuthHeaders() {
         // de temas se quedaba roto para siempre -- la única forma de
         // recuperarse era recargar la página entera a mano.
         contenedor.innerHTML = `
-          <p>Error al cargar temas: ${err.message}</p>
+          <p>Error al cargar temas: ${escaparHtml(err.message)}</p>
           <button type="button" class="age-btn age-btn-primary" id="btn-reintentar-temas">Reintentar</button>
         `;
         document.getElementById('btn-reintentar-temas').addEventListener('click', () => cargarTemas());
@@ -263,8 +263,8 @@ async function obtenerAuthHeaders() {
         const checked = respuestasUsuario[i] === letra ? "checked" : "";
         html += `
           <label class="opcion-respuesta">
-            <input type="radio" name="respuesta" value="${letra}" ${checked}>
-            <span class="opcion-letra">${letra}</span>
+            <input type="radio" name="respuesta" value="${escaparHtml(letra)}" ${checked}>
+            <span class="opcion-letra">${escaparHtml(letra)}</span>
             <span class="opcion-texto">${opcion}</span>
           </label>`;
       }

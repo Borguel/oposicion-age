@@ -27,6 +27,7 @@ import requests
 
 from email_utils import enviar_email_aviso_oficial
 from oposiciones import OPOSICIONES
+from saneado_entrada import url_http_segura
 
 logger = logging.getLogger(__name__)
 
@@ -110,7 +111,7 @@ def url_inap_aviso(aviso):
     o edición manual) tiene prioridad sobre la genérica por oposición (que
     hoy es la misma para las 3, así que da igual cuál de las oposiciones
     afectadas se use para mirarla)."""
-    propia = (aviso.get("url_inap") or "").strip()
+    propia = url_http_segura(aviso.get("url_inap"))
     if propia:
         return propia
     oposiciones = _oposiciones_de(aviso)
@@ -191,7 +192,7 @@ def _tarjeta_aviso_html(aviso, mostrar_etiquetas_oposicion=False, mostrar_resume
     # comillas, necesario para los que van dentro de href="..."/data-...="...".
     tipo_legible = html.escape(etiqueta_tipo_aviso(aviso))
     url_inap = html.escape(url_inap_aviso(aviso))
-    url_boe = html.escape(aviso.get("url_boe") or "")
+    url_boe = html.escape(url_http_segura(aviso.get("url_boe")))
     # Sin URL no hay enlace que valga -- un href="" parece un botón roto
     # en vez de simplemente no estar.
     enlace_boe = (

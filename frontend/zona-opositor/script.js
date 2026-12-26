@@ -1,3 +1,4 @@
+import { escaparHtml as escapeHtml, urlSegura } from "/assets/escapar.js";
 import { idToken, esperarUsuario, marcarContenidoListo } from "/assets/auth.js";
 import { obtenerPlan } from "/assets/plan.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
@@ -274,7 +275,7 @@ function renderPlanEstudio(rendimientoPorTema, todosTemas, fechaExamenISO) {
     <a class="zona-mis-cosas-item" href="/test-personalizado/?temas=${encodeURIComponent(sugerido.id)}">
       <span class="zona-mis-cosas-icono">${icono("diana", 26)}</span>
       <span class="zona-mis-cosas-texto">
-        <strong>Tema de hoy: <span title="${sugerido.titulo}">${sugerido.titulo}</span></strong>
+        <strong>Tema de hoy: <span title="${escapeHtml(sugerido.titulo)}">${escapeHtml(sugerido.titulo)}</span></strong>
         <small>${motivo}</small>
       </span>
       <span class="zona-mis-cosas-flecha">→</span>
@@ -337,7 +338,7 @@ async function cargarTestEnProgreso() {
     const pagina = PAGINA_POR_TIPO_TEST[test.tipo] || "/test-generator/";
     const vista = (test.indice_actual || 0) + 1;
     ESTADO_HACER_AHORA.continuar = `
-      <a class="zona-mis-cosas-item" href="${pagina}?resume=${test.id}">
+      <a class="zona-mis-cosas-item" href="${pagina}?resume=${encodeURIComponent(test.id)}">
         <span class="zona-mis-cosas-icono">${icono("reproducir", 26)}</span>
         <span class="zona-mis-cosas-texto">
           <strong>Continuar tu test a medias</strong>
@@ -390,11 +391,6 @@ async function cargarRepasoPendiente() {
 // vigilancia automática) y se interpolan en innerHTML -- se escapan para
 // que un carácter "<" o similar en el texto real de una disposición no se
 // interprete como HTML, mismo motivo que resultados-test.js:escaparHtml.
-function escapeHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto ?? "";
-  return div.innerHTML;
-}
 
 // Avisos oficiales reales (convocatorias, listas de admitidos, fechas de
 // examen...) para la oposición actual, detectados por la vigilancia del
@@ -427,7 +423,7 @@ async function cargarAvisosOficiales() {
       <div class="zona-aviso-oficial-item">
         <span class="zona-aviso-oficial-tipo">${ETIQUETA_TIPO_AVISO[a.tipo] || ETIQUETA_TIPO_AVISO.otro}</span>
         <p class="zona-aviso-oficial-titulo">${escapeHtml(a.titulo)}</p>
-        ${a.url_boe ? `<a class="zona-aviso-oficial-link" href="${escapeHtml(a.url_boe)}" target="_blank" rel="noopener">Ver en el BOE ↗</a>` : ""}
+        ${a.url_boe ? `<a class="zona-aviso-oficial-link" href="${urlSegura(a.url_boe)}" target="_blank" rel="noopener">Ver en el BOE ↗</a>` : ""}
       </div>
     `).join("");
     seccion.style.display = "";

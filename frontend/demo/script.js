@@ -82,8 +82,8 @@ function mostrarPregunta(i) {
     const checked = respuestasUsuario[i] === letra ? "checked" : "";
     html += `
       <label class="opcion-respuesta">
-        <input type="radio" name="respuesta" value="${letra}" ${checked}>
-        <span class="opcion-letra">${letra}</span>
+        <input type="radio" name="respuesta" value="${escaparHtml(letra)}" ${checked}>
+        <span class="opcion-letra">${escaparHtml(letra)}</span>
         <span class="opcion-texto">${opcion}</span>
       </label>`;
   }

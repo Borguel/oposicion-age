@@ -1,3 +1,4 @@
+import { escaparHtml, urlSegura } from "/assets/escapar.js";
 import { idToken, marcarContenidoListo } from "/assets/auth.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { mostrarErrorGlobal } from "/assets/notificaciones.js";
@@ -55,14 +56,14 @@ function pillsTemas(temaIds, testId) {
   if (!temaIds || !temaIds.length) return "";
   const pills = temaIds.map((id) => {
     const titulo = temasPorId.get(id) || id;
-    return `<span class="age-pill">${acortarTitulo(titulo)}</span>`;
+    return `<span class="age-pill">${escaparHtml(acortarTitulo(titulo))}</span>`;
   }).join("");
   return `
-    <button type="button" class="test-card-temas-toggle" data-toggle-temas="${testId}">
+    <button type="button" class="test-card-temas-toggle" data-toggle-temas="${escaparHtml(testId)}">
       <span>${icono("libros", 16)} ${temaIds.length} tema${temaIds.length !== 1 ? "s" : ""}</span>
       <span class="test-card-temas-caret">▾</span>
     </button>
-    <div class="test-card-temas hidden" id="temas-${testId}">${pills}</div>
+    <div class="test-card-temas hidden" id="temas-${escaparHtml(testId)}">${pills}</div>
   `;
 }
 
@@ -72,7 +73,8 @@ function tarjetaTest(t) {
   // autoguardar el progreso (la ruta exacta desde la que se generó); se usa
   // como fuente principal en vez del mapa PAGINA_POR_TIPO (que no cubre
   // todos los tipos, p. ej. "test_pdf") para no desincronizarse de nuevo.
-  const pagina = t.pagina_origen || PAGINA_POR_TIPO[t.tipo] || "/test-generator/";
+  const pagina = urlSegura(t.pagina_origen || PAGINA_POR_TIPO[t.tipo] || "/test-generator/");
+  const idSeguro = escaparHtml(t.id);
   const partes = [`${t.num_preguntas || 0} pregunta${(t.num_preguntas || 0) !== 1 ? "s" : ""}`];
   if (t.fecha) partes.push(formatearFecha(t.fecha));
 
@@ -82,8 +84,8 @@ function tarjetaTest(t) {
     const vistas = (t.indice_actual || 0) + 1;
     bloqueEstado = `<span class="age-pill age-pill-primary">${icono("reloj", 16)} En progreso — pregunta ${vistas}/${t.num_preguntas || "?"}</span>`;
     acciones = `
-      <a class="age-btn age-btn-primary" href="${pagina}?resume=${t.id}">Continuar</a>
-      <button type="button" class="age-btn age-btn-danger" data-borrar-test="${t.id}">Eliminar</button>
+      <a class="age-btn age-btn-primary" href="${pagina}?resume=${idSeguro}">Continuar</a>
+      <button type="button" class="age-btn age-btn-danger" data-borrar-test="${idSeguro}">Eliminar</button>
     `;
   } else {
     const aprobado = t.resultado === "aprobado";
@@ -102,18 +104,18 @@ function tarjetaTest(t) {
       <span class="age-pill">${etiquetaAcierto}</span>
     `;
     acciones = `
-      <a class="age-btn age-btn-outline" href="/repetir-test/?repetir=${t.id}">Repetir</a>
-      <a class="age-btn age-btn-success" href="/mis-tests/resultado/?id=${t.id}">Ver resultados</a>
-      <button type="button" class="age-btn age-btn-danger" data-borrar-test="${t.id}">Eliminar</button>
+      <a class="age-btn age-btn-outline" href="/repetir-test/?repetir=${idSeguro}">Repetir</a>
+      <a class="age-btn age-btn-success" href="/mis-tests/resultado/?id=${idSeguro}">Ver resultados</a>
+      <button type="button" class="age-btn age-btn-danger" data-borrar-test="${idSeguro}">Eliminar</button>
     `;
   }
 
   return `
-    <div class="test-card" data-id="${t.id}">
+    <div class="test-card" data-id="${idSeguro}">
       <div class="test-card-header">
         <div class="test-card-icon">${info.iconoHtml}</div>
         <div>
-          <p class="test-card-titulo">${info.label}</p>
+          <p class="test-card-titulo">${escaparHtml(info.label)}</p>
           <p class="test-card-meta">${partes.join(" · ")}</p>
         </div>
       </div>

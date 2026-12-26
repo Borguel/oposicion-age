@@ -3,7 +3,7 @@ from flask import Blueprint, g, jsonify, request
 
 from firebase_setup import db
 from auth_utils import requiere_plan, requiere_login, obtener_oposicion_solicitada, obtener_identidad_desde_token
-from oposiciones import OPOSICIONES, coleccion_temario, oposicion_valida
+from oposiciones import OPOSICIONES, coleccion_temario, es_oculta, oposicion_valida
 from utils import calcular_pesos_reales_por_bloque, tiene_preguntas_psicotecnicas, tiene_prueba_psicotecnica, obtener_temas_navegables
 
 bp = Blueprint("temario", __name__)
@@ -122,6 +122,8 @@ def activar_oposicion():
     data = request.get_json(silent=True) or {}
     oposicion = data.get("oposicion")
     if not oposicion_valida(oposicion):
+        return jsonify({"error": "Oposición no válida"}), 400
+    if es_oculta(oposicion) and not g.es_admin:
         return jsonify({"error": "Oposición no válida"}), 400
     activar_oposicion_usuario(
         db, g.uid, oposicion,

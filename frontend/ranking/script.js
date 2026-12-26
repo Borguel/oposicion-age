@@ -1,12 +1,8 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { idToken, marcarContenidoListo } from "/assets/auth.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { icono } from "/assets/icons.js";
 
-function escaparHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto == null ? "" : String(texto);
-  return div.innerHTML;
-}
 
 function renderizarFormularioUnirse(contenedor, token, aliasPrevio) {
   contenedor.innerHTML = `

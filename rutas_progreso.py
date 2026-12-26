@@ -17,6 +17,9 @@ from banco_fallos import listar_fallos
 from push_utils import VAPID_PUBLIC_KEY, push_disponible, guardar_suscripcion, borrar_suscripcion
 from auth_utils import requiere_login, requiere_plan, obtener_oposicion_solicitada
 from planes import ORDEN_PLANES, resolver_plan_efectivo
+from saneado_entrada import (
+    MAX_PREGUNTAS, etiqueta_segura, id_seguro, numero_seguro, pagina_segura, preguntas_seguras, respuestas_seguras, temas_seguros,
+)
 from utils import calcular_resultado_test
 from validacion_perfil import nombre_valido, telefono_valido, direccion_valida
 import random
@@ -70,16 +73,16 @@ def registrar_rutas_progreso(app, db):
         datos = request.get_json()
         metadatos = datos.get("metadatos", {})
 
-        tiempo_min = metadatos.get("tiempo", 0)
+        tiempo_min = numero_seguro(metadatos.get("tiempo"))
         tiempo_en_segundos = int(tiempo_min * 60)
 
         actualizar_estadisticas_test(
             db=db,
             usuario_id=g.uid,
             oposicion=obtener_oposicion_solicitada(),
-            aciertos=metadatos.get("aciertos", 0),
-            fallos=metadatos.get("fallos", 0),
-            temas=metadatos.get("temas", []),
+            aciertos=numero_seguro(metadatos.get("aciertos")),
+            fallos=numero_seguro(metadatos.get("fallos")),
+            temas=temas_seguros(metadatos.get("temas")),
             tiempo_en_segundos=tiempo_en_segundos
         )
 
@@ -95,7 +98,7 @@ def registrar_rutas_progreso(app, db):
             db=db,
             usuario_id=g.uid,
             oposicion=obtener_oposicion_solicitada(),
-            temas=metadatos.get("temas", [])
+            temas=temas_seguros(metadatos.get("temas"))
         )
 
         return jsonify({"mensaje": "Progreso de esquema actualizado"})
@@ -193,9 +196,8 @@ def registrar_rutas_progreso(app, db):
     @requiere_login(db)
     def suscribir_push_route():
         suscripcion = request.get_json(silent=True) or {}
-        if not suscripcion.get("endpoint"):
+        if not guardar_suscripcion(db, g.uid, suscripcion):
             return jsonify({"error": "Suscripción no válida"}), 400
-        guardar_suscripcion(db, g.uid, suscripcion)
         return jsonify({"mensaje": "Notificaciones activadas"})
 
     @app.route("/notificaciones-push/desuscribir", methods=["POST"])
@@ -239,7 +241,7 @@ def registrar_rutas_progreso(app, db):
     @requiere_login(db)
     def autosave_test():
         datos = request.get_json(silent=True) or {}
-        test_id = datos.get("test_id")
+        test_id = id_seguro(datos.get("test_id"))
         if not test_id:
             return jsonify({"error": "Falta test_id"}), 400
 
@@ -247,13 +249,13 @@ def registrar_rutas_progreso(app, db):
         ahora = datetime.utcnow().isoformat()
 
         campos_variables = {
-            "respuestas_usuario": datos.get("respuestas_usuario", []),
-            "marcadas_revision": datos.get("marcadas_revision", []),
-            "marcadas_duda": datos.get("marcadas_duda", []),
-            "indice_actual": datos.get("indice_actual", 0),
+            "respuestas_usuario": respuestas_seguras(datos.get("respuestas_usuario")),
+            "marcadas_revision": [bool(m) for m in (datos.get("marcadas_revision") or [])[:MAX_PREGUNTAS]],
+            "marcadas_duda": [bool(m) for m in (datos.get("marcadas_duda") or [])[:MAX_PREGUNTAS]],
+            "indice_actual": numero_seguro(datos.get("indice_actual")),
             "modo_cronometrado": bool(datos.get("modo_cronometrado", False)),
-            "tiempo_restante_segundos": datos.get("tiempo_restante_segundos"),
-            "tiempo_transcurrido_segundos": datos.get("tiempo_transcurrido_segundos"),
+            "tiempo_restante_segundos": numero_seguro(datos.get("tiempo_restante_segundos"), None),
+            "tiempo_transcurrido_segundos": numero_seguro(datos.get("tiempo_transcurrido_segundos"), None),
             "fecha_actualizacion": ahora,
         }
         # documento_id puede llegar más tarde que la creación del borrador:
@@ -270,7 +272,7 @@ def registrar_rutas_progreso(app, db):
         # autoguardado de otro punto (que nunca lo manda, como el de cada
         # respuesta) no lo incluye.
         if datos.get("documento_id") is not None:
-            campos_variables["documento_id"] = datos.get("documento_id")
+            campos_variables["documento_id"] = id_seguro(datos.get("documento_id"))
 
         try:
             # "contenido" (las preguntas en sí) solo se manda una vez, en el
@@ -287,16 +289,17 @@ def registrar_rutas_progreso(app, db):
                     plan_actual, _sub = resolver_plan_efectivo(usuario, oposicion=obtener_oposicion_solicitada())
                     if ORDEN_PLANES.get(plan_actual, 0) < ORDEN_PLANES["basico"]:
                         return jsonify({"error": "Requiere plan superior", "plan_actual": plan_actual, "plan_requerido": "basico"}), 403
+                contenido = preguntas_seguras(datos.get("contenido"))
                 test_ref.set({
                     "fecha": ahora,
                     "estado": "en_progreso",
-                    "oposicion": datos.get("oposicion", obtener_oposicion_solicitada()),
-                    "tipo": datos.get("tipo", "personalizado"),
-                    "temas": datos.get("temas", []),
-                    "num_preguntas": len(datos.get("contenido", []) or []),
-                    "contenido": datos.get("contenido", []),
-                    "tiempo_total_asignado_segundos": datos.get("tiempo_total_asignado_segundos"),
-                    "pagina_origen": datos.get("pagina_origen", ""),
+                    "oposicion": obtener_oposicion_solicitada(),
+                    "tipo": etiqueta_segura(datos.get("tipo"), 40) or "personalizado",
+                    "temas": temas_seguros(datos.get("temas")),
+                    "num_preguntas": len(contenido),
+                    "contenido": contenido,
+                    "tiempo_total_asignado_segundos": numero_seguro(datos.get("tiempo_total_asignado_segundos"), None),
+                    "pagina_origen": pagina_segura(datos.get("pagina_origen")),
                     **campos_variables,
                 })
             else:

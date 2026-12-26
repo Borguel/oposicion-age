@@ -42,6 +42,29 @@ VAPID_PRIVATE_KEY = os.getenv("VAPID_PRIVATE_KEY")
 VAPID_CLAIMS_EMAIL = os.getenv("VAPID_CLAIMS_EMAIL", "mailto:soporte@oposicion-age.com")
 
 
+# Servicios de notificaciones de los navegadores. El "endpoint" lo manda el
+# cliente y el servidor le hace una petición, así que solo se admiten estos.
+_SERVIDORES_PUSH = (
+    "fcm.googleapis.com", "android.googleapis.com", "push.services.mozilla.com", "notify.windows.com", "push.apple.com",
+)
+MAX_SUSCRIPCIONES_POR_USUARIO = 10
+
+
+def endpoint_push_valido(endpoint):
+    """True solo para una dirección https de un servicio de push conocido."""
+    if not isinstance(endpoint, str) or len(endpoint) > 1000:
+        return False
+    try:
+        partes = urlsplit(endpoint)
+        puerto = partes.port
+    except ValueError:
+        return False
+    host = (partes.hostname or "").lower()
+    if partes.scheme != "https" or partes.username or partes.password or puerto not in (None, 443):
+        return False
+    return any(host == s or host.endswith("." + s) for s in _SERVIDORES_PUSH)
+
+
 def push_disponible():
     return bool(VAPID_PUBLIC_KEY and VAPID_PRIVATE_KEY)
 
@@ -125,6 +148,9 @@ def enviar_push(suscripcion, titulo, cuerpo, url="/zona-opositor/"):
     claves = suscripcion.get("keys") or {}
     if not endpoint or not claves.get("p256dh") or not claves.get("auth"):
         return False
+    if not endpoint_push_valido(endpoint):
+        logger.warning("Suscripción push con destino no admitido: se descarta")
+        return None
 
     try:
         cuerpo_cifrado = _cifrar_aes128gcm(
@@ -143,6 +169,7 @@ def enviar_push(suscripcion, titulo, cuerpo, url="/zona-opositor/"):
                 "Authorization": f"vapid t={token}, k={VAPID_PUBLIC_KEY}",
             },
             timeout=10,
+            allow_redirects=False,
         )
         if respuesta.status_code in (404, 410):
             logger.info("Suscripción push caducada (%s): %s", respuesta.status_code, endpoint)
@@ -160,15 +187,22 @@ def guardar_suscripcion(db, usuario_id, suscripcion):
     """Añade la suscripción a usuarios/{uid}.push_subscriptions, sin
     duplicarla si el navegador ya la había mandado antes (misma
     "endpoint" -- un mismo dispositivo/navegador puede volver a llamar a
-    subscribe() y obtener la misma suscripción)."""
+    subscribe() y obtener la misma suscripción). Devuelve False, sin guardar
+    nada, si no tiene la forma de una suscripción real de un navegador."""
     endpoint = suscripcion.get("endpoint")
-    if not endpoint:
-        return
+    claves = suscripcion.get("keys")
+    if not endpoint_push_valido(endpoint) or not isinstance(claves, dict):
+        return False
+    p256dh, auth = claves.get("p256dh"), claves.get("auth")
+    if not all(isinstance(c, str) and 0 < len(c) <= 200 for c in (p256dh, auth)):
+        return False
+    limpia = {"endpoint": endpoint, "keys": {"p256dh": p256dh, "auth": auth}}
     ref = db.collection("usuarios").document(usuario_id)
     datos = ref.get().to_dict() or {}
     actuales = [s for s in datos.get("push_subscriptions", []) if s.get("endpoint") != endpoint]
-    actuales.append(suscripcion)
-    ref.set({"push_subscriptions": actuales}, merge=True)
+    actuales.append(limpia)
+    ref.set({"push_subscriptions": actuales[-MAX_SUSCRIPCIONES_POR_USUARIO:]}, merge=True)
+    return True
 
 
 def borrar_suscripcion(db, usuario_id, endpoint):

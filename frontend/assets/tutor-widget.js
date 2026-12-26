@@ -7,6 +7,7 @@
 //
 // Se monta desde auth.js (montarWidgetTutor) solo para usuarios logueados y en
 // las páginas de estudio -- nunca en la propia /tu-tutor/, ni en login/admin.
+import { escaparHtml as escapeHtml } from "/assets/escapar.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { obtenerAuthHeaders } from "/assets/auth.js";
 import { obtenerOposicionActual } from "/assets/oposicion.js";
@@ -15,10 +16,6 @@ import { leerStreamConTimeout } from "/assets/stream-utils.js";
 
 const ERROR_TECNICO = "El tutor ha tenido un problema técnico. Vuelve a intentarlo en unos segundos.";
 
-function escapeHtml(text) {
-  const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" };
-  return String(text == null ? "" : text).replace(/[&<>"']/g, (m) => map[m]);
-}
 
 function aplicarEnfasis(texto) {
   return texto

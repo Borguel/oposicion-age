@@ -5,15 +5,11 @@
 // además del volcado íntegro. Solo para el admin TOTAL (mismo criterio
 // que el backend: /actividad-completa/item y /exportar devuelven 403 a un
 // admin con permiso parcial "usuarios").
+import { escaparHtml as escapeHtml } from "/assets/escapar.js";
 import { obtenerPermisos, obtenerAuthHeaders, marcarContenidoListo } from "/assets/auth.js";
 import { BACKEND_URL } from "/assets/firebase-config.js";
 import { icono } from "/assets/icons.js";
 
-function escapeHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto == null ? "" : String(texto);
-  return div.innerHTML;
-}
 
 function fechaCorta(valor) {
   return (valor || "").slice(0, 10) || "-";

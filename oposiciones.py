@@ -123,6 +123,11 @@ def oposicion_valida(oposicion):
     return oposicion in OPOSICIONES
 
 
+def es_oculta(oposicion):
+    """Oposición privada: solo se concede a mano desde el panel de admin."""
+    return bool((OPOSICIONES.get(oposicion) or {}).get("oculta"))
+
+
 def coleccion_temario(oposicion):
     datos = OPOSICIONES.get(oposicion) or OPOSICIONES[OPOSICION_POR_DEFECTO]
     return datos["coleccion_temario"]

@@ -1,3 +1,4 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { idToken, marcarContenidoListo, esAdmin } from "/assets/auth.js";
 import { mostrarErrorGlobal } from "/assets/notificaciones.js";
 import { icono } from "/assets/icons.js";
@@ -116,11 +117,6 @@ let carpetaActual = null; // null = viendo el listado de carpetas
 // protección real está en requiere_admin, en el backend.
 let esUsuarioAdmin = false;
 
-function escaparHtml(texto) {
-  const div = document.createElement("div");
-  div.textContent = texto == null ? "" : String(texto);
-  return div.innerHTML;
-}
 
 function normalizarTexto(texto) {
   return (texto || "").toString().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");

@@ -1,3 +1,4 @@
+import { escaparHtml } from "/assets/escapar.js";
 import { icono } from "/assets/icons.js";
 import { marcarContenidoListo } from "/assets/auth.js";
 
@@ -166,11 +167,6 @@ async function obtenerAuthHeaders() {
     // El esquema lo genera la IA a partir de un PDF subido por el usuario:
     // se escapa antes de aplicar el marcado de negrita para que un documento
     // con "<script>" o similar como texto plano no se ejecute al pintarlo.
-    function escaparHtml(texto) {
-      const div = document.createElement('div');
-      div.textContent = texto ?? '';
-      return div.innerHTML;
-    }
     // Negrita "**texto**" -> <strong>, cursiva "*texto*" -> <em> (05/08/2026,
     // bug real: el modelo usa a veces cursiva -- p. ej. "*ex ante*", un
     // latinismo jurídico habitual -- aunque el prompt no la pida

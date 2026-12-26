@@ -1,3 +1,4 @@
+import { urlSegura } from "/assets/escapar.js";
 import { icono } from "/assets/icons.js";
 
 async function importAuth() {
@@ -17,7 +18,7 @@ function atributosEnlace(href) {
 
 function renderizarItem(n, vistas, escapeHtmlBuscador) {
   return `
-    <a class="avisos-item ${vistas.has(n.id) ? "" : "avisos-item-nuevo"}" href="${n.href}"${atributosEnlace(n.href)}>
+    <a class="avisos-item ${vistas.has(n.id) ? "" : "avisos-item-nuevo"}" href="${urlSegura(n.href)}"${atributosEnlace(n.href)}>
       <span class="avisos-item-icono">${icono(n.iconoNombre, 20)}</span>
       <span class="avisos-item-cuerpo">
         <span class="avisos-item-texto">${escapeHtmlBuscador(n.texto)}</span>

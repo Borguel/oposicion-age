@@ -68,7 +68,8 @@ def test_generar_html_avisos_escapa_titulo_y_url_contra_inyeccion_de_html():
     assert "<img" not in html
     assert "<script>" not in html
     assert "&lt;img" in html
-    assert "&quot;&gt;&lt;script&gt;" in html
+    assert "robar()</script>" not in html
+    assert 'href="">' not in html  # una dirección no válida no deja un enlace roto
 
 
 def test_generar_html_avisos_hub_escapa_resumen_y_etiquetas_de_oposicion():

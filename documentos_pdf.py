@@ -13,6 +13,7 @@ import re
 from datetime import datetime, timedelta
 
 from deepseek_utils import detectar_texto_legal
+from saneado_entrada import nombre_archivo_seguro
 from utils import ejecutar_en_transaccion
 
 # Se guarda un extracto generoso del texto (bastante más que en el chat con
@@ -179,7 +180,7 @@ def crear_documento(db, uid, texto, nombre_archivo, num_paginas):
     docs_ref = db.collection("usuarios").document(uid).collection("documentos")
     datos = {
         "titulo": extraer_titulo(texto, nombre_archivo),
-        "nombre_archivo": nombre_archivo,
+        "nombre_archivo": nombre_archivo_seguro(nombre_archivo),
         "fecha_subida": datetime.utcnow().isoformat(),
         "num_paginas": num_paginas,
         "texto": _recortar_a_bytes_utf8(texto, LIMITE_BYTES_TEXTO_DOCUMENTO),

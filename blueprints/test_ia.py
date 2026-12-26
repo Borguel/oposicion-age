@@ -13,7 +13,8 @@ from firebase_setup import db
 from auth_utils import requiere_plan, obtener_oposicion_solicitada
 from rate_limiter import limiter
 from limites_uso import verificar_limite_uso, registrar_uso, devolver_uso, reservar_uso, reservar_uso_multiple
-from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, coleccion_temario, coleccion_examenes_oficiales, coleccion_psicotecnico, oposicion_valida
+from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, coleccion_temario, coleccion_examenes_oficiales, coleccion_psicotecnico, es_oculta, oposicion_valida
+from saneado_entrada import preguntas_seguras, respuestas_seguras
 from utils import seleccionar_preguntas_con_cuota, obtener_titulos_temas_reales, calcular_pesos_reales_por_bloque, obtener_preguntas_examenes_oficiales, obtener_preguntas_psicotecnico
 from generador_preguntas_verificado import generar_test_verificado
 from errores_generacion import registrar_error_generacion
@@ -160,7 +161,7 @@ def generar_test_avanzado_route():
 @bp.route("/demo/test-oficial", methods=["GET"])
 def demo_test_oficial():
     oposicion = request.args.get("oposicion") or OPOSICION_POR_DEFECTO
-    if not oposicion_valida(oposicion):
+    if not oposicion_valida(oposicion) or es_oculta(oposicion):
         oposicion = OPOSICION_POR_DEFECTO
     try:
         docs_pregunta = obtener_preguntas_examenes_oficiales(db, oposicion)
@@ -349,10 +350,10 @@ def generar_test_psicotecnico():
 @requiere_plan(db, "basico", global_check=False)
 def guardar_test_oficial():
     data = request.get_json()
-    logger.info("Guardando test oficial: %s", data)
-    contenido = data.get("contenido")
-    respuestas = data.get("respuestas")
+    contenido = preguntas_seguras(data.get("contenido"))
+    respuestas = respuestas_seguras(data.get("respuestas"))
     metadatos = data.get("metadatos", {})
+    logger.info("Guardando test oficial: %d preguntas", len(contenido))
     if not contenido or not respuestas:
         return jsonify({"error": "Faltan datos requeridos"}), 400
     try:
