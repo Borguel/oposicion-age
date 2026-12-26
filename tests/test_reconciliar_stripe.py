@@ -108,7 +108,7 @@ def test_suscripcion_borrada_por_completo_en_stripe_se_trata_como_cancelada(clie
             "stripe_subscription_id": "sub_test_1",
         }},
     })
-    error_stripe = stripe.error.InvalidRequestError("No such subscription", "id")
+    error_stripe = stripe.InvalidRequestError("No such subscription", "id", code="resource_missing")
     with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
          patch("blueprints.pagos.stripe.Subscription.retrieve", side_effect=error_stripe):
         resp = client.post("/tareas/reconciliar-stripe", headers={"X-Cron-Key": "secreta"})
@@ -150,3 +150,60 @@ def test_suscripciones_ya_canceladas_no_se_vuelven_a_revisar(client, db):
     assert resp.status_code == 200
     assert resp.get_json() == {"revisadas": 0, "corregidas": 0}
     mock_retrieve.assert_not_called()
+
+
+def _sembrar_premium(db, plan="premium"):
+    db.sembrar(("usuarios", "u1"), {
+        "email": "u1@example.com",
+        "suscripciones": {"GACE": {"plan": plan, "subscription_status": "active", "stripe_subscription_id": "sub_test_1"}},
+    })
+
+
+def _reconciliar(client, **retrieve):
+    with patch.dict(os.environ, {"CRON_SECRET_KEY": "secreta"}), \
+         patch("blueprints.pagos.stripe.Subscription.retrieve", **retrieve):
+        return client.post("/tareas/reconciliar-stripe", headers={"X-Cron-Key": "secreta"}).get_json()
+
+
+def test_quien_paga_con_un_precio_propio_del_checkout_conserva_su_plan(client, db):
+    # Cada checkout crea su propio Price, así que el price_id nunca coincide
+    # con los configurados: el plan sale de la metadata. Antes se leía como
+    # "gratis" y esta tarea le quitaba el acceso a quien estaba pagando.
+    _sembrar_premium(db)
+    sub = {**_sub_stripe("active", price_id="price_creado_al_vuelo"), "metadata": {"plan": "premium", "oposicion": "GACE"}}
+    assert _reconciliar(client, return_value=sub) == {"revisadas": 1, "corregidas": 0}
+    assert db.leer(("usuarios", "u1"))["suscripciones"]["GACE"]["plan"] == "premium"
+
+
+def test_si_no_se_reconoce_el_plan_no_se_quita_el_acceso(client, db):
+    _sembrar_premium(db)
+    assert _reconciliar(client, return_value=_sub_stripe("active", price_id="price_raro")) == {"revisadas": 1, "corregidas": 0}
+    assert db.leer(("usuarios", "u1"))["suscripciones"]["GACE"]["plan"] == "premium"
+
+
+def test_una_suscripcion_cancelada_deja_el_plan_en_gratis(client, db):
+    _sembrar_premium(db)
+    sub = {**_sub_stripe("canceled", price_id="price_creado_al_vuelo"), "metadata": {"plan": "premium"}}
+    assert _reconciliar(client, return_value=sub) == {"revisadas": 1, "corregidas": 1}
+    guardada = db.leer(("usuarios", "u1"))["suscripciones"]["GACE"]
+    assert guardada["plan"] == "gratis" and guardada["subscription_status"] == "canceled"
+
+
+def test_una_peticion_rechazada_por_otro_motivo_no_quita_el_acceso(client, db):
+    _sembrar_premium(db)
+    error = stripe.InvalidRequestError("Parámetro no válido", "id", code="parameter_invalid_empty")
+    assert _reconciliar(client, side_effect=error) == {"revisadas": 1, "corregidas": 0}
+    assert db.leer(("usuarios", "u1"))["suscripciones"]["GACE"]["plan"] == "premium"
+
+
+def test_un_cambio_de_plan_durante_la_revision_no_se_pisa(client, db):
+    _sembrar_premium(db, plan="basico")
+
+    def _cambia_de_plan_mientras_se_consulta(_id):
+        db.collection("usuarios").document("u1").update({
+            "suscripciones.GACE.plan": "premium", "suscripciones.GACE.stripe_subscription_id": "sub_nueva"})
+        return _sub_stripe("canceled")
+
+    assert _reconciliar(client, side_effect=_cambia_de_plan_mientras_se_consulta) == {"revisadas": 1, "corregidas": 0}
+    guardada = db.leer(("usuarios", "u1"))["suscripciones"]["GACE"]
+    assert guardada["plan"] == "premium" and guardada["subscription_status"] == "active"

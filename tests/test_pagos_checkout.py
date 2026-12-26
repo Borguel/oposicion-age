@@ -764,3 +764,12 @@ def test_reactivar_suscripcion_no_marca_gratis_si_el_error_no_es_resource_missin
     suscripcion = db.leer(("usuarios", "u1"))["suscripciones"]["AGE"]
     assert suscripcion["plan"] == "premium"
     assert suscripcion["cancelar_al_final_periodo"] is True
+
+
+def test_crear_sesion_checkout_no_vende_una_oposicion_privada_a_quien_no_la_tiene(client, db, usuario_autenticado):
+    db.sembrar(("usuarios", "u1"), {"suscripciones": {"AGE": {"plan": "gratis"}}})
+    usuario_autenticado()
+    with patch("blueprints.pagos.stripe.checkout.Session.create") as mock_create:
+        resp = client.post("/crear-sesion-checkout", json={"plan": "premium", "oposicion": "METRO"}, headers={"Authorization": "Bearer x"})
+    assert resp.status_code == 400
+    mock_create.assert_not_called()

@@ -13,7 +13,7 @@ from firebase_setup import db
 from auth_utils import requiere_login, obtener_oposicion_solicitada
 from registro_progreso_usuario import actualizar_suscripcion, obtener_perfil_usuario
 from gestion_cuenta import exportar_datos_usuario, eliminar_cuenta_usuario
-from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, oposicion_valida
+from oposiciones import OPOSICIONES, OPOSICION_POR_DEFECTO, es_oculta, oposicion_valida
 from email_utils import (
     enviar_email_alerta_mensaje_soporte,
     enviar_email_cancelacion_suscripcion,
@@ -145,6 +145,11 @@ def crear_sesion_checkout():
     oposicion = data.get("oposicion", OPOSICION_POR_DEFECTO)
     if not oposicion_valida(oposicion):
         return jsonify({"error": "Oposición no válida"}), 400
+    if es_oculta(oposicion) and not g.es_admin:
+        # Las privadas se conceden a mano: solo puede pagarla quien ya la tiene.
+        usuario = db.collection("usuarios").document(g.uid).get().to_dict() or {}
+        if oposicion not in (usuario.get("suscripciones") or {}):
+            return jsonify({"error": "Oposición no válida"}), 400
     price_id = STRIPE_PRICE_IDS.get(plan)
     if not price_id:
         return jsonify({"error": "Plan no válido"}), 400
@@ -429,6 +434,43 @@ def _current_period_end(subscription_obj):
     return valor
 
 
+# Estados de los que una suscripción de Stripe ya no vuelve.
+ESTADOS_SUSCRIPCION_FINAL = {"canceled", "incomplete_expired"}
+
+
+def _plan_de_suscripcion(subscription_obj):
+    """Plan contratado según la propia Subscription, o None si no se puede
+    saber. Manda la metadata puesta al crear el checkout: cada sesión genera
+    su propio Price, así que el price_id solo sirve para las suscripciones
+    antiguas. None NO significa "gratis": quien llama debe dejar el plan como
+    está, para no quitarle el acceso a alguien que está pagando."""
+    plan = _sget(_sget(subscription_obj, "metadata", {}) or {}, "plan")
+    if plan in NOMBRE_PLAN:
+        return plan
+    items = _sget(_sget(subscription_obj, "items", {}) or {}, "data", []) or []
+    precio = _sget(items[0], "price", {}) if items else {}
+    return PRECIO_A_PLAN.get(_sget(precio, "id"))
+
+
+def _suscripcion_guardada(datos_usuario, oposicion):
+    return ((datos_usuario or {}).get("suscripciones") or {}).get(oposicion) or {}
+
+
+def _es_de_otra_suscripcion(datos_usuario, oposicion, subscription_id):
+    """¿El aviso habla de una suscripción distinta de la que el usuario tiene
+    ahora en esa oposición? Pasa al cambiar de plan: Stripe avisa también de la
+    antigua, y sin esta comprobación su baja se aplicaba a la recién pagada."""
+    guardada = _suscripcion_guardada(datos_usuario, oposicion).get("stripe_subscription_id")
+    return bool(guardada and subscription_id and guardada != subscription_id)
+
+
+def _suscripcion_de_factura(factura):
+    """(id de suscripción, metadata) de una factura. Desde la versión 2025 de
+    la API van en parent.subscription_details; antes, en "subscription"."""
+    detalles = _sget(_sget(factura, "parent", {}) or {}, "subscription_details", {}) or {}
+    return _sget(factura, "subscription") or _sget(detalles, "subscription"), _sget(detalles, "metadata", {}) or {}
+
+
 def reconciliar_suscripciones_con_stripe(db):
     """Red de seguridad frente a un webhook de Stripe perdido (el endpoint
     estuvo caído más allá de la ventana de reintentos de Stripe, ~3 días;
@@ -464,9 +506,19 @@ def reconciliar_suscripciones_con_stripe(db):
             revisadas += 1
             try:
                 sub_stripe = stripe.Subscription.retrieve(subscription_id)
-            except stripe.error.InvalidRequestError:
+            except stripe.InvalidRequestError as e:
+                if getattr(e, "code", None) != "resource_missing":
+                    # Cualquier otra petición rechazada (clave mal puesta,
+                    # permisos...) no dice nada de la suscripción: no se toca.
+                    logger.exception(
+                        "Stripe rechazó la consulta al reconciliar uid=%s oposicion=%s sub=%s",
+                        doc.id, oposicion, subscription_id,
+                    )
+                    continue
                 # Ya no existe en Stripe (borrada de verdad, no solo
                 # cancelada) -- se trata como cancelada aquí también.
+                if _es_de_otra_suscripcion(doc.reference.get().to_dict(), oposicion, subscription_id):
+                    continue
                 actualizar_suscripcion(
                     db, doc.id, oposicion, plan="gratis",
                     subscription_status="canceled", cancelar_al_final_periodo=False,
@@ -481,7 +533,16 @@ def reconciliar_suscripciones_con_stripe(db):
                 continue
 
             estado_real = _sget(sub_stripe, "status")
-            plan = PRECIO_A_PLAN.get(sub_stripe["items"]["data"][0]["price"]["id"], "gratis")
+            if estado_real in ESTADOS_SUSCRIPCION_FINAL:
+                plan = "gratis"
+            else:
+                plan = _plan_de_suscripcion(sub_stripe)
+                if plan is None:
+                    logger.warning(
+                        "Reconciliación Stripe: no se reconoce el plan de sub=%s (uid=%s oposicion=%s); se conserva el guardado",
+                        subscription_id, doc.id, oposicion,
+                    )
+                    plan = sub.get("plan")
             # Se compara TAMBIÉN el plan, no solo el estado (bug real,
             # ronda de auditoría #4): un cambio de plan que no cambia el
             # status (p. ej. básico -> premium sin pasar por
@@ -492,6 +553,10 @@ def reconciliar_suscripciones_con_stripe(db):
             # perdidos, nunca lo detectaba porque paraba en el primer campo
             # que coincidía.
             if estado_real == sub.get("subscription_status") and plan == sub.get("plan"):
+                continue
+            # El recorrido tarda: si mientras tanto el usuario ha cambiado de
+            # plan, lo leído al principio ya es de la suscripción antigua.
+            if _es_de_otra_suscripcion(doc.reference.get().to_dict(), oposicion, subscription_id):
                 continue
             periodo_fin = _current_period_end(sub_stripe)
             actualizar_suscripcion(
@@ -575,6 +640,19 @@ def webhook_stripe():
                 # suscripción si abandona el pago a mitad.
                 usuario_antes = db.collection("usuarios").document(uid).get().to_dict() or {}
                 sub_anterior_id = ((usuario_antes.get("suscripciones") or {}).get(oposicion) or {}).get("stripe_subscription_id")
+                # Primero se guarda la nueva y después se cancela la antigua: al
+                # cancelarla, Stripe avisa enseguida (customer.subscription.
+                # deleted) y ese aviso puede atenderse antes de que termine
+                # este. Con la nueva ya guardada se reconoce como ajeno.
+                actualizar_suscripcion(
+                    db, uid, oposicion,
+                    plan=plan,
+                    stripe_customer_id=_sget(objeto, "customer"),
+                    stripe_subscription_id=subscription_id,
+                    subscription_status=subscription["status"],
+                    current_period_end=datetime.utcfromtimestamp(periodo_fin).isoformat() if periodo_fin else None,
+                    cancelar_al_final_periodo=_sget(subscription, "cancel_at_period_end", False)
+                )
                 if sub_anterior_id and sub_anterior_id != subscription_id:
                     try:
                         # prorate + invoice_now (25/08/2026, bug real de la
@@ -609,15 +687,6 @@ def webhook_stripe():
                             sub_anterior_id, uid, oposicion,
                         )
 
-                actualizar_suscripcion(
-                    db, uid, oposicion,
-                    plan=plan,
-                    stripe_customer_id=_sget(objeto, "customer"),
-                    stripe_subscription_id=subscription_id,
-                    subscription_status=subscription["status"],
-                    current_period_end=datetime.utcfromtimestamp(periodo_fin).isoformat() if periodo_fin else None,
-                    cancelar_al_final_periodo=_sget(subscription, "cancel_at_period_end", False)
-                )
                 usuario = db.collection("usuarios").document(uid).get().to_dict() or {}
                 sincronizar_contacto_marketing(usuario.get("email"), oposicion=oposicion, estado="activo")
                 oposicion_nombre = OPOSICIONES.get(oposicion, {}).get("nombre", oposicion)
@@ -642,15 +711,24 @@ def webhook_stripe():
             metadata = _sget(objeto, "metadata", {}) or {}
             oposicion = _sget(metadata, "oposicion") or OPOSICION_POR_DEFECTO
             docs = list(db.collection("usuarios").where("stripe_customer_id", "==", customer_id).limit(1).stream())
+            datos_guardados = (docs[0].to_dict() or {}) if docs else {}
+            if docs and _es_de_otra_suscripcion(datos_guardados, oposicion, _sget(objeto, "id")):
+                # Solo sustituye a la guardada si aquella ya terminó y esta está
+                # activa. En un cambio de plan lo hace checkout.session.completed,
+                # que además cancela la antigua: adelantarse aquí le ocultaba cuál
+                # era y las dos seguían cobrándose.
+                terminada = _suscripcion_guardada(datos_guardados, oposicion).get("subscription_status") in ESTADOS_SUSCRIPCION_FINAL
+                if not (terminada and _sget(objeto, "status") in ESTADOS_SUSCRIPCION_ACTIVA):
+                    logger.info("customer.subscription.updated de otra suscripción (%s) de uid=%s en %s: se ignora",
+                                _sget(objeto, "id"), docs[0].id, oposicion)
+                    docs = []
             if docs:
-                # Igual que en checkout.session.completed: se prefiere el
-                # plan de la metadata sobre el price_id, que ya no es fijo.
-                plan = _sget(metadata, "plan")
-                if not plan:
-                    price_id = objeto["items"]["data"][0]["price"]["id"]
-                    plan = PRECIO_A_PLAN.get(price_id, "gratis")
+                plan = _plan_de_suscripcion(objeto)
+                if plan is None:
+                    logger.warning("No se reconoce el plan de la suscripción %s (uid=%s); se conserva el guardado",
+                                   _sget(objeto, "id"), docs[0].id)
                 periodo_fin = _current_period_end(objeto)
-                datos_previos = docs[0].to_dict() or {}
+                datos_previos = datos_guardados
                 baja_previa = bool(((datos_previos.get("suscripciones") or {}).get(oposicion) or {}).get("cancelar_al_final_periodo"))
                 cancela_ahora = bool(_sget(objeto, "cancel_at_period_end", False))
                 actualizar_suscripcion(
@@ -677,6 +755,10 @@ def webhook_stripe():
             metadata = _sget(objeto, "metadata", {}) or {}
             oposicion = _sget(metadata, "oposicion") or OPOSICION_POR_DEFECTO
             docs = list(db.collection("usuarios").where("stripe_customer_id", "==", customer_id).limit(1).stream())
+            if docs and _es_de_otra_suscripcion(docs[0].to_dict(), oposicion, _sget(objeto, "id")):
+                logger.info("Baja de una suscripción anterior (%s) de uid=%s en %s: la actual no cambia",
+                            _sget(objeto, "id"), docs[0].id, oposicion)
+                docs = []
             if docs:
                 actualizar_suscripcion(db, docs[0].id, oposicion, plan="gratis", subscription_status="canceled", cancelar_al_final_periodo=False)
                 datos_tras_cancelar = db.collection("usuarios").document(docs[0].id).get().to_dict() or {}
@@ -718,15 +800,15 @@ def webhook_stripe():
                     generacion_control.solicitar_parada_todas(docs[0].id)
         elif tipo == "invoice.payment_failed":
             customer_id = _sget(objeto, "customer")
-            subscription_id = _sget(objeto, "subscription")
+            subscription_id, metadata_factura = _suscripcion_de_factura(objeto)
             # attempt_count: nº de intentos de cobro ya hechos para ESTA
             # factura, incluido el que acaba de fallar y disparó este mismo
             # evento -- Stripe lo reintenta varias veces automáticamente
             # (Smart Retries) antes de darlo por perdido, y dispara este
             # evento en CADA intento, no solo en el último.
             intento = _sget(objeto, "attempt_count") or 1
-            oposicion = OPOSICION_POR_DEFECTO
-            if subscription_id:
+            oposicion = _sget(metadata_factura, "oposicion") or OPOSICION_POR_DEFECTO
+            if subscription_id and not _sget(metadata_factura, "oposicion"):
                 try:
                     sub_obj = stripe.Subscription.retrieve(subscription_id)
                     oposicion = _sget(_sget(sub_obj, "metadata", {}) or {}, "oposicion") or OPOSICION_POR_DEFECTO
@@ -740,6 +822,10 @@ def webhook_stripe():
                     # enterase.
                     logger.warning("No se pudo leer la oposición de la suscripción %s en invoice.payment_failed", subscription_id, exc_info=True)
             docs = list(db.collection("usuarios").where("stripe_customer_id", "==", customer_id).limit(1).stream())
+            if docs and _es_de_otra_suscripcion(docs[0].to_dict(), oposicion, subscription_id):
+                logger.info("Pago fallido de una suscripción anterior (%s) de uid=%s en %s: la actual no cambia",
+                            subscription_id, docs[0].id, oposicion)
+                docs = []
             if docs:
                 actualizar_suscripcion(db, docs[0].id, oposicion, subscription_status="past_due")
                 # Corrección (ronda de auditoría #4): el email y la

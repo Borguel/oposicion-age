@@ -547,3 +547,120 @@ def test_webhook_updated_no_repite_el_correo_si_la_baja_ya_estaba_marcada_ni_sin
         _post_evento(client, _evento_sub("customer.subscription.updated", "evt_upd_ya", cancel_at_period_end=True))
         _post_evento(client, _evento_sub("customer.subscription.updated", "evt_upd_sin", cancel_at_period_end=False))
     mock_email.assert_not_called()
+
+
+# ---- Avisos de una suscripción que ya no es la actual (cambio de plan) ----
+
+def _sembrar_con_suscripcion(db, sub_id="sub_nueva", plan="premium", estado="active"):
+    db.sembrar(("usuarios", "umail"), {
+        "email": "umail@example.com", "nombre": "Ana", "stripe_customer_id": "cus_mail",
+        "suscripciones": {"AGE": {"plan": plan, "subscription_status": estado, "stripe_subscription_id": sub_id}},
+    })
+
+
+def _age(db):
+    return db.leer(("usuarios", "umail"))["suscripciones"]["AGE"]
+
+
+def test_la_baja_de_la_suscripcion_antigua_no_quita_el_plan_recien_pagado(client, db):
+    _sembrar_con_suscripcion(db)
+    parada = generacion_control.registrar("umail", "d1", "resumen")
+    try:
+        with patch("blueprints.pagos.enviar_email_suscripcion_finalizada") as mock_email, \
+             patch("blueprints.pagos.sincronizar_contacto_marketing") as mock_marketing:
+            resp = _post_evento(client, _evento_sub("customer.subscription.deleted", "evt_del_antigua", id="sub_vieja", status="canceled"))
+    finally:
+        generacion_control.desregistrar("umail", "d1", "resumen")
+    assert resp.status_code == 200
+    assert _age(db)["plan"] == "premium" and _age(db)["subscription_status"] == "active"
+    mock_email.assert_not_called()
+    mock_marketing.assert_not_called()
+    assert not parada.is_set()
+
+
+def test_la_baja_de_la_suscripcion_actual_si_se_aplica(client, db):
+    _sembrar_con_suscripcion(db)
+    _post_evento(client, _evento_sub("customer.subscription.deleted", "evt_del_actual", id="sub_nueva", status="canceled"))
+    assert _age(db)["plan"] == "gratis" and _age(db)["subscription_status"] == "canceled"
+
+
+def test_al_cambiar_de_plan_la_nueva_ya_esta_guardada_cuando_se_cancela_la_antigua(client, db):
+    # Stripe avisa de la baja en cuanto se cancela, a veces antes de que acabe
+    # este webhook: en ese momento la nueva ya tiene que constar.
+    _sembrar_con_suscripcion(db, sub_id="sub_vieja", plan="basico")
+    visto = {}
+
+    def _al_cancelar(sub_id, **_kw):
+        visto.update(_age(db), cancelada=sub_id)
+        _post_evento(client, _evento_sub("customer.subscription.deleted", "evt_del_en_medio", id="sub_vieja", status="canceled"))
+
+    evento = {"id": "evt_cambio", "object": "event", "type": "checkout.session.completed", "data": {"object": {
+        "object": "checkout.session", "client_reference_id": "umail", "customer": "cus_mail", "subscription": "sub_nueva",
+        "metadata": {"uid": "umail", "plan": "premium", "oposicion": "AGE"}}}}
+    nueva = {"status": "active", "items": {"data": [{"price": {"id": "price_al_vuelo"}, "current_period_end": 1893456000}]}}
+    with patch("blueprints.pagos.stripe.Subscription.retrieve", return_value=nueva), \
+         patch("blueprints.pagos.stripe.Subscription.delete", side_effect=_al_cancelar):
+        assert _post_evento(client, evento).status_code == 200
+    assert visto["cancelada"] == "sub_vieja" and visto["stripe_subscription_id"] == "sub_nueva"
+    assert _age(db)["plan"] == "premium" and _age(db)["subscription_status"] == "active"
+
+
+def test_un_aviso_adelantado_de_la_nueva_no_impide_cancelar_la_antigua(client, db):
+    _sembrar_con_suscripcion(db, sub_id="sub_vieja", plan="basico")
+    _post_evento(client, _evento_sub("customer.subscription.updated", "evt_upd_adelantado", id="sub_nueva"))
+    assert _age(db)["stripe_subscription_id"] == "sub_vieja" and _age(db)["plan"] == "basico"
+
+
+def test_un_aviso_atrasado_de_la_antigua_no_pisa_la_nueva(client, db):
+    _sembrar_con_suscripcion(db)
+    evento = _evento_sub("customer.subscription.updated", "evt_upd_atrasado", id="sub_vieja", status="past_due")
+    evento["data"]["object"]["metadata"]["plan"] = "basico"
+    _post_evento(client, evento)
+    assert _age(db)["stripe_subscription_id"] == "sub_nueva"
+    assert _age(db)["plan"] == "premium" and _age(db)["subscription_status"] == "active"
+
+
+def test_volver_a_contratar_despues_de_una_baja_si_sustituye_a_la_terminada(client, db):
+    _sembrar_con_suscripcion(db, sub_id="sub_vieja", plan="gratis", estado="canceled")
+    _post_evento(client, _evento_sub("customer.subscription.updated", "evt_upd_realta", id="sub_nueva"))
+    assert _age(db)["stripe_subscription_id"] == "sub_nueva" and _age(db)["plan"] == "premium"
+
+
+def test_un_plan_que_no_se_reconoce_no_baja_a_gratis(client, db):
+    _sembrar_con_suscripcion(db)
+    evento = _evento_sub("customer.subscription.updated", "evt_upd_raro", id="sub_nueva",
+                         metadata={"oposicion": "AGE"}, items={"data": [{"price": {"id": "price_raro"}}]})
+    assert _post_evento(client, evento).status_code == 200
+    assert _age(db)["plan"] == "premium"
+
+
+def _factura_fallida(evt_id, sub_id, oposicion):
+    # Forma real de la API 2025-05-28.basil, la del webhook en producción: la
+    # factura ya no trae "subscription" en la raíz.
+    return {"id": evt_id, "object": "event", "type": "invoice.payment_failed", "data": {"object": {
+        "object": "invoice", "customer": "cus_mail", "attempt_count": 1,
+        "parent": {"type": "subscription_details", "subscription_details": {
+            "subscription": sub_id, "metadata": {"oposicion": oposicion, "plan": "premium"}}}}}}
+
+
+def test_un_pago_fallido_se_apunta_en_su_oposicion_y_no_en_age(client, db):
+    db.sembrar(("usuarios", "umail"), {
+        "email": "umail@example.com", "stripe_customer_id": "cus_mail",
+        "suscripciones": {
+            "AGE": {"plan": "premium", "subscription_status": "active", "stripe_subscription_id": "sub_age"},
+            "GACE": {"plan": "premium", "subscription_status": "active", "stripe_subscription_id": "sub_gace"},
+        },
+    })
+    with patch("blueprints.pagos.enviar_email_pago_fallido") as mock_email:
+        assert _post_evento(client, _factura_fallida("evt_fallo_gace", "sub_gace", "GACE")).status_code == 200
+    subs = db.leer(("usuarios", "umail"))["suscripciones"]
+    assert subs["GACE"]["subscription_status"] == "past_due" and subs["AGE"]["subscription_status"] == "active"
+    assert "GACE" in mock_email.call_args.args[1]
+
+
+def test_un_pago_fallido_de_la_suscripcion_antigua_no_afecta_a_la_nueva(client, db):
+    _sembrar_con_suscripcion(db)
+    with patch("blueprints.pagos.enviar_email_pago_fallido") as mock_email:
+        _post_evento(client, _factura_fallida("evt_fallo_vieja", "sub_vieja", "AGE"))
+    assert _age(db)["subscription_status"] == "active"
+    mock_email.assert_not_called()
