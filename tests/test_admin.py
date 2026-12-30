@@ -2808,3 +2808,25 @@ def test_desbloquear_no_toca_stripe(client, db):
         r = client.patch("/admin/api/usuarios/u1/bloqueo", json={"bloqueado": False}, headers=_AUTH)
     assert r.status_code == 200 and r.get_json()["mensaje"] == "Acceso restaurado"
     mock_delete.assert_not_called()
+
+
+def test_actividad_completa_abre_un_test_sin_terminar(client, db):
+    """Un test autoguardado guarda las preguntas en "contenido" y las respuestas aparte: el panel daba error al abrirlo."""
+    db.sembrar(("usuarios", "u1"), {"email": "alguien@example.com"})
+    preguntas = [{"pregunta": f"¿Pregunta {i}?", "opciones": {"A": "sí", "B": "no"}, "respuesta_correcta": "A"} for i in range(3)]
+    base = {"fecha": "2026-12-26T16:42:34", "tipo": "oficial", "oposicion": "AGE", "estado": "en_progreso", "num_preguntas": 3, "contenido": preguntas}
+    db.sembrar(("usuarios", "u1", "tests", "lista"), {**base, "respuestas_usuario": [None, "B", None], "marcadas_duda": [False, True]})
+    db.sembrar(("usuarios", "u1", "tests", "dicc"), {**base, "respuestas_usuario": {"2": "A"}})
+    url = "/admin/api/usuarios/u1/actividad-completa"
+    with _como():
+        uno = client.get(f"{url}/item?coleccion=tests&id=lista", headers=_AUTH).get_json()
+        dos = client.get(f"{url}/item?coleccion=tests&id=dicc", headers=_AUTH).get_json()
+        ficha = client.get(url, headers=_AUTH).get_json()
+        todo = client.get(f"{url}/exportar", headers=_AUTH).get_json()
+    assert uno["sin_terminar"] is True
+    assert [p["respuesta_usuario"] for p in uno["preguntas"]] == [None, "B", None]
+    assert [p["marcada_duda"] for p in uno["preguntas"]] == [False, True, False]
+    assert [p["respuesta_usuario"] for p in dos["preguntas"]] == [None, None, "A"]
+    assert {t["contestadas"] for t in ficha["tests"]} == {1}
+    assert all("preguntas" not in t for t in ficha["tests"])
+    assert all(len(t["preguntas"]) == 3 for t in todo["tests"])

@@ -80,9 +80,15 @@ function nombreArchivoSeguro(texto) {
   return (texto || "documento").normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z0-9.-]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "").slice(0, 80) || "documento";
 }
 
+// ✅ acertada, ❌ fallada, ➖ en blanco (los terminados guardan «acierto»; los sin terminar, solo la respuesta).
+function marcaDe(p) {
+  if (!p.respuesta_usuario) return "➖";
+  return (p.acierto ?? p.respuesta_usuario === p.respuesta_correcta) ? "✅" : "❌";
+}
+
 function formatearPreguntas(preguntas) {
   return (preguntas || []).map((p, i) => {
-    const lineas = [`  ${i + 1}. [${p.acierto === true ? "✅" : p.acierto === false ? "❌" : "➖"}] ${p.pregunta || ""}`];
+    const lineas = [`  ${i + 1}. [${marcaDe(p)}] ${p.pregunta || ""}`];
     // p.opciones es un objeto por letra ({"A": "...", "B": "..."}), no un
     // array -- bug real: con .join() sobre un objeto esta línea nunca
     // reventaba (un objeto no tiene .length, así que el if se saltaba en
@@ -128,7 +134,7 @@ function formatearValorParaHtml(coleccion, valor) {
 }
 
 function fichaPreguntaHtml(p) {
-  const acierto = p.acierto === true ? "✅" : p.acierto === false ? "❌" : "➖";
+  const acierto = marcaDe(p);
   // p.opciones es un objeto por letra ({"A": "...", "B": "..."}), no un
   // array -- con .map() sobre un objeto esto lanzaba un TypeError sin
   // capturar (bug real reportado: "Ver" en un test se quedaba colgado en
@@ -237,7 +243,7 @@ function documentoCardHtml(d, datos) {
 }
 
 function testCardHtml(t, uid) {
-  const resumenResultado = t.estado === "en_progreso" ? "en progreso" : `${t.aciertos || 0}✅ ${t.fallos || 0}❌ ${t.blancos || 0}➖ · ${t.porcentaje_acierto ?? "–"}% · nota ${t.puntuacion_final ?? "–"}`;
+  const resumenResultado = t.estado === "en_progreso" ? `sin terminar · ${t.contestadas || 0} de ${t.num_preguntas || 0} contestadas` : `${t.aciertos || 0}✅ ${t.fallos || 0}❌ ${t.blancos || 0}➖ · ${t.porcentaje_acierto ?? "–"}% · nota ${t.puntuacion_final ?? "–"}`;
   const base = nombreArchivoSeguro(`${t.tipo}-${t.oposicion}-${fechaCorta(t.fecha)}`);
   const enlaceVer = `/admin/actividad/resultado/?uid=${encodeURIComponent(uid)}&coleccion=tests&id=${encodeURIComponent(t.id)}&oposicion=${encodeURIComponent(t.oposicion || "")}&tipo=${encodeURIComponent(t.tipo || "")}&fecha=${encodeURIComponent(t.fecha || "")}`;
   return `<article class="act-card act-card-ancha">

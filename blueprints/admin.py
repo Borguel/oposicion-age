@@ -2050,6 +2050,26 @@ _CAMPO_GRANDE_POR_COLECCION = {
 }
 
 
+def _respuestas_de(dd):
+    """Respuestas autoguardadas de un test sin terminar, como diccionario posición -> letra (se guardan como lista
+    o como diccionario con la posición de clave)."""
+    respuestas = dd.get("respuestas_usuario") or []
+    pares = respuestas.items() if isinstance(respuestas, dict) else enumerate(respuestas)
+    return {int(i): r for i, r in pares if r}
+
+
+def _preguntas_de_test(dd):
+    """Las preguntas de un test, con la misma forma esté terminado o no. Terminado: campo "preguntas" (con la
+    respuesta dentro de cada una). Sin terminar (autoguardado): campo "contenido" y, aparte, "respuestas_usuario" y
+    "marcadas_duda"."""
+    if dd.get("preguntas") is not None:
+        return dd["preguntas"]
+    respuestas = _respuestas_de(dd)
+    dudas = dd.get("marcadas_duda") or []
+    return [{**p, "respuesta_usuario": respuestas.get(i), "marcada_duda": bool(dudas[i]) if i < len(dudas) else False}
+            for i, p in enumerate(dd.get("contenido") or []) if isinstance(p, dict)]
+
+
 @bp.route("/admin/api/usuarios/<uid>/actividad-completa", methods=["GET"])
 @requiere_permiso("usuarios")
 def usuarios_actividad_completa(uid):
@@ -2095,7 +2115,10 @@ def usuarios_actividad_completa_item(uid):
     doc = db.collection("usuarios").document(uid).collection(coleccion).document(item_id).get()
     if not doc.exists:
         return jsonify({"error": "No encontrado"}), 404
-    return jsonify({campo: (doc.to_dict() or {}).get(campo)})
+    datos = doc.to_dict() or {}
+    if coleccion == "tests":
+        return jsonify({"preguntas": _preguntas_de_test(datos), "sin_terminar": datos.get("estado") == "en_progreso"})
+    return jsonify({campo: datos.get(campo)})
 
 
 @bp.route("/admin/api/usuarios/<uid>/actividad-completa/exportar", methods=["GET"])
@@ -2180,8 +2203,10 @@ def _actividad_completa(ref, completo):
             "temas": dd.get("temas", []),
             "resultado": dd.get("resultado"),
         }
+        if entrada["estado"] == "en_progreso":
+            entrada["contestadas"] = len(_respuestas_de(dd))
         if completo:
-            entrada["preguntas"] = dd.get("preguntas", [])
+            entrada["preguntas"] = _preguntas_de_test(dd)
         tests.append(entrada)
     tests.sort(key=lambda x: x.get("fecha") or "", reverse=True)
 

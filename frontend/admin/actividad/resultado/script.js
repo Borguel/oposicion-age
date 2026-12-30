@@ -92,6 +92,26 @@ async function cargarTemas(oposicion) {
   }
 }
 
+// Test sin terminar: se ve qué llevaba contestado, sin nota ni estadísticas (no las hay).
+function pintarSinTerminar(contenedor, preguntas) {
+  const contestadas = preguntas.filter((p) => p.respuesta_usuario).length;
+  const lista = preguntas.map((p, i) => {
+    const opciones = Object.entries(p.opciones || {}).map(([letra, texto]) => {
+      const clase = letra === p.respuesta_correcta ? ' class="ficha-opcion-correcta"' : letra === p.respuesta_usuario ? ' class="ficha-opcion-marcada"' : "";
+      return `<li${clase}>${escapeHtml(letra)}) ${escapeHtml(texto)}</li>`;
+    }).join("");
+    return `<div class="ficha-pregunta">
+      <p class="ficha-pregunta-txt">${i + 1}. ${escapeHtml(p.pregunta || "")}</p>
+      <ul class="ficha-opciones">${opciones}</ul>
+      <p class="ficha-pregunta-meta">Respondió: <strong>${escapeHtml(p.respuesta_usuario || "(sin contestar)")}</strong>${p.marcada_duda ? " · marcada como duda" : ""}</p>
+    </div>`;
+  }).join("");
+  contenedor.innerHTML = `
+    <p class="act-res-sin-terminar"><strong>Sin terminar.</strong> Contestó ${contestadas} de ${preguntas.length} preguntas, así que no hay nota. En verde, la respuesta correcta; en rojo, la que marcó si falló.</p>
+    ${lista || '<p class="act-nota">No se llegaron a guardar las preguntas.</p>'}
+  `;
+}
+
 function pintarCabecera({ uid, coleccion, tipo, fecha }) {
   const info = tipoInfo(tipo);
   document.getElementById("act-res-cabecera").innerHTML = `
@@ -117,6 +137,12 @@ async function cargar({ uid, coleccion, id, oposicion, tipo, fecha }) {
   const preguntas = datosItem && Array.isArray(datosItem.preguntas) ? datosItem.preguntas : null;
   if (!preguntas) {
     mostrarErrorPanel(cargando, "No se ha podido cargar este test.", () => cargar({ uid, coleccion, id, oposicion, tipo, fecha }));
+    return;
+  }
+
+  if (datosItem.sin_terminar) {
+    pintarSinTerminar(render, preguntas);
+    cargando.hidden = true;
     return;
   }
 

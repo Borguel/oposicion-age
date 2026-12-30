@@ -314,6 +314,23 @@ test.describe("Página Resultado del test (admin)", () => {
     await expect(page.locator(".lista-detalle-preguntas")).toContainText("B) Barcelona");
   });
 
+  test("un test sin terminar se abre con lo contestado y sin nota", async ({ page }) => {
+    await mockPagina(page);
+    const preguntas = [
+      { pregunta: "¿Capital de España?", opciones: { A: "Madrid", B: "Barcelona" }, respuesta_correcta: "A", respuesta_usuario: "B", marcada_duda: false },
+      { pregunta: "¿Año de la Constitución?", opciones: { A: "1975", B: "1978" }, respuesta_correcta: "B", respuesta_usuario: null, marcada_duda: false },
+    ];
+    await page.route("**/admin/api/usuarios/*/actividad-completa/item*", (route) =>
+      route.fulfill({ contentType: "application/json", body: JSON.stringify({ preguntas, sin_terminar: true }) })
+    );
+    await page.goto(URL_RESULTADO);
+    await expect(page.locator(".act-res-sin-terminar")).toContainText("Contestó 1 de 2 preguntas");
+    await expect(page.locator("#act-res-render .ficha-pregunta")).toHaveCount(2);
+    await expect(page.locator(".ficha-opcion-marcada")).toHaveText("B) Barcelona");
+    await expect(page.locator("#act-res-render")).toContainText("(sin contestar)");
+    await expect(page.locator("#act-res-cargando")).toBeHidden();
+  });
+
   test('"← Volver" apunta a la actividad de ese usuario', async ({ page }) => {
     await mockResultado(page);
     await page.goto(URL_RESULTADO);

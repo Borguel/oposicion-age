@@ -183,12 +183,23 @@ def descripcion_seo(texto, maximo=160):
     return corte + "…"
 
 
+# Con la convocatoria de 2026 se revisaron el 30-12-2026 todos los artículos salvo los de estos grupos.
+_SIN_REVISAR_30_12 = ("sueldo-", "funciones-", "nota-de-corte-", "notas-", "concurso-", "bolsas-", "ley-organica-")
+
+
+def fechas_articulo(slug):
+    """(publicado, modificado) para el marcado del artículo: Google lee estas fechas."""
+    publicado = "2026-12-30" if slug == ARTICULO_2026 else FECHA_PUBLICACION
+    return publicado, publicado if slug.startswith(_SIN_REVISAR_30_12) else "2026-12-30"
+
+
 def article_ld(slug, titulo, descripcion):
     """Marcado schema.org Article (con fecha de modificación) de un artículo del blog."""
     url = f"{SITIO}/blog/{slug}/"
+    publicado, modificado = fechas_articulo(slug)
     return ('  <script type="application/ld+json">\n{\n  "@context": "https://schema.org",\n  "@type": "Article",\n'
             f'  "headline": {json.dumps(titulo, ensure_ascii=False)},\n  "description": {json.dumps(descripcion, ensure_ascii=False)},\n'
-            f'  "datePublished": "{FECHA_PUBLICACION}",\n  "dateModified": "{FECHA_PUBLICACION}",\n  "inLanguage": "es",\n'
+            f'  "datePublished": "{publicado}",\n  "dateModified": "{modificado}",\n  "inLanguage": "es",\n'
             f'  "mainEntityOfPage": "{url}",\n  "image": "{SITIO}/assets/og-image.png",\n'
             f'  "author": {{\n    "@type": "Organization",\n    "name": "Domina tu Opo",\n    "url": "{SITIO}/"\n  }},\n'
             f'  "publisher": {{\n    "@type": "Organization",\n    "name": "Domina tu Opo",\n    "url": "{SITIO}/"\n  }}\n}}\n  </script>\n')

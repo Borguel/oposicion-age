@@ -632,7 +632,7 @@ def blog_calendario(slug):
         f"La convocatoria de 2026 y las <strong>seis anteriores de {corto(slug)}</strong>: BOE de la convocatoria, fin del plazo, primer ejercicio, plantillas, lista de aprobados y nombramiento.",
         f"Desde el BOE de la convocatoria hasta el BOE del nombramiento pasaron <strong>{rango}</strong> en las convocatorias ya resueltas de la tabla (cálculo propio con las fechas oficiales).",
         "Tras el nombramiento, la <strong>toma de posesión</strong> debe hacerse en el plazo que fija el Real Decreto 1451/2005 (art. 29.1: veinte días naturales desde el día siguiente al de la publicación del nombramiento en el BOE).",
-        f"Datos a {HOY}; los procesos más recientes siguen abiertos y se actualizarán.",
+        "Actualizado el 30-12-2026 con la convocatoria de 2026; los procesos más recientes siguen abiertos.",
     ])
     h += aviso(f"† = lista publicada por el Tribunal Calificador Único cuando todavía no hay orden en el BOE. «no consta» indica que no figura en fuente oficial a {HOY}. Fuente: BOE y página de cada proceso en mjusticia.gob.es.")
     h += h2("calendario", "La convocatoria de 2026 y las seis anteriores")

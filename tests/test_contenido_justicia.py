@@ -395,6 +395,10 @@ def test_la_convocatoria_2026_cuadra_con_la_orden_y_se_ve_en_todas_partes():
                  'data-plazo-hasta="2027-01-29"', "/demo/?oposicion=AUXILIO_JUDICIAL"):
         assert dato in articulo, dato
     assert f"/blog/{g.ARTICULO_2026}/" in open(os.path.join(FRONT, "sitemap.xml"), encoding="utf-8").read()
+    # fechas que lee Google: el artículo es del 30-12 y los revisados ese día lo dicen
+    assert '"datePublished": "2026-12-30"' in articulo and '"dateModified": "2026-12-30"' in articulo
+    revisado = leer("blog", "promocion-interna-oposiciones-justicia-tramitacion-gestion")
+    assert '"datePublished": "2026-12-14"' in revisado and '"dateModified": "2026-12-30"' in revisado
     for raiz, _, ficheros in os.walk(FRONT):
         if "index.html" not in ficheros:
             continue
