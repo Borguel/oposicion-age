@@ -212,6 +212,8 @@ def blog_convocatoria_2026():
           + ", ".join(f'<a href="/borrador-oposiciones/{s}/">{e(CUERPOS[s]["corto"])} ({len(CUERPOS[s]["lista"])} temas)</a>' for s in SLUGS)
           + '. Para practicar con preguntas reales: '
           + ", ".join(f'<a href="/borrador-oposiciones/blog/{slug_examen(s)}/">examen de {e(CUERPOS[s]["corto"])}</a>' for s in SLUGS) + '.</p>\n')
+    # La convocatoria ya ha salido: aquí el formulario sirve para las listas y la fecha del examen.
+    h += g.avisame(",".join(g.CLAVE_DEMO[s] for s in SLUGS), f"/blog/{g.ARTICULO_2026}/", "Avísame de las listas y la fecha del examen")
     faqs = [
         ("¿Cuántas plazas de Justicia se convocan en 2026?", f"{mil(total)} plazas de turno libre: {libre[0][2]} de Gestión Procesal, {mil(libre[1][2])} de Tramitación Procesal y {libre[2][2]} de Auxilio Judicial. Además, {total_pi} de promoción interna."),
         ("¿Hasta cuándo puedo inscribirme?", f"El plazo es de 20 días hábiles desde el día siguiente al BOE de {conv['fecha']}. Según nuestro cálculo termina el {conv['fin_plazo_texto']}."),

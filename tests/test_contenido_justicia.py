@@ -406,3 +406,12 @@ def test_la_convocatoria_2026_cuadra_con_la_orden_y_se_ve_en_todas_partes():
         for viejo in ("aún no se ha publicado la convocatoria", "La convocatoria 2026 aún no", "debe publicarse antes del 31-12-2026",
                       "cuando se publique la siguiente"):
             assert viejo not in t, (os.path.relpath(raiz, FRONT), viejo)
+
+
+def test_las_guias_y_la_convocatoria_2026_ofrecen_los_avisos_por_correo():
+    paginas = {f"oposicion-{slug}": g.CLAVE_DEMO[slug] for slug in g.CUERPOS}
+    paginas[os.path.join("blog", g.ARTICULO_2026)] = ",".join(g.CLAVE_DEMO.values())
+    for ruta, claves in paginas.items():
+        t = open(os.path.join(FRONT, ruta, "index.html"), encoding="utf-8").read()
+        assert f'data-avisame data-oposicion="{claves}"' in t, ruta
+        assert t.count("/assets/avisame.js") == 1 and "/assets/avisame.css" in t, ruta

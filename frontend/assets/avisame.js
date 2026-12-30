@@ -1,5 +1,5 @@
 // «Avísame de la próxima convocatoria»: formulario para visitantes sin cuenta.
-// Se monta en cualquier <div data-avisame data-oposicion="GACE" data-origen="/ruta/">.
+// Se monta en cualquier <div data-avisame data-oposicion="GACE" data-origen="/ruta/">; data-titulo (opcional) cambia el encabezado.
 //
 // El TEXTO LEGAL vive aquí, en un solo sitio. Si se cambia el texto de
 // consentimiento hay que cambiar también VERSION_TEXTO (y
@@ -27,6 +27,7 @@ function montar(contenedor) {
   const n = ++contador;
   const preseleccion = (contenedor.dataset.oposicion || "").toUpperCase().split(",");
   const origen = contenedor.dataset.origen || location.pathname;
+  const titulo = contenedor.dataset.titulo || "Avísame de la próxima convocatoria";
   const casillas = OPOSICIONES.map(([clave, nombre]) => `
     <label class="avisame-opcion">
       <input type="checkbox" name="oposicion" value="${clave}"${preseleccion.includes(clave) ? " checked" : ""}>
@@ -35,7 +36,7 @@ function montar(contenedor) {
 
   contenedor.innerHTML = `
     <section class="avisame" aria-labelledby="avisame-titulo-${n}">
-      <h2 id="avisame-titulo-${n}" class="avisame-titulo">Avísame de la próxima convocatoria</h2>
+      <h2 id="avisame-titulo-${n}" class="avisame-titulo"></h2>
       <p class="avisame-sub">Te escribimos solo cuando salga una convocatoria, una lista de admitidos o una fecha de examen de tu oposición. Sin publicidad.</p>
       <form class="avisame-form" novalidate>
         <label class="avisame-etiqueta" for="avisame-email-${n}">Tu correo electrónico</label>
@@ -68,6 +69,7 @@ function montar(contenedor) {
       </details>
     </section>`;
 
+  contenedor.querySelector(".avisame-titulo").textContent = titulo;
   const form = contenedor.querySelector("form");
   const estado = contenedor.querySelector(".avisame-estado");
   const boton = contenedor.querySelector(".avisame-boton");

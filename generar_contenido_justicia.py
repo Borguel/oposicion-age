@@ -284,6 +284,12 @@ def h2(icono, texto):
     return f'    <h2><span class="guia-h2-icono" data-icon="{icono}" data-icon-size="20"></span>{e(texto)}</h2>\n'
 
 
+def avisame(oposiciones, origen, titulo=""):
+    """Formulario de avisos por correo (assets/avisame.js). «oposiciones»: claves de la app separadas por comas."""
+    extra = f' data-titulo="{e(titulo)}"' if titulo else ""
+    return f'\n    <div data-avisame data-oposicion="{oposiciones}" data-origen="{origen}"{extra}></div>\n'
+
+
 def aviso(texto_html):
     return f'    <div class="guia-aviso-fuente"><span data-icon="informacion" data-icon-size="16"></span><span>{texto_html}</span></div>\n'
 
@@ -451,6 +457,7 @@ def guia(slug):
     h += '    <div class="guia-cta-fila"><a class="age-btn age-btn-primary" href="/login/?modo=registro">Empezar gratis</a> '
     h += f'<a class="age-btn age-btn-outline" href="/demo/?oposicion={CLAVE_DEMO[slug]}">Probar un test sin registrarte</a> '
     h += '<a class="age-btn age-btn-outline" href="/planes/">Ver planes</a></div>\n'
+    h += avisame(CLAVE_DEMO[slug], f"/oposicion-{slug}/")
     return h + PIE
 
 
@@ -757,6 +764,8 @@ def publicar_urls(contenido):
 
 def _escribir(ruta, contenido):
     contenido = publicar_urls(contenido)
+    if "data-avisame" in contenido and "/assets/avisame.js" not in contenido:
+        contenido = contenido.replace("</body>", '  <script type="module" src="/assets/avisame.js"></script>\n</body>')
     if "data-plazo-hasta" in contenido and "/assets/plazo.js" not in contenido:
         contenido = contenido.replace("</body>", '  <script src="/assets/plazo.js" defer></script>\n</body>')
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
