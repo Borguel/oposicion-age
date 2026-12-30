@@ -629,13 +629,13 @@ def blog_calendario(slug):
     dur = duraciones(c)
     rango = (f"entre {round(min(m for _c, m in dur))} y {round(max(m for _c, m in dur))} meses" if dur else "sin datos")
     h = esencial([
-        f"Tabla con las <strong>seis últimas convocatorias de {corto(slug)}</strong>: BOE de la convocatoria, fin del plazo, primer ejercicio, plantillas, lista de aprobados y nombramiento.",
+        f"La convocatoria de 2026 y las <strong>seis anteriores de {corto(slug)}</strong>: BOE de la convocatoria, fin del plazo, primer ejercicio, plantillas, lista de aprobados y nombramiento.",
         f"Desde el BOE de la convocatoria hasta el BOE del nombramiento pasaron <strong>{rango}</strong> en las convocatorias ya resueltas de la tabla (cálculo propio con las fechas oficiales).",
         "Tras el nombramiento, la <strong>toma de posesión</strong> debe hacerse en el plazo que fija el Real Decreto 1451/2005 (art. 29.1: veinte días naturales desde el día siguiente al de la publicación del nombramiento en el BOE).",
         f"Datos a {HOY}; los procesos más recientes siguen abiertos y se actualizarán.",
     ])
     h += aviso(f"† = lista publicada por el Tribunal Calificador Único cuando todavía no hay orden en el BOE. «no consta» indica que no figura en fuente oficial a {HOY}. Fuente: BOE y página de cada proceso en mjusticia.gob.es.")
-    h += h2("calendario", "Las seis últimas convocatorias")
+    h += h2("calendario", "La convocatoria de 2026 y las seis anteriores")
     h += tabla_md(c["tabla"]["cabecera"], c["tabla"]["filas"])
     h += h2("lista", "Hitos intermedios de cada convocatoria")
     h += "    <ul>\n" + "".join(f"      <li>{md(n)}</li>\n" for n in c["notas"]) + "    </ul>\n"
@@ -645,16 +645,16 @@ def blog_calendario(slug):
           '      <li><strong>Plantilla provisional y definitiva:</strong> las bases fijan un máximo de dos días para publicar las plantillas tras el examen; la definitiva llega después de las alegaciones.</li>\n'
           '      <li><strong>Lista de aprobados y nombramiento:</strong> son los hitos más lentos: requieren la valoración de lenguas, la prueba adicional (si procede), la presentación de documentos y la oferta de destinos.</li>\n'
           '    </ul>\n')
-    h += f'    <p><a href="/borrador-oposiciones/blog/que-pasa-despues-de-aprobar-oposicion-justicia/">Qué pasa después de aprobar →</a> · <a href="/borrador-oposiciones/blog/oferta-empleo-publico-2026-justicia-plazas-y-convocatoria/">OEP 2026 y próxima convocatoria →</a></p>\n'
+    h += f'    <p><a href="/borrador-oposiciones/blog/que-pasa-despues-de-aprobar-oposicion-justicia/">Qué pasa después de aprobar →</a> · <a href="/borrador-oposiciones/blog/convocatoria-justicia-oep-2026/">Convocatoria 2026 →</a></p>\n'
     h += enlaces_cuerpo(slug, slug_calendario(slug))
     faqs = [
         (f"¿Cuánto tarda una convocatoria de {corto(slug)} desde que sale en el BOE hasta el nombramiento?", f"En las convocatorias ya resueltas de la tabla, {rango} entre el BOE de la convocatoria y el del nombramiento (cálculo propio con las fechas oficiales); mira las fechas de cada fila para el detalle."),
-        ("¿Cuántos días hay para presentar la solicitud?", "Veinte días hábiles desde el día siguiente a la publicación de la convocatoria en el BOE (bases de la Orden PJC/1549/2025)."),
+        ("¿Cuántos días hay para presentar la solicitud?", "Veinte días hábiles desde el día siguiente a la publicación de la convocatoria en el BOE (base 4.7 de la Orden PJC/1411/2026)."),
         ("¿Cuándo hay que tomar posesión?", "El Real Decreto 1451/2005 (art. 29.1) fija veinte días naturales desde el día siguiente al de la publicación del nombramiento en el BOE; la resolución de adjudicación de destino recoge el plazo posesorio concreto."),
     ]
     return slug_calendario(slug), articulo_faq(
         slug_calendario(slug), f"Calendario de las convocatorias de {corto(slug)}: fechas de plazo, examen, aprobados y nombramiento",
-        f"Fechas reales de las seis últimas convocatorias de {cu['nombre']}: BOE, fin de plazo, examen, plantillas, lista de aprobados y nombramiento.",
+        f"Fechas reales de las convocatorias de {cu['nombre']}, incluida la de 2026: BOE, fin de plazo, examen, plantillas, lista de aprobados y nombramiento.",
         "Calendario", f"Cuánto ha tardado cada convocatoria de {e(cu['nombre'])}: todas las fechas oficiales en una tabla.", h, faqs)
 
 
@@ -758,8 +758,8 @@ def blog_oep_2026():
     h = esencial([
         f"<strong>La Oferta de Empleo Público 2026 de Justicia</strong> (Real Decreto 387/2026, BOE de 07-05-2026) autoriza <strong>{libre['GESTION'][2]} plazas de Gestión Procesal, {eur(libre['TRAMITACION'][2], 0)} de Tramitación Procesal y {libre['AUXILIO'][2]} de Auxilio Judicial</strong> por turno libre ({eur(tot, 0)} en total).",
         f"Promoción interna: {pi['GESTION'][2]} de Gestión y {pi['TRAMITACION'][2]} de Tramitación; Auxilio Judicial no tiene plazas de promoción interna.",
-        f"<strong>La convocatoria 2026 aún no se ha publicado</strong> (a {HOY}). El propio real decreto dice que {d.OEP_2026_ART_3_4}: es decir, antes de que acabe 2026.",
-        "Son menos plazas de turno libre que las de la convocatoria de 2025 (725, 1.155 y 425): la última convocatoria publicada es la Orden PJC/1549/2025.",
+        f'<strong>La convocatoria ya está publicada</strong> (BOE de 30-12-2026, Orden PJC/1411/2026). <a href="/borrador-oposiciones/blog/{g.ARTICULO_2026}/">Plazo, plazas por comunidad, tasas y examen →</a>',
+        "Son menos plazas de turno libre que las de la convocatoria de 2025 (725, 1.155 y 425).",
     ])
     h += h2("grafico", "Plazas de turno libre y de promoción interna")
     h += tabla_md(["Cuerpo", "Cupo general", "Reserva discapacidad", "Total OEP 2026", "Convocatoria 2025 (OEP 2025)", "Promoción interna OEP 2026"], filas)
@@ -770,68 +770,69 @@ def blog_oep_2026():
         c = {"GESTION": "Gestión Procesal", "TRAMITACION": "Tramitación Procesal", "AUXILIO": "Auxilio Judicial"}[k]
         filas2.append((c, d.OEP_2026_LIBRE_MINISTERIO[k][2], d.OEP_2026_LIBRE_CCAA[k][2], libre[k][2]))
     h += tabla_md(["Cuerpo (turno libre)", "Ministerio de Justicia", "Comunidades autónomas", "Total"], filas2)
-    h += ('    <p>El reparto por comunidad autónoma lo fijará el anexo de distribución territorial de la orden de convocatoria; la OEP solo distingue entre el Ministerio y las comunidades con medios traspasados.</p>\n')
-    h += h2("calendario", "Cuándo sale la convocatoria")
-    h += (f'    <p>Según el art. 3.4 del Real Decreto 387/2026, {e(d.OEP_2026_ART_3_4)}. Además, las convocatorias deben ejecutarse en un máximo de dos años desde su publicación y la fase de oposición en un año, salvo causa motivada. '
-          'A 14-12-2026 no hay ninguna orden de convocatoria del acceso libre ni de promoción interna de la OEP 2026 en el BOE, ni una fecha oficial del primer ejercicio. '
-          'Cualquier fecha que circule fuera de fuentes oficiales no es oficial.</p>\n')
-    h += ('    <p>Mientras tanto, lo más fiable para planificar es el calendario de las últimas convocatorias: <a href="/borrador-oposiciones/blog/' + slug_calendario("gestion-procesal") + '/">Gestión</a>, '
+    h += (f'    <p>El reparto por comunidad autónoma está en el anexo II de la convocatoria: <a href="/borrador-oposiciones/blog/{g.ARTICULO_2026}/">tabla completa →</a></p>\n')
+    h += h2("calendario", "La convocatoria")
+    h += (f'    <p>Las órdenes se publicaron en el BOE de 30-12-2026: <a href="/borrador-oposiciones/blog/{g.ARTICULO_2026}/">PJC/1411/2026 (acceso libre), PJC/1406/2026 y PJC/1407/2026 (promoción interna)</a>. '
+          'El plazo de solicitudes es de 20 días hábiles desde el día siguiente; según nuestro cálculo termina el 29-01-2027. La fecha del examen está pendiente de publicación oficial.</p>\n')
+    h += ('    <p>Para hacerte una idea de los tiempos, mira el calendario de las convocatorias anteriores: <a href="/borrador-oposiciones/blog/' + slug_calendario("gestion-procesal") + '/">Gestión</a>, '
           '<a href="/borrador-oposiciones/blog/' + slug_calendario("tramitacion-procesal") + '/">Tramitación</a> y <a href="/borrador-oposiciones/blog/' + slug_calendario("auxilio-judicial") + '/">Auxilio</a>.</p>\n')
     h += enlaces([("Real Decreto 387/2026 (BOE-A-2026-9946)", "https://www.boe.es/boe/dias/2026/05/07/pdfs/BOE-A-2026-9946.pdf"),
                   ("Empleo público del Ministerio de Justicia", "https://www.mjusticia.gob.es/ciudadania/empleo-publico")])
     faqs = [
         ("¿Cuántas plazas de Justicia hay en la OEP 2026?", f"Turno libre: {libre['GESTION'][2]} de Gestión Procesal, {eur(libre['TRAMITACION'][2], 0)} de Tramitación Procesal y {libre['AUXILIO'][2]} de Auxilio Judicial. Promoción interna: {pi['GESTION'][2]} de Gestión y {pi['TRAMITACION'][2]} de Tramitación."),
-        ("¿Cuándo se publica la convocatoria de 2026?", "El Real Decreto 387/2026 establece que debe publicarse dentro del mismo año natural de la oferta, es decir, antes del 31 de diciembre de 2026. A 14-12-2026 aún no se había publicado."),
+        ("¿Se ha publicado la convocatoria de 2026?", "Sí, en el BOE de 30 de diciembre de 2026: Orden PJC/1411/2026 para el acceso libre y órdenes PJC/1406/2026 y PJC/1407/2026 para la promoción interna."),
         ("¿Y la promoción interna a Auxilio Judicial?", "No existe: Auxilio Judicial es el cuerpo general de entrada y la OEP 2026 solo incluye plazas de acceso libre para ese cuerpo."),
     ]
     return slug, articulo_faq(
         slug, "Oferta de Empleo Público 2026 de Justicia: plazas de Gestión, Tramitación y Auxilio y convocatoria",
-        "Plazas de la OEP 2026 de Justicia (Real Decreto 387/2026): 658 de Gestión Procesal, 1.010 de Tramitación y 335 de Auxilio Judicial, promoción interna y cuándo debe salir la convocatoria.",
-        "Plazas", "Cuántas plazas autoriza la OEP 2026 para los cuerpos generales de Justicia y qué dice el BOE sobre cuándo se convocarán.", h, faqs)
+        "Plazas de la OEP 2026 de Justicia (Real Decreto 387/2026): 658 de Gestión Procesal, 1.010 de Tramitación y 335 de Auxilio Judicial, promoción interna y convocatoria publicada el 30-12-2026.",
+        "Plazas", "Cuántas plazas autoriza la OEP 2026 para los cuerpos generales de Justicia y con qué órdenes se han convocado.", h, faqs)
 
 
 def blog_promocion_interna():
     slug = "promocion-interna-oposiciones-justicia-tramitacion-gestion"
-    pi = d.PROMOCION_INTERNA
-    ej = d.PI_EJERCICIO
-    h = esencial([
-        f"En la última convocatoria (OEP 2025) hubo promoción interna a <strong>Tramitación ({pi['TRAMITACION']['plazas'][2]} plazas)</strong> y a <strong>Gestión ({pi['GESTION']['plazas'][2]} plazas)</strong>; no existe promoción interna a Auxilio Judicial.",
-        "Se necesitan <strong>dos años de antigüedad como funcionario de carrera</strong> en el cuerpo inmediatamente inferior y la titulación del cuerpo al que se aspira.",
+    pi, antes, ej = d.PI_2026, d.PROMOCION_INTERNA, d.PI_EJERCICIO
+    n = {k: d.OEP_2026_PI[k] for k in ("GESTION", "TRAMITACION")}
+    h = g.cuenta_atras()
+    h += esencial([
+        f"Convocatoria publicada en el BOE de 30-12-2026: <strong>Tramitación ({n['TRAMITACION'][2]} plazas)</strong> y <strong>Gestión ({n['GESTION'][2]} plazas)</strong>; no existe promoción interna a Auxilio Judicial.",
+        "Hay que ser <strong>funcionario de carrera del cuerpo inmediatamente inferior</strong>, con al menos dos años de antigüedad en él, y tener la titulación del cuerpo al que se aspira.",
         f"Sistema de concurso-oposición: un examen tipo test de {ej['preguntas']} preguntas (+{ej['reserva']} de reserva) en {ej['minutos']} minutos, de 0 a {ej['maximo']} (mínimo {ej['minimo']}), y después un concurso de méritos de hasta {ej['concurso_maximo']} puntos.",
-        f"La OEP 2026 prevé {d.OEP_2026_PI['GESTION'][2]} plazas de promoción interna a Gestión y {d.OEP_2026_PI['TRAMITACION'][2]} a Tramitación; su convocatoria aún no se había publicado a {HOY}.",
+        "Plazo: 20 días hábiles desde el día siguiente al BOE; según nuestro cálculo, hasta el 29-01-2027.",
     ])
     for k, nombre in (("TRAMITACION", "Tramitación Procesal y Administrativa"), ("GESTION", "Gestión Procesal y Administrativa")):
         p = pi[k]
         h += h2("graduacion", f"Promoción interna a {nombre}")
-        h += tabla_md(["Dato", "Valor"], [
-            ("Convocatoria", f"{p['orden']} ({p['boe']}, BOE {p['fecha']})"),
-            ("Plazas", f"{p['plazas'][2]} ({p['plazas'][0]} cupo general + {p['plazas'][1]} reserva de discapacidad)"),
-            ("Requisito de antigüedad", p["requisito"][0].upper() + p["requisito"][1:]),
+        h += tabla_md(["Dato", "Convocatoria 2026"], [
+            ("Orden", f"{p['orden']} ({p['boe']}, BOE {p['fecha']})"),
+            ("Plazas", f"{n[k][2]} ({n[k][0]} cupo general + {n[k][1]} reserva de discapacidad). En 2025 fueron {antes[k]['plazas'][2]}"),
+            ("Requisito", f"Funcionario de carrera del Cuerpo de {p['desde']} con al menos dos años de antigüedad en él (base 3.10)"),
             ("Titulación", p["titulo"]), ("Tasa", f"{p['tasa'][0]} € ({p['tasa'][1]} € familias numerosas de categoría general)"),
             ("Programa", f"{p['temas']} temas"), ("Plazo de solicitud", "20 días hábiles desde el día siguiente a la publicación en el BOE (modelo 790, vía telemática)"),
         ])
     h += h2("reloj", "El examen y el concurso")
-    h += (f'    <ul>\n      <li><strong>Fase de oposición</strong> (primero, eliminatoria): ejercicio único tipo test de {ej["preguntas"]} preguntas más {ej["reserva"]} de reserva, {ej["minutos"]} minutos, acierto +{ej["acierto"]}, fallo −{str(ej["fallo"]).replace(".", ",")}, sin penalización en blanco; mínimo {ej["minimo"]} puntos.</li>\n'
-          f'      <li><strong>Fase de concurso</strong> (solo tras aprobar): méritos profesionales hasta 39 puntos (por meses de servicio en cada cuerpo) y académicos hasta 26 (títulos, cursos, idiomas y exámenes aprobados en convocatorias anteriores); máximo {ej["concurso_maximo"]} puntos.</li>\n'
-          '      <li><strong>Lenguas cooficiales</strong>: hasta 18 puntos por lengua (y 6 por Derecho Civil Vasco), solo para el orden dentro del ámbito.</li>\n'
+    h += (f'    <ul>\n      <li><strong>Fase de oposición</strong> (primero, eliminatoria): ejercicio único tipo test de {ej["preguntas"]} preguntas más {ej["reserva"]} de reserva, {ej["minutos"]} minutos (en 2025 fueron 100), acierto +{ej["acierto"]}, fallo −{str(ej["fallo"]).replace(".", ",")}, sin penalización en blanco; mínimo {ej["minimo"]} puntos.</li>\n'
+          f'      <li><strong>Fase de concurso</strong> (solo tras aprobar): méritos profesionales hasta 39 puntos y académicos hasta 26; máximo {ej["concurso_maximo"]} puntos.</li>\n'
+          '      <li><strong>Lenguas cooficiales</strong>: hasta 18 puntos, solo para el orden dentro del ámbito.</li>\n'
           '      <li>La puntuación del concurso <strong>no puede usarse para superar</strong> los ejercicios de la oposición (art. 32.2 del Real Decreto 1451/2005).</li>\n    </ul>\n')
     h += h2("informacion", "Norma que lo regula")
     h += ('    <ul>\n      <li><strong>Art. 490 LOPJ:</strong> garantiza la promoción interna y reserva para ella un número de plazas equivalente al 50 % de las de la oferta de empleo público de cada cuerpo.</li>\n'
           '      <li><strong>Real Decreto 1451/2005, arts. 31 a 37:</strong> los funcionarios deben tener al menos dos años de antigüedad en el cuerpo inferior; quien promociona tiene preferencia para elegir puestos vacantes sobre los aspirantes de turno libre (art. 34).</li>\n'
           '    </ul>\n')
-    h += aviso(f"Datos de las Órdenes PJC/1550/2025 (BOE-A-2025-27054) y PJC/1572/2025 (BOE-A-2026-85), del Real Decreto 387/2026 y de la LOPJ, leídos a {HOY}. Este artículo describe la promoción interna; la web prepara el turno libre.")
-    h += enlaces([("Orden PJC/1550/2025 (Tramitación)", "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27054.pdf"),
-                  ("Orden PJC/1572/2025 (Gestión)", "https://www.boe.es/boe/dias/2026/01/02/pdfs/BOE-A-2026-85.pdf"),
+    h += aviso("Datos de las Órdenes PJC/1406/2026 (BOE-A-2026-27548) y PJC/1407/2026 (BOE-A-2026-27549), del Real Decreto 387/2026 y de la LOPJ. Este artículo describe la promoción interna; la web prepara el turno libre.")
+    h += enlaces([("Orden PJC/1406/2026 (Gestión)", pi["GESTION"]["url"]), ("Orden PJC/1407/2026 (Tramitación)", pi["TRAMITACION"]["url"]),
+                  ("Orden PJC/1550/2025 (Tramitación, anterior)", "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27054.pdf"),
+                  ("Orden PJC/1572/2025 (Gestión, anterior)", "https://www.boe.es/boe/dias/2026/01/02/pdfs/BOE-A-2026-85.pdf"),
                   ("Real Decreto 1451/2005 consolidado", "https://www.boe.es/buscar/pdf/2005/BOE-A-2005-21264-consolidado.pdf")])
     faqs = [
-        ("¿Puedo promocionar de Auxilio Judicial a Tramitación?", "Sí: la convocatoria de promoción interna a Tramitación exige ser funcionario de carrera de Auxilio Judicial con al menos dos años de antigüedad y el título de Bachillerato o equivalente."),
-        ("¿Y de Tramitación a Gestión?", "Sí, con dos años de antigüedad como funcionario de carrera de Tramitación y la titulación universitaria exigida (Grado, Licenciatura, Diplomatura o equivalente)."),
-        ("¿Cuántas plazas de promoción interna hay en 2026?", f"La OEP 2026 autoriza {d.OEP_2026_PI['GESTION'][2]} a Gestión y {d.OEP_2026_PI['TRAMITACION'][2]} a Tramitación; la convocatoria no se había publicado a {HOY}."),
+        ("¿Puedo promocionar de Auxilio Judicial a Tramitación?", "Sí: la convocatoria de 2026 exige ser funcionario de carrera de Auxilio Judicial con al menos dos años de antigüedad y el título de Bachillerato o equivalente."),
+        ("¿Y de Tramitación a Gestión?", "Sí, siendo funcionario de carrera de Tramitación con al menos dos años de antigüedad y la titulación universitaria exigida (Grado, Licenciatura, Diplomatura o equivalente)."),
+        ("¿Cuántas plazas de promoción interna hay en 2026?", f"{n['GESTION'][2]} a Gestión y {n['TRAMITACION'][2]} a Tramitación."),
     ]
     return slug, articulo_faq(
         slug, "Promoción interna en Justicia: de Auxilio a Tramitación y de Tramitación a Gestión",
-        "Requisitos, plazas, examen y concurso de méritos de la promoción interna a Tramitación (578 plazas) y a Gestión (363 plazas) según las Órdenes PJC/1550/2025 y PJC/1572/2025.",
-        "Promoción interna", "Cómo se asciende de cuerpo en Justicia: requisitos, examen y baremo de méritos de las últimas convocatorias.", h, faqs)
+        f"Convocatoria 2026 de promoción interna a Tramitación ({n['TRAMITACION'][2]} plazas) y a Gestión ({n['GESTION'][2]} plazas): requisitos, plazo, tasa, examen y concurso de méritos.",
+        "Promoción interna", "Cómo se asciende de cuerpo en Justicia: requisitos, examen y baremo de méritos de la convocatoria de 2026.", h, faqs)
 
 
 def blog_traslados():
@@ -964,14 +965,14 @@ def registro_extra():
         k, cu = CLAVES[s], CUERPOS[s]
         add(slug_sueldo(s), k, "Sueldo", f"Sueldo de {cu['corto']} en 2026: sueldo base, complementos y pagas", "Sueldo base, complemento general del puesto, trienios, pagas y complemento específico con tablas oficiales.")
         add(slug_nota(s), k, "Nota de corte", f"Nota de corte de {cu['corto']}: resultados por ámbito de las últimas convocatorias", "Nota del último aprobado por ámbito y cupo, calificados y estado de la convocatoria de 2025.")
-        add(slug_calendario(s), k, "Calendario", f"Calendario de las convocatorias de {cu['corto']}: fechas de plazo, examen, aprobados y nombramiento", "Seis últimas convocatorias: BOE, plazo, examen, plantillas, lista de aprobados y nombramiento.")
+        add(slug_calendario(s), k, "Calendario", f"Calendario de las convocatorias de {cu['corto']}: fechas de plazo, examen, aprobados y nombramiento", "La convocatoria de 2026 y las seis anteriores: BOE, plazo, examen, plantillas, lista de aprobados y nombramiento.")
         add(slug_funciones(s), k, "Funciones", f"Qué hace un funcionario de {cu['corto']}: funciones, destinos y carrera", "Funciones según la LOPJ, destinos posibles, traslados y promoción.")
     add(SLUG_NOTAS_AUXILIO, "AUXILIO", "Resultados", "Notas de Auxilio Judicial 2026 (PJC/1549/2025): aptos, no aptos y nota de corte orientativa",
         "Notas publicadas el 18-12-2026 del primer y segundo ejercicio, tramos, aspirantes por plaza, nota de corte orientativa por ámbito y enlaces oficiales.")
     add(SLUG_NOTAS_GESTION, "GESTION", "Resultados", "Notas de Gestión Procesal 2026 (PJC/1549/2025): aptos, no aptos y estado de la nota de corte",
         "Notas publicadas el 21-12-2026 del primer y segundo ejercicio, tramos, aspirantes por plaza, referencia orientativa por ámbito y enlaces oficiales.")
     gen = "GESTION TRAMITACION AUXILIO"
-    add("oferta-empleo-publico-2026-justicia-plazas-y-convocatoria", gen, "Plazas", "Oferta de Empleo Público 2026 de Justicia: plazas de Gestión, Tramitación y Auxilio y convocatoria", "Plazas de la OEP 2026 y qué dice el BOE sobre cuándo se convoca.")
+    add("oferta-empleo-publico-2026-justicia-plazas-y-convocatoria", gen, "Plazas", "Oferta de Empleo Público 2026 de Justicia: plazas de Gestión, Tramitación y Auxilio y convocatoria", "Plazas de la OEP 2026 y las órdenes que las convocan.")
     add("promocion-interna-oposiciones-justicia-tramitacion-gestion", gen, "Promoción interna", "Promoción interna en Justicia: de Auxilio a Tramitación y de Tramitación a Gestión", "Requisitos, plazas, examen y concurso de méritos.")
     add("concurso-de-traslados-justicia-baremo-y-plazos", gen, "Traslados", "Concurso de traslados en Justicia: baremo, plazos y última convocatoria", "Baremo, plazos y requisito de dos años.")
     add("bolsas-de-interinos-justicia-como-entrar", gen, "Bolsas de interinos", "Bolsas de interinos de Justicia: cómo entrar, requisitos y baremo por comunidad", "Normas y estado de las bolsas en cinco ámbitos.")

@@ -60,32 +60,31 @@ OPOSICIONES = {
 }
 
 # Cuerpos Generales de Justicia (públicos desde el 14-12-2026). No hay «código electrónico» del BOE para ellos: se enlaza
-# la Orden PJC/1549/2025, que contiene el programa oficial (anexo VI) y las bases.
-_BOE_JUSTICIA = "https://www.boe.es/boe/dias/2025/12/30/pdfs/BOE-A-2025-27053.pdf"
-_AVISO_JUSTICIA = ('<strong>Última convocatoria:</strong> la Orden PJC/1549/2025 (BOE de 30-12-2025) convocó {plazas} plazas de turno libre; '
-                   'la Oferta de Empleo Público 2026 ya está aprobada y su convocatoria debe publicarse antes del 31-12-2026. '
-                   '<a href="{url}">Requisitos, examen y cómo inscribirte</a>.')
+# la Orden PJC/1411/2026, que contiene el programa oficial (anexo VI, el mismo que en 2025) y las bases.
+_BOE_JUSTICIA = "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27553.pdf"
+_AVISO_JUSTICIA = ('<strong>Convocatoria 2026:</strong> la Orden PJC/1411/2026 (BOE de 30-12-2026) convoca {plazas} plazas de turno libre. '
+                   '<a href="{url}">Plazo, requisitos, examen y cómo inscribirte</a>.')
 OPOSICIONES.update({
     "temario-gestion-procesal": {
         "guia": "oposicion-gestion-procesal", "clave": "GESTION_PROCESAL", "corto": "Gestión Procesal", "nombre": "Cuerpo de Gestión Procesal y Administrativa",
-        "subgrupo": "A2", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1549/2025 (programa oficial y bases)",
+        "subgrupo": "A2", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1411/2026 (programa oficial y bases)",
         "titulo": "Temario Gestión Procesal 2026 en PDF: {n} temas",
         "descripcion": "Temario oficial de Gestión Procesal y Administrativa (Justicia, A2) en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema.",
-        "convocatoria": ("725", "/blog/convocatoria-gestion-procesal-orden-pjc-1549-2025/"), "aviso_justicia": True,
+        "convocatoria": ("658", "/blog/convocatoria-justicia-oep-2026/"), "aviso_justicia": True,
     },
     "temario-tramitacion-procesal": {
         "guia": "oposicion-tramitacion-procesal", "clave": "TRAMITACION_PROCESAL", "corto": "Tramitación Procesal", "nombre": "Cuerpo de Tramitación Procesal y Administrativa",
-        "subgrupo": "C1", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1549/2025 (programa oficial y bases)",
+        "subgrupo": "C1", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1411/2026 (programa oficial y bases)",
         "titulo": "Temario Tramitación Procesal 2026 en PDF: {n} temas",
         "descripcion": "Temario oficial de Tramitación Procesal y Administrativa (Justicia, C1) en PDF gratis: los {n} temas con ofimática, enlace al BOE y tests por tema.",
-        "convocatoria": ("1.155", "/blog/convocatoria-tramitacion-procesal-orden-pjc-1549-2025/"), "aviso_justicia": True,
+        "convocatoria": ("1.010", "/blog/convocatoria-justicia-oep-2026/"), "aviso_justicia": True,
     },
     "temario-auxilio-judicial": {
         "guia": "oposicion-auxilio-judicial", "clave": "AUXILIO_JUDICIAL", "corto": "Auxilio Judicial", "nombre": "Cuerpo de Auxilio Judicial",
-        "subgrupo": "C2", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1549/2025 (programa oficial y bases)",
+        "subgrupo": "C2", "boe": _BOE_JUSTICIA, "boe_texto": "Programa y bases en el BOE ↗", "boe_normativa": "Orden PJC/1411/2026 (programa oficial y bases)",
         "titulo": "Temario Auxilio Judicial 2026 en PDF: {n} temas",
         "descripcion": "Temario oficial de Auxilio Judicial (Justicia, C2) en PDF gratis: los {n} temas por bloques, enlace al BOE y tests por tema.",
-        "convocatoria": ("425", "/blog/convocatoria-auxilio-judicial-orden-pjc-1549-2025/"), "aviso_justicia": True,
+        "convocatoria": ("335", "/blog/convocatoria-justicia-oep-2026/"), "aviso_justicia": True,
     },
 })
 
@@ -161,10 +160,11 @@ def _faq(cfg, n, slug, bloques=()):
 
 
 def _aviso_convocatoria(cfg):
-    """Aviso de convocatoria de la página de temario: abierto (Estado, caduca) o última convocatoria (Justicia)."""
+    """Aviso de convocatoria de la página de temario, con la cuenta atrás del plazo abierto."""
     if cfg.get("aviso_justicia"):
+        from generar_contenido_justicia import cuenta_atras  # solo lo necesitan las páginas de Justicia
         texto = _AVISO_JUSTICIA.format(plazas=cfg["convocatoria"][0], url=cfg["convocatoria"][1])
-        return f'<div class="guia-aviso-fuente">\n      <span data-icon="informacion" data-icon-size="16"></span>\n      <span>{texto}</span>\n    </div>'
+        return cuenta_atras() + f'    <div class="guia-aviso-fuente">\n      <span data-icon="informacion" data-icon-size="16"></span>\n      <span>{texto}</span>\n    </div>'
     return (f'<div class="plazo-cuenta" data-plazo-hasta="2026-12-29" data-plazo-etiqueta="Plazo de inscripción abierto: {cfg["corto"]} ({cfg["subgrupo"]})" '
             f'data-plazo-enlace="/blog/como-inscribirse-oposicion-estado/">Plazo de inscripción abierto hasta el 29 de diciembre de 2026 (convocatoria publicada en el BOE de 26 de noviembre de 2026).</div>\n    '
             f'<div class="guia-aviso-fuente" data-visible-hasta="2026-12-29">\n      <span data-icon="informacion" data-icon-size="16"></span>\n'

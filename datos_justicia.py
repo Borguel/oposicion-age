@@ -106,7 +106,42 @@ OEP_2026_ART_3_4 = ("las convocatorias deberán publicarse en el mismo año natu
                     "empleo público (art. 3.4 del Real Decreto 387/2026, que cita el art. 108.2 del Real Decreto-ley 6/2023)")
 
 # ---------------------------------------------------------------------------
-# Promoción interna (convocatorias de la OEP 2025)
+# Convocatoria 2026 (BOE núm. 323, de 30-12-2026): la vigente. Cifras leídas de la orden y de su anexo II.
+# ---------------------------------------------------------------------------
+CONVOCATORIA_2026 = {
+    "orden": "Orden PJC/1411/2026, de 21 de diciembre", "corta": "Orden PJC/1411/2026", "boe": "BOE-A-2026-27553",
+    "fecha": "30-12-2026", "url": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27553.pdf",
+    # Calculado por nosotros: 20 días hábiles desde el día siguiente al BOE (base 4.7), sin contar sábados,
+    # domingos, 01-01-2027 ni 06-01-2027. La orden no publica una fecha literal.
+    "fin_plazo_iso": "2027-01-29", "fin_plazo": "29-01-2027", "fin_plazo_texto": "29 de enero de 2027",
+}
+PI_2026 = {
+    "GESTION": {"orden": "Orden PJC/1406/2026, de 21 de diciembre", "boe": "BOE-A-2026-27548", "fecha": "30-12-2026",
+                "url": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27548.pdf", "tasa": ("11,67", "5,84"), "temas": 35,
+                "desde": "Tramitación Procesal y Administrativa", "titulo": "Licenciatura, Grado, Diplomatura, Ingeniería Técnica, Arquitectura Técnica o equivalente"},
+    "TRAMITACION": {"orden": "Orden PJC/1407/2026, de 21 de diciembre", "boe": "BOE-A-2026-27549", "fecha": "30-12-2026",
+                    "url": "https://www.boe.es/boe/dias/2026/12/30/pdfs/BOE-A-2026-27549.pdf", "tasa": ("7,79", "3,90"), "temas": 20,
+                    "desde": "Auxilio Judicial", "titulo": "Bachillerato o equivalente"},
+}
+# Anexo II de la Orden PJC/1411/2026: (ámbito, (general, reserva) de Gestión, Tramitación y Auxilio)
+AMBITOS_2026 = [
+    ("Andalucía", (41, 9), (46, 4), (44, 5)),
+    ("Aragón", (17, 3), (27, 3), (28, 4)),
+    ("Asturias", (0, 0), (13, 2), (17, 2)),
+    ("Canarias", (10, 1), (27, 3), (4, 0)),
+    ("Cantabria", (9, 1), (12, 2), (7, 1)),
+    ("Cataluña", (66, 9), (104, 14), (12, 1)),
+    ("Comunidad Valenciana", (26, 4), (97, 12), (54, 6)),
+    ("Galicia", (3, 0), (23, 2), (20, 2)),
+    ("La Rioja", (5, 0), (6, 0), (6, 1)),
+    ("Madrid", (269, 22), (333, 35), (24, 2)),
+    ("Navarra", (15, 2), (24, 2), (6, 1)),
+    ("País Vasco", (0, 0), (0, 0), (16, 2)),
+    ("Ministerio de la Presidencia, Justicia y Relaciones con las Cortes", (131, 15), (197, 22), (63, 7)),
+]
+
+# ---------------------------------------------------------------------------
+# Promoción interna de la OEP 2025 (convocatorias anteriores; las vigentes están en PI_2026)
 # ---------------------------------------------------------------------------
 PROMOCION_INTERNA = {
     "TRAMITACION": {"orden": "Orden PJC/1550/2025, de 22 de diciembre", "boe": "BOE-A-2025-27054", "fecha": "30-12-2025", "plazas": (520, 58, 578),
@@ -116,7 +151,7 @@ PROMOCION_INTERNA = {
                 "tasa": ("11,67", "5,84"), "temas": 35, "requisito": "ser funcionario de carrera del Cuerpo de Tramitación Procesal y Administrativa con al menos dos años de antigüedad",
                 "titulo": "Licenciatura, Grado, Diplomatura, Ingeniería Técnica, Arquitectura Técnica o equivalente"},
 }
-PI_EJERCICIO = {"preguntas": 100, "reserva": 4, "minutos": 100, "acierto": 1, "fallo": 0.25, "maximo": 100, "minimo": 50, "concurso_maximo": 65}
+PI_EJERCICIO = {"preguntas": 100, "reserva": 4, "minutos": 110, "acierto": 1, "fallo": 0.25, "maximo": 100, "minimo": 50, "concurso_maximo": 65}
 
 # ---------------------------------------------------------------------------
 # Tras aprobar (Real Decreto 1451/2005, BOE-A-2005-21264; bases de la Orden PJC/64/2024 y PJC/1549/2025)

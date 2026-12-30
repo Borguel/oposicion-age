@@ -54,6 +54,25 @@ BASES = {
 ANEXOS = {"gestion-procesal": "III", "tramitacion-procesal": "IV", "auxilio-judicial": "V"}
 CITA_BASES = "Orden PJC/1549/2025, de 22 de diciembre (BOE de 30-12-2025, BOE-A-2025-27053)"
 
+# Convocatoria vigente: Orden PJC/1411/2026 (BOE-A-2026-27553, BOE de 30-12-2026). Mismo programa y misma puntuación
+# que la de 2025; cambian las plazas y el primer ejercicio dura 110 minutos (antes 100). BASES se conserva para lo que
+# describe la convocatoria de 2025 y los exámenes ya celebrados.
+_PLAZAS_2026 = {"gestion-procesal": (658, 66), "tramitacion-procesal": (1010, 101), "auxilio-judicial": (335, 34)}
+BASES_2026 = {
+    slug: {"plazas": _PLAZAS_2026[slug][0], "reserva": _PLAZAS_2026[slug][1],
+           "ejercicios": [(n, p, res, 110 if n.startswith("Primer") else m, v, pe, mx, mi) for n, p, res, m, v, pe, mx, mi in b["ejercicios"]]}
+    for slug, b in BASES.items()
+}
+CITA_BASES_2026 = "Orden PJC/1411/2026, de 21 de diciembre (BOE de 30-12-2026, BOE-A-2026-27553)"
+ARTICULO_2026 = "convocatoria-justicia-oep-2026"
+
+
+def cuenta_atras():
+    """Cuenta atrás del plazo de la convocatoria 2026 (assets/plazo.js): se oculta sola al pasar el 29-01-2027."""
+    return ('    <div class="plazo-cuenta" data-plazo-hasta="2027-01-29" data-plazo-etiqueta="Convocatoria Justicia 2026: solicitudes desde el 31 de diciembre" '
+            'data-plazo-enlace="/blog/como-inscribirse-oposicion-justicia-ips-ambito-y-tasas/">Plazo de inscripción: hasta el 29 de enero de 2027 '
+            '(20 días hábiles desde el BOE de 30 de diciembre de 2026; fecha calculada).</div>\n')
+
 
 def _n(x):
     """Número a la española como en las bases: 0,60 · 0,15 · 1,5 · 7,5 · 60."""
@@ -107,7 +126,7 @@ CUERPOS = {
         "ejercicios": [
             ("Primer ejercicio", "Test de 100 preguntas (más 4 de reserva) con cuatro respuestas sobre los temas 1 a 31 (Organización del Estado, de la Administración de Justicia y Derecho procesal)."),
             ("Segundo ejercicio", "Caso práctico con 10 preguntas tipo test (más 2 de reserva) sobre un único enunciado, referido a los temas 1 a 31."),
-            ("Tercer ejercicio", "Cuestionario de 20 preguntas tipo test (más 4 de reserva) sobre Windows 10 y 11 y Microsoft 365 de escritorio (temas 32 a 37)."),
+            ("Tercer ejercicio", "Cuestionario de 20 preguntas tipo test (más 4 de reserva) sobre Windows 11 y Microsoft 365 de escritorio (temas 32 a 37)."),
         ],
         "resumen_ej": "3: test, caso práctico y ofimática",
         "cuerpo_texto": "Es el cuerpo que tramita los procedimientos en juzgados, tribunales y fiscalías: el trabajo diario de la oficina judicial, entre el Letrado de la Administración de Justicia y el Auxilio Judicial.",
@@ -223,6 +242,11 @@ AVISO_BORRADOR = ""  # las páginas ya son públicas (14-12-2026); se mantiene e
 # Novedades destacadas (arriba de /blog/, /blog/justicia/ y de la guía del cuerpo): lo último y más buscado, para que no quede
 # enterrado entre decenas de tarjetas. La más reciente va primero. «guia» = slug del cuerpo cuya guía la muestra.
 NOVEDADES = [
+    {"slug": "convocatoria-justicia-oep-2026", "cuerpo": "JUSTICIA", "guia": "*",
+     "fecha": "30-12-2026", "etiqueta": "Convocatoria",
+     "titulo": "Convocatoria de Justicia 2026: 2.003 plazas de turno libre y cómo inscribirte",
+     "resumen": "El BOE del 30 de diciembre publica la convocatoria: 658 plazas de Gestión Procesal, 1.010 de Tramitación y 335 de Auxilio Judicial, "
+                "más 834 de promoción interna. Plazo hasta el 29 de enero de 2027 (calculado) y primer ejercicio de 110 minutos."},
     {"slug": "notas-gestion-procesal-pjc-1549-2025-resultados-y-nota-de-corte", "cuerpo": "GESTION", "guia": "gestion-procesal",
      "fecha": "21-12-2026", "etiqueta": "Resultados",
      "titulo": "Notas de Gestión Procesal 2026: aptos, no aptos y estado de la nota de corte",
@@ -372,8 +396,9 @@ def guia(slug):
     </p>
 '''
     h += AVISO_BORRADOR
+    h += cuenta_atras()
     for n in NOVEDADES:
-        if n["guia"] == slug:
+        if n["guia"] in (slug, "*"):
             h += aviso(f'<strong>Novedad ({n["fecha"]}):</strong> {e(n["resumen"])} <a href="/borrador-oposiciones/blog/{n["slug"]}/">{e(n["titulo"])} →</a>')
     h += h2("edificio", "Qué es esta oposición")
     h += f"    <p>El Cuerpo de <strong>{e(cu['nombre'])}</strong> (grupo <strong>{cu['grupo']}</strong>) es uno de los tres cuerpos generales de la Administración de Justicia, junto con los otros dos niveles. {e(cu['cuerpo_texto'])}</p>\n"
@@ -384,21 +409,21 @@ def guia(slug):
     </div>
 '''
     h += aviso("Las bases de cada convocatoria pueden añadir requisitos o concretar titulaciones: revísalas siempre en el BOE antes de inscribirte. "
-               "La última convocatoria de turno libre es la Orden PJC/1549/2025; cuando se publique la siguiente la actualizaremos y te avisaremos.")
+               f'La convocatoria vigente de turno libre es la Orden PJC/1411/2026 (BOE de 30-12-2026): <a href="/borrador-oposiciones/blog/{ARTICULO_2026}/">plazas, plazo y cómo inscribirte</a>.')
     h += h2("reloj", "Cómo es el examen")
-    h += f"    <p>La oposición consta de <strong>{len(cu['ejercicios'])} ejercicios</strong>. Esta es la estructura según los exámenes oficiales publicados por el Ministerio de Justicia:</p>\n"
+    h += f"    <p>La oposición consta de <strong>{len(cu['ejercicios'])} ejercicios</strong>. Esta es la estructura según las bases de 2026 y los exámenes oficiales publicados por el Ministerio de Justicia:</p>\n"
     h += tabla(["Ejercicio", "En qué consiste"], cu["ejercicios"])
     h += h2("reloj", "Tiempos, puntuación y nota mínima")
     h += tabla(["Ejercicio", "Preguntas", "Tiempo", "Acierto / fallo", "Máximo", "Mínimo para aprobar"],
                [(n, f"{p} (+{r} reserva)", f"{m} min", f"+{_n(v)} / −{_n(pe)}", f"{_n(mx)} pts", f"{_n(mi)} pts")
-                for n, p, r, m, v, pe, mx, mi in BASES[slug]["ejercicios"]])
-    h += aviso(f"Datos de las bases de la {CITA_BASES}, anexo {ANEXOS[slug]}. Las preguntas en blanco no puntúan y las de respuesta múltiple cuentan como fallo. "
-               f"Esta convocatoria ofertaba {BASES[slug]['plazas']} plazas de turno libre, {BASES[slug]['reserva']} de ellas reservadas a personas con discapacidad. "
-               "Cada convocatoria nueva puede variar estas cifras: compruébalas en sus bases.")
+                for n, p, r, m, v, pe, mx, mi in BASES_2026[slug]["ejercicios"]])
+    h += aviso(f"Datos de las bases de la {CITA_BASES_2026}, anexo {ANEXOS[slug]}. Las preguntas en blanco no puntúan y las de respuesta múltiple cuentan como fallo. "
+               f"Esta convocatoria oferta {BASES_2026[slug]['plazas']} plazas de turno libre, {BASES_2026[slug]['reserva']} de ellas reservadas a personas con discapacidad. "
+               "En 2025 el primer ejercicio duraba 100 minutos; en 2026 son 110.")
     h += f'    <p><a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cuántos aciertos necesitas para aprobar →</a></p>\n'
     h += h2("libros", "Cómo se organiza el temario")
     nb = len(cu["bloques"])
-    h += f'    <p class="guia-seccion-sub">{nb} bloques, {total} temas en total, con el enunciado literal del programa oficial (Orden PJC/1549/2025, BOE de 30 de diciembre de 2025). Despliega cada bloque para ver sus temas.</p>\n'
+    h += f'    <p class="guia-seccion-sub">{nb} bloques, {total} temas en total, con el enunciado literal del programa oficial (Orden PJC/1411/2026, BOE de 30 de diciembre de 2026; los temas son los mismos que en 2025). Despliega cada bloque para ver sus temas.</p>\n'
     h += bloques_html(slug)
     h += f'    <p><a href="/temario-{slug}/">Descargar el temario de {e(cu["corto"])} en PDF (gratis) →</a></p>\n'
     h += h2("trofeo", "Exámenes oficiales anteriores")
@@ -456,7 +481,7 @@ def blog_examenes_gestion():
           '      <li><strong>Segundo ejercicio:</strong> caso práctico con 10 preguntas tipo test (y 2 de reserva), 30 minutos, de 0 a 15 puntos (acierto +1,5, fallo −0,30; mínimo 7,5).</li>\n'
           '      <li><strong>Tercer ejercicio:</strong> 5 preguntas de contenido procesal a desarrollar por escrito, 45 minutos, de 0 a 25 puntos (mínimo 12,5).</li>\n'
           '    </ul>\n'
-          f'    <p class="guia-seccion-sub">Datos de las bases de la {CITA_BASES}, anexo III. <a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cuántos aciertos necesitas →</a></p>\n'
+          f'    <p class="guia-seccion-sub">Datos de las bases de la {CITA_BASES}, anexo III. <strong>En la convocatoria de 2026 el primer ejercicio pasa a 110 minutos.</strong> <a href="/borrador-oposiciones/blog/como-se-puntua-el-examen-de-justicia-penalizacion-y-nota-minima/">Cuántos aciertos necesitas →</a></p>\n'
           '    <p>Además del examen ordinario hay un examen de incidencias para quien no pudo presentarse por causa justificada (en 2024 hubo también una prueba adicional), con preguntas distintas.</p>\n')
     h += h2("grafico", "Dónde caen las preguntas del primer ejercicio")
     h += (f'    <p>Hemos clasificado por tema las {suma} preguntas del primer ejercicio ordinario de las tres convocatorias (las de reserva no cuentan). '
@@ -503,7 +528,7 @@ def blog_que_cae(slug):
     filas_top = [(f"Tema {t}", cortos[t - 1], n) for t, n in por_tema.most_common(8)]
     comun = total["Organización del Estado"] + total["Poder Judicial y organización de la Administración de Justicia"]
     proc = suma - comun
-    corto, grupo, ej1 = cu["corto"], cu["grupo"], BASES[slug]["ejercicios"][0]
+    corto, grupo, ej1 = cu["corto"], cu["grupo"], BASES_2026[slug]["ejercicios"][0]
     temas_ej1 = "los temas 1 a 31" if slug == "tramitacion-procesal" else f"los {len(cu['lista'])} temas"
     anul_filas = []
     for k, nombre in CONVOCATORIAS:
@@ -518,7 +543,7 @@ def blog_que_cae(slug):
           f'      <li>El examen tiene <strong>{ej1[1]} preguntas más {ej1[2]} de reserva y dura {ej1[3]} minutos</strong>; se aprueba con {_n(ej1[7])} de {_n(ej1[6])} puntos.</li>\n'
           f'    </ul>\n')
     h += h2("lista", "Cómo es el examen")
-    h += f"    <p>Estructura según las bases de la {CITA_BASES}:</p>\n    <ul>\n"
+    h += f"    <p>Estructura según las bases de la {CITA_BASES_2026}:</p>\n    <ul>\n"
     for nombre, texto in cu["ejercicios"]:
         h += f"      <li><strong>{e(nombre)}:</strong> {e(texto)}</li>\n"
     h += "    </ul>\n"
@@ -566,11 +591,11 @@ def blog_puntuacion():
     h += h2("lista", "Puntuación de cada ejercicio, cuerpo a cuerpo")
     filas = []
     for slug, cu in CUERPOS.items():
-        for n, p, r, m, v, pe, mx, mi in BASES[slug]["ejercicios"]:
+        for n, p, r, m, v, pe, mx, mi in BASES_2026[slug]["ejercicios"]:
             filas.append((cu["corto"], n, f"{p} (+{r})", f"{m} min", f"+{_n(v)} / −{_n(pe)}", f"{_n(mi)} de {_n(mx)}",
                           f"{min_aciertos(p, v, pe, mi, False)} / {min_aciertos(p, v, pe, mi, True)}"))
     h += tabla(["Cuerpo", "Ejercicio", "Preguntas", "Tiempo", "Acierto / fallo", "Mínimo", "Aciertos mínimos"], filas)
-    h += aviso(f"Datos de las bases de la {CITA_BASES}, anexos III, IV y V. «Contestando todo» supone responder todas las preguntas del ejercicio con los fallos que resulten; "
+    h += aviso(f"Datos de las bases de la {CITA_BASES_2026}, anexos III, IV y V. «Contestando todo» supone responder todas las preguntas del ejercicio con los fallos que resulten; "
                "«sin fallar» supone dejar en blanco el resto. En la última columna, el primer número es «sin fallar» y el segundo «contestando todo». El tercer ejercicio de Gestión Procesal es de desarrollo (0 a 25, mínimo 12,5) y no entra en la tabla.")
     h += h2("informacion", "¿Compensa contestar todas?")
     h += ('    <p>En el test de 100 preguntas, un acierto vale 0,60 y un fallo cuesta 0,15: el fallo pesa una cuarta parte del acierto. '
@@ -606,7 +631,7 @@ def blog_diferencias():
           '    </ul>\n')
     h += h2("lista", "Comparativa")
     h += tabla(["Cuerpo", "Grupo", "Temas", "Bloques", "Ejercicios"], filas)
-    h += aviso("Temas y bloques del programa oficial de la Orden PJC/1549/2025 (BOE de 30 de diciembre de 2025). Los bloques son la agrupación que usamos en Domina tu Opo.")
+    h += aviso("Temas y bloques del programa oficial de la Orden PJC/1411/2026 (BOE de 30 de diciembre de 2026), el mismo que en 2025. Los bloques son la agrupación que usamos en Domina tu Opo.")
     h += h2("libros", "Qué tienen en común")
     h += ('    <p>Los tres cuerpos comparten la base: Constitución, igualdad, Gobierno y Administración, organización territorial, Unión Europea, Poder Judicial, '
           'la organización de los tribunales, la Carta de Derechos de los Ciudadanos ante la Justicia, la oficina judicial, el Letrado de la Administración de Justicia, '
@@ -667,7 +692,7 @@ def blog_temario_gestion():
     h = h2("trofeo", "Lo esencial en 30 segundos")
     h += ('    <ul>\n'
           '      <li>68 temas en 3 bloques: <strong>Organización del Estado</strong> (5), <strong>Organización y funcionamiento de la Administración de Justicia</strong> (19) y <strong>Derecho procesal</strong> (44).</li>\n'
-          '      <li>Programa oficial de la Orden PJC/1549/2025 (BOE de 30 de diciembre de 2025).</li>\n'
+          '      <li>Programa oficial de la Orden PJC/1411/2026 (BOE de 30 de diciembre de 2026), el mismo que en 2025.</li>\n'
           '      <li>El Derecho procesal agrupa civil, Registro Civil, penal, contencioso-administrativo, laboral y concurso.</li>\n'
           '    </ul>\n')
     h += h2("libros", "Los 68 temas, uno a uno")
@@ -683,7 +708,7 @@ def blog_temario_gestion():
     return articulo(
         "temario-gestion-procesal-68-temas",
         "Temario de Gestión Procesal 2026: los 68 temas por bloques",
-        "Los 68 temas del programa oficial de Gestión Procesal y Administrativa (Orden PJC/1549/2025), agrupados en tres bloques.",
+        "Los 68 temas del programa oficial de Gestión Procesal y Administrativa (Orden PJC/1411/2026), agrupados en tres bloques.",
         "Temario",
         "El programa oficial de Gestión Procesal tiene 68 temas. Aquí los tienes agrupados por bloques, con etiquetas cortas "
         "y consejos para organizarte.", h)
@@ -721,6 +746,8 @@ def publicar_urls(contenido):
 
 def _escribir(ruta, contenido):
     contenido = publicar_urls(contenido)
+    if "data-plazo-hasta" in contenido and "/assets/plazo.js" not in contenido:
+        contenido = contenido.replace("</body>", '  <script src="/assets/plazo.js" defer></script>\n</body>')
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
     with open(ruta, "w", encoding="utf-8") as f:
         f.write(contenido)

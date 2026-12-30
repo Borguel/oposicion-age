@@ -69,31 +69,31 @@ OPOSICIONES = {
         "num_opciones": 3,  # el examen real tiene 3 respuestas por pregunta: ver utils.reducir_opciones_pregunta
     },
     # --- Cuerpos Generales de la Administración de Justicia (turno libre) ---------------------
-    # Programa oficial: Orden PJC/1549/2025 (BOE 30-12-2025), Anexo VI. PÚBLICAS desde el 14-12-2026
+    # Programa oficial: Orden PJC/1411/2026 (BOE 30-12-2026), Anexo VI (el mismo que en la PJC/1549/2025). PÚBLICAS desde el 14-12-2026
     # (antes ocultas, como METRO). Para volver a ocultarlas: añadir "oculta": True y mover la entrada de
     # OPOSICIONES a OPOSICIONES_OCULTAS en frontend/assets/oposicion.js.
     "AUXILIO_JUDICIAL": {
         "nombre": "Cuerpo de Auxilio Judicial de la Administración de Justicia (C2)",
         "coleccion_temario": "Temario Auxilio Judicial",
-        # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo V.a) 1.1: 100 preguntas ordinarias (+4 de
-        # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
-        "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
+        # 1.er ejercicio (test) de la Orden PJC/1411/2026, anexo V.a) 1.1: 100 preguntas ordinarias (+4 de
+        # reserva que solo puntúan si se anula alguna). Desde la Orden PJC/1411/2026 dura 110 minutos (antes 100).
+        "simulacro_oficial": {"num_preguntas": 100, "minutos": 110},
         "penalizacion_fallo": 0.25,
     },
     "TRAMITACION_PROCESAL": {
         "nombre": "Cuerpo de Tramitación Procesal y Administrativa de la Administración de Justicia (C1)",
         "coleccion_temario": "Temario Tramitación Procesal",
-        # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo IV 1.1: 100 preguntas ordinarias (+4 de
-        # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
-        "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
+        # 1.er ejercicio (test) de la Orden PJC/1411/2026, anexo IV 1.1: 100 preguntas ordinarias (+4 de
+        # reserva que solo puntúan si se anula alguna). Desde la Orden PJC/1411/2026 dura 110 minutos (antes 100).
+        "simulacro_oficial": {"num_preguntas": 100, "minutos": 110},
         "penalizacion_fallo": 0.25,
     },
     "GESTION_PROCESAL": {
         "nombre": "Cuerpo de Gestión Procesal y Administrativa de la Administración de Justicia (A2)",
         "coleccion_temario": "Temario Gestión Procesal",
-        # 1.er ejercicio (test) de la Orden PJC/1549/2025, anexo III 1.1: 100 preguntas ordinarias (+4 de
-        # reserva que solo puntúan si se anula alguna), 100 minutos (ver docs/bases-oposiciones-justicia.md).
-        "simulacro_oficial": {"num_preguntas": 100, "minutos": 100},
+        # 1.er ejercicio (test) de la Orden PJC/1411/2026, anexo III 1.1: 100 preguntas ordinarias (+4 de
+        # reserva que solo puntúan si se anula alguna). Desde la Orden PJC/1411/2026 dura 110 minutos (antes 100).
+        "simulacro_oficial": {"num_preguntas": 100, "minutos": 110},
         "penalizacion_fallo": 0.25,
     },
 }

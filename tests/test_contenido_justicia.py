@@ -23,7 +23,7 @@ def _paginas():
 
 def test_todas_las_paginas_de_justicia_son_publicas_e_indexables():
     rutas = list(_paginas())
-    assert len(rutas) == 46
+    assert len(rutas) == 47
     for r in rutas:
         t = open(r, encoding="utf-8").read()
         assert "noindex" not in t, r
@@ -80,6 +80,7 @@ def test_el_blog_de_examenes_suma_las_294_preguntas_y_no_inventa_cifras():
             verificadas |= {str(x) for x in d.OEP_2026_PI[k]}
     for p in d.PROMOCION_INTERNA.values():
         verificadas |= {str(x) for x in p["plazas"]}
+    verificadas.add(str(d.OEP_2026_PI["GESTION"][2] + d.OEP_2026_PI["TRAMITACION"][2]))  # 834 de promoción interna
     for s in b.SLUGS:
         verificadas |= {str(x) for x in b.plazas(s)}
     import blog_justicia_extra as x
@@ -127,9 +128,9 @@ def test_datos_de_convocatoria_para_tu_tutor_coinciden_con_las_bases():
     for slug, clave in claves.items():
         d = json.load(open(os.path.join(g.RAIZ, "datos_examenes", f"datos_convocatoria_{clave}.json"), encoding="utf-8"))
         t = d["texto"]
-        assert d["oposicion"] == clave and "BOE-A-2025-27053" in d["fuente"]
-        assert f"{g.BASES[slug]['plazas']} plazas" in t
-        for _n, p, r, m, v, pe, mx, mi in g.BASES[slug]["ejercicios"]:
+        assert d["oposicion"] == clave and "BOE-A-2026-27553" in d["fuente"]
+        assert f"{g.BASES_2026[slug]['plazas']} plazas" in t
+        for _n, p, r, m, v, pe, mx, mi in g.BASES_2026[slug]["ejercicios"]:
             assert f"{m} minutos" in t or f"{m} minutos" in t.replace("máxima: ", "")
             assert g._n(mi) in t and g._n(pe) in t
 
@@ -157,9 +158,12 @@ def test_plazas_y_tasas_del_blog_coinciden_con_las_bases_y_con_tu_tutor():
         texto = json.load(open(os.path.join(g.RAIZ, "datos_examenes", f"datos_convocatoria_{clave}.json"), encoding="utf-8"))["texto"]
         assert f"{b.TASAS[s][0]} euros" in texto and f"{b.TASAS[s][1]} euros" in texto
         # el reparto por ámbitos que cuenta Tu Tutor es el mismo que el del blog
-        for nombre, _g, _r, t in b.filas_ambitos(s):
-            if not nombre.startswith("Ministerio"):
-                assert f"{nombre} {t}" in texto, (s, nombre, t)
+        import datos_justicia as d
+
+        i = b.INDICE[s]
+        for a in d.AMBITOS_2026:
+            if not a[0].startswith("Ministerio"):
+                assert f"{a[0]} {sum(a[1 + i])}" in texto, (s, a[0])
 
 
 def test_el_selector_del_blog_ofrece_estado_y_justicia_y_no_esta_en_el_sitemap():
@@ -224,7 +228,7 @@ def test_los_datos_de_notas_de_corte_son_coherentes():
                 assert all(len(f) == len(p["tabla"]["cabecera"]) for f in p["tabla"]["filas"])
     cal = x.cargar("calendario.json")["cuerpos"]
     for c in cal.values():
-        assert len(c["tabla"]["filas"]) == 6
+        assert len(c["tabla"]["filas"]) == 7  # la de 2026 y las seis anteriores
         assert 10 <= min(m for _c, m in x.duraciones(c)) and max(m for _c, m in x.duraciones(c)) <= 36
 
 
@@ -268,7 +272,9 @@ def test_toda_pagina_con_cuenta_atras_del_plazo_carga_plazo_js_y_lleva_texto_fij
             continue
         t = open(os.path.join(raiz, "index.html"), encoding="utf-8").read()
         if "data-plazo-hasta" in t:
-            if "/assets/plazo.js" not in t or "29 de diciembre de 2026" not in t:
+            fechas = {"2026-12-29": "29 de diciembre de 2026", "2027-01-29": "29 de enero de 2027"}
+            usadas = re.findall(r'data-plazo-hasta="([^"]+)"', t)
+            if "/assets/plazo.js" not in t or any(f not in fechas or fechas[f] not in t for f in usadas):
                 faltan.append(os.path.relpath(raiz, FRONT))
     assert not faltan, faltan
 
@@ -357,8 +363,9 @@ def test_las_novedades_se_destacan_en_el_selector_el_listado_y_la_guia_del_cuerp
         # en el listado, la novedad es la primera tarjeta de artículo (tras las guías de los cuerpos)
         listado = open(os.path.join(FRONT, "blog", "justicia", "index.html"), encoding="utf-8").read()
         assert "Nuevo · " in listado
-        guia = open(os.path.join(FRONT, f"oposicion-{n['guia']}", "index.html"), encoding="utf-8").read()
-        assert url in guia
+        for cuerpo in (g.CUERPOS if n["guia"] == "*" else [n["guia"]]):
+            guia = open(os.path.join(FRONT, f"oposicion-{cuerpo}", "index.html"), encoding="utf-8").read()
+            assert url in guia, cuerpo
 
 
 def test_tramitacion_ya_no_dice_que_falta_la_plantilla_definitiva_de_incidencias():
@@ -367,3 +374,31 @@ def test_tramitacion_ya_no_dice_que_falta_la_plantilla_definitiva_de_incidencias
         t = open(os.path.join(FRONT, "blog", pagina, "index.html"), encoding="utf-8").read()
         assert "aún no estaba publicada" not in t and "definitiva: no consta a 14-12-2026" not in t, pagina
         assert "22-12-2026" in t, pagina
+
+
+def test_la_convocatoria_2026_cuadra_con_la_orden_y_se_ve_en_todas_partes():
+    """Orden PJC/1411/2026: el anexo II suma las plazas, el simulacro dura 110 minutos y la web ya no la da por pendiente."""
+    import datos_justicia as d
+    import oposiciones
+
+    for i, k in enumerate(("GESTION", "TRAMITACION", "AUXILIO")):
+        assert tuple(sum(a[1 + i][j] for a in d.AMBITOS_2026) for j in (0, 1)) == d.OEP_2026_LIBRE[k][:2]
+        assert d.AMBITOS_2026[-1][1 + i] == d.OEP_2026_LIBRE_MINISTERIO[k][:2]
+    for clave in ("GESTION_PROCESAL", "TRAMITACION_PROCESAL", "AUXILIO_JUDICIAL"):
+        assert oposiciones.OPOSICIONES[clave]["simulacro_oficial"]["minutos"] == 110
+
+    def leer(*ruta):
+        return open(os.path.join(FRONT, *ruta, "index.html"), encoding="utf-8").read()
+
+    articulo = leer("blog", g.ARTICULO_2026)
+    for dato in ("2.003", "658", "1.010", "335", "23,33", "29-01-2027", "110 min", "BOE-A-2026-27553", "BOE-A-2026-27548", "BOE-A-2026-27549",
+                 'data-plazo-hasta="2027-01-29"', "/demo/?oposicion=AUXILIO_JUDICIAL"):
+        assert dato in articulo, dato
+    assert f"/blog/{g.ARTICULO_2026}/" in open(os.path.join(FRONT, "sitemap.xml"), encoding="utf-8").read()
+    for raiz, _, ficheros in os.walk(FRONT):
+        if "index.html" not in ficheros:
+            continue
+        t = open(os.path.join(raiz, "index.html"), encoding="utf-8").read()
+        for viejo in ("aún no se ha publicado la convocatoria", "La convocatoria 2026 aún no", "debe publicarse antes del 31-12-2026",
+                      "cuando se publique la siguiente"):
+            assert viejo not in t, (os.path.relpath(raiz, FRONT), viejo)
