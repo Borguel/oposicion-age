@@ -502,9 +502,9 @@
    vez de dejar que el auto-fill meta las que quepan da a cada tarjeta
    mucho más ancho de sobra para nombre + insignia + email, sea cual sea
    el tamaño de la insignia. */
-.u-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.u-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 @media (min-width: 640px) {
-  .u-grid { grid-template-columns: repeat(2, 1fr); }
+  .u-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .u-card {
   background: var(--age-card); border: 1px solid var(--age-border); border-radius: var(--age-radius-lg);
@@ -1052,4 +1052,17 @@ tr.sis-opt .sis-punto { background: #d9a300; }
   font: inherit;
   font-size: 13px;
   line-height: 1.5;
+}
+
+/* Correos y textos largos sin espacios: se parten en vez de ensanchar la página. */
+.admin-reporte p, .admin-reporte-meta { overflow-wrap: anywhere; }
+
+@media (max-width: 560px) {
+  /* Tarjeta de usuario: la etiqueta del plan baja a su línea para que nombre y correo tengan todo el ancho. */
+  .u-card-cab { flex-wrap: wrap; }
+  .u-card-id { flex: 1 1 calc(100% - 64px); }
+
+  /* Secciones del grupo (Usuarios, Ingresos, Avisos, Bajas, Reportes): rejilla en vez de una pastilla partida en dos. */
+  .admin-subtabs .admin-segmentado { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; border-radius: var(--age-radius-lg); }
+  .admin-subtabs .admin-segmento { white-space: normal; padding: 9px 4px; }
 }
